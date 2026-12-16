@@ -38379,3 +38379,28 @@
 1797388637	coin	DaBot	40	40232	dungeon.are	+1790000	loot	get	an iron-bound chest	93119098
 1797388637	cmd	DaBot	40	40232	dungeon.are	standing	100	0	-	get	all chest	You get Lucky sabatons of the Oak from an iron-bound chest. // Not an upgrade: +8% toughness over Mirestride sandals. // You get a Superior amulet of Breas from an iron-bound chest.	-	+
 1797388638	cmd	DaBot	40	40231	dungeon.are	standing	100	0	-	south		A narrow bridge over nothing //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
+1797388639	cmd	DaBot	40	40230	dungeon.are	standing	100	0	-	south		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797388640	cmd	DaBot	40	40233	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797388642	cmd	DaBot	40	40233	dungeon.are	standing	100	0	-	north		An Orgeem Imp lunges into your path before you can get away! // You dodge an Orgeem Imp's attack.	-	-
+1797388642	cmd	DaBot	40	40233	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches an Orgeem Imp. [-3]	-	-
+1797388645	cmd	DaBot	40	40233	dungeon.are	fighting	100	1	fight	inventory		You are carrying: //      a Superior amulet of Breas //      Lucky sabatons of the Oak	-	+
+1797388645	cmd	DaBot	40	40233	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches an Orgeem Imp. [-2]	-	-
+1797388648	cmd	DaBot	40	40233	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS an Orgeem Imp! [-45]	-	-
+1797388651	cmd	DaBot	40	40233	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell injures an Orgeem Imp. [-15]	-	-
+1797388654	cmd	DaBot	40	40233	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell MUTILATES an Orgeem Imp! [-40]	-	-
+1797388657	cmd	DaBot	40	40233	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell MUTILATES an Orgeem Imp! [-39]	-	-
+1797388660	cmd	DaBot	40	40233	dungeon.are	fighting	87	0	fight	cast	'harm'	Your harm spell scratches an Orgeem Imp. [-2]	-	-
+1797388663	cmd	DaBot	40	40233	dungeon.are	fighting	88	0	fight	cast	'harm'	Your harm spell devastates an Orgeem Imp! [-29]	-	-
+1797388666	cmd	DaBot	40	40233	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell MUTILATES an Orgeem Imp! [-39]	-	-
+1797388669	cmd	DaBot	40	40233	dungeon.are	fighting	86	0	fight	cast	'harm'	Your harm spell devastates an Orgeem Imp! [-29]	-	-
+1797388672	cmd	DaBot	40	40233	dungeon.are	fighting	87	0	fight	cast	'harm'	Your harm spell scratches an Orgeem Imp. [-2]	-	-
+1797388675	cmd	DaBot	40	40233	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ an Orgeem Imp! [-85]	-	-
+1797388678	cmd	DaBot	40	40233	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell maims an Orgeem Imp! [-35]	-	-
+1797388681	cmd	DaBot	40	40233	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell devastates an Orgeem Imp! [-31]	-	-
+1797388683	got	DaBot	40	40233	dungeon.are	39825	Stout legguards of the Bear	armor	40	1224480	autoloot	corpse of an Orgeem Imp
+1797388683	got	DaBot	40	40233	dungeon.are	39837	a strong mana draught	potion	40	306120	autoloot	corpse of an Orgeem Imp
+1797388683	coin	DaBot	40	40233	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	93119099
+1797388683	coin	DaBot	40	40233	dungeon.are	+80	loot	(violence)	corpse of an Orgeem Imp	93119179
+1797388684	cmd	DaBot	40	40233	dungeon.are	standing	87	0	-	dungeon		The Starless Reach (Nightmare 1), floor 3 of 5 at level 39 (14/22 cleared), 77 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stai	-	+
+1797388684	cmd	DaBot	40	40230	dungeon.are	standing	87	0	-	north		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797388685	cmd	DaBot	40	40231	dungeon.are	standing	87	0	-	north		A narrow bridge over nothing //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
