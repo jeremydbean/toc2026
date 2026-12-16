@@ -36452,3 +36452,17 @@
 1797384363	cmd	DaBot	34	40065	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 34 (4/23 cleared), 123 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4448 experience, 225 quest points.	-	+
 1797384364	cmd	DaBot	34	40066	dungeon.are	standing	100	0	-	north		A cavern of broken columns //   The ceiling drops so low here that you must stoop.  Stalactites hang from // the ceiling like teeth, dripping slowly.	-	+
 1797384364	cmd	DaBot	34	40066	dungeon.are	standing	100	0	-	kill	foe	Your pound ^^^ DESTROYS ^^^ the giant! [-85] // Your pound decimates the giant! [-25] // The giant parries your attack.	-	+
+1797384367	cmd	DaBot	34	40066	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS the giant! [-46]	-	-
+1797384369	cmd	DaBot	34	40066	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MUTILATES the giant! [-39]	-	-
+1797384372	cmd	DaBot	34	40066	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the giant! [-76]	-	-
+1797384375	cmd	DaBot	34	40066	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes the giant. [-7]	-	-
+1797384376	achieved	DaBot	35	40066	dungeon.are	level-35	10	590	(violence)
+1797384376	level	DaBot	35	40066	dungeon.are	34	35	W	0	70093	441	(violence)
+1797384376	got	DaBot	35	40066	dungeon.are	39837	a strong mana draught	potion	35	267855	autoloot	corpse of the giant
+1797384376	coin	DaBot	35	40066	dungeon.are	+1	loot	autoloot	corpse of the giant	54654531
+1797384376	coin	DaBot	35	40066	dungeon.are	+74	loot	(violence)	corpse of the giant	54654605
+1797384378	cmd	DaBot	35	40066	dungeon.are	standing	97	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 34 (5/23 cleared), 122 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4567 experience, 225 quest points.	-	+
+1797384378	cmd	DaBot	35	40066	dungeon.are	standing	97	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797384378	cmd	DaBot	35	40069	dungeon.are	standing	97	0	-	north		A muddy stream bank //   The ceiling drops so low here that you must stoop.  Stalactites hang from // the ceiling like teeth, dripping slowly.	-	+
+1797384379	cmd	DaBot	35	40069	dungeon.are	standing	97	0	-	north		Alas, you cannot go that way.	-	-
+1797384380	cmd	DaBot	35	40069	dungeon.are	standing	99	0	-	cast	'harm' foe	Your harm spell *** DEMOLISHES *** a giant spider! [-57]	-	-
