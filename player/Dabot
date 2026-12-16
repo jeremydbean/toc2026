@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797407971
+LogO 1797408014
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 50741
+Plyd 50784
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 964 50
-MeleeRatio 2032 964
+SkillDamage 9 965 50
+MeleeRatio 1941 965
 Scro 22
 Room 39800
 Dungeon 52 1797408938 20803 372 889
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
-HMV  1243 1266 8 1989 391 394
+HMV  1255 1266 8 1989 393 394
 NewGold 99
 NewPlat 2642
-NewCopp 1104
+NewCopp 1201
 NewSilv 56
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 993
+AchKills 994
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797407971
+LastOut  1797408014
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 18 18
+Cond 0 17 17
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,10 +262,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'infravision'  44  76   0   0        512          0
-AffD 'poison'  38  61  -4   1       4096          0
-AffD 'haste'  37  56   3   2    2097152          0
-AffD 'sanctuary'  21  56   0   0        128          0
+AffD 'infravision'  44  75   0   0        512          0
+AffD 'poison'  38  60  -4   1       4096          0
+AffD 'haste'  37  55   3   2    2097152          0
+AffD 'sanctuary'  21  55   0   0        128          0
 End
 
 #O
@@ -4742,7 +4742,7 @@ Lev  50
 Cost 54080400
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 23 0 0 0
+Affect -1 50 -1 23 13 0 0
 Affect -1 50 -1 2 4 0 0
 Affect -1 50 -1 14 12 0 0
 ExDe bloodguard sleeves rare provenance~ Bloodguard sleeves, item level 50.
@@ -4953,6 +4953,24 @@ Val  8 8 8 8 0
 ExDe moth-eaten band junk provenance~ a Moth-eaten band, item level 50.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 1 of The Flooded Deep (run 52), 2026-12-16; serial 1797407970000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name rusted girdle junk~
+ShD  a Rusted girdle~
+Desc A Rusted girdle lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe rusted girdle junk provenance~ a Rusted girdle, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Flooded Deep (run 52), 2026-12-16; serial 1797408006000.
 ~
 End
 

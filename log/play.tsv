@@ -45194,3 +45194,18 @@
 1797407979	cmd	DaBot	50	40012	dungeon.are	standing	98	0	-	compare	'bloodguard sleeves'	A) Bloodguard sleeves -- Rare, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
 1797407979	cmd	DaBot	50	40020	dungeon.are	standing	98	0	-	north		A barnacled stair landing //   Shells crunch underfoot among the bones of drowned things.  The water // here is very still and very black.	-	+
 1797407981	cmd	DaBot	50	40020	dungeon.are	standing	98	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a lacedon! [-115] // Your slash MUTILATES a lacedon! [-39] // A lacedon dodges your attack.	-	+
+1797408006	got	DaBot	50	40020	dungeon.are	39831	a Rusted girdle	armor	50	13520100	autoloot	corpse of a lacedon
+1797408006	got	DaBot	50	40020	dungeon.are	39838	a scroll of plain sight	scroll	50	6760050	autoloot	corpse of a lacedon
+1797408006	coin	DaBot	50	40020	dungeon.are	+1	loot	autoloot	corpse of a lacedon	2642996705
+1797408006	coin	DaBot	50	40020	dungeon.are	+96	loot	(violence)	corpse of a lacedon	2642996801
+1797408007	cmd	DaBot	50	40020	dungeon.are	standing	97	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (12/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797408008	cmd	DaBot	50	40012	dungeon.are	standing	97	0	-	south		A temple hall knee-deep in water //   Cold water swirls about your knees, smelling of salt and rot.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1797408009	cmd	DaBot	50	40006	dungeon.are	standing	97	0	-	west		A collapsed sea cave //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797408010	cmd	DaBot	50	40011	dungeon.are	standing	97	0	-	west		A coral-crusted gallery //   A broken statue lies on its side, half sunk in silt.  A tide line runs // along the wall well above your head.	-	+
+1797408012	cmd	DaBot	50	40011	dungeon.are	standing	97	0	-	kill	foe	The kraken dodges your attack. // The kraken parries your attack. // The kraken parries your attack.	-	+
+1797408024	got	DaBot	50	40011	dungeon.are	39830	a Fine cape	armor	50	13520100	autoloot	corpse of the kraken
+1797408024	coin	DaBot	50	40011	dungeon.are	+1	loot	autoloot	corpse of the kraken	2642996802
+1797408024	coin	DaBot	50	40011	dungeon.are	+92	loot	(violence)	corpse of the kraken	2642996894
+1797408025	cmd	DaBot	50	40011	dungeon.are	standing	98	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (13/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797408026	cmd	DaBot	50	40016	dungeon.are	standing	98	0	-	west		A coral-crusted gallery //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
+1797408027	cmd	DaBot	50	40016	dungeon.are	standing	98	0	-	kill	foe	A morkoth parries your attack. // Your slash wounds a morkoth. [-20] // Your slash === OBLITERATES === a morkoth! [-123]	-	-
