@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797379514
+LogO 1797379555
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 22289
+Plyd 22330
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 315 380 29
-MeleeRatio 1383 380
+SkillDamage 357 381 29
+MeleeRatio 1435 381
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
-DRenown 345 345 0 20803 0 20802 4 0 0 20803 2972 8 7 4 0 1 3 0 2 35 16 11 4 4 -
+DRenown 345 345 0 20803 0 20802 4 0 0 20803 2972 8 7 4 0 1 3 0 2 35 17 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  469 469 439 1235 268 268
+HMV  469 469 411 1235 268 268
 NewGold 24
 NewPlat 27
-NewCopp 3283
+NewCopp 3344
 NewSilv 8643
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 409
+AchKills 410
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -110,7 +110,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797379514
+LastOut  1797379555
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -122,7 +122,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2881
-Exp  59627
+Exp  59727
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -170,7 +170,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 408 1235 268
-Cond 0 21 21
+Cond 0 20 20
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -237,8 +237,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  29   5   0   0        128          0
-AffD 'haste'  29   7   3   2    2097152          0
+AffD 'sanctuary'  29   4   0   0        128          0
+AffD 'haste'  29   6   3   2    2097152          0
 End
 
 #O
@@ -2924,21 +2924,6 @@ ExDe sturdy longsword common provenance~ a Sturdy longsword, item level 29.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  29
-Cost 148016
-Cond 100
-Repd 0
-Val  29 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39831
 Nest 0
 Name ashcinch sash rare~
@@ -2956,6 +2941,39 @@ Affect -1 28 -1 2 18 0 0
 ExDe ashcinch sash rare provenance~ Ashcinch, a sash, item level 28.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-15; serial 1797379126001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  29
+Cost 148016
+Cond 100
+Repd 0
+Val  29 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sound buckler common~
+ShD  a Sound buckler~
+Desc A Sound buckler lies here.~
+Wear -1
+Lev  29
+Cost 296032
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe sound buckler common provenance~ a Sound buckler, item level 29.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379520000.
 ~
 End
 
