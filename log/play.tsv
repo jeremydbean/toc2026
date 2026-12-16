@@ -55389,3 +55389,77 @@
 1797455088	item	DaBot	54	40276	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=78 cond=100 inside=0	dungeon
 1797455088	item	DaBot	54	40276	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797455088	cmd	DaBot	54	39800	dungeon.are	standing	95	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797455092	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'cracked robe'	A) a Cracked robe -- Junk, item level 54 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797455094	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'fine signet'	A) a Fine signet -- Common, item level 54 // B) Graveloop, a signet -- Rare, item level 29 (worn) //                        A            B	-	+
+1797455096	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'plain cuff'	A) a Plain cuff -- Common, item level 54 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797455097	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'sound torc'	A) a Sound torc -- Common, item level 54 // B) Duskcharm, an amulet -- Rare, item level 50 (worn) //                        A            B	-	+
+1797455099	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'rusted gauntlets'	A) Rusted gauntlets -- Junk, item level 54 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797455101	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'robe valhalla'	A) a robe of Valhalla -- Magic, item level 54 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797455102	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'plain signet'	A) a Plain signet -- Common, item level 54 // B) Graveloop, a signet -- Rare, item level 29 (worn) //                        A            B	-	+
+1797455104	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'frayed girdle'	A) a Frayed girdle -- Junk, item level 54 // B) a Lucky sash of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797455106	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'fine leggings'	A) Fine leggings -- Common, item level 54 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797455107	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'sound gauntlets'	A) Sound gauntlets -- Common, item level 54 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797455109	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'battleworn sabatons'	A) Battleworn sabatons -- Junk, item level 54 // B) Embertread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797455111	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'sturdy torc'	A) a Sturdy torc -- Common, item level 54 // B) Duskcharm, an amulet -- Rare, item level 50 (worn) //                        A            B	-	+
+1797455113	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'frayed breastplate'	A) a Frayed breastplate -- Junk, item level 54 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797455115	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'sturdy tower shield'	A) a Sturdy tower shield -- Common, item level 54 // B) Rimeward, a shield -- Rare, item level 50 (worn) //                        A            B	-	+
+1797455116	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'moth-eaten breastplate'	A) a Moth-eaten breastplate -- Junk, item level 54 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797455118	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'cracked whip'	A) a Cracked whip -- Junk, item level 54 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797455120	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'sabatons bear'	A) sabatons of the Bear -- Magic, item level 54 // B) Embertread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797455122	item	DaBot	54	39800	dungeon.are	39833	a Sound band	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39830	a Sound cloak	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39823	a Cracked robe	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39833	a Fine signet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39828	Moth-eaten vambraces	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39824	a Sound helm	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39832	a Plain cuff	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39830	a Sound mantle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39834	a Sound torc	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39827	Rusted gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39824	a Sound coif	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39823	a robe of Valhalla	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39825	Sound greaves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39833	a Plain signet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39829	a Sturdy shield	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39831	a Frayed girdle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39825	Fine leggings	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39834	a Sound torc	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39827	Sound gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39826	Battleworn sabatons	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39827	Battleworn gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39833	a Rusted band	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39824	a Moth-eaten helm	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39834	a Sturdy torc	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39823	a Frayed breastplate	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39828	Fine sleeves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39829	a Sturdy tower shield	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39823	a Moth-eaten breastplate	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39820	a Cracked whip	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39826	sabatons of the Bear	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39820	a Sound axe	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	item	DaBot	54	39800	dungeon.are	39831	a Cracked sash	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	got	DaBot	54	39800	dungeon.are	39906	a radiant ruby	treasure	36	3857112	salvage	-
+1797455122	item	DaBot	54	39800	dungeon.are	39824	a Grim circlet of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797455122	coin	DaBot	54	39800	dungeon.are	+523498272	other	salvage	-	11846538985
+1797455122	cmd	DaBot	54	39800	dungeon.are	standing	95	8	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a radiant ruby. // 33 pieces: 523p 49g 82s 72c.	-	-
+1797455122	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	remove	'oathbound helm'	You stop using the Oathbound helm.	-	-
+1797455122	item	DaBot	54	39800	dungeon.are	39907	a brilliant ruby	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797455122	cmd	DaBot	54	39800	dungeon.are	standing	99	0	-	socket	'brilliant ruby' 'oathbound helm'	Mirabel sets a brilliant ruby with a few quick turns of her pliers. // The Oathbound helm has 3 sockets: //   1) a brilliant ruby	-	+
+1797455122	cmd	DaBot	54	39800	dungeon.are	standing	99	0	-	wear	'oathbound helm'	You wear the Oathbound helm on your head.	-	-
+1797455124	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	remove	'oathbound helm'	You stop using the Oathbound helm.	-	-
+1797455124	item	DaBot	54	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797455124	cmd	DaBot	54	39800	dungeon.are	standing	99	0	-	socket	'radiant ruby' 'oathbound helm'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // The Oathbound helm has 3 sockets: //   1) a brilliant ruby	-	+
+1797455124	cmd	DaBot	54	39800	dungeon.are	standing	99	0	-	wear	'oathbound helm'	You wear the Oathbound helm on your head.	-	-
+1797455126	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	remove	'oathbound helm'	You stop using the Oathbound helm.	-	-
+1797455126	item	DaBot	54	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797455126	cmd	DaBot	54	39800	dungeon.are	standing	99	0	-	socket	'radiant ruby' 'oathbound helm'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // The Oathbound helm has 3 sockets: //   1) a brilliant ruby	-	+
+1797455126	cmd	DaBot	54	39800	dungeon.are	standing	99	0	-	wear	'oathbound helm'	You wear the Oathbound helm on your head.	-	-
+1797455128	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	remove	'ravenloop ring'	You stop using Ravenloop, a ring.	-	-
+1797455128	item	DaBot	54	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797455128	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	socket	'perfect ruby' 'ravenloop ring'	Mirabel sets a perfect ruby with a few quick turns of her pliers. // Ravenloop, a ring has 1 socket: //   1) a perfect ruby	-	-
+1797455128	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	wear	'ravenloop ring'	You wear Ravenloop, a ring on your left finger.	-	-
+1797455130	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
+1797455131	cmd	DaBot	54	40000	dungeon.are	standing	95	11	-	dungeon	start	Found for you: vambraces of Valhalla. // Upgrade: +1% damage per round over Grim armguards. // Hollis Vane unlocks the grille.  "Caverns of the Pale Bloom," he says.	-	+
+1797455131	cmd	DaBot	54	40000	dungeon.are	standing	95	4	-	wear	'vambraces valhalla'	You do not have that item.	-	-
+1797455134	cmd	DaBot	54	40000	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797455136	cmd	DaBot	54	40001	dungeon.are	standing	95	0	-	east		A chamber of puffball heaps //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
