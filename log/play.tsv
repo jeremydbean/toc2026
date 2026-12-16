@@ -45329,3 +45329,32 @@
 1797428112	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	restore	self	DaBot restored.	-	-
 1797428113	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'fine gauntlets'	A) Fine gauntlets -- Common, item level 50 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
 1797428114	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'fine cape'	A) a Fine cape -- Common, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797428116	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'rusted girdle'	A) a Rusted girdle -- Junk, item level 50 // B) a sash of Draga -- Magic, item level 33 (worn) //                        A            B	-	+
+1797428117	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'moth-eaten band'	A) a Moth-eaten band -- Junk, item level 50 // B) a signet of Draga -- Magic, item level 11 (worn) //                        A            B	-	+
+1797428119	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sturdy sabatons'	A) Sturdy sabatons -- Common, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797428120	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'rusted legguards'	A) Rusted legguards -- Junk, item level 50 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797428122	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'battleworn bracer'	A) a Battleworn bracer -- Junk, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797428123	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'moth-eaten sash'	A) a Moth-eaten sash -- Junk, item level 50 // B) a sash of Draga -- Magic, item level 33 (worn) //                        A            B	-	+
+1797428125	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'frayed robe'	A) a Frayed robe -- Junk, item level 50 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797428126	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'keen circlet valhalla'	A) a Keen circlet of Valhalla -- Magic, item level 50 // B) a Warding hood of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797428128	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'bloodguard sleeves'	A) Bloodguard sleeves -- Rare, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797428129	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'doomloop signet'	A) Doomloop, a signet -- Rare, item level 50 // B) a signet of Draga -- Magic, item level 11 (worn) //                        A            B	-	+
+1797428131	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'gloomtread sandals'	A) Gloomtread sandals -- Rare, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797428132	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'duskstride sabatons'	A) Duskstride sabatons -- Rare, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797428134	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'hollowwall buckler'	A) Hollowwall, a buckler -- Rare, item level 50 // B) a Sound shield -- Common, item level 50 (worn) //                        A            B	-	+
+1797428135	item	DaBot	50	39800	dungeon.are	39832	a Rusted cuff	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797428135	item	DaBot	50	39800	dungeon.are	39827	Fine gauntlets	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797428135	item	DaBot	50	39800	dungeon.are	39830	a Fine cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797428135	item	DaBot	50	39800	dungeon.are	39831	a Rusted girdle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797428135	item	DaBot	50	39800	dungeon.are	39833	a Moth-eaten band	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797428135	item	DaBot	50	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797428135	item	DaBot	50	39800	dungeon.are	39825	Rusted legguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797428135	item	DaBot	50	39800	dungeon.are	39832	a Battleworn bracer	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797428135	item	DaBot	50	39800	dungeon.are	39831	a Moth-eaten sash	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797428135	item	DaBot	50	39800	dungeon.are	39823	a Frayed robe	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797428135	item	DaBot	50	39800	dungeon.are	39824	a Keen circlet of Valhalla	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797428135	coin	DaBot	50	39800	dungeon.are	+162241200	other	salvage	-	2805239065
+1797428135	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 11 pieces: 162p 24g 12s.	-	-
+1797428136	cmd	DaBot	50	40000	dungeon.are	standing	100	15	-	dungeon	start	Found for you: a Fine cuff. // Not an upgrade: -3% damage per round over Wrathcuff, a cuff. // Found for you: a Moth-eaten ring.	-	+
+1797428139	cmd	DaBot	50	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797428140	cmd	DaBot	50	40003	dungeon.are	standing	100	0	-	east		A forge-lit corridor //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
