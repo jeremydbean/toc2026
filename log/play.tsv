@@ -48933,3 +48933,14 @@
 1797437521	cmd	DaBot	50	40048	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 50 (16/17 cleared), 112 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
 1797437522	cmd	DaBot	50	40049	dungeon.are	standing	100	0	-	north		A frozen stair going down //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.  Steps cut into the ice spiral down	-	+
 1797437523	cmd	DaBot	50	40049	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === Wulfgar the Stair-Bound! [-138] // Your slash ^^^ DESTROYS ^^^ Wulfgar the Stair-Bound! [-98] // Your slash ^^^ DESTROYS ^^^ Wulfgar the Stair-Bound! [-111]	-	-
+1797437568	laid	-	0	0	-	1871	herb	49	a pomegranate	1374	htower.are	scatter
+1797437568	laid	-	0	0	-	1872	herb	35	a sprig of angelica	1321	htower.are	scatter
+1797437568	laid	-	0	0	-	1873	component	67	a beholder's eye	668	ofcol.are	scatter
+1797437569	got	DaBot	50	40049	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Wulfgar the Stair-Bound
+1797437569	got	DaBot	50	40049	dungeon.are	39829	a Cracked kite shield	armor	50	13520100	autoloot	corpse of Wulfgar the Stair-Bound
+1797437569	coin	DaBot	50	40049	dungeon.are	+2	loot	autoloot	corpse of Wulfgar the Stair-Bound	6121110079
+1797437569	coin	DaBot	50	40049	dungeon.are	+100	loot	(violence)	corpse of Wulfgar the Stair-Bound	6121110179
+1797437569	cmd	DaBot	50	40049	dungeon.are	standing	98	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 50 (17/17 cleared), 111 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is right here: go DOWN.	-	+
+1797437570	cmd	DaBot	50	40060	dungeon.are	standing	98	0	-	down		Found for you: Sound vambraces. // Not an upgrade: -2% damage per round over Grim armguards. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797437571	cmd	DaBot	50	40060	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797437573	cmd	DaBot	50	40061	dungeon.are	standing	98	0	-	north		A frost-touched shrine //   Blue light seeps through the ice from somewhere far above.  Your breath // smokes in the air and freezes on your collar.  A shrine of pale stone	-	+
