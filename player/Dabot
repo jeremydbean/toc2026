@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797391136
+LogO 1797391206
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 33911
+Plyd 33981
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -41,8 +41,8 @@ DRenown 533 533 0 20803 98 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  665 665 1714 1739 352 352
-NewGold 711
+HMV  624 665 1567 1739 352 352
+NewGold 903
 NewPlat 86
 NewCopp 8435
 NewSilv 45
@@ -99,6 +99,7 @@ Achv loot-epic 1797379416
 Achv loot-legendary 1797369798
 Achv early-fortune 1797369798
 Achv gem-first 1797344210
+Achv gem-perfect 1797391147
 Achv theme-cave 1797385439
 Achv hard-first 1797374802
 Achv solo-hard 1797374802
@@ -118,7 +119,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797391136
+LastOut  1797391206
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -245,8 +246,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  43  13   4   2    2097152          0
-AffD 'sanctuary'  40   3   0   0        128          0
+AffD 'haste'  43  12   4   2    2097152          0
+AffD 'sanctuary'  40   2   0   0        128          0
 End
 
 #O
@@ -696,7 +697,7 @@ ExtF 64
 Wear 4
 Lev  25
 Cost 1020800
-Cond 100
+Cond 89
 Repd 0
 Val  2 2 2 2 0
 AffD 'socket' 319 -1 1 0 0 0
@@ -1002,7 +1003,7 @@ ExtF 192
 Wear 16
 Lev  29
 Cost 1776192
-Cond 100
+Cond 90
 Repd 0
 Val  4 3 12 7 6
 AffD 'socket' 318 -1 2 0 0 0
@@ -3650,21 +3651,6 @@ ExDe sound belt common provenance~ a Sound belt, item level 42.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  42
-Cost 321426
-Cond 100
-Repd 0
-Val  42 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39826
 Nest 0
 Name moth-eaten boots junk~
@@ -3697,6 +3683,52 @@ Val  8 8 8 8 0
 ExDe fine band common provenance~ a Fine band, item level 43.
 Quality: common; made for a warrior.
 Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390959000.
+~
+End
+
+#O
+Vnum 39955
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39826
+Nest 0
+Name rusted boots junk~
+ShD  Rusted boots~
+Desc Rusted boots lie here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe rusted boots junk provenance~ Rusted boots, item level 42.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390069001.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name plain pendant common~
+ShD  a Plain pendant~
+Desc A Plain pendant lies here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe plain pendant common provenance~ a Plain pendant, item level 42.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390069000.
 ~
 End
 
