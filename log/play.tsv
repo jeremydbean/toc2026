@@ -52059,3 +52059,9 @@
 1797445002	cmd	DaBot	51	40061	dungeon.are	standing	96	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 51 (8/24 cleared), 110 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
 1797445003	cmd	DaBot	51	40065	dungeon.are	standing	96	0	-	north		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
 1797445004	cmd	DaBot	51	40065	dungeon.are	standing	96	0	-	kill	foe	A Night Gaunt dodges your attack. // Your slash *** DEVASTATES *** A Night Gaunt! [-70] // A Night Gaunt parries your attack.	-	+
+1797445017	got	DaBot	51	40065	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Night Gaunt
+1797445017	coin	DaBot	51	40065	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	9211801417
+1797445017	coin	DaBot	51	40065	dungeon.are	+102	loot	(violence)	corpse of A Night Gaunt	9211801519
+1797445017	cmd	DaBot	51	40065	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 51 (9/24 cleared), 109 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797445018	cmd	DaBot	51	40070	dungeon.are	standing	100	0	-	east		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1797445019	cmd	DaBot	51	40070	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === the guardian demon! [-128] // The guardian demon dodges your attack. // Your slash <<< ERADICATES >>> the guardian demon! [-151]	-	+
