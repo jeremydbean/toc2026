@@ -53926,3 +53926,23 @@
 1797450253	cmd	DaBot	53	40085	dungeon.are	standing	100	0	-	east		A cinder-strewn gallery //   The stink of sulphur hangs heavy here.  Red light pulses dimly through // cracks in the rock.  A narrow crawlway leads north into the dark here.	-	+
 1797450254	cmd	DaBot	53	40086	dungeon.are	standing	100	0	-	east		A stair going down //   Every so often the floor trembles, and dust sifts down.  A channel of // molten rock glows sullen red along one wall.  Steps of black glass lead	-	+
 1797450255	cmd	DaBot	53	40086	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> Vashti the Old Sentinel! [-186] // Vashti the Old Sentinel parries your attack. // Your slash <<< ERADICATES >>> Vashti the Old Sentinel! [-177]	-	+
+1797450348	got	DaBot	53	40086	dungeon.are	39828	vambraces of the Oak	armor	53	28662612	autoloot	corpse of Vashti the Old Sentinel
+1797450348	coin	DaBot	53	40086	dungeon.are	+2	loot	autoloot	corpse of Vashti the Old Sentinel	10343775756
+1797450348	coin	DaBot	53	40086	dungeon.are	+106	loot	(violence)	corpse of Vashti the Old Sentinel	10343775862
+1797450348	cmd	DaBot	53	40086	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 53 (23/23 cleared), 103 min left. // The stair down is right here: go DOWN. // This run: +0.3 levels (cap 0), 5991 experience, 0 quest points.	-	+
+1797450349	cmd	DaBot	53	40090	dungeon.are	standing	100	1	-	down		Found for you: a lance of Mahn-Tor. // Not an upgrade: -8% damage per round over Emberbite, a shortsword. // Found for you: a Grim signet of the Boar.	-	+
+1797450351	cmd	DaBot	53	40090	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797450352	cmd	DaBot	53	40092	dungeon.are	standing	100	0	-	east		A cooling lava tube //   A broken anvil lies half sunk in hardened slag.  The walls are streaked // with soot in the shape of reaching hands.  A faint draught stirs along	-	+
+1797450354	cmd	DaBot	53	40092	dungeon.are	standing	100	1	-	kill	foe	A Lava Horror parries your attack. // Your slash <<< ERADICATES >>> A Lava Horror! [-175] // A Lava Horror parries your attack.	-	-
+1797450357	got	DaBot	53	40092	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A Lava Horror
+1797450357	coin	DaBot	53	40092	dungeon.are	+2	loot	autoloot	corpse of A Lava Horror	10343775864
+1797450357	coin	DaBot	53	40092	dungeon.are	+100	loot	(violence)	corpse of A Lava Horror	10343775964
+1797450357	cmd	DaBot	53	40092	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 53 (1/23 cleared), 103 min left. // Below waits Vulcar the Ashen King: Fire Enchanted. // This run: +0.4 levels (cap 0), 6091 experience, 0 quest points.	-	+
+1797450358	cmd	DaBot	53	40092	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797450358	cmd	DaBot	53	40092	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797450359	cmd	DaBot	53	40096	dungeon.are	standing	100	0	-	east		A sealed ember vault //   A broken anvil lies half sunk in hardened slag.  Ash drifts down from // cracks in the ceiling like grey snow.  An iron-bound chest sits here, its	-	+
+1797450360	cmd	DaBot	53	40096	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797450360	cmd	DaBot	53	40096	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797450362	cmd	DaBot	53	40092	dungeon.are	standing	100	0	-	west		A cooling lava tube //   A broken anvil lies half sunk in hardened slag.  The walls are streaked // with soot in the shape of reaching hands.  A faint draught stirs along	-	+
+1797450363	cmd	DaBot	53	40090	dungeon.are	standing	100	0	-	west		The foot of the cinder stair //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.  The stair you came down	-	+
+1797450364	cmd	DaBot	53	40091	dungeon.are	standing	100	0	-	north		A hall of black glass //   The air shimmers with heat, and every breath burns.  The stone underfoot // is warm, and in places hot to the touch.	-	+
