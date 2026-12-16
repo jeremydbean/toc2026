@@ -43793,3 +43793,21 @@
 1797403530	cmd	DaBot	50	40251	dungeon.are	standing	99	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death hits The Demi-Lich. [-11]	-	-
 1797403533	cmd	DaBot	50	40251	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes The Demi-Lich. [-6]	-	-
 1797403536	cmd	DaBot	50	40251	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The Demi-Lich! [-72]	-	-
+1797403539	cmd	DaBot	50	40251	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The Demi-Lich! [-74]	-	-
+1797403541	cmd	DaBot	50	40251	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ The Demi-Lich! [-83]	-	-
+1797403544	coin	DaBot	50	40251	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	1273099849
+1797403544	coin	DaBot	50	40251	dungeon.are	+100	loot	cast	corpse of The Demi-Lich	1273099949
+1797403544	cmd	DaBot	50	40251	dungeon.are	fighting	100	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death devastates The Demi-Lich! [-32] // The Demi-Lich is DEAD!!	-	+
+1797403547	cmd	DaBot	50	40251	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 4 of 4 at level 50 (1/16 cleared), 104 min left. // Below waits Vessiane the Last Mourner: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797403547	cmd	DaBot	50	40252	dungeon.are	standing	100	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-10] // A Healing Room	-	+
+1797403549	cmd	DaBot	50	40253	dungeon.are	standing	99	0	-	east		A crooked stair landing //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797403550	cmd	DaBot	50	40253	dungeon.are	standing	99	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death devastates a lacedon! [-31]	-	-
+1797403553	cmd	DaBot	50	40253	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death hits a lacedon. [-11]	-	-
+1797403555	cmd	DaBot	50	40253	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MANGLES a lacedon! [-54]	-	-
+1797403558	cmd	DaBot	50	40253	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death decimates a lacedon! [-28]	-	-
+1797403561	got	DaBot	50	40253	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a lacedon
+1797403561	coin	DaBot	50	40253	dungeon.are	+1	loot	autoloot	corpse of a lacedon	1273099950
+1797403561	coin	DaBot	50	40253	dungeon.are	+92	loot	cast	corpse of a lacedon	1273100042
+1797403561	cmd	DaBot	50	40253	dungeon.are	fighting	100	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a lacedon! [-89] // A lacedon is DEAD!!	-	+
+1797403564	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 4 of 4 at level 50 (2/16 cleared), 104 min left. // Below waits Vessiane the Last Mourner: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797403564	cmd	DaBot	50	40254	dungeon.are	standing	100	0	-	east		A cold embalming room //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.	-	+
