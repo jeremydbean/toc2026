@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797401166
+LogO 1797401240
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 43936
+Plyd 44010
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 221 723 50
-MeleeRatio 1973 723
+SkillDamage 180 725 50
+MeleeRatio 2055 725
 Scro 22
 Room 39800
 Dungeon 48 1797401352 0 0 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1279 1283 19 1989 394 394
-NewGold 997
-NewPlat 193
-NewCopp 3151
-NewSilv 132
+HMV  1283 1283 22 1989 394 394
+NewGold 1064
+NewPlat 196
+NewCopp 3385
+NewSilv 166
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 752
+AchKills 754
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797401166
+LastOut  1797401240
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -178,11 +178,11 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -8
 Alig  -1000
-Hit   22
+Hit   19
 Dam   46
-ACs 74 74 74 74
+ACs 68 68 68 68
 Attr 13 13 13 13 13 9
-AMod 10 10 10 8 12 9
+AMod 10 10 10 8 11 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -190,7 +190,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 28 25
+Cond 0 27 24
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -258,9 +258,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  47  14   9  26          0          0
-AffD 'sanctuary'  46  55   0   0        128          0
-AffD 'haste'  43  55   4   2    2097152          0
+AffD 'luck'  46  13   9  26          0          0
+AffD 'sanctuary'  46  54   0   0        128          0
+AffD 'haste'  42  54   4   2    2097152          0
 End
 
 #O
@@ -2036,7 +2036,7 @@ Name bracer draga magic~
 ShD  a bracer of Draga~
 Desc A bracer of Draga lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  49
 Cost 1499988
 Cond 100
@@ -2091,7 +2091,7 @@ Name wrathcuff cuff rare~
 ShD  Wrathcuff, a cuff~
 Desc Wrathcuff, a cuff lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  49
 Cost 2999976
 Cond 100
@@ -2196,6 +2196,37 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name warding cuff valhalla magic~
+ShD  a Warding cuff of Valhalla~
+Desc A Warding cuff of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 2 19 0 0
+Affect -1 50 -1 2 18 0 0
+Affect -1 50 -1 -1 17 0 0
+ExDe warding cuff valhalla magic provenance~ a Warding cuff of Valhalla, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401174000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #END
