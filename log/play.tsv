@@ -53442,3 +53442,26 @@
 1797448721	cmd	DaBot	52	40235	dungeon.are	standing	100	0	-	south		A cracked ice corridor //   Icicles as long as spears hang from the ceiling.  Every sound is muffled, // as if the cold swallows it.  The ice underfoot is cracked and groaning;	-	+
 1797448722	cmd	DaBot	52	40236	dungeon.are	standing	99	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-10] // A frozen stair going down	-	+
 1797448723	cmd	DaBot	52	40236	dungeon.are	standing	98	1	-	kill	foe	Vidar the Wrathful parries your attack. // Vidar the Wrathful parries your attack. // Vidar the Wrathful dodges your attack.	-	-
+1797448807	got	DaBot	52	40236	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Vidar the Wrathful
+1797448807	got	DaBot	52	40236	dungeon.are	39821	a Plain poleaxe	weapon	52	14060904	autoloot	corpse of Vidar the Wrathful
+1797448807	coin	DaBot	52	40236	dungeon.are	+2	loot	autoloot	corpse of Vidar the Wrathful	10135039574
+1797448807	coin	DaBot	52	40236	dungeon.are	+104	loot	(violence)	corpse of Vidar the Wrathful	10135039678
+1797448807	cmd	DaBot	52	40236	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 3 of 4 at level 52 (13/19 cleared), 109 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // The stair down is right here: go DOWN.	-	+
+1797448808	cmd	DaBot	52	40250	dungeon.are	standing	100	1	-	down		Found for you: Plain vambraces. // Not an upgrade: -1% damage per round over Grim armguards. // Found for you: Rimeguard sleeves.	-	+
+1797448809	cmd	DaBot	52	40250	dungeon.are	standing	100	3	-	wear	'oakfang broadsword'	You do not have that item.	-	-
+1797448810	cmd	DaBot	52	40250	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797448811	cmd	DaBot	52	40251	dungeon.are	standing	100	0	-	north		A Healing Room //   A low wind moans through the passages, bitterly cold.  Somewhere ice // cracks with a sound like a breaking bone.  This is a healing room.	-	+
+1797448813	cmd	DaBot	52	40265	dungeon.are	standing	100	0	-	east		A cave of black ice //   Blue light seeps through the ice from somewhere far above.  The floor is // a sheet of black ice, treacherous underfoot.	-	+
+1797448814	cmd	DaBot	52	40265	dungeon.are	standing	90	1	-	kill	foe	A Giant parries your attack. // A Giant parries your attack. // A Giant dodges your attack.	-	+
+1797448825	coin	DaBot	52	40265	dungeon.are	+2	loot	autoloot	corpse of a Giant	10135039680
+1797448825	coin	DaBot	52	40265	dungeon.are	+98	loot	(violence)	corpse of a Giant	10135039778
+1797448825	cmd	DaBot	52	40265	dungeon.are	standing	92	0	-	dungeon		The Hoarfrost Cellars, floor 4 of 4 at level 52 (1/19 cleared), 109 min left. // Below waits Vethra the White Wolf-Mother: Fire Enchanted. // This run: +0.3 levels (cap 0), 4390 experience, 0 quest points.	-	+
+1797448826	cmd	DaBot	52	40272	dungeon.are	standing	92	0	-	east		A narrow ice crevasse //   Frozen footprints, far too large, lead off into the dark.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797448828	cmd	DaBot	52	40272	dungeon.are	standing	92	1	-	kill	foe	A Blizzard Demon parries your attack. // Your slash ^^^ DESTROYS ^^^ A Blizzard Demon! [-113] // A Blizzard Demon dodges your attack.	-	+
+1797448831	got	DaBot	52	40272	dungeon.are	39830	a Sound cloak	armor	52	14060904	autoloot	corpse of A Blizzard Demon
+1797448831	coin	DaBot	52	40272	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	10135039780
+1797448831	coin	DaBot	52	40272	dungeon.are	+96	loot	(violence)	corpse of A Blizzard Demon	10135039876
+1797448831	cmd	DaBot	52	40272	dungeon.are	standing	93	0	-	dungeon		The Hoarfrost Cellars, floor 4 of 4 at level 52 (2/19 cleared), 108 min left. // Below waits Vethra the White Wolf-Mother: Fire Enchanted. // This run: +0.3 levels (cap 0), 4490 experience, 0 quest points.	-	+
+1797448832	cmd	DaBot	52	40270	dungeon.are	standing	93	0	-	east		A tunnel of blue ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797448833	cmd	DaBot	52	40270	dungeon.are	standing	93	0	-	kill	foe	A Giant dodges your attack. // Your slash wounds a Giant. [-20] // A Giant parries your attack.	-	+
+1797448841	cmd	DaBot	52	40270	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death scratches a Giant. [-2]	-	-
