@@ -52150,3 +52150,11 @@
 1797445341	cmd	DaBot	51	39800	dungeon.are	standing	98	5	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 16 pieces: 272p 83g 56s 18c.	-	-
 1797445341	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	dungeon		You are not in a dungeon.  You may start another in 4 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, th	-	+
 1797445342	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	sleep		You go to sleep.	-	-
+1797445576	cmd	DaBot	51	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797445577	cmd	DaBot	51	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797445578	refused	DaBot	51	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797445583	cmd	DaBot	51	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797445584	cmd	DaBot	51	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
+1797445585	cmd	DaBot	51	40160	dungeon.are	standing	100	26	-	dungeon	start	Found for you: Sound sandals. // Not an upgrade: -3% damage per round over Mirestride sandals. // Hollis Vane unlocks the grille.  "Gloomwater Caverns," he says.	-	+
+1797445588	cmd	DaBot	51	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797445589	cmd	DaBot	51	40161	dungeon.are	standing	100	0	-	east		A Healing Room //   The floor is slick with mud and the droppings of bats.  A cold wind // breathes out of a crack too narrow to follow.  This is a healing room.	-	+
