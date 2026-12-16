@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797465156
+LogO 1797465198
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 20
 Tru  70
-Plyd 87699
+Plyd 87741
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 270 218 20
-MeleeRatio 999 218
+SkillDamage 232 221 20
+MeleeRatio 1009 221
 Scro 22
 Room 39800
 Dungeon 80 1797466195 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  371 447 530 657 319 319
+HMV  374 447 533 657 319 319
 NewGold 56
 NewPlat 12669
-NewCopp 336
+NewCopp 504
 NewSilv 84
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2557
+AchKills 2562
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797465156
+LastOut  1797465198
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -206,7 +206,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2023
-Exp  47139
+Exp  47644
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -313,10 +313,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'curse'  18  36   2  24       1024          0
-AffD 'curse'  17  36  -2  18       1024          0
-AffD 'sanctuary'  16  57   0   0        128          0
-AffD 'haste'  11  57   3   2    2097152          0
+AffD 'curse'  18  35   2  24       1024          0
+AffD 'curse'  17  35  -2  18       1024          0
+AffD 'sanctuary'  16  56   0   0        128          0
+AffD 'haste'  11  56   3   2    2097152          0
 End
 
 #O
@@ -3819,7 +3819,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 77 0 0
+Val  0 0 76 0 0
 End
 
 #O
@@ -5581,6 +5581,39 @@ Affect -1 20 -1 1 19 0 0
 ExDe grim armband magic provenance~ a Grim armband, item level 20.
 Quality: magic; made for a thief.
 Found by DaBot on floor 1 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465148000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  20
+Cost 102080
+Cond 100
+Repd 0
+Val  20 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name rusted gauntlets junk~
+ShD  Rusted gauntlets~
+Desc Rusted gauntlets lie here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe rusted gauntlets junk provenance~ Rusted gauntlets, item level 20.
+Quality: junk; made for a necromancer.
+Found by DaBot on floor 1 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465193000.
 ~
 End
 

@@ -58474,3 +58474,13 @@
 1797465182	cmd	DaBot	20	40012	dungeon.are	standing	81	0	-	get	key	You get a tarnished vault key.	-	-
 1797465183	cmd	DaBot	20	40021	dungeon.are	standing	81	0	-	north		A chamber of fallen idols //   Water drips everywhere and runs down the steps in little green streams. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
 1797465184	cmd	DaBot	20	40021	dungeon.are	standing	81	0	-	kill	foe	A killer frog dodges your attack. // Your stab wounds a killer frog. [-19] // Your stab injures a killer frog. [-14]	-	+
+1797465193	got	DaBot	20	40021	dungeon.are	39827	Rusted gauntlets	armor	20	204160	autoloot	corpse of a killer frog
+1797465193	coin	DaBot	20	40021	dungeon.are	+2	loot	autoloot	corpse of a killer frog	12669568874
+1797465193	coin	DaBot	20	40021	dungeon.are	+30	loot	(violence)	corpse of a killer frog	12669568904
+1797465193	cmd	DaBot	20	40021	dungeon.are	standing	82	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 19 (13/21 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1690 experience, 0 quest points.	-	+
+1797465194	cmd	DaBot	20	40012	dungeon.are	standing	82	0	-	south		A gallery of jade masks //   The stones here are carved with a calendar that ends in a picture of // fangs.  Carved serpents coil along the walls, their eyes set with dull	-	+
+1797465195	cmd	DaBot	20	40012	dungeon.are	standing	82	0	-	backstab	foe	They aren't here.	-	-
+1797465197	cmd	DaBot	20	40016	dungeon.are	standing	82	0	-	west		A hall of carved serpents //   Bright birds scatter from the shadows, shrieking, and settle again.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797465198	item	DaBot	20	40016	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797465198	item	DaBot	20	40016	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797465198	cmd	DaBot	20	40016	dungeon.are	standing	83	0	-	backstab	foe	Your backstab MANGLES a large snake! [-56] // Your backstab mauls a large snake. [-24] // Your backstab grazes a large snake. [-6]	-	-
