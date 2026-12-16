@@ -50885,3 +50885,27 @@
 1797441960	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797441961	cmd	DaBot	50	40003	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Something vast moves in the black beyond the edge, and is gone.  The air // tastes of metal and of nothing, both at once.	-	+
 1797441962	cmd	DaBot	50	40003	dungeon.are	standing	100	1	-	kill	foe	Your slash misses The Guardian. [-0] // Your slash ^^^ DESTROYS ^^^ The Guardian! [-92] // Your slash >>> ANNIHILATES <<< The Guardian! [-205]	-	+
+1797441965	coin	DaBot	50	40003	dungeon.are	+2	loot	autoloot	corpse of The Guardian	7979729709
+1797441965	coin	DaBot	50	40003	dungeon.are	+98	loot	(violence)	corpse of The Guardian	7979729807
+1797441966	cmd	DaBot	50	40003	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (3/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797441967	cmd	DaBot	50	40004	dungeon.are	standing	100	0	-	west		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a // little to one side, then rights itself.  This is a healing room.  Nothing	-	+
+1797441968	cmd	DaBot	50	40005	dungeon.are	standing	100	0	-	south		A shard of drifting rock //   The stone underfoot is cold and smooth, and holds no reflection.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797441970	cmd	DaBot	50	40005	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> The Demi-Lich! [-160] // The Demi-Lich parries your attack. // Your slash === OBLITERATES === The Demi-Lich! [-121]	-	+
+1797441971	coin	DaBot	50	40005	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	7979729809
+1797441971	coin	DaBot	50	40005	dungeon.are	+92	loot	(violence)	corpse of The Demi-Lich	7979729901
+1797441973	cmd	DaBot	50	40005	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (4/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797441973	cmd	DaBot	50	40006	dungeon.are	standing	100	0	-	west		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797441974	cmd	DaBot	50	40006	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> A Night Gaunt! [-152] // A Night Gaunt parries your attack. // Your slash *** DEVASTATES *** A Night Gaunt! [-78]	-	-
+1797441983	coin	DaBot	50	40006	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	7979729903
+1797441983	coin	DaBot	50	40006	dungeon.are	+96	loot	(violence)	corpse of A Night Gaunt	7979729999
+1797441984	cmd	DaBot	50	40006	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (5/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797441985	cmd	DaBot	50	40007	dungeon.are	standing	100	0	-	north		A chamber of silent bells //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797441986	cmd	DaBot	50	40007	dungeon.are	standing	100	1	-	kill	foe	Your slash does UNSPEAKABLE things to the guardian demon! [-271] // Your slash <<< ERADICATES >>> the guardian demon! [-183] // Your slash === OBLITERATES === the guardian demon! [-132]	-	+
+1797441986	got	DaBot	50	40007	dungeon.are	39820	a Sturdy cudgel	weapon	50	13520100	autoloot	corpse of the guardian demon
+1797441986	got	DaBot	50	40007	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of the guardian demon
+1797441986	coin	DaBot	50	40007	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	7979730001
+1797441986	coin	DaBot	50	40007	dungeon.are	+96	loot	(violence)	corpse of the guardian demon	7979730097
+1797441989	cmd	DaBot	50	40007	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (6/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797441989	cmd	DaBot	50	40008	dungeon.are	standing	98	0	-	north		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
+1797441989	cmd	DaBot	50	40008	dungeon.are	standing	98	0	-	north		Alas, you cannot go that way.	-	-
+1797441990	cmd	DaBot	50	40008	dungeon.are	standing	98	0	-	south		The Demi-Lich lunges into your path before you can get away! // You dodge The Demi-Lich's attack.	-	-
