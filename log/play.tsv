@@ -50448,3 +50448,16 @@
 1797440867	cmd	DaBot	50	40191	dungeon.are	standing	100	0	-	west		A forgotten shrine //   Names were carved over the niches once; the damp has taken most of them. // Roots have pushed through the ceiling and hang down like grey hair.  A	-	+
 1797440869	cmd	DaBot	50	40191	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
 1797440870	cmd	DaBot	50	40191	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === a lacedon! [-125] // A lacedon parries your attack. // Your slash MASSACRES a lacedon! [-52]	-	+
+1797440878	got	DaBot	50	40191	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a lacedon
+1797440878	coin	DaBot	50	40191	dungeon.are	+2	loot	autoloot	corpse of a lacedon	7620446776
+1797440878	coin	DaBot	50	40191	dungeon.are	+96	loot	(violence)	corpse of a lacedon	7620446872
+1797440878	cmd	DaBot	50	40191	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (1/21 cleared), 118 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797440879	cmd	DaBot	50	40191	dungeon.are	standing	100	0	-	kill	foe	An Ash Wraith parries your attack. // An Ash Wraith parries your attack. // An Ash Wraith dodges your attack.	-	-
+1797440890	got	DaBot	50	40191	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of An Ash Wraith
+1797440890	coin	DaBot	50	40191	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	7620446874
+1797440890	coin	DaBot	50	40191	dungeon.are	+96	loot	(violence)	corpse of An Ash Wraith	7620446970
+1797440890	cmd	DaBot	50	40191	dungeon.are	standing	99	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (2/21 cleared), 117 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797440891	cmd	DaBot	50	40192	dungeon.are	standing	99	0	-	west		A choked tomb corridor //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797440893	cmd	DaBot	50	40192	dungeon.are	standing	99	0	-	kill	foe	They aren't here.	-	-
+1797440894	cmd	DaBot	50	40193	dungeon.are	standing	99	0	-	west		A dripping catacomb //   The air is cold and smells of wet stone and old incense.  Something has // gnawed the edges of the burial shelves.	-	+
+1797440895	cmd	DaBot	50	40193	dungeon.are	standing	99	0	-	kill	foe	The lost soul parries your attack. // The lost soul dodges your attack. // Your slash misses the lost soul. [-0]	-	+
