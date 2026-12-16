@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797406424
+LogO 1797406472
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 49194
+Plyd 49242
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 908 50
-MeleeRatio 1966 908
+SkillDamage 9 910 50
+MeleeRatio 2055 910
 Scro 22
 Room 39800
 Dungeon 51 1797406874 20803 291 889
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 5
 DMastery bandit 1
-HMV  1247 1249 19 1989 394 394
+HMV  1248 1249 20 1989 394 394
 NewGold 4137
 NewPlat 2236
-NewCopp 2397
+NewCopp 2592
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 937
+AchKills 939
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797406424
+LastOut  1797406472
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,9 +262,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'  47  88  -4   1       4096          0
-AffD 'haste'  43  53   3   2    2097152          0
-AffD 'sanctuary'  28  53   0   0        128          0
+AffD 'poison'  47  87  -4   1       4096          0
+AffD 'haste'  43  52   3   2    2097152          0
+AffD 'sanctuary'  28  52   0   0        128          0
 End
 
 #O
@@ -4485,6 +4485,52 @@ Cond 100
 Repd 0
 Val  50 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name grim gauntlets draga magic~
+ShD  Grim gauntlets of Draga~
+Desc Grim gauntlets of Draga lie here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 3 19 0 0
+Affect -1 50 -1 3 19 0 0
+ExDe grim gauntlets draga magic provenance~ Grim gauntlets of Draga, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of The Echoing Deep (run 51), 2026-12-16; serial 1797406462000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
