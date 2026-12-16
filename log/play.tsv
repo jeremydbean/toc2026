@@ -57994,3 +57994,9 @@
 1797463647	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	wear	'bloodguard greaves'	You wear Bloodguard greaves on your legs.	-	-
 1797463648	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	dungeon		You are not in a dungeon.  You may start another in 1 minute. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, the	-	+
 1797463649	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	sleep		You go to sleep.	-	-
+1797463709	refused	DaBot	16	39800	dungeon.are	sleeping	83	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797463712	cmd	DaBot	16	39800	dungeon.are	sleeping	83	0	-	wake		You wake and stand up.	-	-
+1797463712	cmd	DaBot	16	39800	dungeon.are	standing	83	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
+1797463713	cmd	DaBot	16	40160	dungeon.are	standing	83	32	-	dungeon	start	Found for you: a Frayed stiletto. // Not an upgrade: -19% damage per round over a stiletto of the Bear. // Found for you: a Rusted scourge.	-	+
+1797463716	cmd	DaBot	16	40160	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797463718	cmd	DaBot	16	40161	dungeon.are	standing	83	0	-	east		A forge-lit corridor //   Slag has run and set in black glassy puddles across the floor.  Heat // breathes up through grates in the floor from fires far below.  A faint	-	+
