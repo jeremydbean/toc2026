@@ -51095,3 +51095,19 @@
 1797442363	cmd	DaBot	50	40050	dungeon.are	standing	100	0	-	north		A stair of floating stones //   Faint, dying stars drift past far below, too slow to watch.  Shards of // rock hang in the air, turning slowly, never falling.  Stepping stones	-	+
 1797442364	cmd	DaBot	50	40050	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death wounds Drusilla the Forsaken. [-19]	-	-
 1797442367	census	-	0	0	-	herbs=150/150 components=93/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=8 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=49 mobs_fought=49 secs=900
+1797442425	got	DaBot	50	40050	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Drusilla the Forsaken
+1797442425	got	DaBot	50	40050	dungeon.are	39830	Ravenmantle, a cape	armor	50	54080400	autoloot	corpse of Drusilla the Forsaken
+1797442425	coin	DaBot	50	40050	dungeon.are	+13520000	loot	autoloot	corpse of Drusilla the Forsaken	8047332541
+1797442425	coin	DaBot	50	40050	dungeon.are	+2	loot	autoloot	corpse of Drusilla the Forsaken	8047332543
+1797442425	coin	DaBot	50	40050	dungeon.are	+100	loot	(violence)	corpse of Drusilla the Forsaken	8047332643
+1797442425	cmd	DaBot	50	40050	dungeon.are	standing	95	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (18/20 cleared), 112 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797442426	cmd	DaBot	50	40050	dungeon.are	standing	95	0	-	recite	sight 'ravenmantle cape'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: -8 armor class. // Ravenmantle, a cape	-	+
+1797442434	cmd	DaBot	50	40050	dungeon.are	standing	95	0	-	compare	'ravenmantle cape'	A) Ravenmantle, a cape -- Rare, item level 50 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
+1797442434	cmd	DaBot	50	40060	dungeon.are	standing	95	1	-	down		Found for you: a Superior torc of Valhalla. // Not an upgrade: -2% damage per round over Duskcharm, an amulet. // Found for you: a Plain girdle.	-	+
+1797442435	cmd	DaBot	50	40060	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797442437	cmd	DaBot	50	40061	dungeon.are	standing	95	0	-	east		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1797442438	cmd	DaBot	50	40061	dungeon.are	standing	95	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797442440	cmd	DaBot	50	40061	dungeon.are	standing	95	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A towering, black scaled demon! [-87] // A towering, black scaled demon parries your attack. // A towering, black scaled demon dodges your attack.	-	-
+1797442441	item	DaBot	50	40061	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=52 cond=100 inside=0	obj_update
+1797442441	item	DaBot	50	40061	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=71 cond=100 inside=0	obj_update
+1797442441	item	DaBot	50	40061	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
