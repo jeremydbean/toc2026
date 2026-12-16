@@ -51419,3 +51419,13 @@
 1797443395	cmd	DaBot	50	40202	dungeon.are	standing	100	0	-	dungeon		The Sporewarren, floor 2 of 4 at level 50 (6/18 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797443396	cmd	DaBot	50	40206	dungeon.are	standing	100	0	-	south		A cave of glowing caps //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
 1797443397	cmd	DaBot	50	40206	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> a giant spider! [-159] // A giant spider dodges your attack. // Your slash *** DEVASTATES *** a giant spider! [-75]	-	-
+1797443407	got	DaBot	50	40206	dungeon.are	39829	a Sturdy buckler	armor	50	13520100	autoloot	corpse of a giant spider
+1797443407	got	DaBot	50	40206	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a giant spider
+1797443407	coin	DaBot	50	40206	dungeon.are	+2	loot	autoloot	corpse of a giant spider	8603391100
+1797443407	coin	DaBot	50	40206	dungeon.are	+96	loot	(violence)	corpse of a giant spider	8603391196
+1797443407	cmd	DaBot	50	40206	dungeon.are	standing	99	0	-	dungeon		The Sporewarren, floor 2 of 4 at level 50 (7/18 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797443408	cmd	DaBot	50	40212	dungeon.are	standing	99	0	-	east		A spore-choked shaft going down //   Shelf fungus juts from the rock in tiers like the steps of a stair.  The // air is warm and wet, thick with a sweet, rotten smell.  A shaft furred	-	+
+1797443409	item	DaBot	50	40212	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797443409	item	DaBot	50	40212	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797443409	laid	-	0	0	-	2864	component	64	a manticore's spine	5015	eastern.are	scatter
+1797443409	cmd	DaBot	50	40212	dungeon.are	standing	95	0	-	kill	foe	Revna the Chained parries your attack. // Revna the Chained parries your attack. // Your slash <<< ERADICATES >>> Revna the Chained! [-177]	-	+
