@@ -51351,3 +51351,26 @@
 1797443221	cmd	DaBot	50	40169	dungeon.are	standing	100	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 50 (8/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797443222	cmd	DaBot	50	40170	dungeon.are	standing	100	0	-	south		A damp, spore-filled cavern //   The floor is soft and gives underfoot, like walking on a wet sponge.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
 1797443223	cmd	DaBot	50	40170	dungeon.are	standing	100	1	-	kill	foe	A Dwarven Miner parries your attack. // Your slash === OBLITERATES === A Dwarven Miner! [-128] // Your slash <<< ERADICATES >>> A Dwarven Miner! [-197]	-	+
+1797443230	coin	DaBot	50	40170	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	8603390036
+1797443230	coin	DaBot	50	40170	dungeon.are	+92	loot	(violence)	corpse of A Dwarven Miner	8603390128
+1797443230	cmd	DaBot	50	40170	dungeon.are	standing	100	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 50 (9/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797443231	cmd	DaBot	50	40171	dungeon.are	standing	100	0	-	east		A chamber of puffball heaps //   Something has been dragged through here, leaving a trail of crushed caps. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797443232	cmd	DaBot	50	40171	dungeon.are	standing	100	1	-	kill	foe	A Black Troll dodges your attack. // Your slash <<< ERADICATES >>> a Black Troll! [-191] // A Black Troll parries your attack.	-	-
+1797443239	got	DaBot	50	40171	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Black Troll
+1797443239	coin	DaBot	50	40171	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	8603390130
+1797443239	coin	DaBot	50	40171	dungeon.are	+94	loot	(violence)	corpse of a Black Troll	8603390224
+1797443239	cmd	DaBot	50	40171	dungeon.are	standing	100	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 50 (10/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797443240	got	DaBot	50	40171	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797443240	cmd	DaBot	50	40171	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797443242	cmd	DaBot	50	40172	dungeon.are	standing	100	0	-	east		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797443243	cmd	DaBot	50	40172	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797443244	cmd	DaBot	50	40172	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a champion nasty, old troll! [-115] // Your slash MUTILATES a champion nasty, old troll! [-40] // A champion nasty, old troll dodges your attack.	-	-
+1797443260	coin	DaBot	50	40172	dungeon.are	+2	loot	autoloot	corpse of a champion nasty, old troll	8603390226
+1797443260	coin	DaBot	50	40172	dungeon.are	+100	loot	(violence)	corpse of a champion nasty, old troll	8603390326
+1797443260	cmd	DaBot	50	40172	dungeon.are	standing	100	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 50 (11/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797443266	coin	DaBot	50	40172	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	8603390328
+1797443266	coin	DaBot	50	40172	dungeon.are	+94	loot	(violence)	corpse of A Dwarven Miner	8603390422
+1797443266	cmd	DaBot	50	40172	dungeon.are	standing	100	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 50 (12/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797443267	census	-	0	0	-	herbs=150/150 components=98/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=5 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=33 mobs_fought=29 secs=900
+1797443267	cmd	DaBot	50	40173	dungeon.are	standing	100	0	-	south		A spore-choked shaft going down //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Shelf // fungus juts from the rock in tiers like the steps of a stair.  A shaft	-	+
+1797443268	cmd	DaBot	50	40173	dungeon.are	standing	100	0	-	kill	foe	Kolbra the Vigilant dodges your attack. // Kolbra the Vigilant parries your attack. // Kolbra the Vigilant parries your attack.	-	+
