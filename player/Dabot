@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797455899
+LogO 1797455942
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 78442
+Plyd 78485
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 9 1000 54
-MeleeRatio 2174 1000
+SkillDamage 12 1000 54
+MeleeRatio 2142 1000
 Scro 22
 Room 39800
 Dungeon 73 1797456331 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1409 1409 22 2137 418 418
+HMV  1400 1442 8 2137 418 418
 NewGold 53
 NewPlat 11846
-NewCopp 4425
+NewCopp 4535
 NewSilv 89
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2236
+AchKills 2237
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797455899
+LastOut  1797455942
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -197,11 +197,11 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -15
 Alig  -1000
-Hit   26
-Dam   84
+Hit   20
+Dam   80
 ACs 27 27 27 27
 Attr 13 13 13 13 13 9
-AMod 31 10 10 9 15 0
+AMod 29 10 10 9 15 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -277,8 +277,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  54  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  54  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -6857,7 +6857,7 @@ Name emberbite shortsword rare~
 ShD  Emberbite, a shortsword~
 Desc Emberbite, a shortsword lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  50
 Cost 54080400
 Cond 100
@@ -12413,6 +12413,26 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name superior longsword oak magic~
+ShD  a Superior longsword of the Oak~
+Desc A Superior longsword of the Oak lies here.~
+ExtF 64
+Wear 16
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  1 5 12 3 0
+Affect -1 54 -1 33 13 0 0
+ExDe superior longsword oak magic provenance~ a Superior longsword of the Oak, item level 54.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455937000.
+~
 End
 
 #END
