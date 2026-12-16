@@ -44690,3 +44690,10 @@
 1797406253	cmd	DaBot	50	40201	dungeon.are	standing	98	0	-	south		A bat-haunted gallery //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.	-	+
 1797406255	cmd	DaBot	50	40202	dungeon.are	standing	98	0	-	west		A narrow crawlway //   The ceiling drops so low here that you must stoop.  Old bones lie in a // heap, cracked open for the marrow.	-	+
 1797406256	cmd	DaBot	50	40202	dungeon.are	standing	98	0	-	kill	foe	An iron golem parries your attack. // Your slash *** DEMOLISHES *** An iron golem! [-59] // An iron golem parries your attack.	-	+
+1797406268	item	DaBot	50	40202	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=59 cond=100 inside=0	obj_update
+1797406276	got	DaBot	50	40202	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of An iron golem
+1797406276	coin	DaBot	50	40202	dungeon.are	+1	loot	autoloot	corpse of An iron golem	2277376603
+1797406276	coin	DaBot	50	40202	dungeon.are	+94	loot	(violence)	corpse of An iron golem	2277376697
+1797406276	cmd	DaBot	50	40202	dungeon.are	standing	91	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (13/18 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797406277	cmd	DaBot	50	40201	dungeon.are	standing	91	0	-	east		A bat-haunted gallery //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797406279	cmd	DaBot	50	40200	dungeon.are	standing	91	0	-	east		A treacherous passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  Veins of // pale quartz catch what little light there is.  The ledge here is undercut	-	+
