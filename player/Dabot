@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797392408
+LogO 1797392469
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 45
 Tru  70
-Plyd 35183
+Plyd 35244
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 372 628 45
-MeleeRatio 1589 628
+SkillDamage 399 631 45
+MeleeRatio 1631 631
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  692 692 1290 1812 364 364
+HMV  621 669 768 1812 364 364
 NewGold 91
 NewPlat 146
-NewCopp 2344
+NewCopp 2624
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 657
+AchKills 660
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,13 +117,13 @@ AchCount dungeon-runs 7
 AchCount dungeon-floors 22
 AchCount dungeon-bosses 7
 AchCount dungeon-epics 4
-AchCount dungeon-legendaries 3
+AchCount dungeon-legendaries 4
 AchCount dungeon-hard 5
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797392408
+LastOut  1797392469
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5249
-Exp  90221
+Exp  90691
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -171,11 +171,11 @@ Tutorial 1 1877823
 TutSchool 1
 Save  -8
 Alig  -1000
-Hit   7
-Dam   39
-ACs 56 56 56 56
+Hit   9
+Dam   42
+ACs 65 65 65 65
 Attr 13 13 13 13 13 9
-AMod 5 10 10 4 11 0
+AMod 7 10 10 6 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 634 1812 364
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,9 +250,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'infravision'  41  82   0   0        512          0
-AffD 'sanctuary'  42   4   0   0        128          0
-AffD 'haste'  42   8   4   2    2097152          0
+AffD 'infravision'  41  81   0   0        512          0
+AffD 'sanctuary'  42   3   0   0        128          0
+AffD 'haste'  42   7   4   2    2097152          0
 End
 
 #O
@@ -915,7 +915,7 @@ Name grim breastplate oak magic~
 ShD  a Grim breastplate of the Oak~
 Desc A Grim breastplate of the Oak lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  28
 Cost 571648
 Cond 100
@@ -1378,7 +1378,7 @@ Name grim hood valhalla magic~
 ShD  a Grim hood of Valhalla~
 Desc A Grim hood of Valhalla lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  36
 Cost 1102032
 Cond 95
@@ -2120,21 +2120,6 @@ Repd 0
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  40
-Cost 306120
-Cond 100
-Repd 0
-Val  40 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39828
 Nest 0
 Name grim armguards magic~
@@ -2666,6 +2651,148 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name deepdelvers lamp-helm set legendary~
+ShD  the Deepdelver's lamp-helm~
+Desc The Deepdelver's lamp-helm lies here.~
+ExtF 192
+Wear 6
+Lev  45
+Cost 4132620
+Cond 100
+Repd 0
+AffD 'set bonus' 3 -1 0 0 0 0
+AffD 'socket' 318 -1 5 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 45 -1 0 0 512 0
+Affect -1 45 -1 2 18 0 0
+Affect -1 45 -1 3 19 0 0
+ExDe deepdelvers lamp-helm set legendary provenance~ the Deepdelver's lamp-helm, item level 45.
+  "he wore it as the crypt filled."
+Quality: legendary; made for a warrior.
+Found by DaBot on floor 2 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392410000.
+One of The Deepdelver's Harness.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name oakmail breastplate rare~
+ShD  Oakmail, a breastplate~
+Desc Oakmail, a breastplate lies here.~
+ExtF 64
+Wear 5
+Lev  45
+Cost 2755080
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 318 -1 2 0 0 0
+Affect -1 45 -1 2 2 0 0
+Affect -1 45 -1 4 19 0 0
+Affect -1 45 -1 4 19 0 0
+Affect -1 45 -1 2 1 0 0
+ExDe oakmail breastplate rare provenance~ Oakmail, a breastplate, item level 45.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 2 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392410001.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name battleworn greaves junk~
+ShD  Battleworn greaves~
+Desc Battleworn greaves lie here.~
+Wear -1
+Lev  45
+Cost 688770
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe battleworn greaves junk provenance~ Battleworn greaves, item level 45.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392437000.
+~
+End
+
+#O
+Vnum 39926
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  45
+Cost 344385
+Cond 100
+Repd 0
+Val  45 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name plain tower shield common~
+ShD  a Plain tower shield~
+Desc A Plain tower shield lies here.~
+Wear -1
+Lev  45
+Cost 688770
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe plain tower shield common provenance~ a Plain tower shield, item level 45.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392458000.
+~
+End
+
+#O
+Vnum 39821
+Nest 0
+Name keen glaive magic~
+ShD  a Keen glaive~
+Desc A Keen glaive lies here.~
+ExtF 64
+Wear -1
+Lev  45
+Cost 1377540
+Cond 100
+Repd 0
+Val  8 4 12 3 32
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 45 -1 4 18 0 0
+ExDe keen glaive magic provenance~ a Keen glaive, item level 45.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392458001.
+~
 End
 
 #END
