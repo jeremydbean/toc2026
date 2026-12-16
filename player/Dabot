@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797405895
+LogO 1797405963
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 48665
+Plyd 48733
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 889 50
-MeleeRatio 1693 889
+SkillDamage 9 892 50
+MeleeRatio 1888 892
 Scro 22
 Room 39800
 Dungeon 51 1797406874 20803 275 889
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 5
 DMastery bandit 1
-HMV  1151 1249 17 1989 394 394
+HMV  1058 1249 17 1989 394 394
 NewGold 81
 NewPlat 2236
-NewCopp 543
+NewCopp 842
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 918
+AchKills 921
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797405895
+LastOut  1797405963
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 6 6
+Cond 0 5 5
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,9 +262,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'  49  97  -4   1       4096          0
-AffD 'haste'  43  56   3   2    2097152          0
-AffD 'sanctuary'  31  56   0   0        128          0
+AffD 'poison'  49  96  -4   1       4096          0
+AffD 'haste'  43  55   3   2    2097152          0
+AffD 'sanctuary'  31  55   0   0        128          0
 End
 
 #O
@@ -4196,6 +4196,21 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
