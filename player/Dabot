@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797453089
+LogO 1797453167
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 75632
+Plyd 75710
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 10 1000 53
-MeleeRatio 2253 1000
+SkillDamage 9 1000 53
+MeleeRatio 2350 1000
 Scro 22
 Room 39800
 Dungeon 71 1797453504 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1337 1337 16 2102 412 412
+HMV  1337 1337 19 2102 412 412
 NewGold 79
 NewPlat 10948
-NewCopp 3939
+NewCopp 4353
 NewSilv 45
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2107
+AchKills 2111
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -139,7 +139,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 29
-AchCount dungeon-floors 69
+AchCount dungeon-floors 70
 AchCount dungeon-bosses 29
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 5
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797453089
+LastOut  1797453167
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -161,7 +161,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  145986
+Exp  146623
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -277,10 +277,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'giant strength'  51   4   5  19          0          0
-AffD 'giant strength'  52   4   3   1          0          0
-AffD 'haste'  45  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'giant strength'  51   3   5  19          0          0
+AffD 'giant strength'  52   3   3   1          0          0
+AffD 'haste'  45  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -11536,6 +11536,72 @@ ExDe frayed tower shield junk provenance~ a Frayed tower shield, item level 53.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 3 of The Rift Below (run 71), 2026-12-16; serial 1797453032000.
 ~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name grim circlet oak magic~
+ShD  a Grim circlet of the Oak~
+Desc A Grim circlet of the Oak lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 33 13 0 0
+Affect -1 53 -1 3 19 0 0
+ExDe grim circlet oak magic provenance~ a Grim circlet of the Oak, item level 53.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of The Rift Below (run 71), 2026-12-16; serial 1797453117000.
+~
+End
+
+#O
+Vnum 39915
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39823
+Nest 0
+Name fine robe common~
+ShD  a Fine robe~
+Desc A Fine robe lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  16 16 16 16 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine robe common provenance~ a Fine robe, item level 53.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Rift Below (run 71), 2026-12-16; serial 1797453132000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
