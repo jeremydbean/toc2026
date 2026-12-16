@@ -40649,3 +40649,14 @@
 1797393784	cmd	DaBot	48	40130	dungeon.are	standing	94	0	-	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 47 (15/18 cleared), 103 min left. // Below waits Old Mother Skarr the Blind Matriarch: Vampiric, Summoner, Fire Enchanted. // This run: +4.3 levels (cap 0), 8696 experience, 421 quest points.	-	+
 1797393784	cmd	DaBot	48	40130	dungeon.are	standing	94	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
 1797393784	cmd	DaBot	48	40131	dungeon.are	standing	94	0	-	south		A cramped side passage //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797393785	cmd	DaBot	48	40131	dungeon.are	standing	94	0	-	kill	foe	A goblin captain parries your attack. // Your pound misses a goblin captain. [-0] // A goblin captain parries your attack.	-	+
+1797393788	cmd	DaBot	48	40131	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a goblin captain! [-94]	-	-
+1797393791	cmd	DaBot	48	40131	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** a goblin captain! [-67]	-	-
+1797393794	cmd	DaBot	48	40131	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death devastates a goblin captain! [-29]	-	-
+1797393796	cmd	DaBot	48	40131	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes a goblin captain. [-8]	-	-
+1797393798	coin	DaBot	48	40131	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	164250070
+1797393798	coin	DaBot	48	40131	dungeon.are	+94	loot	(violence)	corpse of a goblin captain	164250164
+1797393799	cmd	DaBot	48	40131	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 47 (16/18 cleared), 103 min left. // Below waits Old Mother Skarr the Blind Matriarch: Vampiric, Summoner, Fire Enchanted. // This run: +4.4 levels (cap 0), 8796 experience, 421 quest points.	-	+
+1797393800	cmd	DaBot	48	40132	dungeon.are	standing	100	0	-	south		A wide cavern //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.  At its far end a tunnel opens on a	-	+
+1797393801	cmd	DaBot	48	40132	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death MASSACRES Percival the Patient! [-49]	-	-
+1797393804	cmd	DaBot	48	40132	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Percival the Patient! [-67]	-	-
