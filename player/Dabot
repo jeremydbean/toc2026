@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797399055
+LogO 1797399109
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 41830
+Plyd 41884
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -42,7 +42,7 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  713 713 1894 1918 382 382
+HMV  713 713 1905 1918 382 382
 NewGold 91
 NewPlat 199
 NewCopp 30
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797399055
+LastOut  1797399109
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -169,13 +169,13 @@ Prac 197
 Trai 54
 Tutorial 1 1877823
 TutSchool 1
-Save  -5
+Save  -8
 Alig  -1000
-Hit   11
-Dam   45
+Hit   14
+Dam   47
 ACs 65 65 65 65
 Attr 13 13 13 13 13 9
-AMod 5 10 10 2 11 0
+AMod 7 10 10 2 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 678 1918 382
-Cond 0 41 41
+Cond 0 40 40
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,8 +250,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  45   2   4  19          0          0
-AffD 'bless'  46   2   6  18          0          0
+AffD 'bless'  44   1   4  19          0          0
+AffD 'bless'  46   1   6  18          0          0
 End
 
 #O
@@ -735,7 +735,7 @@ Name oakward tower shield rare~
 ShD  Oakward, a tower shield~
 Desc Oakward, a tower shield lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  27
 Cost 1102464
 Cond 100
