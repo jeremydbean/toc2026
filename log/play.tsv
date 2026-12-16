@@ -52522,3 +52522,21 @@
 1797447000	cmd	DaBot	52	40046	dungeon.are	standing	98	0	-	north		A cave of dripping stone //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.	-	+
 1797447002	cmd	DaBot	52	40045	dungeon.are	standing	98	0	-	north		A bat-haunted gallery //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
 1797447003	cmd	DaBot	52	40045	dungeon.are	standing	98	1	-	kill	foe	Your slash === OBLITERATES === a goblin captain! [-145] // Your slash >>> ANNIHILATES <<< a goblin captain! [-201] // Your slash ^^^ DESTROYS ^^^ a goblin captain! [-106]	-	-
+1797447008	coin	DaBot	52	40045	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	9705290695
+1797447008	coin	DaBot	52	40045	dungeon.are	+96	loot	(violence)	corpse of a goblin captain	9705290791
+1797447008	cmd	DaBot	52	40045	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 51 (2/20 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 937 experience, 0 quest points.	-	+
+1797447009	cmd	DaBot	52	40052	dungeon.are	standing	100	0	-	east		A cramped side passage //   The floor is slick with mud and the droppings of bats.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797447010	cmd	DaBot	52	40052	dungeon.are	standing	100	1	-	kill	foe	A goblin captain parries your attack. // Your slash === OBLITERATES === a goblin captain! [-140] // Your slash misses a goblin captain. [-0]	-	+
+1797447020	coin	DaBot	52	40052	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	9705290793
+1797447020	coin	DaBot	52	40052	dungeon.are	+94	loot	(violence)	corpse of a goblin captain	9705290887
+1797447020	cmd	DaBot	52	40052	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 51 (3/20 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1037 experience, 0 quest points.	-	+
+1797447021	cmd	DaBot	52	40045	dungeon.are	standing	100	0	-	west		A bat-haunted gallery //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797447023	cmd	DaBot	52	40044	dungeon.are	standing	100	0	-	north		A cavern of broken columns //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1797447024	cmd	DaBot	52	40044	dungeon.are	standing	100	0	-	kill	foe	A Giant dodges your attack. // A Giant dodges your attack. // Your slash <<< ERADICATES >>> a Giant! [-156]	-	-
+1797447038	got	DaBot	52	40044	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Giant
+1797447038	got	DaBot	52	40044	dungeon.are	39823	a Superior robe	armor	52	28121808	autoloot	corpse of a Giant
+1797447038	coin	DaBot	52	40044	dungeon.are	+2	loot	autoloot	corpse of a Giant	9705290889
+1797447038	coin	DaBot	52	40044	dungeon.are	+100	loot	(violence)	corpse of a Giant	9705290989
+1797447038	cmd	DaBot	52	40044	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 51 (4/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1137 experience, 0 quest points.	-	+
+1797447039	cmd	DaBot	52	40043	dungeon.are	standing	100	0	-	north		A sloping shaft of loose scree //   The walls are scored with claw marks, some of them fresh.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1797447040	cmd	DaBot	52	40043	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === An iron golem! [-145] // Your slash >>> ANNIHILATES <<< An iron golem! [-219] // An iron golem parries your attack.	-	+
