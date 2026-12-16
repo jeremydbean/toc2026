@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797447429
+LogO 1797447479
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 69972
+Plyd 70022
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 52
-MeleeRatio 2533 1000
+MeleeRatio 2274 1000
 Scro 22
 Room 39800
 Dungeon 67 1797448047 20803 1600 817
@@ -48,11 +48,11 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1314 1314 23 2067 406 406
+HMV  1309 1314 3 2067 404 406
 NewGold 29
 NewPlat 9705
-NewCopp 2911
-NewSilv 0
+NewCopp 117
+NewSilv 20
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1884
+AchKills 1886
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -96,6 +96,7 @@ Achv weapons-3 1797343611
 Achv weapons-5 1797343611
 Achv repairs-1 1797372218
 Achv repairs-25 1797385019
+Achv repairs-100 1797447465
 Achv funny-sleepwalk 1797343658
 Achv holiday-gold 1797400393
 Achv dungeon-first 1797345222
@@ -134,7 +135,7 @@ Achv nightmare-1 1797391548
 Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
-AchCount repairs 98
+AchCount repairs 198
 AchCount dungeon-runs 25
 AchCount dungeon-floors 65
 AchCount dungeon-bosses 25
@@ -146,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797447429
+LastOut  1797447479
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -158,7 +159,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  114779
+Exp  115011
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -6671,8 +6672,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -6680,8 +6681,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -6943,8 +6944,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -6967,8 +6968,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7001,8 +7002,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7010,8 +7011,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7034,8 +7035,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7073,8 +7074,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7082,8 +7083,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7101,8 +7102,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7110,8 +7111,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7119,8 +7120,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7143,8 +7144,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7182,8 +7183,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7221,8 +7222,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7405,8 +7406,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7444,8 +7445,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7478,8 +7479,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7502,8 +7503,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7536,8 +7537,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7575,8 +7576,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7584,8 +7585,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7623,8 +7624,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7647,8 +7648,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7686,8 +7687,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7792,8 +7793,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7831,8 +7832,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7870,8 +7871,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7924,8 +7925,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7933,8 +7934,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7957,8 +7958,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -7966,8 +7967,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8005,8 +8006,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8038,8 +8039,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8047,8 +8048,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8056,8 +8057,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8080,8 +8081,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8089,38 +8090,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
 Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
+Repd 1
 End
 
 #O
@@ -8154,12 +8125,42 @@ Spell 1 'restore mana'
 End
 
 #O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8182,8 +8183,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8206,8 +8207,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8215,8 +8216,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8254,8 +8255,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8318,8 +8319,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8369,8 +8370,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8393,8 +8394,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8417,8 +8418,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8441,8 +8442,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8450,8 +8451,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8459,8 +8460,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8468,8 +8469,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8492,83 +8493,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
 Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
+Repd 1
 End
 
 #O
@@ -8606,8 +8532,83 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
 Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 1
 End
 
 #O
@@ -8630,8 +8631,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8639,8 +8640,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8678,8 +8679,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8717,8 +8718,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8838,8 +8839,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8862,8 +8863,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8909,8 +8910,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8948,8 +8949,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9017,8 +9018,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9063,8 +9064,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9087,8 +9088,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9161,8 +9162,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9170,8 +9171,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9194,8 +9195,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9203,8 +9204,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9212,8 +9213,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9281,8 +9282,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9335,8 +9336,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9359,8 +9360,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9401,8 +9402,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9410,8 +9411,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9444,8 +9445,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9453,8 +9454,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9477,8 +9478,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9516,8 +9517,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9525,8 +9526,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9594,8 +9595,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9603,8 +9604,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9612,8 +9613,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9651,8 +9652,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9660,8 +9661,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9669,8 +9670,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9678,8 +9679,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9712,8 +9713,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9766,8 +9767,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9775,8 +9776,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9859,8 +9860,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9898,8 +9899,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -9992,8 +9993,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -10034,8 +10035,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -10062,8 +10063,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -10108,8 +10109,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -10306,6 +10307,43 @@ Val  15 15 15 15 0
 ExDe cracked coif junk provenance~ a Cracked coif, item level 52.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 3 of The Echoing Deep (run 67), 2026-12-16; serial 1797447401000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name battleworn belt junk~
+ShD  a Battleworn belt~
+Desc A Battleworn belt lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe battleworn belt junk provenance~ a Battleworn belt, item level 52.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of The Echoing Deep (run 67), 2026-12-16; serial 1797447461000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name fine bracer common~
+ShD  a Fine bracer~
+Desc A Fine bracer lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine bracer common provenance~ a Fine bracer, item level 52.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Echoing Deep (run 67), 2026-12-16; serial 1797447473000.
 ~
 End
 
