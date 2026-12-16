@@ -48825,3 +48825,14 @@
 1797437266	cmd	DaBot	50	40036	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 50 (5/17 cleared), 116 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
 1797437267	cmd	DaBot	50	40037	dungeon.are	standing	100	0	-	west		A tunnel of blue ice //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.	-	+
 1797437268	cmd	DaBot	50	40037	dungeon.are	standing	100	0	-	kill	foe	Your slash mauls a Whitish Troll. [-21] // Your slash ^^^ DESTROYS ^^^ a Whitish Troll! [-92] // A Whitish Troll parries your attack.	-	-
+1797437277	coin	DaBot	50	40037	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	6094068908
+1797437277	coin	DaBot	50	40037	dungeon.are	+92	loot	(violence)	corpse of a Whitish Troll	6094069000
+1797437278	cmd	DaBot	50	40037	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 50 (6/17 cleared), 116 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797437279	cmd	DaBot	50	40038	dungeon.are	standing	100	0	-	south		A frozen gallery //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Icicles as long as spears hang from the ceiling.	-	+
+1797437280	cmd	DaBot	50	40038	dungeon.are	standing	100	0	-	kill	foe	Your slash >>> ANNIHILATES <<< A Blizzard Demon! [-209] // A Blizzard Demon parries your attack. // Your slash ^^^ DESTROYS ^^^ A Blizzard Demon! [-116]	-	-
+1797437283	coin	DaBot	50	40038	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	6094069002
+1797437283	coin	DaBot	50	40038	dungeon.are	+96	loot	(violence)	corpse of A Blizzard Demon	6094069098
+1797437284	cmd	DaBot	50	40038	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 50 (7/17 cleared), 116 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797437285	cmd	DaBot	50	40039	dungeon.are	standing	100	0	-	south		A narrow ice crevasse //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Snow has drifted in through cracks above and lies knee deep.	-	+
+1797437286	cmd	DaBot	50	40039	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797437288	cmd	DaBot	50	40039	dungeon.are	standing	100	0	-	kill	foe	Rimefang dodges your attack. // Rimefang parries your attack. // Your slash === OBLITERATES === Rimefang! [-147]	-	+
