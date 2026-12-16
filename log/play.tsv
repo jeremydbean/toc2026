@@ -45386,3 +45386,26 @@
 1797428180	cmd	DaBot	50	40013	dungeon.are	standing	94	0	-	north		A furnace-warm passage //   Statues of bearded smiths stand guard in alcoves, hammers raised.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
 1797428180	cmd	DaBot	50	40013	dungeon.are	standing	94	0	-	north		A Dwarven Guard lunges into your path before you can get away! // You dodge A Dwarven Guard's attack.	-	-
 1797428182	cmd	DaBot	50	40013	dungeon.are	fighting	94	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS A Dwarven Guard! [-46]	-	-
+1797428185	cmd	DaBot	50	40013	dungeon.are	fighting	94	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death maims A Dwarven Guard! [-33]	-	-
+1797428188	cmd	DaBot	50	40013	dungeon.are	fighting	92	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ A Dwarven Guard! [-95]	-	-
+1797428191	cmd	DaBot	50	40013	dungeon.are	fighting	93	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ A Dwarven Guard! [-83]	-	-
+1797428193	coin	DaBot	50	40013	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Guard	2805239254
+1797428193	coin	DaBot	50	40013	dungeon.are	+94	loot	(violence)	corpse of A Dwarven Guard	2805239348
+1797428194	cmd	DaBot	50	40013	dungeon.are	standing	94	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 50 (3/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797428194	cmd	DaBot	50	40016	dungeon.are	standing	94	0	-	north		A hall of broken moulds //   Heat breathes up through grates in the floor from fires far below.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797428196	cmd	DaBot	50	40016	dungeon.are	standing	94	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death mauls A Soot Gargoyle. [-22]	-	-
+1797428198	cmd	DaBot	50	40016	dungeon.are	fighting	94	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds A Soot Gargoyle. [-19]	-	-
+1797428201	cmd	DaBot	50	40016	dungeon.are	fighting	94	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES A Soot Gargoyle! [-52]	-	-
+1797428204	cmd	DaBot	50	40016	dungeon.are	fighting	93	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** A Soot Gargoyle! [-57]	-	-
+1797428207	cmd	DaBot	50	40016	dungeon.are	fighting	93	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death devastates A Soot Gargoyle! [-32]	-	-
+1797428209	cmd	DaBot	50	40016	dungeon.are	fighting	93	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ A Soot Gargoyle! [-86]	-	-
+1797428212	cmd	DaBot	50	40016	dungeon.are	fighting	94	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ A Soot Gargoyle! [-85]	-	-
+1797428214	got	DaBot	50	40016	dungeon.are	39827	Superior gloves	armor	50	27040200	autoloot	corpse of A Soot Gargoyle
+1797428214	coin	DaBot	50	40016	dungeon.are	+1	loot	autoloot	corpse of A Soot Gargoyle	2805239349
+1797428214	coin	DaBot	50	40016	dungeon.are	+98	loot	(violence)	corpse of A Soot Gargoyle	2805239447
+1797428215	cmd	DaBot	50	40016	dungeon.are	standing	95	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 50 (4/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797428215	cmd	DaBot	50	40021	dungeon.are	standing	95	0	-	east		A hall of cold anvils //   Coal dust lies thick on every ledge, printed with heavy boots.  Rails for // ore carts run along the floor and vanish into the dark.	-	+
+1797428217	cmd	DaBot	50	40021	dungeon.are	standing	95	0	-	kill	foe	Your slash decimates A Soot Gargoyle! [-28] // A Soot Gargoyle dodges your attack. // Your slash ^^^ DESTROYS ^^^ A Soot Gargoyle! [-87]	-	+
+1797428219	cmd	DaBot	50	40021	dungeon.are	fighting	93	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** A Soot Gargoyle! [-79]	-	-
+1797428222	cmd	DaBot	50	40021	dungeon.are	fighting	91	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS A Soot Gargoyle! [-45]	-	-
+1797428225	cmd	DaBot	50	40021	dungeon.are	fighting	93	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** A Soot Gargoyle! [-65]	-	-
