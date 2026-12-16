@@ -44182,3 +44182,24 @@
 1797404519	cmd	DaBot	50	40072	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (4/24 cleared), 109 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
 1797404520	cmd	DaBot	50	40079	dungeon.are	standing	100	0	-	south		A cavern of broken columns //   Stalactites hang from the ceiling like teeth, dripping slowly.  Loose // stones shift underfoot, and the sound echoes away.	-	+
 1797404522	cmd	DaBot	50	40079	dungeon.are	standing	100	0	-	kill	foe	A Giant dodges your attack. // A Giant dodges your attack. // A Giant parries your attack.	-	-
+1797404540	coin	DaBot	50	40079	dungeon.are	+67000000	loot	autoloot	corpse of a Giant	1815041066
+1797404540	coin	DaBot	50	40079	dungeon.are	+500	loot	autoloot	corpse of a Giant	1815041566
+1797404540	coin	DaBot	50	40079	dungeon.are	+1	loot	autoloot	corpse of a Giant	1815041567
+1797404540	coin	DaBot	50	40079	dungeon.are	+600000	loot	autoloot	corpse of a Giant	1815641567
+1797404540	coin	DaBot	50	40079	dungeon.are	+100	loot	(violence)	corpse of a Giant	1815641667
+1797404541	cmd	DaBot	50	40079	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (5/24 cleared), 109 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797404542	cmd	DaBot	50	40083	dungeon.are	standing	100	0	-	south		A narrow crawlway //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797404543	cmd	DaBot	50	40079	dungeon.are	standing	100	0	-	north		A cavern of broken columns //   Stalactites hang from the ceiling like teeth, dripping slowly.  Loose // stones shift underfoot, and the sound echoes away.	-	+
+1797404544	cmd	DaBot	50	40079	dungeon.are	standing	100	0	-	cast	'lure' south	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
+1797404546	cmd	DaBot	50	40079	dungeon.are	standing	100	0	-	cast	'lure' south	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
+1797404548	cmd	DaBot	50	40083	dungeon.are	standing	100	0	-	south		A narrow crawlway //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797404550	cmd	DaBot	50	40083	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797404551	cmd	DaBot	50	40083	dungeon.are	standing	100	0	-	kill	foe	An ominous mummy parries your attack. // Your pound ^^^ DESTROYS ^^^ An ominous mummy! [-83] // Your pound === OBLITERATES === An ominous mummy! [-142]	-	+
+1797404567	got	DaBot	50	40083	dungeon.are	39827	Cracked gauntlets	armor	50	13520100	autoloot	corpse of An ominous mummy
+1797404567	got	DaBot	50	40083	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of An ominous mummy
+1797404567	coin	DaBot	50	40083	dungeon.are	+3000000	loot	autoloot	corpse of An ominous mummy	1818641667
+1797404567	coin	DaBot	50	40083	dungeon.are	+3400	loot	autoloot	corpse of An ominous mummy	1818645067
+1797404567	coin	DaBot	50	40083	dungeon.are	+41	loot	autoloot	corpse of An ominous mummy	1818645108
+1797404567	coin	DaBot	50	40083	dungeon.are	+670000	loot	autoloot	corpse of An ominous mummy	1819315108
+1797404567	coin	DaBot	50	40083	dungeon.are	+96	loot	(violence)	corpse of An ominous mummy	1819315204
+1797404568	cmd	DaBot	50	40083	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (6/24 cleared), 108 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
