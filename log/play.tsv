@@ -46619,3 +46619,21 @@
 1797431710	cmd	DaBot	50	40049	dungeon.are	standing	100	0	-	east		A corridor that goes on too long //   Your shadow stretches the wrong way, toward nothing.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
 1797431712	cmd	DaBot	50	40049	dungeon.are	standing	100	0	-	kill	foe	A towering, black scaled demon dodges your attack. // A towering, black scaled demon dodges your attack. // A towering, black scaled demon parries your attack.	-	+
 1797431721	laid	-	0	0	-	948	herb	43	a sprig of hyssop	40	connect.are	scatter
+1797431727	got	DaBot	50	40049	dungeon.are	39826	Plain sabatons	armor	50	13520100	autoloot	corpse of A towering, black scaled demon
+1797431727	coin	DaBot	50	40049	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	3950068828
+1797431727	coin	DaBot	50	40049	dungeon.are	+100	loot	(violence)	corpse of A towering, black scaled demon	3950068928
+1797431727	cmd	DaBot	50	40049	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (17/20 cleared), 111 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair do	-	+
+1797431728	cmd	DaBot	50	40050	dungeon.are	standing	100	0	-	south		A room that folds in on itself //   Beyond the edge of the floor there is nothing at all, not even darkness. // The air tastes of metal and of nothing, both at once.	-	+
+1797431730	cmd	DaBot	50	40050	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** The Guardian! [-74] // Your slash ^^^ DESTROYS ^^^ The Guardian! [-109] // Your slash *** DEVASTATES *** The Guardian! [-61]	-	+
+1797431742	got	DaBot	50	40050	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The Guardian
+1797431742	got	DaBot	50	40050	dungeon.are	39825	Sound greaves	armor	50	13520100	autoloot	corpse of The Guardian
+1797431742	coin	DaBot	50	40050	dungeon.are	+2	loot	autoloot	corpse of The Guardian	3950068930
+1797431742	coin	DaBot	50	40050	dungeon.are	+96	loot	(violence)	corpse of The Guardian	3950069026
+1797431742	cmd	DaBot	50	40050	dungeon.are	standing	93	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (18/20 cleared), 111 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair do	-	+
+1797431744	cmd	DaBot	50	40051	dungeon.are	standing	93	0	-	south		A crumbling causeway //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.  The stones	-	+
+1797431745	cmd	DaBot	50	40051	dungeon.are	standing	92	0	-	kill	foe	The wraith parries your attack. // The wraith dodges your attack. // Your slash === OBLITERATES === the wraith! [-122]	-	-
+1797431754	coin	DaBot	50	40051	dungeon.are	+2	loot	autoloot	corpse of the wraith	3950069028
+1797431754	coin	DaBot	50	40051	dungeon.are	+94	loot	(violence)	corpse of the wraith	3950069122
+1797431755	cmd	DaBot	50	40051	dungeon.are	standing	93	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (19/20 cleared), 110 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair do	-	+
+1797431756	cmd	DaBot	50	40052	dungeon.are	standing	93	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-7] // A stair of floating stones	-	+
+1797431757	cmd	DaBot	50	40052	dungeon.are	standing	92	0	-	kill	foe	Jessamine the Unsleeping parries your attack. // Jessamine the Unsleeping parries your attack. // Your slash <<< ERADICATES >>> Jessamine the Unsleeping! [-165]	-	-
