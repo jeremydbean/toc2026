@@ -46171,3 +46171,33 @@
 1797430191	cmd	DaBot	50	40191	dungeon.are	standing	94	0	-	east		A Healing Room //   Every step raises a puff of drifting spores that glitter in the dark. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
 1797430193	cmd	DaBot	50	40192	dungeon.are	standing	94	0	-	east		A bend of rotting timbers //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
 1797430194	cmd	DaBot	50	40192	dungeon.are	standing	94	0	-	kill	foe	The nasty, old troll parries your attack. // Your slash <<< ERADICATES >>> The nasty, old troll! [-158] // The nasty, old troll parries your attack.	-	+
+1797430205	got	DaBot	50	40192	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of The nasty, old troll
+1797430205	got	DaBot	50	40192	dungeon.are	39823	a Sturdy jerkin	armor	50	13520100	autoloot	corpse of The nasty, old troll
+1797430205	coin	DaBot	50	40192	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	3612061811
+1797430205	coin	DaBot	50	40192	dungeon.are	+94	loot	(violence)	corpse of The nasty, old troll	3612061905
+1797430205	cmd	DaBot	50	40192	dungeon.are	standing	95	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 50 (1/19 cleared), 112 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797430206	cmd	DaBot	50	40192	dungeon.are	standing	95	0	-	unlock	north	*Click*	-	-
+1797430207	cmd	DaBot	50	40192	dungeon.are	standing	95	0	-	open	north	Ok.	-	-
+1797430207	cmd	DaBot	50	40207	dungeon.are	standing	95	0	-	north		A sealed spore cellar //   Something has been dragged through here, leaving a trail of crushed caps. // A bone pokes out of a mound of fungus, half eaten away by the growth.  An	-	+
+1797430208	cmd	DaBot	50	40207	dungeon.are	standing	95	0	-	open	chest	It's already open.	-	-
+1797430208	got	DaBot	50	40207	dungeon.are	39830	a Superior cape	armor	50	27040200	get	an iron-bound chest
+1797430208	coin	DaBot	50	40207	dungeon.are	+40560000	loot	get	an iron-bound chest	3652621905
+1797430208	cmd	DaBot	50	40207	dungeon.are	standing	95	0	-	get	all chest	You get a Superior cape from an iron-bound chest. // Not an upgrade: -5% damage per round over a Grim cloak of the Bear. // You get 4056 gold coins from an iron-bound chest.	-	-
+1797430210	cmd	DaBot	50	40192	dungeon.are	standing	95	0	-	south		A bend of rotting timbers //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797430211	cmd	DaBot	50	40193	dungeon.are	standing	95	0	-	south		A chamber of puffball heaps //   Puffballs the size of barrels lean against each other, ready to burst. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797430213	cmd	DaBot	50	40193	dungeon.are	standing	95	0	-	kill	foe	A giant spider parries your attack. // Your slash ^^^ DESTROYS ^^^ a giant spider! [-112] // A giant spider parries your attack.	-	+
+1797430229	got	DaBot	50	40193	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a giant spider
+1797430229	coin	DaBot	50	40193	dungeon.are	+1	loot	autoloot	corpse of a giant spider	3652621906
+1797430229	coin	DaBot	50	40193	dungeon.are	+100	loot	(violence)	corpse of a giant spider	3652622006
+1797430229	cmd	DaBot	50	40193	dungeon.are	standing	97	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 50 (2/19 cleared), 112 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797430230	cmd	DaBot	50	40193	dungeon.are	standing	97	0	-	unlock	east	*Click*	-	-
+1797430231	cmd	DaBot	50	40193	dungeon.are	standing	97	0	-	open	east	Ok.	-	-
+1797430231	cmd	DaBot	50	40209	dungeon.are	standing	97	0	-	east		A sealed spore cellar //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Something has been dragged through here, leaving a trail of	-	+
+1797430232	cmd	DaBot	50	40209	dungeon.are	standing	97	0	-	open	chest	It's already open.	-	-
+1797430232	got	DaBot	50	40209	dungeon.are	39831	a Plain sash	armor	50	13520100	get	an iron-bound chest
+1797430232	coin	DaBot	50	40209	dungeon.are	+40560000	loot	get	an iron-bound chest	3693182006
+1797430232	cmd	DaBot	50	40209	dungeon.are	standing	97	0	-	get	all chest	You get a Plain sash from an iron-bound chest. // Not an upgrade: -2% damage per round over a sash of Draga. // You get 4056 gold coins from an iron-bound chest.	-	-
+1797430234	cmd	DaBot	50	40193	dungeon.are	standing	97	0	-	west		A chamber of puffball heaps //   Puffballs the size of barrels lean against each other, ready to burst. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797430235	laid	-	0	0	-	1170	component	88	a vial of green slime	9245	canyon.are	scatter
+1797430236	cmd	DaBot	50	40194	dungeon.are	standing	98	0	-	south		A slime-slick passage //   Puffballs the size of barrels lean against each other, ready to burst. // The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797430237	cmd	DaBot	50	40194	dungeon.are	standing	88	0	-	kill	foe	The nasty, old troll dodges your attack. // Your slash ^^^ DESTROYS ^^^ The nasty, old troll! [-117] // Your slash hits The nasty, old troll. [-11]	-	+
