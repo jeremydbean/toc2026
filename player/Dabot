@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797399233
+LogO 1797399310
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 42008
+Plyd 42085
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 3
 DMastery cave 4
 HMV  713 713 1918 1918 382 382
-NewGold 91
-NewPlat 199
-NewCopp 30
-NewSilv 63
+NewGold 59
+NewPlat 177
+NewCopp 62
+NewSilv 31
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -118,12 +118,13 @@ AchCount dungeon-floors 24
 AchCount dungeon-bosses 8
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 4
+AchCount gems-combined 17
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797399233
+LastOut  1797399310
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -169,11 +170,11 @@ Prac 197
 Trai 54
 Tutorial 1 1877823
 TutSchool 1
-Save  -8
+Save  -10
 Alig  -1000
 Hit   8
 Dam   44
-ACs 65 65 65 65
+ACs 61 61 61 61
 Attr 13 13 13 13 13 9
 AMod 7 10 10 2 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -183,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 678 1918 382
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -662,21 +663,6 @@ ExDe mirecharm amulet rare provenance~ Mirecharm, an amulet, item level 25.
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  26
-Cost 132704
-Cond 100
-Repd 0
-Val  26 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39832
 Nest 0
 Name lucky bracer breas magic~
@@ -751,36 +737,6 @@ ExDe oakward tower shield rare provenance~ Oakward, a tower shield, item level 2
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  27
-Cost 137808
-Cond 100
-Repd 0
-Val  27 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  27
-Cost 137808
-Cond 100
-Repd 0
-Val  27 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -793,21 +749,6 @@ Cond 100
 Repd 0
 Val  28 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  28
-Cost 142912
-Cond 100
-Repd 0
-Val  28 80 -1 -1 0
-Spell 1 'identify'
 End
 
 #O
@@ -843,21 +784,6 @@ Cond 100
 Repd 0
 Val  28 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  28
-Cost 142912
-Cond 100
-Repd 0
-Val  28 80 -1 -1 0
-Spell 1 'identify'
 End
 
 #O
@@ -1047,21 +973,6 @@ Repd 1
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  32
-Cost 244896
-Cond 100
-Repd 0
-Val  32 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -1140,21 +1051,6 @@ Wear -1
 Cost 10000
 Cond 100
 Repd 1
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  34
-Cost 260202
-Cond 100
-Repd 0
-Val  34 80 -1 -1 0
-Spell 1 'identify'
 End
 
 #O
@@ -1292,26 +1188,6 @@ Repd 0
 End
 
 #O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39902
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39820
 Nest 0
 Name gravefang elestair war axe epic~
@@ -1413,16 +1289,6 @@ Repd 1
 End
 
 #O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -1471,61 +1337,11 @@ Repd 1
 End
 
 #O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39901
 Nest 0
 Wear -1
 Lev  6
 Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
 Cond 100
 Repd 0
 End
@@ -1561,121 +1377,11 @@ Repd 0
 End
 
 #O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39920
 Nest 0
 Wear -1
 Lev  1
 Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39921
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39921
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39902
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39951
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
 Cond 100
 Repd 0
 End
@@ -1691,91 +1397,11 @@ Repd 0
 End
 
 #O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39902
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39962
 Nest 0
 Wear -1
 Lev  12
 Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39902
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
 Cond 100
 Repd 0
 End
@@ -1801,56 +1427,6 @@ Repd 0
 End
 
 #O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39902
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39951
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39931
 Nest 0
 Wear -1
@@ -1861,57 +1437,7 @@ Repd 0
 End
 
 #O
-Vnum 39951
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39910
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39921
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
 Nest 0
 Wear -1
 Lev  1
@@ -2058,16 +1584,6 @@ Wear -1
 Cost 10000
 Cond 100
 Repd 1
-End
-
-#O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
 End
 
 #O
@@ -2225,16 +1741,6 @@ ExDe oakmail breastplate rare provenance~ Oakmail, a breastplate, item level 45.
 End
 
 #O
-Vnum 39926
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -2280,7 +1786,8 @@ Cost 1377540
 Cond 100
 Repd 1
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 136 -1 -2 24 0 0
+AffD 'socket' 36 -1 -4 17 0 0
 Affect -1 45 -1 4 19 0 0
 ExDe champions gloves draga magic provenance~ Champion's gloves of Draga, item level 45.
 Quality: magic; made for a warrior.
@@ -2343,11 +1850,51 @@ Repd 1
 End
 
 #O
-Vnum 39904
+Vnum 39905
 Nest 0
 Wear -1
-Lev  24
-Cost 1224960
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39905
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39922
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39912
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39952
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
 Cond 100
 Repd 0
 End
