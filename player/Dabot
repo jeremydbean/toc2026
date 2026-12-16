@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797385010
+LogO 1797385061
 Vers 4
 Prom ~
 Race human~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 27785
+Plyd 27836
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 338 490 36
-MeleeRatio 1549 490
+SkillDamage 327 492 36
+MeleeRatio 1407 492
 Scro 22
 Room 39800
 Dungeon 43 1797384490 0 0 889
 DRenown 483 483 0 20803 48 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
-HMV  469 563 904 1488 310 310
-NewGold 60
-NewPlat 82
-NewCopp 169
-NewSilv 16
+HMV  560 563 1456 1488 310 310
+NewGold 7
+NewPlat 81
+NewCopp 216
+NewSilv 61
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 519
+AchKills 521
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -81,6 +81,7 @@ Achv weapons-1 1797343611
 Achv weapons-3 1797343611
 Achv weapons-5 1797343611
 Achv repairs-1 1797372218
+Achv repairs-25 1797385019
 Achv funny-sleepwalk 1797343658
 Achv dungeon-first 1797345222
 Achv boss-first 1797345222
@@ -102,7 +103,7 @@ Achv theme-void 1797345222
 Achv bounty-first 1797344210
 Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
-AchCount repairs 3
+AchCount repairs 33
 AchCount dungeon-runs 5
 AchCount dungeon-floors 16
 AchCount dungeon-bosses 5
@@ -113,7 +114,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797385010
+LastOut  1797385061
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -125,7 +126,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3786
-Exp  72733
+Exp  72933
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -159,13 +160,13 @@ Prac 149
 Trai 42
 Tutorial 1 1877823
 TutSchool 1
-Save  -5
+Save  -8
 Alig  -1000
-Hit   3
-Dam   28
-ACs 61 61 61 61
+Hit   7
+Dam   31
+ACs 66 66 66 66
 Attr 13 13 13 13 13 9
-AMod 5 10 10 4 11 0
+AMod 6 10 10 4 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -173,7 +174,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 505 1488 310
-Cond 0 31 31
+Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -240,8 +241,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  34   7   0   0        128          0
-AffD 'haste'  35   9   4   2    2097152          0
+AffD 'sanctuary'  34   6   0   0        128          0
+AffD 'haste'  35   8   4   2    2097152          0
 End
 
 #O
@@ -249,8 +250,8 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 74
-Repd 1
+Cond 100
+Repd 2
 End
 
 #O
@@ -482,8 +483,8 @@ ExtF 64
 Wear 10
 Lev  12
 Cost 122496
-Cond 89
-Repd 0
+Cond 100
+Repd 1
 Affect -1 12 -1 1 1 0 0
 ExDe champions armguards bear magic provenance~ Champion's armguards of the Bear, item level 12.
 Quality: magic; made for a warrior.
@@ -528,11 +529,11 @@ Name grim gauntlets bear magic~
 ShD  Grim gauntlets of the Bear~
 Desc Grim gauntlets of the Bear lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  15
 Cost 153120
-Cond 93
-Repd 0
+Cond 100
+Repd 1
 Val  6 6 6 6 0
 Affect -1 15 -1 1 1 0 0
 Affect -1 15 -1 2 19 0 0
@@ -838,8 +839,8 @@ ExtF 64
 Wear 15
 Lev  25
 Cost 510400
-Cond 98
-Repd 0
+Cond 100
+Repd 1
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 25 -1 -2 24 0 0
 Affect -1 25 -1 -5 17 0 0
@@ -884,14 +885,12 @@ Nest 0
 Name oakward tower shield rare~
 ShD  Oakward, a tower shield~
 Desc Oakward, a tower shield lies here.~
-ExtF 67108928
-Wear -1
+ExtF 64
+Wear 11
 Lev  27
 Cost 1102464
-Cond 0
-Repd 0
-ArmorLost 1 1 1 1
-Val  -1 -1 -1 -1 0
+Cond 100
+Repd 1
 AffD 'socket' 318 -1 1 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 27 -1 -3 24 0 0
@@ -989,8 +988,8 @@ ExtF 64
 Wear 7
 Lev  28
 Cost 571648
-Cond 95
-Repd 0
+Cond 100
+Repd 1
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 28 -1 3 19 0 0
 ExDe grim leggings magic provenance~ Grim leggings, item level 28.
@@ -1056,8 +1055,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1065,8 +1064,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1079,8 +1078,8 @@ ExtF 64
 Wear 1
 Lev  29
 Cost 1184128
-Cond 99
-Repd 0
+Cond 100
+Repd 1
 Val  1 1 1 1 0
 AffD 'socket' 319 -1 2 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
@@ -1096,8 +1095,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1130,8 +1129,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1154,8 +1153,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1163,8 +1162,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1174,7 +1173,7 @@ Name starless gauntlets set epic~
 ShD  the Starless gauntlets~
 Desc The Starless gauntlets lie here.~
 ExtF 192
-Wear -1
+Wear 9
 Lev  30
 Cost 2755080
 Cond 100
@@ -1197,8 +1196,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1206,8 +1205,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1215,8 +1214,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1224,8 +1223,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1233,8 +1232,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1257,8 +1256,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1266,8 +1265,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1300,8 +1299,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1344,8 +1343,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1368,8 +1367,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1439,18 +1438,12 @@ ExDe keen sabatons valhalla magic provenance~ Keen sabatons of Valhalla, item le
 End
 
 #O
-Vnum 39837
+Vnum 29901
 Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
 Wear -1
-Lev  34
-Cost 260202
+Cost 10000
 Cond 100
-Repd 0
-Val  34 33 -1 -1 1
-Spell 1 'cure critical'
+Repd 1
 End
 
 #O
@@ -1458,8 +1451,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1467,8 +1460,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1476,17 +1469,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1515,23 +1499,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  35
-Cost 267855
 Cond 100
-Repd 0
-Val  35 33 -1 -1 1
-Spell 1 'cure critical'
+Repd 1
 End
 
 #O
@@ -1554,8 +1523,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1601,27 +1570,12 @@ ExDe warding amulet draga magic provenance~ a Warding amulet of Draga, item leve
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  36
-Cost 275508
-Cond 100
-Repd 0
-Val  36 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2097,6 +2051,21 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  36
+Cost 275508
+Cond 100
+Repd 0
+Val  36 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END
