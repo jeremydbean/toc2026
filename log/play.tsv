@@ -50862,3 +50862,11 @@
 1797441804	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	dungeon		You are not in a dungeon.  You may start another in 2 minutes. // Hero: 7018/7000 quest points (100%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
 1797441805	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	sleep		You go to sleep.	-	-
 1797441855	laid	-	0	0	-	2642	component	58	some pixie dust	24238	crypt.are	scatter
+1797441920	cmd	DaBot	50	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797441922	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797441922	refused	DaBot	50	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797441927	cmd	DaBot	50	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797441928	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 7018/7000 quest points (100%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797441929	cmd	DaBot	50	40000	dungeon.are	standing	100	24	-	dungeon	start	Found for you: a Sturdy kite shield. // Not an upgrade: -7% toughness over Rimeward, a shield. // Hollis Vane unlocks the grille.  "Where the Stars Went Out," he says.	-	+
+1797441932	cmd	DaBot	50	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797441934	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	south		A forgotten shrine //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.  A shrine of pale	-	+
