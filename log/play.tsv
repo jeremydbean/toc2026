@@ -53636,3 +53636,32 @@
 1797449345	cmd	DaBot	52	40002	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 52 (1/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
 1797449346	cmd	DaBot	52	40006	dungeon.are	standing	99	0	-	east		A smoking fissure //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.	-	+
 1797449347	cmd	DaBot	52	40006	dungeon.are	standing	99	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797449349	cmd	DaBot	52	40006	dungeon.are	standing	99	1	-	kill	foe	A Scorched Giant dodges your attack. // Your slash === OBLITERATES === A Scorched Giant! [-146] // Your slash misses A Scorched Giant. [-0]	-	+
+1797449359	coin	DaBot	52	40006	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	10343771207
+1797449359	coin	DaBot	52	40006	dungeon.are	+96	loot	(violence)	corpse of A Scorched Giant	10343771303
+1797449360	cmd	DaBot	52	40006	dungeon.are	standing	98	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 52 (2/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 200 experience, 0 quest points.	-	+
+1797449361	cmd	DaBot	52	40002	dungeon.are	standing	98	0	-	west		A scorched tunnel //   Every so often the floor trembles, and dust sifts down.  The stink of // sulphur hangs heavy here.	-	+
+1797449362	cmd	DaBot	52	40000	dungeon.are	standing	98	0	-	west		The foot of the cinder stair //   Every so often the floor trembles, and dust sifts down.  The walls are // streaked with soot in the shape of reaching hands.  The stair you came	-	+
+1797449363	cmd	DaBot	52	40001	dungeon.are	standing	98	0	-	north		A Healing Room //   A channel of molten rock glows sullen red along one wall.  Black glass // crunches underfoot where the rock once ran like water.  This is a healing	-	+
+1797449364	cmd	DaBot	52	40005	dungeon.are	standing	98	0	-	north		A furnace-hot vault //   The walls are streaked with soot in the shape of reaching hands.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1797449366	cmd	DaBot	52	40005	dungeon.are	standing	98	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An Ember Drake! [-112] // Your slash <<< ERADICATES >>> An Ember Drake! [-192] // An Ember Drake parries your attack.	-	+
+1797449380	got	DaBot	52	40005	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of An Ember Drake
+1797449380	coin	DaBot	52	40005	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	10343771305
+1797449380	coin	DaBot	52	40005	dungeon.are	+102	loot	(violence)	corpse of An Ember Drake	10343771407
+1797449381	cmd	DaBot	52	40005	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 52 (3/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 351 experience, 0 quest points.	-	+
+1797449382	cmd	DaBot	52	40012	dungeon.are	standing	100	0	-	east		A hall of black glass //   The air shimmers with heat, and every breath burns.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1797449383	cmd	DaBot	52	40012	dungeon.are	standing	90	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the hellhound! [-85] // Your slash >>> ANNIHILATES <<< the hellhound! [-245] // The hellhound parries your attack.	-	+
+1797449389	got	DaBot	52	40012	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of the hellhound
+1797449389	coin	DaBot	52	40012	dungeon.are	+2	loot	autoloot	corpse of the hellhound	10343771409
+1797449389	coin	DaBot	52	40012	dungeon.are	+102	loot	(violence)	corpse of the hellhound	10343771511
+1797449390	cmd	DaBot	52	40012	dungeon.are	standing	95	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 52 (4/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 502 experience, 0 quest points.	-	+
+1797449391	cmd	DaBot	52	40016	dungeon.are	standing	95	0	-	north		A scorched tunnel //   A channel of molten rock glows sullen red along one wall.  Red light // pulses dimly through cracks in the rock.	-	+
+1797449392	cmd	DaBot	52	40016	dungeon.are	standing	95	2	-	kill	foe	Your slash <<< ERADICATES >>> the Great Red Dragon! [-160] // Your slash ^^^ DESTROYS ^^^ the Great Red Dragon! [-92] // Your slash ^^^ DESTROYS ^^^ the Great Red Dragon! [-95]	-	-
+1797449398	coin	DaBot	52	40016	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	10343771513
+1797449398	coin	DaBot	52	40016	dungeon.are	+96	loot	(violence)	corpse of the Great Red Dragon	10343771609
+1797449399	cmd	DaBot	52	40016	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 52 (5/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 602 experience, 0 quest points.	-	+
+1797449400	got	DaBot	52	40016	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797449400	cmd	DaBot	52	40016	dungeon.are	standing	99	0	-	get	key	You get a tarnished vault key.	-	-
+1797449401	cmd	DaBot	52	40019	dungeon.are	standing	99	0	-	west		A forgotten fire shrine //   The stone underfoot is warm, and in places hot to the touch.  A broken // anvil lies half sunk in hardened slag.  A shrine of pale stone glows	-	+
+1797449403	cmd	DaBot	52	40019	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797449405	cmd	DaBot	52	40019	dungeon.are	standing	99	0	-	kill	foe	Your slash <<< ERADICATES >>> A Scorched Giant! [-163] // Your slash *** DEVASTATES *** A Scorched Giant! [-73] // Your slash *** DEVASTATES *** A Scorched Giant! [-78]	-	-
