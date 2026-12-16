@@ -38894,3 +38894,17 @@
 1797390178	cmd	DaBot	42	40284	dungeon.are	fighting	84	0	fight	cast	'harm'	Your harm spell MUTILATES the lost soul! [-39]	-	-
 1797390181	cmd	DaBot	42	40284	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell scratches the lost soul. [-4]	-	-
 1797390184	cmd	DaBot	42	40284	dungeon.are	fighting	86	0	fight	cast	'harm'	Your harm spell injures the lost soul. [-13]	-	-
+1797390187	cmd	DaBot	42	40284	dungeon.are	fighting	81	0	fight	cast	'harm'	Your harm spell hits the lost soul. [-9]	-	-
+1797390188	coin	DaBot	42	40284	dungeon.are	+1	loot	autoloot	corpse of the lost soul	93121424
+1797390188	coin	DaBot	42	40284	dungeon.are	+88	loot	(violence)	corpse of the lost soul	93121512
+1797390190	cmd	DaBot	42	40284	dungeon.are	standing	73	0	-	dungeon		The Starless Reach (Nightmare 1), floor 5 of 5 at level 42 (4/19 cleared), 51 min left. // Below waits Vael the Eye Between Worlds: Stoneskin, Frenzied, Fire Enchanted. // This run: +5.0 levels (cap 0), 10048 experience, 838 quest points.	-	+
+1797390190	cmd	DaBot	42	40284	dungeon.are	standing	73	0	-	sleep		You go to sleep.	-	-
+1797390199	cmd	DaBot	42	40284	dungeon.are	sleeping	73	0	-	restore	self		-	-
+1797390199	cmd	DaBot	42	40284	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797390200	cmd	DaBot	42	40283	dungeon.are	standing	100	0	-	south		A chamber of silent bells //   The stone underfoot is cold and smooth, and holds no reflection.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797390201	cmd	DaBot	42	40283	dungeon.are	standing	100	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797390203	cmd	DaBot	42	40284	dungeon.are	standing	100	0	-	north		A pocket of whispering dark //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
+1797390204	cmd	DaBot	42	40284	dungeon.are	standing	100	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797390206	cmd	DaBot	42	40284	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** A towering, black scaled demon! [-74]	-	-
+1797390209	cmd	DaBot	42	40284	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell DISEMBOWELS A towering, black scaled demon! [-41]	-	-
+1797390211	cmd	DaBot	42	40284	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell decimates A towering, black scaled demon! [-27]	-	-
