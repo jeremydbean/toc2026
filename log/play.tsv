@@ -40358,3 +40358,11 @@
 1797393287	cmd	DaBot	46	40103	dungeon.are	standing	96	0	-	wear	'champions gloves draga'	You stop using the Starless gauntlets. // You wear Champion's gloves of Draga on your hands.	-	-
 1797393288	cmd	DaBot	46	40102	dungeon.are	standing	96	0	-	north		A wide grotto //   A cold wind breathes out of a crack too narrow to follow.  The rock // sweats, and the air tastes of iron and earth.	-	+
 1797393289	cmd	DaBot	46	40105	dungeon.are	standing	96	0	-	west		A sloping shaft of loose scree //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.	-	+
+1797393290	cmd	DaBot	46	40102	dungeon.are	standing	96	0	-	east		A wide grotto //   A cold wind breathes out of a crack too narrow to follow.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797393291	cmd	DaBot	46	40102	dungeon.are	standing	96	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797393293	cmd	DaBot	46	40105	dungeon.are	standing	96	0	-	west		A sloping shaft of loose scree //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.	-	+
+1797393295	cmd	DaBot	46	40105	dungeon.are	standing	96	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797393296	cmd	DaBot	46	40105	dungeon.are	standing	96	0	-	cast	'harm' foe	Your harm spell DISEMBOWELS a goblin captain! [-44]	-	-
+1797393299	cmd	DaBot	46	40105	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell scratches a goblin captain. [-1]	-	-
+1797393302	cmd	DaBot	46	40105	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a goblin captain. [-17]	-	-
+1797393304	cmd	DaBot	46	40105	dungeon.are	fighting	85	1	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a goblin captain! [-80]	-	-
