@@ -265,10 +265,13 @@ test("wears a dungeon upgrade it is told about", function()
   b.ap:line("Found for you: Hollowbite, a broadsword.")
   b.ap:line("You get 2 copper coins from the corpse of a ghoul.")
   b.ap:line("Upgrade: +118% damage per round over a sub issue sword.")
-  eq(b.take()[1], "wear broadsword", "coins between the piece and its line")
+  eq(b.take()[1], "wear 'hollowbite broadsword'", "coins between the piece and its line")
   b.ap:line("You get a pair of iron greaves from the corpse of a bandit.")
   b.ap:line("Upgrade: +3 armor over nothing.")
-  eq(b.take()[1], "wear greaves")
+  eq(b.take()[1], "wear 'iron greaves'")
+  b.ap:line("You get a pair of grim gauntlets of the bear from the corpse of a boss.")
+  b.ap:line("Upgrade: +12% armor over fine gauntlets.")
+  eq(b.take()[1], "wear 'grim gauntlets bear'", "uses full keywords, not just trailing 'bear'")
 end)
 
 test("stops rather than spamming when it never hears where it is", function()
@@ -772,7 +775,7 @@ test("picks up loose floor gear and draughts and wears floor upgrades", function
   eq(b.take()[1], "get all", "picks up loose floor loot")
   b.ap:line("You get a rare iron helm.")
   b.ap:line("Upgrade: a rare iron helm (+3 armor).")
-  yes(has(b.take(), "wear helm"), "wears upgrade picked up from the floor")
+  yes(has(b.take(), "wear 'rare iron helm'"), "wears upgrade picked up from the floor")
 
   -- Does not loop get all in the same room.
   b.tick(2)
@@ -1144,6 +1147,54 @@ test("resets stale floor state on descending to a new floor even without Dungeon
   eq(b.ap.kinds[40232], nil, "floor 3 stair cleared on descending to floor 4")
   b.ap:gmcp("Room.Info", { num = 40269, name = "A stair of floating stones", exits = { w = 40250 }, doors = {} })
   eq(b.ap:stairs_room(), 40269, "stairs_room returns floor 4's stair (40269), not floor 3's")
+end)
+
+test("identifies hidden-affix gear with scroll of plain sight or identify, compares, and wears upgrades", function()
+  local b = bot()
+  b.ap:start("hard")
+  b.room(39800, {})
+  b.ap:gmcp("Char.Items", {
+    inventory = {
+      { name = "a scroll of plain sight" },
+      { name = "a pair of grim gauntlets of the bear", dungeon = { quality = "rare", hidden = true } },
+      { name = "a keen breastplate of oak", dungeon = { quality = "magic", hidden = false } },
+    },
+  })
+  b.take()
+
+  -- 1) First identifies the hidden item with scroll of plain sight.
+  b.tick(5)
+  yes(has(b.take(), "recite sight 'grim gauntlets bear'"), "recites scroll of plain sight on hidden item")
+
+  -- 2) Next compares the newly identified item, and wears it when Upgrade: arrives.
+  b.tick(5)
+  yes(has(b.take(), "compare 'grim gauntlets bear'"), "compares newly identified item")
+  b.ap:line("Upgrade: +15% armor over fine gauntlets.")
+  yes(has(b.take(), "wear 'grim gauntlets bear'"), "wears exact upgraded item after compare")
+
+  -- 3) Compares remaining uncompared dungeon gear before salvaging in the hall.
+  b.tick(5)
+  yes(has(b.take(), "compare 'keen breastplate oak'"), "compares carried dungeon gear in hall")
+  b.ap:line("Not an upgrade: -5% armor over grim breastplate.")
+  b.take()
+  b.tick(5)
+  yes(has(b.take(), "salvage magic all"), "salvages only after checking inventory for upgrades")
+
+  -- 4) Without scrolls, falls back to cast 'identify' when known.
+  local m = bot()
+  m.ap:start("hard")
+  m.ap:gmcp("Char.Status", { level = 20, class = "mage" })
+  m.ap:gmcp("Char.Vitals", { hp = 200, maxhp = 200, mana = 200, maxmana = 200 })
+  m.ap.spells = { identify = { level = 15, mana = 12 } }
+  m.room(39800, {})
+  m.ap:gmcp("Char.Items", {
+    inventory = {
+      { name = "Gravewarden's greaves", dungeon = { quality = "legendary", hidden = true } },
+    },
+  })
+  m.take()
+  m.tick(5)
+  yes(has(m.take(), "cast 'identify' 'gravewardens greaves'"), "casts identify when no plain sight scroll")
 end)
 
 test("the package script loads in a stubbed Mudlet and answers AP", function()

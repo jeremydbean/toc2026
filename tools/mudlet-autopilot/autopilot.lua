@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-15.7"
+AP.VERSION = "2026-12-15.8"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -85,6 +85,29 @@ local FOOD_WORDS = {
 local DRINK_WORDS = {
   "waterskin", "skin", "canteen", "flask", "jug", "gourd", "bottle",
 }
+
+local STOP_WORDS = {
+  a = true, an = true, the = true, of = true, pair = true, set = true,
+  some = true, with = true, ["and"] = true, ["in"] = true, ["for"] = true,
+}
+
+-- Turn an item's short description (e.g. "a pair of grim gauntlets of the bear")
+-- into a precise multi-word MUD target ("'grim gauntlets bear'") so WEAR,
+-- COMPARE, RECITE and IDENTIFY hit the exact item instead of an unrelated one.
+local function item_target(name)
+  if type(name) ~= "string" then return nil end
+  local clean = name:lower():gsub("'", ""):gsub("[^%a%d%-]+", " ")
+  local words = {}
+  for w in clean:gmatch("%S+") do
+    if not STOP_WORDS[w] then
+      words[#words + 1] = w
+      if #words >= 4 then break end
+    end
+  end
+  if #words == 0 then return nil end
+  if #words == 1 then return words[1] end
+  return "'" .. table.concat(words, " ") .. "'"
+end
 
 local function format_elapsed(secs)
   secs = math.max(0, math.floor(secs or 0))
@@ -255,6 +278,12 @@ function AP:reset_all()
   self.drink_word = nil     -- fallback carried drink noun from Char.Items
   self.heal_draughts = 0    -- carried dungeon healing draughts (Char.Items)
   self.mana_draughts = 0    -- carried dungeon mana draughts (Char.Items)
+  self.sight_scrolls = 0    -- carried scrolls of plain sight (Char.Items)
+  self.hidden_items = {}    -- carried item names with unrevealed hidden affixes
+  self.dungeon_gear = {}    -- carried dungeon equipment names (Char.Items)
+  self.id_tried = {}        -- item name -> true once identify/scroll tried
+  self.compared = {}        -- item name -> true once compared
+  self.compare_queue = {}   -- item name -> true to compare next (after identify)
   self.heal_potion_word = nil -- fallback non-draught healing potion noun
   self.mana_potion_word = nil -- fallback non-draught mana potion noun
   self.last_need_cmd = nil  -- "snack", "jug", "food", "drink", "heal_draught", "mana_draught", "heal_potion", "mana_potion"
@@ -567,12 +596,23 @@ function AP:gmcp(name, data)
       local hd, md = 0, 0
       local hp_pot, mp_pot = nil, nil
       local vkey = false
+      local sights = 0
+      local hidden_list, gear_list = {}, {}
       for _, it in ipairs(data.inventory) do
         if type(it) == "table" and type(it.name) == "string" then
           local low = it.name:lower()
           if string.find(low, "endless snack", 1, true) then snack = true end
           if string.find(low, "endless water", 1, true) then jug = true end
           if string.find(low, "vault key", 1, true) then vkey = true end
+          if string.find(low, "plain sight", 1, true) then sights = sights + 1 end
+          if type(it.dungeon) == "table" then
+            if it.dungeon.hidden == true then
+              hidden_list[#hidden_list + 1] = it.name
+            end
+            if it.dungeon.quality and not it.dungeon.gem then
+              gear_list[#gear_list + 1] = it.name
+            end
+          end
           if not food_word and not string.find(low, "endless snack", 1, true) then
             food_word = match_word_list(low, FOOD_WORDS)
           end
@@ -604,6 +644,9 @@ function AP:gmcp(name, data)
       self.has_vault_key = vkey
       self.heal_draughts = hd
       self.mana_draughts = md
+      self.sight_scrolls = sights
+      self.hidden_items = hidden_list
+      self.dungeon_gear = gear_list
       self.heal_potion_word = hp_pot
       self.mana_potion_word = mp_pot
     end
@@ -1129,12 +1172,21 @@ function AP:line(text)
   elseif string.match(text, "^You get .+%.$") and not string.match(text, "^You get %d+ %a+ coins?") then
     self.last_item = string.match(text, "^You get (.+)%.$")
   elseif string.match(text, "^Upgrade: ") and self.last_item then
-    -- A dungeon piece better than what is worn: put it on (WEAR swaps a
-    -- wielded weapon too). Its last word is one of its names.
-    local word = string.match(self.last_item:lower(), "([%a%-]+)%W*$")
-    if word then
+    -- A dungeon piece better than what is worn: put it on using a precise
+    -- multi-word target so WEAR hits this exact item instead of another
+    -- piece sharing the last word (e.g. "of the bear").
+    if has(text, "(+1 hidden)") then
+      self.hidden_items[#self.hidden_items + 1] = self.last_item
+    end
+    local target = item_target(self.last_item)
+    if target then
       self:say("wearing an upgrade: " .. self.last_item)
-      self:send("wear " .. word)
+      self:send("wear " .. target)
+    end
+    self.last_item = nil
+  elseif string.match(text, "^Not an upgrade: ") and self.last_item then
+    if has(text, "(+1 hidden)") then
+      self.hidden_items[#self.hidden_items + 1] = self.last_item
     end
     self.last_item = nil
   elseif has(text, "You are too hungry to sleep.") then
@@ -1475,6 +1527,60 @@ function AP:tend_needs(in_healing)
   return acted
 end
 
+-- Identify hidden-affix dungeon items (via scroll of plain sight or IDENTIFY)
+-- and COMPARE freshly-identified or carried dungeon gear to wear upgrades.
+function AP:tend_gear(do_compare)
+  for _, name in ipairs(self.hidden_items or {}) do
+    if not self.id_tried[name] then
+      local target = item_target(name)
+      if target then
+        if (self.sight_scrolls or 0) > 0 then
+          self.id_tried[name] = true
+          self.sight_scrolls = self.sight_scrolls - 1
+          self.compare_queue[name] = true
+          self.compared[name] = nil
+          self:say("identifying " .. name .. " with scroll of plain sight.")
+          self:send("recite sight " .. target)
+          return true
+        elseif self:can_cast("identify") then
+          self.id_tried[name] = true
+          self.compare_queue[name] = true
+          self.compared[name] = nil
+          self:say("identifying " .. name .. ".")
+          self:send("cast 'identify' " .. target)
+          return true
+        end
+      end
+    end
+  end
+
+  for name in pairs(self.compare_queue or {}) do
+    self.compare_queue[name] = nil
+    local target = item_target(name)
+    if target then
+      self.compared[name] = true
+      self.last_item = name
+      self:send("compare " .. target)
+      return true
+    end
+  end
+
+  if do_compare then
+    for _, name in ipairs(self.dungeon_gear or {}) do
+      if not self.compared[name] then
+        local target = item_target(name)
+        self.compared[name] = true
+        if target then
+          self.last_item = name
+          self:send("compare " .. target)
+          return true
+        end
+      end
+    end
+  end
+  return false
+end
+
 -- Quaff a carried healing or mana draught (inside dungeons) or regular potion.
 function AP:quaff_draught(want_hp, want_mana)
   if want_hp then
@@ -1662,8 +1768,12 @@ function AP:decide_outside(now)
   end
   self.recall_tries = 0
 
-  -- In the hall: salvage unworn dungeon gear up to salvage_tier at Mirabel
-  -- once per visit (after finishing a run or before starting the next).
+  -- In the hall: identify hidden items & compare carried dungeon gear for
+  -- upgrades BEFORE salvaging unworn gear at Mirabel.
+  if not self.sleeping and self:tend_gear(true) then
+    self:wait(1.5)
+    return
+  end
   if cfg.salvage and not self.hall_salvaged and not self.sleeping then
     self.hall_salvaged = true
     self:send("salvage " .. (cfg.salvage_tier or "magic") .. " all")
@@ -1857,6 +1967,12 @@ function AP:decide_dungeon(now)
     self:say("looting the chest.")
     self:send("open chest")
     self:send("get all chest")
+    self:wait(1.5)
+    return
+  end
+
+  -- Identify hidden-affix items and compare freshly-identified gear.
+  if self:tend_gear(false) then
     self:wait(1.5)
     return
   end
@@ -2075,6 +2191,16 @@ function AP:command(arg)
     elseif w == "on" or w == "" then self.cfg.split = true end
     self.last_said = nil
     self:say("crowd splitting (lure/bow/shove): " .. (self.cfg.split and "on" or "off"))
+  elseif verb == "gear" then
+    self.id_tried = {}
+    self.compared = {}
+    self.hall_salvaged = false
+    for _, name in ipairs(self.dungeon_gear or {}) do
+      self.compare_queue[name] = true
+    end
+    self:send("inventory")
+    self.last_said = nil
+    self:say("checking inventory for hidden affixes and gear upgrades.")
   elseif verb == "salvage" then
     local w = rest:lower()
     if w == "off" or w == "none" then
@@ -2107,7 +2233,7 @@ function AP:command(arg)
   else
     self.last_said = nil
     self:say("AP START [NORMAL|HARD|NIGHTMARE <N>], AP STOP, AP STATUS, AP CLIMB ON|OFF, "
-             .. "AP SPLIT ON|OFF, AP SALVAGE ON|OFF|MAGIC|RARE, AP OPENER <command>|NONE, AP CAST ON|OFF, "
+             .. "AP SPLIT ON|OFF, AP GEAR, AP SALVAGE ON|OFF|MAGIC|RARE, AP OPENER <command>|NONE, AP CAST ON|OFF, "
              .. "AP SPELLS, AP COMBAT <command>, AP STEP <seconds>, AP REST <hp%>, AP FLEE <hp%>")
   end
 end
