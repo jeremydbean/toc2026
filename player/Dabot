@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797386051
+LogO 1797386127
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 28826
+Plyd 28902
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 258 517 38
-MeleeRatio 1776 517
+SkillDamage 253 520 38
+MeleeRatio 1763 520
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 498 498 0 20803 63 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  590 590 726 1558 322 322
+HMV  590 590 868 1558 322 322
 NewGold 358
 NewPlat 86
-NewCopp 1320
+NewCopp 1557
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 546
+AchKills 549
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797386051
+LastOut  1797386127
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,7 +129,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4003
-Exp  76438
+Exp  76753
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -177,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 532 1558 322
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,8 +244,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  36   3   0   0        128          0
-AffD 'haste'  36   6   4   2    2097152          0
+AffD 'sanctuary'  36   2   0   0        128          0
+AffD 'haste'  36   5   4   2    2097152          0
 End
 
 #O
@@ -2333,18 +2333,30 @@ ExDe battleworn scourge junk provenance~ a Battleworn scourge, item level 38.
 End
 
 #O
-Vnum 39837
+Vnum 29901
 Nest 0
-Name draught potion mana~
-ShD  a strong mana draught~
-Desc A strong mana draught lies here.~
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound armband common~
+ShD  a Sound armband~
+Desc A Sound armband lies here.~
 Wear -1
 Lev  38
-Cost 290814
+Cost 581628
 Cond 100
 Repd 0
-Val  38 107 -1 -1 2
-Spell 1 'restore mana'
+Val  7 7 7 7 0
+ExDe sound armband common provenance~ a Sound armband, item level 38.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386070000.
+~
 End
 
 #END
