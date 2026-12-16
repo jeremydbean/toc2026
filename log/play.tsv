@@ -56818,3 +56818,12 @@
 1797459843	cmd	DaBot	7	40065	dungeon.are	standing	65	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a signet of the Hawk	-	+
 1797459843	cmd	DaBot	7	40075	dungeon.are	standing	65	0	-	west		A stair of floating stones //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.  Stepping	-	+
 1797459845	cmd	DaBot	7	40075	dungeon.are	standing	65	0	-	backstab	foe	Your backstab grazes Morvane Keeper of Keys. [-5] // Your backstab scratches Morvane Keeper of Keys. [-1] // Your backstab grazes Morvane Keeper of Keys. [-7]	-	-
+1797459904	level	DaBot	8	40075	dungeon.are	7	8	T	1	18645	240	(violence)
+1797459904	got	DaBot	8	40075	dungeon.are	39823	a Frayed hauberk	armor	8	816	autoloot	corpse of Morvane Keeper of Keys
+1797459904	coin	DaBot	8	40075	dungeon.are	+2	loot	autoloot	corpse of Morvane Keeper of Keys	12664244331
+1797459904	coin	DaBot	8	40075	dungeon.are	+14	loot	(violence)	corpse of Morvane Keeper of Keys	12664244345
+1797459904	cmd	DaBot	8	40075	dungeon.are	standing	61	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 7 (16/16 cleared), 102 min left. // The stair down is right here: go DOWN. // This run: +3.1 levels (cap 0), 7145 experience, 408 quest points.	-	+
+1797459904	cmd	DaBot	8	40075	dungeon.are	standing	61	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 50 mana   // Level 12: disguise            n/a      	-	+
+1797459905	cmd	DaBot	8	40075	dungeon.are	standing	61	0	-	wear	'frayed hauberk'	You stop using a sub issue vest. // You wear a Frayed hauberk on your body.	-	-
+1797459905	cmd	DaBot	8	40075	dungeon.are	standing	61	0	-	wear	'frayed hauberk'	You do not have that item.	-	-
+1797459905	cmd	DaBot	8	40090	dungeon.are	standing	61	1	-	down		Found for you: the Starless vambraces. // Upgrade: +6% damage per round over Sturdy armguards (+1 hidden). // Found for you: a Cracked ring.	-	+
