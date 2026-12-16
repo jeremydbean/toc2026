@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797392207
+LogO 1797392282
 Vers 4
 Prom ~
 Race human~
@@ -24,16 +24,16 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 44
+Levl 45
 Tru  70
-Plyd 34982
+Plyd 35057
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 374 624 44
-MeleeRatio 1545 624
+SkillDamage 363 627 44
+MeleeRatio 1602 627
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  679 679 492 1776 358 358
+HMV  692 692 911 1812 364 364
 NewGold 91
 NewPlat 146
-NewCopp 1970
+NewCopp 2251
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 653
+AchKills 656
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -77,6 +77,7 @@ Achv carry-one-platinum 1797367734
 Achv carry-hundred-platinum 1797391549
 Achv four-denominations 1797367734
 Achv level-35 1797384376
+Achv level-45 1797392279
 Achv carry-ten-platinum 1797374808
 Achv mastered-1 1797343611
 Achv mastered-5 1797343611
@@ -122,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797392207
+LastOut  1797392282
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -134,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5249
-Exp  89783
+Exp  90121
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -164,8 +165,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 181
-Trai 50
+Prac 185
+Trai 51
 Tutorial 1 1877823
 TutSchool 1
 Save  -8
@@ -181,8 +182,8 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 621 1776 358
-Cond 0 46 46
+HMVP 634 1812 364
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -249,9 +250,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'infravision'  42  85   0   0        512          0
-AffD 'sanctuary'  42   7   0   0        128          0
-AffD 'haste'  42  11   4   2    2097152          0
+AffD 'infravision'  41  84   0   0        512          0
+AffD 'sanctuary'  42   6   0   0        128          0
+AffD 'haste'  42  10   4   2    2097152          0
 End
 
 #O
@@ -2619,21 +2620,6 @@ ExDe sound sash common provenance~ a Sound sash, item level 44.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a strong mana draught~
-Desc A strong mana draught lies here.~
-Wear -1
-Lev  44
-Cost 336732
-Cond 100
-Repd 0
-Val  44 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39823
 Nest 0
 Name doomshroud valhalla robe epic~
@@ -2671,6 +2657,21 @@ Cond 100
 Repd 0
 Val  44 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  44
+Cost 336732
+Cond 100
+Repd 0
+Val  44 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END

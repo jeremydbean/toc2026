@@ -39789,3 +39789,47 @@
 1797392209	cmd	DaBot	44	40047	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
 1797392210	cmd	DaBot	44	40047	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell devastates The nasty, old troll! [-29]	-	-
 1797392212	cmd	DaBot	44	40047	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell mauls The nasty, old troll. [-22]	-	-
+1797392215	cmd	DaBot	44	40047	dungeon.are	fighting	100	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797392217	cmd	DaBot	44	40047	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates The nasty, old troll! [-30]	-	-
+1797392220	cmd	DaBot	44	40047	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds The nasty, old troll. [-20]	-	-
+1797392223	cmd	DaBot	44	40047	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MUTILATES The nasty, old troll! [-40]	-	-
+1797392226	cmd	DaBot	44	40047	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims The nasty, old troll! [-35]	-	-
+1797392227	got	DaBot	44	40047	dungeon.are	39837	a strong mana draught	potion	44	336732	autoloot	corpse of The nasty, old troll
+1797392227	coin	DaBot	44	40047	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	160124971
+1797392227	coin	DaBot	44	40047	dungeon.are	+92	loot	(violence)	corpse of The nasty, old troll	160125063
+1797392229	cmd	DaBot	44	40047	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 2 of 5 at level 44 (6/22 cleared), 129 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1797392229	cmd	DaBot	44	40046	dungeon.are	standing	100	0	-	west		A narrow crawlway //   Stalactites hang from the ceiling like teeth, dripping slowly.  A cold // wind breathes out of a crack too narrow to follow.	-	+
+1797392230	cmd	DaBot	44	40045	dungeon.are	standing	100	0	-	west		A narrow crawlway //   Somewhere water runs, loud in the dark and never seen.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797392231	cmd	DaBot	44	40045	dungeon.are	standing	100	0	-	kill	foe	A goblin captain parries your attack. // Your pound wounds a goblin captain. [-19] // A goblin captain parries your attack.	-	+
+1797392233	cmd	DaBot	44	40045	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a goblin captain! [-83]	-	-
+1797392236	cmd	DaBot	44	40045	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MUTILATES a goblin captain! [-38]	-	-
+1797392239	cmd	DaBot	44	40045	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a goblin captain! [-84]	-	-
+1797392242	cmd	DaBot	44	40045	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell MUTILATES a goblin captain! [-37]	-	-
+1797392244	cmd	DaBot	44	40045	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a goblin captain! [-62]	-	-
+1797392247	cmd	DaBot	44	40045	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell scratches a goblin captain. [-2]	-	-
+1797392248	got	DaBot	44	40045	dungeon.are	39837	a strong mana draught	potion	44	336732	autoloot	corpse of a goblin captain
+1797392248	coin	DaBot	44	40045	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	160125064
+1797392248	coin	DaBot	44	40045	dungeon.are	+92	loot	(violence)	corpse of a goblin captain	160125156
+1797392250	cmd	DaBot	44	40045	dungeon.are	standing	96	0	-	dungeon		The Hollow Deeps (Hard), floor 2 of 5 at level 44 (7/22 cleared), 129 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1797392250	cmd	DaBot	44	40044	dungeon.are	standing	96	0	-	west		A bat-haunted gallery //   Veins of pale quartz catch what little light there is.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797392251	cmd	DaBot	44	40043	dungeon.are	standing	96	0	-	west		A bat-haunted gallery //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.	-	+
+1797392252	cmd	DaBot	44	40044	dungeon.are	standing	96	0	-	east		A bat-haunted gallery //   Veins of pale quartz catch what little light there is.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797392253	cmd	DaBot	44	40044	dungeon.are	standing	96	0	-	kill	foe	Your pound ^^^ DESTROYS ^^^ a goblin captain! [-115] // A goblin captain parries your attack. // A goblin captain dodges your attack.	-	+
+1797392256	cmd	DaBot	44	40044	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell scratches a goblin captain. [-2]	-	-
+1797392259	cmd	DaBot	44	40044	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell scratches a goblin captain. [-2]	-	-
+1797392262	cmd	DaBot	44	40044	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches a goblin captain. [-4]	-	-
+1797392264	cmd	DaBot	44	40044	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches a goblin captain. [-1]	-	-
+1797392267	cmd	DaBot	44	40044	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a goblin captain! [-76]	-	-
+1797392270	cmd	DaBot	44	40044	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a goblin captain! [-62]	-	-
+1797392273	cmd	DaBot	44	40044	dungeon.are	fighting	100	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797392276	cmd	DaBot	44	40044	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims a goblin captain! [-35]	-	-
+1797392279	achieved	DaBot	45	40044	dungeon.are	level-45	15	760	cast
+1797392279	level	DaBot	45	40044	dungeon.are	44	45	W	0	90121	575	cast
+1797392279	coin	DaBot	45	40044	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	160125157
+1797392279	coin	DaBot	45	40044	dungeon.are	+94	loot	cast	corpse of a goblin captain	160125251
+1797392279	cmd	DaBot	45	40044	dungeon.are	fighting	100	34	fight	cast	'harm'	Your harm spell hits a goblin captain. [-10] // A goblin captain is DEAD!! // You receive 124 experience points.	-	+
+1797392282	cmd	DaBot	45	40044	dungeon.are	standing	98	0	-	dungeon		The Hollow Deeps (Hard), floor 2 of 5 at level 44 (8/22 cleared), 128 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1797392282	cmd	DaBot	45	40044	dungeon.are	standing	98	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797392282	cmd	DaBot	45	40043	dungeon.are	standing	98	0	-	west		A bat-haunted gallery //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.	-	+
+1797392283	cmd	DaBot	45	40042	dungeon.are	standing	100	0	-	west		A glittering crystal pocket //   Loose stones shift underfoot, and the sound echoes away.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797392284	cmd	DaBot	45	40042	dungeon.are	standing	100	0	-	kill	foe	A Black Troll parries your attack. // A Black Troll parries your attack. // A Black Troll parries your attack.	-	-
