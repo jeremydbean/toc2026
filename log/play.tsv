@@ -40955,3 +40955,31 @@
 1797397441	cmd	DaBot	48	40133	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
 1797397442	cmd	DaBot	48	40133	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a giant spider! [-91]	-	-
 1797397445	cmd	DaBot	48	40133	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death injures a giant spider. [-15]	-	-
+1797397448	coin	DaBot	48	40133	dungeon.are	+1	loot	autoloot	corpse of a giant spider	166400366
+1797397448	coin	DaBot	48	40133	dungeon.are	+96	loot	cast	corpse of a giant spider	166400462
+1797397448	cmd	DaBot	48	40133	dungeon.are	fighting	73	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a giant spider! [-88] // A giant spider is DEAD!!	-	+
+1797397451	cmd	DaBot	48	40133	dungeon.are	fighting	70	0	fight	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 47 (18/18 cleared), 42 min left. // Below waits Old Mother Skarr the Blind Matriarch: Vampiric, Summoner, Fire Enchanted. // This run: +4.6 levels (cap 0), 9174 experience, 622 quest points.	-	+
+1797397451	cmd	DaBot	48	40133	dungeon.are	fighting	70	0	fight	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The nasty, old troll! [-75]	-	-
+1797397454	cmd	DaBot	48	40133	dungeon.are	fighting	56	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The nasty, old troll! [-79]	-	-
+1797397456	got	DaBot	48	40133	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The nasty, old troll
+1797397456	coin	DaBot	48	40133	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	166400463
+1797397456	coin	DaBot	48	40133	dungeon.are	+96	loot	(violence)	corpse of The nasty, old troll	166400559
+1797397457	cmd	DaBot	48	40133	dungeon.are	standing	44	0	-	cast	'vortex'	Cast the spell on whom?	-	-
+1797397457	cmd	DaBot	48	40133	dungeon.are	standing	44	0	-	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 47 (18/18 cleared), 42 min left. // Below waits Old Mother Skarr the Blind Matriarch: Vampiric, Summoner, Fire Enchanted. // This run: +4.6 levels (cap 0), 9174 experience, 622 quest points.	-	+
+1797397457	cmd	DaBot	48	40133	dungeon.are	standing	44	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death MANGLES a Black Troll! [-55]	-	-
+1797397460	cmd	DaBot	48	40133	dungeon.are	fighting	39	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death hits a Black Troll. [-10]	-	-
+1797397463	cmd	DaBot	48	40133	dungeon.are	fighting	42	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death decimates a Black Troll! [-25]	-	-
+1797397465	coin	DaBot	48	40133	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	166400560
+1797397465	coin	DaBot	48	40133	dungeon.are	+96	loot	(violence)	corpse of a Black Troll	166400656
+1797397466	cmd	DaBot	48	40133	dungeon.are	standing	24	0	-	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 47 (18/18 cleared), 42 min left. // Below waits Old Mother Skarr the Blind Matriarch: Vampiric, Summoner, Fire Enchanted. // This run: +4.6 levels (cap 0), 9174 experience, 622 quest points.	-	+
+1797397466	cmd	DaBot	48	40133	dungeon.are	standing	24	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death MASSACRES a goblin captain! [-49]	-	-
+1797397469	cmd	DaBot	48	40132	dungeon.are	fighting	11	0	fight	flee		A wide cavern //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.  At its far end a tunnel opens on a	-	+
+1797397469	cmd	DaBot	48	40132	dungeon.are	standing	11	0	-	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 47 (18/18 cleared), 42 min left. // Below waits Old Mother Skarr the Blind Matriarch: Vampiric, Summoner, Fire Enchanted. // This run: +4.6 levels (cap 0), 9174 experience, 622 quest points.	-	+
+1797397470	cmd	DaBot	48	40131	dungeon.are	standing	11	0	-	north		A cramped side passage //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797397472	cmd	DaBot	48	40130	dungeon.are	standing	11	0	-	north		A narrow crawlway //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1797397473	cmd	DaBot	48	40129	dungeon.are	standing	11	0	-	east		A muddy stream bank //   Pale fungus glows faintly in the seams of the rock.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1797397475	cmd	DaBot	48	40128	dungeon.are	standing	11	0	-	east		A muddy stream bank //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797397476	cmd	DaBot	48	40127	dungeon.are	standing	11	0	-	east		A cavern of broken columns //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
+1797397477	cmd	DaBot	48	40126	dungeon.are	standing	11	0	-	north		A chamber of fallen rock //   The rock sweats, and the air tastes of iron and earth.  Veins of pale // quartz catch what little light there is.  A faint draught stirs along one	-	+
+1797397478	cmd	DaBot	48	40125	dungeon.are	standing	11	0	-	east		A Healing Room //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.  This is a healing room.  Nothing	-	+
+1797397480	cmd	DaBot	48	40125	dungeon.are	standing	11	0	-	sleep		You go to sleep.	-	-
