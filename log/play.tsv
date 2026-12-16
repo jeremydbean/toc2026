@@ -37722,3 +37722,15 @@
 1797386914	cmd	Trentlin	54	40010	dungeon.are	standing	84	0	-	scan		A Dwarven Guard                    -to the North. // An iron golem                      -to the far South.	-	-
 1797386916	cmd	Trentlin	54	40011	dungeon.are	standing	84	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A quenching hall	-	+
 1797386916	cmd	Trentlin	54	40011	dungeon.are	standing	84	0	-	kill	g	A Dwarven Guard parries your attack. // Your punch >>> ANNIHILATES <<< A Dwarven Guard! // A Dwarven Guard dodges your attack.	-	+
+1797386919	cmd	Trentlin	54	40011	dungeon.are	fighting	84	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury *** DEVASTATES *** A Dwarven Guard! // Your frost-wreathed fists of fury *** DEVASTATES *** A Dwarven Guard!	-	+
+1797386925	coin	Trentlin	54	40011	dungeon.are	+1	loot	autogold	corpse of A Dwarven Guard	23496899013
+1797386925	cmd	Trentlin	54	40011	dungeon.are	fighting	80	1	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury ^^^ DESTROYS ^^^ A Dwarven Guard! // A Dwarven Guard is DEAD!!	-	+
+1797386933	cmd	Trentlin	54	40011	dungeon.are	standing	80	0	-	look	in co	Corpse of A Dwarven Guard contains: //      a Moth-eaten cloak	-	-
+1797386937	got	Trentlin	54	40011	dungeon.are	39830	a Moth-eaten cloak	armor	54	14601708	get	corpse of A Dwarven Guard
+1797386937	cmd	Trentlin	54	40011	dungeon.are	standing	80	0	-	get	all co	You get a Moth-eaten cloak from corpse of A Dwarven Guard. // Not an upgrade: -1% damage per round over a dragon-banner cloak.	-	-
+1797386938	coin	Trentlin	54	40011	dungeon.are	+106	loot	sacrifice	-	23496899119
+1797386938	cmd	Trentlin	54	40011	dungeon.are	standing	80	0	-	sacrifice	co	The Gods give you 106 copper coins for your sacrifice.	-	-
+1797386939	cmd	Trentlin	54	40011	dungeon.are	standing	80	0	-	scan		A Dwarven Miner                    -to the West.	-	-
+1797386940	cmd	Trentlin	54	40012	dungeon.are	standing	80	0	-	west		A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked. // Heat breathes up through grates in the floor from fires far below.	-	+
+1797386941	cmd	Trentlin	54	40012	dungeon.are	standing	80	0	-	kill	f	A Dwarven Miner dodges your attack. // Your punch === OBLITERATES === A Dwarven Miner! // A Dwarven Miner parries your attack.	-	-
+1797386944	cmd	Trentlin	54	40012	dungeon.are	fighting	80	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury scratches A Dwarven Miner. // Your crackling fists of fury decimates A Dwarven Miner!	-	+
