@@ -40822,3 +40822,20 @@
 1797395933	cmd	DaBot	48	40126	dungeon.are	standing	29	0	-	north		A chamber of fallen rock //   The rock sweats, and the air tastes of iron and earth.  Veins of pale // quartz catch what little light there is.  A faint draught stirs along one	-	+
 1797395934	cmd	DaBot	48	40125	dungeon.are	standing	29	0	-	east		A Healing Room //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.  This is a healing room.  Nothing	-	+
 1797395936	cmd	DaBot	48	40125	dungeon.are	standing	29	0	-	sleep		You go to sleep.	-	-
+1797396270	cmd	DaBot	48	40125	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797396271	cmd	DaBot	48	40126	dungeon.are	standing	100	0	-	west		A chamber of fallen rock //   The rock sweats, and the air tastes of iron and earth.  Veins of pale // quartz catch what little light there is.  A faint draught stirs along one	-	+
+1797396273	cmd	DaBot	48	40127	dungeon.are	standing	100	0	-	south		A cavern of broken columns //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
+1797396274	cmd	DaBot	48	40128	dungeon.are	standing	100	0	-	west		A muddy stream bank //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797396276	cmd	DaBot	48	40129	dungeon.are	standing	100	0	-	west		A muddy stream bank //   Pale fungus glows faintly in the seams of the rock.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1797396277	cmd	DaBot	48	40130	dungeon.are	standing	100	0	-	west		A narrow crawlway //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1797396279	cmd	DaBot	48	40131	dungeon.are	standing	100	0	-	south		A cramped side passage //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797396280	cmd	DaBot	48	40132	dungeon.are	standing	100	0	-	south		A wide cavern //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.  At its far end a tunnel opens on a	-	+
+1797396282	cmd	DaBot	48	40133	dungeon.are	standing	100	0	-	west		The great cavern //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.  The roof is lost in darkness,	-	+
+1797396283	cmd	DaBot	48	40133	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MANGLES Old Mother Skarr the Blind Matriarch! [-55]	-	-
+1797396286	cmd	DaBot	48	40133	dungeon.are	fighting	76	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death injures Old Mother Skarr the Blind Matriarch. [-15]	-	-
+1797396290	cmd	DaBot	48	40133	dungeon.are	fighting	76	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MANGLES Old Mother Skarr the Blind Matriarch! [-54]	-	-
+1797396293	cmd	DaBot	48	40133	dungeon.are	fighting	63	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death scratches Old Mother Skarr the Blind Matriarch. [-4]	-	-
+1797396296	cmd	DaBot	48	40133	dungeon.are	fighting	53	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Old Mother Skarr the Blind Matriarch! [-71]	-	-
+1797396299	cmd	DaBot	48	40133	dungeon.are	fighting	39	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Old Mother Skarr the Blind Matriarch! [-104]	-	-
+1797396302	cmd	DaBot	48	40133	dungeon.are	fighting	39	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Old Mother Skarr the Blind Matriarch! [-85]	-	-
+1797396305	cmd	DaBot	48	40132	dungeon.are	fighting	27	0	fight	flee		A wide cavern //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.  At its far end a tunnel opens on a	-	+
