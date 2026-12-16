@@ -48316,3 +48316,11 @@
 1797435962	cmd	DaBot	50	40179	dungeon.are	standing	99	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 50 (18/22 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797435963	cmd	DaBot	50	40180	dungeon.are	standing	99	0	-	north		A chamber of cracked basalt //   The stone underfoot is warm, and in places hot to the touch.  Embers // drift past on a hot wind from somewhere deeper.	-	+
 1797435964	cmd	DaBot	50	40181	dungeon.are	standing	99	0	-	north		A hall of black glass //   Every so often the floor trembles, and dust sifts down.  Red light pulses // dimly through cracks in the rock.	-	+
+1797435966	cmd	DaBot	50	40181	dungeon.are	standing	99	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An Ember Drake! [-113] // Your slash <<< ERADICATES >>> An Ember Drake! [-191] // An Ember Drake parries your attack.	-	-
+1797435971	got	DaBot	50	40181	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of An Ember Drake
+1797435971	coin	DaBot	50	40181	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	5773968077
+1797435971	coin	DaBot	50	40181	dungeon.are	+92	loot	(violence)	corpse of An Ember Drake	5773968169
+1797435971	cmd	DaBot	50	40181	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 50 (19/22 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797435972	cmd	DaBot	50	40182	dungeon.are	standing	100	0	-	east		A ledge above glowing rock //   Every so often the floor trembles, and dust sifts down.  A broken anvil // lies half sunk in hardened slag.	-	+
+1797435974	cmd	DaBot	50	40182	dungeon.are	standing	100	0	-	west		A Scorched Giant lunges into your path before you can get away! // A Scorched Giant's crush maims you! [-33]	-	-
+1797435974	cmd	DaBot	50	40182	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ A Scorched Giant! [-91]	-	-

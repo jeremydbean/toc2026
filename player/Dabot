@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797435929
+LogO 1797435972
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 58472
+Plyd 58515
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2287 1000
+MeleeRatio 2513 1000
 Scro 22
 Room 39800
 Dungeon 58 1797436961 20803 814 889
@@ -45,10 +45,10 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 2
 DMastery forge 2
-HMV  1253 1253 22 1995 394 394
+HMV  1253 1253 28 1995 394 394
 NewGold 96
 NewPlat 5773
-NewCopp 1475
+NewCopp 1869
 NewSilv 63
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1330
+AchKills 1334
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -139,7 +139,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797435929
+LastOut  1797435972
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -187,8 +187,8 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -7
 Alig  -1000
-Hit   30
-Dam   75
+Hit   23
+Dam   71
 ACs 65 65 65 65
 Attr 13 13 13 13 13 9
 AMod 19 10 10 5 14 0
@@ -199,7 +199,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 25 25
+Cond 0 24 24
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -267,10 +267,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  47   0   4  19          0          0
-AffD 'bless'  48   0   7  18          0          0
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'haste'   7  57   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'   6  56   3   2    2097152          0
 End
 
 #O
@@ -7114,6 +7112,34 @@ ExDe sound greaves common provenance~ Sound greaves, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Ember Deep (run 58), 2026-12-16; serial 1797435926000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39953
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #END
