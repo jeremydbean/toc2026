@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797407685
+LogO 1797407729
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 50455
+Plyd 50499
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -43,11 +43,11 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
-HMV  1238 1264 5 1989 394 394
-NewGold 4137
-NewPlat 2236
-NewCopp 6775
-NewSilv 45
+HMV  1240 1264 6 1989 394 394
+NewGold 99
+NewPlat 2642
+NewCopp 23
+NewSilv 56
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797407685
+LastOut  1797407729
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 23 23
+Cond 0 22 22
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,10 +262,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'infravision'  44  81   0   0        512          0
-AffD 'poison'  38  66  -4   1       4096          0
-AffD 'haste'  37  49   3   2    2097152          0
-AffD 'sanctuary'  23  49   0   0        128          0
+AffD 'infravision'  44  80   0   0        512          0
+AffD 'poison'  38  65  -4   1       4096          0
+AffD 'haste'  37  48   3   2    2097152          0
+AffD 'sanctuary'  23  48   0   0        128          0
 End
 
 #O
@@ -668,26 +668,6 @@ Cond 100
 Repd 0
 Val  28 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name grim leggings magic~
-ShD  Grim leggings~
-Desc Grim leggings lie here.~
-ExtF 64
-Wear -1
-Lev  28
-Cost 571648
-Cond 100
-Repd 2
-Affect -1 28 -1 3 19 0 0
-AffD 'socket' 23 -1 1 2 0 0
-ExDe grim leggings magic provenance~ Grim leggings, item level 28.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378907000.
-~
 End
 
 #O
@@ -3911,27 +3891,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name signet valhalla magic~
-ShD  a signet of Valhalla~
-Desc A signet of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-AffD 'socket' 16 -1 2 1 0 0
-Affect -1 50 -1 2 19 0 0
-Affect -1 50 -1 1 18 0 0
-ExDe signet valhalla magic provenance~ a signet of Valhalla, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404967000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4158,24 +4117,6 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name battleworn mantle junk~
-ShD  a Battleworn mantle~
-Desc A Battleworn mantle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn mantle junk provenance~ a Battleworn mantle, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 51), 2026-12-16; serial 1797405793000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4317,24 +4258,6 @@ Repd 0
 End
 
 #O
-Vnum 39834
-Nest 0
-Name sound torc common~
-ShD  a Sound torc~
-Desc A Sound torc lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sound torc common provenance~ a Sound torc, item level 50.
-Quality: common; made for a mage.
-Found by DaBot on floor 2 of The Echoing Deep (run 51), 2026-12-16; serial 1797406031000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4389,25 +4312,6 @@ Repd 0
 End
 
 #O
-Vnum 39829
-Nest 0
-Name sound buckler common~
-ShD  a Sound buckler~
-Desc A Sound buckler lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound buckler common provenance~ a Sound buckler, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 51), 2026-12-16; serial 1797406216000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4435,27 +4339,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name grim hood oak magic~
-ShD  a Grim hood of the Oak~
-Desc A Grim hood of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-Affect -1 50 -1 3 19 0 0
-Affect -1 50 -1 31 13 0 0
-ExDe grim hood oak magic provenance~ a Grim hood of the Oak, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 51), 2026-12-16; serial 1797406333000.
-~
 End
 
 #O
@@ -4474,28 +4357,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name grim gauntlets draga magic~
-ShD  Grim gauntlets of Draga~
-Desc Grim gauntlets of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 3 19 0 0
-Affect -1 50 -1 3 19 0 0
-ExDe grim gauntlets draga magic provenance~ Grim gauntlets of Draga, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 51), 2026-12-16; serial 1797406462000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -4520,45 +4381,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name stout amulet oak magic~
-ShD  a Stout amulet of the Oak~
-Desc A Stout amulet of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-Affect -1 50 -1 31 13 0 0
-Affect -1 50 -1 31 13 0 0
-ExDe stout amulet oak magic provenance~ a Stout amulet of the Oak, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 51), 2026-12-16; serial 1797406571000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name rusted cuff junk~
-ShD  a Rusted cuff~
-Desc A Rusted cuff lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe rusted cuff junk provenance~ a Rusted cuff, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 51), 2026-12-16; serial 1797406646000.
-~
-End
-
-#O
 Vnum 39925
 Nest 0
 Wear -1
@@ -4566,24 +4388,6 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain signet common~
-ShD  a Plain signet~
-Desc A Plain signet lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain signet common provenance~ a Plain signet, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 51), 2026-12-16; serial 1797406667000.
-~
 End
 
 #O
@@ -4613,8 +4417,8 @@ Lev  50
 Cost 54080400
 Cond 100
 Repd 0
-Affect -1 50 -1 2 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 2 18 0 0
 Affect -1 50 -1 15 13 0 0
 Affect -1 50 -1 -14 17 0 0
 ExDe doomloop signet rare provenance~ Doomloop, a signet, item level 50.
@@ -4671,42 +4475,6 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name frayed bracer junk~
-ShD  a Frayed bracer~
-Desc A Frayed bracer lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe frayed bracer junk provenance~ a Frayed bracer, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 51), 2026-12-16; serial 1797406787000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name battleworn robe junk~
-ShD  a Battleworn robe~
-Desc A Battleworn robe lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe battleworn robe junk provenance~ a Battleworn robe, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 51), 2026-12-16; serial 1797406829000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4719,26 +4487,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sabatons breas magic~
-ShD  sabatons of Breas~
-Desc Sabatons of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Affect -1 50 -1 -8 17 0 0
-Affect -1 50 -1 7 13 0 0
-ExDe sabatons breas magic provenance~ sabatons of Breas, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 51), 2026-12-16; serial 1797406850000.
-~
 End
 
 #O
@@ -4811,45 +4559,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name keen bracer branani magic~
-ShD  a Keen bracer of Branani~
-Desc A Keen bracer of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-Affect -1 50 -1 -3 24 0 0
-Affect -1 50 -1 3 18 0 0
-ExDe keen bracer branani magic provenance~ a Keen bracer of Branani, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 51), 2026-12-16; serial 1797406946000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain sabatons common~
-ShD  Plain sabatons~
-Desc Plain sabatons lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain sabatons common provenance~ Plain sabatons, item level 50.
-Quality: common; made for a monk.
-Found by DaBot on floor 3 of The Echoing Deep (run 51), 2026-12-16; serial 1797406979000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4862,27 +4571,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name keen cuff magic~
-ShD  a Keen cuff~
-Desc A Keen cuff lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 3 18 0 0
-ExDe keen cuff magic provenance~ a Keen cuff, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 51), 2026-12-16; serial 1797407069000.
-~
 End
 
 #O
@@ -4907,42 +4595,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name rusted bracer junk~
-ShD  a Rusted bracer~
-Desc A Rusted bracer lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe rusted bracer junk provenance~ a Rusted bracer, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 51), 2026-12-16; serial 1797407102000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cape common~
-ShD  a Fine cape~
-Desc A Fine cape lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine cape common provenance~ a Fine cape, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 51), 2026-12-16; serial 1797407135000.
-~
 End
 
 #O
@@ -5012,24 +4664,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name battleworn cape junk~
-ShD  a Battleworn cape~
-Desc A Battleworn cape lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe battleworn cape junk provenance~ a Battleworn cape, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 51), 2026-12-16; serial 1797407261000.
-~
 End
 
 #O
@@ -5117,48 +4751,31 @@ ExDe bloodguard sleeves rare provenance~ Bloodguard sleeves, item level 50.
 End
 
 #O
-Vnum 39823
-Nest 0
-Name plain hauberk common~
-ShD  a Plain hauberk~
-Desc A Plain hauberk lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain hauberk common provenance~ a Plain hauberk, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 51), 2026-12-16; serial 1797407562000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy signet common~
-ShD  a Sturdy signet~
-Desc A Sturdy signet lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy signet common provenance~ a Sturdy signet, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 51), 2026-12-16; serial 1797407685000.
-~
-End
-
-#O
 Vnum 39904
 Nest 0
 Wear -1
 Lev  24
 Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39906
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
 Cond 100
 Repd 0
 End

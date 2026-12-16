@@ -45038,3 +45038,62 @@
 1797407685	item	DaBot	50	40272	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=45 cond=100 inside=0	dungeon
 1797407685	cmd	DaBot	50	39800	dungeon.are	standing	97	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797407690	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'sturdy signet'	A) a Sturdy signet -- Common, item level 50 // B) Doomloop, a signet -- Rare, item level 50 (worn) //                        A            B	-	+
+1797407692	cmd	DaBot	50	39800	dungeon.are	standing	97	608	-	compare	'plain hauberk'	A) a Plain hauberk -- Common, item level 50 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797407692	stall	-	0	0	-	609ms	slowest input 608ms	command compare 608ms	1 players	0 more since
+1797407694	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'bloodguard sleeves'	A) Bloodguard sleeves -- Rare, item level 50 (+1 hidden) // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797407695	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'battleworn cape'	A) a Battleworn cape -- Junk, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797407697	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'fine cape'	A) a Fine cape -- Common, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797407699	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'rusted bracer'	A) a Rusted bracer -- Junk, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797407701	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'keen cuff'	A) a Keen cuff -- Magic, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797407702	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'plain sabatons'	A) Plain sabatons -- Common, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797407704	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'keen bracer branani'	A) a Keen bracer of Branani -- Magic, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797407706	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'sabatons breas'	A) sabatons of Breas -- Magic, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797407708	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'battleworn robe'	A) a Battleworn robe -- Junk, item level 50 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797407710	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'frayed bracer'	A) a Frayed bracer -- Junk, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797407711	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'plain signet'	A) a Plain signet -- Common, item level 50 // B) Doomloop, a signet -- Rare, item level 50 (worn) //                        A            B	-	+
+1797407713	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'rusted cuff'	A) a Rusted cuff -- Junk, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797407715	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'stout amulet oak'	A) a Stout amulet of the Oak -- Magic, item level 50 // B) Mirecharm, an amulet -- Rare, item level 25 (worn) //                        A            B	-	+
+1797407717	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'grim gauntlets draga'	A) Grim gauntlets of Draga -- Magic, item level 50 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797407718	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'grim hood oak'	A) a Grim hood of the Oak -- Magic, item level 50 // B) a Warding hood of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797407720	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'sound buckler'	A) a Sound buckler -- Common, item level 50 // B) a Sound shield -- Common, item level 50 (worn) //                        A            B	-	+
+1797407722	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'battleworn mantle'	A) a Battleworn mantle -- Junk, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797407723	item	DaBot	50	39800	dungeon.are	39833	a Sturdy signet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39823	a Plain hauberk	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39830	a Battleworn cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39830	a Fine cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39832	a Rusted bracer	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39832	a Keen cuff	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39826	Plain sabatons	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39832	a Keen bracer of Branani	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39826	sabatons of Breas	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39823	a Battleworn robe	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39832	a Frayed bracer	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39833	a Plain signet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39832	a Rusted cuff	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39834	a Stout amulet of the Oak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39827	Grim gauntlets of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39824	a Grim hood of the Oak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39829	a Sound buckler	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39834	a Sound torc	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	item	DaBot	50	39800	dungeon.are	39830	a Battleworn mantle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	got	DaBot	50	39800	dungeon.are	39906	a radiant ruby	treasure	36	3857112	salvage	-
+1797407723	item	DaBot	50	39800	dungeon.are	39833	a signet of Valhalla	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	got	DaBot	50	39800	dungeon.are	39913	a clear emerald	treasure	18	367488	salvage	-
+1797407723	item	DaBot	50	39800	dungeon.are	39825	Grim leggings	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797407723	coin	DaBot	50	39800	dungeon.are	+365614348	other	salvage	-	2642995623
+1797407723	cmd	DaBot	50	39800	dungeon.are	standing	97	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a radiant ruby, a clear emerald. // 21 pieces: 365p 61g 43s 48c.	-	-
+1797407724	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	remove	'doomloop signet'	You stop using Doomloop, a signet.	-	-
+1797407724	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	socket	'perfect ruby' 'doomloop signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Doomloop, a signet (112% of the best of its kind; a rare piece holds 90%).'	-	-
+1797407724	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	wear	'doomloop signet'	You wear Doomloop, a signet on your left finger.	-	-
+1797407726	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	remove	'doomloop signet'	You stop using Doomloop, a signet.	-	-
+1797407726	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	socket	'radiant ruby' 'doomloop signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Doomloop, a signet (122% of the best of its kind; a rare piece holds 90%).'	-	-
+1797407726	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	wear	'doomloop signet'	You wear Doomloop, a signet on your left finger.	-	-
+1797407728	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	remove	'doomloop signet'	You stop using Doomloop, a signet.	-	-
+1797407728	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	socket	'flawless ruby' 'doomloop signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Doomloop, a signet (112% of the best of its kind; a rare piece holds 90%).'	-	-
+1797407729	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	wear	'doomloop signet'	You wear Doomloop, a signet on your left finger.	-	-
+1797407730	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	remove	'doomloop signet'	You stop using Doomloop, a signet.	-	-
+1797407730	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	socket	'clear diamond' 'doomloop signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Doomloop, a signet (104% of the best of its kind; a rare piece holds 90%).'	-	-
+1797407731	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	wear	'doomloop signet'	You wear Doomloop, a signet on your left finger.	-	-
+1797407732	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	remove	'doomloop signet'	You stop using Doomloop, a signet.	-	-
+1797407733	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	socket	'cut emerald' 'doomloop signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Doomloop, a signet (106% of the best of its kind; a rare piece holds 90%).'	-	-
+1797407733	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	wear	'doomloop signet'	You wear Doomloop, a signet on your left finger.	-	-
