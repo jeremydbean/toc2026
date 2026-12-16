@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797460213
+LogO 1797460270
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 82756
+Plyd 82813
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 25 56 8
-MeleeRatio 1060 56
+SkillDamage 25 58 9
+MeleeRatio 1061 58
 Scro 22
 Room 39800
 Dungeon 77 1797461413 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  178 286 277 359 242 242
+HMV  178 286 278 359 242 242
 NewGold 25
 NewPlat 12664
-NewCopp 42
+NewCopp 80
 NewSilv 4
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2379
+AchKills 2381
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797460213
+LastOut  1797460270
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 720
-Exp  21175
+Exp  21480
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -244,7 +244,7 @@ Hit   6
 Dam   4
 ACs 78 78 78 78
 Attr 13 13 13 13 13 9
-AMod 0 10 10 4 10 0
+AMod 0 10 10 5 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -311,10 +311,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'   5   3   1  19          0          0
-AffD 'bless'   6   3   2  18          0          0
-AffD 'sanctuary'  25  54   0   0        128          0
-AffD 'haste'  25  54   3   2    2097152          0
+AffD 'bless'   5   2   1  19          0          0
+AffD 'bless'   5   2   2  18          0          0
+AffD 'sanctuary'  25  59   0   0        128          0
+AffD 'haste'  25  59   3   2    2097152          0
 End
 
 #O
@@ -3817,7 +3817,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 159 0 0
+Val  0 0 158 0 0
 End
 
 #O
@@ -4450,7 +4450,7 @@ Cost 3264
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 302 -1 1 0 0 0
+Affect -1 8 -1 1 2 0 0
 Affect -1 8 -1 1 18 0 0
 ExDe oakcrown hood rare provenance~ Oakcrown, a hood, item level 8.
 Quality: rare; made for a thief.
@@ -4483,6 +4483,39 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name frayed belt junk~
+ShD  a Frayed belt~
+Desc A Frayed belt lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe frayed belt junk provenance~ a Frayed belt, item level 9.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Starless Reach (run 77), 2026-12-16; serial 1797460231000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
