@@ -52618,3 +52618,23 @@
 1797447251	cmd	DaBot	52	40063	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 52 (4/21 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2574 experience, 0 quest points.	-	+
 1797447252	cmd	DaBot	52	40064	dungeon.are	standing	99	0	-	east		A wide grotto //   Loose stones shift underfoot, and the sound echoes away.  The walls are // scored with claw marks, some of them fresh.	-	+
 1797447254	cmd	DaBot	52	40064	dungeon.are	standing	99	0	-	kill	foe	Your slash MANGLES a Giant! [-54] // A Giant parries your attack. // Your slash <<< ERADICATES >>> a Giant! [-192]	-	-
+1797447272	got	DaBot	52	40064	dungeon.are	39831	Gloombinding, a sash	armor	52	56243616	autoloot	corpse of a Giant
+1797447272	coin	DaBot	52	40064	dungeon.are	+2	loot	autoloot	corpse of a Giant	9705292193
+1797447272	coin	DaBot	52	40064	dungeon.are	+102	loot	(violence)	corpse of a Giant	9705292295
+1797447272	cmd	DaBot	52	40064	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 52 (5/21 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2688 experience, 0 quest points.	-	+
+1797447273	cmd	DaBot	52	40064	dungeon.are	standing	100	0	-	cast	'identify' 'gloombinding sash'	Identifying it awakens a hidden power: +2 hit roll. // Gloombinding, a sash // Rare Armor                             Waist	-	+
+1797447281	cmd	DaBot	52	40064	dungeon.are	standing	100	0	-	compare	'gloombinding sash'	A) Gloombinding, a sash -- Rare, item level 52 // B) a Lucky sash of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797447281	cmd	DaBot	52	40065	dungeon.are	standing	100	0	-	east		A sloping shaft of loose scree //   The floor is slick with mud and the droppings of bats.  The ceiling drops // so low here that you must stoop.	-	+
+1797447282	cmd	DaBot	52	40065	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-194] // Your slash === OBLITERATES === An iron golem! [-133] // An iron golem parries your attack.	-	-
+1797447290	got	DaBot	52	40065	dungeon.are	39824	a Moth-eaten helm	armor	52	14060904	autoloot	corpse of An iron golem
+1797447290	coin	DaBot	52	40065	dungeon.are	+2	loot	autoloot	corpse of An iron golem	9705292297
+1797447290	coin	DaBot	52	40065	dungeon.are	+102	loot	(violence)	corpse of An iron golem	9705292399
+1797447290	cmd	DaBot	52	40065	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 52 (6/21 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2802 experience, 0 quest points.	-	+
+1797447291	cmd	DaBot	52	40066	dungeon.are	standing	100	0	-	east		A cave of dripping stone //   A cold wind breathes out of a crack too narrow to follow.  The ceiling // drops so low here that you must stoop.	-	+
+1797447293	cmd	DaBot	52	40066	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> a Black Troll! [-169] // A Black Troll dodges your attack. // Your slash <<< ERADICATES >>> a Black Troll! [-198]	-	-
+1797447299	got	DaBot	52	40066	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of a Black Troll
+1797447299	coin	DaBot	52	40066	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	9705292401
+1797447299	coin	DaBot	52	40066	dungeon.are	+98	loot	(violence)	corpse of a Black Troll	9705292499
+1797447299	cmd	DaBot	52	40066	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 52 (7/21 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2902 experience, 0 quest points.	-	+
+1797447300	cmd	DaBot	52	40067	dungeon.are	standing	99	0	-	east		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  Pale // fungus glows faintly in the seams of the rock.	-	+
+1797447302	cmd	DaBot	52	40067	dungeon.are	standing	99	0	-	kill	foe	Your slash <<< ERADICATES >>> The nasty, old troll! [-181] // Your slash misses The nasty, old troll. [-0] // The nasty, old troll dodges your attack.	-	+
