@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797440632
+LogO 1797440689
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 63175
+Plyd 63232
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -47,11 +47,11 @@ DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
 DMastery frost 2
-HMV  1252 1284 30 1995 394 394
-NewGold 2795
-NewPlat 7268
-NewCopp 6678
-NewSilv 72
+HMV  1284 1284 48 1995 394 394
+NewGold 40
+NewPlat 7593
+NewCopp 78
+NewSilv 60
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -143,7 +143,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797440632
+LastOut  1797440689
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -184,16 +184,16 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 205
 Trai 2
 Tutorial 1 1894207
 TutSchool 1
-Save  -10
+Save  -12
 Alig  -1000
 Hit   22
 Dam   74
-ACs 32 32 32 32
+ACs 28 28 28 28
 Attr 13 13 13 13 13 9
 AMod 20 10 10 5 15 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -203,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -271,8 +271,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  42  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  42  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -6921,16 +6921,6 @@ ExDe brananis long watch pendant legendary provenance~ Branani's Long Watch, ite
 End
 
 #O
-Vnum 39926
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -8090,27 +8080,6 @@ Repd 0
 End
 
 #O
-Vnum 39829
-Nest 0
-Name keen kite shield bear magic~
-ShD  a Keen kite shield of the Bear~
-Desc A Keen kite shield of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-Affect -1 50 -1 3 18 0 0
-Affect -1 50 -1 2 1 0 0
-ExDe keen kite shield bear magic provenance~ a Keen kite shield of the Bear, item level 50.
-Quality: magic; made for a monk.
-Found by DaBot on floor 1 of The Frozen Deep (run 61), 2026-12-16; serial 1797439491000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -8126,25 +8095,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound hood common~
-ShD  a Sound hood~
-Desc A Sound hood lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound hood common provenance~ a Sound hood, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Frozen Deep (run 61), 2026-12-16; serial 1797439527000.
-~
 End
 
 #O
@@ -8163,24 +8113,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name moth-eaten vambraces junk~
-ShD  Moth-eaten vambraces~
-Desc Moth-eaten vambraces lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe moth-eaten vambraces junk provenance~ Moth-eaten vambraces, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Frozen Deep (run 61), 2026-12-16; serial 1797439581000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -8190,48 +8122,12 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name moth-eaten cudgel junk~
-ShD  a Moth-eaten cudgel~
-Desc A Moth-eaten cudgel lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  4 5 4 7 0
-ExDe moth-eaten cudgel junk provenance~ a Moth-eaten cudgel, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Frozen Deep (run 61), 2026-12-16; serial 1797439653000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name rusted broadsword junk~
-ShD  a Rusted broadsword~
-Desc A Rusted broadsword lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  1 5 4 3 0
-ExDe rusted broadsword junk provenance~ a Rusted broadsword, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Frozen Deep (run 61), 2026-12-16; serial 1797439665000.
-~
 End
 
 #O
@@ -8250,24 +8146,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name fine sabatons common~
-ShD  Fine sabatons~
-Desc Fine sabatons lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe fine sabatons common provenance~ Fine sabatons, item level 50.
-Quality: common; made for a mage.
-Found by DaBot on floor 1 of The Frozen Deep (run 61), 2026-12-16; serial 1797439722000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -8280,24 +8158,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name rusted band junk~
-ShD  a Rusted band~
-Desc A Rusted band lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe rusted band junk provenance~ a Rusted band, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Frozen Deep (run 61), 2026-12-16; serial 1797439794000.
-~
 End
 
 #O
@@ -8397,25 +8257,6 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name fine boots common~
-ShD  Fine boots~
-Desc Fine boots lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine boots common provenance~ Fine boots, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Frozen Deep (run 61), 2026-12-16; serial 1797439950000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -8428,24 +8269,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name battleworn gauntlets junk~
-ShD  Battleworn gauntlets~
-Desc Battleworn gauntlets lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe battleworn gauntlets junk provenance~ Battleworn gauntlets, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Frozen Deep (run 61), 2026-12-16; serial 1797440001000.
-~
 End
 
 #O
@@ -8470,24 +8293,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name fine armguards common~
-ShD  Fine armguards~
-Desc Fine armguards lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine armguards common provenance~ Fine armguards, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Frozen Deep (run 61), 2026-12-16; serial 1797440091000.
-~
 End
 
 #O
@@ -8582,8 +8387,9 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  8 8 8 8 0
+AffD 'socket' 136 -1 -2 24 0 0
+AffD 'socket' 36 -1 -4 17 0 0
 Affect -1 50 -1 1 5 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 50 -1 -10 17 0 0
 Affect -1 50 -1 31 13 0 0
 Affect -1 50 -1 4 19 0 0
@@ -8604,27 +8410,6 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name champions leggings valhalla magic~
-ShD  Champion's leggings of Valhalla~
-Desc Champion's leggings of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 50 -1 2 19 0 0
-Affect -1 50 -1 2 18 0 0
-ExDe champions leggings valhalla magic provenance~ Champion's leggings of Valhalla, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Frozen Deep (run 61), 2026-12-16; serial 1797440296000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -8640,24 +8425,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name fine gloves common~
-ShD  Fine gloves~
-Desc Fine gloves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe fine gloves common provenance~ Fine gloves, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Frozen Deep (run 61), 2026-12-16; serial 1797440353000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -8715,26 +8482,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name stout sleeves magic~
-ShD  Stout sleeves~
-Desc Stout sleeves lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 50 -1 31 13 0 0
-ExDe stout sleeves magic provenance~ Stout sleeves, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Frozen Deep (run 61), 2026-12-16; serial 1797440452000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -8753,74 +8500,12 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name grim sabatons magic~
-ShD  Grim sabatons~
-Desc Grim sabatons lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 50 -1 2 19 0 0
-ExDe grim sabatons magic provenance~ Grim sabatons, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Frozen Deep (run 61), 2026-12-16; serial 1797440470000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39829
-Nest 0
-Name warding buckler boar magic~
-ShD  a Warding buckler of the Boar~
-Desc A Warding buckler of the Boar lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-Affect -1 50 -1 1 5 0 0
-Affect -1 50 -1 1 1 0 0
-Affect -1 50 -1 -10 17 0 0
-ExDe warding buckler boar magic provenance~ a Warding buckler of the Boar, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Frozen Deep (run 61), 2026-12-16; serial 1797440524000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name champions sandals oak magic~
-ShD  Champion's sandals of the Oak~
-Desc Champion's sandals of the Oak lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 26 13 0 0
-ExDe champions sandals oak magic provenance~ Champion's sandals of the Oak, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Frozen Deep (run 61), 2026-12-16; serial 1797440605000.
-~
 End
 
 #O
