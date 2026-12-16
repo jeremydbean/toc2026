@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-15.14"
+AP.VERSION = "2026-12-15.15"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -291,9 +291,12 @@ function AP:reset_all()
   self.compare_queue = {}   -- item name -> true to compare next (after identify)
   self.combine_tried = {}   -- gem type -> true once combine all <type> tried this hall visit
   self.socket_tried = {}    -- item name -> total attempts this hall visit
-  self.socket_rejected = {} -- "item|gem" -> true when gem is too fine / overwhelms item
+  self.socket_rejected = {} -- "item|gem" or "item|grade:<g>" -> true when rejected
+  self.socket_max_level = {} -- item name -> highest allowed gem level (when "too fine")
   self.last_socket_item = nil
   self.last_socket_gem = nil
+  self.last_socket_level = nil
+  self.last_socket_grade = nil
   self.hidden_eq_set = {}   -- worn hidden item name -> true
   self.gear_only = false    -- true when AP GEAR was run while stopped
   self.heal_potion_word = nil -- fallback non-draught healing potion noun
@@ -343,9 +346,10 @@ function AP:reset_run()
   self.hall_salvaged = false
   self.combine_tried = {}
   self.socket_tried = {}
-  self.socket_rejected = {}
   self.last_socket_item = nil
   self.last_socket_gem = nil
+  self.last_socket_level = nil
+  self.last_socket_grade = nil
   self.blinded = false
   self.blinded_since = nil
   self.blinded_from_affects = false
@@ -1373,9 +1377,21 @@ function AP:line(text)
   elseif has(text, "You must be out of doors.") or has(text, "You need bad weather.") then
     self:block_spell(self.last_cast, 180)
     self:spell_refused()
-  elseif has(text, "too fine a stone for") or has(text, "would overwhelm") then
+  elseif has(text, "too fine a stone for") then
     if self.last_socket_item and self.last_socket_gem then
       self.socket_rejected[self.last_socket_item .. "|" .. self.last_socket_gem] = true
+      if self.last_socket_level then
+        local cap = self.last_socket_level - 1
+        local cur = self.socket_max_level[self.last_socket_item]
+        if not cur or cap < cur then self.socket_max_level[self.last_socket_item] = cap end
+      end
+    end
+  elseif has(text, "would overwhelm") then
+    if self.last_socket_item and self.last_socket_gem then
+      self.socket_rejected[self.last_socket_item .. "|" .. self.last_socket_gem] = true
+      if self.last_socket_grade then
+        self.socket_rejected[self.last_socket_item .. "|grade:" .. self.last_socket_grade] = true
+      end
     end
   elseif has(text, "You can't remove") or has(text, "has no sockets to fill")
       or has(text, "Every socket in") then
@@ -1777,17 +1793,23 @@ function AP:tend_sockets()
   local lv = self.level or 999
   for _, item_name in ipairs(pieces) do
     local tries = self.socket_tried[item_name] or 0
-    if tries < 12 then
+    if tries < 8 then
       local item_t = item_target(item_name)
+      local max_lv = math.min(lv, (self.socket_max_level and self.socket_max_level[item_name]) or 999)
       if item_t then
         for _, gem in ipairs(gems) do
           local key = item_name .. "|" .. gem.name
-          if (gem.level or 0) <= lv and not (self.socket_rejected and self.socket_rejected[key]) then
+          local gkey = gem.grade and (item_name .. "|grade:" .. gem.grade) or nil
+          if (gem.level or 0) <= max_lv
+              and not (self.socket_rejected and self.socket_rejected[key])
+              and not (gkey and self.socket_rejected and self.socket_rejected[gkey]) then
             local gem_t = item_target(gem.name)
             if gem_t then
               self.socket_tried[item_name] = tries + 1
               self.last_socket_item = item_name
               self.last_socket_gem = gem.name
+              self.last_socket_level = gem.level
+              self.last_socket_grade = gem.grade
               self.compared[item_name] = true
               self:say("socketing " .. gem.name .. " into " .. item_name .. ".")
               self:send("remove " .. item_t)
@@ -2517,8 +2539,11 @@ function AP:command(arg)
     self.combine_tried = {}
     self.socket_tried = {}
     self.socket_rejected = {}
+    self.socket_max_level = {}
     self.last_socket_item = nil
     self.last_socket_gem = nil
+    self.last_socket_level = nil
+    self.last_socket_grade = nil
     self.hall_salvaged = false
     for _, name in ipairs(self.dungeon_gear or {}) do
       self.compare_queue[name] = true
