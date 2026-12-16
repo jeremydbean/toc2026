@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797388037
+LogO 1797388078
 Vers 4
 Prom ~
 Race human~
@@ -13,7 +13,7 @@ Psionic  1
 PsiGrant 0
 PsiSpec ~
 PsiKnown torment,telekinesis,psionic armor,enervate~
-FeatUsed 66
+FeatUsed 98
 FeatHint 808
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 39
 Tru  70
-Plyd 30812
+Plyd 30853
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -41,7 +41,7 @@ DRenown 512 512 0 20803 77 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  606 606 1574 1594 328 328
+HMV  606 606 1437 1594 323 328
 NewGold 358
 NewPlat 86
 NewCopp 3280
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797388037
+LastOut  1797388078
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -131,7 +131,7 @@ SesQuest 0
 QuestPnts 4435
 Exp  79331
 Act  66812
-AfBy 2097152
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -177,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 548 1594 328
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,7 +244,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  39  12   4   2    2097152          0
+AffD 'sanctuary'  38   9   0   0        128          0
+AffD 'haste'  39  11   4   2    2097152          0
 End
 
 #O
