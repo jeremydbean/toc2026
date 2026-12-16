@@ -50870,3 +50870,18 @@
 1797441929	cmd	DaBot	50	40000	dungeon.are	standing	100	24	-	dungeon	start	Found for you: a Sturdy kite shield. // Not an upgrade: -7% toughness over Rimeward, a shield. // Hollis Vane unlocks the grille.  "Where the Stars Went Out," he says.	-	+
 1797441932	cmd	DaBot	50	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797441934	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	south		A forgotten shrine //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.  A shrine of pale	-	+
+1797441935	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797441937	cmd	DaBot	50	40001	dungeon.are	standing	100	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death DISEMBOWELS The Astral Guardian! [-43]	-	-
+1797441947	got	DaBot	50	40001	dungeon.are	39826	Fine boots	armor	50	13520100	autoloot	corpse of The Astral Guardian
+1797441947	got	DaBot	50	40001	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of The Astral Guardian
+1797441947	coin	DaBot	50	40001	dungeon.are	+2	loot	autoloot	corpse of The Astral Guardian	7979729515
+1797441947	coin	DaBot	50	40001	dungeon.are	+94	loot	(violence)	corpse of The Astral Guardian	7979729609
+1797441948	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797441949	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	south		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1797441950	cmd	DaBot	50	40002	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> A Night Gaunt! [-157] // Your slash === OBLITERATES === A Night Gaunt! [-127] // Your slash *** DEVASTATES *** A Night Gaunt! [-67]	-	+
+1797441959	got	DaBot	50	40002	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of A Night Gaunt
+1797441959	coin	DaBot	50	40002	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	7979729611
+1797441959	coin	DaBot	50	40002	dungeon.are	+96	loot	(violence)	corpse of A Night Gaunt	7979729707
+1797441960	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797441961	cmd	DaBot	50	40003	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Something vast moves in the black beyond the edge, and is gone.  The air // tastes of metal and of nothing, both at once.	-	+
+1797441962	cmd	DaBot	50	40003	dungeon.are	standing	100	1	-	kill	foe	Your slash misses The Guardian. [-0] // Your slash ^^^ DESTROYS ^^^ The Guardian! [-92] // Your slash >>> ANNIHILATES <<< The Guardian! [-205]	-	+
