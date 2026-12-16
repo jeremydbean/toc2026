@@ -52122,3 +52122,11 @@
 1797445324	item	DaBot	51	40107	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797445324	cmd	DaBot	51	39800	dungeon.are	standing	97	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797445324	cmd	DaBot	51	39800	dungeon.are	standing	97	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797445329	cmd	DaBot	51	39800	dungeon.are	standing	97	0	-	compare	'stout signet bear'	A) a Stout signet of the Bear -- Magic, item level 51 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797445330	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'legguards branani'	A) legguards of Branani -- Magic, item level 51 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797445332	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'grim robe valhalla'	A) a Grim robe of Valhalla -- Magic, item level 51 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797445333	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'battleworn cloak'	A) a Battleworn cloak -- Junk, item level 50 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
+1797445335	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'sturdy coif'	A) a Sturdy coif -- Common, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797445336	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'torc breas'	A) a torc of Breas -- Magic, item level 50 // B) Duskcharm, an amulet -- Rare, item level 50 (worn) //                        A            B	-	+
+1797445338	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'moth-eaten pendant'	A) a Moth-eaten pendant -- Junk, item level 50 // B) Duskcharm, an amulet -- Rare, item level 50 (worn) //                        A            B	-	+
+1797445339	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'rusted armguards'	A) Rusted armguards -- Junk, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
