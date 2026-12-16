@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797384591
+LogO 1797384649
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 35
 Tru  70
-Plyd 27366
+Plyd 27424
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 319 476 35
-MeleeRatio 1769 476
+SkillDamage 319 478 35
+MeleeRatio 1691 478
 Scro 22
 Room 39800
 Dungeon 43 1797384490 0 0 889
 DRenown 483 483 0 20803 48 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
-HMV  491 549 794 1453 304 304
+HMV  472 549 709 1453 304 304
 NewGold 221
 NewPlat 54
-NewCopp 3472
+NewCopp 3622
 NewSilv 17
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 505
+AchKills 507
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -113,7 +113,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797384591
+LastOut  1797384649
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -125,7 +125,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3786
-Exp  71061
+Exp  71285
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -173,7 +173,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 491 1453 304
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -240,8 +240,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  34   4   0   0        128          0
-AffD 'haste'  31   1   4   2    2097152          0
+AffD 'sanctuary'  33   3   0   0        128          0
+AffD 'haste'  31   0   4   2    2097152          0
 End
 
 #O
@@ -531,21 +531,6 @@ Cond 100
 Repd 0
 Val  9 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  9
-Cost 459
-Cond 100
-Repd 0
-Val  9 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
@@ -2712,6 +2697,24 @@ Val  7 7 7 7 0
 ExDe sturdy cloak common provenance~ a Sturdy cloak, item level 35.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384571000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name frayed longsword junk~
+ShD  a Frayed longsword~
+Desc A Frayed longsword lies here.~
+Wear -1
+Lev  35
+Cost 535710
+Cond 100
+Repd 0
+Val  1 3 7 3 0
+ExDe frayed longsword junk provenance~ a Frayed longsword, item level 35.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384598000.
 ~
 End
 
