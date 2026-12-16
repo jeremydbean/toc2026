@@ -35504,3 +35504,38 @@
 1797382635	cmd	DaBot	31	40284	dungeon.are	fighting	91	0	fight	wear	grim coif	You stop using a Grim circlet of the Bear. // You wear a Grim coif of the Bear on your head.	-	-
 1797382635	cmd	DaBot	31	40284	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell MANGLES an Orgeem Imp! [-56]	-	-
 1797382638	cmd	DaBot	31	40284	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ an Orgeem Imp! [-83]	-	-
+1797382641	cmd	DaBot	31	40284	dungeon.are	fighting	95	1	fight	inventory		You are carrying: //      a Battleworn ring // ( 7) a strong healing draught	-	+
+1797382641	cmd	DaBot	31	40284	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell MANGLES an Orgeem Imp! [-56]	-	-
+1797382643	got	DaBot	31	40284	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of an Orgeem Imp
+1797382643	got	DaBot	31	40284	dungeon.are	39837	a strong mana draught	potion	31	237243	autoloot	corpse of an Orgeem Imp
+1797382643	coin	DaBot	31	40284	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	34075908
+1797382643	coin	DaBot	31	40284	dungeon.are	+62	loot	(violence)	corpse of an Orgeem Imp	34075970
+1797382644	cmd	DaBot	31	40284	dungeon.are	standing	95	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797382644	cmd	DaBot	31	40284	dungeon.are	standing	95	0	-	dungeon		The Unlit Expanse (Hard), floor 5 of 5 at level 31 (3/21 cleared), 67 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Xoth Hunger at the Edge: Vampiric, Stoneskin.	-	+
+1797382645	cmd	DaBot	31	40285	dungeon.are	standing	95	0	-	west		A shard of drifting rock //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797382646	cmd	DaBot	31	40284	dungeon.are	standing	95	0	-	east		A shard of drifting rock //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797382647	cmd	DaBot	31	40284	dungeon.are	standing	95	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797382649	cmd	DaBot	31	40285	dungeon.are	standing	95	0	-	west		A shard of drifting rock //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797382650	cmd	DaBot	31	40285	dungeon.are	standing	95	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797382652	cmd	DaBot	31	40285	dungeon.are	standing	95	0	-	cast	'harm' foe	Your harm spell hits the wraith. [-10]	-	-
+1797382655	cmd	DaBot	31	40285	dungeon.are	fighting	99	0	fight	drop	sub	You drop a sub issue dagger. // A sub issue dagger burst into flames as it hits the ground.	-	-
+1797382655	cmd	DaBot	31	40285	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the wraith! [-73]	-	-
+1797382658	cmd	DaBot	31	40285	dungeon.are	fighting	100	0	fight	drop	sub	You drop a sub issue shield. // A sub issue shield burst into flames as it hits the ground.	-	-
+1797382658	cmd	DaBot	31	40285	dungeon.are	fighting	100	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797382660	cmd	DaBot	31	40285	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates the wraith! [-28]	-	-
+1797382663	cmd	DaBot	31	40285	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures the wraith. [-15]	-	-
+1797382664	got	DaBot	31	40285	dungeon.are	39833	a Moth-eaten band	armor	31	474486	autoloot	corpse of the wraith
+1797382664	got	DaBot	31	40285	dungeon.are	39837	a strong mana draught	potion	31	237243	autoloot	corpse of the wraith
+1797382664	coin	DaBot	31	40285	dungeon.are	+1	loot	autoloot	corpse of the wraith	34075971
+1797382664	coin	DaBot	31	40285	dungeon.are	+64	loot	(violence)	corpse of the wraith	34076035
+1797382666	cmd	DaBot	31	40285	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse (Hard), floor 5 of 5 at level 31 (4/23 cleared), 66 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Xoth Hunger at the Edge: Vampiric, Stoneskin.	-	+
+1797382666	cmd	DaBot	31	40285	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell MUTILATES the wraith! [-40]	-	-
+1797382669	cmd	DaBot	31	40285	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell injures the wraith. [-13]	-	-
+1797382671	cmd	DaBot	31	40285	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell scratches the wraith. [-4]	-	-
+1797382674	cmd	DaBot	31	40285	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell devastates the wraith! [-29]	-	-
+1797382677	cmd	DaBot	31	40285	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS the wraith! [-43]	-	-
+1797382680	cmd	DaBot	31	40285	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the wraith! [-74]	-	-
+1797382682	cmd	DaBot	31	40285	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes the wraith. [-5]	-	-
+1797382682	got	DaBot	31	40285	dungeon.are	39832	a Frayed armband	armor	31	474486	autoloot	corpse of the wraith
+1797382682	coin	DaBot	31	40285	dungeon.are	+1	loot	autoloot	corpse of the wraith	34076036
+1797382682	coin	DaBot	31	40285	dungeon.are	+64	loot	(violence)	corpse of the wraith	34076100
