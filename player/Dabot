@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797384878
+LogO 1797384890
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 27653
+Plyd 27665
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,10 +40,10 @@ Dungeon 43 1797384490 0 0 889
 DRenown 483 483 0 20803 48 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
-HMV  437 563 791 1488 304 310
+HMV  444 563 729 1488 310 310
 NewGold 221
 NewPlat 54
-NewCopp 4056
+NewCopp 4134
 NewSilv 17
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 513
+AchKills 514
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -113,7 +113,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797384878
+LastOut  1797384890
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -127,7 +127,7 @@ SesQuest 0
 QuestPnts 3786
 Exp  72221
 Act  66812
-AfBy 128
+AfBy 2097152
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -163,9 +163,9 @@ Save  -8
 Alig  -1000
 Hit   2
 Dam   25
-ACs 59 59 59 59
+ACs 57 57 57 57
 Attr 13 13 13 13 13 9
-AMod 10 10 10 0 11 0
+AMod 9 10 10 4 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -173,7 +173,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 505 1488 310
-Cond 0 34 34
+Cond 0 33 33
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -240,7 +240,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  33   0   0   0        128          0
+AffD 'haste'  36  11   4   2    2097152          0
 End
 
 #O
@@ -1382,7 +1382,7 @@ Name superior boots draga magic~
 ShD  Superior boots of Draga~
 Desc Superior boots of Draga lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  26
 Cost 530816
 Cond 97
@@ -1741,7 +1741,7 @@ Name grim coif bear magic~
 ShD  a Grim coif of the Bear~
 Desc A Grim coif of the Bear lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  29
 Cost 592064
 Cond 100
@@ -2445,7 +2445,7 @@ Nest 0
 Name plain sabatons common~
 ShD  Plain sabatons~
 Desc Plain sabatons lie here.~
-Wear -1
+Wear 8
 Lev  34
 Cost 520404
 Cond 100
@@ -2737,6 +2737,27 @@ Affect -1 35 -1 1 19 0 0
 ExDe champions band draga magic provenance~ a Champion's band of Draga, item level 35.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 4 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384759000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name grim hood valhalla magic~
+ShD  a Grim hood of Valhalla~
+Desc A Grim hood of Valhalla lies here.~
+ExtF 64
+Wear 6
+Lev  36
+Cost 1102032
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 36 -1 2 19 0 0
+Affect -1 36 -1 3 19 0 0
+ExDe grim hood valhalla magic provenance~ a Grim hood of Valhalla, item level 36.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384878000.
 ~
 End
 

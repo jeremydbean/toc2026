@@ -36740,3 +36740,9 @@
 1797384880	cmd	DaBot	36	40120	dungeon.are	standing	77	1	-	down		Found for you: a Sturdy cloak. // Not an upgrade: -6% damage per round over a Grim cloak of the Bear. // Found for you: a Plain shield.	-	+
 1797384881	cmd	DaBot	36	40120	dungeon.are	standing	77	0	-	wear	sabatons	You stop using Keen sabatons of Valhalla. // You wear Plain sabatons on your feet.	-	-
 1797384882	cmd	DaBot	36	40120	dungeon.are	standing	77	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797384886	cmd	DaBot	36	40121	dungeon.are	standing	77	0	-	east		A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  Somewhere // water runs, loud in the dark and never seen.  This is a healing room.	-	+
+1797384888	cmd	DaBot	36	40122	dungeon.are	standing	77	0	-	north		A low winding tunnel //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797384889	cmd	DaBot	36	40122	dungeon.are	standing	77	0	-	cast	'harm' foe	Your harm spell decimates The giant rock snake! [-26]	-	-
+1797384892	cmd	DaBot	36	40122	dungeon.are	fighting	66	0	fight	cast	'harm'	Your harm spell decimates The giant rock snake! [-26]	-	-
+1797384895	cmd	DaBot	36	40122	dungeon.are	fighting	71	0	fight	cast	'harm'	Your harm spell decimates The giant rock snake! [-28]	-	-
+1797384897	cmd	DaBot	36	40122	dungeon.are	fighting	73	0	fight	cast	'harm'	Your harm spell maims The giant rock snake! [-36]	-	-
