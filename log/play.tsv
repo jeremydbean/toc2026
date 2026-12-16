@@ -51240,3 +51240,50 @@
 1797442752	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'lucky cape sage'	A) a Lucky cape of the Sage -- Magic, item level 50 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
 1797442753	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'rusted cape'	A) a Rusted cape -- Junk, item level 50 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
 1797442755	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'moth-eaten ring'	A) a Moth-eaten ring -- Junk, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797442757	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'sturdy hood'	A) a Sturdy hood -- Common, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797442758	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'plain armband'	A) a Plain armband -- Common, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797442760	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'grim belt bear'	A) a Grim belt of the Bear -- Magic, item level 50 // B) a Lucky sash of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797442761	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'sound robe'	A) a Sound robe -- Common, item level 50 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797442763	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'superior signet bear'	A) a Superior signet of the Bear -- Magic, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797442765	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'cracked greaves'	A) Cracked greaves -- Junk, item level 50 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797442766	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'grim cloak oak'	A) a Grim cloak of the Oak -- Magic, item level 50 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
+1797442768	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'grim gloves valhalla'	A) Grim gloves of Valhalla -- Magic, item level 50 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797442770	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'grim hood draga'	A) a Grim hood of Draga -- Magic, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797442771	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'broadsword bear'	A) a broadsword of the Bear -- Magic, item level 50 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797442773	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'stout tower shield breas'	A) a Stout tower shield of Breas -- Magic, item level 50 // B) Rimeward, a shield -- Rare, item level 50 (worn) //                        A            B	-	+
+1797442775	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'sturdy cudgel'	A) a Sturdy cudgel -- Common, item level 50 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797442776	item	DaBot	50	39800	dungeon.are	39830	a Lucky cape of the Sage	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39830	a Rusted cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39833	a Moth-eaten ring	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39824	a Sturdy hood	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39832	a Plain armband	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39824	a Sturdy hood	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39831	a Grim belt of the Bear	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39823	a Sound robe	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39833	a Superior signet of the Bear	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39825	Cracked greaves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39830	a Grim cloak of the Oak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39827	Grim gloves of Valhalla	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39824	a Grim hood of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39820	a broadsword of the Bear	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39829	a Stout tower shield of Breas	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39820	a Sturdy cudgel	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	item	DaBot	50	39800	dungeon.are	39826	Fine boots	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797442776	coin	DaBot	50	39800	dungeon.are	+338002500	other	salvage	-	8615176808
+1797442776	cmd	DaBot	50	39800	dungeon.are	standing	98	4	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 17 pieces: 338p 25s.	-	-
+1797442777	coin	DaBot	50	39800	dungeon.are	-9337620	spent	combine	-	8605839188
+1797442777	item	DaBot	50	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797442777	item	DaBot	50	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797442777	item	DaBot	50	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797442777	item	DaBot	50	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797442777	item	DaBot	50	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797442777	got	DaBot	50	39800	dungeon.are	39905	a perfect ruby	treasure	30	2755080	combine	-
+1797442777	cmd	DaBot	50	39800	dungeon.are	standing	98	2	-	combine	all ruby	You pay Mirabel 9p 33g 76s 20c, and she works down the tray: //   3 clear rubies into a flawless ruby //   3 flawless rubies into a perfect ruby	-	-
+1797442778	coin	DaBot	50	39800	dungeon.are	-2449920	spent	combine	-	8603389268
+1797442778	item	DaBot	50	39800	dungeon.are	39953	a clear gloomstone	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797442778	item	DaBot	50	39800	dungeon.are	39953	a clear gloomstone	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797442778	item	DaBot	50	39800	dungeon.are	39953	a clear gloomstone	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797442778	got	DaBot	50	39800	dungeon.are	39954	a flawless gloomstone	treasure	24	1224960	combine	-
+1797442778	cmd	DaBot	50	39800	dungeon.are	standing	98	2	-	combine	all gloomstone	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear gloomstones into a flawless gloomstone	-	-
+1797442780	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	dungeon		You are not in a dungeon.  You may start another in 6 minutes. // Hero: 7066/7000 quest points (100%). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797442781	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	sleep		You go to sleep.	-	-
