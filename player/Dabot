@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797403256
+LogO 1797403329
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 46026
+Plyd 46099
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 803 50
-MeleeRatio 2089 803
+SkillDamage 9 806 50
+MeleeRatio 1844 806
 Scro 22
 Room 39800
 Dungeon 49 1797403765 20803 119 889
@@ -43,11 +43,11 @@ DMastery void 8
 DMastery crypt 3
 DMastery cave 4
 DMastery bandit 1
-HMV  1278 1278 3 1989 394 394
-NewGold 4174
-NewPlat 1062
-NewCopp 383
-NewSilv 7
+HMV  1278 1278 6 1989 394 394
+NewGold 8289
+NewPlat 1065
+NewCopp 686
+NewSilv 76
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 832
+AchKills 835
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797403256
+LastOut  1797403329
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -181,8 +181,8 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -3
 Alig  -1000
-Hit   17
-Dam   51
+Hit   24
+Dam   55
 ACs 57 57 57 57
 Attr 13 13 13 13 13 9
 AMod 8 10 10 7 12 9
@@ -193,7 +193,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 44 38
+Cond 0 43 37
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -261,9 +261,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  50  29   9  26          0          0
-AffD 'haste'  50  59   4   2    2097152          0
-AffD 'sanctuary'  41  59   0   0        128          0
+AffD 'bless'  50   9   4  19          0          0
+AffD 'bless'  50   9   7  18          0          0
+AffD 'luck'  50  28   9  26          0          0
+AffD 'haste'  50  58   4   2    2097152          0
+AffD 'sanctuary'  41  58   0   0        128          0
 End
 
 #O
@@ -3426,6 +3428,231 @@ Wear -1
 Cost 0
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39821
+Nest 0
+Name fine glaive common~
+ShD  a Fine glaive~
+Desc A Fine glaive lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 5 8 3 32
+ExDe fine glaive common provenance~ a Fine glaive, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403318000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
