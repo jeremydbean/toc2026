@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797403135
+LogO 1797403177
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 45905
+Plyd 45947
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -43,7 +43,7 @@ DMastery void 8
 DMastery crypt 3
 DMastery cave 4
 DMastery bandit 1
-HMV  1278 1278 22 1989 394 394
+HMV  1278 1278 25 1989 394 394
 NewGold 24397
 NewPlat 883
 NewCopp 2361
@@ -133,7 +133,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797403135
+LastOut  1797403177
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -181,8 +181,8 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -3
 Alig  -1000
-Hit   17
-Dam   51
+Hit   12
+Dam   44
 ACs 57 57 57 57
 Attr 13 13 13 13 13 9
 AMod 8 10 10 7 12 0
@@ -193,7 +193,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 43 40
+Cond 0 42 39
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -261,8 +261,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  50  53   4   2    2097152          0
-AffD 'sanctuary'  42  53   0   0        128          0
+AffD 'haste'  50  52   4   2    2097152          0
+AffD 'sanctuary'  42  52   0   0        128          0
 End
 
 #O
@@ -3186,12 +3186,14 @@ Nest 0
 Name hollowwall buckler rare~
 ShD  Hollowwall, a buckler~
 Desc Hollowwall, a buckler lies here.~
-ExtF 64
-Wear 11
+ExtF 67108928
+Wear -1
 Lev  50
 Cost 54080400
-Cond 100
+Cond 0
 Repd 0
+ArmorLost 1 1 1 1
+Val  -1 -1 -1 -1 0
 Affect -1 50 -1 2 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 50 -1 3 19 0 0
