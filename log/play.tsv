@@ -42693,3 +42693,22 @@
 1797401230	cmd	DaBot	50	40048	dungeon.are	fighting	100	0	fight	inventory		You are carrying: // (57) (Glowing) a small wrapped gift //      (Upgrade) a Warding cuff of Valhalla	-	+
 1797401241	cmd	DaBot	50	40048	dungeon.are	fighting	100	0	fight	wear	'warding bracer'	You stop using a bracer of Draga. // You wear a Warding bracer of Draga around your left wrist.	-	-
 1797401243	cmd	DaBot	50	40048	dungeon.are	fighting	100	0	fight	inventory		You are carrying: // (57) (Glowing) a small wrapped gift //      (Upgrade) a Warding cuff of Valhalla	-	+
+1797401249	cmd	DaBot	50	40048	dungeon.are	fighting	100	0	fight	remove	brac	You stop using a Warding bracer of Draga.	-	-
+1797401249	cmd	DaBot	50	40048	dungeon.are	fighting	100	0	fight	remove	brac	You stop using a Lucky bracer of Breas.	-	-
+1797401251	cmd	DaBot	50	40048	dungeon.are	fighting	100	0	fight	inventory		You are carrying: // (57) (Glowing) a small wrapped gift //      (Upgrade) a Warding cuff of Valhalla	-	+
+1797401257	cmd	DaBot	50	40048	dungeon.are	fighting	100	0	fight	wear	wrath	You wear Wrathcuff, a cuff around your left wrist.	-	-
+1797401264	cmd	DaBot	50	40048	dungeon.are	fighting	100	0	fight	wear	brac	You wear a bracer of Draga around your right wrist.	-	-
+1797401265	cmd	DaBot	50	40048	dungeon.are	fighting	100	0	fight	inventory		You are carrying: // (57) (Glowing) a small wrapped gift //      a Warding cuff of Valhalla	-	+
+1797401270	got	DaBot	50	40048	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Yorick the Ironbound
+1797401270	got	DaBot	50	40048	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Yorick the Ironbound
+1797401270	got	DaBot	50	40048	dungeon.are	39824	a Warding hood of Draga	armor	50	27040200	autoloot	corpse of Yorick the Ironbound
+1797401270	coin	DaBot	50	40048	dungeon.are	+2	loot	autoloot	corpse of Yorick the Ironbound	206659987
+1797401270	coin	DaBot	50	40048	dungeon.are	+98	loot	(violence)	corpse of Yorick the Ironbound	206660085
+1797401270	cmd	DaBot	50	40048	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 49 (10/20 cleared), 102 min left. // The stair down is right here: go DOWN. // This run: +1.5 levels (cap 0), 3015 experience, 199 quest points.	-	+
+1797401270	cmd	DaBot	50	40048	dungeon.are	standing	100	0	-	remove	bra	You stop using a bracer of Draga.	-	-
+1797401271	cmd	DaBot	50	40060	dungeon.are	standing	100	0	-	down		Found for you: Plain gauntlets. // Not an upgrade: -6% damage per round over the Starless gauntlets. // Found for you: a Sound pendant.	-	+
+1797401272	cmd	DaBot	50	40060	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797401274	cmd	DaBot	50	40061	dungeon.are	standing	100	0	-	north		A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797401275	cmd	DaBot	50	40061	dungeon.are	standing	100	0	-	kill	foe	A stealthy thief parries your attack. // A stealthy thief parries your attack. // Your pound ^^^ DESTROYS ^^^ a stealthy thief! [-86]	-	+
+1797401278	cmd	DaBot	50	40061	dungeon.are	fighting	100	0	fight	wear	brac	You wear a bracer of Draga around your right wrist.	-	-
+1797401278	cmd	DaBot	50	40061	dungeon.are	fighting	100	0	fight	inventory		You are carrying: //      a Warding hood of Draga // ( 2) a tarnished vault key	-	+
