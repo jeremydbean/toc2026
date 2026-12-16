@@ -52158,3 +52158,13 @@
 1797445585	cmd	DaBot	51	40160	dungeon.are	standing	100	26	-	dungeon	start	Found for you: Sound sandals. // Not an upgrade: -3% damage per round over Mirestride sandals. // Hollis Vane unlocks the grille.  "Gloomwater Caverns," he says.	-	+
 1797445588	cmd	DaBot	51	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797445589	cmd	DaBot	51	40161	dungeon.are	standing	100	0	-	east		A Healing Room //   The floor is slick with mud and the droppings of bats.  A cold wind // breathes out of a crack too narrow to follow.  This is a healing room.	-	+
+1797445591	cmd	DaBot	51	40165	dungeon.are	standing	100	0	-	east		A den strewn with gnawed bones //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797445592	cmd	DaBot	51	40165	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ An iron golem! [-86]	-	-
+1797445595	cmd	DaBot	51	40165	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds An iron golem. [-17]	-	-
+1797445597	cmd	DaBot	51	40165	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** An iron golem! [-58]	-	-
+1797445600	cmd	DaBot	51	40165	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** An iron golem! [-65]	-	-
+1797445608	coin	DaBot	51	40165	dungeon.are	+2	loot	autoloot	corpse of An iron golem	9484637954
+1797445608	coin	DaBot	51	40165	dungeon.are	+102	loot	(violence)	corpse of An iron golem	9484638056
+1797445609	cmd	DaBot	51	40165	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 51 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 139 experience, 0 quest points.	-	+
+1797445610	cmd	DaBot	51	40169	dungeon.are	standing	100	0	-	east		A glittering crystal pocket //   The rock sweats, and the air tastes of iron and earth.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797445611	cmd	DaBot	51	40174	dungeon.are	standing	100	0	-	north		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  The rock sweats, // and the air tastes of iron and earth.	-	+
