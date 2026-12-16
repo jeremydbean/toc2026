@@ -35163,3 +35163,15 @@
 1797381043	cmd	DaBot	30	40268	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
 1797381044	cmd	DaBot	30	40268	dungeon.are	standing	100	0	-	kill	foe	Your pound DISEMBOWELS the wraith! [-42] // The wraith parries your attack. // The wraith parries your attack.	-	-
 1797381046	cmd	DaBot	30	40268	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims the wraith! [-36]	-	-
+1797381049	cmd	DaBot	30	40268	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell grazes the wraith. [-5]	-	-
+1797381052	cmd	DaBot	30	40268	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell maims the wraith! [-35]	-	-
+1797381055	cmd	DaBot	30	40268	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell mauls the wraith. [-22]	-	-
+1797381055	got	DaBot	30	40268	dungeon.are	39837	a strong mana draught	potion	30	229590	autoloot	corpse of the wraith
+1797381055	coin	DaBot	30	40268	dungeon.are	+1	loot	autoloot	corpse of the wraith	28966245
+1797381055	coin	DaBot	30	40268	dungeon.are	+66	loot	(violence)	corpse of the wraith	28966311
+1797381058	cmd	DaBot	30	40268	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (17/26 cleared), 93 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797381058	cmd	DaBot	30	40269	dungeon.are	standing	100	0	-	west		A stair of floating stones //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.  Stepping stones hang in the	-	+
+1797381058	cmd	DaBot	30	40269	dungeon.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797381059	cmd	DaBot	30	40269	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell MUTILATES Lorcan the Silent! [-40]	-	-
+1797381062	cmd	DaBot	30	40269	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes Lorcan the Silent. [-8]	-	-
+1797381065	cmd	DaBot	30	40269	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MUTILATES Lorcan the Silent! [-40]	-	-
