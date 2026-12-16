@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797390422
+LogO 1797390471
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 42
 Tru  70
-Plyd 33197
+Plyd 33246
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 272 593 42
-MeleeRatio 1598 593
+SkillDamage 291 594 42
+MeleeRatio 1597 594
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 526 526 0 20803 91 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  568 650 435 1703 346 346
+HMV  581 650 362 1703 346 346
 NewGold 711
 NewPlat 86
-NewCopp 7730
+NewCopp 7823
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 622
+AchKills 623
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -118,7 +118,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797390422
+LastOut  1797390471
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -130,7 +130,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4841
-Exp  85572
+Exp  85714
 Act  66812
 AfBy 2097152
 Comm 24576
@@ -159,7 +159,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 173
 Trai 48
 Tutorial 1 1877823
@@ -178,7 +178,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 592 1703 346
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -245,9 +245,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  41   5   3  19          0          0
-AffD 'bless'  42   5   6  18          0          0
-AffD 'haste'  41   8   4   2    2097152          0
+AffD 'bless'  40   4   3  19          0          0
+AffD 'bless'  42   4   6  18          0          0
+AffD 'haste'  41   7   4   2    2097152          0
 End
 
 #O
@@ -3569,6 +3569,33 @@ Val  7 7 7 7 0
 ExDe battleworn gauntlets junk provenance~ Battleworn gauntlets, item level 42.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390404000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine pendant common~
+ShD  a Fine pendant~
+Desc A Fine pendant lies here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe fine pendant common provenance~ a Fine pendant, item level 42.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390431000.
 ~
 End
 
