@@ -57705,3 +57705,9 @@
 1797463115	cmd	DaBot	15	40063	dungeon.are	standing	82	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 11 mana   // Level 12: disguise             20 mana  	-	+
 1797463116	cmd	DaBot	15	40064	dungeon.are	standing	82	0	-	south		A hall of cold anvils //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
 1797463117	cmd	DaBot	15	40064	dungeon.are	standing	82	0	-	backstab	foe	Your backstab hits a small elemental. [-11] // Your backstab wounds a small elemental. [-18] // Your backstab grazes a small elemental. [-5]	-	-
+1797463126	got	DaBot	15	40064	dungeon.are	39837	a healing draught	potion	15	38280	autoloot	corpse of a small elemental
+1797463126	coin	DaBot	15	40064	dungeon.are	+2	loot	autoloot	corpse of a small elemental	12665202021
+1797463126	coin	DaBot	15	40064	dungeon.are	+22	loot	(violence)	corpse of a small elemental	12665202043
+1797463127	cmd	DaBot	15	40064	dungeon.are	standing	82	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (8/19 cleared), 110 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463128	cmd	DaBot	15	40065	dungeon.are	standing	84	0	-	east		A storeroom of rusted ingots //   Statues of bearded smiths stand guard in alcoves, hammers raised. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797463129	cmd	DaBot	15	40065	dungeon.are	standing	84	0	-	backstab	foe	Your backstab grazes the dwarven miner. [-5] // Your backstab hits the dwarven miner. [-9] // Your backstab scratches the dwarven miner. [-2]	-	-
