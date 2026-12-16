@@ -52315,3 +52315,24 @@
 1797445982	cmd	DaBot	51	40215	dungeon.are	standing	100	0	-	east		A shaft going down //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes // out of a crack too narrow to follow.  A black shaft drops away into	-	+
 1797445983	cmd	DaBot	51	40215	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === Varnak the Old Sentinel! [-130] // Varnak the Old Sentinel dodges your attack. // Your slash *** DEVASTATES *** Varnak the Old Sentinel! [-75]	-	+
 1797445989	item	DaBot	51	40215	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=51 cond=100 inside=0	obj_update
+1797446050	got	DaBot	51	40215	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Varnak the Old Sentinel
+1797446050	got	DaBot	51	40215	dungeon.are	39834	a Keen amulet	armor	51	27581004	autoloot	corpse of Varnak the Old Sentinel
+1797446050	coin	DaBot	51	40215	dungeon.are	+2	loot	autoloot	corpse of Varnak the Old Sentinel	9484640258
+1797446050	coin	DaBot	51	40215	dungeon.are	+102	loot	(violence)	corpse of Varnak the Old Sentinel	9484640360
+1797446050	cmd	DaBot	51	40215	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (21/21 cleared), 113 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // The stair down is right here: go DOWN.	-	+
+1797446051	cmd	DaBot	51	40220	dungeon.are	standing	100	1	-	down		Found for you: Gravereaver, a halberd. // Not an upgrade: -52% toughness over Emberbite, a shortsword (+1 hidden). // Found for you: a Sturdy helm.	-	+
+1797446052	cmd	DaBot	51	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797446054	cmd	DaBot	51	40221	dungeon.are	standing	100	0	-	east		A narrow crawlway //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797446055	cmd	DaBot	51	40221	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === a Giant! [-130] // A Giant dodges your attack. // Your slash <<< ERADICATES >>> a Giant! [-182]	-	+
+1797446059	got	DaBot	51	40221	dungeon.are	39823	a Moth-eaten jerkin	armor	51	13790502	autoloot	corpse of a Giant
+1797446059	coin	DaBot	51	40221	dungeon.are	+2	loot	autoloot	corpse of a Giant	9484640362
+1797446059	coin	DaBot	51	40221	dungeon.are	+94	loot	(violence)	corpse of a Giant	9484640456
+1797446059	cmd	DaBot	51	40221	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 51 (1/21 cleared), 113 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds	-	+
+1797446060	cmd	DaBot	51	40221	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797446060	cmd	DaBot	51	40221	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797446061	cmd	DaBot	51	40224	dungeon.are	standing	100	0	-	east		A sealed hoard-hole //   Pale fungus glows faintly in the seams of the rock.  Loose stones shift // underfoot, and the sound echoes away.  A chest sits on a ledge, half	-	+
+1797446062	cmd	DaBot	51	40224	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797446062	cmd	DaBot	51	40224	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797446064	cmd	DaBot	51	40221	dungeon.are	standing	100	0	-	west		A narrow crawlway //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797446065	cmd	DaBot	51	40220	dungeon.are	standing	100	0	-	west		The foot of the scree //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.  The way you came in is a slope	-	+
+1797446066	cmd	DaBot	51	40222	dungeon.are	standing	100	0	-	north		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  Pale // fungus glows faintly in the seams of the rock.	-	+
