@@ -39895,3 +39895,40 @@
 1797392414	cmd	DaBot	45	40040	dungeon.are	standing	103	0	-	dungeon	shrine	There is no shrine here.	-	-
 1797392414	cmd	DaBot	45	40040	dungeon.are	standing	103	0	-	recite	sight 'deepdelvers lamp-helm'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
 1797392420	cmd	DaBot	45	40040	dungeon.are	standing	103	0	-	wear	'deepdelvers lamp-helm'	You stop using a Grim hood of Valhalla. // You wear the Deepdelver's lamp-helm on your head.	-	-
+1797392420	cmd	DaBot	45	40040	dungeon.are	standing	103	0	-	look		A shaft going down //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.  A black shaft drops away	-	+
+1797392421	cmd	DaBot	45	40040	dungeon.are	standing	103	0	-	compare	'deepdelvers lamp-helm'	The Deepdelver's lamp-helm is not something you can wear.	-	-
+1797392421	cmd	DaBot	45	40060	dungeon.are	standing	103	1	-	down		Found for you: a Sturdy amulet. // Not an upgrade: -4% damage per round over Mirecharm, an amulet. // Found for you: Oakcoil, a band.	-	+
+1797392422	cmd	DaBot	45	40060	dungeon.are	standing	103	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797392424	cmd	DaBot	45	40060	dungeon.are	standing	103	0	-	recite	sight 'oakcoil band'	You can't find it.	-	-
+1797392425	cmd	DaBot	45	40060	dungeon.are	standing	103	0	-	compare	'oakcoil band'	You do not have that item.	-	-
+1797392427	cmd	DaBot	45	40062	dungeon.are	standing	103	0	-	north		A treacherous passage //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.  The ledge here is undercut and	-	+
+1797392428	cmd	DaBot	45	40062	dungeon.are	standing	102	0	-	cast	'harm' foe	Your harm spell maims a Giant! [-33]	-	-
+1797392431	cmd	DaBot	45	40062	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEMOLISHES *** a Giant! [-60]	-	-
+1797392433	cmd	DaBot	45	40062	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a Giant! [-77]	-	-
+1797392436	cmd	DaBot	45	40062	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a Giant! [-98]	-	-
+1797392437	got	DaBot	45	40062	dungeon.are	39825	Battleworn greaves	armor	45	688770	autoloot	corpse of a Giant
+1797392437	got	DaBot	45	40062	dungeon.are	39926	a radiant amethyst	treasure	36	3857112	autoloot	corpse of a Giant
+1797392437	got	DaBot	45	40062	dungeon.are	39837	a draught of deep mana	potion	45	344385	autoloot	corpse of a Giant
+1797392437	coin	DaBot	45	40062	dungeon.are	+1	loot	autoloot	corpse of a Giant	160125441
+1797392437	coin	DaBot	45	40062	dungeon.are	+88	loot	(violence)	corpse of a Giant	160125529
+1797392439	cmd	DaBot	45	40062	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 45 (1/23 cleared), 126 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797392439	cmd	DaBot	45	40065	dungeon.are	standing	100	0	-	north		You sweat profusely, and your skin burns. // You graze yourself. [-8] // A muddy stream bank	-	+
+1797392440	cmd	DaBot	45	40065	dungeon.are	standing	98	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797392441	cmd	DaBot	45	40065	dungeon.are	standing	98	0	-	cast	'harm' foe	Your harm spell MANGLES a goblin captain! [-56]	-	-
+1797392444	cmd	DaBot	45	40065	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a goblin captain! [-44]	-	-
+1797392447	cmd	DaBot	45	40065	dungeon.are	fighting	94	1	fight	inventory		You are carrying: //      a draught of deep mana //      a radiant amethyst	-	+
+1797392447	cmd	DaBot	45	40065	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell MASSACRES a goblin captain! [-49]	-	-
+1797392450	cmd	DaBot	45	40065	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell grazes a goblin captain. [-8]	-	-
+1797392452	cmd	DaBot	45	40065	dungeon.are	fighting	87	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a goblin captain! [-72]	-	-
+1797392455	cmd	DaBot	45	40065	dungeon.are	fighting	87	0	fight	cast	'harm'	Your harm spell decimates a goblin captain! [-26]	-	-
+1797392458	cmd	DaBot	45	40065	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell scratches a goblin captain. [-4]	-	-
+1797392458	got	DaBot	45	40065	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a goblin captain
+1797392458	got	DaBot	45	40065	dungeon.are	39829	a Plain tower shield	armor	45	688770	autoloot	corpse of a goblin captain
+1797392458	got	DaBot	45	40065	dungeon.are	39821	a Keen glaive	weapon	45	1377540	autoloot	corpse of a goblin captain
+1797392458	coin	DaBot	45	40065	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	160125530
+1797392458	coin	DaBot	45	40065	dungeon.are	+94	loot	(violence)	corpse of a goblin captain	160125624
+1797392461	cmd	DaBot	45	40065	dungeon.are	standing	91	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 45 (2/23 cleared), 125 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797392461	cmd	DaBot	45	40068	dungeon.are	standing	91	0	-	north		A muddy stream bank //   Veins of pale quartz catch what little light there is.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797392461	cmd	DaBot	45	40068	dungeon.are	standing	91	0	-	north		Alas, you cannot go that way.	-	-
+1797392462	cmd	DaBot	45	40068	dungeon.are	standing	91	0	-	south		A champion goblin captain lunges into your path before you can get away! // You dodge a champion goblin captain's attack.	-	-
+1797392463	cmd	DaBot	45	40068	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell injures a champion goblin captain. [-13]	-	-
