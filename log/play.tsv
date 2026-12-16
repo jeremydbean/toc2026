@@ -54525,3 +54525,15 @@
 1797452304	cmd	DaBot	53	40000	dungeon.are	standing	99	12	-	dungeon	start	Found for you: a Rusted torc. // Not an upgrade: -3% damage per round over Duskcharm, an amulet. // Found for you: Fine sleeves.	-	+
 1797452308	cmd	DaBot	53	40000	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797452309	cmd	DaBot	53	40001	dungeon.are	standing	99	0	-	east		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  The air // tastes of metal and of nothing, both at once.  This is a healing room.	-	+
+1797452311	cmd	DaBot	53	40002	dungeon.are	standing	99	0	-	east		A crumbling causeway //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.  The stones	-	+
+1797452312	cmd	DaBot	53	40002	dungeon.are	standing	98	1	-	kill	foe	Your slash === OBLITERATES === the guardian demon! [-143] // Your slash === OBLITERATES === the guardian demon! [-146] // Your slash <<< ERADICATES >>> the guardian demon! [-166]	-	-
+1797452327	got	DaBot	53	40002	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of the guardian demon
+1797452327	coin	DaBot	53	40002	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	10948794581
+1797452327	coin	DaBot	53	40002	dungeon.are	+100	loot	(violence)	corpse of the guardian demon	10948794681
+1797452327	cmd	DaBot	53	40002	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 1 of 4 at level 53 (1/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 101 experience, 0 quest points.	-	+
+1797452328	cmd	DaBot	53	40003	dungeon.are	standing	98	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. [-4] // A spiral of hanging stones	-	+
+1797452329	cmd	DaBot	53	40003	dungeon.are	standing	97	1	-	kill	foe	A Black Guardian dodges your attack. // Your slash === OBLITERATES === A Black Guardian! [-149] // A Black Guardian dodges your attack.	-	-
+1797452345	got	DaBot	53	40003	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of A Black Guardian
+1797452345	coin	DaBot	53	40003	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	10948794683
+1797452345	coin	DaBot	53	40003	dungeon.are	+102	loot	(violence)	corpse of A Black Guardian	10948794785
+1797452345	cmd	DaBot	53	40003	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 1 of 4 at level 53 (2/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 227 experience, 0 quest points.	-	+
