@@ -57412,3 +57412,30 @@
 1797462470	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'hauberk valhalla'	A) a hauberk of Valhalla -- Magic, item level 10 // B) a Superior robe of Breas -- Magic, item level 10 (worn) //                        A            B	-	+
 1797462471	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'cracked sleeves'	A) Cracked sleeves -- Junk, item level 9 // B) Sturdy armguards -- Common, item level 5 (worn) //                        A            B	-	+
 1797462473	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'plain belt'	A) a Plain belt -- Common, item level 9 // B) Wrathcinch, a girdle -- Rare, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1797462474	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'frayed belt'	A) a Frayed belt -- Junk, item level 9 // B) Wrathcinch, a girdle -- Rare, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1797462476	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'fine cloak'	A) a Fine cloak -- Common, item level 9 // B) a Battleworn cloak -- Junk, item level 12 (worn) //                        A            B	-	+
+1797462477	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'frayed hauberk'	A) a Frayed hauberk -- Junk, item level 8 // B) a Superior robe of Breas -- Magic, item level 10 (worn) //                        A            B	-	+
+1797462479	cmd	DaBot	13	39800	dungeon.are	standing	60	0	-	compare	shield	A) a shield -- Magic, item level 5 // B) a Champion's buckler of the Hawk -- Magic, item level 10 (worn) //                        A            B	-	+
+1797462480	item	DaBot	13	39800	dungeon.are	39828	armguards	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	item	DaBot	13	39800	dungeon.are	39827	Fine gauntlets	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	item	DaBot	13	39800	dungeon.are	39826	Battleworn sandals	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	item	DaBot	13	39800	dungeon.are	39834	a Frayed pendant	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	item	DaBot	13	39800	dungeon.are	39824	a circlet of Breas	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	item	DaBot	13	39800	dungeon.are	39834	a Champion's torc	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	item	DaBot	13	39800	dungeon.are	39823	a hauberk of Valhalla	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	item	DaBot	13	39800	dungeon.are	39828	Cracked sleeves	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	item	DaBot	13	39800	dungeon.are	39831	a Plain belt	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	item	DaBot	13	39800	dungeon.are	39831	a Frayed belt	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	item	DaBot	13	39800	dungeon.are	39830	a Fine cloak	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	item	DaBot	13	39800	dungeon.are	39823	a Frayed hauberk	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	item	DaBot	13	39800	dungeon.are	39829	a shield	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797462480	coin	DaBot	13	39800	dungeon.are	+623092	other	salvage	-	12664986873
+1797462480	cmd	DaBot	13	39800	dungeon.are	standing	60	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 13 pieces: 62g 30s 92c.	-	-
+1797462481	cmd	DaBot	13	39800	dungeon.are	standing	60	0	-	remove	'superior robe breas'	You stop using a Superior robe of Breas.	-	-
+1797462481	item	DaBot	13	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797462481	cmd	DaBot	13	39800	dungeon.are	standing	61	0	-	socket	'chipped emerald' 'superior robe breas'	Mirabel sets a chipped emerald with a few quick turns of her pliers. // A Superior robe of Breas has 1 socket: //   1) a chipped emerald	-	-
+1797462481	cmd	DaBot	13	39800	dungeon.are	standing	61	0	-	wear	'superior robe breas'	You wear a Superior robe of Breas on your body.	-	-
+1797462482	cmd	DaBot	13	39800	dungeon.are	standing	60	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
+1797462483	cmd	DaBot	13	40000	dungeon.are	standing	60	11	-	dungeon	start	Found for you: a sash. // Not an upgrade: -7% toughness over Wrathcinch, a girdle. // Hollis Vane unlocks the grille.  "The Forgotten Foundry," he says.	-	+
+1797462486	cmd	DaBot	13	40000	dungeon.are	standing	60	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797462488	cmd	DaBot	13	40001	dungeon.are	standing	60	0	-	north		A quenching hall //   Rows of anvils stand in the gloom, every one worn into a shallow bowl.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+

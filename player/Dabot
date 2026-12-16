@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797462454
+LogO 1797462483
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 84997
+Plyd 85026
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -79,7 +79,7 @@ SkillDamage 29 113 12
 MeleeRatio 996 113
 Scro 22
 Room 39800
-Dungeon 0 1797461413 20803 1600 817
+Dungeon 78 1797463683 20803 1600 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
@@ -91,11 +91,11 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  208 353 357 468 263 270
-NewGold 25
+HMV  215 353 360 468 270 270
+NewGold 98
 NewPlat 12664
-NewCopp 1181
-NewSilv 1126
+NewCopp 73
+NewSilv 68
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797462454
+LastOut  1797462483
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -244,7 +244,7 @@ Hit   4
 Dam   2
 ACs 69 69 69 69
 Attr 13 13 13 13 13 9
-AMod 0 10 10 5 10 0
+AMod 0 10 10 6 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -311,8 +311,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  20  52   0   0        128          0
-AffD 'haste'  20  52   3   2    2097152          0
+AffD 'sanctuary'  20  51   0   0        128          0
+AffD 'haste'  20  51   3   2    2097152          0
 End
 
 #O
@@ -3815,7 +3815,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 123 0 0
+Val  0 0 122 0 0
 End
 
 #O
@@ -3871,25 +3871,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39829
-Nest 0
-Name shield magic~
-ShD  a shield~
-Desc A shield lies here.~
-ExtF 64
-Wear -1
-Lev  5
-Cost 1020
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe shield magic provenance~ a shield, item level 5.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Unlit Expanse (run 76), 2026-12-16; serial 1797458907000.
-~
 End
 
 #O
@@ -4340,24 +4321,6 @@ ExDe signet hawk magic provenance~ a signet of the Hawk, item level 7.
 End
 
 #O
-Vnum 39823
-Nest 0
-Name frayed hauberk junk~
-ShD  a Frayed hauberk~
-Desc A Frayed hauberk lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 8.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459904000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4457,23 +4420,6 @@ ExDe oakcrown hood rare provenance~ Oakcrown, a hood, item level 8.
 End
 
 #O
-Vnum 39830
-Nest 0
-Name fine cloak common~
-ShD  a Fine cloak~
-Desc A Fine cloak lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-ExDe fine cloak common provenance~ a Fine cloak, item level 9.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Unlit Expanse (run 76), 2026-12-16; serial 1797460192000.
-~
-End
-
-#O
 Vnum 39910
 Nest 0
 Wear -1
@@ -4481,24 +4427,6 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39831
-Nest 0
-Name frayed belt junk~
-ShD  a Frayed belt~
-Desc A Frayed belt lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe frayed belt junk provenance~ a Frayed belt, item level 9.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Starless Reach (run 77), 2026-12-16; serial 1797460231000.
-~
 End
 
 #O
@@ -4565,24 +4493,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name plain belt common~
-ShD  a Plain belt~
-Desc A Plain belt lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe plain belt common provenance~ a Plain belt, item level 9.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Starless Reach (run 77), 2026-12-16; serial 1797460384000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4613,24 +4523,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name cracked sleeves junk~
-ShD  Cracked sleeves~
-Desc Cracked sleeves lie here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe cracked sleeves junk provenance~ Cracked sleeves, item level 9.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Starless Reach (run 77), 2026-12-16; serial 1797460451000.
-~
-End
-
-#O
 Vnum 39823
 Nest 0
 Name superior robe breas magic~
@@ -4643,7 +4535,7 @@ Cost 102080
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 20 -1 1 2 0 0
 Affect -1 10 -1 -2 17 0 0
 Affect -1 10 -1 6 13 0 0
 ExDe superior robe breas magic provenance~ a Superior robe of Breas, item level 10.
@@ -4691,27 +4583,6 @@ ExDe champions buckler hawk magic provenance~ a Champion's buckler of the Hawk, 
 End
 
 #O
-Vnum 39823
-Nest 0
-Name hauberk valhalla magic~
-ShD  a hauberk of Valhalla~
-Desc A hauberk of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  10
-Cost 102080
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 10 -1 1 19 0 0
-Affect -1 10 -1 1 18 0 0
-ExDe hauberk valhalla magic provenance~ a hauberk of Valhalla, item level 10.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Starless Reach (run 77), 2026-12-16; serial 1797460625000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4772,24 +4643,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name champions torc magic~
-ShD  a Champion's torc~
-Desc A Champion's torc lies here.~
-ExtF 64
-Wear -1
-Lev  10
-Cost 102080
-Cond 100
-Repd 0
-ExDe champions torc magic provenance~ a Champion's torc, item level 10.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Starless Reach (run 77), 2026-12-16; serial 1797461586000.
-~
 End
 
 #O
@@ -4932,27 +4785,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name circlet breas magic~
-ShD  a circlet of Breas~
-Desc A circlet of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 11 -1 -2 17 0 0
-Affect -1 11 -1 7 13 0 0
-ExDe circlet breas magic provenance~ a circlet of Breas, item level 11.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Starless Reach (run 77), 2026-12-16; serial 1797461799000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5007,23 +4839,6 @@ Repd 0
 End
 
 #O
-Vnum 39834
-Nest 0
-Name frayed pendant junk~
-ShD  a Frayed pendant~
-Desc A Frayed pendant lies here.~
-Wear -1
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-ExDe frayed pendant junk provenance~ a Frayed pendant, item level 11.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Starless Reach (run 77), 2026-12-16; serial 1797461958000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5063,24 +4878,6 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name battleworn sandals junk~
-ShD  Battleworn sandals~
-Desc Battleworn sandals lie here.~
-Wear -1
-Lev  12
-Cost 61248
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn sandals junk provenance~ Battleworn sandals, item level 12.
-Quality: junk; made for a mage.
-Found by DaBot on floor 4 of The Starless Reach (run 77), 2026-12-16; serial 1797462018000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5093,25 +4890,6 @@ Cond 100
 Repd 0
 Val  12 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name fine gauntlets common~
-ShD  Fine gauntlets~
-Desc Fine gauntlets lie here.~
-Wear -1
-Lev  12
-Cost 61248
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine gauntlets common provenance~ Fine gauntlets, item level 12.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Starless Reach (run 77), 2026-12-16; serial 1797462066000.
-~
 End
 
 #O
@@ -5171,25 +4949,6 @@ Cond 100
 Repd 0
 Val  12 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name armguards magic~
-ShD  armguards~
-Desc Armguards lie here.~
-ExtF 64
-Wear -1
-Lev  12
-Cost 122496
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe armguards magic provenance~ armguards, item level 12.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Starless Reach (run 77), 2026-12-16; serial 1797462150000.
-~
 End
 
 #O
@@ -5253,16 +5012,6 @@ ExDe nightmarch greaves rare provenance~ Nightmarch greaves, item level 13.
 Quality: rare; made for a thief.
 Found by DaBot on floor 4 of The Starless Reach (run 77), 2026-12-16; serial 1797462454000.
 ~
-End
-
-#O
-Vnum 39910
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
 End
 
 #STASH
