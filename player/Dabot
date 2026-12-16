@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797392469
+LogO 1797392534
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 45
 Tru  70
-Plyd 35244
+Plyd 35309
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 399 631 45
-MeleeRatio 1631 631
+SkillDamage 399 633 45
+MeleeRatio 1590 633
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  621 669 768 1812 364 364
+HMV  540 669 1185 1812 364 364
 NewGold 91
 NewPlat 146
-NewCopp 2624
+NewCopp 2808
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 660
+AchKills 662
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797392469
+LastOut  1797392534
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5249
-Exp  90691
+Exp  90893
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 634 1812 364
-Cond 0 47 47
+Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,9 +250,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'infravision'  41  81   0   0        512          0
-AffD 'sanctuary'  42   3   0   0        128          0
-AffD 'haste'  42   7   4   2    2097152          0
+AffD 'infravision'  41  80   0   0        512          0
+AffD 'sanctuary'  41   2   0   0        128          0
+AffD 'haste'  42   6   4   2    2097152          0
 End
 
 #O
@@ -2793,6 +2793,39 @@ ExDe keen glaive magic provenance~ a Keen glaive, item level 45.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392458001.
 ~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name battleworn leggings junk~
+ShD  Battleworn leggings~
+Desc Battleworn leggings lie here.~
+Wear -1
+Lev  45
+Cost 688770
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe battleworn leggings junk provenance~ Battleworn leggings, item level 45.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392518000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  45
+Cost 344385
+Cond 100
+Repd 0
+Val  45 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
