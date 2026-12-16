@@ -57252,3 +57252,11 @@
 1797461821	cmd	DaBot	11	40240	dungeon.are	standing	78	0	-	south		A hall of upside-down pillars //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.	-	+
 1797461822	cmd	DaBot	11	40229	dungeon.are	standing	78	0	-	south		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.	-	+
 1797461823	cmd	DaBot	11	40229	dungeon.are	standing	78	0	-	kill	foe	The mindflayer parries your attack. // The mindflayer parries your attack. // The mindflayer dodges your attack.	-	-
+1797461853	got	DaBot	11	40229	dungeon.are	39837	a pale healing draught	potion	11	28072	autoloot	corpse of the mindflayer
+1797461853	coin	DaBot	11	40229	dungeon.are	+2	loot	autoloot	corpse of the mindflayer	12664251158
+1797461853	coin	DaBot	11	40229	dungeon.are	+20	loot	(violence)	corpse of the mindflayer	12664251178
+1797461853	cmd	DaBot	11	40229	dungeon.are	standing	79	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 10 (19/20 cleared), 93 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5665 experience, 177 quest points.	-	+
+1797461854	got	DaBot	11	40229	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797461854	cmd	DaBot	11	40229	dungeon.are	standing	79	0	-	get	key	You get a tarnished vault key.	-	-
+1797461855	cmd	DaBot	11	40233	dungeon.are	standing	79	0	-	west		A stair of floating stones //   The stone underfoot is cold and smooth, and holds no reflection.  The air // tastes of metal and of nothing, both at once.  Stepping stones hang in	-	+
+1797461857	cmd	DaBot	11	40233	dungeon.are	standing	79	0	-	backstab	foe	Your backstab scratches Tarnwick the Gatekeeper. [-2] // Your backstab scratches Tarnwick the Gatekeeper. [-4] // Your backstab grazes Tarnwick the Gatekeeper. [-6]	-	-
