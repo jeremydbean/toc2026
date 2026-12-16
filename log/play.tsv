@@ -37229,3 +37229,27 @@
 1797385530	cmd	DaBot	37	40162	dungeon.are	standing	72	0	-	west		A Healing Room //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.  This	-	+
 1797385531	cmd	DaBot	37	40162	dungeon.are	standing	72	0	-	sleep		You go to sleep.	-	-
 1797385598	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=22 mobs_fought=22 secs=900
+1797385710	cmd	DaBot	37	40162	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1797385710	cmd	DaBot	37	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797385711	cmd	DaBot	37	40162	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797385716	cmd	DaBot	37	40162	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797385719	cmd	DaBot	37	40163	dungeon.are	standing	100	0	-	east		A room that folds in on itself //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1797385720	cmd	DaBot	37	40163	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
+1797385720	cmd	DaBot	37	40163	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
+1797385721	cmd	DaBot	37	40183	dungeon.are	standing	100	0	-	north		A sealed starvault //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.  An	-	+
+1797385722	cmd	DaBot	37	40183	dungeon.are	standing	100	0	-	open	chest	It's already open.	-	-
+1797385722	got	DaBot	37	40183	dungeon.are	39902	a cut ruby	treasure	12	183744	get	an iron-bound chest
+1797385722	got	DaBot	37	40183	dungeon.are	39828	Champion's sleeves of Breas	armor	37	1132644	get	an iron-bound chest
+1797385722	coin	DaBot	37	40183	dungeon.are	+1690000	loot	get	an iron-bound chest	87894815
+1797385722	cmd	DaBot	37	40183	dungeon.are	standing	100	0	-	get	all chest	You get a cut ruby from an iron-bound chest. // You get Champion's sleeves of Breas from an iron-bound chest. // Not an upgrade: -1% damage per round over Champion's armguards of the Bear.	-	+
+1797385724	cmd	DaBot	37	40163	dungeon.are	standing	100	0	-	south		A room that folds in on itself //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1797385725	cmd	DaBot	37	40164	dungeon.are	standing	100	0	-	east		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.  The stones here	-	+
+1797385727	cmd	DaBot	37	40165	dungeon.are	standing	99	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-6] // A corridor that goes on too long	-	+
+1797385728	cmd	DaBot	37	40165	dungeon.are	standing	98	0	-	cast	'harm' foe	Your harm spell MUTILATES an Orgeem Imp! [-39]	-	-
+1797385731	cmd	DaBot	37	40165	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** an Orgeem Imp! [-66]	-	-
+1797385734	cmd	DaBot	37	40165	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ an Orgeem Imp! [-88]	-	-
+1797385736	cmd	DaBot	37	40165	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell DISMEMBERS an Orgeem Imp! [-47]	-	-
+1797385739	cmd	DaBot	37	40165	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell DISEMBOWELS an Orgeem Imp! [-44]	-	-
+1797385742	cmd	DaBot	37	40165	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** an Orgeem Imp! [-73]	-	-
+1797385743	coin	DaBot	37	40165	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	87894816
+1797385743	coin	DaBot	37	40165	dungeon.are	+74	loot	(violence)	corpse of an Orgeem Imp	87894890

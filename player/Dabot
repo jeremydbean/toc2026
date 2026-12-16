@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797385678
+LogO 1797385738
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 28453
+Plyd 28513
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -41,8 +41,8 @@ DRenown 498 498 0 20803 63 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  577 577 631 1523 316 316
-NewGold 20
+HMV  551 577 1286 1523 316 316
+NewGold 189
 NewPlat 86
 NewCopp 315
 NewSilv 45
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797385678
+LastOut  1797385738
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -131,6 +131,7 @@ SesQuest 0
 QuestPnts 4003
 Exp  74986
 Act  66812
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -157,7 +158,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 153
 Trai 43
 Tutorial 1 1877823
@@ -168,7 +169,7 @@ Hit   7
 Dam   31
 ACs 66 66 66 66
 Attr 13 13 13 13 13 9
-AMod 6 10 10 0 11 0
+AMod 6 10 10 4 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -176,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 519 1523 316
-Cond 0 38 38
+Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -243,6 +244,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+AffD 'sanctuary'  37   8   0   0        128          0
+AffD 'haste'  37  11   4   2    2097152          0
 End
 
 #O
@@ -1978,6 +1981,36 @@ Cond 100
 Repd 0
 Val  37 80 -1 -1 0
 Spell 1 'identify'
+End
+
+#O
+Vnum 39902
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name champions sleeves breas magic~
+ShD  Champion's sleeves of Breas~
+Desc Champion's sleeves of Breas lie here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 1132644
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 -6 17 0 0
+ExDe champions sleeves breas magic provenance~ Champion's sleeves of Breas, item level 37.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385447002.
+~
 End
 
 #END
