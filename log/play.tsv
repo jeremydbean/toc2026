@@ -51739,3 +51739,34 @@
 1797444351	cmd	DaBot	50	40000	dungeon.are	standing	100	25	-	dungeon	start	Found for you: a Stout robe of the Hawk. // Not an upgrade: -6% damage per round over Oakmail, a breastplate. // Found for you: a Frayed armband.	-	+
 1797444354	cmd	DaBot	50	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797444356	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	west		A forgotten shrine //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.  A shrine of pale stone	-	+
+1797444357	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797444359	cmd	DaBot	50	40001	dungeon.are	standing	100	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death MANGLES The Guardian! [-56]	-	-
+1797444362	cmd	DaBot	50	40001	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes The Guardian. [-6]	-	-
+1797444364	cmd	DaBot	50	40001	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death scratches The Guardian. [-3]	-	-
+1797444365	got	DaBot	50	40001	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of The Guardian
+1797444365	coin	DaBot	50	40001	dungeon.are	+2	loot	autoloot	corpse of The Guardian	9211796513
+1797444365	coin	DaBot	50	40001	dungeon.are	+92	loot	(violence)	corpse of The Guardian	9211796605
+1797444367	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 50 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797444368	cmd	DaBot	50	40013	dungeon.are	standing	100	0	-	north		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797444368	cmd	DaBot	50	40013	dungeon.are	standing	100	1	-	kill	foe	The Guardian parries your attack. // The Guardian dodges your attack. // Your slash <<< ERADICATES >>> The Guardian! [-157]	-	+
+1797444371	got	DaBot	50	40013	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The Guardian
+1797444371	coin	DaBot	50	40013	dungeon.are	+2	loot	autoloot	corpse of The Guardian	9211796607
+1797444371	coin	DaBot	50	40013	dungeon.are	+92	loot	(violence)	corpse of The Guardian	9211796699
+1797444371	cmd	DaBot	50	40013	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 50 (2/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797444372	cmd	DaBot	50	40012	dungeon.are	standing	100	0	-	east		A chamber with no walls //   Something vast moves in the black beyond the edge, and is gone.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797444374	cmd	DaBot	50	40012	dungeon.are	standing	100	1	-	kill	foe	A Night Gaunt parries your attack. // A Night Gaunt parries your attack. // A Night Gaunt dodges your attack.	-	+
+1797444392	coin	DaBot	50	40012	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	9211796701
+1797444392	coin	DaBot	50	40012	dungeon.are	+98	loot	(violence)	corpse of A Night Gaunt	9211796799
+1797444392	cmd	DaBot	50	40012	dungeon.are	standing	99	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 50 (3/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797444393	cmd	DaBot	50	40011	dungeon.are	standing	99	0	-	east		A gallery of frozen light //   Faint, dying stars drift past far below, too slow to watch.  Gravity // leans a little to one side, then rights itself.	-	+
+1797444395	cmd	DaBot	50	40011	dungeon.are	standing	99	1	-	kill	foe	Your slash misses The Guardian. [-0] // The Guardian dodges your attack. // Your slash === OBLITERATES === The Guardian! [-146]	-	-
+1797444401	coin	DaBot	50	40011	dungeon.are	+2	loot	autoloot	corpse of The Guardian	9211796801
+1797444401	coin	DaBot	50	40011	dungeon.are	+94	loot	(violence)	corpse of The Guardian	9211796895
+1797444401	cmd	DaBot	50	40011	dungeon.are	standing	98	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 50 (4/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797444403	cmd	DaBot	50	40010	dungeon.are	standing	98	0	-	south		A narrow bridge over nothing //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797444404	cmd	DaBot	50	40010	dungeon.are	standing	98	1	-	kill	foe	Your slash <<< ERADICATES >>> A Night Gaunt! [-193] // A Night Gaunt dodges your attack. // Your slash <<< ERADICATES >>> A Night Gaunt! [-163]	-	+
+1797444407	coin	DaBot	50	40010	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	9211796897
+1797444407	coin	DaBot	50	40010	dungeon.are	+98	loot	(violence)	corpse of A Night Gaunt	9211796995
+1797444407	cmd	DaBot	50	40010	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 50 (5/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797444408	cmd	DaBot	50	40008	dungeon.are	standing	100	0	-	south		A floating causeway of black stone //   Pale lines of frost trace patterns no hand made on every surface.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797444410	cmd	DaBot	50	40008	dungeon.are	standing	100	1	-	kill	foe	The Guardian dodges your attack. // Your slash ^^^ DESTROYS ^^^ The Guardian! [-116] // Your slash *** DEVASTATES *** The Guardian! [-75]	-	+
