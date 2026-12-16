@@ -35867,3 +35867,23 @@
 1797383294	cmd	DaBot	32	40002	dungeon.are	standing	83	0	-	east		A bat-haunted gallery //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
 1797383296	cmd	DaBot	32	40002	dungeon.are	standing	83	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** a giant spider! [-79]	-	-
 1797383299	cmd	DaBot	32	40002	dungeon.are	fighting	84	0	fight	cast	'harm'	Your harm spell maims a giant spider! [-35]	-	-
+1797383301	cmd	DaBot	32	40002	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell devastates a giant spider! [-32]	-	-
+1797383304	cmd	DaBot	32	40002	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a giant spider! [-43]	-	-
+1797383307	cmd	DaBot	32	40002	dungeon.are	fighting	86	0	fight	cast	'harm'	Your harm spell injures a giant spider. [-13]	-	-
+1797383310	cmd	DaBot	32	40002	dungeon.are	fighting	87	0	fight	cast	'harm'	Your harm spell hits a giant spider. [-11]	-	-
+1797383313	cmd	DaBot	32	40002	dungeon.are	fighting	87	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797383316	got	DaBot	32	40002	dungeon.are	39831	the Deepdelver's girdle	armor	32	2938752	autoloot	corpse of a giant spider
+1797383316	got	DaBot	32	40002	dungeon.are	39837	a strong healing draught	potion	32	244896	autoloot	corpse of a giant spider
+1797383316	got	DaBot	32	40002	dungeon.are	39828	Fine armguards	armor	32	489792	autoloot	corpse of a giant spider
+1797383316	got	DaBot	32	40002	dungeon.are	39837	a strong mana draught	potion	32	244896	autoloot	corpse of a giant spider
+1797383316	coin	DaBot	32	40002	dungeon.are	+1	loot	autoloot	corpse of a giant spider	54651767
+1797383316	coin	DaBot	32	40002	dungeon.are	+68	loot	(violence)	corpse of a giant spider	54651835
+1797383316	cmd	DaBot	32	40002	dungeon.are	standing	91	0	-	dungeon		The Hollow Deeps (Hard), floor 1 of 5 at level 32 (1/21 cleared), 140 min left. // Floor 1 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797383317	cmd	DaBot	32	40002	dungeon.are	standing	91	0	-	wear	girdle	You stop using Ironcinch, a girdle. // You wear the Deepdelver's girdle about your waist.	-	-
+1797383317	cmd	DaBot	32	40002	dungeon.are	standing	91	0	-	wear	girdle	You stop using the Deepdelver's girdle. // You wear Ironcinch, a girdle about your waist.	-	-
+1797383318	cmd	DaBot	32	40002	dungeon.are	standing	91	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797383322	cmd	DaBot	32	40002	dungeon.are	standing	91	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797383325	cmd	DaBot	32	40006	dungeon.are	standing	91	0	-	east		A low winding tunnel //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1797383327	cmd	DaBot	32	40006	dungeon.are	standing	91	0	-	cast	'harm' foe	Your harm spell DISMEMBERS A Goblin Alchemist! [-47]	-	-
+1797383329	cmd	DaBot	32	40006	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell scratches A Goblin Alchemist. [-2]	-	-
+1797383332	cmd	DaBot	32	40006	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MASSACRES A Goblin Alchemist! [-50]	-	-
