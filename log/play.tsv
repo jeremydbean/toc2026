@@ -46882,3 +46882,13 @@
 1797432458	cmd	DaBot	50	40103	dungeon.are	standing	93	0	-	west		A floating causeway of black stone //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
 1797432460	cmd	DaBot	50	40103	dungeon.are	standing	93	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the guardian demon! [-92] // The guardian demon parries your attack. // Your slash wounds the guardian demon. [-20]	-	+
 1797432467	census	-	0	0	-	herbs=17/150 components=8/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=17 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=43 mobs_fought=42 secs=900
+1797432472	coin	DaBot	50	40103	dungeon.are	+13520000	loot	autoloot	corpse of the guardian demon	4220472202
+1797432472	coin	DaBot	50	40103	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	4220472204
+1797432472	coin	DaBot	50	40103	dungeon.are	+96	loot	(violence)	corpse of the guardian demon	4220472300
+1797432472	cmd	DaBot	50	40103	dungeon.are	standing	92	0	-	dungeon		Where the Stars Went Out, floor 4 of 4 at level 50 (20/23 cleared), 99 min left. // Below waits Vael the Eye Between Worlds: Summoner. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797432473	cmd	DaBot	50	40102	dungeon.are	standing	92	0	-	north		A corridor that goes on too long //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1797432475	cmd	DaBot	50	40109	dungeon.are	standing	92	0	-	north		A gallery of frozen light //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797432476	cmd	DaBot	50	40110	dungeon.are	standing	92	0	-	north		A crumbling causeway //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.  The stones here crumble	-	+
+1797432477	laid	-	0	0	-	1069	herb	41	a sprig of mistletoe	3803	ratslair.are	scatter
+1797432477	laid	-	0	0	-	1070	component	54	eye of newt	772	camelot.are	scatter
+1797432477	cmd	DaBot	50	40110	dungeon.are	standing	92	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** A towering, black scaled demon! [-63]	-	-
