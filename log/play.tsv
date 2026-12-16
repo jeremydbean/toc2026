@@ -38362,3 +38362,20 @@
 1797388618	cmd	DaBot	40	40229	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures a damned soul. [-15]	-	-
 1797388620	cmd	DaBot	40	40229	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a damned soul! [-44]	-	-
 1797388623	cmd	DaBot	40	40229	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates a damned soul! [-29]	-	-
+1797388626	cmd	DaBot	40	40229	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a damned soul! [-88]	-	-
+1797388629	cmd	DaBot	40	40229	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a damned soul. [-18]	-	-
+1797388629	coin	DaBot	40	40229	dungeon.are	+1	loot	autoloot	corpse of a damned soul	91329016
+1797388629	coin	DaBot	40	40229	dungeon.are	+82	loot	(violence)	corpse of a damned soul	91329098
+1797388632	cmd	DaBot	40	40229	dungeon.are	standing	100	0	-	dungeon		The Starless Reach (Nightmare 1), floor 3 of 5 at level 39 (13/21 cleared), 77 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stai	-	+
+1797388632	cmd	DaBot	40	40230	dungeon.are	standing	100	0	-	west		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797388632	cmd	DaBot	40	40230	dungeon.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797388633	cmd	DaBot	40	40231	dungeon.are	standing	100	0	-	north		A narrow bridge over nothing //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
+1797388635	cmd	DaBot	40	40231	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
+1797388635	cmd	DaBot	40	40231	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
+1797388635	cmd	DaBot	40	40232	dungeon.are	standing	100	0	-	north		A sealed starvault //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.  An iron-bound chest	-	+
+1797388636	cmd	DaBot	40	40232	dungeon.are	standing	100	0	-	open	chest	It's already open.	-	-
+1797388637	got	DaBot	40	40232	dungeon.are	39826	Lucky sabatons of the Oak	armor	39	1193868	get	an iron-bound chest
+1797388637	got	DaBot	40	40232	dungeon.are	39834	a Superior amulet of Breas	armor	39	1193868	get	an iron-bound chest
+1797388637	coin	DaBot	40	40232	dungeon.are	+1790000	loot	get	an iron-bound chest	93119098
+1797388637	cmd	DaBot	40	40232	dungeon.are	standing	100	0	-	get	all chest	You get Lucky sabatons of the Oak from an iron-bound chest. // Not an upgrade: +8% toughness over Mirestride sandals. // You get a Superior amulet of Breas from an iron-bound chest.	-	+
+1797388638	cmd	DaBot	40	40231	dungeon.are	standing	100	0	-	south		A narrow bridge over nothing //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
