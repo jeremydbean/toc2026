@@ -36783,3 +36783,115 @@
 1797384946	cmd	DaBot	36	40125	dungeon.are	standing	87	0	-	south		A glittering crystal pocket //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.	-	+
 1797384947	cmd	DaBot	36	40125	dungeon.are	standing	90	0	-	cast	'harm' foe	Your harm spell decimates a giant spider! [-25]	-	-
 1797384950	cmd	DaBot	36	40125	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell MUTILATES a giant spider! [-40]	-	-
+1797384953	item	DaBot	36	39800	dungeon.are	39833	a Champion's band of Draga	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384953	item	DaBot	36	39800	dungeon.are	39829	a Warding shield of Breas	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384953	item	DaBot	36	39800	dungeon.are	39833	a Grim signet	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384953	item	DaBot	36	39800	dungeon.are	39825	Keen greaves	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384953	item	DaBot	36	39800	dungeon.are	39834	a Superior torc of Draga	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384953	item	DaBot	36	39800	dungeon.are	39823	a Keen jerkin of the Oak	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384953	item	DaBot	36	39800	dungeon.are	39833	a Superior ring of the Boar	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384953	item	DaBot	36	39800	dungeon.are	39834	a Superior amulet of the Bear	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384953	item	DaBot	36	39800	dungeon.are	39830	a Grim cloak of the Oak	type=armor level=30 worn=0 nested=0 timer=0 cond=99 inside=0	at
+1797384953	item	DaBot	36	39800	dungeon.are	39824	a Grim coif of the Bear	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384953	item	DaBot	36	39800	dungeon.are	39826	Superior boots of Draga	type=armor level=26 worn=0 nested=0 timer=0 cond=97 inside=0	at
+1797384953	coin	DaBot	36	39800	dungeon.are	+10184032	other	at	-	66400101
+1797384953	cmd	DaBot	36	40125	dungeon.are	fighting	93	3	fight	at	dungeon salvage all.magic	Mirabel breaks down a pile of pieces at her bench. // 11 pieces: 10p 18g 40s 32c.	-	-
+1797384953	cmd	DaBot	36	40125	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell MUTILATES a giant spider! [-38]	-	-
+1797384956	cmd	DaBot	36	40125	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell maims a giant spider! [-36]	-	-
+1797384959	cmd	DaBot	36	40125	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell grazes a giant spider. [-5]	-	-
+1797384961	cmd	DaBot	36	40125	dungeon.are	fighting	96	0	fight	inventory		You are carrying: //      a strong mana draught // ( 6) a strong healing draught	-	+
+1797384962	cmd	DaBot	36	40125	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell maims a giant spider! [-33]	-	-
+1797384964	cmd	DaBot	36	40125	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell decimates a giant spider! [-26]	-	-
+1797384965	got	DaBot	36	40125	dungeon.are	39837	a strong mana draught	potion	36	275508	autoloot	corpse of a giant spider
+1797384965	coin	DaBot	36	40125	dungeon.are	+1	loot	autoloot	corpse of a giant spider	66400102
+1797384965	coin	DaBot	36	40125	dungeon.are	+70	loot	(violence)	corpse of a giant spider	66400172
+1797384967	cmd	DaBot	36	40125	dungeon.are	standing	99	0	-	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 36 (4/26 cleared), 113 min left. // Below waits Ulgo King under the Stone: Fire Enchanted, Extra Strong. // This run: +3.6 levels (cap 0), 7103 experience, 225 quest points.	-	+
+1797384968	cmd	DaBot	36	40125	dungeon.are	standing	99	0	-	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797384968	cmd	DaBot	36	40125	dungeon.are	standing	99	0	-	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797384969	got	DaBot	36	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39831	Ashcinch, a sash	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39828	Boneguard sleeves	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39912	a cut emerald	treasure	12	183744	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39829	Thornwall, a tower shield	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39922	a cut amethyst	treasure	12	183744	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39827	Irongrasp gauntlets	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39834	Gravecharm, a torc	type=armor level=25 worn=0 nested=0 timer=0 cond=86 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39826	Gloomstride boots	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39902	a cut ruby	treasure	12	183744	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39833	Ashloop, a ring	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39825	Thornguard legguards	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39951	a flawed gloomstone	treasure	6	1224	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39827	Hollowgrip gloves	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39931	a flawed topaz	treasure	6	1224	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39823	Ravenhide, a robe	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39951	a flawed gloomstone	treasure	6	1224	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39834	Embercharm, a pendant	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39900	a chipped ruby	treasure	1	1	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39834	Thorncharm, a torc	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39910	a chipped emerald	treasure	1	1	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39834	Bonecharm, a torc	type=armor level=11 worn=0 nested=0 timer=0 cond=99 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39834	Bonecharm, a pendant	type=armor level=10 worn=0 nested=0 timer=0 cond=95 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39921	a flawed amethyst	treasure	6	1224	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39829	Nightwall, a shield	type=armor level=9 worn=0 nested=0 timer=0 cond=88 inside=0	at
+1797384969	got	DaBot	36	39800	dungeon.are	39900	a chipped ruby	treasure	1	1	at	-
+1797384969	item	DaBot	36	39800	dungeon.are	39831	Ironcinch, a girdle	type=armor level=7 worn=0 nested=0 timer=0 cond=86 inside=0	at
+1797384969	coin	DaBot	36	39800	dungeon.are	+7339344	other	at	-	73739516
+1797384969	cmd	DaBot	36	40125	dungeon.are	standing	99	3	-	at	dungeon salvage all.rare	Mirabel breaks down a pile of pieces at her bench. // 16 pieces: 7p 33g 93s 44c and 16 gems (2 flawed emeralds, 4 flawed rubies, a cut emerald, a cut amethyst, a cut ruby, 2 flawed gloomstones, a flawed topaz, 2 chipped rubies, a chipped e	-	+
+1797384969	cmd	DaBot	36	40126	dungeon.are	standing	99	0	-	south		A muddy stream bank //   The ceiling drops so low here that you must stoop.  Somewhere water runs, // loud in the dark and never seen.	-	+
+1797384971	cmd	DaBot	36	40126	dungeon.are	standing	99	0	-	cast	'harm' foe	Your harm spell devastates a Black Troll! [-31]	-	-
+1797384974	cmd	DaBot	36	40126	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell devastates a Black Troll! [-29]	-	-
+1797384976	item	DaBot	36	39800	dungeon.are	39828	Fine armguards	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	item	DaBot	36	39800	dungeon.are	39827	Fine gauntlets	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	item	DaBot	36	39800	dungeon.are	39830	a Sturdy cloak	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	item	DaBot	36	39800	dungeon.are	39834	a Fine amulet	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	item	DaBot	36	39800	dungeon.are	39825	Plain greaves	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	item	DaBot	36	39800	dungeon.are	39825	Sound leggings	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	item	DaBot	36	39800	dungeon.are	39826	Plain sabatons	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	item	DaBot	36	39800	dungeon.are	39830	a Sound cape	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	item	DaBot	36	39800	dungeon.are	39829	a Fine kite shield	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	item	DaBot	36	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	item	DaBot	36	39800	dungeon.are	39832	a Sound bracer	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	item	DaBot	36	39800	dungeon.are	39833	a Sound signet	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	item	DaBot	36	39800	dungeon.are	39828	Fine armguards	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384976	coin	DaBot	36	39800	dungeon.are	+6749946	other	at	-	80489462
+1797384976	cmd	DaBot	36	40126	dungeon.are	fighting	100	2	fight	at	dungeon salvage all.common	Mirabel breaks down a pile of pieces at her bench. // 13 pieces: 6p 74g 99s 46c.	-	-
+1797384977	cmd	DaBot	36	40126	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims a Black Troll! [-36]	-	-
+1797384979	item	DaBot	36	39800	dungeon.are	39820	a Frayed longsword	type=weapon level=35 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384979	item	DaBot	36	39800	dungeon.are	39831	a Moth-eaten belt	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384979	item	DaBot	36	39800	dungeon.are	39823	a Frayed breastplate	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384979	item	DaBot	36	39800	dungeon.are	39832	a Moth-eaten armband	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	at
+1797384979	coin	DaBot	36	39800	dungeon.are	+2112228	other	at	-	82601690
+1797384979	cmd	DaBot	36	40126	dungeon.are	fighting	93	2	fight	at	dungeon salvage all.junk	Mirabel breaks down a pile of pieces at her bench. // 4 pieces: 2p 11g 22s 28c.	-	-
+1797384980	cmd	DaBot	36	40126	dungeon.are	fighting	93	0	fight	inventory		You are carrying: // ( 9) a chipped ruby // ( 3) a flawed amethyst	-	+
+1797384980	cmd	DaBot	36	40126	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell maims a Black Troll! [-36]	-	-
+1797384983	cmd	DaBot	36	40126	dungeon.are	fighting	90	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a Black Troll! [-69]	-	-
+1797384985	cmd	DaBot	36	40126	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell devastates a Black Troll! [-31]	-	-
+1797384988	cmd	DaBot	36	40126	dungeon.are	fighting	93	2	fight	vnum	herm	[   98] Hermie // [  301] Sorbus the Hermit // [  903] Hermes	-	+
+1797384988	cmd	DaBot	36	40126	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell mauls a Black Troll. [-23]	-	-
+1797384989	got	DaBot	36	40126	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Black Troll
+1797384989	got	DaBot	36	40126	dungeon.are	39837	a strong mana draught	potion	36	275508	autoloot	corpse of a Black Troll
+1797384989	coin	DaBot	36	40126	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	82601691
+1797384989	coin	DaBot	36	40126	dungeon.are	+78	loot	(violence)	corpse of a Black Troll	82601769
+1797384991	cmd	DaBot	36	40126	dungeon.are	standing	93	0	-	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 36 (5/26 cleared), 112 min left. // Below waits Ulgo King under the Stone: Fire Enchanted, Extra Strong. // This run: +3.6 levels (cap 0), 7207 experience, 225 quest points.	-	+
+1797384992	cmd	DaBot	36	40127	dungeon.are	standing	93	0	-	south		A muddy stream bank //   The ceiling drops so low here that you must stoop.  Somewhere water runs, // loud in the dark and never seen.	-	+
+1797384992	got	DaBot	36	40127	dungeon.are	20308	Hermione's beaded handbag	container	1	100000	load	-
+1797384992	cmd	DaBot	36	40127	dungeon.are	standing	93	0	-	load	obj 20308	You create Hermione's beaded handbag.	-	-
+1797384993	cmd	DaBot	36	40126	dungeon.are	standing	93	0	-	north		A muddy stream bank //   The ceiling drops so low here that you must stoop.  Somewhere water runs, // loud in the dark and never seen.	-	+
+1797384994	cmd	DaBot	36	40126	dungeon.are	standing	93	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797384996	cmd	DaBot	36	40127	dungeon.are	standing	93	0	-	south		A muddy stream bank //   The ceiling drops so low here that you must stoop.  Somewhere water runs, // loud in the dark and never seen.	-	+
+1797384997	cmd	DaBot	36	40127	dungeon.are	standing	93	0	-	put	all.gem bag	You put a chipped ruby in Hermione's beaded handbag. // You put a flawed amethyst in Hermione's beaded handbag. // You put a flawed ruby in Hermione's beaded handbag.	-	+
+1797384998	cmd	DaBot	36	40127	dungeon.are	standing	93	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797384999	cmd	DaBot	36	40127	dungeon.are	standing	93	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** a champion giant! [-70]	-	-
+1797385002	cmd	DaBot	36	40127	dungeon.are	fighting	88	0	fight	inventory		You are carrying: //      Hermione's beaded handbag //      a strong mana draught	-	+
+1797385002	cmd	DaBot	36	40127	dungeon.are	fighting	88	0	fight	cast	'harm'	Your harm spell mauls a champion giant. [-23]	-	-
+1797385005	cmd	DaBot	36	40127	dungeon.are	fighting	84	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a champion giant! [-62]	-	-
+1797385007	cmd	DaBot	36	40127	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell wounds a champion giant. [-18]	-	-
+1797385010	cmd	DaBot	36	40127	dungeon.are	fighting	72	0	fight	wear	starless	You stop using Grim gauntlets of the Bear. // You wear the Starless gauntlets on your hands.	-	-
+1797385010	cmd	DaBot	36	40127	dungeon.are	fighting	72	0	fight	cast	'harm'	Your harm spell DISMEMBERS a champion giant! [-45]	-	-
+1797385013	cmd	DaBot	36	40127	dungeon.are	fighting	62	0	fight	inventory		You are carrying: //      Hermione's beaded handbag //      a strong mana draught	-	+
+1797385013	cmd	DaBot	36	40127	dungeon.are	fighting	62	0	fight	cast	'harm'	Your harm spell DISMEMBERS a champion giant! [-46]	-	-
