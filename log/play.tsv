@@ -49141,3 +49141,15 @@
 1797438102	cmd	DaBot	50	40106	dungeon.are	standing	100	0	-	kill	foe	Vethra the White Wolf-Mother parries your attack. // Vethra the White Wolf-Mother dodges your attack. // Your slash *** DEVASTATES *** Vethra the White Wolf-Mother! [-67]	-	+
 1797438117	laid	-	0	0	-	1967	herb	45	a sarsaparilla vine	13510	hell.are	scatter
 1797438117	laid	-	0	0	-	1968	herb	53	a huckleberry	13482	hell.are	scatter
+1797438187	achieved	DaBot	50	40106	dungeon.are	theme-frost	10	1040	(violence)
+1797438187	got	DaBot	50	40106	dungeon.are	39823	a Keen breastplate	armor	50	27040200	autoloot	corpse of Vethra the White Wolf-Mother
+1797438187	got	DaBot	50	40106	dungeon.are	39906	a radiant ruby	treasure	36	3857112	autoloot	corpse of Vethra the White Wolf-Mother
+1797438187	coin	DaBot	50	40106	dungeon.are	+1	loot	autoloot	corpse of Vethra the White Wolf-Mother	6121113020
+1797438187	coin	DaBot	50	40106	dungeon.are	+100	loot	(violence)	corpse of Vethra the White Wolf-Mother	6121113120
+1797438188	cmd	DaBot	50	40106	dungeon.are	standing	74	0	-	dungeon		Halls of the Long Winter, floor 4 of 4 at level 50 (10/17 cleared), 101 min left. // This run: +0.0 levels (cap 0), 0 experience, 93 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797438188	item	DaBot	50	40106	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797438188	item	DaBot	50	40106	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=53 cond=100 inside=0	dungeon
+1797438188	cmd	DaBot	50	39800	dungeon.are	standing	74	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797438188	cmd	DaBot	50	39800	dungeon.are	standing	74	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797438189	laid	-	0	0	-	1973	component	82	a vial of purple worm stinger poison	2463	dresden_xmas.are	scatter
+1797438193	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'keen breastplate'	A) a Keen breastplate -- Magic, item level 50 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+

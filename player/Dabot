@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797438117
+LogO 1797438189
 Vers 4
 Prom ~
 Race human~
@@ -26,18 +26,18 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 60660
+Plyd 60732
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 11 1000 50
-MeleeRatio 1979 1000
+SkillDamage 10 1000 50
+MeleeRatio 1952 1000
 Scro 22
 Room 39800
-Dungeon 59 1797438201 20803 976 889
+Dungeon 0 1797438201 20803 1008 889
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 9
@@ -46,10 +46,11 @@ DMastery cave 6
 DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
-HMV  1253 1253 5 1995 394 394
+DMastery frost 1
+HMV  957 1253 11 1995 394 394
 NewGold 5410
 NewPlat 6067
-NewCopp 5819
+NewCopp 5920
 NewSilv 72
 BankCP 0
 IntTime 1797429962
@@ -58,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1442
+AchKills 1443
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,6 +118,7 @@ Achv gem-first 1797344210
 Achv gem-perfect 1797391147
 Achv full-sockets 1797399790
 Achv theme-cave 1797385439
+Achv theme-frost 1797438187
 Achv theme-ember 1797436851
 Achv hard-first 1797374802
 Achv solo-hard 1797374802
@@ -130,9 +132,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 98
-AchCount dungeon-runs 17
+AchCount dungeon-runs 18
 AchCount dungeon-floors 51
-AchCount dungeon-bosses 17
+AchCount dungeon-bosses 18
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 5
 AchCount gems-combined 22
@@ -141,7 +143,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797438117
+LastOut  1797438189
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -152,7 +154,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6846
+QuestPnts 6874
 Exp  100109
 Act  66812
 AfBy 2621568
@@ -201,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 35 35
+Cond 0 34 34
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -269,8 +271,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  48  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'  48  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -7993,6 +7995,37 @@ ExDe sturdy shield common provenance~ a Sturdy shield, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 4 of Halls of the Long Winter (run 59), 2026-12-16; serial 1797438088000.
 ~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name keen breastplate magic~
+ShD  a Keen breastplate~
+Desc A Keen breastplate lies here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 3 18 0 0
+ExDe keen breastplate magic provenance~ a Keen breastplate, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of Halls of the Long Winter (run 59), 2026-12-16; serial 1797438187000.
+~
+End
+
+#O
+Vnum 39906
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
+Cond 100
+Repd 0
 End
 
 #END
