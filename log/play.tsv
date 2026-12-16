@@ -42907,3 +42907,32 @@
 1797401582	cmd	DaBot	50	40081	dungeon.are	standing	98	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (17/28 cleared), 97 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797401583	cmd	DaBot	50	40082	dungeon.are	standing	98	0	-	west		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
 1797401585	cmd	DaBot	50	40081	dungeon.are	standing	98	0	-	east		Luck is with you: you slip past A Journeyman Assassin before it can lunge. // A hall of dice tables //   Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797401586	cmd	DaBot	50	40081	dungeon.are	standing	98	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797401587	cmd	DaBot	50	40081	dungeon.are	standing	98	0	-	remove	drag	You stop using a Warding hood of Draga.	-	-
+1797401588	cmd	DaBot	50	40082	dungeon.are	standing	98	0	-	west		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797401589	cmd	DaBot	50	40082	dungeon.are	standing	98	0	-	remove	drag	You stop using a bracer of Draga.	-	-
+1797401589	cmd	DaBot	50	40082	dungeon.are	standing	98	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797401591	cmd	DaBot	50	40082	dungeon.are	standing	98	0	-	kill	foe	A Journeyman Assassin parries your attack. // Your pound maims A Journeyman Assassin! [-33] // Your pound === OBLITERATES === A Journeyman Assassin! [-126]	-	+
+1797401593	cmd	DaBot	50	40082	dungeon.are	fighting	99	1	fight	inventory		You are carrying: //      a Keen girdle of the Bear // ( 8) a draught of deep healing	-	+
+1797401596	cmd	DaBot	50	40082	dungeon.are	fighting	100	0	fight	wear	bone	You wear Bonecrown, a helm on your head.	-	-
+1797401599	cmd	DaBot	50	40082	dungeon.are	fighting	99	1	fight	inventory		You are carrying: //      a Keen girdle of the Bear // ( 8) a draught of deep healing	-	+
+1797401601	cmd	DaBot	50	40082	dungeon.are	fighting	100	0	fight	wear	oak	You wear Oakward, a tower shield as a shield.	-	-
+1797401602	cmd	DaBot	50	40082	dungeon.are	fighting	100	1	fight	inventory		You are carrying: //      a Keen girdle of the Bear // ( 8) a draught of deep healing	-	+
+1797401603	got	DaBot	50	40082	dungeon.are	39833	a Sound ring	armor	50	13520100	autoloot	corpse of A Journeyman Assassin
+1797401603	got	DaBot	50	40082	dungeon.are	39824	a Sound circlet	armor	50	13520100	autoloot	corpse of A Journeyman Assassin
+1797401603	coin	DaBot	50	40082	dungeon.are	+1	loot	autoloot	corpse of A Journeyman Assassin	292246775
+1797401603	coin	DaBot	50	40082	dungeon.are	+98	loot	(violence)	corpse of A Journeyman Assassin	292246873
+1797401603	cmd	DaBot	50	40082	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (18/28 cleared), 96 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797401604	cmd	DaBot	50	40082	dungeon.are	standing	100	0	-	wear	star	You stop using Bonecrown, a helm. // You wear the Starless helm on your head. // The Starless Plate awakens: 2 of its 6 pieces worn.	-	-
+1797401605	cmd	DaBot	50	40082	dungeon.are	fighting	101	1	fight	inventory		You are carrying: //      a Sound circlet //      a Sound ring	-	+
+1797401610	cmd	DaBot	50	40082	dungeon.are	fighting	100	0	fight	wear	kite	You stop using Oakward, a tower shield. // You wear a Grim kite shield of Draga as a shield.	-	-
+1797401611	cmd	DaBot	50	40082	dungeon.are	fighting	100	1	fight	inventory		You are carrying: //      a Sound circlet //      a Sound ring	-	+
+1797401617	cmd	DaBot	50	40082	dungeon.are	fighting	100	0	fight	wear	hood	The Starless Plate weakens: 1 of its 6 pieces worn. // You stop using the Starless helm. // You wear a Warding hood of Draga on your head.	-	-
+1797401618	cmd	DaBot	50	40082	dungeon.are	fighting	100	1	fight	inventory		You are carrying: //      a Sound circlet //      a Sound ring	-	+
+1797401629	cmd	DaBot	50	40082	dungeon.are	fighting	100	0	fight	equipment		You are using: // <worn on finger>    Graveloop, a signet // <worn on finger>    a signet of Draga	-	+
+1797401633	coin	DaBot	50	40082	dungeon.are	+1	loot	autoloot	corpse of The sleepy pirate	292246874
+1797401633	coin	DaBot	50	40082	dungeon.are	+96	loot	(violence)	corpse of The sleepy pirate	292246970
+1797401633	cmd	DaBot	50	40082	dungeon.are	standing	98	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (19/28 cleared), 96 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797401635	cmd	DaBot	50	40083	dungeon.are	standing	98	1	-	west		A storeroom of plunder //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797401636	cmd	DaBot	50	40083	dungeon.are	standing	98	0	-	kill	foe	Your pound injures A Journeyman Assassin. [-13] // Your pound misses A Journeyman Assassin. [-0] // Your pound wounds A Journeyman Assassin. [-17]	-	+
+1797401639	cmd	DaBot	50	40083	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death maims A Journeyman Assassin! [-34]	-	-
