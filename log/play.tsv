@@ -48898,3 +48898,17 @@
 1797437421	cmd	DaBot	50	40045	dungeon.are	standing	94	0	-	west		A Blizzard Demon lunges into your path before you can get away! // You parry A Blizzard Demon's attack. // You parry A Blizzard Demon's attack.	-	-
 1797437424	laid	-	0	0	-	1855	herb	49	a pomegranate	5011	eastern.are	scatter
 1797437424	laid	-	0	0	-	1856	herb	41	a sprig of mistletoe	5025	eastern.are	scatter
+1797437433	coin	DaBot	50	40045	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	6094069593
+1797437433	coin	DaBot	50	40045	dungeon.are	+94	loot	(violence)	corpse of A Blizzard Demon	6094069687
+1797437434	cmd	DaBot	50	40045	dungeon.are	standing	99	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 50 (12/17 cleared), 113 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797437435	cmd	DaBot	50	40046	dungeon.are	standing	99	0	-	north		A hall of icicles //   Somewhere ice cracks with a sound like a breaking bone.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797437436	cmd	DaBot	50	40046	dungeon.are	standing	99	0	-	kill	foe	A Blizzard Demon parries your attack. // A Blizzard Demon parries your attack. // Your slash ^^^ DESTROYS ^^^ A Blizzard Demon! [-91]	-	-
+1797437442	coin	DaBot	50	40046	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	6094069689
+1797437442	coin	DaBot	50	40046	dungeon.are	+92	loot	(violence)	corpse of A Blizzard Demon	6094069781
+1797437443	cmd	DaBot	50	40046	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 50 (13/17 cleared), 113 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797437444	cmd	DaBot	50	40047	dungeon.are	standing	100	0	-	north		A cave of black ice //   Your breath smokes in the air and freezes on your collar.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797437445	cmd	DaBot	50	40046	dungeon.are	standing	100	0	-	south		A hall of icicles //   Somewhere ice cracks with a sound like a breaking bone.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797437446	cmd	DaBot	50	40046	dungeon.are	standing	100	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797437448	cmd	DaBot	50	40047	dungeon.are	standing	100	0	-	north		A cave of black ice //   Your breath smokes in the air and freezes on your collar.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797437450	cmd	DaBot	50	40047	dungeon.are	standing	100	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797437451	cmd	DaBot	50	40047	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ Ombrel the Ironhide! [-95] // Ombrel the Ironhide parries your attack. // Your slash *** DEVASTATES *** Ombrel the Ironhide! [-74]	-	+
