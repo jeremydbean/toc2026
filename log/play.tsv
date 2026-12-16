@@ -52314,3 +52314,4 @@
 1797445981	cmd	DaBot	51	40214	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (20/21 cleared), 114 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797445982	cmd	DaBot	51	40215	dungeon.are	standing	100	0	-	east		A shaft going down //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes // out of a crack too narrow to follow.  A black shaft drops away into	-	+
 1797445983	cmd	DaBot	51	40215	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === Varnak the Old Sentinel! [-130] // Varnak the Old Sentinel dodges your attack. // Your slash *** DEVASTATES *** Varnak the Old Sentinel! [-75]	-	+
+1797445989	item	DaBot	51	40215	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=51 cond=100 inside=0	obj_update
