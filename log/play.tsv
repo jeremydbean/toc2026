@@ -47622,3 +47622,15 @@
 1797434217	cmd	DaBot	50	40001	dungeon.are	standing	92	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 50 (1/17 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797434218	cmd	DaBot	50	40004	dungeon.are	standing	92	0	-	east		A quenching hall //   The air is hot and dry and tastes of iron and old coal smoke.  Coal dust // lies thick on every ledge, printed with heavy boots.	-	+
 1797434219	cmd	DaBot	50	40004	dungeon.are	standing	92	0	-	kill	foe	A Soot Gargoyle parries your attack. // Your slash *** DEMOLISHES *** A Soot Gargoyle! [-59] // Your slash ^^^ DESTROYS ^^^ A Soot Gargoyle! [-81]	-	+
+1797434229	got	DaBot	50	40004	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Soot Gargoyle
+1797434229	got	DaBot	50	40004	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Soot Gargoyle
+1797434229	coin	DaBot	50	40004	dungeon.are	+2	loot	autoloot	corpse of A Soot Gargoyle	5421426624
+1797434229	coin	DaBot	50	40004	dungeon.are	+98	loot	(violence)	corpse of A Soot Gargoyle	5421426722
+1797434229	cmd	DaBot	50	40004	dungeon.are	standing	96	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 50 (2/17 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797434230	cmd	DaBot	50	40005	dungeon.are	standing	96	0	-	north		A furnace-warm passage //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1797434231	cmd	DaBot	50	40005	dungeon.are	standing	96	0	-	south		A champion Tidy Dwarf lunges into your path before you can get away! // You parry a champion Tidy Dwarf's attack.	-	-
+1797434262	got	DaBot	50	40005	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a champion Tidy Dwarf
+1797434262	coin	DaBot	50	40005	dungeon.are	+2	loot	autoloot	corpse of a champion Tidy Dwarf	5421426724
+1797434262	coin	DaBot	50	40005	dungeon.are	+100	loot	(violence)	corpse of a champion Tidy Dwarf	5421426824
+1797434267	census	-	0	0	-	herbs=50/150 components=27/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=37 mobs_fought=37 secs=900
+1797434268	laid	-	0	0	-	1329	component	58	some pixie dust	5314	mirror.are	scatter
