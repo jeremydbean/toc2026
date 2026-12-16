@@ -39536,3 +39536,7 @@
 1797391730	cmd	DaBot	44	40005	dungeon.are	standing	91	0	-	west		A treacherous passage //   The rock sweats, and the air tastes of iron and earth.  Veins of pale // quartz catch what little light there is.  The ledge here is undercut and	-	+
 1797391731	cmd	DaBot	44	40004	dungeon.are	standing	90	0	-	west		You sweat profusely, and your skin burns. // You hit yourself. [-9] // A Healing Room	-	+
 1797391732	cmd	DaBot	44	40004	dungeon.are	standing	88	0	-	sleep		You go to sleep.	-	-
+1797391802	cmd	DaBot	44	40004	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1797391803	cmd	DaBot	44	40004	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797391804	cmd	DaBot	44	40005	dungeon.are	standing	100	0	-	east		A treacherous passage //   The rock sweats, and the air tastes of iron and earth.  Veins of pale // quartz catch what little light there is.  The ledge here is undercut and	-	+
+1797391805	cmd	DaBot	44	40006	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-8] // A sloping shaft of loose scree	-	+
