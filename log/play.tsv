@@ -48483,3 +48483,24 @@
 1797436431	cmd	DaBot	50	40240	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 50 (7/21 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
 1797436432	cmd	DaBot	50	40239	dungeon.are	standing	100	0	-	east		A cavern of ash //   The stink of sulphur hangs heavy here.  Old chains hang from the walls, // their links fused together by heat.	-	+
 1797436433	cmd	DaBot	50	40239	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === the Great Red Dragon! [-140] // The Great Red Dragon parries your attack. // The Great Red Dragon parries your attack.	-	+
+1797436445	coin	DaBot	50	40239	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	5773970591
+1797436445	coin	DaBot	50	40239	dungeon.are	+94	loot	(violence)	corpse of the Great Red Dragon	5773970685
+1797436446	cmd	DaBot	50	40239	dungeon.are	standing	98	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 50 (8/21 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797436447	cmd	DaBot	50	40238	dungeon.are	standing	98	0	-	south		A sulphur-choked passage //   A broken anvil lies half sunk in hardened slag.  The walls are streaked // with soot in the shape of reaching hands.	-	+
+1797436448	cmd	DaBot	50	40237	dungeon.are	standing	98	0	-	east		A ledge above glowing rock //   Embers drift past on a hot wind from somewhere deeper.  Red light pulses // dimly through cracks in the rock.	-	+
+1797436449	cmd	DaBot	50	40237	dungeon.are	standing	98	0	-	kill	foe	Your slash <<< ERADICATES >>> A Scorched Giant! [-183] // Your slash ^^^ DESTROYS ^^^ A Scorched Giant! [-90] // A Scorched Giant dodges your attack.	-	-
+1797436460	got	DaBot	50	40237	dungeon.are	39838	a scroll of plain sight	scroll	50	6760050	autoloot	corpse of A Scorched Giant
+1797436460	coin	DaBot	50	40237	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	5773970687
+1797436460	coin	DaBot	50	40237	dungeon.are	+96	loot	(violence)	corpse of A Scorched Giant	5773970783
+1797436461	cmd	DaBot	50	40237	dungeon.are	standing	99	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 50 (9/21 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797436462	cmd	DaBot	50	40236	dungeon.are	standing	99	0	-	south		A ledge above glowing rock //   A broken anvil lies half sunk in hardened slag.  Red light pulses dimly // through cracks in the rock.	-	+
+1797436463	cmd	DaBot	50	40235	dungeon.are	standing	99	0	-	west		A cavern of ash //   A channel of molten rock glows sullen red along one wall.  Every so often // the floor trembles, and dust sifts down.	-	+
+1797436464	cmd	DaBot	50	40235	dungeon.are	standing	99	0	-	kill	foe	Your slash === OBLITERATES === An Ember Drake! [-142] // An Ember Drake dodges your attack. // Your slash <<< ERADICATES >>> An Ember Drake! [-199]	-	+
+1797436472	got	DaBot	50	40235	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of An Ember Drake
+1797436472	coin	DaBot	50	40235	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	5773970785
+1797436472	coin	DaBot	50	40235	dungeon.are	+94	loot	(violence)	corpse of An Ember Drake	5773970879
+1797436473	cmd	DaBot	50	40235	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 50 (10/21 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797436474	cmd	DaBot	50	40234	dungeon.are	standing	100	0	-	west		A furnace-hot vault //   Red light pulses dimly through cracks in the rock.  Every so often the // floor trembles, and dust sifts down.	-	+
+1797436475	cmd	DaBot	50	40234	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> the Great Red Dragon! [-154] // The Great Red Dragon dodges your attack. // Your slash ^^^ DESTROYS ^^^ the Great Red Dragon! [-81]	-	-
+1797436475	laid	-	0	0	-	1700	herb	35	a sprig of angelica	9582	newthalo.are	scatter
+1797436475	laid	-	0	0	-	1701	component	58	some pixie dust	7881	valley.are	scatter
