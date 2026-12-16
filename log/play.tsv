@@ -57390,3 +57390,15 @@
 1797462347	cmd	DaBot	12	40261	dungeon.are	standing	63	0	-	north		The heart of the rift //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.  A pit of perfect	-	+
 1797462349	cmd	DaBot	12	40261	dungeon.are	standing	63	0	-	backstab	foe	Your backstab grazes Nyzhal the Unborn Star. [-6] // Your backstab scratches Nyzhal the Unborn Star. [-1] // Your backstab scratches Nyzhal the Unborn Star. [-3]	-	-
 1797462438	cmd	DaBot	12	40261	dungeon.are	fighting	62	0	fight	who		[12 Dwarf   T/T   ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
+1797462447	cmd	DaBot	12	40261	dungeon.are	fighting	61	0	fight	skills		Level  1: dagger             100%      whip               100%       //           trip               100%      haggle             100%       //           recall             100%      	-	+
+1797462454	level	DaBot	13	40261	dungeon.are	12	13	T	1	29929	442	(violence)
+1797462454	got	DaBot	13	40261	dungeon.are	39825	Nightmarch greaves	armor	13	265408	autoloot	corpse of Nyzhal the Unborn Star
+1797462454	got	DaBot	13	40261	dungeon.are	39910	a chipped emerald	treasure	1	1	autoloot	corpse of Nyzhal the Unborn Star
+1797462454	coin	DaBot	13	40261	dungeon.are	+1	loot	autoloot	corpse of Nyzhal the Unborn Star	12664363759
+1797462454	coin	DaBot	13	40261	dungeon.are	+22	loot	(violence)	corpse of Nyzhal the Unborn Star	12664363781
+1797462454	cmd	DaBot	13	40261	dungeon.are	standing	58	0	-	dungeon		The Starless Reach, floor 4 of 4 at level 11 (15/19 cleared), 83 min left. // This run: +3.8 levels (cap 0), 8754 experience, 434 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797462454	cmd	DaBot	13	40261	dungeon.are	standing	58	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 14 mana   // Level 12: disguise             33 mana  	-	+
+1797462454	item	DaBot	13	40261	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797462454	item	DaBot	13	40261	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797462454	cmd	DaBot	13	39800	dungeon.are	standing	58	12	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797462455	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	dungeon	leave	You are not in a dungeon.	-	-
