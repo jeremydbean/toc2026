@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797460475
+LogO 1797460480
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 83018
+Plyd 83023
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  178 303 282 386 235 249
+HMV  181 309 283 386 246 249
 NewGold 25
 NewPlat 12664
-NewCopp 228
+NewCopp 246
 NewSilv 4
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2390
+AchKills 2391
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797460475
+LastOut  1797460480
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -240,9 +240,9 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -1
 Alig  -1000
-Hit   4
-Dam   2
-ACs 78 78 78 78
+Hit   2
+Dam   1
+ACs 76 76 76 76
 Attr 13 13 13 13 13 9
 AMod 0 10 10 5 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -311,11 +311,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'   9   0   0   0          0          0
-AffD 'bless'   3   0   1  19          0          0
-AffD 'bless'   4   0   2  18          0          0
-AffD 'sanctuary'  24  59   0   0        128          0
-AffD 'haste'  25  59   3   2    2097152          0
+AffD 'sanctuary'  24  58   0   0        128          0
+AffD 'haste'  25  58   3   2    2097152          0
 End
 
 #O
@@ -3818,7 +3815,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 156 0 0
+Val  0 0 155 0 0
 End
 
 #O
@@ -4348,7 +4345,7 @@ Nest 0
 Name frayed hauberk junk~
 ShD  a Frayed hauberk~
 Desc A Frayed hauberk lies here.~
-Wear 5
+Wear -1
 Lev  8
 Cost 816
 Cond 100
@@ -4630,6 +4627,28 @@ Val  1 1 1 1 0
 ExDe cracked sleeves junk provenance~ Cracked sleeves, item level 9.
 Quality: junk; made for a thief.
 Found by DaBot on floor 2 of The Starless Reach (run 77), 2026-12-16; serial 1797460451000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name superior robe breas magic~
+ShD  a Superior robe of Breas~
+Desc A Superior robe of Breas lies here.~
+ExtF 64
+Wear 5
+Lev  10
+Cost 102080
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 10 -1 -2 17 0 0
+Affect -1 10 -1 6 13 0 0
+ExDe superior robe breas magic provenance~ a Superior robe of Breas, item level 10.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Starless Reach (run 77), 2026-12-16; serial 1797460475000.
 ~
 End
 
