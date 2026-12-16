@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797453408
+LogO 1797453451
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 75951
+Plyd 75994
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 12 1000 54
-MeleeRatio 2004 1000
+SkillDamage 11 1000 54
+MeleeRatio 1960 1000
 Scro 22
 Room 39800
 Dungeon 71 1797453504 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1352 1352 11 2137 418 418
+HMV  1352 1352 14 2137 418 418
 NewGold 79
 NewPlat 10948
-NewCopp 5509
+NewCopp 5617
 NewSilv 45
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2122
+AchKills 2123
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797453408
+LastOut  1797453451
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,8 +277,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  45  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'  45  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -11728,6 +11728,33 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound bracer common~
+ShD  a Sound bracer~
+Desc A Sound bracer lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe sound bracer common provenance~ a Sound bracer, item level 54.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Rift Below (run 71), 2026-12-16; serial 1797453441000.
+~
 End
 
 #END
