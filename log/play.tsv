@@ -56684,3 +56684,5 @@
 1797459577	cmd	DaBot	6	40049	dungeon.are	standing	71	0	-	kill	foe	Your pierce scratches Grisel the Oathbound. [-1] // Grisel the Oathbound dodges your attack. // Your pierce scratches Grisel the Oathbound. [-4]	-	-
 1797459591	cmd	DaBot	6	40049	dungeon.are	fighting	71	0	fight	skills		Level  1: dagger              80%      whip                20%       //           trip                 1%      recall             100%       // Level  2: hide                 1%      	-	+
 1797459595	cmd	DaBot	6	40049	dungeon.are	fighting	71	0	fight	set	skill 	Syntax: //   set skill <name> <spell or skill> <0-100> //   set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)	-	+
+1797459607	cmd	DaBot	6	40049	dungeon.are	fighting	70	0	fight	set	skill self regular 100	DaBot regular skills set to 100 (49 skills).	-	-
+1797459611	cmd	DaBot	6	40049	dungeon.are	fighting	70	0	fight	skills		Level  1: dagger             100%      whip               100%       //           trip               100%      haggle             100%       //           recall             100%      	-	+

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797459576
+LogO 1797459652
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 82119
+Plyd 82195
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -91,7 +91,7 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  172 240 261 280 221 221
+HMV  171 240 262 280 221 221
 NewGold 24
 NewPlat 12664
 NewCopp 649
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797459576
+LastOut  1797459652
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -254,36 +254,67 @@ LLev 0
 HMVP 240 280 221
 Cond 0 -1 -1
 Alias / who~
+Sk 100 'earthquake'
+Sk 100 'harm'
+Sk 100 'infravision'
+Sk 100 'major globe'
+Sk 100 'plague'
+Sk 100 'vortex'
+Sk 100 'ventriloquate'
 Sk 1 'psionic armor'
 Sk 1 'enervate'
 Sk 1 'telekinesis'
 Sk 1 'torment'
-Sk 7 'axe'
-Sk 80 'dagger'
-Sk 5 'flail'
-Sk 10 'mace'
-Sk 3 'polearm'
-Sk 5 'spear'
-Sk 15 'sword'
-Sk 20 'whip'
-Sk 1 'backstab'
-Sk 1 'bash'
-Sk 1 'dodge'
-Sk 1 'trip'
-Sk 1 'hide'
-Sk 1 'pick lock'
-Sk 1 'sneak'
-Sk 1 'search'
-Sk 1 'steal'
+Sk 100 'axe'
+Sk 100 'dagger'
+Sk 100 'flail'
+Sk 100 'mace'
+Sk 100 'polearm'
+Sk 100 'spear'
+Sk 100 'sword'
+Sk 100 'whip'
+Sk 100 'aggrostab'
+Sk 100 'archery'
+Sk 100 'backstab'
+Sk 100 'bash'
+Sk 100 'dirt kicking'
+Sk 100 'dodge'
+Sk 100 'dual wield'
+Sk 100 'fatality'
+Sk 100 'parry'
+Sk 100 'trip'
+Sk 100 'second attack'
+Sk 100 'despair'
+Sk 100 'haggle'
+Sk 100 'hide'
+Sk 100 'lore'
+Sk 100 'listen at door'
+Sk 100 'peek'
+Sk 100 'pick lock'
+Sk 100 'ride'
+Sk 100 'shove'
+Sk 100 'sneak'
+Sk 100 'search'
+Sk 100 'sleight of hand'
+Sk 100 'steal'
+Sk 100 'stealth'
+Sk 100 'track'
 Sk 100 'recall'
+Sk 100 'hamstring'
+Sk 100 'circle'
+Sk 100 'throat jab'
+Sk 100 'tumble'
+Sk 100 'lure'
+Sk 100 'disguise'
+Sk 100 'smoke cloud'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'   6   5   1  19          0          0
-AffD 'giant strength'   5   5   1   1          0          0
-AffD 'sanctuary'  27  55   0   0        128          0
-AffD 'haste'  25  55   3   2    2097152          0
+AffD 'giant strength'   6   4   1  19          0          0
+AffD 'giant strength'   5   4   1   1          0          0
+AffD 'sanctuary'  27  54   0   0        128          0
+AffD 'haste'  25  54   3   2    2097152          0
 End
 
 #O
@@ -3786,7 +3817,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 169 0 0
+Val  0 0 168 0 0
 End
 
 #O
