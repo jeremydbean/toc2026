@@ -41170,3 +41170,23 @@
 1797398552	cmd	DaBot	48	40125	dungeon.are	sleeping	72	0	-	restore	self		-	-
 1797398552	cmd	DaBot	48	40125	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797398553	cmd	DaBot	48	40126	dungeon.are	standing	100	0	-	west		A chamber of fallen rock //   The rock sweats, and the air tastes of iron and earth.  Veins of pale // quartz catch what little light there is.  A faint draught stirs along one	-	+
+1797398555	cmd	DaBot	48	40127	dungeon.are	standing	100	0	-	south		A cavern of broken columns //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
+1797398556	cmd	DaBot	48	40128	dungeon.are	standing	100	0	-	west		A muddy stream bank //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797398557	cmd	DaBot	48	40129	dungeon.are	standing	100	0	-	west		A muddy stream bank //   Pale fungus glows faintly in the seams of the rock.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1797398558	cmd	DaBot	48	40130	dungeon.are	standing	100	0	-	west		A narrow crawlway //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1797398560	cmd	DaBot	48	40131	dungeon.are	standing	100	0	-	south		A cramped side passage //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797398561	cmd	DaBot	48	40132	dungeon.are	standing	100	0	-	south		A wide cavern //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.  At its far end a tunnel opens on a	-	+
+1797398562	cmd	DaBot	48	40133	dungeon.are	standing	100	0	-	west		The great cavern //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.  The roof is lost in darkness,	-	+
+1797398563	cmd	DaBot	48	40133	dungeon.are	fighting	86	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Old Mother Skarr the Blind Matriarch! [-84]	-	-
+1797398566	cmd	DaBot	48	40133	dungeon.are	fighting	68	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Old Mother Skarr the Blind Matriarch! [-85]	-	-
+1797398569	cmd	DaBot	48	40133	dungeon.are	fighting	69	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Old Mother Skarr the Blind Matriarch! [-68]	-	-
+1797398572	cmd	DaBot	48	40133	dungeon.are	fighting	48	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MUTILATES Old Mother Skarr the Blind Matriarch! [-38]	-	-
+1797398575	cmd	DaBot	48	40133	dungeon.are	fighting	34	0	fight	restore	self	DaBot restored.	-	-
+1797398575	cmd	DaBot	48	40133	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds Old Mother Skarr the Blind Matriarch. [-19]	-	-
+1797398579	cmd	DaBot	48	40133	dungeon.are	fighting	94	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Old Mother Skarr the Blind Matriarch! [-76]	-	-
+1797398582	cmd	DaBot	48	40133	dungeon.are	fighting	87	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death decimates Old Mother Skarr the Blind Matriarch! [-27]	-	-
+1797398585	cmd	DaBot	48	40133	dungeon.are	fighting	61	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Old Mother Skarr the Blind Matriarch! [-78]	-	-
+1797398585	got	DaBot	48	40133	dungeon.are	39825	Sound legguards	armor	48	734688	autoloot	corpse of Old Mother Skarr the Blind Matriarch
+1797398585	got	DaBot	48	40133	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Old Mother Skarr the Blind Matriarch
+1797398585	coin	DaBot	48	40133	dungeon.are	+2	loot	autoloot	corpse of Old Mother Skarr the Blind Matriarch	166401337
+1797398585	coin	DaBot	48	40133	dungeon.are	+100	loot	(violence)	corpse of Old Mother Skarr the Blind Matriarch	166401437

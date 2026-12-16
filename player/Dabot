@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797398548
+LogO 1797398585
 Vers 4
 Prom ~
 Race human~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 41323
+Plyd 41360
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 334 691 48
-MeleeRatio 1497 691
+SkillDamage 323 692 48
+MeleeRatio 1407 692
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
-DRenown 569 569 0 20803 134 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+DRenown 584 584 0 20803 149 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 3
-DMastery cave 2
-HMV  515 713 1670 1918 382 382
+DMastery cave 4
+HMV  469 713 1718 1918 382 382
 NewGold 718
 NewPlat 146
 NewCopp 8335
@@ -113,17 +113,17 @@ Achv nightmare-1 1797391548
 Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 AchCount repairs 33
-AchCount dungeon-runs 7
+AchCount dungeon-runs 8
 AchCount dungeon-floors 24
-AchCount dungeon-bosses 7
+AchCount dungeon-bosses 8
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 4
-AchCount dungeon-hard 5
+AchCount dungeon-hard 6
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797398548
+LastOut  1797398585
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5693
-Exp  96380
+Exp  97094
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -164,7 +164,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 197
 Trai 54
 Tutorial 1 1877823
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 678 1918 382
-Cond 0 48 48
+Cond 0 100 100
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
