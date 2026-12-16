@@ -47876,3 +47876,13 @@
 1797434863	cmd	DaBot	50	40053	dungeon.are	standing	100	0	-	kill	foe	Bryndis the Unsleeping dodges your attack. // Bryndis the Unsleeping dodges your attack. // Bryndis the Unsleeping dodges your attack.	-	+
 1797434890	laid	-	0	0	-	1432	herb	41	a sprig of mistletoe	29042	korzath1.are	scatter
 1797434890	laid	-	0	0	-	1433	component	84	a vial of froghemoth saliva	2127	hood.are	scatter
+1797434959	got	DaBot	50	40053	dungeon.are	39834	a Sturdy pendant	armor	50	13520100	autoloot	corpse of Bryndis the Unsleeping
+1797434959	coin	DaBot	50	40053	dungeon.are	+2	loot	autoloot	corpse of Bryndis the Unsleeping	5421429870
+1797434959	coin	DaBot	50	40053	dungeon.are	+100	loot	(violence)	corpse of Bryndis the Unsleeping	5421429970
+1797434959	cmd	DaBot	50	40053	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (21/24 cleared), 108 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
+1797434960	cmd	DaBot	50	40060	dungeon.are	standing	100	0	-	down		Found for you: a Sound helm. // Not an upgrade: -6% damage per round over a Grim circlet of Draga. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797434962	cmd	DaBot	50	40060	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797434963	cmd	DaBot	50	40061	dungeon.are	standing	100	0	-	north		A slag-run corridor //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797434964	cmd	DaBot	50	40061	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> A Scorched Giant! [-154] // A Scorched Giant parries your attack. // A Scorched Giant parries your attack.	-	+
+1797434964	laid	-	0	0	-	1443	component	66	a strand of hair	6103	haon.are	scatter
+1797434967	cmd	DaBot	50	40061	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** A Scorched Giant! [-61]	-	-
