@@ -57711,3 +57711,36 @@
 1797463127	cmd	DaBot	15	40064	dungeon.are	standing	82	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (8/19 cleared), 110 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797463128	cmd	DaBot	15	40065	dungeon.are	standing	84	0	-	east		A storeroom of rusted ingots //   Statues of bearded smiths stand guard in alcoves, hammers raised. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
 1797463129	cmd	DaBot	15	40065	dungeon.are	standing	84	0	-	backstab	foe	Your backstab grazes the dwarven miner. [-5] // Your backstab hits the dwarven miner. [-9] // Your backstab scratches the dwarven miner. [-2]	-	-
+1797463141	coin	DaBot	15	40065	dungeon.are	+2	loot	autoloot	corpse of the dwarven miner	12665202045
+1797463141	coin	DaBot	15	40065	dungeon.are	+26	loot	(violence)	corpse of the dwarven miner	12665202071
+1797463142	cmd	DaBot	15	40065	dungeon.are	standing	84	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (9/19 cleared), 110 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463143	cmd	DaBot	15	40065	dungeon.are	standing	84	0	-	unlock	chest	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1797463143	cmd	DaBot	15	40065	dungeon.are	standing	84	0	-	open	chest	It's locked.	-	-
+1797463143	cmd	DaBot	15	40065	dungeon.are	standing	84	0	-	get	all chest	The chest is closed.	-	-
+1797463144	cmd	DaBot	15	40064	dungeon.are	standing	84	0	-	west		A hall of cold anvils //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797463145	cmd	DaBot	15	40073	dungeon.are	standing	84	0	-	south		A hall of cold anvils //   Slag has run and set in black glassy puddles across the floor.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1797463147	cmd	DaBot	15	40073	dungeon.are	standing	84	0	-	north		A HUGE elemental lunges into your path before you can get away! // You dodge a HUGE elemental's attack.	-	-
+1797463159	coin	DaBot	15	40073	dungeon.are	+2	loot	autoloot	corpse of a HUGE elemental	12665202073
+1797463159	coin	DaBot	15	40073	dungeon.are	+20	loot	(violence)	corpse of a HUGE elemental	12665202093
+1797463160	cmd	DaBot	15	40073	dungeon.are	standing	84	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (10/19 cleared), 109 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463161	cmd	DaBot	15	40073	dungeon.are	standing	84	0	-	backstab	foe	They aren't here.	-	-
+1797463162	cmd	DaBot	15	40075	dungeon.are	standing	84	0	-	west		A storeroom of rusted ingots //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797463164	cmd	DaBot	15	40075	dungeon.are	standing	84	0	-	backstab	foe	Your backstab misses a champion dwarf. [-0] // Your backstab injures a champion dwarf. [-14] // Your backstab hits a champion dwarf. [-9]	-	-
+1797463177	coin	DaBot	15	40075	dungeon.are	+2	loot	autoloot	corpse of a champion dwarf	12665202095
+1797463177	coin	DaBot	15	40075	dungeon.are	+24	loot	(violence)	corpse of a champion dwarf	12665202119
+1797463178	cmd	DaBot	15	40075	dungeon.are	standing	84	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (11/19 cleared), 109 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463179	cmd	DaBot	15	40073	dungeon.are	standing	84	0	-	east		A hall of cold anvils //   Slag has run and set in black glassy puddles across the floor.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1797463180	cmd	DaBot	15	40064	dungeon.are	standing	84	0	-	north		A hall of cold anvils //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797463181	cmd	DaBot	15	40067	dungeon.are	standing	84	0	-	west		A narrow ore chute //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Bellows the size of a house sag against the wall, their leather	-	+
+1797463182	cmd	DaBot	15	40067	dungeon.are	standing	84	0	-	kill	foe	Your stab injures The dark dwarf. [-16] // Your stab grazes The dark dwarf. [-8] // Your stab scratches The dark dwarf. [-2]	-	+
+1797463193	got	DaBot	15	40067	dungeon.are	39825	Sturdy legguards	armor	15	76560	autoloot	corpse of The dark dwarf
+1797463193	got	DaBot	15	40067	dungeon.are	39837	a healing draught	potion	15	38280	autoloot	corpse of The dark dwarf
+1797463193	coin	DaBot	15	40067	dungeon.are	+2	loot	autoloot	corpse of The dark dwarf	12665202121
+1797463193	coin	DaBot	15	40067	dungeon.are	+26	loot	(violence)	corpse of The dark dwarf	12665202147
+1797463193	cmd	DaBot	15	40067	dungeon.are	standing	82	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (12/19 cleared), 109 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463194	cmd	DaBot	15	40071	dungeon.are	standing	82	0	-	north		A furnace-warm passage //   Slag has run and set in black glassy puddles across the floor.  Coal dust // lies thick on every ledge, printed with heavy boots.	-	+
+1797463195	cmd	DaBot	15	40071	dungeon.are	standing	82	0	-	kill	foe	Your stab wounds the elemental guardian. [-17] // Your stab misses the elemental guardian. [-0] // Your stab injures the elemental guardian. [-16]	-	+
+1797463202	coin	DaBot	15	40071	dungeon.are	+2	loot	autoloot	corpse of the elemental guardian	12665202149
+1797463202	coin	DaBot	15	40071	dungeon.are	+26	loot	(violence)	corpse of the elemental guardian	12665202175
+1797463202	cmd	DaBot	15	40071	dungeon.are	standing	84	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (13/19 cleared), 109 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463203	cmd	DaBot	15	40074	dungeon.are	standing	84	0	-	west		A hall of cold anvils //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Runes of oath and warning are cut deep into the stone above the doors.	-	+
