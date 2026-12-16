@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797462650
+LogO 1797462714
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 85193
+Plyd 85257
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 44 121 13
-MeleeRatio 1201 121
+SkillDamage 48 125 13
+MeleeRatio 1202 125
 Scro 22
 Room 39800
 Dungeon 78 1797463683 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  353 353 366 468 270 270
+HMV  353 353 369 468 270 270
 NewGold 98
 NewPlat 12664
-NewCopp 273
+NewCopp 429
 NewSilv 68
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2447
+AchKills 2454
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797462650
+LastOut  1797462714
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1154
-Exp  30971
+Exp  31759
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -311,9 +311,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  13   1   0   0          0          0
-AffD 'sanctuary'  19  57   0   0        128          0
-AffD 'haste'  20  57   3   2    2097152          0
+AffD 'poison'  12   0   0   0          0          0
+AffD 'sanctuary'  19  56   0   0        128          0
+AffD 'haste'  20  56   3   2    2097152          0
 End
 
 #O
@@ -3816,7 +3816,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 119 0 0
+Val  0 0 118 0 0
 End
 
 #O
@@ -5058,6 +5058,87 @@ ExDe cracked dirk junk provenance~ a Cracked dirk, item level 13.
 Quality: junk; made for a thief.
 Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462643000.
 ~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name fine greaves common~
+ShD  Fine greaves~
+Desc Fine greaves lie here.~
+Wear -1
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine greaves common provenance~ Fine greaves, item level 13.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462661000.
+~
+End
+
+#O
+Vnum 39910
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sturdy gauntlets common~
+ShD  Sturdy gauntlets~
+Desc Sturdy gauntlets lie here.~
+Wear -1
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 13.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462697000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name cracked circlet junk~
+ShD  a Cracked circlet~
+Desc A Cracked circlet lies here.~
+Wear -1
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe cracked circlet junk provenance~ a Cracked circlet, item level 13.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462712000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #STASH
