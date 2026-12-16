@@ -57457,3 +57457,8 @@
 1797462523	coin	DaBot	13	40003	dungeon.are	+26	loot	(violence)	corpse of the dwarven worker	12664986921
 1797462523	cmd	DaBot	13	40003	dungeon.are	standing	62	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (2/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 255 experience, 0 quest points.	-	+
 1797462524	cmd	DaBot	13	40004	dungeon.are	standing	62	0	-	south		A gallery of iron statues //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797462525	cmd	DaBot	13	40003	dungeon.are	standing	62	0	-	north		A cart-track tunnel //   Slag has run and set in black glassy puddles across the floor.  Rows of // anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797462527	cmd	DaBot	13	40003	dungeon.are	standing	62	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797462529	cmd	DaBot	13	40004	dungeon.are	standing	62	0	-	south		A gallery of iron statues //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797462530	cmd	DaBot	13	40004	dungeon.are	standing	62	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797462531	cmd	DaBot	13	40004	dungeon.are	standing	62	0	-	backstab	foe	Your backstab hits a champion chief gnome. [-10] // Your backstab wounds a champion chief gnome. [-17] // Your backstab hits a champion chief gnome. [-10]	-	-

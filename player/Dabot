@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797462519
+LogO 1797462531
 Vers 4
 Prom ~
 Race dwarf~
@@ -10,7 +10,7 @@ Sex  1
 Cla  2
 Gui  2
 Psionic  1
-PsiGrant 0
+PsiGrant 1
 PsiSpec ~
 PsiKnown torment,telekinesis,psionic armor,enervate~
 FeatUsed 358
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 85062
+Plyd 85074
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 42 114 13
-MeleeRatio 1049 114
+SkillDamage 40 115 13
+MeleeRatio 1055 115
 Scro 22
 Room 39800
 Dungeon 78 1797463683 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  219 353 362 468 270 270
+HMV  219 353 362 468 267 270
 NewGold 98
 NewPlat 12664
-NewCopp 93
+NewCopp 121
 NewSilv 68
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2440
+AchKills 2441
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797462519
+LastOut  1797462531
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1154
-Exp  30029
+Exp  30184
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -5027,6 +5027,33 @@ Cond 100
 Repd 0
 Val  13 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name rusted legguards junk~
+ShD  Rusted legguards~
+Desc Rusted legguards lie here.~
+Wear -1
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe rusted legguards junk provenance~ Rusted legguards, item level 13.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462523000.
+~
 End
 
 #STASH
