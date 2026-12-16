@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797392046
+LogO 1797392107
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 34821
+Plyd 34882
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 349 619 44
-MeleeRatio 1632 619
+SkillDamage 355 620 44
+MeleeRatio 1597 620
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  620 679 1746 1776 358 358
+HMV  672 679 1534 1776 358 358
 NewGold 91
 NewPlat 146
-NewCopp 1515
-NewSilv 111928
+NewCopp 1606
+NewSilv 118662
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 648
+AchKills 649
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -122,7 +122,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797392046
+LastOut  1797392107
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -134,8 +134,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5249
-Exp  89259
+Exp  89359
 Act  66812
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -173,7 +174,7 @@ Hit   7
 Dam   39
 ACs 56 56 56 56
 Attr 13 13 13 13 13 9
-AMod 5 10 10 0 11 0
+AMod 5 10 10 4 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -248,6 +249,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+AffD 'infravision'  43  87   0   0        512          0
+AffD 'sanctuary'  43   9   0   0        128          0
+AffD 'haste'  44  13   4   2    2097152          0
 End
 
 #O
@@ -2233,21 +2237,6 @@ Repd 0
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  42
-Cost 321426
-Cond 100
-Repd 0
-Val  42 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39955
 Nest 0
 Wear -1
@@ -2607,6 +2596,25 @@ Affect -1 44 -1 1 19 0 0
 ExDe bonecrown helm rare provenance~ Bonecrown, a helm, item level 44.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392044000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sound sash common~
+ShD  a Sound sash~
+Desc A Sound sash lies here.~
+Wear -1
+Lev  44
+Cost 673464
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound sash common provenance~ a Sound sash, item level 44.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392104000.
 ~
 End
 
