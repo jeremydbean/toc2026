@@ -53775,3 +53775,13 @@
 1797449711	cmd	DaBot	52	40045	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 52 (9/19 cleared), 114 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
 1797449712	cmd	DaBot	52	40046	dungeon.are	standing	99	0	-	east		A stair going down //   Ash drifts down from cracks in the ceiling like grey snow.  A channel of // molten rock glows sullen red along one wall.  Steps of black glass lead	-	+
 1797449713	cmd	DaBot	52	40046	dungeon.are	standing	99	0	-	kill	foe	Ostrava the Unyielding dodges your attack. // Ostrava the Unyielding dodges your attack. // Your slash ^^^ DESTROYS ^^^ Ostrava the Unyielding! [-88]	-	-
+1797449792	level	DaBot	53	40046	dungeon.are	52	53	W	0	127206	2793	(violence)
+1797449792	got	DaBot	53	40046	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Ostrava the Unyielding
+1797449792	got	DaBot	53	40046	dungeon.are	39834	a Cracked pendant	armor	53	14331306	autoloot	corpse of Ostrava the Unyielding
+1797449792	coin	DaBot	53	40046	dungeon.are	+2	loot	autoloot	corpse of Ostrava the Unyielding	10343773231
+1797449792	coin	DaBot	53	40046	dungeon.are	+104	loot	(violence)	corpse of Ostrava the Unyielding	10343773335
+1797449792	cmd	DaBot	53	40046	dungeon.are	standing	98	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 52 (10/19 cleared), 113 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is right here: go DOWN.	-	+
+1797449793	cmd	DaBot	53	40046	dungeon.are	standing	98	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797449794	cmd	DaBot	53	40060	dungeon.are	standing	98	1	-	down		Found for you: a Keen cuff of the Bear. // Not an upgrade: -2% damage per round over Wrathcuff, a cuff. // Found for you: a Battleworn pendant.	-	+
+1797449795	cmd	DaBot	53	40060	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797449797	cmd	DaBot	53	40061	dungeon.are	standing	98	0	-	east		A hall of fused stone pillars //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
