@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797392589
+LogO 1797392634
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 45
 Tru  70
-Plyd 35364
+Plyd 35409
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 378 636 45
-MeleeRatio 1629 636
+SkillDamage 379 637 45
+MeleeRatio 1655 637
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  669 669 595 1812 364 364
+HMV  669 669 676 1812 364 364
 NewGold 91
 NewPlat 146
-NewCopp 3085
+NewCopp 3176
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 665
+AchKills 666
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797392589
+LastOut  1797392634
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5249
-Exp  91195
+Exp  91295
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 634 1812 364
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,9 +250,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'infravision'  41  79   0   0        512          0
-AffD 'sanctuary'  41   1   0   0        128          0
-AffD 'haste'  42   5   4   2    2097152          0
+AffD 'infravision'  40  78   0   0        512          0
+AffD 'sanctuary'  41   0   0   0        128          0
+AffD 'haste'  42   4   4   2    2097152          0
 End
 
 #O
@@ -2733,21 +2733,6 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  45
-Cost 344385
-Cond 100
-Repd 0
-Val  45 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -2874,6 +2859,40 @@ Cond 100
 Repd 0
 Val  45 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name plain hood common~
+ShD  a Plain hood~
+Desc A Plain hood lies here.~
+Wear -1
+Lev  45
+Cost 688770
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain hood common provenance~ a Plain hood, item level 45.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392602000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  45
+Cost 344385
+Cond 100
+Repd 0
+Val  45 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
