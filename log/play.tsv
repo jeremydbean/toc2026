@@ -37770,3 +37770,27 @@
 1797387035	cmd	DaBot	38	40203	dungeon.are	standing	100	0	-	north		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
 1797387037	cmd	DaBot	38	40204	dungeon.are	standing	100	0	-	north		A forgotten shrine //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.  A shrine of pale	-	+
 1797387037	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	compare	gift	A) a small wrapped gift (level 0) // B) nothing -- the slot is empty // Slot: wield.  Your damage comes from weapons.	-	+
+1797387038	cmd	DaBot	38	40204	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797387040	cmd	DaBot	38	40204	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** The Guardian! [-63]	-	-
+1797387042	cmd	DaBot	38	40204	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell DISMEMBERS The Guardian! [-46]	-	-
+1797387043	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	inventory		You are carrying: //      Grimgrasp gauntlets //      (Glowing) a small wrapped gift	-	+
+1797387045	cmd	DaBot	38	40204	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The Guardian! [-73]	-	-
+1797387048	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	compare	cloa	A) a Moth-eaten cloak -- Junk, item level 54 // B) a dragon-banner cloak, item level 40 (worn) //                        A            B	-	+
+1797387048	cmd	DaBot	38	40204	dungeon.are	fighting	90	0	fight	cast	'harm'	Your harm spell maims The Guardian! [-35]	-	-
+1797387050	item	Trentlin	54	39800	dungeon.are	39830	a Moth-eaten cloak	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797387050	coin	Trentlin	54	39800	dungeon.are	+14601708	other	salvage	-	23555300935
+1797387050	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	salvage	cloa	Mirabel breaks a Moth-eaten cloak down at her bench. // 1 piece: 14p 60g 17s 8c.	-	-
+1797387051	cmd	DaBot	38	40204	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell MASSACRES The Guardian! [-51]	-	-
+1797387053	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	inventory		You are carrying: //      Grimgrasp gauntlets //      (Glowing) a small wrapped gift	-	+
+1797387054	cmd	DaBot	38	40204	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell MASSACRES The Guardian! [-51]	-	-
+1797387055	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	compare	gird	A) a Superior girdle of the Ox -- Magic, item level 54 // B) a lion-head girdle, item level 52 (worn) //                        A            B	-	+
+1797387057	cmd	DaBot	38	40204	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell maims The Guardian! [-35]	-	-
+1797387059	item	Trentlin	54	39800	dungeon.are	39831	a Superior girdle of the Ox	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797387059	coin	Trentlin	54	39800	dungeon.are	+29203416	other	salvage	-	23584504351
+1797387059	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	salvage	gird	Mirabel breaks a Superior girdle of the Ox down at her bench. // 1 piece: 29p 20g 34s 16c.	-	-
+1797387060	cmd	DaBot	38	40204	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell decimates The Guardian! [-25]	-	-
+1797387061	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	inventory		You are carrying: //      Grimgrasp gauntlets //      (Glowing) a small wrapped gift	-	+
+1797387063	cmd	DaBot	38	40204	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell grazes The Guardian. [-6]	-	-
+1797387064	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	compare	gaunt	A) Grimgrasp gauntlets -- Rare, item level 54 (+1 hidden) // B) a pair of pincer gauntlets, item level 40 (worn) //                        A            B	-	+
+1797387067	cmd	DaBot	38	40204	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell injures The Guardian. [-16]	-	-
+1797387070	cmd	DaBot	38	40204	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell hits The Guardian. [-12]	-	-
