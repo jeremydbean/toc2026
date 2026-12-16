@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797444859
+LogO 1797444901
 Vers 4
 Prom ~
 Race human~
@@ -26,18 +26,18 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 67402
+Plyd 67444
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 9 1000 50
-MeleeRatio 2483 1000
+SkillDamage 9 1000 51
+MeleeRatio 2415 1000
 Scro 22
-Room 2497
-Dungeon 65 1797445551 20803 1509 817
+Room 39800
+Dungeon 65 1797445551 20803 1531 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 11
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1284 1298 22 2030 394 400
+HMV  1298 1298 8 2030 400 400
 NewGold 79
 NewPlat 9211
-NewCopp 4023
+NewCopp 4125
 NewSilv 65
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1797
+AchKills 1798
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -135,7 +135,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 98
 AchCount dungeon-runs 23
-AchCount dungeon-floors 63
+AchCount dungeon-floors 64
 AchCount dungeon-bosses 23
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 5
@@ -145,7 +145,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797444859
+LastOut  1797444901
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -156,8 +156,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 122
-Exp  102000
+QuestPnts 133
+Exp  102271
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -205,7 +205,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1261 2024 400
-Cond 0 26 26
+Cond 0 24 24
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -273,8 +273,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  48  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'  48  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -9789,6 +9789,28 @@ Val  12 12 12 12 0
 ExDe sound coif common provenance~ a Sound coif, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 2 of The Hollow Between (run 65), 2026-12-16; serial 1797444818000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name grim robe valhalla magic~
+ShD  a Grim robe of Valhalla~
+Desc A Grim robe of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+Affect -1 51 -1 3 19 0 0
+Affect -1 51 -1 2 19 0 0
+Affect -1 51 -1 2 18 0 0
+ExDe grim robe valhalla magic provenance~ a Grim robe of Valhalla, item level 51.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of The Hollow Between (run 65), 2026-12-16; serial 1797444900000.
 ~
 End
 
