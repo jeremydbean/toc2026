@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797455343
+LogO 1797455418
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 77886
+Plyd 77961
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 2391 1000
+MeleeRatio 2487 1000
 Scro 22
 Room 39800
 Dungeon 73 1797456331 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1409 1409 3 2137 418 418
+HMV  1409 1409 9 2137 418 418
 NewGold 53
 NewPlat 11846
-NewCopp 1557
+NewCopp 1871
 NewSilv 89
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2209
+AchKills 2212
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -139,7 +139,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 31
-AchCount dungeon-floors 72
+AchCount dungeon-floors 73
 AchCount dungeon-bosses 31
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 6
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797455343
+LastOut  1797455418
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,8 +277,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  54   8   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  54   9   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -11999,6 +11999,52 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name cracked gloves junk~
+ShD  Cracked gloves~
+Desc Cracked gloves lie here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe cracked gloves junk provenance~ Cracked gloves, item level 54.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455405000.
+~
+End
+
+#O
+Vnum 39924
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name cracked legguards junk~
+ShD  Cracked legguards~
+Desc Cracked legguards lie here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe cracked legguards junk provenance~ Cracked legguards, item level 54.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455414000.
+~
 End
 
 #END
