@@ -41748,3 +41748,71 @@
 1797399803	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your left finger.	-	-
 1797399803	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
 1797399803	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'clear emerald' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Graveloop, a signet (129% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399804	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your left finger.	-	-
+1797399804	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'grim leggings'	You stop using Grim leggings.	-	-
+1797399804	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect gloomstone' 'grim leggings'	Mirabel Ashgrove, jewel-wright tells you 'A perfect gloomstone is too fine a stone for Grim leggings: it wants a piece of level 30 or more.'	-	-
+1797399804	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'grim leggings'	You wear Grim leggings on your legs.	-	-
+1797399805	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'grim leggings'	You stop using Grim leggings.	-	-
+1797399805	item	DaBot	48	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797399805	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'clear emerald' 'grim leggings'	Mirabel sets a clear emerald with a few quick turns of her pliers. // Grim leggings has 1 socket: //   1) a clear emerald	-	-
+1797399805	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'grim leggings'	You wear Grim leggings on your legs.	-	-
+1797399805	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'grim leggings'	You stop using Grim leggings.	-	-
+1797399806	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut gloomstone' 'grim leggings'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in Grim leggings is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399806	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'grim leggings'	You wear Grim leggings on your legs.	-	-
+1797399806	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'grim leggings'	You stop using Grim leggings.	-	-
+1797399806	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut diamond' 'grim leggings'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in Grim leggings is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399807	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'grim leggings'	You wear Grim leggings on your legs.	-	-
+1797399807	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'grim leggings'	You stop using Grim leggings.	-	-
+1797399807	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut amethyst' 'grim leggings'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in Grim leggings is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399807	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'grim leggings'	You wear Grim leggings on your legs.	-	-
+1797399808	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
+1797399808	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'clear emerald' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399808	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your left finger.	-	-
+1797399808	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
+1797399809	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut emerald' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Graveloop, a signet (129% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399809	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your left finger.	-	-
+1797399809	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399809	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect gloomstone' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'A perfect gloomstone is too fine a stone for Oakward, a tower shield: it wants a piece of level 30 or more.'	-	-
+1797399810	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399810	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
+1797399810	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut emerald' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Graveloop, a signet (129% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399810	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your left finger.	-	-
+1797399811	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399811	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut emerald' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Oakward, a tower shield (97% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399811	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399812	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399813	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut diamond' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Oakward, a tower shield (95% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399813	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399814	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399814	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut gloomstone' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Oakward, a tower shield (96% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399814	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399815	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399816	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut amethyst' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Oakward, a tower shield (102% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399816	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399817	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399817	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'flawed topaz' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Oakward, a tower shield (94% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399817	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399818	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399819	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'flawed ruby' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Oakward, a tower shield (103% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399819	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399820	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399820	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'flawed diamond' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Oakward, a tower shield (95% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399821	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399822	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399822	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'chipped gloomstone' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Oakward, a tower shield (96% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399822	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399823	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399823	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'chipped emerald' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Oakward, a tower shield (97% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399824	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399825	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399825	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'chipped amethyst' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Oakward, a tower shield (102% of the best of its kind; a rare piece holds 90%).'	-	-
+1797399825	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399826	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'lucky bracer breas'	You stop using a Lucky bracer of Breas.	-	-
+1797399826	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect gloomstone' 'lucky bracer breas'	Mirabel Ashgrove, jewel-wright tells you 'A perfect gloomstone is too fine a stone for a Lucky bracer of Breas: it wants a piece of level 30 or more.'	-	-
+1797399827	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'lucky bracer breas'	You wear a Lucky bracer of Breas around your right wrist.	-	-
+1797399828	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'lucky bracer breas'	You stop using a Lucky bracer of Breas.	-	-
+1797399828	item	DaBot	48	39800	dungeon.are	39912	a cut emerald	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797399828	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut emerald' 'lucky bracer breas'	Mirabel sets a cut emerald with a few quick turns of her pliers. // A Lucky bracer of Breas has 1 socket: //   1) a cut emerald	-	-
+1797399828	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'lucky bracer breas'	You wear a Lucky bracer of Breas around your right wrist.	-	-
+1797399837	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a cut gloomstone // ( 2) a cut amethyst	-	+
+1797399842	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	gaunt	You stop using Champion's gloves of Draga. // You wear Irongrasp gauntlets on your hands.	-	-
