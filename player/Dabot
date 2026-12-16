@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797450317
+LogO 1797450389
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 72860
+Plyd 72932
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 53
-MeleeRatio 2288 1000
+MeleeRatio 2403 1000
 Scro 22
 Room 39800
 Dungeon 69 1797450528 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 3
 DMastery fungal 1
-HMV  1330 1330 7 2102 412 412
+HMV  1330 1330 10 2102 412 412
 NewGold 77
 NewPlat 10343
-NewCopp 4654
+NewCopp 4968
 NewSilv 11
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1990
+AchKills 1993
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -137,7 +137,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 27
-AchCount dungeon-floors 66
+AchCount dungeon-floors 67
 AchCount dungeon-bosses 27
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 5
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797450317
+LastOut  1797450389
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -159,7 +159,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  129911
+Exp  130428
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -275,8 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  32  51   3   2    2097152          0
-AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'haste'  32  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -10752,18 +10752,6 @@ ExDe moth-eaten gauntlets junk provenance~ Moth-eaten gauntlets, item level 53.
 End
 
 #O
-Vnum 16
-Nest 0
-ShD  the guts of Cinderjaw~
-Desc A steaming pile of Cinderjaw's entrails is lying here.~
-Wear -1
-Time 1
-Cost 0
-Cond 25
-Repd 0
-End
-
-#O
 Vnum 39833
 Nest 0
 Name battleworn ring junk~
@@ -10995,6 +10983,41 @@ ExDe cracked sabatons junk provenance~ Cracked sabatons, item level 53.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797450251000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name vambraces oak magic~
+ShD  vambraces of the Oak~
+Desc Vambraces of the Oak lie here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 53 -1 33 13 0 0
+ExDe vambraces oak magic provenance~ vambraces of the Oak, item level 53.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797450348000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
