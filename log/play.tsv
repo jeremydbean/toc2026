@@ -42628,3 +42628,19 @@
 1797401093	cmd	DaBot	49	40033	dungeon.are	standing	99	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 49 (3/20 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2899 experience, 177 quest points.	-	+
 1797401094	cmd	DaBot	49	40033	dungeon.are	standing	99	0	-	recite	sight 'wrathcuff cuff'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
 1797401101	cmd	DaBot	49	40033	dungeon.are	standing	100	0	-	recite	sight 'wrathcuff cuff'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797401107	cmd	DaBot	49	40034	dungeon.are	standing	100	0	-	east		A torchlit tunnel //   A crude map of the trade roads is pinned up, the ambush spots circled. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797401108	cmd	DaBot	49	40034	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797401108	cmd	DaBot	49	40034	dungeon.are	standing	100	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797401108	cmd	DaBot	49	40034	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 49 (3/20 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2899 experience, 177 quest points.	-	+
+1797401108	cmd	DaBot	49	40034	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797401109	cmd	DaBot	49	40034	dungeon.are	standing	100	0	-	recite	sight 'wrathcuff cuff'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 constitution. // Wrathcuff, a cuff	-	+
+1797401115	refused	DaBot	49	40034	dungeon.are	fighting	100	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797401115	cmd	DaBot	49	40034	dungeon.are	fighting	100	0	fight	kill	foe	You do the best you can!	-	-
+1797401126	achieved	DaBot	50	40034	dungeon.are	level-50	20	855	(violence)
+1797401126	level	DaBot	50	40034	dungeon.are	49	50	W	0	100109	799	(violence)
+1797401126	coin	DaBot	50	40034	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	199465588
+1797401126	coin	DaBot	50	40034	dungeon.are	+96	loot	(violence)	corpse of The angry pirate	199465684
+1797401126	cmd	DaBot	50	40034	dungeon.are	standing	98	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 49 (4/20 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3015 experience, 177 quest points.	-	+
+1797401126	cmd	DaBot	50	40034	dungeon.are	standing	98	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797401127	cmd	DaBot	50	40035	dungeon.are	standing	98	0	-	east		A watch post //   A crude map of the trade roads is pinned up, the ambush spots circled. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797401128	cmd	DaBot	50	40035	dungeon.are	standing	98	0	-	kill	foe	A goblin captain dodges your attack. // A goblin captain dodges your attack. // Your pound === OBLITERATES === a goblin captain! [-126]	-	+
