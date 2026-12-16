@@ -52540,3 +52540,14 @@
 1797447038	cmd	DaBot	52	40044	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 51 (4/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1137 experience, 0 quest points.	-	+
 1797447039	cmd	DaBot	52	40043	dungeon.are	standing	100	0	-	north		A sloping shaft of loose scree //   The walls are scored with claw marks, some of them fresh.  Old bones lie // in a heap, cracked open for the marrow.	-	+
 1797447040	cmd	DaBot	52	40043	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === An iron golem! [-145] // Your slash >>> ANNIHILATES <<< An iron golem! [-219] // An iron golem parries your attack.	-	+
+1797447050	coin	DaBot	52	40043	dungeon.are	+2	loot	autoloot	corpse of An iron golem	9705290991
+1797447050	coin	DaBot	52	40043	dungeon.are	+96	loot	(violence)	corpse of An iron golem	9705291087
+1797447050	cmd	DaBot	52	40043	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 51 (5/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1237 experience, 0 quest points.	-	+
+1797447051	cmd	DaBot	52	40042	dungeon.are	standing	100	0	-	north		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797447053	cmd	DaBot	52	40042	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> a Black Troll! [-188] // Your slash <<< ERADICATES >>> a Black Troll! [-167] // A Black Troll dodges your attack.	-	+
+1797447056	got	DaBot	52	40042	dungeon.are	39820	a Sound lance	weapon	52	14060904	autoloot	corpse of a Black Troll
+1797447056	coin	DaBot	52	40042	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	9705291089
+1797447056	coin	DaBot	52	40042	dungeon.are	+94	loot	(violence)	corpse of a Black Troll	9705291183
+1797447056	cmd	DaBot	52	40042	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 51 (6/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1337 experience, 0 quest points.	-	+
+1797447057	cmd	DaBot	52	40041	dungeon.are	standing	98	0	-	west		A den strewn with gnawed bones //   A cold wind breathes out of a crack too narrow to follow.  The ceiling // drops so low here that you must stoop.	-	+
+1797447058	cmd	DaBot	52	40041	dungeon.are	standing	98	1	-	kill	foe	Your slash misses The nasty, old troll. [-0] // Your slash === OBLITERATES === The nasty, old troll! [-147] // Your slash >>> ANNIHILATES <<< The nasty, old troll! [-223]	-	-
