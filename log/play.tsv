@@ -35088,3 +35088,31 @@
 1797380935	cmd	DaBot	30	40257	dungeon.are	standing	90	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (10/26 cleared), 95 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
 1797380936	cmd	DaBot	30	40256	dungeon.are	standing	90	0	-	west		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
 1797380937	cmd	DaBot	30	40256	dungeon.are	standing	90	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797380939	cmd	DaBot	30	40257	dungeon.are	standing	90	0	-	east		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797380940	cmd	DaBot	30	40257	dungeon.are	standing	90	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797380942	cmd	DaBot	30	40257	dungeon.are	standing	90	0	-	cast	'harm' foe	Your harm spell DISMEMBERS A githyanki protector! [-46]	-	-
+1797380945	cmd	DaBot	30	40257	dungeon.are	fighting	88	0	fight	cast	'harm'	Your harm spell mauls A githyanki protector. [-24]	-	-
+1797380948	cmd	DaBot	30	40257	dungeon.are	fighting	79	0	fight	cast	'harm'	Your harm spell DISEMBOWELS A githyanki protector! [-43]	-	-
+1797380950	cmd	DaBot	30	40257	dungeon.are	fighting	79	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ A githyanki protector! [-97]	-	-
+1797380953	cmd	DaBot	30	40257	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell injures A githyanki protector. [-14]	-	-
+1797380955	got	DaBot	30	40257	dungeon.are	39830	a Grim cloak of the Oak	armor	30	918360	autoloot	corpse of A githyanki protector
+1797380955	got	DaBot	30	40257	dungeon.are	39837	a strong mana draught	potion	30	229590	autoloot	corpse of A githyanki protector
+1797380955	coin	DaBot	30	40257	dungeon.are	+1	loot	autoloot	corpse of A githyanki protector	28965861
+1797380955	coin	DaBot	30	40257	dungeon.are	+64	loot	(violence)	corpse of A githyanki protector	28965925
+1797380956	cmd	DaBot	30	40257	dungeon.are	standing	72	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (11/26 cleared), 95 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797380957	cmd	DaBot	30	40257	dungeon.are	standing	72	0	-	wear	oak	You stop using a mantle of Valhalla. // You wear a Grim cloak of the Oak about your body.	-	-
+1797380957	cmd	DaBot	30	40257	dungeon.are	standing	68	0	-	cast	'harm' foe	Your harm spell ^^^ DESTROYS ^^^ A githyanki protector! [-92]	-	-
+1797380960	cmd	DaBot	30	40257	dungeon.are	fighting	69	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797380962	cmd	DaBot	30	40257	dungeon.are	fighting	72	0	fight	cast	'harm'	Your harm spell injures A githyanki protector. [-13]	-	-
+1797380965	cmd	DaBot	30	40257	dungeon.are	fighting	74	0	fight	cast	'harm'	Your harm spell MASSACRES A githyanki protector! [-51]	-	-
+1797380968	cmd	DaBot	30	40257	dungeon.are	fighting	74	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** A githyanki protector! [-70]	-	-
+1797380971	cmd	DaBot	30	40257	dungeon.are	fighting	69	0	fight	cast	'harm'	Your harm spell DISMEMBERS A githyanki protector! [-47]	-	-
+1797380973	got	DaBot	30	40257	dungeon.are	39837	a strong healing draught	potion	30	229590	autoloot	corpse of A githyanki protector
+1797380973	coin	DaBot	30	40257	dungeon.are	+1	loot	autoloot	corpse of A githyanki protector	28965926
+1797380973	coin	DaBot	30	40257	dungeon.are	+64	loot	(violence)	corpse of A githyanki protector	28965990
+1797380974	cmd	DaBot	30	40257	dungeon.are	standing	64	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (12/26 cleared), 95 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797380975	cmd	DaBot	30	40257	dungeon.are	standing	64	0	-	kill	foe	The spectre dodges your attack. // The spectre dodges your attack. // The spectre dodges your attack.	-	+
+1797380978	cmd	DaBot	30	40257	dungeon.are	fighting	65	0	fight	cast	'harm'	Your harm spell MASSACRES the spectre! [-51]	-	-
+1797380980	cmd	DaBot	30	40257	dungeon.are	fighting	66	0	fight	cast	'harm'	Your harm spell mauls the spectre. [-24]	-	-
+1797380983	cmd	DaBot	30	40257	dungeon.are	fighting	70	0	fight	cast	'harm'	Your harm spell DISMEMBERS the spectre! [-48]	-	-
+1797380986	cmd	DaBot	30	40257	dungeon.are	fighting	73	0	fight	cast	'harm'	Your harm spell injures the spectre. [-15]	-	-

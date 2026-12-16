@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797380932
+LogO 1797380982
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 23707
+Plyd 23757
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 312 393 30
-MeleeRatio 1435 393
+SkillDamage 298 396 30
+MeleeRatio 1317 396
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
-DRenown 351 351 0 20803 6 20802 4 0 0 20803 2972 8 7 4 0 1 3 1 2 35 29 11 4 4 -
+DRenown 351 351 0 20803 6 20802 4 0 0 20803 2972 8 7 4 0 1 3 1 2 35 32 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  450 484 485 1272 274 274
+HMV  342 509 468 1272 274 274
 NewGold 24
 NewPlat 27
-NewCopp 4093
+NewCopp 4290
 NewSilv 17217
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 422
+AchKills 425
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797380932
+LastOut  1797380982
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -123,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3094
-Exp  61099
+Exp  61403
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -159,8 +159,8 @@ Tutorial 1 1877823
 TutSchool 1
 Save  -8
 Alig  -1000
-Hit   3
-Dam   24
+Hit   2
+Dam   26
 ACs 64 64 64 64
 Attr 13 13 13 13 13 9
 AMod 6 10 10 3 11 0
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 423 1272 274
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,8 +238,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  29   3   0   0        128          0
-AffD 'haste'  29   6   3   2    2097152          0
+AffD 'sanctuary'  29   2   0   0        128          0
+AffD 'haste'  29   5   3   2    2097152          0
 End
 
 #O
@@ -1195,7 +1195,7 @@ Name mantle valhalla magic~
 ShD  a mantle of Valhalla~
 Desc A mantle of Valhalla lies here.~
 ExtF 64
-Wear 12
+Wear -1
 Lev  15
 Cost 153120
 Cond 99
@@ -3071,6 +3071,51 @@ ExDe cracked legguards junk provenance~ Cracked legguards, item level 30.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380898000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39830
+Nest 0
+Name grim cloak oak magic~
+ShD  a Grim cloak of the Oak~
+Desc A Grim cloak of the Oak lies here.~
+ExtF 64
+Wear 12
+Lev  30
+Cost 918360
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 30 -1 3 19 0 0
+Affect -1 30 -1 25 13 0 0
+ExDe grim cloak oak magic provenance~ a Grim cloak of the Oak, item level 30.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380955000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  30
+Cost 229590
+Cond 100
+Repd 0
+Val  30 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END
