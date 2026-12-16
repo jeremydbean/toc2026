@@ -57260,3 +57260,9 @@
 1797461854	cmd	DaBot	11	40229	dungeon.are	standing	79	0	-	get	key	You get a tarnished vault key.	-	-
 1797461855	cmd	DaBot	11	40233	dungeon.are	standing	79	0	-	west		A stair of floating stones //   The stone underfoot is cold and smooth, and holds no reflection.  The air // tastes of metal and of nothing, both at once.  Stepping stones hang in	-	+
 1797461857	cmd	DaBot	11	40233	dungeon.are	standing	79	0	-	backstab	foe	Your backstab scratches Tarnwick the Gatekeeper. [-2] // Your backstab scratches Tarnwick the Gatekeeper. [-4] // Your backstab grazes Tarnwick the Gatekeeper. [-6]	-	-
+1797461958	got	DaBot	11	40233	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Tarnwick the Gatekeeper
+1797461958	got	DaBot	11	40233	dungeon.are	39834	a Frayed pendant	armor	11	56144	autoloot	corpse of Tarnwick the Gatekeeper
+1797461958	coin	DaBot	11	40233	dungeon.are	+2	loot	autoloot	corpse of Tarnwick the Gatekeeper	12664251180
+1797461958	coin	DaBot	11	40233	dungeon.are	+20	loot	(violence)	corpse of Tarnwick the Gatekeeper	12664251200
+1797461958	cmd	DaBot	11	40233	dungeon.are	standing	76	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 10 (20/20 cleared), 91 min left. // The stair down is right here: go DOWN. // This run: +2.6 levels (cap 0), 5967 experience, 321 quest points.	-	+
+1797461960	cmd	DaBot	11	40250	dungeon.are	standing	76	1	-	down		Found for you: armguards. // About the same as Sturdy armguards. // Found for you: a ring of the Fox.	-	+
