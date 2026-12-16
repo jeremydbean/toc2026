@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797403035
+LogO 1797403076
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 45805
+Plyd 45846
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 797 50
-MeleeRatio 2213 797
+SkillDamage 9 798 50
+MeleeRatio 2135 798
 Scro 22
 Room 39800
 Dungeon 49 1797403765 20803 97 889
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 3
 DMastery cave 4
 DMastery bandit 1
-HMV  1278 1278 13 1989 394 394
-NewGold 20341
+HMV  1205 1278 19 1989 394 394
+NewGold 21693
 NewPlat 883
-NewCopp 2072
+NewCopp 2165
 NewSilv 90
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 826
+AchKills 827
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797403035
+LastOut  1797403076
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -193,7 +193,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 45 42
+Cond 0 44 41
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -261,9 +261,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'  50   1   0   0          0          0
-AffD 'haste'  50  55   4   2    2097152          0
-AffD 'sanctuary'  42  55   0   0        128          0
+AffD 'poison'  50   0   0   0          0          0
+AffD 'haste'  50  54   4   2    2097152          0
+AffD 'sanctuary'  42  54   0   0        128          0
 End
 
 #O
@@ -3202,6 +3202,21 @@ ExDe hollowwall buckler rare provenance~ Hollowwall, a buckler, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 2 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797402821000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END

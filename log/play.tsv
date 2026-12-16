@@ -43474,3 +43474,22 @@
 1797403038	cmd	DaBot	50	40209	dungeon.are	standing	100	0	-	west		A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  Faded // paintings of mourners walk in procession along the plaster.  Old pressure	-	+
 1797403039	cmd	DaBot	50	40208	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
 1797403040	cmd	DaBot	50	40207	dungeon.are	standing	100	0	-	west		A crooked stair landing //   Rusted iron rings are set into the walls at shoulder height.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797403041	cmd	DaBot	50	40206	dungeon.are	standing	100	0	-	south		A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.  Old	-	+
+1797403043	cmd	DaBot	50	40205	dungeon.are	standing	99	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-12] // A cramped burial cell	-	+
+1797403044	cmd	DaBot	50	40204	dungeon.are	standing	98	0	-	west		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797403045	cmd	DaBot	50	40203	dungeon.are	standing	98	0	-	north		A row of empty niches //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.	-	+
+1797403047	cmd	DaBot	50	40202	dungeon.are	standing	88	0	-	north		A row of empty niches //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797403048	cmd	DaBot	50	40202	dungeon.are	standing	88	0	-	kill	foe	The Demi-Lich dodges your attack. // The Demi-Lich parries your attack. // The Demi-Lich parries your attack.	-	+
+1797403069	got	DaBot	50	40202	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of The Demi-Lich
+1797403069	coin	DaBot	50	40202	dungeon.are	+13520000	loot	autoloot	corpse of The Demi-Lich	1099941072
+1797403069	coin	DaBot	50	40202	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	1099941073
+1797403069	coin	DaBot	50	40202	dungeon.are	+92	loot	(violence)	corpse of The Demi-Lich	1099941165
+1797403069	cmd	DaBot	50	40202	dungeon.are	standing	93	0	-	dungeon		Ossuary of the Drowned Kings, floor 2 of 4 at level 50 (13/18 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797403070	cmd	DaBot	50	40201	dungeon.are	standing	93	0	-	west		A choked tomb corridor //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797403071	cmd	DaBot	50	40202	dungeon.are	standing	93	0	-	east		A row of empty niches //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797403073	cmd	DaBot	50	40202	dungeon.are	standing	93	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797403075	cmd	DaBot	50	40201	dungeon.are	standing	93	0	-	west		A choked tomb corridor //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797403076	item	DaBot	50	40201	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797403076	item	DaBot	50	40201	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797403076	cmd	DaBot	50	40201	dungeon.are	standing	94	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797403078	cmd	DaBot	50	40201	dungeon.are	standing	94	0	-	kill	foe	Your pound *** DEVASTATES *** a champion Ash Wraith! [-62] // Your pound === OBLITERATES === a champion Ash Wraith! [-145] // Your pound misses a champion Ash Wraith. [-0]	-	-
