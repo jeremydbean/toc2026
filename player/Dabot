@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797460403
+LogO 1797460475
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 9
+Levl 10
 Tru  70
-Plyd 82946
+Plyd 83018
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 27 62 9
-MeleeRatio 1052 62
+SkillDamage 41 67 9
+MeleeRatio 1057 67
 Scro 22
 Room 39800
 Dungeon 77 1797461413 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  179 286 282 359 242 242
+HMV  178 303 282 386 235 249
 NewGold 25
 NewPlat 12664
-NewCopp 158
+NewCopp 228
 NewSilv 4
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2386
+AchKills 2390
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797460403
+LastOut  1797460475
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 776
-Exp  22319
+Exp  23135
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -234,8 +234,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 263
-Trai 22
+Prac 267
+Trai 23
 Tutorial 1 2025279
 TutSchool 1
 Save  -1
@@ -251,7 +251,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 286 359 242
+HMVP 303 386 249
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'earthquake'
@@ -4598,6 +4598,39 @@ Cond 100
 Repd 0
 Val  9 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name cracked sleeves junk~
+ShD  Cracked sleeves~
+Desc Cracked sleeves lie here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe cracked sleeves junk provenance~ Cracked sleeves, item level 9.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of The Starless Reach (run 77), 2026-12-16; serial 1797460451000.
+~
 End
 
 #STASH
