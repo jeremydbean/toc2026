@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797386194
+LogO 1797386257
 Vers 4
 Prom ~
 Race human~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 28969
+Plyd 29032
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 253 520 38
-MeleeRatio 1763 520
+SkillDamage 241 522 38
+MeleeRatio 1681 522
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
-DRenown 498 498 0 20803 63 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+DRenown 505 505 0 20803 70 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  487 590 136 1558 322 322
+HMV  590 590 121 1558 322 322
 NewGold 358
 NewPlat 86
-NewCopp 1557
+NewCopp 1720
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 549
+AchKills 551
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 AchCount repairs 33
 AchCount dungeon-runs 6
-AchCount dungeon-floors 16
+AchCount dungeon-floors 17
 AchCount dungeon-bosses 6
 AchCount dungeon-epics 3
 AchCount dungeon-legendaries 3
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797386194
+LastOut  1797386257
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -128,8 +128,8 @@ SesKill  59
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4003
-Exp  76753
+QuestPnts 4231
+Exp  77129
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -158,7 +158,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 157
 Trai 44
 Tutorial 1 1877823
@@ -177,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 532 1558 322
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,8 +244,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  36   1   0   0        128          0
-AffD 'haste'  36   4   4   2    2097152          0
+AffD 'sanctuary'  35   0   0   0        128          0
+AffD 'haste'  35   3   4   2    2097152          0
 End
 
 #O
@@ -2356,6 +2356,42 @@ Val  7 7 7 7 0
 ExDe sound armband common provenance~ a Sound armband, item level 38.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386070000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sturdy lance common~
+ShD  a Sturdy lance~
+Desc A Sturdy lance lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  3 4 7 11 0
+ExDe sturdy lance common provenance~ a Sturdy lance, item level 38.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386196000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name battleworn sabatons junk~
+ShD  Battleworn sabatons~
+Desc Battleworn sabatons lie here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe battleworn sabatons junk provenance~ Battleworn sabatons, item level 38.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386235000.
 ~
 End
 
