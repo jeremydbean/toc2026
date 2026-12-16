@@ -56336,3 +56336,14 @@
 1797457633	cmd	DaBot	54	40004	dungeon.are	standing	99	0	-	east		A quenching hall //   Coal dust lies thick on every ledge, printed with heavy boots.  Runes of // oath and warning are cut deep into the stone above the doors.	-	+
 1797457635	cmd	DaBot	54	40005	dungeon.are	standing	99	0	-	east		A forge-lit corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
 1797457636	cmd	DaBot	54	40005	dungeon.are	standing	99	1	-	kill	foe	A champion Scorched Giant parries your attack. // Your slash <<< ERADICATES >>> a champion Scorched Giant! [-151] // A champion Scorched Giant parries your attack.	-	+
+1797457663	coin	DaBot	54	40005	dungeon.are	+2	loot	autoloot	corpse of a champion Scorched Giant	12664243747
+1797457663	coin	DaBot	54	40005	dungeon.are	+106	loot	(violence)	corpse of a champion Scorched Giant	12664243853
+1797457664	cmd	DaBot	54	40005	dungeon.are	standing	100	0	-	dungeon		The Anvil Deeps, floor 1 of 4 at level 54 (3/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797457665	cmd	DaBot	54	40006	dungeon.are	standing	100	0	-	east		A furnace-warm passage //   The air is hot and dry and tastes of iron and old coal smoke.  Rails for // ore carts run along the floor and vanish into the dark.	-	+
+1797457665	cmd	DaBot	54	40006	dungeon.are	standing	100	0	-	who		[54 Human   Kngt  ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
+1797457666	cmd	DaBot	54	40006	dungeon.are	standing	100	1	-	west		A Dwarven Guard lunges into your path before you can get away! // You dodge A Dwarven Guard's attack.	-	-
+1797457667	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=50 mobs_fought=49 secs=900
+1797457669	cmd	DaBot	54	40006	dungeon.are	fighting	100	0	fight	peace		All is peaceful.	-	-
+1797457670	cmd	DaBot	54	40006	dungeon.are	standing	100	0	-	peace		All is peaceful.	-	-
+1797457670	cmd	DaBot	54	40006	dungeon.are	standing	100	0	-	dungeon		The Anvil Deeps, floor 1 of 4 at level 54 (3/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797457671	cmd	DaBot	54	40005	dungeon.are	standing	100	0	-	west		A forge-lit corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
