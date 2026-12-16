@@ -58106,3 +58106,24 @@
 1797463981	cmd	DaBot	17	40221	dungeon.are	standing	83	0	-	south		A Healing Room //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Half-finished armour hangs on racks, waiting for hands that never	-	+
 1797463983	cmd	DaBot	17	40222	dungeon.are	standing	83	0	-	south		A chamber of silent bellows //   Heat breathes up through grates in the floor from fires far below.  Rails // for ore carts run along the floor and vanish into the dark.	-	+
 1797463984	cmd	DaBot	17	40222	dungeon.are	standing	83	0	-	backstab	foe	Your backstab grazes a lesser golem. [-7] // Your backstab decimates a lesser golem! [-28] // Your backstab maims a lesser golem! [-33]	-	-
+1797463992	coin	DaBot	17	40222	dungeon.are	+2	loot	autoloot	corpse of a lesser golem	12667234852
+1797463992	coin	DaBot	17	40222	dungeon.are	+30	loot	(violence)	corpse of a lesser golem	12667234882
+1797463992	cmd	DaBot	17	40222	dungeon.are	standing	81	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (1/17 cleared), 116 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797463993	cmd	DaBot	17	40223	dungeon.are	standing	81	0	-	south		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797463994	cmd	DaBot	17	40223	dungeon.are	standing	81	0	-	backstab	foe	Your backstab misses the dwarf. [-0] // Your backstab mauls the dwarf. [-21] // Your backstab MANGLES the dwarf! [-56]	-	-
+1797464004	level	DaBot	18	40223	dungeon.are	17	18	T	1	41572	280	(violence)
+1797464004	got	DaBot	18	40223	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the dwarf
+1797464004	got	DaBot	18	40223	dungeon.are	39837	a healing draught	potion	18	45936	autoloot	corpse of the dwarf
+1797464004	coin	DaBot	18	40223	dungeon.are	+2	loot	autoloot	corpse of the dwarf	12667234884
+1797464004	coin	DaBot	18	40223	dungeon.are	+34	loot	(violence)	corpse of the dwarf	12667234918
+1797464004	cmd	DaBot	18	40223	dungeon.are	standing	77	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (2/17 cleared), 116 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797464004	cmd	DaBot	18	40223	dungeon.are	standing	77	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797464005	cmd	DaBot	18	40223	dungeon.are	standing	77	0	-	unlock	east	*Click*	-	-
+1797464005	cmd	DaBot	18	40223	dungeon.are	standing	77	0	-	open	east	Ok.	-	-
+1797464005	cmd	DaBot	18	40240	dungeon.are	standing	77	0	-	east		A sealed strongroom //   Coal dust lies thick on every ledge, printed with heavy boots.  Statues // of bearded smiths stand guard in alcoves, hammers raised.  An iron-bound	-	+
+1797464007	cmd	DaBot	18	40240	dungeon.are	standing	77	0	-	unlock	chest	*Click*	-	-
+1797464007	cmd	DaBot	18	40240	dungeon.are	standing	77	0	-	open	chest	Ok.	-	-
+1797464007	got	DaBot	18	40240	dungeon.are	39824	a Sturdy helm	armor	17	86768	get	an iron-bound chest
+1797464007	coin	DaBot	18	40240	dungeon.are	+260300	loot	get	an iron-bound chest	12667495218
+1797464007	cmd	DaBot	18	40240	dungeon.are	standing	77	0	-	get	all chest	You get a Sturdy helm from an iron-bound chest. // About the same as Oakcrown, a hood. // You get 2603 silver coins from an iron-bound chest.	-	-
+1797464008	cmd	DaBot	18	40223	dungeon.are	standing	77	0	-	west		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+

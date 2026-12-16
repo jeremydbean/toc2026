@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797463953
+LogO 1797464004
 Vers 4
 Prom ~
 Race dwarf~
@@ -10,7 +10,7 @@ Sex  1
 Cla  2
 Gui  2
 Psionic  1
-PsiGrant 1
+PsiGrant 0
 PsiSpec ~
 PsiKnown torment,telekinesis,psionic armor,enervate~
 FeatUsed 358
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 17
+Levl 18
 Tru  70
-Plyd 86496
+Plyd 86547
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 144 179 17
-MeleeRatio 1165 179
+SkillDamage 146 182 17
+MeleeRatio 1144 182
 Scro 22
 Room 39800
 Dungeon 79 1797464913 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  342 407 423 580 298 298
+HMV  327 421 423 608 294 305
 NewGold 23
 NewPlat 12667
-NewCopp 514
+NewCopp 582
 NewSilv 43
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2517
+AchKills 2519
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797463953
+LastOut  1797464004
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -205,8 +205,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1696
-Exp  40903
+QuestPnts 1755
+Exp  41572
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -236,8 +236,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 296
-Trai 32
+Prac 300
+Trai 33
 Tutorial 1 2025279
 TutSchool 1
 Save  -2
@@ -253,7 +253,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 406 574 298
+HMVP 420 602 305
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'earthquake'
@@ -313,8 +313,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  18  57   0   0        128          0
-AffD 'haste'  17  57   3   2    2097152          0
+AffD 'sanctuary'  18  60   0   0        128          0
+AffD 'haste'  17  60   3   2    2097152          0
 End
 
 #O
@@ -5394,6 +5394,25 @@ Cond 100
 Repd 0
 Val  17 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name shield magic~
+ShD  a shield~
+Desc A shield lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 173536
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe shield magic provenance~ a shield, item level 17.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797463977000.
+~
 End
 
 #STASH
