@@ -51712,3 +51712,21 @@
 1797444099	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sturdy buckler'	A) a Sturdy buckler -- Common, item level 50 // B) Rimeward, a shield -- Rare, item level 50 (worn) //                        A            B	-	+
 1797444101	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'battleworn hood'	A) a Battleworn hood -- Junk, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
 1797444103	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sturdy circlet'	A) a Sturdy circlet -- Common, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797444104	item	DaBot	50	39800	dungeon.are	39821	a Sturdy halberd	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39834	a Plain pendant	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39833	a Grim band	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39821	a Moth-eaten poleaxe	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39828	Keen sleeves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39824	a Sound coif	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39832	a Plain armband	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39832	a Fine cuff	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39824	a coif of the Oak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39826	Fine boots	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39829	a Sturdy buckler	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39824	a Battleworn hood	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39824	a Sturdy circlet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	item	DaBot	50	39800	dungeon.are	39828	Plain sleeves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797444104	coin	DaBot	50	39800	dungeon.are	+229841700	other	salvage	-	9211796511
+1797444104	cmd	DaBot	50	39800	dungeon.are	standing	100	4	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 14 pieces: 229p 84g 17s.	-	-
+1797444105	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  You may start another in 4 minutes. // Hero: 7114/7000 quest points (100%). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797444106	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
