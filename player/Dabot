@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797432667
+LogO 1797432701
 Vers 4
 Prom ~
 Race human~
@@ -26,29 +26,29 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 55210
+Plyd 55244
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 16 1000 50
-MeleeRatio 1984 1000
+SkillDamage 15 1000 50
+MeleeRatio 1933 1000
 Scro 22
 Room 39800
-Dungeon 55 1797432353 20803 588 889
-DRenown 698 698 0 20803 263 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+Dungeon 0 1797432353 20803 620 889
+DRenown 708 708 0 20803 273 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
-DMastery void 8
+DMastery void 9
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
 DMastery forge 1
-HMV  658 1251 15 1989 394 394
-NewGold 31102
+HMV  1021 1251 15 1989 394 394
+NewGold 32454
 NewPlat 3950
-NewCopp 6604
+NewCopp 6705
 NewSilv 60
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1182
+AchKills 1183
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -127,9 +127,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 98
-AchCount dungeon-runs 13
+AchCount dungeon-runs 14
 AchCount dungeon-floors 40
-AchCount dungeon-bosses 13
+AchCount dungeon-bosses 14
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 4
 AchCount gems-combined 19
@@ -138,7 +138,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797432667
+LastOut  1797432701
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -149,7 +149,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6458
+QuestPnts 6490
 Exp  100109
 Act  66812
 AfBy 2097792
@@ -6384,21 +6384,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a draught of deep mana~
 Desc A draught of deep mana lies here.~
@@ -6555,21 +6540,6 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39823
 Nest 0
 Name rusted breastplate junk~
@@ -6585,6 +6555,39 @@ ExDe rusted breastplate junk provenance~ a Rusted breastplate, item level 50.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 4 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797432580000.
 ~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name stout greaves hawk magic~
+ShD  Stout greaves of the Hawk~
+Desc Stout greaves of the Hawk lie here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 31 13 0 0
+Affect -1 50 -1 2 18 0 0
+Affect -1 50 -1 1 2 0 0
+ExDe stout greaves hawk magic provenance~ Stout greaves of the Hawk, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797432700000.
+~
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #END
