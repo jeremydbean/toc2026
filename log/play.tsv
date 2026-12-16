@@ -53291,3 +53291,22 @@
 1797448257	cmd	DaBot	52	40170	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Jessamine the Sleepless! [-95]	-	-
 1797448260	cmd	DaBot	52	40170	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes Jessamine the Sleepless. [-8]	-	-
 1797448263	cmd	DaBot	52	40170	dungeon.are	fighting	99	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Jessamine the Sleepless! [-108]	-	-
+1797448332	got	DaBot	52	40170	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Jessamine the Sleepless
+1797448332	got	DaBot	52	40170	dungeon.are	39827	Fine gloves	armor	52	14060904	autoloot	corpse of Jessamine the Sleepless
+1797448332	got	DaBot	52	40170	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Jessamine the Sleepless
+1797448332	coin	DaBot	52	40170	dungeon.are	+2	loot	autoloot	corpse of Jessamine the Sleepless	10135037218
+1797448332	coin	DaBot	52	40170	dungeon.are	+104	loot	(violence)	corpse of Jessamine the Sleepless	10135037322
+1797448333	cmd	DaBot	52	40170	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 1 of 4 at level 52 (9/21 cleared), 117 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 1223 experience, 0 quest points.	-	+
+1797448334	cmd	DaBot	52	40190	dungeon.are	standing	100	0	-	down		Found for you: Thornstride of Mahn-Tor. // Upgrade: +1% damage per round over Mirestride sandals (+1 hidden). // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out t	-	+
+1797448334	cmd	DaBot	52	40190	dungeon.are	standing	100	3	-	wear	'thornstride mahn-tor'	You do not have that item.	-	-
+1797448335	cmd	DaBot	52	40190	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797448336	cmd	DaBot	52	40191	dungeon.are	standing	100	0	-	east		A cave of packed snow //   Your breath smokes in the air and freezes on your collar.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797448338	cmd	DaBot	52	40191	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Whitish Troll! [-96] // A Whitish Troll dodges your attack. // Your slash === OBLITERATES === a Whitish Troll! [-135]	-	-
+1797448353	got	DaBot	52	40191	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Whitish Troll
+1797448353	coin	DaBot	52	40191	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	10135037324
+1797448353	coin	DaBot	52	40191	dungeon.are	+98	loot	(violence)	corpse of a Whitish Troll	10135037422
+1797448354	cmd	DaBot	52	40191	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 2 of 4 at level 52 (1/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1323 experience, 0 quest points.	-	+
+1797448354	item	DaBot	52	40191	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=72 cond=100 inside=0	obj_update
+1797448354	item	DaBot	52	40191	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797448355	cmd	DaBot	52	40192	dungeon.are	standing	100	0	-	east		A frozen gallery //   The floor is a sheet of black ice, treacherous underfoot.  Frost feathers // every surface in delicate white ferns.	-	+
+1797448356	cmd	DaBot	52	40192	dungeon.are	standing	100	0	-	kill	foe	A Blizzard Demon parries your attack. // Your slash *** DEVASTATES *** A Blizzard Demon! [-66] // Your slash <<< ERADICATES >>> A Blizzard Demon! [-155]	-	+
