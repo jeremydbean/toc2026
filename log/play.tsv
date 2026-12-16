@@ -49916,3 +49916,21 @@
 1797439621	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	east		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.	-	+
 1797439622	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	south		A wind-scoured passage //   Blue light seeps through the ice from somewhere far above.  A low wind // moans through the passages, bitterly cold.	-	+
 1797439623	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === a Whitish Troll! [-146] // Your slash <<< ERADICATES >>> a Whitish Troll! [-170] // Your slash === OBLITERATES === a Whitish Troll! [-141]	-	-
+1797439626	got	DaBot	50	40002	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Whitish Troll
+1797439626	coin	DaBot	50	40002	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7268918539
+1797439626	coin	DaBot	50	40002	dungeon.are	+94	loot	(violence)	corpse of a Whitish Troll	7268918633
+1797439626	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 50 (14/17 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797439627	laid	-	0	0	-	2269	herb	52	an asparagus shoot	3742	school.are	scatter
+1797439627	laid	-	0	0	-	2270	herb	41	a sprig of mistletoe	3202	school.are	scatter
+1797439627	laid	-	0	0	-	2271	component	55	a unicorn horn	24540	abyss.are	scatter
+1797439627	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1797439628	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
+1797439628	cmd	DaBot	50	40017	dungeon.are	standing	100	0	-	south		A sealed ice vault //   Old furs lie frozen stiff in a corner, their owner long gone.  Frozen // footprints, far too large, lead off into the dark.  An iron-bound chest	-	+
+1797439629	cmd	DaBot	50	40017	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797439629	cmd	DaBot	50	40017	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797439631	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	north		A wind-scoured passage //   Blue light seeps through the ice from somewhere far above.  A low wind // moans through the passages, bitterly cold.	-	+
+1797439632	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	north		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797439633	cmd	DaBot	50	40003	dungeon.are	standing	100	0	-	east		A tunnel of blue ice //   Every sound is muffled, as if the cold swallows it.  The floor is a sheet // of black ice, treacherous underfoot.	-	+
+1797439635	cmd	DaBot	50	40009	dungeon.are	standing	100	0	-	south		A frost-touched shrine //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.  A shrine of pale	-	+
+1797439636	cmd	DaBot	50	40009	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797439637	cmd	DaBot	50	40009	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> a Giant! [-172] // A Giant parries your attack. // A Giant parries your attack.	-	-
