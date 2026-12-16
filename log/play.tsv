@@ -56548,3 +56548,8 @@
 1797459168	cmd	DaBot	5	40024	dungeon.are	standing	90	0	-	open	chest	It's locked.	-	-
 1797459169	cmd	DaBot	5	40024	dungeon.are	standing	90	0	-	get	all chest	The chest is closed.	-	-
 1797459170	cmd	DaBot	5	40022	dungeon.are	standing	90	0	-	west		A cavern lit by dead stars //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797459171	cmd	DaBot	5	40023	dungeon.are	standing	90	0	-	west		A stair of floating stones //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.	-	+
+1797459173	cmd	DaBot	5	40023	dungeon.are	standing	90	0	-	backstab	foe	Better go practice the skill some more. Might cut yourself.	-	-
+1797459173	cmd	DaBot	5	40023	dungeon.are	standing	90	0	-	kill	foe	Your pierce misses Ashka Warden of the Dark. [-0] // Your pierce misses Ashka Warden of the Dark. [-0] // Your pierce scratches Ashka Warden of the Dark. [-1]	-	-
+1797459229	state	DaBot	5	40023	dungeon.are	lvl=5 hp=202/227 mana=252/252 mv=214/214 align=-1000 exp=13653 coin=12664243987 bank=0 qp=167 prac=246 train=18 stash=1/50 remorts=1
+1797459229	cmd	DaBot	5	40023	dungeon.are	fighting	88	0	fight	score		| Name:        DaBot | Level:          5 | Class:      Thief | // | Played:   22 hours | Sex:         Male | Guild:      Thief | // | Age:      18 years | Race:       Dwarf | Castle:      None |	-	+
