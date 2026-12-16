@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797382697
+LogO 1797382743
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 25472
+Plyd 25518
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 360 415 31
-MeleeRatio 1327 415
+SkillDamage 329 418 31
+MeleeRatio 1271 418
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 387 387 0 20803 12 20802 5 0 0 20803 2972 12 7 4 0 1 3 2 2 35 35 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  523 523 686 1309 280 280
+HMV  523 523 680 1309 280 280
 NewGold 440
 NewPlat 27
-NewCopp 5500
+NewCopp 5697
 NewSilv 26706
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 444
+AchKills 447
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 5
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797382697
+LastOut  1797382743
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -123,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3310
-Exp  63523
+Exp  63825
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 437 1309 280
-Cond 0 21 21
+Cond 0 20 20
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,8 +238,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  31   4   0   0        128          0
-AffD 'haste'  31   8   3   2    2097152          0
+AffD 'sanctuary'  31   3   0   0        128          0
+AffD 'haste'  31   7   3   2    2097152          0
 End
 
 #O
@@ -3414,6 +3414,66 @@ ExDe frayed armband junk provenance~ a Frayed armband, item level 31.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382682000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name cracked amulet junk~
+ShD  a Cracked amulet~
+Desc A Cracked amulet lies here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe cracked amulet junk provenance~ a Cracked amulet, item level 31.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382700000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39826
+Nest 0
+Name moth-eaten sandals junk~
+ShD  Moth-eaten sandals~
+Desc Moth-eaten sandals lie here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe moth-eaten sandals junk provenance~ Moth-eaten sandals, item level 31.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382718000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  31
+Cost 237243
+Cond 100
+Repd 0
+Val  31 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END
