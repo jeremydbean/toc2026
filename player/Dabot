@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797453704
+LogO 1797453768
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 76247
+Plyd 76311
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 2089 1000
+MeleeRatio 2227 1000
 Scro 22
 Room 39800
 Dungeon 72 1797454805 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1352 1352 18 2137 418 418
+HMV  1352 1352 21 2137 418 418
 NewGold 83
 NewPlat 11293
-NewCopp 710
+NewCopp 1030
 NewSilv 31
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2130
+AchKills 2133
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797453704
+LastOut  1797453768
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,8 +277,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  45  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  45  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -11553,6 +11553,96 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sabatons bear magic~
+ShD  sabatons of the Bear~
+Desc Sabatons of the Bear lie here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 54 -1 2 1 0 0
+ExDe sabatons bear magic provenance~ sabatons of the Bear, item level 54.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797453726000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name cracked whip junk~
+ShD  a Cracked whip~
+Desc A Cracked whip lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  7 5 6 4 0
+ExDe cracked whip junk provenance~ a Cracked whip, item level 54.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797453726001.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name moth-eaten breastplate junk~
+ShD  a Moth-eaten breastplate~
+Desc A Moth-eaten breastplate lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe moth-eaten breastplate junk provenance~ a Moth-eaten breastplate, item level 54.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797453744000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sturdy tower shield common~
+ShD  a Sturdy tower shield~
+Desc A Sturdy tower shield lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy tower shield common provenance~ a Sturdy tower shield, item level 54.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797453759000.
+~
 End
 
 #END
