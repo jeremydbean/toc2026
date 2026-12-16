@@ -50572,3 +50572,32 @@
 1797441144	cmd	DaBot	50	40214	dungeon.are	standing	100	0	-	west		A stair going down //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.  A narrow	-	+
 1797441145	cmd	DaBot	50	40214	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** Revna the Last Guard! [-66] // Revna the Last Guard parries your attack. // Revna the Last Guard dodges your attack.	-	+
 1797441158	laid	-	0	0	-	2530	herb	37	a sprig of catnip	17774	landoz.are	scatter
+1797441197	got	DaBot	50	40214	dungeon.are	39829	a shield of the Bear	armor	50	27040200	autoloot	corpse of Revna the Last Guard
+1797441197	got	DaBot	50	40214	dungeon.are	39906	a radiant ruby	treasure	36	3857112	autoloot	corpse of Revna the Last Guard
+1797441197	coin	DaBot	50	40214	dungeon.are	+2	loot	autoloot	corpse of Revna the Last Guard	7620448640
+1797441197	coin	DaBot	50	40214	dungeon.are	+100	loot	(violence)	corpse of Revna the Last Guard	7620448740
+1797441197	cmd	DaBot	50	40214	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (20/21 cleared), 112 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // The stair down is right here: go DOWN.	-	+
+1797441198	cmd	DaBot	50	40220	dungeon.are	standing	100	1	-	down		Found for you: a Cracked bracer. // Not an upgrade: -2% damage per round over Wrathcuff, a cuff. // Found for you: a Moth-eaten jerkin.	-	+
+1797441199	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797441201	cmd	DaBot	50	40221	dungeon.are	standing	100	0	-	east		A bone-lined gallery //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797441202	cmd	DaBot	50	40221	dungeon.are	standing	100	1	-	kill	foe	The wraith dodges your attack. // Your slash ^^^ DESTROYS ^^^ the wraith! [-101] // Your slash <<< ERADICATES >>> the wraith! [-154]	-	+
+1797441206	coin	DaBot	50	40221	dungeon.are	+2	loot	autoloot	corpse of the wraith	7620448742
+1797441206	coin	DaBot	50	40221	dungeon.are	+92	loot	(violence)	corpse of the wraith	7620448834
+1797441206	cmd	DaBot	50	40221	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 50 (1/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797441207	cmd	DaBot	50	40237	dungeon.are	standing	100	0	-	east		A trapped corridor //   Water drips from the ceiling and pools between the flagstones.  The floor // slopes gently downward, worn smooth by a thousand funerals.  Old pressure	-	+
+1797441208	cmd	DaBot	50	40237	dungeon.are	standing	100	1	-	kill	foe	The Demi-Lich parries your attack. // Your slash <<< ERADICATES >>> The Demi-Lich! [-170] // The Demi-Lich parries your attack.	-	+
+1797441218	got	DaBot	50	40237	dungeon.are	39837	a draught of second wind	potion	50	6760050	autoloot	corpse of The Demi-Lich
+1797441218	coin	DaBot	50	40237	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	7620448836
+1797441218	coin	DaBot	50	40237	dungeon.are	+96	loot	(violence)	corpse of The Demi-Lich	7620448932
+1797441218	cmd	DaBot	50	40237	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 50 (2/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797441230	item	DaBot	50	40237	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797441230	item	DaBot	50	40237	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=73 cond=100 inside=0	obj_update
+1797441230	laid	-	0	0	-	2546	herb	43	a sprig of hyssop	25220	mushroom.are	scatter
+1797441230	laid	-	0	0	-	2547	herb	48	an alfalfa sprout	25258	mushroom.are	scatter
+1797441231	cmd	DaBot	50	40237	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS An Ash Wraith! [-45]	-	-
+1797441233	coin	DaBot	50	40237	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	7620448934
+1797441233	coin	DaBot	50	40237	dungeon.are	+98	loot	(violence)	corpse of An Ash Wraith	7620449032
+1797441234	cmd	DaBot	50	40237	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 50 (3/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797441234	cmd	DaBot	50	40241	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A low vaulted crypt //   Water drips from the ceiling and pools between the flagstones.  Roots	-	+
+1797441234	cmd	DaBot	50	40241	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797441235	cmd	DaBot	50	40241	dungeon.are	standing	100	1	-	kill	foe	An ominous mummy parries your attack. // Your slash ^^^ DESTROYS ^^^ An ominous mummy! [-94] // Your slash === OBLITERATES === An ominous mummy! [-141]	-	-
