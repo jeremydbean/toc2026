@@ -45139,3 +45139,15 @@
 1797407834	cmd	DaBot	50	40004	dungeon.are	standing	98	0	-	north		A Healing Room //   The walls are crusted with barnacles and pale coral.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  This is a	-	+
 1797407835	cmd	DaBot	50	40008	dungeon.are	standing	98	0	-	north		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  Shells crunch // underfoot among the bones of drowned things.	-	+
 1797407837	cmd	DaBot	50	40008	dungeon.are	standing	98	0	-	kill	foe	Your slash misses a lacedon. [-0] // A lacedon dodges your attack. // Your slash ^^^ DESTROYS ^^^ a lacedon! [-116]	-	+
+1797407862	coin	DaBot	50	40008	dungeon.are	+1	loot	autoloot	corpse of a lacedon	2642996018
+1797407862	coin	DaBot	50	40008	dungeon.are	+100	loot	(violence)	corpse of a lacedon	2642996118
+1797407863	cmd	DaBot	50	40008	dungeon.are	standing	99	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (5/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797407864	cmd	DaBot	50	40013	dungeon.are	standing	99	0	-	east		A tidal cistern //   Shells crunch underfoot among the bones of drowned things.  The air is // damp and heavy, and every sound echoes.	-	+
+1797407865	cmd	DaBot	50	40013	dungeon.are	standing	99	0	-	kill	foe	A hopoacinth parries your attack. // Your slash ^^^ DESTROYS ^^^ a hopoacinth! [-115] // Your slash ^^^ DESTROYS ^^^ a hopoacinth! [-84]	-	+
+1797407877	got	DaBot	50	40013	dungeon.are	39831	a Moth-eaten sash	armor	50	13520100	autoloot	corpse of a hopoacinth
+1797407877	got	DaBot	50	40013	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a hopoacinth
+1797407877	coin	DaBot	50	40013	dungeon.are	+1	loot	autoloot	corpse of a hopoacinth	2642996119
+1797407877	coin	DaBot	50	40013	dungeon.are	+94	loot	(violence)	corpse of a hopoacinth	2642996213
+1797407878	cmd	DaBot	50	40013	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (6/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797407879	cmd	DaBot	50	40021	dungeon.are	standing	100	0	-	north		A coral-crusted gallery //   A broken statue lies on its side, half sunk in silt.  The air is damp and // heavy, and every sound echoes.	-	+
+1797407880	cmd	DaBot	50	40021	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the carnivorous whale! [-117] // The carnivorous whale parries your attack. // Your slash ^^^ DESTROYS ^^^ the carnivorous whale! [-99]	-	+
