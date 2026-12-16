@@ -37665,3 +37665,20 @@
 1797386784	cmd	Trentlin	54	40004	dungeon.are	standing	92	0	-	look	in co	Corpse of A Magma Troll contains: //      Fine legguards	-	-
 1797386784	laid	-	0	0	-	2513	herb	42	a marjoram plant	6601	daycare.are	scatter
 1797386788	cmd	Trentlin	54	40004	dungeon.are	standing	93	0	-	scan		A Magma Troll                      -to the North. // a champion Tidy Dwarf              -to the East. // A Magma Troll                      -to the East.	-	-
+1797386790	cmd	Trentlin	54	40019	dungeon.are	standing	93	0	-	north		A furnace-warm passage //   Heat breathes up through grates in the floor from fires far below. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797386791	cmd	Trentlin	54	40019	dungeon.are	standing	93	0	-	kill	tr	Your punch <<< ERADICATES >>> A Magma Troll! // Your punch === OBLITERATES === A Magma Troll! // A Magma Troll dodges your attack.	-	-
+1797386794	cmd	Trentlin	54	40019	dungeon.are	fighting	92	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury hits A Magma Troll. // Your frost-wreathed fists of fury grazes A Magma Troll.	-	+
+1797386797	coin	Trentlin	54	40019	dungeon.are	+1	loot	autogold	corpse of A Magma Troll	23409298805
+1797386802	cmd	Trentlin	54	40019	dungeon.are	standing	92	0	-	look	in co	Corpse of A Magma Troll contains: //      Nothing.	-	-
+1797386806	cmd	Trentlin	54	40019	dungeon.are	standing	92	0	-	look		A furnace-warm passage //   Heat breathes up through grates in the floor from fires far below. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797386807	cmd	Trentlin	54	40004	dungeon.are	standing	92	0	-	south		A gallery of iron statues //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797386808	cmd	Trentlin	54	40003	dungeon.are	standing	92	0	-	west		A gallery of iron statues //   Heat breathes up through grates in the floor from fires far below.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797386811	cmd	Trentlin	54	40003	dungeon.are	standing	92	0	-	unlock	nort	*Click*	-	-
+1797386813	cmd	Trentlin	54	40003	dungeon.are	standing	92	0	-	open	nort	Ok.	-	-
+1797386813	cmd	Trentlin	54	40014	dungeon.are	standing	92	0	-	north		A sealed strongroom //   Slag has run and set in black glassy puddles across the floor.  Heat // breathes up through grates in the floor from fires far below.  An	-	+
+1797386815	cmd	Trentlin	54	40003	dungeon.are	standing	92	0	-	south		A gallery of iron statues //   Heat breathes up through grates in the floor from fires far below.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797386816	cmd	Trentlin	54	40003	dungeon.are	standing	92	0	-	scan		a champion Tidy Dwarf              -to the far East. // A Magma Troll                      -to the far East.	-	-
+1797386817	cmd	Trentlin	54	40014	dungeon.are	standing	92	0	-	north		A sealed strongroom //   Slag has run and set in black glassy puddles across the floor.  Heat // breathes up through grates in the floor from fires far below.  An	-	+
+1797386818	cmd	Trentlin	54	40014	dungeon.are	standing	92	0	-	unlock	ches	It's not closed.	-	-
+1797386820	cmd	Trentlin	54	40014	dungeon.are	standing	92	0	-	open	ches	It's already open.	-	-
+1797386822	cmd	Trentlin	54	40014	dungeon.are	standing	92	0	-	look	in ches	An iron-bound chest contains: //      Plain sandals //      4380 gold coins	-	-
