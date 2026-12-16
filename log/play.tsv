@@ -46612,3 +46612,10 @@
 1797431694	cmd	DaBot	50	40047	dungeon.are	standing	97	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (15/20 cleared), 111 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair do	-	+
 1797431695	cmd	DaBot	50	40048	dungeon.are	standing	97	0	-	east		A hall of upside-down pillars //   Shards of rock hang in the air, turning slowly, never falling.  Gravity // leans a little to one side, then rights itself.  A faint draught stirs	-	+
 1797431697	cmd	DaBot	50	40048	dungeon.are	standing	97	0	-	kill	foe	The Demi-Lich parries your attack. // The Demi-Lich parries your attack. // Your slash === OBLITERATES === The Demi-Lich! [-135]	-	+
+1797431709	got	DaBot	50	40048	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of The Demi-Lich
+1797431709	coin	DaBot	50	40048	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	3950068726
+1797431709	coin	DaBot	50	40048	dungeon.are	+100	loot	(violence)	corpse of The Demi-Lich	3950068826
+1797431709	cmd	DaBot	50	40048	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (16/20 cleared), 111 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair do	-	+
+1797431710	cmd	DaBot	50	40049	dungeon.are	standing	100	0	-	east		A corridor that goes on too long //   Your shadow stretches the wrong way, toward nothing.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1797431712	cmd	DaBot	50	40049	dungeon.are	standing	100	0	-	kill	foe	A towering, black scaled demon dodges your attack. // A towering, black scaled demon dodges your attack. // A towering, black scaled demon parries your attack.	-	+
+1797431721	laid	-	0	0	-	948	herb	43	a sprig of hyssop	40	connect.are	scatter
