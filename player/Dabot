@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797391206
+LogO 1797391256
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 33981
+Plyd 34031
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -41,7 +41,7 @@ DRenown 533 533 0 20803 98 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  624 665 1567 1739 352 352
+HMV  388 665 1010 1739 352 352
 NewGold 903
 NewPlat 86
 NewCopp 8435
@@ -119,7 +119,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797391206
+LastOut  1797391256
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -179,7 +179,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 607 1739 352
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -246,8 +246,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  43  12   4   2    2097152          0
-AffD 'sanctuary'  40   2   0   0        128          0
+AffD 'haste'  43  11   4   2    2097152          0
+AffD 'sanctuary'  40   1   0   0        128          0
 End
 
 #O
@@ -783,7 +783,7 @@ ExtF 64
 Wear 11
 Lev  27
 Cost 1102464
-Cond 100
+Cond 89
 Repd 1
 AffD 'socket' 318 -1 1 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
@@ -1070,7 +1070,7 @@ ExtF 192
 Wear 9
 Lev  30
 Cost 2755080
-Cond 100
+Cond 90
 Repd 0
 Val  1 1 1 1 0
 AffD 'set bonus' 19 -1 0 0 0 0
@@ -3422,21 +3422,6 @@ ExDe battleworn signet junk provenance~ a Battleworn signet, item level 42.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 4 of The Starless Reach (run 44), 2026-12-16; serial 1797389812000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  42
-Cost 321426
-Cond 100
-Repd 0
-Val  42 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
