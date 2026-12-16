@@ -58436,3 +58436,25 @@
 1797465124	cmd	DaBot	20	40010	dungeon.are	standing	87	0	-	wear	'plain torc'	You stop using a Moth-eaten amulet. // You wear a Plain torc around your neck.	-	-
 1797465125	cmd	DaBot	20	40010	dungeon.are	standing	87	0	-	wear	'plain torc'	You do not have that item.	-	-
 1797465125	cmd	DaBot	20	40010	dungeon.are	standing	87	0	-	kill	foe	Your stab injures the winged serpent. [-15] // Your stab injures the winged serpent. [-14] // Your stab wounds the winged serpent. [-20]	-	-
+1797465139	coin	DaBot	20	40010	dungeon.are	+2	loot	autoloot	corpse of the winged serpent	12669568662
+1797465139	coin	DaBot	20	40010	dungeon.are	+38	loot	(violence)	corpse of the winged serpent	12669568700
+1797465139	cmd	DaBot	20	40010	dungeon.are	standing	84	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 19 (7/21 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1085 experience, 0 quest points.	-	+
+1797465140	cmd	DaBot	20	40001	dungeon.are	standing	84	0	-	south		A sunken offering pool //   Faded paintings show priests feeding something in a pit.  A snake's shed // skin, longer than a rope, lies coiled in the corner.	-	+
+1797465141	cmd	DaBot	20	40002	dungeon.are	standing	84	0	-	south		A courtyard swallowed by trees //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Thick vines hang from the ceiling, and some of them are moving.	-	+
+1797465143	cmd	DaBot	20	40002	dungeon.are	standing	84	0	-	backstab	foe	Your backstab DISEMBOWELS the giant pygmy rattlesnake! [-43] // Your backstab maims the giant pygmy rattlesnake! [-33] // Your backstab *** DEVASTATES *** the giant pygmy rattlesnake! [-70]	-	-
+1797465148	got	DaBot	20	40002	dungeon.are	39832	a Grim armband	armor	20	408320	autoloot	corpse of the giant pygmy rattlesnake
+1797465148	coin	DaBot	20	40002	dungeon.are	+2	loot	autoloot	corpse of the giant pygmy rattlesnake	12669568702
+1797465148	coin	DaBot	20	40002	dungeon.are	+34	loot	(violence)	corpse of the giant pygmy rattlesnake	12669568736
+1797465149	cmd	DaBot	20	40002	dungeon.are	standing	82	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 19 (8/21 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1185 experience, 0 quest points.	-	+
+1797465149	cmd	DaBot	20	40002	dungeon.are	standing	82	0	-	wear	'grim armband'	You stop using a cuff. // You wear a Grim armband around your left wrist.	-	-
+1797465149	cmd	DaBot	20	40004	dungeon.are	standing	82	0	-	east		A corridor of loose flagstones //   Thick vines hang from the ceiling, and some of them are moving.  Bright // birds scatter from the shadows, shrieking, and settle again.  Some of the	-	+
+1797465150	cmd	DaBot	20	40004	dungeon.are	standing	82	0	-	backstab	foe	Your backstab *** DEMOLISHES *** a killer frog! [-57] // Your backstab MUTILATES a killer frog! [-37] // Your backstab maims a killer frog! [-34]	-	-
+1797465157	coin	DaBot	20	40004	dungeon.are	+2	loot	autoloot	corpse of a killer frog	12669568738
+1797465157	coin	DaBot	20	40004	dungeon.are	+32	loot	(violence)	corpse of a killer frog	12669568770
+1797465157	cmd	DaBot	20	40004	dungeon.are	standing	82	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 19 (9/21 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1285 experience, 0 quest points.	-	+
+1797465158	cmd	DaBot	20	40002	dungeon.are	standing	82	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-1] // A courtyard swallowed by trees	-	+
+1797465159	cmd	DaBot	20	40026	dungeon.are	standing	82	0	-	south		A steaming, overgrown passage //   Water drips everywhere and runs down the steps in little green streams. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1797465161	coin	DaBot	20	40026	dungeon.are	+2	loot	autoloot	corpse of the guardian beast	12669568772
+1797465161	coin	DaBot	20	40026	dungeon.are	+30	loot	backstab	corpse of the guardian beast	12669568802
+1797465161	cmd	DaBot	20	40026	dungeon.are	standing	82	2	-	backstab	foe	Your backstab DISMEMBERS the guardian beast! [-45] // Your backstab *** DEVASTATES *** the guardian beast! [-73] // Your backstab devastates the guardian beast! [-30]	-	+
+1797465163	cmd	DaBot	20	40002	dungeon.are	standing	82	0	-	north		A courtyard swallowed by trees //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Thick vines hang from the ceiling, and some of them are moving.	-	+
