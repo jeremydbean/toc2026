@@ -45247,3 +45247,21 @@
 1797408118	cmd	DaBot	50	40018	dungeon.are	standing	99	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (18/19 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797408119	cmd	DaBot	50	40023	dungeon.are	standing	99	0	-	south		A stair going down //   Cold water swirls about your knees, smelling of salt and rot.  The air is // damp and heavy, and every sound echoes.  Worn steps lead down into	-	+
 1797408120	cmd	DaBot	50	40023	dungeon.are	standing	99	0	-	kill	foe	Vashti the Hollow-Eyed parries your attack. // Vashti the Hollow-Eyed parries your attack. // Your slash ^^^ DESTROYS ^^^ Vashti the Hollow-Eyed! [-112]	-	+
+1797408214	got	DaBot	50	40023	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Vashti the Hollow-Eyed
+1797408214	got	DaBot	50	40023	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Vashti the Hollow-Eyed
+1797408214	got	DaBot	50	40023	dungeon.are	39833	a Lucky signet of the Oak	armor	50	27040200	autoloot	corpse of Vashti the Hollow-Eyed
+1797408214	coin	DaBot	50	40023	dungeon.are	+2	loot	autoloot	corpse of Vashti the Hollow-Eyed	2642997377
+1797408214	coin	DaBot	50	40023	dungeon.are	+100	loot	(violence)	corpse of Vashti the Hollow-Eyed	2642997477
+1797408214	cmd	DaBot	50	40023	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (19/19 cleared), 113 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797408214	cmd	DaBot	50	40023	dungeon.are	standing	100	0	-	wear	'lucky signet oak'	You stop using Doomloop, a signet. // You wear a Lucky signet of the Oak on your left finger.	-	-
+1797408214	cmd	DaBot	50	40023	dungeon.are	standing	98	0	-	wear	'lucky signet oak'	You do not have that item.	-	-
+1797408215	cmd	DaBot	50	40030	dungeon.are	standing	98	1	-	down		Found for you: Sound sandals. // Not an upgrade: -5% damage per round over Mirestride sandals. // Found for you: Fine greaves.	-	+
+1797408216	cmd	DaBot	50	40030	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797408218	cmd	DaBot	50	40031	dungeon.are	standing	98	0	-	west		A forgotten shrine //   Cold water swirls about your knees, smelling of salt and rot.  The walls // are crusted with barnacles and pale coral.  A shrine of pale stone glows	-	+
+1797408219	cmd	DaBot	50	40031	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797408221	cmd	DaBot	50	40031	dungeon.are	standing	98	0	-	kill	foe	Your slash DISEMBOWELS a giant crab! [-42] // A giant crab dodges your attack. // A giant crab dodges your attack.	-	-
+1797408232	coin	DaBot	50	40031	dungeon.are	+1	loot	autoloot	corpse of a giant crab	2642997478
+1797408232	coin	DaBot	50	40031	dungeon.are	+92	loot	(violence)	corpse of a giant crab	2642997570
+1797408232	cmd	DaBot	50	40031	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 50 (1/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797408233	cmd	DaBot	50	40032	dungeon.are	standing	100	0	-	south		A temple hall knee-deep in water //   A broken statue lies on its side, half sunk in silt.  The walls are // crusted with barnacles and pale coral.	-	+
+1797408234	cmd	DaBot	50	40032	dungeon.are	standing	100	0	-	kill	foe	A morkoth parries your attack. // Your slash ^^^ DESTROYS ^^^ a morkoth! [-113] // A morkoth dodges your attack.	-	-
