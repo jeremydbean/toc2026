@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797400127
+LogO 1797400152
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 42897
+Plyd 42922
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -36,7 +36,7 @@ SkillDamage 332 694 48
 MeleeRatio 1312 694
 Scro 22
 Room 39800
-Dungeon 0 1797399807 0 0 889
+Dungeon 48 1797401352 0 0 889
 DRenown 584 584 0 20803 149 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
@@ -125,7 +125,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797400127
+LastOut  1797400152
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -690,12 +690,12 @@ Lev  27
 Cost 1102464
 Cond 100
 Repd 2
+AffD 'socket' 0 -1 0 0 0 0
 Affect -1 27 -1 2 18 0 0
 Affect -1 27 -1 2 19 0 0
 Affect -1 27 -1 2 1 0 0
 Affect -1 27 -1 -3 24 0 0
 Affect -1 27 -1 1 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 ExDe oakward tower shield rare provenance~ Oakward, a tower shield, item level 27.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378517000.
