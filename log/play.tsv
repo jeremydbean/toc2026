@@ -42677,3 +42677,14 @@
 1797401174	cmd	DaBot	50	40046	dungeon.are	standing	97	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 49 (8/20 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3015 experience, 177 quest points.	-	+
 1797401174	cmd	DaBot	50	40046	dungeon.are	standing	97	0	-	wear	'warding cuff valhalla'	You stop using Wrathcuff, a cuff. // You wear a Warding cuff of Valhalla around your left wrist.	-	-
 1797401175	cmd	DaBot	50	40047	dungeon.are	standing	97	0	-	north		A rough-cut stair landing //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797401182	cmd	DaBot	50	40047	dungeon.are	fighting	87	0	fight	kill	foe	You do the best you can!	-	-
+1797401195	got	DaBot	50	40047	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The Hired Assassin Guard
+1797401195	coin	DaBot	50	40047	dungeon.are	+1	loot	autoloot	corpse of The Hired Assassin Guard	206659889
+1797401195	coin	DaBot	50	40047	dungeon.are	+96	loot	(violence)	corpse of The Hired Assassin Guard	206659985
+1797401195	cmd	DaBot	50	40047	dungeon.are	standing	94	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 49 (9/20 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3015 experience, 177 quest points.	-	+
+1797401196	cmd	DaBot	50	40048	dungeon.are	standing	94	0	-	west		A smugglers' stair going down //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.  A	-	+
+1797401197	cmd	DaBot	50	40048	dungeon.are	standing	94	0	-	kill	foe	Yorick the Ironbound parries your attack. // Yorick the Ironbound parries your attack. // Your pound ^^^ DESTROYS ^^^ Yorick the Ironbound! [-86]	-	+
+1797401210	cmd	DaBot	50	40048	dungeon.are	fighting	99	0	fight	inventory		You are carrying: // (57) (Glowing) a small wrapped gift // ( 2) a draught of deep mana	-	+
+1797401216	cmd	DaBot	50	40048	dungeon.are	fighting	98	0	fight	wear	wrath	You stop using a Warding cuff of Valhalla. // You wear Wrathcuff, a cuff around your left wrist.	-	-
+1797401220	cmd	DaBot	50	40048	dungeon.are	fighting	99	0	fight	equipment		You are using: // <worn on finger>    Graveloop, a signet // <worn on finger>    a signet of Draga	-	+
+1797401222	cmd	DaBot	50	40048	dungeon.are	fighting	99	0	fight	inventory		You are carrying: // (57) (Glowing) a small wrapped gift //      (Upgrade) a Warding cuff of Valhalla	-	+
