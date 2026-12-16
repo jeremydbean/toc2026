@@ -35302,3 +35302,24 @@
 1797381263	cmd	DaBot	31	40266	dungeon.are	standing	87	0	-	east		A cavern lit by dead stars //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.	-	+
 1797381264	cmd	DaBot	31	40266	dungeon.are	standing	87	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
 1797381266	cmd	DaBot	31	40266	dungeon.are	standing	87	0	-	cast	'harm' foe	Your harm spell maims the spectre! [-36]	-	-
+1797381268	cmd	DaBot	31	40266	dungeon.are	fighting	88	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797381270	cmd	DaBot	31	40266	dungeon.are	fighting	88	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the spectre! [-72]	-	-
+1797381273	cmd	DaBot	31	40266	dungeon.are	fighting	81	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the spectre! [-85]	-	-
+1797381276	cmd	DaBot	31	40266	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell DISMEMBERS the spectre! [-46]	-	-
+1797381279	cmd	DaBot	31	40266	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell scratches the spectre. [-1]	-	-
+1797381283	cmd	DaBot	31	40266	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell mauls the spectre. [-22]	-	-
+1797381286	cmd	DaBot	31	40266	dungeon.are	fighting	84	0	fight	cast	'harm'	Your harm spell *** DEMOLISHES *** the spectre! [-60]	-	-
+1797381286	got	DaBot	31	40266	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the spectre
+1797381286	got	DaBot	31	40266	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of the spectre
+1797381286	coin	DaBot	31	40266	dungeon.are	+1	loot	autoloot	corpse of the spectre	31706758
+1797381286	coin	DaBot	31	40266	dungeon.are	+66	loot	(violence)	corpse of the spectre	31706824
+1797381289	cmd	DaBot	31	40266	dungeon.are	standing	84	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (25/26 cleared), 89 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // The stair down is in A stair of floating stones, 11 rooms away: h	-	+
+1797381289	cmd	DaBot	31	40266	dungeon.are	fighting	75	0	fight	cast	'harm' foe	Your harm spell decimates a Black Slayer! [-27]	-	-
+1797381292	cmd	DaBot	31	40266	dungeon.are	fighting	75	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a Black Slayer! [-97]	-	-
+1797381295	cmd	DaBot	31	40266	dungeon.are	fighting	79	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a Black Slayer! [-86]	-	-
+1797381297	cmd	DaBot	31	40266	dungeon.are	fighting	79	0	fight	cast	'harm'	Your harm spell scratches a Black Slayer. [-4]	-	-
+1797381298	got	DaBot	31	40266	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Black Slayer
+1797381298	got	DaBot	31	40266	dungeon.are	39828	armguards of the Hawk	armor	31	948972	autoloot	corpse of a Black Slayer
+1797381298	coin	DaBot	31	40266	dungeon.are	+1	loot	autoloot	corpse of a Black Slayer	31706825
+1797381298	coin	DaBot	31	40266	dungeon.are	+60	loot	(violence)	corpse of a Black Slayer	31706885
+1797381300	cmd	DaBot	31	40266	dungeon.are	standing	82	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (26/26 cleared), 89 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // The stair down is in A stair of floating stones, 11 rooms away: h	-	+
