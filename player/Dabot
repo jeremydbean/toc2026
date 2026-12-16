@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797404982
+LogO 1797405037
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 47752
+Plyd 47807
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -43,7 +43,7 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 4
 DMastery bandit 1
-HMV  1279 1279 12 1989 394 394
+HMV  1279 1279 15 1989 394 394
 NewGold 7718
 NewPlat 1834
 NewCopp 4984
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797404982
+LastOut  1797405037
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -186,7 +186,7 @@ Hit   11
 Dam   45
 ACs 58 58 58 58
 Attr 13 13 13 13 13 9
-AMod 10 10 10 6 12 9
+AMod 10 10 10 6 12 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 22 22
+Cond 0 21 21
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,9 +262,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  50   8   3   2    2097152          0
-AffD 'luck'  44   0   9  26          0          0
-AffD 'sanctuary'  35  49   0   0        128          0
+AffD 'haste'  50   7   3   2    2097152          0
+AffD 'sanctuary'  35  48   0   0        128          0
 End
 
 #O
