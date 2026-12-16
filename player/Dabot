@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797391081
+LogO 1797391136
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 33856
+Plyd 33911
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -41,7 +41,7 @@ DRenown 533 533 0 20803 98 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  665 665 483 1739 352 352
+HMV  665 665 1714 1739 352 352
 NewGold 711
 NewPlat 86
 NewCopp 8435
@@ -118,7 +118,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797391081
+LastOut  1797391136
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -132,7 +132,7 @@ SesQuest 0
 QuestPnts 5071
 Exp  86611
 Act  66812
-AfBy 128
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -159,7 +159,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 177
 Trai 49
 Tutorial 1 1877823
@@ -170,7 +170,7 @@ Hit   7
 Dam   39
 ACs 56 56 56 56
 Attr 13 13 13 13 13 9
-AMod 5 10 10 0 11 0
+AMod 5 10 10 4 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -178,7 +178,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 607 1739 352
-Cond 0 42 42
+Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -245,7 +245,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  40   4   0   0        128          0
+AffD 'haste'  43  13   4   2    2097152          0
+AffD 'sanctuary'  40   3   0   0        128          0
 End
 
 #O
