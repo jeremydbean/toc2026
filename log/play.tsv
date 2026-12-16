@@ -45097,3 +45097,12 @@
 1797407732	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	remove	'doomloop signet'	You stop using Doomloop, a signet.	-	-
 1797407733	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	socket	'cut emerald' 'doomloop signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Doomloop, a signet (106% of the best of its kind; a rare piece holds 90%).'	-	-
 1797407733	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	wear	'doomloop signet'	You wear Doomloop, a signet on your left finger.	-	-
+1797407735	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	remove	'sound shield'	You stop using a Sound shield.	-	-
+1797407735	item	DaBot	50	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797407735	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	socket	'radiant ruby' 'sound shield'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // A Sound shield has 1 socket: //   1) a radiant ruby	-	-
+1797407735	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	wear	'sound shield'	You wear a Sound shield as a shield.	-	-
+1797407737	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6242/7000 quest points (89%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797407738	cmd	DaBot	50	40000	dungeon.are	standing	97	8	-	dungeon	start	Found for you: a Fine cuff. // Not an upgrade: -3% damage per round over Wrathcuff, a cuff. // Found for you: Superior gauntlets of Valhalla.	-	+
+1797407741	cmd	DaBot	50	40000	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797407743	cmd	DaBot	50	40003	dungeon.are	standing	97	0	-	east		A barnacled stair landing //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.	-	+
+1797407744	cmd	DaBot	50	40003	dungeon.are	standing	97	0	-	kill	foe	Your slash === OBLITERATES === a koalinth! [-136] // Your slash *** DEVASTATES *** a koalinth! [-66] // Your slash ^^^ DESTROYS ^^^ a koalinth! [-81]	-	+

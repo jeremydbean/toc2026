@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797407729
+LogO 1797407738
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 50499
+Plyd 50508
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -36,14 +36,14 @@ SkillDamage 9 953 50
 MeleeRatio 1860 953
 Scro 22
 Room 39800
-Dungeon 0 1797406874 20803 372 889
+Dungeon 52 1797408938 20803 372 889
 DRenown 660 660 0 20803 225 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
-HMV  1240 1264 6 1989 394 394
+HMV  1240 1266 6 1989 394 394
 NewGold 99
 NewPlat 2642
 NewCopp 23
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797407729
+LastOut  1797407738
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -186,7 +186,7 @@ Hit   17
 Dam   52
 ACs 22 22 22 22
 Attr 13 13 13 13 13 9
-AMod 6 10 10 5 11 0
+AMod 8 10 10 5 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -4167,7 +4167,8 @@ Cost 13520100
 Cond 100
 Repd 0
 Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 116 -1 2 13 0 0
+AffD 'socket' 16 -1 2 1 0 0
 ExDe sound shield common provenance~ a Sound shield, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Echoing Deep (run 51), 2026-12-16; serial 1797406030000.
@@ -4756,16 +4757,6 @@ Nest 0
 Wear -1
 Lev  24
 Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39906
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
 Cond 100
 Repd 0
 End
