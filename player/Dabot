@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797383283
+LogO 1797383290
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 26058
+Plyd 26065
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -36,15 +36,15 @@ SkillDamage 331 427 32
 MeleeRatio 1513 427
 Scro 22
 Room 39800
-Dungeon 0 1797379423 0 0 889
-DRenown 417 417 0 20803 42 20803 5 0 0 20803 2972 12 7 4 0 1 3 2 2 35 35 11 4 4 -
+Dungeon 43 1797384490 0 0 889
+DRenown 447 447 0 20803 42 20803 6 0 0 20803 2972 13 7 4 4 1 3 2 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
 HMV  270 536 531 1345 286 286
-NewGold 440
-NewPlat 27
-NewCopp 6302
-NewSilv 26706
+NewGold 65
+NewPlat 54
+NewCopp 66
+NewSilv 17
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -107,11 +107,11 @@ AchCount dungeon-bosses 5
 AchCount dungeon-epics 2
 AchCount dungeon-legendaries 2
 AchCount dungeon-hard 3
-AchCount dungeon-bounties 5
+AchCount dungeon-bounties 6
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797383283
+LastOut  1797383290
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -122,7 +122,7 @@ SesKill  59
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3541
+QuestPnts 3551
 Exp  65526
 Act  66812
 Comm 24576
@@ -768,28 +768,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name grim breastplate valhalla magic~
-ShD  a Grim breastplate of Valhalla~
-Desc A Grim breastplate of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  12
-Cost 122496
-Cond 99
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 12 -1 1 19 0 0
-Affect -1 12 -1 1 18 0 0
-Affect -1 12 -1 1 19 0 0
-ExDe grim breastplate valhalla magic provenance~ a Grim breastplate of Valhalla, item level 12.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797367963000.
-~
-End
-
-#O
 Vnum 39828
 Nest 0
 Name champions armguards bear magic~
@@ -1071,28 +1049,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name keen sabatons bear magic~
-ShD  Keen sabatons of the Bear~
-Desc Keen sabatons of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  16
-Cost 163328
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 16 -1 2 18 0 0
-Affect -1 16 -1 1 1 0 0
-ExDe keen sabatons bear magic provenance~ Keen sabatons of the Bear, item level 16.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Charnel Deep (run 40), 2026-12-15; serial 1797369138000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1150,27 +1106,6 @@ Cond 100
 Repd 0
 Val  16 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name mantle valhalla magic~
-ShD  a mantle of Valhalla~
-Desc A mantle of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  15
-Cost 153120
-Cond 99
-Repd 0
-Val  1 1 1 1 0
-Affect -1 15 -1 1 18 0 0
-Affect -1 15 -1 1 19 0 0
-ExDe mantle valhalla magic provenance~ a mantle of Valhalla, item level 15.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Charnel Deep (run 40), 2026-12-15; serial 1797368995000.
-~
 End
 
 #O
@@ -1270,25 +1205,6 @@ ExDe gravewardens greaves set legendary provenance~ the Gravewarden's greaves, i
 Quality: legendary; made for a warrior.
 Found by DaBot on floor 2 of Charnel Deep (run 40), 2026-12-15; serial 1797369798001.
 One of The Gravewarden's Vigil.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name superior broadsword abyss magic~
-ShD  a Superior broadsword of the Abyss~
-Desc A Superior broadsword of the Abyss lies here.~
-ExtF 64
-Wear -1
-Lev  18
-Cost 183744
-Cond 100
-Repd 0
-Val  1 2 14 3 4
-ExDe superior broadsword abyss magic provenance~ a Superior broadsword of the Abyss, item level 18.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of Charnel Deep (run 40), 2026-12-15; serial 1797372090000.
 ~
 End
 
@@ -1399,28 +1315,6 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name grim circlet bear magic~
-ShD  a Grim circlet of the Bear~
-Desc A Grim circlet of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  20
-Cost 408320
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 20 -1 1 1 0 0
-Affect -1 20 -1 2 19 0 0
-ExDe grim circlet bear magic provenance~ a Grim circlet of the Bear, item level 20.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 5 of Charnel Deep (run 40), 2026-12-15; serial 1797372796000.
-~
 End
 
 #O
@@ -1579,26 +1473,6 @@ Cond 100
 Repd 0
 Val  23 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name champions kite shield draga magic~
-ShD  a Champion's kite shield of Draga~
-Desc A Champion's kite shield of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  24
-Cost 489984
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 24 -1 2 19 0 0
-ExDe champions kite shield draga magic provenance~ a Champion's kite shield of Draga, item level 24.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Rift Below (run 41), 2026-12-15; serial 1797375988000.
-~
 End
 
 #O
@@ -1813,24 +1687,6 @@ Repd 0
 End
 
 #O
-Vnum 39827
-Nest 0
-Name frayed gauntlets junk~
-ShD  Frayed gauntlets~
-Desc Frayed gauntlets lie here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe frayed gauntlets junk provenance~ Frayed gauntlets, item level 26.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378253000.
-~
-End
-
-#O
 Vnum 39826
 Nest 0
 Name superior boots draga magic~
@@ -1847,45 +1703,6 @@ Affect -1 26 -1 2 19 0 0
 ExDe superior boots draga magic provenance~ Superior boots of Draga, item level 26.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378274000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound bracer common~
-ShD  a Sound bracer~
-Desc A Sound bracer lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sound bracer common provenance~ a Sound bracer, item level 26.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378304000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name boots valhalla magic~
-ShD  boots of Valhalla~
-Desc Boots of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  27
-Cost 551232
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 27 -1 1 19 0 0
-ExDe boots valhalla magic provenance~ boots of Valhalla, item level 27.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378364000.
 ~
 End
 
@@ -1912,43 +1729,6 @@ ExDe thornwall tower shield rare provenance~ Thornwall, a tower shield, item lev
 End
 
 #O
-Vnum 39825
-Nest 0
-Name plain greaves common~
-ShD  Plain greaves~
-Desc Plain greaves lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain greaves common provenance~ Plain greaves, item level 27.
-Quality: common; made for a mage.
-Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378403000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name frayed vambraces junk~
-ShD  Frayed vambraces~
-Desc Frayed vambraces lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe frayed vambraces junk provenance~ Frayed vambraces, item level 27.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378412000.
-~
-End
-
-#O
 Vnum 39829
 Nest 0
 Name oakward tower shield rare~
@@ -1969,24 +1749,6 @@ Affect -1 27 -1 2 18 0 0
 ExDe oakward tower shield rare provenance~ Oakward, a tower shield, item level 27.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378517000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine sash common provenance~ a Fine sash, item level 27.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378547000.
 ~
 End
 
@@ -2028,24 +1790,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name cracked helm junk~
-ShD  a Cracked helm~
-Desc A Cracked helm lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe cracked helm junk provenance~ a Cracked helm, item level 27.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378607000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2061,24 +1805,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name moth-eaten armband junk~
-ShD  a Moth-eaten armband~
-Desc A Moth-eaten armband lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe moth-eaten armband junk provenance~ a Moth-eaten armband, item level 27.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378688000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -2094,24 +1820,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39821
-Nest 0
-Name rusted glaive junk~
-ShD  a Rusted glaive~
-Desc A Rusted glaive lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  8 3 5 3 32
-ExDe rusted glaive junk provenance~ a Rusted glaive, item level 27.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378745000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -2124,98 +1832,6 @@ Cond 100
 Repd 0
 Val  27 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name frayed hauberk junk~
-ShD  a Frayed hauberk~
-Desc A Frayed hauberk lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 28.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378790000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name rusted armguards junk~
-ShD  Rusted armguards~
-Desc Rusted armguards lie here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted armguards junk provenance~ Rusted armguards, item level 28.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378802000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name warding belt magic~
-ShD  a Warding belt~
-Desc A Warding belt lies here.~
-ExtF 64
-Wear -1
-Lev  28
-Cost 571648
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 28 -1 -7 17 0 0
-ExDe warding belt magic provenance~ a Warding belt, item level 28.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378811000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name battleworn pendant junk~
-ShD  a Battleworn pendant~
-Desc A Battleworn pendant lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe battleworn pendant junk provenance~ a Battleworn pendant, item level 28.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378841000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name moth-eaten legguards junk~
-ShD  Moth-eaten legguards~
-Desc Moth-eaten legguards lie here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe moth-eaten legguards junk provenance~ Moth-eaten legguards, item level 28.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378850000.
-~
 End
 
 #O
@@ -2231,24 +1847,6 @@ Cond 100
 Repd 0
 Val  28 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name frayed gauntlets junk~
-ShD  Frayed gauntlets~
-Desc Frayed gauntlets lie here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe frayed gauntlets junk provenance~ Frayed gauntlets, item level 28.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378892000.
-~
 End
 
 #O
@@ -2299,42 +1897,6 @@ Cond 100
 Repd 0
 Val  28 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name rusted cape junk~
-ShD  a Rusted cape~
-Desc A Rusted cape lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted cape junk provenance~ a Rusted cape, item level 28.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378967000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name frayed belt junk~
-ShD  a Frayed belt~
-Desc A Frayed belt lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe frayed belt junk provenance~ a Frayed belt, item level 28.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378988000.
-~
 End
 
 #O
@@ -2394,24 +1956,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name fine sleeves common~
-ShD  Fine sleeves~
-Desc Fine sleeves lie here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine sleeves common provenance~ Fine sleeves, item level 29.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379241000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -2452,25 +1996,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sound vambraces common~
-ShD  Sound vambraces~
-Desc Sound vambraces lie here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound vambraces common provenance~ Sound vambraces, item level 29.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379373000.
-~
-End
-
-#O
 Vnum 39820
 Nest 0
 Name ravenedge branani morning star epic~
@@ -2506,86 +2031,12 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name sound cuff common~
-ShD  a Sound cuff~
-Desc A Sound cuff lies here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sound cuff common provenance~ a Sound cuff, item level 29.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379433000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy vambraces common~
-ShD  Sturdy vambraces~
-Desc Sturdy vambraces lie here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy vambraces common provenance~ Sturdy vambraces, item level 29.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379454000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name plain armband common~
-ShD  a Plain armband~
-Desc A Plain armband lies here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe plain armband common provenance~ a Plain armband, item level 29.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379466000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sturdy longsword common~
-ShD  a Sturdy longsword~
-Desc A Sturdy longsword lies here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  1 3 8 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy longsword common provenance~ a Sturdy longsword, item level 29.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379490000.
-~
 End
 
 #O
@@ -2606,24 +2057,6 @@ Affect -1 28 -1 2 18 0 0
 ExDe ashcinch sash rare provenance~ Ashcinch, a sash, item level 28.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-15; serial 1797379126001.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound buckler common~
-ShD  a Sound buckler~
-Desc A Sound buckler lies here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound buckler common provenance~ a Sound buckler, item level 29.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379520000.
 ~
 End
 
@@ -2650,43 +2083,6 @@ ExDe grim coif bear magic provenance~ a Grim coif of the Bear, item level 29.
 End
 
 #O
-Vnum 39831
-Nest 0
-Name sound belt common~
-ShD  a Sound belt~
-Desc A Sound belt lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound belt common provenance~ a Sound belt, item level 28.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-15; serial 1797379126000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name frayed jerkin junk~
-ShD  a Frayed jerkin~
-Desc A Frayed jerkin lies here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe frayed jerkin junk provenance~ a Frayed jerkin, item level 30.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380772000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -2699,42 +2095,6 @@ Cond 100
 Repd 0
 Val  30 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine torc common~
-ShD  a Fine torc~
-Desc A Fine torc lies here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe fine torc common provenance~ a Fine torc, item level 30.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380850000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name cracked legguards junk~
-ShD  Cracked legguards~
-Desc Cracked legguards lie here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked legguards junk provenance~ Cracked legguards, item level 30.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380898000.
-~
 End
 
 #O
@@ -2787,120 +2147,6 @@ Repd 0
 End
 
 #O
-Vnum 39833
-Nest 0
-Name sound band common~
-ShD  a Sound band~
-Desc A Sound band lies here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sound band common provenance~ a Sound band, item level 30.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381040000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name warding cape bear magic~
-ShD  a Warding cape of the Bear~
-Desc A Warding cape of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 31 -1 2 1 0 0
-Affect -1 31 -1 -9 17 0 0
-ExDe warding cape bear magic provenance~ a Warding cape of the Bear, item level 31.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381124000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name moth-eaten robe junk~
-ShD  a Moth-eaten robe~
-Desc A Moth-eaten robe lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe moth-eaten robe junk provenance~ a Moth-eaten robe, item level 31.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381163000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name warding robe bear magic~
-ShD  a Warding robe of the Bear~
-Desc A Warding robe of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 31 -1 -9 17 0 0
-Affect -1 31 -1 2 1 0 0
-ExDe warding robe bear magic provenance~ a Warding robe of the Bear, item level 31.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381217000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sturdy shortsword common~
-ShD  a Sturdy shortsword~
-Desc A Sturdy shortsword lies here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  1 3 11 3 0
-ExDe sturdy shortsword common provenance~ a Sturdy shortsword, item level 30.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380755000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name cracked hauberk junk~
-ShD  a Cracked hauberk~
-Desc A Cracked hauberk lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe cracked hauberk junk provenance~ a Cracked hauberk, item level 31.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381244000.
-~
-End
-
-#O
 Vnum 39827
 Nest 0
 Name starless gauntlets set epic~
@@ -2944,23 +2190,12 @@ Repd 0
 End
 
 #O
-Vnum 39828
+Vnum 29901
 Nest 0
-Name armguards hawk magic~
-ShD  armguards of the Hawk~
-Desc Armguards of the Hawk lie here.~
-ExtF 64
 Wear -1
-Lev  31
-Cost 948972
-Cond 100
+Cost 10000
+Cond 75
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 31 -1 2 18 0 0
-ExDe armguards hawk magic provenance~ armguards of the Hawk, item level 31.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381298000.
-~
 End
 
 #O
@@ -2973,148 +2208,12 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name cracked armguards junk~
-ShD  Cracked armguards~
-Desc Cracked armguards lie here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe cracked armguards junk provenance~ Cracked armguards, item level 31.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382601000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name battleworn ring junk~
-ShD  a Battleworn ring~
-Desc A Battleworn ring lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn ring junk provenance~ a Battleworn ring, item level 31.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382575000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39833
-Nest 0
-Name moth-eaten band junk~
-ShD  a Moth-eaten band~
-Desc A Moth-eaten band lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten band junk provenance~ a Moth-eaten band, item level 31.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382664000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name frayed armband junk~
-ShD  a Frayed armband~
-Desc A Frayed armband lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe frayed armband junk provenance~ a Frayed armband, item level 31.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382682000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name cracked amulet junk~
-ShD  a Cracked amulet~
-Desc A Cracked amulet lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe cracked amulet junk provenance~ a Cracked amulet, item level 31.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382700000.
-~
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name moth-eaten sandals junk~
-ShD  Moth-eaten sandals~
-Desc Moth-eaten sandals lie here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe moth-eaten sandals junk provenance~ Moth-eaten sandals, item level 31.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382718000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy hood common~
-ShD  a Sturdy hood~
-Desc A Sturdy hood lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy hood common provenance~ a Sturdy hood, item level 32.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382808000.
-~
 End
 
 #O
@@ -3142,60 +2241,6 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name rusted cloak junk~
-ShD  a Rusted cloak~
-Desc A Rusted cloak lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted cloak junk provenance~ a Rusted cloak, item level 32.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382845000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name frayed boots junk~
-ShD  Frayed boots~
-Desc Frayed boots lie here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe frayed boots junk provenance~ Frayed boots, item level 32.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382854000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cloak common~
-ShD  a Fine cloak~
-Desc A Fine cloak lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe fine cloak common provenance~ a Fine cloak, item level 32.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382919000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -3205,30 +2250,21 @@ Repd 0
 End
 
 #O
-Vnum 39823
-Nest 0
-Name fine hauberk common~
-ShD  a Fine hauberk~
-Desc A Fine hauberk lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine hauberk common provenance~ a Fine hauberk, item level 32.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797383280000.
-~
-End
-
-#O
 Vnum 39902
 Nest 0
 Wear -1
 Lev  12
 Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
 Cond 100
 Repd 0
 End
