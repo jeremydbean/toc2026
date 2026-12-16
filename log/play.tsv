@@ -42712,3 +42712,16 @@
 1797401275	cmd	DaBot	50	40061	dungeon.are	standing	100	0	-	kill	foe	A stealthy thief parries your attack. // A stealthy thief parries your attack. // Your pound ^^^ DESTROYS ^^^ a stealthy thief! [-86]	-	+
 1797401278	cmd	DaBot	50	40061	dungeon.are	fighting	100	0	fight	wear	brac	You wear a bracer of Draga around your right wrist.	-	-
 1797401278	cmd	DaBot	50	40061	dungeon.are	fighting	100	0	fight	inventory		You are carrying: //      a Warding hood of Draga // ( 2) a tarnished vault key	-	+
+1797401288	got	DaBot	50	40061	dungeon.are	39828	Frayed armguards	armor	50	13520100	autoloot	corpse of a stealthy thief
+1797401288	got	DaBot	50	40061	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a stealthy thief
+1797401288	coin	DaBot	50	40061	dungeon.are	+1	loot	autoloot	corpse of a stealthy thief	206660086
+1797401288	coin	DaBot	50	40061	dungeon.are	+94	loot	(violence)	corpse of a stealthy thief	206660180
+1797401288	cmd	DaBot	50	40061	dungeon.are	standing	97	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (1/28 cleared), 102 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797401289	cmd	DaBot	50	40062	dungeon.are	standing	97	0	-	east		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Stolen crates are stacked to the ceiling, their markings scraped	-	+
+1797401290	cmd	DaBot	50	40062	dungeon.are	standing	97	0	-	kill	foe	Your pound grazes The pirate. [-7] // The pirate dodges your attack. // The pirate dodges your attack.	-	+
+1797401309	coin	DaBot	50	40062	dungeon.are	+1	loot	autoloot	corpse of The pirate	206660181
+1797401309	coin	DaBot	50	40062	dungeon.are	+96	loot	(violence)	corpse of The pirate	206660277
+1797401309	cmd	DaBot	50	40062	dungeon.are	standing	97	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (2/28 cleared), 101 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797401310	cmd	DaBot	50	40065	dungeon.are	standing	97	0	-	east		A Healing Room //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Stolen crates are stacked to the ceiling, their markings scraped	-	+
+1797401312	cmd	DaBot	50	40066	dungeon.are	standing	99	0	-	east		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797401313	cmd	DaBot	50	40066	dungeon.are	standing	99	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death DISMEMBERS a stealthy thief! [-47]	-	-
