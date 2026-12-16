@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797386580
+LogO 1797386658
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 29355
+Plyd 29433
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 235 525 38
-MeleeRatio 1647 525
+SkillDamage 256 526 38
+MeleeRatio 1581 526
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 505 505 0 20803 70 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  481 590 623 1558 322 322
+HMV  590 590 529 1558 322 322
 NewGold 358
 NewPlat 86
-NewCopp 1969
+NewCopp 2052
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 554
+AchKills 555
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797386580
+LastOut  1797386658
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,7 +129,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4231
-Exp  77467
+Exp  77577
 Act  66812
 AfBy 128
 Comm 24576
@@ -158,7 +158,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 157
 Trai 44
 Tutorial 1 1877823
@@ -177,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 532 1558 322
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,7 +244,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  38   7   0   0        128          0
+AffD 'sanctuary'  37   6   0   0        128          0
 End
 
 #O
@@ -2429,6 +2429,34 @@ Val  4 4 4 4 0
 ExDe battleworn belt junk provenance~ a Battleworn belt, item level 38.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797386545000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sound longsword common~
+ShD  a Sound longsword~
+Desc A Sound longsword lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  1 4 6 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound longsword common provenance~ a Sound longsword, item level 38.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797386605000.
 ~
 End
 
