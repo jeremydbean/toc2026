@@ -48794,3 +48794,10 @@
 1797437215	cmd	DaBot	50	40030	dungeon.are	standing	100	0	-	down		Found for you: a Stout breastplate. // Not an upgrade: -6% damage per round over Oakmail, a breastplate. // {0RSomething rare walks this floor: Rimefang.	-	+
 1797437217	cmd	DaBot	50	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797437218	cmd	DaBot	50	40031	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   Somewhere ice cracks with a sound like a breaking bone.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797437225	cmd	DaBot	50	40031	dungeon.are	fighting	91	0	fight	kill	foe	You do the best you can!	-	-
+1797437226	laid	-	0	0	-	1820	herb	49	a pomegranate	2346	mahntor.are	scatter
+1797437238	got	DaBot	50	40031	dungeon.are	39820	a Sound scourge	weapon	50	13520100	autoloot	corpse of A Blizzard Demon
+1797437238	coin	DaBot	50	40031	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	6094068410
+1797437238	coin	DaBot	50	40031	dungeon.are	+100	loot	(violence)	corpse of A Blizzard Demon	6094068510
+1797437238	cmd	DaBot	50	40031	dungeon.are	standing	95	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 50 (1/17 cleared), 117 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797437240	cmd	DaBot	50	40032	dungeon.are	standing	95	0	-	west		A Healing Room //   The floor is a sheet of black ice, treacherous underfoot.  Your breath // smokes in the air and freezes on your collar.  This is a healing room.	-	+
