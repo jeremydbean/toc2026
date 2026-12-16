@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797394754
+LogO 1797394810
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 37529
+Plyd 37585
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -42,7 +42,7 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  512 713 136 1918 382 382
+HMV  443 713 4 1918 382 382
 NewGold 718
 NewPlat 146
 NewCopp 7365
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797394754
+LastOut  1797394810
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 678 1918 382
-Cond 0 24 24
+Cond 0 23 23
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,9 +250,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  47   9   0   0        128          0
-AffD 'haste'  48  13   4   2    2097152          0
-AffD 'infravision'  33  43   0   0        512          0
+AffD 'sanctuary'  47   8   0   0        128          0
+AffD 'haste'  47  12   4   2    2097152          0
+AffD 'infravision'  33  42   0   0        512          0
 End
 
 #O
@@ -868,7 +868,7 @@ ExtF 64
 Wear 7
 Lev  28
 Cost 571648
-Cond 88
+Cond 87
 Repd 1
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 28 -1 3 19 0 0
@@ -958,7 +958,7 @@ ExtF 64
 Wear 1
 Lev  29
 Cost 1184128
-Cond 98
+Cond 97
 Repd 1
 Val  1 1 1 1 0
 AffD 'socket' 319 -1 2 0 0 0
@@ -2398,21 +2398,6 @@ ExDe sound bracer common provenance~ a Sound bracer, item level 44.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  44
-Cost 336732
-Cond 100
-Repd 0
-Val  44 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39832
 Nest 0
 Name plain cuff common~
@@ -2447,21 +2432,6 @@ ExDe sound armband common provenance~ a Sound armband, item level 44.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391836000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  44
-Cost 336732
-Cond 100
-Repd 0
-Val  44 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
@@ -2627,21 +2597,6 @@ ExDe doomshroud valhalla robe epic provenance~ Doomshroud of Valhalla, item leve
 Quality: epic; made for a warrior.
 Found by DaBot on floor 2 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392146000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  44
-Cost 336732
-Cond 100
-Repd 0
-Val  44 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
@@ -3233,21 +3188,6 @@ ExDe grim legguards magic provenance~ Grim legguards, item level 47.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393467000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  47
-Cost 359691
-Cond 100
-Repd 0
-Val  47 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #O
