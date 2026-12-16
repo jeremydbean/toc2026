@@ -43692,3 +43692,11 @@
 1797403300	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	south		The foot of the stair //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.  The stair you came down is	-	+
 1797403302	cmd	DaBot	50	40221	dungeon.are	standing	100	0	-	south		A cramped burial cell //   Something has gnawed the edges of the burial shelves.  Candle stubs line // a ledge, every one burned to the stone.	-	+
 1797403303	cmd	DaBot	50	40221	dungeon.are	standing	100	0	-	kill	foe	The Death knight dodges your attack. // The Death knight dodges your attack. // The Death knight parries your attack.	-	-
+1797403318	got	DaBot	50	40221	dungeon.are	39821	a Fine glaive	weapon	50	13520100	autoloot	corpse of the Death knight
+1797403318	got	DaBot	50	40221	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of the Death knight
+1797403318	coin	DaBot	50	40221	dungeon.are	+13520000	loot	autoloot	corpse of the Death knight	1147898189
+1797403318	coin	DaBot	50	40221	dungeon.are	+1	loot	autoloot	corpse of the Death knight	1147898190
+1797403318	coin	DaBot	50	40221	dungeon.are	+96	loot	(violence)	corpse of the Death knight	1147898286
+1797403318	cmd	DaBot	50	40221	dungeon.are	standing	99	0	-	dungeon		Ossuary of the Drowned Kings, floor 3 of 4 at level 50 (5/17 cleared), 108 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair do	-	+
+1797403319	cmd	DaBot	50	40221	dungeon.are	standing	99	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797403321	cmd	DaBot	50	40221	dungeon.are	standing	99	0	-	kill	foe	A lacedon dodges your attack. // Your pound wounds a lacedon. [-19] // Your pound scratches a lacedon. [-4]	-	+
