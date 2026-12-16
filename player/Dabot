@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797447038
+LogO 1797447118
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 69581
+Plyd 69661
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 41 1000 52
-MeleeRatio 2140 1000
+SkillDamage 24 1000 52
+MeleeRatio 2318 1000
 Scro 22
 Room 39800
 Dungeon 67 1797448047 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1314 1314 7 2067 406 406
+HMV  1314 1314 10 2067 406 406
 NewGold 29
 NewPlat 9705
-NewCopp 989
+NewCopp 1583
 NewSilv 0
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1865
+AchKills 1871
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -146,7 +146,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797447038
+LastOut  1797447118
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -158,7 +158,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  112383
+Exp  113003
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -274,8 +274,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  43  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  43  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -10083,6 +10083,48 @@ ExDe superior robe magic provenance~ a Superior robe, item level 52.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 2 of The Echoing Deep (run 67), 2026-12-16; serial 1797447038000.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sound lance common~
+ShD  a Sound lance~
+Desc A Sound lance lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  3 5 9 11 0
+ExDe sound lance common provenance~ a Sound lance, item level 52.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Echoing Deep (run 67), 2026-12-16; serial 1797447056000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END

@@ -52551,3 +52551,34 @@
 1797447056	cmd	DaBot	52	40042	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 51 (6/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1337 experience, 0 quest points.	-	+
 1797447057	cmd	DaBot	52	40041	dungeon.are	standing	98	0	-	west		A den strewn with gnawed bones //   A cold wind breathes out of a crack too narrow to follow.  The ceiling // drops so low here that you must stoop.	-	+
 1797447058	cmd	DaBot	52	40041	dungeon.are	standing	98	1	-	kill	foe	Your slash misses The nasty, old troll. [-0] // Your slash === OBLITERATES === The nasty, old troll! [-147] // Your slash >>> ANNIHILATES <<< The nasty, old troll! [-223]	-	-
+1797447068	coin	DaBot	52	40041	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	9705291185
+1797447068	coin	DaBot	52	40041	dungeon.are	+94	loot	(violence)	corpse of The nasty, old troll	9705291279
+1797447068	cmd	DaBot	52	40041	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 51 (7/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1437 experience, 0 quest points.	-	+
+1797447069	cmd	DaBot	52	40040	dungeon.are	standing	100	0	-	west		A den strewn with gnawed bones //   A cold wind breathes out of a crack too narrow to follow.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1797447071	cmd	DaBot	52	40040	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Giant! [-120] // Your slash ^^^ DESTROYS ^^^ a Giant! [-104] // A Giant parries your attack.	-	-
+1797447086	coin	DaBot	52	40040	dungeon.are	+2	loot	autoloot	corpse of a Giant	9705291281
+1797447086	coin	DaBot	52	40040	dungeon.are	+102	loot	(violence)	corpse of a Giant	9705291383
+1797447086	cmd	DaBot	52	40040	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 51 (8/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1557 experience, 0 quest points.	-	+
+1797447087	got	DaBot	52	40040	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797447087	cmd	DaBot	52	40040	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797447088	cmd	DaBot	52	40048	dungeon.are	standing	100	0	-	north		A low winding tunnel //   The ceiling drops so low here that you must stoop.  The floor is slick // with mud and the droppings of bats.	-	+
+1797447090	cmd	DaBot	52	40048	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** a giant spider! [-62] // A giant spider parries your attack. // Your slash MANGLES a giant spider! [-56]	-	-
+1797447098	got	DaBot	52	40048	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a giant spider
+1797447098	got	DaBot	52	40048	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of a giant spider
+1797447098	coin	DaBot	52	40048	dungeon.are	+2	loot	autoloot	corpse of a giant spider	9705291385
+1797447098	coin	DaBot	52	40048	dungeon.are	+100	loot	(violence)	corpse of a giant spider	9705291485
+1797447098	cmd	DaBot	52	40048	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 51 (9/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1657 experience, 0 quest points.	-	+
+1797447099	cmd	DaBot	52	40040	dungeon.are	standing	100	0	-	south		A den strewn with gnawed bones //   A cold wind breathes out of a crack too narrow to follow.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1797447100	cmd	DaBot	52	40050	dungeon.are	standing	100	0	-	south		A cramped side passage //   Loose stones shift underfoot, and the sound echoes away.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797447102	cmd	DaBot	52	40050	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> a goblin captain! [-169] // Your slash === OBLITERATES === a goblin captain! [-137] // A goblin captain parries your attack.	-	+
+1797447107	coin	DaBot	52	40050	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	9705291487
+1797447107	coin	DaBot	52	40050	dungeon.are	+96	loot	(violence)	corpse of a goblin captain	9705291583
+1797447107	cmd	DaBot	52	40050	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 51 (10/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1757 experience, 0 quest points.	-	+
+1797447108	cmd	DaBot	52	40053	dungeon.are	standing	100	0	-	south		A glittering crystal pocket //   Veins of pale quartz catch what little light there is.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797447109	cmd	DaBot	52	40053	dungeon.are	standing	100	1	-	kill	foe	An iron golem dodges your attack. // An iron golem dodges your attack. // An iron golem dodges your attack.	-	-
+1797447118	item	DaBot	52	40053	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797447119	coin	DaBot	52	40053	dungeon.are	+2	loot	autoloot	corpse of An iron golem	9705291585
+1797447119	coin	DaBot	52	40053	dungeon.are	+94	loot	(violence)	corpse of An iron golem	9705291679
+1797447119	cmd	DaBot	52	40053	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 51 (11/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 1857 experience, 0 quest points.	-	+
+1797447120	cmd	DaBot	52	40056	dungeon.are	standing	100	0	-	east		A shaft going down //   Loose stones shift underfoot, and the sound echoes away.  The ceiling // drops so low here that you must stoop.  A black shaft drops away into	-	+
+1797447122	cmd	DaBot	52	40056	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ Prydd the Bitter! [-108] // Prydd the Bitter parries your attack. // Prydd the Bitter dodges your attack.	-	+
