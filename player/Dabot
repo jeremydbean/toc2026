@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797387137
+LogO 1797387196
 Vers 4
 Prom ~
 Race human~
@@ -24,16 +24,16 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 38
+Levl 39
 Tru  70
-Plyd 29912
+Plyd 29971
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 269 528 38
-MeleeRatio 1582 528
+SkillDamage 286 530 38
+MeleeRatio 1761 530
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 505 505 0 20803 70 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  556 590 416 1558 322 322
+HMV  537 606 384 1594 322 328
 NewGold 358
 NewPlat 86
-NewCopp 2214
+NewCopp 2295
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 557
+AchKills 558
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797387137
+LastOut  1797387196
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,7 +129,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4231
-Exp  77777
+Exp  78005
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -159,8 +159,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 157
-Trai 44
+Prac 161
+Trai 45
 Tutorial 1 1877823
 TutSchool 1
 Save  -8
@@ -176,8 +176,8 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 532 1558 322
-Cond 0 37 37
+HMVP 548 1594 328
+Cond 0 36 36
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,10 +244,10 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  38   8   0   0        128          0
-AffD 'bless'  38   8   3  19          0          0
-AffD 'bless'  37   8   5  18          0          0
-AffD 'haste'  38  10   4   2    2097152          0
+AffD 'sanctuary'  37   7   0   0        128          0
+AffD 'bless'  38   7   3  19          0          0
+AffD 'bless'  37   7   5  18          0          0
+AffD 'haste'  37   9   4   2    2097152          0
 End
 
 #O

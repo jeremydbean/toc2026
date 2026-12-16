@@ -37862,3 +37862,11 @@
 1797387183	cmd	DaBot	38	40191	dungeon.are	standing	100	0	-	west		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
 1797387184	cmd	DaBot	38	40192	dungeon.are	standing	100	0	-	south		A crumbling causeway //   Something vast moves in the black beyond the edge, and is gone.  Faint, // dying stars drift past far below, too slow to watch.  The stones here	-	+
 1797387185	cmd	DaBot	38	40192	dungeon.are	standing	99	0	-	kill	foe	Your pound *** DEVASTATES *** an Orgeem Imp! [-67] // Your pound === OBLITERATES === an Orgeem Imp! [-135] // Your pound *** DEMOLISHES *** an Orgeem Imp! [-60]	-	-
+1797387188	cmd	DaBot	38	40192	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates an Orgeem Imp! [-28]	-	-
+1797387191	cmd	DaBot	38	40192	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell DISEMBOWELS an Orgeem Imp! [-41]	-	-
+1797387193	cmd	DaBot	38	40192	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell grazes an Orgeem Imp. [-7]	-	-
+1797387196	cmd	DaBot	38	40192	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ an Orgeem Imp! [-100]	-	-
+1797387196	level	DaBot	39	40192	dungeon.are	38	39	W	0	78005	1216	(violence)
+1797387196	coin	DaBot	39	40192	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	89586796
+1797387196	coin	DaBot	39	40192	dungeon.are	+84	loot	(violence)	corpse of an Orgeem Imp	89586880
+1797387199	cmd	DaBot	39	40192	dungeon.are	standing	88	0	-	dungeon		The Starless Reach (Nightmare 1), floor 2 of 5 at level 38 (8/22 cleared), 101 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3435 experience, 228 quest points.	-	+
