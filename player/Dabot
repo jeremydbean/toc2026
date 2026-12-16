@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797428329
+LogO 1797428403
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 51331
+Plyd 51405
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 332 986 50
-MeleeRatio 1818 986
+SkillDamage 397 990 50
+MeleeRatio 1965 990
 Scro 22
 Room 39800
 Dungeon 53 1797429336 20803 388 889
@@ -44,10 +44,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
-HMV  1266 1282 779 1989 394 394
+HMV  1248 1282 282 1989 394 394
 NewGold 23
 NewPlat 2805
-NewCopp 1031
+NewCopp 1421
 NewSilv 90
 BankCP 0
 IntTime 1797343562
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1015
+AchKills 1019
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -136,7 +136,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797428329
+LastOut  1797428403
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -196,7 +196,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -264,11 +264,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  49   4   4  19          0          0
-AffD 'bless'  50   4   7  18          0          0
-AffD 'infravision'  42  66   0   0        512          0
-AffD 'haste'  35  57   3   2    2097152          0
-AffD 'sanctuary'  21  57   0   0        128          0
+AffD 'bless'  49   3   4  19          0          0
+AffD 'bless'  50   3   7  18          0          0
+AffD 'infravision'  41  65   0   0        512          0
+AffD 'haste'  35  56   3   2    2097152          0
+AffD 'sanctuary'  21  56   0   0        128          0
 End
 
 #O
@@ -5017,6 +5017,57 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sound vambraces common~
+ShD  Sound vambraces~
+Desc Sound vambraces lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe sound vambraces common provenance~ Sound vambraces, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428334000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name plain gloves common~
+ShD  Plain gloves~
+Desc Plain gloves lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe plain gloves common provenance~ Plain gloves, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428346000.
+~
 End
 
 #END
