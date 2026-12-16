@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797402112
+LogO 1797402156
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 44882
+Plyd 44926
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 765 50
-MeleeRatio 1842 765
+SkillDamage 9 769 50
+MeleeRatio 1917 769
 Scro 22
 Room 39800
 Dungeon 48 1797401352 20803 49 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1278 1278 26 1989 394 394
+HMV  1278 1278 7 1989 394 394
 NewGold 6003
 NewPlat 302
-NewCopp 7899
+NewCopp 8295
 NewSilv 820
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 794
+AchKills 798
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797402112
+LastOut  1797402156
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -190,7 +190,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 13 10
+Cond 0 12 9
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -258,9 +258,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'  50   0   0   0          0          0
-AffD 'haste'  48   4   3   2    2097152          0
-AffD 'sanctuary'  42  54   0   0        128          0
+AffD 'haste'  48   3   3   2    2097152          0
+AffD 'sanctuary'  42  53   0   0        128          0
 End
 
 #O
@@ -3350,6 +3349,78 @@ ExDe sound circlet common provenance~ a Sound circlet, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797402087000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
