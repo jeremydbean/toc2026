@@ -44084,3 +44084,21 @@
 1797404201	cmd	DaBot	50	40033	dungeon.are	standing	99	0	-	compare	'duskstride sabatons'	A) Duskstride sabatons -- Rare, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
 1797404201	cmd	DaBot	50	40034	dungeon.are	standing	99	0	-	east		A wide grotto //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.	-	+
 1797404203	cmd	DaBot	50	40034	dungeon.are	standing	99	0	-	kill	foe	Your pound *** DEVASTATES *** a Giant! [-78] // Your pound ^^^ DESTROYS ^^^ a Giant! [-85] // A Giant dodges your attack.	-	+
+1797404225	got	DaBot	50	40034	dungeon.are	39833	a Sturdy band	armor	50	13520100	autoloot	corpse of a Giant
+1797404225	coin	DaBot	50	40034	dungeon.are	+1	loot	autoloot	corpse of a Giant	1696842220
+1797404225	coin	DaBot	50	40034	dungeon.are	+100	loot	(violence)	corpse of a Giant	1696842320
+1797404225	cmd	DaBot	50	40034	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (4/21 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797404226	cmd	DaBot	50	40035	dungeon.are	standing	100	0	-	east		A cavern of broken columns //   Old bones lie in a heap, cracked open for the marrow.  Veins of pale // quartz catch what little light there is.	-	+
+1797404227	cmd	DaBot	50	40035	dungeon.are	standing	100	0	-	kill	foe	An iron golem dodges your attack. // An iron golem parries your attack. // An iron golem dodges your attack.	-	+
+1797404249	coin	DaBot	50	40035	dungeon.are	+1	loot	autoloot	corpse of An iron golem	1696842321
+1797404249	coin	DaBot	50	40035	dungeon.are	+100	loot	(violence)	corpse of An iron golem	1696842421
+1797404249	cmd	DaBot	50	40035	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (5/21 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797404250	cmd	DaBot	50	40036	dungeon.are	standing	100	0	-	east		A den strewn with gnawed bones //   The ceiling drops so low here that you must stoop.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1797404252	cmd	DaBot	50	40036	dungeon.are	standing	100	0	-	kill	foe	A goblin captain parries your attack. // A goblin captain parries your attack. // Your pound injures a goblin captain. [-15]	-	+
+1797404267	got	DaBot	50	40036	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a goblin captain
+1797404267	got	DaBot	50	40036	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a goblin captain
+1797404267	coin	DaBot	50	40036	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	1696842422
+1797404267	coin	DaBot	50	40036	dungeon.are	+96	loot	(violence)	corpse of a goblin captain	1696842518
+1797404267	cmd	DaBot	50	40036	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (6/21 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797404268	cmd	DaBot	50	40037	dungeon.are	standing	99	0	-	east		A cavern of broken columns //   Veins of pale quartz catch what little light there is.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797404269	cmd	DaBot	50	40037	dungeon.are	standing	99	0	-	kill	foe	A giant spider parries your attack. // A giant spider parries your attack. // A giant spider parries your attack.	-	-
