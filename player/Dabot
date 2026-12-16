@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797429408
+LogO 1797429476
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 52410
+Plyd 52478
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 1887 1000
+MeleeRatio 2011 1000
 Scro 22
 Room 39800
 Dungeon 53 1797429336 20803 453 889
@@ -44,10 +44,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
-HMV  1282 1282 17 1989 394 394
+HMV  1265 1282 20 1989 394 394
 NewGold 48695
 NewPlat 2805
-NewCopp 5913
+NewCopp 6105
 NewSilv 90
 BankCP 0
 IntTime 1797343562
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1065
+AchKills 1067
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -136,7 +136,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797429408
+LastOut  1797429476
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -184,8 +184,8 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -8
 Alig  -1000
-Hit   22
-Dam   59
+Hit   15
+Dam   55
 ACs 45 45 45 45
 Attr 13 13 13 13 13 9
 AMod 12 10 10 5 11 0
@@ -196,7 +196,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 28 28
+Cond 0 27 27
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -264,11 +264,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  47   0   4  19          0          0
-AffD 'bless'  49   0   7  18          0          0
-AffD 'infravision'  40  48   0   0        512          0
-AffD 'haste'  30  57   3   2    2097152          0
-AffD 'sanctuary'  16  57   0   0        128          0
+AffD 'infravision'  40  47   0   0        512          0
+AffD 'haste'  30  56   3   2    2097152          0
+AffD 'sanctuary'  16  56   0   0        128          0
 End
 
 #O

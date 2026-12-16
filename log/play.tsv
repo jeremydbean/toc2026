@@ -45926,3 +45926,16 @@
 1797429403	cmd	DaBot	50	40099	dungeon.are	standing	100	0	-	west		A furnace-warm passage //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
 1797429404	cmd	DaBot	50	40099	dungeon.are	standing	100	0	-	kill	foe	A Dwarven Miner parries your attack. // Your slash misses A Dwarven Miner. [-0] // Your slash <<< ERADICATES >>> A Dwarven Miner! [-154]	-	+
 1797429408	laid	-	0	0	-	1068	herb	47	a sprig of saffron	1711	wyvern.are	scatter
+1797429418	coin	DaBot	50	40099	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3291964914
+1797429418	coin	DaBot	50	40099	dungeon.are	+92	loot	(violence)	corpse of A Dwarven Miner	3291965006
+1797429419	cmd	DaBot	50	40099	dungeon.are	standing	99	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 50 (9/17 cleared), 99 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Mother Slag the Unfinished Golem: Vampiri	-	+
+1797429420	cmd	DaBot	50	40099	dungeon.are	standing	99	0	-	kill	foe	A Dwarven Miner parries your attack. // Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! [-100] // Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! [-110]	-	-
+1797429427	coin	DaBot	50	40099	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3291965007
+1797429427	coin	DaBot	50	40099	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Miner	3291965105
+1797429428	cmd	DaBot	50	40099	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 50 (10/17 cleared), 99 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Mother Slag the Unfinished Golem: Vampir	-	+
+1797429429	got	DaBot	50	40099	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797429429	cmd	DaBot	50	40099	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797429430	cmd	DaBot	50	40106	dungeon.are	standing	100	0	-	south		A great foundry hall //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797429431	cmd	DaBot	50	40106	dungeon.are	standing	100	0	-	kill	foe	Eamon the Long-Toothed parries your attack. // Your slash grazes Eamon the Long-Toothed. [-6] // Eamon the Long-Toothed parries your attack.	-	-
+1797429476	laid	-	0	0	-	1074	herb	44	a sprig of aconite	9605	newthalo.are	scatter
+1797429476	laid	-	0	0	-	1075	component	78	a vial of demons blood	15016	campus.are	scatter
