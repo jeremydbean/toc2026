@@ -47162,3 +47162,16 @@
 1797433263	cmd	DaBot	50	40205	dungeon.are	standing	98	0	-	open	east	Ok.	-	-
 1797433264	cmd	DaBot	50	40207	dungeon.are	standing	98	0	-	east		A locked strongroom //   Arrow slits look out onto nothing but rock and darkness.  Bedrolls and // dirty blankets lie in heaps along the walls.  An iron-bound chest sits	-	+
 1797433265	cmd	DaBot	50	40207	dungeon.are	standing	98	0	-	open	chest	It's locked.	-	-
+1797433265	cmd	DaBot	50	40207	dungeon.are	standing	98	0	-	get	all chest	The chest is closed.	-	-
+1797433267	cmd	DaBot	50	40205	dungeon.are	standing	98	0	-	west		A storeroom of plunder //   Bedrolls and dirty blankets lie in heaps along the walls.  Stolen crates // are stacked to the ceiling, their markings scraped off.	-	+
+1797433268	cmd	DaBot	50	40208	dungeon.are	standing	98	0	-	south		A rigged corridor //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
+1797433269	cmd	DaBot	50	40208	dungeon.are	standing	98	0	-	kill	foe	Your slash maims A Journeyman Assassin! [-34] // Your slash === OBLITERATES === A Journeyman Assassin! [-148] // A Journeyman Assassin dodges your attack.	-	+
+1797433281	laid	-	0	0	-	1186	herb	37	a sprig of catnip	2919	firenewt.are	scatter
+1797433281	laid	-	0	0	-	1187	herb	40	a clove	2900	firenewt.are	scatter
+1797433281	laid	-	0	0	-	1188	component	73	a roper's tentacle	7700	ultima.are	scatter
+1797433281	cmd	DaBot	50	40208	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death devastates A Journeyman Assassin! [-30]	-	-
+1797433286	got	DaBot	50	40208	dungeon.are	39833	a Fine ring	armor	50	13520100	autoloot	corpse of A Journeyman Assassin
+1797433286	coin	DaBot	50	40208	dungeon.are	+13520000	loot	autoloot	corpse of A Journeyman Assassin	4774798073
+1797433286	coin	DaBot	50	40208	dungeon.are	+2	loot	autoloot	corpse of A Journeyman Assassin	4774798075
+1797433286	coin	DaBot	50	40208	dungeon.are	+92	loot	(violence)	corpse of A Journeyman Assassin	4774798167
+1797433286	cmd	DaBot	50	40208	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 50 (9/19 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
