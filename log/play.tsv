@@ -35490,3 +35490,17 @@
 1797382618	cmd	DaBot	31	40283	dungeon.are	standing	81	0	-	cast	'harm' foe	Your harm spell maims a damned soul! [-33]	-	-
 1797382621	cmd	DaBot	31	40283	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell mauls a damned soul. [-22]	-	-
 1797382623	cmd	DaBot	31	40283	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a damned soul! [-85]	-	-
+1797382626	cmd	DaBot	31	40283	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a damned soul! [-89]	-	-
+1797382628	coin	DaBot	31	40283	dungeon.are	+1	loot	autoloot	corpse of a damned soul	33126947
+1797382628	coin	DaBot	31	40283	dungeon.are	+60	loot	(violence)	corpse of a damned soul	33127007
+1797382629	cmd	DaBot	31	40283	dungeon.are	standing	88	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797382629	cmd	DaBot	31	40283	dungeon.are	standing	88	0	-	dungeon		The Unlit Expanse (Hard), floor 5 of 5 at level 31 (2/21 cleared), 67 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Xoth Hunger at the Edge: Vampiric, Stoneskin.	-	+
+1797382630	cmd	DaBot	31	40283	dungeon.are	standing	88	0	-	open	chest	It's already open.	-	-
+1797382630	coin	DaBot	31	40283	dungeon.are	+948900	loot	get	an iron-bound chest	34075907
+1797382630	cmd	DaBot	31	40283	dungeon.are	standing	88	0	-	get	all chest	You get 9489 silver coins from an iron-bound chest.	-	-
+1797382630	cmd	DaBot	31	40283	dungeon.are	standing	88	0	-	wear	'coif of the Bear'	You do not have that item.	-	-
+1797382631	cmd	DaBot	31	40284	dungeon.are	standing	88	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-7] // A shard of drifting rock	-	+
+1797382632	cmd	DaBot	31	40284	dungeon.are	standing	87	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** an Orgeem Imp! [-65]	-	-
+1797382635	cmd	DaBot	31	40284	dungeon.are	fighting	91	0	fight	wear	grim coif	You stop using a Grim circlet of the Bear. // You wear a Grim coif of the Bear on your head.	-	-
+1797382635	cmd	DaBot	31	40284	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell MANGLES an Orgeem Imp! [-56]	-	-
+1797382638	cmd	DaBot	31	40284	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ an Orgeem Imp! [-83]	-	-

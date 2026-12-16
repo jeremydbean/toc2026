@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797382561
+LogO 1797382633
 Vers 4
 Prom ~
 Race human~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 25336
+Plyd 25408
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 325 410 31
-MeleeRatio 1270 410
+SkillDamage 360 412 31
+MeleeRatio 1334 412
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 387 387 0 20803 12 20802 5 0 0 20803 2972 12 7 4 0 1 3 2 2 35 35 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  523 523 571 1309 280 280
-NewGold 298
+HMV  465 523 473 1309 278 280
+NewGold 440
 NewPlat 27
-NewCopp 5185
-NewSilv 17217
+NewCopp 5307
+NewSilv 26706
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 439
+AchKills 441
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 5
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797382561
+LastOut  1797382633
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -123,8 +123,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3310
-Exp  63023
+Exp  63223
 Act  66812
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -162,7 +163,7 @@ Hit   2
 Dam   26
 ACs 64 64 64 64
 Attr 13 13 13 13 13 9
-AMod 6 10 10 0 11 0
+AMod 6 10 10 3 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -170,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 437 1309 280
-Cond 0 23 23
+Cond 0 22 22
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -237,6 +238,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+AffD 'sanctuary'  31   5   0   0        128          0
+AffD 'haste'  31   9   3   2    2097152          0
 End
 
 #O
@@ -1443,21 +1446,6 @@ Cond 100
 Repd 0
 Val  18 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  18
-Cost 45936
-Cond 100
-Repd 0
-Val  18 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
@@ -3338,6 +3326,66 @@ Affect -1 31 -1 2 18 0 0
 ExDe armguards hawk magic provenance~ armguards of the Hawk, item level 31.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381298000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name cracked armguards junk~
+ShD  Cracked armguards~
+Desc Cracked armguards lie here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe cracked armguards junk provenance~ Cracked armguards, item level 31.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382601000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  31
+Cost 237243
+Cond 100
+Repd 0
+Val  31 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name battleworn ring junk~
+ShD  a Battleworn ring~
+Desc A Battleworn ring lies here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe battleworn ring junk provenance~ a Battleworn ring, item level 31.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382575000.
 ~
 End
 
