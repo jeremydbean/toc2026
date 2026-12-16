@@ -42377,3 +42377,20 @@
 1797400383	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	west		A barracks of filthy cots //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
 1797400384	cmd	DaBot	49	40015	dungeon.are	standing	100	0	-	north		A barracks of filthy cots //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.  A faint	-	+
 1797400385	cmd	DaBot	49	40018	dungeon.are	standing	100	0	-	east		A watch post //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797400386	cmd	DaBot	49	40018	dungeon.are	standing	100	0	-	kill	foe	The captain parries your attack. // Your pound === OBLITERATES === the captain! [-126] // The captain parries your attack.	-	+
+1797400389	cmd	DaBot	49	40018	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** the captain! [-71]	-	-
+1797400392	cmd	DaBot	49	40018	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** the captain! [-80]	-	-
+1797400393	achieved	DaBot	49	40018	dungeon.are	holiday-gold	10	825	(violence)
+1797400393	coin	DaBot	49	40018	dungeon.are	+3000000	loot	autoloot	corpse of the captain	185631816
+1797400393	coin	DaBot	49	40018	dungeon.are	+3800	loot	autoloot	corpse of the captain	185635616
+1797400393	coin	DaBot	49	40018	dungeon.are	+51	loot	autoloot	corpse of the captain	185635667
+1797400393	coin	DaBot	49	40018	dungeon.are	+440000	loot	autoloot	corpse of the captain	186075667
+1797400393	coin	DaBot	49	40018	dungeon.are	+90	loot	(violence)	corpse of the captain	186075757
+1797400395	cmd	DaBot	49	40018	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (11/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1232 experience, 0 quest points.	-	+
+1797400395	cmd	DaBot	49	40019	dungeon.are	standing	100	0	-	north		A cellar of stolen crates //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1797400395	cmd	DaBot	49	40019	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797400396	cmd	DaBot	49	40019	dungeon.are	standing	100	0	-	kill	foe	Your pound === OBLITERATES === the captain! [-128] // Your pound *** DEVASTATES *** the captain! [-75] // The captain parries your attack.	-	-
+1797400399	cmd	DaBot	49	40019	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes the captain. [-8]	-	-
+1797400402	cmd	DaBot	49	40019	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds the captain. [-17]	-	-
+1797400405	cmd	DaBot	49	40019	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death injures the captain. [-16]	-	-
+1797400408	cmd	DaBot	49	40019	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death devastates the captain! [-29]	-	-
