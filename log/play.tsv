@@ -44499,3 +44499,43 @@
 1797405661	cmd	DaBot	50	39800	dungeon.are	standing	79	0	-	compare	'warding greaves draga'	A) Warding greaves of Draga -- Magic, item level 50 // B) Grim leggings -- Magic, item level 28 (worn) //                        A            B	-	+
 1797405663	cmd	DaBot	50	39800	dungeon.are	standing	79	0	-	compare	'stout greaves'	A) Stout greaves -- Magic, item level 50 // B) Grim leggings -- Magic, item level 28 (worn) //                        A            B	-	+
 1797405665	cmd	DaBot	50	39800	dungeon.are	standing	79	0	-	compare	'frayed armguards'	A) Frayed armguards -- Junk, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797405667	item	DaBot	50	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39823	a Sturdy breastplate	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39830	a Warding cape of the Boar	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39834	a Rusted pendant	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39823	a Sturdy breastplate	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39830	a Fine cloak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39823	a Fine breastplate	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39824	a Battleworn circlet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39830	a Rusted mantle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39827	Cracked gauntlets	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39832	a Frayed armband	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39830	a Sound cloak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39830	a Plain mantle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39820	a Battleworn longsword	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39826	Grim sabatons	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39833	a Sturdy band	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39830	a Fine mantle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39825	Warding greaves of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39825	Stout greaves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	item	DaBot	50	39800	dungeon.are	39828	Frayed armguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	got	DaBot	50	39800	dungeon.are	39905	a perfect ruby	treasure	30	2755080	salvage	-
+1797405667	item	DaBot	50	39800	dungeon.are	39834	a Warding amulet of Draga	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797405667	coin	DaBot	50	39800	dungeon.are	+325584432	other	salvage	-	2236814549
+1797405667	cmd	DaBot	50	39800	dungeon.are	standing	79	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect ruby. // 21 pieces: 325p 58g 44s 32c.	-	-
+1797405667	cmd	DaBot	50	39800	dungeon.are	standing	79	0	-	remove	'duskcharm amulet'	You stop using Duskcharm, an amulet.	-	-
+1797405667	item	DaBot	50	39800	dungeon.are	39926	a radiant amethyst	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797405667	cmd	DaBot	50	39800	dungeon.are	standing	79	0	-	socket	'radiant amethyst' 'duskcharm amulet'	Mirabel sets a radiant amethyst with a few quick turns of her pliers. // Duskcharm, an amulet has 1 socket: //   1) a radiant amethyst	-	-
+1797405667	cmd	DaBot	50	39800	dungeon.are	standing	79	0	-	wear	'duskcharm amulet'	You wear Duskcharm, an amulet around your neck.	-	-
+1797405669	cmd	DaBot	50	39800	dungeon.are	standing	79	0	-	remove	'lucky shortsword draga'	You stop using a Lucky shortsword of Draga.	-	-
+1797405669	item	DaBot	50	39800	dungeon.are	39926	a radiant amethyst	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797405669	cmd	DaBot	50	39800	dungeon.are	standing	79	0	-	socket	'radiant amethyst' 'lucky shortsword draga'	Mirabel sets a radiant amethyst with a few quick turns of her pliers. // A Lucky shortsword of Draga has 1 socket: //   1) a radiant amethyst	-	-
+1797405669	cmd	DaBot	50	39800	dungeon.are	standing	80	0	-	wear	'lucky shortsword draga'	You wield a Lucky shortsword of Draga. // A Lucky shortsword of Draga feels like a part of you!	-	-
+1797405671	cmd	DaBot	50	39800	dungeon.are	standing	80	0	-	remove	'signet valhalla'	You stop using a signet of Valhalla.	-	-
+1797405671	item	DaBot	50	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797405671	cmd	DaBot	50	39800	dungeon.are	standing	80	0	-	socket	'radiant ruby' 'signet valhalla'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // A signet of Valhalla has 1 socket: //   1) a radiant ruby	-	-
+1797405672	cmd	DaBot	50	39800	dungeon.are	standing	80	0	-	wear	'signet valhalla'	You wear a signet of Valhalla on your left finger.	-	-
+1797405673	cmd	DaBot	50	39800	dungeon.are	standing	80	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6145/7000 quest points (87%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797405674	cmd	DaBot	50	40160	dungeon.are	standing	80	8	-	dungeon	start	Found for you: Ravenbinding, a belt. // Upgrade: +3% damage per round over a sash of Draga (+1 hidden). // Found for you: Frayed gauntlets.	-	+
+1797405675	cmd	DaBot	50	40160	dungeon.are	standing	80	0	-	wear	'ravenbinding belt'	You do not have that item.	-	-
+1797405678	cmd	DaBot	50	40160	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-

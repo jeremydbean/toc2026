@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797405616
+LogO 1797405674
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 48386
+Plyd 48444
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -36,18 +36,18 @@ SkillDamage 9 884 50
 MeleeRatio 1798 884
 Scro 22
 Room 39800
-Dungeon 0 1797405038 20803 275 889
+Dungeon 51 1797406874 20803 275 889
 DRenown 638 638 0 20803 203 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 4
 DMastery cave 5
 DMastery bandit 1
-HMV  996 1249 7 1989 394 394
-NewGold 7718
-NewPlat 1834
-NewCopp 6917
-NewSilv 432
+HMV  1007 1249 13 1989 394 394
+NewGold 81
+NewPlat 2236
+NewCopp 49
+NewSilv 45
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797405616
+LastOut  1797405674
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -180,13 +180,13 @@ Prac 205
 Trai 2
 Tutorial 1 1894207
 TutSchool 1
-Save  -3
+Save  -5
 Alig  -1000
-Hit   9
-Dam   49
-ACs -7 -7 -7 -7
+Hit   12
+Dam   50
+ACs 49 49 49 49
 Attr 13 13 13 13 13 9
-AMod 10 10 10 6 11 0
+AMod 12 10 10 6 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 11 11
+Cond 0 10 10
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,9 +262,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'stone skin'  48   0 -60  17          0          0
-AffD 'haste'  47  50   3   2    2097152          0
-AffD 'sanctuary'  32  50   0   0        128          0
+AffD 'haste'  46  49   3   2    2097152          0
+AffD 'sanctuary'  32  49   0   0        128          0
 End
 
 #O
@@ -1057,27 +1056,6 @@ Repd 1
 End
 
 #O
-Vnum 39834
-Nest 0
-Name warding amulet draga magic~
-ShD  a Warding amulet of Draga~
-Desc A Warding amulet of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  36
-Cost 1102032
-Cond 100
-Repd 0
-Affect -1 36 -1 -6 17 0 0
-Affect -1 36 -1 3 19 0 0
-AffD 'socket' 15 -1 1 1 0 0
-ExDe warding amulet draga magic provenance~ a Warding amulet of Draga, item level 36.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 5 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384923000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -1727,16 +1705,6 @@ Repd 0
 End
 
 #O
-Vnum 39926
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -1980,21 +1948,6 @@ Repd 1
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2061,16 +2014,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39926
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
 End
 
 #O
@@ -3602,24 +3545,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name frayed armguards junk~
-ShD  Frayed armguards~
-Desc Frayed armguards lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed armguards junk provenance~ Frayed armguards, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 50), 2026-12-16; serial 1797403871000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3632,21 +3557,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 80 -1 -1 0
-Spell 1 'identify'
 End
 
 #O
@@ -3674,26 +3584,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name stout greaves magic~
-ShD  Stout greaves~
-Desc Stout greaves lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-Affect -1 50 -1 31 13 0 0
-ExDe stout greaves magic provenance~ Stout greaves, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 50), 2026-12-16; serial 1797403949000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -3712,53 +3602,12 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name warding greaves draga magic~
-ShD  Warding greaves of Draga~
-Desc Warding greaves of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 3 19 0 0
-Affect -1 50 -1 -10 17 0 0
-ExDe warding greaves draga magic provenance~ Warding greaves of Draga, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 50), 2026-12-16; serial 1797404063000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine mantle common~
-ShD  a Fine mantle~
-Desc A Fine mantle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine mantle common provenance~ a Fine mantle, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 50), 2026-12-16; serial 1797404150000.
-~
 End
 
 #O
@@ -3799,24 +3648,6 @@ ExDe duskstride sabatons rare provenance~ Duskstride sabatons, item level 50.
 End
 
 #O
-Vnum 39833
-Nest 0
-Name sturdy band common~
-ShD  a Sturdy band~
-Desc A Sturdy band lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy band common provenance~ a Sturdy band, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 50), 2026-12-16; serial 1797404225000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -3865,82 +3696,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name grim sabatons magic~
-ShD  Grim sabatons~
-Desc Grim sabatons lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 1 19 0 0
-ExDe grim sabatons magic provenance~ Grim sabatons, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 50), 2026-12-16; serial 1797404312000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name battleworn longsword junk~
-ShD  a Battleworn longsword~
-Desc A Battleworn longsword lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  1 5 6 3 0
-ExDe battleworn longsword junk provenance~ a Battleworn longsword, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 50), 2026-12-16; serial 1797404336000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name plain mantle common~
-ShD  a Plain mantle~
-Desc A Plain mantle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain mantle common provenance~ a Plain mantle, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 50), 2026-12-16; serial 1797404411000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sound cloak common~
-ShD  a Sound cloak~
-Desc A Sound cloak lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound cloak common provenance~ a Sound cloak, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404438000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3953,24 +3708,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name frayed armband junk~
-ShD  a Frayed armband~
-Desc A Frayed armband lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe frayed armband junk provenance~ a Frayed armband, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404413000.
-~
 End
 
 #O
@@ -3989,24 +3726,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name cracked gauntlets junk~
-ShD  Cracked gauntlets~
-Desc Cracked gauntlets lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe cracked gauntlets junk provenance~ Cracked gauntlets, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404567000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4019,42 +3738,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name rusted mantle junk~
-ShD  a Rusted mantle~
-Desc A Rusted mantle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted mantle junk provenance~ a Rusted mantle, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404612000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name battleworn circlet junk~
-ShD  a Battleworn circlet~
-Desc A Battleworn circlet lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe battleworn circlet junk provenance~ a Battleworn circlet, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404642000.
-~
 End
 
 #O
@@ -4073,48 +3756,12 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name fine breastplate common~
-ShD  a Fine breastplate~
-Desc A Fine breastplate lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine breastplate common provenance~ a Fine breastplate, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404657000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cloak common~
-ShD  a Fine cloak~
-Desc A Fine cloak lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe fine cloak common provenance~ a Fine cloak, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404672000.
-~
 End
 
 #O
@@ -4130,24 +3777,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy breastplate common~
-ShD  a Sturdy breastplate~
-Desc A Sturdy breastplate lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy breastplate common provenance~ a Sturdy breastplate, item level 50.
-Quality: common; made for a necromancer.
-Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404690000.
-~
 End
 
 #O
@@ -4226,24 +3855,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name rusted pendant junk~
-ShD  a Rusted pendant~
-Desc A Rusted pendant lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe rusted pendant junk provenance~ a Rusted pendant, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404871000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4309,7 +3920,7 @@ Lev  50
 Cost 27040200
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 16 -1 2 1 0 0
 Affect -1 50 -1 2 19 0 0
 Affect -1 50 -1 1 18 0 0
 ExDe signet valhalla magic provenance~ a signet of Valhalla, item level 50.
@@ -4331,29 +3942,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name warding cape boar magic~
-ShD  a Warding cape of the Boar~
-Desc A Warding cape of the Boar lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 1 5 0 0
-Affect -1 50 -1 1 1 0 0
-Affect -1 50 -1 -10 17 0 0
-ExDe warding cape boar magic provenance~ a Warding cape of the Boar, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797405060000.
-~
 End
 
 #O
@@ -4408,7 +3996,8 @@ Cost 27040200
 Cond 100
 Repd 0
 Val  1 5 8 3 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 136 -1 1 19 0 0
+AffD 'socket' 36 -1 1 18 0 0
 Affect -1 50 -1 -3 24 0 0
 Affect -1 50 -1 3 19 0 0
 ExDe lucky shortsword draga magic provenance~ a Lucky shortsword of Draga, item level 50.
@@ -4463,40 +4052,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy breastplate common~
-ShD  a Sturdy breastplate~
-Desc A Sturdy breastplate lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy breastplate common provenance~ a Sturdy breastplate, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 50), 2026-12-16; serial 1797405297000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4557,35 +4112,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name sturdy girdle common~
-ShD  a Sturdy girdle~
-Desc A Sturdy girdle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy girdle common provenance~ a Sturdy girdle, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 50), 2026-12-16; serial 1797405504000.
-~
-End
-
-#O
-Vnum 39906
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39834
 Nest 0
 Name duskcharm amulet rare~
@@ -4598,8 +4124,9 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  11 11 11 11 0
-AffD 'socket' 318 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 136 -1 -2 24 0 0
+AffD 'socket' 36 -1 -4 17 0 0
+Affect -1 50 -1 2 18 0 0
 Affect -1 50 -1 4 19 0 0
 Affect -1 50 -1 2 1 0 0
 ExDe duskcharm amulet rare provenance~ Duskcharm, an amulet, item level 50.
@@ -4614,6 +4141,16 @@ Nest 0
 Wear -1
 Lev  18
 Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39905
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
 End
