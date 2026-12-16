@@ -48120,3 +48120,14 @@
 1797435540	cmd	DaBot	50	40111	dungeon.are	standing	100	0	-	south		A great foundry hall //   Rails for ore carts run along the floor and vanish into the dark.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
 1797435541	cmd	DaBot	50	40111	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** Nyxa Watcher Below! [-67] // Your slash hits Nyxa Watcher Below. [-9] // Nyxa Watcher Below dodges your attack.	-	+
 1797435594	laid	-	0	0	-	1552	component	72	a minotaur's ear	9654	newthalo.are	scatter
+1797435622	got	DaBot	50	40111	dungeon.are	39820	Emberbite, a shortsword	weapon	50	54080400	autoloot	corpse of Nyxa Watcher Below
+1797435622	coin	DaBot	50	40111	dungeon.are	+2	loot	autoloot	corpse of Nyxa Watcher Below	5421433308
+1797435622	coin	DaBot	50	40111	dungeon.are	+100	loot	(violence)	corpse of Nyxa Watcher Below	5421433408
+1797435623	cmd	DaBot	50	40111	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 50 (17/19 cleared), 97 min left. // Below waits Kessa Coalheart the Furnace Queen: Stoneskin. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797435623	cmd	DaBot	50	40111	dungeon.are	standing	100	0	-	wear	'emberbite shortsword'	You stop using a Lucky shortsword of Draga. // You wield Emberbite, a shortsword. // Emberbite, a shortsword feels like a part of you!	-	-
+1797435623	cmd	DaBot	50	40111	dungeon.are	standing	100	1	-	wear	'emberbite shortsword'	You do not have that item.	-	-
+1797435624	cmd	DaBot	50	40111	dungeon.are	standing	100	1	-	cast	'identify' 'emberbite shortsword'	Identifying it awakens a hidden power: +2 hit roll. // Emberbite, a shortsword // Rare Sword                         Main hand	-	+
+1797435631	cmd	DaBot	50	40112	dungeon.are	standing	100	0	-	west		The great forge //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Half-finished armour hangs on racks, waiting for hands that never	-	+
+1797435633	cmd	DaBot	50	40112	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === Kessa Coalheart the Furnace Queen! [-134] // Your slash *** DEMOLISHES *** Kessa Coalheart the Furnace Queen! [-59] // Kessa Coalheart the Furnace Queen dodges your attack.	-	+
+1797435657	laid	-	0	0	-	1555	herb	46	a juniper berry	10205	tritia.are	scatter
+1797435657	laid	-	0	0	-	1556	herb	39	a chervil leaf	10281	tritia.are	scatter
