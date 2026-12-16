@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797401355
+LogO 1797401413
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 44125
+Plyd 44183
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 115 730 50
-MeleeRatio 2062 730
+SkillDamage 77 734 50
+MeleeRatio 1998 734
 Scro 22
 Room 39800
 Dungeon 48 1797401352 20803 22 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1278 1278 12 1989 394 394
-NewGold 1064
-NewPlat 196
-NewCopp 3875
-NewSilv 166
+HMV  1278 1278 15 1989 394 394
+NewGold 1242
+NewPlat 205
+NewCopp 4485
+NewSilv 271
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 759
+AchKills 763
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797401355
+LastOut  1797401413
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -176,13 +176,13 @@ Prac 205
 Trai 2
 Tutorial 1 1894207
 TutSchool 1
-Save  -6
+Save  -3
 Alig  -1000
-Hit   22
-Dam   49
-ACs 73 73 73 73
+Hit   19
+Dam   53
+ACs 62 62 62 62
 Attr 13 13 13 13 13 9
-AMod 10 10 10 7 12 9
+AMod 8 10 10 7 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -190,7 +190,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 25 22
+Cond 0 24 21
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -258,9 +258,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  44  11   9  26          0          0
-AffD 'sanctuary'  45  58   0   0        128          0
-AffD 'haste'  42  58   4   2    2097152          0
+AffD 'luck'  44  10   9  26          0          0
+AffD 'sanctuary'  45  57   0   0        128          0
+AffD 'haste'  42  57   4   2    2097152          0
 End
 
 #O
@@ -655,7 +655,7 @@ Name oakward tower shield rare~
 ShD  Oakward, a tower shield~
 Desc Oakward, a tower shield lies here.~
 ExtF 64
-Wear 11
+Wear -1
 Lev  27
 Cost 1102464
 Cond 100
@@ -2315,6 +2315,108 @@ Cond 100
 Repd 0
 Val  50 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name grim kite shield draga magic~
+ShD  a Grim kite shield of Draga~
+Desc A Grim kite shield of Draga lies here.~
+ExtF 64
+Wear 11
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+Affect -1 50 -1 3 19 0 0
+Affect -1 50 -1 3 19 0 0
+ExDe grim kite shield draga magic provenance~ a Grim kite shield of Draga, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401378000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name battleworn greaves junk~
+ShD  Battleworn greaves~
+Desc Battleworn greaves lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe battleworn greaves junk provenance~ Battleworn greaves, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401408000.
+~
 End
 
 #END

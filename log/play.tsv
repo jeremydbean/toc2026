@@ -42768,3 +42768,9 @@
 1797401393	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (7/28 cleared), 100 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797401394	cmd	DaBot	50	40071	dungeon.are	standing	100	0	-	east		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
 1797401395	cmd	DaBot	50	40071	dungeon.are	standing	100	0	-	kill	foe	The pirate parries your attack. // Your pound DISMEMBERS The pirate! [-47] // Your pound ^^^ DESTROYS ^^^ The pirate! [-105]	-	+
+1797401408	got	DaBot	50	40071	dungeon.are	39825	Battleworn greaves	armor	50	13520100	autoloot	corpse of The pirate
+1797401408	coin	DaBot	50	40071	dungeon.are	+1	loot	autoloot	corpse of The pirate	217451491
+1797401408	coin	DaBot	50	40071	dungeon.are	+94	loot	(violence)	corpse of The pirate	217451585
+1797401408	cmd	DaBot	50	40071	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (8/28 cleared), 100 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797401409	cmd	DaBot	50	40072	dungeon.are	standing	100	0	-	south		A cellar of stolen crates //   A crude map of the trade roads is pinned up, the ambush spots circled. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797401410	cmd	DaBot	50	40072	dungeon.are	standing	100	0	-	kill	foe	Your pound *** DEVASTATES *** the Captain! [-76] // Your pound *** DEVASTATES *** the Captain! [-76] // The Captain parries your attack.	-	-
