@@ -45819,3 +45819,14 @@
 1797429072	cmd	DaBot	50	40075	dungeon.are	standing	98	0	-	north		You sweat profusely, and your skin burns. // You graze yourself. [-7] // A quenching hall	-	+
 1797429073	cmd	DaBot	50	40075	dungeon.are	standing	98	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
 1797429075	cmd	DaBot	50	40075	dungeon.are	standing	98	0	-	kill	foe	A blacksmith parries your attack. // A blacksmith parries your attack. // A blacksmith dodges your attack.	-	+
+1797429100	got	DaBot	50	40075	dungeon.are	39834	a Sound amulet	armor	50	13520100	autoloot	corpse of a blacksmith
+1797429100	coin	DaBot	50	40075	dungeon.are	+1	loot	autoloot	corpse of a blacksmith	3291963441
+1797429100	coin	DaBot	50	40075	dungeon.are	+100	loot	(violence)	corpse of a blacksmith	3291963541
+1797429100	cmd	DaBot	50	40075	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 50 (11/21 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797429101	cmd	DaBot	50	40076	dungeon.are	standing	100	0	-	north		A soot-blackened gallery //   Heat breathes up through grates in the floor from fires far below. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797429103	cmd	DaBot	50	40076	dungeon.are	standing	100	0	-	kill	foe	A Dwarven Guard dodges your attack. // A Dwarven Guard parries your attack. // Your slash injures A Dwarven Guard. [-13]	-	+
+1797429121	coin	DaBot	50	40076	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Guard	3291963542
+1797429121	coin	DaBot	50	40076	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Guard	3291963640
+1797429121	cmd	DaBot	50	40076	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 50 (12/21 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797429122	cmd	DaBot	50	40077	dungeon.are	standing	100	0	-	west		A hall of broken moulds //   Coal dust lies thick on every ledge, printed with heavy boots.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1797429124	cmd	DaBot	50	40077	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** A Scorched Giant! [-78] // A Scorched Giant parries your attack. // A Scorched Giant dodges your attack.	-	-
