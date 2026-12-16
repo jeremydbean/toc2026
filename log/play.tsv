@@ -37803,3 +37803,16 @@
 1797387083	cmd	DaBot	38	40204	dungeon.are	fighting	94	1	fight	cast	'harm'	Your harm spell hits The Guardian. [-9] // The Guardian is DEAD!! // You receive 100 experience points.	-	+
 1797387086	cmd	DaBot	38	40204	dungeon.are	standing	94	0	-	dungeon		The Starless Reach (Nightmare 1), floor 2 of 5 at level 38 (5/22 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3107 experience, 228 quest points.	-	+
 1797387086	cmd	DaBot	38	40204	dungeon.are	standing	94	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797387089	got	Trentlin	54	39800	dungeon.are	39954	a flawless gloomstone	treasure	24	1224960	salvage	-
+1797387089	item	Trentlin	54	39800	dungeon.are	39827	Grimgrasp gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797387089	coin	Trentlin	54	39800	dungeon.are	+43805124	other	salvage	-	23628309475
+1797387089	cmd	Trentlin	54	39800	dungeon.are	standing	73	0	-	salvage	gaunt	Mirabel breaks Grimgrasp gauntlets down at her bench. // 1 piece: 43p 80g 51s 24c and 1 gem (a flawless gloomstone).	-	-
+1797387089	cmd	DaBot	38	40203	dungeon.are	standing	94	0	-	south		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797387091	cmd	Trentlin	54	39800	dungeon.are	standing	73	0	-	salvage	gaunt	Mirabel Ashgrove, jewel-wright tells you 'Take a pair of pincer gauntlets off first; I never break down what you wear.'	-	-
+1797387091	cmd	DaBot	38	40202	dungeon.are	standing	94	0	-	west		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797387092	cmd	DaBot	38	40205	dungeon.are	standing	94	0	-	west		A room that folds in on itself //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1797387093	cmd	DaBot	38	40205	dungeon.are	standing	94	0	-	cast	'harm' foe	Your harm spell scratches The Astral Guardian. [-2]	-	-
+1797387094	cmd	Trentlin	54	39800	dungeon.are	standing	73	0	-	inventory		You are carrying: //      a flawless gloomstone //      (Glowing) a small wrapped gift	-	+
+1797387096	cmd	DaBot	38	40205	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell MUTILATES The Astral Guardian! [-37]	-	-
+1797387099	cmd	DaBot	38	40205	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell wounds The Astral Guardian. [-18]	-	-
+1797387102	cmd	DaBot	38	40205	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS The Astral Guardian! [-41]	-	-
