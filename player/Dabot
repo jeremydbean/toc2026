@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797400504
+LogO 1797400565
 Vers 4
 Prom ~
 Race human~
@@ -26,26 +26,26 @@ AbilRel 30
 Cast none
 Levl 49
 Tru  70
-Plyd 43274
+Plyd 43335
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 513 711 49
-MeleeRatio 1660 711
+SkillDamage 512 712 49
+MeleeRatio 1686 712
 Scro 22
 Room 39800
 Dungeon 48 1797401352 0 0 889
-DRenown 584 584 0 20803 149 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+DRenown 588 588 0 20803 153 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1268 1268 472 1953 388 388
+HMV  1268 1268 15 1953 388 388
 NewGold 779
 NewPlat 184
-NewCopp 1713
+NewCopp 1811
 NewSilv 48
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 740
+AchKills 741
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -90,6 +90,7 @@ Achv repairs-25 1797385019
 Achv funny-sleepwalk 1797343658
 Achv holiday-gold 1797400393
 Achv dungeon-first 1797345222
+Achv floors-25 1797400549
 Achv boss-first 1797345222
 Achv theme-crypt 1797368624
 Achv deathless 1797345222
@@ -118,7 +119,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 73
 AchCount dungeon-runs 8
-AchCount dungeon-floors 24
+AchCount dungeon-floors 25
 AchCount dungeon-bosses 8
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 4
@@ -128,7 +129,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797400504
+LastOut  1797400565
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -139,8 +140,8 @@ SesKill  664
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5693
-Exp  98750
+QuestPnts 5870
+Exp  99013
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -188,7 +189,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1232 1953 388
-Cond 0 40 37
+Cond 0 39 36
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -256,9 +257,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  49  26   9  26          0          0
-AffD 'sanctuary'  47  53   0   0        128          0
-AffD 'haste'  46  53   4   2    2097152          0
+AffD 'luck'  49  25   9  26          0          0
+AffD 'sanctuary'  47  52   0   0        128          0
+AffD 'haste'  46  52   4   2    2097152          0
 End
 
 #O
@@ -1812,21 +1813,6 @@ Repd 0
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  48
-Cost 367344
-Cond 100
-Repd 0
-Val  48 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -2018,6 +2004,42 @@ Val  7 7 7 7 0
 ExDe sturdy greaves common provenance~ Sturdy greaves, item level 48.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400152001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  48
+Cost 367344
+Cond 100
+Repd 0
+Val  48 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name runeguard sleeves rare~
+ShD  Runeguard sleeves~
+Desc Runeguard sleeves lie here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 2999976
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 49 -1 23 13 0 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe runeguard sleeves rare provenance~ Runeguard sleeves, item level 49.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 1 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400549000.
 ~
 End
 

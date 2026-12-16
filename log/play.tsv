@@ -42465,3 +42465,35 @@
 1797400497	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISEMBOWELS Sabeth the Faithful! [-43]	-	-
 1797400500	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes Sabeth the Faithful. [-6]	-	-
 1797400503	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MUTILATES Sabeth the Faithful! [-39]	-	-
+1797400505	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** Sabeth the Faithful! [-57]	-	-
+1797400508	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds Sabeth the Faithful. [-19]	-	-
+1797400511	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death devastates Sabeth the Faithful! [-32]	-	-
+1797400514	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Sabeth the Faithful! [-90]	-	-
+1797400517	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MANGLES Sabeth the Faithful! [-54]	-	-
+1797400520	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Sabeth the Faithful! [-98]	-	-
+1797400523	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death scratches Sabeth the Faithful. [-4]	-	-
+1797400526	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Sabeth the Faithful! [-65]	-	-
+1797400529	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Sabeth the Faithful! [-87]	-	-
+1797400532	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Sabeth the Faithful! [-62]	-	-
+1797400535	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	clone	mana	You don't see that here.	-	-
+1797400535	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Sabeth the Faithful! [-109]	-	-
+1797400538	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death hits Sabeth the Faithful. [-9]	-	-
+1797400541	got	DaBot	49	40010	dungeon.are	39837	a draught of deep healing	potion	48	367344	clone	-
+1797400541	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	clone	draught	You clone a draught of deep healing.	-	-
+1797400541	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Sabeth the Faithful! [-88]	-	-
+1797400544	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Sabeth the Faithful! [-67]	-	-
+1797400547	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	inventory		You are carrying: // ( 2) a draught of deep healing //      Sturdy greaves	-	+
+1797400549	achieved	DaBot	49	40010	dungeon.are	floors-25	10	835	(violence)
+1797400549	got	DaBot	49	40010	dungeon.are	39828	Runeguard sleeves	armor	49	2999976	autoloot	corpse of Sabeth the Faithful
+1797400549	coin	DaBot	49	40010	dungeon.are	+2	loot	autoloot	corpse of Sabeth the Faithful	191796515
+1797400549	coin	DaBot	49	40010	dungeon.are	+96	loot	(violence)	corpse of Sabeth the Faithful	191796611
+1797400549	cmd	DaBot	49	40010	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (16/19 cleared), 114 min left. // The stair down is right here: go DOWN. // This run: +1.0 levels (cap 0), 1919 experience, 177 quest points.	-	+
+1797400550	cmd	DaBot	49	40010	dungeon.are	standing	100	0	-	recite	sight 'runeguard sleeves'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +23 hp. // Runeguard sleeves	-	+
+1797400557	cmd	DaBot	49	40010	dungeon.are	standing	100	0	-	compare	'runeguard sleeves'	A) Runeguard sleeves -- Rare, item level 49 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797400558	cmd	DaBot	49	40009	dungeon.are	standing	100	0	-	south		A rigged corridor //   A crude map of the trade roads is pinned up, the ambush spots circled. // Arrow slits look out onto nothing but rock and darkness.  Tripwires are	-	+
+1797400559	cmd	DaBot	49	40006	dungeon.are	standing	100	0	-	south		You choke and gag on noxious fumes that fill the air. // A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797400560	cmd	DaBot	49	40005	dungeon.are	standing	100	0	-	west		A cellar of stolen crates //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797400561	cmd	DaBot	49	40004	dungeon.are	standing	100	0	-	west		A torchlit tunnel //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797400563	cmd	DaBot	49	40003	dungeon.are	standing	100	0	-	west		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797400564	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	west		A barracks of filthy cots //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797400565	cmd	DaBot	49	40001	dungeon.are	standing	100	0	-	west		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.  This is a	-	+
