@@ -36466,3 +36466,34 @@
 1797384378	cmd	DaBot	35	40069	dungeon.are	standing	97	0	-	north		A muddy stream bank //   The ceiling drops so low here that you must stoop.  Stalactites hang from // the ceiling like teeth, dripping slowly.	-	+
 1797384379	cmd	DaBot	35	40069	dungeon.are	standing	97	0	-	north		Alas, you cannot go that way.	-	-
 1797384380	cmd	DaBot	35	40069	dungeon.are	standing	99	0	-	cast	'harm' foe	Your harm spell *** DEMOLISHES *** a giant spider! [-57]	-	-
+1797384382	cmd	DaBot	35	40069	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a giant spider! [-76]	-	-
+1797384385	cmd	DaBot	35	40069	dungeon.are	fighting	99	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797384387	cmd	DaBot	35	40069	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell maims a giant spider! [-36]	-	-
+1797384390	cmd	DaBot	35	40069	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell hits a giant spider. [-11]	-	-
+1797384393	cmd	DaBot	35	40069	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS a giant spider! [-48]	-	-
+1797384397	cmd	DaBot	35	40069	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a giant spider! [-84]	-	-
+1797384400	cmd	DaBot	35	40069	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a giant spider! [-82]	-	-
+1797384400	coin	DaBot	35	40069	dungeon.are	+1	loot	autoloot	corpse of a giant spider	54654606
+1797384400	coin	DaBot	35	40069	dungeon.are	+72	loot	(violence)	corpse of a giant spider	54654678
+1797384403	cmd	DaBot	35	40069	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 34 (6/23 cleared), 122 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4667 experience, 225 quest points.	-	+
+1797384403	cmd	DaBot	35	40070	dungeon.are	standing	100	0	-	east		A sloping shaft of loose scree //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.	-	+
+1797384403	cmd	DaBot	35	40084	dungeon.are	standing	100	0	-	east		A cavern of broken columns //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.	-	+
+1797384405	cmd	DaBot	35	40084	dungeon.are	standing	100	0	-	kill	foe	Your pound *** DEVASTATES *** a goblin! [-77] // A goblin parries your attack. // A goblin parries your attack.	-	+
+1797384407	cmd	DaBot	35	40084	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MASSACRES a goblin! [-52]	-	-
+1797384410	cmd	DaBot	35	40084	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell hits a goblin. [-9]	-	-
+1797384413	cmd	DaBot	35	40084	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates a goblin! [-26]	-	-
+1797384416	cmd	DaBot	35	40084	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a goblin! [-90]	-	-
+1797384418	got	DaBot	35	40084	dungeon.are	39837	a strong mana draught	potion	35	267855	autoloot	corpse of a goblin
+1797384418	coin	DaBot	35	40084	dungeon.are	+1	loot	autoloot	corpse of a goblin	54654679
+1797384418	coin	DaBot	35	40084	dungeon.are	+70	loot	(violence)	corpse of a goblin	54654749
+1797384419	cmd	DaBot	35	40084	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 34 (7/23 cleared), 122 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 4767 experience, 225 quest points.	-	+
+1797384420	cmd	DaBot	35	40084	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797384420	cmd	DaBot	35	40084	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797384420	cmd	DaBot	35	40085	dungeon.are	standing	100	0	-	east		A sealed hoard-hole //   A crude fire pit holds ashes that are not quite cold.  The rock sweats, // and the air tastes of iron and earth.  A chest sits on a ledge, half	-	+
+1797384421	cmd	DaBot	35	40085	dungeon.are	standing	100	0	-	open	chest	It's already open.	-	-
+1797384422	got	DaBot	35	40085	dungeon.are	39830	a Grim cloak of the Bear	armor	34	1040808	get	an iron-bound chest
+1797384422	coin	DaBot	35	40085	dungeon.are	+1560000	loot	get	an iron-bound chest	56214749
+1797384422	cmd	DaBot	35	40085	dungeon.are	standing	100	0	-	get	all chest	You get a Grim cloak of the Bear from an iron-bound chest. // Upgrade: -4% toughness over a Grim cloak of the Oak. // You get 156 gold coins from an iron-bound chest.	-	-
+1797384422	cmd	DaBot	35	40085	dungeon.are	standing	100	0	-	wear	bear	You stop using a Grim cloak of the Oak. // You wear a Grim cloak of the Bear about your body.	-	-
+1797384423	cmd	DaBot	35	40084	dungeon.are	standing	104	0	-	west		A cavern of broken columns //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.	-	+
+1797384424	cmd	DaBot	35	40083	dungeon.are	standing	104	0	-	north		A wide grotto //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
