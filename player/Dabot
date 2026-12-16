@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797404146
+LogO 1797404214
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 46916
+Plyd 46984
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 107 829 50
-MeleeRatio 2059 829
+SkillDamage 72 833 50
+MeleeRatio 1924 833
 Scro 22
 Room 39800
 Dungeon 50 1797405038 20803 194 889
@@ -43,11 +43,11 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 4
 DMastery bandit 1
-HMV  1279 1279 17 1989 394 394
-NewGold 311
-NewPlat 1663
-NewCopp 1187
-NewSilv 172
+HMV  1272 1279 6 1989 394 394
+NewGold 3082
+NewPlat 1666
+NewCopp 1619
+NewSilv 206
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 858
+AchKills 862
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797404146
+LastOut  1797404214
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 37 37
+Cond 0 36 36
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,12 +262,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'  50   1   0   0          0          0
-AffD 'poison'  49   1   0   0          0          0
-AffD 'poison'  50   0   0   0          0          0
-AffD 'luck'  46  15   9  26          0          0
-AffD 'haste'  48  58   4   2    2097152          0
-AffD 'sanctuary'  36  58   0   0        128          0
+AffD 'poison'  49   0   0   0          0          0
+AffD 'poison'  48   0   0   0          0          0
+AffD 'luck'  46  14   9  26          0          0
+AffD 'haste'  48  57   4   2    2097152          0
+AffD 'sanctuary'  36  57   0   0        128          0
 End
 
 #O
@@ -3756,6 +3755,62 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39830
+Nest 0
+Name fine mantle common~
+ShD  a Fine mantle~
+Desc A Fine mantle lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine mantle common provenance~ a Fine mantle, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Echoing Deep (run 50), 2026-12-16; serial 1797404150000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name duskstride sabatons rare~
+ShD  Duskstride sabatons~
+Desc Duskstride sabatons lie here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 54080400
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 50 -1 2 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 1 18 0 0
+ExDe duskstride sabatons rare provenance~ Duskstride sabatons, item level 50.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 2 of The Echoing Deep (run 50), 2026-12-16; serial 1797404150001.
+~
 End
 
 #END
