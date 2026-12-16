@@ -37754,3 +37754,10 @@
 1797387004	achieved	Trentlin	54	40012	dungeon.are	mimic	10	2659	(violence)
 1797387004	coin	Trentlin	54	40012	dungeon.are	+43800000	loot	autogold	corpse of a mimic	23540699226
 1797387004	coin	Trentlin	54	40012	dungeon.are	+1	loot	autogold	corpse of a mimic	23540699227
+1797387011	cmd	Trentlin	54	40012	dungeon.are	standing	68	0	-	look	in co	Corpse of a mimic contains: //      (Glowing) a small wrapped gift //      Grimgrasp gauntlets	-	-
+1797387014	got	Trentlin	54	40012	dungeon.are	29901	a small wrapped gift	food	0	10000	get	corpse of a mimic
+1797387014	got	Trentlin	54	40012	dungeon.are	39827	Grimgrasp gauntlets	armor	54	58406832	get	corpse of a mimic
+1797387014	cmd	Trentlin	54	40012	dungeon.are	standing	68	0	-	get	all co	You get a small wrapped gift from corpse of a mimic. // You get Grimgrasp gauntlets from corpse of a mimic. // (Tip: That piece hides an extra power -- cast IDENTIFY, read an identify scroll, or visit Mirabel (WALKTO JEWELER).  [HINTS OFF 	-	+
+1797387018	item	Trentlin	54	40012	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797387018	cmd	Trentlin	54	39800	dungeon.are	standing	68	14	-	dungeon	leave	You find your way back up to the warden's hall. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797387022	cmd	Trentlin	54	39800	dungeon.are	standing	68	0	-	open	gift	That's not a container.	-	-
