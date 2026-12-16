@@ -51731,3 +51731,11 @@
 1797444105	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  You may start another in 4 minutes. // Hero: 7114/7000 quest points (100%). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
 1797444106	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
 1797444167	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=2 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=45 mobs_fought=45 secs=900
+1797444342	cmd	DaBot	50	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797444343	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797444344	refused	DaBot	50	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797444349	cmd	DaBot	50	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797444350	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 7114/7000 quest points (100%). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797444351	cmd	DaBot	50	40000	dungeon.are	standing	100	25	-	dungeon	start	Found for you: a Stout robe of the Hawk. // Not an upgrade: -6% damage per round over Oakmail, a breastplate. // Found for you: a Frayed armband.	-	+
+1797444354	cmd	DaBot	50	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797444356	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	west		A forgotten shrine //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.  A shrine of pale stone	-	+
