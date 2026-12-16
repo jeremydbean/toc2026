@@ -47331,3 +47331,22 @@
 1797433593	cmd	DaBot	50	40231	dungeon.are	standing	99	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death devastates the warrior-woman! [-32]	-	-
 1797433596	cmd	DaBot	50	40231	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ the warrior-woman! [-82]	-	-
 1797433599	cmd	DaBot	50	40231	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death maims the warrior-woman! [-36]	-	-
+1797433602	cmd	DaBot	50	40231	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes the warrior-woman. [-7]	-	-
+1797433604	cmd	DaBot	50	40231	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death injures the warrior-woman. [-14]	-	-
+1797433604	coin	DaBot	50	40231	dungeon.are	+13520000	loot	autoloot	corpse of the warrior-woman	4991119461
+1797433604	coin	DaBot	50	40231	dungeon.are	+2	loot	autoloot	corpse of the warrior-woman	4991119463
+1797433604	coin	DaBot	50	40231	dungeon.are	+96	loot	(violence)	corpse of the warrior-woman	4991119559
+1797433607	cmd	DaBot	50	40231	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (13/21 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797433608	cmd	DaBot	50	40237	dungeon.are	standing	100	0	-	west		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797433608	cmd	DaBot	50	40237	dungeon.are	standing	98	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The First Mate! [-79]	-	-
+1797433611	cmd	DaBot	50	40237	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ The First Mate! [-91]	-	-
+1797433613	cmd	DaBot	50	40237	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death decimates The First Mate! [-26]	-	-
+1797433616	cmd	DaBot	50	40237	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death mauls The First Mate. [-23]	-	-
+1797433619	cmd	DaBot	50	40237	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The First Mate! [-75]	-	-
+1797433622	cmd	DaBot	50	40237	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes The First Mate. [-5]	-	-
+1797433622	got	DaBot	50	40237	dungeon.are	39827	Grim gauntlets	armor	50	27040200	autoloot	corpse of The First Mate
+1797433622	got	DaBot	50	40237	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of The First Mate
+1797433622	coin	DaBot	50	40237	dungeon.are	+13520000	loot	autoloot	corpse of The First Mate	5004639559
+1797433622	coin	DaBot	50	40237	dungeon.are	+2	loot	autoloot	corpse of The First Mate	5004639561
+1797433622	coin	DaBot	50	40237	dungeon.are	+98	loot	(violence)	corpse of The First Mate	5004639659
+1797433625	cmd	DaBot	50	40237	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (14/21 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+

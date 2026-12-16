@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797433565
+LogO 1797433624
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 56108
+Plyd 56167
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 9 1000 50
-MeleeRatio 1874 1000
+SkillDamage 156 1000 50
+MeleeRatio 1755 1000
 Scro 22
 Room 39800
 Dungeon 56 1797433939 20803 658 889
@@ -45,10 +45,10 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
 DMastery forge 1
-HMV  1235 1251 1586 1989 394 394
-NewGold 25751
+HMV  1251 1251 1117 1989 394 394
+NewGold 33863
 NewPlat 4666
-NewCopp 3659
+NewCopp 4059
 NewSilv 56
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1220
+AchKills 1224
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -138,7 +138,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797433565
+LastOut  1797433624
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -198,7 +198,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 15 15
+Cond 0 14 14
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -266,8 +266,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'   5  56   0   0        128          0
-AffD 'haste'  16  56   3   2    2097152          0
+AffD 'sanctuary'   5  55   0   0        128          0
+AffD 'haste'  16  55   3   2    2097152          0
 End
 
 #O
@@ -6563,6 +6563,93 @@ ExDe moth-eaten mantle junk provenance~ a Moth-eaten mantle, item level 50.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 3 of The Robbers' Roost (run 56), 2026-12-16; serial 1797433511000.
 ~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name rusted tower shield junk~
+ShD  a Rusted tower shield~
+Desc A Rusted tower shield lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe rusted tower shield junk provenance~ a Rusted tower shield, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Robbers' Roost (run 56), 2026-12-16; serial 1797433572000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name cracked armband junk~
+ShD  a Cracked armband~
+Desc A Cracked armband lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe cracked armband junk provenance~ a Cracked armband, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Robbers' Roost (run 56), 2026-12-16; serial 1797433572001.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name grim gauntlets magic~
+ShD  Grim gauntlets~
+Desc Grim gauntlets lie here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 3 19 0 0
+ExDe grim gauntlets magic provenance~ Grim gauntlets, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of The Robbers' Roost (run 56), 2026-12-16; serial 1797433622000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
