@@ -36511,3 +36511,28 @@
 1797384444	cmd	DaBot	35	40083	dungeon.are	standing	91	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
 1797384448	cmd	DaBot	35	40082	dungeon.are	standing	94	0	-	east		A bat-haunted gallery //   The floor is slick with mud and the droppings of bats.  The ceiling drops // so low here that you must stoop.	-	+
 1797384450	cmd	DaBot	35	40083	dungeon.are	standing	94	0	-	west		A wide grotto //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797384451	cmd	DaBot	35	40083	dungeon.are	standing	94	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797384453	cmd	DaBot	35	40082	dungeon.are	standing	94	0	-	east		A bat-haunted gallery //   The floor is slick with mud and the droppings of bats.  The ceiling drops // so low here that you must stoop.	-	+
+1797384455	cmd	DaBot	35	40082	dungeon.are	standing	94	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797384456	cmd	DaBot	35	40082	dungeon.are	standing	94	0	-	cast	'harm' foe	Your harm spell MUTILATES The giant rock snake! [-40]	-	-
+1797384459	cmd	DaBot	35	40082	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The giant rock snake! [-71]	-	-
+1797384462	cmd	DaBot	35	40082	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell mauls The giant rock snake. [-24]	-	-
+1797384465	cmd	DaBot	35	40082	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes The giant rock snake. [-7]	-	-
+1797384466	got	DaBot	35	40082	dungeon.are	39834	a Fine amulet	armor	35	535710	autoloot	corpse of The giant rock snake
+1797384466	got	DaBot	35	40082	dungeon.are	39837	a strong mana draught	potion	35	267855	autoloot	corpse of The giant rock snake
+1797384466	coin	DaBot	35	40082	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	56214823
+1797384466	coin	DaBot	35	40082	dungeon.are	+68	loot	(violence)	corpse of The giant rock snake	56214891
+1797384468	cmd	DaBot	35	40082	dungeon.are	standing	99	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 34 (9/24 cleared), 121 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 4967 experience, 225 quest points.	-	+
+1797384468	cmd	DaBot	35	40082	dungeon.are	standing	99	0	-	kill	foe	Your pound ^^^ DESTROYS ^^^ a giant spider! [-119] // A giant spider dodges your attack. // A giant spider parries your attack.	-	-
+1797384471	cmd	DaBot	35	40082	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MASSACRES a giant spider! [-50]	-	-
+1797384473	cmd	DaBot	35	40082	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MUTILATES a giant spider! [-39]	-	-
+1797384476	cmd	DaBot	35	40082	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MANGLES a giant spider! [-55]	-	-
+1797384479	got	DaBot	35	40082	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a giant spider
+1797384479	got	DaBot	35	40082	dungeon.are	39837	a strong mana draught	potion	35	267855	autoloot	corpse of a giant spider
+1797384479	coin	DaBot	35	40082	dungeon.are	+1	loot	autoloot	corpse of a giant spider	56214892
+1797384479	coin	DaBot	35	40082	dungeon.are	+66	loot	cast	corpse of a giant spider	56214958
+1797384479	cmd	DaBot	35	40082	dungeon.are	fighting	97	1	fight	cast	'harm'	Your harm spell scratches a giant spider. [-2] // A giant spider is DEAD!! // You receive 100 experience points.	-	+
+1797384482	cmd	DaBot	35	40082	dungeon.are	standing	97	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 34 (10/24 cleared), 121 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5067 experience, 225 quest points.	-	+
+1797384482	cmd	DaBot	35	40081	dungeon.are	standing	97	0	-	east		A treacherous passage //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.  The ledge here is undercut	-	+
+1797384482	cmd	DaBot	35	40081	dungeon.are	standing	97	0	-	east		Alas, you cannot go that way.	-	-
+1797384484	cmd	DaBot	35	40081	dungeon.are	standing	97	0	-	kill	foe	Your pound *** DEVASTATES *** The nasty, old troll! [-76] // Your pound MUTILATES The nasty, old troll! [-39] // Your pound *** DEMOLISHES *** The nasty, old troll! [-60]	-	+
