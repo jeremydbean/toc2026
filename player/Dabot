@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797446061
+LogO 1797446119
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 68604
+Plyd 68662
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 13 1000 51
-MeleeRatio 2595 1000
+SkillDamage 9 1000 51
+MeleeRatio 2486 1000
 Scro 22
 Room 39800
 Dungeon 66 1797446785 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1298 1298 14 2030 400 400
+HMV  1298 1298 20 2030 400 400
 NewGold 63
 NewPlat 9484
-NewCopp 2556
+NewCopp 2948
 NewSilv 79
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1840
+AchKills 1844
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -145,7 +145,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797446061
+LastOut  1797446119
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -157,7 +157,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  108350
+Exp  108750
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -273,8 +273,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  47  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  47  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -9955,6 +9955,42 @@ Val  10 10 10 10 0
 ExDe moth-eaten jerkin junk provenance~ a Moth-eaten jerkin, item level 51.
 Quality: junk; made for a cleric.
 Found by DaBot on floor 3 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797446059000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name warding armband draga magic~
+ShD  a Warding armband of Draga~
+Desc A Warding armband of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 51 -1 3 19 0 0
+Affect -1 51 -1 -6 17 0 0
+ExDe warding armband draga magic provenance~ a Warding armband of Draga, item level 51.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797446116000.
 ~
 End
 

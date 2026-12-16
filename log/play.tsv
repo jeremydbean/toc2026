@@ -52348,3 +52348,16 @@
 1797446101	cmd	DaBot	51	40225	dungeon.are	standing	98	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 51 (3/21 cleared), 112 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds	-	+
 1797446102	cmd	DaBot	51	40227	dungeon.are	standing	98	0	-	north		A cave of dripping stone //   Old bones lie in a heap, cracked open for the marrow.  The floor is slick // with mud and the droppings of bats.	-	+
 1797446103	cmd	DaBot	51	40227	dungeon.are	standing	98	1	-	kill	foe	Your slash >>> ANNIHILATES <<< a goblin captain! [-201] // A goblin captain parries your attack. // Your slash ^^^ DESTROYS ^^^ a goblin captain! [-83]	-	-
+1797446110	coin	DaBot	51	40227	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	9484640654
+1797446110	coin	DaBot	51	40227	dungeon.are	+94	loot	(violence)	corpse of a goblin captain	9484640748
+1797446110	cmd	DaBot	51	40227	dungeon.are	standing	97	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 51 (4/21 cleared), 112 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds	-	+
+1797446111	cmd	DaBot	51	40229	dungeon.are	standing	97	0	-	east		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  The ceiling drops // so low here that you must stoop.	-	+
+1797446112	cmd	DaBot	51	40229	dungeon.are	standing	97	1	-	kill	foe	Your slash <<< ERADICATES >>> a giant spider! [-156] // Your slash <<< ERADICATES >>> a giant spider! [-195] // A giant spider parries your attack.	-	+
+1797446116	got	DaBot	51	40229	dungeon.are	39832	a Warding armband of Draga	armor	51	27581004	autoloot	corpse of a giant spider
+1797446116	coin	DaBot	51	40229	dungeon.are	+2	loot	autoloot	corpse of a giant spider	9484640750
+1797446116	coin	DaBot	51	40229	dungeon.are	+98	loot	(violence)	corpse of a giant spider	9484640848
+1797446116	cmd	DaBot	51	40229	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 51 (5/21 cleared), 112 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds	-	+
+1797446117	cmd	DaBot	51	40233	dungeon.are	standing	100	0	-	east		A narrow crawlway //   Loose stones shift underfoot, and the sound echoes away.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797446118	cmd	DaBot	51	40237	dungeon.are	standing	100	0	-	east		A bat-haunted gallery //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1797446120	cmd	DaBot	51	40237	dungeon.are	standing	100	1	-	kill	foe	A goblin captain parries your attack. // Your slash <<< ERADICATES >>> a goblin captain! [-183] // Your slash *** DEVASTATES *** a goblin captain! [-68]	-	-
+1797446122	cmd	DaBot	51	40237	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS a goblin captain! [-47]	-	-
