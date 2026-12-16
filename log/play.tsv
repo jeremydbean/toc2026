@@ -49404,3 +49404,13 @@
 1797438656	cmd	DaBot	50	40206	dungeon.are	standing	90	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 50 (11/20 cleared), 113 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797438657	cmd	DaBot	50	40209	dungeon.are	standing	90	0	-	west		A stair of floating stones //   Light bends around the corners of the room and pools on the ceiling.  A // whisper repeats your last words back to you, slightly wrong.  Stepping	-	+
 1797438659	cmd	DaBot	50	40209	dungeon.are	standing	90	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ Jorund the Hollow-Eyed! [-111] // Jorund the Hollow-Eyed parries your attack. // Jorund the Hollow-Eyed dodges your attack.	-	+
+1797438719	got	DaBot	50	40209	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Jorund the Hollow-Eyed
+1797438719	got	DaBot	50	40209	dungeon.are	39820	a Keen spear of Valhalla	weapon	50	27040200	autoloot	corpse of Jorund the Hollow-Eyed
+1797438719	coin	DaBot	50	40209	dungeon.are	+2	loot	autoloot	corpse of Jorund the Hollow-Eyed	6472638760
+1797438719	coin	DaBot	50	40209	dungeon.are	+100	loot	(violence)	corpse of Jorund the Hollow-Eyed	6472638860
+1797438719	cmd	DaBot	50	40209	dungeon.are	standing	99	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 50 (12/20 cleared), 112 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
+1797438720	cmd	DaBot	50	40220	dungeon.are	standing	99	0	-	down		Found for you: a Grim pendant of the Bear. // Not an upgrade: -3% toughness over Duskcharm, an amulet. // Found for you: a Frayed cape.	-	+
+1797438722	cmd	DaBot	50	40220	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797438723	cmd	DaBot	50	40221	dungeon.are	standing	99	0	-	east		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.  This is a healing room.	-	+
+1797438725	cmd	DaBot	50	40224	dungeon.are	standing	99	0	-	east		A corridor that goes on too long //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1797438726	cmd	DaBot	50	40224	dungeon.are	standing	99	0	-	kill	foe	Your slash <<< ERADICATES >>> The Demi-Lich! [-161] // Your slash ^^^ DESTROYS ^^^ The Demi-Lich! [-88] // The Demi-Lich parries your attack.	-	-
