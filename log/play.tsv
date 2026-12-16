@@ -48353,3 +48353,9 @@
 1797436082	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	east		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
 1797436083	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
 1797436085	cmd	DaBot	50	40192	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> An Ember Drake! [-194] // An Ember Drake parries your attack. // An Ember Drake dodges your attack.	-	+
+1797436087	laid	-	0	0	-	1630	component	80	a glass encased wing of a fairy	18237	gelidia.are	scatter
+1797436091	got	DaBot	50	40192	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of An Ember Drake
+1797436091	coin	DaBot	50	40192	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	5773968571
+1797436091	coin	DaBot	50	40192	dungeon.are	+92	loot	(violence)	corpse of An Ember Drake	5773968663
+1797436091	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 50 (1/22 cleared), 115 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797436092	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	kill	foe	The Great Red Dragon dodges your attack. // Your slash <<< ERADICATES >>> the Great Red Dragon! [-152] // Your slash injures the Great Red Dragon. [-14]	-	+
