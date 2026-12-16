@@ -48780,3 +48780,17 @@
 1797437152	laid	-	0	0	-	1808	herb	50	a head of cabbage	2915	firenewt.are	scatter
 1797437152	laid	-	0	0	-	1809	component	70	a dragon tooth	16078	pirate.are	scatter
 1797437155	cmd	DaBot	50	40009	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death maims A Blizzard Demon! [-36]	-	-
+1797437157	got	DaBot	50	40009	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Blizzard Demon
+1797437157	coin	DaBot	50	40009	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	6094068206
+1797437157	coin	DaBot	50	40009	dungeon.are	+100	loot	(violence)	corpse of A Blizzard Demon	6094068306
+1797437158	cmd	DaBot	50	40009	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 50 (9/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797437158	cmd	DaBot	50	40010	dungeon.are	standing	100	0	-	south		A frozen stair going down //   Every sound is muffled, as if the cold swallows it.  Snow has drifted in // through cracks above and lies knee deep.  Steps cut into the ice spiral	-	+
+1797437160	cmd	DaBot	50	40010	dungeon.are	standing	100	0	-	kill	foe	Revna the Iron Warden dodges your attack. // Revna the Iron Warden parries your attack. // Revna the Iron Warden parries your attack.	-	+
+1797437214	got	DaBot	50	40010	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Revna the Iron Warden
+1797437214	got	DaBot	50	40010	dungeon.are	39830	a Battleworn mantle	armor	50	13520100	autoloot	corpse of Revna the Iron Warden
+1797437214	coin	DaBot	50	40010	dungeon.are	+2	loot	autoloot	corpse of Revna the Iron Warden	6094068308
+1797437214	coin	DaBot	50	40010	dungeon.are	+100	loot	(violence)	corpse of Revna the Iron Warden	6094068408
+1797437214	cmd	DaBot	50	40010	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 50 (10/18 cleared), 117 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797437215	cmd	DaBot	50	40030	dungeon.are	standing	100	0	-	down		Found for you: a Stout breastplate. // Not an upgrade: -6% damage per round over Oakmail, a breastplate. // {0RSomething rare walks this floor: Rimefang.	-	+
+1797437217	cmd	DaBot	50	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797437218	cmd	DaBot	50	40031	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   Somewhere ice cracks with a sound like a breaking bone.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
