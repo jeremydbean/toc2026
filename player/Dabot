@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797449622
+LogO 1797449681
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 72165
+Plyd 72224
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 52
-MeleeRatio 2456 1000
+MeleeRatio 2229 1000
 Scro 22
 Room 39800
 Dungeon 69 1797450528 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 3
 DMastery fungal 1
-HMV  1313 1314 19 2067 406 406
+HMV  1314 1314 25 2067 406 406
 NewGold 77
 NewPlat 10343
-NewCopp 1427
+NewCopp 1931
 NewSilv 11
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1959
+AchKills 1964
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797449622
+LastOut  1797449681
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -159,7 +159,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  126137
+Exp  126689
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -275,10 +275,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  51   5   4  19          0          0
-AffD 'bless'  50   5   7  18          0          0
-AffD 'haste'  35  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'bless'  51   4   4  19          0          0
+AffD 'bless'  49   4   7  18          0          0
+AffD 'haste'  34  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -10610,6 +10610,57 @@ ExDe keen sabatons bear magic provenance~ Keen sabatons of the Bear, item level 
 Quality: magic; made for a warrior.
 Found by DaBot on floor 1 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449579000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name moth-eaten leggings junk~
+ShD  Moth-eaten leggings~
+Desc Moth-eaten leggings lie here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe moth-eaten leggings junk provenance~ Moth-eaten leggings, item level 52.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449627000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #O

@@ -53747,3 +53747,20 @@
 1797449640	cmd	DaBot	52	40037	dungeon.are	standing	99	0	-	east		A smoking corridor //   The stone underfoot is warm, and in places hot to the touch.  A channel // of molten rock glows sullen red along one wall.  Vents in the floor hiss	-	+
 1797449641	cmd	DaBot	52	40038	dungeon.are	standing	99	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-8] // A cavern of ash	-	+
 1797449642	cmd	DaBot	52	40038	dungeon.are	standing	98	2	-	kill	foe	The Great Red Dragon parries your attack. // Your slash ^^^ DESTROYS ^^^ the Great Red Dragon! [-100] // The Great Red Dragon parries your attack.	-	-
+1797449651	coin	DaBot	52	40038	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	10343772829
+1797449651	coin	DaBot	52	40038	dungeon.are	+98	loot	(violence)	corpse of the Great Red Dragon	10343772927
+1797449651	cmd	DaBot	52	40038	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 52 (6/19 cleared), 115 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797449652	cmd	DaBot	52	40039	dungeon.are	standing	100	0	-	east		A furnace-hot vault //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.	-	+
+1797449653	cmd	DaBot	52	40039	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> A Scorched Giant! [-172] // Your slash === OBLITERATES === A Scorched Giant! [-126] // Your slash ^^^ DESTROYS ^^^ A Scorched Giant! [-96]	-	-
+1797449675	coin	DaBot	52	40039	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	10343772929
+1797449675	coin	DaBot	52	40039	dungeon.are	+102	loot	(violence)	corpse of A Scorched Giant	10343773031
+1797449675	cmd	DaBot	52	40039	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 52 (7/19 cleared), 115 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797449676	cmd	DaBot	52	40039	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
+1797449677	cmd	DaBot	52	40039	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
+1797449677	cmd	DaBot	52	40040	dungeon.are	standing	100	0	-	north		A sealed ember vault //   Old chains hang from the walls, their links fused together by heat.  The // air shimmers with heat, and every breath burns.  An iron-bound chest sits	-	+
+1797449678	cmd	DaBot	52	40040	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797449679	cmd	DaBot	52	40040	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797449680	cmd	DaBot	52	40039	dungeon.are	standing	100	0	-	south		A furnace-hot vault //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.	-	+
+1797449681	cmd	DaBot	52	40038	dungeon.are	standing	100	0	-	west		A cavern of ash //   Ash drifts down from cracks in the ceiling like grey snow.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797449682	cmd	DaBot	52	40044	dungeon.are	standing	100	0	-	south		A hall of fused stone pillars //   The walls are streaked with soot in the shape of reaching hands.  The air // shimmers with heat, and every breath burns.	-	+
+1797449684	cmd	DaBot	52	40044	dungeon.are	standing	100	2	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ An Ember Drake! [-99]	-	-
