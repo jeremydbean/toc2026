@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797462846
+LogO 1797462924
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 14
 Tru  70
-Plyd 85389
+Plyd 85467
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 49 129 14
-MeleeRatio 1137 129
+SkillDamage 81 136 14
+MeleeRatio 1144 136
 Scro 22
 Room 39800
 Dungeon 78 1797463683 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  354 368 373 494 277 277
+HMV  327 368 375 494 277 277
 NewGold 98
 NewPlat 12664
-NewCopp 531
+NewCopp 703
 NewSilv 68
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2458
+AchKills 2465
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797462846
+LastOut  1797462924
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1291
-Exp  32478
+Exp  33288
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -311,8 +311,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  19  59   0   0        128          0
-AffD 'haste'  20  59   3   2    2097152          0
+AffD 'sanctuary'  19  58   0   0        128          0
+AffD 'haste'  19  58   3   2    2097152          0
 End
 
 #O
@@ -3815,7 +3815,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 116 0 0
+Val  0 0 115 0 0
 End
 
 #O
@@ -5175,6 +5175,84 @@ ExDe champions armband magic provenance~ a Champion's armband, item level 14.
 Quality: magic; made for a thief.
 Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462811000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  14
+Cost 35728
+Cond 100
+Repd 0
+Val  14 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  14
+Cost 35728
+Cond 100
+Repd 0
+Val  14 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  14
+Cost 35728
+Cond 100
+Repd 0
+Val  14 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name cracked gauntlets junk~
+ShD  Cracked gauntlets~
+Desc Cracked gauntlets lie here.~
+Wear -1
+Lev  14
+Cost 71456
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe cracked gauntlets junk provenance~ Cracked gauntlets, item level 14.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462889000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  14
+Cost 35728
+Cond 100
+Repd 0
+Val  14 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #STASH
