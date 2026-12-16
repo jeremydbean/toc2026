@@ -1303,6 +1303,55 @@ test("blinded casts cure blindness or waits for vision to return instead of walk
   yes(has(b.take(), "n"), "resumes exploring once dirt wears off")
 end)
 
+test("mispronounced scroll falls back to identify and retries; rejected gem steps down", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Vitals", { hp = 500, maxhp = 500, mana = 500, maxmana = 500 })
+  b.ap:gmcp("Char.Status", { level = 45, class = "cleric" })
+  b.ap.spells = { ["identify"] = { level = 15, mana = 12 } }
+  b.ap:gmcp("Room.Info", { num = 39800, name = "Hollis Vane's Hall", exits = {} })
+  b.ap.hall_salvaged = true
+  b.ap:gmcp("Char.Items", {
+    equipment = {
+      { name = "a sash of Draga", slot = 13, dungeon = { quality = "rare", hidden = true, sockets = { "" } } },
+    },
+    inventory = {
+      { name = "a scroll of plain sight" },
+      { name = "a radiant amethyst", dungeon = { gem = "radiant amethyst", type = "amethyst", grade = "radiant", level = 38 } },
+      { name = "a flawed ruby", dungeon = { gem = "flawed ruby", type = "ruby", grade = "flawed", level = 6 } },
+    },
+  })
+  b.take()
+
+  -- 1) Tries recite sight -> mispronounces -> immediately falls back to cast 'identify'.
+  b.tick(5)
+  yes(has(b.take(), "recite sight 'sash draga'"), "first tries scroll")
+  b.ap:line("You mispronounce a syllable.")
+  b.tick(5)
+  yes(has(b.take(), "cast 'identify' 'sash draga'"), "falls back to identify after mispronounce")
+
+  -- 2) Identify fizzles -> retries cast 'identify'.
+  b.ap:line("You lost your concentration.")
+  b.tick(5)
+  yes(has(b.take(), "cast 'identify' 'sash draga'"), "retries identify on concentration loss")
+
+  -- 3) Item identified -> tries radiant amethyst -> Mirabel says too fine -> steps down to flawed ruby!
+  b.ap:gmcp("Char.Items", {
+    equipment = {
+      { name = "a sash of Draga", slot = 13, dungeon = { quality = "rare", hidden = false, sockets = { "" } } },
+    },
+    inventory = {
+      { name = "a radiant amethyst", dungeon = { gem = "radiant amethyst", type = "amethyst", grade = "radiant", level = 38 } },
+      { name = "a flawed ruby", dungeon = { gem = "flawed ruby", type = "ruby", grade = "flawed", level = 6 } },
+    },
+  })
+  b.tick(5)
+  yes(has(b.take(), "socket 'radiant amethyst' 'sash draga'"), "tries highest gem first")
+  b.ap:line("Mirabel tells you 'Radiant amethyst is too fine a stone for a sash of Draga: it wants a piece of level 38 or more.'")
+  b.tick(5)
+  yes(has(b.take(), "socket 'flawed ruby' 'sash draga'"), "steps down to next-best gem when rejected")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

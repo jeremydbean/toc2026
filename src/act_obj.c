@@ -5183,14 +5183,25 @@ void do_recite( CHAR_DATA *ch, char *argument )
        fast as it could be typed (Damage Costs Lag, AGENTS.md). */
     WAIT_STATE( ch, 2 * PULSE_VIOLENCE );
 
-    if ( skill_roll_missed( ch,
-             number_percent() >= 20 + get_skill(ch,gsn_scrolls) * 4/5 ) )
+    /* Identify-only scrolls (including dungeon Scrolls of Plain Sight)
+       always succeed even when the reader has no SCROLLS skill. */
     {
-	send_to_char("You mispronounce a syllable.\n\r",ch);
-	check_improve(ch,gsn_scrolls,false,2);
+	int id_sn = skill_lookup( "identify" );
+	bool identify_only = ( id_sn > 0
+	    && scroll->value[1] == id_sn
+	    && scroll->value[2] <= 0
+	    && scroll->value[3] <= 0 );
+
+	if ( !identify_only && skill_roll_missed( ch,
+	         number_percent() >= 20 + get_skill(ch,gsn_scrolls) * 4/5 ) )
+	{
+	    send_to_char("You mispronounce a syllable.\n\r",ch);
+	    check_improve(ch,gsn_scrolls,false,2);
+	    extract_obj( scroll );
+	    return;
+	}
     }
 
-    else
     {
 	/* Save scroll values before extracting; victim may die mid-cast */
 	int sn1    = scroll->value[1];
