@@ -35947,3 +35947,22 @@
 1797383421	cmd	DaBot	33	40003	dungeon.are	standing	79	0	-	dungeon		The Hollow Deeps (Hard), floor 1 of 5 at level 32 (5/21 cleared), 138 min left. // Floor 1 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
 1797383421	cmd	DaBot	33	40003	dungeon.are	standing	79	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
 1797383421	cmd	DaBot	33	40003	dungeon.are	standing	79	0	-	kill	foe	A champion Black Troll dodges your attack. // A champion Black Troll parries your attack. // A champion Black Troll parries your attack.	-	+
+1797383424	cmd	DaBot	33	40003	dungeon.are	fighting	80	0	fight	cast	'harm'	Your harm spell hits a champion Black Troll. [-9]	-	-
+1797383427	cmd	DaBot	33	40003	dungeon.are	fighting	80	0	fight	cast	'harm'	Your harm spell MUTILATES a champion Black Troll! [-38]	-	-
+1797383429	cmd	DaBot	33	40003	dungeon.are	fighting	76	0	fight	cast	'harm'	Your harm spell DISMEMBERS a champion Black Troll! [-45]	-	-
+1797383432	cmd	DaBot	33	40003	dungeon.are	fighting	76	0	fight	cast	'harm'	Your harm spell devastates a champion Black Troll! [-30]	-	-
+1797383435	cmd	DaBot	33	40003	dungeon.are	fighting	76	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a champion Black Troll! [-85]	-	-
+1797383438	cmd	DaBot	33	40003	dungeon.are	fighting	78	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a champion Black Troll! [-42]	-	-
+1797383441	cmd	DaBot	33	40003	dungeon.are	fighting	74	0	fight	cast	'harm'	Your harm spell MUTILATES a champion Black Troll! [-38]	-	-
+1797383444	cmd	DaBot	33	40003	dungeon.are	fighting	75	0	fight	cast	'harm'	Your harm spell MASSACRES a champion Black Troll! [-50]	-	-
+1797383447	cmd	DaBot	33	40003	dungeon.are	fighting	76	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a champion Black Troll! [-64]	-	-
+1797383450	cmd	DaBot	33	40003	dungeon.are	fighting	71	0	fight	cast	'harm'	Your harm spell mauls a champion Black Troll. [-21]	-	-
+1797383454	cmd	DaBot	33	40003	dungeon.are	fighting	71	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797383454	got	DaBot	33	40003	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a champion Black Troll
+1797383454	coin	DaBot	33	40003	dungeon.are	+1	loot	autoloot	corpse of a champion Black Troll	54652098
+1797383454	coin	DaBot	33	40003	dungeon.are	+68	loot	(violence)	corpse of a champion Black Troll	54652166
+1797383454	cmd	DaBot	33	40003	dungeon.are	standing	74	0	-	dungeon		The Hollow Deeps (Hard), floor 1 of 5 at level 32 (6/21 cleared), 138 min left. // Floor 1 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797383455	cmd	DaBot	33	40003	dungeon.are	standing	74	0	-	cast	'harm' foe	Your harm spell MUTILATES a champion Black Troll! [-39]	-	-
+1797383458	cmd	DaBot	33	40003	dungeon.are	fighting	75	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a champion Black Troll! [-41]	-	-
+1797383461	cmd	DaBot	33	40003	dungeon.are	fighting	77	0	fight	cast	'harm'	Your harm spell maims a champion Black Troll! [-35]	-	-
+1797383464	cmd	DaBot	33	40003	dungeon.are	fighting	78	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a champion Black Troll! [-44]	-	-
