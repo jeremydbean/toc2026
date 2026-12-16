@@ -45859,3 +45859,5 @@
 1797429169	cmd	DaBot	50	40080	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 50 (16/21 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
 1797429170	cmd	DaBot	50	40081	dungeon.are	standing	100	0	-	north		A cart ramp going down //   Rails for ore carts run along the floor and vanish into the dark.  Statues // of bearded smiths stand guard in alcoves, hammers raised.  A steep cart	-	+
 1797429172	cmd	DaBot	50	40081	dungeon.are	standing	100	0	-	kill	foe	Xandor the Unbending parries your attack. // Xandor the Unbending dodges your attack. // Your slash MASSACRES Xandor the Unbending! [-49]	-	-
+1797429202	laid	-	0	0	-	1036	component	63	a phoenix feather	7604	ultima.are	scatter
+1797429202	cmd	DaBot	50	40081	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES Xandor the Unbending! [-52]	-	-

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797429132
+LogO 1797429202
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 52134
+Plyd 52204
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 18 1000 50
-MeleeRatio 2004 1000
+SkillDamage 14 1000 50
+MeleeRatio 2150 1000
 Scro 22
 Room 39800
 Dungeon 53 1797429336 20803 426 889
@@ -44,10 +44,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
-HMV  1282 1282 24 1989 394 394
+HMV  1282 1282 27 1989 394 394
 NewGold 48695
 NewPlat 2805
-NewCopp 4640
+NewCopp 5030
 NewSilv 90
 BankCP 0
 IntTime 1797343562
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1052
+AchKills 1056
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -136,7 +136,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797429132
+LastOut  1797429202
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -186,7 +186,7 @@ Save  -8
 Alig  -1000
 Hit   22
 Dam   59
-ACs 44 44 44 44
+ACs 45 45 45 45
 Attr 13 13 13 13 13 9
 AMod 12 10 10 5 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -196,7 +196,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -264,11 +264,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  50   5   4  19          0          0
-AffD 'bless'  49   5   7  18          0          0
-AffD 'infravision'  41  53   0   0        512          0
-AffD 'haste'  30  55   3   2    2097152          0
-AffD 'sanctuary'  17  55   0   0        128          0
+AffD 'bless'  49   4   4  19          0          0
+AffD 'bless'  49   4   7  18          0          0
+AffD 'infravision'  41  52   0   0        512          0
+AffD 'haste'  30  54   3   2    2097152          0
+AffD 'sanctuary'  16  54   0   0        128          0
 End
 
 #O
@@ -4116,9 +4116,10 @@ Desc A Sound shield lies here.~
 Wear 11
 Lev  50
 Cost 13520100
-Cond 100
+Cond 90
 Repd 0
-Val  11 11 11 11 0
+ArmorLost 1 1 1 1
+Val  10 10 10 10 0
 AffD 'socket' 116 -1 2 13 0 0
 AffD 'socket' 16 -1 2 1 0 0
 ExDe sound shield common provenance~ a Sound shield, item level 50.
@@ -5567,6 +5568,90 @@ ExDe sound amulet common provenance~ a Sound amulet, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797429100000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sturdy mantle common~
+ShD  a Sturdy mantle~
+Desc A Sturdy mantle lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797429133000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name rusted greaves junk~
+ShD  Rusted greaves~
+Desc Rusted greaves lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe rusted greaves junk provenance~ Rusted greaves, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797429154000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #END
