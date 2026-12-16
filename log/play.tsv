@@ -51927,3 +51927,17 @@
 1797444715	cmd	DaBot	50	40044	dungeon.are	standing	100	0	-	north		A pocket of whispering dark //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
 1797444716	cmd	DaBot	50	40045	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Light // bends around the corners of the room and pools on the ceiling.	-	+
 1797444717	cmd	DaBot	50	40045	dungeon.are	standing	100	1	-	kill	foe	The lost soul dodges your attack. // Your slash ^^^ DESTROYS ^^^ the lost soul! [-114] // The lost soul dodges your attack.	-	+
+1797444737	coin	DaBot	50	40045	dungeon.are	+2	loot	autoloot	corpse of the lost soul	9211799539
+1797444737	coin	DaBot	50	40045	dungeon.are	+98	loot	(violence)	corpse of the lost soul	9211799637
+1797444738	cmd	DaBot	50	40045	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 50 (12/22 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797444739	cmd	DaBot	50	40046	dungeon.are	standing	100	0	-	west		A narrow bridge over nothing //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797444740	cmd	DaBot	50	40046	dungeon.are	standing	100	1	-	kill	foe	A Black Guardian parries your attack. // Your slash >>> ANNIHILATES <<< A Black Guardian! [-227] // Your slash === OBLITERATES === A Black Guardian! [-122]	-	+
+1797444747	item	DaBot	50	40046	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797444747	item	DaBot	50	40046	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=70 cond=100 inside=0	obj_update
+1797444747	item	DaBot	50	40046	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797444749	got	DaBot	50	40046	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of A Black Guardian
+1797444749	coin	DaBot	50	40046	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	9211799639
+1797444749	coin	DaBot	50	40046	dungeon.are	+94	loot	(violence)	corpse of A Black Guardian	9211799733
+1797444750	cmd	DaBot	50	40046	dungeon.are	standing	98	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 50 (13/22 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797444751	cmd	DaBot	50	40047	dungeon.are	standing	98	0	-	south		A corridor that goes on too long //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1797444752	cmd	DaBot	50	40047	dungeon.are	standing	98	1	-	kill	foe	A Black Guardian parries your attack. // A Black Guardian dodges your attack. // A Black Guardian dodges your attack.	-	+

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797444670
+LogO 1797444747
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 67213
+Plyd 67290
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2342 1000
+MeleeRatio 2326 1000
 Scro 22
 Room 39800
 Dungeon 65 1797445551 20803 1509 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1284 1284 13 1995 394 394
+HMV  1241 1284 16 1995 394 394
 NewGold 79
 NewPlat 9211
-NewCopp 2553
+NewCopp 3137
 NewSilv 65
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1782
+AchKills 1788
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -145,7 +145,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797444670
+LastOut  1797444747
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -205,7 +205,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 29 29
+Cond 0 28 28
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -273,8 +273,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  49  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  48  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -9629,6 +9629,64 @@ ExDe moth-eaten sleeves junk provenance~ Moth-eaten sleeves, item level 50.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of The Hollow Between (run 65), 2026-12-16; serial 1797444668000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sturdy coif common~
+ShD  a Sturdy coif~
+Desc A Sturdy coif lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy coif common provenance~ a Sturdy coif, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hollow Between (run 65), 2026-12-16; serial 1797444695000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
