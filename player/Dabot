@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797456012
+LogO 1797456074
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 78555
+Plyd 78617
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 2386 1000
+MeleeRatio 2405 1000
 Scro 22
 Room 39800
 Dungeon 73 1797456331 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1442 1442 11 2137 418 418
+HMV  1442 1442 14 2137 418 418
 NewGold 53
 NewPlat 11846
-NewCopp 5071
+NewCopp 5591
 NewSilv 89
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2242
+AchKills 2247
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797456012
+LastOut  1797456074
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -197,8 +197,8 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -15
 Alig  -1000
-Hit   20
-Dam   80
+Hit   27
+Dam   84
 ACs 27 27 27 27
 Attr 13 13 13 13 13 9
 AMod 29 10 10 9 15 0
@@ -277,8 +277,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  54  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'bless'  54   9   4  19          0          0
+AffD 'bless'  53   9   7  18          0          0
+AffD 'haste'  54  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -12485,6 +12487,88 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name frayed circlet junk~
+ShD  a Frayed circlet~
+Desc A Frayed circlet lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe frayed circlet junk provenance~ a Frayed circlet, item level 54.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797456015000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sturdy armband common~
+ShD  a Sturdy armband~
+Desc A Sturdy armband lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy armband common provenance~ a Sturdy armband, item level 54.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797456045000.
+~
 End
 
 #O
