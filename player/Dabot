@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797465329
+LogO 1797465391
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 87872
+Plyd 87934
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 212 227 20
-MeleeRatio 1137 227
+SkillDamage 199 230 21
+MeleeRatio 1164 230
 Scro 22
 Room 39800
 Dungeon 80 1797466195 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  375 460 537 684 317 326
+HMV  374 460 539 684 325 326
 NewGold 56
 NewPlat 12669
-NewCopp 758
+NewCopp 872
 NewSilv 84
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2569
+AchKills 2572
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -184,7 +184,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 37
-AchCount dungeon-floors 86
+AchCount dungeon-floors 87
 AchCount dungeon-bosses 37
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797465329
+LastOut  1797465391
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -205,8 +205,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2023
-Exp  48401
+QuestPnts 2177
+Exp  48853
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -313,10 +313,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'curse'  18  33   2  24       1024          0
-AffD 'curse'  17  33  -2  18       1024          0
-AffD 'sanctuary'  15  54   0   0        128          0
-AffD 'haste'  11  54   3   2    2097152          0
+AffD 'curse'  18  32   2  24       1024          0
+AffD 'curse'  16  32  -2  18       1024          0
+AffD 'sanctuary'  15  59   0   0        128          0
+AffD 'haste'  11  59   3   2    2097152          0
 End
 
 #O
@@ -3819,7 +3819,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 74 0 0
+Val  0 0 73 0 0
 End
 
 #O
@@ -4055,7 +4055,7 @@ ExtF 64
 Wear 13
 Lev  6
 Cost 2448
-Cond 100
+Cond 99
 Repd 0
 Val  2 2 2 2 0
 Affect -1 6 -1 1 18 0 0
@@ -5681,6 +5681,57 @@ Cond 100
 Repd 0
 Val  20 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  21
+Cost 107184
+Cond 100
+Repd 0
+Val  21 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sturdy sabatons common~
+ShD  Sturdy sabatons~
+Desc Sturdy sabatons lie here.~
+Wear -1
+Lev  21
+Cost 214368
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 21.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465349000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine boots common~
+ShD  Fine boots~
+Desc Fine boots lie here.~
+Wear -1
+Lev  21
+Cost 214368
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe fine boots common provenance~ Fine boots, item level 21.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465382000.
+~
 End
 
 #O
