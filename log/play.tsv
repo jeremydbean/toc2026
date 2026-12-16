@@ -53400,3 +53400,19 @@
 1797448630	cmd	DaBot	52	40226	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 3 of 4 at level 52 (6/19 cleared), 112 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
 1797448631	cmd	DaBot	52	40226	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
 1797448632	cmd	DaBot	52	40226	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Storm Giant! [-109] // A Storm Giant dodges your attack. // A Storm Giant dodges your attack.	-	+
+1797448642	coin	DaBot	52	40226	dungeon.are	+2	loot	autoloot	corpse of a Storm Giant	10135038962
+1797448642	coin	DaBot	52	40226	dungeon.are	+96	loot	(violence)	corpse of a Storm Giant	10135039058
+1797448642	cmd	DaBot	52	40226	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 3 of 4 at level 52 (7/19 cleared), 112 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797448643	cmd	DaBot	52	40226	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** A Blizzard Demon! [-70] // Your slash MANGLES A Blizzard Demon! [-54] // A Blizzard Demon parries your attack.	-	+
+1797448657	got	DaBot	52	40226	dungeon.are	39820	a Cracked lance	weapon	52	14060904	autoloot	corpse of A Blizzard Demon
+1797448657	coin	DaBot	52	40226	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	10135039060
+1797448657	coin	DaBot	52	40226	dungeon.are	+100	loot	(violence)	corpse of A Blizzard Demon	10135039160
+1797448657	cmd	DaBot	52	40226	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 3 of 4 at level 52 (8/19 cleared), 111 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797448658	cmd	DaBot	52	40226	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> a Whitish Troll! [-174] // A Whitish Troll parries your attack. // A Whitish Troll parries your attack.	-	+
+1797448663	coin	DaBot	52	40226	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	10135039162
+1797448663	coin	DaBot	52	40226	dungeon.are	+96	loot	(violence)	corpse of a Whitish Troll	10135039258
+1797448663	cmd	DaBot	52	40226	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 3 of 4 at level 52 (9/19 cleared), 111 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797448664	cmd	DaBot	52	40227	dungeon.are	standing	100	0	-	east		A wind-scoured passage //   Every sound is muffled, as if the cold swallows it.  Your breath smokes // in the air and freezes on your collar.	-	+
+1797448665	cmd	DaBot	52	40239	dungeon.are	standing	100	0	-	north		A cracked ice corridor //   Your breath smokes in the air and freezes on your collar.  Every sound is // muffled, as if the cold swallows it.  The ice underfoot is cracked and	-	+
+1797448667	cmd	DaBot	52	40239	dungeon.are	standing	99	0	-	kill	foe	A Blizzard Demon parries your attack. // Your slash *** DEVASTATES *** A Blizzard Demon! [-65] // A Blizzard Demon parries your attack.	-	-
+1797448667	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=30 mobs_fought=29 secs=900
