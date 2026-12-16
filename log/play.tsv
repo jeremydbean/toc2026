@@ -54009,3 +54009,11 @@
 1797450588	cmd	DaBot	53	40113	dungeon.are	standing	96	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 53 (10/23 cleared), 99 min left. // Below waits Vulcar the Ashen King: Fire Enchanted. // This run: +0.4 levels (cap 0), 7211 experience, 0 quest points.	-	+
 1797450589	cmd	DaBot	53	40114	dungeon.are	standing	96	0	-	east		The heart of the forge //   Old chains hang from the walls, their links fused together by heat. // Embers drift past on a hot wind from somewhere deeper.  A throne of slag	-	+
 1797450591	cmd	DaBot	53	40114	dungeon.are	standing	96	1	-	kill	foe	Vulcar the Ashen King parries your attack. // Vulcar the Ashen King parries your attack. // Your slash *** DEMOLISHES *** Vulcar the Ashen King! [-60]	-	+
+1797450693	got	DaBot	53	40114	dungeon.are	39829	Ravenward, a buckler	armor	53	57325224	autoloot	corpse of Vulcar the Ashen King
+1797450693	got	DaBot	53	40114	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Vulcar the Ashen King
+1797450693	coin	DaBot	53	40114	dungeon.are	+1	loot	autoloot	corpse of Vulcar the Ashen King	10343776897
+1797450693	coin	DaBot	53	40114	dungeon.are	+106	loot	(violence)	corpse of Vulcar the Ashen King	10343777003
+1797450693	cmd	DaBot	53	40114	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 53 (10/23 cleared), 98 min left. // This run: +0.5 levels (cap 0), 8055 experience, 0 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797450693	item	DaBot	53	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=46 cond=100 inside=0	dungeon
+1797450693	item	DaBot	53	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797450693	cmd	DaBot	53	39800	dungeon.are	standing	100	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
