@@ -46714,3 +46714,12 @@
 1797432000	cmd	DaBot	50	40071	dungeon.are	standing	99	0	-	south		A crumbling causeway //   A whisper repeats your last words back to you, slightly wrong.  Faint, // dying stars drift past far below, too slow to watch.  The stones here	-	+
 1797432002	cmd	DaBot	50	40071	dungeon.are	standing	99	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
 1797432003	cmd	DaBot	50	40071	dungeon.are	standing	99	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death injures A towering, black scaled demon. [-13]	-	-
+1797432019	got	DaBot	50	40071	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A towering, black scaled demon
+1797432019	coin	DaBot	50	40071	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	3950070022
+1797432019	coin	DaBot	50	40071	dungeon.are	+100	loot	(violence)	corpse of A towering, black scaled demon	3950070122
+1797432019	cmd	DaBot	50	40071	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 50 (9/23 cleared), 106 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797432031	coin	DaBot	50	40071	dungeon.are	+2	loot	autoloot	corpse of the wraith	3950070124
+1797432031	coin	DaBot	50	40071	dungeon.are	+92	loot	(violence)	corpse of the wraith	3950070216
+1797432031	cmd	DaBot	50	40071	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 50 (10/23 cleared), 106 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797432032	cmd	DaBot	50	40072	dungeon.are	standing	100	0	-	east		You sweat profusely, and your skin burns. // You hit yourself. [-10] // A stair of floating stones	-	+
+1797432033	cmd	DaBot	50	40072	dungeon.are	standing	99	0	-	kill	foe	Prydd the Gaunt parries your attack. // Your slash *** DEVASTATES *** Prydd the Gaunt! [-64] // Your slash *** DEVASTATES *** Prydd the Gaunt! [-69]	-	+
