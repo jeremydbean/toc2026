@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797383012
+LogO 1797383076
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 25787
+Plyd 25851
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 42 1797379423 0 0 889
 DRenown 387 387 0 20803 12 20802 5 0 0 20803 2972 12 7 4 0 1 3 2 2 35 35 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  307 536 712 1345 286 286
+HMV  314 536 575 1345 286 286
 NewGold 440
 NewPlat 27
 NewCopp 6232
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 5
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797383012
+LastOut  1797383076
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 450 1345 286
-Cond 0 15 15
+Cond 0 14 14
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,7 +238,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  30   2   3   2    2097152          0
+AffD 'haste'  30   1   3   2    2097152          0
 End
 
 #O
@@ -1248,21 +1248,6 @@ Cond 100
 Repd 0
 Val  17 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  17
-Cost 43384
-Cond 100
-Repd 0
-Val  17 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
@@ -3032,21 +3017,6 @@ ExDe sound band common provenance~ a Sound band, item level 30.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  30
-Cost 229590
-Cond 100
-Repd 0
-Val  30 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39830
 Nest 0
 Name warding cape bear magic~
@@ -3083,21 +3053,6 @@ ExDe moth-eaten robe junk provenance~ a Moth-eaten robe, item level 31.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381163000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  31
-Cost 237243
-Cond 100
-Repd 0
-Val  31 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
@@ -3189,21 +3144,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  31
-Cost 237243
-Cond 100
-Repd 0
-Val  31 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
