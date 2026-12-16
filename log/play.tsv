@@ -42191,3 +42191,14 @@
 1797400152	cmd	DaBot	48	40000	dungeon.are	standing	100	7	-	dungeon	start	Found for you: Thorngrip of Branani. // Not an upgrade: -2% damage per round over the Starless gauntlets (+1 hidden). // Found for you: Sturdy greaves.	-	+
 1797400155	cmd	DaBot	48	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1797400157	cmd	DaBot	48	40000	dungeon.are	standing	100	0	-	recite	sight 'thorngrip branani'	You can't find it.	-	-
+1797400158	cmd	DaBot	48	40000	dungeon.are	standing	100	0	-	compare	'thorngrip branani'	You do not have that item.	-	-
+1797400160	cmd	DaBot	48	40001	dungeon.are	standing	100	0	-	east		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.  This is a	-	+
+1797400161	cmd	DaBot	48	40002	dungeon.are	standing	100	0	-	east		A barracks of filthy cots //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797400162	cmd	DaBot	48	40002	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death scratches A Journeyman Assassin. [-1]	-	-
+1797400165	cmd	DaBot	48	40002	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES A Journeyman Assassin! [-51]	-	-
+1797400168	cmd	DaBot	48	40002	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** A Journeyman Assassin! [-64]	-	-
+1797400171	cmd	DaBot	48	40002	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ A Journeyman Assassin! [-100]	-	-
+1797400173	cmd	DaBot	48	40002	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death maims A Journeyman Assassin! [-36]	-	-
+1797400176	coin	DaBot	48	40002	dungeon.are	+1	loot	autoloot	corpse of A Journeyman Assassin	178970703
+1797400176	coin	DaBot	48	40002	dungeon.are	+94	loot	cast	corpse of A Journeyman Assassin	178970797
+1797400176	cmd	DaBot	48	40002	dungeon.are	fighting	99	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ A Journeyman Assassin! [-100] // A Journeyman Assassin is DEAD!!	-	+
