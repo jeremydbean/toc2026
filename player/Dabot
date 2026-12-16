@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797391256
+LogO 1797391332
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 34031
+Plyd 34107
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -41,7 +41,7 @@ DRenown 533 533 0 20803 98 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  388 665 1010 1739 352 352
+HMV  241 665 243 1739 352 352
 NewGold 903
 NewPlat 86
 NewCopp 8435
@@ -119,7 +119,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797391256
+LastOut  1797391332
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -179,7 +179,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 607 1739 352
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -246,8 +246,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  43  11   4   2    2097152          0
-AffD 'sanctuary'  40   1   0   0        128          0
+AffD 'haste'  43  10   4   2    2097152          0
+AffD 'sanctuary'  40   0   0   0        128          0
 End
 
 #O
@@ -882,7 +882,7 @@ ExtF 64
 Wear 7
 Lev  28
 Cost 571648
-Cond 100
+Cond 88
 Repd 1
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 28 -1 3 19 0 0
@@ -972,7 +972,7 @@ ExtF 64
 Wear 1
 Lev  29
 Cost 1184128
-Cond 99
+Cond 98
 Repd 1
 Val  1 1 1 1 0
 AffD 'socket' 319 -1 2 0 0 0
@@ -3180,7 +3180,7 @@ ExtF 64
 Wear 10
 Lev  40
 Cost 1224480
-Cond 100
+Cond 94
 Repd 0
 Val  3 3 3 3 0
 Affect -1 40 -1 2 19 0 0
@@ -3266,21 +3266,6 @@ ExDe fine bracer common provenance~ a Fine bracer, item level 41.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  41
-Cost 313773
-Cond 100
-Repd 0
-Val  41 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39827
 Nest 0
 Name fine gauntlets common~
@@ -3342,21 +3327,6 @@ ExDe plain cape common provenance~ a Plain cape, item level 41.
 Quality: common; made for a warrior.
 Found by DaBot on floor 4 of The Starless Reach (run 44), 2026-12-16; serial 1797389572000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  41
-Cost 313773
-Cond 100
-Repd 0
-Val  41 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
@@ -3422,21 +3392,6 @@ ExDe battleworn signet junk provenance~ a Battleworn signet, item level 42.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 4 of The Starless Reach (run 44), 2026-12-16; serial 1797389812000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  42
-Cost 321426
-Cond 100
-Repd 0
-Val  42 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
