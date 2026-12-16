@@ -39998,3 +39998,13 @@
 1797392578	cmd	DaBot	45	40073	dungeon.are	standing	89	0	-	cast	'harm' foe	Your harm spell scratches The nasty, old troll. [-1]	-	-
 1797392581	cmd	DaBot	45	40073	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell maims The nasty, old troll! [-33]	-	-
 1797392583	cmd	DaBot	45	40073	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell DISEMBOWELS The nasty, old troll! [-41]	-	-
+1797392586	cmd	DaBot	45	40073	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell MANGLES The nasty, old troll! [-53]	-	-
+1797392587	got	DaBot	45	40073	dungeon.are	39837	a draught of second wind	potion	45	344385	autoloot	corpse of The nasty, old troll
+1797392587	coin	DaBot	45	40073	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	160125997
+1797392587	coin	DaBot	45	40073	dungeon.are	+88	loot	(violence)	corpse of The nasty, old troll	160126085
+1797392589	cmd	DaBot	45	40073	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 45 (7/23 cleared), 123 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797392589	cmd	DaBot	45	40077	dungeon.are	standing	100	0	-	north		A cramped side passage //   Loose stones shift underfoot, and the sound echoes away.  A crude fire // pit holds ashes that are not quite cold.	-	+
+1797392590	cmd	DaBot	45	40077	dungeon.are	standing	100	0	-	kill	foe	Your pound ^^^ DESTROYS ^^^ The nasty, old troll! [-104] // The nasty, old troll dodges your attack. // The nasty, old troll parries your attack.	-	-
+1797392592	cmd	DaBot	45	40077	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates The nasty, old troll! [-31]	-	-
+1797392595	cmd	DaBot	45	40077	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ The nasty, old troll! [-83]	-	-
+1797392598	cmd	DaBot	45	40077	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims The nasty, old troll! [-36]	-	-
