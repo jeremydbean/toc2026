@@ -49414,3 +49414,13 @@
 1797438723	cmd	DaBot	50	40221	dungeon.are	standing	99	0	-	east		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.  This is a healing room.	-	+
 1797438725	cmd	DaBot	50	40224	dungeon.are	standing	99	0	-	east		A corridor that goes on too long //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.	-	+
 1797438726	cmd	DaBot	50	40224	dungeon.are	standing	99	0	-	kill	foe	Your slash <<< ERADICATES >>> The Demi-Lich! [-161] // Your slash ^^^ DESTROYS ^^^ The Demi-Lich! [-88] // The Demi-Lich parries your attack.	-	-
+1797438734	laid	-	0	0	-	2088	component	60	a rakshasa's claw	4531	dresden_xmas.are	scatter
+1797438737	got	DaBot	50	40224	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of The Demi-Lich
+1797438737	coin	DaBot	50	40224	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	6472638862
+1797438737	coin	DaBot	50	40224	dungeon.are	+96	loot	(violence)	corpse of The Demi-Lich	6472638958
+1797438737	cmd	DaBot	50	40224	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 50 (1/19 cleared), 112 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797438738	cmd	DaBot	50	40227	dungeon.are	standing	100	0	-	east		A cavern lit by dead stars //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1797438740	cmd	DaBot	50	40243	dungeon.are	standing	100	0	-	east		A room that folds in on itself //   The air tastes of metal and of nothing, both at once.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1797438741	cmd	DaBot	50	40243	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === The Astral Guardian! [-150] // Your slash === OBLITERATES === The Astral Guardian! [-142] // The Astral Guardian parries your attack.	-	+
+1797438743	coin	DaBot	50	40243	dungeon.are	+2	loot	autoloot	corpse of The Astral Guardian	6472638960
+1797438743	coin	DaBot	50	40243	dungeon.are	+94	loot	(violence)	corpse of The Astral Guardian	6472639054
