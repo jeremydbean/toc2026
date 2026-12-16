@@ -52474,3 +52474,12 @@
 1797446847	cmd	DaBot	51	40000	dungeon.are	standing	100	27	-	dungeon	start	Found for you: a Cracked glaive. // Not an upgrade: -54% toughness over Emberbite, a shortsword. // Found for you: Moth-eaten boots.	-	+
 1797446850	cmd	DaBot	51	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797446851	cmd	DaBot	51	40001	dungeon.are	standing	100	0	-	east		A treacherous passage //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.  The ledge here is undercut and	-	+
+1797446853	cmd	DaBot	51	40001	dungeon.are	standing	100	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death wounds a Giant. [-18]	-	-
+1797446856	cmd	DaBot	51	40001	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death injures a Giant. [-15]	-	-
+1797446859	cmd	DaBot	51	40001	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** a Giant! [-61]	-	-
+1797446862	coin	DaBot	51	40001	dungeon.are	+2	loot	autoloot	corpse of a Giant	9705290091
+1797446862	coin	DaBot	51	40001	dungeon.are	+98	loot	cast	corpse of a Giant	9705290189
+1797446862	cmd	DaBot	51	40001	dungeon.are	fighting	99	2	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MANGLES a Giant! [-54] // A Giant is DEAD!!	-	+
+1797446865	cmd	DaBot	51	40001	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 51 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797446865	cmd	DaBot	51	40005	dungeon.are	standing	99	0	-	east		You choke and gag on noxious fumes that fill the air. // A cramped side passage //   A cold wind breathes out of a crack too narrow to follow.  Veins of pale	-	+
+1797446865	cmd	DaBot	51	40005	dungeon.are	standing	99	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ An iron golem! [-88]	-	-
