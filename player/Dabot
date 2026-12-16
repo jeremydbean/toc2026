@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797399924
+LogO 1797399980
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 42694
+Plyd 42750
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 3
 DMastery cave 4
 HMV  1254 1254 1918 1918 382 382
-NewGold 59
-NewPlat 177
-NewCopp 62
-NewSilv 31
+NewGold 97
+NewPlat 178
+NewCopp 2
+NewSilv 7
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -125,7 +125,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797399924
+LastOut  1797399980
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -172,9 +172,9 @@ Tutorial 1 1877823
 TutSchool 1
 Save  -8
 Alig  -1000
-Hit   19
-Dam   47
-ACs 65 65 65 65
+Hit   17
+Dam   42
+ACs 66 66 66 66
 Attr 13 13 13 13 13 9
 AMod 10 10 10 4 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1218 1918 382
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -875,15 +875,15 @@ Name starless gauntlets set epic~
 ShD  the Starless gauntlets~
 Desc The Starless gauntlets lie here.~
 ExtF 192
-Wear 9
+Wear -1
 Lev  30
 Cost 2755080
 Cond 100
 Repd 1
 Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
 Affect -1 30 -1 2 18 0 0
 Affect -1 30 -1 3 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 30 -1 2 19 0 0
 AffD 'set bonus' 19 -1 0 0 0 0
 ExDe starless gauntlets set epic provenance~ the Starless gauntlets, item level 30.
@@ -1648,10 +1648,10 @@ Lev  45
 Cost 4132620
 Cond 100
 Repd 0
+AffD 'socket' 0 -1 0 0 0 0
 Affect -1 45 -1 3 19 0 0
 Affect -1 45 -1 2 18 0 0
 Affect -1 45 -1 0 0 512 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 45 -1 5 18 0 0
 AffD 'set bonus' 3 -1 0 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
@@ -1718,28 +1718,6 @@ Wear -1
 Cost 10000
 Cond 100
 Repd 1
-End
-
-#O
-Vnum 39827
-Nest 0
-Name champions gloves draga magic~
-ShD  Champion's gloves of Draga~
-Desc Champion's gloves of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  45
-Cost 1377540
-Cond 100
-Repd 1
-Val  1 1 1 1 0
-Affect -1 45 -1 4 19 0 0
-AffD 'socket' 36 -1 -4 17 0 0
-AffD 'socket' 136 -1 -2 24 0 0
-ExDe champions gloves draga magic provenance~ Champion's gloves of Draga, item level 45.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392688000.
-~
 End
 
 #O
@@ -1812,6 +1790,16 @@ Nest 0
 Wear -1
 Lev  12
 Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39926
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
 Cond 100
 Repd 0
 End
