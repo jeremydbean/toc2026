@@ -55697,3 +55697,9 @@
 1797455712	item	DaBot	54	40051	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797455713	cmd	DaBot	54	40052	dungeon.are	standing	98	0	-	west		A forest of pale stalks //   The air is warm and wet, thick with a sweet, rotten smell.  Mushrooms as // tall as a man crowd the cavern, their caps glowing a faint blue.	-	+
 1797455714	cmd	DaBot	54	40052	dungeon.are	standing	98	1	-	kill	foe	Your slash misses A Dwarven Miner. [-0] // A Dwarven Miner parries your attack. // Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! [-81]	-	-
+1797455723	got	DaBot	54	40052	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A Dwarven Miner
+1797455723	coin	DaBot	54	40052	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846542693
+1797455723	coin	DaBot	54	40052	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	11846542801
+1797455724	cmd	DaBot	54	40052	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (20/21 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455725	cmd	DaBot	54	40053	dungeon.are	standing	100	0	-	west		A spore-choked shaft going down //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Puffballs the size of barrels lean against each other, ready to burst.  A	-	+
+1797455726	cmd	DaBot	54	40053	dungeon.are	standing	100	1	-	kill	foe	Leofric the Doorbreaker dodges your attack. // Your slash *** DEVASTATES *** Leofric the Doorbreaker! [-69] // Leofric the Doorbreaker parries your attack.	-	-
