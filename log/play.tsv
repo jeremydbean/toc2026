@@ -53828,3 +53828,23 @@
 1797449990	cmd	DaBot	53	40067	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 53 (6/22 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3954 experience, 0 quest points.	-	+
 1797449991	cmd	DaBot	53	40068	dungeon.are	standing	100	0	-	south		A chamber of cracked basalt //   The stink of sulphur hangs heavy here.  Old chains hang from the walls, // their links fused together by heat.	-	+
 1797449993	cmd	DaBot	53	40068	dungeon.are	standing	100	2	-	kill	foe	Your slash <<< ERADICATES >>> the Great Red Dragon! [-184] // Your slash === OBLITERATES === the Great Red Dragon! [-138] // Your slash === OBLITERATES === the Great Red Dragon! [-125]	-	-
+1797449996	coin	DaBot	53	40068	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	10343774078
+1797449996	coin	DaBot	53	40068	dungeon.are	+98	loot	(violence)	corpse of the Great Red Dragon	10343774176
+1797449996	cmd	DaBot	53	40068	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 53 (7/22 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4054 experience, 0 quest points.	-	+
+1797449997	cmd	DaBot	53	40069	dungeon.are	standing	99	0	-	west		A sulphur-choked passage //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.	-	+
+1797449999	cmd	DaBot	53	40070	dungeon.are	standing	99	0	-	west		A furnace-hot vault //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.	-	+
+1797450000	cmd	DaBot	53	40070	dungeon.are	standing	99	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Lava Horror! [-87] // A Lava Horror parries your attack. // A Lava Horror dodges your attack.	-	-
+1797450011	got	DaBot	53	40070	dungeon.are	39830	a Champion's cloak	armor	53	28662612	autoloot	corpse of A Lava Horror
+1797450011	coin	DaBot	53	40070	dungeon.are	+2	loot	autoloot	corpse of A Lava Horror	10343774178
+1797450011	coin	DaBot	53	40070	dungeon.are	+102	loot	(violence)	corpse of A Lava Horror	10343774280
+1797450011	cmd	DaBot	53	40070	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 53 (8/22 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4154 experience, 0 quest points.	-	+
+1797450013	cmd	DaBot	53	40071	dungeon.are	standing	100	0	-	west		A chamber of cracked basalt //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797450014	cmd	DaBot	53	40071	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** a hellhound! [-66] // Your slash <<< ERADICATES >>> a hellhound! [-166] // A hellhound parries your attack.	-	+
+1797450029	got	DaBot	53	40071	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a hellhound
+1797450029	got	DaBot	53	40071	dungeon.are	39829	a kite shield of Draga	armor	53	28662612	autoloot	corpse of a hellhound
+1797450029	coin	DaBot	53	40071	dungeon.are	+2	loot	autoloot	corpse of a hellhound	10343774282
+1797450029	coin	DaBot	53	40071	dungeon.are	+106	loot	(violence)	corpse of a hellhound	10343774388
+1797450029	cmd	DaBot	53	40071	dungeon.are	standing	97	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 53 (9/22 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4280 experience, 0 quest points.	-	+
+1797450031	got	DaBot	53	40071	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797450031	cmd	DaBot	53	40071	dungeon.are	standing	97	0	-	get	key	You get a tarnished vault key.	-	-
+1797450032	cmd	DaBot	53	40072	dungeon.are	standing	99	0	-	west		A ledge above glowing rock //   Old chains hang from the walls, their links fused together by heat.  The // air shimmers with heat, and every breath burns.	-	+
