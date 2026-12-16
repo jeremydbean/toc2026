@@ -50671,3 +50671,27 @@
 1797441366	cmd	DaBot	50	40240	dungeon.are	standing	100	0	-	south		A low vaulted crypt //   Roots have pushed through the ceiling and hang down like grey hair. // Something has gnawed the edges of the burial shelves.	-	+
 1797441367	cmd	DaBot	50	40242	dungeon.are	standing	100	0	-	west		A stair going down //   The air is cold and smells of wet stone and old incense.  A draught moves // along the floor, though there is no door to let it in.  A narrow stair	-	+
 1797441369	cmd	DaBot	50	40242	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> Wulfgar Warden of the Dark! [-180] // Wulfgar Warden of the Dark parries your attack. // Your slash === OBLITERATES === Wulfgar Warden of the Dark! [-140]	-	+
+1797441428	got	DaBot	50	40242	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Wulfgar Warden of the Dark
+1797441428	got	DaBot	50	40242	dungeon.are	39833	a Grim ring of Breas	armor	50	27040200	autoloot	corpse of Wulfgar Warden of the Dark
+1797441428	coin	DaBot	50	40242	dungeon.are	+2	loot	autoloot	corpse of Wulfgar Warden of the Dark	7620450206
+1797441428	coin	DaBot	50	40242	dungeon.are	+100	loot	(violence)	corpse of Wulfgar Warden of the Dark	7620450306
+1797441428	cmd	DaBot	50	40242	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 50 (16/20 cleared), 108 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797441429	cmd	DaBot	50	40250	dungeon.are	standing	100	0	-	down		Found for you: a Plain halberd. // Not an upgrade: -54% toughness over Emberbite, a shortsword. // Found for you: a Frayed ring.	-	+
+1797441431	cmd	DaBot	50	40250	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797441432	cmd	DaBot	50	40251	dungeon.are	standing	100	0	-	north		A forgotten shrine //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.  A shrine of pale	-	+
+1797441434	cmd	DaBot	50	40251	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797441435	cmd	DaBot	50	40251	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> a lacedon! [-166] // Your slash ^^^ DESTROYS ^^^ a lacedon! [-84] // A lacedon dodges your attack.	-	-
+1797441440	coin	DaBot	50	40251	dungeon.are	+2	loot	autoloot	corpse of a lacedon	7620450308
+1797441440	coin	DaBot	50	40251	dungeon.are	+96	loot	(violence)	corpse of a lacedon	7620450404
+1797441440	cmd	DaBot	50	40251	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 50 (1/20 cleared), 108 min left. // Below waits Vessiane the Last Mourner: Extra Strong. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797441441	cmd	DaBot	50	40252	dungeon.are	standing	100	0	-	east		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.  This is a healing	-	+
+1797441442	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	east		A row of empty niches //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797441444	cmd	DaBot	50	40253	dungeon.are	standing	100	1	-	kill	foe	The Death knight dodges your attack. // Your slash misses the Death knight. [-0] // The Death knight parries your attack.	-	-
+1797441464	got	DaBot	50	40253	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of the Death knight
+1797441464	coin	DaBot	50	40253	dungeon.are	+2	loot	autoloot	corpse of the Death knight	7620450406
+1797441464	coin	DaBot	50	40253	dungeon.are	+94	loot	(violence)	corpse of the Death knight	7620450500
+1797441464	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 50 (2/20 cleared), 108 min left. // Below waits Vessiane the Last Mourner: Extra Strong. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797441465	cmd	DaBot	50	40254	dungeon.are	standing	100	0	-	east		A cold embalming room //   Water drips from the ceiling and pools between the flagstones.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797441466	cmd	DaBot	50	40254	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === the Death knight! [-144] // The Death knight dodges your attack. // The Death knight parries your attack.	-	+
+1797441467	census	-	0	0	-	herbs=150/150 components=85/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=17 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=47 mobs_fought=46 secs=900
+1797441468	laid	-	0	0	-	2596	component	79	a glass container of cobwebs	25043	mountain.are	scatter
