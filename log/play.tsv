@@ -44329,3 +44329,16 @@
 1797404930	cmd	DaBot	50	40074	dungeon.are	standing	99	0	-	north		A den strewn with gnawed bones //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.	-	+
 1797404932	cmd	DaBot	50	40074	dungeon.are	standing	99	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
 1797404933	cmd	DaBot	50	40074	dungeon.are	standing	99	0	-	kill	foe	Your pound devastates A Death Knight! [-31] // Your pound DISEMBOWELS A Death Knight! [-42] // A Death Knight parries your attack.	-	+
+1797404955	coin	DaBot	50	40074	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	1907554555
+1797404955	coin	DaBot	50	40074	dungeon.are	+92	loot	(violence)	corpse of A Death Knight	1907554647
+1797404967	got	DaBot	50	40074	dungeon.are	39833	a signet of Valhalla	armor	50	27040200	autoloot	corpse of The nasty, old troll
+1797404967	got	DaBot	50	40074	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of The nasty, old troll
+1797404967	coin	DaBot	50	40074	dungeon.are	+3000000	loot	autoloot	corpse of The nasty, old troll	1910554647
+1797404967	coin	DaBot	50	40074	dungeon.are	+3400	loot	autoloot	corpse of The nasty, old troll	1910558047
+1797404967	coin	DaBot	50	40074	dungeon.are	+41	loot	autoloot	corpse of The nasty, old troll	1910558088
+1797404967	coin	DaBot	50	40074	dungeon.are	+670000	loot	autoloot	corpse of The nasty, old troll	1911228088
+1797404967	coin	DaBot	50	40074	dungeon.are	+96	loot	(violence)	corpse of The nasty, old troll	1911228184
+1797404967	cmd	DaBot	50	40074	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (22/24 cleared), 102 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797404967	cmd	DaBot	50	40074	dungeon.are	standing	100	0	-	wear	'signet valhalla'	You stop using Graveloop, a signet. // You wear a signet of Valhalla on your left finger.	-	-
+1797404968	cmd	DaBot	50	40081	dungeon.are	standing	100	0	-	north		A shaft going down //   Loose stones shift underfoot, and the sound echoes away.  The rock // sweats, and the air tastes of iron and earth.  A black shaft drops away	-	+
+1797404970	cmd	DaBot	50	40081	dungeon.are	standing	100	0	-	kill	foe	Faelan Holder of the Way Down parries your attack. // Your pound maims Faelan Holder of the Way Down! [-34] // Your pound *** DEVASTATES *** Faelan Holder of the Way Down! [-78]	-	+
