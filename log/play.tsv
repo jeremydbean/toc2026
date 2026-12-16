@@ -57462,3 +57462,24 @@
 1797462529	cmd	DaBot	13	40004	dungeon.are	standing	62	0	-	south		A gallery of iron statues //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
 1797462530	cmd	DaBot	13	40004	dungeon.are	standing	62	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
 1797462531	cmd	DaBot	13	40004	dungeon.are	standing	62	0	-	backstab	foe	Your backstab hits a champion chief gnome. [-10] // Your backstab wounds a champion chief gnome. [-17] // Your backstab hits a champion chief gnome. [-10]	-	-
+1797462551	cmd	DaBot	13	40004	dungeon.are	fighting	59	0	fight	rested		You are not rested. // Quitting here would not let you rest -- try a healing room, the Temple, the altar or your recall point. // Each hour away banks 5% of a level, up to 150%.	-	-
+1797462558	cmd	DaBot	13	40004	dungeon.are	fighting	58	0	fight	rest		You are already fighting!	-	-
+1797462560	cmd	DaBot	13	40004	dungeon.are	fighting	58	0	fight	wizhelp		132 staff commands available to you: // [65] activity      [66] advance       [65] aligncheck    [68] alist          // [69] anew          [64] announce      [69] asave         [68] astat         	-	+
+1797462562	got	DaBot	13	40004	dungeon.are	39837	a pale healing draught	potion	13	33176	autoloot	corpse of a champion chief gnome
+1797462562	coin	DaBot	13	40004	dungeon.are	+2	loot	autoloot	corpse of a champion chief gnome	12664986923
+1797462562	coin	DaBot	13	40004	dungeon.are	+26	loot	(violence)	corpse of a champion chief gnome	12664986949
+1797462562	cmd	DaBot	13	40004	dungeon.are	standing	58	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (3/20 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 410 experience, 0 quest points.	-	+
+1797462563	cmd	DaBot	13	40004	dungeon.are	standing	58	0	-	backstab	foe	Your backstab grazes the gnome guard. [-5] // Your backstab hits the gnome guard. [-11] // Your backstab scratches the gnome guard. [-3]	-	-
+1797462583	got	DaBot	13	40004	dungeon.are	39838	a scroll of plain sight	scroll	13	33176	autoloot	corpse of the gnome guard
+1797462583	coin	DaBot	13	40004	dungeon.are	+2	loot	autoloot	corpse of the gnome guard	12664986951
+1797462583	coin	DaBot	13	40004	dungeon.are	+26	loot	(violence)	corpse of the gnome guard	12664986977
+1797462583	cmd	DaBot	13	40004	dungeon.are	standing	58	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (4/20 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 565 experience, 0 quest points.	-	+
+1797462584	cmd	DaBot	13	40004	dungeon.are	standing	58	0	-	recite	sight 'doomcharm torc'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 hit roll. // Doomcharm, a torc	-	+
+1797462591	cmd	DaBot	13	40006	dungeon.are	standing	58	0	-	east		A storeroom of rusted ingots //   Bellows the size of a house sag against the wall, their leather cracked. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797462593	cmd	DaBot	13	40006	dungeon.are	standing	58	0	-	backstab	foe	Your backstab wounds a small elemental. [-18] // Your backstab injures a small elemental. [-13] // Your backstab grazes a small elemental. [-5]	-	-
+1797462599	cmd	DaBot	13	40006	dungeon.are	fighting	60	0	fight	inventory		You are carrying: // (19) a pale healing draught //      Rusted legguards	-	+
+1797462601	coin	DaBot	13	40006	dungeon.are	+2	loot	autoloot	corpse of a small elemental	12664986979
+1797462601	coin	DaBot	13	40006	dungeon.are	+18	loot	(violence)	corpse of a small elemental	12664986997
+1797462601	cmd	DaBot	13	40006	dungeon.are	standing	60	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (5/20 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 665 experience, 0 quest points.	-	+
+1797462602	cmd	DaBot	13	40007	dungeon.are	standing	60	0	-	north		A slag-run corridor //   Heat breathes up through grates in the floor from fires far below. // Statues of bearded smiths stand guard in alcoves, hammers raised.  Molten	-	+
+1797462603	cmd	DaBot	13	40007	dungeon.are	standing	59	0	-	backstab	foe	Your backstab hits the elemental guardian. [-10] // Your backstab hits the elemental guardian. [-10] // Your backstab grazes the elemental guardian. [-6]	-	-
