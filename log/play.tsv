@@ -52191,3 +52191,9 @@
 1797445712	cmd	DaBot	51	40192	dungeon.are	standing	100	0	-	east		A Healing Room //   A crude fire pit holds ashes that are not quite cold.  The walls are // scored with claw marks, some of them fresh.  This is a healing room.	-	+
 1797445713	cmd	DaBot	51	40193	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
 1797445715	cmd	DaBot	51	40193	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-158] // An iron golem parries your attack. // An iron golem parries your attack.	-	-
+1797445737	got	DaBot	51	40193	dungeon.are	39837	a draught of second wind	potion	51	6895251	autoloot	corpse of An iron golem
+1797445737	coin	DaBot	51	40193	dungeon.are	+2	loot	autoloot	corpse of An iron golem	9484638358
+1797445737	coin	DaBot	51	40193	dungeon.are	+102	loot	(violence)	corpse of An iron golem	9484638460
+1797445738	cmd	DaBot	51	40193	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (2/21 cleared), 118 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445739	cmd	DaBot	51	40194	dungeon.are	standing	100	0	-	north		A glittering crystal pocket //   Loose stones shift underfoot, and the sound echoes away.  A crude fire // pit holds ashes that are not quite cold.	-	+
+1797445740	cmd	DaBot	51	40194	dungeon.are	standing	100	0	-	kill	foe	Your slash >>> ANNIHILATES <<< a goblin captain! [-216] // Your slash DISEMBOWELS a goblin captain! [-41] // A goblin captain parries your attack.	-	-
