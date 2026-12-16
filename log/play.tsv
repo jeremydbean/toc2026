@@ -49978,3 +49978,38 @@
 1797439735	cmd	DaBot	50	40032	dungeon.are	standing	100	0	-	east		A Healing Room //   Frost feathers every surface in delicate white ferns.  Snow has drifted // in through cracks above and lies knee deep.  This is a healing room.	-	+
 1797439736	cmd	DaBot	50	40041	dungeon.are	standing	100	0	-	east		A wind-scoured passage //   Frozen footprints, far too large, lead off into the dark.  Icicles as // long as spears hang from the ceiling.	-	+
 1797439738	cmd	DaBot	50	40041	dungeon.are	standing	100	0	-	kill	foe	A Blizzard Demon parries your attack. // A Blizzard Demon dodges your attack. // A Blizzard Demon dodges your attack.	-	+
+1797439749	coin	DaBot	50	40041	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	7268919025
+1797439749	coin	DaBot	50	40041	dungeon.are	+100	loot	(violence)	corpse of A Blizzard Demon	7268919125
+1797439749	cmd	DaBot	50	40041	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (2/23 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797439750	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	north		A cave of black ice //   Your breath smokes in the air and freezes on your collar.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797439751	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	kill	foe	A Giant parries your attack. // A Giant parries your attack. // Your slash === OBLITERATES === a Giant! [-136]	-	+
+1797439761	coin	DaBot	50	40040	dungeon.are	+2	loot	autoloot	corpse of a Giant	7268919127
+1797439761	coin	DaBot	50	40040	dungeon.are	+98	loot	(violence)	corpse of a Giant	7268919225
+1797439761	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (3/23 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797439762	cmd	DaBot	50	40039	dungeon.are	standing	100	0	-	east		A cave of black ice //   Every sound is muffled, as if the cold swallows it.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797439763	cmd	DaBot	50	40039	dungeon.are	standing	100	0	-	kill	foe	A Giant dodges your attack. // Your slash ^^^ DESTROYS ^^^ a Giant! [-83] // Your slash <<< ERADICATES >>> a Giant! [-174]	-	+
+1797439770	coin	DaBot	50	40039	dungeon.are	+2	loot	autoloot	corpse of a Giant	7268919227
+1797439770	coin	DaBot	50	40039	dungeon.are	+100	loot	(violence)	corpse of a Giant	7268919327
+1797439770	cmd	DaBot	50	40039	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (4/23 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797439771	cmd	DaBot	50	40038	dungeon.are	standing	100	0	-	north		A tunnel of blue ice //   Every sound is muffled, as if the cold swallows it.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1797439772	cmd	DaBot	50	40038	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> a Storm Giant! [-180] // A Storm Giant parries your attack. // Your slash ^^^ DESTROYS ^^^ a Storm Giant! [-116]	-	-
+1797439779	coin	DaBot	50	40038	dungeon.are	+2	loot	autoloot	corpse of a Storm Giant	7268919329
+1797439779	coin	DaBot	50	40038	dungeon.are	+94	loot	(violence)	corpse of a Storm Giant	7268919423
+1797439779	cmd	DaBot	50	40038	dungeon.are	standing	97	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (5/23 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797439780	got	DaBot	50	40038	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797439780	cmd	DaBot	50	40038	dungeon.are	standing	97	0	-	get	key	You get a tarnished vault key.	-	-
+1797439782	cmd	DaBot	50	40037	dungeon.are	standing	97	0	-	west		A hall of icicles //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frozen footprints, far too large, lead off into the dark.	-	+
+1797439783	cmd	DaBot	50	40037	dungeon.are	standing	97	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Giant! [-88] // Your slash *** DEVASTATES *** a Giant! [-70] // Your slash >>> ANNIHILATES <<< a Giant! [-223]	-	+
+1797439785	got	DaBot	50	40037	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a Giant
+1797439785	coin	DaBot	50	40037	dungeon.are	+2	loot	autoloot	corpse of a Giant	7268919425
+1797439785	coin	DaBot	50	40037	dungeon.are	+100	loot	(violence)	corpse of a Giant	7268919525
+1797439786	cmd	DaBot	50	40037	dungeon.are	standing	99	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (6/23 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797439786	cmd	DaBot	50	40036	dungeon.are	standing	99	0	-	west		The shore of a frozen lake //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797439788	cmd	DaBot	50	40036	dungeon.are	standing	99	0	-	kill	foe	A Storm Giant dodges your attack. // A Storm Giant dodges your attack. // Your slash *** DEVASTATES *** a Storm Giant! [-65]	-	-
+1797439794	got	DaBot	50	40036	dungeon.are	39833	a Rusted band	armor	50	13520100	autoloot	corpse of a Storm Giant
+1797439794	got	DaBot	50	40036	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a Storm Giant
+1797439794	coin	DaBot	50	40036	dungeon.are	+2	loot	autoloot	corpse of a Storm Giant	7268919527
+1797439794	coin	DaBot	50	40036	dungeon.are	+100	loot	(violence)	corpse of a Storm Giant	7268919627
+1797439794	cmd	DaBot	50	40036	dungeon.are	standing	98	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (7/23 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797439795	cmd	DaBot	50	40035	dungeon.are	standing	98	0	-	west		A cave of black ice //   Blue light seeps through the ice from somewhere far above.  The floor is // a sheet of black ice, treacherous underfoot.	-	+
+1797439797	cmd	DaBot	50	40035	dungeon.are	standing	88	0	-	kill	foe	A Blizzard Demon dodges your attack. // Your slash === OBLITERATES === A Blizzard Demon! [-125] // A Blizzard Demon parries your attack.	-	-
