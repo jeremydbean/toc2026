@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797443564
+LogO 1797443627
 Vers 4
 Prom ~
 Race human~
@@ -26,18 +26,18 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 66107
+Plyd 66170
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 16 1000 50
-MeleeRatio 2461 1000
+SkillDamage 14 1000 50
+MeleeRatio 2387 1000
 Scro 22
 Room 39800
-Dungeon 64 1797444345 20803 1434 817
+Dungeon 64 1797444345 20803 1461 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 11
@@ -47,10 +47,10 @@ DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
 DMastery frost 2
-HMV  1143 1284 0 1995 393 394
-NewGold 38
+HMV  1282 1284 12 1995 394 394
+NewGold 1390
 NewPlat 8603
-NewCopp 2964
+NewCopp 3160
 NewSilv 92
 BankCP 0
 IntTime 1797429962
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1729
+AchKills 1731
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -143,7 +143,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797443564
+LastOut  1797443627
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -154,7 +154,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 7085
+QuestPnts 7098
 Exp  100109
 Act  66812
 AfBy 2621568
@@ -203,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 0 0
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -271,8 +271,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  46  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  46  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -9401,6 +9401,45 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name coif oak magic~
+ShD  a coif of the Oak~
+Desc A coif of the Oak lies here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 31 13 0 0
+ExDe coif oak magic provenance~ a coif of the Oak, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of The Sporewarren (run 64), 2026-12-16; serial 1797443605000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name fine cuff common~
+ShD  a Fine cuff~
+Desc A Fine cuff lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe fine cuff common provenance~ a Fine cuff, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Sporewarren (run 64), 2026-12-16; serial 1797443623000.
+~
 End
 
 #END
