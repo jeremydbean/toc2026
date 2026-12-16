@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797432701
+LogO 1797432742
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 55244
+Plyd 55285
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -37,7 +37,7 @@ SkillDamage 15 1000 50
 MeleeRatio 1933 1000
 Scro 22
 Room 39800
-Dungeon 0 1797432353 20803 620 889
+Dungeon 56 1797433939 20803 620 889
 DRenown 708 708 0 20803 273 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 9
@@ -45,11 +45,11 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
 DMastery forge 1
-HMV  1021 1251 15 1989 394 394
-NewGold 32454
-NewPlat 3950
-NewCopp 6705
-NewSilv 60
+HMV  1039 1251 21 1989 394 394
+NewGold 63
+NewPlat 4666
+NewCopp 5
+NewSilv 56
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -138,7 +138,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797432701
+LastOut  1797432742
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -198,7 +198,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 30 30
+Cond 0 29 29
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -266,9 +266,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'  10  50   0   0        128          0
-AffD 'haste'  19  50   3   2    2097152          0
-AffD 'infravision'  36   2   0   0        512          0
+AffD 'sanctuary'  10  59   0   0        128          0
+AffD 'haste'  19  59   3   2    2097152          0
+AffD 'infravision'  36   1   0   0        512          0
 End
 
 #O
@@ -4762,27 +4762,6 @@ Repd 0
 End
 
 #O
-Vnum 39833
-Nest 0
-Name lucky signet oak magic~
-ShD  a Lucky signet of the Oak~
-Desc A Lucky signet of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-Affect -1 50 -1 -3 24 0 0
-Affect -1 50 -1 31 13 0 0
-ExDe lucky signet oak magic provenance~ a Lucky signet of the Oak, item level 50.
-Quality: magic; made for a necromancer.
-Found by DaBot on floor 1 of The Flooded Deep (run 52), 2026-12-16; serial 1797408214000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5804,24 +5783,6 @@ ExDe thornloop band rare provenance~ Thornloop, a band, item level 50.
 End
 
 #O
-Vnum 39828
-Nest 0
-Name battleworn vambraces junk~
-ShD  Battleworn vambraces~
-Desc Battleworn vambraces lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn vambraces junk provenance~ Battleworn vambraces, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431250000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5834,26 +5795,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name armguards hawk magic~
-ShD  armguards of the Hawk~
-Desc Armguards of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 50 -1 1 18 0 0
-ExDe armguards hawk magic provenance~ armguards of the Hawk, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431295000.
-~
 End
 
 #O
@@ -5872,24 +5813,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name fine cape common~
-ShD  a Fine cape~
-Desc A Fine cape lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe fine cape common provenance~ a Fine cape, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431316000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5905,68 +5828,12 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name superior gauntlets magic~
-ShD  Superior gauntlets~
-Desc Superior gauntlets lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe superior gauntlets magic provenance~ Superior gauntlets, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431400000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine mantle common~
-ShD  a Fine mantle~
-Desc A Fine mantle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe fine mantle common provenance~ a Fine mantle, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431427000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine sandals common~
-ShD  Fine sandals~
-Desc Fine sandals lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine sandals common provenance~ Fine sandals, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431445000.
-~
 End
 
 #O
@@ -5994,61 +5861,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name keen hood draga magic~
-ShD  a Keen hood of Draga~
-Desc A Keen hood of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 50 -1 3 19 0 0
-Affect -1 50 -1 3 18 0 0
-ExDe keen hood draga magic provenance~ a Keen hood of Draga, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431487000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sound cape common~
-ShD  a Sound cape~
-Desc A Sound cape lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound cape common provenance~ a Sound cape, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431568000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6076,179 +5888,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine greaves common~
-ShD  Fine greaves~
-Desc Fine greaves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine greaves common provenance~ Fine greaves, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431694000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain sabatons common~
-ShD  Plain sabatons~
-Desc Plain sabatons lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain sabatons common provenance~ Plain sabatons, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431727000.
-~
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sound greaves common~
-ShD  Sound greaves~
-Desc Sound greaves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe sound greaves common provenance~ Sound greaves, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431742000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain ring common~
-ShD  a Plain ring~
-Desc A Plain ring lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain ring common provenance~ a Plain ring, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431820000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy sleeves common~
-ShD  Sturdy sleeves~
-Desc Sturdy sleeves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431934000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name moth-eaten boots junk~
-ShD  Moth-eaten boots~
-Desc Moth-eaten boots lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe moth-eaten boots junk provenance~ Moth-eaten boots, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431970000.
-~
 End
 
 #O
@@ -6282,24 +5921,81 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39834
+Vnum 29901
 Nest 0
-Name amulet oak magic~
-ShD  an amulet of the Oak~
-Desc An amulet of the Oak lies here.~
-ExtF 64
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
 Wear -1
 Lev  50
-Cost 27040200
+Cost 6760050
 Cond 100
 Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 31 13 0 0
-ExDe amulet oak magic provenance~ an amulet of the Oak, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797432112000.
-~
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
@@ -6364,24 +6060,6 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name cracked cloak junk~
-ShD  a Cracked cloak~
-Desc A Cracked cloak lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked cloak junk provenance~ a Cracked cloak, item level 50.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797432307000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6394,26 +6072,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name keen cuff magic~
-ShD  a Keen cuff~
-Desc A Keen cuff lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-Affect -1 50 -1 3 18 0 0
-ExDe keen cuff magic provenance~ a Keen cuff, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797432358000.
-~
 End
 
 #O
@@ -6456,24 +6114,6 @@ Repd 0
 End
 
 #O
-Vnum 39821
-Nest 0
-Name rusted poleaxe junk~
-ShD  a Rusted poleaxe~
-Desc A Rusted poleaxe lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 5 5 3 32
-ExDe rusted poleaxe junk provenance~ a Rusted poleaxe, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797432409000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6513,71 +6153,12 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name frayed cuff junk~
-ShD  a Frayed cuff~
-Desc A Frayed cuff lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe frayed cuff junk provenance~ a Frayed cuff, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797432493000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name rusted breastplate junk~
-ShD  a Rusted breastplate~
-Desc A Rusted breastplate lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe rusted breastplate junk provenance~ a Rusted breastplate, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797432580000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name stout greaves hawk magic~
-ShD  Stout greaves of the Hawk~
-Desc Stout greaves of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 31 13 0 0
-Affect -1 50 -1 2 18 0 0
-Affect -1 50 -1 1 2 0 0
-ExDe stout greaves hawk magic provenance~ Stout greaves of the Hawk, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797432700000.
-~
 End
 
 #O
