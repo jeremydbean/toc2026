@@ -53310,3 +53310,16 @@
 1797448354	item	DaBot	52	40191	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797448355	cmd	DaBot	52	40192	dungeon.are	standing	100	0	-	east		A frozen gallery //   The floor is a sheet of black ice, treacherous underfoot.  Frost feathers // every surface in delicate white ferns.	-	+
 1797448356	cmd	DaBot	52	40192	dungeon.are	standing	100	0	-	kill	foe	A Blizzard Demon parries your attack. // Your slash *** DEVASTATES *** A Blizzard Demon! [-66] // Your slash <<< ERADICATES >>> A Blizzard Demon! [-155]	-	+
+1797448362	coin	DaBot	52	40192	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	10135037424
+1797448362	coin	DaBot	52	40192	dungeon.are	+102	loot	(violence)	corpse of A Blizzard Demon	10135037526
+1797448363	cmd	DaBot	52	40192	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 2 of 4 at level 52 (2/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1449 experience, 0 quest points.	-	+
+1797448364	cmd	DaBot	52	40193	dungeon.are	standing	100	0	-	east		A cave of packed snow //   Frost feathers every surface in delicate white ferns.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797448365	cmd	DaBot	52	40193	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> A Blizzard Demon! [-154] // A Blizzard Demon dodges your attack. // Your slash >>> ANNIHILATES <<< A Blizzard Demon! [-208]	-	+
+1797448377	got	DaBot	52	40193	dungeon.are	39828	Sound vambraces	armor	52	14060904	autoloot	corpse of A Blizzard Demon
+1797448377	got	DaBot	52	40193	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of A Blizzard Demon
+1797448377	coin	DaBot	52	40193	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	10135037528
+1797448377	coin	DaBot	52	40193	dungeon.are	+104	loot	(violence)	corpse of A Blizzard Demon	10135037632
+1797448378	cmd	DaBot	52	40193	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 2 of 4 at level 52 (3/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1596 experience, 0 quest points.	-	+
+1797448379	cmd	DaBot	52	40194	dungeon.are	standing	100	0	-	east		A chamber of frozen pillars //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Every sound is muffled, as if the cold swallows it.	-	+
+1797448380	cmd	DaBot	52	40195	dungeon.are	standing	100	0	-	east		The shore of a frozen lake //   Frost feathers every surface in delicate white ferns.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797448381	cmd	DaBot	52	40195	dungeon.are	standing	100	0	-	kill	foe	A Whitish Troll dodges your attack. // A Whitish Troll parries your attack. // Your slash <<< ERADICATES >>> a Whitish Troll! [-187]	-	+
