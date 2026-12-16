@@ -41563,3 +41563,113 @@
 1797399729	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	cast	'identify' 'gravefang elestair'	Identifying it awakens a hidden power: +3 hit roll. // Gravefang of Elestair // Epic Axe                           Main hand	-	+
 1797399735	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	cast	'identify' 'deepdelvers girdle'	Identifying it awakens a hidden power: +4 hit roll. // the Deepdelver's girdle // Legendary Armor                        Waist	-	+
 1797399741	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	cast	'identify' 'starless gauntlets'	Identifying it awakens a hidden power: +2 damage roll. // the Starless gauntlets // Epic Armor                             Hands	-	+
+1797399747	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	cast	'identify' 'starless helm'	Identifying it awakens a hidden power: +3 damage roll. // the Starless helm // Legendary Armor                         Head	-	+
+1797399753	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	cast	'identify' 'gravewardens greaves'	Identifying it awakens a hidden power: +2 hit roll. // the Gravewarden's greaves // Legendary Armor                         Legs	-	+
+1797399759	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'gravefang elestair'	A) Gravefang of Elestair -- Epic, item level 37 // B) Ravenedge of Branani -- Epic, item level 29 (worn) //                        A            B	-	+
+1797399759	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'gravewardens greaves'	A) the Gravewarden's greaves -- Legendary, item level 18 // B) Grim leggings -- Magic, item level 28 (worn) //                        A            B	-	+
+1797399759	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'starless gauntlets'	A) the Starless gauntlets -- Epic, item level 30 // B) Champion's gloves of Draga -- Magic, item level 45 (worn) //                        A            B	-	+
+1797399760	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'doomshroud valhalla'	A) Doomshroud of Valhalla -- Epic, item level 44 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797399760	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'starless helm'	A) the Starless helm -- Legendary, item level 26 // B) the Deepdelver's lamp-helm -- Legendary, item level 45 (worn) //                        A            B	-	+
+1797399760	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'deepdelvers girdle'	A) the Deepdelver's girdle -- Legendary, item level 32 // B) a sash of Draga -- Magic, item level 33 (worn) //                        A            B	-	+
+1797399760	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'bonecrown helm'	A) Bonecrown, a helm -- Rare, item level 44 // B) the Deepdelver's lamp-helm -- Legendary, item level 45 (worn) //                        A            B	-	+
+1797399761	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'irongrasp gauntlets'	A) Irongrasp gauntlets -- Rare, item level 37 // B) Champion's gloves of Draga -- Magic, item level 45 (worn) //                        A            B	-	+
+1797399761	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797399761	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399761	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797399762	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399762	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399762	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797399762	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399763	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399763	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797399763	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399763	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399764	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797399764	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399764	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399764	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797399765	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399765	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399765	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797399765	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399766	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399766	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797399766	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399766	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399767	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797399767	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399767	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399767	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797399768	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399768	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399768	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797399768	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399769	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399769	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797399769	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399769	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399770	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797399770	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399770	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399770	item	DaBot	48	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797399770	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'warding amulet draga'	Mirabel sets a perfect ruby with a few quick turns of her pliers. // A Warding amulet of Draga has 1 socket: //   1) a perfect ruby	-	-
+1797399771	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399771	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399771	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in a Warding amulet of Draga is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399771	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399772	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399772	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in a Warding amulet of Draga is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399772	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399772	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399773	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in a Warding amulet of Draga is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399773	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399773	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399773	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in a Warding amulet of Draga is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399774	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399774	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399774	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in a Warding amulet of Draga is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399774	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399775	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399775	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in a Warding amulet of Draga is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399775	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399775	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399776	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in a Warding amulet of Draga is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399776	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399776	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399776	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in a Warding amulet of Draga is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399777	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399777	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399777	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in a Warding amulet of Draga is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399777	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399778	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399778	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in a Warding amulet of Draga is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399778	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399778	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399779	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Every socket in a Warding amulet of Draga is filled: name one to swap, SOCKET <gem> <item> <n>.'	-	-
+1797399779	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399779	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
+1797399779	item	DaBot	48	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797399779	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'sash draga'	Mirabel sets a perfect ruby with a few quick turns of her pliers. // A sash of Draga has 1 socket: //   1) a perfect ruby	-	-
+1797399780	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'sash draga'	You wear a sash of Draga about your waist.	-	-
+1797399780	cmd	DaBot	48	39800	dungeon.are	standing	99	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
+1797399780	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'sash draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399780	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'sash draga'	You wear a sash of Draga about your waist.	-	-
+1797399781	cmd	DaBot	48	39800	dungeon.are	standing	99	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
+1797399781	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'sash draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399781	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'sash draga'	You wear a sash of Draga about your waist.	-	-
+1797399781	cmd	DaBot	48	39800	dungeon.are	standing	99	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
+1797399782	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'sash draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399782	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'sash draga'	You wear a sash of Draga about your waist.	-	-
+1797399782	cmd	DaBot	48	39800	dungeon.are	standing	99	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
+1797399782	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'sash draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399783	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'sash draga'	You wear a sash of Draga about your waist.	-	-
+1797399783	cmd	DaBot	48	39800	dungeon.are	standing	99	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
+1797399783	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'sash draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399783	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'sash draga'	You wear a sash of Draga about your waist.	-	-
+1797399784	cmd	DaBot	48	39800	dungeon.are	standing	99	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
+1797399784	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'sash draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399784	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'sash draga'	You wear a sash of Draga about your waist.	-	-
+1797399784	cmd	DaBot	48	39800	dungeon.are	standing	99	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
+1797399785	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'sash draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399785	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'sash draga'	You wear a sash of Draga about your waist.	-	-
+1797399785	cmd	DaBot	48	39800	dungeon.are	standing	99	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
