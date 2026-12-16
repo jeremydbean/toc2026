@@ -39181,3 +39181,38 @@
 1797391138	cmd	DaBot	43	40283	dungeon.are	standing	100	0	-	east		A chamber of silent bells //   The stone underfoot is cold and smooth, and holds no reflection.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
 1797391140	cmd	DaBot	43	40296	dungeon.are	standing	100	0	-	south		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
 1797391141	cmd	DaBot	43	40297	dungeon.are	standing	100	0	-	east		A gallery of frozen light //   The stone underfoot is cold and smooth, and holds no reflection.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797391142	cmd	DaBot	43	40298	dungeon.are	standing	100	0	-	east		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797391143	cmd	DaBot	43	40299	dungeon.are	standing	100	0	-	north		A chamber with no walls //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797391145	cmd	DaBot	43	40299	dungeon.are	standing	100	0	-	unlock	west	*Click*	-	-
+1797391145	cmd	DaBot	43	40299	dungeon.are	standing	100	0	-	open	west	Ok.	-	-
+1797391145	cmd	DaBot	43	40300	dungeon.are	standing	100	0	-	west		A sealed starvault //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.  An iron-bound chest	-	+
+1797391146	cmd	DaBot	43	40300	dungeon.are	standing	100	0	-	open	chest	It's already open.	-	-
+1797391147	got	DaBot	43	40300	dungeon.are	39955	a perfect gloomstone	treasure	30	2755080	get	an iron-bound chest
+1797391147	achieved	DaBot	43	40300	dungeon.are	gem-perfect	20	700	get
+1797391147	got	DaBot	43	40300	dungeon.are	39826	Rusted boots	armor	42	642852	get	an iron-bound chest
+1797391147	got	DaBot	43	40300	dungeon.are	39834	a Plain pendant	armor	42	642852	get	an iron-bound chest
+1797391147	coin	DaBot	43	40300	dungeon.are	+1920000	loot	get	an iron-bound chest	95042935
+1797391147	cmd	DaBot	43	40300	dungeon.are	standing	100	0	-	get	all chest	You get a perfect gloomstone from an iron-bound chest. //                     ACHIEVEMENT EARNED // Flawless Taste  +20 points	-	+
+1797391148	cmd	DaBot	43	40299	dungeon.are	standing	100	0	-	east		A chamber with no walls //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797391149	cmd	DaBot	43	40301	dungeon.are	standing	100	0	-	east		A threshold of broken light //   A whisper repeats your last words back to you, slightly wrong.  Something // vast moves in the black beyond the edge, and is gone.  Beyond a ring of	-	+
+1797391150	cmd	DaBot	43	40302	dungeon.are	standing	100	0	-	east		The heart of the rift //   Beyond the edge of the floor there is nothing at all, not even darkness. // Shards of rock hang in the air, turning slowly, never falling.  A pit of	-	+
+1797391152	cmd	DaBot	43	40302	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell hits Vael the Eye Between Worlds. [-12]	-	-
+1797391154	cmd	DaBot	43	40302	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes Vael the Eye Between Worlds. [-7]	-	-
+1797391157	cmd	DaBot	43	40302	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches Vael the Eye Between Worlds. [-2]	-	-
+1797391160	cmd	DaBot	43	40302	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell wounds Vael the Eye Between Worlds. [-18]	-	-
+1797391163	cmd	DaBot	43	40302	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell devastates Vael the Eye Between Worlds! [-30]	-	-
+1797391165	cmd	DaBot	43	40302	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell decimates Vael the Eye Between Worlds! [-28]	-	-
+1797391168	cmd	DaBot	43	40302	dungeon.are	fighting	77	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** Vael the Eye Between Worlds! [-66]	-	-
+1797391171	cmd	DaBot	43	40302	dungeon.are	fighting	80	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ Vael the Eye Between Worlds! [-94]	-	-
+1797391174	cmd	DaBot	43	40302	dungeon.are	fighting	65	0	fight	cast	'harm'	Your harm spell MASSACRES Vael the Eye Between Worlds! [-49]	-	-
+1797391177	cmd	DaBot	43	40302	dungeon.are	fighting	45	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797391180	cmd	DaBot	43	40302	dungeon.are	fighting	65	0	fight	cast	'harm'	Your harm spell DISEMBOWELS Vael the Eye Between Worlds! [-44]	-	-
+1797391183	cmd	DaBot	43	40302	dungeon.are	fighting	67	0	fight	cast	'harm'	Your harm spell DISMEMBERS Vael the Eye Between Worlds! [-45]	-	-
+1797391186	cmd	DaBot	43	40302	dungeon.are	fighting	63	0	fight	cast	'harm'	Your harm spell DISEMBOWELS Vael the Eye Between Worlds! [-41]	-	-
+1797391189	cmd	DaBot	43	40302	dungeon.are	fighting	63	0	fight	cast	'harm'	Your harm spell wounds Vael the Eye Between Worlds. [-17]	-	-
+1797391192	cmd	DaBot	43	40302	dungeon.are	fighting	65	0	fight	restore	self	DaBot restored.	-	-
+1797391192	cmd	DaBot	43	40302	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes Vael the Eye Between Worlds. [-5]	-	-
+1797391195	cmd	DaBot	43	40302	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell devastates Vael the Eye Between Worlds! [-32]	-	-
+1797391198	cmd	DaBot	43	40302	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell DISMEMBERS Vael the Eye Between Worlds! [-48]	-	-
+1797391201	cmd	DaBot	43	40302	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell grazes Vael the Eye Between Worlds. [-7]	-	-
+1797391204	cmd	DaBot	43	40302	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell maims Vael the Eye Between Worlds! [-34]	-	-
