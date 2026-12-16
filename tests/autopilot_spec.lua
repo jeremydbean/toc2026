@@ -1218,15 +1218,13 @@ test("hall routine identifies worn hidden gear, combines 3+ gems, and sockets em
   b.tick(5)
   yes(has(b.take(), "recite sight 'starless helm'"), "identifies worn hidden item")
 
-  -- 2) Compares/checks, then salvages and combines 3 chipped rubies before socketing.
-  b.tick(5)
-  b.take() -- compare
+  -- 2) Skips compare for already-worn item, then salvages and combines 3 chipped rubies.
   b.tick(5)
   local hall_cmds = b.take()
   yes(has(hall_cmds, "salvage magic all"), "salvages unworn gear")
   yes(has(hall_cmds, "combine all ruby"), "combines 3+ same-grade gems first")
 
-  -- Server updates Char.Items with the combined flawed ruby -> now sockets it!
+  -- Server updates Char.Items with the combined flawed ruby -> removes, sockets, re-wears!
   b.ap:gmcp("Char.Items", {
     equipment = {
       { name = "the Starless Helm", dungeon = { quality = "legendary", hidden = false, sockets = { "" } } },
@@ -1236,7 +1234,10 @@ test("hall routine identifies worn hidden gear, combines 3+ gems, and sockets em
     },
   })
   b.tick(5)
-  yes(has(b.take(), "socket 'flawed ruby' 'starless helm'"), "sockets combined gem into worn gear")
+  local sock_cmds = b.take()
+  yes(has(sock_cmds, "remove 'starless helm'"), "removes worn piece for Mirabel before socketing")
+  yes(has(sock_cmds, "socket 'flawed ruby' 'starless helm'"), "sockets combined gem into worn gear")
+  yes(has(sock_cmds, "wear 'starless helm'"), "re-wears piece immediately after socketing")
 end)
 
 test("dark room or dark floor casts infravision (or continual light) and looks", function()

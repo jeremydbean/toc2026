@@ -65,8 +65,10 @@ end
 
 M.ids.alias = tempAlias("^ap(?:\\s+(.*))?$", function()
   local arg = matches[2] or ""
+  local low = arg:lower()
+  if low:match("^%s*gear") then prime() end
   M.brain:command(arg)
-  if arg:lower():match("^%s*start") or arg:lower():match("^%s*on") then prime() end
+  if low:match("^%s*start") or low:match("^%s*on") then prime() end
 end)
 
 cecho("\n<orange>[autopilot]<reset> loaded v" .. tostring(AP.VERSION or "?") .. ". AP START runs this character through the dungeons; AP for the rest.\n")

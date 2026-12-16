@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-15.10"
+AP.VERSION = "2026-12-15.11"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -96,7 +96,7 @@ local STOP_WORDS = {
 -- COMPARE, RECITE and IDENTIFY hit the exact item instead of an unrelated one.
 local function item_target(name)
   if type(name) ~= "string" then return nil end
-  local clean = name:lower():gsub("'", ""):gsub("[^%a%d%-]+", " ")
+  local clean = name:gsub("{.", ""):lower():gsub("'", ""):gsub("[^%a%d%-]+", " ")
   local words = {}
   for w in clean:gmatch("%S+") do
     if not STOP_WORDS[w] then
@@ -287,7 +287,9 @@ function AP:reset_all()
   self.compared = {}        -- item name -> true once compared
   self.compare_queue = {}   -- item name -> true to compare next (after identify)
   self.combine_tried = {}   -- gem type -> true once combine all <type> tried this hall visit
-  self.socket_tried = {}    -- "item|gem" -> true once socket attempt made
+  self.socket_tried = {}    -- item name -> attempts made this hall visit
+  self.hidden_eq_set = {}   -- worn hidden item name -> true
+  self.gear_only = false    -- true when AP GEAR was run while stopped
   self.heal_potion_word = nil -- fallback non-draught healing potion noun
   self.mana_potion_word = nil -- fallback non-draught mana potion noun
   self.blind_potion_word = nil -- carried cure-blindness potion target
@@ -739,6 +741,9 @@ function AP:gmcp(name, data)
       self.wielding_bow = bow
       self.has_light = has_light
       self.hidden_eq = hidden_eq
+      local eq_set = {}
+      for _, n in ipairs(hidden_eq) do eq_set[n] = true end
+      self.hidden_eq_set = eq_set
       self.open_sockets = sockets_list
     end
     -- Combine hidden items from both worn equipment and carried inventory.
@@ -1640,15 +1645,19 @@ function AP:tend_gear(do_compare)
         if (self.sight_scrolls or 0) > 0 then
           self.id_tried[name] = true
           self.sight_scrolls = self.sight_scrolls - 1
-          self.compare_queue[name] = true
-          self.compared[name] = nil
+          if not (self.hidden_eq_set and self.hidden_eq_set[name]) then
+            self.compare_queue[name] = true
+            self.compared[name] = nil
+          end
           self:say("identifying " .. name .. " with scroll of plain sight.")
           self:send("recite sight " .. target)
           return true
         elseif self:can_cast("identify") then
           self.id_tried[name] = true
-          self.compare_queue[name] = true
-          self.compared[name] = nil
+          if not (self.hidden_eq_set and self.hidden_eq_set[name]) then
+            self.compare_queue[name] = true
+            self.compared[name] = nil
+          end
           self:say("identifying " .. name .. ".")
           self:send("cast 'identify' " .. target)
           return true
@@ -1703,24 +1712,34 @@ function AP:tend_combine()
 end
 
 -- Socket carried gems into empty sockets on worn gear at Mirabel (in the hall).
+-- Mirabel refuses to work on worn gear ("Take X off first"), so we remove,
+-- socket, and immediately re-wear each piece.
 function AP:tend_sockets()
   local gems = self.carried_gems or {}
   local pieces = self.open_sockets or {}
   if #gems == 0 or #pieces == 0 then return false end
+  local lv = self.level or 999
+  local chosen_gem = nil
+  for _, gem in ipairs(gems) do
+    if (gem.level or 0) <= lv then
+      chosen_gem = gem
+      break
+    end
+  end
+  if not chosen_gem then return false end
+  local gem_t = item_target(chosen_gem.name)
+  if not gem_t then return false end
   for _, item_name in ipairs(pieces) do
-    local item_t = item_target(item_name)
-    if item_t then
-      for _, gem in ipairs(gems) do
-        local key = item_name .. "|" .. gem.name
-        if not self.socket_tried[key] then
-          local gem_t = item_target(gem.name)
-          if gem_t then
-            self.socket_tried[key] = true
-            self:say("socketing " .. gem.name .. " into " .. item_name .. ".")
-            self:send("socket " .. gem_t .. " " .. item_t)
-            return true
-          end
-        end
+    local tries = self.socket_tried[item_name] or 0
+    if tries < 4 then
+      local item_t = item_target(item_name)
+      if item_t then
+        self.socket_tried[item_name] = tries + 1
+        self:say("socketing " .. chosen_gem.name .. " into " .. item_name .. ".")
+        self:send("remove " .. item_t)
+        self:send("socket " .. gem_t .. " " .. item_t)
+        self:send("wear " .. item_t)
+        return true
       end
     end
   end
@@ -1940,6 +1959,11 @@ function AP:decide_outside(now)
   end
   if not self.sleeping and self:tend_sockets() then
     self:wait(1.5)
+    return
+  end
+  if self.gear_only then
+    self.gear_only = false
+    self:stop("gear check complete.")
     return
   end
   if self.cooldown_until and now < self.cooldown_until then
@@ -2438,8 +2462,15 @@ function AP:command(arg)
       self.compare_queue[name] = true
     end
     self:send("inventory")
+    self:send("equipment")
     self.last_said = nil
-    self:say("checking gear for hidden affixes, upgrades, and empty sockets.")
+    if not self.running then
+      self.gear_only = true
+      self.running = true
+      self:say("checking worn and carried gear (will stop when done).")
+    else
+      self:say("checking worn and carried gear for hidden affixes, upgrades, and empty sockets.")
+    end
   elseif verb == "salvage" then
     local w = rest:lower()
     if w == "off" or w == "none" then
