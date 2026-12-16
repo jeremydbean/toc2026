@@ -56396,3 +56396,10 @@
 1797457749	cmd	DaBot	5	39800	dungeon.are	sleeping	93	0	-	restore	self		-	-
 1797457754	cmd	DaBot	5	39800	dungeon.are	sleeping	100	0	-	who		[ 5 Dwarf   T/T   ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
 1797458567	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=1 mobs_seen=4 mobs_fought=0 secs=900
+1797458815	cmd	DaBot	5	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797458816	cmd	DaBot	5	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797458817	refused	DaBot	5	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797458821	cmd	DaBot	5	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797458823	cmd	DaBot	5	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
+1797458824	cmd	DaBot	5	40000	dungeon.are	standing	100	13	-	dungeon	start	Found for you: a Sound pendant. // Upgrade: +4% toughness over an empty slot. // Found for you: a Battleworn girdle.	-	+
+1797458824	cmd	DaBot	5	40000	dungeon.are	standing	100	0	-	wear	'sound pendant'	You do not have that item.	-	-
