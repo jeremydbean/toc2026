@@ -44145,3 +44145,14 @@
 1797404416	cmd	DaBot	50	40064	dungeon.are	standing	98	0	-	east		A Healing Room //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.  This is a healing room.  Nothing	-	+
 1797404417	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	east		A muddy stream bank //   Loose stones shift underfoot, and the sound echoes away.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
 1797404418	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	kill	foe	A Giant dodges your attack. // Your pound ^^^ DESTROYS ^^^ a Giant! [-91] // Your pound === OBLITERATES === a Giant! [-126]	-	+
+1797404438	got	DaBot	50	40068	dungeon.are	39830	a Sound cloak	armor	50	13520100	autoloot	corpse of a Giant
+1797404438	got	DaBot	50	40068	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a Giant
+1797404438	coin	DaBot	50	40068	dungeon.are	+1	loot	autoloot	corpse of a Giant	1703960295
+1797404438	coin	DaBot	50	40068	dungeon.are	+100	loot	(violence)	corpse of a Giant	1703960395
+1797404438	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (1/24 cleared), 110 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797404440	cmd	DaBot	50	40073	dungeon.are	standing	98	0	-	north		A low winding tunnel //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797404441	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	south		A muddy stream bank //   Loose stones shift underfoot, and the sound echoes away.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1797404442	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797404444	cmd	DaBot	50	40073	dungeon.are	standing	98	0	-	north		A low winding tunnel //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797404446	cmd	DaBot	50	40073	dungeon.are	standing	98	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797404447	cmd	DaBot	50	40073	dungeon.are	standing	98	0	-	kill	foe	A Skeletal Warrior dodges your attack. // A Skeletal Warrior parries your attack. // A Skeletal Warrior parries your attack.	-	+
