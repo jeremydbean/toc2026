@@ -57,7 +57,7 @@ def room_flags(staff) -> int:
 class SourceTests(unittest.TestCase):
     def test_draughts_drop_often_and_are_tunable(self) -> None:
         tuning = (ROOT / "area" / "dungeon" / "tuning.dat").read_text(encoding="latin-1")
-        self.assertRegex(tuning, r"(?m)^loot\.trash\.extra\s+consumable 45 ")
+        self.assertRegex(tuning, r"(?m)^loot\.trash\.extra\s+consumable 28 ")
         self.assertRegex(tuning, r"(?m)^loot\.draught\s+restore 30$")
         rules = (ROOT / "src" / "dungeon_rules.c").read_text(encoding="latin-1")
         self.assertIn('{ "loot.draught", "restore", 1, \'d\', 0, 100 }', rules)

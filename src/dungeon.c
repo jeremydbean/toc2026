@@ -2482,9 +2482,12 @@ static void dungeon_floor_clear( DUNGEON_RUN *run, int f )
         if ( run->test )
             continue;
         /* At 50 and above the guardian pays instead (dungeon_pay_guardian). */
-        if ( ch->level < 50 )
+        if ( ch->level < 50 && m->floor_levels[f] > 0.0 )
+        {
             pay = dqp_below50( m->floor_levels[f], run->tune.qp_per_level,
                                run->tune.qp_remort, ch->pcdata->num_remorts > 0 );
+            m->floor_levels[f] = 0.0;
+        }
         if ( pay > 0 )
         {
             char why[64];
@@ -2523,6 +2526,37 @@ static void dungeon_pay_guardian( DUNGEON_RUN *run, int f )
         ||   ch->pcdata == NULL || ch->level < 50 )
             continue;
         pay = dungeon_hero_pay( ch, &run->tune, dungeon_hero_amount( run, f ) );
+        if ( pay > 0 )
+        {
+            char why[64];
+
+            snprintf( why, sizeof(why), "floor %d's guardian slain", f + 1 );
+            dungeon_pay_qp( ch, m, pay, why );
+        }
+    }
+}
+
+/* Below 50: if the guardian falls before 75% of the floor's trash is cleared,
+   pay out the XP QP earned on this floor so far and zero floor_levels[f] so a
+   later 75% clear only pays for additional kills (no double-pay). */
+static void dungeon_pay_guardian_below50( DUNGEON_RUN *run, int f )
+{
+    int i;
+
+    if ( run->test || f < 0 || f >= DUNGEON_FLOOR_SLOTS )
+        return;
+    for ( i = 0; i < run->nmembers; i++ )
+    {
+        DUNGEON_MEMBER *m = &run->member[i];
+        CHAR_DATA *ch;
+        int pay;
+
+        if ( !m->active || !m->on_floor[f] || ( ch = dungeon_member_char( m ) ) == NULL
+        ||   ch->pcdata == NULL || ch->level >= 50 || m->floor_levels[f] <= 0.0 )
+            continue;
+        pay = dqp_below50( m->floor_levels[f], run->tune.qp_per_level,
+                           run->tune.qp_remort, ch->pcdata->num_remorts > 0 );
+        m->floor_levels[f] = 0.0;
         if ( pay > 0 )
         {
             char why[64];
@@ -2860,7 +2894,7 @@ bool dungeon_award_kill( CHAR_DATA *gch, CHAR_DATA *victim, int members )
     accepted = gch->exp - before;
     m->levels += paid + rested / cost;
     if ( was_level < 50 )
-        m->floor_levels[f] += paid;
+        m->floor_levels[f] += paid + rested / cost;
     m->xp += accepted;
     {
         /* Wave B: what the kill paid (the floor and run rows add it up). */
@@ -3004,6 +3038,9 @@ void dungeon_death( CHAR_DATA *victim, CHAR_DATA *killer )
     }
     if ( f < run->floors && fl->mini_dead && fl->trash_dead * 100 >= 75 * fl->trash_total )
         dungeon_floor_clear( run, f );
+    if ( role == DROLE_MINI && !dungeon_unique_mob( victim )
+    &&   f < run->floors - 1 && !fl->cleared )
+        dungeon_pay_guardian_below50( run, f );
     if ( !run->test )       /* renown: bounty progress for each member inside */
     {
         int i;

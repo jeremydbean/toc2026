@@ -2544,21 +2544,22 @@ static OBJ_DATA *dl_roll_consumable( int level )
     if ( number_range( 1, 1000 ) > (int) ( 10 * dl_field( "loot.trash.extra", "consumable", 0, 10.0 ) ) )
         return NULL;
     /* Healing and mana draughts most of the time, as Diablo drops its
-       potions (owner, Dec 6, 2026). */
-    if ( roll <= 8 )
+       potions (owner, Dec 6, 2026); plain sight & second wind trimmed to
+       4% each (Dec 15, 2026) to cut inventory clutter. */
+    if ( roll <= 4 )
     {
         spell = "identify";
         name = "a scroll of plain sight";
         keys = "scroll plain sight";
         scroll = true;
     }
-    else if ( roll <= 15 )
+    else if ( roll <= 8 )
     {
         spell = "refresh";
         name = "a draught of second wind";
         keys = "draught potion second wind";
     }
-    else if ( roll <= 60 )
+    else if ( roll <= 58 )
     {
         spell = level < 15 ? "cure light" : level < 30 ? "cure serious"
               : level < 45 ? "cure critical" : "heal";

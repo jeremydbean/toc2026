@@ -9850,3 +9850,7 @@ Full write-up: wiki/dungeon-design.md section 14. In short:
   - Added progressive climb mode (`ap start climb` / `ap climb on|off`): climbs `normal -> hard -> nightmare 1..10`, steps back to `best_beaten` on `>= 2` deaths in a run, unbeaten collapse/timeout, or locked-tier refusal, and retries the next tier after 2 levels gained or 2 wins at `best_beaten`. Logs run duration, total elapsed time, and level 50 / Hero (51) milestones.
   - Added fallback carried food/drink (`bread`, `waterskin`, etc.) and regular healing/mana potions when endless snack/jug/draughts are absent, plus configurable `ap salvage junk|common|magic|rare|epic|off`.
   - Verified with `lua tests/autopilot_spec.lua` (41/41 passing).
+
+## Pre-Hero dungeon QP leaks & consumable drop tuning (2026-12-15)
+- `src/dungeon.c` (`dungeon_award_kill`, `dungeon_floor_clear`, `dungeon_pay_guardian_below50`, `dungeon_on_death`): `m->floor_levels[f]` now includes `rested / cost` so rested dungeon levels earn full pre-Hero QP, and slaying a non-boss floor's guardian before 75% trash clear pays any unpaid `floor_levels[f]` QP and zeroes it so a later 75% clear only pays for additional kills (no double-pay).
+- `area/dungeon/tuning.dat`, `wiki/dungeon-design.md`, `src/dungeon_loot.c` (`dl_roll_consumable`), `tests/test_dungeon_draughts_regen.py`: trimmed `loot.trash.extra consumable` from `45` → `28` and reweighted rolls to 4% plain sight, 4% second wind, 50% healing draught, 42% mana draught.

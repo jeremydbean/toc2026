@@ -5,6 +5,13 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261215dqptuning 2026-12-15
+Pre-Hero dungeon quest points now count rested XP levels earned on each floor
+and pay out when a floor's guardian falls even if fewer than 75% of that
+floor's creatures were cleared (without double-paying). Also trimmed dungeon
+consumable drop clutter (28% drop chance, down from 45%, with fewer scrolls of
+plain sight and second-wind draughts).
+
 @ 20261215ssetgroups 2026-12-15 staff
 Fixed SET SKILL <name> reset and SET CHAR <name> class so changing a
 character's class or resetting skills also clears/swaps class skill groups

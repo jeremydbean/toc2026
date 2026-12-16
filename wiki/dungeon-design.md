@@ -501,7 +501,7 @@ xp.cap.taper      0.8
 xp.cap.hard       0
 xp.nightmare      per 0.03 cap 1.3
 loot.trash        chance 25 junk 32 common 40 magic 24.6 rare 3 epic 0.35 legendary 0.05
-loot.trash.extra  consumable 45 coin 1.0 gem 1.5
+loot.trash.extra  consumable 28 coin 1.0 gem 1.5
 loot.draught      restore 30
 tier.mini         junk 20 common 37 magic 33 rare 8 epic 1.7 legendary 0.3 gem 15
 tier.vault        same_as mini gem 25
