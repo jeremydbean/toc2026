@@ -48717,3 +48717,10 @@
 1797436994	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
 1797436994	refused	DaBot	50	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
 1797436999	cmd	DaBot	50	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797437000	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6781/7000 quest points (96%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797437001	cmd	DaBot	50	40000	dungeon.are	standing	100	10	-	dungeon	start	Found for you: sleeves of Draga. // Not an upgrade: -1% damage per round over Grim armguards. // Found for you: a Sound torc.	-	+
+1797437004	cmd	DaBot	50	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797437006	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	east		A Healing Room //   Old furs lie frozen stiff in a corner, their owner long gone.  Frozen // footprints, far too large, lead off into the dark.  This is a healing	-	+
+1797437007	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	east		A narrow ice crevasse //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Your breath smokes in the air and freezes on your collar.	-	+
+1797437009	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death scratches A Blizzard Demon. [-1]	-	-
+1797437012	cmd	DaBot	50	40002	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds A Blizzard Demon. [-19]	-	-
