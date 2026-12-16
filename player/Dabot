@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797401695
+LogO 1797401772
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 44465
+Plyd 44542
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 26 748 50
-MeleeRatio 1814 748
+SkillDamage 22 750 50
+MeleeRatio 1860 750
 Scro 22
 Room 39800
 Dungeon 48 1797401352 20803 22 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1275 1278 5 1989 394 394
-NewGold 1487
-NewPlat 281
-NewCopp 5899
-NewSilv 448
+HMV  1278 1278 8 1989 394 394
+NewGold 5617
+NewPlat 284
+NewCopp 6163
+NewSilv 547
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 777
+AchKills 779
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797401695
+LastOut  1797401772
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -190,7 +190,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 20 17
+Cond 0 19 16
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -258,9 +258,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  44   6   9  26          0          0
-AffD 'sanctuary'  42  53   0   0        128          0
-AffD 'haste'  42  53   4   2    2097152          0
+AffD 'luck'  44   5   9  26          0          0
+AffD 'sanctuary'  42  52   0   0        128          0
+AffD 'haste'  42  52   4   2    2097152          0
 End
 
 #O
@@ -3034,6 +3034,81 @@ Cond 100
 Repd 0
 Val  50 80 -1 -1 0
 Spell 1 'identify'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sound mantle common~
+ShD  a Sound mantle~
+Desc A Sound mantle lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sound mantle common provenance~ a Sound mantle, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401711000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name plain gauntlets common~
+ShD  Plain gauntlets~
+Desc Plain gauntlets lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe plain gauntlets common provenance~ Plain gauntlets, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401271000.
+~
 End
 
 #END
