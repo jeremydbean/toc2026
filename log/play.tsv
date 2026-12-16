@@ -39882,3 +39882,16 @@
 1797392398	cmd	DaBot	45	40040	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell mauls Vorgath the Vigilant. [-24]	-	-
 1797392401	cmd	DaBot	45	40040	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MASSACRES Vorgath the Vigilant! [-50]	-	-
 1797392404	cmd	DaBot	45	40040	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches Vorgath the Vigilant. [-3]	-	-
+1797392407	cmd	DaBot	45	40040	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims Vorgath the Vigilant! [-35]	-	-
+1797392410	cmd	DaBot	45	40040	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS Vorgath the Vigilant! [-47]	-	-
+1797392410	got	DaBot	45	40040	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Vorgath the Vigilant
+1797392410	got	DaBot	45	40040	dungeon.are	39824	the Deepdelver's lamp-helm	armor	45	4132620	autoloot	corpse of Vorgath the Vigilant
+1797392410	got	DaBot	45	40040	dungeon.are	39823	Oakmail, a breastplate	armor	45	2755080	autoloot	corpse of Vorgath the Vigilant
+1797392410	coin	DaBot	45	40040	dungeon.are	+2	loot	autoloot	corpse of Vorgath the Vigilant	160125346
+1797392410	coin	DaBot	45	40040	dungeon.are	+94	loot	(violence)	corpse of Vorgath the Vigilant	160125440
+1797392413	cmd	DaBot	45	40040	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 2 of 5 at level 44 (10/22 cleared), 126 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is right here: go DOWN.	-	+
+1797392413	cmd	DaBot	45	40040	dungeon.are	standing	100	0	-	wear	'oakmail breastplate'	You stop using a Grim breastplate of the Oak. // You wear Oakmail, a breastplate on your body.	-	-
+1797392414	cmd	DaBot	45	40040	dungeon.are	standing	103	0	-	wear	'oakmail breastplate'	You do not have that item.	-	-
+1797392414	cmd	DaBot	45	40040	dungeon.are	standing	103	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797392414	cmd	DaBot	45	40040	dungeon.are	standing	103	0	-	recite	sight 'deepdelvers lamp-helm'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797392420	cmd	DaBot	45	40040	dungeon.are	standing	103	0	-	wear	'deepdelvers lamp-helm'	You stop using a Grim hood of Valhalla. // You wear the Deepdelver's lamp-helm on your head.	-	-
