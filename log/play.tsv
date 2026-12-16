@@ -50438,3 +50438,13 @@
 1797440807	cmd	DaBot	50	40180	dungeon.are	standing	99	0	-	kill	foe	Kolbra the Stubborn parries your attack. // Kolbra the Stubborn parries your attack. // Kolbra the Stubborn parries your attack.	-	-
 1797440823	laid	-	0	0	-	2464	herb	51	a piece of kelp	29363	voyage.are	scatter
 1797440823	laid	-	0	0	-	2465	component	61	a mummy's wrapping	19134	rome.are	scatter
+1797440863	got	DaBot	50	40180	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Kolbra the Stubborn
+1797440863	got	DaBot	50	40180	dungeon.are	39825	Sound leggings	armor	50	13520100	autoloot	corpse of Kolbra the Stubborn
+1797440863	coin	DaBot	50	40180	dungeon.are	+2	loot	autoloot	corpse of Kolbra the Stubborn	7620446674
+1797440863	coin	DaBot	50	40180	dungeon.are	+100	loot	(violence)	corpse of Kolbra the Stubborn	7620446774
+1797440863	cmd	DaBot	50	40180	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 50 (7/22 cleared), 118 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797440864	cmd	DaBot	50	40190	dungeon.are	standing	100	1	-	down		Found for you: Plain greaves. // Not an upgrade: -5% damage per round over Wrathguard leggings. // Found for you: Bonecharm, a pendant.	-	+
+1797440866	cmd	DaBot	50	40190	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797440867	cmd	DaBot	50	40191	dungeon.are	standing	100	0	-	west		A forgotten shrine //   Names were carved over the niches once; the damp has taken most of them. // Roots have pushed through the ceiling and hang down like grey hair.  A	-	+
+1797440869	cmd	DaBot	50	40191	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797440870	cmd	DaBot	50	40191	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === a lacedon! [-125] // A lacedon parries your attack. // Your slash MASSACRES a lacedon! [-52]	-	+
