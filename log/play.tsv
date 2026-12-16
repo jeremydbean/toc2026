@@ -43339,3 +43339,12 @@
 1797402663	coin	DaBot	50	40166	dungeon.are	+100	loot	(violence)	corpse of a lacedon	883619503
 1797402663	cmd	DaBot	50	40166	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 50 (5/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797402664	cmd	DaBot	50	40167	dungeon.are	standing	100	0	-	east		A cramped burial cell //   The floor slopes gently downward, worn smooth by a thousand funerals. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797402666	cmd	DaBot	50	40166	dungeon.are	standing	100	0	-	west		A row of empty niches //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797402667	cmd	DaBot	50	40166	dungeon.are	standing	100	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797402669	cmd	DaBot	50	40167	dungeon.are	standing	100	0	-	east		A cramped burial cell //   The floor slopes gently downward, worn smooth by a thousand funerals. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797402670	cmd	DaBot	50	40167	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797402672	cmd	DaBot	50	40167	dungeon.are	standing	100	0	-	kill	foe	A champion Ash Wraith parries your attack. // A champion Ash Wraith parries your attack. // A champion Ash Wraith dodges your attack.	-	-
+1797402690	coin	DaBot	50	40167	dungeon.are	+1	loot	autoloot	corpse of a champion Ash Wraith	883619504
+1797402690	coin	DaBot	50	40167	dungeon.are	+98	loot	(violence)	corpse of a champion Ash Wraith	883619602
+1797402690	cmd	DaBot	50	40167	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 50 (6/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797402698	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=32 mobs_fought=32 secs=900
