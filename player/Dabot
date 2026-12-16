@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797398478
+LogO 1797398548
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 41253
+Plyd 41323
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 413 686 48
-MeleeRatio 1603 686
+SkillDamage 334 691 48
+MeleeRatio 1497 691
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  713 713 1884 1918 382 382
+HMV  515 713 1670 1918 382 382
 NewGold 718
 NewPlat 146
-NewCopp 7850
+NewCopp 8335
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 715
+AchKills 720
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797398478
+LastOut  1797398548
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5693
-Exp  96390
+Exp  96380
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 678 1918 382
-Cond 0 12 12
+Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,8 +250,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  47   5   0   0        128          0
-AffD 'haste'  47   8   4   2    2097152          0
+AffD 'sanctuary'  47   4   0   0        128          0
+AffD 'haste'  47   7   4   2    2097152          0
 End
 
 #O
@@ -368,7 +368,7 @@ ExtF 64
 Wear 2
 Lev  11
 Cost 112288
-Cond 84
+Cond 77
 Repd 0
 Affect -1 11 -1 1 19 0 0
 ExDe signet draga magic provenance~ a signet of Draga, item level 11.
@@ -3253,6 +3253,15 @@ ExDe keen mantle valhalla magic provenance~ a Keen mantle of Valhalla, item leve
 Quality: magic; made for a warrior.
 Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393469000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #O
