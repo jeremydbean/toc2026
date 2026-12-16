@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797453356
+LogO 1797453408
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 75899
+Plyd 75951
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -49,7 +49,7 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1343 1352 8 2137 418 418
+HMV  1352 1352 11 2137 418 418
 NewGold 79
 NewPlat 10948
 NewCopp 5509
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797453356
+LastOut  1797453408
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -198,10 +198,10 @@ TutSchool 1
 Save  -12
 Alig  -1000
 Hit   22
-Dam   86
+Dam   81
 ACs 28 28 28 28
 Attr 13 13 13 13 13 9
-AMod 24 10 10 7 15 0
+AMod 21 10 10 7 15 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -277,10 +277,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'giant strength'  50   0   5  19          0          0
-AffD 'giant strength'  50   0   3   1          0          0
-AffD 'haste'  45  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  45  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
