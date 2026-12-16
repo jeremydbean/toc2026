@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797452094
+LogO 1797452157
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 74637
+Plyd 74700
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -48,7 +48,7 @@ DMastery forge 2
 DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
-HMV  1337 1337 10 2102 412 412
+HMV  1337 1337 13 2102 412 412
 NewGold 5815
 NewPlat 10685
 NewCopp 6894
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797452094
+LastOut  1797452157
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -197,7 +197,7 @@ Save  -12
 Alig  -1000
 Hit   22
 Dam   81
-ACs 27 27 27 27
+ACs 28 28 28 28
 Attr 13 13 13 13 13 9
 AMod 21 10 10 7 15 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -275,8 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  50  52   3   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'haste'  49  51   3   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -8336,9 +8336,10 @@ ExtF 64
 Wear 11
 Lev  50
 Cost 54080400
-Cond 100
+Cond 90
 Repd 1
-Val  8 8 8 8 0
+ArmorLost 1 1 1 1
+Val  7 7 7 7 0
 AffD 'socket' 136 -1 -2 24 0 0
 AffD 'socket' 36 -1 -4 17 0 0
 Affect -1 50 -1 1 5 0 0
