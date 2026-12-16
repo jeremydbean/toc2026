@@ -56162,3 +56162,16 @@
 1797457105	cmd	DaBot	54	40236	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (15/23 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797457106	cmd	DaBot	54	40237	dungeon.are	standing	99	0	-	east		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  The floor is // slick with mud and the droppings of bats.	-	+
 1797457108	cmd	DaBot	54	40237	dungeon.are	standing	99	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death grazes a goblin captain. [-7]	-	-
+1797457117	coin	DaBot	54	40237	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	12255393584
+1797457117	coin	DaBot	54	40237	dungeon.are	+108	loot	(violence)	corpse of a goblin captain	12255393692
+1797457117	cmd	DaBot	54	40237	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (16/23 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797457118	cmd	DaBot	54	40238	dungeon.are	standing	100	0	-	east		A wide grotto //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797457119	cmd	DaBot	54	40238	dungeon.are	standing	100	1	-	kill	foe	A Giant parries your attack. // Your slash misses a Giant. [-0] // Your slash ^^^ DESTROYS ^^^ a Giant! [-101]	-	+
+1797457129	got	DaBot	54	40238	dungeon.are	39825	Sturdy legguards	armor	54	14601708	autoloot	corpse of a Giant
+1797457129	coin	DaBot	54	40238	dungeon.are	+2	loot	autoloot	corpse of a Giant	12255393694
+1797457129	coin	DaBot	54	40238	dungeon.are	+102	loot	(violence)	corpse of a Giant	12255393796
+1797457129	cmd	DaBot	54	40238	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (17/23 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797457130	cmd	DaBot	54	40239	dungeon.are	standing	100	0	-	east		A den strewn with gnawed bones //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.	-	+
+1797457131	cmd	DaBot	54	40240	dungeon.are	standing	100	0	-	north		A wide grotto //   The rock sweats, and the air tastes of iron and earth.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797457133	cmd	DaBot	54	40241	dungeon.are	standing	90	0	-	north		A chamber of fallen rock //   The walls are scored with claw marks, some of them fresh.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797457134	cmd	DaBot	54	40241	dungeon.are	standing	90	1	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-180] // Your slash >>> ANNIHILATES <<< An iron golem! [-204] // Your slash *** DEMOLISHES *** An iron golem! [-59]	-	+
