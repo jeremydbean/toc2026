@@ -42614,3 +42614,17 @@
 1797400980	cmd	DaBot	49	40033	dungeon.are	standing	100	0	-	east		A cramped holding cell //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1797400981	cmd	DaBot	49	40033	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
 1797400982	cmd	DaBot	49	40033	dungeon.are	standing	100	0	-	kill	foe	One-Eyed Jessa parries your attack. // One-Eyed Jessa dodges your attack. // Your pound DISMEMBERS One-Eyed Jessa! [-48]	-	+
+1797401065	got	DaBot	49	40033	dungeon.are	39832	Wrathcuff, a cuff	armor	49	2999976	autoloot	corpse of One-Eyed Jessa
+1797401065	coin	DaBot	49	40033	dungeon.are	+2	loot	autoloot	corpse of One-Eyed Jessa	199465390
+1797401065	coin	DaBot	49	40033	dungeon.are	+98	loot	(violence)	corpse of One-Eyed Jessa	199465488
+1797401066	cmd	DaBot	49	40033	dungeon.are	standing	98	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 49 (2/20 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2764 experience, 177 quest points.	-	+
+1797401066	cmd	DaBot	49	40033	dungeon.are	standing	98	0	-	wear	'wrathcuff cuff'	You stop using a bracer of Draga. // You wear Wrathcuff, a cuff around your left wrist.	-	-
+1797401066	cmd	DaBot	49	40033	dungeon.are	standing	98	0	-	wear	'wrathcuff cuff'	You do not have that item.	-	-
+1797401067	cmd	DaBot	49	40033	dungeon.are	standing	98	0	-	kill	foe	The bucaneer parries your attack. // Your pound devastates The bucaneer! [-32] // The bucaneer dodges your attack.	-	-
+1797401092	got	DaBot	49	40033	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The bucaneer
+1797401092	got	DaBot	49	40033	dungeon.are	39829	a Cracked kite shield	armor	49	749994	autoloot	corpse of The bucaneer
+1797401092	coin	DaBot	49	40033	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	199465489
+1797401092	coin	DaBot	49	40033	dungeon.are	+98	loot	(violence)	corpse of The bucaneer	199465587
+1797401093	cmd	DaBot	49	40033	dungeon.are	standing	99	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 49 (3/20 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2899 experience, 177 quest points.	-	+
+1797401094	cmd	DaBot	49	40033	dungeon.are	standing	99	0	-	recite	sight 'wrathcuff cuff'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797401101	cmd	DaBot	49	40033	dungeon.are	standing	100	0	-	recite	sight 'wrathcuff cuff'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-

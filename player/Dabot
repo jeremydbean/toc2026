@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797401051
+LogO 1797401098
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 49
 Tru  70
-Plyd 43821
+Plyd 43868
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 413 717 49
-MeleeRatio 1629 717
+SkillDamage 335 719 49
+MeleeRatio 1619 719
 Scro 22
 Room 39800
 Dungeon 48 1797401352 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1268 1268 11 1953 388 388
+HMV  1268 1268 16 1953 388 388
 NewGold 945
 NewPlat 190
-NewCopp 2488
+NewCopp 2687
 NewSilv 129
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 746
+AchKills 748
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -129,7 +129,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797401051
+LastOut  1797401098
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -141,7 +141,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5870
-Exp  99551
+Exp  99993
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -177,9 +177,9 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -8
 Alig  -1000
-Hit   19
+Hit   22
 Dam   46
-ACs 68 68 68 68
+ACs 74 74 74 74
 Attr 13 13 13 13 13 9
 AMod 10 10 10 8 11 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -189,7 +189,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1232 1953 388
-Cond 0 30 27
+Cond 0 29 26
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -257,9 +257,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  47  16   9  26          0          0
-AffD 'sanctuary'  47  57   0   0        128          0
-AffD 'haste'  43  57   4   2    2097152          0
+AffD 'luck'  47  15   9  26          0          0
+AffD 'sanctuary'  46  56   0   0        128          0
+AffD 'haste'  43  56   4   2    2097152          0
 End
 
 #O
@@ -599,19 +599,6 @@ Cost 117392
 Cond 100
 Repd 0
 Val  23 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  24
-Cost 122496
-Cond 100
-Repd 0
-Val  24 80 -1 -1 0
 Spell 1 'identify'
 End
 
@@ -2074,7 +2061,7 @@ Name bracer draga magic~
 ShD  a bracer of Draga~
 Desc A bracer of Draga lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  49
 Cost 1499988
 Cond 100
@@ -2119,6 +2106,54 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sound hood common provenance~ a Sound hood, item level 49.
 Quality: common; made for a warrior.
 Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400960000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name wrathcuff cuff rare~
+ShD  Wrathcuff, a cuff~
+Desc Wrathcuff, a cuff lies here.~
+ExtF 64
+Wear 14
+Lev  49
+Cost 2999976
+Cond 100
+Repd 0
+AffD 'socket' 305 -1 1 0 0 0
+Affect -1 49 -1 3 18 0 0
+Affect -1 49 -1 3 19 0 0
+ExDe wrathcuff cuff rare provenance~ Wrathcuff, a cuff, item level 49.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401065000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name cracked kite shield junk~
+ShD  a Cracked kite shield~
+Desc A Cracked kite shield lies here.~
+Wear -1
+Lev  49
+Cost 749994
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe cracked kite shield junk provenance~ a Cracked kite shield, item level 49.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401092000.
 ~
 End
 
