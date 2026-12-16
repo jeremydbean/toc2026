@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797403596
+LogO 1797403656
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 46366
+Plyd 46426
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -43,7 +43,7 @@ DMastery void 8
 DMastery crypt 3
 DMastery cave 4
 DMastery bandit 1
-HMV  1278 1278 704 1989 394 394
+HMV  1278 1278 268 1989 394 394
 NewGold 13876
 NewPlat 1138
 NewCopp 1876
@@ -133,7 +133,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797403596
+LastOut  1797403656
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -185,7 +185,7 @@ Hit   22
 Dam   58
 ACs 57 57 57 57
 Attr 13 13 13 13 13 9
-AMod 8 10 10 7 12 9
+AMod 9 10 10 7 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -193,7 +193,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -261,11 +261,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  50   4   4  19          0          0
-AffD 'bless'  48   4   7  18          0          0
-AffD 'luck'  49  23   9  26          0          0
-AffD 'haste'  49  58   4   2    2097152          0
-AffD 'sanctuary'  40  58   0   0        128          0
+AffD 'bless'  49   3   4  19          0          0
+AffD 'bless'  48   3   7  18          0          0
+AffD 'luck'  48  22   9  26          0          0
+AffD 'haste'  49  57   4   2    2097152          0
+AffD 'sanctuary'  39  57   0   0        128          0
 End
 
 #O
@@ -3773,7 +3773,7 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 301 -1 1 0 0 0
+Affect -1 50 -1 1 1 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 50 -1 4 19 0 0
 Affect -1 50 -1 4 19 0 0
