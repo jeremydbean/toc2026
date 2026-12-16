@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797464099
+LogO 1797464146
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 86642
+Plyd 86689
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 144 188 18
-MeleeRatio 1111 188
+SkillDamage 132 191 18
+MeleeRatio 1203 191
 Scro 22
 Room 39800
 Dungeon 79 1797464913 20803 1600 817
@@ -91,11 +91,11 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  327 421 427 608 305 305
+HMV  334 421 430 608 305 305
 NewGold 23
 NewPlat 12667
-NewCopp 822
-NewSilv 2646
+NewCopp 926
+NewSilv 5249
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2526
+AchKills 2529
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797464099
+LastOut  1797464146
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -206,7 +206,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1755
-Exp  42383
+Exp  42804
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -242,11 +242,11 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -2
 Alig  -1000
-Hit   8
+Hit   7
 Dam   3
 ACs 52 52 52 52
 Attr 13 13 13 13 13 9
-AMod 1 10 11 6 10 0
+AMod 0 10 11 6 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -313,8 +313,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  18  58   0   0        128          0
-AffD 'haste'  16  58   3   2    2097152          0
+AffD 'sanctuary'  18  57   0   0        128          0
+AffD 'haste'  16  57   3   2    2097152          0
 End
 
 #O
@@ -3817,7 +3817,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 95 0 0
+Val  0 0 94 0 0
 End
 
 #O
@@ -5131,7 +5131,7 @@ Name stiletto bear magic~
 ShD  a stiletto of the Bear~
 Desc A stiletto of the Bear lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  16
 Cost 163328
 Cond 100
@@ -5504,6 +5504,42 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name plain dagger common~
+ShD  a Plain dagger~
+Desc A Plain dagger lies here.~
+Wear 16
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  2 2 12 2 0
+ExDe plain dagger common provenance~ a Plain dagger, item level 18.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464109000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name fine ring common~
+ShD  a Fine ring~
+Desc A Fine ring lies here.~
+Wear -1
+Lev  17
+Cost 86768
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe fine ring common provenance~ a Fine ring, item level 17.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797463978000.
+~
 End
 
 #STASH

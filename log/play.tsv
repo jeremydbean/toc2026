@@ -58166,3 +58166,40 @@
 1797464088	cmd	DaBot	18	40236	dungeon.are	standing	77	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (8/17 cleared), 114 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
 1797464089	cmd	DaBot	18	40237	dungeon.are	standing	77	0	-	north		A slag-run corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.  Molten	-	+
 1797464090	cmd	DaBot	18	40237	dungeon.are	standing	77	0	-	backstab	foe	Your backstab injures a gnome scientist. [-16] // Your backstab scratches a gnome scientist. [-2] // Your backstab MUTILATES a gnome scientist! [-40]	-	-
+1797464109	got	DaBot	18	40237	dungeon.are	39820	a Plain dagger	weapon	18	91872	autoloot	corpse of a gnome scientist
+1797464109	coin	DaBot	18	40237	dungeon.are	+2	loot	autoloot	corpse of a gnome scientist	12667495424
+1797464109	coin	DaBot	18	40237	dungeon.are	+34	loot	(violence)	corpse of a gnome scientist	12667495458
+1797464109	cmd	DaBot	18	40237	dungeon.are	standing	77	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (9/17 cleared), 114 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797464109	cmd	DaBot	18	40237	dungeon.are	standing	77	0	-	wear	'plain dagger'	You stop using a stiletto of the Bear. // You wield a Plain dagger. // A Plain dagger feels like a part of you!	-	-
+1797464110	cmd	DaBot	18	40238	dungeon.are	standing	77	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-3] // A narrow ore chute	-	+
+1797464111	cmd	DaBot	18	40238	dungeon.are	standing	76	0	-	kill	foe	Your stab injures the dwarf. [-13] // Your stab hits the dwarf. [-9] // Your stab injures the dwarf. [-16]	-	-
+1797464118	coin	DaBot	18	40238	dungeon.are	+2	loot	autoloot	corpse of the dwarf	12667495460
+1797464118	coin	DaBot	18	40238	dungeon.are	+30	loot	(violence)	corpse of the dwarf	12667495490
+1797464118	cmd	DaBot	18	40238	dungeon.are	standing	76	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (10/17 cleared), 114 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797464119	cmd	DaBot	18	40238	dungeon.are	standing	76	0	-	unlock	north	*Click*	-	-
+1797464119	cmd	DaBot	18	40238	dungeon.are	standing	76	0	-	open	north	Ok.	-	-
+1797464120	cmd	DaBot	18	40239	dungeon.are	standing	76	0	-	north		A sealed strongroom //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Runes of oath and warning are cut deep into the stone above the	-	+
+1797464121	cmd	DaBot	18	40239	dungeon.are	standing	76	0	-	unlock	chest	*Click*	-	-
+1797464121	cmd	DaBot	18	40239	dungeon.are	standing	76	0	-	open	chest	Ok.	-	-
+1797464121	got	DaBot	18	40239	dungeon.are	39833	a Fine ring	armor	17	86768	get	an iron-bound chest
+1797464121	coin	DaBot	18	40239	dungeon.are	+260300	loot	get	an iron-bound chest	12667755790
+1797464121	cmd	DaBot	18	40239	dungeon.are	standing	76	0	-	get	all chest	You get a Fine ring from an iron-bound chest. // About the same as a signet of the Hawk. // You get 2603 silver coins from an iron-bound chest.	-	-
+1797464122	cmd	DaBot	18	40238	dungeon.are	standing	76	0	-	south		A narrow ore chute //   Heat breathes up through grates in the floor from fires far below. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797464124	cmd	DaBot	18	40237	dungeon.are	standing	76	0	-	south		A slag-run corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.  Molten	-	+
+1797464125	cmd	DaBot	18	40236	dungeon.are	standing	76	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A hall of cold anvils	-	+
+1797464126	cmd	DaBot	18	40235	dungeon.are	standing	76	0	-	west		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797464127	cmd	DaBot	18	40234	dungeon.are	standing	76	0	-	west		A forge-lit corridor //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Heat // breathes up through grates in the floor from fires far below.  A faint	-	+
+1797464129	cmd	DaBot	18	40226	dungeon.are	standing	76	0	-	west		A storeroom of rusted ingots //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797464130	cmd	DaBot	18	40227	dungeon.are	standing	76	0	-	west		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  Slag has // run and set in black glassy puddles across the floor.	-	+
+1797464131	cmd	DaBot	18	40227	dungeon.are	standing	76	0	-	backstab	foe	They aren't here.	-	-
+1797464133	cmd	DaBot	18	40228	dungeon.are	standing	76	0	-	north		A soot-blackened gallery //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Coal // dust lies thick on every ledge, printed with heavy boots.	-	+
+1797464134	cmd	DaBot	18	40228	dungeon.are	standing	76	0	-	backstab	foe	Your backstab mauls the chief gnome. [-21] // Your backstab maims the chief gnome! [-36] // Your backstab scratches the chief gnome. [-4]	-	-
+1797464142	coin	DaBot	18	40228	dungeon.are	+2	loot	autoloot	corpse of the chief gnome	12667755792
+1797464142	coin	DaBot	18	40228	dungeon.are	+34	loot	(violence)	corpse of the chief gnome	12667755826
+1797464142	cmd	DaBot	18	40228	dungeon.are	standing	77	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (11/17 cleared), 113 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797464143	cmd	DaBot	18	40229	dungeon.are	standing	77	0	-	north		A gallery of iron statues //   Runes of oath and warning are cut deep into the stone above the doors. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797464144	cmd	DaBot	18	40228	dungeon.are	standing	77	0	-	south		A soot-blackened gallery //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Coal // dust lies thick on every ledge, printed with heavy boots.	-	+
+1797464145	cmd	DaBot	18	40228	dungeon.are	standing	77	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797464147	cmd	DaBot	18	40229	dungeon.are	standing	79	0	-	north		A gallery of iron statues //   Runes of oath and warning are cut deep into the stone above the doors. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797464149	cmd	DaBot	18	40229	dungeon.are	standing	79	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797464150	cmd	DaBot	18	40229	dungeon.are	standing	79	0	-	backstab	foe	Your backstab misses a champion gnome guard. [-0]	-	-
