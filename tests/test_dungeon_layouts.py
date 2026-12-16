@@ -463,6 +463,9 @@ class LiveVaultLevelTests(unittest.TestCase):
                     staff.sync(f"goto {HALL}")
                     staff.sync(f"transfer zlvmort {hoard}")
                     self.assertIn("An iron-bound chest", mort.sync("look"))
+                    self.assertIn("closed", mort.sync("look in chest").lower())
+                    self.assertIn("locked", mort.sync("open chest").lower())
+                    staff.sync(f"at {hoard} set obj chest value1 0")
                     self.assertRegex(mort.sync("look in chest"), r"(silver|gold|platinum) coins")
                     if again:
                         break
