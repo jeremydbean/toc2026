@@ -39540,3 +39540,23 @@
 1797391803	cmd	DaBot	44	40004	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797391804	cmd	DaBot	44	40005	dungeon.are	standing	100	0	-	east		A treacherous passage //   The rock sweats, and the air tastes of iron and earth.  Veins of pale // quartz catch what little light there is.  The ledge here is undercut and	-	+
 1797391805	cmd	DaBot	44	40006	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-8] // A sloping shaft of loose scree	-	+
+1797391806	cmd	DaBot	44	40013	dungeon.are	standing	98	0	-	south		A den strewn with gnawed bones //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1797391808	cmd	DaBot	44	40013	dungeon.are	standing	98	0	-	cast	'harm' foe	Your harm spell wounds The nasty, old troll. [-18]	-	-
+1797391810	cmd	DaBot	44	40013	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates The nasty, old troll! [-31]	-	-
+1797391813	cmd	DaBot	44	40013	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The nasty, old troll! [-71]	-	-
+1797391816	cmd	DaBot	44	40013	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims The nasty, old troll! [-36]	-	-
+1797391819	cmd	DaBot	44	40013	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell mauls The nasty, old troll. [-24]	-	-
+1797391821	cmd	DaBot	44	40013	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ The nasty, old troll! [-94]	-	-
+1797391821	got	DaBot	44	40013	dungeon.are	39832	a Plain cuff	armor	44	673464	autoloot	corpse of The nasty, old troll
+1797391821	coin	DaBot	44	40013	dungeon.are	+658100	loot	autoloot	corpse of The nasty, old troll	152838723
+1797391821	coin	DaBot	44	40013	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	152838724
+1797391821	coin	DaBot	44	40013	dungeon.are	+84	loot	(violence)	corpse of The nasty, old troll	152838808
+1797391824	cmd	DaBot	44	40013	dungeon.are	standing	94	0	-	dungeon		The Hollow Deeps (Hard), floor 1 of 5 at level 43 (9/21 cleared), 136 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 943 experience, 0 quest points.	-	+
+1797391825	cmd	DaBot	44	40012	dungeon.are	standing	94	0	-	south		A glittering crystal pocket //   Old bones lie in a heap, cracked open for the marrow.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797391825	cmd	DaBot	44	40012	dungeon.are	standing	94	0	-	south		Alas, you cannot go that way.	-	-
+1797391826	cmd	DaBot	44	40011	dungeon.are	standing	94	0	-	east		A narrow crawlway //   Loose stones shift underfoot, and the sound echoes away.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797391827	cmd	DaBot	44	40011	dungeon.are	standing	94	0	-	kill	foe	A giant spider parries your attack. // A giant spider dodges your attack. // Your pound ^^^ DESTROYS ^^^ a giant spider! [-105]	-	+
+1797391830	cmd	DaBot	44	40011	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a giant spider! [-42]	-	-
+1797391833	cmd	DaBot	44	40011	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS a giant spider! [-45]	-	-
+1797391835	cmd	DaBot	44	40011	dungeon.are	fighting	94	0	fight	restore	self	DaBot restored.	-	-
+1797391836	cmd	DaBot	44	40011	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MASSACRES a giant spider! [-49]	-	-
