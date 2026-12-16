@@ -38337,3 +38337,28 @@
 1797388562	cmd	DaBot	40	40224	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
 1797388564	cmd	DaBot	40	40225	dungeon.are	standing	100	0	-	north		A spiral of hanging stones //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.	-	+
 1797388565	cmd	DaBot	40	40226	dungeon.are	standing	100	0	-	west		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797388566	cmd	DaBot	40	40227	dungeon.are	standing	100	0	-	west		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797388568	cmd	DaBot	40	40228	dungeon.are	standing	100	0	-	south		A chamber of silent bells //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.	-	+
+1797388569	cmd	DaBot	40	40229	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797388571	cmd	DaBot	40	40229	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell mauls A Night Gaunt. [-23]	-	-
+1797388573	cmd	DaBot	40	40229	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds A Night Gaunt. [-19]	-	-
+1797388576	cmd	DaBot	40	40229	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell mauls A Night Gaunt. [-21]	-	-
+1797388579	cmd	DaBot	40	40229	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches A Night Gaunt. [-3]	-	-
+1797388582	cmd	DaBot	40	40229	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** A Night Gaunt! [-80]	-	-
+1797388584	cmd	DaBot	40	40229	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ A Night Gaunt! [-84]	-	-
+1797388587	cmd	DaBot	40	40229	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates A Night Gaunt! [-26]	-	-
+1797388590	cmd	DaBot	40	40229	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell decimates A Night Gaunt! [-25]	-	-
+1797388593	cmd	DaBot	40	40229	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell grazes A Night Gaunt. [-8]	-	-
+1797388596	cmd	DaBot	40	40229	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell devastates A Night Gaunt! [-29]	-	-
+1797388599	cmd	DaBot	40	40229	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell devastates A Night Gaunt! [-30]	-	-
+1797388602	cmd	DaBot	40	40229	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell mauls A Night Gaunt. [-22]	-	-
+1797388605	cmd	DaBot	40	40229	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell DISMEMBERS A Night Gaunt! [-47]	-	-
+1797388608	cmd	DaBot	40	40229	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell wounds A Night Gaunt. [-17]	-	-
+1797388611	coin	DaBot	40	40229	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	91328935
+1797388611	coin	DaBot	40	40229	dungeon.are	+80	loot	(violence)	corpse of A Night Gaunt	91329015
+1797388611	cmd	DaBot	40	40229	dungeon.are	standing	96	0	-	dungeon		The Starless Reach (Nightmare 1), floor 3 of 5 at level 39 (12/21 cleared), 78 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stai	-	+
+1797388612	cmd	DaBot	40	40229	dungeon.are	standing	96	0	-	cast	'harm' foe	Your harm spell MASSACRES a damned soul! [-50]	-	-
+1797388615	cmd	DaBot	40	40229	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a damned soul! [-41]	-	-
+1797388618	cmd	DaBot	40	40229	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures a damned soul. [-15]	-	-
+1797388620	cmd	DaBot	40	40229	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a damned soul! [-44]	-	-
+1797388623	cmd	DaBot	40	40229	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates a damned soul! [-29]	-	-
