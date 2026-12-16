@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797394713
+LogO 1797394754
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 37488
+Plyd 37529
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -42,7 +42,7 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  606 713 683 1918 382 382
+HMV  512 713 136 1918 382 382
 NewGold 718
 NewPlat 146
 NewCopp 7365
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797394713
+LastOut  1797394754
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 678 1918 382
-Cond 0 25 25
+Cond 0 24 24
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,9 +250,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  47  10   0   0        128          0
-AffD 'haste'  48  14   4   2    2097152          0
-AffD 'infravision'  33  44   0   0        512          0
+AffD 'sanctuary'  47   9   0   0        128          0
+AffD 'haste'  48  13   4   2    2097152          0
+AffD 'infravision'  33  43   0   0        512          0
 End
 
 #O
@@ -3287,21 +3287,6 @@ ExDe sturdy band common provenance~ a Sturdy band, item level 47.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  47
-Cost 359691
-Cond 100
-Repd 0
-Val  47 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39828
 Nest 0
 Name rusted armguards junk~
@@ -3363,21 +3348,6 @@ ExDe fine girdle common provenance~ a Fine girdle, item level 47.
 Quality: common; made for a warrior.
 Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393683000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  47
-Cost 359691
-Cond 100
-Repd 0
-Val  47 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #O
