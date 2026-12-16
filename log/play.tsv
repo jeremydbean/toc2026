@@ -53356,3 +53356,12 @@
 1797448463	cmd	DaBot	52	40207	dungeon.are	standing	100	0	-	north		A frozen stair going down //   Snow has drifted in through cracks above and lies knee deep.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.  Steps cut	-	+
 1797448464	cmd	DaBot	52	40207	dungeon.are	standing	100	0	-	kill	foe	Prydd Holder of the Way Down parries your attack. // Your slash >>> ANNIHILATES <<< Prydd Holder of the Way Down! [-236] // Your slash *** DEVASTATES *** Prydd Holder of the Way Down! [-61]	-	+
 1797448472	cmd	DaBot	52	40207	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES Prydd Holder of the Way Down! [-50]	-	-
+1797448549	got	DaBot	52	40207	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Prydd Holder of the Way Down
+1797448549	got	DaBot	52	40207	dungeon.are	39834	a Superior pendant of the Bear	armor	52	28121808	autoloot	corpse of Prydd Holder of the Way Down
+1797448549	coin	DaBot	52	40207	dungeon.are	+2	loot	autoloot	corpse of Prydd Holder of the Way Down	10135038248
+1797448549	coin	DaBot	52	40207	dungeon.are	+104	loot	(violence)	corpse of Prydd Holder of the Way Down	10135038352
+1797448549	cmd	DaBot	52	40207	dungeon.are	standing	98	0	-	dungeon		The Hoarfrost Cellars, floor 2 of 4 at level 52 (10/19 cleared), 113 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 2633 experience, 0 quest points.	-	+
+1797448550	cmd	DaBot	52	40220	dungeon.are	standing	98	0	-	down		Found for you: Sound vambraces. // Not an upgrade: -1% damage per round over Grim armguards. // Found for you: a Fine girdle.	-	+
+1797448551	cmd	DaBot	52	40220	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797448553	cmd	DaBot	52	40221	dungeon.are	standing	98	0	-	east		A hall of icicles //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frost feathers every surface in delicate white ferns.  A faint draught	-	+
+1797448554	cmd	DaBot	52	40221	dungeon.are	standing	98	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Blizzard Demon! [-117] // Your slash misses A Blizzard Demon. [-0] // A Blizzard Demon parries your attack.	-	-
