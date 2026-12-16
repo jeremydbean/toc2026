@@ -37707,3 +37707,18 @@
 1797386875	cmd	Trentlin	54	40005	dungeon.are	fighting	87	0	fight	sacrifice	cor	Corpse of a champion Tidy Dwarf still holds 1 thing, which would go with it.  GET ALL from it first, or SACRIFICE cor ALL to give the Gods the lot.	-	-
 1797386876	cmd	Trentlin	54	40005	dungeon.are	fighting	87	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury MUTILATES A Magma Troll! // Your blazing fists of fury MUTILATES A Magma Troll!	-	+
 1797386878	coin	Trentlin	54	40005	dungeon.are	+1	loot	autogold	corpse of A Magma Troll	23496898807
+1797386887	coin	Trentlin	54	40005	dungeon.are	+100	loot	sacrifice	corpse of A Magma Troll	23496898907
+1797386887	cmd	Trentlin	54	40005	dungeon.are	standing	86	0	-	sacrifice	cor all	The Gods give you 100 copper coins for your sacrifice.	-	-
+1797386889	cmd	Trentlin	54	40005	dungeon.are	standing	86	0	-	look		A narrow ore chute //   Half-finished armour hangs on racks, waiting for hands that never came // back.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797386892	cmd	Trentlin	54	40005	dungeon.are	standing	86	0	-	sacrifice	cor	Corpse of a champion Tidy Dwarf still holds 1 thing, which would go with it.  GET ALL from it first, or SACRIFICE cor ALL to give the Gods the lot.	-	-
+1797386893	cmd	Trentlin	54	40010	dungeon.are	standing	86	0	-	north		A slag-run corridor //   Slag has run and set in black glassy puddles across the floor.  Somewhere // far off a hammer rings, slow and steady, though no one is there.  Molten	-	+
+1797386895	cmd	Trentlin	54	40010	dungeon.are	standing	85	0	-	south		An iron golem lunges into your path before you can get away! // You dodge An iron golem's attack.	-	-
+1797386897	cmd	Trentlin	54	40010	dungeon.are	fighting	85	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury MUTILATES An iron golem! // Your frost-wreathed fists of fury scratches An iron golem.	-	+
+1797386903	cmd	Trentlin	54	40010	dungeon.are	fighting	85	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury hits An iron golem. // Your frost-wreathed fists of fury devastates An iron golem!	-	+
+1797386908	coin	Trentlin	54	40010	dungeon.are	+1	loot	autogold	corpse of An iron golem	23496898908
+1797386911	cmd	Trentlin	54	40010	dungeon.are	standing	83	0	-	look	in co	Corpse of An iron golem contains: //      Nothing.	-	-
+1797386913	coin	Trentlin	54	40010	dungeon.are	+104	loot	sacrifice	-	23496899012
+1797386913	cmd	Trentlin	54	40010	dungeon.are	standing	83	0	-	sacrifice	co	The Gods give you 104 copper coins for your sacrifice.	-	-
+1797386914	cmd	Trentlin	54	40010	dungeon.are	standing	84	0	-	scan		A Dwarven Guard                    -to the North. // An iron golem                      -to the far South.	-	-
+1797386916	cmd	Trentlin	54	40011	dungeon.are	standing	84	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A quenching hall	-	+
+1797386916	cmd	Trentlin	54	40011	dungeon.are	standing	84	0	-	kill	g	A Dwarven Guard parries your attack. // Your punch >>> ANNIHILATES <<< A Dwarven Guard! // A Dwarven Guard dodges your attack.	-	+
