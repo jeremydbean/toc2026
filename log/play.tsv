@@ -58045,3 +58045,18 @@
 1797463784	cmd	DaBot	17	40171	dungeon.are	standing	84	0	-	north		A storeroom of rusted ingots //   The air is hot and dry and tastes of iron and old coal smoke.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
 1797463784	cmd	DaBot	17	40172	dungeon.are	standing	84	0	-	north		A cart ramp going down //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Heat breathes up through grates in the floor from fires far	-	+
 1797463785	cmd	DaBot	17	40172	dungeon.are	standing	84	0	-	backstab	foe	Your backstab misses Orsk the Bloodsworn. [-0] // Your backstab scratches Orsk the Bloodsworn. [-3] // Your backstab mauls Orsk the Bloodsworn. [-23]	-	-
+1797463835	got	DaBot	17	40172	dungeon.are	39828	Fine sleeves	armor	17	86768	autoloot	corpse of Orsk the Bloodsworn
+1797463835	coin	DaBot	17	40172	dungeon.are	+2	loot	autoloot	corpse of Orsk the Bloodsworn	12667234586
+1797463835	coin	DaBot	17	40172	dungeon.are	+32	loot	(violence)	corpse of Orsk the Bloodsworn	12667234618
+1797463836	cmd	DaBot	17	40172	dungeon.are	standing	86	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 16 (8/17 cleared), 118 min left. // The stair down is right here: go DOWN. // This run: +0.5 levels (cap 0), 1139 experience, 65 quest points.	-	+
+1797463837	cmd	DaBot	17	40190	dungeon.are	standing	86	1	-	down		Found for you: a Plain breastplate. // Not an upgrade: -5% damage per round over a Keen jerkin of Draga. // Found for you: a Fine sash.	-	+
+1797463838	cmd	DaBot	17	40190	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797463840	cmd	DaBot	17	40193	dungeon.are	standing	86	0	-	east		A soot-blackened gallery //   Runes of oath and warning are cut deep into the stone above the doors. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797463841	cmd	DaBot	17	40193	dungeon.are	standing	86	0	-	backstab	foe	Your backstab injures a small elemental. [-16] // Your backstab MASSACRES a small elemental! [-50] // Your backstab injures a small elemental. [-14]	-	-
+1797463841	got	DaBot	17	40193	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a small elemental
+1797463841	got	DaBot	17	40193	dungeon.are	39837	a healing draught	potion	17	43384	autoloot	corpse of a small elemental
+1797463841	coin	DaBot	17	40193	dungeon.are	+2	loot	autoloot	corpse of a small elemental	12667234620
+1797463841	coin	DaBot	17	40193	dungeon.are	+26	loot	(violence)	corpse of a small elemental	12667234646
+1797463847	cmd	DaBot	17	40193	dungeon.are	standing	87	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 17 (1/22 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1239 experience, 65 quest points.	-	+
+1797463847	cmd	DaBot	17	40195	dungeon.are	standing	87	0	-	east		A storeroom of rusted ingots //   Bellows the size of a house sag against the wall, their leather cracked. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797463848	cmd	DaBot	17	40203	dungeon.are	standing	87	0	-	east		A narrow ore chute //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Rails for ore carts run along the floor and vanish into the dark.	-	+

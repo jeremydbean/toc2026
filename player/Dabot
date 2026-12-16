@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797463781
+LogO 1797463843
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 86324
+Plyd 86386
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 110 173 17
-MeleeRatio 1170 173
+SkillDamage 101 174 17
+MeleeRatio 1175 174
 Scro 22
 Room 39800
 Dungeon 79 1797464913 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  342 407 416 580 296 298
+HMV  356 407 419 580 298 298
 NewGold 23
 NewPlat 12667
-NewCopp 284
+NewCopp 346
 NewSilv 43
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2510
+AchKills 2512
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -193,7 +193,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797463781
+LastOut  1797463843
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,8 +204,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1631
-Exp  39919
+QuestPnts 1696
+Exp  40321
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -312,10 +312,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  14   2   2  19          0          0
-AffD 'giant strength'  14   2   1   1          0          0
-AffD 'sanctuary'  18  58   0   0        128          0
-AffD 'haste'  17  58   3   2    2097152          0
+AffD 'giant strength'  14   1   2  19          0          0
+AffD 'giant strength'  14   1   1   1          0          0
+AffD 'sanctuary'  18  59   0   0        128          0
+AffD 'haste'  17  59   3   2    2097152          0
 End
 
 #O
@@ -3818,7 +3818,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 100 0 0
+Val  0 0 99 0 0
 End
 
 #O
@@ -5248,6 +5248,48 @@ Cond 100
 Repd 0
 Val  17 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  17
+Cost 43384
+Cond 100
+Repd 0
+Val  17 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name fine sleeves common~
+ShD  Fine sleeves~
+Desc Fine sleeves lie here.~
+Wear -1
+Lev  17
+Cost 86768
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe fine sleeves common provenance~ Fine sleeves, item level 17.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797463835000.
+~
 End
 
 #O
