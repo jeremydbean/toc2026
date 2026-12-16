@@ -57664,3 +57664,26 @@
 1797463063	cmd	DaBot	14	40062	dungeon.are	fighting	86	0	fight	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 12 mana   // Level 12: disguise             25 mana  	-	+
 1797463063	cmd	DaBot	14	40062	dungeon.are	fighting	86	0	fight	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (4/19 cleared), 111 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797463067	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=40 mobs_fought=36 secs=900
+1797463072	coin	DaBot	14	40062	dungeon.are	+2	loot	autoloot	corpse of a large elemental	12664987637
+1797463072	coin	DaBot	14	40062	dungeon.are	+28	loot	(violence)	corpse of a large elemental	12664987665
+1797463073	cmd	DaBot	14	40062	dungeon.are	standing	85	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (5/19 cleared), 111 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463074	cmd	DaBot	14	40062	dungeon.are	standing	85	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797463075	cmd	DaBot	14	40068	dungeon.are	standing	85	0	-	east		A soot-blackened gallery //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797463077	cmd	DaBot	14	40082	dungeon.are	standing	85	0	-	east		A sealed strongroom //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Coal dust lies thick on every ledge, printed with heavy boots.  An	-	+
+1797463078	cmd	DaBot	14	40082	dungeon.are	standing	85	0	-	unlock	chest	*Click*	-	-
+1797463078	cmd	DaBot	14	40082	dungeon.are	standing	85	0	-	open	chest	Ok.	-	-
+1797463078	got	DaBot	14	40082	dungeon.are	39931	a flawed topaz	treasure	6	1224	get	an iron-bound chest
+1797463078	got	DaBot	14	40082	dungeon.are	39833	a Sound signet	armor	14	71456	get	an iron-bound chest
+1797463078	coin	DaBot	14	40082	dungeon.are	+214300	loot	get	an iron-bound chest	12665201965
+1797463078	cmd	DaBot	14	40082	dungeon.are	standing	85	0	-	get	all chest	You get a flawed topaz from an iron-bound chest. // You get a Sound signet from an iron-bound chest. // Not an upgrade: -6% damage per round over a signet of the Hawk.	-	+
+1797463079	cmd	DaBot	14	40068	dungeon.are	standing	85	0	-	west		A soot-blackened gallery //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797463081	cmd	DaBot	14	40069	dungeon.are	standing	85	0	-	north		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797463082	cmd	DaBot	14	40078	dungeon.are	standing	85	0	-	east		A hall of cold anvils //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797463082	item	DaBot	14	40078	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=47 cond=100 inside=0	obj_update
+1797463082	item	DaBot	14	40078	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797463083	cmd	DaBot	14	40078	dungeon.are	standing	86	0	-	unlock	chest	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1797463083	cmd	DaBot	14	40078	dungeon.are	standing	86	0	-	open	chest	It's locked.	-	-
+1797463084	cmd	DaBot	14	40078	dungeon.are	standing	86	0	-	get	all chest	The chest is closed.	-	-
+1797463085	cmd	DaBot	14	40069	dungeon.are	standing	86	0	-	west		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797463086	cmd	DaBot	14	40066	dungeon.are	standing	86	0	-	west		A chamber of silent bellows //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Bellows the size of a house sag against the wall, their leather	-	+
+1797463087	cmd	DaBot	14	40062	dungeon.are	standing	86	0	-	south		A storeroom of rusted ingots //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
