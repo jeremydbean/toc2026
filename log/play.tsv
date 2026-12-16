@@ -45209,3 +45209,15 @@
 1797408025	cmd	DaBot	50	40011	dungeon.are	standing	98	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (13/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797408026	cmd	DaBot	50	40016	dungeon.are	standing	98	0	-	west		A coral-crusted gallery //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
 1797408027	cmd	DaBot	50	40016	dungeon.are	standing	98	0	-	kill	foe	A morkoth parries your attack. // Your slash wounds a morkoth. [-20] // Your slash === OBLITERATES === a morkoth! [-123]	-	-
+1797408039	coin	DaBot	50	40016	dungeon.are	+1	loot	autoloot	corpse of a morkoth	2642996895
+1797408039	coin	DaBot	50	40016	dungeon.are	+94	loot	(violence)	corpse of a morkoth	2642996989
+1797408040	cmd	DaBot	50	40016	dungeon.are	standing	99	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (14/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797408041	cmd	DaBot	50	40024	dungeon.are	standing	99	0	-	north		A narrow water tunnel //   The air is damp and heavy, and every sound echoes.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797408042	cmd	DaBot	50	40024	dungeon.are	standing	99	0	-	kill	foe	A lacedon dodges your attack. // A lacedon parries your attack. // Your slash decimates a lacedon! [-27]	-	+
+1797408061	got	DaBot	50	40024	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a lacedon
+1797408061	coin	DaBot	50	40024	dungeon.are	+1	loot	autoloot	corpse of a lacedon	2642996990
+1797408061	coin	DaBot	50	40024	dungeon.are	+94	loot	(violence)	corpse of a lacedon	2642997084
+1797408061	cmd	DaBot	50	40024	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (15/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797408062	cmd	DaBot	50	40016	dungeon.are	standing	100	0	-	south		A coral-crusted gallery //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
+1797408063	cmd	DaBot	50	40011	dungeon.are	standing	100	0	-	east		A coral-crusted gallery //   A broken statue lies on its side, half sunk in silt.  A tide line runs // along the wall well above your head.	-	+
+1797408065	cmd	DaBot	50	40006	dungeon.are	standing	100	0	-	east		A collapsed sea cave //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
