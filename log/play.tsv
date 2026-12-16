@@ -57172,3 +57172,15 @@
 1797461632	cmd	DaBot	11	40242	dungeon.are	standing	75	0	-	west		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
 1797461633	cmd	DaBot	11	40246	dungeon.are	standing	75	0	-	west		A gallery of frozen light //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
 1797461635	cmd	DaBot	11	40246	dungeon.are	standing	75	0	-	backstab	foe	Your backstab scratches a tentacle. [-1] // Your backstab hits a tentacle. [-10] // Your backstab grazes a tentacle. [-6]	-	-
+1797461643	got	DaBot	11	40246	dungeon.are	39837	a pale healing draught	potion	11	28072	autoloot	corpse of a tentacle
+1797461643	coin	DaBot	11	40246	dungeon.are	+2	loot	autoloot	corpse of a tentacle	12664250934
+1797461643	coin	DaBot	11	40246	dungeon.are	+14	loot	(violence)	corpse of a tentacle	12664250948
+1797461643	cmd	DaBot	11	40246	dungeon.are	standing	75	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 10 (7/20 cleared), 97 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 4322 experience, 177 quest points.	-	+
+1797461644	cmd	DaBot	11	40242	dungeon.are	standing	76	0	-	east		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1797461646	cmd	DaBot	11	40236	dungeon.are	standing	76	0	-	south		A Healing Room //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.  This is a	-	+
+1797461647	cmd	DaBot	11	40232	dungeon.are	standing	76	0	-	west		A hall of upside-down pillars //   A whisper repeats your last words back to you, slightly wrong.  The air // tastes of metal and of nothing, both at once.	-	+
+1797461649	cmd	DaBot	11	40220	dungeon.are	standing	76	0	-	south		The edge of the rift //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.  The way you came is	-	+
+1797461650	cmd	DaBot	11	40221	dungeon.are	standing	76	0	-	south		A corridor that goes on too long //   Your shadow stretches the wrong way, toward nothing.  A whisper repeats // your last words back to you, slightly wrong.	-	+
+1797461652	coin	DaBot	11	40221	dungeon.are	+2	loot	autoloot	corpse of the master mindflayer	12664250950
+1797461652	coin	DaBot	11	40221	dungeon.are	+20	loot	backstab	corpse of the master mindflayer	12664250970
+1797461652	cmd	DaBot	11	40221	dungeon.are	standing	76	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing the master mindflayer instantly!  *FATALITY* // You receive 133 experience points. // The master mindflayer's heart is torn from its chest.	-	+
