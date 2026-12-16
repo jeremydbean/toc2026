@@ -50533,3 +50533,19 @@
 1797441064	coin	DaBot	50	40206	dungeon.are	+2	loot	autoloot	corpse of A Skeletal Warrior	7620448050
 1797441064	coin	DaBot	50	40206	dungeon.are	+94	loot	(violence)	corpse of A Skeletal Warrior	7620448144
 1797441065	cmd	DaBot	50	40206	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (14/21 cleared), 114 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797441066	cmd	DaBot	50	40207	dungeon.are	standing	100	0	-	east		A hall of stone coffins //   A draught moves along the floor, though there is no door to let it in. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797441067	cmd	DaBot	50	40208	dungeon.are	standing	100	0	-	east		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797441068	cmd	DaBot	50	40208	dungeon.are	standing	90	1	-	kill	foe	Your slash === OBLITERATES === the lost soul! [-130] // Your slash <<< ERADICATES >>> the lost soul! [-189] // The lost soul dodges your attack.	-	+
+1797441079	got	DaBot	50	40208	dungeon.are	39831	a Cracked sash	armor	50	13520100	autoloot	corpse of the lost soul
+1797441079	coin	DaBot	50	40208	dungeon.are	+2	loot	autoloot	corpse of the lost soul	7620448146
+1797441079	coin	DaBot	50	40208	dungeon.are	+96	loot	(violence)	corpse of the lost soul	7620448242
+1797441080	cmd	DaBot	50	40208	dungeon.are	standing	91	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (15/21 cleared), 114 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797441081	cmd	DaBot	50	40209	dungeon.are	standing	91	0	-	north		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797441082	cmd	DaBot	50	40210	dungeon.are	standing	91	0	-	north		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // A draught moves along the floor, though there is no door to let it in.  A	-	+
+1797441083	cmd	DaBot	50	40209	dungeon.are	standing	91	0	-	south		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797441084	cmd	DaBot	50	40209	dungeon.are	standing	91	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797441087	cmd	DaBot	50	40210	dungeon.are	standing	91	0	-	north		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // A draught moves along the floor, though there is no door to let it in.  A	-	+
+1797441088	cmd	DaBot	50	40210	dungeon.are	standing	91	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797441090	cmd	DaBot	50	40210	dungeon.are	standing	91	1	-	kill	foe	A champion lacedon dodges your attack. // A champion lacedon parries your attack. // Your slash <<< ERADICATES >>> a champion lacedon! [-192]	-	-
+1797441090	laid	-	0	0	-	2520	herb	46	a juniper berry	4027	moria.are	scatter
+1797441090	laid	-	0	0	-	2521	herb	36	a belladonna plant	4000	moria.are	scatter
