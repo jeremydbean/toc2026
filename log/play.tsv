@@ -49899,3 +49899,20 @@
 1797439581	cmd	DaBot	50	40019	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 50 (11/17 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797439582	cmd	DaBot	50	40008	dungeon.are	standing	100	0	-	north		A cave of black ice //   Every sound is muffled, as if the cold swallows it.  Somewhere ice cracks // with a sound like a breaking bone.  A faint draught stirs along one wall.	-	+
 1797439583	cmd	DaBot	50	40008	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> a Giant! [-167] // Your slash === OBLITERATES === a Giant! [-135] // A Giant dodges your attack.	-	+
+1797439593	coin	DaBot	50	40008	dungeon.are	+2	loot	autoloot	corpse of a Giant	7268918345
+1797439593	coin	DaBot	50	40008	dungeon.are	+92	loot	(violence)	corpse of a Giant	7268918437
+1797439593	cmd	DaBot	50	40008	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 50 (12/17 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797439594	got	DaBot	50	40008	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797439594	cmd	DaBot	50	40008	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797439595	cmd	DaBot	50	40007	dungeon.are	standing	100	0	-	north		A cracked ice corridor //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.  The ice underfoot is cracked	-	+
+1797439597	cmd	DaBot	50	40007	dungeon.are	standing	100	0	-	kill	foe	A Whitish Troll parries your attack. // Your slash <<< ERADICATES >>> a Whitish Troll! [-185] // Your slash *** DEVASTATES *** a Whitish Troll! [-80]	-	-
+1797439614	coin	DaBot	50	40007	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7268918439
+1797439614	coin	DaBot	50	40007	dungeon.are	+98	loot	(violence)	corpse of a Whitish Troll	7268918537
+1797439614	cmd	DaBot	50	40007	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 50 (13/17 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797439615	cmd	DaBot	50	40006	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A frozen gallery //   Frost feathers every surface in delicate white ferns.  Your breath smokes	-	+
+1797439617	cmd	DaBot	50	40000	dungeon.are	standing	100	0	-	east		The foot of the ice stair //   Your breath smokes in the air and freezes on your collar.  Somewhere ice // cracks with a sound like a breaking bone.  The ice stair you came down	-	+
+1797439618	cmd	DaBot	50	40018	dungeon.are	standing	100	0	-	south		A Healing Room //   A low wind moans through the passages, bitterly cold.  Somewhere ice // cracks with a sound like a breaking bone.  This is a healing room.	-	+
+1797439619	cmd	DaBot	50	40000	dungeon.are	standing	100	0	-	north		The foot of the ice stair //   Your breath smokes in the air and freezes on your collar.  Somewhere ice // cracks with a sound like a breaking bone.  The ice stair you came down	-	+
+1797439621	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	east		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797439622	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	south		A wind-scoured passage //   Blue light seeps through the ice from somewhere far above.  A low wind // moans through the passages, bitterly cold.	-	+
+1797439623	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === a Whitish Troll! [-146] // Your slash <<< ERADICATES >>> a Whitish Troll! [-170] // Your slash === OBLITERATES === a Whitish Troll! [-141]	-	-
