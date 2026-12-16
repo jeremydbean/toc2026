@@ -57687,3 +57687,21 @@
 1797463085	cmd	DaBot	14	40069	dungeon.are	standing	86	0	-	west		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
 1797463086	cmd	DaBot	14	40066	dungeon.are	standing	86	0	-	west		A chamber of silent bellows //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Bellows the size of a house sag against the wall, their leather	-	+
 1797463087	cmd	DaBot	14	40062	dungeon.are	standing	86	0	-	south		A storeroom of rusted ingots //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797463088	cmd	DaBot	14	40061	dungeon.are	standing	86	0	-	south		A collapsed smelting room //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797463090	cmd	DaBot	14	40061	dungeon.are	standing	86	0	-	backstab	foe	Your backstab wounds The dark dwarf. [-19] // Your backstab wounds The dark dwarf. [-20] // Your backstab injures The dark dwarf. [-13]	-	-
+1797463096	coin	DaBot	14	40061	dungeon.are	+2	loot	autoloot	corpse of The dark dwarf	12665201967
+1797463096	coin	DaBot	14	40061	dungeon.are	+24	loot	(violence)	corpse of The dark dwarf	12665201991
+1797463097	cmd	DaBot	14	40061	dungeon.are	standing	86	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (6/19 cleared), 110 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463098	cmd	DaBot	14	40083	dungeon.are	standing	86	0	-	east		A gallery of iron statues //   Slag has run and set in black glassy puddles across the floor.  Coal dust // lies thick on every ledge, printed with heavy boots.	-	+
+1797463099	cmd	DaBot	14	40079	dungeon.are	standing	86	0	-	south		A Healing Room //   Rails for ore carts run along the floor and vanish into the dark. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797463100	cmd	DaBot	14	40060	dungeon.are	standing	86	0	-	west		The foot of the forge stair //   Rails for ore carts run along the floor and vanish into the dark.  The // air is hot and dry and tastes of iron and old coal smoke.  The stair you	-	+
+1797463101	cmd	DaBot	14	40063	dungeon.are	standing	86	0	-	south		A collapsed smelting room //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Somewhere far off a hammer rings, slow and steady, though no one	-	+
+1797463103	cmd	DaBot	14	40063	dungeon.are	standing	86	0	-	backstab	foe	Your backstab hits the elemental guardian. [-9] // Your backstab mauls the elemental guardian. [-21] // Your backstab misses the elemental guardian. [-0]	-	-
+1797463114	level	DaBot	15	40063	dungeon.are	14	15	T	1	34521	303	(violence)
+1797463114	got	DaBot	15	40063	dungeon.are	39837	a healing draught	potion	15	38280	autoloot	corpse of the elemental guardian
+1797463114	coin	DaBot	15	40063	dungeon.are	+2	loot	autoloot	corpse of the elemental guardian	12665201993
+1797463114	coin	DaBot	15	40063	dungeon.are	+26	loot	(violence)	corpse of the elemental guardian	12665202019
+1797463115	cmd	DaBot	15	40063	dungeon.are	standing	82	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (7/19 cleared), 110 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463115	cmd	DaBot	15	40063	dungeon.are	standing	82	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 11 mana   // Level 12: disguise             20 mana  	-	+
+1797463116	cmd	DaBot	15	40064	dungeon.are	standing	82	0	-	south		A hall of cold anvils //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797463117	cmd	DaBot	15	40064	dungeon.are	standing	82	0	-	backstab	foe	Your backstab hits a small elemental. [-11] // Your backstab wounds a small elemental. [-18] // Your backstab grazes a small elemental. [-5]	-	-
