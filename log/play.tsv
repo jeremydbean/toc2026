@@ -36432,3 +36432,23 @@
 1797384330	cmd	DaBot	34	40063	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches a goblin. [-3]	-	-
 1797384333	cmd	DaBot	34	40063	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell hits a goblin. [-10]	-	-
 1797384336	cmd	DaBot	34	40063	dungeon.are	fighting	94	0	fight	quaff	mana	You quaff a pale mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797384340	cmd	DaBot	34	40063	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell MUTILATES a goblin! [-37]	-	-
+1797384343	cmd	DaBot	34	40063	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell DISMEMBERS a goblin! [-47]	-	-
+1797384346	cmd	DaBot	34	40063	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell mauls a goblin. [-23]	-	-
+1797384346	got	DaBot	34	40063	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a goblin
+1797384346	coin	DaBot	34	40063	dungeon.are	+1	loot	autoloot	corpse of a goblin	54654387
+1797384346	coin	DaBot	34	40063	dungeon.are	+72	loot	(violence)	corpse of a goblin	54654459
+1797384349	cmd	DaBot	34	40063	dungeon.are	standing	92	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 34 (3/23 cleared), 123 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4348 experience, 225 quest points.	-	+
+1797384349	cmd	DaBot	34	40064	dungeon.are	standing	92	0	-	north		A Healing Room //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.  This is a healing room.	-	+
+1797384350	cmd	DaBot	34	40064	dungeon.are	standing	92	0	-	north		Alas, you cannot go that way.	-	-
+1797384351	cmd	DaBot	34	40065	dungeon.are	standing	92	0	-	east		A low winding tunnel //   A cold wind breathes out of a crack too narrow to follow.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797384352	cmd	DaBot	34	40065	dungeon.are	standing	92	0	-	cast	'harm' foe	Your harm spell devastates the giant! [-32]	-	-
+1797384355	cmd	DaBot	34	40065	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell MUTILATES the giant! [-38]	-	-
+1797384358	cmd	DaBot	34	40065	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates the giant! [-32]	-	-
+1797384360	cmd	DaBot	34	40065	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell mauls the giant. [-21]	-	-
+1797384361	got	DaBot	34	40065	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the giant
+1797384361	coin	DaBot	34	40065	dungeon.are	+1	loot	autoloot	corpse of the giant	54654460
+1797384361	coin	DaBot	34	40065	dungeon.are	+70	loot	(violence)	corpse of the giant	54654530
+1797384363	cmd	DaBot	34	40065	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 34 (4/23 cleared), 123 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4448 experience, 225 quest points.	-	+
+1797384364	cmd	DaBot	34	40066	dungeon.are	standing	100	0	-	north		A cavern of broken columns //   The ceiling drops so low here that you must stoop.  Stalactites hang from // the ceiling like teeth, dripping slowly.	-	+
+1797384364	cmd	DaBot	34	40066	dungeon.are	standing	100	0	-	kill	foe	Your pound ^^^ DESTROYS ^^^ the giant! [-85] // Your pound decimates the giant! [-25] // The giant parries your attack.	-	+
