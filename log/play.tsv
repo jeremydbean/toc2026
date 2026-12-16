@@ -51555,3 +51555,17 @@
 1797443702	cmd	DaBot	50	40263	dungeon.are	standing	100	0	-	dungeon		The Sporewarren, floor 4 of 4 at level 50 (7/21 cleared), 111 min left. // Below waits Vothra the Rot Queen: Extra Strong. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
 1797443703	cmd	DaBot	50	40264	dungeon.are	standing	100	0	-	east		A damp, spore-filled cavern //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
 1797443704	cmd	DaBot	50	40264	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === a Black Troll! [-134] // A Black Troll parries your attack. // A Black Troll dodges your attack.	-	+
+1797443710	got	DaBot	50	40264	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a Black Troll
+1797443710	coin	DaBot	50	40264	dungeon.are	+13520000	loot	autoloot	corpse of a Black Troll	8711552938
+1797443710	coin	DaBot	50	40264	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	8711552940
+1797443710	coin	DaBot	50	40264	dungeon.are	+96	loot	(violence)	corpse of a Black Troll	8711553036
+1797443712	cmd	DaBot	50	40264	dungeon.are	standing	99	0	-	dungeon		The Sporewarren, floor 4 of 4 at level 50 (8/21 cleared), 111 min left. // Below waits Vothra the Rot Queen: Extra Strong. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797443712	cmd	DaBot	50	40264	dungeon.are	standing	99	0	-	unlock	south	*Click*	-	-
+1797443713	cmd	DaBot	50	40264	dungeon.are	standing	99	0	-	open	south	Ok.	-	-
+1797443713	cmd	DaBot	50	40265	dungeon.are	standing	99	0	-	south		A sealed spore cellar //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Old mining timbers have rotted to sponge, bearded with grey mould.  An	-	+
+1797443714	cmd	DaBot	50	40265	dungeon.are	standing	99	0	-	open	chest	It's locked.	-	-
+1797443715	cmd	DaBot	50	40265	dungeon.are	standing	99	0	-	get	all chest	The chest is closed.	-	-
+1797443716	cmd	DaBot	50	40264	dungeon.are	standing	99	0	-	north		A damp, spore-filled cavern //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
+1797443717	cmd	DaBot	50	40263	dungeon.are	standing	99	0	-	west		A forest of pale stalks //   The air is warm and wet, thick with a sweet, rotten smell.  Puffballs the // size of barrels lean against each other, ready to burst.	-	+
+1797443718	cmd	DaBot	50	40266	dungeon.are	standing	99	0	-	west		A chamber of puffball heaps //   The air is warm and wet, thick with a sweet, rotten smell.  Old mining // timbers have rotted to sponge, bearded with grey mould.	-	+
+1797443720	cmd	DaBot	50	40266	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> a Black Troll! [-160] // Your slash ^^^ DESTROYS ^^^ a Black Troll! [-99] // Your slash === OBLITERATES === a Black Troll! [-149]	-	-
