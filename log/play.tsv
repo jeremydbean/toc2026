@@ -48199,3 +48199,16 @@
 1797435761	cmd	DaBot	50	40160	dungeon.are	standing	96	9	-	dungeon	start	Found for you: a Grim pendant of the Ox. // Not an upgrade: +1% toughness over Mirecharm, an amulet. // Found for you: Sturdy gloves.	-	+
 1797435764	cmd	DaBot	50	40160	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797435765	cmd	DaBot	50	40161	dungeon.are	standing	96	0	-	west		A ruined forge //   The walls are streaked with soot in the shape of reaching hands.  Black // glass crunches underfoot where the rock once ran like water.	-	+
+1797435767	cmd	DaBot	50	40161	dungeon.are	standing	96	0	-	kill	foe	Your slash <<< ERADICATES >>> the Great Red Dragon! [-159] // Your slash <<< ERADICATES >>> the Great Red Dragon! [-157] // The Great Red Dragon parries your attack.	-	-
+1797435770	coin	DaBot	50	40161	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	5773966307
+1797435770	coin	DaBot	50	40161	dungeon.are	+94	loot	(violence)	corpse of the Great Red Dragon	5773966401
+1797435770	cmd	DaBot	50	40161	dungeon.are	standing	98	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 50 (1/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797435771	cmd	DaBot	50	40162	dungeon.are	standing	98	0	-	west		A smoking fissure //   Every so often the floor trembles, and dust sifts down.  Embers drift // past on a hot wind from somewhere deeper.	-	+
+1797435772	cmd	DaBot	50	40162	dungeon.are	standing	98	0	-	kill	foe	An Ash Wraith dodges your attack. // Your slash >>> ANNIHILATES <<< An Ash Wraith! [-232] // An Ash Wraith dodges your attack.	-	+
+1797435779	got	DaBot	50	40162	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of An Ash Wraith
+1797435779	coin	DaBot	50	40162	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	5773966403
+1797435779	coin	DaBot	50	40162	dungeon.are	+98	loot	(violence)	corpse of An Ash Wraith	5773966501
+1797435779	cmd	DaBot	50	40162	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 50 (2/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797435780	cmd	DaBot	50	40163	dungeon.are	standing	100	0	-	west		A hall of fused stone pillars //   The air shimmers with heat, and every breath burns.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797435781	cmd	DaBot	50	40163	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === A Scorched Giant! [-122] // Your slash <<< ERADICATES >>> A Scorched Giant! [-156] // Your slash === OBLITERATES === A Scorched Giant! [-125]	-	-
+1797435782	laid	-	0	0	-	1574	herb	36	a belladonna plant	3211	school.are	scatter
