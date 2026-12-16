@@ -45118,3 +45118,14 @@
 1797407775	coin	DaBot	50	40007	dungeon.are	+96	loot	(violence)	corpse of a morkoth	2642995819
 1797407775	cmd	DaBot	50	40007	dungeon.are	standing	97	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797407777	cmd	DaBot	50	40007	dungeon.are	standing	97	0	-	recite	sight 'bloodguard sleeves'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797407784	cmd	DaBot	50	40007	dungeon.are	standing	97	0	-	compare	'bloodguard sleeves'	A) Bloodguard sleeves -- Rare, item level 50 (+1 hidden) // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797407784	cmd	DaBot	50	40010	dungeon.are	standing	97	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A half-sunken colonnade	-	+
+1797407786	cmd	DaBot	50	40010	dungeon.are	standing	96	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the kraken! [-84] // Your slash ^^^ DESTROYS ^^^ the kraken! [-99] // The kraken dodges your attack.	-	-
+1797407802	got	DaBot	50	40010	dungeon.are	39838	a scroll of plain sight	scroll	50	6760050	autoloot	corpse of the kraken
+1797407802	coin	DaBot	50	40010	dungeon.are	+1	loot	autoloot	corpse of the kraken	2642995820
+1797407802	coin	DaBot	50	40010	dungeon.are	+100	loot	(violence)	corpse of the kraken	2642995920
+1797407802	cmd	DaBot	50	40010	dungeon.are	standing	99	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (3/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797407803	cmd	DaBot	50	40010	dungeon.are	standing	99	0	-	recite	sight 'bloodguard sleeves'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797407811	cmd	DaBot	50	40010	dungeon.are	standing	99	0	-	compare	'bloodguard sleeves'	A) Bloodguard sleeves -- Rare, item level 50 (+1 hidden) // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797407811	cmd	DaBot	50	40017	dungeon.are	standing	99	0	-	south		A narrow water tunnel //   The air is damp and heavy, and every sound echoes.  The water here is // very still and very black.	-	+
+1797407813	cmd	DaBot	50	40017	dungeon.are	standing	99	0	-	kill	foe	A lacedon dodges your attack. // A lacedon parries your attack. // A lacedon parries your attack.	-	+
