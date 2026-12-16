@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797379346
+LogO 1797379402
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 22121
+Plyd 22177
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 348 371 29
-MeleeRatio 1450 371
+SkillDamage 286 374 29
+MeleeRatio 1137 374
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
-DRenown 345 345 0 20803 0 20802 4 0 0 20803 2972 8 7 4 0 1 3 0 2 35 7 11 4 4 -
+DRenown 345 345 0 20803 0 20802 4 0 0 20803 2972 8 7 4 0 1 3 0 2 35 10 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  262 439 455 1235 268 268
+HMV  368 439 651 1235 268 268
 NewGold 24
 NewPlat 27
-NewCopp 2756
+NewCopp 2933
 NewSilv 69
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 400
+AchKills 403
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -108,7 +108,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797379346
+LastOut  1797379402
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,9 +120,8 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2881
-Exp  58727
+Exp  59027
 Act  66812
-AfBy 128
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -168,7 +167,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 408 1235 268
-Cond 0 24 24
+Cond 0 23 23
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -235,7 +234,6 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  28   0   0   0        128          0
 End
 
 #O
@@ -1734,21 +1732,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  20
-Cost 102080
-Cond 100
-Repd 0
-Val  20 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion second wind~
 ShD  a draught of second wind~
 Desc A draught of second wind lies here.~
@@ -2786,6 +2769,34 @@ Affect -1 29 -1 2 19 0 0
 ExDe graveloop signet rare provenance~ Graveloop, a signet, item level 29.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379328000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sound vambraces common~
+ShD  Sound vambraces~
+Desc Sound vambraces lie here.~
+Wear -1
+Lev  29
+Cost 296032
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound vambraces common provenance~ Sound vambraces, item level 29.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379373000.
 ~
 End
 
