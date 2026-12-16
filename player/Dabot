@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797431138
+LogO 1797431153
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 53681
+Plyd 53696
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -37,7 +37,7 @@ SkillDamage 9 1000 50
 MeleeRatio 2120 1000
 Scro 22
 Room 39800
-Dungeon 0 0 20803 523 889
+Dungeon 55 1797432353 20803 523 889
 DRenown 690 690 0 20803 255 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
@@ -46,10 +46,10 @@ DMastery cave 6
 DMastery bandit 1
 DMastery forge 1
 HMV  1305 1305 22 1989 394 394
-NewGold 10817
-NewPlat 3585
-NewCopp 4556
-NewSilv 96
+NewGold 6
+NewPlat 3950
+NewCopp 56
+NewSilv 60
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -138,7 +138,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797431138
+LastOut  1797431153
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -4068,27 +4068,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name sound shield common~
-ShD  a Sound shield~
-Desc A Sound shield lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 90
-Repd 0
-ArmorLost 1 1 1 1
-Val  10 10 10 10 0
-AffD 'socket' 16 -1 2 1 0 0
-AffD 'socket' 116 -1 2 13 0 0
-ExDe sound shield common provenance~ a Sound shield, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 51), 2026-12-16; serial 1797406030000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5476,24 +5455,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name frayed bracer junk~
-ShD  a Frayed bracer~
-Desc A Frayed bracer lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe frayed bracer junk provenance~ a Frayed bracer, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Mycelial Deep (run 54), 2026-12-16; serial 1797429752000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5616,25 +5577,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name sturdy girdle common~
-ShD  a Sturdy girdle~
-Desc A Sturdy girdle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy girdle common provenance~ a Sturdy girdle, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Mycelial Deep (run 54), 2026-12-16; serial 1797429950000.
-~
-End
-
-#O
 Vnum 39914
 Nest 0
 Wear -1
@@ -5669,44 +5611,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sound mantle common~
-ShD  a Sound mantle~
-Desc A Sound mantle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound mantle common provenance~ a Sound mantle, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430079000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cloak common~
-ShD  a Fine cloak~
-Desc A Fine cloak lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cloak common provenance~ a Fine cloak, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430187000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5722,44 +5626,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name sturdy jerkin common~
-ShD  a Sturdy jerkin~
-Desc A Sturdy jerkin lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430205000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name superior cape magic~
-ShD  a Superior cape~
-Desc A Superior cape lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe superior cape magic provenance~ a Superior cape, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430188000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5772,79 +5638,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name plain sash common~
-ShD  a Plain sash~
-Desc A Plain sash lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain sash common provenance~ a Plain sash, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430188001.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name rusted cloak junk~
-ShD  a Rusted cloak~
-Desc A Rusted cloak lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe rusted cloak junk provenance~ a Rusted cloak, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430256000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name moth-eaten helm junk~
-ShD  a Moth-eaten helm~
-Desc A Moth-eaten helm lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe moth-eaten helm junk provenance~ a Moth-eaten helm, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430277000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sturdy leggings common~
-ShD  Sturdy leggings~
-Desc Sturdy leggings lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe sturdy leggings common provenance~ Sturdy leggings, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430286000.
-~
 End
 
 #O
@@ -5872,25 +5665,6 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name fine hatchet common~
-ShD  a Fine hatchet~
-Desc A Fine hatchet lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 8 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine hatchet common provenance~ a Fine hatchet, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430385000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -5903,25 +5677,6 @@ Cond 100
 Repd 0
 Val  50 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430442000.
-~
 End
 
 #O
@@ -5953,28 +5708,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name grim breastplate breas magic~
-ShD  a Grim breastplate of Breas~
-Desc A Grim breastplate of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 50 -1 23 13 0 0
-Affect -1 50 -1 -8 17 0 0
-Affect -1 50 -1 3 19 0 0
-ExDe grim breastplate breas magic provenance~ a Grim breastplate of Breas, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430485000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -6014,26 +5747,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name vambraces hawk magic~
-ShD  vambraces of the Hawk~
-Desc Vambraces of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 50 -1 1 18 0 0
-ExDe vambraces hawk magic provenance~ vambraces of the Hawk, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430629000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6049,29 +5762,21 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name rusted sandals junk~
-ShD  Rusted sandals~
-Desc Rusted sandals lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted sandals junk provenance~ Rusted sandals, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430635000.
-~
-End
-
-#O
 Vnum 39924
 Nest 0
 Wear -1
 Lev  24
 Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39906
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
 Cond 100
 Repd 0
 End

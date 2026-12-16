@@ -46372,3 +46372,31 @@
 1797431140	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'plain sash'	A) a Plain sash -- Common, item level 50 // B) a sash of Draga -- Magic, item level 33 (worn) //                        A            B	-	+
 1797431142	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'superior cape'	A) a Superior cape -- Magic, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
 1797431143	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sturdy jerkin'	A) a Sturdy jerkin -- Common, item level 50 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797431145	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'fine cloak'	A) a Fine cloak -- Common, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797431146	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sound mantle'	A) a Sound mantle -- Common, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797431148	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sturdy girdle'	A) a Sturdy girdle -- Common, item level 50 // B) a sash of Draga -- Magic, item level 33 (worn) //                        A            B	-	+
+1797431149	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'frayed bracer'	A) a Frayed bracer -- Junk, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797431151	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sound shield'	A) a Sound shield -- Common, item level 50 // B) Doomwall, a buckler -- Rare, item level 50 (worn) //                        A            B	-	+
+1797431152	item	DaBot	50	39800	dungeon.are	39826	Rusted sandals	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39828	vambraces of the Hawk	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39823	a Grim breastplate of Breas	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39827	Plain gauntlets	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39820	a Fine hatchet	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39825	Sturdy leggings	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39824	a Moth-eaten helm	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39830	a Rusted cloak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39831	a Plain sash	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39830	a Superior cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39823	a Sturdy jerkin	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39830	a Fine cloak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39830	a Sound mantle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	item	DaBot	50	39800	dungeon.are	39832	a Frayed bracer	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797431152	got	DaBot	50	39800	dungeon.are	39906	a radiant ruby	treasure	36	3857112	salvage	-
+1797431152	item	DaBot	50	39800	dungeon.are	39829	a Sound shield	type=armor level=50 worn=0 nested=0 timer=0 cond=90 inside=0	salvage
+1797431152	coin	DaBot	50	39800	dungeon.are	+256881900	other	salvage	-	3950066056
+1797431152	cmd	DaBot	50	39800	dungeon.are	standing	100	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a radiant ruby. // 16 pieces: 256p 88g 19s.	-	-
+1797431153	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6393/7000 quest points (91%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797431153	cmd	DaBot	50	40000	dungeon.are	standing	100	17	-	dungeon	start	Found for you: a Champion's bracer of the Ox. // Not an upgrade: -3% damage per round over Wrathcuff, a cuff. // Found for you: a Sound mantle.	-	+
+1797431156	cmd	DaBot	50	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797431158	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	south		A chamber with no walls //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
