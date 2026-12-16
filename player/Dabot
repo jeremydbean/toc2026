@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797459282
+LogO 1797459336
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 5
+Levl 6
 Tru  70
-Plyd 81825
+Plyd 81879
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 0 18 5
-MeleeRatio 926 18
+SkillDamage 0 19 5
+MeleeRatio 917 19
 Scro 22
 Room 39800
 Dungeon 76 1797460024 20803 1600 817
@@ -91,7 +91,7 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  190 227 252 252 214 214
+HMV  184 240 252 280 214 221
 NewGold 24
 NewPlat 12664
 NewCopp 487
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797459282
+LastOut  1797459336
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  13653
+Exp  14006
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -234,8 +234,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 246
-Trai 18
+Prac 250
+Trai 19
 Tutorial 1 2025279
 TutSchool 1
 Save  -1
@@ -251,7 +251,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 227 252 214
+HMVP 240 280 221
 Cond 0 -1 -1
 Alias / who~
 Sk 1 'psionic armor'
@@ -280,9 +280,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'   5   2 -15  17          0          0
-AffD 'sanctuary'  28  52   0   0        128          0
-AffD 'haste'  29  52   3   2    2097152          0
+AffD 'stone skin'   5   1 -15  17          0          0
+AffD 'sanctuary'  28  51   0   0        128          0
+AffD 'haste'  28  51   3   2    2097152          0
 End
 
 #O
@@ -3785,7 +3785,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 175 0 0
+Val  0 0 174 0 0
 End
 
 #O
