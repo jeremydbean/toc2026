@@ -54679,3 +54679,26 @@
 1797452816	cmd	DaBot	53	40067	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 3 of 4 at level 53 (5/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3100 experience, 0 quest points.	-	+
 1797452817	cmd	DaBot	53	40066	dungeon.are	standing	99	0	-	west		A spiral of hanging stones //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
 1797452819	cmd	DaBot	53	40066	dungeon.are	standing	99	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** the lost soul! [-57]	-	-
+1797452825	got	DaBot	53	40066	dungeon.are	39830	a Rusted cape	armor	53	14331306	autoloot	corpse of the lost soul
+1797452825	coin	DaBot	53	40066	dungeon.are	+2	loot	autoloot	corpse of the lost soul	10948796983
+1797452825	coin	DaBot	53	40066	dungeon.are	+100	loot	(violence)	corpse of the lost soul	10948797083
+1797452825	cmd	DaBot	53	40066	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 3 of 4 at level 53 (6/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3200 experience, 0 quest points.	-	+
+1797452826	cmd	DaBot	53	40065	dungeon.are	standing	100	0	-	north		A narrow bridge over nothing //   Something vast moves in the black beyond the edge, and is gone.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797452828	cmd	DaBot	53	40065	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> A towering, black scaled demon! [-180] // Your slash ^^^ DESTROYS ^^^ A towering, black scaled demon! [-116] // A towering, black scaled demon parries your attack.	-	+
+1797452840	got	DaBot	53	40065	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A towering, black scaled demon
+1797452840	coin	DaBot	53	40065	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	10948797085
+1797452840	coin	DaBot	53	40065	dungeon.are	+104	loot	(violence)	corpse of A towering, black scaled demon	10948797189
+1797452840	cmd	DaBot	53	40065	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 3 of 4 at level 53 (7/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3320 experience, 0 quest points.	-	+
+1797452841	cmd	DaBot	53	40064	dungeon.are	standing	98	0	-	west		A shard of drifting rock //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797452843	got	DaBot	53	40064	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797452843	cmd	DaBot	53	40064	dungeon.are	standing	88	0	-	get	key	You get a tarnished vault key.	-	-
+1797452844	cmd	DaBot	53	40063	dungeon.are	standing	88	0	-	south		A crumbling causeway //   Light bends around the corners of the room and pools on the ceiling. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1797452845	cmd	DaBot	53	40063	dungeon.are	standing	88	1	-	kill	foe	Your slash <<< ERADICATES >>> A towering, black scaled demon! [-196] // A towering, black scaled demon dodges your attack. // Your slash >>> ANNIHILATES <<< A towering, black scaled demon! [-223]	-	+
+1797452855	coin	DaBot	53	40063	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	10948797191
+1797452855	coin	DaBot	53	40063	dungeon.are	+104	loot	(violence)	corpse of A towering, black scaled demon	10948797295
+1797452856	cmd	DaBot	53	40063	dungeon.are	standing	94	0	-	dungeon		The Rift Below, floor 3 of 4 at level 53 (8/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3440 experience, 0 quest points.	-	+
+1797452857	cmd	DaBot	53	40062	dungeon.are	standing	94	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-9] // A Healing Room	-	+
+1797452858	cmd	DaBot	53	40061	dungeon.are	standing	93	0	-	east		A forgotten shrine //   Your shadow stretches the wrong way, toward nothing.  Something vast // moves in the black beyond the edge, and is gone.  A shrine of pale stone	-	+
+1797452860	cmd	DaBot	53	40070	dungeon.are	standing	93	0	-	east		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797452861	cmd	DaBot	53	40071	dungeon.are	standing	93	0	-	south		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Gravity // leans a little to one side, then rights itself.	-	+
+1797452862	cmd	DaBot	53	40071	dungeon.are	standing	93	1	-	kill	foe	The Demi-Lich dodges your attack. // Your slash === OBLITERATES === The Demi-Lich! [-122] // Your slash *** DEVASTATES *** The Demi-Lich! [-75]	-	-
