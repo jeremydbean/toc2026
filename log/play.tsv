@@ -37870,3 +37870,18 @@
 1797387196	coin	DaBot	39	40192	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	89586796
 1797387196	coin	DaBot	39	40192	dungeon.are	+84	loot	(violence)	corpse of an Orgeem Imp	89586880
 1797387199	cmd	DaBot	39	40192	dungeon.are	standing	88	0	-	dungeon		The Starless Reach (Nightmare 1), floor 2 of 5 at level 38 (8/22 cleared), 101 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3435 experience, 228 quest points.	-	+
+1797387200	cmd	DaBot	39	40192	dungeon.are	standing	88	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797387200	cmd	DaBot	39	40191	dungeon.are	standing	88	0	-	north		You sweat profusely, and your skin burns. // You graze yourself. [-7] // A shard of drifting rock	-	+
+1797387200	cmd	DaBot	39	40193	dungeon.are	standing	87	0	-	north		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797387201	cmd	DaBot	39	40197	dungeon.are	standing	87	0	-	east		A hall of upside-down pillars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
+1797387202	cmd	DaBot	39	40197	dungeon.are	standing	87	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797387204	cmd	DaBot	39	40197	dungeon.are	standing	87	0	-	who		[39 Human   W/W   ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
+1797387205	cmd	DaBot	39	40201	dungeon.are	standing	87	0	-	east		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.  This is a	-	+
+1797387206	cmd	DaBot	39	40201	dungeon.are	standing	87	0	-	sleep		You go to sleep.	-	-
+1797387234	cmd	DaBot	39	40201	dungeon.are	sleeping	87	0	-	restore	self		-	-
+1797387236	cmd	DaBot	39	40201	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797387237	cmd	DaBot	39	40197	dungeon.are	standing	100	0	-	west		A hall of upside-down pillars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
+1797387238	cmd	DaBot	39	40193	dungeon.are	standing	100	0	-	west		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797387240	cmd	DaBot	39	40193	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797387241	cmd	DaBot	39	40193	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell hits a champion wraith. [-10]	-	-
+1797387244	cmd	DaBot	39	40193	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a champion wraith! [-42]	-	-
