@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-15.6"
+AP.VERSION = "2026-12-15.7"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -998,9 +998,27 @@ end
 function AP:on_room(data)
   local num = tonumber(data.num)
   if not num then return end
-  self.room_info = data
-  local moved = num ~= self.room
+  local prev = self.room
+  local moved = num ~= prev
   local in_d = num &gt;= self.cfg.dungeon_lo and num &lt;= self.cfg.dungeon_hi
+  local prev_in_d = prev ~= nil and prev &gt;= self.cfg.dungeon_lo and prev &lt;= self.cfg.dungeon_hi
+  -- Stepping down a stair to a new floor lands in a room not connected to
+  -- the previous room's exits; reset floor state immediately even if
+  -- Dungeon.End / Dungeon.Map hasn't arrived.
+  if in_d and prev_in_d and moved and not self.rooms[num] then
+    local pr = self.rooms[prev]
+    local adjacent = false
+    if pr and pr.exits then
+      for _, to in pairs(pr.exits) do
+        if to == num then adjacent = true break end
+      end
+    end
+    if not adjacent then
+      self.room_info = nil
+      self:reset_floor()
+    end
+  end
+  self.room_info = data
   self.room = num
   if in_d then
     local exits, doors = {}, {}
@@ -1150,7 +1168,11 @@ function AP:line(text)
     self.need_return = true
   elseif string.match(text, "floor %d+ of %d+ at level %d+") then
     local f, n = string.match(text, "floor (%d+) of (%d+)")
-    self.floor, self.floors = tonumber(f), tonumber(n)
+    local nf, nn = tonumber(f), tonumber(n)
+    if self.floor and nf and nf ~= self.floor then
+      self:reset_floor()
+    end
+    self.floor, self.floors = nf, nn
     self.in_run = true
     local a, b = string.match(text, "%((%d+)/(%d+) cleared%)")
     if a and tonumber(a) &gt;= tonumber(b) and not self.cleared then
@@ -1162,7 +1184,8 @@ function AP:line(text)
       or has(text, "The warden opens the stair down") then
     self.cleared = true
     self.stair_blocked = false
-    if has(text, "With the guardian fallen") and self:in_dungeon() and self.room then
+    if has(text, "With the guardian fallen") and self:in_dungeon() and self.room
+        and not self:stairs_room() then
       self.kinds[self.room] = "stairs"
     end
     if self.floor and self.floors and self.floor &lt; self.floors then
@@ -1435,10 +1458,19 @@ function AP:frontier_step()
 end
 
 function AP:find_kind(kind, allow_unvisited)
-  for num, k in pairs(self.kinds) do
-    if k == kind and (allow_unvisited or self.rooms[num]) then return num end
+  if self.room and self.kinds[self.room] == kind then
+    return self.room
   end
-  return nil
+  local fallback = nil
+  for num, k in pairs(self.kinds) do
+    if k == kind and (allow_unvisited or self.rooms[num]) then
+      if self:path(function(v) return v == num end, allow_unvisited == true) then
+        return num
+      end
+      fallback = fallback or num
+    end
+  end
+  return fallback
 end
 
 -- The Healing Room not found yet: the game puts it among the rooms

@@ -1131,6 +1131,21 @@ test("hits Return periodically while sleeping to refresh hp and mana", function(
   yes(has(b.take(), ""), "sends Return again after 5s")
 end)
 
+test("resets stale floor state on descending to a new floor even without Dungeon.End", function()
+  local b = bot()
+  b.ap:start("hard")
+  b.ap:gmcp("Dungeon.Map", { run = 42, floor = 3, floors = 5, rooms = {} })
+  -- Floor 3: enter stair room 40232.
+  b.ap:gmcp("Room.Info", { num = 40232, name = "A stair of floating stones", exits = { s = 40230, d = 40232 }, doors = {} })
+  eq(b.ap.kinds[40232], "stairs", "floor 3 stair recorded")
+
+  -- Descend to floor 4 (room 40250, disconnected from 40232) with NO Dungeon.End:
+  b.ap:gmcp("Room.Info", { num = 40250, name = "The edge of the rift", exits = { e = 40269 }, doors = {} })
+  eq(b.ap.kinds[40232], nil, "floor 3 stair cleared on descending to floor 4")
+  b.ap:gmcp("Room.Info", { num = 40269, name = "A stair of floating stones", exits = { w = 40250 }, doors = {} })
+  eq(b.ap:stairs_room(), 40269, "stairs_room returns floor 4's stair (40269), not floor 3's")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()
