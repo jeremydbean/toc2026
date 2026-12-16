@@ -35027,3 +35027,32 @@
 1797380836	cmd	DaBot	30	40254	dungeon.are	standing	89	0	-	east		A spiral of hanging stones //   Faint, dying stars drift past far below, too slow to watch.  Your shadow // stretches the wrong way, toward nothing.	-	+
 1797380837	cmd	DaBot	30	40254	dungeon.are	standing	89	0	-	west		An Orgeem Imp lunges into your path before you can get away! // You parry an Orgeem Imp's attack.	-	-
 1797380837	cmd	DaBot	30	40254	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell devastates an Orgeem Imp! [-31]	-	-
+1797380840	cmd	DaBot	30	40254	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell DISMEMBERS an Orgeem Imp! [-45]	-	-
+1797380844	cmd	DaBot	30	40254	dungeon.are	fighting	86	0	fight	cast	'harm'	Your harm spell decimates an Orgeem Imp! [-25]	-	-
+1797380847	cmd	DaBot	30	40254	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** an Orgeem Imp! [-65]	-	-
+1797380850	cmd	DaBot	30	40254	dungeon.are	fighting	90	0	fight	cast	'harm'	Your harm spell scratches an Orgeem Imp. [-3]	-	-
+1797380850	got	DaBot	30	40254	dungeon.are	39834	a Fine torc	armor	30	459180	autoloot	corpse of an Orgeem Imp
+1797380850	coin	DaBot	30	40254	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	28965479
+1797380850	coin	DaBot	30	40254	dungeon.are	+62	loot	(violence)	corpse of an Orgeem Imp	28965541
+1797380853	cmd	DaBot	30	40254	dungeon.are	standing	90	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (5/25 cleared), 97 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797380853	cmd	DaBot	30	40254	dungeon.are	standing	90	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** The guardian! [-77]	-	-
+1797380856	cmd	DaBot	30	40254	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The guardian! [-62]	-	-
+1797380859	cmd	DaBot	30	40254	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell grazes The guardian. [-5]	-	-
+1797380861	cmd	DaBot	30	40254	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches The guardian. [-3]	-	-
+1797380864	cmd	DaBot	30	40254	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes The guardian. [-7]	-	-
+1797380865	got	DaBot	30	40254	dungeon.are	39837	a strong healing draught	potion	30	229590	autoloot	corpse of The guardian
+1797380865	coin	DaBot	30	40254	dungeon.are	+1	loot	autoloot	corpse of The guardian	28965542
+1797380865	coin	DaBot	30	40254	dungeon.are	+64	loot	(violence)	corpse of The guardian	28965606
+1797380867	cmd	DaBot	30	40254	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (6/25 cleared), 96 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797380867	cmd	DaBot	30	40254	dungeon.are	standing	100	0	-	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797380869	cmd	DaBot	30	40255	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797380870	cmd	DaBot	30	40255	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** the spectre! [-72]	-	-
+1797380873	cmd	DaBot	30	40255	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MUTILATES the spectre! [-38]	-	-
+1797380876	cmd	DaBot	30	40255	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes the spectre. [-7]	-	-
+1797380878	cmd	DaBot	30	40255	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS the spectre! [-44]	-	-
+1797380880	coin	DaBot	30	40255	dungeon.are	+1	loot	autoloot	corpse of the spectre	28965607
+1797380880	coin	DaBot	30	40255	dungeon.are	+58	loot	(violence)	corpse of the spectre	28965665
+1797380881	cmd	DaBot	30	40255	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (7/25 cleared), 96 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797380882	cmd	DaBot	30	40256	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1797380883	cmd	DaBot	30	40255	dungeon.are	standing	100	0	-	west		A spiral of hanging stones //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797380884	cmd	DaBot	30	40255	dungeon.are	standing	100	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
