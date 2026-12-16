@@ -53706,3 +53706,12 @@
 1797449482	cmd	DaBot	52	40018	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 52 (11/16 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1331 experience, 0 quest points.	-	+
 1797449483	cmd	DaBot	52	40020	dungeon.are	standing	100	0	-	north		A stair going down //   The stone underfoot is warm, and in places hot to the touch.  Embers // drift past on a hot wind from somewhere deeper.  Steps of black glass	-	+
 1797449484	cmd	DaBot	52	40020	dungeon.are	standing	100	1	-	kill	foe	Ivar the Hungry dodges your attack. // Ivar the Hungry parries your attack. // Ivar the Hungry parries your attack.	-	-
+1797449567	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=35 mobs_fought=34 secs=900
+1797449579	got	DaBot	52	40020	dungeon.are	39826	Keen sabatons of the Bear	armor	52	28121808	autoloot	corpse of Ivar the Hungry
+1797449579	coin	DaBot	52	40020	dungeon.are	+2	loot	autoloot	corpse of Ivar the Hungry	10343772215
+1797449579	coin	DaBot	52	40020	dungeon.are	+104	loot	(violence)	corpse of Ivar the Hungry	10343772319
+1797449579	cmd	DaBot	52	40020	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 52 (12/16 cleared), 116 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 1648 experience, 0 quest points.	-	+
+1797449580	cmd	DaBot	52	40030	dungeon.are	standing	100	0	-	down		Found for you: Cracked vambraces. // Not an upgrade: -1% damage per round over Grim armguards. // Found for you: Sturdy armguards.	-	+
+1797449581	cmd	DaBot	52	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797449583	cmd	DaBot	52	40031	dungeon.are	standing	100	0	-	east		A Healing Room //   A channel of molten rock glows sullen red along one wall.  The stink of // sulphur hangs heavy here.  This is a healing room.  Nothing is placed to	-	+
+1797449584	cmd	DaBot	52	40032	dungeon.are	standing	100	0	-	east		A smoking fissure //   The walls are streaked with soot in the shape of reaching hands.  A // broken anvil lies half sunk in hardened slag.	-	+
