@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797382775
+LogO 1797382809
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 25550
+Plyd 25584
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 354 420 31
-MeleeRatio 1384 420
+SkillDamage 362 422 32
+MeleeRatio 1484 422
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 387 387 0 20803 12 20802 5 0 0 20803 2972 12 7 4 0 1 3 2 2 35 35 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  523 536 365 1345 277 286
+HMV  536 536 510 1345 286 286
 NewGold 440
 NewPlat 27
-NewCopp 5762
+NewCopp 5965
 NewSilv 26706
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 448
+AchKills 451
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 5
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797382775
+LastOut  1797382809
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -123,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3310
-Exp  64044
+Exp  64244
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 450 1345 286
-Cond 0 20 20
+Cond 0 19 19
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,8 +238,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  31   3   0   0        128          0
-AffD 'haste'  31   7   3   2    2097152          0
+AffD 'sanctuary'  30   2   0   0        128          0
+AffD 'haste'  31   6   3   2    2097152          0
 End
 
 #O
@@ -3477,18 +3477,37 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39837
+Vnum 39824
 Nest 0
-Name draught potion mana~
-ShD  a strong mana draught~
-Desc A strong mana draught lies here.~
+Name sturdy hood common~
+ShD  a Sturdy hood~
+Desc A Sturdy hood lies here.~
 Wear -1
-Lev  31
-Cost 237243
+Lev  32
+Cost 489792
 Cond 100
 Repd 0
-Val  31 107 -1 -1 2
-Spell 1 'restore mana'
+Val  8 8 8 8 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy hood common provenance~ a Sturdy hood, item level 32.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382808000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  32
+Cost 244896
+Cond 100
+Repd 0
+Val  32 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #END
