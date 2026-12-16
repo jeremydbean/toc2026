@@ -56349,3 +56349,16 @@
 1797457671	cmd	DaBot	54	40005	dungeon.are	standing	100	0	-	west		A forge-lit corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
 1797457672	cmd	DaBot	54	40005	dungeon.are	standing	100	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
 1797457678	cmd	DaBot	54	40005	dungeon.are	standing	100	0	-	remort		(withheld)	-	-
+1797457691	got	DaBot	3	40005	dungeon.are	3716	a war banner	light	0	0	remort	-
+1797457691	got	DaBot	3	40005	dungeon.are	3703	a sub issue vest	armor	0	0	remort	-
+1797457691	got	DaBot	3	40005	dungeon.are	3704	a sub issue shield	armor	0	0	remort	-
+1797457691	got	DaBot	3	40005	dungeon.are	3701	a sub issue dagger	weapon	0	0	remort	-
+1797457691	area	DaBot	3	4207	dresden_xmas.are	dungeon.are	dresden_xmas.are	10210	remort
+1797457691	achieved	DaBot	3	4207	dresden_xmas.are	first-remort	15	1125	remort
+1797457691	cmd	DaBot	3	4207	dresden_xmas.are	standing	100	76	-	remort		(withheld)	-	-
+1797457693	cmd	DaBot	3	4207	dresden_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on body>      a sub issue vest	-	+
+1797457694	cmd	DaBot	3	4207	dresden_xmas.are	standing	100	0	-	who		[ 3 Dwarf   T/T   ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
+1797457697	level	DaBot	4	4207	dresden_xmas.are	3	4	T	1	6900	4478	advance
+1797457697	level	DaBot	5	4207	dresden_xmas.are	4	5	T	1	6900	0	advance
+1797457697	cmd	DaBot	5	4207	dresden_xmas.are	standing	100	44	-	advance	self 5	DaBot is now level 5. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/213 hp, 26/226 m, 7/207 end 4/242 prac.	-	+
+1797457697	cmd	DaBot	5	4207	dresden_xmas.are	standing	88	0	-	look		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
