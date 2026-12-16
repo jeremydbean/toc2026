@@ -40455,3 +40455,18 @@
 1797393454	cmd	DaBot	47	40106	dungeon.are	fighting	100	0	fight	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1797393457	cmd	DaBot	47	40106	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS Jago the Gatekeeper! [-47]	-	-
 1797393460	cmd	DaBot	47	40106	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ Jago the Gatekeeper! [-91]	-	-
+1797393463	cmd	DaBot	47	40106	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes Jago the Gatekeeper. [-6]	-	-
+1797393466	cmd	DaBot	47	40106	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** Jago the Gatekeeper! [-71]	-	-
+1797393467	got	DaBot	47	40106	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Jago the Gatekeeper
+1797393467	got	DaBot	47	40106	dungeon.are	39825	Grim legguards	armor	47	1438764	autoloot	corpse of Jago the Gatekeeper
+1797393467	coin	DaBot	47	40106	dungeon.are	+2	loot	autoloot	corpse of Jago the Gatekeeper	164248530
+1797393467	coin	DaBot	47	40106	dungeon.are	+96	loot	(violence)	corpse of Jago the Gatekeeper	164248626
+1797393469	cmd	DaBot	47	40106	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 4 of 5 at level 45 (25/25 cleared), 109 min left. // The stair down is right here: go DOWN. // This run: +3.4 levels (cap 0), 6894 experience, 421 quest points.	-	+
+1797393469	cmd	DaBot	47	40120	dungeon.are	standing	100	0	-	down		Found for you: a Keen mantle of Valhalla. // Not an upgrade: -5% damage per round over a Grim cloak of the Bear. // Old Mother Skarr the Blind Matriarch waits on this floor: Vampiric, Summoner, Fire Enchanted.	-	+
+1797393471	cmd	DaBot	47	40120	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797393472	cmd	DaBot	47	40121	dungeon.are	standing	100	0	-	east		A miners' shrine //   The rock sweats, and the air tastes of iron and earth.  Old bones lie in // a heap, cracked open for the marrow.  A cairn of pale stone left by	-	+
+1797393473	cmd	DaBot	47	40121	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797393475	cmd	DaBot	47	40121	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell injures An iron golem. [-16]	-	-
+1797393478	cmd	DaBot	47	40121	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ An iron golem! [-83]	-	-
+1797393480	cmd	DaBot	47	40121	dungeon.are	fighting	87	0	fight	cast	'harm'	Your harm spell devastates An iron golem! [-29]	-	-
+1797393483	cmd	DaBot	47	40121	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell DISEMBOWELS An iron golem! [-42]	-	-
