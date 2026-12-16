@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797385061
+LogO 1797385138
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 27836
+Plyd 27913
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 327 492 36
-MeleeRatio 1407 492
+SkillDamage 261 495 36
+MeleeRatio 1130 495
 Scro 22
 Room 39800
 Dungeon 43 1797384490 0 0 889
 DRenown 483 483 0 20803 48 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
-HMV  560 563 1456 1488 310 310
+HMV  508 563 514 1488 310 310
 NewGold 7
 NewPlat 81
-NewCopp 216
+NewCopp 441
 NewSilv 61
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 521
+AchKills 524
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -114,7 +114,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797385061
+LastOut  1797385138
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -126,7 +126,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3786
-Exp  72933
+Exp  73233
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -174,7 +174,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 505 1488 310
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -241,8 +241,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  34   6   0   0        128          0
-AffD 'haste'  35   8   4   2    2097152          0
+AffD 'sanctuary'  33   5   0   0        128          0
+AffD 'haste'  35   7   4   2    2097152          0
 End
 
 #O
@@ -2066,6 +2066,56 @@ Cond 100
 Repd 0
 Val  36 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name stout band hawk magic~
+ShD  a Stout band of the Hawk~
+Desc A Stout band of the Hawk lies here.~
+ExtF 64
+Wear -1
+Lev  36
+Cost 1102032
+Cond 100
+Repd 0
+Affect -1 36 -1 2 18 0 0
+Affect -1 36 -1 1 2 0 0
+Affect -1 36 -1 2 13 0 0
+ExDe stout band hawk magic provenance~ a Stout band of the Hawk, item level 36.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 5 of The Hollow Deeps (run 43), 2026-12-16; serial 1797385106000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name keen gloves magic~
+ShD  Keen gloves~
+Desc Keen gloves lie here.~
+ExtF 64
+Wear -1
+Lev  36
+Cost 1102032
+Cond 100
+Repd 0
+Affect -1 36 -1 3 18 0 0
+ExDe keen gloves magic provenance~ Keen gloves, item level 36.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 5 of The Hollow Deeps (run 43), 2026-12-16; serial 1797385130000.
+~
+End
+
+#O
+Vnum 39923
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #END
