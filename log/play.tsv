@@ -50909,3 +50909,14 @@
 1797441989	cmd	DaBot	50	40008	dungeon.are	standing	98	0	-	north		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
 1797441989	cmd	DaBot	50	40008	dungeon.are	standing	98	0	-	north		Alas, you cannot go that way.	-	-
 1797441990	cmd	DaBot	50	40008	dungeon.are	standing	98	0	-	south		The Demi-Lich lunges into your path before you can get away! // You dodge The Demi-Lich's attack.	-	-
+1797442007	got	DaBot	50	40008	dungeon.are	39829	a Stout tower shield of Breas	armor	50	27040200	autoloot	corpse of The Demi-Lich
+1797442007	coin	DaBot	50	40008	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	7979730099
+1797442007	coin	DaBot	50	40008	dungeon.are	+100	loot	(violence)	corpse of The Demi-Lich	7979730199
+1797442016	got	DaBot	50	40008	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the lost soul
+1797442016	got	DaBot	50	40008	dungeon.are	39826	Bloodtread boots	armor	50	54080400	autoloot	corpse of the lost soul
+1797442016	coin	DaBot	50	40008	dungeon.are	+2	loot	autoloot	corpse of the lost soul	7979730201
+1797442016	coin	DaBot	50	40008	dungeon.are	+92	loot	(violence)	corpse of the lost soul	7979730293
+1797442017	cmd	DaBot	50	40008	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (8/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797442018	cmd	DaBot	50	40008	dungeon.are	standing	100	0	-	recite	sight 'bloodtread boots'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 damage roll. // Bloodtread boots	-	+
+1797442025	cmd	DaBot	50	40008	dungeon.are	standing	100	0	-	compare	'bloodtread boots'	A) Bloodtread boots -- Rare, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797442025	cmd	DaBot	50	40009	dungeon.are	standing	100	0	-	east		A shard of drifting rock //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
