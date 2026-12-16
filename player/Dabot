@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797391504
+LogO 1797391550
 Vers 4
 Prom ~
 Race human~
@@ -26,26 +26,27 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 34279
+Plyd 34325
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 321 601 43
-MeleeRatio 1580 601
+SkillDamage 316 602 43
+MeleeRatio 1661 602
 Scro 22
 Room 39800
-Dungeon 44 1797386647 0 0 889
-DRenown 533 533 0 20803 98 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
-DMastery void 5
+Dungeon 46 1797392750 0 0 889
+DRenown 551 551 0 20803 116 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+DungeonTier 1
+DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  379 665 1080 1739 352 352
-NewGold 903
-NewPlat 86
-NewCopp 8435
-NewSilv 45
+HMV  452 665 1354 1739 352 352
+NewGold 91
+NewPlat 146
+NewCopp 11
+NewSilv 51
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -53,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 630
+AchKills 631
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -73,6 +74,7 @@ Achv well-rested 1797359060
 Achv visit-mud-school 1797343526
 Achv five-hundred-kills 1797384442
 Achv carry-one-platinum 1797367734
+Achv carry-hundred-platinum 1797391549
 Achv four-denominations 1797367734
 Achv level-35 1797384376
 Achv carry-ten-platinum 1797374808
@@ -106,20 +108,21 @@ Achv solo-hard 1797374802
 Achv fast-hard 1797385439
 Achv theme-void 1797345222
 Achv bounty-first 1797344210
+Achv nightmare-1 1797391548
 Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 AchCount repairs 33
-AchCount dungeon-runs 6
+AchCount dungeon-runs 7
 AchCount dungeon-floors 21
-AchCount dungeon-bosses 6
+AchCount dungeon-bosses 7
 AchCount dungeon-epics 3
 AchCount dungeon-legendaries 3
-AchCount dungeon-hard 4
+AchCount dungeon-hard 5
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797391504
+LastOut  1797391550
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -131,7 +134,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5071
-Exp  86601
+Exp  87336
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -179,7 +182,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 607 1739 352
-Cond 0 47 47
+Cond 0 100 100
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -386,25 +389,6 @@ Cond 100
 Repd 0
 Val  11 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name champions armguards bear magic~
-ShD  Champion's armguards of the Bear~
-Desc Champion's armguards of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  12
-Cost 122496
-Cond 94
-Repd 1
-Affect -1 12 -1 1 1 0 0
-ExDe champions armguards bear magic provenance~ Champion's armguards of the Bear, item level 12.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Barrow of the Nameless (run 39), 2026-12-15; serial 1797368053000.
-~
 End
 
 #O
@@ -1296,42 +1280,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  34
-Cost 260202
-Cond 100
-Repd 0
-Val  34 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name keen sabatons valhalla magic~
-ShD  Keen sabatons of Valhalla~
-Desc Keen sabatons of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  34
-Cost 1040808
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 34 -1 2 19 0 0
-Affect -1 34 -1 3 18 0 0
-ExDe keen sabatons valhalla magic provenance~ Keen sabatons of Valhalla, item level 34.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384163000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -1503,24 +1451,6 @@ Repd 0
 End
 
 #O
-Vnum 39827
-Nest 0
-Name fine gauntlets common~
-ShD  Fine gauntlets~
-Desc Fine gauntlets lie here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe fine gauntlets common provenance~ Fine gauntlets, item level 37.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385508000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -1543,64 +1473,6 @@ Lev  12
 Cost 183744
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name champions sleeves breas magic~
-ShD  Champion's sleeves of Breas~
-Desc Champion's sleeves of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  37
-Cost 1132644
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 -6 17 0 0
-ExDe champions sleeves breas magic provenance~ Champion's sleeves of Breas, item level 37.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385447002.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound buckler common~
-ShD  a Sound buckler~
-Desc A Sound buckler lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound buckler common provenance~ a Sound buckler, item level 37.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385770000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name plain hauberk common~
-ShD  a Plain hauberk~
-Desc A Plain hauberk lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain hauberk common provenance~ a Plain hauberk, item level 37.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385791000.
-~
 End
 
 #O
@@ -1642,82 +1514,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name cracked legguards junk~
-ShD  Cracked legguards~
-Desc Cracked legguards lie here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe cracked legguards junk provenance~ Cracked legguards, item level 37.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385824000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name warding torc breas magic~
-ShD  a Warding torc of Breas~
-Desc A Warding torc of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  37
-Cost 1132644
-Cond 100
-Repd 0
-Affect -1 37 -1 -10 17 0 0
-Affect -1 37 -1 -8 17 0 0
-Affect -1 37 -1 22 13 0 0
-ExDe warding torc breas magic provenance~ a Warding torc of Breas, item level 37.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385447001.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name plain cuff common~
-ShD  a Plain cuff~
-Desc A Plain cuff lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain cuff common provenance~ a Plain cuff, item level 37.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385447000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name frayed jerkin junk~
-ShD  a Frayed jerkin~
-Desc A Frayed jerkin lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe frayed jerkin junk provenance~ a Frayed jerkin, item level 37.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385875000.
-~
-End
-
-#O
 Vnum 39827
 Nest 0
 Name irongrasp gauntlets rare~
@@ -1754,77 +1550,12 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39830
+Vnum 29901
 Nest 0
-Name sound cloak common~
-ShD  a Sound cloak~
-Desc A Sound cloak lies here.~
 Wear -1
-Lev  37
-Cost 566322
-Cond 100
+Cost 10000
+Cond 75
 Repd 0
-Val  8 8 8 8 0
-ExDe sound cloak common provenance~ a Sound cloak, item level 37.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385929000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name moth-eaten cuff junk~
-ShD  a Moth-eaten cuff~
-Desc A Moth-eaten cuff lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten cuff junk provenance~ a Moth-eaten cuff, item level 38.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385980000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name superior armguards oak magic~
-ShD  Superior armguards of the Oak~
-Desc Superior armguards of the Oak lie here.~
-ExtF 64
-Wear -1
-Lev  38
-Cost 1163256
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 38 -1 31 13 0 0
-ExDe superior armguards oak magic provenance~ Superior armguards of the Oak, item level 38.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386016000.
-~
-End
-
-#O
-Vnum 39821
-Nest 0
-Name moth-eaten halberd junk~
-ShD  a Moth-eaten halberd~
-Desc A Moth-eaten halberd lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  8 4 6 3 32
-ExDe moth-eaten halberd junk provenance~ a Moth-eaten halberd, item level 38.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386034000.
-~
 End
 
 #O
@@ -1837,225 +1568,12 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name battleworn scourge junk~
-ShD  a Battleworn scourge~
-Desc A Battleworn scourge lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  7 4 5 4 0
-ExDe battleworn scourge junk provenance~ a Battleworn scourge, item level 38.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386049000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound armband common~
-ShD  a Sound armband~
-Desc A Sound armband lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound armband common provenance~ a Sound armband, item level 38.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386070000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sturdy lance common~
-ShD  a Sturdy lance~
-Desc A Sturdy lance lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  3 4 7 11 0
-ExDe sturdy lance common provenance~ a Sturdy lance, item level 38.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386196000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name battleworn sabatons junk~
-ShD  Battleworn sabatons~
-Desc Battleworn sabatons lie here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn sabatons junk provenance~ Battleworn sabatons, item level 38.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386235000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name keen girdle magic~
-ShD  a Keen girdle~
-Desc A Keen girdle lies here.~
-ExtF 64
-Wear -1
-Lev  38
-Cost 1163256
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 38 -1 1 18 0 0
-ExDe keen girdle magic provenance~ a Keen girdle, item level 38.
-Quality: magic; made for a monk.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797386491000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name battleworn belt junk~
-ShD  a Battleworn belt~
-Desc A Battleworn belt lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn belt junk provenance~ a Battleworn belt, item level 38.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797386545000.
-~
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sound longsword common~
-ShD  a Sound longsword~
-Desc A Sound longsword lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  1 4 6 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound longsword common provenance~ a Sound longsword, item level 38.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797386605000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name grim gloves magic~
-ShD  Grim gloves~
-Desc Grim gloves lie here.~
-ExtF 64
-Wear -1
-Lev  38
-Cost 1163256
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 38 -1 2 19 0 0
-ExDe grim gloves magic provenance~ Grim gloves, item level 38.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387136000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound robe common~
-ShD  a Sound robe~
-Desc A Sound robe lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound robe common provenance~ a Sound robe, item level 39.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387268000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name rusted leggings junk~
-ShD  Rusted leggings~
-Desc Rusted leggings lie here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted leggings junk provenance~ Rusted leggings, item level 39.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387310000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name battleworn hood junk~
-ShD  a Battleworn hood~
-Desc A Battleworn hood lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe battleworn hood junk provenance~ a Battleworn hood, item level 39.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387310001.
-~
 End
 
 #O
@@ -2069,244 +1587,12 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name cloak draga magic~
-ShD  a cloak of Draga~
-Desc A cloak of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 39 -1 2 19 0 0
-ExDe cloak draga magic provenance~ a cloak of Draga, item level 39.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387343000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name grim gauntlets magic~
-ShD  Grim gauntlets~
-Desc Grim gauntlets lie here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 39 -1 1 19 0 0
-ExDe grim gauntlets magic provenance~ Grim gauntlets, item level 39.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387343001.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name grim pendant magic~
-ShD  a Grim pendant~
-Desc A Grim pendant lies here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 39 -1 2 19 0 0
-ExDe grim pendant magic provenance~ a Grim pendant, item level 39.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387376000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name warding hood bear magic~
-ShD  a Warding hood of the Bear~
-Desc A Warding hood of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 39 -1 2 1 0 0
-Affect -1 39 -1 -11 17 0 0
-ExDe warding hood bear magic provenance~ a Warding hood of the Bear, item level 39.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387376001.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name superior greaves hawk magic~
-ShD  Superior greaves of the Hawk~
-Desc Superior greaves of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 39 -1 3 18 0 0
-Affect -1 39 -1 1 2 0 0
-ExDe superior greaves hawk magic provenance~ Superior greaves of the Hawk, item level 39.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387410000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name fine gloves common~
-ShD  Fine gloves~
-Desc Fine gloves lie here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-ExDe fine gloves common provenance~ Fine gloves, item level 39.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387410001.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sound vambraces common~
-ShD  Sound vambraces~
-Desc Sound vambraces lie here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sound vambraces common provenance~ Sound vambraces, item level 39.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387425000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain armguards common~
-ShD  Plain armguards~
-Desc Plain armguards lie here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain armguards common provenance~ Plain armguards, item level 39.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387443000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name fine kite shield common~
-ShD  a Fine kite shield~
-Desc A Fine kite shield lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine kite shield common provenance~ a Fine kite shield, item level 39.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387464000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name frayed sleeves junk~
-ShD  Frayed sleeves~
-Desc Frayed sleeves lie here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe frayed sleeves junk provenance~ Frayed sleeves, item level 39.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387485000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name cracked armguards junk~
-ShD  Cracked armguards~
-Desc Cracked armguards lie here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe cracked armguards junk provenance~ Cracked armguards, item level 39.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387500000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name keen helm fox magic~
-ShD  a Keen helm of the Fox~
-Desc A Keen helm of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 39 -1 3 18 0 0
-Affect -1 39 -1 2 2 0 0
-ExDe keen helm fox magic provenance~ a Keen helm of the Fox, item level 39.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387611000.
-~
 End
 
 #O
@@ -2331,66 +1617,12 @@ ExDe mirestride sandals rare provenance~ Mirestride sandals, item level 39.
 End
 
 #O
-Vnum 39834
-Nest 0
-Name moth-eaten pendant junk~
-ShD  a Moth-eaten pendant~
-Desc A Moth-eaten pendant lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 39.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797388109000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name frayed circlet junk~
-ShD  a Frayed circlet~
-Desc A Frayed circlet lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe frayed circlet junk provenance~ a Frayed circlet, item level 38.
-Quality: junk; made for a monk.
-Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797386454001.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name battleworn flail junk~
-ShD  a Battleworn flail~
-Desc A Battleworn flail lies here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  6 4 6 8 0
-ExDe battleworn flail junk provenance~ a Battleworn flail, item level 40.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388283000.
-~
 End
 
 #O
@@ -2415,24 +1647,6 @@ Cond 100
 Repd 0
 Val  40 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name moth-eaten armband junk~
-ShD  a Moth-eaten armband~
-Desc A Moth-eaten armband lies here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten armband junk provenance~ a Moth-eaten armband, item level 40.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388341000.
-~
 End
 
 #O
@@ -2895,129 +2109,12 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name rusted armband junk~
-ShD  a Rusted armband~
-Desc A Rusted armband lies here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe rusted armband junk provenance~ a Rusted armband, item level 40.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388371000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name moth-eaten legguards junk~
-ShD  Moth-eaten legguards~
-Desc Moth-eaten legguards lie here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe moth-eaten legguards junk provenance~ Moth-eaten legguards, item level 40.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388443000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name lucky sabatons oak magic~
-ShD  Lucky sabatons of the Oak~
-Desc Lucky sabatons of the Oak lie here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 39 -1 32 13 0 0
-Affect -1 39 -1 -3 24 0 0
-ExDe lucky sabatons oak magic provenance~ Lucky sabatons of the Oak, item level 39.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388157001.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name superior amulet breas magic~
-ShD  a Superior amulet of Breas~
-Desc A Superior amulet of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-Affect -1 39 -1 -8 17 0 0
-Affect -1 39 -1 23 13 0 0
-ExDe superior amulet breas magic provenance~ a Superior amulet of Breas, item level 39.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388157000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name stout legguards bear magic~
-ShD  Stout legguards of the Bear~
-Desc Stout legguards of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  40
-Cost 1224480
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 40 -1 2 1 0 0
-Affect -1 40 -1 33 13 0 0
-ExDe stout legguards bear magic provenance~ Stout legguards of the Bear, item level 40.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388683000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sturdy cloak common~
-ShD  a Sturdy cloak~
-Desc A Sturdy cloak lies here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy cloak common provenance~ a Sturdy cloak, item level 40.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388716000.
-~
 End
 
 #O
@@ -3065,21 +2162,12 @@ Repd 0
 End
 
 #O
-Vnum 39833
+Vnum 29901
 Nest 0
-Name moth-eaten signet junk~
-ShD  a Moth-eaten signet~
-Desc A Moth-eaten signet lies here.~
 Wear -1
-Lev  40
-Cost 612240
-Cond 100
+Cost 10000
+Cond 75
 Repd 0
-Val  8 8 8 8 0
-ExDe moth-eaten signet junk provenance~ a Moth-eaten signet, item level 40.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797389082000.
-~
 End
 
 #O
@@ -3092,82 +2180,6 @@ Repd 0
 End
 
 #O
-Vnum 39833
-Nest 0
-Name warding ring ox magic~
-ShD  a Warding ring of the Ox~
-Desc A Warding ring of the Ox lies here.~
-ExtF 64
-Wear -1
-Lev  40
-Cost 1224480
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 40 -1 -11 17 0 0
-Affect -1 40 -1 2 5 0 0
-ExDe warding ring ox magic provenance~ a Warding ring of the Ox, item level 40.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797389115000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine bracer common~
-ShD  a Fine bracer~
-Desc A Fine bracer lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine bracer common provenance~ a Fine bracer, item level 41.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797389215000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name fine gauntlets common~
-ShD  Fine gauntlets~
-Desc Fine gauntlets lie here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine gauntlets common provenance~ Fine gauntlets, item level 41.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Starless Reach (run 44), 2026-12-16; serial 1797389515000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain band common~
-ShD  a Plain band~
-Desc A Plain band lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain band common provenance~ a Plain band, item level 41.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Starless Reach (run 44), 2026-12-16; serial 1797389530000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -3177,117 +2189,12 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name plain cape common~
-ShD  a Plain cape~
-Desc A Plain cape lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain cape common provenance~ a Plain cape, item level 41.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Starless Reach (run 44), 2026-12-16; serial 1797389572000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound sandals common~
-ShD  Sound sandals~
-Desc Sound sandals lie here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound sandals common provenance~ Sound sandals, item level 41.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Starless Reach (run 44), 2026-12-16; serial 1797389611000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sound legguards common~
-ShD  Sound legguards~
-Desc Sound legguards lie here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound legguards common provenance~ Sound legguards, item level 41.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Starless Reach (run 44), 2026-12-16; serial 1797389707000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39833
-Nest 0
-Name battleworn signet junk~
-ShD  a Battleworn signet~
-Desc A Battleworn signet lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn signet junk provenance~ a Battleworn signet, item level 42.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Starless Reach (run 44), 2026-12-16; serial 1797389812000.
-~
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name stout robe bear magic~
-ShD  a Stout robe of the Bear~
-Desc A Stout robe of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  42
-Cost 1285704
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 42 -1 34 13 0 0
-Affect -1 42 -1 2 1 0 0
-ExDe stout robe bear magic provenance~ a Stout robe of the Bear, item level 42.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390227000.
-~
 End
 
 #O
@@ -3320,106 +2227,12 @@ Repd 0
 End
 
 #O
-Vnum 39829
-Nest 0
-Name stout buckler hawk magic~
-ShD  a Stout buckler of the Hawk~
-Desc A Stout buckler of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  42
-Cost 1285704
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 42 -1 15 13 0 0
-Affect -1 42 -1 3 18 0 0
-Affect -1 42 -1 1 2 0 0
-ExDe stout buckler hawk magic provenance~ a Stout buckler of the Hawk, item level 42.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390365000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain vambraces common~
-ShD  Plain vambraces~
-Desc Plain vambraces lie here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain vambraces common provenance~ Plain vambraces, item level 42.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390383000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name battleworn gauntlets junk~
-ShD  Battleworn gauntlets~
-Desc Battleworn gauntlets lie here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn gauntlets junk provenance~ Battleworn gauntlets, item level 42.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390404000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine pendant common~
-ShD  a Fine pendant~
-Desc A Fine pendant lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe fine pendant common provenance~ a Fine pendant, item level 42.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390431000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy armguards common~
-ShD  Sturdy armguards~
-Desc Sturdy armguards lie here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sturdy armguards common provenance~ Sturdy armguards, item level 42.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390731000.
-~
 End
 
 #O
@@ -3438,60 +2251,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name sound belt common~
-ShD  a Sound belt~
-Desc A Sound belt lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sound belt common provenance~ a Sound belt, item level 42.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390752000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name moth-eaten boots junk~
-ShD  Moth-eaten boots~
-Desc Moth-eaten boots lie here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe moth-eaten boots junk provenance~ Moth-eaten boots, item level 43.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390848000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name fine band common~
-ShD  a Fine band~
-Desc A Fine band lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine band common provenance~ a Fine band, item level 43.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390959000.
-~
-End
-
-#O
 Vnum 39955
 Nest 0
 Wear -1
@@ -3502,39 +2261,22 @@ Repd 0
 End
 
 #O
-Vnum 39826
+Vnum 29901
 Nest 0
-Name rusted boots junk~
-ShD  Rusted boots~
-Desc Rusted boots lie here.~
 Wear -1
-Lev  42
-Cost 642852
-Cond 100
+Cost 10000
+Cond 75
 Repd 0
-Val  9 9 9 9 0
-ExDe rusted boots junk provenance~ Rusted boots, item level 42.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390069001.
-~
 End
 
 #O
-Vnum 39834
+Vnum 39904
 Nest 0
-Name plain pendant common~
-ShD  a Plain pendant~
-Desc A Plain pendant lies here.~
 Wear -1
-Lev  42
-Cost 642852
+Lev  24
+Cost 1224960
 Cond 100
 Repd 0
-Val  9 9 9 9 0
-ExDe plain pendant common provenance~ a Plain pendant, item level 42.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390069000.
-~
 End
 
 #END
