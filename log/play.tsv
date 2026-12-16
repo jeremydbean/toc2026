@@ -56389,3 +56389,9 @@
 1797457736	cmd	DaBot	5	39800	dungeon.are	standing	93	11	-	dungeon	leave	You give up your place in the run.	-	-
 1797457738	cmd	DaBot	5	39800	dungeon.are	standing	93	0	-	dungeon		You are not in a dungeon.  You may start another in 18 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, t	-	+
 1797457739	cmd	DaBot	5	39800	dungeon.are	standing	93	0	-	sleep		You go to sleep.	-	-
+1797457740	refused	DaBot	5	39800	dungeon.are	sleeping	93	0	-	dungeon	start	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797457744	cmd	DaBot	5	39800	dungeon.are	sleeping	93	0	-	wake		You wake and stand up.	-	-
+1797457744	cmd	DaBot	5	39800	dungeon.are	standing	93	0	-	dungeon	start	DaBot must wait 18 more minutes.	-	-
+1797457744	cmd	DaBot	5	39800	dungeon.are	standing	93	0	-	sleep		You go to sleep.	-	-
+1797457749	cmd	DaBot	5	39800	dungeon.are	sleeping	93	0	-	restore	self		-	-
+1797457754	cmd	DaBot	5	39800	dungeon.are	sleeping	100	0	-	who		[ 5 Dwarf   T/T   ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
