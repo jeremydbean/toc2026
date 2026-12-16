@@ -44039,3 +44039,13 @@
 1797403976	cmd	DaBot	50	40016	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 50 (8/17 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797403977	cmd	DaBot	50	40020	dungeon.are	standing	100	0	-	west		A shaft going down //   The rock sweats, and the air tastes of iron and earth.  The ceiling drops // so low here that you must stoop.  A black shaft drops away into deeper	-	+
 1797403978	cmd	DaBot	50	40020	dungeon.are	standing	100	0	-	kill	foe	Your pound ^^^ DESTROYS ^^^ Sigrun the Bitter! [-102] // Sigrun the Bitter parries your attack. // Sigrun the Bitter dodges your attack.	-	-
+1797404063	got	DaBot	50	40020	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Sigrun the Bitter
+1797404063	got	DaBot	50	40020	dungeon.are	39825	Warding greaves of Draga	armor	50	27040200	autoloot	corpse of Sigrun the Bitter
+1797404063	coin	DaBot	50	40020	dungeon.are	+2	loot	autoloot	corpse of Sigrun the Bitter	1662454750
+1797404063	coin	DaBot	50	40020	dungeon.are	+100	loot	(violence)	corpse of Sigrun the Bitter	1662454850
+1797404063	cmd	DaBot	50	40020	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 50 (9/17 cleared), 117 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797404064	cmd	DaBot	50	40030	dungeon.are	standing	100	0	-	down		Found for you: a Stout sash of Breas. // Not an upgrade: +6% toughness over a sash of Draga. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797404066	cmd	DaBot	50	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797404067	cmd	DaBot	50	40031	dungeon.are	standing	100	0	-	east		A Healing Room //   The ceiling drops so low here that you must stoop.  Somewhere water runs, // loud in the dark and never seen.  This is a healing room.  Nothing is	-	+
+1797404069	cmd	DaBot	50	40032	dungeon.are	standing	100	0	-	east		A treacherous passage //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.  The ledge here is undercut and	-	+
+1797404070	cmd	DaBot	50	40032	dungeon.are	standing	99	0	-	kill	foe	A giant spider dodges your attack. // A giant spider dodges your attack. // Your pound maims a giant spider! [-36]	-	-

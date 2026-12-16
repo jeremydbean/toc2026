@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797404003
+LogO 1797404071
 Vers 4
 Prom ~
 Race human~
@@ -26,27 +26,27 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 46773
+Plyd 46841
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 131 827 50
-MeleeRatio 2094 827
+SkillDamage 118 828 50
+MeleeRatio 2066 828
 Scro 22
 Room 39800
-Dungeon 50 1797405038 20803 178 889
+Dungeon 50 1797405038 20803 194 889
 DRenown 620 620 0 20803 185 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 4
 DMastery cave 4
 DMastery bandit 1
-HMV  1279 1279 11 1989 394 394
+HMV  1279 1279 14 1989 394 394
 NewGold 244
 NewPlat 1660
-NewCopp 948
+NewCopp 1050
 NewSilv 138
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 856
+AchKills 857
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797404003
+LastOut  1797404071
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -145,7 +145,7 @@ SesKill  664
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6048
+QuestPnts 6064
 Exp  100109
 Act  66812
 AfBy 2097280
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 39 39
+Cond 0 38 38
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,9 +262,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  47  17   9  26          0          0
-AffD 'haste'  49  57   4   2    2097152          0
-AffD 'sanctuary'  36  57   0   0        128          0
+AffD 'poison'  50   1   0   0          0          0
+AffD 'luck'  46  16   9  26          0          0
+AffD 'haste'  48  59   4   2    2097152          0
+AffD 'sanctuary'  36  59   0   0        128          0
 End
 
 #O
@@ -3722,6 +3723,28 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name warding greaves draga magic~
+ShD  Warding greaves of Draga~
+Desc Warding greaves of Draga lie here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 3 19 0 0
+Affect -1 50 -1 -10 17 0 0
+ExDe warding greaves draga magic provenance~ Warding greaves of Draga, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Echoing Deep (run 50), 2026-12-16; serial 1797404063000.
+~
 End
 
 #END
