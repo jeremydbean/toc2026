@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797450693
+LogO 1797450737
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 73236
+Plyd 73280
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -37,7 +37,7 @@ SkillDamage 9 1000 53
 MeleeRatio 2132 1000
 Scro 22
 Room 39800
-Dungeon 0 1797450528 20803 1600 817
+Dungeon 70 1797451932 20803 1600 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 12
@@ -48,11 +48,11 @@ DMastery forge 2
 DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
-HMV  1330 1330 8 2102 412 412
-NewGold 77
-NewPlat 10343
-NewCopp 5903
-NewSilv 11
+HMV  1330 1330 20 2102 412 412
+NewGold 83
+NewPlat 10685
+NewCopp 33
+NewSilv 55
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797450693
+LastOut  1797450737
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -275,8 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  31  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'  31  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -10491,24 +10491,6 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name sound axe common~
-ShD  a Sound axe~
-Desc A Sound axe lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  5 5 9 3 0
-ExDe sound axe common provenance~ a Sound axe, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449344000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -10539,42 +10521,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name plain belt common~
-ShD  a Plain belt~
-Desc A Plain belt lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe plain belt common provenance~ a Plain belt, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449435000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sound broadsword common~
-ShD  a Sound broadsword~
-Desc A Sound broadsword lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  1 5 9 3 0
-ExDe sound broadsword common provenance~ a Sound broadsword, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449459000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -10590,24 +10536,21 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
+Vnum 29901
 Nest 0
-Name keen sabatons bear magic~
-ShD  Keen sabatons of the Bear~
-Desc Keen sabatons of the Bear lie here.~
-ExtF 64
 Wear -1
-Lev  52
-Cost 28121808
-Cond 100
+Cost 10000
+Cond 75
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 3 18 0 0
-Affect -1 52 -1 2 1 0 0
-ExDe keen sabatons bear magic provenance~ Keen sabatons of the Bear, item level 52.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449579000.
-~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #O
@@ -10629,193 +10572,12 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name moth-eaten leggings junk~
-ShD  Moth-eaten leggings~
-Desc Moth-eaten leggings lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe moth-eaten leggings junk provenance~ Moth-eaten leggings, item level 52.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449627000.
-~
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name battleworn hatchet junk~
-ShD  a Battleworn hatchet~
-Desc A Battleworn hatchet lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  5 5 4 3 0
-ExDe battleworn hatchet junk provenance~ a Battleworn hatchet, item level 52.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449693000.
-~
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name cracked pendant junk~
-ShD  a Cracked pendant~
-Desc A Cracked pendant lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe cracked pendant junk provenance~ a Cracked pendant, item level 53.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449792000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name fine cudgel common~
-ShD  a Fine cudgel~
-Desc A Fine cudgel lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  4 5 9 7 0
-ExDe fine cudgel common provenance~ a Fine cudgel, item level 53.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449933000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name moth-eaten gauntlets junk~
-ShD  Moth-eaten gauntlets~
-Desc Moth-eaten gauntlets lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe moth-eaten gauntlets junk provenance~ Moth-eaten gauntlets, item level 53.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449948000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name battleworn ring junk~
-ShD  a Battleworn ring~
-Desc A Battleworn ring lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe battleworn ring junk provenance~ a Battleworn ring, item level 53.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449990000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name champions cloak magic~
-ShD  a Champion's cloak~
-Desc A Champion's cloak lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe champions cloak magic provenance~ a Champion's cloak, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797450011000.
-~
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39829
-Nest 0
-Name kite shield draga magic~
-ShD  a kite shield of Draga~
-Desc A kite shield of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 3 19 0 0
-ExDe kite shield draga magic provenance~ a kite shield of Draga, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797450029000.
-~
 End
 
 #O
@@ -10855,24 +10617,6 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name rusted girdle junk~
-ShD  a Rusted girdle~
-Desc A Rusted girdle lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe rusted girdle junk provenance~ a Rusted girdle, item level 53.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797450119000.
-~
 End
 
 #O
@@ -10891,24 +10635,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name cracked shield junk~
-ShD  a Cracked shield~
-Desc A Cracked shield lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe cracked shield junk provenance~ a Cracked shield, item level 53.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797450209000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -10936,26 +10662,6 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name grim band magic~
-ShD  a Grim band~
-Desc A Grim band lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-Affect -1 53 -1 3 19 0 0
-ExDe grim band magic provenance~ a Grim band, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797450236000.
-~
 End
 
 #O
@@ -10965,44 +10671,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name cracked sabatons junk~
-ShD  Cracked sabatons~
-Desc Cracked sabatons lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe cracked sabatons junk provenance~ Cracked sabatons, item level 53.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797450251000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name vambraces oak magic~
-ShD  vambraces of the Oak~
-Desc Vambraces of the Oak lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 53 -1 33 13 0 0
-ExDe vambraces oak magic provenance~ vambraces of the Oak, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797450348000.
-~
 End
 
 #O
@@ -11030,25 +10698,6 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name sound cuff common~
-ShD  a Sound cuff~
-Desc A Sound cuff lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound cuff common provenance~ a Sound cuff, item level 53.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797450396000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -11073,24 +10722,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound kite shield common~
-ShD  a Sound kite shield~
-Desc A Sound kite shield lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe sound kite shield common provenance~ a Sound kite shield, item level 53.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797450588000.
-~
 End
 
 #O
@@ -11106,7 +10737,7 @@ Cost 57325224
 Cond 100
 Repd 0
 Val  13 13 13 13 0
-AffD 'socket' 313 -1 24 0 0 0
+Affect -1 53 -1 24 13 0 0
 Affect -1 53 -1 4 18 0 0
 Affect -1 53 -1 4 19 0 0
 ExDe ravenward buckler rare provenance~ Ravenward, a buckler, item level 53.

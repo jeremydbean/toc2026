@@ -54032,3 +54032,40 @@
 1797450721	cmd	DaBot	53	39800	dungeon.are	standing	100	0	-	compare	'battleworn hatchet'	A) a Battleworn hatchet -- Junk, item level 52 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
 1797450722	cmd	DaBot	53	39800	dungeon.are	standing	100	0	-	compare	'moth-eaten leggings'	A) Moth-eaten leggings -- Junk, item level 52 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
 1797450724	cmd	DaBot	53	39800	dungeon.are	standing	100	0	-	compare	'keen sabatons bear'	A) Keen sabatons of the Bear -- Magic, item level 52 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797450725	cmd	DaBot	53	39800	dungeon.are	standing	100	0	-	compare	'sound broadsword'	A) a Sound broadsword -- Common, item level 52 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797450727	cmd	DaBot	53	39800	dungeon.are	standing	100	0	-	compare	'plain belt'	A) a Plain belt -- Common, item level 52 // B) a Lucky sash of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797450729	cmd	DaBot	53	39800	dungeon.are	standing	100	0	-	compare	'sound axe'	A) a Sound axe -- Common, item level 52 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797450730	item	DaBot	53	39800	dungeon.are	39829	a Sound kite shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39832	a Sound cuff	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39828	vambraces of the Oak	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39826	Cracked sabatons	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39833	a Grim band	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39829	a Cracked shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39831	a Rusted girdle	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39829	a kite shield of Draga	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39830	a Champion's cloak	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39833	a Battleworn ring	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39827	Moth-eaten gauntlets	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39820	a Fine cudgel	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39834	a Cracked pendant	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39820	a Battleworn hatchet	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39825	Moth-eaten leggings	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39826	Keen sabatons of the Bear	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39820	a Sound broadsword	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39831	a Plain belt	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	item	DaBot	53	39800	dungeon.are	39820	a Sound axe	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797450730	coin	DaBot	53	39800	dungeon.are	+342058530	other	salvage	-	10685835533
+1797450730	cmd	DaBot	53	39800	dungeon.are	standing	100	11	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 342p 5g 85s 30c.	-	-
+1797450731	cmd	DaBot	53	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
+1797450732	cmd	DaBot	53	40160	dungeon.are	standing	100	10	-	dungeon	start	Found for you: a Keen spear of the Bear. // Not an upgrade: -11% damage per round over Emberbite, a shortsword. // Found for you: Bloodmantle, a cape.	-	+
+1797450735	cmd	DaBot	53	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797450736	cmd	DaBot	53	40171	dungeon.are	standing	100	0	-	north		A Healing Room //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.  This is a healing room.	-	+
+1797450738	cmd	DaBot	53	40170	dungeon.are	standing	100	0	-	west		A coral-crusted gallery //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797450739	cmd	DaBot	53	40170	dungeon.are	standing	100	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** a lacedon! [-79]	-	-
+1797450744	got	DaBot	53	40170	dungeon.are	39838	a scroll of plain sight	scroll	53	7165653	autoloot	corpse of a lacedon
+1797450744	coin	DaBot	53	40170	dungeon.are	+2	loot	autoloot	corpse of a lacedon	10685835535
+1797450744	coin	DaBot	53	40170	dungeon.are	+98	loot	(violence)	corpse of a lacedon	10685835633
+1797450744	cmd	DaBot	53	40170	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 1 of 4 at level 53 (1/17 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797450745	cmd	DaBot	53	40173	dungeon.are	standing	100	0	-	north		A barnacled stair landing //   Cold water swirls about your knees, smelling of salt and rot.  A broken // statue lies on its side, half sunk in silt.	-	+
+1797450747	cmd	DaBot	53	40173	dungeon.are	standing	100	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797450748	cmd	DaBot	53	40173	dungeon.are	standing	100	0	-	kill	foe	The Drowned Choirmaster dodges your attack. // Your slash >>> ANNIHILATES <<< the Drowned Choirmaster! [-227] // The Drowned Choirmaster dodges your attack.	-	+
