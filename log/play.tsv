@@ -40106,3 +40106,27 @@
 1797392778	cmd	DaBot	46	40101	dungeon.are	standing	95	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
 1797392778	cmd	DaBot	46	40101	dungeon.are	standing	95	0	-	sleep		You go to sleep.	-	-
 1797392798	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=40 mobs_fought=31 secs=900
+1797392832	cmd	DaBot	46	40101	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1797392834	cmd	DaBot	46	40101	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797392835	cmd	DaBot	46	40098	dungeon.are	standing	100	0	-	north		A glittering crystal pocket //   Pale fungus glows faintly in the seams of the rock.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1797392836	cmd	DaBot	46	40098	dungeon.are	standing	90	0	-	kill	foe	Your pound === OBLITERATES === a goblin captain! [-148] // A goblin captain parries your attack. // A goblin captain dodges your attack.	-	+
+1797392839	cmd	DaBot	46	40098	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell grazes a goblin captain. [-5]	-	-
+1797392842	cmd	DaBot	46	40098	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell devastates a goblin captain! [-29]	-	-
+1797392844	cmd	DaBot	46	40098	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a goblin captain! [-44]	-	-
+1797392847	cmd	DaBot	46	40098	dungeon.are	fighting	78	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a goblin captain! [-99]	-	-
+1797392850	cmd	DaBot	46	40098	dungeon.are	fighting	81	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a goblin captain! [-95]	-	-
+1797392853	cmd	DaBot	46	40098	dungeon.are	fighting	81	0	fight	cast	'harm'	Your harm spell injures a goblin captain. [-14]	-	-
+1797392856	cmd	DaBot	46	40098	dungeon.are	fighting	73	0	fight	cast	'harm'	Your harm spell devastates a goblin captain! [-29]	-	-
+1797392858	got	DaBot	46	40098	dungeon.are	39838	a scroll of plain sight	scroll	46	352038	autoloot	corpse of a goblin captain
+1797392858	coin	DaBot	46	40098	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	160126643
+1797392858	coin	DaBot	46	40098	dungeon.are	+96	loot	(violence)	corpse of a goblin captain	160126739
+1797392859	cmd	DaBot	46	40098	dungeon.are	standing	75	0	-	dungeon		The Hollow Deeps (Hard), floor 4 of 5 at level 45 (5/25 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 4771 experience, 178 quest points.	-	+
+1797392859	cmd	DaBot	46	40097	dungeon.are	standing	75	0	-	west		A Healing Room //   Somewhere water runs, loud in the dark and never seen.  Old bones lie in // a heap, cracked open for the marrow.  This is a healing room.  Nothing is	-	+
+1797392860	cmd	DaBot	46	40107	dungeon.are	standing	75	0	-	west		A cramped side passage //   Loose stones shift underfoot, and the sound echoes away.  The ceiling // drops so low here that you must stoop.  A faint draught stirs along one	-	+
+1797392861	cmd	DaBot	46	40107	dungeon.are	standing	75	0	-	kill	foe	Your pound wounds The nasty, old troll. [-19] // The nasty, old troll dodges your attack. // The nasty, old troll parries your attack.	-	-
+1797392863	cmd	DaBot	46	40107	dungeon.are	fighting	67	0	fight	cast	'harm'	Your harm spell hits The nasty, old troll. [-11]	-	-
+1797392866	cmd	DaBot	46	40107	dungeon.are	fighting	72	0	fight	cast	'harm'	Your harm spell DISMEMBERS The nasty, old troll! [-47]	-	-
+1797392869	cmd	DaBot	46	40107	dungeon.are	fighting	73	0	fight	cast	'harm'	Your harm spell hits The nasty, old troll. [-9]	-	-
+1797392872	cmd	DaBot	46	40107	dungeon.are	fighting	74	0	fight	cast	'harm'	Your harm spell devastates The nasty, old troll! [-31]	-	-
+1797392874	cmd	DaBot	46	40107	dungeon.are	fighting	77	0	fight	cast	'harm'	Your harm spell DISEMBOWELS The nasty, old troll! [-41]	-	-
+1797392877	cmd	DaBot	46	40107	dungeon.are	fighting	78	0	fight	cast	'harm'	Your harm spell DISMEMBERS The nasty, old troll! [-46]	-	-

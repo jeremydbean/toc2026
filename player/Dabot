@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797392805
+LogO 1797392872
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 46
 Tru  70
-Plyd 35580
+Plyd 35647
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 352 642 45
-MeleeRatio 1629 642
+SkillDamage 356 643 46
+MeleeRatio 1585 643
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  685 685 312 1848 370 370
+HMV  519 685 1466 1848 370 370
 NewGold 91
 NewPlat 146
-NewCopp 3642
+NewCopp 3739
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 671
+AchKills 672
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797392805
+LastOut  1797392872
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5249
-Exp  92007
+Exp  92107
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -164,7 +164,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 189
 Trai 52
 Tutorial 1 1877823
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 650 1848 370
-Cond 0 46 46
+Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,9 +250,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  44   9   0   0        128          0
-AffD 'infravision'  40  75   0   0        512          0
-AffD 'haste'  41   1   4   2    2097152          0
+AffD 'sanctuary'  44   8   0   0        128          0
+AffD 'infravision'  40  74   0   0        512          0
+AffD 'haste'  40   0   4   2    2097152          0
 End
 
 #O
@@ -683,7 +683,7 @@ ExtF 64
 Wear 4
 Lev  25
 Cost 1020800
-Cond 89
+Cond 86
 Repd 0
 Val  2 2 2 2 0
 AffD 'socket' 319 -1 1 0 0 0
@@ -2981,6 +2981,21 @@ Cond 100
 Repd 0
 Val  46 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  46
+Cost 352038
+Cond 100
+Repd 0
+Val  46 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #END
