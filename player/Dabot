@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797453571
+LogO 1797453605
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 76114
+Plyd 76148
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -37,7 +37,7 @@ SkillDamage 10 1000 54
 MeleeRatio 1990 1000
 Scro 22
 Room 39800
-Dungeon 0 1797453504 20803 1600 817
+Dungeon 72 1797454805 20803 1600 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 13
@@ -49,11 +49,11 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1352 1352 23 2137 418 418
-NewGold 79
-NewPlat 10948
-NewCopp 5724
-NewSilv 45
+HMV  1352 1352 9 2137 418 418
+NewGold 83
+NewPlat 11293
+NewCopp 76
+NewSilv 31
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797453571
+LastOut  1797453605
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -11153,27 +11153,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name warding cloak breas magic~
-ShD  a Warding cloak of Breas~
-Desc A Warding cloak of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Affect -1 53 -1 -8 17 0 0
-Affect -1 53 -1 10 13 0 0
-Affect -1 53 -1 -11 17 0 0
-ExDe warding cloak breas magic provenance~ a Warding cloak of Breas, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Rift Below (run 71), 2026-12-16; serial 1797452354000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -11189,27 +11168,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name grim gauntlets bear magic~
-ShD  Grim gauntlets of the Bear~
-Desc Grim gauntlets of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 53 -1 2 1 0 0
-Affect -1 53 -1 3 19 0 0
-ExDe grim gauntlets bear magic provenance~ Grim gauntlets of the Bear, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Rift Below (run 71), 2026-12-16; serial 1797452489000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -11225,64 +11183,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name plain buckler common~
-ShD  a Plain buckler~
-Desc A Plain buckler lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain buckler common provenance~ a Plain buckler, item level 53.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Rift Below (run 71), 2026-12-16; serial 1797452558000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sturdy legguards common~
-ShD  Sturdy legguards~
-Desc Sturdy legguards lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sturdy legguards common provenance~ Sturdy legguards, item level 53.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Rift Below (run 71), 2026-12-16; serial 1797452576000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name stout cloak magic~
-ShD  a Stout cloak~
-Desc A Stout cloak lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 33 13 0 0
-ExDe stout cloak magic provenance~ a Stout cloak, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Rift Below (run 71), 2026-12-16; serial 1797452669000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -11295,25 +11195,6 @@ Cond 100
 Repd 0
 Val  53 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name champions coif magic~
-ShD  a Champion's coif~
-Desc A Champion's coif lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-ExDe champions coif magic provenance~ a Champion's coif, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Rift Below (run 71), 2026-12-16; serial 1797452744000.
-~
 End
 
 #O
@@ -11329,25 +11210,6 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gauntlets common~
-ShD  Sturdy gauntlets~
-Desc Sturdy gauntlets lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 53.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 71), 2026-12-16; serial 1797452789000.
-~
 End
 
 #O
@@ -11375,72 +11237,12 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name rusted cape junk~
-ShD  a Rusted cape~
-Desc A Rusted cape lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted cape junk provenance~ a Rusted cape, item level 53.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 71), 2026-12-16; serial 1797452825000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39833
-Nest 0
-Name champions ring valhalla magic~
-ShD  a Champion's ring of Valhalla~
-Desc A Champion's ring of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 2 19 0 0
-Affect -1 53 -1 2 18 0 0
-ExDe champions ring valhalla magic provenance~ a Champion's ring of Valhalla, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 71), 2026-12-16; serial 1797452876000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name lucky band magic~
-ShD  a Lucky band~
-Desc A Lucky band lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-Affect -1 53 -1 -3 24 0 0
-ExDe lucky band magic provenance~ a Lucky band, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 71), 2026-12-16; serial 1797452900000.
-~
 End
 
 #O
@@ -11516,46 +11318,6 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name frayed tower shield junk~
-ShD  a Frayed tower shield~
-Desc A Frayed tower shield lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe frayed tower shield junk provenance~ a Frayed tower shield, item level 53.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 71), 2026-12-16; serial 1797453032000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name grim circlet oak magic~
-ShD  a Grim circlet of the Oak~
-Desc A Grim circlet of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 33 13 0 0
-Affect -1 53 -1 3 19 0 0
-ExDe grim circlet oak magic provenance~ a Grim circlet of the Oak, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 71), 2026-12-16; serial 1797453117000.
-~
 End
 
 #O
@@ -11569,25 +11331,6 @@ Repd 0
 End
 
 #O
-Vnum 39823
-Nest 0
-Name fine robe common~
-ShD  a Fine robe~
-Desc A Fine robe lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine robe common provenance~ a Fine robe, item level 53.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Rift Below (run 71), 2026-12-16; serial 1797453132000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -11624,25 +11367,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name plain coif common~
-ShD  a Plain coif~
-Desc A Plain coif lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  17 17 17 17 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain coif common provenance~ a Plain coif, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Rift Below (run 71), 2026-12-16; serial 1797453231000.
-~
 End
 
 #O
@@ -11685,28 +11409,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name keen torc valhalla magic~
-ShD  a Keen torc of Valhalla~
-Desc A Keen torc of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 2 18 0 0
-ExDe keen torc valhalla magic provenance~ a Keen torc of Valhalla, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Rift Below (run 71), 2026-12-16; serial 1797453279000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -11740,24 +11442,6 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name sound bracer common~
-ShD  a Sound bracer~
-Desc A Sound bracer lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sound bracer common provenance~ a Sound bracer, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Rift Below (run 71), 2026-12-16; serial 1797453441000.
-~
-End
-
-#O
 Vnum 39820
 Nest 0
 Name duskfang broadsword rare~
@@ -11770,7 +11454,7 @@ Cost 58406832
 Cond 100
 Repd 0
 Val  1 5 11 3 1
-AffD 'socket' 319 -1 3 0 0 0
+Affect -1 54 -1 3 19 0 0
 AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 54 -1 -4 24 0 0
