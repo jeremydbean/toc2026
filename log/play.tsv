@@ -47448,3 +47448,11 @@
 1797433795	cmd	DaBot	50	40255	dungeon.are	standing	99	0	-	north		A hall of dice tables //   Somewhere a dog barks, and somebody curses it into silence.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
 1797433796	cmd	DaBot	50	40255	dungeon.are	standing	99	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
 1797433798	cmd	DaBot	50	40255	dungeon.are	standing	99	0	-	kill	foe	A goblin captain parries your attack. // Your slash scratches a goblin captain. [-4] // A goblin captain parries your attack.	-	+
+1797433807	laid	-	0	0	-	1272	herb	38	a foxglove flower	15093	campus.are	scatter
+1797433807	laid	-	0	0	-	1273	component	54	eye of newt	28012	pyramid.are	scatter
+1797433814	got	DaBot	50	40255	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a goblin captain
+1797433814	got	DaBot	50	40255	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a goblin captain
+1797433814	coin	DaBot	50	40255	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	5085760359
+1797433814	coin	DaBot	50	40255	dungeon.are	+96	loot	(violence)	corpse of a goblin captain	5085760455
+1797433815	cmd	DaBot	50	40255	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 50 (4/17 cleared), 103 min left. // Below waits Mag Redhand Queen of Thieves: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797433816	cmd	DaBot	50	40255	dungeon.are	standing	100	0	-	kill	foe	The swashbuckler parries your attack. // The swashbuckler dodges your attack. // Your slash MASSACRES The swashbuckler! [-51]	-	+
