@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797455418
+LogO 1797455496
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 77961
+Plyd 78039
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 2487 1000
+MeleeRatio 2294 1000
 Scro 22
 Room 39800
 Dungeon 73 1797456331 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1409 1409 9 2137 418 418
+HMV  1409 1409 12 2137 418 418
 NewGold 53
 NewPlat 11846
-NewCopp 1871
+NewCopp 2297
 NewSilv 89
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2212
+AchKills 2216
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797455418
+LastOut  1797455496
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,8 +277,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  54   9   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  54   8   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -12044,6 +12044,83 @@ Val  11 11 11 11 0
 ExDe cracked legguards junk provenance~ Cracked legguards, item level 54.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455414000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name moth-eaten band junk~
+ShD  a Moth-eaten band~
+Desc A Moth-eaten band lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe moth-eaten band junk provenance~ a Moth-eaten band, item level 54.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455435000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name shield boar magic~
+ShD  a shield of the Boar~
+Desc A shield of the Boar lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+Affect -1 54 -1 1 5 0 0
+Affect -1 54 -1 1 1 0 0
+ExDe shield boar magic provenance~ a shield of the Boar, item level 54.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455444000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name grim girdle valhalla magic~
+ShD  a Grim girdle of Valhalla~
+Desc A Grim girdle of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 3 19 0 0
+Affect -1 54 -1 3 18 0 0
+Affect -1 54 -1 1 19 0 0
+ExDe grim girdle valhalla magic provenance~ a Grim girdle of Valhalla, item level 54.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455486000.
 ~
 End
 

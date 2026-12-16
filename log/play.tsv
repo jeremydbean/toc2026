@@ -55591,3 +55591,20 @@
 1797455465	got	DaBot	54	40035	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of A Dwarven Miner
 1797455465	coin	DaBot	54	40035	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846540983
 1797455465	coin	DaBot	54	40035	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	11846541087
+1797455465	cmd	DaBot	54	40035	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (4/21 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455466	cmd	DaBot	54	40036	dungeon.are	standing	100	0	-	south		A sunken mushroom grove //   Something has been dragged through here, leaving a trail of crushed caps. // A bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797455468	cmd	DaBot	54	40036	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797455470	cmd	DaBot	54	40036	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! [-97] // A Dwarven Miner parries your attack. // Your slash DISMEMBERS A Dwarven Miner! [-48]	-	-
+1797455486	got	DaBot	54	40036	dungeon.are	39831	a Grim girdle of Valhalla	armor	54	29203416	autoloot	corpse of A Dwarven Miner
+1797455486	coin	DaBot	54	40036	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846541089
+1797455486	coin	DaBot	54	40036	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	11846541197
+1797455486	cmd	DaBot	54	40036	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (5/21 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455487	cmd	DaBot	54	40036	dungeon.are	standing	100	0	-	kill	foe	They aren't here.	-	-
+1797455489	cmd	DaBot	54	40036	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797455489	cmd	DaBot	54	40036	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797455490	cmd	DaBot	54	40054	dungeon.are	standing	100	0	-	east		A sealed spore cellar //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797455491	cmd	DaBot	54	40054	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797455491	cmd	DaBot	54	40054	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797455493	cmd	DaBot	54	40036	dungeon.are	standing	100	0	-	west		A sunken mushroom grove //   Something has been dragged through here, leaving a trail of crushed caps. // A bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797455494	cmd	DaBot	54	40037	dungeon.are	standing	100	0	-	west		A sunken mushroom grove //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797455495	cmd	DaBot	54	40037	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === A Dwarven Miner! [-137] // A Dwarven Miner parries your attack. // Your slash *** DEVASTATES *** A Dwarven Miner! [-64]	-	-
