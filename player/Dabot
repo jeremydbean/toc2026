@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797391831
+LogO 1797391897
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 34606
+Plyd 34672
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 325 611 44
-MeleeRatio 1522 611
+SkillDamage 342 615 44
+MeleeRatio 1645 615
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  679 679 1534 1776 358 358
+HMV  679 679 1184 1776 358 358
 NewGold 91
 NewPlat 146
-NewCopp 808
-NewSilv 59280
+NewCopp 1152
+NewSilv 85604
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 640
+AchKills 644
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -122,7 +122,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797391831
+LastOut  1797391897
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -134,7 +134,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5071
-Exp  88279
+Exp  88679
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -249,8 +249,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  42   2   0   0        128          0
-AffD 'haste'  40   2   4   2    2097152          0
+AffD 'sanctuary'  42   1   0   0        128          0
+AffD 'haste'  39   1   4   2    2097152          0
 End
 
 #O
@@ -2456,6 +2456,77 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe plain cuff common provenance~ a Plain cuff, item level 44.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391821000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound armband common~
+ShD  a Sound armband~
+Desc A Sound armband lies here.~
+Wear -1
+Lev  44
+Cost 673464
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe sound armband common provenance~ a Sound armband, item level 44.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391836000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  44
+Cost 336732
+Cond 100
+Repd 0
+Val  44 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name sound band common~
+ShD  a Sound band~
+Desc A Sound band lies here.~
+Wear -1
+Lev  44
+Cost 673464
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sound band common provenance~ a Sound band, item level 44.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391857000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sash devota magic~
+ShD  a sash of Devota~
+Desc A sash of Devota lies here.~
+ExtF 64
+Wear -1
+Lev  44
+Cost 1346928
+Cond 100
+Repd 0
+Affect -1 44 -1 1 4 0 0
+Affect -1 44 -1 16 12 0 0
+ExDe sash devota magic provenance~ a sash of Devota, item level 44.
+Quality: magic; made for a mage.
+Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391887000.
 ~
 End
 
