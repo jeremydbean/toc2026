@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797394855
+LogO 1797394929
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 37630
+Plyd 37704
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -42,7 +42,7 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  323 713 7 1918 382 382
+HMV  418 713 109 1918 382 382
 NewGold 718
 NewPlat 146
 NewCopp 7365
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797394855
+LastOut  1797394929
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5693
-Exp  96510
+Exp  96500
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -164,7 +164,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 197
 Trai 54
 Tutorial 1 1877823
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 678 1918 382
-Cond 0 22 22
+Cond 0 21 21
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,9 +250,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  46   7   0   0        128          0
-AffD 'haste'  47  11   4   2    2097152          0
-AffD 'infravision'  33  41   0   0        512          0
+AffD 'sanctuary'  46   6   0   0        128          0
+AffD 'haste'  47  10   4   2    2097152          0
+AffD 'infravision'  33  40   0   0        512          0
 End
 
 #O
@@ -260,7 +260,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 85
+Cond 76
 Repd 2
 End
 
@@ -369,7 +369,7 @@ ExtF 64
 Wear 2
 Lev  11
 Cost 112288
-Cond 90
+Cond 84
 Repd 0
 Affect -1 11 -1 1 19 0 0
 ExDe signet draga magic provenance~ a signet of Draga, item level 11.
@@ -599,36 +599,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  22
-Cost 112288
-Cond 100
-Repd 0
-Val  22 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  22
-Cost 112288
-Cond 100
-Repd 0
-Val  22 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -719,7 +689,7 @@ ExtF 64
 Wear 15
 Lev  25
 Cost 510400
-Cond 72
+Cond 69
 Repd 1
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 25 -1 -2 24 0 0
@@ -781,21 +751,6 @@ ExDe oakward tower shield rare provenance~ Oakward, a tower shield, item level 2
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378517000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  27
-Cost 137808
-Cond 100
-Repd 0
-Val  27 38 -1 -1 1
-Spell 1 'cure serious'
 End
 
 #O
@@ -989,7 +944,7 @@ ExtF 192
 Wear 16
 Lev  29
 Cost 1776192
-Cond 89
+Cond 87
 Repd 0
 Val  4 3 12 7 6
 AffD 'socket' 318 -1 2 0 0 0
@@ -1193,7 +1148,7 @@ ExtF 64
 Wear 13
 Lev  33
 Cost 1010196
-Cond 98
+Cond 97
 Repd 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 33 -1 1 19 0 0
@@ -1201,21 +1156,6 @@ ExDe sash draga magic provenance~ a sash of Draga, item level 33.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 2 of The Hollow Deeps (run 43), 2026-12-16; serial 1797383743000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  34
-Cost 260202
-Cond 100
-Repd 0
-Val  34 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
