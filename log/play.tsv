@@ -57066,3 +57066,10 @@
 1797461365	cmd	DaBot	10	40204	dungeon.are	standing	81	0	-	east		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.	-	+
 1797461366	cmd	DaBot	10	40203	dungeon.are	standing	81	0	-	south		A pocket of whispering dark //   Sound comes a moment late, as if the air must think about carrying it. // Gravity leans a little to one side, then rights itself.	-	+
 1797461367	cmd	DaBot	10	40200	dungeon.are	standing	81	0	-	south		A spiral of hanging stones //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797461369	cmd	DaBot	10	40200	dungeon.are	standing	81	0	-	kill	foe	Your slash scratches a horsehead nebula. [-2] // Your slash scratches a horsehead nebula. [-2] // Your slash grazes a horsehead nebula. [-5]	-	-
+1797461391	got	DaBot	10	40200	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of a horsehead nebula
+1797461391	coin	DaBot	10	40200	dungeon.are	+2	loot	autoloot	corpse of a horsehead nebula	12664250700
+1797461391	coin	DaBot	10	40200	dungeon.are	+18	loot	(violence)	corpse of a horsehead nebula	12664250718
+1797461391	cmd	DaBot	10	40200	dungeon.are	standing	81	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 9 (10/16 cleared), 101 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is in A stair of floating stones, 3 room	-	+
+1797461392	cmd	DaBot	10	40198	dungeon.are	standing	81	0	-	south		A chamber with no walls //   The air tastes of metal and of nothing, both at once.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1797461393	cmd	DaBot	10	40198	dungeon.are	standing	81	0	-	backstab	foe	Your backstab misses a tentacle. [-0] // Your backstab scratches a tentacle. [-2] // Your backstab scratches a tentacle. [-2]	-	-
