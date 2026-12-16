@@ -42352,3 +42352,28 @@
 1797400347	cmd	DaBot	49	40009	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The bucaneer! [-62]	-	-
 1797400350	cmd	DaBot	49	40009	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death hits The bucaneer. [-10]	-	-
 1797400353	cmd	DaBot	49	40009	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MANGLES The bucaneer! [-54]	-	-
+1797400355	coin	DaBot	49	40009	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	182631631
+1797400355	coin	DaBot	49	40009	dungeon.are	+96	loot	cast	corpse of The bucaneer	182631727
+1797400355	cmd	DaBot	49	40009	dungeon.are	fighting	100	2	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The bucaneer! [-67] // The bucaneer is DEAD!!	-	+
+1797400358	cmd	DaBot	49	40009	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (9/19 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1032 experience, 0 quest points.	-	+
+1797400359	cmd	DaBot	49	40006	dungeon.are	standing	100	0	-	south		You choke and gag on noxious fumes that fill the air. // A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797400359	cmd	DaBot	49	40006	dungeon.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797400360	cmd	DaBot	49	40005	dungeon.are	standing	100	0	-	west		A cellar of stolen crates //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797400361	cmd	DaBot	49	40004	dungeon.are	standing	100	0	-	west		A torchlit tunnel //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797400362	cmd	DaBot	49	40004	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death decimates The Lookout! [-28]	-	-
+1797400365	cmd	DaBot	49	40004	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The Lookout! [-76]	-	-
+1797400368	cmd	DaBot	49	40004	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death devastates The Lookout! [-30]	-	-
+1797400371	cmd	DaBot	49	40004	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MANGLES The Lookout! [-54]	-	-
+1797400373	cmd	DaBot	49	40004	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ The Lookout! [-82]	-	-
+1797400376	cmd	DaBot	49	40004	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS The Lookout! [-46]	-	-
+1797400379	got	DaBot	49	40004	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The Lookout
+1797400379	got	DaBot	49	40004	dungeon.are	39837	a draught of deep mana	potion	49	374997	autoloot	corpse of The Lookout
+1797400379	coin	DaBot	49	40004	dungeon.are	+1	loot	autoloot	corpse of The Lookout	182631728
+1797400379	coin	DaBot	49	40004	dungeon.are	+88	loot	cast	corpse of The Lookout	182631816
+1797400379	cmd	DaBot	49	40004	dungeon.are	fighting	100	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ The Lookout! [-110] // The Lookout is DEAD!!	-	+
+1797400382	cmd	DaBot	49	40004	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (10/19 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1132 experience, 0 quest points.	-	+
+1797400382	cmd	DaBot	49	40004	dungeon.are	standing	100	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797400383	cmd	DaBot	49	40003	dungeon.are	standing	100	0	-	west		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797400383	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	west		A barracks of filthy cots //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797400384	cmd	DaBot	49	40015	dungeon.are	standing	100	0	-	north		A barracks of filthy cots //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.  A faint	-	+
+1797400385	cmd	DaBot	49	40018	dungeon.are	standing	100	0	-	east		A watch post //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
