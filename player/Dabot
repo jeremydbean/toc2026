@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797390708
+LogO 1797390773
 Vers 4
 Prom ~
 Race human~
@@ -24,16 +24,16 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 42
+Levl 43
 Tru  70
-Plyd 33483
+Plyd 33548
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 291 594 42
-MeleeRatio 1597 594
+SkillDamage 316 597 42
+MeleeRatio 1573 597
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 526 526 0 20803 91 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  650 650 1638 1703 346 346
+HMV  650 665 976 1739 346 352
 NewGold 711
 NewPlat 86
-NewCopp 7823
+NewCopp 7993
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 623
+AchKills 625
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -118,7 +118,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797390708
+LastOut  1797390773
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -130,7 +130,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4841
-Exp  85714
+Exp  86014
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -160,14 +160,14 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 173
-Trai 48
+Prac 177
+Trai 49
 Tutorial 1 1877823
 TutSchool 1
 Save  -8
 Alig  -1000
-Hit   13
-Dam   42
+Hit   7
+Dam   39
 ACs 56 56 56 56
 Attr 13 13 13 13 13 9
 AMod 5 10 10 4 11 0
@@ -177,8 +177,8 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 592 1703 346
-Cond 0 48 48
+HMVP 607 1739 352
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -245,10 +245,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  42  10   0   0        128          0
-AffD 'bless'  39   0   3  19          0          0
-AffD 'bless'  42   0   6  18          0          0
-AffD 'haste'  41   3   4   2    2097152          0
+AffD 'sanctuary'  41   9   0   0        128          0
+AffD 'haste'  40   2   4   2    2097152          0
 End
 
 #O
@@ -3598,6 +3596,72 @@ ExDe fine pendant common provenance~ a Fine pendant, item level 42.
 Quality: common; made for a warrior.
 Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390431000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy armguards common~
+ShD  Sturdy armguards~
+Desc Sturdy armguards lie here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe sturdy armguards common provenance~ Sturdy armguards, item level 42.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390731000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  42
+Cost 321426
+Cond 100
+Repd 0
+Val  42 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sound belt common~
+ShD  a Sound belt~
+Desc A Sound belt lies here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sound belt common provenance~ a Sound belt, item level 42.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390752000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  42
+Cost 321426
+Cond 100
+Repd 0
+Val  42 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END
