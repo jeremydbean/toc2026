@@ -45225,3 +45225,14 @@
 1797408068	cmd	DaBot	50	40000	dungeon.are	standing	100	0	-	north		The foot of the flooded stair //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.  The stair you came down has	-	+
 1797408069	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	west		A flooded corridor //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.  The water here hides sudden drops and sharp stones;	-	+
 1797408071	cmd	DaBot	50	40001	dungeon.are	standing	99	0	-	kill	foe	The kraken parries your attack. // The kraken parries your attack. // The kraken dodges your attack.	-	+
+1797408085	coin	DaBot	50	40001	dungeon.are	+1	loot	autoloot	corpse of the kraken	2642997085
+1797408085	coin	DaBot	50	40001	dungeon.are	+100	loot	(violence)	corpse of the kraken	2642997185
+1797408085	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (16/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797408086	cmd	DaBot	50	40005	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A flooded passage //   Small things dart away through the water at your feet.  Somewhere the	-	+
+1797408087	cmd	DaBot	50	40005	dungeon.are	standing	100	0	-	kill	foe	Your slash mauls a koalinth. [-23] // Your slash DISMEMBERS a koalinth! [-47] // A koalinth dodges your attack.	-	+
+1797408098	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=31 mobs_fought=31 secs=900
+1797408103	got	DaBot	50	40005	dungeon.are	39827	Fine gauntlets	armor	50	13520100	autoloot	corpse of a koalinth
+1797408103	got	DaBot	50	40005	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a koalinth
+1797408103	coin	DaBot	50	40005	dungeon.are	+1	loot	autoloot	corpse of a koalinth	2642997186
+1797408103	coin	DaBot	50	40005	dungeon.are	+94	loot	(violence)	corpse of a koalinth	2642997280
+1797408103	cmd	DaBot	50	40005	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (17/19 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
