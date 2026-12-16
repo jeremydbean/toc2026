@@ -55507,3 +55507,18 @@
 1797455223	cmd	DaBot	54	40006	dungeon.are	standing	99	0	-	south		A damp, spore-filled cavern //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
 1797455224	cmd	DaBot	54	40010	dungeon.are	standing	99	0	-	south		A chamber of puffball heaps //   A slow drip feeds a pool skinned over with a scum of yellow slime.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
 1797455225	cmd	DaBot	54	40010	dungeon.are	standing	99	1	-	kill	foe	Your slash >>> ANNIHILATES <<< A Dwarven Miner! [-230] // Your slash === OBLITERATES === A Dwarven Miner! [-135] // Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! [-111]	-	+
+1797455240	coin	DaBot	54	40010	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846539619
+1797455240	coin	DaBot	54	40010	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	11846539721
+1797455240	cmd	DaBot	54	40010	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (7/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455241	cmd	DaBot	54	40011	dungeon.are	standing	100	0	-	south		A grotto of giant toadstools //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797455243	cmd	DaBot	54	40011	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! [-96] // A Dwarven Miner dodges your attack. // Your slash === OBLITERATES === A Dwarven Miner! [-148]	-	+
+1797455255	got	DaBot	54	40011	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of A Dwarven Miner
+1797455255	coin	DaBot	54	40011	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846539723
+1797455255	coin	DaBot	54	40011	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	11846539827
+1797455255	cmd	DaBot	54	40011	dungeon.are	standing	96	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (8/16 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455256	cmd	DaBot	54	40012	dungeon.are	standing	96	0	-	east		A slime-slick passage //   Pale threads of fungus web the walls and creak softly when touched. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797455257	cmd	DaBot	54	40012	dungeon.are	standing	96	1	-	kill	foe	A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack. // Your slash <<< ERADICATES >>> A Dwarven Miner! [-176]	-	+
+1797455270	coin	DaBot	54	40012	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846539829
+1797455270	coin	DaBot	54	40012	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	11846539935
+1797455270	cmd	DaBot	54	40012	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (9/16 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455271	cmd	DaBot	54	40012	dungeon.are	standing	100	4	-	cast	'identify' 'oathbound helm'	Identifying it awakens a hidden power: +3 strength. // the Oathbound helm // Legendary Armor                         Head	-	+
