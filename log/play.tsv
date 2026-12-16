@@ -58293,3 +58293,7 @@
 1797464386	cmd	DaBot	19	40257	dungeon.are	standing	66	0	-	west		A soot-blackened gallery //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Heat breathes up through grates in the floor from fires far below.	-	+
 1797464387	cmd	DaBot	19	40262	dungeon.are	standing	66	0	-	north		A furnace-warm passage //   Half-finished armour hangs on racks, waiting for hands that never came // back.  A great chain hangs from the ceiling, its hook big enough to lift	-	+
 1797464389	cmd	DaBot	19	40257	dungeon.are	standing	66	0	-	south		A soot-blackened gallery //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Heat breathes up through grates in the floor from fires far below.	-	+
+1797464390	cmd	DaBot	19	40257	dungeon.are	standing	66	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797464392	cmd	DaBot	19	40262	dungeon.are	standing	66	0	-	north		A furnace-warm passage //   Half-finished armour hangs on racks, waiting for hands that never came // back.  A great chain hangs from the ceiling, its hook big enough to lift	-	+
+1797464393	cmd	DaBot	19	40262	dungeon.are	standing	66	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797464395	cmd	DaBot	19	40262	dungeon.are	standing	66	0	-	backstab	foe	Your backstab maims a champion elemental guardian! [-33] // Your backstab devastates a champion elemental guardian! [-30] // Your backstab scratches a champion elemental guardian. [-1]	-	-
