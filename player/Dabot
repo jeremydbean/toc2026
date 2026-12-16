@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797387076
+LogO 1797387137
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 29851
+Plyd 29912
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 256 526 38
-MeleeRatio 1581 526
+SkillDamage 269 528 38
+MeleeRatio 1582 528
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 505 505 0 20803 70 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  524 590 1111 1558 322 322
+HMV  556 590 416 1558 322 322
 NewGold 358
 NewPlat 86
-NewCopp 2052
+NewCopp 2214
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 555
+AchKills 557
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797387076
+LastOut  1797387137
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,9 +129,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4231
-Exp  77577
+Exp  77777
 Act  66812
-AfBy 2097152
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -177,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 532 1558 322
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,9 +244,10 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  38   9   3  19          0          0
-AffD 'bless'  37   9   5  18          0          0
-AffD 'haste'  38  11   4   2    2097152          0
+AffD 'sanctuary'  38   8   0   0        128          0
+AffD 'bless'  38   8   3  19          0          0
+AffD 'bless'  37   8   5  18          0          0
+AffD 'haste'  38  10   4   2    2097152          0
 End
 
 #O
@@ -2459,6 +2460,41 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sound longsword common provenance~ a Sound longsword, item level 38.
 Quality: common; made for a warrior.
 Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797386605000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  38
+Cost 290814
+Cond 100
+Repd 0
+Val  38 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name grim gloves magic~
+ShD  Grim gloves~
+Desc Grim gloves lie here.~
+ExtF 64
+Wear -1
+Lev  38
+Cost 1163256
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 38 -1 2 19 0 0
+ExDe grim gloves magic provenance~ Grim gloves, item level 38.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387136000.
 ~
 End
 
