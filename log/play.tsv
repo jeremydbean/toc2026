@@ -49962,3 +49962,19 @@
 1797439691	laid	-	0	0	-	2278	herb	45	a sarsaparilla vine	15031	campus.are	scatter
 1797439691	laid	-	0	0	-	2279	component	72	a minotaur's ear	2153	hood.are	scatter
 1797439692	cmd	DaBot	50	40020	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Kaelith the Stair-Bound! [-78]	-	-
+1797439722	got	DaBot	50	40020	dungeon.are	39826	Fine sabatons	armor	50	13520100	autoloot	corpse of Kaelith the Stair-Bound
+1797439722	coin	DaBot	50	40020	dungeon.are	+2	loot	autoloot	corpse of Kaelith the Stair-Bound	7268918827
+1797439722	coin	DaBot	50	40020	dungeon.are	+100	loot	(violence)	corpse of Kaelith the Stair-Bound	7268918927
+1797439722	cmd	DaBot	50	40020	dungeon.are	standing	97	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 50 (17/17 cleared), 116 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797439723	cmd	DaBot	50	40030	dungeon.are	standing	97	0	-	down		Found for you: Frayed gloves. // Not an upgrade: -6% damage per round over Stormgrasp gauntlets. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797439725	cmd	DaBot	50	40030	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797439726	cmd	DaBot	50	40031	dungeon.are	standing	97	0	-	east		A frost-touched shrine //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.  A shrine of pale stone glows	-	+
+1797439728	cmd	DaBot	50	40031	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797439729	cmd	DaBot	50	40031	dungeon.are	standing	97	1	-	kill	foe	The Great White Dragon parries your attack. // The Great White Dragon dodges your attack. // Your slash >>> ANNIHILATES <<< the Great White Dragon! [-220]	-	+
+1797439733	laid	-	0	0	-	2289	component	60	a rakshasa's claw	5931	mid_ruin.are	scatter
+1797439734	coin	DaBot	50	40031	dungeon.are	+2	loot	autoloot	corpse of the Great White Dragon	7268918929
+1797439734	coin	DaBot	50	40031	dungeon.are	+94	loot	(violence)	corpse of the Great White Dragon	7268919023
+1797439734	cmd	DaBot	50	40031	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (1/23 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797439735	cmd	DaBot	50	40032	dungeon.are	standing	100	0	-	east		A Healing Room //   Frost feathers every surface in delicate white ferns.  Snow has drifted // in through cracks above and lies knee deep.  This is a healing room.	-	+
+1797439736	cmd	DaBot	50	40041	dungeon.are	standing	100	0	-	east		A wind-scoured passage //   Frozen footprints, far too large, lead off into the dark.  Icicles as // long as spears hang from the ceiling.	-	+
+1797439738	cmd	DaBot	50	40041	dungeon.are	standing	100	0	-	kill	foe	A Blizzard Demon parries your attack. // A Blizzard Demon dodges your attack. // A Blizzard Demon dodges your attack.	-	+

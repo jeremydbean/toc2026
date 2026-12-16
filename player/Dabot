@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797439691
+LogO 1797439733
 Vers 4
 Prom ~
 Race human~
@@ -26,18 +26,18 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 62234
+Plyd 62276
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 9 1000 50
-MeleeRatio 2209 1000
+SkillDamage 12 1000 50
+MeleeRatio 2233 1000
 Scro 22
 Room 39800
-Dungeon 61 1797440645 20803 1105 889
+Dungeon 61 1797440645 20803 1121 889
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 10
@@ -47,10 +47,10 @@ DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
 DMastery frost 1
-HMV  1253 1253 26 1995 394 394
+HMV  1253 1253 4 1995 394 394
 NewGold 91
 NewPlat 7268
-NewCopp 1625
+NewCopp 1727
 NewSilv 72
 BankCP 0
 IntTime 1797429962
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1536
+AchKills 1537
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 98
 AchCount dungeon-runs 19
-AchCount dungeon-floors 54
+AchCount dungeon-floors 55
 AchCount dungeon-bosses 19
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 5
@@ -143,7 +143,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797439691
+LastOut  1797439733
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -154,7 +154,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6922
+QuestPnts 6930
 Exp  100109
 Act  66812
 AfBy 2621568
@@ -192,10 +192,10 @@ TutSchool 1
 Save  -9
 Alig  -1000
 Hit   32
-Dam   76
+Dam   81
 ACs 50 50 50 50
 Attr 13 13 13 13 13 9
-AMod 22 10 10 5 14 0
+AMod 25 10 10 5 14 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -203,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 10 10
+Cond 0 9 9
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -271,10 +271,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  50   9   4  19          0          0
-AffD 'bless'  50   9   7  18          0          0
-AffD 'haste'  44  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'giant strength'  50   9   5  19          0          0
+AffD 'giant strength'  50   9   3   1          0          0
+AffD 'bless'  50   8   4  19          0          0
+AffD 'bless'  50   8   7  18          0          0
+AffD 'haste'  44  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -8249,6 +8251,24 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine sabatons common~
+ShD  Fine sabatons~
+Desc Fine sabatons lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe fine sabatons common provenance~ Fine sabatons, item level 50.
+Quality: common; made for a mage.
+Found by DaBot on floor 1 of The Frozen Deep (run 61), 2026-12-16; serial 1797439722000.
+~
 End
 
 #END
