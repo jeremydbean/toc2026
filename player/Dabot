@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797462020
+LogO 1797462099
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 84563
+Plyd 84642
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 48 100 12
-MeleeRatio 1170 100
+SkillDamage 42 103 12
+MeleeRatio 1110 103
 Scro 22
 Room 39800
 Dungeon 77 1797461413 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  247 340 342 440 262 263
+HMV  244 340 344 440 263 263
 NewGold 25
 NewPlat 12664
-NewCopp 896
+NewCopp 962
 NewSilv 4
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2426
+AchKills 2429
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797462020
+LastOut  1797462099
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1041
-Exp  27723
+Exp  28081
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -241,7 +241,7 @@ TutSchool 1
 Save  -1
 Alig  -1000
 Hit   4
-Dam   1
+Dam   2
 ACs 77 77 77 77
 Attr 13 13 13 13 13 9
 AMod 0 10 10 5 10 0
@@ -311,8 +311,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  21  59   0   0        128          0
-AffD 'haste'  21  59   3   2    2097152          0
+AffD 'sanctuary'  21  58   0   0        128          0
+AffD 'haste'  21  58   3   2    2097152          0
 End
 
 #O
@@ -3815,7 +3815,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 130 0 0
+Val  0 0 129 0 0
 End
 
 #O
@@ -5093,6 +5093,60 @@ Cond 100
 Repd 0
 Val  12 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name fine gauntlets common~
+ShD  Fine gauntlets~
+Desc Fine gauntlets lie here.~
+Wear -1
+Lev  12
+Cost 61248
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine gauntlets common provenance~ Fine gauntlets, item level 12.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of The Starless Reach (run 77), 2026-12-16; serial 1797462066000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name doomcharm torc rare~
+ShD  Doomcharm, a torc~
+Desc Doomcharm, a torc lies here.~
+ExtF 64
+Wear 4
+Lev  12
+Cost 244992
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 1 0 0 0
+Affect -1 12 -1 1 19 0 0
+ExDe doomcharm torc rare provenance~ Doomcharm, a torc, item level 12.
+Quality: rare; made for a thief.
+Found by DaBot on floor 4 of The Starless Reach (run 77), 2026-12-16; serial 1797462081000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #STASH
