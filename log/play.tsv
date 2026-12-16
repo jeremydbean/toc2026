@@ -45536,3 +45536,22 @@
 1797428403	laid	-	0	0	-	906	herb	36	a belladonna plant	17295	highland.are	scatter
 1797428403	laid	-	0	0	-	907	component	77	a vial of medusa eye fluid	13020	lakes.are	scatter
 1797428403	cmd	DaBot	50	40020	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISEMBOWELS Kragg the Faithful! [-42]	-	-
+1797428406	cmd	DaBot	50	40020	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISEMBOWELS Kragg the Faithful! [-43]	-	-
+1797428409	cmd	DaBot	50	40020	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Kragg the Faithful! [-92]	-	-
+1797428413	cmd	DaBot	50	40020	dungeon.are	fighting	96	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death decimates Kragg the Faithful! [-25]	-	-
+1797428416	cmd	DaBot	50	40020	dungeon.are	fighting	96	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** Kragg the Faithful! [-57]	-	-
+1797428419	cmd	DaBot	50	40020	dungeon.are	fighting	94	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death scratches Kragg the Faithful. [-3]	-	-
+1797428422	cmd	DaBot	50	40020	dungeon.are	fighting	95	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death scratches Kragg the Faithful. [-2]	-	-
+1797428425	cmd	DaBot	50	40020	dungeon.are	fighting	95	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Kragg the Faithful! [-84]	-	-
+1797428428	cmd	DaBot	50	40020	dungeon.are	fighting	96	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES Kragg the Faithful! [-50]	-	-
+1797428431	cmd	DaBot	50	40020	dungeon.are	fighting	96	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes Kragg the Faithful. [-7]	-	-
+1797428434	cmd	DaBot	50	40020	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death devastates Kragg the Faithful! [-31]	-	-
+1797428460	got	DaBot	50	40020	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Kragg the Faithful
+1797428460	got	DaBot	50	40020	dungeon.are	39825	Battleworn leggings	armor	50	13520100	autoloot	corpse of Kragg the Faithful
+1797428460	coin	DaBot	50	40020	dungeon.are	+1	loot	autoloot	corpse of Kragg the Faithful	2805240422
+1797428460	coin	DaBot	50	40020	dungeon.are	+100	loot	(violence)	corpse of Kragg the Faithful	2805240522
+1797428461	cmd	DaBot	50	40020	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 50 (15/16 cleared), 115 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797428462	cmd	DaBot	50	40030	dungeon.are	standing	100	0	-	down		Found for you: a Grim circlet of Draga. // Upgrade: +3% damage per round over a Warding hood of Draga. // Found for you: a Warding cuff of Draga.	-	+
+1797428462	cmd	DaBot	50	40030	dungeon.are	standing	100	0	-	wear	'grim circlet draga'	You do not have that item.	-	-
+1797428463	cmd	DaBot	50	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797428464	cmd	DaBot	50	40031	dungeon.are	standing	100	0	-	east		A smiths' shrine //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Runes of oath and warning are cut deep into the stone above the	-	+
