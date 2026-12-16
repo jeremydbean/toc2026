@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797435728
+LogO 1797435761
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 58271
+Plyd 58304
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -37,7 +37,7 @@ SkillDamage 9 1000 50
 MeleeRatio 2205 1000
 Scro 22
 Room 39800
-Dungeon 0 1797435402 20803 814 889
+Dungeon 58 1797436961 20803 814 889
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 9
@@ -45,11 +45,11 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 2
 DMastery forge 2
-HMV  1210 1250 13 1989 394 394
-NewGold 42
-NewPlat 5421
-NewCopp 7009
-NewSilv 65
+HMV  1210 1253 13 1995 394 394
+NewGold 96
+NewPlat 5773
+NewCopp 5
+NewSilv 63
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -139,7 +139,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797435728
+LastOut  1797435761
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -185,13 +185,13 @@ Prac 205
 Trai 2
 Tutorial 1 1894207
 TutSchool 1
-Save  -6
+Save  -7
 Alig  -1000
 Hit   30
 Dam   75
 ACs 65 65 65 65
 Attr 13 13 13 13 13 9
-AMod 17 10 10 5 14 0
+AMod 19 10 10 5 14 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -907,27 +907,6 @@ Wear -1
 Cost 10000
 Cond 100
 Repd 1
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sash draga magic~
-ShD  a sash of Draga~
-Desc A sash of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  33
-Cost 1010196
-Cond 100
-Repd 1
-AffD 'socket' 115 -1 1 13 0 0
-AffD 'socket' 15 -1 1 1 0 0
-Affect -1 33 -1 1 19 0 0
-ExDe sash draga magic provenance~ a sash of Draga, item level 33.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Hollow Deeps (run 43), 2026-12-16; serial 1797383743000.
-~
 End
 
 #O
@@ -3849,29 +3828,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name lucky shortsword draga magic~
-ShD  a Lucky shortsword of Draga~
-Desc A Lucky shortsword of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  1 5 8 3 0
-Affect -1 50 -1 3 19 0 0
-Affect -1 50 -1 -3 24 0 0
-AffD 'socket' 36 -1 1 18 0 0
-AffD 'socket' 136 -1 1 19 0 0
-ExDe lucky shortsword draga magic provenance~ a Lucky shortsword of Draga, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 50), 2026-12-16; serial 1797405171000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5043,16 +4999,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39955
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39824
 Nest 0
 Name grim circlet draga magic~
@@ -5705,16 +5651,6 @@ Nest 0
 Wear -1
 Lev  24
 Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39906
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
 Cond 100
 Repd 0
 End
@@ -6499,27 +6435,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name keen axe magic~
-ShD  a Keen axe~
-Desc A Keen axe lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  5 5 8 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 3 18 0 0
-ExDe keen axe magic provenance~ a Keen axe, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797434286000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6631,24 +6546,6 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name battleworn cape junk~
-ShD  a Battleworn cape~
-Desc A Battleworn cape lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn cape junk provenance~ a Battleworn cape, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797434514000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6703,42 +6600,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name battleworn girdle junk~
-ShD  a Battleworn girdle~
-Desc A Battleworn girdle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe battleworn girdle junk provenance~ a Battleworn girdle, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797434682000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sound mantle common~
-ShD  a Sound mantle~
-Desc A Sound mantle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sound mantle common provenance~ a Sound mantle, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797434694000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6751,27 +6612,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name keen gloves magic~
-ShD  Keen gloves~
-Desc Keen gloves lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 3 18 0 0
-ExDe keen gloves magic provenance~ Keen gloves, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797434709000.
-~
 End
 
 #O
@@ -6853,49 +6693,12 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name fine bracer common~
-ShD  a Fine bracer~
-Desc A Fine bracer lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine bracer common provenance~ a Fine bracer, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797434839000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy pendant common~
-ShD  a Sturdy pendant~
-Desc A Sturdy pendant lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sturdy pendant common provenance~ a Sturdy pendant, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797434959000.
-~
 End
 
 #O
@@ -6935,44 +6738,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name plain legguards common~
-ShD  Plain legguards~
-Desc Plain legguards lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe plain legguards common provenance~ Plain legguards, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435061000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name armguards draga magic~
-ShD  armguards of Draga~
-Desc Armguards of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 50 -1 1 19 0 0
-ExDe armguards draga magic provenance~ armguards of Draga, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435097000.
-~
 End
 
 #O
@@ -7006,26 +6771,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name warding band draga magic~
-ShD  a Warding band of Draga~
-Desc A Warding band of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Affect -1 50 -1 -6 17 0 0
-Affect -1 50 -1 3 19 0 0
-ExDe warding band draga magic provenance~ a Warding band of Draga, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435220000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7056,42 +6801,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 50.
-Quality: common; made for a necromancer.
-Found by DaBot on floor 3 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435322000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine belt common~
-ShD  a Fine belt~
-Desc A Fine belt lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe fine belt common provenance~ a Fine belt, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435346000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7107,43 +6816,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name sturdy robe common~
-ShD  a Sturdy robe~
-Desc A Sturdy robe lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy robe common provenance~ a Sturdy robe, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435367000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name battleworn torc junk~
-ShD  a Battleworn torc~
-Desc A Battleworn torc lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe battleworn torc junk provenance~ a Battleworn torc, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435397000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7156,43 +6828,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cape common~
-ShD  a Fine cape~
-Desc A Fine cape lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cape common provenance~ a Fine cape, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435409000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cracked armband junk~
-ShD  a Cracked armband~
-Desc A Cracked armband lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe cracked armband junk provenance~ a Cracked armband, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435436000.
-~
 End
 
 #O
@@ -7238,31 +6873,13 @@ Cost 27040200
 Cond 100
 Repd 0
 Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 116 -1 2 13 0 0
+AffD 'socket' 16 -1 2 1 0 0
 Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 -3 24 0 0
 ExDe lucky sash draga magic provenance~ a Lucky sash of Draga, item level 50.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435460000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name plain circlet common~
-ShD  a Plain circlet~
-Desc A Plain circlet lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain circlet common provenance~ a Plain circlet, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435490000.
 ~
 End
 
@@ -7282,24 +6899,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sturdy armguards common~
-ShD  Sturdy armguards~
-Desc Sturdy armguards lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sturdy armguards common provenance~ Sturdy armguards, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435508000.
-~
-End
-
-#O
 Vnum 39905
 Nest 0
 Wear -1
@@ -7307,26 +6906,6 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sandals draga magic~
-ShD  sandals of Draga~
-Desc Sandals of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 1 19 0 0
-ExDe sandals draga magic provenance~ sandals of Draga, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435538000.
-~
 End
 
 #O
@@ -7364,8 +6943,10 @@ Lev  50
 Cost 81120600
 Cond 100
 Repd 0
+AffD 'socket' 165 -1 1 13 0 0
+AffD 'socket' 165 -1 -1 24 0 0
+AffD 'socket' 65 -1 6 12 0 0
 Affect -1 50 -1 3 5 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 50 -1 0 0 524288 0
 Affect -1 50 -1 3 1 0 0
 Affect -1 50 -1 -1 17 0 0
@@ -7384,6 +6965,26 @@ Nest 0
 Wear -1
 Lev  24
 Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39926
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39905
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
 End

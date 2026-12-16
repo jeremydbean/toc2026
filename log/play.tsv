@@ -48153,3 +48153,49 @@
 1797435738	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'warding band draga'	A) a Warding band of Draga -- Magic, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
 1797435740	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'armguards draga'	A) armguards of Draga -- Magic, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
 1797435741	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'plain legguards'	A) Plain legguards -- Common, item level 50 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797435743	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'sturdy pendant'	A) a Sturdy pendant -- Common, item level 50 // B) Mirecharm, an amulet -- Rare, item level 25 (worn) //                        A            B	-	+
+1797435745	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'fine bracer'	A) a Fine bracer -- Common, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797435747	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'keen gloves'	A) Keen gloves -- Magic, item level 50 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797435748	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'battleworn girdle'	A) a Battleworn girdle -- Junk, item level 50 // B) a Lucky sash of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797435750	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'battleworn cape'	A) a Battleworn cape -- Junk, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797435751	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'keen axe'	A) a Keen axe -- Magic, item level 50 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797435753	item	DaBot	50	39800	dungeon.are	39826	sandals of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39828	Sturdy armguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39824	a Plain circlet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39832	a Cracked armband	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39830	a Fine cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39834	a Battleworn torc	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39823	a Sturdy robe	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39831	a Fine belt	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39827	Plain gauntlets	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39833	a Warding band of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39828	armguards of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39825	Plain legguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39834	a Sturdy pendant	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39832	a Fine bracer	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39827	Keen gloves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39830	a Sound mantle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39831	a Battleworn girdle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39830	a Battleworn cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	item	DaBot	50	39800	dungeon.are	39820	a Keen axe	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	got	DaBot	50	39800	dungeon.are	39926	a radiant amethyst	treasure	36	3857112	salvage	-
+1797435753	item	DaBot	50	39800	dungeon.are	39820	a Lucky shortsword of Draga	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	got	DaBot	50	39800	dungeon.are	39905	a perfect ruby	treasure	30	2755080	salvage	-
+1797435753	item	DaBot	50	39800	dungeon.are	39831	a sash of Draga	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797435753	coin	DaBot	50	39800	dungeon.are	+352532796	other	salvage	-	5773966305
+1797435753	cmd	DaBot	50	39800	dungeon.are	standing	96	2	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a radiant amethyst, a perfect ruby. // 21 pieces: 352p 53g 27s 96c.	-	-
+1797435753	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	remove	'brananis long watch'	You stop using Branani's Long Watch.	-	-
+1797435753	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	socket	'radiant ruby' 'brananis long watch'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Branani's Long Watch (104% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797435754	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	wear	'brananis long watch'	You wear Branani's Long Watch around your neck.	-	-
+1797435755	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	remove	'brananis long watch'	You stop using Branani's Long Watch.	-	-
+1797435755	item	DaBot	50	39800	dungeon.are	39955	a perfect gloomstone	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797435755	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	socket	'perfect gloomstone' 'brananis long watch'	Mirabel sets a perfect gloomstone with a few quick turns of her pliers. // Branani's Long Watch has 1 socket: //   1) a perfect gloomstone	-	-
+1797435756	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	wear	'brananis long watch'	You wear Branani's Long Watch around your neck.	-	-
+1797435757	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	remove	'lucky sash draga'	You stop using a Lucky sash of Draga.	-	-
+1797435758	item	DaBot	50	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797435758	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	socket	'radiant ruby' 'lucky sash draga'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // A Lucky sash of Draga has 1 socket: //   1) a radiant ruby	-	-
+1797435758	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	wear	'lucky sash draga'	You wear a Lucky sash of Draga about your waist.	-	-
+1797435759	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6684/7000 quest points (95%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797435761	cmd	DaBot	50	40160	dungeon.are	standing	96	9	-	dungeon	start	Found for you: a Grim pendant of the Ox. // Not an upgrade: +1% toughness over Mirecharm, an amulet. // Found for you: Sturdy gloves.	-	+
+1797435764	cmd	DaBot	50	40160	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797435765	cmd	DaBot	50	40161	dungeon.are	standing	96	0	-	west		A ruined forge //   The walls are streaked with soot in the shape of reaching hands.  Black // glass crunches underfoot where the rock once ran like water.	-	+
