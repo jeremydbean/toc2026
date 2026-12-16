@@ -38068,3 +38068,13 @@
 1797388023	cmd	DaBot	39	40201	dungeon.are	sleeping	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
 1797388023	cmd	DaBot	39	40201	dungeon.are	sleeping	100	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
 1797388023	refused	DaBot	39	40201	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797388029	cmd	DaBot	39	40201	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1797388031	cmd	DaBot	39	40201	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797388031	cmd	DaBot	39	40201	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a Keen helm of the Fox // ( 8) a strong healing draught	-	+
+1797388032	cmd	DaBot	39	40201	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797388033	cmd	DaBot	39	40201	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797388038	cmd	DaBot	39	40201	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797388041	cmd	DaBot	39	40207	dungeon.are	standing	100	0	-	east		A corridor that goes on too long //   Something vast moves in the black beyond the edge, and is gone.  Pale // lines of frost trace patterns no hand made on every surface.  A narrow	-	+
+1797388041	cmd	DaBot	39	40207	dungeon.are	standing	100	0	-	equipment		You are using: // <worn on finger>    Graveloop, a signet // <worn on finger>    a signet of Draga	-	+
+1797388042	cmd	DaBot	39	40207	dungeon.are	standing	100	0	-	compare	gravefang	A) Gravefang of Elestair -- Epic, item level 37 (+1 hidden) // B) Ravenedge of Branani -- Epic, item level 29 (worn) (+1 hidden) //                        A            B	-	+
+1797388042	cmd	DaBot	39	40208	dungeon.are	standing	100	0	-	north		A shard of drifting rock //   Faint, dying stars drift past far below, too slow to watch.  Shards of // rock hang in the air, turning slowly, never falling.	-	+
