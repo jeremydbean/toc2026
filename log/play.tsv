@@ -55153,3 +55153,15 @@
 1797454225	cmd	DaBot	54	40212	dungeon.are	standing	99	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 54 (26/27 cleared), 110 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797454226	cmd	DaBot	54	40213	dungeon.are	standing	100	0	-	north		A cart ramp going down //   The air is hot and dry and tastes of iron and old coal smoke.  Rails for // ore carts run along the floor and vanish into the dark.  A steep cart	-	+
 1797454227	cmd	DaBot	54	40213	dungeon.are	standing	100	1	-	kill	foe	Harrow the Ever-Watching parries your attack. // Your slash ^^^ DESTROYS ^^^ Harrow the Ever-Watching! [-116] // Harrow the Ever-Watching parries your attack.	-	-
+1797454294	got	DaBot	54	40213	dungeon.are	39831	a Frayed girdle	armor	54	14601708	autoloot	corpse of Harrow the Ever-Watching
+1797454294	got	DaBot	54	40213	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Harrow the Ever-Watching
+1797454294	got	DaBot	54	40213	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of Harrow the Ever-Watching
+1797454294	coin	DaBot	54	40213	dungeon.are	+2	loot	autoloot	corpse of Harrow the Ever-Watching	11293836978
+1797454294	coin	DaBot	54	40213	dungeon.are	+108	loot	(violence)	corpse of Harrow the Ever-Watching	11293837086
+1797454294	cmd	DaBot	54	40213	dungeon.are	standing	98	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 54 (27/27 cleared), 109 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
+1797454295	cmd	DaBot	54	40220	dungeon.are	standing	98	1	-	down		Found for you: a Keen band of Breas. // Not an upgrade: +3% toughness over Graveloop, a signet. // Found for you: Fine leggings.	-	+
+1797454296	cmd	DaBot	54	40220	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797454298	cmd	DaBot	54	40237	dungeon.are	standing	98	0	-	north		A Healing Room //   Runes of oath and warning are cut deep into the stone above the doors. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797454299	cmd	DaBot	54	40236	dungeon.are	standing	98	0	-	north		A soot-blackened gallery //   Statues of bearded smiths stand guard in alcoves, hammers raised. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797454301	cmd	DaBot	54	40237	dungeon.are	standing	98	0	-	south		A Healing Room //   Runes of oath and warning are cut deep into the stone above the doors. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797454302	cmd	DaBot	54	40237	dungeon.are	standing	98	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
