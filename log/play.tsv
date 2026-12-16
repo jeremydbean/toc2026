@@ -37843,3 +37843,22 @@
 1797387139	cmd	DaBot	38	40193	dungeon.are	standing	94	0	-	south		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
 1797387139	cmd	DaBot	38	40191	dungeon.are	standing	94	0	-	south		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
 1797387140	cmd	DaBot	38	40191	dungeon.are	standing	94	0	-	cast	'harm' foe	Your harm spell *** DEMOLISHES *** a damned soul! [-60]	-	-
+1797387143	cmd	DaBot	38	40191	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell decimates a damned soul! [-27]	-	-
+1797387146	cmd	DaBot	38	40191	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell MUTILATES a damned soul! [-38]	-	-
+1797387149	cmd	DaBot	38	40191	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell *** DEMOLISHES *** a damned soul! [-57]	-	-
+1797387152	cmd	DaBot	38	40191	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MUTILATES a damned soul! [-39]	-	-
+1797387155	cmd	DaBot	38	40191	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell hits a damned soul. [-11]	-	-
+1797387158	cmd	DaBot	38	40191	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates a damned soul! [-27]	-	-
+1797387161	cmd	DaBot	38	40191	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell mauls a damned soul. [-23]	-	-
+1797387164	cmd	DaBot	38	40191	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell mauls a damned soul. [-24]	-	-
+1797387168	cmd	DaBot	38	40191	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell MASSACRES a damned soul! [-49]	-	-
+1797387171	cmd	DaBot	38	40191	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell scratches a damned soul. [-2]	-	-
+1797387178	got	DaBot	38	40191	dungeon.are	39837	a strong mana draught	potion	38	290814	autoloot	corpse of a damned soul
+1797387178	coin	DaBot	38	40191	dungeon.are	+1	loot	autoloot	corpse of a damned soul	89586715
+1797387178	coin	DaBot	38	40191	dungeon.are	+80	loot	(violence)	corpse of a damned soul	89586795
+1797387179	cmd	DaBot	38	40191	dungeon.are	standing	100	0	-	dungeon		The Starless Reach (Nightmare 1), floor 2 of 5 at level 38 (7/22 cleared), 102 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3307 experience, 228 quest points.	-	+
+1797387180	cmd	DaBot	38	40191	dungeon.are	standing	100	0	-	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797387181	cmd	DaBot	38	40190	dungeon.are	standing	100	0	-	east		The edge of the rift //   The stone underfoot is cold and smooth, and holds no reflection.  The air // tastes of metal and of nothing, both at once.  The way you came is gone;	-	+
+1797387183	cmd	DaBot	38	40191	dungeon.are	standing	100	0	-	west		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797387184	cmd	DaBot	38	40192	dungeon.are	standing	100	0	-	south		A crumbling causeway //   Something vast moves in the black beyond the edge, and is gone.  Faint, // dying stars drift past far below, too slow to watch.  The stones here	-	+
+1797387185	cmd	DaBot	38	40192	dungeon.are	standing	99	0	-	kill	foe	Your pound *** DEVASTATES *** an Orgeem Imp! [-67] // Your pound === OBLITERATES === an Orgeem Imp! [-135] // Your pound *** DEMOLISHES *** an Orgeem Imp! [-60]	-	-
