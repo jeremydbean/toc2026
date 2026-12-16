@@ -46984,3 +46984,17 @@
 1797432742	cmd	DaBot	50	40160	dungeon.are	standing	81	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797432742	laid	-	0	0	-	1092	component	73	a roper's tentacle	15145	campus.are	scatter
 1797432744	cmd	DaBot	50	40161	dungeon.are	standing	83	0	-	north		A torchlit tunnel //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
+1797432745	cmd	DaBot	50	40161	dungeon.are	standing	83	0	-	kill	foe	Your slash MUTILATES The pirate! [-39] // The pirate parries your attack. // Your slash === OBLITERATES === The pirate! [-124]	-	+
+1797432754	got	DaBot	50	40161	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of The pirate
+1797432754	coin	DaBot	50	40161	dungeon.are	+2	loot	autoloot	corpse of The pirate	4666635607
+1797432754	coin	DaBot	50	40161	dungeon.are	+96	loot	(violence)	corpse of The pirate	4666635703
+1797432755	cmd	DaBot	50	40161	dungeon.are	standing	84	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 50 (1/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797432756	cmd	DaBot	50	40162	dungeon.are	standing	84	0	-	east		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1797432757	cmd	DaBot	50	40165	dungeon.are	standing	84	0	-	east		A narrow smugglers' passage //   Bedrolls and dirty blankets lie in heaps along the walls.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797432759	cmd	DaBot	50	40165	dungeon.are	standing	84	0	-	kill	foe	Your slash === OBLITERATES === The pirate! [-124] // Your slash === OBLITERATES === The pirate! [-147] // The pirate dodges your attack.	-	+
+1797432775	got	DaBot	50	40165	dungeon.are	39831	a girdle of Breas	armor	50	27040200	autoloot	corpse of The pirate
+1797432775	coin	DaBot	50	40165	dungeon.are	+2	loot	autoloot	corpse of The pirate	4666635705
+1797432775	coin	DaBot	50	40165	dungeon.are	+100	loot	(violence)	corpse of The pirate	4666635805
+1797432776	cmd	DaBot	50	40165	dungeon.are	standing	84	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 50 (2/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797432777	cmd	DaBot	50	40166	dungeon.are	standing	84	0	-	north		A storeroom of plunder //   Stolen crates are stacked to the ceiling, their markings scraped off. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797432778	cmd	DaBot	50	40166	dungeon.are	standing	84	0	-	kill	foe	Your slash DISMEMBERS The Captain! [-47] // The Captain dodges your attack. // The Captain dodges your attack.	-	+
