@@ -52594,3 +52594,21 @@
 1797447194	cmd	DaBot	52	40061	dungeon.are	standing	99	0	-	east		A glittering crystal pocket //   The floor is slick with mud and the droppings of bats.  Veins of pale // quartz catch what little light there is.	-	+
 1797447196	cmd	DaBot	52	40061	dungeon.are	standing	99	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
 1797447197	cmd	DaBot	52	40061	dungeon.are	standing	99	0	-	kill	foe	A champion iron golem parries your attack. // Your slash ^^^ DESTROYS ^^^ a champion iron golem! [-100] // A champion iron golem dodges your attack.	-	+
+1797447221	got	DaBot	52	40061	dungeon.are	39830	a Plain cape	armor	52	14060904	autoloot	corpse of a champion iron golem
+1797447221	got	DaBot	52	40061	dungeon.are	39832	a Keen armband	armor	52	28121808	autoloot	corpse of a champion iron golem
+1797447221	coin	DaBot	52	40061	dungeon.are	+2	loot	autoloot	corpse of a champion iron golem	9705291785
+1797447221	coin	DaBot	52	40061	dungeon.are	+104	loot	(violence)	corpse of a champion iron golem	9705291889
+1797447221	cmd	DaBot	52	40061	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 52 (1/21 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2260 experience, 0 quest points.	-	+
+1797447223	cmd	DaBot	52	40061	dungeon.are	standing	99	1	-	kill	foe	Your slash === OBLITERATES === a Giant! [-133] // A Giant parries your attack. // Your slash <<< ERADICATES >>> a Giant! [-160]	-	+
+1797447227	coin	DaBot	52	40061	dungeon.are	+2	loot	autoloot	corpse of a Giant	9705291891
+1797447227	coin	DaBot	52	40061	dungeon.are	+98	loot	(violence)	corpse of a Giant	9705291989
+1797447227	cmd	DaBot	52	40061	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 52 (2/21 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2360 experience, 0 quest points.	-	+
+1797447229	got	DaBot	52	40061	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797447229	cmd	DaBot	52	40061	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797447230	cmd	DaBot	52	40062	dungeon.are	standing	100	0	-	east		A cave of dripping stone //   Somewhere water runs, loud in the dark and never seen.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797447231	cmd	DaBot	52	40062	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === a Giant! [-148] // A Giant dodges your attack. // A Giant dodges your attack.	-	-
+1797447236	coin	DaBot	52	40062	dungeon.are	+2	loot	autoloot	corpse of a Giant	9705291991
+1797447236	coin	DaBot	52	40062	dungeon.are	+96	loot	(violence)	corpse of a Giant	9705292087
+1797447236	cmd	DaBot	52	40062	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 52 (3/21 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2460 experience, 0 quest points.	-	+
+1797447238	cmd	DaBot	52	40063	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.	-	+
+1797447239	cmd	DaBot	52	40063	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === An iron golem! [-149] // An iron golem parries your attack. // An iron golem dodges your attack.	-	+
