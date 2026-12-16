@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797393393
+LogO 1797393456
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 36168
+Plyd 36231
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -42,7 +42,7 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  699 699 534 1883 376 376
+HMV  699 699 1045 1883 376 376
 NewGold 503
 NewPlat 146
 NewCopp 5528
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797393393
+LastOut  1797393456
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 664 1883 376
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,10 +250,10 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  46  12   4   2    2097152          0
-AffD 'bless'  46   6   4  19          0          0
-AffD 'bless'  46   6   6  18          0          0
-AffD 'infravision'  38  65   0   0        512          0
+AffD 'haste'  46  11   4   2    2097152          0
+AffD 'bless'  45   5   4  19          0          0
+AffD 'bless'  46   5   6  18          0          0
+AffD 'infravision'  38  64   0   0        512          0
 End
 
 #O
@@ -3146,21 +3146,6 @@ ExDe fine cape common provenance~ a Fine cape, item level 46.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  46
-Cost 352038
-Cond 100
-Repd 0
-Val  46 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39827
 Nest 0
 Name champions gloves draga magic~
@@ -3222,21 +3207,6 @@ ExDe sturdy cloak common provenance~ a Sturdy cloak, item level 46.
 Quality: common; made for a warrior.
 Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393329000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  46
-Cost 352038
-Cond 100
-Repd 0
-Val  46 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
