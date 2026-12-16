@@ -37299,3 +37299,31 @@
 1797385815	cmd	DaBot	37	40171	dungeon.are	standing	87	0	-	west		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
 1797385815	cmd	DaBot	37	40171	dungeon.are	standing	87	0	-	west		The Astral Guardian lunges into your path before you can get away! // You dodge The Astral Guardian's attack.	-	-
 1797385816	cmd	DaBot	37	40171	dungeon.are	fighting	88	0	fight	cast	'harm'	Your harm spell grazes The Astral Guardian. [-7]	-	-
+1797385819	cmd	DaBot	37	40171	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell decimates The Astral Guardian! [-27]	-	-
+1797385822	cmd	DaBot	37	40171	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ The Astral Guardian! [-100]	-	-
+1797385824	got	DaBot	37	40171	dungeon.are	39825	Cracked legguards	armor	37	566322	autoloot	corpse of The Astral Guardian
+1797385824	coin	DaBot	37	40171	dungeon.are	+1	loot	autoloot	corpse of The Astral Guardian	87895126
+1797385824	coin	DaBot	37	40171	dungeon.are	+82	loot	(violence)	corpse of The Astral Guardian	87895208
+1797385825	cmd	DaBot	37	40171	dungeon.are	standing	91	0	-	dungeon		The Starless Reach (Nightmare 1), floor 1 of 5 at level 37 (8/18 cleared), 124 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1032 experience, 0 quest points.	-	+
+1797385826	cmd	DaBot	37	40171	dungeon.are	standing	91	0	-	unlock	south	*Click*	-	-
+1797385826	cmd	DaBot	37	40171	dungeon.are	standing	91	0	-	open	south	Ok.	-	-
+1797385826	cmd	DaBot	37	40182	dungeon.are	standing	91	0	-	south		A sealed starvault //   Something vast moves in the black beyond the edge, and is gone.  Faint, // dying stars drift past far below, too slow to watch.  An iron-bound chest	-	+
+1797385826	cmd	DaBot	37	40182	dungeon.are	standing	91	0	-	south		Alas, you cannot go that way.	-	-
+1797385827	cmd	DaBot	37	40182	dungeon.are	standing	91	0	-	open	chest	It's already open.	-	-
+1797385828	got	DaBot	37	40182	dungeon.are	39834	a Warding torc of Breas	armor	37	1132644	get	an iron-bound chest
+1797385828	got	DaBot	37	40182	dungeon.are	39832	a Plain cuff	armor	37	566322	get	an iron-bound chest
+1797385828	coin	DaBot	37	40182	dungeon.are	+1690000	loot	get	an iron-bound chest	89585208
+1797385828	cmd	DaBot	37	40182	dungeon.are	standing	91	0	-	get	all chest	You get a Warding torc of Breas from an iron-bound chest. // Not an upgrade: +6% toughness over Mirecharm, an amulet. // You get a Plain cuff from an iron-bound chest.	-	+
+1797385829	cmd	DaBot	37	40171	dungeon.are	standing	91	0	-	north		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797385831	cmd	DaBot	37	40172	dungeon.are	standing	91	0	-	west		A hall of upside-down pillars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
+1797385832	cmd	DaBot	37	40172	dungeon.are	standing	91	0	-	cast	'harm' foe	Your harm spell grazes a tortured soul. [-5]	-	-
+1797385835	cmd	DaBot	37	40172	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell maims a tortured soul! [-34]	-	-
+1797385837	cmd	DaBot	37	40172	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell mauls a tortured soul. [-24]	-	-
+1797385840	cmd	DaBot	37	40172	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a tortured soul! [-99]	-	-
+1797385843	cmd	DaBot	37	40172	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell wounds a tortured soul. [-19]	-	-
+1797385846	cmd	DaBot	37	40172	dungeon.are	fighting	86	0	fight	cast	'harm'	Your harm spell mauls a tortured soul. [-21]	-	-
+1797385849	cmd	DaBot	37	40172	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a tortured soul! [-43]	-	-
+1797385852	cmd	DaBot	37	40172	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell scratches a tortured soul. [-4]	-	-
+1797385856	cmd	DaBot	37	40172	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell grazes a tortured soul. [-7]	-	-
+1797385859	cmd	DaBot	37	40172	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell devastates a tortured soul! [-31]	-	-
+1797385862	cmd	DaBot	37	40172	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell injures a tortured soul. [-14]	-	-
