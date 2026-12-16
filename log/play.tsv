@@ -56768,3 +56768,16 @@
 1797459776	cmd	DaBot	7	40061	dungeon.are	standing	66	0	-	recite	sight 'bloodguard greaves'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 damage roll. // Bloodguard greaves	-	+
 1797459783	cmd	DaBot	7	40070	dungeon.are	standing	66	0	-	north		A narrow bridge over nothing //   Faint, dying stars drift past far below, too slow to watch.  Sound comes // a moment late, as if the air must think about carrying it.	-	+
 1797459785	cmd	DaBot	7	40070	dungeon.are	standing	66	0	-	kill	foe	Your pierce grazes An evil gish. [-8] // Your pierce grazes An evil gish. [-6] // Your pierce scratches An evil gish. [-3]	-	-
+1797459790	coin	DaBot	7	40070	dungeon.are	+2	loot	autoloot	corpse of An evil gish	12664244281
+1797459790	coin	DaBot	7	40070	dungeon.are	+8	loot	(violence)	corpse of An evil gish	12664244289
+1797459790	cmd	DaBot	7	40070	dungeon.are	standing	67	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 7 (11/16 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.7 levels (cap 0), 6311 experience, 274 quest points.	-	+
+1797459791	cmd	DaBot	7	40070	dungeon.are	standing	67	0	-	unlock	west	*Click*	-	-
+1797459791	cmd	DaBot	7	40070	dungeon.are	standing	67	0	-	open	west	Ok.	-	-
+1797459792	cmd	DaBot	7	40074	dungeon.are	standing	67	0	-	west		A sealed starvault //   A whisper repeats your last words back to you, slightly wrong.  Faint, // dying stars drift past far below, too slow to watch.  An iron-bound chest	-	+
+1797459793	cmd	DaBot	7	40074	dungeon.are	standing	67	0	-	open	chest	It's locked.	-	-
+1797459793	cmd	DaBot	7	40074	dungeon.are	standing	67	0	-	get	all chest	The chest is closed.	-	-
+1797459794	cmd	DaBot	7	40070	dungeon.are	standing	67	0	-	east		A narrow bridge over nothing //   Faint, dying stars drift past far below, too slow to watch.  Sound comes // a moment late, as if the air must think about carrying it.	-	+
+1797459796	cmd	DaBot	7	40061	dungeon.are	standing	67	0	-	south		A narrow bridge over nothing //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797459797	cmd	DaBot	7	40060	dungeon.are	standing	67	0	-	east		The edge of the rift //   Your shadow stretches the wrong way, toward nothing.  The air tastes of // metal and of nothing, both at once.  The way you came is gone; there is	-	+
+1797459798	cmd	DaBot	7	40071	dungeon.are	standing	67	0	-	south		A room that folds in on itself //   Gravity leans a little to one side, then rights itself.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1797459799	cmd	DaBot	7	40071	dungeon.are	standing	67	0	-	kill	foe	Your pierce scratches An evil gish. [-3] // Your pierce scratches An evil gish. [-3] // Your pierce scratches An evil gish. [-2]	-	-
