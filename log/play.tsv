@@ -43166,3 +43166,8 @@
 1797402224	cmd	DaBot	50	40112	dungeon.are	standing	99	0	-	north		A barracks of filthy cots //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
 1797402225	cmd	DaBot	50	40113	dungeon.are	standing	99	0	-	west		A cramped holding cell //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
 1797402226	cmd	DaBot	50	40113	dungeon.are	standing	99	0	-	kill	foe	Your pound *** DEVASTATES *** The Hired Assassin Guard! [-63] // Your pound misses The Hired Assassin Guard. [-0] // Your pound grazes The Hired Assassin Guard. [-8]	-	-
+1797402246	coin	DaBot	50	40113	dungeon.are	+1	loot	autoloot	corpse of The Hired Assassin Guard	443240678
+1797402246	coin	DaBot	50	40113	dungeon.are	+100	loot	(violence)	corpse of The Hired Assassin Guard	443240778
+1797402246	cmd	DaBot	50	40113	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 50 (23/24 cleared), 86 min left. // Below waits Ironjaw Brask the Ransom-Taker: Frenzied. // This run: +1.5 levels (cap 0), 3015 experience, 226 quest points.	-	+
+1797402247	cmd	DaBot	50	40114	dungeon.are	standing	100	0	-	west		A fortified gate //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Arrow slits look out onto nothing but rock and darkness.  A heavy gate	-	+
+1797402248	cmd	DaBot	50	40114	dungeon.are	standing	100	0	-	kill	foe	Your pound <<< ERADICATES >>> Kragg the Long-Toothed! [-151] // Your pound ^^^ DESTROYS ^^^ Kragg the Long-Toothed! [-88] // Your pound misses Kragg the Long-Toothed. [-0]	-	-

@@ -412869,3 +412869,21 @@ Wed Dec 16 06:23:45 2026 :: Log DaBot [40112]: w
 Wed Dec 16 06:23:45 2026 :: Log DaBot [40113]: arrived (A cramped holding cell) from 40112
 Wed Dec 16 06:23:46 2026 :: Log DaBot [40113]: kill foe
 Wed Dec 16 06:23:59 2026 :: Sock.sinaddr:  35.210.106.80 (direct)
+Wed Dec 16 06:23:59 2026 :: EOF encountered on read.
+Wed Dec 16 06:24:00 2026 :: Connection guard: 35.210.106.80 closed before a password prompt (strike 1 of 6 in 6 hours).
+Wed Dec 16 06:24:00 2026 :: Connection guard: 35.210.106.80 closed without a word (strike 2 of 6 in 6 hours).
+Wed Dec 16 06:24:00 2026 :: Connection guard: 35.210.106.80 closed without a word (strike 3 of 6 in 6 hours).
+Wed Dec 16 06:24:00 2026 :: Connection guard: 35.210.106.80 closed without a word (strike 4 of 6 in 6 hours).
+Wed Dec 16 06:24:01 2026 :: Connection guard: 35.210.106.80 closed without a word (strike 5 of 6 in 6 hours).
+Wed Dec 16 06:24:06 2026 :: Connection guard: 35.210.106.80 closed without a word (strike 6 of 6 in 6 hours).
+Wed Dec 16 06:24:06 2026 :: Connection guard: 35.210.106.80 paused for 6 hours (pause 1 in 30 days; kept connecting without logging in; no player has logged in from it in 90 days). Its connections are refused until then. DNS ALLOW 35.210.106.80 lifts it.
+Wed Dec 16 06:24:06 2026 :: Connection guard: refused 1 connection from 35.210.106.80 (paused; 1 refused in all, pause 1 in 30 days, 360 minutes left).
+Wed Dec 16 06:24:06 2026 :: Sock.sinaddr:  35.210.106.80 (direct)
+Wed Dec 16 06:24:06 2026 :: Log DaBot [40113]: killed The Hired Assassin Guard
+Wed Dec 16 06:24:06 2026 :: Log DaBot [40113]: coin +1 copper
+Wed Dec 16 06:24:06 2026 :: Log DaBot [40113]: coin +100 copper
+Wed Dec 16 06:24:06 2026 :: Connection guard: 35.210.106.80 closed before a password prompt (strike 1 of 6 in 6 hours).
+Wed Dec 16 06:24:06 2026 :: Log DaBot [40113]: dungeon
+Wed Dec 16 06:24:07 2026 :: Log DaBot [40113]: w
+Wed Dec 16 06:24:07 2026 :: Log DaBot [40114]: arrived (A fortified gate) from 40113
+Wed Dec 16 06:24:08 2026 :: Log DaBot [40114]: kill foe

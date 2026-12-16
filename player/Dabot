@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797402234
+LogO 1797402277
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 45004
+Plyd 45047
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 773 50
-MeleeRatio 2073 773
+SkillDamage 9 774 50
+MeleeRatio 2042 774
 Scro 22
 Room 39800
 Dungeon 48 1797401352 20803 49 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1278 1278 10 1989 394 394
+HMV  1275 1278 13 1989 394 394
 NewGold 14115
 NewPlat 302
-NewCopp 8677
+NewCopp 8778
 NewSilv 820
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 802
+AchKills 803
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797402234
+LastOut  1797402277
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -190,7 +190,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 11 8
+Cond 0 10 7
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -258,8 +258,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  48   2   3   2    2097152          0
-AffD 'sanctuary'  42  52   0   0        128          0
+AffD 'haste'  47   1   3   2    2097152          0
+AffD 'sanctuary'  42  51   0   0        128          0
 End
 
 #O
