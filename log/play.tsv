@@ -50630,3 +50630,33 @@
 1797441288	cmd	DaBot	50	40224	dungeon.are	standing	100	0	-	south		A row of empty niches //   Names were carved over the niches once; the damp has taken most of them. // A draught moves along the floor, though there is no door to let it in.	-	+
 1797441289	cmd	DaBot	50	40224	dungeon.are	standing	100	1	-	kill	foe	The Demi-Lich dodges your attack. // Your slash === OBLITERATES === The Demi-Lich! [-125] // Your slash ^^^ DESTROYS ^^^ The Demi-Lich! [-114]	-	+
 1797441290	laid	-	0	0	-	2564	component	60	a rakshasa's claw	18231	gelidia.are	scatter
+1797441305	coin	DaBot	50	40224	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	7620449510
+1797441305	coin	DaBot	50	40224	dungeon.are	+96	loot	(violence)	corpse of The Demi-Lich	7620449606
+1797441305	cmd	DaBot	50	40224	dungeon.are	standing	98	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 50 (9/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797441306	cmd	DaBot	50	40222	dungeon.are	standing	98	0	-	north		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797441307	cmd	DaBot	50	40226	dungeon.are	standing	98	0	-	west		A hall of stone coffins //   Something has gnawed the edges of the burial shelves.  Candle stubs line // a ledge, every one burned to the stone.	-	+
+1797441309	cmd	DaBot	50	40226	dungeon.are	standing	98	1	-	kill	foe	The Death knight parries your attack. // Your slash <<< ERADICATES >>> the Death knight! [-196] // Your slash >>> ANNIHILATES <<< the Death knight! [-218]	-	-
+1797441314	got	DaBot	50	40226	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the Death knight
+1797441314	coin	DaBot	50	40226	dungeon.are	+2	loot	autoloot	corpse of the Death knight	7620449608
+1797441314	coin	DaBot	50	40226	dungeon.are	+92	loot	(violence)	corpse of the Death knight	7620449700
+1797441314	cmd	DaBot	50	40226	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 50 (10/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797441315	cmd	DaBot	50	40230	dungeon.are	standing	100	0	-	north		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797441316	cmd	DaBot	50	40230	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === an animated vampire! [-126] // Your slash >>> ANNIHILATES <<< an animated vampire! [-248] // An animated vampire parries your attack.	-	+
+1797441323	coin	DaBot	50	40230	dungeon.are	+2	loot	autoloot	corpse of an animated vampire	7620449702
+1797441323	coin	DaBot	50	40230	dungeon.are	+98	loot	(violence)	corpse of an animated vampire	7620449800
+1797441323	cmd	DaBot	50	40230	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 50 (11/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797441324	cmd	DaBot	50	40238	dungeon.are	standing	100	0	-	north		A cramped burial cell //   A draught moves along the floor, though there is no door to let it in. // The air is cold and smells of wet stone and old incense.	-	+
+1797441325	cmd	DaBot	50	40238	dungeon.are	standing	90	1	-	kill	foe	An ominous mummy parries your attack. // Your slash === OBLITERATES === An ominous mummy! [-141] // Your slash ^^^ DESTROYS ^^^ An ominous mummy! [-100]	-	+
+1797441332	got	DaBot	50	40238	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of An ominous mummy
+1797441332	coin	DaBot	50	40238	dungeon.are	+2	loot	autoloot	corpse of An ominous mummy	7620449802
+1797441332	coin	DaBot	50	40238	dungeon.are	+98	loot	(violence)	corpse of An ominous mummy	7620449900
+1797441332	cmd	DaBot	50	40238	dungeon.are	standing	92	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 50 (12/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797441333	cmd	DaBot	50	40230	dungeon.are	standing	92	0	-	south		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797441334	cmd	DaBot	50	40226	dungeon.are	standing	92	0	-	south		A hall of stone coffins //   Something has gnawed the edges of the burial shelves.  Candle stubs line // a ledge, every one burned to the stone.	-	+
+1797441336	cmd	DaBot	50	40227	dungeon.are	standing	92	0	-	west		A sunken mourning chapel //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797441337	cmd	DaBot	50	40227	dungeon.are	standing	92	0	-	kill	foe	A lacedon parries your attack. // Your slash misses a lacedon. [-0] // Your slash === OBLITERATES === a lacedon! [-130]	-	+
+1797441344	coin	DaBot	50	40227	dungeon.are	+2	loot	autoloot	corpse of a lacedon	7620449902
+1797441344	coin	DaBot	50	40227	dungeon.are	+100	loot	(violence)	corpse of a lacedon	7620450002
+1797441344	cmd	DaBot	50	40227	dungeon.are	standing	94	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 50 (13/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797441345	cmd	DaBot	50	40232	dungeon.are	standing	96	0	-	south		A trapped corridor //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.  Old pressure plates are set into	-	+
+1797441346	cmd	DaBot	50	40232	dungeon.are	standing	95	0	-	kill	foe	The Demi-Lich dodges your attack. // The Demi-Lich parries your attack. // Your slash ^^^ DESTROYS ^^^ The Demi-Lich! [-110]	-	-
