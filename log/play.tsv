@@ -37634,3 +37634,9 @@
 1797386701	got	Trentlin	54	2401	dresden.are	74	a sapphire container of tea	potion	54	1080	brew	-
 1797386701	craft	Trentlin	54	2401	dresden.are	1797386701-1	brew	cure critical	sapphire	42	74	cure critical,cure nightmare	54	75	75	made	0	saved
 1797386701	cmd	Trentlin	54	2401	dresden.are	standing	96	15	-	brew	mar	You set about making your herbal brew. // The herbs have brewed, and you pour the liquid into a container.	success:made	-
+1797386708	coin	Trentlin	54	2401	dresden.are	+40441802	bank	interest	bank	23409298802
+1797386711	cmd	Trentlin	54	2401	dresden.are	standing	98	0	-	where	hermie	You didn't find any hermie.	-	-
+1797386713	cmd	Trentlin	54	2401	dresden.are	standing	98	0	-	affect		You are affected by: // Spell: 'shield' modifies armor class by -20 for 3 hours. // Spell: 'armor' modifies armor class by -20 for 3 hours.	-	+
+1797386715	cmd	Trentlin	54	4649	dresden.are	standing	98	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797386715	area	Trentlin	54	39800	dungeon.are	dresden.are	dungeon.are	21	east
+1797386715	cmd	Trentlin	54	39800	dungeon.are	standing	98	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
