@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797453836
+LogO 1797453899
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 76379
+Plyd 76442
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 2271 1000
+MeleeRatio 2220 1000
 Scro 22
 Room 39800
 Dungeon 72 1797454805 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1336 1352 4 2137 418 418
+HMV  1352 1352 7 2137 418 418
 NewGold 83
 NewPlat 11293
-NewCopp 1244
+NewCopp 1764
 NewSilv 31
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2135
+AchKills 2140
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797453836
+LastOut  1797453899
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,8 +277,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  54   9   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  53   8   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -11662,6 +11662,76 @@ ExDe fine sleeves common provenance~ Fine sleeves, item level 54.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797453813000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name frayed breastplate junk~
+ShD  a Frayed breastplate~
+Desc A Frayed breastplate lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  16 16 16 16 0
+ExDe frayed breastplate junk provenance~ a Frayed breastplate, item level 54.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797453879000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sturdy torc common~
+ShD  a Sturdy torc~
+Desc A Sturdy torc lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe sturdy torc common provenance~ a Sturdy torc, item level 54.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797453891000.
+~
+End
+
+#O
+Vnum 39935
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
 End
 
 #END
