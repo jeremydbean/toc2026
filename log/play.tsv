@@ -46207,3 +46207,30 @@
 1797430257	cmd	DaBot	50	40194	dungeon.are	standing	89	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 50 (3/19 cleared), 111 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797430258	cmd	DaBot	50	40195	dungeon.are	standing	89	0	-	west		A cavern of ripe puffballs //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
 1797430259	cmd	DaBot	50	40195	dungeon.are	standing	89	0	-	kill	foe	Your slash maims The nasty, old troll! [-35] // The nasty, old troll parries your attack. // The nasty, old troll parries your attack.	-	+
+1797430277	got	DaBot	50	40195	dungeon.are	39824	a Moth-eaten helm	armor	50	13520100	autoloot	corpse of The nasty, old troll
+1797430277	coin	DaBot	50	40195	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	3693182106
+1797430277	coin	DaBot	50	40195	dungeon.are	+98	loot	(violence)	corpse of The nasty, old troll	3693182204
+1797430278	cmd	DaBot	50	40195	dungeon.are	standing	89	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 50 (4/19 cleared), 111 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797430279	cmd	DaBot	50	40196	dungeon.are	standing	89	0	-	west		You choke and gag on noxious fumes that fill the air. // A bend of rotting timbers //   The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797430280	cmd	DaBot	50	40196	dungeon.are	standing	89	0	-	kill	foe	Your slash === OBLITERATES === a giant spider! [-147] // Your slash *** DEVASTATES *** a giant spider! [-77] // A giant spider dodges your attack.	-	+
+1797430286	got	DaBot	50	40196	dungeon.are	39825	Sturdy leggings	armor	50	13520100	autoloot	corpse of a giant spider
+1797430286	got	DaBot	50	40196	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a giant spider
+1797430286	coin	DaBot	50	40196	dungeon.are	+1	loot	autoloot	corpse of a giant spider	3693182205
+1797430286	coin	DaBot	50	40196	dungeon.are	+100	loot	(violence)	corpse of a giant spider	3693182305
+1797430287	cmd	DaBot	50	40196	dungeon.are	standing	91	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 50 (5/19 cleared), 111 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797430288	cmd	DaBot	50	40204	dungeon.are	standing	91	0	-	south		A cave of glowing caps //   The floor is soft and gives underfoot, like walking on a wet sponge. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797430289	cmd	DaBot	50	40204	dungeon.are	standing	91	0	-	north		A Dwarven Miner lunges into your path before you can get away! // You parry A Dwarven Miner's attack.	-	-
+1797430298	coin	DaBot	50	40204	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3693182306
+1797430298	coin	DaBot	50	40204	dungeon.are	+94	loot	(violence)	corpse of A Dwarven Miner	3693182400
+1797430299	cmd	DaBot	50	40204	dungeon.are	standing	92	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 50 (6/19 cleared), 110 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797430300	cmd	DaBot	50	40204	dungeon.are	standing	92	0	-	kill	foe	A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack. // Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! [-106]	-	+
+1797430307	coin	DaBot	50	40204	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3693182401
+1797430307	coin	DaBot	50	40204	dungeon.are	+94	loot	(violence)	corpse of A Dwarven Miner	3693182495
+1797430308	cmd	DaBot	50	40204	dungeon.are	standing	95	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 50 (7/19 cleared), 110 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797430309	cmd	DaBot	50	40206	dungeon.are	standing	95	0	-	west		A spore-choked shaft going down //   Puffballs the size of barrels lean against each other, ready to burst. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797430310	cmd	DaBot	50	40206	dungeon.are	standing	95	0	-	kill	foe	Your slash === OBLITERATES === Yrsa the Twice-Slain! [-141] // Your slash ^^^ DESTROYS ^^^ Yrsa the Twice-Slain! [-118] // Your slash ^^^ DESTROYS ^^^ Yrsa the Twice-Slain! [-106]	-	-
+1797430314	item	DaBot	50	40206	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=52 cond=100 inside=0	obj_update
+1797430314	item	DaBot	50	40206	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797430314	laid	-	0	0	-	1184	herb	49	a pomegranate	5909	mid_ruin.are	scatter
+1797430314	laid	-	0	0	-	1185	component	62	a nightmare's hoof clipping	25260	mushroom.are	scatter
+1797430315	cmd	DaBot	50	40206	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS Yrsa the Twice-Slain! [-45]	-	-

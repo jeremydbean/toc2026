@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797430235
+LogO 1797430314
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 53237
+Plyd 53316
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 1879 1000
+MeleeRatio 2091 1000
 Scro 22
 Room 39800
 Dungeon 54 1797430895 20803 501 889
@@ -45,10 +45,10 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
 DMastery forge 1
-HMV  1284 1305 23 1989 394 394
+HMV  1297 1305 26 1989 394 394
 NewGold 10817
 NewPlat 3585
-NewCopp 2406
+NewCopp 2895
 NewSilv 96
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1094
+AchKills 1099
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -138,7 +138,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797430235
+LastOut  1797430314
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -198,7 +198,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 15 15
+Cond 0 14 14
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -266,9 +266,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'infravision'  39  35   0   0        512          0
-AffD 'haste'  28  59   3   2    2097152          0
-AffD 'sanctuary'  14  59   0   0        128          0
+AffD 'infravision'  39  34   0   0        512          0
+AffD 'haste'  28  58   3   2    2097152          0
+AffD 'sanctuary'  14  58   0   0        128          0
 End
 
 #O
@@ -5790,6 +5790,75 @@ ExDe plain sash common provenance~ a Plain sash, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 2 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430188001.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name rusted cloak junk~
+ShD  a Rusted cloak~
+Desc A Rusted cloak lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe rusted cloak junk provenance~ a Rusted cloak, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430256000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name moth-eaten helm junk~
+ShD  a Moth-eaten helm~
+Desc A Moth-eaten helm lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe moth-eaten helm junk provenance~ a Moth-eaten helm, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430277000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sturdy leggings common~
+ShD  Sturdy leggings~
+Desc Sturdy leggings lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe sturdy leggings common provenance~ Sturdy leggings, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430286000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
