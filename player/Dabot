@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797391897
+LogO 1797391975
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 34672
+Plyd 34750
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 342 615 44
-MeleeRatio 1645 615
+SkillDamage 347 618 44
+MeleeRatio 1635 618
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  679 679 1184 1776 358 358
+HMV  550 679 939 1776 358 358
 NewGold 91
 NewPlat 146
-NewCopp 1152
-NewSilv 85604
+NewCopp 1421
+NewSilv 105347
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 644
+AchKills 647
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -122,7 +122,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797391897
+LastOut  1797391975
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -134,7 +134,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5071
-Exp  88679
+Exp  88991
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -249,8 +249,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  42   1   0   0        128          0
-AffD 'haste'  39   1   4   2    2097152          0
+AffD 'sanctuary'  42   0   0   0        128          0
+AffD 'haste'  39   0   4   2    2097152          0
 End
 
 #O
@@ -2528,6 +2528,59 @@ ExDe sash devota magic provenance~ a sash of Devota, item level 44.
 Quality: magic; made for a mage.
 Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391887000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name cracked armguards junk~
+ShD  Cracked armguards~
+Desc Cracked armguards lie here.~
+Wear -1
+Lev  44
+Cost 673464
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe cracked armguards junk provenance~ Cracked armguards, item level 44.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391902000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name grim kite shield magic~
+ShD  a Grim kite shield~
+Desc A Grim kite shield lies here.~
+ExtF 64
+Wear -1
+Lev  44
+Cost 1346928
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 44 -1 4 19 0 0
+ExDe grim kite shield magic provenance~ a Grim kite shield, item level 44.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391948000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  44
+Cost 336732
+Cond 100
+Repd 0
+Val  44 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
