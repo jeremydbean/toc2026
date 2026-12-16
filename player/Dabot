@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797393456
+LogO 1797393529
 Vers 4
 Prom ~
 Race human~
@@ -26,26 +26,26 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 36231
+Plyd 36304
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 293 662 46
-MeleeRatio 1402 662
+SkillDamage 296 665 47
+MeleeRatio 1486 665
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
-DRenown 557 557 0 20803 122 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+DRenown 563 563 0 20803 128 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  699 699 1045 1883 376 376
+HMV  633 699 865 1883 376 376
 NewGold 503
 NewPlat 146
-NewCopp 5528
+NewCopp 5818
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 691
+AchKills 694
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -114,7 +114,7 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 AchCount repairs 33
 AchCount dungeon-runs 7
-AchCount dungeon-floors 22
+AchCount dungeon-floors 23
 AchCount dungeon-bosses 7
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 4
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797393456
+LastOut  1797393529
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -134,10 +134,10 @@ SesKill  59
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5249
-Exp  94007
+QuestPnts 5492
+Exp  94470
 Act  66812
-AfBy 2097664
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 664 1883 376
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,10 +250,11 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  46  11   4   2    2097152          0
-AffD 'bless'  45   5   4  19          0          0
-AffD 'bless'  46   5   6  18          0          0
-AffD 'infravision'  38  64   0   0        512          0
+AffD 'sanctuary'  47  11   0   0        128          0
+AffD 'bless'  47   9   4  19          0          0
+AffD 'bless'  47   9   6  18          0          0
+AffD 'haste'  46  10   4   2    2097152          0
+AffD 'infravision'  37  63   0   0        512          0
 End
 
 #O
@@ -1328,7 +1329,7 @@ ExtF 64
 Wear 12
 Lev  34
 Cost 1040808
-Cond 92
+Cond 79
 Repd 0
 Val  1 1 1 1 0
 Affect -1 34 -1 3 19 0 0
@@ -3103,21 +3104,6 @@ ExDe moth-eaten shield junk provenance~ a Moth-eaten shield, item level 46.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  46
-Cost 352038
-Cond 100
-Repd 0
-Val  46 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -3242,6 +3228,60 @@ Val  6 6 6 6 0
 ExDe battleworn girdle junk provenance~ a Battleworn girdle, item level 47.
 Quality: junk; made for a mage.
 Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393380000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name grim legguards magic~
+ShD  Grim legguards~
+Desc Grim legguards lie here.~
+ExtF 64
+Wear -1
+Lev  47
+Cost 1438764
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 47 -1 2 19 0 0
+ExDe grim legguards magic provenance~ Grim legguards, item level 47.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393467000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  47
+Cost 359691
+Cond 100
+Repd 0
+Val  47 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine boots common~
+ShD  Fine boots~
+Desc Fine boots lie here.~
+Wear -1
+Lev  47
+Cost 719382
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe fine boots common provenance~ Fine boots, item level 47.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393515000.
 ~
 End
 
