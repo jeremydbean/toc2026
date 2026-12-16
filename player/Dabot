@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797385239
+LogO 1797385306
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 28014
+Plyd 28081
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 43 1797384490 0 0 889
 DRenown 483 483 0 20803 48 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
-HMV  449 563 445 1488 310 310
+HMV  464 563 726 1488 310 310
 NewGold 7
 NewPlat 81
 NewCopp 824
@@ -114,7 +114,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797385239
+LastOut  1797385306
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -174,7 +174,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 505 1488 310
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -241,8 +241,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  32   3   0   0        128          0
-AffD 'haste'  35   5   4   2    2097152          0
+AffD 'sanctuary'  32   2   0   0        128          0
+AffD 'haste'  35   4   4   2    2097152          0
 End
 
 #O
@@ -337,21 +337,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  7
-Cost 357
-Cond 100
-Repd 0
-Val  7 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion second wind~
 ShD  a draught of second wind~
 Desc A draught of second wind lies here.~
@@ -362,21 +347,6 @@ Cond 100
 Repd 0
 Val  7 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
@@ -839,7 +809,7 @@ ExtF 64
 Wear 15
 Lev  25
 Cost 510400
-Cond 100
+Cond 99
 Repd 1
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 25 -1 -2 24 0 0
@@ -2152,21 +2122,6 @@ ExDe rusted legguards junk provenance~ Rusted legguards, item level 36.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 5 of The Hollow Deeps (run 43), 2026-12-16; serial 1797385190000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  36
-Cost 275508
-Cond 100
-Repd 0
-Val  36 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
