@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797403769
+LogO 1797403809
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 46539
+Plyd 46579
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -43,11 +43,11 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 4
 DMastery bandit 1
-HMV  1250 1278 21 1989 394 394
-NewGold 13936
-NewPlat 1205
-NewCopp 2080
-NewSilv 123
+HMV  1264 1279 27 1989 394 394
+NewGold 73
+NewPlat 1587
+NewCopp 80
+NewSilv 61
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797403769
+LastOut  1797403809
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -182,11 +182,11 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -3
 Alig  -1000
-Hit   22
-Dam   58
+Hit   17
+Dam   51
 ACs 57 57 57 57
 Attr 13 13 13 13 13 9
-AMod 9 10 10 7 12 9
+AMod 10 10 10 7 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,11 +262,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  48   2   4  19          0          0
-AffD 'bless'  47   2   7  18          0          0
-AffD 'luck'  47  21   9  26          0          0
-AffD 'haste'  49  56   4   2    2097152          0
-AffD 'sanctuary'  38  56   0   0        128          0
+AffD 'bless'  47   1   4  19          0          0
+AffD 'bless'  47   1   7  18          0          0
+AffD 'luck'  47  20   9  26          0          0
+AffD 'haste'  49  55   4   2    2097152          0
+AffD 'sanctuary'  37  55   0   0        128          0
 End
 
 #O
@@ -2115,27 +2115,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name grim kite shield draga magic~
-ShD  a Grim kite shield of Draga~
-Desc A Grim kite shield of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 1
-Val  11 11 11 11 0
-Affect -1 50 -1 3 19 0 0
-Affect -1 50 -1 3 19 0 0
-ExDe grim kite shield draga magic provenance~ a Grim kite shield of Draga, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401378000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2880,16 +2859,6 @@ Repd 1
 End
 
 #O
-Vnum 39905
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39912
 Nest 0
 Wear -1
@@ -2954,24 +2923,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name sound torc common~
-ShD  a Sound torc~
-Desc A Sound torc lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sound torc common provenance~ a Sound torc, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797402732000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2984,24 +2935,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine helm common~
-ShD  a Fine helm~
-Desc A Fine helm lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe fine helm common provenance~ a Fine helm, item level 50.
-Quality: common; made for a cleric.
-Found by DaBot on floor 1 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797402819000.
-~
 End
 
 #O
@@ -3060,24 +2993,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name fine cuff common~
-ShD  a Fine cuff~
-Desc A Fine cuff lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine cuff common provenance~ a Fine cuff, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797402955000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -3099,25 +3014,6 @@ Wear -1
 Cost 10000
 Cond 100
 Repd 1
-End
-
-#O
-Vnum 39831
-Nest 0
-Name plain sash common~
-ShD  a Plain sash~
-Desc A Plain sash lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain sash common provenance~ a Plain sash, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797402970000.
-~
 End
 
 #O
@@ -3151,37 +3047,19 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name cracked belt junk~
-ShD  a Cracked belt~
-Desc A Cracked belt lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe cracked belt junk provenance~ a Cracked belt, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403012000.
-~
-End
-
-#O
 Vnum 39829
 Nest 0
 Name hollowwall buckler rare~
 ShD  Hollowwall, a buckler~
 Desc Hollowwall, a buckler lies here.~
 ExtF 64
-Wear 11
+Wear -1
 Lev  50
 Cost 54080400
 Cond 100
 Repd 1
-Affect -1 50 -1 2 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 2 18 0 0
 Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 3 18 0 0
 Affect -1 50 -1 4 19 0 0
@@ -3207,48 +3085,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name grim sandals magic~
-ShD  Grim sandals~
-Desc Grim sandals lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Affect -1 50 -1 2 19 0 0
-ExDe grim sandals magic provenance~ Grim sandals, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403105000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name keen greaves breas magic~
-ShD  Keen greaves of Breas~
-Desc Keen greaves of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 3 18 0 0
-Affect -1 50 -1 -8 17 0 0
-Affect -1 50 -1 23 13 0 0
-ExDe keen greaves breas magic provenance~ Keen greaves of Breas, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403120000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3270,24 +3106,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound sabatons common~
-ShD  Sound sabatons~
-Desc Sound sabatons lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sound sabatons common provenance~ Sound sabatons, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403204000.
-~
 End
 
 #O
@@ -3609,24 +3427,6 @@ Repd 0
 End
 
 #O
-Vnum 39821
-Nest 0
-Name fine glaive common~
-ShD  a Fine glaive~
-Desc A Fine glaive lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 5 8 3 32
-ExDe fine glaive common provenance~ a Fine glaive, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403318000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3693,24 +3493,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name fine whip common~
-ShD  a Fine whip~
-Desc A Fine whip lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 5 8 4 0
-ExDe fine whip common provenance~ a Fine whip, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403525000.
-~
 End
 
 #O
@@ -3774,8 +3556,9 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 115 -1 1 13 0 0
+AffD 'socket' 15 -1 1 1 0 0
 Affect -1 50 -1 1 1 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 50 -1 4 19 0 0
 Affect -1 50 -1 4 19 0 0
 ExDe stormgrasp gauntlets rare provenance~ Stormgrasp gauntlets, item level 50.
@@ -3800,51 +3583,12 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name keen sandals magic~
-ShD  Keen sandals~
-Desc Keen sandals lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 50 -1 2 18 0 0
-ExDe keen sandals magic provenance~ Keen sandals, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403666000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name superior cape magic~
-ShD  a Superior cape~
-Desc A Superior cape lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe superior cape magic provenance~ a Superior cape, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403768000.
-~
 End
 
 #O

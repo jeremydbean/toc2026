@@ -43926,3 +43926,24 @@
 1797403802	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	wear	'stormgrasp gauntlets'	You wear Stormgrasp gauntlets on your hands.	-	-
 1797403803	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'irongrasp gauntlets'	A) Irongrasp gauntlets -- Rare, item level 37 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
 1797403805	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'gravefang elestair'	A) Gravefang of Elestair -- Epic, item level 37 // B) Ravenedge of Branani -- Epic, item level 29 (worn) //                        A            B	-	+
+1797403806	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	remove	'stormgrasp gauntlets'	You stop using Stormgrasp gauntlets.	-	-
+1797403807	item	DaBot	50	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797403807	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	socket	'perfect ruby' 'stormgrasp gauntlets'	Mirabel sets a perfect ruby with a few quick turns of her pliers. // Stormgrasp gauntlets has 1 socket: //   1) a perfect ruby	-	-
+1797403807	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	wear	'stormgrasp gauntlets'	You wear Stormgrasp gauntlets on your hands.	-	-
+1797403808	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	remove	'hollowwall buckler'	You stop using Hollowwall, a buckler.	-	-
+1797403809	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	socket	'radiant amethyst' 'hollowwall buckler'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Hollowwall, a buckler (100% of the best of its kind; a rare piece holds 90%).'	-	-
+1797403809	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	wear	'hollowwall buckler'	You wear Hollowwall, a buckler as a shield.	-	-
+1797403810	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	remove	'hollowwall buckler'	You stop using Hollowwall, a buckler.	-	-
+1797403811	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	socket	'perfect emerald' 'hollowwall buckler'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Hollowwall, a buckler (93% of the best of its kind; a rare piece holds 90%).'	-	-
+1797403811	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	wear	'hollowwall buckler'	You wear Hollowwall, a buckler as a shield.	-	-
+1797403812	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	remove	'hollowwall buckler'	You stop using Hollowwall, a buckler.	-	-
+1797403813	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	socket	'flawless ruby' 'hollowwall buckler'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Hollowwall, a buckler (96% of the best of its kind; a rare piece holds 90%).'	-	-
+1797403813	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	wear	'hollowwall buckler'	You wear Hollowwall, a buckler as a shield.	-	-
+1797403814	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	remove	'hollowwall buckler'	You stop using Hollowwall, a buckler.	-	-
+1797403815	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	socket	'clear topaz' 'hollowwall buckler'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Hollowwall, a buckler (91% of the best of its kind; a rare piece holds 90%).'	-	-
+1797403815	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	wear	'hollowwall buckler'	You wear Hollowwall, a buckler as a shield.	-	-
+1797403816	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	remove	'hollowwall buckler'	You stop using Hollowwall, a buckler.	-	-
+1797403817	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	socket	'cut diamond' 'hollowwall buckler'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Hollowwall, a buckler (92% of the best of its kind; a rare piece holds 90%).'	-	-
+1797403817	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	wear	'hollowwall buckler'	You wear Hollowwall, a buckler as a shield.	-	-
+1797403818	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	remove	'hollowwall buckler'	You stop using Hollowwall, a buckler.	-	-
+1797403819	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	socket	'flawed topaz' 'hollowwall buckler'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Hollowwall, a buckler (91% of the best of its kind; a rare piece holds 90%).'	-	-
