@@ -49957,3 +49957,8 @@
 1797439669	cmd	DaBot	50	40013	dungeon.are	standing	100	0	-	south		A cave of packed snow //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Blue light seeps through the ice from somewhere far above.	-	+
 1797439670	cmd	DaBot	50	40015	dungeon.are	standing	100	0	-	south		A frozen gallery //   Blue light seeps through the ice from somewhere far above.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
 1797439672	cmd	DaBot	50	40019	dungeon.are	standing	100	0	-	west		A tunnel of blue ice //   Frozen footprints, far too large, lead off into the dark.  Frost feathers // every surface in delicate white ferns.	-	+
+1797439673	cmd	DaBot	50	40020	dungeon.are	standing	100	0	-	south		A frozen stair going down //   Frost feathers every surface in delicate white ferns.  Blue light seeps // through the ice from somewhere far above.  Steps cut into the ice spiral	-	+
+1797439675	cmd	DaBot	50	40020	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> Kaelith the Stair-Bound! [-163] // Your slash === OBLITERATES === Kaelith the Stair-Bound! [-148] // Your slash MASSACRES Kaelith the Stair-Bound! [-52]	-	+
+1797439691	laid	-	0	0	-	2278	herb	45	a sarsaparilla vine	15031	campus.are	scatter
+1797439691	laid	-	0	0	-	2279	component	72	a minotaur's ear	2153	hood.are	scatter
+1797439692	cmd	DaBot	50	40020	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Kaelith the Stair-Bound! [-78]	-	-
