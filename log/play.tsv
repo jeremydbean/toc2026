@@ -39730,3 +39730,34 @@
 1797392113	cmd	DaBot	44	40035	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell MASSACRES a goblin captain! [-50]	-	-
 1797392115	cmd	DaBot	44	40035	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell DISMEMBERS a goblin captain! [-45]	-	-
 1797392118	cmd	DaBot	44	40035	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell scratches a goblin captain. [-4]	-	-
+1797392121	cmd	DaBot	44	40035	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell wounds a goblin captain. [-17]	-	-
+1797392124	cmd	DaBot	44	40035	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates a goblin captain! [-31]	-	-
+1797392125	got	DaBot	44	40035	dungeon.are	39837	a strong mana draught	potion	44	336732	autoloot	corpse of a goblin captain
+1797392125	coin	DaBot	44	40035	dungeon.are	+673400	loot	autoloot	corpse of a goblin captain	159451206
+1797392125	coin	DaBot	44	40035	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	159451207
+1797392125	coin	DaBot	44	40035	dungeon.are	+94	loot	(violence)	corpse of a goblin captain	159451301
+1797392127	cmd	DaBot	44	40035	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 2 of 5 at level 44 (2/22 cleared), 131 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1797392127	cmd	DaBot	44	40034	dungeon.are	standing	100	0	-	east		A low winding tunnel //   Somewhere water runs, loud in the dark and never seen.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797392127	cmd	DaBot	44	40033	dungeon.are	standing	100	0	-	east		A treacherous passage //   Loose stones shift underfoot, and the sound echoes away.  A cold wind // breathes out of a crack too narrow to follow.  The ledge here is undercut	-	+
+1797392128	cmd	DaBot	44	40033	dungeon.are	standing	99	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** a Giant! [-72]	-	-
+1797392131	cmd	DaBot	44	40033	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a Giant! [-64]	-	-
+1797392134	cmd	DaBot	44	40033	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell *** DEMOLISHES *** a Giant! [-57]	-	-
+1797392136	cmd	DaBot	44	40033	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates a Giant! [-32]	-	-
+1797392139	cmd	DaBot	44	40033	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims a Giant! [-36]	-	-
+1797392142	cmd	DaBot	44	40033	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell hits a Giant. [-11]	-	-
+1797392145	cmd	DaBot	44	40033	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a Giant. [-17]	-	-
+1797392146	got	DaBot	44	40033	dungeon.are	39823	Doomshroud of Valhalla	armor	44	4040784	autoloot	corpse of a Giant
+1797392146	got	DaBot	44	40033	dungeon.are	39838	a scroll of plain sight	scroll	44	336732	autoloot	corpse of a Giant
+1797392146	coin	DaBot	44	40033	dungeon.are	+673400	loot	autoloot	corpse of a Giant	160124701
+1797392146	coin	DaBot	44	40033	dungeon.are	+1	loot	autoloot	corpse of a Giant	160124702
+1797392146	coin	DaBot	44	40033	dungeon.are	+88	loot	(violence)	corpse of a Giant	160124790
+1797392148	cmd	DaBot	44	40033	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 2 of 5 at level 44 (3/22 cleared), 131 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1797392148	cmd	DaBot	44	40033	dungeon.are	standing	100	0	-	recite	sight 'doomshroud valhalla'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797392154	cmd	DaBot	44	40033	dungeon.are	standing	100	0	-	compare	'doomshroud valhalla'	A) Doomshroud of Valhalla -- Epic, item level 44 (+1 hidden) // B) a Grim breastplate of the Oak -- Magic, item level 28 (worn) //                        A            B	-	+
+1797392154	cmd	DaBot	44	40032	dungeon.are	standing	100	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-6] // A chamber of fallen rock	-	+
+1797392156	cmd	DaBot	44	40032	dungeon.are	standing	99	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** a Black Troll! [-79]	-	-
+1797392158	cmd	DaBot	44	40032	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell maims a Black Troll! [-34]	-	-
+1797392161	cmd	DaBot	44	40032	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a Black Troll. [-18]	-	-
+1797392163	item	DaBot	44	40032	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=64 cond=100 inside=0	obj_update
+1797392163	item	DaBot	44	40032	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797392164	cmd	DaBot	44	40032	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims a Black Troll! [-35]	-	-
