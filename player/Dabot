@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797465391
+LogO 1797465454
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 87934
+Plyd 87997
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 199 230 21
-MeleeRatio 1164 230
+SkillDamage 198 233 21
+MeleeRatio 1154 233
 Scro 22
 Room 39800
 Dungeon 80 1797466195 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  374 460 539 684 325 326
+HMV  365 460 541 684 326 326
 NewGold 56
 NewPlat 12669
-NewCopp 872
+NewCopp 998
 NewSilv 84
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2572
+AchKills 2575
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797465391
+LastOut  1797465454
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -206,7 +206,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2177
-Exp  48853
+Exp  49214
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -244,7 +244,7 @@ Save  1
 Alig  -1000
 Hit   7
 Dam   4
-ACs 50 50 50 50
+ACs 43 43 43 43
 Attr 13 13 13 13 13 9
 AMod 0 10 11 6 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -313,10 +313,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'curse'  18  32   2  24       1024          0
-AffD 'curse'  16  32  -2  18       1024          0
-AffD 'sanctuary'  15  59   0   0        128          0
-AffD 'haste'  11  59   3   2    2097152          0
+AffD 'curse'  18  31   2  24       1024          0
+AffD 'curse'  16  31  -2  18       1024          0
+AffD 'sanctuary'  15  58   0   0        128          0
+AffD 'haste'  10  58   3   2    2097152          0
 End
 
 #O
@@ -3819,7 +3819,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 73 0 0
+Val  0 0 72 0 0
 End
 
 #O
@@ -4914,7 +4914,7 @@ Nest 0
 Name battleworn cloak junk~
 ShD  a Battleworn cloak~
 Desc A Battleworn cloak lies here.~
-Wear 12
+Wear -1
 Lev  12
 Cost 61248
 Cond 100
@@ -5747,6 +5747,36 @@ Cond 100
 Repd 0
 Val  21 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name warding mantle magic~
+ShD  a Warding mantle~
+Desc A Warding mantle lies here.~
+ExtF 64
+Wear 12
+Lev  21
+Cost 428736
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 21 -1 -5 17 0 0
+ExDe warding mantle magic provenance~ a Warding mantle, item level 21.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465397000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #STASH
