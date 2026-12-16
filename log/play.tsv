@@ -46415,3 +46415,11 @@
 1797431191	cmd	DaBot	50	40004	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
 1797431192	cmd	DaBot	50	40003	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Light // bends around the corners of the room and pools on the ceiling.	-	+
 1797431193	cmd	DaBot	50	40003	dungeon.are	standing	100	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797431195	cmd	DaBot	50	40004	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1797431197	cmd	DaBot	50	40004	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797431198	cmd	DaBot	50	40004	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** a champion Guardian! [-66]	-	-
+1797431220	got	DaBot	50	40004	dungeon.are	39833	Thornloop, a band	armor	50	54080400	autoloot	corpse of a champion Guardian
+1797431220	coin	DaBot	50	40004	dungeon.are	+2	loot	autoloot	corpse of a champion Guardian	3950066258
+1797431220	coin	DaBot	50	40004	dungeon.are	+100	loot	(violence)	corpse of a champion Guardian	3950066358
+1797431220	cmd	DaBot	50	40004	dungeon.are	fighting	99	0	fight	wear	'thornloop band'	You stop using a Lucky signet of the Oak. // You wear Thornloop, a band on your left finger.	-	-
+1797431220	cmd	DaBot	50	40004	dungeon.are	fighting	102	0	fight	wear	'thornloop band'	You do not have that item.	-	-
