@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797437735
+LogO 1797437807
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 60278
+Plyd 60350
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2203 1000
+MeleeRatio 2240 1000
 Scro 22
 Room 39800
 Dungeon 59 1797438201 20803 949 889
@@ -46,10 +46,10 @@ DMastery cave 6
 DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
-HMV  1253 1253 9 1995 394 394
+HMV  1253 1253 12 1995 394 394
 NewGold 5410
 NewPlat 6067
-NewCopp 4041
+NewCopp 4533
 NewSilv 72
 BankCP 0
 IntTime 1797429962
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1424
+AchKills 1429
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -141,7 +141,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797437735
+LastOut  1797437807
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -201,7 +201,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 42 42
+Cond 0 41 41
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -269,8 +269,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  50   7   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  50   6   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -7809,6 +7809,85 @@ ExDe sound sleeves common provenance~ Sound sleeves, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of Halls of the Long Winter (run 59), 2026-12-16; serial 1797437731000.
 ~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name ring breas magic~
+ShD  a ring of Breas~
+Desc A ring of Breas lies here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+Affect -1 50 -1 -8 17 0 0
+Affect -1 50 -1 23 13 0 0
+ExDe ring breas magic provenance~ a ring of Breas, item level 50.
+Quality: magic; made for a monk.
+Found by DaBot on floor 3 of Halls of the Long Winter (run 59), 2026-12-16; serial 1797437740000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name frayed armguards junk~
+ShD  Frayed armguards~
+Desc Frayed armguards lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe frayed armguards junk provenance~ Frayed armguards, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of Halls of the Long Winter (run 59), 2026-12-16; serial 1797437761000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name grim coif draga magic~
+ShD  a Grim coif of Draga~
+Desc A Grim coif of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+Affect -1 50 -1 3 19 0 0
+Affect -1 50 -1 3 19 0 0
+ExDe grim coif draga magic provenance~ a Grim coif of Draga, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of Halls of the Long Winter (run 59), 2026-12-16; serial 1797437761001.
+~
+End
+
+#O
+Vnum 39924
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #END
