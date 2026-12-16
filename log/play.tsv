@@ -37794,3 +37794,12 @@
 1797387064	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	compare	gaunt	A) Grimgrasp gauntlets -- Rare, item level 54 (+1 hidden) // B) a pair of pincer gauntlets, item level 40 (worn) //                        A            B	-	+
 1797387067	cmd	DaBot	38	40204	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell injures The Guardian. [-16]	-	-
 1797387070	cmd	DaBot	38	40204	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell hits The Guardian. [-12]	-	-
+1797387073	cmd	DaBot	38	40204	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell grazes The Guardian. [-8]	-	-
+1797387076	cmd	DaBot	38	40204	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell injures The Guardian. [-16]	-	-
+1797387080	cmd	DaBot	38	40204	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell DISEMBOWELS The Guardian! [-43]	-	-
+1797387083	got	DaBot	38	40204	dungeon.are	39837	a strong healing draught	potion	38	290814	autoloot	corpse of The Guardian
+1797387083	coin	DaBot	38	40204	dungeon.are	+1	loot	autoloot	corpse of The Guardian	89586553
+1797387083	coin	DaBot	38	40204	dungeon.are	+80	loot	cast	corpse of The Guardian	89586633
+1797387083	cmd	DaBot	38	40204	dungeon.are	fighting	94	1	fight	cast	'harm'	Your harm spell hits The Guardian. [-9] // The Guardian is DEAD!! // You receive 100 experience points.	-	+
+1797387086	cmd	DaBot	38	40204	dungeon.are	standing	94	0	-	dungeon		The Starless Reach (Nightmare 1), floor 2 of 5 at level 38 (5/22 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3107 experience, 228 quest points.	-	+
+1797387086	cmd	DaBot	38	40204	dungeon.are	standing	94	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
