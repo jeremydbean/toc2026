@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797454122
+LogO 1797454171
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 76665
+Plyd 76714
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 1929 1000
+MeleeRatio 1897 1000
 Scro 22
 Room 39800
 Dungeon 72 1797454805 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1352 1352 19 2137 418 418
+HMV  1352 1352 25 2137 418 418
 NewGold 83
 NewPlat 11293
-NewCopp 3226
+NewCopp 3548
 NewSilv 31
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2154
+AchKills 2157
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797454122
+LastOut  1797454171
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,8 +277,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  51   4   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'  51   3   3   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -11848,6 +11848,99 @@ ExDe battleworn sabatons junk provenance~ Battleworn sabatons, item level 54.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797454093000.
 ~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sound gauntlets common~
+ShD  Sound gauntlets~
+Desc Sound gauntlets lie here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe sound gauntlets common provenance~ Sound gauntlets, item level 54.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797454132000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sound torc common~
+ShD  a Sound torc~
+Desc A Sound torc lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe sound torc common provenance~ a Sound torc, item level 54.
+Quality: common; made for a necromancer.
+Found by DaBot on floor 2 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797454153000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name fine leggings common~
+ShD  Fine leggings~
+Desc Fine leggings lie here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe fine leggings common provenance~ Fine leggings, item level 54.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797454168000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #END

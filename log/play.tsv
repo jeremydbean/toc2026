@@ -55121,3 +55121,23 @@
 1797454132	cmd	DaBot	54	40208	dungeon.are	standing	99	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 54 (21/27 cleared), 112 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797454133	cmd	DaBot	54	40209	dungeon.are	standing	99	0	-	south		A chamber of silent bellows //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
 1797454134	cmd	DaBot	54	40209	dungeon.are	standing	99	1	-	kill	foe	Your slash <<< ERADICATES >>> A Dwarven Miner! [-158] // A Dwarven Miner dodges your attack. // Your slash === OBLITERATES === A Dwarven Miner! [-126]	-	+
+1797454153	got	DaBot	54	40209	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Dwarven Miner
+1797454153	got	DaBot	54	40209	dungeon.are	39834	a Sound torc	armor	54	14601708	autoloot	corpse of A Dwarven Miner
+1797454153	coin	DaBot	54	40209	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11293836432
+1797454153	coin	DaBot	54	40209	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	11293836538
+1797454153	cmd	DaBot	54	40209	dungeon.are	standing	98	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 54 (22/27 cleared), 111 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797454154	cmd	DaBot	54	40210	dungeon.are	standing	98	0	-	east		A forge-lit corridor //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Slag has run and set in black glassy puddles across the floor.  A	-	+
+1797454155	cmd	DaBot	54	40210	dungeon.are	standing	98	1	-	kill	foe	A Slag Demon parries your attack. // Your slash === OBLITERATES === A Slag Demon! [-134] // A Slag Demon parries your attack.	-	-
+1797454168	got	DaBot	54	40210	dungeon.are	39825	Fine leggings	armor	54	14601708	autoloot	corpse of A Slag Demon
+1797454168	got	DaBot	54	40210	dungeon.are	39838	a scroll of plain sight	scroll	54	7300854	autoloot	corpse of A Slag Demon
+1797454168	coin	DaBot	54	40210	dungeon.are	+2	loot	autoloot	corpse of A Slag Demon	11293836540
+1797454168	coin	DaBot	54	40210	dungeon.are	+108	loot	(violence)	corpse of A Slag Demon	11293836648
+1797454168	cmd	DaBot	54	40210	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 54 (23/27 cleared), 111 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797454169	cmd	DaBot	54	40211	dungeon.are	standing	100	0	-	east		A storeroom of rusted ingots //   Rails for ore carts run along the floor and vanish into the dark.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797454170	cmd	DaBot	54	40210	dungeon.are	standing	100	0	-	west		A forge-lit corridor //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Slag has run and set in black glassy puddles across the floor.  A	-	+
+1797454171	item	DaBot	54	40210	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797454171	item	DaBot	54	40210	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797454171	cmd	DaBot	54	40210	dungeon.are	standing	100	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797454173	cmd	DaBot	54	40211	dungeon.are	standing	100	0	-	east		A storeroom of rusted ingots //   Rails for ore carts run along the floor and vanish into the dark.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797454175	cmd	DaBot	54	40211	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797454176	cmd	DaBot	54	40211	dungeon.are	standing	100	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death scratches A Dwarven Miner. [-4]	-	-
