@@ -56074,3 +56074,26 @@
 1797456890	item	DaBot	54	40221	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797456891	cmd	DaBot	54	40221	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
 1797456893	cmd	DaBot	54	40221	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An iron golem! [-82] // Your slash ^^^ DESTROYS ^^^ An iron golem! [-113] // Your slash >>> ANNIHILATES <<< An iron golem! [-204]	-	+
+1797456904	coin	DaBot	54	40221	dungeon.are	+2	loot	autoloot	corpse of An iron golem	12255391996
+1797456904	coin	DaBot	54	40221	dungeon.are	+108	loot	(violence)	corpse of An iron golem	12255392104
+1797456904	cmd	DaBot	54	40221	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (1/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797456905	cmd	DaBot	54	40222	dungeon.are	standing	100	0	-	north		A sloping shaft of loose scree //   Loose stones shift underfoot, and the sound echoes away.  A crude fire // pit holds ashes that are not quite cold.	-	+
+1797456906	cmd	DaBot	54	40222	dungeon.are	standing	100	1	-	kill	foe	Your slash >>> ANNIHILATES <<< a Giant! [-222] // A Giant parries your attack. // A Giant dodges your attack.	-	+
+1797456913	coin	DaBot	54	40222	dungeon.are	+2	loot	autoloot	corpse of a Giant	12255392106
+1797456913	coin	DaBot	54	40222	dungeon.are	+100	loot	(violence)	corpse of a Giant	12255392206
+1797456913	cmd	DaBot	54	40222	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (2/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797456914	cmd	DaBot	54	40223	dungeon.are	standing	99	0	-	west		A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.  This is a healing room.	-	+
+1797456915	cmd	DaBot	54	40224	dungeon.are	standing	99	0	-	west		A glittering crystal pocket //   The floor is slick with mud and the droppings of bats.  The ceiling drops // so low here that you must stoop.	-	+
+1797456917	cmd	DaBot	54	40224	dungeon.are	standing	99	1	-	kill	foe	Your slash === OBLITERATES === An iron golem! [-136] // An iron golem parries your attack. // Your slash >>> ANNIHILATES <<< An iron golem! [-212]	-	-
+1797456931	got	DaBot	54	40224	dungeon.are	39831	a girdle of Valhalla	armor	54	29203416	autoloot	corpse of An iron golem
+1797456931	coin	DaBot	54	40224	dungeon.are	+2	loot	autoloot	corpse of An iron golem	12255392208
+1797456931	coin	DaBot	54	40224	dungeon.are	+102	loot	(violence)	corpse of An iron golem	12255392310
+1797456931	cmd	DaBot	54	40224	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (3/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797456932	cmd	DaBot	54	40225	dungeon.are	standing	100	0	-	south		A chamber of fallen rock //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes // out of a crack too narrow to follow.	-	+
+1797456933	cmd	DaBot	54	40225	dungeon.are	standing	100	1	-	kill	foe	A Giant parries your attack. // A Giant parries your attack. // Your slash misses a Giant. [-0]	-	+
+1797456952	got	DaBot	54	40225	dungeon.are	39820	a Rusted shortsword	weapon	54	14601708	autoloot	corpse of a Giant
+1797456952	coin	DaBot	54	40225	dungeon.are	+2	loot	autoloot	corpse of a Giant	12255392312
+1797456952	coin	DaBot	54	40225	dungeon.are	+106	loot	(violence)	corpse of a Giant	12255392418
+1797456952	cmd	DaBot	54	40225	dungeon.are	standing	97	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (4/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797456953	cmd	DaBot	54	40226	dungeon.are	standing	97	0	-	south		A bat-haunted gallery //   The walls are scored with claw marks, some of them fresh.  The ceiling // drops so low here that you must stoop.	-	+
+1797456955	cmd	DaBot	54	40226	dungeon.are	standing	97	1	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-174] // Your slash <<< ERADICATES >>> An iron golem! [-168] // Your slash *** DEVASTATES *** An iron golem! [-78]	-	+
