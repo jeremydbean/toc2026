@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797389098
+LogO 1797389177
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 31873
+Plyd 31952
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 248 564 40
-MeleeRatio 1576 564
+SkillDamage 268 565 40
+MeleeRatio 1557 565
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 512 512 0 20803 77 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  593 619 804 1631 334 334
+HMV  505 619 37 1631 334 334
 NewGold 711
 NewPlat 86
-NewCopp 5181
+NewCopp 5262
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 593
+AchKills 594
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -118,7 +118,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797389098
+LastOut  1797389177
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -130,7 +130,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4435
-Exp  81740
+Exp  81840
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -178,7 +178,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 561 1631 334
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -245,8 +245,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  40   7   0   0        128          0
-AffD 'haste'  39  11   4   2    2097152          0
+AffD 'sanctuary'  40   6   0   0        128          0
+AffD 'haste'  39  10   4   2    2097152          0
 End
 
 #O
@@ -3228,6 +3228,36 @@ Val  8 8 8 8 0
 ExDe moth-eaten signet junk provenance~ a Moth-eaten signet, item level 40.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797389082000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39833
+Nest 0
+Name warding ring ox magic~
+ShD  a Warding ring of the Ox~
+Desc A Warding ring of the Ox lies here.~
+ExtF 64
+Wear -1
+Lev  40
+Cost 1224480
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 40 -1 -11 17 0 0
+Affect -1 40 -1 2 5 0 0
+ExDe warding ring ox magic provenance~ a Warding ring of the Ox, item level 40.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797389115000.
 ~
 End
 
