@@ -54702,3 +54702,17 @@
 1797452860	cmd	DaBot	53	40070	dungeon.are	standing	93	0	-	east		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Your shadow // stretches the wrong way, toward nothing.	-	+
 1797452861	cmd	DaBot	53	40071	dungeon.are	standing	93	0	-	south		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Gravity // leans a little to one side, then rights itself.	-	+
 1797452862	cmd	DaBot	53	40071	dungeon.are	standing	93	1	-	kill	foe	The Demi-Lich dodges your attack. // Your slash === OBLITERATES === The Demi-Lich! [-122] // Your slash *** DEVASTATES *** The Demi-Lich! [-75]	-	-
+1797452876	got	DaBot	53	40071	dungeon.are	39833	a Champion's ring of Valhalla	armor	53	28662612	autoloot	corpse of The Demi-Lich
+1797452876	coin	DaBot	53	40071	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	10948797297
+1797452876	coin	DaBot	53	40071	dungeon.are	+100	loot	(violence)	corpse of The Demi-Lich	10948797397
+1797452877	cmd	DaBot	53	40071	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 3 of 4 at level 53 (9/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3540 experience, 0 quest points.	-	+
+1797452878	cmd	DaBot	53	40072	dungeon.are	standing	98	0	-	east		A gallery of frozen light //   Pale lines of frost trace patterns no hand made on every surface.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797452879	cmd	DaBot	53	40072	dungeon.are	standing	98	2	-	kill	foe	Your slash misses A towering, black scaled demon. [-0] // A towering, black scaled demon parries your attack. // A towering, black scaled demon parries your attack.	-	-
+1797452896	item	DaBot	53	40072	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797452896	item	DaBot	53	40072	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=43 cond=100 inside=0	obj_update
+1797452896	item	DaBot	53	40072	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797452900	got	DaBot	53	40072	dungeon.are	39833	a Lucky band	armor	53	28662612	autoloot	corpse of A towering, black scaled demon
+1797452900	got	DaBot	53	40072	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A towering, black scaled demon
+1797452900	coin	DaBot	53	40072	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	10948797399
+1797452900	coin	DaBot	53	40072	dungeon.are	+98	loot	(violence)	corpse of A towering, black scaled demon	10948797497
+1797452901	cmd	DaBot	53	40072	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 3 of 4 at level 53 (10/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3640 experience, 0 quest points.	-	+
