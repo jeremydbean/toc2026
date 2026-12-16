@@ -47730,3 +47730,19 @@
 1797434522	cmd	DaBot	50	40034	dungeon.are	standing	95	0	-	east		A quenching hall //   The air is hot and dry and tastes of iron and old coal smoke. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
 1797434523	cmd	DaBot	50	40034	dungeon.are	standing	95	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
 1797434525	cmd	DaBot	50	40034	dungeon.are	standing	95	0	-	kill	foe	Your slash === OBLITERATES === A Slag Demon! [-137] // Your slash === OBLITERATES === A Slag Demon! [-145] // A Slag Demon parries your attack.	-	+
+1797434529	coin	DaBot	50	40034	dungeon.are	+2	loot	autoloot	corpse of A Slag Demon	5421427924
+1797434529	coin	DaBot	50	40034	dungeon.are	+92	loot	(violence)	corpse of A Slag Demon	5421428016
+1797434541	coin	DaBot	50	40034	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Guard	5421428018
+1797434541	coin	DaBot	50	40034	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Guard	5421428116
+1797434542	cmd	DaBot	50	40034	dungeon.are	standing	99	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (2/24 cleared), 115 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797434543	cmd	DaBot	50	40039	dungeon.are	standing	99	0	-	east		A hall of cold anvils //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797434544	cmd	DaBot	50	40039	dungeon.are	standing	99	0	-	kill	foe	Your slash *** DEMOLISHES *** A Scorched Giant! [-57] // Your slash ^^^ DESTROYS ^^^ A Scorched Giant! [-119] // Your slash injures A Scorched Giant. [-14]	-	+
+1797434559	got	DaBot	50	40039	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Scorched Giant
+1797434559	coin	DaBot	50	40039	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	5421428118
+1797434559	coin	DaBot	50	40039	dungeon.are	+96	loot	(violence)	corpse of A Scorched Giant	5421428214
+1797434560	cmd	DaBot	50	40039	dungeon.are	standing	96	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (3/24 cleared), 115 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797434561	cmd	DaBot	50	40051	dungeon.are	standing	96	0	-	east		A narrow ore chute //   Statues of bearded smiths stand guard in alcoves, hammers raised.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797434562	cmd	DaBot	50	40051	dungeon.are	standing	96	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797434564	cmd	DaBot	50	40051	dungeon.are	standing	96	0	-	kill	foe	Your slash === OBLITERATES === A Slag Demon! [-139] // Your slash misses A Slag Demon. [-0] // Your slash ^^^ DESTROYS ^^^ A Slag Demon! [-106]	-	+
+1797434582	laid	-	0	0	-	1381	herb	44	a sprig of aconite	3790	school.are	scatter
+1797434582	laid	-	0	0	-	1382	component	71	a goblin's finger	13262	solace.are	scatter
