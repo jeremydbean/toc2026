@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797388344
+LogO 1797388400
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 31119
+Plyd 31175
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 296 551 40
-MeleeRatio 1534 551
+SkillDamage 267 552 40
+MeleeRatio 1437 552
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 512 512 0 20803 77 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  619 619 33 1631 334 334
+HMV  619 619 36 1631 334 334
 NewGold 532
 NewPlat 86
-NewCopp 4094
+NewCopp 4179
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 580
+AchKills 581
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -118,7 +118,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797388344
+LastOut  1797388400
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -130,7 +130,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4435
-Exp  80380
+Exp  80480
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -178,7 +178,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 561 1631 334
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -245,10 +245,10 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  39   7   3  19          0          0
-AffD 'bless'  39   7   5  18          0          0
-AffD 'sanctuary'  35   5   0   0        128          0
-AffD 'haste'  39   7   4   2    2097152          0
+AffD 'bless'  39   6   3  19          0          0
+AffD 'bless'  39   6   5  18          0          0
+AffD 'sanctuary'  35   4   0   0        128          0
+AffD 'haste'  39   6   4   2    2097152          0
 End
 
 #O
@@ -1484,456 +1484,6 @@ Repd 0
 End
 
 #O
-Vnum 39900
-Nest 1
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39921
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39910
-Nest 1
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 1
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39951
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39931
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39951
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39902
-Nest 1
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39911
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39922
-Nest 1
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39912
-Nest 1
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39911
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39902
-Nest 1
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39962
-Nest 1
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39903
-Nest 1
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39903
-Nest 1
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39902
-Nest 1
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39904
-Nest 1
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39911
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39913
-Nest 1
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39951
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39902
-Nest 1
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39921
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39921
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39920
-Nest 1
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 1
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 1
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39961
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39950
-Nest 1
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 1
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 1
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 1
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 1
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 1
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 1
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39923
 Nest 0
 Wear -1
@@ -3004,6 +2554,498 @@ ExDe moth-eaten armband junk provenance~ a Moth-eaten armband, item level 40.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388341000.
 ~
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39950
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39961
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39920
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39921
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39921
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39902
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39951
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39911
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39904
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39902
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39962
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39902
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39911
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39912
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39922
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39911
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39902
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39951
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39931
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39951
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39910
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39921
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name rusted armband junk~
+ShD  a Rusted armband~
+Desc A Rusted armband lies here.~
+Wear -1
+Lev  40
+Cost 612240
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe rusted armband junk provenance~ a Rusted armband, item level 40.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388371000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  40
+Cost 306120
+Cond 100
+Repd 0
+Val  40 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END
