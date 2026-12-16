@@ -41369,3 +41369,173 @@
 1797399222	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	recite	sight 'mirecharm amulet'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 damage roll. // Mirecharm, an amulet	-	+
 1797399228	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	recite	sight 'doomshroud valhalla'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +3 damage roll. // Doomshroud of Valhalla	-	+
 1797399234	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	recite	sight 'bonecrown helm'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797399240	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	recite	sight 'irongrasp gauntlets'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797399246	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	recite	sight 'gravefang elestair'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797399252	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	recite	sight 'deepdelvers girdle'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797399258	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	recite	sight 'starless gauntlets'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797399265	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	recite	sight 'starless helm'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797399271	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	recite	sight 'gravewardens greaves'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797399277	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'gravefang elestair'	A) Gravefang of Elestair -- Epic, item level 37 (+1 hidden) // B) Ravenedge of Branani -- Epic, item level 29 (worn) (+1 hidden) //                        A            B	-	+
+1797399277	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'gravewardens greaves'	A) the Gravewarden's greaves -- Legendary, item level 18 (+1 hidden) // B) Grim leggings -- Magic, item level 28 (worn) //                        A            B	-	+
+1797399277	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'starless gauntlets'	A) the Starless gauntlets -- Epic, item level 30 (+1 hidden) // B) Champion's gloves of Draga -- Magic, item level 45 (worn) //                        A            B	-	+
+1797399277	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'doomshroud valhalla'	A) Doomshroud of Valhalla -- Epic, item level 44 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) (+1 hidden) //                        A            B	-	+
+1797399278	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'starless helm'	A) the Starless helm -- Legendary, item level 26 (+1 hidden) // B) the Deepdelver's lamp-helm -- Legendary, item level 45 (worn) (+1 hidden) //                        A            B	-	+
+1797399278	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'deepdelvers girdle'	A) the Deepdelver's girdle -- Legendary, item level 32 (+1 hidden) // B) a sash of Draga -- Magic, item level 33 (worn) //                        A            B	-	+
+1797399278	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'bonecrown helm'	A) Bonecrown, a helm -- Rare, item level 44 (+1 hidden) // B) the Deepdelver's lamp-helm -- Legendary, item level 45 (worn) (+1 hidden) //                        A            B	-	+
+1797399278	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'irongrasp gauntlets'	A) Irongrasp gauntlets -- Rare, item level 37 (+1 hidden) // B) Champion's gloves of Draga -- Magic, item level 45 (worn) //                        A            B	-	+
+1797399279	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797399279	coin	DaBot	48	39800	dungeon.are	-21588192	spent	combine	-	178328138
+1797399279	item	DaBot	48	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	got	DaBot	48	39800	dungeon.are	39905	a perfect ruby	treasure	30	2755080	combine	-
+1797399279	got	DaBot	48	39800	dungeon.are	39905	a perfect ruby	treasure	30	2755080	combine	-
+1797399279	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	combine	all ruby	You pay Mirabel 21p 58g 81s 92c, and she works down the tray: //   9 chipped rubies into 3 flawed rubies //   12 flawed rubies into 4 cut rubies	-	+
+1797399279	coin	DaBot	48	39800	dungeon.are	-244992	spent	combine	-	178083146
+1797399279	item	DaBot	48	39800	dungeon.are	39921	a flawed amethyst	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39921	a flawed amethyst	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39921	a flawed amethyst	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	got	DaBot	48	39800	dungeon.are	39922	a cut amethyst	treasure	12	183744	combine	-
+1797399279	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	combine	all amethyst	You pay Mirabel 24g 49s 92c, and she works down the tray: //   3 flawed amethysts into a cut amethyst	-	-
+1797399279	coin	DaBot	48	39800	dungeon.are	-244992	spent	combine	-	177838154
+1797399279	item	DaBot	48	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	item	DaBot	48	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399279	got	DaBot	48	39800	dungeon.are	39912	a cut emerald	treasure	12	183744	combine	-
+1797399279	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	combine	all emerald	You pay Mirabel 24g 49s 92c, and she works down the tray: //   3 flawed emeralds into a cut emerald	-	-
+1797399280	coin	DaBot	48	39800	dungeon.are	-244992	spent	combine	-	177593162
+1797399280	item	DaBot	48	39800	dungeon.are	39951	a flawed gloomstone	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399280	item	DaBot	48	39800	dungeon.are	39951	a flawed gloomstone	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399280	item	DaBot	48	39800	dungeon.are	39951	a flawed gloomstone	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797399280	got	DaBot	48	39800	dungeon.are	39952	a cut gloomstone	treasure	12	183744	combine	-
+1797399280	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	combine	all gloomstone	You pay Mirabel 24g 49s 92c, and she works down the tray: //   3 flawed gloomstones into a cut gloomstone	-	-
+1797399280	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'champions gloves draga'	You stop using Champion's gloves of Draga.	-	-
+1797399280	item	DaBot	48	39800	dungeon.are	39926	a radiant amethyst	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797399280	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'champions gloves draga'	Mirabel sets a radiant amethyst with a few quick turns of her pliers. // Champion's gloves of Draga has 1 socket: //   1) a radiant amethyst	-	-
+1797399280	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'champions gloves draga'	You wear Champion's gloves of Draga on your hands.	-	-
+1797399281	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'champions gloves draga'	You stop using Champion's gloves of Draga.	-	-
+1797399281	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'champions gloves draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399281	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'champions gloves draga'	You wear Champion's gloves of Draga on your hands.	-	-
+1797399281	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'champions gloves draga'	You stop using Champion's gloves of Draga.	-	-
+1797399282	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'champions gloves draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399282	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'champions gloves draga'	You wear Champion's gloves of Draga on your hands.	-	-
+1797399282	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'champions gloves draga'	You stop using Champion's gloves of Draga.	-	-
+1797399282	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'champions gloves draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399283	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'champions gloves draga'	You wear Champion's gloves of Draga on your hands.	-	-
+1797399283	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399283	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399283	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399284	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399284	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399284	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399284	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399285	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399285	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399285	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797399285	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399286	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797399286	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399286	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399286	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399287	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399287	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399287	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399287	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399288	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399288	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399288	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'warding amulet draga'	You stop using a Warding amulet of Draga.	-	-
+1797399288	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'warding amulet draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399289	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'warding amulet draga'	You wear a Warding amulet of Draga around your neck.	-	-
+1797399289	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
+1797399289	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'sash draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399289	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'sash draga'	You wear a sash of Draga about your waist.	-	-
+1797399290	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
+1797399290	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'sash draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399290	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'sash draga'	You wear a sash of Draga about your waist.	-	-
+1797399290	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
+1797399291	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'sash draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399291	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'sash draga'	You wear a sash of Draga about your waist.	-	-
+1797399291	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'sash draga'	You stop using a sash of Draga.	-	-
+1797399291	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'sash draga'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399292	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'sash draga'	You wear a sash of Draga about your waist.	-	-
+1797399292	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'ravenedge branani'	You stop using Ravenedge of Branani.	-	-
+1797399292	cmd	DaBot	48	39800	dungeon.are	standing	104	0	-	socket	'radiant amethyst' 'ravenedge branani'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399292	cmd	DaBot	48	39800	dungeon.are	standing	104	0	-	wear	'ravenedge branani'	You wield Ravenedge of Branani. // Ravenedge of Branani feels like a part of you!	-	-
+1797399293	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'ravenedge branani'	You stop using Ravenedge of Branani.	-	-
+1797399293	cmd	DaBot	48	39800	dungeon.are	standing	104	0	-	socket	'radiant amethyst' 'ravenedge branani'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399293	cmd	DaBot	48	39800	dungeon.are	standing	104	0	-	wear	'ravenedge branani'	You wield Ravenedge of Branani. // Ravenedge of Branani feels like a part of you!	-	-
+1797399293	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'ravenedge branani'	You stop using Ravenedge of Branani.	-	-
+1797399294	cmd	DaBot	48	39800	dungeon.are	standing	104	0	-	socket	'radiant amethyst' 'ravenedge branani'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399294	cmd	DaBot	48	39800	dungeon.are	standing	104	0	-	wear	'ravenedge branani'	You wield Ravenedge of Branani. // Ravenedge of Branani feels like a part of you!	-	-
+1797399294	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'ravenedge branani'	You stop using Ravenedge of Branani.	-	-
+1797399294	cmd	DaBot	48	39800	dungeon.are	standing	104	0	-	socket	'radiant amethyst' 'ravenedge branani'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399295	cmd	DaBot	48	39800	dungeon.are	standing	104	0	-	wear	'ravenedge branani'	You wield Ravenedge of Branani. // Ravenedge of Branani feels like a part of you!	-	-
+1797399295	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
+1797399295	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399295	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your left finger.	-	-
+1797399296	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
+1797399296	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399296	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your left finger.	-	-
+1797399296	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
+1797399297	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399297	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your left finger.	-	-
+1797399297	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
+1797399297	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399298	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your left finger.	-	-
+1797399298	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'grim leggings'	You stop using Grim leggings.	-	-
+1797399298	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'grim leggings'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399298	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'grim leggings'	You wear Grim leggings on your legs.	-	-
+1797399299	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'grim leggings'	You stop using Grim leggings.	-	-
+1797399299	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'grim leggings'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399299	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'grim leggings'	You wear Grim leggings on your legs.	-	-
+1797399299	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'grim leggings'	You stop using Grim leggings.	-	-
+1797399300	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'grim leggings'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399300	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'grim leggings'	You wear Grim leggings on your legs.	-	-
+1797399300	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'grim leggings'	You stop using Grim leggings.	-	-
+1797399300	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'grim leggings'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399301	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'grim leggings'	You wear Grim leggings on your legs.	-	-
+1797399301	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399301	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399301	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399302	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399302	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399302	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399302	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399303	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399303	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399303	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797399303	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399304	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797399304	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'lucky bracer breas'	You stop using a Lucky bracer of Breas.	-	-
+1797399304	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'lucky bracer breas'	Mirabel Ashgrove, jewel-wright tells you 'Show me the stone first: you carry no gem by that name.'	-	-
+1797399304	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'lucky bracer breas'	You wear a Lucky bracer of Breas around your right wrist.	-	-
+1797399305	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'champions gloves draga'	Champion's gloves of Draga is not something you can wear.	-	-
+1797399305	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'lucky bracer breas'	You stop using a Lucky bracer of Breas.	-	-
+1797399305	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'lucky bracer breas'	Mirabel Ashgrove, jewel-wright tells you 'A perfect ruby is too fine a stone for a Lucky bracer of Breas: it wants a piece of level 30 or more.'	-	-
