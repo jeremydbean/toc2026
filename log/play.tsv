@@ -54561,3 +54561,28 @@
 1797452393	cmd	DaBot	53	40007	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 1 of 4 at level 53 (6/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 705 experience, 0 quest points.	-	+
 1797452394	cmd	DaBot	53	40008	dungeon.are	standing	100	0	-	west		A stair of floating stones //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.  Stepping	-	+
 1797452396	cmd	DaBot	53	40008	dungeon.are	standing	100	1	-	kill	foe	Sabeth the Twice-Slain parries your attack. // Sabeth the Twice-Slain dodges your attack. // Your slash ^^^ DESTROYS ^^^ Sabeth the Twice-Slain! [-104]	-	+
+1797452489	got	DaBot	53	40008	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Sabeth the Twice-Slain
+1797452489	got	DaBot	53	40008	dungeon.are	39827	Grim gauntlets of the Bear	armor	53	28662612	autoloot	corpse of Sabeth the Twice-Slain
+1797452489	coin	DaBot	53	40008	dungeon.are	+2	loot	autoloot	corpse of Sabeth the Twice-Slain	10948795199
+1797452489	coin	DaBot	53	40008	dungeon.are	+106	loot	(violence)	corpse of Sabeth the Twice-Slain	10948795305
+1797452489	cmd	DaBot	53	40008	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 1 of 4 at level 53 (7/16 cleared), 117 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 1022 experience, 0 quest points.	-	+
+1797452490	cmd	DaBot	53	40030	dungeon.are	standing	100	1	-	down		Found for you: Grim gauntlets. // Not an upgrade: -4% damage per round over Stormgrasp gauntlets. // Found for you: a Moth-eaten helm.	-	+
+1797452491	cmd	DaBot	53	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797452493	cmd	DaBot	53	40030	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797452493	cmd	DaBot	53	40030	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797452494	cmd	DaBot	53	40034	dungeon.are	standing	100	0	-	east		A sealed starvault //   Faint, dying stars drift past far below, too slow to watch.  Shards of // rock hang in the air, turning slowly, never falling.  An iron-bound chest	-	+
+1797452495	cmd	DaBot	53	40034	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797452495	cmd	DaBot	53	40034	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797452497	cmd	DaBot	53	40030	dungeon.are	standing	100	0	-	west		The edge of the rift //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.  The way you came is gone;	-	+
+1797452498	cmd	DaBot	53	40039	dungeon.are	standing	100	0	-	north		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797452499	cmd	DaBot	53	40039	dungeon.are	standing	100	1	-	kill	foe	Your slash misses the guardian demon. [-0] // The guardian demon parries your attack. // Your slash === OBLITERATES === the guardian demon! [-136]	-	-
+1797452519	coin	DaBot	53	40039	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	10948795307
+1797452519	coin	DaBot	53	40039	dungeon.are	+100	loot	(violence)	corpse of the guardian demon	10948795407
+1797452519	cmd	DaBot	53	40039	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 2 of 4 at level 53 (1/18 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1122 experience, 0 quest points.	-	+
+1797452520	cmd	DaBot	53	40039	dungeon.are	standing	98	0	-	unlock	east	*Click*	-	-
+1797452520	cmd	DaBot	53	40039	dungeon.are	standing	98	0	-	open	east	Ok.	-	-
+1797452521	cmd	DaBot	53	40043	dungeon.are	standing	98	0	-	east		A sealed starvault //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.  An iron-bound chest hangs	-	+
+1797452522	cmd	DaBot	53	40043	dungeon.are	standing	98	0	-	open	chest	It's locked.	-	-
+1797452522	cmd	DaBot	53	40043	dungeon.are	standing	98	0	-	get	all chest	The chest is closed.	-	-
+1797452523	cmd	DaBot	53	40039	dungeon.are	standing	98	0	-	west		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797452525	cmd	DaBot	53	40042	dungeon.are	standing	98	0	-	west		A cavern lit by dead stars //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
