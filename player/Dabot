@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797449932
+LogO 1797449990
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 72475
+Plyd 72533
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 38 1000 53
-MeleeRatio 2208 1000
+SkillDamage 29 1000 53
+MeleeRatio 2158 1000
 Scro 22
 Room 39800
 Dungeon 69 1797450528 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 3
 DMastery fungal 1
-HMV  1330 1330 6 2102 412 412
+HMV  1330 1330 9 2102 412 412
 NewGold 77
 NewPlat 10343
-NewCopp 2547
+NewCopp 2870
 NewSilv 11
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1970
+AchKills 1973
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797449932
+LastOut  1797449990
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -159,7 +159,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  127514
+Exp  128083
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -195,8 +195,8 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -12
 Alig  -1000
-Hit   29
-Dam   83
+Hit   22
+Dam   79
 ACs 27 27 27 27
 Attr 13 13 13 13 13 9
 AMod 20 10 10 5 15 0
@@ -275,10 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  51   0   4  19          0          0
-AffD 'bless'  48   0   7  18          0          0
-AffD 'haste'  34  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  34  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -10715,6 +10713,54 @@ ExDe cracked pendant junk provenance~ a Cracked pendant, item level 53.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449792000.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name fine cudgel common~
+ShD  a Fine cudgel~
+Desc A Fine cudgel lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  4 5 9 7 0
+ExDe fine cudgel common provenance~ a Fine cudgel, item level 53.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449933000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name moth-eaten gauntlets junk~
+ShD  Moth-eaten gauntlets~
+Desc Moth-eaten gauntlets lie here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe moth-eaten gauntlets junk provenance~ Moth-eaten gauntlets, item level 53.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449948000.
+~
+End
+
+#O
+Vnum 16
+Nest 0
+ShD  the guts of Cinderjaw~
+Desc A steaming pile of Cinderjaw's entrails is lying here.~
+Wear -1
+Time 6
+Cost 0
+Cond 25
+Repd 0
 End
 
 #END
