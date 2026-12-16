@@ -50233,3 +50233,25 @@
 1797440303	cmd	DaBot	50	40077	dungeon.are	standing	100	0	-	north		A frozen stair going down //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.  Steps cut into the ice spiral down	-	+
 1797440303	laid	-	0	0	-	2401	component	61	a mummy's wrapping	25204	mushroom.are	scatter
 1797440304	cmd	DaBot	50	40077	dungeon.are	standing	95	0	-	kill	foe	Your slash DISMEMBERS Warrick the Stonehearted! [-45] // Warrick the Stonehearted parries your attack. // Warrick the Stonehearted parries your attack.	-	-
+1797440353	got	DaBot	50	40077	dungeon.are	39827	Fine gloves	armor	50	13520100	autoloot	corpse of Warrick the Stonehearted
+1797440353	coin	DaBot	50	40077	dungeon.are	+2	loot	autoloot	corpse of Warrick the Stonehearted	7295962693
+1797440353	coin	DaBot	50	40077	dungeon.are	+100	loot	(violence)	corpse of Warrick the Stonehearted	7295962793
+1797440353	cmd	DaBot	50	40077	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 50 (14/17 cleared), 105 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797440354	cmd	DaBot	50	40074	dungeon.are	standing	100	0	-	south		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.	-	+
+1797440355	cmd	DaBot	50	40071	dungeon.are	standing	100	0	-	east		A cracked ice corridor //   Frozen footprints, far too large, lead off into the dark.  Frost feathers // every surface in delicate white ferns.  The ice underfoot is cracked and	-	+
+1797440357	cmd	DaBot	50	40068	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-6] // A wind-scoured passage	-	+
+1797440358	cmd	DaBot	50	40064	dungeon.are	standing	98	0	-	east		A wind-scoured passage //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
+1797440359	cmd	DaBot	50	40061	dungeon.are	standing	98	0	-	north		A Healing Room //   A low wind moans through the passages, bitterly cold.  Snow has drifted // in through cracks above and lies knee deep.  This is a healing room.	-	+
+1797440361	cmd	DaBot	50	40061	dungeon.are	standing	98	0	-	drink	spring	You drink your fill from a clear spring.  You are no longer thirsty.	-	-
+1797440361	cmd	DaBot	50	40061	dungeon.are	standing	98	0	-	drink	spring	You take a sip from a clear spring, but your thirst is already quenched.	-	-
+1797440361	got	DaBot	50	40061	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1797440361	cmd	DaBot	50	40061	dungeon.are	standing	98	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1797440362	cmd	DaBot	50	40061	dungeon.are	standing	98	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1797440363	cmd	DaBot	50	40064	dungeon.are	standing	98	0	-	south		A wind-scoured passage //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
+1797440364	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	west		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797440365	cmd	DaBot	50	40071	dungeon.are	standing	98	0	-	west		A cracked ice corridor //   Frozen footprints, far too large, lead off into the dark.  Frost feathers // every surface in delicate white ferns.  The ice underfoot is cracked and	-	+
+1797440366	laid	-	0	0	-	2403	herb	44	a sprig of aconite	5320	mirror.are	scatter
+1797440367	cmd	DaBot	50	40074	dungeon.are	standing	97	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. [-5] // The shore of a frozen lake	-	+
+1797440368	cmd	DaBot	50	40077	dungeon.are	standing	97	0	-	north		A frozen stair going down //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.  Steps cut into the ice spiral down	-	+
+1797440369	cmd	DaBot	50	40090	dungeon.are	standing	97	0	-	down		Found for you: a Superior belt of the Bear. // Not an upgrade: -3% toughness over a Lucky sash of Draga. // Found for you: Plain gauntlets.	-	+
+1797440371	cmd	DaBot	50	40090	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
