@@ -58381,3 +58381,15 @@
 1797464597	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	sleep		You go to sleep.	-	-
 1797464867	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=33 mobs_fought=30 secs=900
 1797464993	cmd	DaBot	19	39800	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1797464994	cmd	DaBot	19	39800	dungeon.are	standing	95	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
+1797464995	cmd	DaBot	19	40000	dungeon.are	standing	95	11	-	dungeon	start	Found for you: a Frayed jerkin. // Not an upgrade: -5% damage per round over a Keen jerkin of Draga. // {0RSomething rare walks this floor: Quetza the Idol-Speaker.	-	+
+1797464998	cmd	DaBot	19	40000	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797464999	cmd	DaBot	19	40001	dungeon.are	standing	95	0	-	east		A sunken offering pool //   Faded paintings show priests feeding something in a pit.  A snake's shed // skin, longer than a rope, lies coiled in the corner.	-	+
+1797465000	cmd	DaBot	19	40001	dungeon.are	standing	95	0	-	backstab	foe	Your backstab MUTILATES the deadly asp! [-37] // Your backstab DISMEMBERS the deadly asp! [-48] // Your backstab mauls the deadly asp. [-21]	-	-
+1797465004	level	DaBot	20	40001	dungeon.are	19	20	T	1	46054	709	(violence)
+1797465004	coin	DaBot	20	40001	dungeon.are	+2	loot	autoloot	corpse of the deadly asp	12669568403
+1797465004	coin	DaBot	20	40001	dungeon.are	+30	loot	(violence)	corpse of the deadly asp	12669568433
+1797465006	cmd	DaBot	20	40001	dungeon.are	standing	93	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 19 (1/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797465007	cmd	DaBot	20	40001	dungeon.are	standing	93	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797465007	cmd	DaBot	20	40003	dungeon.are	standing	93	0	-	east		A collapsed step-court //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797465007	cmd	DaBot	20	40003	dungeon.are	standing	93	0	-	east		The giant snake lunges into your path before you can get away! // You dodge the giant snake's attack.	-	-
