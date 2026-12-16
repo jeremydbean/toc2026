@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797404427
+LogO 1797404467
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 47197
+Plyd 47237
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 34 841 50
-MeleeRatio 1832 841
+SkillDamage 31 842 50
+MeleeRatio 1815 842
 Scro 22
 Room 39800
 Dungeon 50 1797405038 20803 216 889
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 4
 DMastery bandit 1
-HMV  1279 1279 18 1989 394 394
+HMV  1271 1279 21 1989 394 394
 NewGold 3193
 NewPlat 1672
-NewCopp 2494
+NewCopp 2595
 NewSilv 278
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 870
+AchKills 871
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797404427
+LastOut  1797404467
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 32 32
+Cond 0 31 31
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,9 +262,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  46  10   9  26          0          0
-AffD 'haste'  47  59   4   2    2097152          0
-AffD 'sanctuary'  36  59   0   0        128          0
+AffD 'luck'  45   9   9  26          0          0
+AffD 'haste'  47  58   4   2    2097152          0
+AffD 'sanctuary'  36  58   0   0        128          0
 End
 
 #O
@@ -3947,6 +3947,40 @@ ExDe plain mantle common provenance~ a Plain mantle, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 2 of The Echoing Deep (run 50), 2026-12-16; serial 1797404411000.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sound cloak common~
+ShD  a Sound cloak~
+Desc A Sound cloak lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound cloak common provenance~ a Sound cloak, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404438000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
