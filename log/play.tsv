@@ -47268,3 +47268,37 @@
 1797433493	cmd	DaBot	50	40229	dungeon.are	standing	100	2	-	west		The angry pirate lunges into your path before you can get away! // You dodge The angry pirate's attack.	-	-
 1797433495	cmd	DaBot	50	40229	dungeon.are	fighting	100	0	fight	remove	sign	You stop using a signet of Draga.	-	-
 1797433498	cmd	DaBot	50	40229	dungeon.are	fighting	100	0	fight	wear	grave	You stop using a Lucky shortsword of Draga. // You wield Gravefang of Elestair. // Gravefang of Elestair feels like a part of you!	-	-
+1797433502	cmd	DaBot	50	40229	dungeon.are	fighting	100	0	fight	wear	graveloop	You wear Graveloop, a signet on your right finger.	-	-
+1797433504	cmd	DaBot	50	40229	dungeon.are	fighting	100	5	fight	inventory		You are carrying: //      a Sturdy ring // (137) (Glowing) a small wrapped gift	-	+
+1797433509	cmd	DaBot	50	40229	dungeon.are	fighting	96	0	fight	wear	short	You stop using Gravefang of Elestair. // You wield a Lucky shortsword of Draga. // A Lucky shortsword of Draga feels like a part of you!	-	-
+1797433511	got	DaBot	50	40229	dungeon.are	39830	a Moth-eaten mantle	armor	50	13520100	autoloot	corpse of The angry pirate
+1797433511	coin	DaBot	50	40229	dungeon.are	+13520000	loot	autoloot	corpse of The angry pirate	4909999065
+1797433511	coin	DaBot	50	40229	dungeon.are	+2	loot	autoloot	corpse of The angry pirate	4909999067
+1797433511	coin	DaBot	50	40229	dungeon.are	+96	loot	(violence)	corpse of The angry pirate	4909999163
+1797433511	cmd	DaBot	50	40229	dungeon.are	fighting	96	0	fight	equipment		You are using: // <worn on finger>    Thornloop, a band // <worn on finger>    Graveloop, a signet	-	+
+1797433512	cmd	DaBot	50	40229	dungeon.are	fighting	96	4	fight	inventory		You are carrying: //      a Moth-eaten mantle //      a Sturdy ring	-	+
+1797433523	got	DaBot	50	40229	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of the captain
+1797433523	coin	DaBot	50	40229	dungeon.are	+13520000	loot	autoloot	corpse of the captain	4923519163
+1797433523	coin	DaBot	50	40229	dungeon.are	+2	loot	autoloot	corpse of the captain	4923519165
+1797433523	coin	DaBot	50	40229	dungeon.are	+94	loot	(violence)	corpse of the captain	4923519259
+1797433523	cmd	DaBot	50	40229	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (10/21 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797433524	cmd	DaBot	50	40229	dungeon.are	standing	100	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797433524	got	DaBot	50	40229	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797433524	cmd	DaBot	50	40229	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797433525	cmd	DaBot	50	40240	dungeon.are	standing	100	0	-	north		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797433526	cmd	DaBot	50	40240	dungeon.are	standing	100	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797433527	cmd	DaBot	50	40240	dungeon.are	standing	100	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797433528	cmd	DaBot	50	40240	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death mauls Mirevel the Hungering. [-21]	-	-
+1797433531	cmd	DaBot	50	40240	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MUTILATES Mirevel the Hungering! [-40]	-	-
+1797433534	cmd	DaBot	50	40240	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Mirevel the Hungering! [-86]	-	-
+1797433536	cmd	DaBot	50	40240	dungeon.are	fighting	96	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Mirevel the Hungering! [-120]	-	-
+1797433539	cmd	DaBot	50	40240	dungeon.are	fighting	97	0	fight	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797433539	cmd	DaBot	50	40240	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death hits Mirevel the Hungering. [-9]	-	-
+1797433542	cmd	DaBot	50	40240	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Mirevel the Hungering! [-68]	-	-
+1797433545	cmd	DaBot	50	40240	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISEMBOWELS Mirevel the Hungering! [-44]	-	-
+1797433548	cmd	DaBot	50	40240	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death decimates Mirevel the Hungering! [-25]	-	-
+1797433551	cmd	DaBot	50	40240	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Mirevel the Hungering! [-99]	-	-
+1797433554	cmd	DaBot	50	40240	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death decimates Mirevel the Hungering! [-28]	-	-
+1797433557	cmd	DaBot	50	40240	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death scratches Mirevel the Hungering. [-3]	-	-
+1797433560	cmd	DaBot	50	40240	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death mauls Mirevel the Hungering. [-21]	-	-
+1797433563	cmd	DaBot	50	40240	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes Mirevel the Hungering. [-7]	-	-
