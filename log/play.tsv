@@ -34572,3 +34572,24 @@
 1797379214	cmd	DaBot	29	40222	dungeon.are	standing	83	0	-	west		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
 1797379215	cmd	DaBot	29	40223	dungeon.are	standing	83	0	-	south		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling. // Something vast moves in the black beyond the edge, and is gone.	-	+
 1797379216	cmd	DaBot	29	40223	dungeon.are	standing	83	0	-	cast	'harm' foe	Your harm spell MANGLES The Astral Guardian! [-56]	-	-
+1797379219	cmd	DaBot	29	40223	dungeon.are	fighting	84	0	fight	cast	'harm'	Your harm spell injures The Astral Guardian. [-14]	-	-
+1797379221	cmd	DaBot	29	40223	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell MASSACRES The Astral Guardian! [-51]	-	-
+1797379224	cmd	DaBot	29	40223	dungeon.are	fighting	86	0	fight	cast	'harm'	Your harm spell MUTILATES The Astral Guardian! [-39]	-	-
+1797379226	coin	DaBot	29	40223	dungeon.are	+1	loot	autoloot	corpse of The Astral Guardian	27249303
+1797379226	coin	DaBot	29	40223	dungeon.are	+58	loot	(violence)	corpse of The Astral Guardian	27249361
+1797379227	cmd	DaBot	29	40223	dungeon.are	standing	88	0	-	dungeon		The Unlit Expanse (Hard), floor 3 of 5 at level 28 (5/22 cleared), 124 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4659 experience, 265 quest points.	-	+
+1797379227	cmd	DaBot	29	40224	dungeon.are	standing	88	0	-	west		A chamber with no walls //   Pale lines of frost trace patterns no hand made on every surface.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797379228	cmd	DaBot	29	40224	dungeon.are	standing	88	0	-	west		A Lost Soul lunges into your path before you can get away! // You dodge a Lost Soul's attack.	-	-
+1797379229	cmd	DaBot	29	40224	dungeon.are	fighting	88	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a Lost Soul! [-88]	-	-
+1797379232	cmd	DaBot	29	40224	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell mauls a Lost Soul. [-21]	-	-
+1797379235	cmd	DaBot	29	40224	dungeon.are	fighting	80	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797379238	cmd	DaBot	29	40224	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a Lost Soul! [-66]	-	-
+1797379241	cmd	DaBot	29	40224	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell grazes a Lost Soul. [-8]	-	-
+1797379241	got	DaBot	29	40224	dungeon.are	39828	Fine sleeves	armor	29	296032	autoloot	corpse of a Lost Soul
+1797379241	coin	DaBot	29	40224	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	27249362
+1797379241	coin	DaBot	29	40224	dungeon.are	+56	loot	(violence)	corpse of a Lost Soul	27249418
+1797379244	cmd	DaBot	29	40224	dungeon.are	standing	83	0	-	dungeon		The Unlit Expanse (Hard), floor 3 of 5 at level 28 (6/23 cleared), 123 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 4759 experience, 265 quest points.	-	+
+1797379244	cmd	DaBot	29	40224	dungeon.are	fighting	84	0	fight	cast	'harm' foe	Your harm spell wounds A tortured mindflayer prisoner. [-18]	-	-
+1797379247	cmd	DaBot	29	40224	dungeon.are	fighting	84	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ A tortured mindflayer prisoner! [-99]	-	-
+1797379249	cmd	DaBot	29	40224	dungeon.are	fighting	87	0	fight	cast	'harm'	Your harm spell maims A tortured mindflayer prisoner! [-35]	-	-
+1797379252	cmd	DaBot	29	40224	dungeon.are	fighting	88	0	fight	cast	'harm'	Your harm spell *** DEMOLISHES *** A tortured mindflayer prisoner! [-57]	-	-
