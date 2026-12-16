@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797432213
+LogO 1797432287
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 54756
+Plyd 54830
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 1728 1000
+MeleeRatio 1912 1000
 Scro 22
 Room 39800
 Dungeon 55 1797432353 20803 588 889
@@ -45,10 +45,10 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
 DMastery forge 1
-HMV  1212 1251 13 1989 394 394
-NewGold 5414
+HMV  1196 1251 16 1989 394 394
+NewGold 10822
 NewPlat 3950
-NewCopp 4714
+NewCopp 5110
 NewSilv 60
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1163
+AchKills 1167
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -138,7 +138,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797432213
+LastOut  1797432287
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -198,7 +198,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -266,9 +266,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'  13  58   0   0        128          0
-AffD 'haste'  22  58   3   2    2097152          0
-AffD 'infravision'  36  10   0   0        512          0
+AffD 'sanctuary'  13  57   0   0        128          0
+AffD 'haste'  21  57   3   2    2097152          0
+AffD 'infravision'  36   9   0   0        512          0
 End
 
 #O
@@ -276,7 +276,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 84
+Cond 77
 Repd 4
 End
 
@@ -6315,6 +6315,34 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39923
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #END
