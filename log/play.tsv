@@ -58458,3 +58458,19 @@
 1797465161	coin	DaBot	20	40026	dungeon.are	+30	loot	backstab	corpse of the guardian beast	12669568802
 1797465161	cmd	DaBot	20	40026	dungeon.are	standing	82	2	-	backstab	foe	Your backstab DISMEMBERS the guardian beast! [-45] // Your backstab *** DEVASTATES *** the guardian beast! [-73] // Your backstab devastates the guardian beast! [-30]	-	+
 1797465163	cmd	DaBot	20	40002	dungeon.are	standing	82	0	-	north		A courtyard swallowed by trees //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Thick vines hang from the ceiling, and some of them are moving.	-	+
+1797465164	cmd	DaBot	20	40005	dungeon.are	standing	82	0	-	west		A Healing Room //   Faded paintings show priests feeding something in a pit.  Flowers the // size of shields open slowly, breathing out a heavy perfume.  This is a	-	+
+1797465166	cmd	DaBot	20	40007	dungeon.are	standing	82	0	-	south		A sunken offering pool //   The stones here are carved with a calendar that ends in a picture of // fangs.  Flowers the size of shields open slowly, breathing out a heavy	-	+
+1797465167	got	DaBot	20	40007	dungeon.are	39837	a healing draught	potion	20	102080	autoloot	corpse of the Old Treant
+1797465167	coin	DaBot	20	40007	dungeon.are	+2	loot	autoloot	corpse of the Old Treant	12669568804
+1797465167	coin	DaBot	20	40007	dungeon.are	+36	loot	backstab	corpse of the Old Treant	12669568840
+1797465167	cmd	DaBot	20	40007	dungeon.are	standing	82	2	-	backstab	foe	Your backstab MUTILATES the Old Treant! [-38] // Your backstab ^^^ DESTROYS ^^^ the Old Treant! [-84] // Your backstab *** DEVASTATES *** the Old Treant! [-74]	-	+
+1797465169	cmd	DaBot	20	40008	dungeon.are	standing	82	0	-	west		A sunken offering pool //   The air is hot, wet and loud with the drone of insects.  A snake's shed // skin, longer than a rope, lies coiled in the corner.	-	+
+1797465170	cmd	DaBot	20	40012	dungeon.are	standing	82	0	-	north		A gallery of jade masks //   The stones here are carved with a calendar that ends in a picture of // fangs.  Carved serpents coil along the walls, their eyes set with dull	-	+
+1797465172	cmd	DaBot	20	40012	dungeon.are	standing	82	0	-	kill	foe	Your stab scratches the winged serpent. [-4] // The winged serpent parries your attack. // Your stab misses the winged serpent. [-0]	-	-
+1797465181	coin	DaBot	20	40012	dungeon.are	+2	loot	autoloot	corpse of the winged serpent	12669568842
+1797465181	coin	DaBot	20	40012	dungeon.are	+30	loot	(violence)	corpse of the winged serpent	12669568872
+1797465181	cmd	DaBot	20	40012	dungeon.are	standing	81	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 19 (12/21 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1590 experience, 0 quest points.	-	+
+1797465182	got	DaBot	20	40012	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797465182	cmd	DaBot	20	40012	dungeon.are	standing	81	0	-	get	key	You get a tarnished vault key.	-	-
+1797465183	cmd	DaBot	20	40021	dungeon.are	standing	81	0	-	north		A chamber of fallen idols //   Water drips everywhere and runs down the steps in little green streams. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797465184	cmd	DaBot	20	40021	dungeon.are	standing	81	0	-	kill	foe	A killer frog dodges your attack. // Your stab wounds a killer frog. [-19] // Your stab injures a killer frog. [-14]	-	+
