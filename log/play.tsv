@@ -55246,3 +55246,22 @@
 1797454621	cmd	DaBot	54	40250	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797454623	cmd	DaBot	54	40251	dungeon.are	standing	100	0	-	north		A smiths' shrine //   Heat breathes up through grates in the floor from fires far below.  Coal // dust lies thick on every ledge, printed with heavy boots.  A shrine of	-	+
 1797454624	cmd	DaBot	54	40251	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797454626	cmd	DaBot	54	40251	dungeon.are	standing	100	1	-	kill	foe	A Dwarven Miner parries your attack. // Your slash <<< ERADICATES >>> A Dwarven Miner! [-186] // Your slash <<< ERADICATES >>> A Dwarven Miner! [-194]	-	+
+1797454636	coin	DaBot	54	40251	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11323038266
+1797454636	coin	DaBot	54	40251	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	11323038372
+1797454636	cmd	DaBot	54	40251	dungeon.are	standing	98	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 54 (1/23 cleared), 103 min left. // Below waits Ulfgar the Forge-Thane: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797454637	cmd	DaBot	54	40252	dungeon.are	standing	98	0	-	north		A Healing Room //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797454639	cmd	DaBot	54	40253	dungeon.are	standing	98	0	-	east		A furnace-warm passage //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797454640	cmd	DaBot	54	40253	dungeon.are	standing	98	1	-	kill	foe	A Dwarven Guard parries your attack. // A Dwarven Guard parries your attack. // Your slash >>> ANNIHILATES <<< A Dwarven Guard! [-249]	-	+
+1797454660	got	DaBot	54	40253	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Dwarven Guard
+1797454660	got	DaBot	54	40253	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A Dwarven Guard
+1797454660	coin	DaBot	54	40253	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Guard	11323038374
+1797454660	coin	DaBot	54	40253	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Guard	11323038482
+1797454660	cmd	DaBot	54	40253	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 54 (2/23 cleared), 103 min left. // Below waits Ulfgar the Forge-Thane: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797454661	cmd	DaBot	54	40254	dungeon.are	standing	100	0	-	south		A cart-track tunnel //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797454663	cmd	DaBot	54	40254	dungeon.are	standing	100	1	-	kill	foe	The Tidy Dwarf parries your attack. // The Tidy Dwarf parries your attack. // Your slash misses The Tidy Dwarf. [-0]	-	+
+1797454669	coin	DaBot	54	40254	dungeon.are	+2	loot	autoloot	corpse of The Tidy Dwarf	11323038484
+1797454669	coin	DaBot	54	40254	dungeon.are	+100	loot	(violence)	corpse of The Tidy Dwarf	11323038584
+1797454669	cmd	DaBot	54	40254	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 54 (3/23 cleared), 103 min left. // Below waits Ulfgar the Forge-Thane: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797454670	cmd	DaBot	54	40255	dungeon.are	standing	100	0	-	east		A slag-run corridor //   The air is hot and dry and tastes of iron and old coal smoke.  Somewhere // far off a hammer rings, slow and steady, though no one is there.  Molten	-	+
+1797454672	cmd	DaBot	54	40255	dungeon.are	standing	99	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ An iron golem! [-109]	-	-
