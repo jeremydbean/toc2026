@@ -40429,3 +40429,8 @@
 1797393382	cmd	DaBot	47	40100	dungeon.are	standing	97	0	-	north		A low winding tunnel //   Veins of pale quartz catch what little light there is.  The walls are // scored with claw marks, some of them fresh.	-	+
 1797393384	cmd	DaBot	47	40105	dungeon.are	standing	97	0	-	south		A sloping shaft of loose scree //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.	-	+
 1797393385	cmd	DaBot	47	40106	dungeon.are	standing	97	0	-	west		A shaft going down //   Old bones lie in a heap, cracked open for the marrow.  Pale fungus glows // faintly in the seams of the rock.  A black shaft drops away into deeper	-	+
+1797393386	cmd	DaBot	47	40106	dungeon.are	standing	97	0	-	cast	'harm' foe	Your harm spell MASSACRES Jago the Gatekeeper! [-50]	-	-
+1797393389	cmd	DaBot	47	40106	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell mauls Jago the Gatekeeper. [-24]	-	-
+1797393392	cmd	DaBot	47	40106	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches Jago the Gatekeeper. [-2]	-	-
+1797393395	cmd	DaBot	47	40106	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures Jago the Gatekeeper. [-13]	-	-
+1797393397	cmd	DaBot	47	40106	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds Jago the Gatekeeper. [-19]	-	-

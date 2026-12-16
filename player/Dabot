@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797393380
+LogO 1797393393
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 36155
+Plyd 36168
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  685 699 636 1883 365 376
+HMV  699 699 534 1883 376 376
 NewGold 503
 NewPlat 146
-NewCopp 5439
+NewCopp 5528
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 690
+AchKills 691
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797393380
+LastOut  1797393393
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -137,7 +137,7 @@ SesQuest 0
 QuestPnts 5249
 Exp  94007
 Act  66812
-AfBy 2097792
+AfBy 2097664
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 664 1883 376
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,11 +250,10 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  46  13   4   2    2097152          0
-AffD 'bless'  46   7   4  19          0          0
-AffD 'bless'  46   7   6  18          0          0
-AffD 'sanctuary'  43   0   0   0        128          0
-AffD 'infravision'  38  66   0   0        512          0
+AffD 'haste'  46  12   4   2    2097152          0
+AffD 'bless'  46   6   4  19          0          0
+AffD 'bless'  46   6   6  18          0          0
+AffD 'infravision'  38  65   0   0        512          0
 End
 
 #O
@@ -3255,6 +3254,24 @@ Val  10 10 10 10 0
 ExDe fine hood common provenance~ a Fine hood, item level 45.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392688001.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name battleworn girdle junk~
+ShD  a Battleworn girdle~
+Desc A Battleworn girdle lies here.~
+Wear -1
+Lev  47
+Cost 719382
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe battleworn girdle junk provenance~ a Battleworn girdle, item level 47.
+Quality: junk; made for a mage.
+Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393380000.
 ~
 End
 
