@@ -36399,3 +36399,20 @@
 1797384273	cmd	DaBot	34	40061	dungeon.are	standing	97	0	-	west		A cavern of broken columns //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
 1797384274	cmd	DaBot	34	40061	dungeon.are	standing	97	0	-	cast	'harm' foe	Your harm spell wounds a goblin. [-19]	-	-
 1797384277	cmd	DaBot	34	40061	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell wounds a goblin. [-17]	-	-
+1797384279	cmd	DaBot	34	40061	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell mauls a goblin. [-23]	-	-
+1797384282	cmd	DaBot	34	40061	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates a goblin! [-32]	-	-
+1797384285	cmd	DaBot	34	40061	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a goblin. [-19]	-	-
+1797384288	cmd	DaBot	34	40061	dungeon.are	fighting	100	0	fight	quaff	mana	You quaff a pale mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797384291	cmd	DaBot	34	40061	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a goblin! [-42]	-	-
+1797384294	cmd	DaBot	34	40061	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates a goblin! [-31]	-	-
+1797384295	got	DaBot	34	40061	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a goblin
+1797384295	got	DaBot	34	40061	dungeon.are	39825	Sound leggings	armor	34	520404	autoloot	corpse of a goblin
+1797384295	coin	DaBot	34	40061	dungeon.are	+1	loot	autoloot	corpse of a goblin	54654249
+1797384295	coin	DaBot	34	40061	dungeon.are	+68	loot	(violence)	corpse of a goblin	54654317
+1797384297	cmd	DaBot	34	40061	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 34 (1/23 cleared), 124 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4146 experience, 225 quest points.	-	+
+1797384298	cmd	DaBot	34	40062	dungeon.are	standing	100	0	-	west		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1797384298	cmd	DaBot	34	40061	dungeon.are	standing	100	0	-	east		A cavern of broken columns //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
+1797384299	cmd	DaBot	34	40060	dungeon.are	standing	100	0	-	east		The foot of the scree //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.  The way you came in is a slope	-	+
+1797384300	cmd	DaBot	34	40061	dungeon.are	standing	100	0	-	west		A cavern of broken columns //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
+1797384302	cmd	DaBot	34	40062	dungeon.are	standing	100	0	-	west		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1797384303	cmd	DaBot	34	40062	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell MUTILATES The nasty, old troll! [-37]	-	-
