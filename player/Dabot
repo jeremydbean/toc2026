@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797406084
+LogO 1797406141
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 48854
+Plyd 48911
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 896 50
-MeleeRatio 1925 896
+SkillDamage 9 898 50
+MeleeRatio 1893 898
 Scro 22
 Room 39800
 Dungeon 51 1797406874 20803 291 889
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 5
 DMastery bandit 1
-HMV  1126 1249 18 1989 394 394
-NewGold 81
+HMV  1226 1249 18 1989 394 394
+NewGold 4137
 NewPlat 2236
-NewCopp 1233
+NewCopp 1423
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 925
+AchKills 927
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797406084
+LastOut  1797406141
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 3 3
+Cond 0 2 2
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,9 +262,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'  48  94  -4   1       4096          0
-AffD 'haste'  43  59   3   2    2097152          0
-AffD 'sanctuary'  30  59   0   0        128          0
+AffD 'poison'  48  93  -4   1       4096          0
+AffD 'haste'  43  58   3   2    2097152          0
+AffD 'sanctuary'  30  58   0   0        128          0
 End
 
 #O
@@ -4288,6 +4288,64 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39963
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sound torc common~
+ShD  a Sound torc~
+Desc A Sound torc lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe sound torc common provenance~ a Sound torc, item level 50.
+Quality: common; made for a mage.
+Found by DaBot on floor 2 of The Echoing Deep (run 51), 2026-12-16; serial 1797406031000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END

@@ -44623,3 +44623,31 @@
 1797406084	coin	DaBot	50	40194	dungeon.are	+1	loot	autoloot	corpse of a giant spider	2236815637
 1797406084	coin	DaBot	50	40194	dungeon.are	+96	loot	(violence)	corpse of a giant spider	2236815733
 1797406084	cmd	DaBot	50	40194	dungeon.are	standing	90	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (3/18 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797406085	cmd	DaBot	50	40195	dungeon.are	standing	90	0	-	east		A glittering crystal pocket //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.	-	+
+1797406086	cmd	DaBot	50	40196	dungeon.are	standing	90	0	-	east		A chamber of fallen rock //   The rock sweats, and the air tastes of iron and earth.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797406088	cmd	DaBot	50	40196	dungeon.are	standing	90	0	-	kill	foe	A Giant parries your attack. // A Giant dodges your attack. // A Giant dodges your attack.	-	-
+1797406108	got	DaBot	50	40196	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a Giant
+1797406108	coin	DaBot	50	40196	dungeon.are	+1	loot	autoloot	corpse of a Giant	2236815734
+1797406108	coin	DaBot	50	40196	dungeon.are	+94	loot	(violence)	corpse of a Giant	2236815828
+1797406108	cmd	DaBot	50	40196	dungeon.are	standing	91	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (4/18 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797406109	cmd	DaBot	50	40196	dungeon.are	standing	91	0	-	unlock	north	*Click*	-	-
+1797406109	cmd	DaBot	50	40196	dungeon.are	standing	91	0	-	open	north	Ok.	-	-
+1797406110	cmd	DaBot	50	40209	dungeon.are	standing	91	0	-	north		A sealed hoard-hole //   A cold wind breathes out of a crack too narrow to follow.  The rock // sweats, and the air tastes of iron and earth.  A chest sits on a ledge,	-	+
+1797406111	cmd	DaBot	50	40209	dungeon.are	standing	91	0	-	open	chest	It's already open.	-	-
+1797406111	got	DaBot	50	40209	dungeon.are	39963	a clear diamond	treasure	18	367488	get	an iron-bound chest
+1797406111	got	DaBot	50	40209	dungeon.are	39834	a Sound torc	armor	50	13520100	get	an iron-bound chest
+1797406111	coin	DaBot	50	40209	dungeon.are	+40560000	loot	get	an iron-bound chest	2277375828
+1797406111	cmd	DaBot	50	40209	dungeon.are	standing	91	0	-	get	all chest	You get a clear diamond from an iron-bound chest. // You get a Sound torc from an iron-bound chest. // Not an upgrade: -4% damage per round over Mirecharm, an amulet.	-	+
+1797406113	cmd	DaBot	50	40196	dungeon.are	standing	91	0	-	south		A chamber of fallen rock //   The rock sweats, and the air tastes of iron and earth.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797406114	cmd	DaBot	50	40197	dungeon.are	standing	91	0	-	south		A bat-haunted gallery //   Old bones lie in a heap, cracked open for the marrow.  Veins of pale // quartz catch what little light there is.	-	+
+1797406115	cmd	DaBot	50	40197	dungeon.are	standing	91	0	-	kill	foe	The nasty, old troll parries your attack. // The nasty, old troll dodges your attack. // The nasty, old troll parries your attack.	-	-
+1797406129	got	DaBot	50	40197	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of The nasty, old troll
+1797406129	coin	DaBot	50	40197	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	2277375829
+1797406129	coin	DaBot	50	40197	dungeon.are	+94	loot	(violence)	corpse of The nasty, old troll	2277375923
+1797406129	cmd	DaBot	50	40197	dungeon.are	standing	94	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (5/18 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797406131	cmd	DaBot	50	40198	dungeon.are	standing	94	0	-	south		A cave of dripping stone //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.	-	+
+1797406132	cmd	DaBot	50	40198	dungeon.are	standing	94	0	-	kill	foe	Your slash === OBLITERATES === a goblin captain! [-125] // A goblin captain parries your attack. // Your slash *** DEMOLISHES *** a goblin captain! [-58]	-	+
+1797406144	coin	DaBot	50	40198	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	2277375924
+1797406144	coin	DaBot	50	40198	dungeon.are	+96	loot	(violence)	corpse of a goblin captain	2277376020
+1797406144	cmd	DaBot	50	40198	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (6/18 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797406145	cmd	DaBot	50	40212	dungeon.are	standing	98	0	-	east		A low winding tunnel //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.	-	+
