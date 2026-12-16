@@ -44697,3 +44697,20 @@
 1797406276	cmd	DaBot	50	40202	dungeon.are	standing	91	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (13/18 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
 1797406277	cmd	DaBot	50	40201	dungeon.are	standing	91	0	-	east		A bat-haunted gallery //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.	-	+
 1797406279	cmd	DaBot	50	40200	dungeon.are	standing	91	0	-	east		A treacherous passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  Veins of // pale quartz catch what little light there is.  The ledge here is undercut	-	+
+1797406280	cmd	DaBot	50	40199	dungeon.are	standing	91	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison injures you. [-14] // A glittering crystal pocket	-	+
+1797406281	cmd	DaBot	50	40198	dungeon.are	standing	90	0	-	north		A cave of dripping stone //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.	-	+
+1797406282	cmd	DaBot	50	40197	dungeon.are	standing	90	0	-	north		A bat-haunted gallery //   Old bones lie in a heap, cracked open for the marrow.  Veins of pale // quartz catch what little light there is.	-	+
+1797406284	cmd	DaBot	50	40196	dungeon.are	standing	90	0	-	north		A chamber of fallen rock //   The rock sweats, and the air tastes of iron and earth.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797406285	cmd	DaBot	50	40195	dungeon.are	standing	90	0	-	west		A glittering crystal pocket //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.	-	+
+1797406286	cmd	DaBot	50	40194	dungeon.are	standing	90	0	-	west		A wide grotto //   Old bones lie in a heap, cracked open for the marrow.  Veins of pale // quartz catch what little light there is.	-	+
+1797406288	cmd	DaBot	50	40193	dungeon.are	standing	90	0	-	west		A wide grotto //   Somewhere water runs, loud in the dark and never seen.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797406289	cmd	DaBot	50	40192	dungeon.are	standing	90	0	-	west		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.  The ledge here is undercut and	-	+
+1797406290	cmd	DaBot	50	40191	dungeon.are	standing	90	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. [-8] // A Healing Room	-	+
+1797406291	cmd	DaBot	50	40191	dungeon.are	standing	89	0	-	drink	spring	You drink your fill from a clear spring.  You are no longer thirsty.	-	-
+1797406292	cmd	DaBot	50	40191	dungeon.are	standing	89	0	-	drink	spring	You take a sip from a clear spring, but your thirst is already quenched.	-	-
+1797406292	got	DaBot	50	40191	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1797406292	cmd	DaBot	50	40191	dungeon.are	standing	89	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1797406292	cmd	DaBot	50	40191	dungeon.are	standing	89	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1797406293	cmd	DaBot	50	40205	dungeon.are	standing	89	0	-	west		A narrow crawlway //   Pale fungus glows faintly in the seams of the rock.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797406295	cmd	DaBot	50	40205	dungeon.are	standing	89	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a goblin captain! [-97] // A goblin captain parries your attack. // Your slash injures a goblin captain. [-15]	-	-
+1797406298	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=26 mobs_fought=25 secs=900
