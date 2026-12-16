@@ -37381,3 +37381,9 @@
 1797385982	cmd	DaBot	38	40173	dungeon.are	standing	92	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
 1797385983	cmd	DaBot	38	40172	dungeon.are	standing	92	0	-	east		A hall of upside-down pillars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
 1797385984	cmd	DaBot	38	40172	dungeon.are	standing	92	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797385986	cmd	DaBot	38	40173	dungeon.are	standing	92	0	-	west		A pocket of whispering dark //   Something vast moves in the black beyond the edge, and is gone.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797385987	cmd	DaBot	38	40173	dungeon.are	standing	92	0	-	cast	'harm' foe	Your harm spell injures an Orgeem Imp. [-14]	-	-
+1797385990	cmd	DaBot	38	40173	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell injures an Orgeem Imp. [-15]	-	-
+1797385993	cmd	DaBot	38	40173	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell decimates an Orgeem Imp! [-28]	-	-
+1797385996	cmd	DaBot	38	40173	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell decimates an Orgeem Imp! [-28]	-	-
+1797385998	cmd	DaBot	38	40173	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell DISEMBOWELS an Orgeem Imp! [-41]	-	-

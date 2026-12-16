@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797385980
+LogO 1797385989
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 28755
+Plyd 28764
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -41,10 +41,10 @@ DRenown 498 498 0 20803 63 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  544 590 1383 1558 305 322
+HMV  564 590 1351 1558 322 322
 NewGold 358
 NewPlat 86
-NewCopp 939
+NewCopp 1016
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 541
+AchKills 542
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797385980
+LastOut  1797385989
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -177,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 532 1558 322
-Cond 0 100 100
+Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,8 +244,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  36   5   0   0        128          0
-AffD 'haste'  37   8   4   2    2097152          0
+AffD 'sanctuary'  36   4   0   0        128          0
+AffD 'haste'  36   7   4   2    2097152          0
 End
 
 #O
@@ -2246,6 +2246,24 @@ Val  8 8 8 8 0
 ExDe sound cloak common provenance~ a Sound cloak, item level 37.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385929000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name moth-eaten cuff junk~
+ShD  a Moth-eaten cuff~
+Desc A Moth-eaten cuff lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe moth-eaten cuff junk provenance~ a Moth-eaten cuff, item level 38.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385980000.
 ~
 End
 
