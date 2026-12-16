@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797401637
+LogO 1797401695
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 44407
+Plyd 44465
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 27 745 50
-MeleeRatio 1810 745
+SkillDamage 26 748 50
+MeleeRatio 1814 748
 Scro 22
 Room 39800
 Dungeon 48 1797401352 20803 22 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1278 1278 27 1989 394 394
-NewGold 1420
-NewPlat 278
-NewCopp 5570
-NewSilv 414
+HMV  1275 1278 5 1989 394 394
+NewGold 1487
+NewPlat 281
+NewCopp 5899
+NewSilv 448
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 774
+AchKills 777
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797401637
+LastOut  1797401695
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -190,7 +190,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 21 18
+Cond 0 20 17
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -258,9 +258,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  44   7   9  26          0          0
-AffD 'sanctuary'  43  54   0   0        128          0
-AffD 'haste'  42  54   4   2    2097152          0
+AffD 'luck'  44   6   9  26          0          0
+AffD 'sanctuary'  42  53   0   0        128          0
+AffD 'haste'  42  53   4   2    2097152          0
 End
 
 #O
@@ -3001,6 +3001,39 @@ ExDe sound circlet common provenance~ a Sound circlet, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401603001.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name rusted torc junk~
+ShD  a Rusted torc~
+Desc A Rusted torc lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe rusted torc junk provenance~ a Rusted torc, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401663000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #END

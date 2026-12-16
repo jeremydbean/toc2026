@@ -42936,3 +42936,22 @@
 1797401635	cmd	DaBot	50	40083	dungeon.are	standing	98	1	-	west		A storeroom of plunder //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1797401636	cmd	DaBot	50	40083	dungeon.are	standing	98	0	-	kill	foe	Your pound injures A Journeyman Assassin. [-13] // Your pound misses A Journeyman Assassin. [-0] // Your pound wounds A Journeyman Assassin. [-17]	-	+
 1797401639	cmd	DaBot	50	40083	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death maims A Journeyman Assassin! [-34]	-	-
+1797401648	coin	DaBot	50	40083	dungeon.are	+3000000	loot	autoloot	corpse of A Journeyman Assassin	295246970
+1797401648	coin	DaBot	50	40083	dungeon.are	+3400	loot	autoloot	corpse of A Journeyman Assassin	295250370
+1797401648	coin	DaBot	50	40083	dungeon.are	+41	loot	autoloot	corpse of A Journeyman Assassin	295250411
+1797401648	coin	DaBot	50	40083	dungeon.are	+670000	loot	autoloot	corpse of A Journeyman Assassin	295920411
+1797401648	coin	DaBot	50	40083	dungeon.are	+96	loot	(violence)	corpse of A Journeyman Assassin	295920507
+1797401648	cmd	DaBot	50	40083	dungeon.are	standing	99	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (20/28 cleared), 96 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797401649	cmd	DaBot	50	40084	dungeon.are	standing	99	0	-	south		A hall of dice tables //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797401651	cmd	DaBot	50	40084	dungeon.are	standing	99	0	-	kill	foe	Your pound MANGLES the Captain! [-55] // The Captain parries your attack. // Your pound === OBLITERATES === the Captain! [-125]	-	-
+1797401663	got	DaBot	50	40084	dungeon.are	39834	a Rusted torc	armor	50	13520100	autoloot	corpse of the Captain
+1797401663	coin	DaBot	50	40084	dungeon.are	+1	loot	autoloot	corpse of the Captain	295920508
+1797401663	coin	DaBot	50	40084	dungeon.are	+96	loot	(violence)	corpse of the Captain	295920604
+1797401663	cmd	DaBot	50	40084	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (21/28 cleared), 95 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797401664	cmd	DaBot	50	40085	dungeon.are	standing	100	0	-	south		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797401666	cmd	DaBot	50	40085	dungeon.are	standing	99	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797401667	cmd	DaBot	50	40085	dungeon.are	standing	99	0	-	kill	foe	Your pound === OBLITERATES === The drunk pirate! [-142] // The drunk pirate dodges your attack. // Your pound ^^^ DESTROYS ^^^ The drunk pirate! [-110]	-	+
+1797401687	got	DaBot	50	40085	dungeon.are	39838	a scroll of plain sight	scroll	50	6760050	autoloot	corpse of The drunk pirate
+1797401687	coin	DaBot	50	40085	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	295920605
+1797401687	coin	DaBot	50	40085	dungeon.are	+94	loot	(violence)	corpse of The drunk pirate	295920699
+1797401687	cmd	DaBot	50	40085	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (22/28 cleared), 95 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
