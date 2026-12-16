@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797391389
+LogO 1797391460
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 34164
+Plyd 34235
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -41,7 +41,7 @@ DRenown 533 533 0 20803 98 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  551 665 36 1739 352 352
+HMV  637 665 1532 1739 352 352
 NewGold 903
 NewPlat 86
 NewCopp 8435
@@ -119,7 +119,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797391389
+LastOut  1797391460
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -131,9 +131,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5071
-Exp  86611
+Exp  86601
 Act  66812
-AfBy 2097152
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -179,7 +179,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 607 1739 352
-Cond 0 45 45
+Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -246,7 +246,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  43   9   4   2    2097152          0
+AffD 'sanctuary'  42   8   0   0        128          0
+AffD 'haste'  42   8   4   2    2097152          0
 End
 
 #O
@@ -2013,21 +2014,6 @@ ExDe sound longsword common provenance~ a Sound longsword, item level 38.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  38
-Cost 290814
-Cond 100
-Repd 0
-Val  38 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39827
 Nest 0
 Name grim gloves magic~
@@ -2306,21 +2292,6 @@ ExDe frayed sleeves junk provenance~ Frayed sleeves, item level 39.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  39
-Cost 298467
-Cond 100
-Repd 0
-Val  39 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -2345,21 +2316,6 @@ ExDe cracked armguards junk provenance~ Cracked armguards, item level 39.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387500000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  39
-Cost 298467
-Cond 100
-Repd 0
-Val  39 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
@@ -2420,36 +2376,6 @@ ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 39.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797388109000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  39
-Cost 298467
-Cond 100
-Repd 0
-Val  39 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  39
-Cost 298467
-Cond 100
-Repd 0
-Val  39 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
