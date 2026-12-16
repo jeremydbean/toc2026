@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797463597
+LogO 1797463652
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 86140
+Plyd 86195
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -91,11 +91,11 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  307 392 401 547 291 291
-NewGold 98
-NewPlat 12664
-NewCopp 1756
-NewSilv 4507
+HMV  329 393 411 553 291 291
+NewGold 23
+NewPlat 12667
+NewCopp 72
+NewSilv 43
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -187,13 +187,13 @@ AchCount dungeon-floors 85
 AchCount dungeon-bosses 36
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 6
-AchCount gems-combined 31
+AchCount gems-combined 32
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797463597
+LastOut  1797463652
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -234,18 +234,18 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 292
 Trai 30
 Tutorial 1 2025279
 TutSchool 1
-Save  -1
+Save  -2
 Alig  -1000
-Hit   7
+Hit   8
 Dam   5
 ACs 52 52 52 52
 Attr 13 13 13 13 13 9
-AMod 2 10 10 5 10 0
+AMod 2 10 11 6 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -312,10 +312,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  14   5   2  19          0          0
-AffD 'giant strength'  15   5   1   1          0          0
-AffD 'sanctuary'  18  55   0   0        128          0
-AffD 'haste'  18  55   3   2    2097152          0
+AffD 'giant strength'  14   4   2  19          0          0
+AffD 'giant strength'  14   4   1   1          0          0
+AffD 'sanctuary'  18  54   0   0        128          0
+AffD 'haste'  17  54   3   2    2097152          0
 End
 
 #O
@@ -3818,7 +3818,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 103 0 0
+Val  0 0 102 0 0
 End
 
 #O
@@ -3991,24 +3991,6 @@ Cond 100
 Repd 0
 Val  5 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gloves common~
-ShD  Plain gloves~
-Desc Plain gloves lie here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe plain gloves common provenance~ Plain gloves, item level 5.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459135000.
-~
 End
 
 #O
@@ -4188,7 +4170,9 @@ Cost 2448
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 160 -1 1 13 0 0
+AffD 'socket' 160 -1 -1 24 0 0
+AffD 'socket' 60 -1 4 12 0 0
 Affect -1 6 -1 1 19 0 0
 ExDe bloodguard greaves rare provenance~ Bloodguard greaves, item level 6.
 Quality: rare; made for a thief.
@@ -4463,24 +4447,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name plain shortsword common~
-ShD  a Plain shortsword~
-Desc A Plain shortsword lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 10 3 0
-ExDe plain shortsword common provenance~ a Plain shortsword, item level 9.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Starless Reach (run 77), 2026-12-16; serial 1797460288000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4523,28 +4489,6 @@ Cond 100
 Repd 0
 Val  9 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name superior robe breas magic~
-ShD  a Superior robe of Breas~
-Desc A Superior robe of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  10
-Cost 102080
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 20 -1 1 2 0 0
-Affect -1 10 -1 -2 17 0 0
-Affect -1 10 -1 6 13 0 0
-ExDe superior robe breas magic provenance~ a Superior robe of Breas, item level 10.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Starless Reach (run 77), 2026-12-16; serial 1797460475000.
-~
 End
 
 #O
@@ -5027,71 +4971,6 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name rusted legguards junk~
-ShD  Rusted legguards~
-Desc Rusted legguards lie here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe rusted legguards junk provenance~ Rusted legguards, item level 13.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462523000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name cracked dirk junk~
-ShD  a Cracked dirk~
-Desc A Cracked dirk lies here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  2 2 6 2 0
-ExDe cracked dirk junk provenance~ a Cracked dirk, item level 13.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462643000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine greaves common~
-ShD  Fine greaves~
-Desc Fine greaves lie here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine greaves common provenance~ Fine greaves, item level 13.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462661000.
-~
-End
-
-#O
-Vnum 39910
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39827
 Nest 0
 Name sturdy gauntlets common~
@@ -5103,28 +4982,11 @@ Cost 66352
 Cond 100
 Repd 0
 Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 141 -1 2 12 0 0
+AffD 'socket' 41 -1 1 4 0 0
 ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 13.
 Quality: common; made for a thief.
 Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462697000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name cracked circlet junk~
-ShD  a Cracked circlet~
-Desc A Cracked circlet lies here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe cracked circlet junk provenance~ a Cracked circlet, item level 13.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462712000.
 ~
 End
 
@@ -5144,43 +5006,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name rusted armband junk~
-ShD  a Rusted armband~
-Desc A Rusted armband lies here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe rusted armband junk provenance~ a Rusted armband, item level 13.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462733000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name champions armband magic~
-ShD  a Champion's armband~
-Desc A Champion's armband lies here.~
-ExtF 64
-Wear -1
-Lev  14
-Cost 142912
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe champions armband magic provenance~ a Champion's armband, item level 14.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462811000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5223,24 +5048,6 @@ Cond 100
 Repd 0
 Val  14 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name cracked gauntlets junk~
-ShD  Cracked gauntlets~
-Desc Cracked gauntlets lie here.~
-Wear -1
-Lev  14
-Cost 71456
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe cracked gauntlets junk provenance~ Cracked gauntlets, item level 14.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462889000.
-~
 End
 
 #O
@@ -5259,100 +5066,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name champions hood ox magic~
-ShD  a Champion's hood of the Ox~
-Desc A Champion's hood of the Ox lies here.~
-ExtF 64
-Wear -1
-Lev  14
-Cost 142912
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 14 -1 1 5 0 0
-ExDe champions hood ox magic provenance~ a Champion's hood of the Ox, item level 14.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462994000.
-~
-End
-
-#O
-Vnum 39950
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  14
-Cost 71456
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe fine sash common provenance~ a Fine sash, item level 14.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463015000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound bracer common~
-ShD  a Sound bracer~
-Desc A Sound bracer lies here.~
-Wear -1
-Lev  14
-Cost 71456
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sound bracer common provenance~ a Sound bracer, item level 14.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463039000.
-~
-End
-
-#O
-Vnum 39931
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound signet common~
-ShD  a Sound signet~
-Desc A Sound signet lies here.~
-Wear -1
-Lev  14
-Cost 71456
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe sound signet common provenance~ a Sound signet, item level 14.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462996001.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5383,24 +5096,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name sturdy legguards common~
-ShD  Sturdy legguards~
-Desc Sturdy legguards lie here.~
-Wear -1
-Lev  15
-Cost 76560
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe sturdy legguards common provenance~ Sturdy legguards, item level 15.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463193000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5413,72 +5108,6 @@ Cond 100
 Repd 0
 Val  15 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name fine jerkin common~
-ShD  a Fine jerkin~
-Desc A Fine jerkin lies here.~
-Wear -1
-Lev  15
-Cost 76560
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine jerkin common provenance~ a Fine jerkin, item level 15.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463217000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name frayed dirk junk~
-ShD  a Frayed dirk~
-Desc A Frayed dirk lies here.~
-Wear -1
-Lev  15
-Cost 76560
-Cond 100
-Repd 0
-Val  2 2 7 2 0
-ExDe frayed dirk junk provenance~ a Frayed dirk, item level 15.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463310000.
-~
-End
-
-#O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gauntlets common~
-ShD  Sturdy gauntlets~
-Desc Sturdy gauntlets lie here.~
-Wear -1
-Lev  15
-Cost 76560
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 15.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463311001.
-~
 End
 
 #O
@@ -5497,26 +5126,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name keen greaves magic~
-ShD  Keen greaves~
-Desc Keen greaves lie here.~
-ExtF 64
-Wear -1
-Lev  16
-Cost 163328
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 16 -1 1 18 0 0
-ExDe keen greaves magic provenance~ Keen greaves, item level 16.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463418000.
-~
-End
-
-#O
 Vnum 39820
 Nest 0
 Name stiletto bear magic~
@@ -5529,7 +5138,7 @@ Cost 163328
 Cond 100
 Repd 0
 Val  2 2 10 2 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 21 -1 1 18 0 0
 Affect -1 16 -1 1 1 0 0
 ExDe stiletto bear magic provenance~ a stiletto of the Bear, item level 16.
 Quality: magic; made for a thief.
@@ -5553,42 +5162,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name fine girdle common~
-ShD  a Fine girdle~
-Desc A Fine girdle lies here.~
-Wear -1
-Lev  16
-Cost 81664
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe fine girdle common provenance~ a Fine girdle, item level 16.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463505000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name frayed girdle junk~
-ShD  a Frayed girdle~
-Desc A Frayed girdle lies here.~
-Wear -1
-Lev  16
-Cost 81664
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe frayed girdle junk provenance~ a Frayed girdle, item level 16.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463509000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5601,26 +5174,6 @@ Cond 100
 Repd 0
 Val  16 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name shortsword draga magic~
-ShD  a shortsword of Draga~
-Desc A shortsword of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  16
-Cost 163328
-Cond 100
-Repd 0
-Val  1 2 9 3 0
-Affect -1 16 -1 1 19 0 0
-ExDe shortsword draga magic provenance~ a shortsword of Draga, item level 16.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463547000.
-~
 End
 
 #O
@@ -5645,23 +5198,13 @@ Cost 163328
 Cond 100
 Repd 0
 Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 21 -1 1 2 0 0
 Affect -1 16 -1 1 18 0 0
 Affect -1 16 -1 1 19 0 0
 ExDe keen jerkin draga magic provenance~ a Keen jerkin of Draga, item level 16.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463596000.
 ~
-End
-
-#O
-Vnum 39910
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
 End
 
 #STASH

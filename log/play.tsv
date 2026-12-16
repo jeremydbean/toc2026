@@ -57934,3 +57934,63 @@
 1797463621	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	compare	'champions armband'	A) a Champion's armband -- Magic, item level 14 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
 1797463622	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	compare	'rusted armband'	A) a Rusted armband -- Junk, item level 13 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
 1797463624	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	compare	'cracked circlet'	A) a Cracked circlet -- Junk, item level 13 // B) Oakcrown, a hood -- Rare, item level 8 (worn) //                        A            B	-	+
+1797463625	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	compare	'fine greaves'	A) Fine greaves -- Common, item level 13 // B) Bloodguard greaves -- Rare, item level 6 (worn) //                        A            B	-	+
+1797463627	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	compare	'cracked dirk'	A) a Cracked dirk -- Junk, item level 13 // B) a stiletto of the Bear -- Magic, item level 16 (worn) //                        A            B	-	+
+1797463628	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	compare	'rusted legguards'	A) Rusted legguards -- Junk, item level 13 // B) Bloodguard greaves -- Rare, item level 6 (worn) //                        A            B	-	+
+1797463630	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	compare	'nightmarch greaves'	A) Nightmarch greaves -- Rare, item level 13 (+1 hidden) // B) Bloodguard greaves -- Rare, item level 6 (worn) //                        A            B	-	+
+1797463631	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	compare	'superior robe breas'	A) a Superior robe of Breas -- Magic, item level 10 // B) a Keen jerkin of Draga -- Magic, item level 16 (worn) //                        A            B	-	+
+1797463633	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	compare	'plain shortsword'	A) a Plain shortsword -- Common, item level 9 // B) a stiletto of the Bear -- Magic, item level 16 (worn) //                        A            B	-	+
+1797463634	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	compare	'plain gloves'	A) Plain gloves -- Common, item level 5 // B) Sturdy gauntlets -- Common, item level 13 (worn) //                        A            B	-	+
+1797463636	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	compare	'oathbound helm'	A) the Oathbound helm -- Legendary, item level 54 // B) Oakcrown, a hood -- Rare, item level 8 (worn) //                        A            B	-	+
+1797463637	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	compare	'bonetread abyss'	A) Bonetread of the Abyss -- Epic, item level 53 // B) Champion's sandals of the Fox -- Magic, item level 7 (worn) //                        A            B	-	+
+1797463639	cmd	DaBot	16	39800	dungeon.are	standing	78	5	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797463639	item	DaBot	16	39800	dungeon.are	39820	a shortsword of Draga	type=weapon level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39831	a Frayed girdle	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39831	a Fine girdle	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39825	Keen greaves	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39820	a Frayed dirk	type=weapon level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39823	a Fine jerkin	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39825	Sturdy legguards	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39833	a Sound signet	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39832	a Sound bracer	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39831	a Fine sash	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39824	a Champion's hood of the Ox	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39827	Cracked gauntlets	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39832	a Champion's armband	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39832	a Rusted armband	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39824	a Cracked circlet	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39825	Fine greaves	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39820	a Cracked dirk	type=weapon level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39825	Rusted legguards	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	got	DaBot	16	39800	dungeon.are	39910	a chipped emerald	treasure	1	1	salvage	-
+1797463639	item	DaBot	16	39800	dungeon.are	39823	a Superior robe of Breas	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39820	a Plain shortsword	type=weapon level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	item	DaBot	16	39800	dungeon.are	39827	Plain gloves	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797463639	coin	DaBot	16	39800	dungeon.are	+1803140	other	salvage	-	12667235596
+1797463639	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a chipped emerald. // 22 pieces: 1p 80g 31s 40c.	-	-
+1797463639	coin	DaBot	16	39800	dungeon.are	-1224	spent	combine	-	12667234372
+1797463639	item	DaBot	16	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797463639	item	DaBot	16	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797463639	item	DaBot	16	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797463639	got	DaBot	16	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	combine	-
+1797463639	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	combine	all emerald	You pay Mirabel 12s 24c, and she works down the tray: //   3 chipped emeralds into a flawed emerald	-	-
+1797463640	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	remove	'keen jerkin draga'	You stop using a Keen jerkin of Draga.	-	-
+1797463641	item	DaBot	16	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797463641	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	socket	'flawed emerald' 'keen jerkin draga'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // A Keen jerkin of Draga has 1 socket: //   1) a flawed emerald	-	-
+1797463641	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	wear	'keen jerkin draga'	You wear a Keen jerkin of Draga on your body.	-	-
+1797463641	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	who		[16 Dwarf   T/T   ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
+1797463642	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	remove	'stiletto bear'	You stop using a stiletto of the Bear.	-	-
+1797463643	item	DaBot	16	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797463643	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	socket	'flawed emerald' 'stiletto bear'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // A stiletto of the Bear has 1 socket: //   1) a flawed emerald	-	-
+1797463643	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	wear	'stiletto bear'	You wield a stiletto of the Bear. // A stiletto of the Bear feels like a part of you!	-	-
+1797463644	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	remove	'sturdy gauntlets'	You stop using Sturdy gauntlets.	-	-
+1797463645	item	DaBot	16	39800	dungeon.are	39931	a flawed topaz	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797463645	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	socket	'flawed topaz' 'sturdy gauntlets'	Mirabel sets a flawed topaz with a few quick turns of her pliers. // Sturdy gauntlets has 1 socket: //   1) a flawed topaz	-	-
+1797463645	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	wear	'sturdy gauntlets'	You wear Sturdy gauntlets on your hands.	-	-
+1797463646	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	remove	'bloodguard greaves'	You stop using Bloodguard greaves.	-	-
+1797463647	item	DaBot	16	39800	dungeon.are	39950	a chipped gloomstone	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797463647	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	socket	'chipped gloomstone' 'bloodguard greaves'	Mirabel sets a chipped gloomstone with a few quick turns of her pliers. // Bloodguard greaves has 1 socket: //   1) a chipped gloomstone	-	-
+1797463647	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	wear	'bloodguard greaves'	You wear Bloodguard greaves on your legs.	-	-
+1797463648	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	dungeon		You are not in a dungeon.  You may start another in 1 minute. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, the	-	+
+1797463649	cmd	DaBot	16	39800	dungeon.are	standing	78	0	-	sleep		You go to sleep.	-	-
