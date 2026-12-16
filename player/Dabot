@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797447568
+LogO 1797447628
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 70111
+Plyd 70171
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 214 1000 52
-MeleeRatio 2065 1000
+SkillDamage 252 1000 52
+MeleeRatio 2085 1000
 Scro 22
 Room 39800
 Dungeon 67 1797448047 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1314 1314 1710 2067 406 406
+HMV  1314 1314 1336 2067 406 406
 NewGold 48
 NewPlat 9882
-NewCopp 613
+NewCopp 719
 NewSilv 1
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1892
+AchKills 1893
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797447568
+LastOut  1797447628
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -159,7 +159,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  115675
+Exp  115992
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -275,8 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  41  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  41  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -10420,6 +10420,25 @@ Val  13 13 13 13 0
 ExDe rusted torc junk provenance~ a Rusted torc, item level 52.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 4 of The Echoing Deep (run 67), 2026-12-16; serial 1797447560000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sturdy mantle common~
+ShD  a Sturdy mantle~
+Desc A Sturdy mantle lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 52.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Echoing Deep (run 67), 2026-12-16; serial 1797447627000.
 ~
 End
 
