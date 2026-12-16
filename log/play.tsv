@@ -44217,3 +44217,21 @@
 1797404596	cmd	DaBot	50	40068	dungeon.are	standing	100	0	-	north		A muddy stream bank //   Loose stones shift underfoot, and the sound echoes away.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
 1797404598	cmd	DaBot	50	40064	dungeon.are	standing	100	0	-	west		A Healing Room //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.  This is a healing room.  Nothing	-	+
 1797404599	cmd	DaBot	50	40060	dungeon.are	standing	100	0	-	west		The foot of the scree //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.  The way you came in is a slope of	-	+
+1797404600	cmd	DaBot	50	40062	dungeon.are	standing	100	0	-	north		A low winding tunnel //   The ceiling drops so low here that you must stoop.  Stalactites hang from // the ceiling like teeth, dripping slowly.	-	+
+1797404601	cmd	DaBot	50	40062	dungeon.are	standing	100	0	-	kill	foe	Your pound <<< ERADICATES >>> a Giant! [-163] // Your pound *** DEMOLISHES *** a Giant! [-60] // A Giant dodges your attack.	-	+
+1797404612	got	DaBot	50	40062	dungeon.are	39830	a Rusted mantle	armor	50	13520100	autoloot	corpse of a Giant
+1797404612	coin	DaBot	50	40062	dungeon.are	+1	loot	autoloot	corpse of a Giant	1822912210
+1797404612	coin	DaBot	50	40062	dungeon.are	+96	loot	(violence)	corpse of a Giant	1822912306
+1797404613	cmd	DaBot	50	40062	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (8/24 cleared), 108 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797404614	cmd	DaBot	50	40066	dungeon.are	standing	100	0	-	north		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1797404615	cmd	DaBot	50	40066	dungeon.are	standing	100	0	-	kill	foe	An iron golem parries your attack. // Your pound wounds An iron golem. [-20] // An iron golem parries your attack.	-	+
+1797404627	coin	DaBot	50	40066	dungeon.are	+1	loot	autoloot	corpse of An iron golem	1822912307
+1797404627	coin	DaBot	50	40066	dungeon.are	+96	loot	(violence)	corpse of An iron golem	1822912403
+1797404628	cmd	DaBot	50	40066	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (9/24 cleared), 107 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797404629	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	north		A den strewn with gnawed bones //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.	-	+
+1797404630	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	kill	foe	The nasty, old troll parries your attack. // The nasty, old troll dodges your attack. // The nasty, old troll dodges your attack.	-	-
+1797404642	got	DaBot	50	40070	dungeon.are	39824	a Battleworn circlet	armor	50	13520100	autoloot	corpse of The nasty, old troll
+1797404642	got	DaBot	50	40070	dungeon.are	39837	a draught of second wind	potion	50	6760050	autoloot	corpse of The nasty, old troll
+1797404642	coin	DaBot	50	40070	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	1822912404
+1797404642	coin	DaBot	50	40070	dungeon.are	+96	loot	(violence)	corpse of The nasty, old troll	1822912500
+1797404643	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (10/24 cleared), 107 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+

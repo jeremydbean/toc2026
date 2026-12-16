@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797404586
+LogO 1797404638
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 47356
+Plyd 47408
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 20 847 50
-MeleeRatio 1708 847
+SkillDamage 18 850 50
+MeleeRatio 1751 850
 Scro 22
 Room 39800
 Dungeon 50 1797405038 20803 216 889
@@ -43,11 +43,11 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 4
 DMastery bandit 1
-HMV  1276 1279 27 1989 394 394
-NewGold 7428
-NewPlat 1745
-NewCopp 3204
-NewSilv 320
+HMV  1279 1279 5 1989 394 394
+NewGold 7487
+NewPlat 1748
+NewCopp 3503
+NewSilv 389
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 876
+AchKills 879
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797404586
+LastOut  1797404638
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 29 29
+Cond 0 28 28
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,9 +262,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  45   7   9  26          0          0
-AffD 'haste'  46  56   4   2    2097152          0
-AffD 'sanctuary'  36  56   0   0        128          0
+AffD 'luck'  45   6   9  26          0          0
+AffD 'haste'  46  55   4   2    2097152          0
+AffD 'sanctuary'  36  55   0   0        128          0
 End
 
 #O
@@ -4047,6 +4047,24 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name rusted mantle junk~
+ShD  a Rusted mantle~
+Desc A Rusted mantle lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe rusted mantle junk provenance~ a Rusted mantle, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404612000.
+~
 End
 
 #END
