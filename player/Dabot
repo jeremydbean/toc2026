@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797401126
+LogO 1797401166
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 43896
+Plyd 43936
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 302 720 49
-MeleeRatio 1673 720
+SkillDamage 221 723 50
+MeleeRatio 1973 723
 Scro 22
 Room 39800
 Dungeon 48 1797401352 0 0 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1268 1283 16 1989 387 394
-NewGold 945
-NewPlat 190
-NewCopp 2687
-NewSilv 129
+HMV  1279 1283 19 1989 394 394
+NewGold 997
+NewPlat 193
+NewCopp 3151
+NewSilv 132
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 748
+AchKills 752
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797401126
+LastOut  1797401166
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -190,7 +190,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 29 26
+Cond 0 28 25
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -258,9 +258,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  47  15   9  26          0          0
-AffD 'sanctuary'  46  56   0   0        128          0
-AffD 'haste'  43  56   4   2    2097152          0
+AffD 'luck'  47  14   9  26          0          0
+AffD 'sanctuary'  46  55   0   0        128          0
+AffD 'haste'  43  55   4   2    2097152          0
 End
 
 #O
@@ -2130,6 +2130,72 @@ ExDe cracked kite shield junk provenance~ a Cracked kite shield, item level 49.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401092000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name rusted sleeves junk~
+ShD  Rusted sleeves~
+Desc Rusted sleeves lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe rusted sleeves junk provenance~ Rusted sleeves, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401141000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name rusted cape junk~
+ShD  a Rusted cape~
+Desc A Rusted cape lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe rusted cape junk provenance~ a Rusted cape, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401162000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
