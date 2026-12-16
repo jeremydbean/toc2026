@@ -38138,3 +38138,19 @@
 1797388142	got	DaBot	39	40194	dungeon.are	39837	a strong healing draught	potion	39	298467	autoloot	corpse of A Night Gaunt
 1797388142	coin	DaBot	39	40194	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	89587937
 1797388142	coin	DaBot	39	40194	dungeon.are	+80	loot	(violence)	corpse of A Night Gaunt	89588017
+1797388145	cmd	DaBot	39	40194	dungeon.are	standing	100	0	-	dungeon		The Starless Reach (Nightmare 1), floor 2 of 5 at level 38 (22/22 cleared), 86 min left. // The stair down is in A stair of floating stones, 5 rooms away: head east from here, then go DOWN. // This run: +2.5 levels (cap 0), 5061 experience	-	+
+1797388146	cmd	DaBot	39	40194	dungeon.are	standing	100	0	-	unlock	west	*Click*	-	-
+1797388146	cmd	DaBot	39	40194	dungeon.are	standing	100	0	-	open	west	Ok.	-	-
+1797388146	cmd	DaBot	39	40211	dungeon.are	standing	100	0	-	west		A sealed starvault //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.  An iron-bound chest hangs	-	+
+1797388147	cmd	DaBot	39	40211	dungeon.are	standing	100	0	-	open	chest	It's already open.	-	-
+1797388148	got	DaBot	39	40211	dungeon.are	39824	a Frayed circlet	armor	38	581628	get	an iron-bound chest
+1797388148	coin	DaBot	39	40211	dungeon.are	+1740000	loot	get	an iron-bound chest	91328017
+1797388148	cmd	DaBot	39	40211	dungeon.are	standing	100	0	-	get	all chest	You get a Frayed circlet from an iron-bound chest. // Not an upgrade: -7% damage per round over a Grim hood of Valhalla. // You get 174 gold coins from an iron-bound chest.	-	-
+1797388149	cmd	DaBot	39	40194	dungeon.are	standing	100	0	-	east		A chamber with no walls //   Pale lines of frost trace patterns no hand made on every surface. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797388150	cmd	DaBot	39	40191	dungeon.are	standing	100	0	-	east		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797388152	cmd	DaBot	39	40192	dungeon.are	standing	100	0	-	south		A crumbling causeway //   Something vast moves in the black beyond the edge, and is gone.  Faint, // dying stars drift past far below, too slow to watch.  The stones here	-	+
+1797388153	cmd	DaBot	39	40195	dungeon.are	standing	99	0	-	south		You sweat profusely, and your skin burns. // You hit yourself. [-9] // A chamber with no walls	-	+
+1797388154	cmd	DaBot	39	40198	dungeon.are	standing	99	0	-	south		A room that folds in on itself //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797388155	cmd	DaBot	39	40200	dungeon.are	standing	99	0	-	west		A stair of floating stones //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797388157	cmd	DaBot	39	40220	dungeon.are	standing	99	0	-	down		Found for you: a Superior amulet of Breas. // Not an upgrade: +5% toughness over Mirecharm, an amulet. // Found for you: Lucky sabatons of the Oak.	-	+
+1797388158	cmd	DaBot	39	40220	dungeon.are	standing	99	0	-	dungeon	shrine	There is no shrine here.	-	-

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797388078
+LogO 1797388154
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 39
 Tru  70
-Plyd 30853
+Plyd 30929
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 256 541 39
-MeleeRatio 1352 541
+SkillDamage 276 544 39
+MeleeRatio 1460 544
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 512 512 0 20803 77 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  606 606 1437 1594 323 328
-NewGold 358
+HMV  600 606 707 1594 328 328
+NewGold 532
 NewPlat 86
-NewCopp 3280
+NewCopp 3517
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 570
+AchKills 573
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797388078
+LastOut  1797388154
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,7 +129,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4435
-Exp  79331
+Exp  79631
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -177,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 548 1594 328
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,8 +244,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  38   9   0   0        128          0
-AffD 'haste'  39  11   4   2    2097152          0
+AffD 'sanctuary'  37   8   0   0        128          0
+AffD 'haste'  39  10   4   2    2097152          0
 End
 
 #O
@@ -2850,6 +2850,72 @@ Affect -1 39 -1 4 19 0 0
 ExDe mirestride sandals rare provenance~ Mirestride sandals, item level 39.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387611001.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name moth-eaten pendant junk~
+ShD  a Moth-eaten pendant~
+Desc A Moth-eaten pendant lies here.~
+Wear -1
+Lev  39
+Cost 596934
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 39.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797388109000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  39
+Cost 298467
+Cond 100
+Repd 0
+Val  39 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  39
+Cost 298467
+Cond 100
+Repd 0
+Val  39 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name frayed circlet junk~
+ShD  a Frayed circlet~
+Desc A Frayed circlet lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe frayed circlet junk provenance~ a Frayed circlet, item level 38.
+Quality: junk; made for a monk.
+Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797386454001.
 ~
 End
 
