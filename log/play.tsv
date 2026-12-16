@@ -56731,3 +56731,40 @@
 1797459716	cmd	DaBot	7	40066	dungeon.are	standing	66	0	-	south		A cavern lit by dead stars //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
 1797459718	cmd	DaBot	7	40065	dungeon.are	standing	66	0	-	west		A cavern lit by dead stars //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
 1797459719	cmd	DaBot	7	40065	dungeon.are	standing	68	0	-	backstab	foe	Your backstab hits An invisible stalker. [-12] // Your backstab grazes An invisible stalker. [-5] // Your backstab scratches An invisible stalker. [-4]	-	-
+1797459727	got	DaBot	7	40065	dungeon.are	39829	a Superior tower shield	armor	7	1428	autoloot	corpse of An invisible stalker
+1797459727	got	DaBot	7	40065	dungeon.are	39940	a chipped sapphire	treasure	1	1	autoloot	corpse of An invisible stalker
+1797459727	got	DaBot	7	40065	dungeon.are	39837	a pale healing draught	potion	7	357	autoloot	corpse of An invisible stalker
+1797459727	coin	DaBot	7	40065	dungeon.are	+2	loot	autoloot	corpse of An invisible stalker	12664244215
+1797459727	coin	DaBot	7	40065	dungeon.are	+14	loot	(violence)	corpse of An invisible stalker	12664244229
+1797459727	cmd	DaBot	7	40065	dungeon.are	standing	67	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 7 (6/16 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 5608 experience, 274 quest points.	-	+
+1797459728	cmd	DaBot	7	40065	dungeon.are	standing	67	0	-	unlock	north	*Click*	-	-
+1797459728	cmd	DaBot	7	40065	dungeon.are	standing	67	0	-	open	north	Ok.	-	-
+1797459728	cmd	DaBot	7	40078	dungeon.are	standing	67	0	-	north		A sealed starvault //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.  An iron-bound chest	-	+
+1797459730	cmd	DaBot	7	40078	dungeon.are	standing	67	0	-	open	chest	It's locked.	-	-
+1797459730	cmd	DaBot	7	40078	dungeon.are	standing	67	0	-	get	all chest	The chest is closed.	-	-
+1797459731	cmd	DaBot	7	40065	dungeon.are	standing	67	0	-	south		A cavern lit by dead stars //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797459732	cmd	DaBot	7	40064	dungeon.are	standing	67	0	-	south		A narrow bridge over nothing //   Pale lines of frost trace patterns no hand made on every surface. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797459734	cmd	DaBot	7	40064	dungeon.are	standing	67	0	-	backstab	foe	Your backstab grazes the senior mindflayer. [-5] // Your backstab hits the senior mindflayer. [-10] // Your backstab grazes the senior mindflayer. [-6]	-	-
+1797459739	coin	DaBot	7	40064	dungeon.are	+2	loot	autoloot	corpse of the senior mindflayer	12664244231
+1797459739	coin	DaBot	7	40064	dungeon.are	+8	loot	(violence)	corpse of the senior mindflayer	12664244239
+1797459740	cmd	DaBot	7	40064	dungeon.are	standing	67	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 7 (7/16 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5720 experience, 274 quest points.	-	+
+1797459740	cmd	DaBot	7	40063	dungeon.are	standing	67	0	-	south		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797459741	cmd	DaBot	7	40063	dungeon.are	standing	67	0	-	kill	foe	An evil gish parries your attack. // Your pierce misses An evil gish. [-0] // Your pierce scratches An evil gish. [-1]	-	-
+1797459754	coin	DaBot	7	40063	dungeon.are	+2	loot	autoloot	corpse of An evil gish	12664244241
+1797459754	coin	DaBot	7	40063	dungeon.are	+14	loot	(violence)	corpse of An evil gish	12664244255
+1797459754	cmd	DaBot	7	40063	dungeon.are	standing	66	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 7 (8/16 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 0), 5917 experience, 274 quest points.	-	+
+1797459755	cmd	DaBot	7	40062	dungeon.are	standing	66	0	-	east		A corridor that goes on too long //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797459756	cmd	DaBot	7	40062	dungeon.are	standing	66	0	-	backstab	foe	Your backstab grazes A githyanki hunter. [-8] // Your backstab scratches A githyanki hunter. [-2] // Your backstab grazes A githyanki hunter. [-7]	-	-
+1797459766	coin	DaBot	7	40062	dungeon.are	+2	loot	autoloot	corpse of A githyanki hunter	12664244257
+1797459766	coin	DaBot	7	40062	dungeon.are	+10	loot	(violence)	corpse of A githyanki hunter	12664244267
+1797459766	cmd	DaBot	7	40062	dungeon.are	standing	66	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 7 (9/16 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 0), 6058 experience, 274 quest points.	-	+
+1797459767	cmd	DaBot	7	40061	dungeon.are	standing	66	0	-	east		A narrow bridge over nothing //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797459769	cmd	DaBot	7	40061	dungeon.are	standing	66	0	-	backstab	foe	Your backstab grazes a mysterious wraith. [-8] // Your backstab grazes a mysterious wraith. [-8] // Your backstab scratches a mysterious wraith. [-4]	-	-
+1797459775	got	DaBot	7	40061	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a mysterious wraith
+1797459775	got	DaBot	7	40061	dungeon.are	39838	a scroll of plain sight	scroll	7	357	autoloot	corpse of a mysterious wraith
+1797459775	coin	DaBot	7	40061	dungeon.are	+2	loot	autoloot	corpse of a mysterious wraith	12664244269
+1797459775	coin	DaBot	7	40061	dungeon.are	+10	loot	(violence)	corpse of a mysterious wraith	12664244279
+1797459775	cmd	DaBot	7	40061	dungeon.are	standing	66	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 7 (10/16 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.7 levels (cap 0), 6199 experience, 274 quest points.	-	+
+1797459776	cmd	DaBot	7	40061	dungeon.are	standing	66	0	-	recite	sight 'bloodguard greaves'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 damage roll. // Bloodguard greaves	-	+
+1797459783	cmd	DaBot	7	40070	dungeon.are	standing	66	0	-	north		A narrow bridge over nothing //   Faint, dying stars drift past far below, too slow to watch.  Sound comes // a moment late, as if the air must think about carrying it.	-	+
+1797459785	cmd	DaBot	7	40070	dungeon.are	standing	66	0	-	kill	foe	Your pierce grazes An evil gish. [-8] // Your pierce grazes An evil gish. [-6] // Your pierce scratches An evil gish. [-3]	-	-
