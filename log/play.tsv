@@ -42117,3 +42117,46 @@
 1797400020	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
 1797400020	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut amethyst' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (137% of the best of its kind; a legendary piece holds 104%).'	-	-
 1797400021	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797400099	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797400100	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797400100	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 5693/7000 quest points (81%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797400102	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'doomshroud valhalla'	A) Doomshroud of Valhalla -- Epic, item level 44 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797400103	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'bonecrown helm'	A) Bonecrown, a helm -- Rare, item level 44 // B) the Deepdelver's lamp-helm -- Legendary, item level 45 (worn) //                        A            B	-	+
+1797400105	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'irongrasp gauntlets'	A) Irongrasp gauntlets -- Rare, item level 37 // B) the Starless gauntlets -- Epic, item level 30 (worn) //                        A            B	-	+
+1797400106	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'gravefang elestair'	A) Gravefang of Elestair -- Epic, item level 37 // B) Ravenedge of Branani -- Epic, item level 29 (worn) //                        A            B	-	+
+1797400108	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'deepdelvers girdle'	A) the Deepdelver's girdle -- Legendary, item level 32 // B) a sash of Draga -- Magic, item level 33 (worn) //                        A            B	-	+
+1797400109	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'starless helm'	A) the Starless helm -- Legendary, item level 26 // B) the Deepdelver's lamp-helm -- Legendary, item level 45 (worn) //                        A            B	-	+
+1797400111	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'gravewardens greaves'	A) the Gravewarden's greaves -- Legendary, item level 18 // B) Grim leggings -- Magic, item level 28 (worn) //                        A            B	-	+
+1797400112	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797400112	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797400113	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (144% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797400113	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797400114	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797400114	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect gloomstone' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (131% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797400115	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797400116	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797400116	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut emerald' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (132% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797400117	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797400118	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797400118	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'flawed topaz' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (130% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797400119	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797400120	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'deepdelvers lamp-helm'	You stop using the Deepdelver's lamp-helm.	-	-
+1797400120	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'chipped gloomstone' 'deepdelvers lamp-helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's lamp-helm (131% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797400121	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'deepdelvers lamp-helm'	You wear the Deepdelver's lamp-helm on your head.	-	-
+1797400122	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'starless gauntlets'	You stop using the Starless gauntlets.	-	-
+1797400122	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'starless gauntlets'	Mirabel Ashgrove, jewel-wright tells you 'A radiant amethyst is too fine a stone for the Starless gauntlets: it wants a piece of level 36 or more.'	-	-
+1797400123	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'starless gauntlets'	You wear the Starless gauntlets on your hands.	-	-
+1797400124	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'starless gauntlets'	You stop using the Starless gauntlets.	-	-
+1797400125	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect gloomstone' 'starless gauntlets'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless gauntlets (113% of the best of its kind; a epic piece holds 96%).'	-	-
+1797400125	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'starless gauntlets'	You wear the Starless gauntlets on your hands.	-	-
+1797400126	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'starless gauntlets'	You stop using the Starless gauntlets.	-	-
+1797400127	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'cut emerald' 'starless gauntlets'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless gauntlets (114% of the best of its kind; a epic piece holds 96%).'	-	-
+1797400127	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'starless gauntlets'	You wear the Starless gauntlets on your hands.	-	-
+1797400128	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'starless gauntlets'	You stop using the Starless gauntlets.	-	-
+1797400129	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'flawed topaz' 'starless gauntlets'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless gauntlets (111% of the best of its kind; a epic piece holds 96%).'	-	-
+1797400129	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'starless gauntlets'	You wear the Starless gauntlets on your hands.	-	-
+1797400130	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'starless gauntlets'	You stop using the Starless gauntlets.	-	-
+1797400131	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'chipped gloomstone' 'starless gauntlets'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless gauntlets (113% of the best of its kind; a epic piece holds 96%).'	-	-
+1797400131	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'starless gauntlets'	You wear the Starless gauntlets on your hands.	-	-
+1797400132	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
+1797400133	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'radiant amethyst' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'A radiant amethyst is too fine a stone for Graveloop, a signet: it wants a piece of level 36 or more.'	-	-
