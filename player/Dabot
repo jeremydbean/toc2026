@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797402523
+LogO 1797402565
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 45293
+Plyd 45335
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -36,7 +36,7 @@ SkillDamage 9 776 50
 MeleeRatio 1990 776
 Scro 22
 Room 39800
-Dungeon 0 1797401352 20803 81 889
+Dungeon 49 1797403765 20803 81 889
 DRenown 606 606 0 20803 171 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
@@ -44,10 +44,10 @@ DMastery crypt 3
 DMastery cave 4
 DMastery bandit 1
 HMV  1278 1278 13 1989 394 394
-NewGold 14115
-NewPlat 302
-NewCopp 8982
-NewSilv 820
+NewGold 61
+NewPlat 883
+NewCopp 14
+NewSilv 90
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -132,7 +132,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797402523
+LastOut  1797402565
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -595,28 +595,6 @@ Affect -1 25 -1 1 19 0 0
 ExDe mirecharm amulet rare provenance~ Mirecharm, an amulet, item level 25.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377135001.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name lucky bracer breas magic~
-ShD  a Lucky bracer of Breas~
-Desc A Lucky bracer of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  25
-Cost 510400
-Cond 99
-Repd 2
-Affect -1 25 -1 5 13 0 0
-Affect -1 25 -1 -5 17 0 0
-Affect -1 25 -1 -2 24 0 0
-AffD 'socket' 22 -1 1 2 0 0
-ExDe lucky bracer breas magic provenance~ a Lucky bracer of Breas, item level 25.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797376770001.
 ~
 End
 
@@ -1447,26 +1425,6 @@ Repd 1
 End
 
 #O
-Vnum 39832
-Nest 0
-Name warding bracer draga magic~
-ShD  a Warding bracer of Draga~
-Desc A Warding bracer of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  42
-Cost 1285704
-Cond 100
-Repd 0
-Affect -1 42 -1 4 19 0 0
-Affect -1 42 -1 -9 17 0 0
-ExDe warding bracer draga magic provenance~ a Warding bracer of Draga, item level 42.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390251000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -1784,24 +1742,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name frayed vambraces junk~
-ShD  Frayed vambraces~
-Desc Frayed vambraces lie here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe frayed vambraces junk provenance~ Frayed vambraces, item level 48.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400243000.
-~
-End
-
-#O
 Vnum 39915
 Nest 0
 Wear -1
@@ -1842,27 +1782,6 @@ Cond 100
 Repd 0
 Val  48 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name grim hauberk magic~
-ShD  a Grim hauberk~
-Desc A Grim hauberk lies here.~
-ExtF 64
-Wear -1
-Lev  48
-Cost 1469376
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 48 -1 3 19 0 0
-ExDe grim hauberk magic provenance~ a Grim hauberk, item level 48.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400306000.
-~
 End
 
 #O
@@ -1952,24 +1871,6 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name sturdy greaves common~
-ShD  Sturdy greaves~
-Desc Sturdy greaves lie here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy greaves common provenance~ Sturdy greaves, item level 48.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400152001.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2030,27 +1931,6 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name bracer draga magic~
-ShD  a bracer of Draga~
-Desc A bracer of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  49
-Cost 1499988
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 3 19 0 0
-ExDe bracer draga magic provenance~ a bracer of Draga, item level 49.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400921000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2063,25 +1943,6 @@ Cond 100
 Repd 0
 Val  49 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound hood common~
-ShD  a Sound hood~
-Desc A Sound hood lies here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound hood common provenance~ a Sound hood, item level 49.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400960000.
-~
 End
 
 #O
@@ -2115,42 +1976,6 @@ Repd 0
 End
 
 #O
-Vnum 39829
-Nest 0
-Name cracked kite shield junk~
-ShD  a Cracked kite shield~
-Desc A Cracked kite shield lies here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe cracked kite shield junk provenance~ a Cracked kite shield, item level 49.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401092000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name rusted sleeves junk~
-ShD  Rusted sleeves~
-Desc Rusted sleeves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe rusted sleeves junk provenance~ Rusted sleeves, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401141000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -2166,24 +1991,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name rusted cape junk~
-ShD  a Rusted cape~
-Desc A Rusted cape lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted cape junk provenance~ a Rusted cape, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401162000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2196,28 +2003,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name warding cuff valhalla magic~
-ShD  a Warding cuff of Valhalla~
-Desc A Warding cuff of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 2 19 0 0
-Affect -1 50 -1 2 18 0 0
-Affect -1 50 -1 -1 17 0 0
-ExDe warding cuff valhalla magic provenance~ a Warding cuff of Valhalla, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401174000.
-~
 End
 
 #O
@@ -2256,24 +2041,6 @@ Affect -1 50 -1 3 19 0 0
 ExDe warding hood draga magic provenance~ a Warding hood of Draga, item level 50.
 Quality: magic; made for a monk.
 Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401270000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name frayed armguards junk~
-ShD  Frayed armguards~
-Desc Frayed armguards lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed armguards junk provenance~ Frayed armguards, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401288000.
 ~
 End
 
@@ -2403,24 +2170,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name battleworn greaves junk~
-ShD  Battleworn greaves~
-Desc Battleworn greaves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe battleworn greaves junk provenance~ Battleworn greaves, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401408000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2457,46 +2206,6 @@ Cond 100
 Repd 0
 Val  50 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39822
-Nest 0
-Name fist wraps draga magic~
-ShD  fist wraps of Draga~
-Desc Fist wraps of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 3 19 0 0
-ExDe fist wraps draga magic provenance~ fist wraps of Draga, item level 50.
-Quality: magic; made for a monk.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401459000.
-~
-End
-
-#O
-Vnum 39821
-Nest 0
-Name plain halberd common~
-ShD  a Plain halberd~
-Desc A Plain halberd lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 5 8 3 32
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain halberd common provenance~ a Plain halberd, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401486000.
-~
 End
 
 #O
@@ -2915,24 +2624,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name fine hauberk common~
-ShD  a Fine hauberk~
-Desc A Fine hauberk lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine hauberk common provenance~ a Fine hauberk, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401564000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2945,81 +2636,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name keen girdle bear magic~
-ShD  a Keen girdle of the Bear~
-Desc A Keen girdle of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-Affect -1 50 -1 2 1 0 0
-Affect -1 50 -1 3 18 0 0
-ExDe keen girdle bear magic provenance~ a Keen girdle of the Bear, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401582000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound ring common~
-ShD  a Sound ring~
-Desc A Sound ring lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sound ring common provenance~ a Sound ring, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401603000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound circlet common~
-ShD  a Sound circlet~
-Desc A Sound circlet lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe sound circlet common provenance~ a Sound circlet, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401603001.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rusted torc junk~
-ShD  a Rusted torc~
-Desc A Rusted torc lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe rusted torc junk provenance~ a Rusted torc, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401663000.
-~
 End
 
 #O
@@ -3044,24 +2660,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sound mantle common~
-ShD  a Sound mantle~
-Desc A Sound mantle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sound mantle common provenance~ a Sound mantle, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401711000.
-~
 End
 
 #O
@@ -3092,43 +2690,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401271000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain sandals common~
-ShD  Plain sandals~
-Desc Plain sandals lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain sandals common provenance~ Plain sandals, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401822000.
-~
 End
 
 #O
@@ -3175,92 +2736,12 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name cracked sabre junk~
-ShD  a Cracked sabre~
-Desc A Cracked sabre lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  1 5 5 3 0
-ExDe cracked sabre junk provenance~ a Cracked sabre, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401909000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name grim breastplate bear magic~
-ShD  a Grim breastplate of the Bear~
-Desc A Grim breastplate of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 2 1 0 0
-Affect -1 50 -1 3 19 0 0
-ExDe grim breastplate bear magic provenance~ a Grim breastplate of the Bear, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401909001.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name keen gauntlets hawk magic~
-ShD  Keen gauntlets of the Hawk~
-Desc Keen gauntlets of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 50 -1 3 18 0 0
-Affect -1 50 -1 2 18 0 0
-Affect -1 50 -1 1 2 0 0
-ExDe keen gauntlets hawk magic provenance~ Keen gauntlets of the Hawk, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401921000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine armband common~
-ShD  a Fine armband~
-Desc A Fine armband lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine armband common provenance~ a Fine armband, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401996000.
-~
 End
 
 #O
@@ -3276,24 +2757,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name battleworn gloves junk~
-ShD  Battleworn gloves~
-Desc Battleworn gloves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe battleworn gloves junk provenance~ Battleworn gloves, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797402009000.
-~
 End
 
 #O
@@ -3333,24 +2796,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound circlet common~
-ShD  a Sound circlet~
-Desc A Sound circlet lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe sound circlet common provenance~ a Sound circlet, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797402087000.
-~
 End
 
 #O
@@ -3441,24 +2886,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name fine robe common~
-ShD  a Fine robe~
-Desc A Fine robe lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine robe common provenance~ a Fine robe, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401824000.
-~
-End
-
-#O
 Vnum 39923
 Nest 0
 Wear -1
@@ -3466,27 +2893,6 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name stout sabatons ox magic~
-ShD  Stout sabatons of the Ox~
-Desc Stout sabatons of the Ox lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 50 -1 31 13 0 0
-Affect -1 50 -1 2 5 0 0
-ExDe stout sabatons ox magic provenance~ Stout sabatons of the Ox, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401824001.
-~
 End
 
 #O
@@ -3499,50 +2905,21 @@ Repd 0
 End
 
 #O
-Vnum 39827
-Nest 0
-Name fine gloves common~
-ShD  Fine gloves~
-Desc Fine gloves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine gloves common provenance~ Fine gloves, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797402330000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name keen robe magic~
-ShD  a Keen robe~
-Desc A Keen robe lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 50 -1 3 18 0 0
-ExDe keen robe magic provenance~ a Keen robe, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797402459000.
-~
-End
-
-#O
 Vnum 39905
 Nest 0
 Wear -1
 Lev  30
 Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39912
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
 Cond 100
 Repd 0
 End
