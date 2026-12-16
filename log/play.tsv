@@ -42566,3 +42566,21 @@
 1797400900	coin	DaBot	49	40021	dungeon.are	+520000	loot	autoloot	corpse of The swashbuckler	195317089
 1797400900	coin	DaBot	49	40021	dungeon.are	+92	loot	(violence)	corpse of The swashbuckler	195317181
 1797400903	cmd	DaBot	49	40021	dungeon.are	standing	95	0	-	cast	'vortex'	Cast the spell on whom?	-	-
+1797400903	cmd	DaBot	49	40021	dungeon.are	standing	95	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (18/19 cleared), 108 min left. // The stair down is in A smugglers' stair going down, 8 rooms away: head north from here, then go DOWN. // This run: +1.1 levels (cap 0), 2141 experience, 177 que	-	+
+1797400903	cmd	DaBot	49	40022	dungeon.are	standing	95	0	-	south		A drinking den //   Rusty manacles hang from a ring in the wall above a pile of straw. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797400904	cmd	DaBot	49	40022	dungeon.are	standing	95	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a stealthy thief! [-114]	-	-
+1797400907	cmd	DaBot	49	40022	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS a stealthy thief! [-48]	-	-
+1797400910	cmd	DaBot	49	40022	dungeon.are	fighting	95	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES a stealthy thief! [-51]	-	-
+1797400917	cmd	DaBot	49	40022	dungeon.are	fighting	98	0	fight	equipment		You are using: // <worn on finger>    Graveloop, a signet // <worn on finger>    a signet of Draga	-	+
+1797400921	got	DaBot	49	40022	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a stealthy thief
+1797400921	got	DaBot	49	40022	dungeon.are	39832	a bracer of Draga	armor	49	1499988	autoloot	corpse of a stealthy thief
+1797400921	got	DaBot	49	40022	dungeon.are	39837	a draught of deep healing	potion	49	374997	autoloot	corpse of a stealthy thief
+1797400921	coin	DaBot	49	40022	dungeon.are	+4000	loot	autoloot	corpse of a stealthy thief	195321181
+1797400921	coin	DaBot	49	40022	dungeon.are	+77	loot	autoloot	corpse of a stealthy thief	195321258
+1797400921	coin	DaBot	49	40022	dungeon.are	+700000	loot	autoloot	corpse of a stealthy thief	196021258
+1797400921	coin	DaBot	49	40022	dungeon.are	+92	loot	(violence)	corpse of a stealthy thief	196021350
+1797400922	cmd	DaBot	49	40022	dungeon.are	standing	98	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (19/19 cleared), 108 min left. // The stair down is in A smugglers' stair going down, 9 rooms away: head north from here, then go DOWN. // This run: +1.1 levels (cap 0), 2241 experience, 177 que	-	+
+1797400922	cmd	DaBot	49	40022	dungeon.are	standing	98	0	-	wear	'bracer draga'	You stop using a Warding bracer of Draga. // You wear a bracer of Draga around your left wrist.	-	-
+1797400923	cmd	DaBot	49	40021	dungeon.are	standing	98	0	-	north		A cramped holding cell //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797400924	cmd	DaBot	49	40001	dungeon.are	standing	98	0	-	north		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.  This is a	-	+
+1797400925	cmd	DaBot	49	40002	dungeon.are	standing	98	0	-	east		A barracks of filthy cots //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
