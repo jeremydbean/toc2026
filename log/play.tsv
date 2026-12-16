@@ -56175,3 +56175,15 @@
 1797457131	cmd	DaBot	54	40240	dungeon.are	standing	100	0	-	north		A wide grotto //   The rock sweats, and the air tastes of iron and earth.  A crude fire pit // holds ashes that are not quite cold.	-	+
 1797457133	cmd	DaBot	54	40241	dungeon.are	standing	90	0	-	north		A chamber of fallen rock //   The walls are scored with claw marks, some of them fresh.  The rock // sweats, and the air tastes of iron and earth.	-	+
 1797457134	cmd	DaBot	54	40241	dungeon.are	standing	90	1	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-180] // Your slash >>> ANNIHILATES <<< An iron golem! [-204] // Your slash *** DEMOLISHES *** An iron golem! [-59]	-	+
+1797457150	got	DaBot	54	40241	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of An iron golem
+1797457150	coin	DaBot	54	40241	dungeon.are	+2	loot	autoloot	corpse of An iron golem	12255393798
+1797457150	coin	DaBot	54	40241	dungeon.are	+106	loot	(violence)	corpse of An iron golem	12255393904
+1797457150	cmd	DaBot	54	40241	dungeon.are	standing	96	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (18/23 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797457151	cmd	DaBot	54	40242	dungeon.are	standing	96	0	-	north		A cavern of broken columns //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1797457153	cmd	DaBot	54	40242	dungeon.are	standing	96	1	-	kill	foe	Your slash misses a giant spider. [-0] // Your slash >>> ANNIHILATES <<< a giant spider! [-205] // A giant spider parries your attack.	-	-
+1797457156	got	DaBot	54	40242	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a giant spider
+1797457156	coin	DaBot	54	40242	dungeon.are	+2	loot	autoloot	corpse of a giant spider	12255393906
+1797457156	coin	DaBot	54	40242	dungeon.are	+100	loot	(violence)	corpse of a giant spider	12255394006
+1797457156	cmd	DaBot	54	40242	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (19/23 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797457157	cmd	DaBot	54	40243	dungeon.are	standing	100	0	-	north		A glittering crystal pocket //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797457159	cmd	DaBot	54	40243	dungeon.are	standing	100	1	-	kill	foe	A Giant parries your attack. // A Giant parries your attack. // A Giant parries your attack.	-	-
