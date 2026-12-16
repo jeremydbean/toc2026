@@ -42434,3 +42434,34 @@
 1797400455	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (14/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1534 experience, 0 quest points.	-	+
 1797400457	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
 1797400458	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	recite	sight 'thorngrip branani'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +35 hp. // Thorngrip of Branani	-	+
+1797400466	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	compare	'thorngrip branani'	A) Thorngrip of Branani -- Epic, item level 48 // B) the Starless gauntlets -- Epic, item level 30 (worn) //                        A            B	-	+
+1797400466	cmd	DaBot	49	40003	dungeon.are	standing	100	0	-	east		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797400467	cmd	DaBot	49	40004	dungeon.are	standing	100	0	-	east		A torchlit tunnel //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797400468	cmd	DaBot	49	40005	dungeon.are	standing	100	0	-	east		A cellar of stolen crates //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797400470	cmd	DaBot	49	40006	dungeon.are	standing	100	0	-	east		A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797400471	cmd	DaBot	49	40007	dungeon.are	standing	100	0	-	east		A narrow smugglers' passage //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797400472	cmd	DaBot	49	40017	dungeon.are	standing	100	0	-	north		A rough-cut stair landing //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797400473	cmd	DaBot	49	40017	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a goblin captain! [-82]	-	-
+1797400476	cmd	DaBot	49	40017	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death mauls a goblin captain. [-24]	-	-
+1797400479	cmd	DaBot	49	40017	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a goblin captain! [-86]	-	-
+1797400482	coin	DaBot	49	40017	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	189596417
+1797400482	coin	DaBot	49	40017	dungeon.are	+96	loot	cast	corpse of a goblin captain	189596513
+1797400482	cmd	DaBot	49	40017	dungeon.are	fighting	100	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a goblin captain! [-97] // A goblin captain is DEAD!!	-	+
+1797400485	cmd	DaBot	49	40017	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (15/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1656 experience, 0 quest points.	-	+
+1797400485	cmd	DaBot	49	40007	dungeon.are	standing	100	0	-	south		A narrow smugglers' passage //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797400485	cmd	DaBot	49	40007	dungeon.are	standing	100	0	-	south		The door is closed.	-	-
+1797400486	cmd	DaBot	49	40007	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1797400486	cmd	DaBot	49	40007	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
+1797400487	cmd	DaBot	49	40014	dungeon.are	standing	100	0	-	south		A locked strongroom //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.  An iron-bound	-	+
+1797400488	cmd	DaBot	49	40014	dungeon.are	standing	100	0	-	open	chest	It's already open.	-	-
+1797400488	got	DaBot	49	40014	dungeon.are	39825	Sturdy greaves	armor	48	734688	get	an iron-bound chest
+1797400488	coin	DaBot	49	40014	dungeon.are	+2200000	loot	get	an iron-bound chest	191796513
+1797400488	cmd	DaBot	49	40014	dungeon.are	standing	100	0	-	get	all chest	You get Sturdy greaves from an iron-bound chest. // Not an upgrade: -3% damage per round over Grim leggings. // You get 220 gold coins from an iron-bound chest.	-	-
+1797400489	cmd	DaBot	49	40007	dungeon.are	standing	100	0	-	north		A narrow smugglers' passage //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797400491	cmd	DaBot	49	40006	dungeon.are	standing	100	0	-	west		A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797400492	cmd	DaBot	49	40009	dungeon.are	standing	100	0	-	north		A rigged corridor //   A crude map of the trade roads is pinned up, the ambush spots circled. // Arrow slits look out onto nothing but rock and darkness.  Tripwires are	-	+
+1797400493	cmd	DaBot	49	40010	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A smugglers' stair going down //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones	-	+
+1797400494	cmd	DaBot	49	40010	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death hits Sabeth the Faithful. [-12]	-	-
+1797400497	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISEMBOWELS Sabeth the Faithful! [-43]	-	-
+1797400500	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes Sabeth the Faithful. [-6]	-	-
+1797400503	cmd	DaBot	49	40010	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MUTILATES Sabeth the Faithful! [-39]	-	-
