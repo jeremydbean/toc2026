@@ -34712,3 +34712,16 @@
 1797379437	cmd	DaBot	29	40227	dungeon.are	standing	88	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
 1797379442	cmd	DaBot	29	40227	dungeon.are	standing	88	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
 1797379445	cmd	DaBot	29	40228	dungeon.are	standing	88	0	-	north		A room that folds in on itself //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.	-	+
+1797379446	cmd	DaBot	29	40228	dungeon.are	standing	88	0	-	cast	'harm' foe	Your harm spell MASSACRES a tortured soul! [-52]	-	-
+1797379449	cmd	DaBot	29	40228	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell grazes a tortured soul. [-7]	-	-
+1797379452	cmd	DaBot	29	40228	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell MANGLES a tortured soul! [-53]	-	-
+1797379454	got	DaBot	29	40228	dungeon.are	39828	Sturdy vambraces	armor	29	296032	autoloot	corpse of a tortured soul
+1797379454	got	DaBot	29	40228	dungeon.are	39837	a healing draught	potion	29	148016	autoloot	corpse of a tortured soul
+1797379454	coin	DaBot	29	40228	dungeon.are	+1	loot	autoloot	corpse of a tortured soul	27249954
+1797379454	coin	DaBot	29	40228	dungeon.are	+56	loot	(violence)	corpse of a tortured soul	27250010
+1797379454	cmd	DaBot	29	40228	dungeon.are	standing	94	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797379455	cmd	DaBot	29	40228	dungeon.are	standing	94	0	-	dungeon		The Unlit Expanse (Hard), floor 3 of 5 at level 28 (16/23 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.9 levels (cap 0), 5761 experience, 265 quest points.	-	+
+1797379455	cmd	DaBot	29	40229	dungeon.are	standing	94	0	-	east		A narrow bridge over nothing //   A whisper repeats your last words back to you, slightly wrong.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797379456	cmd	DaBot	29	40229	dungeon.are	standing	94	0	-	kill	foe	An Orgeem Imp dodges your attack. // An Orgeem Imp dodges your attack. // An Orgeem Imp parries your attack.	-	-
+1797379459	cmd	DaBot	29	40229	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell decimates an Orgeem Imp! [-28]	-	-
+1797379462	cmd	DaBot	29	40229	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ an Orgeem Imp! [-98]	-	-

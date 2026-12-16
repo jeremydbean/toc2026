@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797379402
+LogO 1797379457
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 22177
+Plyd 22232
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 286 374 29
-MeleeRatio 1137 374
+SkillDamage 293 377 29
+MeleeRatio 1317 377
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
-DRenown 345 345 0 20803 0 20802 4 0 0 20803 2972 8 7 4 0 1 3 0 2 35 10 11 4 4 -
+DRenown 345 345 0 20803 0 20802 4 0 0 20803 2972 8 7 4 0 1 3 0 2 35 13 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  368 439 651 1235 268 268
+HMV  461 469 892 1235 268 268
 NewGold 24
 NewPlat 27
-NewCopp 2933
+NewCopp 3110
 NewSilv 69
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 403
+AchKills 406
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -89,6 +89,7 @@ Achv fast-normal 1797345222
 Achv grew-down 1797374802
 Achv loot-magic 1797344204
 Achv loot-rare 1797344800
+Achv loot-epic 1797379416
 Achv loot-legendary 1797369798
 Achv early-fortune 1797369798
 Achv gem-first 1797344210
@@ -102,13 +103,14 @@ AchCount repairs 3
 AchCount dungeon-runs 4
 AchCount dungeon-floors 13
 AchCount dungeon-bosses 4
+AchCount dungeon-epics 1
 AchCount dungeon-legendaries 2
 AchCount dungeon-hard 2
 AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797379402
+LastOut  1797379457
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -120,8 +122,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2881
-Exp  59027
+Exp  59327
 Act  66812
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -153,13 +156,13 @@ Prac 121
 Trai 35
 Tutorial 1 1877823
 TutSchool 1
-Save  -5
+Save  -8
 Alig  -1000
 Hit   3
 Dam   24
 ACs 64 64 64 64
 Attr 13 13 13 13 13 9
-AMod 5 10 10 0 10 0
+AMod 6 10 10 3 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -167,7 +170,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 408 1235 268
-Cond 0 23 23
+Cond 0 22 22
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -234,6 +237,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+AffD 'sanctuary'  29   6   0   0        128          0
+AffD 'haste'  29   8   3   2    2097152          0
 End
 
 #O
@@ -1415,7 +1420,7 @@ Name superior broadsword abyss magic~
 ShD  a Superior broadsword of the Abyss~
 Desc A Superior broadsword of the Abyss lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  18
 Cost 183744
 Cond 100
@@ -1657,21 +1662,6 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  20
-Cost 102080
-Cond 100
-Repd 0
-Val  20 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39824
 Nest 0
 Name grim circlet bear magic~
@@ -1712,21 +1702,6 @@ ExDe thornguard legguards rare provenance~ Thornguard legguards, item level 20.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 5 of Charnel Deep (run 40), 2026-12-15; serial 1797372859000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  20
-Cost 102080
-Cond 100
-Repd 0
-Val  20 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
@@ -2798,6 +2773,93 @@ ExDe sound vambraces common provenance~ Sound vambraces, item level 29.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379373000.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name ravenedge branani morning star epic~
+ShD  Ravenedge of Branani~
+Desc Ravenedge of Branani lies here.~
+ExtF 192
+Wear 16
+Lev  29
+Cost 1776192
+Cond 100
+Repd 0
+Val  4 3 12 7 6
+AffD 'socket' 318 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 29 -1 1 5 0 0
+Affect -1 29 -1 1 1 0 0
+Affect -1 29 -1 -3 24 0 0
+Affect -1 29 -1 30 13 0 0
+ExDe ravenedge branani morning star epic provenance~ Ravenedge of Branani, item level 29.
+Quality: epic; made for a warrior.
+Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379416000.
+~
+End
+
+#O
+Vnum 39911
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound cuff common~
+ShD  a Sound cuff~
+Desc A Sound cuff lies here.~
+Wear -1
+Lev  29
+Cost 296032
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe sound cuff common provenance~ a Sound cuff, item level 29.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379433000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy vambraces common~
+ShD  Sturdy vambraces~
+Desc Sturdy vambraces lie here.~
+Wear -1
+Lev  29
+Cost 296032
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy vambraces common provenance~ Sturdy vambraces, item level 29.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379454000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  29
+Cost 148016
+Cond 100
+Repd 0
+Val  29 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #END
