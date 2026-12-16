@@ -51290,3 +51290,11 @@
 1797442864	laid	-	0	0	-	2799	component	63	a phoenix feather	13243	solace.are	scatter
 1797442971	laid	-	0	0	-	2800	component	81	a vial of squid ink	3575	midennir_xmas.are	scatter
 1797443040	laid	-	0	0	-	2801	component	71	a goblin's finger	9236	canyon.are	scatter
+1797443136	cmd	DaBot	50	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797443138	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797443138	refused	DaBot	50	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797443143	cmd	DaBot	50	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797443144	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 7066/7000 quest points (100%). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797443145	cmd	DaBot	50	40160	dungeon.are	standing	100	10	-	dungeon	start	Found for you: Grim sandals. // Not an upgrade: -2% damage per round over Mirestride sandals. // Hollis Vane unlocks the grille.  "The Sporewarren," he says.	-	+
+1797443148	cmd	DaBot	50	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797443150	cmd	DaBot	50	40161	dungeon.are	standing	100	0	-	east		A Healing Room //   Puffballs the size of barrels lean against each other, ready to burst. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
