@@ -37694,3 +37694,16 @@
 1797386836	coin	Trentlin	54	40016	dungeon.are	+43800000	loot	get	an iron-bound chest	23496898805
 1797386836	cmd	Trentlin	54	40016	dungeon.are	standing	92	0	-	get	all ches	You get a Superior girdle of the Ox from an iron-bound chest. // Not an upgrade: -3% toughness over a lion-head girdle. // You get 4380 gold coins from an iron-bound chest.	-	-
 1797386837	cmd	Trentlin	54	40016	dungeon.are	standing	93	0	-	compare	gir	A) a Superior girdle of the Ox -- Magic, item level 54 // B) a lion-head girdle, item level 52 (worn) //                        A            B	-	+
+1797386842	cmd	Trentlin	54	40002	dungeon.are	standing	93	0	-	south		A Healing Room //   Coal dust lies thick on every ledge, printed with heavy boots.  Rails for // ore carts run along the floor and vanish into the dark.  This is a	-	+
+1797386843	cmd	Trentlin	54	40003	dungeon.are	standing	93	0	-	east		A gallery of iron statues //   Heat breathes up through grates in the floor from fires far below.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797386843	cmd	Trentlin	54	40004	dungeon.are	standing	93	0	-	east		A gallery of iron statues //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797386844	cmd	Trentlin	54	40005	dungeon.are	standing	93	0	-	east		A narrow ore chute //   Half-finished armour hangs on racks, waiting for hands that never came // back.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797386847	cmd	Trentlin	54	40005	dungeon.are	standing	93	0	-	kill	dwa	Your punch ^^^ DESTROYS ^^^ a champion Tidy Dwarf! // Your punch <<< ERADICATES >>> a champion Tidy Dwarf! // A champion Tidy Dwarf parries your attack.	-	-
+1797386850	cmd	Trentlin	54	40005	dungeon.are	fighting	93	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury decimates a champion Tidy Dwarf! // Your blazing fists of fury decimates a champion Tidy Dwarf!	-	+
+1797386858	cmd	Trentlin	54	40005	dungeon.are	fighting	90	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury MANGLES a champion Tidy Dwarf! // Your knife-edged fists of fury grazes a champion Tidy Dwarf.	-	+
+1797386864	cmd	Trentlin	54	40005	dungeon.are	fighting	90	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury MASSACRES a champion Tidy Dwarf! // Your blazing fists of fury devastates a champion Tidy Dwarf!	-	+
+1797386866	coin	Trentlin	54	40005	dungeon.are	+1	loot	autogold	corpse of a champion Tidy Dwarf	23496898806
+1797386872	cmd	Trentlin	54	40005	dungeon.are	fighting	88	0	fight	look	in co	Corpse of a champion Tidy Dwarf contains: //      a draught of deep mana	-	-
+1797386875	cmd	Trentlin	54	40005	dungeon.are	fighting	87	0	fight	sacrifice	cor	Corpse of a champion Tidy Dwarf still holds 1 thing, which would go with it.  GET ALL from it first, or SACRIFICE cor ALL to give the Gods the lot.	-	-
+1797386876	cmd	Trentlin	54	40005	dungeon.are	fighting	87	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury MUTILATES A Magma Troll! // Your blazing fists of fury MUTILATES A Magma Troll!	-	+
+1797386878	coin	Trentlin	54	40005	dungeon.are	+1	loot	autogold	corpse of A Magma Troll	23496898807
