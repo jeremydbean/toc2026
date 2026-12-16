@@ -54614,3 +54614,13 @@
 1797452601	cmd	DaBot	53	40031	dungeon.are	standing	100	0	-	east		A Healing Room //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.  This is a healing	-	+
 1797452603	cmd	DaBot	53	40032	dungeon.are	standing	100	0	-	east		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
 1797452604	cmd	DaBot	53	40032	dungeon.are	standing	100	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death scratches The Demi-Lich. [-2]	-	-
+1797452624	coin	DaBot	53	40032	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	10948795827
+1797452624	coin	DaBot	53	40032	dungeon.are	+104	loot	(violence)	corpse of The Demi-Lich	10948795931
+1797452624	cmd	DaBot	53	40032	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 2 of 4 at level 53 (6/18 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1723 experience, 0 quest points.	-	+
+1797452625	cmd	DaBot	53	40035	dungeon.are	standing	100	0	-	east		A narrow bridge over nothing //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797452627	cmd	DaBot	53	40035	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === the lost soul! [-143] // The lost soul parries your attack. // The lost soul parries your attack.	-	+
+1797452642	coin	DaBot	53	40035	dungeon.are	+2	loot	autoloot	corpse of the lost soul	10948795933
+1797452642	coin	DaBot	53	40035	dungeon.are	+104	loot	(violence)	corpse of the lost soul	10948796037
+1797452642	cmd	DaBot	53	40035	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 2 of 4 at level 53 (7/18 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1857 experience, 0 quest points.	-	+
+1797452643	cmd	DaBot	53	40051	dungeon.are	standing	100	0	-	east		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.  The stones	-	+
+1797452645	cmd	DaBot	53	40051	dungeon.are	standing	99	1	-	kill	foe	A Night Gaunt dodges your attack. // A Night Gaunt parries your attack. // A Night Gaunt parries your attack.	-	+
