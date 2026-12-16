@@ -56686,3 +56686,18 @@
 1797459595	cmd	DaBot	6	40049	dungeon.are	fighting	71	0	fight	set	skill 	Syntax: //   set skill <name> <spell or skill> <0-100> //   set skill <name> regular  [0-100]  (mortal class/guild skills, default 100)	-	+
 1797459607	cmd	DaBot	6	40049	dungeon.are	fighting	70	0	fight	set	skill self regular 100	DaBot regular skills set to 100 (49 skills).	-	-
 1797459611	cmd	DaBot	6	40049	dungeon.are	fighting	70	0	fight	skills		Level  1: dagger             100%      whip               100%       //           trip               100%      haggle             100%       //           recall             100%      	-	+
+1797459664	level	DaBot	7	40049	dungeon.are	6	7	T	1	16301	328	(violence)
+1797459664	got	DaBot	7	40049	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Grisel the Oathbound
+1797459664	got	DaBot	7	40049	dungeon.are	39826	Champion's sandals of the Fox	armor	7	1428	autoloot	corpse of Grisel the Oathbound
+1797459664	coin	DaBot	7	40049	dungeon.are	+2	loot	autoloot	corpse of Grisel the Oathbound	12664244151
+1797459664	coin	DaBot	7	40049	dungeon.are	+12	loot	(violence)	corpse of Grisel the Oathbound	12664244163
+1797459664	cmd	DaBot	7	40049	dungeon.are	standing	66	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 6 (16/18 cleared), 106 min left. // The stair down is right here: go DOWN. // This run: +2.1 levels (cap 0), 4801 experience, 274 quest points.	-	+
+1797459664	cmd	DaBot	7	40049	dungeon.are	standing	66	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                n/a       // Level 12: disguise            n/a      	-	+
+1797459664	cmd	DaBot	7	40049	dungeon.are	standing	66	0	-	wear	'champions sandals fox'	You stop using boots. // You wear Champion's sandals of the Fox on your feet.	-	-
+1797459665	cmd	DaBot	7	40049	dungeon.are	standing	66	0	-	wear	'champions sandals fox'	You do not have that item.	-	-
+1797459665	cmd	DaBot	7	40060	dungeon.are	standing	66	0	-	down		Found for you: Champion's sabatons. // Not an upgrade: -12% toughness over Champion's sandals of the Fox. // Found for you: Grim sabatons.	-	+
+1797459665	cmd	DaBot	7	40060	dungeon.are	standing	66	0	-	wear	'grim sabatons'	You do not have that item.	-	-
+1797459666	cmd	DaBot	7	40060	dungeon.are	standing	66	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797459668	cmd	DaBot	7	40069	dungeon.are	standing	66	0	-	north		A Healing Room //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.  This is a healing room.	-	+
+1797459669	cmd	DaBot	7	40068	dungeon.are	standing	66	0	-	north		A room that folds in on itself //   Something vast moves in the black beyond the edge, and is gone.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797459670	cmd	DaBot	7	40068	dungeon.are	standing	66	0	-	backstab	foe	Your backstab grazes a shadow. [-6] // Your backstab scratches a shadow. [-1] // Your backstab hits a shadow. [-10]	-	-
