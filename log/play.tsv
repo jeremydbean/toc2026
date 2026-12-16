@@ -52168,3 +52168,9 @@
 1797445609	cmd	DaBot	51	40165	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 51 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 139 experience, 0 quest points.	-	+
 1797445610	cmd	DaBot	51	40169	dungeon.are	standing	100	0	-	east		A glittering crystal pocket //   The rock sweats, and the air tastes of iron and earth.  Loose stones // shift underfoot, and the sound echoes away.	-	+
 1797445611	cmd	DaBot	51	40174	dungeon.are	standing	100	0	-	north		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797445613	cmd	DaBot	51	40174	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a giant spider! [-109] // A giant spider parries your attack. // A giant spider parries your attack.	-	-
+1797445623	coin	DaBot	51	40174	dungeon.are	+2	loot	autoloot	corpse of a giant spider	9484638058
+1797445623	coin	DaBot	51	40174	dungeon.are	+98	loot	(violence)	corpse of a giant spider	9484638156
+1797445624	cmd	DaBot	51	40174	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 51 (2/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 239 experience, 0 quest points.	-	+
+1797445625	cmd	DaBot	51	40180	dungeon.are	standing	100	0	-	north		A shaft going down //   A cold wind breathes out of a crack too narrow to follow.  Loose stones // shift underfoot, and the sound echoes away.  A black shaft drops away	-	+
+1797445626	cmd	DaBot	51	40180	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === Ossian the Unyielding! [-130] // Ossian the Unyielding parries your attack. // Ossian the Unyielding dodges your attack.	-	+
