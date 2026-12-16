@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797436791
+LogO 1797436845
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 59334
+Plyd 59388
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -45,7 +45,7 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 2
 DMastery forge 2
-HMV  1253 1253 7 1995 394 394
+HMV  1253 1253 10 1995 394 394
 NewGold 96
 NewPlat 5773
 NewCopp 6547
@@ -139,7 +139,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797436791
+LastOut  1797436845
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -185,13 +185,13 @@ Prac 205
 Trai 2
 Tutorial 1 1894207
 TutSchool 1
-Save  -7
+Save  -9
 Alig  -1000
-Hit   23
+Hit   25
 Dam   71
-ACs 65 65 65 65
+ACs 52 52 52 52
 Attr 13 13 13 13 13 9
-AMod 19 10 10 5 14 0
+AMod 21 10 10 5 14 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -199,7 +199,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 11 11
+Cond 0 10 10
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -267,8 +267,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'haste'   2  57   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'   2  56   3   2    2097152          0
 End
 
 #O
@@ -573,7 +573,7 @@ Name mirecharm amulet rare~
 ShD  Mirecharm, an amulet~
 Desc Mirecharm, an amulet lies here.~
 ExtF 64
-Wear 4
+Wear -1
 Lev  25
 Cost 1020800
 Cond 100
@@ -3937,7 +3937,7 @@ Name duskcharm amulet rare~
 ShD  Duskcharm, an amulet~
 Desc Duskcharm, an amulet lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  50
 Cost 54080400
 Cond 100
