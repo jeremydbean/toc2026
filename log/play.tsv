@@ -47715,3 +47715,18 @@
 1797434454	laid	-	0	0	-	1359	herb	43	a sprig of hyssop	17144	highland.are	scatter
 1797434454	laid	-	0	0	-	1360	component	61	a mummy's wrapping	5266	oldthalo.are	scatter
 1797434454	cmd	DaBot	50	40020	dungeon.are	fighting	95	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death injures Uther the Patient. [-15]	-	-
+1797434514	got	DaBot	50	40020	dungeon.are	39830	a Battleworn cape	armor	50	13520100	autoloot	corpse of Uther the Patient
+1797434514	coin	DaBot	50	40020	dungeon.are	+2	loot	autoloot	corpse of Uther the Patient	5421427822
+1797434514	coin	DaBot	50	40020	dungeon.are	+100	loot	(violence)	corpse of Uther the Patient	5421427922
+1797434515	cmd	DaBot	50	40020	dungeon.are	standing	95	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 50 (14/17 cleared), 115 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797434516	cmd	DaBot	50	40030	dungeon.are	standing	95	1	-	down		Found for you: Embergrasp gauntlets. // About the same as Stormgrasp gauntlets (+1 hidden). // Found for you: a Plain signet.	-	+
+1797434517	cmd	DaBot	50	40030	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797434518	cmd	DaBot	50	40031	dungeon.are	standing	95	0	-	east		A Healing Room //   Coal dust lies thick on every ledge, printed with heavy boots.  Heat // breathes up through grates in the floor from fires far below.  This is a	-	+
+1797434520	cmd	DaBot	50	40031	dungeon.are	standing	95	0	-	drink	spring	You drink your fill from a clear spring.  You are no longer thirsty.	-	-
+1797434520	cmd	DaBot	50	40031	dungeon.are	standing	95	0	-	drink	spring	You take a sip from a clear spring, but your thirst is already quenched.	-	-
+1797434520	got	DaBot	50	40031	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1797434520	cmd	DaBot	50	40031	dungeon.are	standing	95	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1797434520	cmd	DaBot	50	40031	dungeon.are	standing	95	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1797434522	cmd	DaBot	50	40034	dungeon.are	standing	95	0	-	east		A quenching hall //   The air is hot and dry and tastes of iron and old coal smoke. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797434523	cmd	DaBot	50	40034	dungeon.are	standing	95	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797434525	cmd	DaBot	50	40034	dungeon.are	standing	95	0	-	kill	foe	Your slash === OBLITERATES === A Slag Demon! [-137] // Your slash === OBLITERATES === A Slag Demon! [-145] // A Slag Demon parries your attack.	-	+
