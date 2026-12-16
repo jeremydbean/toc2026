@@ -48651,3 +48651,18 @@
 1797436842	cmd	DaBot	50	40261	dungeon.are	fighting	100	0	fight	wear	dusk	You wear Duskcharm, an amulet around your neck.	-	-
 1797436843	cmd	DaBot	50	40261	dungeon.are	fighting	100	6	fight	inventory		You are carrying: // (111) a draught of deep healing // (126) a draught of deep mana	-	+
 1797436845	laid	-	0	0	-	1761	herb	42	a marjoram plant	732	camelot.are	scatter
+1797436851	achieved	DaBot	50	40261	dungeon.are	theme-ember	10	1030	(violence)
+1797436851	got	DaBot	50	40261	dungeon.are	39826	Grim sandals	armor	50	27040200	autoloot	corpse of Ashka the Cinder Queen
+1797436851	got	DaBot	50	40261	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Ashka the Cinder Queen
+1797436851	coin	DaBot	50	40261	dungeon.are	+1	loot	autoloot	corpse of Ashka the Cinder Queen	5773972848
+1797436851	coin	DaBot	50	40261	dungeon.are	+100	loot	(violence)	corpse of Ashka the Cinder Queen	5773972948
+1797436851	cmd	DaBot	50	40261	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 4 of 4 at level 50 (9/18 cleared), 102 min left. // This run: +0.0 levels (cap 0), 0 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797436851	item	DaBot	50	40261	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=71 cond=100 inside=0	dungeon
+1797436851	cmd	DaBot	50	39800	dungeon.are	standing	100	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797436852	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797436857	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'grim sandals'	A) Grim sandals -- Magic, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797436858	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'battleworn greaves'	A) Battleworn greaves -- Junk, item level 50 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797436860	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'superior hood valhalla'	A) a Superior hood of Valhalla -- Magic, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797436861	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'cracked cape'	A) a Cracked cape -- Junk, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797436863	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'fine sabatons'	A) Fine sabatons -- Common, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797436864	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'frayed helm'	A) a Frayed helm -- Junk, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
