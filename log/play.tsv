@@ -57655,3 +57655,12 @@
 1797463042	cmd	DaBot	14	40069	dungeon.are	standing	87	0	-	west		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
 1797463043	cmd	DaBot	14	40066	dungeon.are	standing	87	0	-	west		A chamber of silent bellows //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Bellows the size of a house sag against the wall, their leather	-	+
 1797463044	cmd	DaBot	14	40066	dungeon.are	standing	87	0	-	backstab	foe	Your backstab grazes a medium elemental. [-7] // Your backstab hits a medium elemental. [-9] // Your backstab decimates a medium elemental! [-28]	-	-
+1797463054	coin	DaBot	14	40066	dungeon.are	+2	loot	autoloot	corpse of a medium elemental	12664987611
+1797463054	coin	DaBot	14	40066	dungeon.are	+24	loot	(violence)	corpse of a medium elemental	12664987635
+1797463055	cmd	DaBot	14	40066	dungeon.are	standing	86	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (4/19 cleared), 111 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463056	cmd	DaBot	14	40062	dungeon.are	standing	86	0	-	south		A storeroom of rusted ingots //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797463057	cmd	DaBot	14	40062	dungeon.are	standing	86	0	-	backstab	foe	Your backstab misses a large elemental. [-0] // Your backstab scratches a large elemental. [-2] // Your backstab injures a large elemental. [-14]	-	-
+1797463063	cmd	DaBot	14	40062	dungeon.are	fighting	86	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797463063	cmd	DaBot	14	40062	dungeon.are	fighting	86	0	fight	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 12 mana   // Level 12: disguise             25 mana  	-	+
+1797463063	cmd	DaBot	14	40062	dungeon.are	fighting	86	0	fight	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (4/19 cleared), 111 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463067	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=40 mobs_fought=36 secs=900
