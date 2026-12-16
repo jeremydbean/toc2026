@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797388400
+LogO 1797388446
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 31175
+Plyd 31221
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 267 552 40
-MeleeRatio 1437 552
+SkillDamage 218 554 40
+MeleeRatio 1350 554
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 512 512 0 20803 77 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  619 619 36 1631 334 334
+HMV  481 619 4 1631 334 334
 NewGold 532
 NewPlat 86
-NewCopp 4179
+NewCopp 4347
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 581
+AchKills 583
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -118,7 +118,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797388400
+LastOut  1797388446
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -130,7 +130,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4435
-Exp  80480
+Exp  80695
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -178,7 +178,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 561 1631 334
-Cond 0 42 42
+Cond 0 41 41
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -245,10 +245,10 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  39   6   3  19          0          0
-AffD 'bless'  39   6   5  18          0          0
-AffD 'sanctuary'  35   4   0   0        128          0
-AffD 'haste'  39   6   4   2    2097152          0
+AffD 'bless'  39   5   3  19          0          0
+AffD 'bless'  39   5   5  18          0          0
+AffD 'sanctuary'  35   3   0   0        128          0
+AffD 'haste'  38   5   4   2    2097152          0
 End
 
 #O
@@ -3030,6 +3030,39 @@ Val  7 7 7 7 0
 ExDe rusted armband junk provenance~ a Rusted armband, item level 40.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388371000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  40
+Cost 306120
+Cond 100
+Repd 0
+Val  40 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name moth-eaten legguards junk~
+ShD  Moth-eaten legguards~
+Desc Moth-eaten legguards lie here.~
+Wear -1
+Lev  40
+Cost 612240
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe moth-eaten legguards junk provenance~ Moth-eaten legguards, item level 40.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797388443000.
 ~
 End
 
