@@ -48341,3 +48341,15 @@
 1797436017	cmd	DaBot	50	40184	dungeon.are	standing	100	0	-	south		A stair going down //   The air shimmers with heat, and every breath burns.  Every so often the // floor trembles, and dust sifts down.  Steps of black glass lead down	-	+
 1797436019	cmd	DaBot	50	40184	dungeon.are	standing	100	0	-	kill	foe	Jorund the Unbending parries your attack. // Jorund the Unbending parries your attack. // Jorund the Unbending parries your attack.	-	+
 1797436067	census	-	0	0	-	herbs=77/150 components=43/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=14 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=50 mobs_fought=47 secs=900
+1797436076	got	DaBot	50	40184	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Jorund the Unbending
+1797436076	got	DaBot	50	40184	dungeon.are	39828	Frayed armguards	armor	50	13520100	autoloot	corpse of Jorund the Unbending
+1797436076	got	DaBot	50	40184	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Jorund the Unbending
+1797436076	coin	DaBot	50	40184	dungeon.are	+2	loot	autoloot	corpse of Jorund the Unbending	5773968469
+1797436076	coin	DaBot	50	40184	dungeon.are	+100	loot	(violence)	corpse of Jorund the Unbending	5773968569
+1797436076	cmd	DaBot	50	40184	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 50 (23/23 cleared), 115 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797436077	cmd	DaBot	50	40190	dungeon.are	standing	100	0	-	down		Found for you: a Plain ring. // Not an upgrade: -2% damage per round over Thornloop, a band. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797436079	cmd	DaBot	50	40190	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797436080	cmd	DaBot	50	40191	dungeon.are	standing	100	0	-	east		A Healing Room //   The walls are streaked with soot in the shape of reaching hands.  Embers // drift past on a hot wind from somewhere deeper.  This is a healing room.	-	+
+1797436082	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	east		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
+1797436083	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797436085	cmd	DaBot	50	40192	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> An Ember Drake! [-194] // An Ember Drake parries your attack. // An Ember Drake dodges your attack.	-	+
