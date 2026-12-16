@@ -56928,3 +56928,24 @@
 1797460193	item	DaBot	9	40113	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797460193	cmd	DaBot	9	39800	dungeon.are	standing	60	20	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797460194	cmd	DaBot	9	39800	dungeon.are	standing	60	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797460198	cmd	DaBot	9	39800	dungeon.are	standing	60	0	-	compare	'sound gauntlets'	A) Sound gauntlets -- Common, item level 8 // B) Plain gloves -- Common, item level 5 (worn) //                        A            B	-	+
+1797460200	cmd	DaBot	9	39800	dungeon.are	standing	60	0	-	compare	'plain sabatons'	A) Plain sabatons -- Common, item level 8 // B) Champion's sandals of the Fox -- Magic, item level 7 (worn) //                        A            B	-	+
+1797460201	cmd	DaBot	9	39800	dungeon.are	standing	60	0	-	compare	'superior tower shield'	A) a Superior tower shield -- Magic, item level 7 // B) a shield -- Magic, item level 5 (worn) //                        A            B	-	+
+1797460203	cmd	DaBot	9	39800	dungeon.are	standing	60	0	-	compare	'battleworn cloak'	A) a Battleworn cloak -- Junk, item level 7 // B) a Fine cloak -- Common, item level 9 (worn) //                        A            B	-	+
+1797460205	cmd	DaBot	9	39800	dungeon.are	standing	60	0	-	compare	'rusted cloak'	A) a Rusted cloak -- Junk, item level 6 // B) a Fine cloak -- Common, item level 9 (worn) //                        A            B	-	+
+1797460207	cmd	DaBot	9	39800	dungeon.are	standing	60	0	-	compare	boots	A) boots -- Magic, item level 5 // B) Champion's sandals of the Fox -- Magic, item level 7 (worn) //                        A            B	-	+
+1797460208	cmd	DaBot	9	39800	dungeon.are	standing	62	0	-	compare	'sturdy helm'	A) a Sturdy helm -- Common, item level 5 // B) Oakcrown, a hood -- Rare, item level 8 (worn) (+1 hidden) //                        A            B	-	+
+1797460210	item	DaBot	9	39800	dungeon.are	39827	Sound gauntlets	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797460210	item	DaBot	9	39800	dungeon.are	39826	Plain sabatons	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797460210	item	DaBot	9	39800	dungeon.are	39829	a Superior tower shield	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797460210	item	DaBot	9	39800	dungeon.are	39830	a Battleworn cloak	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797460210	item	DaBot	9	39800	dungeon.are	39830	a Rusted cloak	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797460210	item	DaBot	9	39800	dungeon.are	39826	boots	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797460210	item	DaBot	9	39800	dungeon.are	39824	a Sturdy helm	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797460210	coin	DaBot	9	39800	dungeon.are	+5916	other	salvage	-	12664250442
+1797460210	cmd	DaBot	9	39800	dungeon.are	standing	62	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 7 pieces: 59s 16c.	-	-
+1797460210	cmd	DaBot	9	39800	dungeon.are	standing	62	0	-	remove	'bloodguard greaves'	You stop using Bloodguard greaves.	-	-
+1797460210	cmd	DaBot	9	39800	dungeon.are	standing	62	0	-	socket	'chipped emerald' 'bloodguard greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Bloodguard greaves (123% of the best of its kind; a rare piece holds 90%).'	-	-
+1797460211	cmd	DaBot	9	39800	dungeon.are	standing	62	0	-	wear	'bloodguard greaves'	You wear Bloodguard greaves on your legs.	-	-
+1797460212	cmd	DaBot	9	39800	dungeon.are	standing	62	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
+1797460213	cmd	DaBot	9	40160	dungeon.are	standing	62	13	-	dungeon	start	Found for you: a Sound hauberk. // About the same as a Frayed hauberk. // Found for you: a Sturdy band.	-	+

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797460193
+LogO 1797460213
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 82736
+Plyd 82756
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -79,7 +79,7 @@ SkillDamage 25 56 8
 MeleeRatio 1060 56
 Scro 22
 Room 39800
-Dungeon 0 1797460024 20803 1600 817
+Dungeon 77 1797461413 20803 1600 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 14
@@ -91,11 +91,11 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  172 286 274 359 235 242
-NewGold 24
+HMV  178 286 277 359 242 242
+NewGold 25
 NewPlat 12664
-NewCopp 1026
-NewSilv 35
+NewCopp 42
+NewSilv 4
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797460193
+LastOut  1797460213
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -311,10 +311,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'   5   4   1  19          0          0
-AffD 'bless'   6   4   2  18          0          0
-AffD 'sanctuary'  25  55   0   0        128          0
-AffD 'haste'  25  55   3   2    2097152          0
+AffD 'bless'   5   3   1  19          0          0
+AffD 'bless'   6   3   2  18          0          0
+AffD 'sanctuary'  25  54   0   0        128          0
+AffD 'haste'  25  54   3   2    2097152          0
 End
 
 #O
@@ -3817,7 +3817,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 160 0 0
+Val  0 0 159 0 0
 End
 
 #O
@@ -3910,24 +3910,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name sturdy helm common~
-ShD  a Sturdy helm~
-Desc A Sturdy helm lies here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sturdy helm common provenance~ a Sturdy helm, item level 5.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Unlit Expanse (run 76), 2026-12-16; serial 1797458952000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -3973,25 +3955,6 @@ Cond 100
 Repd 0
 Val  5 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name boots magic~
-ShD  boots~
-Desc Boots lie here.~
-ExtF 64
-Wear -1
-Lev  5
-Cost 1020
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe boots magic provenance~ boots, item level 5.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459036000.
-~
 End
 
 #O
@@ -4243,8 +4206,8 @@ Cost 2448
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 6 -1 1 19 0 0
 AffD 'socket' 0 -1 0 0 0 0
+Affect -1 6 -1 1 19 0 0
 ExDe bloodguard greaves rare provenance~ Bloodguard greaves, item level 6.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459483000.
@@ -4288,23 +4251,6 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name rusted cloak junk~
-ShD  a Rusted cloak~
-Desc A Rusted cloak lies here.~
-Wear -1
-Lev  6
-Cost 612
-Cond 100
-Repd 0
-ExDe rusted cloak junk provenance~ a Rusted cloak, item level 6.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459538000.
-~
-End
-
-#O
 Vnum 39826
 Nest 0
 Name champions sandals fox magic~
@@ -4340,42 +4286,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name battleworn cloak junk~
-ShD  a Battleworn cloak~
-Desc A Battleworn cloak lies here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-ExDe battleworn cloak junk provenance~ a Battleworn cloak, item level 7.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459700000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name superior tower shield magic~
-ShD  a Superior tower shield~
-Desc A Superior tower shield lies here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe superior tower shield magic provenance~ a Superior tower shield, item level 7.
-Quality: magic; made for a monk.
-Found by DaBot on floor 3 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459727000.
-~
 End
 
 #O
@@ -4450,24 +4360,6 @@ ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 8.
 End
 
 #O
-Vnum 39826
-Nest 0
-Name plain sabatons common~
-ShD  Plain sabatons~
-Desc Plain sabatons lie here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe plain sabatons common provenance~ Plain sabatons, item level 8.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459919000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4525,24 +4417,6 @@ Cond 100
 Repd 0
 Val  8 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 8.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Unlit Expanse (run 76), 2026-12-16; serial 1797460021000.
-~
 End
 
 #O
