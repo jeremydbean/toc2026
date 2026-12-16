@@ -52428,3 +52428,13 @@
 1797446371	cmd	DaBot	51	40266	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 4 of 4 at level 51 (5/17 cleared), 107 min left. // Below waits Old Mother Skarr the Blind Matriarch: Frenzied. // This run: +0.5 levels (cap 0), 5181 experience, 5 quest points.	-	+
 1797446372	cmd	DaBot	51	40269	dungeon.are	standing	100	0	-	north		The great cavern //   Stalactites hang from the ceiling like teeth, dripping slowly.  The floor // is slick with mud and the droppings of bats.  The roof is lost in	-	+
 1797446374	cmd	DaBot	51	40269	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === Old Mother Skarr the Blind Matriarch! [-130] // Your slash >>> ANNIHILATES <<< Old Mother Skarr the Blind Matriarch! [-220] // Old Mother Skarr the Blind Matriarch dodges your attack.	-	+
+1797446458	achieved	DaBot	51	40269	dungeon.are	boss-25	20	1070	(violence)
+1797446458	got	DaBot	51	40269	dungeon.are	39820	Ashedge, a war axe	weapon	51	55162008	autoloot	corpse of Old Mother Skarr the Blind Matriarch
+1797446458	got	DaBot	51	40269	dungeon.are	39906	a radiant ruby	treasure	36	3857112	autoloot	corpse of Old Mother Skarr the Blind Matriarch
+1797446458	coin	DaBot	51	40269	dungeon.are	+1	loot	autoloot	corpse of Old Mother Skarr the Blind Matriarch	9484641955
+1797446458	coin	DaBot	51	40269	dungeon.are	+102	loot	(violence)	corpse of Old Mother Skarr the Blind Matriarch	9484642057
+1797446459	cmd	DaBot	51	40269	dungeon.are	standing	98	0	-	dungeon		Gloomwater Caverns, floor 4 of 4 at level 51 (5/17 cleared), 106 min left. // This run: +0.6 levels (cap 0), 6025 experience, 5 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797446459	item	DaBot	51	40269	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=51 cond=100 inside=0	dungeon
+1797446459	item	DaBot	51	40269	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=71 cond=100 inside=0	dungeon
+1797446459	cmd	DaBot	51	39800	dungeon.are	standing	98	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797446459	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	cast	'identify' 'ashedge war axe'	Identifying it awakens a hidden power: +2 hit roll. // Ashedge, a war axe // Rare Axe                           Main hand	-	+
