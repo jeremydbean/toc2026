@@ -42202,3 +42202,22 @@
 1797400176	coin	DaBot	48	40002	dungeon.are	+1	loot	autoloot	corpse of A Journeyman Assassin	178970703
 1797400176	coin	DaBot	48	40002	dungeon.are	+94	loot	cast	corpse of A Journeyman Assassin	178970797
 1797400176	cmd	DaBot	48	40002	dungeon.are	fighting	99	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ A Journeyman Assassin! [-100] // A Journeyman Assassin is DEAD!!	-	+
+1797400179	cmd	DaBot	48	40002	dungeon.are	standing	99	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 122 experience, 0 quest points.	-	+
+1797400179	got	DaBot	48	40002	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797400179	cmd	DaBot	48	40002	dungeon.are	standing	99	0	-	get	key	You get a tarnished vault key.	-	-
+1797400180	cmd	DaBot	48	40003	dungeon.are	standing	99	0	-	east		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797400180	cmd	DaBot	48	40003	dungeon.are	standing	99	0	-	east		The warrior-woman lunges into your path before you can get away! // You parry the warrior-woman's attack.	-	-
+1797400181	cmd	DaBot	48	40003	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ the warrior-woman! [-82]	-	-
+1797400184	cmd	DaBot	48	40003	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death injures the warrior-woman. [-14]	-	-
+1797400187	cmd	DaBot	48	40003	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** the warrior-woman! [-70]	-	-
+1797400190	cmd	DaBot	48	40003	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** the warrior-woman! [-67]	-	-
+1797400192	got	DaBot	48	40003	dungeon.are	39838	a scroll of plain sight	scroll	48	367344	autoloot	corpse of the warrior-woman
+1797400192	coin	DaBot	48	40003	dungeon.are	+1	loot	autoloot	corpse of the warrior-woman	178970798
+1797400192	coin	DaBot	48	40003	dungeon.are	+90	loot	(violence)	corpse of the warrior-woman	178970888
+1797400193	cmd	DaBot	48	40003	dungeon.are	standing	97	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 222 experience, 0 quest points.	-	+
+1797400193	cmd	DaBot	48	40004	dungeon.are	standing	97	0	-	east		A torchlit tunnel //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797400194	cmd	DaBot	48	40005	dungeon.are	standing	97	0	-	east		A cellar of stolen crates //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797400195	cmd	DaBot	48	40005	dungeon.are	standing	97	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death mauls the warrior-woman. [-21]	-	-
+1797400197	cmd	DaBot	48	40005	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** the warrior-woman! [-60]	-	-
+1797400200	cmd	DaBot	48	40005	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ the warrior-woman! [-90]	-	-
+1797400203	cmd	DaBot	48	40005	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds the warrior-woman. [-20]	-	-
