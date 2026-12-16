@@ -43311,3 +43311,11 @@
 1797402565	cmd	DaBot	50	40160	dungeon.are	standing	100	7	-	dungeon	start	Found for you: legguards of the Bear. // Not an upgrade: -2% damage per round over Grim leggings. // Found for you: a band of the Hawk.	-	+
 1797402568	cmd	DaBot	50	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // The ward will hold for an hour.  Go carefully.	-	-
 1797402570	cmd	DaBot	50	40161	dungeon.are	standing	100	0	-	east		A sunken mourning chapel //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797402571	cmd	DaBot	50	40161	dungeon.are	standing	100	0	-	kill	foe	A Skeletal Warrior parries your attack. // A Skeletal Warrior parries your attack. // A Skeletal Warrior parries your attack.	-	+
+1797402585	coin	DaBot	50	40161	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	883619015
+1797402585	coin	DaBot	50	40161	dungeon.are	+96	loot	(violence)	corpse of A Skeletal Warrior	883619111
+1797402585	cmd	DaBot	50	40161	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 50 (1/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797402586	cmd	DaBot	50	40162	dungeon.are	standing	100	0	-	east		A Healing Room //   Something has gnawed the edges of the burial shelves.  Roots have pushed // through the ceiling and hang down like grey hair.  This is a healing	-	+
+1797402588	cmd	DaBot	50	40163	dungeon.are	standing	100	0	-	east		A bone-lined gallery //   Rusted iron rings are set into the walls at shoulder height.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797402589	cmd	DaBot	50	40164	dungeon.are	standing	100	0	-	east		A narrow burial passage //   Bones are stacked in the walls here, skulls facing out in neat rows. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797402591	cmd	DaBot	50	40164	dungeon.are	standing	100	0	-	kill	foe	The lost soul parries your attack. // Your pound ^^^ DESTROYS ^^^ the lost soul! [-98] // The lost soul parries your attack.	-	-

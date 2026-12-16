@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797402565
+LogO 1797402595
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 45335
+Plyd 45365
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 776 50
-MeleeRatio 1990 776
+SkillDamage 9 777 50
+MeleeRatio 1996 777
 Scro 22
 Room 39800
 Dungeon 49 1797403765 20803 81 889
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 3
 DMastery cave 4
 DMastery bandit 1
-HMV  1278 1278 13 1989 394 394
+HMV  1278 1278 16 1989 394 394
 NewGold 61
 NewPlat 883
-NewCopp 14
+NewCopp 111
 NewSilv 90
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 805
+AchKills 806
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -132,7 +132,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797402565
+LastOut  1797402595
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -146,7 +146,7 @@ SesQuest 0
 QuestPnts 5951
 Exp  100109
 Act  66812
-AfBy 128
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -184,7 +184,7 @@ Hit   12
 Dam   50
 ACs 47 47 47 47
 Attr 13 13 13 13 13 9
-AMod 8 10 10 3 12 0
+AMod 8 10 10 7 12 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -192,7 +192,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 6 3
+Cond 0 5 2
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -260,7 +260,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'  42  47   0   0        128          0
+AffD 'haste'  50  59   4   2    2097152          0
+AffD 'sanctuary'  42  59   0   0        128          0
 End
 
 #O
