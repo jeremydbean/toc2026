@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797465047
+LogO 1797465091
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 20
 Tru  70
-Plyd 87590
+Plyd 87634
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 196 213 20
-MeleeRatio 1030 213
+SkillDamage 258 215 20
+MeleeRatio 1066 215
 Scro 22
 Room 39800
 Dungeon 80 1797466195 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  417 447 526 657 319 319
+HMV  411 447 528 657 319 319
 NewGold 56
 NewPlat 12669
-NewCopp 141
+NewCopp 221
 NewSilv 84
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2552
+AchKills 2554
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797465047
+LastOut  1797465091
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -206,9 +206,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2023
-Exp  46359
+Exp  46611
 Act  66812
-AfBy 2097792
+AfBy 2098816
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -240,9 +240,9 @@ Prac 309
 Trai 35
 Tutorial 1 2025279
 TutSchool 1
-Save  -1
+Save  1
 Alig  -1000
-Hit   9
+Hit   7
 Dam   3
 ACs 52 52 52 52
 Attr 13 13 13 13 13 9
@@ -313,8 +313,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  17  59   0   0        128          0
-AffD 'haste'  12  59   3   2    2097152          0
+AffD 'curse'  18  37   2  24       1024          0
+AffD 'curse'  18  37  -2  18       1024          0
+AffD 'sanctuary'  17  58   0   0        128          0
+AffD 'haste'  11  58   3   2    2097152          0
 End
 
 #O
@@ -3817,7 +3819,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 79 0 0
+Val  0 0 78 0 0
 End
 
 #O
