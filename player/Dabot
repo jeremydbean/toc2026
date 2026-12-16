@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797400404
+LogO 1797400446
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 49
 Tru  70
-Plyd 43174
+Plyd 43216
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 485 707 49
-MeleeRatio 1561 707
+SkillDamage 443 709 49
+MeleeRatio 1598 709
 Scro 22
 Room 39800
 Dungeon 48 1797401352 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1268 1268 545 1953 388 388
+HMV  1268 1268 766 1953 388 388
 NewGold 507
 NewPlat 181
-NewCopp 1257
+NewCopp 1443
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 736
+AchKills 738
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -128,7 +128,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797400404
+LastOut  1797400446
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -140,7 +140,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5693
-Exp  98326
+Exp  98528
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -188,7 +188,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1232 1953 388
-Cond 0 42 39
+Cond 0 41 38
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -256,9 +256,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  49  28   9  26          0          0
-AffD 'sanctuary'  47  55   0   0        128          0
-AffD 'haste'  46  55   4   2    2097152          0
+AffD 'luck'  49  27   9  26          0          0
+AffD 'sanctuary'  47  54   0   0        128          0
+AffD 'haste'  46  54   4   2    2097152          0
 End
 
 #O
@@ -2001,6 +2001,21 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  49
+Cost 374997
+Cond 100
+Repd 0
+Val  49 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #END

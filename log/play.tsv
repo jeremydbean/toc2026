@@ -42419,3 +42419,18 @@
 1797400438	cmd	DaBot	49	40016	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death maims a goblin captain! [-34]	-	-
 1797400441	cmd	DaBot	49	40016	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** a goblin captain! [-64]	-	-
 1797400443	cmd	DaBot	49	40016	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a goblin captain! [-81]	-	-
+1797400446	cmd	DaBot	49	40016	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death mauls a goblin captain. [-24]	-	-
+1797400449	cmd	DaBot	49	40016	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a goblin captain! [-108]	-	-
+1797400450	coin	DaBot	49	40016	dungeon.are	+3000000	loot	autoloot	corpse of a goblin captain	189075943
+1797400450	coin	DaBot	49	40016	dungeon.are	+300	loot	autoloot	corpse of a goblin captain	189076243
+1797400450	coin	DaBot	49	40016	dungeon.are	+81	loot	autoloot	corpse of a goblin captain	189076324
+1797400450	coin	DaBot	49	40016	dungeon.are	+520000	loot	autoloot	corpse of a goblin captain	189596324
+1797400450	coin	DaBot	49	40016	dungeon.are	+92	loot	(violence)	corpse of a goblin captain	189596416
+1797400452	cmd	DaBot	49	40016	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (14/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1534 experience, 0 quest points.	-	+
+1797400452	cmd	DaBot	49	40015	dungeon.are	standing	100	0	-	south		A barracks of filthy cots //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.  A faint	-	+
+1797400452	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	south		A barracks of filthy cots //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797400454	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797400455	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797400455	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (14/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1534 experience, 0 quest points.	-	+
+1797400457	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797400458	cmd	DaBot	49	40002	dungeon.are	standing	100	0	-	recite	sight 'thorngrip branani'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +35 hp. // Thorngrip of Branani	-	+
