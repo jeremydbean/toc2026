@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797404071
+LogO 1797404146
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 46841
+Plyd 46916
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 118 828 50
-MeleeRatio 2066 828
+SkillDamage 107 829 50
+MeleeRatio 2059 829
 Scro 22
 Room 39800
 Dungeon 50 1797405038 20803 194 889
@@ -43,11 +43,11 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 4
 DMastery bandit 1
-HMV  1279 1279 14 1989 394 394
-NewGold 244
-NewPlat 1660
-NewCopp 1050
-NewSilv 138
+HMV  1279 1279 17 1989 394 394
+NewGold 311
+NewPlat 1663
+NewCopp 1187
+NewSilv 172
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 857
+AchKills 858
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797404071
+LastOut  1797404146
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -263,9 +263,11 @@ Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
 AffD 'poison'  50   1   0   0          0          0
-AffD 'luck'  46  16   9  26          0          0
-AffD 'haste'  48  59   4   2    2097152          0
-AffD 'sanctuary'  36  59   0   0        128          0
+AffD 'poison'  49   1   0   0          0          0
+AffD 'poison'  50   0   0   0          0          0
+AffD 'luck'  46  15   9  26          0          0
+AffD 'haste'  48  58   4   2    2097152          0
+AffD 'sanctuary'  36  58   0   0        128          0
 End
 
 #O
@@ -3745,6 +3747,15 @@ ExDe warding greaves draga magic provenance~ Warding greaves of Draga, item leve
 Quality: magic; made for a warrior.
 Found by DaBot on floor 1 of The Echoing Deep (run 50), 2026-12-16; serial 1797404063000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #END
