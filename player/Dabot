@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797456139
+LogO 1797456189
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 78682
+Plyd 78732
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 2391 1000
+MeleeRatio 2326 1000
 Scro 22
 Room 39800
 Dungeon 73 1797456331 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1439 1442 17 2137 418 418
+HMV  1442 1442 20 2137 418 418
 NewGold 53
 NewPlat 11846
-NewCopp 5699
+NewCopp 5809
 NewSilv 89
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2248
+AchKills 2249
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797456139
+LastOut  1797456189
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,10 +277,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  53   8   4  19          0          0
-AffD 'bless'  53   8   7  18          0          0
-AffD 'haste'  54  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'bless'  53   7   4  19          0          0
+AffD 'bless'  52   7   7  18          0          0
+AffD 'haste'  54  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -12584,6 +12584,24 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name rusted coif junk~
+ShD  a Rusted coif~
+Desc A Rusted coif lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  16 16 16 16 0
+ExDe rusted coif junk provenance~ a Rusted coif, item level 54.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797456153000.
+~
 End
 
 #END
