@@ -56320,3 +56320,11 @@
 1797457592	cmd	DaBot	54	40000	dungeon.are	standing	86	11	-	dungeon	start	Found for you: a Sound mantle. // Not an upgrade: -3% damage per round over Stormmantle, a cloak. // Hollis Vane unlocks the grille.  "The Anvil Deeps," he says.	-	+
 1797457596	cmd	DaBot	54	40000	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797457597	cmd	DaBot	54	40001	dungeon.are	standing	86	0	-	east		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797457599	cmd	DaBot	54	40001	dungeon.are	standing	86	1	-	kill	foe	Your slash <<< ERADICATES >>> A Dwarven Miner! [-180] // A Dwarven Miner parries your attack. // Your slash <<< ERADICATES >>> A Dwarven Miner! [-188]	-	+
+1797457603	got	DaBot	54	40001	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A Dwarven Miner
+1797457603	coin	DaBot	54	40001	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	12664243533
+1797457603	coin	DaBot	54	40001	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	12664243637
+1797457604	cmd	DaBot	54	40001	dungeon.are	standing	92	0	-	dungeon		The Anvil Deeps, floor 1 of 4 at level 54 (1/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797457605	cmd	DaBot	54	40002	dungeon.are	standing	92	0	-	east		A Healing Room //   Statues of bearded smiths stand guard in alcoves, hammers raised.  The // air is hot and dry and tastes of iron and old coal smoke.  This is a	-	+
+1797457606	cmd	DaBot	54	40003	dungeon.are	standing	92	0	-	east		A soot-blackened gallery //   Bellows the size of a house sag against the wall, their leather cracked. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797457607	cmd	DaBot	54	40003	dungeon.are	standing	92	1	-	kill	foe	A Dwarven Guard parries your attack. // Your slash *** DEVASTATES *** A Dwarven Guard! [-80] // Your slash ^^^ DESTROYS ^^^ A Dwarven Guard! [-98]	-	+
