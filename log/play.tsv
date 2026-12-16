@@ -57763,3 +57763,30 @@
 1797463242	cmd	DaBot	15	40070	dungeon.are	standing	79	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A storeroom of rusted ingots	-	+
 1797463243	cmd	DaBot	15	40072	dungeon.are	standing	79	0	-	west		A cart ramp going down //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
 1797463244	cmd	DaBot	15	40072	dungeon.are	standing	79	0	-	backstab	foe	Your backstab injures Caedmon the Last Door. [-13] // Your backstab scratches Caedmon the Last Door. [-1] // Your backstab injures Caedmon the Last Door. [-14]	-	-
+1797463310	got	DaBot	15	40072	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Caedmon the Last Door
+1797463310	got	DaBot	15	40072	dungeon.are	39820	a Frayed dirk	weapon	15	76560	autoloot	corpse of Caedmon the Last Door
+1797463310	coin	DaBot	15	40072	dungeon.are	+2	loot	autoloot	corpse of Caedmon the Last Door	12665202259
+1797463310	coin	DaBot	15	40072	dungeon.are	+28	loot	(violence)	corpse of Caedmon the Last Door	12665202287
+1797463310	cmd	DaBot	15	40072	dungeon.are	standing	77	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (17/19 cleared), 107 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // The stair down is right here: go DOWN.	-	+
+1797463310	cmd	DaBot	15	40072	dungeon.are	standing	77	0	-	wear	'frayed dirk'	You stop using a Cracked dirk. // You wield a Frayed dirk. // A Frayed dirk feels like a part of you!	-	-
+1797463310	cmd	DaBot	15	40072	dungeon.are	standing	77	0	-	wear	'frayed dirk'	You do not have that item.	-	-
+1797463311	cmd	DaBot	15	40090	dungeon.are	standing	77	1	-	down		Found for you: Sound greaves. // Not an upgrade: -8% damage per round over Bloodguard greaves. // Found for you: Sturdy gauntlets.	-	+
+1797463311	cmd	DaBot	15	40090	dungeon.are	standing	77	0	-	wear	'sturdy gauntlets'	You stop using Plain gloves. // You wear Sturdy gauntlets on your hands.	-	-
+1797463313	cmd	DaBot	15	40090	dungeon.are	standing	77	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797463314	cmd	DaBot	15	40091	dungeon.are	standing	77	0	-	east		A smiths' shrine //   Rails for ore carts run along the floor and vanish into the dark.  Slag // has run and set in black glassy puddles across the floor.  A shrine of	-	+
+1797463316	cmd	DaBot	15	40091	dungeon.are	standing	77	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797463317	coin	DaBot	15	40091	dungeon.are	+2	loot	autoloot	corpse of the busy gnome	12665202289
+1797463317	coin	DaBot	15	40091	dungeon.are	+22	loot	backstab	corpse of the busy gnome	12665202311
+1797463317	cmd	DaBot	15	40091	dungeon.are	standing	77	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing the busy gnome instantly!  *FATALITY* // You receive 100 experience points. // You hear the busy gnome's death cry.	-	+
+1797463319	cmd	DaBot	15	40091	dungeon.are	standing	77	0	-	unlock	north	*Click*	-	-
+1797463320	cmd	DaBot	15	40091	dungeon.are	standing	77	0	-	open	north	Ok.	-	-
+1797463320	cmd	DaBot	15	40113	dungeon.are	standing	77	0	-	north		A sealed strongroom //   Bellows the size of a house sag against the wall, their leather cracked. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.  An	-	+
+1797463321	cmd	DaBot	15	40113	dungeon.are	standing	77	0	-	unlock	chest	*Click*	-	-
+1797463322	cmd	DaBot	15	40113	dungeon.are	standing	77	0	-	open	chest	Ok.	-	-
+1797463322	got	DaBot	15	40113	dungeon.are	39911	a flawed emerald	treasure	6	1224	get	an iron-bound chest
+1797463322	got	DaBot	15	40113	dungeon.are	39827	Sturdy gauntlets	armor	15	76560	get	an iron-bound chest
+1797463322	coin	DaBot	15	40113	dungeon.are	+229600	loot	get	an iron-bound chest	12665431911
+1797463322	cmd	DaBot	15	40113	dungeon.are	standing	77	0	-	get	all chest	You get a flawed emerald from an iron-bound chest. // You get Sturdy gauntlets from an iron-bound chest. // About the same as Sturdy gauntlets.	-	+
+1797463323	cmd	DaBot	15	40091	dungeon.are	standing	77	0	-	south		A smiths' shrine //   Rails for ore carts run along the floor and vanish into the dark.  Slag // has run and set in black glassy puddles across the floor.  A shrine of	-	+
+1797463324	cmd	DaBot	15	40092	dungeon.are	standing	77	0	-	south		A narrow ore chute //   Coal dust lies thick on every ledge, printed with heavy boots.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797463325	cmd	DaBot	15	40091	dungeon.are	standing	77	0	-	north		A smiths' shrine //   Rails for ore carts run along the floor and vanish into the dark.  Slag // has run and set in black glassy puddles across the floor.  A shrine of	-	+
