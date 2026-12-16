@@ -34559,3 +34559,16 @@
 1797379198	cmd	DaBot	29	40241	dungeon.are	standing	79	0	-	east		A spiral of hanging stones //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
 1797379198	cmd	DaBot	29	40241	dungeon.are	standing	79	0	-	east		Alas, you cannot go that way.	-	-
 1797379199	cmd	DaBot	29	40241	dungeon.are	standing	79	0	-	kill	foe	Your slash *** DEVASTATES *** an Orgeem Imp! [-62] // Your slash DISMEMBERS an Orgeem Imp! [-47] // An Orgeem Imp dodges your attack.	-	+
+1797379202	cmd	DaBot	29	40241	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell grazes an Orgeem Imp. [-5]	-	-
+1797379205	cmd	DaBot	29	40241	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell *** DEMOLISHES *** an Orgeem Imp! [-57]	-	-
+1797379207	cmd	DaBot	29	40241	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** an Orgeem Imp! [-74]	-	-
+1797379210	cmd	DaBot	29	40241	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell scratches an Orgeem Imp. [-4]	-	-
+1797379211	got	DaBot	29	40241	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of an Orgeem Imp
+1797379211	got	DaBot	29	40241	dungeon.are	39837	a mana draught	potion	29	148016	autoloot	corpse of an Orgeem Imp
+1797379211	coin	DaBot	29	40241	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	27249246
+1797379211	coin	DaBot	29	40241	dungeon.are	+56	loot	(violence)	corpse of an Orgeem Imp	27249302
+1797379213	cmd	DaBot	29	40241	dungeon.are	standing	83	0	-	dungeon		The Unlit Expanse (Hard), floor 3 of 5 at level 28 (4/22 cleared), 124 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4559 experience, 265 quest points.	-	+
+1797379213	cmd	DaBot	29	40231	dungeon.are	standing	83	0	-	west		A shard of drifting rock //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797379214	cmd	DaBot	29	40222	dungeon.are	standing	83	0	-	west		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797379215	cmd	DaBot	29	40223	dungeon.are	standing	83	0	-	south		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797379216	cmd	DaBot	29	40223	dungeon.are	standing	83	0	-	cast	'harm' foe	Your harm spell MANGLES The Astral Guardian! [-56]	-	-
