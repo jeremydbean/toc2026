@@ -48994,3 +48994,18 @@
 1797437666	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	west		A tunnel of blue ice //   Somewhere ice cracks with a sound like a breaking bone.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
 1797437667	cmd	DaBot	50	40071	dungeon.are	standing	100	0	-	west		A drift-choked corridor //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
 1797437668	cmd	DaBot	50	40071	dungeon.are	standing	100	1	-	kill	foe	Your slash *** DEVASTATES *** a Whitish Troll! [-70] // Your slash <<< ERADICATES >>> a Whitish Troll! [-176] // Your slash *** DEVASTATES *** a Whitish Troll! [-77]	-	-
+1797437680	coin	DaBot	50	40071	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	6121110851
+1797437680	coin	DaBot	50	40071	dungeon.are	+94	loot	(violence)	corpse of a Whitish Troll	6121110945
+1797437680	cmd	DaBot	50	40071	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 50 (8/20 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797437681	cmd	DaBot	50	40072	dungeon.are	standing	100	0	-	south		A frost-rimed landing //   A low wind moans through the passages, bitterly cold.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797437682	cmd	DaBot	50	40072	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797437684	cmd	DaBot	50	40072	dungeon.are	standing	100	0	-	kill	foe	A Blizzard Demon parries your attack. // A Blizzard Demon parries your attack. // Your slash injures A Blizzard Demon. [-14]	-	+
+1797437695	got	DaBot	50	40072	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Blizzard Demon
+1797437695	got	DaBot	50	40072	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of A Blizzard Demon
+1797437695	coin	DaBot	50	40072	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	6121110947
+1797437695	coin	DaBot	50	40072	dungeon.are	+96	loot	(violence)	corpse of A Blizzard Demon	6121111043
+1797437704	got	DaBot	50	40072	dungeon.are	39824	a Plain helm	armor	50	13520100	autoloot	corpse of a Whitish Troll
+1797437704	coin	DaBot	50	40072	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	6121111045
+1797437704	coin	DaBot	50	40072	dungeon.are	+94	loot	(violence)	corpse of a Whitish Troll	6121111139
+1797437704	cmd	DaBot	50	40072	dungeon.are	standing	99	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 50 (10/21 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797437705	cmd	DaBot	50	40073	dungeon.are	standing	99	0	-	south		A frozen gallery //   Snow has drifted in through cracks above and lies knee deep.  Icicles as // long as spears hang from the ceiling.	-	+
