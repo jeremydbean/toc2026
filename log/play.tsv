@@ -45280,3 +45280,10 @@
 1797408269	cmd	DaBot	50	40035	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** a champion koalinth! [-62] // A champion koalinth dodges your attack. // Your slash === OBLITERATES === a champion koalinth! [-124]	-	-
 1797408291	item	DaBot	50	40035	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=75 cond=100 inside=0	obj_update
 1797408291	item	DaBot	50	40035	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797408298	got	DaBot	50	40035	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a champion koalinth
+1797408298	coin	DaBot	50	40035	dungeon.are	+1	loot	autoloot	corpse of a champion koalinth	2642997769
+1797408298	coin	DaBot	50	40035	dungeon.are	+96	loot	(violence)	corpse of a champion koalinth	2642997865
+1797408298	cmd	DaBot	50	40035	dungeon.are	standing	98	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 50 (4/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797408300	sightings	DaBot	50	40035	dungeon.are	mob	39810:158/158/23 39870:3/0/0 39811:11/11/0 39812:3/3/0 39801:1/0/0 39800:1/0/0 39871:1/0/0 39818:3/3/1
+1797408300	sightings	DaBot	50	40035	dungeon.are	item	16:12/0 17:4/0 14:3/0 13:5/0 39800:2/2 15:1/0 12:2/0
+1797408300	session	DaBot	50	40035	dungeon.are	linkdead	8408s	+2 levels	+3015 exp	+2465404703 copper	282 kills	0 deaths	0 quests	2015 commands	4 refused	coin: loot 1156p 40g 95s 3c, other 1376p 31g 61s 52c, spent 67p 32g 9s 52c	spent on: at 67p 32g 9s 52c	exp: dungeon +3015

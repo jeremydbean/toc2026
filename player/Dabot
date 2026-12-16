@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797408291
+LogO 1797408300
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 51061
+Plyd 51070
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 975 50
-MeleeRatio 2049 975
+SkillDamage 9 976 50
+MeleeRatio 1992 976
 Scro 22
 Room 39800
 Dungeon 52 1797408938 20803 388 889
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
-HMV  1281 1282 8 1989 394 394
+HMV  1263 1282 8 1989 394 394
 NewGold 99
 NewPlat 2642
-NewCopp 2168
+NewCopp 2265
 NewSilv 56
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1004
+AchKills 1005
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -135,7 +135,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797408291
+LastOut  1797408300
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -5119,6 +5119,21 @@ ExDe rusted cuff junk provenance~ a Rusted cuff, item level 50.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of The Flooded Deep (run 52), 2026-12-16; serial 1797408250000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
