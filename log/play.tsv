@@ -44158,3 +44158,21 @@
 1797404447	cmd	DaBot	50	40073	dungeon.are	standing	98	0	-	kill	foe	A Skeletal Warrior dodges your attack. // A Skeletal Warrior parries your attack. // A Skeletal Warrior parries your attack.	-	+
 1797404474	coin	DaBot	50	40073	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	1703960396
 1797404474	coin	DaBot	50	40073	dungeon.are	+96	loot	(violence)	corpse of A Skeletal Warrior	1703960492
+1797404489	coin	DaBot	50	40073	dungeon.are	+3000000	loot	autoloot	corpse of a giant spider	1706960492
+1797404489	coin	DaBot	50	40073	dungeon.are	+300	loot	autoloot	corpse of a giant spider	1706960792
+1797404489	coin	DaBot	50	40073	dungeon.are	+81	loot	autoloot	corpse of a giant spider	1706960873
+1797404489	coin	DaBot	50	40073	dungeon.are	+520000	loot	autoloot	corpse of a giant spider	1707480873
+1797404489	coin	DaBot	50	40073	dungeon.are	+92	loot	(violence)	corpse of a giant spider	1707480965
+1797404489	cmd	DaBot	50	40073	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (3/24 cleared), 110 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797404491	cmd	DaBot	50	40073	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
+1797404491	cmd	DaBot	50	40073	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
+1797404491	cmd	DaBot	50	40080	dungeon.are	standing	100	0	-	north		A sealed hoard-hole //   The ceiling drops so low here that you must stoop.  The floor is slick // with mud and the droppings of bats.  A chest sits on a ledge, half buried	-	+
+1797404492	cmd	DaBot	50	40080	dungeon.are	standing	100	0	-	open	chest	It's already open.	-	-
+1797404493	got	DaBot	50	40080	dungeon.are	39832	a Frayed armband	armor	50	13520100	get	an iron-bound chest
+1797404493	coin	DaBot	50	40080	dungeon.are	+40560000	loot	get	an iron-bound chest	1748040965
+1797404493	cmd	DaBot	50	40080	dungeon.are	standing	100	0	-	get	all chest	You get a Frayed armband from an iron-bound chest. // Not an upgrade: -3% damage per round over Wrathcuff, a cuff. // You get 4056 gold coins from an iron-bound chest.	-	-
+1797404494	cmd	DaBot	50	40073	dungeon.are	standing	100	0	-	south		A low winding tunnel //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797404495	cmd	DaBot	50	40068	dungeon.are	standing	100	0	-	south		A muddy stream bank //   Loose stones shift underfoot, and the sound echoes away.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1797404496	cmd	DaBot	50	40072	dungeon.are	standing	100	0	-	south		A sloping shaft of loose scree //   The walls are scored with claw marks, some of them fresh.  A crude fire // pit holds ashes that are not quite cold.	-	+
+1797404498	cmd	DaBot	50	40072	dungeon.are	standing	100	0	-	kill	foe	A goblin captain dodges your attack. // Your pound === OBLITERATES === a goblin captain! [-131] // A goblin captain parries your attack.	-	+
+1797404498	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=30 mobs_fought=28 secs=900
