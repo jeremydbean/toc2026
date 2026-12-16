@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797455067
+LogO 1797455088
 Vers 4
 Prom ~
 Race human~
@@ -26,33 +26,33 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 77610
+Plyd 77631
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 9 1000 54
-MeleeRatio 2547 1000
+SkillDamage 11 1000 54
+MeleeRatio 2492 1000
 Scro 22
 Room 39800
-Dungeon 72 1797454805 20803 1600 817
+Dungeon 0 1797454805 20803 1600 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 13
 DMastery crypt 5
 DMastery cave 8
 DMastery bandit 2
-DMastery forge 2
+DMastery forge 3
 DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1352 1352 5 2137 418 418
+HMV  1341 1403 5 2137 418 418
 NewGold 3003
 NewPlat 11293
-NewCopp 7504
+NewCopp 7613
 NewSilv 31
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2194
+AchKills 2195
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -138,18 +138,18 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 30
+AchCount dungeon-runs 31
 AchCount dungeon-floors 72
-AchCount dungeon-bosses 30
+AchCount dungeon-bosses 31
 AchCount dungeon-epics 6
-AchCount dungeon-legendaries 5
+AchCount dungeon-legendaries 6
 AchCount gems-combined 31
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797455067
+LastOut  1797455088
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -163,7 +163,7 @@ SesQuest 0
 QuestPnts 167
 Exp  147082
 Act  66812
-AfBy 2621568
+AfBy 2622080
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -198,10 +198,10 @@ TutSchool 1
 Save  -15
 Alig  -1000
 Hit   26
-Dam   85
-ACs -39 -39 -39 -39
+Dam   84
+ACs -37 -37 -37 -37
 Attr 13 13 13 13 13 9
-AMod 20 10 10 9 15 0
+AMod 21 10 10 9 15 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -4991,7 +4991,7 @@ Name grim circlet draga magic~
 ShD  a Grim circlet of Draga~
 Desc A Grim circlet of Draga lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  50
 Cost 27040200
 Cond 100
@@ -12475,6 +12475,46 @@ ExDe sound band common provenance~ a Sound band, item level 54.
 Quality: common; made for a warrior.
 Found by DaBot on floor 4 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797455006000.
 ~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name oathbound helm set legendary~
+ShD  the Oathbound helm~
+Desc The Oathbound helm lies here.~
+ExtF 192
+Wear 6
+Lev  54
+Cost 87610248
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'set bonus' 13 -1 0 0 0 0
+AffD 'socket' 301 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 0 0 512 0
+Affect -1 54 -1 53 13 0 0
+Affect -1 54 -1 5 19 0 0
+Affect -1 54 -1 3 1 0 0
+ExDe oathbound helm set legendary provenance~ the Oathbound helm, item level 54.
+  "still rimed after a thousand thaws."
+Quality: legendary; made for a warrior.
+Found by DaBot on floor 4 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797455087000.
+One of The Oathbound Mail.
+~
+End
+
+#O
+Vnum 39906
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
+Cond 100
+Repd 0
 End
 
 #END
