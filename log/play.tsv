@@ -55470,3 +55470,24 @@
 1797455144	cmd	DaBot	54	40001	dungeon.are	standing	98	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (1/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797455145	cmd	DaBot	54	40002	dungeon.are	standing	98	0	-	south		A chamber of puffball heaps //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
 1797455146	cmd	DaBot	54	40002	dungeon.are	standing	98	1	-	kill	foe	A Dwarven Miner parries your attack. // Your slash <<< ERADICATES >>> A Dwarven Miner! [-187] // Your slash === OBLITERATES === A Dwarven Miner! [-130]	-	-
+1797455162	got	DaBot	54	40002	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Dwarven Miner
+1797455162	coin	DaBot	54	40002	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846539089
+1797455162	coin	DaBot	54	40002	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	11846539197
+1797455162	cmd	DaBot	54	40002	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (2/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455163	cmd	DaBot	54	40003	dungeon.are	standing	100	0	-	west		A chamber of puffball heaps //   The floor is soft and gives underfoot, like walking on a wet sponge.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797455165	cmd	DaBot	54	40003	dungeon.are	standing	100	1	-	kill	foe	The nasty, old troll dodges your attack. // The nasty, old troll parries your attack. // The nasty, old troll parries your attack.	-	-
+1797455171	got	DaBot	54	40003	dungeon.are	39827	Bonegrasp gloves	armor	54	58406832	autoloot	corpse of The nasty, old troll
+1797455171	coin	DaBot	54	40003	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	11846539199
+1797455171	coin	DaBot	54	40003	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	11846539299
+1797455171	cmd	DaBot	54	40003	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (3/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455172	cmd	DaBot	54	40004	dungeon.are	standing	100	0	-	west		A Healing Room //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1797455174	cmd	DaBot	54	40005	dungeon.are	standing	100	0	-	west		A cavern of ripe puffballs //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Every step raises a puff of drifting spores that glitter in the dark.  The	-	+
+1797455175	cmd	DaBot	54	40005	dungeon.are	standing	99	1	-	kill	foe	Your slash === OBLITERATES === A Dwarven Miner! [-124] // Your slash devastates A Dwarven Miner! [-31] // A Dwarven Miner dodges your attack.	-	+
+1797455183	coin	DaBot	54	40005	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846539301
+1797455183	coin	DaBot	54	40005	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	11846539409
+1797455183	cmd	DaBot	54	40005	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (4/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455184	cmd	DaBot	54	40006	dungeon.are	standing	100	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. [-7] // A damp, spore-filled cavern	-	+
+1797455185	cmd	DaBot	54	40007	dungeon.are	standing	99	0	-	north		A narrow root-choked crawl //   Puffballs the size of barrels lean against each other, ready to burst. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797455187	cmd	DaBot	54	40008	dungeon.are	standing	99	0	-	east		A tunnel furred with mould //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Every step raises a puff of drifting spores that glitter in the	-	+
+1797455188	cmd	DaBot	54	40008	dungeon.are	standing	99	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797455190	cmd	DaBot	54	40008	dungeon.are	standing	99	1	-	kill	foe	A Dwarven Miner dodges your attack. // Your slash <<< ERADICATES >>> A Dwarven Miner! [-180] // Your slash <<< ERADICATES >>> A Dwarven Miner! [-157]	-	+
