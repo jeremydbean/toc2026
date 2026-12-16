@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797379457
+LogO 1797379514
 Vers 4
 Prom ~
 Race human~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 22232
+Plyd 22289
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 293 377 29
-MeleeRatio 1317 377
+SkillDamage 315 380 29
+MeleeRatio 1383 380
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
-DRenown 345 345 0 20803 0 20802 4 0 0 20803 2972 8 7 4 0 1 3 0 2 35 13 11 4 4 -
+DRenown 345 345 0 20803 0 20802 4 0 0 20803 2972 8 7 4 0 1 3 0 2 35 16 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  461 469 892 1235 268 268
+HMV  469 469 439 1235 268 268
 NewGold 24
 NewPlat 27
-NewCopp 3110
-NewSilv 69
+NewCopp 3283
+NewSilv 8643
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 406
+AchKills 409
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -110,7 +110,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797379457
+LastOut  1797379514
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -122,7 +122,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2881
-Exp  59327
+Exp  59627
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -170,7 +170,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 408 1235 268
-Cond 0 22 22
+Cond 0 21 21
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -237,8 +237,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  29   6   0   0        128          0
-AffD 'haste'  29   8   3   2    2097152          0
+AffD 'sanctuary'  29   5   0   0        128          0
+AffD 'haste'  29   7   3   2    2097152          0
 End
 
 #O
@@ -2844,6 +2844,118 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sturdy vambraces common provenance~ Sturdy vambraces, item level 29.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379454000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  29
+Cost 148016
+Cond 100
+Repd 0
+Val  29 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name plain armband common~
+ShD  a Plain armband~
+Desc A Plain armband lies here.~
+Wear -1
+Lev  29
+Cost 296032
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe plain armband common provenance~ a Plain armband, item level 29.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379466000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  29
+Cost 148016
+Cond 100
+Repd 0
+Val  29 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sturdy longsword common~
+ShD  a Sturdy longsword~
+Desc A Sturdy longsword lies here.~
+Wear -1
+Lev  29
+Cost 296032
+Cond 100
+Repd 0
+Val  1 3 8 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy longsword common provenance~ a Sturdy longsword, item level 29.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379490000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  29
+Cost 148016
+Cond 100
+Repd 0
+Val  29 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name ashcinch sash rare~
+ShD  Ashcinch, a sash~
+Desc Ashcinch, a sash lies here.~
+ExtF 64
+Wear -1
+Lev  28
+Cost 1143296
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 319 -1 1 0 0 0
+Affect -1 28 -1 2 18 0 0
+ExDe ashcinch sash rare provenance~ Ashcinch, a sash, item level 28.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-15; serial 1797379126001.
 ~
 End
 
