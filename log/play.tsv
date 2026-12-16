@@ -47429,3 +47429,22 @@
 1797433761	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	north		A barracks of filthy cots //   Dice, bones and empty bottles litter a table scarred with knife marks. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
 1797433762	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death scratches An Assassin. [-4]	-	-
 1797433765	cmd	DaBot	50	40253	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** An Assassin! [-71]	-	-
+1797433768	cmd	DaBot	50	40253	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death mauls An Assassin. [-21]	-	-
+1797433772	coin	DaBot	50	40253	dungeon.are	+13520000	loot	autoloot	corpse of An Assassin	5085760159
+1797433772	coin	DaBot	50	40253	dungeon.are	+2	loot	autoloot	corpse of An Assassin	5085760161
+1797433772	coin	DaBot	50	40253	dungeon.are	+96	loot	(violence)	corpse of An Assassin	5085760257
+1797433773	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 50 (2/17 cleared), 103 min left. // Below waits Mag Redhand Queen of Thieves: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797433774	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
+1797433774	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
+1797433774	cmd	DaBot	50	40270	dungeon.are	standing	100	0	-	north		A locked strongroom //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797433776	cmd	DaBot	50	40270	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797433776	cmd	DaBot	50	40270	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797433778	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	south		A barracks of filthy cots //   Dice, bones and empty bottles litter a table scarred with knife marks. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797433779	cmd	DaBot	50	40254	dungeon.are	standing	100	0	-	west		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797433780	cmd	DaBot	50	40254	dungeon.are	standing	100	0	-	kill	foe	A Journeyman Assassin parries your attack. // Your slash *** DEVASTATES *** A Journeyman Assassin! [-67] // Your slash ^^^ DESTROYS ^^^ A Journeyman Assassin! [-83]	-	-
+1797433793	coin	DaBot	50	40254	dungeon.are	+2	loot	autoloot	corpse of A Journeyman Assassin	5085760259
+1797433793	coin	DaBot	50	40254	dungeon.are	+98	loot	(violence)	corpse of A Journeyman Assassin	5085760357
+1797433794	cmd	DaBot	50	40254	dungeon.are	standing	99	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 50 (3/17 cleared), 103 min left. // Below waits Mag Redhand Queen of Thieves: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797433795	cmd	DaBot	50	40255	dungeon.are	standing	99	0	-	north		A hall of dice tables //   Somewhere a dog barks, and somebody curses it into silence.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1797433796	cmd	DaBot	50	40255	dungeon.are	standing	99	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797433798	cmd	DaBot	50	40255	dungeon.are	standing	99	0	-	kill	foe	A goblin captain parries your attack. // Your slash scratches a goblin captain. [-4] // A goblin captain parries your attack.	-	+
