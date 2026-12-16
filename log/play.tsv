@@ -46057,3 +46057,13 @@
 1797429758	cmd	DaBot	50	40166	dungeon.are	standing	100	0	-	north		A cave of glowing caps //   Every step raises a puff of drifting spores that glitter in the dark.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
 1797429759	cmd	DaBot	50	40166	dungeon.are	standing	100	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
 1797429761	cmd	DaBot	50	40166	dungeon.are	standing	100	0	-	kill	foe	Your slash MASSACRES Belisande the Unbowed! [-52] // Your slash *** DEVASTATES *** Belisande the Unbowed! [-65] // Your slash ^^^ DESTROYS ^^^ Belisande the Unbowed! [-81]	-	+
+1797429806	got	DaBot	50	40166	dungeon.are	39829	Doomwall, a buckler	armor	50	54080400	autoloot	corpse of Belisande the Unbowed
+1797429806	coin	DaBot	50	40166	dungeon.are	+27040000	loot	autoloot	corpse of Belisande the Unbowed	3612060064
+1797429806	coin	DaBot	50	40166	dungeon.are	+1	loot	autoloot	corpse of Belisande the Unbowed	3612060065
+1797429806	coin	DaBot	50	40166	dungeon.are	+100	loot	(violence)	corpse of Belisande the Unbowed	3612060165
+1797429806	cmd	DaBot	50	40166	dungeon.are	fighting	99	0	fight	wear	'doomwall buckler'	You stop using a Sound shield. // You wear Doomwall, a buckler as a shield.	-	-
+1797429806	cmd	DaBot	50	40166	dungeon.are	fighting	100	0	fight	wear	'doomwall buckler'	You do not have that item.	-	-
+1797429821	coin	DaBot	50	40166	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	3612060166
+1797429821	coin	DaBot	50	40166	dungeon.are	+96	loot	(violence)	corpse of a Black Troll	3612060262
+1797429842	coin	DaBot	50	40166	dungeon.are	+1	loot	autoloot	corpse of a giant spider	3612060263
+1797429842	coin	DaBot	50	40166	dungeon.are	+98	loot	(violence)	corpse of a giant spider	3612060361
