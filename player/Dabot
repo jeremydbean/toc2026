@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797438025
+LogO 1797438069
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 60568
+Plyd 60612
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2099 1000
+MeleeRatio 2063 1000
 Scro 22
 Room 39800
 Dungeon 59 1797438201 20803 976 889
@@ -46,10 +46,10 @@ DMastery cave 6
 DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
-HMV  1253 1253 24 1995 394 394
+HMV  1196 1253 27 1995 394 394
 NewGold 5410
 NewPlat 6067
-NewCopp 5415
+NewCopp 5517
 NewSilv 72
 BankCP 0
 IntTime 1797429962
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1438
+AchKills 1439
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -141,7 +141,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797438025
+LastOut  1797438069
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -201,7 +201,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 37 37
+Cond 0 36 36
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -269,8 +269,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  49  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  48  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -7938,6 +7938,33 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name rusted greaves junk~
+ShD  Rusted greaves~
+Desc Rusted greaves lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe rusted greaves junk provenance~ Rusted greaves, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of Halls of the Long Winter (run 59), 2026-12-16; serial 1797438046000.
+~
 End
 
 #END
