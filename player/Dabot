@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797447717
+LogO 1797447756
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 70260
+Plyd 70299
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -48,11 +48,11 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1277 1314 779 2067 406 406
-NewGold 48
-NewPlat 9882
-NewCopp 824
-NewSilv 1
+HMV  1311 1314 783 2067 406 406
+NewGold 3
+NewPlat 10135
+NewCopp 92
+NewSilv 63
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797447717
+LastOut  1797447756
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -188,7 +188,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 213
 Trai 4
 Tutorial 1 1894207
@@ -275,8 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  40  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'  40  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -9995,24 +9995,6 @@ Repd 1
 End
 
 #O
-Vnum 39829
-Nest 0
-Name rusted kite shield junk~
-ShD  a Rusted kite shield~
-Desc A Rusted kite shield lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe rusted kite shield junk provenance~ a Rusted kite shield, item level 51.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 67), 2026-12-16; serial 1797446903000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -10037,68 +10019,12 @@ Repd 1
 End
 
 #O
-Vnum 39824
-Nest 0
-Name sound hood common~
-ShD  a Sound hood~
-Desc A Sound hood lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound hood common provenance~ a Sound hood, item level 51.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 67), 2026-12-16; serial 1797446984000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 100
 Repd 1
-End
-
-#O
-Vnum 39823
-Nest 0
-Name superior robe magic~
-ShD  a Superior robe~
-Desc A Superior robe lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe superior robe magic provenance~ a Superior robe, item level 52.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 67), 2026-12-16; serial 1797447038000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sound lance common~
-ShD  a Sound lance~
-Desc A Sound lance lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  3 5 9 11 0
-ExDe sound lance common provenance~ a Sound lance, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 67), 2026-12-16; serial 1797447056000.
-~
 End
 
 #O
@@ -10123,64 +10049,6 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy sleeves common~
-ShD  Sturdy sleeves~
-Desc Sturdy sleeves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 67), 2026-12-16; serial 1797447185000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name plain cape common~
-ShD  a Plain cape~
-Desc A Plain cape lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain cape common provenance~ a Plain cape, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 67), 2026-12-16; serial 1797447221000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name keen armband magic~
-ShD  a Keen armband~
-Desc A Keen armband lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 52 -1 3 18 0 0
-ExDe keen armband magic provenance~ a Keen armband, item level 52.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 67), 2026-12-16; serial 1797447221001.
-~
 End
 
 #O
@@ -10223,24 +10091,6 @@ ExDe gloombinding sash rare provenance~ Gloombinding, a sash, item level 52.
 End
 
 #O
-Vnum 39824
-Nest 0
-Name moth-eaten helm junk~
-ShD  a Moth-eaten helm~
-Desc A Moth-eaten helm lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe moth-eaten helm junk provenance~ a Moth-eaten helm, item level 52.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 67), 2026-12-16; serial 1797447290000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -10268,80 +10118,6 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name plain mantle common~
-ShD  a Plain mantle~
-Desc A Plain mantle lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain mantle common provenance~ a Plain mantle, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 67), 2026-12-16; serial 1797447311000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name cracked coif junk~
-ShD  a Cracked coif~
-Desc A Cracked coif lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe cracked coif junk provenance~ a Cracked coif, item level 52.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 67), 2026-12-16; serial 1797447401000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name battleworn belt junk~
-ShD  a Battleworn belt~
-Desc A Battleworn belt lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe battleworn belt junk provenance~ a Battleworn belt, item level 52.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 67), 2026-12-16; serial 1797447461000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine bracer common~
-ShD  a Fine bracer~
-Desc A Fine bracer lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine bracer common provenance~ a Fine bracer, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 67), 2026-12-16; serial 1797447473000.
-~
 End
 
 #O
@@ -10384,65 +10160,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name stout boots hawk magic~
-ShD  Stout boots of the Hawk~
-Desc Stout boots of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 52 -1 2 18 0 0
-Affect -1 52 -1 1 2 0 0
-Affect -1 52 -1 32 13 0 0
-ExDe stout boots hawk magic provenance~ Stout boots of the Hawk, item level 52.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 67), 2026-12-16; serial 1797447548000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rusted torc junk~
-ShD  a Rusted torc~
-Desc A Rusted torc lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe rusted torc junk provenance~ a Rusted torc, item level 52.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 67), 2026-12-16; serial 1797447560000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sturdy mantle common~
-ShD  a Sturdy mantle~
-Desc A Sturdy mantle lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 67), 2026-12-16; serial 1797447627000.
-~
-End
-
-#O
 Vnum 39827
 Nest 0
 Name runegrip gloves rare~
@@ -10455,7 +10172,7 @@ Cost 56243616
 Cond 100
 Repd 0
 Val  6 6 6 6 0
-AffD 'socket' 318 -1 2 0 0 0
+Affect -1 52 -1 2 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 52 -1 4 19 0 0
 Affect -1 52 -1 2 5 0 0
