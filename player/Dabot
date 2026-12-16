@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797398601
+LogO 1797398607
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 41376
+Plyd 41382
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -36,17 +36,17 @@ SkillDamage 332 694 48
 MeleeRatio 1312 694
 Scro 22
 Room 39800
-Dungeon 0 1797392750 0 0 889
+Dungeon 47 1797399807 0 0 889
 DRenown 584 584 0 20803 149 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
 HMV  713 713 1868 1918 382 382
-NewGold 718
-NewPlat 146
-NewCopp 8631
-NewSilv 132130
+NewGold 58
+NewPlat 203
+NewCopp 31
+NewSilv 52
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797398601
+LastOut  1797398607
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -865,28 +865,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name grim breastplate oak magic~
-ShD  a Grim breastplate of the Oak~
-Desc A Grim breastplate of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  28
-Cost 571648
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 28 -1 3 19 0 0
-Affect -1 28 -1 23 13 0 0
-ExDe grim breastplate oak magic provenance~ a Grim breastplate of the Oak, item level 28.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Unlit Expanse (run 42), 2026-12-15; serial 1797379123000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -1295,27 +1273,6 @@ Wear -1
 Cost 10000
 Cond 100
 Repd 1
-End
-
-#O
-Vnum 39824
-Nest 0
-Name grim hood valhalla magic~
-ShD  a Grim hood of Valhalla~
-Desc A Grim hood of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  36
-Cost 1102032
-Cond 95
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 36 -1 2 19 0 0
-Affect -1 36 -1 3 19 0 0
-ExDe grim hood valhalla magic provenance~ a Grim hood of Valhalla, item level 36.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384878000.
-~
 End
 
 #O
@@ -2178,49 +2135,12 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name sturdy sabatons common~
-ShD  Sturdy sabatons~
-Desc Sturdy sabatons lie here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 43.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391593000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name rusted circlet junk~
-ShD  a Rusted circlet~
-Desc A Rusted circlet lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted circlet junk provenance~ a Rusted circlet, item level 43.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391632000.
-~
 End
 
 #O
@@ -2236,174 +2156,6 @@ Cond 100
 Repd 0
 Val  43 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name rusted jerkin junk~
-ShD  a Rusted jerkin~
-Desc A Rusted jerkin lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe rusted jerkin junk provenance~ a Rusted jerkin, item level 43.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391653000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cape common~
-ShD  a Fine cape~
-Desc A Fine cape lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe fine cape common provenance~ a Fine cape, item level 43.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391680000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound bracer common~
-ShD  a Sound bracer~
-Desc A Sound bracer lies here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound bracer common provenance~ a Sound bracer, item level 44.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391704000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name plain cuff common~
-ShD  a Plain cuff~
-Desc A Plain cuff lies here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain cuff common provenance~ a Plain cuff, item level 44.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391821000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound armband common~
-ShD  a Sound armband~
-Desc A Sound armband lies here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sound armband common provenance~ a Sound armband, item level 44.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391836000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound band common~
-ShD  a Sound band~
-Desc A Sound band lies here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sound band common provenance~ a Sound band, item level 44.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391857000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sash devota magic~
-ShD  a sash of Devota~
-Desc A sash of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  44
-Cost 1346928
-Cond 100
-Repd 0
-Affect -1 44 -1 1 4 0 0
-Affect -1 44 -1 16 12 0 0
-ExDe sash devota magic provenance~ a sash of Devota, item level 44.
-Quality: magic; made for a mage.
-Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391887000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name cracked armguards junk~
-ShD  Cracked armguards~
-Desc Cracked armguards lie here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe cracked armguards junk provenance~ Cracked armguards, item level 44.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391902000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name grim kite shield magic~
-ShD  a Grim kite shield~
-Desc A Grim kite shield lies here.~
-ExtF 64
-Wear -1
-Lev  44
-Cost 1346928
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 44 -1 4 19 0 0
-ExDe grim kite shield magic provenance~ a Grim kite shield, item level 44.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391948000.
-~
 End
 
 #O
@@ -2448,25 +2200,6 @@ Affect -1 44 -1 1 19 0 0
 ExDe bonecrown helm rare provenance~ Bonecrown, a helm, item level 44.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392044000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sound sash common~
-ShD  a Sound sash~
-Desc A Sound sash lies here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound sash common provenance~ a Sound sash, item level 44.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392104000.
 ~
 End
 
@@ -2556,24 +2289,6 @@ ExDe oakmail breastplate rare provenance~ Oakmail, a breastplate, item level 45.
 End
 
 #O
-Vnum 39825
-Nest 0
-Name battleworn greaves junk~
-ShD  Battleworn greaves~
-Desc Battleworn greaves lie here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn greaves junk provenance~ Battleworn greaves, item level 45.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392437000.
-~
-End
-
-#O
 Vnum 39926
 Nest 0
 Wear -1
@@ -2593,81 +2308,6 @@ Repd 0
 End
 
 #O
-Vnum 39829
-Nest 0
-Name plain tower shield common~
-ShD  a Plain tower shield~
-Desc A Plain tower shield lies here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe plain tower shield common provenance~ a Plain tower shield, item level 45.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392458000.
-~
-End
-
-#O
-Vnum 39821
-Nest 0
-Name keen glaive magic~
-ShD  a Keen glaive~
-Desc A Keen glaive lies here.~
-ExtF 64
-Wear -1
-Lev  45
-Cost 1377540
-Cond 100
-Repd 0
-Val  8 4 12 3 32
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 45 -1 4 18 0 0
-ExDe keen glaive magic provenance~ a Keen glaive, item level 45.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392458001.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name battleworn leggings junk~
-ShD  Battleworn leggings~
-Desc Battleworn leggings lie here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn leggings junk provenance~ Battleworn leggings, item level 45.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392518000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name plain coif common~
-ShD  a Plain coif~
-Desc A Plain coif lies here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe plain coif common provenance~ a Plain coif, item level 45.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392548000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -2683,83 +2323,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name plain hood common~
-ShD  a Plain hood~
-Desc A Plain hood lies here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain hood common provenance~ a Plain hood, item level 45.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392602000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name plain legguards common~
-ShD  Plain legguards~
-Desc Plain legguards lie here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain legguards common provenance~ Plain legguards, item level 45.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392686000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name superior buckler breas magic~
-ShD  a Superior buckler of Breas~
-Desc A Superior buckler of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  45
-Cost 1377540
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-Affect -1 45 -1 -9 17 0 0
-Affect -1 45 -1 27 13 0 0
-ExDe superior buckler breas magic provenance~ a Superior buckler of Breas, item level 45.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392686001.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sturdy cuff common~
-ShD  a Sturdy cuff~
-Desc A Sturdy cuff lies here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy cuff common provenance~ a Sturdy cuff, item level 45.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392755000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -2775,42 +2338,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name moth-eaten longsword junk~
-ShD  a Moth-eaten longsword~
-Desc A Moth-eaten longsword lies here.~
-Wear -1
-Lev  46
-Cost 704076
-Cond 100
-Repd 0
-Val  1 4 6 3 0
-ExDe moth-eaten longsword junk provenance~ a Moth-eaten longsword, item level 46.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392882000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name frayed armguards junk~
-ShD  Frayed armguards~
-Desc Frayed armguards lie here.~
-Wear -1
-Lev  46
-Cost 704076
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe frayed armguards junk provenance~ Frayed armguards, item level 46.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392957000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -2823,118 +2350,6 @@ Cond 100
 Repd 0
 Val  46 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name rusted bracer junk~
-ShD  a Rusted bracer~
-Desc A Rusted bracer lies here.~
-Wear -1
-Lev  46
-Cost 704076
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe rusted bracer junk provenance~ a Rusted bracer, item level 46.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393005000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name warding amulet branani magic~
-ShD  a Warding amulet of Branani~
-Desc A Warding amulet of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  46
-Cost 1408152
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 46 -1 -12 17 0 0
-Affect -1 46 -1 -4 24 0 0
-ExDe warding amulet branani magic provenance~ a Warding amulet of Branani, item level 46.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393035000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain band common~
-ShD  a Plain band~
-Desc A Plain band lies here.~
-Wear -1
-Lev  46
-Cost 704076
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain band common provenance~ a Plain band, item level 46.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393068000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name cracked sandals junk~
-ShD  Cracked sandals~
-Desc Cracked sandals lie here.~
-Wear -1
-Lev  46
-Cost 704076
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked sandals junk provenance~ Cracked sandals, item level 46.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393107000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name moth-eaten leggings junk~
-ShD  Moth-eaten leggings~
-Desc Moth-eaten leggings lie here.~
-Wear -1
-Lev  46
-Cost 704076
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten leggings junk provenance~ Moth-eaten leggings, item level 46.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393143000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name moth-eaten shield junk~
-ShD  a Moth-eaten shield~
-Desc A Moth-eaten shield lies here.~
-Wear -1
-Lev  46
-Cost 704076
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe moth-eaten shield junk provenance~ a Moth-eaten shield, item level 46.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393200000.
-~
 End
 
 #O
@@ -2944,25 +2359,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cape common~
-ShD  a Fine cape~
-Desc A Fine cape lies here.~
-Wear -1
-Lev  46
-Cost 704076
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cape common provenance~ a Fine cape, item level 46.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393260000.
-~
 End
 
 #O
@@ -3011,248 +2407,12 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sturdy cloak common~
-ShD  a Sturdy cloak~
-Desc A Sturdy cloak lies here.~
-Wear -1
-Lev  46
-Cost 704076
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy cloak common provenance~ a Sturdy cloak, item level 46.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393329000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine hood common~
-ShD  a Fine hood~
-Desc A Fine hood lies here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe fine hood common provenance~ a Fine hood, item level 45.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392688001.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name battleworn girdle junk~
-ShD  a Battleworn girdle~
-Desc A Battleworn girdle lies here.~
-Wear -1
-Lev  47
-Cost 719382
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe battleworn girdle junk provenance~ a Battleworn girdle, item level 47.
-Quality: junk; made for a mage.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393380000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name grim legguards magic~
-ShD  Grim legguards~
-Desc Grim legguards lie here.~
-ExtF 64
-Wear -1
-Lev  47
-Cost 1438764
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 47 -1 2 19 0 0
-ExDe grim legguards magic provenance~ Grim legguards, item level 47.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393467000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine boots common~
-ShD  Fine boots~
-Desc Fine boots lie here.~
-Wear -1
-Lev  47
-Cost 719382
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine boots common provenance~ Fine boots, item level 47.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393515000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy band common~
-ShD  a Sturdy band~
-Desc A Sturdy band lies here.~
-Wear -1
-Lev  47
-Cost 719382
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy band common provenance~ a Sturdy band, item level 47.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393533000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name rusted armguards junk~
-ShD  Rusted armguards~
-Desc Rusted armguards lie here.~
-Wear -1
-Lev  47
-Cost 719382
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe rusted armguards junk provenance~ Rusted armguards, item level 47.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393554000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain sandals common~
-ShD  Plain sandals~
-Desc Plain sandals lie here.~
-Wear -1
-Lev  47
-Cost 719382
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain sandals common provenance~ Plain sandals, item level 47.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393581000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine girdle common~
-ShD  a Fine girdle~
-Desc A Fine girdle lies here.~
-Wear -1
-Lev  47
-Cost 719382
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine girdle common provenance~ a Fine girdle, item level 47.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393683000.
-~
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name champions greaves bear magic~
-ShD  Champion's greaves of the Bear~
-Desc Champion's greaves of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  48
-Cost 1469376
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 48 -1 2 1 0 0
-ExDe champions greaves bear magic provenance~ Champion's greaves of the Bear, item level 48.
-Quality: magic; made for a cleric.
-Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393882000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sturdy boots common~
-ShD  Sturdy boots~
-Desc Sturdy boots lie here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy boots common provenance~ Sturdy boots, item level 48.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393882001.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name keen mantle valhalla magic~
-ShD  a Keen mantle of Valhalla~
-Desc A Keen mantle of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  47
-Cost 1438764
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 47 -1 1 19 0 0
-Affect -1 47 -1 4 18 0 0
-ExDe keen mantle valhalla magic provenance~ a Keen mantle of Valhalla, item level 47.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393469000.
-~
 End
 
 #O
@@ -3283,22 +2443,12 @@ Repd 0
 End
 
 #O
-Vnum 39825
+Vnum 29901
 Nest 0
-Name sound legguards common~
-ShD  Sound legguards~
-Desc Sound legguards lie here.~
 Wear -1
-Lev  48
-Cost 734688
-Cond 100
+Cost 10000
+Cond 75
 Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound legguards common provenance~ Sound legguards, item level 48.
-Quality: common; made for a warrior.
-Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797398585000.
-~
 End
 
 #O
