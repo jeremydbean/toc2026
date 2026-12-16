@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797450737
+LogO 1797450816
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 73280
+Plyd 73359
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 9 1000 53
-MeleeRatio 2132 1000
+SkillDamage 47 1000 53
+MeleeRatio 2228 1000
 Scro 22
 Room 39800
 Dungeon 70 1797451932 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
-HMV  1330 1330 20 2102 412 412
+HMV  1330 1330 3 2102 412 412
 NewGold 83
 NewPlat 10685
-NewCopp 33
+NewCopp 133
 NewSilv 55
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2002
+AchKills 2003
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797450737
+LastOut  1797450816
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -159,7 +159,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  132292
+Exp  132392
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -275,8 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  31  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  31  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -10754,6 +10754,21 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #END
