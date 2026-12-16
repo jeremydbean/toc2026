@@ -52039,3 +52039,23 @@
 1797444961	cmd	DaBot	51	40069	dungeon.are	standing	100	0	-	south		A room that folds in on itself //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
 1797444962	cmd	DaBot	51	40078	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.  Light // bends around the corners of the room and pools on the ceiling.	-	+
 1797444963	cmd	DaBot	51	40078	dungeon.are	standing	100	1	-	kill	foe	The Demi-Lich parries your attack. // The Demi-Lich parries your attack. // Your slash === OBLITERATES === The Demi-Lich! [-149]	-	+
+1797444969	coin	DaBot	51	40078	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	9211801123
+1797444969	coin	DaBot	51	40078	dungeon.are	+94	loot	(violence)	corpse of The Demi-Lich	9211801217
+1797444969	cmd	DaBot	51	40078	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 51 (6/24 cleared), 110 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797444970	cmd	DaBot	51	40069	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797444971	cmd	DaBot	51	40068	dungeon.are	standing	100	0	-	west		A room that folds in on itself //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1797444972	cmd	DaBot	51	40064	dungeon.are	standing	100	0	-	west		A pocket of whispering dark //   Your shadow stretches the wrong way, toward nothing.  Light bends around // the corners of the room and pools on the ceiling.	-	+
+1797444974	cmd	DaBot	51	40060	dungeon.are	standing	100	0	-	west		The edge of the rift //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.  The way you came is gone;	-	+
+1797444975	cmd	DaBot	51	40061	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   Faint, dying stars drift past far below, too slow to watch.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797444977	cmd	DaBot	51	40060	dungeon.are	standing	100	0	-	south		The edge of the rift //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.  The way you came is gone;	-	+
+1797444978	cmd	DaBot	51	40060	dungeon.are	standing	100	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797444980	cmd	DaBot	51	40061	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   Faint, dying stars drift past far below, too slow to watch.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797444981	cmd	DaBot	51	40061	dungeon.are	standing	100	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797444983	cmd	DaBot	51	40061	dungeon.are	standing	100	1	-	kill	foe	An Ash Wraith parries your attack. // Your slash <<< ERADICATES >>> An Ash Wraith! [-188] // An Ash Wraith dodges your attack.	-	+
+1797444990	coin	DaBot	51	40061	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	9211801219
+1797444990	coin	DaBot	51	40061	dungeon.are	+98	loot	(violence)	corpse of An Ash Wraith	9211801317
+1797445002	coin	DaBot	51	40061	dungeon.are	+2	loot	autoloot	corpse of The Guardian	9211801319
+1797445002	coin	DaBot	51	40061	dungeon.are	+96	loot	(violence)	corpse of The Guardian	9211801415
+1797445002	cmd	DaBot	51	40061	dungeon.are	standing	96	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 51 (8/24 cleared), 110 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797445003	cmd	DaBot	51	40065	dungeon.are	standing	96	0	-	north		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797445004	cmd	DaBot	51	40065	dungeon.are	standing	96	0	-	kill	foe	A Night Gaunt dodges your attack. // Your slash *** DEVASTATES *** A Night Gaunt! [-70] // A Night Gaunt parries your attack.	-	+
