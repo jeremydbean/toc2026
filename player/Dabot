@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797463843
+LogO 1797463891
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 86386
+Plyd 86434
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 101 174 17
-MeleeRatio 1175 174
+SkillDamage 135 177 17
+MeleeRatio 1192 177
 Scro 22
 Room 39800
 Dungeon 79 1797464913 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  356 407 419 580 298 298
+HMV  343 407 421 580 298 298
 NewGold 23
 NewPlat 12667
-NewCopp 346
+NewCopp 450
 NewSilv 43
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2512
+AchKills 2515
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -119,6 +119,7 @@ Achv level-30 1797379586
 Achv level-40 1797388268
 Achv level-50 1797401126
 Achv first-remort 1797457691
+Achv day-played 1797463891
 Achv first-kill 1797343679
 Achv hundred-kills 1797363396
 Achv thousand-kills 1797408118
@@ -193,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797463843
+LastOut  1797463891
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -205,7 +206,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1696
-Exp  40321
+Exp  40703
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -312,10 +313,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  14   1   2  19          0          0
-AffD 'giant strength'  14   1   1   1          0          0
-AffD 'sanctuary'  18  59   0   0        128          0
-AffD 'haste'  17  59   3   2    2097152          0
+AffD 'giant strength'  14   0   2  19          0          0
+AffD 'giant strength'  14   0   1   1          0          0
+AffD 'sanctuary'  18  58   0   0        128          0
+AffD 'haste'  17  58   3   2    2097152          0
 End
 
 #O
@@ -3818,7 +3819,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 99 0 0
+Val  0 0 98 0 0
 End
 
 #O
@@ -5314,6 +5315,39 @@ Cond 100
 Repd 0
 Val  17 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name cracked gauntlets junk~
+ShD  Cracked gauntlets~
+Desc Cracked gauntlets lie here.~
+Wear -1
+Lev  17
+Cost 86768
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe cracked gauntlets junk provenance~ Cracked gauntlets, item level 17.
+Quality: junk; made for a necromancer.
+Found by DaBot on floor 2 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797463886000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  17
+Cost 43384
+Cond 100
+Repd 0
+Val  17 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #STASH
