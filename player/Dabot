@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797464563
+LogO 1797464610
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 87106
+Plyd 87153
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -91,11 +91,11 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  262 436 446 634 312 312
-NewGold 23
-NewPlat 12667
-NewCopp 1581
-NewSilv 5249
+HMV  284 435 457 630 312 312
+NewGold 56
+NewPlat 12669
+NewCopp 1
+NewSilv 84
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797464563
+LastOut  1797464610
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -235,14 +235,14 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 305
 Trai 34
 Tutorial 1 2025279
 TutSchool 1
-Save  -2
+Save  -1
 Alig  -1000
-Hit   7
+Hit   9
 Dam   3
 ACs 52 52 52 52
 Attr 13 13 13 13 13 9
@@ -313,8 +313,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  18  55   0   0        128          0
-AffD 'haste'  13  55   3   2    2097152          0
+AffD 'sanctuary'  18  54   0   0        128          0
+AffD 'haste'  13  54   3   2    2097152          0
 End
 
 #O
@@ -353,15 +353,15 @@ Name gravewardens greaves set legendary~
 ShD  the Gravewarden's greaves~
 Desc The Gravewarden's greaves lie here.~
 ExtF 192
-Wear -1
+Wear 7
 Lev  18
 Cost 551232
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
 AffD 'set bonus' 1 -1 0 0 0 0
 Affect -1 18 -1 2 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 18 -1 1 19 0 0
 ExDe gravewardens greaves set legendary provenance~ the Gravewarden's greaves, item level 18.
   "found where the stair met black water."
@@ -3817,7 +3817,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 87 0 0
+Val  0 0 86 0 0
 End
 
 #O
@@ -4163,7 +4163,7 @@ Name bloodguard greaves rare~
 ShD  Bloodguard greaves~
 Desc Bloodguard greaves lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  6
 Cost 2448
 Cond 100
@@ -5125,27 +5125,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name stiletto bear magic~
-ShD  a stiletto of the Bear~
-Desc A stiletto of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  16
-Cost 163328
-Cond 100
-Repd 0
-Val  2 2 10 2 0
-AffD 'socket' 21 -1 1 18 0 0
-Affect -1 16 -1 1 1 0 0
-ExDe stiletto bear magic provenance~ a stiletto of the Bear, item level 16.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463442000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5216,25 +5195,6 @@ Repd 0
 End
 
 #O
-Vnum 39824
-Nest 0
-Name plain circlet common~
-ShD  a Plain circlet~
-Desc A Plain circlet lies here.~
-Wear -1
-Lev  17
-Cost 86768
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain circlet common provenance~ a Plain circlet, item level 17.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797463724000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -5274,24 +5234,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name fine sleeves common~
-ShD  Fine sleeves~
-Desc Fine sleeves lie here.~
-Wear -1
-Lev  17
-Cost 86768
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe fine sleeves common provenance~ Fine sleeves, item level 17.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797463835000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -5313,24 +5255,6 @@ Cond 100
 Repd 0
 Val  17 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name cracked gauntlets junk~
-ShD  Cracked gauntlets~
-Desc Cracked gauntlets lie here.~
-Wear -1
-Lev  17
-Cost 86768
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked gauntlets junk provenance~ Cracked gauntlets, item level 17.
-Quality: junk; made for a necromancer.
-Found by DaBot on floor 2 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797463886000.
-~
 End
 
 #O
@@ -5364,24 +5288,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name sturdy cuff common~
-ShD  a Sturdy cuff~
-Desc A Sturdy cuff lies here.~
-Wear -1
-Lev  17
-Cost 86768
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sturdy cuff common provenance~ a Sturdy cuff, item level 17.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797463907000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5394,25 +5300,6 @@ Cond 100
 Repd 0
 Val  17 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name shield magic~
-ShD  a shield~
-Desc A shield lies here.~
-ExtF 64
-Wear -1
-Lev  17
-Cost 173536
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe shield magic provenance~ a shield, item level 17.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797463977000.
-~
 End
 
 #O
@@ -5437,24 +5324,6 @@ Cond 100
 Repd 0
 Val  18 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy helm common~
-ShD  a Sturdy helm~
-Desc A Sturdy helm lies here.~
-Wear -1
-Lev  17
-Cost 86768
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy helm common provenance~ a Sturdy helm, item level 17.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797463978001.
-~
 End
 
 #O
@@ -5525,24 +5394,6 @@ ExDe plain dagger common provenance~ a Plain dagger, item level 18.
 End
 
 #O
-Vnum 39833
-Nest 0
-Name fine ring common~
-ShD  a Fine ring~
-Desc A Fine ring lies here.~
-Wear -1
-Lev  17
-Cost 86768
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe fine ring common provenance~ a Fine ring, item level 17.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797463978000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5555,80 +5406,6 @@ Cond 100
 Repd 0
 Val  18 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sound leggings common~
-ShD  Sound leggings~
-Desc Sound leggings lie here.~
-Wear -1
-Lev  18
-Cost 91872
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound leggings common provenance~ Sound leggings, item level 18.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464178000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name frayed greaves junk~
-ShD  Frayed greaves~
-Desc Frayed greaves lie here.~
-Wear -1
-Lev  18
-Cost 91872
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe frayed greaves junk provenance~ Frayed greaves, item level 18.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464181000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gloves common~
-ShD  Sturdy gloves~
-Desc Sturdy gloves lie here.~
-Wear -1
-Lev  18
-Cost 91872
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy gloves common provenance~ Sturdy gloves, item level 18.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464280000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sound belt common~
-ShD  a Sound belt~
-Desc A Sound belt lies here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sound belt common provenance~ a Sound belt, item level 19.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464307000.
-~
 End
 
 #O
@@ -5686,67 +5463,12 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name sound cuff common~
-ShD  a Sound cuff~
-Desc A Sound cuff lies here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sound cuff common provenance~ a Sound cuff, item level 19.
-Quality: common; made for a monk.
-Found by DaBot on floor 4 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464346000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine helm common~
-ShD  a Fine helm~
-Desc A Fine helm lies here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine helm common provenance~ a Fine helm, item level 19.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464367000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name fine sleeves common~
-ShD  Fine sleeves~
-Desc Fine sleeves lie here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe fine sleeves common provenance~ Fine sleeves, item level 19.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464376000.
-~
 End
 
 #O
@@ -5765,42 +5487,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name fine belt common~
-ShD  a Fine belt~
-Desc A Fine belt lies here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe fine belt common provenance~ a Fine belt, item level 19.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464439000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name moth-eaten bracer junk~
-ShD  a Moth-eaten bracer~
-Desc A Moth-eaten bracer lies here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe moth-eaten bracer junk provenance~ a Moth-eaten bracer, item level 19.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464487000.
-~
-End
-
-#O
 Vnum 39931
 Nest 0
 Wear -1
@@ -5811,21 +5497,13 @@ Repd 0
 End
 
 #O
-Vnum 39827
+Vnum 39911
 Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
 Wear -1
-Lev  19
-Cost 96976
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  4 4 4 4 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 19.
-Quality: common; made for a mage.
-Found by DaBot on floor 4 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464562000.
-~
 End
 
 #O

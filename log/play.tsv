@@ -58345,3 +58345,37 @@
 1797464581	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	compare	'frayed greaves'	A) Frayed greaves -- Junk, item level 18 // B) Bloodguard greaves -- Rare, item level 6 (worn) //                        A            B	-	+
 1797464583	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	compare	'sound leggings'	A) Sound leggings -- Common, item level 18 // B) Bloodguard greaves -- Rare, item level 6 (worn) //                        A            B	-	+
 1797464584	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	compare	'fine ring'	A) a Fine ring -- Common, item level 17 // B) a signet of the Hawk -- Magic, item level 7 (worn) //                        A            B	-	+
+1797464586	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	compare	'sturdy helm'	A) a Sturdy helm -- Common, item level 17 // B) Oakcrown, a hood -- Rare, item level 8 (worn) //                        A            B	-	+
+1797464587	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	compare	shield	A) a shield -- Magic, item level 17 // B) a Champion's buckler of the Hawk -- Magic, item level 10 (worn) //                        A            B	-	+
+1797464589	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	compare	'sturdy cuff'	A) a Sturdy cuff -- Common, item level 17 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797464590	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	compare	'plain circlet'	A) a Plain circlet -- Common, item level 17 // B) Oakcrown, a hood -- Rare, item level 8 (worn) //                        A            B	-	+
+1797464592	cmd	DaBot	19	39800	dungeon.are	standing	60	10	-	wear	upgrade	You stop using Bloodguard greaves. // You wear the Gravewarden's greaves on your legs.	-	-
+1797464592	item	DaBot	19	39800	dungeon.are	39827	Sound gauntlets	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39832	a Moth-eaten bracer	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39831	a Fine belt	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39828	Fine sleeves	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39824	a Fine helm	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39832	a Sound cuff	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39831	a Sound belt	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39827	Sturdy gloves	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39825	Frayed greaves	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39825	Sound leggings	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39833	a Fine ring	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39824	a Sturdy helm	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39829	a shield	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39832	a Sturdy cuff	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39827	Cracked gauntlets	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39828	Fine sleeves	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	item	DaBot	19	39800	dungeon.are	39824	a Plain circlet	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	got	DaBot	19	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	salvage	-
+1797464592	item	DaBot	19	39800	dungeon.are	39820	a stiletto of the Bear	type=weapon level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797464592	coin	DaBot	19	39800	dungeon.are	+1811920	other	salvage	-	12669568401
+1797464592	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawed emerald. // 18 pieces: 1p 81g 19s 20c.	-	-
+1797464592	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	dungeon		You are not in a dungeon.  You may start another in 6 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, th	-	+
+1797464593	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	remove	'gravewardens greaves'	You stop using the Gravewarden's greaves.	-	-
+1797464593	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	socket	'flawed emerald' 'gravewardens greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Gravewarden's greaves (163% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797464593	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	wear	'gravewardens greaves'	You wear the Gravewarden's greaves on your legs.	-	-
+1797464595	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	remove	'gravewardens greaves'	You stop using the Gravewarden's greaves.	-	-
+1797464595	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	socket	'chipped diamond' 'gravewardens greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Gravewarden's greaves (157% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797464595	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	wear	'gravewardens greaves'	You wear the Gravewarden's greaves on your legs.	-	-
+1797464597	cmd	DaBot	19	39800	dungeon.are	standing	60	0	-	sleep		You go to sleep.	-	-
