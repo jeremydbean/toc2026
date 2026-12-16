@@ -50215,3 +50215,21 @@
 1797440272	coin	DaBot	50	40068	dungeon.are	+2	loot	autoloot	corpse of a Storm Giant	7295962393
 1797440272	coin	DaBot	50	40068	dungeon.are	+98	loot	(violence)	corpse of a Storm Giant	7295962491
 1797440272	cmd	DaBot	50	40068	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 50 (11/17 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797440272	cmd	DaBot	50	40068	dungeon.are	standing	100	0	-	wear	'rimeward shield'	You stop using Oakward, a tower shield. // You wear Rimeward, a shield as a shield.	-	-
+1797440273	cmd	DaBot	50	40068	dungeon.are	standing	97	1	-	cast	'identify' 'rimeward shield'	Identifying it awakens a hidden power: +1 constitution. // Rimeward, a shield // Rare Armor                          Off hand	-	+
+1797440280	cmd	DaBot	50	40071	dungeon.are	standing	97	0	-	west		A cracked ice corridor //   Frozen footprints, far too large, lead off into the dark.  Frost feathers // every surface in delicate white ferns.  The ice underfoot is cracked and	-	+
+1797440282	cmd	DaBot	50	40071	dungeon.are	standing	97	0	-	kill	foe	A Blizzard Demon parries your attack. // A Blizzard Demon parries your attack. // Your slash ^^^ DESTROYS ^^^ A Blizzard Demon! [-94]	-	-
+1797440296	got	DaBot	50	40071	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Blizzard Demon
+1797440296	got	DaBot	50	40071	dungeon.are	39825	Champion's leggings of Valhalla	armor	50	27040200	autoloot	corpse of A Blizzard Demon
+1797440296	coin	DaBot	50	40071	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	7295962493
+1797440296	coin	DaBot	50	40071	dungeon.are	+100	loot	(violence)	corpse of A Blizzard Demon	7295962593
+1797440296	cmd	DaBot	50	40071	dungeon.are	standing	99	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 50 (12/17 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797440297	cmd	DaBot	50	40074	dungeon.are	standing	99	0	-	west		You sweat profusely, and your skin burns. // You hit yourself. [-9] // The shore of a frozen lake	-	+
+1797440298	cmd	DaBot	50	40074	dungeon.are	standing	98	1	-	kill	foe	A Storm Giant dodges your attack. // Your slash <<< ERADICATES >>> a Storm Giant! [-190] // Your slash >>> ANNIHILATES <<< a Storm Giant! [-213]	-	+
+1797440302	got	DaBot	50	40074	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a Storm Giant
+1797440302	coin	DaBot	50	40074	dungeon.are	+2	loot	autoloot	corpse of a Storm Giant	7295962595
+1797440302	coin	DaBot	50	40074	dungeon.are	+96	loot	(violence)	corpse of a Storm Giant	7295962691
+1797440302	cmd	DaBot	50	40074	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 50 (13/17 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797440303	cmd	DaBot	50	40077	dungeon.are	standing	100	0	-	north		A frozen stair going down //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.  Steps cut into the ice spiral down	-	+
+1797440303	laid	-	0	0	-	2401	component	61	a mummy's wrapping	25204	mushroom.are	scatter
+1797440304	cmd	DaBot	50	40077	dungeon.are	standing	95	0	-	kill	foe	Your slash DISMEMBERS Warrick the Stonehearted! [-45] // Warrick the Stonehearted parries your attack. // Warrick the Stonehearted parries your attack.	-	-
