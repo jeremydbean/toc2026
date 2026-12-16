@@ -50332,3 +50332,12 @@
 1797440527	cmd	DaBot	50	40115	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ Vethra the White Wolf-Mother! [-82] // Your slash ^^^ DESTROYS ^^^ Vethra the White Wolf-Mother! [-112] // Vethra the White Wolf-Mother dodges your attack.	-	-
 1797440567	census	-	0	0	-	herbs=137/150 components=81/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=14 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=51 mobs_fought=51 secs=900
 1797440568	laid	-	0	0	-	2437	herb	37	a sprig of catnip	19162	rome.are	scatter
+1797440605	got	DaBot	50	40115	dungeon.are	39826	Champion's sandals of the Oak	armor	50	27040200	autoloot	corpse of Vethra the White Wolf-Mother
+1797440605	got	DaBot	50	40115	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Vethra the White Wolf-Mother
+1797440605	coin	DaBot	50	40115	dungeon.are	+1	loot	autoloot	corpse of Vethra the White Wolf-Mother	7295963778
+1797440605	coin	DaBot	50	40115	dungeon.are	+100	loot	(violence)	corpse of Vethra the White Wolf-Mother	7295963878
+1797440605	cmd	DaBot	50	40115	dungeon.are	standing	96	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 50 (10/21 cleared), 101 min left. // This run: +0.0 levels (cap 0), 0 experience, 48 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797440605	item	DaBot	50	40115	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=39 cond=100 inside=0	dungeon
+1797440605	item	DaBot	50	40115	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797440605	cmd	DaBot	50	39800	dungeon.are	standing	96	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797440610	cmd	DaBot	50	39800	dungeon.are	standing	96	0	-	compare	'champions sandals oak'	A) Champion's sandals of the Oak -- Magic, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
