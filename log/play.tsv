@@ -58134,3 +58134,35 @@
 1797464028	cmd	DaBot	18	40224	dungeon.are	standing	79	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (3/17 cleared), 115 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
 1797464029	cmd	DaBot	18	40225	dungeon.are	standing	79	0	-	south		A hall of broken moulds //   Coal dust lies thick on every ledge, printed with heavy boots.  The air // is hot and dry and tastes of iron and old coal smoke.	-	+
 1797464030	cmd	DaBot	18	40225	dungeon.are	standing	79	0	-	backstab	foe	Your backstab DISEMBOWELS the gnome guard! [-44] // Your backstab misses the gnome guard. [-0] // Your backstab MUTILATES the gnome guard! [-40]	-	-
+1797464036	cmd	DaBot	18	40225	dungeon.are	fighting	79	0	fight	skills		Level  1: dagger             100%      whip               100%       //           trip               100%      haggle             100%       //           recall             100%      	-	+
+1797464037	got	DaBot	18	40225	dungeon.are	39837	a mana draught	potion	18	45936	autoloot	corpse of the gnome guard
+1797464037	coin	DaBot	18	40225	dungeon.are	+2	loot	autoloot	corpse of the gnome guard	12667495256
+1797464037	coin	DaBot	18	40225	dungeon.are	+32	loot	(violence)	corpse of the gnome guard	12667495288
+1797464037	cmd	DaBot	18	40225	dungeon.are	standing	79	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (4/17 cleared), 115 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797464038	got	DaBot	18	40225	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797464038	cmd	DaBot	18	40225	dungeon.are	standing	79	0	-	get	key	You get a tarnished vault key.	-	-
+1797464039	cmd	DaBot	18	40226	dungeon.are	standing	79	0	-	south		A storeroom of rusted ingots //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797464040	cmd	DaBot	18	40226	dungeon.are	standing	79	0	-	backstab	foe	Your backstab decimates a gnome man! [-27] // Your backstab scratches a gnome man. [-1] // Your backstab MUTILATES a gnome man! [-39]	-	-
+1797464052	got	DaBot	18	40226	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a gnome man
+1797464052	coin	DaBot	18	40226	dungeon.are	+2	loot	autoloot	corpse of a gnome man	12667495290
+1797464052	coin	DaBot	18	40226	dungeon.are	+30	loot	(violence)	corpse of a gnome man	12667495320
+1797464052	cmd	DaBot	18	40226	dungeon.are	standing	77	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (5/17 cleared), 115 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797464053	cmd	DaBot	18	40234	dungeon.are	standing	77	0	-	east		A forge-lit corridor //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Heat // breathes up through grates in the floor from fires far below.  A faint	-	+
+1797464054	cmd	DaBot	18	40234	dungeon.are	standing	77	0	-	backstab	foe	Your backstab scratches a duergar mercenary. [-1] // Your backstab grazes a duergar mercenary. [-7] // Your backstab maims a duergar mercenary! [-36]	-	-
+1797464067	coin	DaBot	18	40234	dungeon.are	+2	loot	autoloot	corpse of a duergar mercenary	12667495322
+1797464067	coin	DaBot	18	40234	dungeon.are	+34	loot	(violence)	corpse of a duergar mercenary	12667495356
+1797464067	cmd	DaBot	18	40234	dungeon.are	standing	78	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (6/17 cleared), 115 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797464068	cmd	DaBot	18	40235	dungeon.are	standing	78	0	-	east		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797464070	cmd	DaBot	18	40235	dungeon.are	standing	78	0	-	backstab	foe	Your backstab decimates the dwarven mine leader! [-26] // Your backstab MUTILATES the dwarven mine leader! [-40] // Your backstab devastates the dwarven mine leader! [-32]	-	-
+1797464079	got	DaBot	18	40235	dungeon.are	39837	a mana draught	potion	18	45936	autoloot	corpse of the dwarven mine leader
+1797464079	coin	DaBot	18	40235	dungeon.are	+2	loot	autoloot	corpse of the dwarven mine leader	12667495358
+1797464079	coin	DaBot	18	40235	dungeon.are	+34	loot	(violence)	corpse of the dwarven mine leader	12667495392
+1797464079	cmd	DaBot	18	40235	dungeon.are	standing	77	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (7/17 cleared), 114 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797464080	cmd	DaBot	18	40236	dungeon.are	standing	77	0	-	east		A hall of cold anvils //   Rails for ore carts run along the floor and vanish into the dark.  Statues // of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797464081	cmd	DaBot	18	40236	dungeon.are	standing	77	0	-	kill	foe	The gnome guard dodges your attack. // Your stab scratches the gnome guard. [-2] // Your stab wounds the gnome guard. [-19]	-	-
+1797464088	got	DaBot	18	40236	dungeon.are	39960	a chipped diamond	treasure	1	1	autoloot	corpse of the gnome guard
+1797464088	coin	DaBot	18	40236	dungeon.are	+2	loot	autoloot	corpse of the gnome guard	12667495394
+1797464088	coin	DaBot	18	40236	dungeon.are	+28	loot	(violence)	corpse of the gnome guard	12667495422
+1797464088	cmd	DaBot	18	40236	dungeon.are	standing	77	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (8/17 cleared), 114 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797464089	cmd	DaBot	18	40237	dungeon.are	standing	77	0	-	north		A slag-run corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.  Molten	-	+
+1797464090	cmd	DaBot	18	40237	dungeon.are	standing	77	0	-	backstab	foe	Your backstab injures a gnome scientist. [-16] // Your backstab scratches a gnome scientist. [-2] // Your backstab MUTILATES a gnome scientist! [-40]	-	-
