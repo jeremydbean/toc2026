@@ -47498,3 +47498,17 @@
 1797433917	cmd	DaBot	50	40261	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 50 (11/17 cleared), 101 min left. // Below waits Mag Redhand Queen of Thieves: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
 1797433918	cmd	DaBot	50	40262	dungeon.are	standing	100	0	-	south		A watch post //   A crude map of the trade roads is pinned up, the ambush spots circled. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
 1797433919	cmd	DaBot	50	40262	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === The First Mate! [-148] // The First Mate parries your attack. // The First Mate parries your attack.	-	+
+1797433932	got	DaBot	50	40262	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of The First Mate
+1797433932	coin	DaBot	50	40262	dungeon.are	+2	loot	autoloot	corpse of The First Mate	5085761155
+1797433932	coin	DaBot	50	40262	dungeon.are	+98	loot	(violence)	corpse of The First Mate	5085761253
+1797433932	cmd	DaBot	50	40262	dungeon.are	standing	99	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 50 (12/17 cleared), 101 min left. // Below waits Mag Redhand Queen of Thieves: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797433933	got	DaBot	50	40262	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797433933	cmd	DaBot	50	40262	dungeon.are	standing	99	0	-	get	key	You get a tarnished vault key.	-	-
+1797433934	cmd	DaBot	50	40265	dungeon.are	standing	99	0	-	east		A guardroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797433935	cmd	DaBot	50	40265	dungeon.are	standing	99	0	-	kill	foe	The Hired Assassin Guard parries your attack. // The Hired Assassin Guard dodges your attack. // Your slash ^^^ DESTROYS ^^^ The Hired Assassin Guard! [-108]	-	+
+1797433944	coin	DaBot	50	40265	dungeon.are	+2	loot	autoloot	corpse of The Hired Assassin Guard	5085761255
+1797433944	coin	DaBot	50	40265	dungeon.are	+100	loot	(violence)	corpse of The Hired Assassin Guard	5085761355
+1797433944	cmd	DaBot	50	40265	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 50 (13/17 cleared), 100 min left. // Below waits Mag Redhand Queen of Thieves: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797433944	laid	-	0	0	-	1298	component	72	a minotaur's ear	20514	emerald.are	scatter
+1797433945	cmd	DaBot	50	40266	dungeon.are	standing	100	0	-	east		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797433946	cmd	DaBot	50	40266	dungeon.are	standing	100	0	-	kill	foe	The angry pirate parries your attack. // Your slash ^^^ DESTROYS ^^^ The angry pirate! [-99] // The angry pirate dodges your attack.	-	+
