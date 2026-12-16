@@ -48944,3 +48944,22 @@
 1797437570	cmd	DaBot	50	40060	dungeon.are	standing	98	0	-	down		Found for you: Sound vambraces. // Not an upgrade: -2% damage per round over Grim armguards. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
 1797437571	cmd	DaBot	50	40060	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797437573	cmd	DaBot	50	40061	dungeon.are	standing	98	0	-	north		A frost-touched shrine //   Blue light seeps through the ice from somewhere far above.  Your breath // smokes in the air and freezes on your collar.  A shrine of pale stone	-	+
+1797437574	cmd	DaBot	50	40061	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797437576	cmd	DaBot	50	40061	dungeon.are	standing	98	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death devastates the Great White Dragon! [-29]	-	-
+1797437584	coin	DaBot	50	40061	dungeon.are	+2	loot	autoloot	corpse of the Great White Dragon	6121110181
+1797437584	coin	DaBot	50	40061	dungeon.are	+92	loot	(violence)	corpse of the Great White Dragon	6121110273
+1797437584	cmd	DaBot	50	40061	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 50 (1/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797437585	cmd	DaBot	50	40064	dungeon.are	standing	100	0	-	east		A hall of icicles //   Every sound is muffled, as if the cold swallows it.  Icicles as long as // spears hang from the ceiling.	-	+
+1797437586	cmd	DaBot	50	40064	dungeon.are	standing	100	0	-	kill	foe	A Storm Giant parries your attack. // A Storm Giant parries your attack. // Your slash misses a Storm Giant. [-0]	-	-
+1797437602	coin	DaBot	50	40064	dungeon.are	+2	loot	autoloot	corpse of a Storm Giant	6121110275
+1797437602	coin	DaBot	50	40064	dungeon.are	+98	loot	(violence)	corpse of a Storm Giant	6121110373
+1797437602	cmd	DaBot	50	40064	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 50 (2/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797437603	cmd	DaBot	50	40065	dungeon.are	standing	100	0	-	east		The shore of a frozen lake //   Somewhere ice cracks with a sound like a breaking bone.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797437604	cmd	DaBot	50	40068	dungeon.are	standing	100	0	-	east		A frozen gallery //   A low wind moans through the passages, bitterly cold.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797437605	cmd	DaBot	50	40068	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> the Great White Dragon! [-179] // Your slash misses the Great White Dragon. [-0] // The Great White Dragon dodges your attack.	-	-
+1797437613	laid	-	0	0	-	1886	herb	43	a sprig of hyssop	325	plains.are	scatter
+1797437614	coin	DaBot	50	40068	dungeon.are	+2	loot	autoloot	corpse of the Great White Dragon	6121110375
+1797437614	coin	DaBot	50	40068	dungeon.are	+94	loot	(violence)	corpse of the Great White Dragon	6121110469
+1797437614	cmd	DaBot	50	40068	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 50 (3/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797437615	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	north		A wind-scoured passage //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.	-	+
+1797437616	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Whitish Troll! [-86] // A Whitish Troll dodges your attack. // A Whitish Troll parries your attack.	-	+
