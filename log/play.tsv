@@ -51298,3 +51298,11 @@
 1797443145	cmd	DaBot	50	40160	dungeon.are	standing	100	10	-	dungeon	start	Found for you: Grim sandals. // Not an upgrade: -2% damage per round over Mirestride sandals. // Hollis Vane unlocks the grille.  "The Sporewarren," he says.	-	+
 1797443148	cmd	DaBot	50	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797443150	cmd	DaBot	50	40161	dungeon.are	standing	100	0	-	east		A Healing Room //   Puffballs the size of barrels lean against each other, ready to burst. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797443151	cmd	DaBot	50	40162	dungeon.are	standing	100	0	-	east		A tunnel furred with mould //   A bone pokes out of a mound of fungus, half eaten away by the growth.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797443153	cmd	DaBot	50	40162	dungeon.are	standing	100	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a Black Troll! [-92]	-	-
+1797443156	cmd	DaBot	50	40162	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death mauls a Black Troll. [-24]	-	-
+1797443159	cmd	DaBot	50	40162	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES a Black Troll! [-52]	-	-
+1797443161	cmd	DaBot	50	40162	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES a Black Troll! [-52]	-	-
+1797443164	coin	DaBot	50	40162	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	8603389270
+1797443164	coin	DaBot	50	40162	dungeon.are	+94	loot	cast	corpse of a Black Troll	8603389364
+1797443164	cmd	DaBot	50	40162	dungeon.are	fighting	100	2	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a Black Troll! [-112] // A Black Troll is DEAD!!	-	+
