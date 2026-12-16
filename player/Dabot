@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797385807
+LogO 1797385885
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 28582
+Plyd 28660
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 314 507 37
-MeleeRatio 1529 507
+SkillDamage 306 510 37
+MeleeRatio 1744 510
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 498 498 0 20803 63 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  489 577 589 1523 316 316
-NewGold 189
+HMV  574 577 32 1523 316 316
+NewGold 358
 NewPlat 86
-NewCopp 542
+NewCopp 789
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 536
+AchKills 539
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -110,14 +110,14 @@ AchCount repairs 33
 AchCount dungeon-runs 6
 AchCount dungeon-floors 16
 AchCount dungeon-bosses 6
-AchCount dungeon-epics 2
+AchCount dungeon-epics 3
 AchCount dungeon-legendaries 3
 AchCount dungeon-hard 4
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797385807
+LastOut  1797385885
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,7 +129,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4003
-Exp  75286
+Exp  75738
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -177,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 519 1523 316
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,8 +244,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  37   7   0   0        128          0
-AffD 'haste'  37  10   4   2    2097152          0
+AffD 'sanctuary'  36   6   0   0        128          0
+AffD 'haste'  37   9   4   2    2097152          0
 End
 
 #O
@@ -2064,6 +2064,135 @@ ExDe plain hauberk common provenance~ a Plain hauberk, item level 37.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385791000.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name gravefang elestair war axe epic~
+ShD  Gravefang of Elestair~
+Desc Gravefang of Elestair lies here.~
+ExtF 192
+Wear -1
+Lev  37
+Cost 3397932
+Cond 100
+Repd 0
+Val  5 4 9 3 2
+AffD 'socket' 318 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 4 19 0 0
+Affect -1 37 -1 4 18 0 0
+ExDe gravefang elestair war axe epic provenance~ Gravefang of Elestair, item level 37.
+Quality: epic; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385812000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  37
+Cost 283161
+Cond 100
+Repd 0
+Val  37 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name cracked legguards junk~
+ShD  Cracked legguards~
+Desc Cracked legguards lie here.~
+Wear -1
+Lev  37
+Cost 566322
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe cracked legguards junk provenance~ Cracked legguards, item level 37.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385824000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name warding torc breas magic~
+ShD  a Warding torc of Breas~
+Desc A Warding torc of Breas lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 1132644
+Cond 100
+Repd 0
+Affect -1 37 -1 -10 17 0 0
+Affect -1 37 -1 -8 17 0 0
+Affect -1 37 -1 22 13 0 0
+ExDe warding torc breas magic provenance~ a Warding torc of Breas, item level 37.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385447001.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name plain cuff common~
+ShD  a Plain cuff~
+Desc A Plain cuff lies here.~
+Wear -1
+Lev  37
+Cost 566322
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain cuff common provenance~ a Plain cuff, item level 37.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385447000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name frayed jerkin junk~
+ShD  a Frayed jerkin~
+Desc A Frayed jerkin lies here.~
+Wear -1
+Lev  37
+Cost 566322
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe frayed jerkin junk provenance~ a Frayed jerkin, item level 37.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385875000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  37
+Cost 283161
+Cond 100
+Repd 0
+Val  37 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END
