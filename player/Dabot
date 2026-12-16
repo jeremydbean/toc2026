@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797381262
+LogO 1797381324
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 24037
+Plyd 24099
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 324 408 31
-MeleeRatio 1368 408
+SkillDamage 325 410 31
+MeleeRatio 1270 410
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 387 387 0 20803 12 20802 5 0 0 20803 2972 12 7 4 0 1 3 2 2 35 35 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  457 523 357 1309 275 280
+HMV  442 523 391 1309 280 280
 NewGold 298
 NewPlat 27
-NewCopp 5057
+NewCopp 5185
 NewSilv 17217
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 437
+AchKills 439
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 5
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797381262
+LastOut  1797381324
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -123,9 +123,8 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3310
-Exp  62823
+Exp  63023
 Act  66812
-AfBy 2097152
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -163,7 +162,7 @@ Hit   2
 Dam   26
 ACs 64 64 64 64
 Attr 13 13 13 13 13 9
-AMod 6 10 10 3 11 0
+AMod 6 10 10 0 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -171,7 +170,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 437 1309 280
-Cond 0 44 44
+Cond 0 43 43
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,7 +237,6 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  27   0   3   2    2097152          0
 End
 
 #O
@@ -1489,21 +1487,6 @@ Cost 45936
 Cond 100
 Repd 0
 Val  18 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  19
-Cost 48488
-Cond 100
-Repd 0
-Val  19 107 -1 -1 2
 Spell 1 'restore mana'
 End
 
@@ -3302,6 +3285,59 @@ ExDe starless gauntlets set epic provenance~ the Starless gauntlets, item level 
 Quality: epic; made for a warrior.
 Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380755001.
 One of The Starless Plate.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  31
+Cost 237243
+Cond 100
+Repd 0
+Val  31 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name armguards hawk magic~
+ShD  armguards of the Hawk~
+Desc Armguards of the Hawk lie here.~
+ExtF 64
+Wear -1
+Lev  31
+Cost 948972
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 31 -1 2 18 0 0
+ExDe armguards hawk magic provenance~ armguards of the Hawk, item level 31.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381298000.
 ~
 End
 
