@@ -44678,3 +44678,15 @@
 1797406216	cmd	DaBot	50	40200	dungeon.are	standing	94	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (10/18 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
 1797406217	cmd	DaBot	50	40201	dungeon.are	standing	94	0	-	west		You choke and gag on noxious fumes that fill the air. // A bat-haunted gallery //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock	-	+
 1797406219	cmd	DaBot	50	40201	dungeon.are	standing	94	0	-	kill	foe	Your slash MANGLES a Black Troll! [-56] // A Black Troll parries your attack. // Your slash ^^^ DESTROYS ^^^ a Black Troll! [-104]	-	+
+1797406231	coin	DaBot	50	40201	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	2277376405
+1797406231	coin	DaBot	50	40201	dungeon.are	+96	loot	(violence)	corpse of a Black Troll	2277376501
+1797406231	cmd	DaBot	50	40201	dungeon.are	standing	94	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (11/18 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797406233	cmd	DaBot	50	40211	dungeon.are	standing	94	0	-	north		A sloping shaft of loose scree //   Pale fungus glows faintly in the seams of the rock.  The walls are scored // with claw marks, some of them fresh.	-	+
+1797406234	cmd	DaBot	50	40211	dungeon.are	standing	94	0	-	kill	foe	The nasty, old troll dodges your attack. // The nasty, old troll dodges your attack. // The nasty, old troll parries your attack.	-	-
+1797406252	got	DaBot	50	40211	dungeon.are	39838	a scroll of plain sight	scroll	50	6760050	autoloot	corpse of The nasty, old troll
+1797406252	coin	DaBot	50	40211	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	2277376502
+1797406252	coin	DaBot	50	40211	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	2277376602
+1797406252	cmd	DaBot	50	40211	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (12/18 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797406253	cmd	DaBot	50	40201	dungeon.are	standing	98	0	-	south		A bat-haunted gallery //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797406255	cmd	DaBot	50	40202	dungeon.are	standing	98	0	-	west		A narrow crawlway //   The ceiling drops so low here that you must stoop.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1797406256	cmd	DaBot	50	40202	dungeon.are	standing	98	0	-	kill	foe	An iron golem parries your attack. // Your slash *** DEMOLISHES *** An iron golem! [-59] // An iron golem parries your attack.	-	+
