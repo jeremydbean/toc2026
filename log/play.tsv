@@ -37761,3 +37761,12 @@
 1797387018	item	Trentlin	54	40012	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797387018	cmd	Trentlin	54	39800	dungeon.are	standing	68	14	-	dungeon	leave	You find your way back up to the warden's hall. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797387022	cmd	Trentlin	54	39800	dungeon.are	standing	68	0	-	open	gift	That's not a container.	-	-
+1797387024	cmd	Trentlin	54	39800	dungeon.are	standing	68	0	-	look	in gift	That is not a container.	-	-
+1797387026	cmd	Trentlin	54	39800	dungeon.are	standing	68	0	-	look	gift	It is a small gift wrapped in red paper and tied with a golden ribbon. // A tiny card reads: "Happy Winter Veil!"	-	-
+1797387029	cmd	DaBot	38	40201	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797387030	cmd	DaBot	38	40201	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797387032	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	open	gift	That's not a container.	-	-
+1797387033	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	look	in gift	That is not a container.	-	-
+1797387035	cmd	DaBot	38	40203	dungeon.are	standing	100	0	-	north		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797387037	cmd	DaBot	38	40204	dungeon.are	standing	100	0	-	north		A forgotten shrine //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.  A shrine of pale	-	+
+1797387037	cmd	Trentlin	54	39800	dungeon.are	standing	71	0	-	compare	gift	A) a small wrapped gift (level 0) // B) nothing -- the slot is empty // Slot: wield.  Your damage comes from weapons.	-	+
