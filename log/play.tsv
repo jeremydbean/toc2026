@@ -57126,3 +57126,17 @@
 1797461507	cmd	DaBot	10	40206	dungeon.are	standing	81	0	-	west		A stair of floating stones //   Your shadow stretches the wrong way, toward nothing.  Faint, dying stars // drift past far below, too slow to watch.  Stepping stones hang in the	-	+
 1797461509	cmd	DaBot	10	40220	dungeon.are	standing	81	0	-	down		Found for you: a torc. // Not an upgrade: -9% toughness over a Moth-eaten amulet. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
 1797461510	cmd	DaBot	10	40220	dungeon.are	standing	81	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797461512	cmd	DaBot	10	40225	dungeon.are	standing	81	0	-	east		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797461513	cmd	DaBot	10	40225	dungeon.are	standing	81	0	-	backstab	foe	Your backstab scratches A glabrezu. [-2] // Your backstab grazes A glabrezu. [-6] // Your backstab hits A glabrezu. [-10]	-	-
+1797461544	got	DaBot	10	40225	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A glabrezu
+1797461544	coin	DaBot	10	40225	dungeon.are	+2	loot	autoloot	corpse of A glabrezu	12664250818
+1797461544	coin	DaBot	10	40225	dungeon.are	+20	loot	(violence)	corpse of A glabrezu	12664250838
+1797461544	cmd	DaBot	10	40225	dungeon.are	standing	81	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 10 (1/20 cleared), 98 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3601 experience, 177 quest points.	-	+
+1797461545	cmd	DaBot	10	40237	dungeon.are	standing	81	0	-	east		A crumbling causeway //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.  The stones here	-	+
+1797461546	cmd	DaBot	10	40237	dungeon.are	standing	80	0	-	backstab	foe	Your backstab injures A githyanki warrior. [-16] // Your backstab wounds A githyanki warrior. [-19] // Your backstab grazes A githyanki warrior. [-8]	-	-
+1797461547	coin	DaBot	10	40237	dungeon.are	+2	loot	autoloot	corpse of A githyanki warrior	12664250840
+1797461547	coin	DaBot	10	40237	dungeon.are	+14	loot	(violence)	corpse of A githyanki warrior	12664250854
+1797461552	cmd	DaBot	10	40237	dungeon.are	standing	80	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 10 (2/20 cleared), 98 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3701 experience, 177 quest points.	-	+
+1797461552	cmd	DaBot	10	40243	dungeon.are	standing	80	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison scratches you. [-1] // A room that folds in on itself	-	+
+1797461553	cmd	DaBot	10	40243	dungeon.are	standing	80	0	-	east		Alas, you cannot go that way.	-	-
+1797461554	cmd	DaBot	10	40243	dungeon.are	standing	80	0	-	backstab	foe	Your backstab scratches a beautiful star. [-3] // Your backstab grazes a beautiful star. [-6] // Your backstab scratches a beautiful star. [-2]	-	-
