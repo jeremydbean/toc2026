@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797435657
+LogO 1797435720
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 58200
+Plyd 58263
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,21 +34,21 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2174 1000
+MeleeRatio 2205 1000
 Scro 22
 Room 39800
-Dungeon 57 1797435402 20803 782 889
+Dungeon 0 1797435402 20803 814 889
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 9
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 2
-DMastery forge 1
-HMV  1250 1250 7 1989 394 394
+DMastery forge 2
+HMV  1199 1250 7 1989 394 394
 NewGold 42
 NewPlat 5421
-NewCopp 6908
+NewCopp 7009
 NewSilv 65
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1314
+AchKills 1315
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -110,6 +110,7 @@ Achv loot-rare 1797344800
 Achv loot-epic 1797379416
 Achv loot-legendary 1797369798
 Achv epic-5 1797400331
+Achv legendary-5 1797435719
 Achv early-fortune 1797369798
 Achv gem-first 1797344210
 Achv gem-perfect 1797391147
@@ -127,18 +128,18 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 98
-AchCount dungeon-runs 15
+AchCount dungeon-runs 16
 AchCount dungeon-floors 47
-AchCount dungeon-bosses 15
+AchCount dungeon-bosses 16
 AchCount dungeon-epics 5
-AchCount dungeon-legendaries 4
+AchCount dungeon-legendaries 5
 AchCount gems-combined 20
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797435657
+LastOut  1797435720
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -149,10 +150,10 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6652
+QuestPnts 6684
 Exp  100109
 Act  66812
-AfBy 2097280
+AfBy 2621568
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -184,13 +185,13 @@ Prac 205
 Trai 2
 Tutorial 1 1894207
 TutSchool 1
-Save  -8
+Save  -6
 Alig  -1000
-Hit   32
-Dam   69
-ACs 51 51 51 51
+Hit   30
+Dam   75
+ACs 65 65 65 65
 Attr 13 13 13 13 13 9
-AMod 16 10 10 5 11 0
+AMod 17 10 10 5 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -3982,7 +3983,7 @@ Name duskcharm amulet rare~
 ShD  Duskcharm, an amulet~
 Desc Duskcharm, an amulet lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  50
 Cost 54080400
 Cond 100
@@ -7364,6 +7365,42 @@ ExDe emberbite shortsword rare provenance~ Emberbite, a shortsword, item level 5
 Quality: rare; made for a warrior.
 Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435622000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name brananis long watch pendant legendary~
+ShD  Branani's Long Watch~
+Desc Branani's Long Watch lies here.~
+ExtF 192
+Wear 3
+Lev  50
+Cost 81120600
+Cond 100
+Repd 0
+AffD 'socket' 305 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 0 0 524288 0
+Affect -1 50 -1 3 1 0 0
+Affect -1 50 -1 -1 17 0 0
+Affect -1 50 -1 5 19 0 0
+Affect -1 50 -1 5 19 0 0
+ExDe brananis long watch pendant legendary provenance~ Branani's Long Watch, item level 50.
+  "an amulet that never sleeps."
+Quality: legendary; made for a warrior.
+Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435719000.
+~
+End
+
+#O
+Vnum 39904
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #END
