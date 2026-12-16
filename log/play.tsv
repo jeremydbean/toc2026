@@ -47412,3 +47412,20 @@
 1797433744	coin	DaBot	50	40243	dungeon.are	+2	loot	autoloot	corpse of Ivo the Merciless	5058719961
 1797433744	coin	DaBot	50	40243	dungeon.are	+100	loot	cast	corpse of Ivo the Merciless	5058720061
 1797433744	cmd	DaBot	50	40243	dungeon.are	fighting	99	2	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MANGLES Ivo the Merciless! [-56] // Ivo the Merciless is DEAD!!	-	+
+1797433747	cmd	DaBot	50	40243	dungeon.are	standing	99	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (18/21 cleared), 104 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797433747	cmd	DaBot	50	40250	dungeon.are	standing	99	1	-	down		Found for you: the Blackrook cloak. // Upgrade: +2% damage per round over a Grim cloak of the Bear (+1 hidden). // Found for you: Cracked sandals.	-	+
+1797433747	cmd	DaBot	50	40250	dungeon.are	standing	99	1	-	wear	'blackrook cloak'	You do not have that item.	-	-
+1797433748	cmd	DaBot	50	40250	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797433750	cmd	DaBot	50	40251	dungeon.are	standing	99	0	-	north		A hall of dice tables //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797433751	cmd	DaBot	50	40251	dungeon.are	standing	99	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The swashbuckler! [-79]	-	-
+1797433754	cmd	DaBot	50	40251	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ The swashbuckler! [-102]	-	-
+1797433757	cmd	DaBot	50	40251	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death hits The swashbuckler. [-9]	-	-
+1797433757	coin	DaBot	50	40251	dungeon.are	+13520000	loot	autoloot	corpse of The swashbuckler	5072240061
+1797433757	coin	DaBot	50	40251	dungeon.are	+2	loot	autoloot	corpse of The swashbuckler	5072240063
+1797433757	coin	DaBot	50	40251	dungeon.are	+96	loot	(violence)	corpse of The swashbuckler	5072240159
+1797433760	cmd	DaBot	50	40251	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 50 (1/17 cleared), 103 min left. // Below waits Mag Redhand Queen of Thieves: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797433760	cmd	DaBot	50	40252	dungeon.are	standing	100	0	-	north		A Healing Room //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Arrow slits look out onto nothing but rock and darkness.  This is a	-	+
+1797433760	laid	-	0	0	-	1263	component	60	a rakshasa's claw	9238	canyon.are	scatter
+1797433761	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	north		A barracks of filthy cots //   Dice, bones and empty bottles litter a table scarred with knife marks. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797433762	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death scratches An Assassin. [-4]	-	-
+1797433765	cmd	DaBot	50	40253	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** An Assassin! [-71]	-	-
