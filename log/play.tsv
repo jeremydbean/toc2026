@@ -54816,3 +54816,10 @@
 1797453201	cmd	DaBot	53	40095	dungeon.are	standing	100	0	-	west		A narrow bridge over nothing //   Pale lines of frost trace patterns no hand made on every surface.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
 1797453203	cmd	DaBot	53	40095	dungeon.are	standing	100	1	-	kill	foe	Your slash MANGLES The Demi-Lich! [-55] // The Demi-Lich parries your attack. // Your slash === OBLITERATES === The Demi-Lich! [-129]	-	+
 1797453211	cmd	DaBot	53	40095	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The Demi-Lich! [-76]	-	-
+1797453219	level	DaBot	54	40095	dungeon.are	53	54	W	0	147082	3427	(violence)
+1797453219	coin	DaBot	54	40095	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	10948799167
+1797453219	coin	DaBot	54	40095	dungeon.are	+106	loot	(violence)	corpse of The Demi-Lich	10948799273
+1797453219	cmd	DaBot	54	40095	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 4 of 4 at level 53 (7/20 cleared), 105 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Xoth Hunger at the Edge: St	-	+
+1797453219	cmd	DaBot	54	40095	dungeon.are	standing	98	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797453220	cmd	DaBot	54	40098	dungeon.are	standing	98	0	-	south		A corridor that goes on too long //   A whisper repeats your last words back to you, slightly wrong.  Gravity // leans a little to one side, then rights itself.	-	+
+1797453221	cmd	DaBot	54	40098	dungeon.are	standing	98	1	-	kill	foe	A Night Gaunt dodges your attack. // Your slash <<< ERADICATES >>> A Night Gaunt! [-168] // A Night Gaunt parries your attack.	-	+
