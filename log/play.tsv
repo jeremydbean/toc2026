@@ -54359,3 +54359,13 @@
 1797451775	cmd	DaBot	53	40255	dungeon.are	standing	100	0	-	east		A Healing Room //   Cold water swirls about your knees, smelling of salt and rot.  The floor // is slick with green slime.  This is a healing room.  Nothing is placed to	-	+
 1797451777	cmd	DaBot	53	40256	dungeon.are	standing	100	0	-	east		A drowned chapel //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
 1797451778	cmd	DaBot	53	40256	dungeon.are	standing	100	1	-	west		Ruukh the Unbowed lunges into your path before you can get away! // You block Ruukh the Unbowed's attack with your shield.	-	-
+1797451837	got	DaBot	53	40256	dungeon.are	39826	Bonetread of the Abyss	armor	53	85987836	autoloot	corpse of Ruukh the Unbowed
+1797451837	coin	DaBot	53	40256	dungeon.are	+28660000	loot	autoloot	corpse of Ruukh the Unbowed	10743160528
+1797451837	coin	DaBot	53	40256	dungeon.are	+2	loot	autoloot	corpse of Ruukh the Unbowed	10743160530
+1797451837	coin	DaBot	53	40256	dungeon.are	+106	loot	(violence)	corpse of Ruukh the Unbowed	10743160636
+1797451837	cmd	DaBot	53	40256	dungeon.are	standing	90	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 53 (5/22 cleared), 102 min left. // Below waits Oszrel Voice of the Deep Tide: Vampiric. // This run: +0.3 levels (cap 0), 6289 experience, 0 quest points.	-	+
+1797451838	cmd	DaBot	53	40255	dungeon.are	standing	90	0	-	west		A Healing Room //   Cold water swirls about your knees, smelling of salt and rot.  The floor // is slick with green slime.  This is a healing room.  Nothing is placed to	-	+
+1797451840	cmd	DaBot	53	40255	dungeon.are	standing	90	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797451842	cmd	DaBot	53	40255	dungeon.are	standing	90	0	-	cast	'identify' 'bonetread abyss'	Identifying it awakens a hidden power: +2 strength. // Bonetread of the Abyss // Epic Armor                              Feet	-	+
+1797451849	cmd	DaBot	53	40255	dungeon.are	standing	92	0	-	compare	'bonetread abyss'	A) Bonetread of the Abyss -- Epic, item level 53 // B) Embertread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797451849	cmd	DaBot	53	40256	dungeon.are	standing	92	0	-	east		A drowned chapel //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
