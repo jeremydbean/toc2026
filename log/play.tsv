@@ -47995,3 +47995,10 @@
 1797435235	cmd	DaBot	50	40081	dungeon.are	standing	97	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 50 (16/20 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
 1797435236	cmd	DaBot	50	40082	dungeon.are	standing	97	0	-	north		A quenching hall //   Rails for ore carts run along the floor and vanish into the dark.  Heat // breathes up through grates in the floor from fires far below.	-	+
 1797435238	cmd	DaBot	50	40082	dungeon.are	standing	97	0	-	kill	foe	Your slash devastates A Cinder Stalker! [-30] // Your slash misses A Cinder Stalker. [-0] // A Cinder Stalker parries your attack.	-	-
+1797435250	got	DaBot	50	40082	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Cinder Stalker
+1797435250	coin	DaBot	50	40082	dungeon.are	+2	loot	autoloot	corpse of A Cinder Stalker	5421431554
+1797435250	coin	DaBot	50	40082	dungeon.are	+94	loot	(violence)	corpse of A Cinder Stalker	5421431648
+1797435250	cmd	DaBot	50	40082	dungeon.are	standing	99	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 50 (17/20 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797435251	cmd	DaBot	50	40083	dungeon.are	standing	99	0	-	north		A cart ramp going down //   Half-finished armour hangs on racks, waiting for hands that never came // back.  The air is hot and dry and tastes of iron and old coal smoke.  A	-	+
+1797435253	cmd	DaBot	50	40083	dungeon.are	standing	99	0	-	kill	foe	Your slash === OBLITERATES === Hroth the Gaunt! [-132] // Hroth the Gaunt parries your attack. // Your slash === OBLITERATES === Hroth the Gaunt! [-125]	-	+
+1797435256	laid	-	0	0	-	1499	herb	53	a huckleberry	19104	rome.are	scatter
