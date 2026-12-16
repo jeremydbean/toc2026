@@ -54802,3 +54802,17 @@
 1797453168	cmd	DaBot	53	40097	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 4 of 4 at level 53 (4/20 cleared), 106 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Xoth Hunger at the Edge: St	-	+
 1797453169	cmd	DaBot	53	40099	dungeon.are	standing	100	0	-	north		You sweat profusely, and your skin burns. // You hit yourself. [-10] // A spiral of hanging stones	-	+
 1797453170	cmd	DaBot	53	40099	dungeon.are	standing	99	1	-	kill	foe	A Night Gaunt parries your attack. // Your slash === OBLITERATES === A Night Gaunt! [-126] // A Night Gaunt dodges your attack.	-	+
+1797453186	got	DaBot	53	40099	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A Night Gaunt
+1797453186	coin	DaBot	53	40099	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	10948798957
+1797453186	coin	DaBot	53	40099	dungeon.are	+104	loot	(violence)	corpse of A Night Gaunt	10948799061
+1797453186	cmd	DaBot	53	40099	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 4 of 4 at level 53 (5/20 cleared), 106 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Xoth Hunger at the Edge: St	-	+
+1797453187	cmd	DaBot	53	40094	dungeon.are	standing	100	0	-	west		A narrow bridge over nothing //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.	-	+
+1797453188	cmd	DaBot	53	40094	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the lost soul! [-100] // The lost soul dodges your attack. // The lost soul parries your attack.	-	-
+1797453198	coin	DaBot	53	40094	dungeon.are	+2	loot	autoloot	corpse of the lost soul	10948799063
+1797453198	coin	DaBot	53	40094	dungeon.are	+102	loot	(violence)	corpse of the lost soul	10948799165
+1797453198	cmd	DaBot	53	40094	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 4 of 4 at level 53 (6/20 cleared), 106 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Xoth Hunger at the Edge: St	-	+
+1797453199	cmd	DaBot	53	40092	dungeon.are	standing	100	0	-	south		A chamber of silent bells //   Your shadow stretches the wrong way, toward nothing.  A whisper repeats // your last words back to you, slightly wrong.	-	+
+1797453200	cmd	DaBot	53	40091	dungeon.are	standing	100	0	-	south		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Shards of rock // hang in the air, turning slowly, never falling.	-	+
+1797453201	cmd	DaBot	53	40095	dungeon.are	standing	100	0	-	west		A narrow bridge over nothing //   Pale lines of frost trace patterns no hand made on every surface.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797453203	cmd	DaBot	53	40095	dungeon.are	standing	100	1	-	kill	foe	Your slash MANGLES The Demi-Lich! [-55] // The Demi-Lich parries your attack. // Your slash === OBLITERATES === The Demi-Lich! [-129]	-	+
+1797453211	cmd	DaBot	53	40095	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The Demi-Lich! [-76]	-	-
