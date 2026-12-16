@@ -57150,3 +57150,25 @@
 1797461590	cmd	DaBot	10	40220	dungeon.are	standing	80	0	-	west		The edge of the rift //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.  The way you came is	-	+
 1797461591	cmd	DaBot	10	40232	dungeon.are	standing	80	0	-	north		A hall of upside-down pillars //   A whisper repeats your last words back to you, slightly wrong.  The air // tastes of metal and of nothing, both at once.	-	+
 1797461592	cmd	DaBot	10	40232	dungeon.are	standing	80	0	-	backstab	foe	Your backstab scratches a Lost Soul. [-1] // Your backstab scratches a Lost Soul. [-3] // Your backstab hits a Lost Soul. [-10]	-	-
+1797461610	got	DaBot	10	40232	dungeon.are	39837	a pale healing draught	potion	10	25520	autoloot	corpse of a Lost Soul
+1797461610	coin	DaBot	10	40232	dungeon.are	+2	loot	autoloot	corpse of a Lost Soul	12664250878
+1797461610	coin	DaBot	10	40232	dungeon.are	+20	loot	(violence)	corpse of a Lost Soul	12664250898
+1797461610	cmd	DaBot	10	40232	dungeon.are	standing	79	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 10 (4/20 cleared), 97 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 4011 experience, 177 quest points.	-	+
+1797461611	cmd	DaBot	10	40236	dungeon.are	standing	79	0	-	east		A Healing Room //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.  This is a	-	+
+1797461613	cmd	DaBot	10	40242	dungeon.are	standing	79	0	-	north		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1797461614	cmd	DaBot	10	40242	dungeon.are	standing	79	0	-	backstab	foe	Your backstab scratches An invisible stalker. [-1] // Your backstab grazes An invisible stalker. [-7] // Your backstab injures An invisible stalker. [-16]	-	-
+1797461619	got	DaBot	10	40242	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of An invisible stalker
+1797461619	coin	DaBot	10	40242	dungeon.are	+2	loot	autoloot	corpse of An invisible stalker	12664250900
+1797461619	coin	DaBot	10	40242	dungeon.are	+14	loot	(violence)	corpse of An invisible stalker	12664250914
+1797461620	cmd	DaBot	10	40242	dungeon.are	standing	79	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 10 (5/20 cleared), 97 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 4111 experience, 177 quest points.	-	+
+1797461620	cmd	DaBot	10	40244	dungeon.are	standing	79	0	-	east		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797461621	cmd	DaBot	10	40244	dungeon.are	standing	79	0	-	east		Alas, you cannot go that way.	-	-
+1797461622	cmd	DaBot	10	40244	dungeon.are	standing	79	0	-	backstab	foe	Your backstab hits the mindflayer. [-12] // Your backstab scratches the mindflayer. [-4] // Your backstab grazes the mindflayer. [-5]	-	-
+1797461631	level	DaBot	11	40244	dungeon.are	10	11	T	1	25397	1156	(violence)
+1797461631	coin	DaBot	11	40244	dungeon.are	+2	loot	autoloot	corpse of the mindflayer	12664250916
+1797461631	coin	DaBot	11	40244	dungeon.are	+16	loot	(violence)	corpse of the mindflayer	12664250932
+1797461631	cmd	DaBot	11	40244	dungeon.are	standing	75	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 10 (6/20 cleared), 97 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 4222 experience, 177 quest points.	-	+
+1797461631	cmd	DaBot	11	40244	dungeon.are	standing	75	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 20 mana   // Level 12: disguise            n/a      	-	+
+1797461632	cmd	DaBot	11	40242	dungeon.are	standing	75	0	-	west		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1797461633	cmd	DaBot	11	40246	dungeon.are	standing	75	0	-	west		A gallery of frozen light //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797461635	cmd	DaBot	11	40246	dungeon.are	standing	75	0	-	backstab	foe	Your backstab scratches a tentacle. [-1] // Your backstab hits a tentacle. [-10] // Your backstab grazes a tentacle. [-6]	-	-
