@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797384704
+LogO 1797384766
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 35
 Tru  70
-Plyd 27479
+Plyd 27541
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 346 481 35
-MeleeRatio 1535 481
+SkillDamage 350 483 35
+MeleeRatio 1440 483
 Scro 22
 Room 39800
 Dungeon 43 1797384490 0 0 889
 DRenown 483 483 0 20803 48 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
-HMV  510 549 607 1453 304 304
+HMV  414 549 478 1453 304 304
 NewGold 221
 NewPlat 54
-NewCopp 3841
+NewCopp 3983
 NewSilv 17
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 510
+AchKills 512
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -113,7 +113,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797384704
+LastOut  1797384766
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -125,7 +125,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3786
-Exp  71609
+Exp  71809
 Act  66812
 AfBy 128
 Comm 24576
@@ -173,7 +173,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 491 1453 304
-Cond 0 36 36
+Cond 0 35 35
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -240,7 +240,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  33   2   0   0        128          0
+AffD 'sanctuary'  33   1   0   0        128          0
 End
 
 #O
@@ -2762,6 +2762,42 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  35
+Cost 267855
+Cond 100
+Repd 0
+Val  35 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name champions band draga magic~
+ShD  a Champion's band of Draga~
+Desc A Champion's band of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  35
+Cost 1071420
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 35 -1 1 19 0 0
+ExDe champions band draga magic provenance~ a Champion's band of Draga, item level 35.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384759000.
+~
 End
 
 #O
