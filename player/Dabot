@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797400174
+LogO 1797400252
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 42944
+Plyd 43022
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 332 694 48
-MeleeRatio 1312 694
+SkillDamage 430 698 48
+MeleeRatio 1466 698
 Scro 22
 Room 39800
 Dungeon 48 1797401352 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1252 1254 1671 1918 382 382
-NewGold 97
+HMV  1144 1254 1067 1918 382 382
+NewGold 243
 NewPlat 178
-NewCopp 2
+NewCopp 376
 NewSilv 7
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 723
+AchKills 727
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -113,6 +113,7 @@ Achv bounty-first 1797344210
 Achv nightmare-1 1797391548
 Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
+Achv rare-elite 1797400243
 AchCount repairs 73
 AchCount dungeon-runs 8
 AchCount dungeon-floors 24
@@ -125,7 +126,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797400174
+LastOut  1797400252
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -137,7 +138,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5693
-Exp  97094
+Exp  97559
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -184,7 +185,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1218 1918 382
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -252,8 +253,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'  48  59   0   0        128          0
-AffD 'haste'  48  59   4   2    2097152          0
+AffD 'sanctuary'  47  58   0   0        128          0
+AffD 'haste'  47  58   4   2    2097152          0
 End
 
 #O
@@ -640,7 +641,7 @@ ExtF 64
 Wear 15
 Lev  25
 Cost 510400
-Cond 100
+Cond 99
 Repd 2
 Affect -1 25 -1 5 13 0 0
 Affect -1 25 -1 -5 17 0 0
@@ -1802,6 +1803,58 @@ Nest 0
 Wear -1
 Lev  36
 Cost 3857112
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  48
+Cost 367344
+Cond 100
+Repd 0
+Val  48 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name frayed vambraces junk~
+ShD  Frayed vambraces~
+Desc Frayed vambraces lie here.~
+Wear -1
+Lev  48
+Cost 734688
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe frayed vambraces junk provenance~ Frayed vambraces, item level 48.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400243000.
+~
+End
+
+#O
+Vnum 39915
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
 End
