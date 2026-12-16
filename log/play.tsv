@@ -55978,3 +55978,29 @@
 1797456619	cmd	DaBot	54	40175	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (15/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797456620	cmd	DaBot	54	40176	dungeon.are	standing	100	0	-	south		A shaft going down //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.  A black shaft drops away into	-	+
 1797456621	cmd	DaBot	54	40176	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> Obrecht Warden of the Dark! [-184] // Your slash === OBLITERATES === Obrecht Warden of the Dark! [-126] // Obrecht Warden of the Dark parries your attack.	-	-
+1797456690	got	DaBot	54	40176	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Obrecht Warden of the Dark
+1797456690	got	DaBot	54	40176	dungeon.are	39828	Moth-eaten armguards	armor	54	14601708	autoloot	corpse of Obrecht Warden of the Dark
+1797456690	coin	DaBot	54	40176	dungeon.are	+2	loot	autoloot	corpse of Obrecht Warden of the Dark	12255390826
+1797456690	coin	DaBot	54	40176	dungeon.are	+108	loot	(violence)	corpse of Obrecht Warden of the Dark	12255390934
+1797456691	cmd	DaBot	54	40176	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (16/19 cleared), 115 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797456692	cmd	DaBot	54	40190	dungeon.are	standing	100	1	-	down		Found for you: Oakcharm, an amulet. // Upgrade: +2% damage per round over Duskcharm, an amulet (+1 hidden). // Found for you: a Fine jerkin.	-	+
+1797456692	cmd	DaBot	54	40190	dungeon.are	standing	100	4	-	wear	'oakcharm amulet'	You do not have that item.	-	-
+1797456693	cmd	DaBot	54	40190	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797456695	cmd	DaBot	54	40190	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797456695	cmd	DaBot	54	40190	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797456695	cmd	DaBot	54	40213	dungeon.are	standing	100	0	-	east		A sealed hoard-hole //   The walls are scored with claw marks, some of them fresh.  A crude fire // pit holds ashes that are not quite cold.  A chest sits on a ledge, half	-	+
+1797456696	cmd	DaBot	54	40213	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797456697	cmd	DaBot	54	40213	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797456698	cmd	DaBot	54	40190	dungeon.are	standing	100	0	-	west		The foot of the scree //   The ceiling drops so low here that you must stoop.  A crude fire pit // holds ashes that are not quite cold.  The way you came in is a slope of	-	+
+1797456699	cmd	DaBot	54	40209	dungeon.are	standing	100	0	-	north		A Healing Room //   The ceiling drops so low here that you must stoop.  A crude fire pit // holds ashes that are not quite cold.  This is a healing room.  Nothing is	-	+
+1797456701	cmd	DaBot	54	40208	dungeon.are	standing	100	0	-	north		A cavern of broken columns //   A cold wind breathes out of a crack too narrow to follow.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1797456702	cmd	DaBot	54	40211	dungeon.are	standing	100	0	-	east		A den strewn with gnawed bones //   The floor is slick with mud and the droppings of bats.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797456703	cmd	DaBot	54	40211	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> a goblin captain! [-174] // Your slash <<< ERADICATES >>> a goblin captain! [-155] // Your slash >>> ANNIHILATES <<< a goblin captain! [-228]	-	+
+1797456711	got	DaBot	54	40211	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a goblin captain
+1797456711	got	DaBot	54	40211	dungeon.are	39825	Moth-eaten greaves	armor	54	14601708	autoloot	corpse of a goblin captain
+1797456711	coin	DaBot	54	40211	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	12255390936
+1797456711	coin	DaBot	54	40211	dungeon.are	+108	loot	(violence)	corpse of a goblin captain	12255391044
+1797456712	cmd	DaBot	54	40211	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 54 (1/21 cleared), 115 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797456713	cmd	DaBot	54	40208	dungeon.are	standing	100	0	-	west		A cavern of broken columns //   A cold wind breathes out of a crack too narrow to follow.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1797456714	cmd	DaBot	54	40207	dungeon.are	standing	100	0	-	north		A chamber of fallen rock //   Somewhere water runs, loud in the dark and never seen.  Veins of pale // quartz catch what little light there is.	-	+
+1797456715	cmd	DaBot	54	40207	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-193] // An iron golem parries your attack. // Your slash *** DEMOLISHES *** An iron golem! [-60]	-	+
