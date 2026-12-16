@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797394810
+LogO 1797394855
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 37585
+Plyd 37630
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -42,7 +42,7 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  443 713 4 1918 382 382
+HMV  323 713 7 1918 382 382
 NewGold 718
 NewPlat 146
 NewCopp 7365
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797394810
+LastOut  1797394855
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 678 1918 382
-Cond 0 23 23
+Cond 0 22 22
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,9 +250,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  47   8   0   0        128          0
-AffD 'haste'  47  12   4   2    2097152          0
-AffD 'infravision'  33  42   0   0        512          0
+AffD 'sanctuary'  46   7   0   0        128          0
+AffD 'haste'  47  11   4   2    2097152          0
+AffD 'infravision'  33  41   0   0        512          0
 End
 
 #O
@@ -719,7 +719,7 @@ ExtF 64
 Wear 15
 Lev  25
 Cost 510400
-Cond 73
+Cond 72
 Repd 1
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 25 -1 -2 24 0 0
@@ -868,7 +868,7 @@ ExtF 64
 Wear 7
 Lev  28
 Cost 571648
-Cond 87
+Cond 76
 Repd 1
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 28 -1 3 19 0 0
@@ -1193,7 +1193,7 @@ ExtF 64
 Wear 13
 Lev  33
 Cost 1010196
-Cond 99
+Cond 98
 Repd 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 33 -1 1 19 0 0
@@ -1264,21 +1264,6 @@ Cond 100
 Repd 0
 Val  34 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  34
-Cost 260202
-Cond 100
-Repd 0
-Val  34 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
@@ -2331,21 +2316,6 @@ ExDe rusted jerkin junk provenance~ a Rusted jerkin, item level 43.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  43
-Cost 329079
-Cond 100
-Repd 0
-Val  43 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39830
 Nest 0
 Name fine cape common~
@@ -2361,21 +2331,6 @@ ExDe fine cape common provenance~ a Fine cape, item level 43.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391680000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  44
-Cost 336732
-Cond 100
-Repd 0
-Val  44 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
