@@ -55928,3 +55928,20 @@
 1797456492	cmd	DaBot	54	40166	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (6/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797456493	cmd	DaBot	54	40167	dungeon.are	standing	100	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-10] // A muddy stream bank	-	+
 1797456495	cmd	DaBot	54	40167	dungeon.are	standing	99	1	-	kill	foe	A goblin captain parries your attack. // A goblin captain parries your attack. // Your slash <<< ERADICATES >>> a goblin captain! [-159]	-	-
+1797456513	coin	DaBot	54	40167	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	12255389880
+1797456513	coin	DaBot	54	40167	dungeon.are	+106	loot	(violence)	corpse of a goblin captain	12255389986
+1797456513	cmd	DaBot	54	40167	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (7/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797456514	cmd	DaBot	54	40168	dungeon.are	standing	100	0	-	west		A low winding tunnel //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797456516	cmd	DaBot	54	40168	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> a Giant! [-158] // A Giant parries your attack. // A Giant parries your attack.	-	+
+1797456519	coin	DaBot	54	40168	dungeon.are	+2	loot	autoloot	corpse of a Giant	12255389988
+1797456519	coin	DaBot	54	40168	dungeon.are	+100	loot	(violence)	corpse of a Giant	12255390088
+1797456519	cmd	DaBot	54	40168	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (8/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797456521	cmd	DaBot	54	40169	dungeon.are	standing	100	0	-	west		A low winding tunnel //   Old bones lie in a heap, cracked open for the marrow.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797456522	cmd	DaBot	54	40168	dungeon.are	standing	100	0	-	east		A low winding tunnel //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797456523	cmd	DaBot	54	40168	dungeon.are	standing	100	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797456525	cmd	DaBot	54	40169	dungeon.are	standing	100	0	-	west		A low winding tunnel //   Old bones lie in a heap, cracked open for the marrow.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797456527	cmd	DaBot	54	40169	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797456528	cmd	DaBot	54	40169	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-199] // Your slash ^^^ DESTROYS ^^^ An iron golem! [-116] // Your slash <<< ERADICATES >>> An iron golem! [-179]	-	+
+1797456534	coin	DaBot	54	40169	dungeon.are	+2	loot	autoloot	corpse of An iron golem	12255390090
+1797456534	coin	DaBot	54	40169	dungeon.are	+106	loot	(violence)	corpse of An iron golem	12255390196
+1797456544	cmd	DaBot	54	40169	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** An iron golem! [-59]	-	-
