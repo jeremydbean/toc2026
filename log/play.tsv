@@ -37168,3 +37168,20 @@
 1797385441	item	DaBot	37	40132	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797385441	cmd	DaBot	37	39800	dungeon.are	standing	50	6	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797385441	cmd	DaBot	37	39800	dungeon.are	standing	50	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797385446	item	DaBot	37	39800	dungeon.are	39820	a Plain morning star	type=weapon level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797385446	item	DaBot	37	39800	dungeon.are	39825	Fine legguards	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797385446	item	DaBot	37	39800	dungeon.are	39823	a Battleworn robe	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797385446	item	DaBot	37	39800	dungeon.are	39825	Rusted legguards	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797385446	item	DaBot	37	39800	dungeon.are	39823	a Battleworn breastplate	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797385446	item	DaBot	37	39800	dungeon.are	39827	Keen gloves	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797385446	item	DaBot	37	39800	dungeon.are	39833	a Stout band of the Hawk	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797385446	item	DaBot	37	39800	dungeon.are	39827	Grim gauntlets of the Bear	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797385446	coin	DaBot	37	39800	dungeon.are	+5127570	other	salvage	-	86204574
+1797385446	cmd	DaBot	37	39800	dungeon.are	standing	50	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 8 pieces: 5p 12g 75s 70c.	-	-
+1797385446	cmd	DaBot	37	39800	dungeon.are	standing	50	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 498 (63 of the 300 a day allows earned today).  Bount	-	+
+1797385447	cmd	DaBot	37	40160	dungeon.are	standing	50	8	-	dungeon	start nightmare 1	Found for you: a Plain cuff. // Not an upgrade: -4% toughness over a Lucky bracer of Breas. // Found for you: a Warding torc of Breas.	-	+
+1797385450	cmd	DaBot	37	40160	dungeon.are	standing	50	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797385451	cmd	DaBot	37	40161	dungeon.are	standing	85	0	-	north		A pocket of whispering dark //   A whisper repeats your last words back to you, slightly wrong.  The air // tastes of metal and of nothing, both at once.	-	+
+1797385452	cmd	DaBot	37	40161	dungeon.are	standing	85	0	-	cast	'harm' foe	Your harm spell DISMEMBERS The Guardian! [-48]	-	-
+1797385455	cmd	DaBot	37	40161	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ The Guardian! [-101]	-	-
+1797385458	cmd	DaBot	37	40161	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell maims The Guardian! [-35]	-	-
