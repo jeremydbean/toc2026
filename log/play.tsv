@@ -39415,3 +39415,22 @@
 1797391549	cmd	DaBot	43	39800	dungeon.are	standing	67	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 5071/7000 quest points (72%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
 1797391550	cmd	DaBot	43	40000	dungeon.are	standing	67	7	-	dungeon	start hard	Found for you: a Stout cape of Valhalla. // Not an upgrade: -1% damage per round over a Grim cloak of the Bear. // Found for you: Duskguard armguards.	-	+
 1797391553	cmd	DaBot	43	40000	dungeon.are	standing	67	0	-	recite	sight 'duskguard armguards'	You can't find it.	-	-
+1797391554	cmd	DaBot	43	40000	dungeon.are	standing	67	0	-	compare	'duskguard armguards'	You do not have that item.	-	-
+1797391556	cmd	DaBot	43	40001	dungeon.are	standing	67	0	-	south		A miners' shrine //   The walls are scored with claw marks, some of them fresh.  A crude fire // pit holds ashes that are not quite cold.  A cairn of pale stone left by	-	+
+1797391557	cmd	DaBot	43	40001	dungeon.are	standing	67	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1797391559	cmd	DaBot	43	40001	dungeon.are	standing	67	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** a giant spider! [-68]	-	-
+1797391561	cmd	DaBot	43	40001	dungeon.are	fighting	67	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a giant spider! [-67]	-	-
+1797391564	cmd	DaBot	43	40001	dungeon.are	fighting	69	0	fight	cast	'harm'	Your harm spell devastates a giant spider! [-30]	-	-
+1797391567	cmd	DaBot	43	40001	dungeon.are	fighting	73	0	fight	cast	'harm'	Your harm spell MUTILATES a giant spider! [-38]	-	-
+1797391570	cmd	DaBot	43	40001	dungeon.are	fighting	73	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a giant spider! [-77]	-	-
+1797391572	got	DaBot	43	40001	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a giant spider
+1797391572	coin	DaBot	43	40001	dungeon.are	+658100	loot	autoloot	corpse of a giant spider	147573211
+1797391572	coin	DaBot	43	40001	dungeon.are	+1	loot	autoloot	corpse of a giant spider	147573212
+1797391572	coin	DaBot	43	40001	dungeon.are	+86	loot	cast	corpse of a giant spider	147573298
+1797391572	cmd	DaBot	43	40001	dungeon.are	fighting	67	1	fight	cast	'harm'	Your harm spell grazes a giant spider. [-8] // A giant spider is DEAD!! // You receive 100 experience points.	-	+
+1797391575	cmd	DaBot	43	40001	dungeon.are	standing	67	0	-	dungeon		The Hollow Deeps (Hard), floor 1 of 5 at level 43 (1/21 cleared), 140 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797391576	cmd	DaBot	43	40002	dungeon.are	standing	67	0	-	west		A narrow crawlway //   Veins of pale quartz catch what little light there is.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797391576	cmd	DaBot	43	40002	dungeon.are	standing	67	0	-	kill	foe	A giant spider dodges your attack. // A giant spider dodges your attack. // Your pound DISEMBOWELS a giant spider! [-43]	-	+
+1797391579	cmd	DaBot	43	40002	dungeon.are	fighting	69	0	fight	cast	'harm'	Your harm spell scratches a giant spider. [-1]	-	-
+1797391581	cmd	DaBot	43	40002	dungeon.are	fighting	74	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a giant spider! [-90]	-	-
+1797391584	cmd	DaBot	43	40002	dungeon.are	fighting	74	0	fight	cast	'harm'	Your harm spell maims a giant spider! [-35]	-	-

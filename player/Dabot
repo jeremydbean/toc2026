@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797391550
+LogO 1797391580
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 34325
+Plyd 34355
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 316 602 43
-MeleeRatio 1661 602
+SkillDamage 341 603 43
+MeleeRatio 1634 603
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  452 665 1354 1739 352 352
+HMV  475 665 1112 1739 352 352
 NewGold 91
 NewPlat 146
-NewCopp 11
-NewSilv 51
+NewCopp 98
+NewSilv 6632
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 631
+AchKills 632
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -122,7 +122,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797391550
+LastOut  1797391580
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -134,7 +134,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5071
-Exp  87336
+Exp  87436
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -182,7 +182,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 607 1739 352
-Cond 0 100 100
+Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -249,8 +249,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  42   7   0   0        128          0
-AffD 'haste'  42   7   4   2    2097152          0
+AffD 'sanctuary'  42   6   0   0        128          0
+AffD 'haste'  41   6   4   2    2097152          0
 End
 
 #O
