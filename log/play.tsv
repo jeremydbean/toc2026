@@ -49450,3 +49450,26 @@
 1797438785	coin	DaBot	50	40242	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	6472639154
 1797438785	coin	DaBot	50	40242	dungeon.are	+96	loot	(violence)	corpse of A Black Guardian	6472639250
 1797438785	cmd	DaBot	50	40242	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 50 (4/19 cleared), 111 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797438786	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	south		The edge of the rift //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.  The way you came	-	+
+1797438788	cmd	DaBot	50	40223	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
+1797438789	cmd	DaBot	50	40223	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> The Demi-Lich! [-199] // Your slash ^^^ DESTROYS ^^^ The Demi-Lich! [-115] // Your slash ^^^ DESTROYS ^^^ The Demi-Lich! [-90]	-	+
+1797438794	got	DaBot	50	40223	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The Demi-Lich
+1797438794	got	DaBot	50	40223	dungeon.are	39826	Frayed sandals	armor	50	13520100	autoloot	corpse of The Demi-Lich
+1797438794	coin	DaBot	50	40223	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	6472639252
+1797438794	coin	DaBot	50	40223	dungeon.are	+94	loot	(violence)	corpse of The Demi-Lich	6472639346
+1797438794	cmd	DaBot	50	40223	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 50 (5/19 cleared), 111 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797438795	cmd	DaBot	50	40223	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797438795	cmd	DaBot	50	40223	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797438797	cmd	DaBot	50	40226	dungeon.are	standing	100	0	-	south		A hall of upside-down pillars //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797438798	cmd	DaBot	50	40226	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> A Night Gaunt! [-158] // A Night Gaunt parries your attack. // Your slash === OBLITERATES === A Night Gaunt! [-135]	-	+
+1797438806	got	DaBot	50	40226	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Night Gaunt
+1797438806	coin	DaBot	50	40226	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	6472639348
+1797438806	coin	DaBot	50	40226	dungeon.are	+92	loot	(violence)	corpse of A Night Gaunt	6472639440
+1797438806	cmd	DaBot	50	40226	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 50 (6/19 cleared), 111 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797438807	cmd	DaBot	50	40230	dungeon.are	standing	100	0	-	east		A chamber of silent bells //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797438808	cmd	DaBot	50	40230	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Night Gaunt! [-89] // A Night Gaunt dodges your attack. // Your slash misses A Night Gaunt. [-0]	-	+
+1797438809	item	DaBot	50	40230	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=58 cond=100 inside=0	obj_update
+1797438809	item	DaBot	50	40230	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797438809	item	DaBot	50	40230	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797438809	laid	-	0	0	-	2101	herb	53	a huckleberry	9665	newthalo.are	scatter
+1797438809	laid	-	0	0	-	2102	component	64	a manticore's spine	1321	htower.are	scatter
