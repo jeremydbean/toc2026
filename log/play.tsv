@@ -44560,3 +44560,20 @@
 1797405833	cmd	DaBot	50	40164	dungeon.are	standing	84	0	-	south		A muddy stream bank //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.	-	+
 1797405834	cmd	DaBot	50	40164	dungeon.are	standing	84	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
 1797405836	cmd	DaBot	50	40164	dungeon.are	standing	84	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Black Troll! [-106] // A Black Troll parries your attack. // Your slash *** DEVASTATES *** a Black Troll! [-66]	-	+
+1797405853	coin	DaBot	50	40164	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	2236814753
+1797405853	coin	DaBot	50	40164	dungeon.are	+92	loot	(violence)	corpse of a Black Troll	2236814845
+1797405853	cmd	DaBot	50	40164	dungeon.are	standing	88	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 50 (2/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797405854	cmd	DaBot	50	40164	dungeon.are	standing	88	0	-	kill	foe	They aren't here.	-	-
+1797405856	cmd	DaBot	50	40165	dungeon.are	standing	88	0	-	south		A den strewn with gnawed bones //   The floor is slick with mud and the droppings of bats.  Veins of pale // quartz catch what little light there is.	-	+
+1797405857	cmd	DaBot	50	40165	dungeon.are	standing	88	0	-	kill	foe	A Black Troll parries your attack. // A Black Troll dodges your attack. // Your slash DISMEMBERS a Black Troll! [-46]	-	+
+1797405874	got	DaBot	50	40165	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Black Troll
+1797405874	coin	DaBot	50	40165	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	2236814846
+1797405874	coin	DaBot	50	40165	dungeon.are	+98	loot	(violence)	corpse of a Black Troll	2236814944
+1797405874	cmd	DaBot	50	40165	dungeon.are	standing	89	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 50 (3/18 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797405875	cmd	DaBot	50	40166	dungeon.are	standing	89	0	-	west		A glittering crystal pocket //   Veins of pale quartz catch what little light there is.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797405876	cmd	DaBot	50	40166	dungeon.are	standing	89	0	-	kill	foe	A Giant parries your attack. // Your slash *** DEMOLISHES *** a Giant! [-59] // Your slash ^^^ DESTROYS ^^^ a Giant! [-113]	-	+
+1797405895	coin	DaBot	50	40166	dungeon.are	+1	loot	autoloot	corpse of a Giant	2236814945
+1797405895	coin	DaBot	50	40166	dungeon.are	+98	loot	(violence)	corpse of a Giant	2236815043
+1797405895	cmd	DaBot	50	40166	dungeon.are	standing	91	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 50 (4/18 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797405896	cmd	DaBot	50	40167	dungeon.are	standing	92	0	-	west		A cavern of broken columns //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797405897	cmd	DaBot	50	40167	dungeon.are	standing	92	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The nasty, old troll! [-111] // The nasty, old troll parries your attack. // Your slash misses The nasty, old troll. [-0]	-	+
