@@ -44342,3 +44342,10 @@
 1797404967	cmd	DaBot	50	40074	dungeon.are	standing	100	0	-	wear	'signet valhalla'	You stop using Graveloop, a signet. // You wear a signet of Valhalla on your left finger.	-	-
 1797404968	cmd	DaBot	50	40081	dungeon.are	standing	100	0	-	north		A shaft going down //   Loose stones shift underfoot, and the sound echoes away.  The rock // sweats, and the air tastes of iron and earth.  A black shaft drops away	-	+
 1797404970	cmd	DaBot	50	40081	dungeon.are	standing	100	0	-	kill	foe	Faelan Holder of the Way Down parries your attack. // Your pound maims Faelan Holder of the Way Down! [-34] // Your pound *** DEVASTATES *** Faelan Holder of the Way Down! [-78]	-	+
+1797405060	got	DaBot	50	40081	dungeon.are	39830	a Warding cape of the Boar	armor	50	27040200	autoloot	corpse of Faelan Holder of the Way Down
+1797405060	coin	DaBot	50	40081	dungeon.are	+2	loot	autoloot	corpse of Faelan Holder of the Way Down	1911228186
+1797405060	coin	DaBot	50	40081	dungeon.are	+100	loot	(violence)	corpse of Faelan Holder of the Way Down	1911228286
+1797405060	cmd	DaBot	50	40081	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (23/24 cleared), 100 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // The stair down is right here: go DOWN.	-	+
+1797405061	cmd	DaBot	50	40090	dungeon.are	standing	100	1	-	down		Found for you: a Sound amulet. // Not an upgrade: -5% damage per round over Mirecharm, an amulet. // Found for you: Sturdy gauntlets.	-	+
+1797405062	cmd	DaBot	50	40090	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797405064	cmd	DaBot	50	40091	dungeon.are	standing	100	0	-	east		A miners' shrine //   The ceiling drops so low here that you must stoop.  Old bones lie in a // heap, cracked open for the marrow.  A cairn of pale stone left by	-	+
