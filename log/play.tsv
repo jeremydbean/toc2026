@@ -43888,3 +43888,41 @@
 1797403769	item	DaBot	50	40260	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=37 cond=100 inside=0	dungeon
 1797403769	cmd	DaBot	50	39800	dungeon.are	standing	97	7	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797403769	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797403774	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'superior cape'	A) a Superior cape -- Magic, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797403776	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'keen sandals'	A) Keen sandals -- Magic, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797403777	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'fine whip'	A) a Fine whip -- Common, item level 50 // B) Ravenedge of Branani -- Epic, item level 29 (worn) //                        A            B	-	+
+1797403779	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'fine glaive'	A) a Fine glaive -- Common, item level 50 // B) Ravenedge of Branani -- Epic, item level 29 (worn) //                        A            B	-	+
+1797403780	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'sound sabatons'	A) Sound sabatons -- Common, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797403782	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'keen greaves breas'	A) Keen greaves of Breas -- Magic, item level 50 // B) Grim leggings -- Magic, item level 28 (worn) //                        A            B	-	+
+1797403783	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'grim sandals'	A) Grim sandals -- Magic, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797403785	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'cracked belt'	A) a Cracked belt -- Junk, item level 50 // B) a sash of Draga -- Magic, item level 33 (worn) //                        A            B	-	+
+1797403786	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'plain sash'	A) a Plain sash -- Common, item level 50 // B) a sash of Draga -- Magic, item level 33 (worn) //                        A            B	-	+
+1797403788	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'fine cuff'	A) a Fine cuff -- Common, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797403789	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'fine helm'	A) a Fine helm -- Common, item level 50 // B) a Warding hood of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797403791	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'sound torc'	A) a Sound torc -- Common, item level 50 // B) a Warding amulet of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797403792	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'grim kite shield draga'	A) a Grim kite shield of Draga -- Magic, item level 50 // B) Hollowwall, a buckler -- Rare, item level 50 (worn) //                        A            B	-	+
+1797403794	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'runeguard sleeves'	A) Runeguard sleeves -- Rare, item level 49 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797403795	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'thorngrip branani'	A) Thorngrip of Branani -- Epic, item level 48 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797403797	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'deepdelvers lamp-helm'	A) the Deepdelver's lamp-helm -- Legendary, item level 45 // B) a Warding hood of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797403798	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'doomshroud valhalla'	A) Doomshroud of Valhalla -- Epic, item level 44 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797403800	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'bonecrown helm'	A) Bonecrown, a helm -- Rare, item level 44 // B) a Warding hood of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797403801	item	DaBot	50	39800	dungeon.are	39830	a Superior cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	item	DaBot	50	39800	dungeon.are	39826	Keen sandals	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	item	DaBot	50	39800	dungeon.are	39820	a Fine whip	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	item	DaBot	50	39800	dungeon.are	39821	a Fine glaive	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	item	DaBot	50	39800	dungeon.are	39826	Sound sabatons	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	item	DaBot	50	39800	dungeon.are	39825	Keen greaves of Breas	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	item	DaBot	50	39800	dungeon.are	39826	Grim sandals	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	item	DaBot	50	39800	dungeon.are	39831	a Cracked belt	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	item	DaBot	50	39800	dungeon.are	39831	a Plain sash	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	item	DaBot	50	39800	dungeon.are	39832	a Fine cuff	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	item	DaBot	50	39800	dungeon.are	39824	a Fine helm	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	item	DaBot	50	39800	dungeon.are	39834	a Sound torc	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	item	DaBot	50	39800	dungeon.are	39829	a Grim kite shield of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797403801	coin	DaBot	50	39800	dungeon.are	+243361800	other	salvage	-	1587736180
+1797403801	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 13 pieces: 243p 36g 18s.	-	-
+1797403802	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	remove	'stormgrasp gauntlets'	You stop using Stormgrasp gauntlets.	-	-
+1797403802	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	socket	'radiant amethyst' 'stormgrasp gauntlets'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Stormgrasp gauntlets (91% of the best of its kind; a rare piece holds 90%).'	-	-
+1797403802	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	wear	'stormgrasp gauntlets'	You wear Stormgrasp gauntlets on your hands.	-	-
+1797403803	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'irongrasp gauntlets'	A) Irongrasp gauntlets -- Rare, item level 37 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797403805	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	compare	'gravefang elestair'	A) Gravefang of Elestair -- Epic, item level 37 // B) Ravenedge of Branani -- Epic, item level 29 (worn) //                        A            B	-	+
