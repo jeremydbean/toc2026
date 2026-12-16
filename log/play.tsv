@@ -47663,3 +47663,26 @@
 1797434348	laid	-	0	0	-	1340	herb	41	a sprig of mistletoe	4346	dresden_xmas.are	scatter
 1797434348	laid	-	0	0	-	1341	herb	45	a sarsaparilla vine	4608	dresden_xmas.are	scatter
 1797434348	laid	-	0	0	-	1342	component	77	a vial of medusa eye fluid	7636	ultima.are	scatter
+1797434364	got	DaBot	50	40009	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Magma Troll
+1797434364	got	DaBot	50	40009	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of A Magma Troll
+1797434364	coin	DaBot	50	40009	dungeon.are	+2	loot	autoloot	corpse of A Magma Troll	5421427222
+1797434364	coin	DaBot	50	40009	dungeon.are	+94	loot	(violence)	corpse of A Magma Troll	5421427316
+1797434364	cmd	DaBot	50	40009	dungeon.are	standing	94	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 50 (8/17 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797434366	cmd	DaBot	50	40010	dungeon.are	standing	94	0	-	south		A storeroom of rusted ingots //   Runes of oath and warning are cut deep into the stone above the doors. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797434367	cmd	DaBot	50	40011	dungeon.are	standing	94	0	-	east		A slag-run corridor //   Bellows the size of a house sag against the wall, their leather cracked. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797434368	cmd	DaBot	50	40011	dungeon.are	standing	93	0	-	kill	foe	Your slash <<< ERADICATES >>> A Dwarven Guard! [-159] // Your slash *** DEVASTATES *** A Dwarven Guard! [-62] // Your slash ^^^ DESTROYS ^^^ A Dwarven Guard! [-82]	-	+
+1797434382	coin	DaBot	50	40011	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Guard	5421427318
+1797434382	coin	DaBot	50	40011	dungeon.are	+96	loot	(violence)	corpse of A Dwarven Guard	5421427414
+1797434382	cmd	DaBot	50	40011	dungeon.are	standing	94	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 50 (9/17 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797434383	got	DaBot	50	40011	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797434383	cmd	DaBot	50	40011	dungeon.are	standing	94	0	-	get	key	You get a tarnished vault key.	-	-
+1797434385	cmd	DaBot	50	40011	dungeon.are	standing	94	0	-	unlock	east	*Click*	-	-
+1797434385	cmd	DaBot	50	40011	dungeon.are	standing	94	0	-	open	east	Ok.	-	-
+1797434385	cmd	DaBot	50	40012	dungeon.are	standing	94	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-8] // A sealed strongroom	-	+
+1797434386	cmd	DaBot	50	40012	dungeon.are	standing	94	0	-	open	chest	It's locked.	-	-
+1797434387	cmd	DaBot	50	40012	dungeon.are	standing	94	0	-	get	all chest	The chest is closed.	-	-
+1797434388	cmd	DaBot	50	40011	dungeon.are	standing	94	0	-	west		A slag-run corridor //   Bellows the size of a house sag against the wall, their leather cracked. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797434389	cmd	DaBot	50	40010	dungeon.are	standing	93	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You injure yourself. [-13] // A storeroom of rusted ingots	-	+
+1797434391	laid	-	0	0	-	1348	component	54	eye of newt	13052	lakes.are	scatter
+1797434391	cmd	DaBot	50	40013	dungeon.are	standing	93	0	-	west		A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797434392	cmd	DaBot	50	40013	dungeon.are	standing	93	0	-	kill	foe	A Slag Demon dodges your attack. // Your slash ^^^ DESTROYS ^^^ A Slag Demon! [-81] // A Slag Demon parries your attack.	-	+
