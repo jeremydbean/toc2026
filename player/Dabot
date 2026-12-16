@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797446855
+LogO 1797446908
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 69398
+Plyd 69451
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 14 1000 51
-MeleeRatio 2332 1000
+SkillDamage 56 1000 51
+MeleeRatio 2151 1000
 Scro 22
 Room 39800
 Dungeon 67 1797448047 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1298 1298 95 2030 400 400
+HMV  1298 1298 18 2030 400 400
 NewGold 29
 NewPlat 9705
-NewCopp 89
+NewCopp 487
 NewSilv 0
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1856
+AchKills 1860
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -146,7 +146,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797446855
+LastOut  1797446908
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -158,7 +158,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  111246
+Exp  111646
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -274,8 +274,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  46  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  45  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -9945,6 +9945,88 @@ Lev  36
 Cost 3857112
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39965
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name rusted kite shield junk~
+ShD  a Rusted kite shield~
+Desc A Rusted kite shield lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe rusted kite shield junk provenance~ a Rusted kite shield, item level 51.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Echoing Deep (run 67), 2026-12-16; serial 1797446903000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END

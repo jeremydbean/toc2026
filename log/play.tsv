@@ -52491,3 +52491,17 @@
 1797446876	cmd	DaBot	51	40005	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 51 (2/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 200 experience, 0 quest points.	-	+
 1797446877	cmd	DaBot	51	40009	dungeon.are	standing	100	0	-	east		A cramped side passage //   A crude fire pit holds ashes that are not quite cold.  Pale fungus glows // faintly in the seams of the rock.	-	+
 1797446878	cmd	DaBot	51	40009	dungeon.are	standing	100	1	-	kill	foe	A giant spider parries your attack. // A giant spider dodges your attack. // A giant spider parries your attack.	-	+
+1797446888	got	DaBot	51	40009	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of a giant spider
+1797446888	coin	DaBot	51	40009	dungeon.are	+2	loot	autoloot	corpse of a giant spider	9705290291
+1797446888	coin	DaBot	51	40009	dungeon.are	+96	loot	(violence)	corpse of a giant spider	9705290387
+1797446888	cmd	DaBot	51	40009	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 51 (3/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 300 experience, 0 quest points.	-	+
+1797446889	cmd	DaBot	51	40015	dungeon.are	standing	100	0	-	north		A narrow crawlway //   Old bones lie in a heap, cracked open for the marrow.  Somewhere water // runs, loud in the dark and never seen.  A faint draught stirs along one	-	+
+1797446890	cmd	DaBot	51	40015	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === a goblin captain! [-149] // Your slash === OBLITERATES === a goblin captain! [-128] // Your slash ^^^ DESTROYS ^^^ a goblin captain! [-108]	-	-
+1797446903	got	DaBot	51	40015	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a goblin captain
+1797446903	got	DaBot	51	40015	dungeon.are	39829	a Rusted kite shield	armor	51	13790502	autoloot	corpse of a goblin captain
+1797446903	got	DaBot	51	40015	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of a goblin captain
+1797446903	coin	DaBot	51	40015	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	9705290389
+1797446903	coin	DaBot	51	40015	dungeon.are	+98	loot	(violence)	corpse of a goblin captain	9705290487
+1797446903	cmd	DaBot	51	40015	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 51 (4/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 400 experience, 0 quest points.	-	+
+1797446904	cmd	DaBot	51	40018	dungeon.are	standing	99	0	-	north		A shaft going down //   The rock sweats, and the air tastes of iron and earth.  A crude fire pit // holds ashes that are not quite cold.  A black shaft drops away into	-	+
+1797446906	cmd	DaBot	51	40018	dungeon.are	standing	99	0	-	kill	foe	Your slash <<< ERADICATES >>> Jessamine the Bone Warden! [-161] // Your slash ^^^ DESTROYS ^^^ Jessamine the Bone Warden! [-93] // Your slash === OBLITERATES === Jessamine the Bone Warden! [-123]	-	+
