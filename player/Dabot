@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797385425
+LogO 1797385441
 Vers 4
 Prom ~
 Race human~
@@ -24,26 +24,27 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 36
+Levl 37
 Tru  70
-Plyd 28200
+Plyd 28216
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 259 500 36
-MeleeRatio 1516 500
+SkillDamage 264 501 36
+MeleeRatio 1525 501
 Scro 22
 Room 39800
-Dungeon 43 1797384490 0 0 889
-DRenown 483 483 0 20803 48 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+Dungeon 0 1797384490 0 0 889
+DRenown 498 498 0 20803 63 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
-HMV  339 563 389 1488 310 310
+DMastery cave 2
+HMV  292 577 745 1523 310 316
 NewGold 7
 NewPlat 81
-NewCopp 824
+NewCopp 904
 NewSilv 61
 BankCP 0
 IntTime 1797343562
@@ -52,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 529
+AchKills 530
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -97,24 +98,26 @@ Achv loot-epic 1797379416
 Achv loot-legendary 1797369798
 Achv early-fortune 1797369798
 Achv gem-first 1797344210
+Achv theme-cave 1797385439
 Achv hard-first 1797374802
 Achv solo-hard 1797374802
+Achv fast-hard 1797385439
 Achv theme-void 1797345222
 Achv bounty-first 1797344210
 Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 AchCount repairs 33
-AchCount dungeon-runs 5
+AchCount dungeon-runs 6
 AchCount dungeon-floors 16
-AchCount dungeon-bosses 5
+AchCount dungeon-bosses 6
 AchCount dungeon-epics 2
 AchCount dungeon-legendaries 3
-AchCount dungeon-hard 3
+AchCount dungeon-hard 4
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797385425
+LastOut  1797385441
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -125,8 +128,8 @@ SesKill  59
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3786
-Exp  73737
+QuestPnts 4003
+Exp  74570
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -156,8 +159,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 149
-Trai 42
+Prac 153
+Trai 43
 Tutorial 1 1877823
 TutSchool 1
 Save  -8
@@ -173,7 +176,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 505 1488 310
+HMVP 519 1523 316
 Cond 0 42 42
 Alias / who~
 Sk 100 'earthquake'
@@ -286,21 +289,6 @@ Cost 255
 Cond 100
 Repd 0
 Val  5 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  6
-Cost 306
-Cond 100
-Repd 0
-Val  6 107 -1 -1 2
 Spell 1 'restore mana'
 End
 
@@ -1477,7 +1465,7 @@ ExtF 64
 Wear 6
 Lev  36
 Cost 1102032
-Cond 100
+Cond 95
 Repd 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 36 -1 2 19 0 0
@@ -2044,21 +2032,6 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  36
-Cost 275508
-Cond 100
-Repd 0
-Val  36 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39823
 Nest 0
 Name battleworn breastplate junk~
@@ -2128,6 +2101,34 @@ ExDe fine legguards common provenance~ Fine legguards, item level 36.
 Quality: common; made for a warrior.
 Found by DaBot on floor 5 of The Hollow Deeps (run 43), 2026-12-16; serial 1797385217000.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name plain morning star common~
+ShD  a Plain morning star~
+Desc A Plain morning star lies here.~
+Wear -1
+Lev  37
+Cost 566322
+Cond 100
+Repd 0
+Val  4 4 6 7 0
+ExDe plain morning star common provenance~ a Plain morning star, item level 37.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Hollow Deeps (run 43), 2026-12-16; serial 1797385439000.
+~
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #END

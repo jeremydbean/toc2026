@@ -37151,3 +37151,20 @@
 1797385422	cmd	DaBot	36	40132	dungeon.are	fighting	57	0	fight	cast	'harm'	Your harm spell grazes Ulgo King under the Stone. [-8]	-	-
 1797385425	cmd	DaBot	36	40132	dungeon.are	fighting	60	0	fight	cast	'harm'	Your harm spell grazes Ulgo King under the Stone. [-8]	-	-
 1797385428	cmd	DaBot	36	40132	dungeon.are	fighting	53	0	fight	quaff	mana	You quaff a pale mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797385431	cmd	DaBot	36	40132	dungeon.are	fighting	57	0	fight	cast	'harm'	Your harm spell mauls Ulgo King under the Stone. [-23]	-	-
+1797385434	cmd	DaBot	36	40132	dungeon.are	fighting	45	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797385437	cmd	DaBot	36	40132	dungeon.are	fighting	63	0	fight	cast	'harm'	Your harm spell wounds Ulgo King under the Stone. [-18]	-	-
+1797385439	level	DaBot	37	40132	dungeon.are	36	37	W	0	74570	561	(violence)
+1797385439	achieved	DaBot	37	40132	dungeon.are	theme-cave	10	630	(violence)
+1797385439	achieved	DaBot	37	40132	dungeon.are	fast-hard	35	665	(violence)
+1797385439	got	DaBot	37	40132	dungeon.are	39820	a Plain morning star	weapon	37	566322	autoloot	corpse of Ulgo King under the Stone
+1797385439	got	DaBot	37	40132	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Ulgo King under the Stone
+1797385439	coin	DaBot	37	40132	dungeon.are	+2	loot	autoloot	corpse of Ulgo King under the Stone	81076926
+1797385439	coin	DaBot	37	40132	dungeon.are	+78	loot	(violence)	corpse of Ulgo King under the Stone	81077004
+1797385440	cmd	DaBot	37	40132	dungeon.are	standing	50	0	-	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 36 (15/26 cleared), 105 min left. // This run: +4.5 levels (cap 0), 9044 experience, 442 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797385441	cmd	DaBot	37	40132	dungeon.are	standing	50	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797385441	item	DaBot	37	40132	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=46 cond=100 inside=0	dungeon
+1797385441	item	DaBot	37	40132	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=51 cond=100 inside=0	dungeon
+1797385441	item	DaBot	37	40132	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797385441	cmd	DaBot	37	39800	dungeon.are	standing	50	6	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797385441	cmd	DaBot	37	39800	dungeon.are	standing	50	0	-	dungeon	leave	You are not in a dungeon.	-	-
