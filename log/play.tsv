@@ -58127,3 +58127,10 @@
 1797464007	coin	DaBot	18	40240	dungeon.are	+260300	loot	get	an iron-bound chest	12667495218
 1797464007	cmd	DaBot	18	40240	dungeon.are	standing	77	0	-	get	all chest	You get a Sturdy helm from an iron-bound chest. // About the same as Oakcrown, a hood. // You get 2603 silver coins from an iron-bound chest.	-	-
 1797464008	cmd	DaBot	18	40223	dungeon.are	standing	77	0	-	west		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797464009	cmd	DaBot	18	40224	dungeon.are	standing	77	0	-	south		A forge-lit corridor //   Statues of bearded smiths stand guard in alcoves, hammers raised.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797464011	cmd	DaBot	18	40224	dungeon.are	standing	77	0	-	backstab	foe	Your backstab devastates the dwarven guard! [-31] // Your backstab maims the dwarven guard! [-36] // Your backstab scratches the dwarven guard. [-1]	-	-
+1797464028	coin	DaBot	18	40224	dungeon.are	+2	loot	autoloot	corpse of the dwarven guard	12667495220
+1797464028	coin	DaBot	18	40224	dungeon.are	+34	loot	(violence)	corpse of the dwarven guard	12667495254
+1797464028	cmd	DaBot	18	40224	dungeon.are	standing	79	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (3/17 cleared), 115 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797464029	cmd	DaBot	18	40225	dungeon.are	standing	79	0	-	south		A hall of broken moulds //   Coal dust lies thick on every ledge, printed with heavy boots.  The air // is hot and dry and tastes of iron and old coal smoke.	-	+
+1797464030	cmd	DaBot	18	40225	dungeon.are	standing	79	0	-	backstab	foe	Your backstab DISEMBOWELS the gnome guard! [-44] // Your backstab misses the gnome guard. [-0] // Your backstab MUTILATES the gnome guard! [-40]	-	-
