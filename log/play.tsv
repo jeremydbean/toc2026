@@ -48359,3 +48359,23 @@
 1797436091	coin	DaBot	50	40192	dungeon.are	+92	loot	(violence)	corpse of An Ember Drake	5773968663
 1797436091	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 50 (1/22 cleared), 115 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797436092	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	kill	foe	The Great Red Dragon dodges your attack. // Your slash <<< ERADICATES >>> the Great Red Dragon! [-152] // Your slash injures the Great Red Dragon. [-14]	-	+
+1797436103	coin	DaBot	50	40192	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	5773968665
+1797436103	coin	DaBot	50	40192	dungeon.are	+92	loot	(violence)	corpse of the Great Red Dragon	5773968757
+1797436103	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 50 (2/22 cleared), 115 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797436104	cmd	DaBot	50	40193	dungeon.are	standing	100	0	-	east		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  Red // light pulses dimly through cracks in the rock.	-	+
+1797436106	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	west		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
+1797436107	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797436109	cmd	DaBot	50	40193	dungeon.are	standing	100	0	-	east		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  Red // light pulses dimly through cracks in the rock.	-	+
+1797436111	cmd	DaBot	50	40193	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797436112	cmd	DaBot	50	40193	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> An Ember Drake! [-155] // Your slash *** DEVASTATES *** An Ember Drake! [-77] // Your slash === OBLITERATES === An Ember Drake! [-126]	-	-
+1797436124	coin	DaBot	50	40193	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	5773968759
+1797436124	coin	DaBot	50	40193	dungeon.are	+92	loot	(violence)	corpse of An Ember Drake	5773968851
+1797436136	got	DaBot	50	40193	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a hellhound
+1797436136	coin	DaBot	50	40193	dungeon.are	+2	loot	autoloot	corpse of a hellhound	5773968853
+1797436136	coin	DaBot	50	40193	dungeon.are	+98	loot	(violence)	corpse of a hellhound	5773968951
+1797436137	cmd	DaBot	50	40193	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 50 (4/22 cleared), 114 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797436138	cmd	DaBot	50	40194	dungeon.are	standing	100	0	-	south		A smoking corridor //   Old chains hang from the walls, their links fused together by heat.  Every // so often the floor trembles, and dust sifts down.  Vents in the floor	-	+
+1797436139	cmd	DaBot	50	40194	dungeon.are	standing	98	0	-	north		A Scorched Giant lunges into your path before you can get away! // You dodge A Scorched Giant's attack.	-	-
+1797436140	laid	-	0	0	-	1640	herb	41	a sprig of mistletoe	24243	crypt.are	scatter
+1797436140	laid	-	0	0	-	1641	herb	39	a chervil leaf	24247	crypt.are	scatter
+1797436140	laid	-	0	0	-	1642	component	85	a vial of crushed tarrasque scale	18235	gelidia.are	scatter
