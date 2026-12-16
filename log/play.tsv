@@ -55637,3 +55637,27 @@
 1797455572	cmd	DaBot	54	40042	dungeon.are	standing	100	0	-	north		A sunken mushroom grove //   Pale threads of fungus web the walls and creak softly when touched.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
 1797455573	cmd	DaBot	54	40041	dungeon.are	standing	100	0	-	west		A damp, spore-filled cavern //   The air is warm and wet, thick with a sweet, rotten smell.  Puffballs the // size of barrels lean against each other, ready to burst.	-	+
 1797455574	cmd	DaBot	54	40041	dungeon.are	standing	100	1	-	kill	foe	A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack.	-	+
+1797455588	got	DaBot	54	40041	dungeon.are	39831	a Fine girdle	armor	54	14601708	autoloot	corpse of A Dwarven Miner
+1797455588	coin	DaBot	54	40041	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846541737
+1797455588	coin	DaBot	54	40041	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	11846541841
+1797455588	cmd	DaBot	54	40041	dungeon.are	standing	99	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (11/21 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455590	cmd	DaBot	54	40041	dungeon.are	standing	99	0	-	cast	'identify' 'bonegrasp gloves'	Identifying it awakens a hidden power: -3 save vs spell. // Bonegrasp gloves // Rare Armor                             Hands	-	+
+1797455597	cmd	DaBot	54	40041	dungeon.are	standing	99	0	-	compare	'bonegrasp gloves'	A) Bonegrasp gloves -- Rare, item level 54 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797455597	cmd	DaBot	54	40042	dungeon.are	standing	99	0	-	east		A sunken mushroom grove //   Pale threads of fungus web the walls and creak softly when touched.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797455599	cmd	DaBot	54	40043	dungeon.are	standing	99	0	-	south		A hall of shelf fungus //   Old mining timbers have rotted to sponge, bearded with grey mould. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797455600	cmd	DaBot	54	40044	dungeon.are	standing	99	0	-	south		A sunken mushroom grove //   Puffballs the size of barrels lean against each other, ready to burst. // The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797455602	cmd	DaBot	54	40044	dungeon.are	standing	99	1	-	kill	foe	A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack.	-	-
+1797455615	got	DaBot	54	40044	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Dwarven Miner
+1797455615	got	DaBot	54	40044	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A Dwarven Miner
+1797455615	coin	DaBot	54	40044	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846541843
+1797455615	coin	DaBot	54	40044	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	11846541945
+1797455616	cmd	DaBot	54	40044	dungeon.are	standing	98	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (12/21 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455617	cmd	DaBot	54	40045	dungeon.are	standing	98	0	-	west		A sunken mushroom grove //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797455618	cmd	DaBot	54	40045	dungeon.are	standing	98	1	-	kill	foe	Your slash >>> ANNIHILATES <<< A Dwarven Miner! [-205] // Your slash === OBLITERATES === A Dwarven Miner! [-137] // A Dwarven Miner parries your attack.	-	+
+1797455636	got	DaBot	54	40045	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Dwarven Miner
+1797455636	got	DaBot	54	40045	dungeon.are	39825	Moth-eaten greaves	armor	54	14601708	autoloot	corpse of A Dwarven Miner
+1797455636	coin	DaBot	54	40045	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846541947
+1797455636	coin	DaBot	54	40045	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	11846542053
+1797455637	cmd	DaBot	54	40045	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (13/21 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455638	cmd	DaBot	54	40046	dungeon.are	standing	100	0	-	west		A cave of glowing caps //   Pale threads of fungus web the walls and creak softly when touched.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797455639	cmd	DaBot	54	40046	dungeon.are	standing	100	1	-	kill	foe	Your slash >>> ANNIHILATES <<< A Dwarven Miner! [-207] // Your slash DISEMBOWELS A Dwarven Miner! [-44] // A Dwarven Miner parries your attack.	-	+
