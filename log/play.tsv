@@ -55238,3 +55238,11 @@
 1797454555	cmd	DaBot	54	40230	dungeon.are	standing	100	0	-	north		A cart-track tunnel //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Somewhere far off a hammer rings, slow and steady, though no one	-	+
 1797454556	cmd	DaBot	54	40229	dungeon.are	standing	100	0	-	west		A cart ramp going down //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Heat breathes up through grates in the floor from fires far below.  A	-	+
 1797454557	cmd	DaBot	54	40229	dungeon.are	standing	100	1	-	kill	foe	Nimue the Stair-Sworn dodges your attack. // Your slash <<< ERADICATES >>> Nimue the Stair-Sworn! [-158] // Your slash DISEMBOWELS Nimue the Stair-Sworn! [-43]	-	+
+1797454618	got	DaBot	54	40229	dungeon.are	39830	a Sound mantle	armor	54	14601708	autoloot	corpse of Nimue the Stair-Sworn
+1797454618	coin	DaBot	54	40229	dungeon.are	+2	loot	autoloot	corpse of Nimue the Stair-Sworn	11323038156
+1797454618	coin	DaBot	54	40229	dungeon.are	+108	loot	(violence)	corpse of Nimue the Stair-Sworn	11323038264
+1797454618	cmd	DaBot	54	40229	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 54 (11/20 cleared), 104 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is right here: 	-	+
+1797454620	cmd	DaBot	54	40250	dungeon.are	standing	100	1	-	down		Found for you: Wrathmantle, a cloak. // Not an upgrade: +4% toughness over Stormmantle, a cloak (+1 hidden). // Found for you: Fine boots.	-	+
+1797454621	cmd	DaBot	54	40250	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797454623	cmd	DaBot	54	40251	dungeon.are	standing	100	0	-	north		A smiths' shrine //   Heat breathes up through grates in the floor from fires far below.  Coal // dust lies thick on every ledge, printed with heavy boots.  A shrine of	-	+
+1797454624	cmd	DaBot	54	40251	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
