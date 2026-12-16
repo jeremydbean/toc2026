@@ -38328,3 +38328,12 @@
 1797388460	cmd	DaBot	40	40225	dungeon.are	standing	81	0	-	east		A spiral of hanging stones //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.	-	+
 1797388461	cmd	DaBot	40	40224	dungeon.are	standing	81	0	-	south		A Healing Room //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.  This is a	-	+
 1797388463	cmd	DaBot	40	40224	dungeon.are	standing	81	0	-	sleep		You go to sleep.	-	-
+1797388509	cmd	DaBot	40	40224	dungeon.are	sleeping	100	1	-	inventory		You are carrying: // (13) a strong healing draught //      Moth-eaten legguards	-	+
+1797388531	cmd	DaBot	40	40224	dungeon.are	sleeping	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797388531	cmd	DaBot	40	40224	dungeon.are	sleeping	100	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797388532	refused	DaBot	40	40224	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797388561	cmd	DaBot	40	40224	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1797388561	cmd	DaBot	40	40224	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797388562	cmd	DaBot	40	40224	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797388564	cmd	DaBot	40	40225	dungeon.are	standing	100	0	-	north		A spiral of hanging stones //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.	-	+
+1797388565	cmd	DaBot	40	40226	dungeon.are	standing	100	0	-	west		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
