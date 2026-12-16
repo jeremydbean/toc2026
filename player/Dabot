@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797454456
+LogO 1797454515
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 76999
+Plyd 77058
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 1852 1000
+MeleeRatio 1975 1000
 Scro 22
 Room 39800
 Dungeon 72 1797454805 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1352 1352 9 2137 418 418
+HMV  1352 1352 12 2137 418 418
 NewGold 3003
 NewPlat 11293
-NewCopp 4518
+NewCopp 4838
 NewSilv 31
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2166
+AchKills 2169
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797454456
+LastOut  1797454515
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,9 +277,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'stone skin'  54   9 -64  17          0          0
-AffD 'haste'  48  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'stone skin'  54   8 -64  17          0          0
+AffD 'haste'  48  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -12103,6 +12103,61 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name robe valhalla magic~
+ShD  a robe of Valhalla~
+Desc A robe of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 3 19 0 0
+Affect -1 54 -1 3 18 0 0
+ExDe robe valhalla magic provenance~ a robe of Valhalla, item level 54.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797454471000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sound coif common~
+ShD  a Sound coif~
+Desc A Sound coif lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  19 19 19 19 0
+ExDe sound coif common provenance~ a Sound coif, item level 54.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797454483000.
+~
 End
 
 #END
