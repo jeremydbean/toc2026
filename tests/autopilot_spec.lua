@@ -1197,6 +1197,48 @@ test("identifies hidden-affix gear with scroll of plain sight or identify, compa
   yes(has(m.take(), "cast 'identify' 'gravewardens greaves'"), "casts identify when no plain sight scroll")
 end)
 
+test("hall routine identifies worn hidden gear, combines 3+ gems, and sockets empty worn sockets", function()
+  local b = bot()
+  b.ap:start("hard")
+  b.room(39800, {})
+  b.ap:gmcp("Char.Items", {
+    equipment = {
+      { name = "the Starless Helm", dungeon = { quality = "legendary", hidden = true, sockets = { "" } } },
+    },
+    inventory = {
+      { name = "a scroll of plain sight" },
+      { name = "a chipped ruby", dungeon = { gem = "chipped ruby", type = "ruby", grade = "chipped", level = 1 } },
+      { name = "a chipped ruby", dungeon = { gem = "chipped ruby", type = "ruby", grade = "chipped", level = 1 } },
+      { name = "a chipped ruby", dungeon = { gem = "chipped ruby", type = "ruby", grade = "chipped", level = 1 } },
+    },
+  })
+  b.take()
+
+  -- 1) Identifies worn hidden piece first.
+  b.tick(5)
+  yes(has(b.take(), "recite sight 'starless helm'"), "identifies worn hidden item")
+
+  -- 2) Compares/checks, then salvages and combines 3 chipped rubies before socketing.
+  b.tick(5)
+  b.take() -- compare
+  b.tick(5)
+  local hall_cmds = b.take()
+  yes(has(hall_cmds, "salvage magic all"), "salvages unworn gear")
+  yes(has(hall_cmds, "combine all ruby"), "combines 3+ same-grade gems first")
+
+  -- Server updates Char.Items with the combined flawed ruby -> now sockets it!
+  b.ap:gmcp("Char.Items", {
+    equipment = {
+      { name = "the Starless Helm", dungeon = { quality = "legendary", hidden = false, sockets = { "" } } },
+    },
+    inventory = {
+      { name = "a flawed ruby", dungeon = { gem = "flawed ruby", type = "ruby", grade = "flawed", level = 6 } },
+    },
+  })
+  b.tick(5)
+  yes(has(b.take(), "socket 'flawed ruby' 'starless helm'"), "sockets combined gem into worn gear")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

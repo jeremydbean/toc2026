@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-15.8"
+AP.VERSION = "2026-12-15.9"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -279,11 +279,15 @@ function AP:reset_all()
   self.heal_draughts = 0    -- carried dungeon healing draughts (Char.Items)
   self.mana_draughts = 0    -- carried dungeon mana draughts (Char.Items)
   self.sight_scrolls = 0    -- carried scrolls of plain sight (Char.Items)
-  self.hidden_items = {}    -- carried item names with unrevealed hidden affixes
+  self.hidden_items = {}    -- carried/worn item names with unrevealed hidden affixes
   self.dungeon_gear = {}    -- carried dungeon equipment names (Char.Items)
+  self.carried_gems = {}    -- { name =, level = } carried dungeon gems (Char.Items)
+  self.open_sockets = {}    -- worn item names with at least one empty ("") socket
   self.id_tried = {}        -- item name -> true once identify/scroll tried
   self.compared = {}        -- item name -> true once compared
   self.compare_queue = {}   -- item name -> true to compare next (after identify)
+  self.combine_tried = {}   -- gem type -> true once combine all <type> tried this hall visit
+  self.socket_tried = {}    -- "item|gem" -> true once socket attempt made
   self.heal_potion_word = nil -- fallback non-draught healing potion noun
   self.mana_potion_word = nil -- fallback non-draught mana potion noun
   self.last_need_cmd = nil  -- "snack", "jug", "food", "drink", "heal_draught", "mana_draught", "heal_potion", "mana_potion"
@@ -322,6 +326,8 @@ function AP:reset_run()
   self.start_tries = 0
   self.has_vault_key = false
   self.hall_salvaged = false
+  self.combine_tried = {}
+  self.socket_tried = {}
   self:reset_floor()
 end
 
@@ -597,7 +603,7 @@ function AP:gmcp(name, data)
       local hp_pot, mp_pot = nil, nil
       local vkey = false
       local sights = 0
-      local hidden_list, gear_list = {}, {}
+      local hidden_list, gear_list, gem_list = {}, {}, {}
       for _, it in ipairs(data.inventory) do
         if type(it) == "table" and type(it.name) == "string" then
           local low = it.name:lower()
@@ -609,7 +615,14 @@ function AP:gmcp(name, data)
             if it.dungeon.hidden == true then
               hidden_list[#hidden_list + 1] = it.name
             end
-            if it.dungeon.quality and not it.dungeon.gem then
+            if it.dungeon.gem then
+              gem_list[#gem_list + 1] = {
+                name = it.dungeon.gem,
+                type = type(it.dungeon.type) == "string" and it.dungeon.type:lower() or nil,
+                grade = type(it.dungeon.grade) == "string" and it.dungeon.grade:lower() or nil,
+                level = tonumber(it.dungeon.level) or 1,
+              }
+            elseif it.dungeon.quality then
               gear_list[#gear_list + 1] = it.name
             end
           end
@@ -642,16 +655,19 @@ function AP:gmcp(name, data)
       self.food_word = food_word
       self.drink_word = drink_word
       self.has_vault_key = vkey
+      table.sort(gem_list, function(a, b) return a.level > b.level end)
       self.heal_draughts = hd
       self.mana_draughts = md
       self.sight_scrolls = sights
-      self.hidden_items = hidden_list
+      self.hidden_inv = hidden_list
       self.dungeon_gear = gear_list
+      self.carried_gems = gem_list
       self.heal_potion_word = hp_pot
       self.mana_potion_word = mp_pot
     end
     if type(data.equipment) == "table" then
       local bow = false
+      local hidden_eq, sockets_list = {}, {}
       for _, it in ipairs(data.equipment) do
         if type(it) == "table" and type(it.name) == "string" then
           local low = it.name:lower()
@@ -661,9 +677,31 @@ function AP:gmcp(name, data)
               or string.find(low, "crossbow", 1, true) then
             bow = true
           end
+          if type(it.dungeon) == "table" then
+            if it.dungeon.hidden == true then
+              hidden_eq[#hidden_eq + 1] = it.name
+            end
+            if type(it.dungeon.sockets) == "table" then
+              for _, s in ipairs(it.dungeon.sockets) do
+                if s == "" then
+                  sockets_list[#sockets_list + 1] = it.name
+                  break
+                end
+              end
+            end
+          end
         end
       end
       self.wielding_bow = bow
+      self.hidden_eq = hidden_eq
+      self.open_sockets = sockets_list
+    end
+    -- Combine hidden items from both worn equipment and carried inventory.
+    if type(data.inventory) == "table" or type(data.equipment) == "table" then
+      local combined = {}
+      for _, n in ipairs(self.hidden_eq or {}) do combined[#combined + 1] = n end
+      for _, n in ipairs(self.hidden_inv or {}) do combined[#combined + 1] = n end
+      self.hidden_items = combined
     end
   elseif name == "Char.Vitals" then
     self.hp = tonumber(data.hp) or self.hp
@@ -1581,6 +1619,49 @@ function AP:tend_gear(do_compare)
   return false
 end
 
+-- Combine carried gems into higher grades at Mirabel (3+ of same type & grade).
+function AP:tend_combine()
+  local counts = {}
+  for _, gem in ipairs(self.carried_gems or {}) do
+    if gem.type and gem.grade and not self.combine_tried[gem.type] then
+      local key = gem.type .. ":" .. gem.grade
+      counts[key] = (counts[key] or 0) + 1
+      if counts[key] >= 3 then
+        self.combine_tried[gem.type] = true
+        self:say("combining " .. gem.type .. " gems.")
+        self:send("combine all " .. gem.type)
+        return true
+      end
+    end
+  end
+  return false
+end
+
+-- Socket carried gems into empty sockets on worn gear at Mirabel (in the hall).
+function AP:tend_sockets()
+  local gems = self.carried_gems or {}
+  local pieces = self.open_sockets or {}
+  if #gems == 0 or #pieces == 0 then return false end
+  for _, item_name in ipairs(pieces) do
+    local item_t = item_target(item_name)
+    if item_t then
+      for _, gem in ipairs(gems) do
+        local key = item_name .. "|" .. gem.name
+        if not self.socket_tried[key] then
+          local gem_t = item_target(gem.name)
+          if gem_t then
+            self.socket_tried[key] = true
+            self:say("socketing " .. gem.name .. " into " .. item_name .. ".")
+            self:send("socket " .. gem_t .. " " .. item_t)
+            return true
+          end
+        end
+      end
+    end
+  end
+  return false
+end
+
 -- Quaff a carried healing or mana draught (inside dungeons) or regular potion.
 function AP:quaff_draught(want_hp, want_mana)
   if want_hp then
@@ -1769,7 +1850,7 @@ function AP:decide_outside(now)
   self.recall_tries = 0
 
   -- In the hall: identify hidden items & compare carried dungeon gear for
-  -- upgrades BEFORE salvaging unworn gear at Mirabel.
+  -- upgrades BEFORE salvaging, then salvage, then combine 3+ gems, then socket.
   if not self.sleeping and self:tend_gear(true) then
     self:wait(1.5)
     return
@@ -1777,6 +1858,14 @@ function AP:decide_outside(now)
   if cfg.salvage and not self.hall_salvaged and not self.sleeping then
     self.hall_salvaged = true
     self:send("salvage " .. (cfg.salvage_tier or "magic") .. " all")
+  end
+  if not self.sleeping and self:tend_combine() then
+    self:wait(1.5)
+    return
+  end
+  if not self.sleeping and self:tend_sockets() then
+    self:wait(1.5)
+    return
   end
   if self.cooldown_until and now < self.cooldown_until then
     if cfg.sleep_in_hall and not self.sleeping and now >= (self.sleep_blocked_until or 0) then
@@ -2194,13 +2283,15 @@ function AP:command(arg)
   elseif verb == "gear" then
     self.id_tried = {}
     self.compared = {}
+    self.combine_tried = {}
+    self.socket_tried = {}
     self.hall_salvaged = false
     for _, name in ipairs(self.dungeon_gear or {}) do
       self.compare_queue[name] = true
     end
     self:send("inventory")
     self.last_said = nil
-    self:say("checking inventory for hidden affixes and gear upgrades.")
+    self:say("checking gear for hidden affixes, upgrades, and empty sockets.")
   elseif verb == "salvage" then
     local w = rest:lower()
     if w == "off" or w == "none" then
