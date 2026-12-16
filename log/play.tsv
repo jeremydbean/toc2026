@@ -50055,3 +50055,22 @@
 1797439863	cmd	DaBot	50	40048	dungeon.are	standing	100	0	-	south		A cold vaulted hall //   Frozen footprints, far too large, lead off into the dark.  Blue light // seeps through the ice from somewhere far above.	-	+
 1797439864	cmd	DaBot	50	40048	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Whitish Troll! [-116] // Your slash >>> ANNIHILATES <<< a Whitish Troll! [-208] // Your slash === OBLITERATES === a Whitish Troll! [-137]	-	-
 1797439864	laid	-	0	0	-	2319	component	71	a goblin's finger	29557	lud.are	scatter
+1797439872	coin	DaBot	50	40048	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7268920119
+1797439872	coin	DaBot	50	40048	dungeon.are	+94	loot	(violence)	corpse of a Whitish Troll	7268920213
+1797439872	cmd	DaBot	50	40048	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (13/23 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797439873	cmd	DaBot	50	40049	dungeon.are	standing	100	0	-	west		A cave of black ice //   Every sound is muffled, as if the cold swallows it.  Old furs lie frozen // stiff in a corner, their owner long gone.	-	+
+1797439875	cmd	DaBot	50	40049	dungeon.are	standing	100	0	-	kill	foe	A Whitish Troll dodges your attack. // A Whitish Troll parries your attack. // A Whitish Troll dodges your attack.	-	+
+1797439890	coin	DaBot	50	40049	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7268920215
+1797439890	coin	DaBot	50	40049	dungeon.are	+94	loot	(violence)	corpse of a Whitish Troll	7268920309
+1797439890	cmd	DaBot	50	40049	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (14/23 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797439891	cmd	DaBot	50	40050	dungeon.are	standing	100	0	-	west		A hall of icicles //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.	-	+
+1797439893	cmd	DaBot	50	40049	dungeon.are	standing	100	0	-	east		A cave of black ice //   Every sound is muffled, as if the cold swallows it.  Old furs lie frozen // stiff in a corner, their owner long gone.	-	+
+1797439894	cmd	DaBot	50	40049	dungeon.are	standing	100	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797439896	cmd	DaBot	50	40050	dungeon.are	standing	100	0	-	west		A hall of icicles //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.	-	+
+1797439897	cmd	DaBot	50	40050	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797439899	cmd	DaBot	50	40050	dungeon.are	standing	100	0	-	kill	foe	A champion Storm Giant dodges your attack. // A champion Storm Giant dodges your attack. // A champion Storm Giant parries your attack.	-	+
+1797439911	got	DaBot	50	40050	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a champion Storm Giant
+1797439911	coin	DaBot	50	40050	dungeon.are	+2	loot	autoloot	corpse of a champion Storm Giant	7268920311
+1797439911	coin	DaBot	50	40050	dungeon.are	+100	loot	(violence)	corpse of a champion Storm Giant	7268920411
+1797439916	laid	-	0	0	-	2329	herb	53	a huckleberry	5839	mid_ruin.are	scatter
+1797439916	laid	-	0	0	-	2330	herb	42	a marjoram plant	5742	mid_ruin.are	scatter
