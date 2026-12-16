@@ -37523,3 +37523,20 @@
 1797386253	cmd	DaBot	38	40163	dungeon.are	standing	86	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-4] // A room that folds in on itself	-	+
 1797386255	cmd	DaBot	38	40162	dungeon.are	standing	85	0	-	west		A Healing Room //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.  This	-	+
 1797386256	cmd	DaBot	38	40162	dungeon.are	standing	85	0	-	sleep		You go to sleep.	-	-
+1797386424	cmd	DaBot	38	40162	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1797386424	cmd	DaBot	38	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797386425	cmd	DaBot	38	40162	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797386430	cmd	DaBot	38	40163	dungeon.are	standing	100	0	-	east		A room that folds in on itself //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1797386431	cmd	DaBot	38	40164	dungeon.are	standing	100	0	-	east		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.  The stones here	-	+
+1797386433	cmd	DaBot	38	40165	dungeon.are	standing	99	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-7] // A corridor that goes on too long	-	+
+1797386434	cmd	DaBot	38	40166	dungeon.are	standing	97	0	-	north		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797386435	cmd	DaBot	38	40167	dungeon.are	standing	97	0	-	north		A cavern lit by dead stars //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797386436	cmd	DaBot	38	40168	dungeon.are	standing	97	0	-	west		A spiral of hanging stones //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797386438	cmd	DaBot	38	40169	dungeon.are	standing	97	0	-	west		A spiral of hanging stones //   A whisper repeats your last words back to you, slightly wrong.  Shards of // rock hang in the air, turning slowly, never falling.	-	+
+1797386439	cmd	DaBot	38	40170	dungeon.are	standing	97	0	-	west		A narrow bridge over nothing //   Something vast moves in the black beyond the edge, and is gone.  The air // tastes of metal and of nothing, both at once.	-	+
+1797386440	cmd	DaBot	38	40171	dungeon.are	standing	97	0	-	west		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797386441	cmd	DaBot	38	40172	dungeon.are	standing	100	0	-	west		A hall of upside-down pillars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
+1797386443	cmd	DaBot	38	40173	dungeon.are	standing	100	0	-	west		A pocket of whispering dark //   Something vast moves in the black beyond the edge, and is gone.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797386444	cmd	DaBot	38	40174	dungeon.are	standing	100	0	-	north		A gallery of frozen light //   Your shadow stretches the wrong way, toward nothing.  The air tastes of // metal and of nothing, both at once.	-	+
+1797386445	cmd	DaBot	38	40175	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.	-	+
+1797386446	cmd	DaBot	38	40176	dungeon.are	standing	100	0	-	east		A gallery of frozen light //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
