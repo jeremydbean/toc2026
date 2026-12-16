@@ -35791,3 +35791,18 @@
 1797383261	cmd	DaBot	32	40299	dungeon.are	fighting	57	0	fight	cast	'harm'	Your harm spell DISMEMBERS Xoth Hunger at the Edge! [-48]	-	-
 1797383264	cmd	DaBot	32	40299	dungeon.are	fighting	61	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** Xoth Hunger at the Edge! [-64]	-	-
 1797383267	cmd	DaBot	32	40299	dungeon.are	fighting	51	0	fight	cast	'harm'	Your harm spell DISEMBOWELS Xoth Hunger at the Edge! [-41]	-	-
+1797383270	cmd	DaBot	32	40299	dungeon.are	fighting	54	0	fight	cast	'harm'	Your harm spell wounds Xoth Hunger at the Edge. [-19]	-	-
+1797383273	cmd	DaBot	32	40299	dungeon.are	fighting	46	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797383277	cmd	DaBot	32	40299	dungeon.are	fighting	79	0	fight	cast	'harm'	Your harm spell mauls Xoth Hunger at the Edge. [-22]	-	-
+1797383280	cmd	DaBot	32	40299	dungeon.are	fighting	70	0	fight	cast	'harm'	Your harm spell hits Xoth Hunger at the Edge. [-10]	-	-
+1797383280	got	DaBot	32	40299	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Xoth Hunger at the Edge
+1797383280	got	DaBot	32	40299	dungeon.are	39823	a Fine hauberk	armor	32	489792	autoloot	corpse of Xoth Hunger at the Edge
+1797383280	got	DaBot	32	40299	dungeon.are	39902	a cut ruby	treasure	12	183744	autoloot	corpse of Xoth Hunger at the Edge
+1797383280	coin	DaBot	32	40299	dungeon.are	+2	loot	autoloot	corpse of Xoth Hunger at the Edge	34076834
+1797383280	coin	DaBot	32	40299	dungeon.are	+68	loot	(violence)	corpse of Xoth Hunger at the Edge	34076902
+1797383283	cmd	DaBot	32	40299	dungeon.are	standing	50	0	-	dungeon		The Unlit Expanse (Hard), floor 5 of 5 at level 31 (16/25 cleared), 56 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This run: +6.0 levels (cap 0), 11960 experience, 915 quest p	-	+
+1797383283	item	DaBot	32	40299	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=57 cond=100 inside=0	dungeon
+1797383283	item	DaBot	32	40299	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=10 cond=100 inside=0	dungeon
+1797383283	item	DaBot	32	40299	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797383283	cmd	DaBot	32	39800	dungeon.are	standing	50	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797383284	cmd	DaBot	32	39800	dungeon.are	standing	50	0	-	dungeon	leave	You are not in a dungeon.	-	-
