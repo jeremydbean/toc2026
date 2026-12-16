@@ -50183,3 +50183,18 @@
 1797440181	laid	-	0	0	-	2381	component	88	a vial of green slime	5204	oldthalo.are	scatter
 1797440182	cmd	DaBot	50	40072	dungeon.are	standing	100	0	-	east		A chamber of frozen pillars //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // The floor is a sheet of black ice, treacherous underfoot.	-	+
 1797440184	cmd	DaBot	50	40072	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Whitish Troll! [-97] // A Whitish Troll dodges your attack. // A Whitish Troll parries your attack.	-	+
+1797440190	coin	DaBot	50	40072	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7295962005
+1797440190	coin	DaBot	50	40072	dungeon.are	+92	loot	(violence)	corpse of a Whitish Troll	7295962097
+1797440191	cmd	DaBot	50	40072	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 50 (7/17 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797440192	cmd	DaBot	50	40075	dungeon.are	standing	100	0	-	south		A frost-rimed landing //   Your breath smokes in the air and freezes on your collar.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797440193	cmd	DaBot	50	40075	dungeon.are	standing	100	0	-	kill	foe	A Whitish Troll parries your attack. // Your slash *** DEVASTATES *** a Whitish Troll! [-80] // A Whitish Troll dodges your attack.	-	-
+1797440211	got	DaBot	50	40075	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Whitish Troll
+1797440211	coin	DaBot	50	40075	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7295962099
+1797440211	coin	DaBot	50	40075	dungeon.are	+96	loot	(violence)	corpse of a Whitish Troll	7295962195
+1797440212	cmd	DaBot	50	40075	dungeon.are	standing	95	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 50 (8/17 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797440213	cmd	DaBot	50	40079	dungeon.are	standing	95	0	-	south		A frozen gallery //   The floor is a sheet of black ice, treacherous underfoot.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797440214	cmd	DaBot	50	40075	dungeon.are	standing	95	0	-	north		A frost-rimed landing //   Your breath smokes in the air and freezes on your collar.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797440215	cmd	DaBot	50	40075	dungeon.are	standing	95	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797440217	cmd	DaBot	50	40079	dungeon.are	standing	95	0	-	south		A frozen gallery //   The floor is a sheet of black ice, treacherous underfoot.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797440219	cmd	DaBot	50	40079	dungeon.are	standing	95	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797440220	cmd	DaBot	50	40079	dungeon.are	standing	95	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a champion Giant! [-85] // A champion Giant parries your attack. // A champion Giant parries your attack.	-	+
