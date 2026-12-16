@@ -44135,3 +44135,13 @@
 1797404339	cmd	DaBot	50	40049	dungeon.are	standing	95	0	-	kill	foe	Your pound scratches Yvaine the Sleepless. [-1] // Your pound <<< ERADICATES >>> Yvaine the Sleepless! [-153] // Your pound *** DEVASTATES *** Yvaine the Sleepless! [-64]	-	+
 1797404380	item	DaBot	50	40049	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=49 cond=100 inside=0	obj_update
 1797404380	item	DaBot	50	40049	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797404411	got	DaBot	50	40049	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Yvaine the Sleepless
+1797404411	got	DaBot	50	40049	dungeon.are	39830	a Plain mantle	armor	50	13520100	autoloot	corpse of Yvaine the Sleepless
+1797404411	coin	DaBot	50	40049	dungeon.are	+2	loot	autoloot	corpse of Yvaine the Sleepless	1703960194
+1797404411	coin	DaBot	50	40049	dungeon.are	+100	loot	(violence)	corpse of Yvaine the Sleepless	1703960294
+1797404411	cmd	DaBot	50	40049	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (11/21 cleared), 111 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797404413	cmd	DaBot	50	40060	dungeon.are	standing	98	0	-	down		Found for you: a Frayed armband. // Not an upgrade: -3% damage per round over Wrathcuff, a cuff. // Found for you: Plain sandals.	-	+
+1797404414	cmd	DaBot	50	40060	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797404416	cmd	DaBot	50	40064	dungeon.are	standing	98	0	-	east		A Healing Room //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.  This is a healing room.  Nothing	-	+
+1797404417	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	east		A muddy stream bank //   Loose stones shift underfoot, and the sound echoes away.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1797404418	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	kill	foe	A Giant dodges your attack. // Your pound ^^^ DESTROYS ^^^ a Giant! [-91] // Your pound === OBLITERATES === a Giant! [-126]	-	+

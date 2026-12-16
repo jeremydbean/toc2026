@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797404380
+LogO 1797404427
 Vers 4
 Prom ~
 Race human~
@@ -26,27 +26,27 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 47150
+Plyd 47197
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 37 840 50
-MeleeRatio 1802 840
+SkillDamage 34 841 50
+MeleeRatio 1832 841
 Scro 22
 Room 39800
-Dungeon 50 1797405038 20803 194 889
+Dungeon 50 1797405038 20803 216 889
 DRenown 620 620 0 20803 185 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 4
 DMastery cave 4
 DMastery bandit 1
-HMV  1279 1279 15 1989 394 394
+HMV  1279 1279 18 1989 394 394
 NewGold 3193
 NewPlat 1672
-NewCopp 2392
+NewCopp 2494
 NewSilv 278
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 869
+AchKills 870
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797404380
+LastOut  1797404427
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -145,7 +145,7 @@ SesKill  664
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6064
+QuestPnts 6086
 Exp  100109
 Act  66812
 AfBy 2097280
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,9 +262,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  46  11   9  26          0          0
-AffD 'haste'  47  54   4   2    2097152          0
-AffD 'sanctuary'  36  54   0   0        128          0
+AffD 'luck'  46  10   9  26          0          0
+AffD 'haste'  47  59   4   2    2097152          0
+AffD 'sanctuary'  36  59   0   0        128          0
 End
 
 #O
@@ -3928,6 +3928,24 @@ Val  1 5 6 3 0
 ExDe battleworn longsword junk provenance~ a Battleworn longsword, item level 50.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of The Echoing Deep (run 50), 2026-12-16; serial 1797404336000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name plain mantle common~
+ShD  a Plain mantle~
+Desc A Plain mantle lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe plain mantle common provenance~ a Plain mantle, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Echoing Deep (run 50), 2026-12-16; serial 1797404411000.
 ~
 End
 
