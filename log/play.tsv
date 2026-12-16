@@ -43375,3 +43375,28 @@
 1797402824	cmd	DaBot	50	40191	dungeon.are	standing	98	0	-	west		A forgotten shrine //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.  A shrine of pale stone glows	-	+
 1797402825	cmd	DaBot	50	40191	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
 1797402827	cmd	DaBot	50	40191	dungeon.are	standing	99	0	-	kill	foe	Your pound === OBLITERATES === A Skeletal Warrior! [-131] // A Skeletal Warrior dodges your attack. // A Skeletal Warrior parries your attack.	-	-
+1797402849	got	DaBot	50	40191	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Skeletal Warrior
+1797402849	coin	DaBot	50	40191	dungeon.are	+13520000	loot	autoloot	corpse of A Skeletal Warrior	897139900
+1797402849	coin	DaBot	50	40191	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	897139901
+1797402849	coin	DaBot	50	40191	dungeon.are	+98	loot	(violence)	corpse of A Skeletal Warrior	897139999
+1797402850	cmd	DaBot	50	40191	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 2 of 4 at level 50 (1/18 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797402851	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	south		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797402852	cmd	DaBot	50	40192	dungeon.are	standing	100	0	-	kill	foe	Your pound ^^^ DESTROYS ^^^ A Death Knight! [-105] // Your pound ^^^ DESTROYS ^^^ A Death Knight! [-105] // A Death Knight parries your attack.	-	+
+1797402864	got	DaBot	50	40192	dungeon.are	39837	a draught of second wind	potion	50	6760050	autoloot	corpse of A Death Knight
+1797402864	coin	DaBot	50	40192	dungeon.are	+13520000	loot	autoloot	corpse of A Death Knight	910659999
+1797402864	coin	DaBot	50	40192	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	910660000
+1797402864	coin	DaBot	50	40192	dungeon.are	+94	loot	(violence)	corpse of A Death Knight	910660094
+1797402865	cmd	DaBot	50	40192	dungeon.are	standing	99	0	-	dungeon		Ossuary of the Drowned Kings, floor 2 of 4 at level 50 (2/18 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797402866	cmd	DaBot	50	40193	dungeon.are	standing	99	0	-	south		A Healing Room //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.  This	-	+
+1797402867	cmd	DaBot	50	40194	dungeon.are	standing	99	0	-	west		A crooked stair landing //   Names were carved over the niches once; the damp has taken most of them. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797402868	cmd	DaBot	50	40194	dungeon.are	standing	99	0	-	kill	foe	Your pound wounds The Demi-Lich. [-20] // The Demi-Lich parries your attack. // The Demi-Lich dodges your attack.	-	-
+1797402882	coin	DaBot	50	40194	dungeon.are	+13520000	loot	autoloot	corpse of The Demi-Lich	924180094
+1797402882	coin	DaBot	50	40194	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	924180095
+1797402882	coin	DaBot	50	40194	dungeon.are	+100	loot	(violence)	corpse of The Demi-Lich	924180195
+1797402883	cmd	DaBot	50	40194	dungeon.are	standing	99	0	-	dungeon		Ossuary of the Drowned Kings, floor 2 of 4 at level 50 (3/18 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797402884	got	DaBot	50	40194	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797402884	cmd	DaBot	50	40194	dungeon.are	standing	99	0	-	get	key	You get a tarnished vault key.	-	-
+1797402885	cmd	DaBot	50	40194	dungeon.are	standing	98	0	-	eat	snack	You eat an endless snack pack. // You are no longer hungry.	-	-
+1797402885	cmd	DaBot	50	40194	dungeon.are	standing	98	0	-	eat	snack	You eat an endless snack pack. // You are full.	-	-
+1797402886	cmd	DaBot	50	40195	dungeon.are	standing	98	0	-	south		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797402887	cmd	DaBot	50	40195	dungeon.are	standing	98	0	-	kill	foe	Your pound ^^^ DESTROYS ^^^ A Death Knight! [-105] // A Death Knight dodges your attack. // A Death Knight dodges your attack.	-	+
