@@ -41190,3 +41190,67 @@
 1797398585	got	DaBot	48	40133	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Old Mother Skarr the Blind Matriarch
 1797398585	coin	DaBot	48	40133	dungeon.are	+2	loot	autoloot	corpse of Old Mother Skarr the Blind Matriarch	166401337
 1797398585	coin	DaBot	48	40133	dungeon.are	+100	loot	(violence)	corpse of Old Mother Skarr the Blind Matriarch	166401437
+1797398588	cmd	DaBot	48	40133	dungeon.are	standing	65	0	-	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 47 (18/18 cleared), 23 min left. // This run: +4.9 levels (cap 0), 9888 experience, 622 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797398588	cmd	DaBot	48	40133	dungeon.are	fighting	59	0	fight	dungeon	leave	Not while you are fighting.	-	-
+1797398588	cmd	DaBot	48	40133	dungeon.are	fighting	59	0	fight	restore	self	DaBot restored.	-	-
+1797398589	cmd	DaBot	48	40133	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a Giant! [-100]	-	-
+1797398591	coin	DaBot	48	40133	dungeon.are	+1	loot	autoloot	corpse of a Giant	166401438
+1797398591	coin	DaBot	48	40133	dungeon.are	+96	loot	cast	corpse of a Giant	166401534
+1797398591	cmd	DaBot	48	40133	dungeon.are	fighting	89	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a Giant! [-92] // A Giant is DEAD!!	-	+
+1797398594	cmd	DaBot	48	40133	dungeon.are	fighting	83	0	fight	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 47 (18/18 cleared), 23 min left. // This run: +4.9 levels (cap 0), 9888 experience, 622 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797398595	cmd	DaBot	48	40133	dungeon.are	fighting	83	0	fight	dungeon	leave	Not while you are fighting.	-	-
+1797398595	cmd	DaBot	48	40133	dungeon.are	fighting	83	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** a giant spider! [-68]	-	-
+1797398598	cmd	DaBot	48	40133	dungeon.are	fighting	78	0	fight	restore	self	DaBot restored.	-	-
+1797398598	cmd	DaBot	48	40133	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** a giant spider! [-74]	-	-
+1797398600	coin	DaBot	48	40133	dungeon.are	+1	loot	autoloot	corpse of a giant spider	166401535
+1797398600	coin	DaBot	48	40133	dungeon.are	+96	loot	(violence)	corpse of a giant spider	166401631
+1797398601	cmd	DaBot	48	40133	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 47 (18/18 cleared), 23 min left. // This run: +4.9 levels (cap 0), 9888 experience, 622 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797398601	cmd	DaBot	48	39800	dungeon.are	standing	100	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797398606	item	DaBot	48	39800	dungeon.are	39825	Sound legguards	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39830	a Keen mantle of Valhalla	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39826	Sturdy boots	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39825	Champion's greaves of the Bear	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39831	a Fine girdle	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39826	Plain sandals	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39828	Rusted armguards	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39833	a Sturdy band	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39826	Fine boots	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39825	Grim legguards	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39831	a Battleworn girdle	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39824	a Fine hood	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39830	a Sturdy cloak	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39830	a Fine cape	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39829	a Moth-eaten shield	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39825	Moth-eaten leggings	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39826	Cracked sandals	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39833	a Plain band	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39834	a Warding amulet of Branani	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39832	a Rusted bracer	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39828	Frayed armguards	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39820	a Moth-eaten longsword	type=weapon level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39832	a Sturdy cuff	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39829	a Superior buckler of Breas	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39825	Plain legguards	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39824	a Plain hood	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39824	a Plain coif	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39825	Battleworn leggings	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39821	a Keen glaive	type=weapon level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39829	a Plain tower shield	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39825	Battleworn greaves	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39831	a Sound sash	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39829	a Grim kite shield	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39828	Cracked armguards	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39831	a sash of Devota	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39833	a Sound band	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39832	a Sound armband	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39832	a Plain cuff	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39832	a Sound bracer	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39830	a Fine cape	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39823	a Rusted jerkin	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39824	a Rusted circlet	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39824	a Grim hood of Valhalla	type=armor level=36 worn=0 nested=0 timer=0 cond=95 inside=0	salvage
+1797398606	item	DaBot	48	39800	dungeon.are	39823	a Grim breastplate of the Oak	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797398606	coin	DaBot	48	39800	dungeon.are	+37183600	other	salvage	-	203585231
+1797398606	cmd	DaBot	48	39800	dungeon.are	standing	100	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 45 pieces: 37p 18g 36s.	-	-
+1797398606	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 5693/7000 quest points (81%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+

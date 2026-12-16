@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797398585
+LogO 1797398601
 Vers 4
 Prom ~
 Race human~
@@ -26,26 +26,26 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 41360
+Plyd 41376
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 323 692 48
-MeleeRatio 1407 692
+SkillDamage 332 694 48
+MeleeRatio 1312 694
 Scro 22
 Room 39800
-Dungeon 46 1797392750 0 0 889
+Dungeon 0 1797392750 0 0 889
 DRenown 584 584 0 20803 149 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  469 713 1718 1918 382 382
+HMV  713 713 1868 1918 382 382
 NewGold 718
 NewPlat 146
-NewCopp 8335
+NewCopp 8631
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 720
+AchKills 723
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797398585
+LastOut  1797398601
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -824,7 +824,7 @@ ExtF 64
 Wear 7
 Lev  28
 Cost 571648
-Cond 72
+Cond 71
 Repd 1
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 28 -1 3 19 0 0
@@ -3279,6 +3279,35 @@ Nest 0
 Wear -1
 Cost 10000
 Cond 75
+Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sound legguards common~
+ShD  Sound legguards~
+Desc Sound legguards lie here.~
+Wear -1
+Lev  48
+Cost 734688
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound legguards common provenance~ Sound legguards, item level 48.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797398585000.
+~
+End
+
+#O
+Vnum 39904
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
 Repd 0
 End
 
