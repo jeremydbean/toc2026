@@ -44049,3 +44049,16 @@
 1797404067	cmd	DaBot	50	40031	dungeon.are	standing	100	0	-	east		A Healing Room //   The ceiling drops so low here that you must stoop.  Somewhere water runs, // loud in the dark and never seen.  This is a healing room.  Nothing is	-	+
 1797404069	cmd	DaBot	50	40032	dungeon.are	standing	100	0	-	east		A treacherous passage //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.  The ledge here is undercut and	-	+
 1797404070	cmd	DaBot	50	40032	dungeon.are	standing	99	0	-	kill	foe	A giant spider dodges your attack. // A giant spider dodges your attack. // Your pound maims a giant spider! [-36]	-	-
+1797404084	got	DaBot	50	40032	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a giant spider
+1797404084	coin	DaBot	50	40032	dungeon.are	+3000000	loot	autoloot	corpse of a giant spider	1665454850
+1797404084	coin	DaBot	50	40032	dungeon.are	+3400	loot	autoloot	corpse of a giant spider	1665458250
+1797404084	coin	DaBot	50	40032	dungeon.are	+41	loot	autoloot	corpse of a giant spider	1665458291
+1797404084	coin	DaBot	50	40032	dungeon.are	+670000	loot	autoloot	corpse of a giant spider	1666128291
+1797404084	coin	DaBot	50	40032	dungeon.are	+96	loot	(violence)	corpse of a giant spider	1666128387
+1797404084	cmd	DaBot	50	40032	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (1/21 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797404085	cmd	DaBot	50	40033	dungeon.are	standing	98	0	-	east		You choke and gag on noxious fumes that fill the air. // A sloping shaft of loose scree //   A crude fire pit holds ashes that are not quite cold.  Somewhere water	-	+
+1797404086	cmd	DaBot	50	40032	dungeon.are	standing	98	0	-	west		A treacherous passage //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.  The ledge here is undercut and	-	+
+1797404088	cmd	DaBot	50	40032	dungeon.are	standing	97	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797404090	cmd	DaBot	50	40033	dungeon.are	standing	97	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison grazes you. [-8] // A sloping shaft of loose scree	-	+
+1797404091	cmd	DaBot	50	40033	dungeon.are	standing	97	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797404092	cmd	DaBot	50	40033	dungeon.are	standing	97	0	-	kill	foe	Your pound *** DEVASTATES *** Mirevel the Hollow-Eyed! [-73] // Mirevel the Hollow-Eyed dodges your attack. // Your pound *** DEVASTATES *** Mirevel the Hollow-Eyed! [-75]	-	+
