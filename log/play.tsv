@@ -46400,3 +46400,18 @@
 1797431153	cmd	DaBot	50	40000	dungeon.are	standing	100	17	-	dungeon	start	Found for you: a Champion's bracer of the Ox. // Not an upgrade: -3% damage per round over Wrathcuff, a cuff. // Found for you: a Sound mantle.	-	+
 1797431156	cmd	DaBot	50	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797431158	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	south		A chamber with no walls //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1797431159	cmd	DaBot	50	40001	dungeon.are	standing	100	1	-	kill	foe	The lost soul dodges your attack. // The lost soul parries your attack. // Your slash === OBLITERATES === the lost soul! [-145]	-	+
+1797431172	got	DaBot	50	40001	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of the lost soul
+1797431172	coin	DaBot	50	40001	dungeon.are	+2	loot	autoloot	corpse of the lost soul	3950066058
+1797431172	coin	DaBot	50	40001	dungeon.are	+100	loot	(violence)	corpse of the lost soul	3950066158
+1797431172	cmd	DaBot	50	40001	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797431173	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	south		A Healing Room //   Light bends around the corners of the room and pools on the ceiling. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1797431174	cmd	DaBot	50	40003	dungeon.are	standing	100	0	-	south		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797431175	cmd	DaBot	50	40003	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** A Night Gaunt! [-79] // Your slash ^^^ DESTROYS ^^^ A Night Gaunt! [-116] // Your slash *** DEVASTATES *** A Night Gaunt! [-65]	-	+
+1797431190	coin	DaBot	50	40003	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	3950066160
+1797431190	coin	DaBot	50	40003	dungeon.are	+96	loot	(violence)	corpse of A Night Gaunt	3950066256
+1797431190	laid	-	0	0	-	866	herb	34	an amaranth plant	28133	azeroth.are	scatter
+1797431190	cmd	DaBot	50	40003	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797431191	cmd	DaBot	50	40004	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1797431192	cmd	DaBot	50	40003	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797431193	cmd	DaBot	50	40003	dungeon.are	standing	100	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
