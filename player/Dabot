@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797387253
+LogO 1797387295
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 39
 Tru  70
-Plyd 30028
+Plyd 30070
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 286 530 38
-MeleeRatio 1761 530
+SkillDamage 282 531 39
+MeleeRatio 1766 531
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 505 505 0 20803 70 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  522 606 1422 1594 328 328
+HMV  571 606 1527 1594 328 328
 NewGold 358
 NewPlat 86
-NewCopp 2380
+NewCopp 2465
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 559
+AchKills 560
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797387253
+LastOut  1797387295
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,7 +129,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4231
-Exp  78005
+Exp  78115
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -244,10 +244,10 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  37   6   0   0        128          0
-AffD 'bless'  38   6   3  19          0          0
-AffD 'bless'  37   6   5  18          0          0
-AffD 'haste'  37   8   4   2    2097152          0
+AffD 'sanctuary'  37   5   0   0        128          0
+AffD 'bless'  38   5   3  19          0          0
+AffD 'bless'  37   5   5  18          0          0
+AffD 'haste'  37   7   4   2    2097152          0
 End
 
 #O
@@ -2496,6 +2496,40 @@ ExDe grim gloves magic provenance~ Grim gloves, item level 38.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387136000.
 ~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name sound robe common~
+ShD  a Sound robe~
+Desc A Sound robe lies here.~
+Wear -1
+Lev  39
+Cost 596934
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound robe common provenance~ a Sound robe, item level 39.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387268000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  39
+Cost 298467
+Cond 100
+Repd 0
+Val  39 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END
