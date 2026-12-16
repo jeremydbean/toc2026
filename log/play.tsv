@@ -52174,3 +52174,20 @@
 1797445624	cmd	DaBot	51	40174	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 51 (2/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 239 experience, 0 quest points.	-	+
 1797445625	cmd	DaBot	51	40180	dungeon.are	standing	100	0	-	north		A shaft going down //   A cold wind breathes out of a crack too narrow to follow.  Loose stones // shift underfoot, and the sound echoes away.  A black shaft drops away	-	+
 1797445626	cmd	DaBot	51	40180	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === Ossian the Unyielding! [-130] // Ossian the Unyielding parries your attack. // Ossian the Unyielding dodges your attack.	-	+
+1797445698	got	DaBot	51	40180	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Ossian the Unyielding
+1797445698	got	DaBot	51	40180	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Ossian the Unyielding
+1797445698	got	DaBot	51	40180	dungeon.are	39829	a Rusted kite shield	armor	51	13790502	autoloot	corpse of Ossian the Unyielding
+1797445698	coin	DaBot	51	40180	dungeon.are	+2	loot	autoloot	corpse of Ossian the Unyielding	9484638158
+1797445698	coin	DaBot	51	40180	dungeon.are	+102	loot	(violence)	corpse of Ossian the Unyielding	9484638260
+1797445699	cmd	DaBot	51	40180	dungeon.are	standing	98	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 51 (3/20 cleared), 119 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 556 experience, 5 quest points.	-	+
+1797445700	cmd	DaBot	51	40190	dungeon.are	standing	98	1	-	down		Found for you: a Battleworn halberd. // Not an upgrade: -54% toughness over Emberbite, a shortsword. // Found for you: a belt of Valhalla.	-	+
+1797445700	cmd	DaBot	51	40190	dungeon.are	standing	98	2	-	wear	'armguards draga'	You do not have that item.	-	-
+1797445701	cmd	DaBot	51	40190	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797445702	cmd	DaBot	51	40191	dungeon.are	standing	98	0	-	south		A cave of dripping stone //   Stalactites hang from the ceiling like teeth, dripping slowly.  Veins of // pale quartz catch what little light there is.	-	+
+1797445704	cmd	DaBot	51	40191	dungeon.are	standing	98	1	-	kill	foe	Your slash === OBLITERATES === a Giant! [-128] // Your slash <<< ERADICATES >>> a Giant! [-180] // Your slash *** DEVASTATES *** a Giant! [-66]	-	+
+1797445710	coin	DaBot	51	40191	dungeon.are	+2	loot	autoloot	corpse of a Giant	9484638262
+1797445710	coin	DaBot	51	40191	dungeon.are	+94	loot	(violence)	corpse of a Giant	9484638356
+1797445711	cmd	DaBot	51	40191	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (1/21 cleared), 118 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445712	cmd	DaBot	51	40192	dungeon.are	standing	100	0	-	east		A Healing Room //   A crude fire pit holds ashes that are not quite cold.  The walls are // scored with claw marks, some of them fresh.  This is a healing room.	-	+
+1797445713	cmd	DaBot	51	40193	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797445715	cmd	DaBot	51	40193	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-158] // An iron golem parries your attack. // An iron golem parries your attack.	-	-
