@@ -38751,3 +38751,20 @@
 1797389640	cmd	DaBot	41	40264	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
 1797389643	cmd	DaBot	41	40265	dungeon.are	standing	100	0	-	west		A chamber with no walls //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
 1797389644	cmd	DaBot	41	40265	dungeon.are	standing	100	0	-	kill	foe	An Orgeem Imp parries your attack. // Your pound DISEMBOWELS an Orgeem Imp! [-41] // An Orgeem Imp dodges your attack.	-	+
+1797389647	cmd	DaBot	41	40265	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS an Orgeem Imp! [-41]	-	-
+1797389650	cmd	DaBot	41	40265	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches an Orgeem Imp. [-1]	-	-
+1797389653	cmd	DaBot	41	40265	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures an Orgeem Imp. [-16]	-	-
+1797389656	cmd	DaBot	41	40265	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims an Orgeem Imp! [-33]	-	-
+1797389658	cmd	DaBot	41	40265	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates an Orgeem Imp! [-28]	-	-
+1797389659	coin	DaBot	41	40265	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	93120707
+1797389659	coin	DaBot	41	40265	dungeon.are	+88	loot	(violence)	corpse of an Orgeem Imp	93120795
+1797389661	cmd	DaBot	41	40265	dungeon.are	standing	100	0	-	dungeon		The Starless Reach (Nightmare 1), floor 4 of 5 at level 41 (11/16 cleared), 60 min left. // This floor's (Guardian) still holds the stair down. // This run: +4.4 levels (cap 0), 8850 experience, 662 quest points.	-	+
+1797389662	cmd	DaBot	41	40266	dungeon.are	standing	100	0	-	south		A hall of upside-down pillars //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1797389662	cmd	DaBot	41	40267	dungeon.are	standing	100	0	-	east		A crumbling causeway //   Sound comes a moment late, as if the air must think about carrying it. // Gravity leans a little to one side, then rights itself.  The stones here	-	+
+1797389663	cmd	DaBot	41	40267	dungeon.are	standing	98	0	-	cast	'harm' foe	Your harm spell DISEMBOWELS the lost soul! [-41]	-	-
+1797389666	cmd	DaBot	41	40267	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell decimates the lost soul! [-25]	-	-
+1797389669	cmd	DaBot	41	40267	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell MUTILATES the lost soul! [-39]	-	-
+1797389671	cmd	DaBot	41	40267	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches the lost soul. [-2]	-	-
+1797389674	cmd	DaBot	41	40267	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes the lost soul. [-8]	-	-
+1797389677	cmd	DaBot	41	40267	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the lost soul! [-67]	-	-
+1797389680	cmd	DaBot	41	40267	dungeon.are	fighting	96	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
