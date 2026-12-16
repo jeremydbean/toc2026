@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797431909
+LogO 1797431954
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 54452
+Plyd 54497
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 1916 1000
+MeleeRatio 1893 1000
 Scro 22
 Room 39800
 Dungeon 55 1797432353 20803 561 889
@@ -45,10 +45,10 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
 DMastery forge 1
-HMV  1152 1251 20 1989 394 394
+HMV  1206 1251 23 1989 394 394
 NewGold 6
 NewPlat 3950
-NewCopp 3522
+NewCopp 3722
 NewSilv 60
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1151
+AchKills 1153
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -138,7 +138,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797431909
+LastOut  1797431954
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -198,7 +198,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -266,9 +266,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'  13  58   0   0        128          0
-AffD 'haste'  23  58   3   2    2097152          0
-AffD 'infravision'  37  15   0   0        512          0
+AffD 'sanctuary'  13  57   0   0        128          0
+AffD 'haste'  23  57   3   2    2097152          0
+AffD 'infravision'  37  14   0   0        512          0
 End
 
 #O
@@ -6173,6 +6173,39 @@ Val  8 8 8 8 0
 ExDe plain ring common provenance~ a Plain ring, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 2 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431820000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy sleeves common~
+ShD  Sturdy sleeves~
+Desc Sturdy sleeves lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431934000.
 ~
 End
 

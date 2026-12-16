@@ -46683,3 +46683,21 @@
 1797431935	cmd	DaBot	50	40067	dungeon.are	standing	95	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 50 (5/23 cleared), 107 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797431936	cmd	DaBot	50	40068	dungeon.are	standing	95	0	-	east		A corridor that goes on too long //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
 1797431937	cmd	DaBot	50	40068	dungeon.are	standing	95	0	-	west		The wraith lunges into your path before you can get away! // You dodge the wraith's attack.	-	-
+1797431958	got	DaBot	50	40068	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the wraith
+1797431958	coin	DaBot	50	40068	dungeon.are	+2	loot	autoloot	corpse of the wraith	3950069724
+1797431958	coin	DaBot	50	40068	dungeon.are	+94	loot	(violence)	corpse of the wraith	3950069818
+1797431959	cmd	DaBot	50	40068	dungeon.are	standing	94	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 50 (6/23 cleared), 107 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797431960	cmd	DaBot	50	40068	dungeon.are	standing	94	0	-	kill	foe	A Night Gaunt dodges your attack. // A Night Gaunt parries your attack. // Your slash ^^^ DESTROYS ^^^ A Night Gaunt! [-82]	-	+
+1797431970	got	DaBot	50	40068	dungeon.are	39826	Moth-eaten boots	armor	50	13520100	autoloot	corpse of A Night Gaunt
+1797431970	coin	DaBot	50	40068	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	3950069820
+1797431970	coin	DaBot	50	40068	dungeon.are	+98	loot	(violence)	corpse of A Night Gaunt	3950069918
+1797431971	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 50 (7/23 cleared), 107 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797431972	got	DaBot	50	40068	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797431972	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	get	key	You get a tarnished vault key.	-	-
+1797431973	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	unlock	east	*Click*	-	-
+1797431973	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	open	east	Ok.	-	-
+1797431974	cmd	DaBot	50	40069	dungeon.are	standing	98	0	-	east		A sealed starvault //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.  An	-	+
+1797431975	cmd	DaBot	50	40069	dungeon.are	standing	98	0	-	open	chest	It's locked.	-	-
+1797431975	cmd	DaBot	50	40069	dungeon.are	standing	98	0	-	get	all chest	The chest is closed.	-	-
+1797431976	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	west		A corridor that goes on too long //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797431978	cmd	DaBot	50	40070	dungeon.are	standing	98	0	-	south		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
