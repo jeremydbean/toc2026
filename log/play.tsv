@@ -46701,3 +46701,16 @@
 1797431975	cmd	DaBot	50	40069	dungeon.are	standing	98	0	-	get	all chest	The chest is closed.	-	-
 1797431976	cmd	DaBot	50	40068	dungeon.are	standing	98	0	-	west		A corridor that goes on too long //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
 1797431978	cmd	DaBot	50	40070	dungeon.are	standing	98	0	-	south		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
+1797431979	cmd	DaBot	50	40070	dungeon.are	standing	98	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the guardian demon! [-112] // The guardian demon parries your attack. // The guardian demon dodges your attack.	-	-
+1797431995	got	DaBot	50	40070	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of the guardian demon
+1797431995	coin	DaBot	50	40070	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	3950069920
+1797431995	coin	DaBot	50	40070	dungeon.are	+100	loot	(violence)	corpse of the guardian demon	3950070020
+1797431995	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 50 (8/23 cleared), 106 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797431996	cmd	DaBot	50	40071	dungeon.are	standing	100	0	-	south		A crumbling causeway //   A whisper repeats your last words back to you, slightly wrong.  Faint, // dying stars drift past far below, too slow to watch.  The stones here	-	+
+1797431997	cmd	DaBot	50	40070	dungeon.are	standing	99	0	-	north		You sweat profusely, and your skin burns. // You hit yourself. [-11] // A shard of drifting rock	-	+
+1797431998	cmd	DaBot	50	40070	dungeon.are	standing	98	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797432000	laid	-	0	0	-	992	herb	47	a sprig of saffron	7219	sewer.are	scatter
+1797432000	laid	-	0	0	-	993	component	67	a beholder's eye	9750	newthalo.are	scatter
+1797432000	cmd	DaBot	50	40071	dungeon.are	standing	99	0	-	south		A crumbling causeway //   A whisper repeats your last words back to you, slightly wrong.  Faint, // dying stars drift past far below, too slow to watch.  The stones here	-	+
+1797432002	cmd	DaBot	50	40071	dungeon.are	standing	99	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797432003	cmd	DaBot	50	40071	dungeon.are	standing	99	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death injures A towering, black scaled demon. [-13]	-	-
