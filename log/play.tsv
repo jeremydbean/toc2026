@@ -50920,3 +50920,27 @@
 1797442018	cmd	DaBot	50	40008	dungeon.are	standing	100	0	-	recite	sight 'bloodtread boots'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 damage roll. // Bloodtread boots	-	+
 1797442025	cmd	DaBot	50	40008	dungeon.are	standing	100	0	-	compare	'bloodtread boots'	A) Bloodtread boots -- Rare, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
 1797442025	cmd	DaBot	50	40009	dungeon.are	standing	100	0	-	east		A shard of drifting rock //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1797442026	cmd	DaBot	50	40009	dungeon.are	standing	100	0	-	kill	foe	Your slash >>> ANNIHILATES <<< The Demi-Lich! [-201] // The Demi-Lich dodges your attack. // The Demi-Lich dodges your attack.	-	+
+1797442043	got	DaBot	50	40009	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of The Demi-Lich
+1797442043	coin	DaBot	50	40009	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	7979730295
+1797442043	coin	DaBot	50	40009	dungeon.are	+100	loot	(violence)	corpse of The Demi-Lich	7979730395
+1797442044	cmd	DaBot	50	40009	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (9/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797442045	cmd	DaBot	50	40010	dungeon.are	standing	100	0	-	north		A gallery of frozen light //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
+1797442046	cmd	DaBot	50	40010	dungeon.are	standing	100	1	-	kill	foe	The Guardian parries your attack. // Your slash === OBLITERATES === The Guardian! [-143] // Your slash ^^^ DESTROYS ^^^ The Guardian! [-94]	-	+
+1797442049	got	DaBot	50	40010	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The Guardian
+1797442049	coin	DaBot	50	40010	dungeon.are	+2	loot	autoloot	corpse of The Guardian	7979730397
+1797442049	coin	DaBot	50	40010	dungeon.are	+96	loot	(violence)	corpse of The Guardian	7979730493
+1797442050	cmd	DaBot	50	40010	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (10/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797442051	cmd	DaBot	50	40011	dungeon.are	standing	100	0	-	west		A corridor that goes on too long //   Your shadow stretches the wrong way, toward nothing.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1797442052	cmd	DaBot	50	40012	dungeon.are	standing	100	0	-	west		A gallery of frozen light //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1797442053	cmd	DaBot	50	40012	dungeon.are	standing	100	1	-	kill	foe	The Demi-Lich parries your attack. // Your slash <<< ERADICATES >>> The Demi-Lich! [-194] // The Demi-Lich parries your attack.	-	-
+1797442061	got	DaBot	50	40012	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of The Demi-Lich
+1797442061	coin	DaBot	50	40012	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	7979730495
+1797442061	coin	DaBot	50	40012	dungeon.are	+92	loot	(violence)	corpse of The Demi-Lich	7979730587
+1797442062	cmd	DaBot	50	40012	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (11/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797442063	cmd	DaBot	50	40013	dungeon.are	standing	100	0	-	north		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1797442064	cmd	DaBot	50	40013	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The Guardian! [-117] // The Guardian dodges your attack. // The Guardian dodges your attack.	-	+
+1797442071	coin	DaBot	50	40013	dungeon.are	+2	loot	autoloot	corpse of The Guardian	7979730589
+1797442071	coin	DaBot	50	40013	dungeon.are	+96	loot	(violence)	corpse of The Guardian	7979730685
+1797442071	cmd	DaBot	50	40013	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (12/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797442072	cmd	DaBot	50	40014	dungeon.are	standing	100	0	-	north		A narrow bridge over nothing //   Light bends around the corners of the room and pools on the ceiling.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
