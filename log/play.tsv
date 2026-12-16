@@ -50831,3 +50831,33 @@
 1797441796	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	compare	'sound leggings'	A) Sound leggings -- Common, item level 50 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
 1797441798	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	compare	'plain hood'	A) a Plain hood -- Common, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
 1797441799	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	compare	'keen tower shield breas'	A) a Keen tower shield of Breas -- Magic, item level 50 // B) Rimeward, a shield -- Rare, item level 50 (worn) //                        A            B	-	+
+1797441801	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	compare	'keen cloak oak'	A) a Keen cloak of the Oak -- Magic, item level 50 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
+1797441803	item	DaBot	50	39800	dungeon.are	39831	a Superior belt	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39826	Frayed sandals	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39824	a hood of the Bear	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39823	a Rusted hauberk	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39826	Plain boots	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39833	a Grim ring of Breas	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39829	a shield of the Bear	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39824	a Fine hood	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39831	a Cracked sash	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39832	a Superior bracer of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39829	a Moth-eaten tower shield	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39823	a Sound breastplate	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39827	gauntlets of the Ox	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39834	a Rusted amulet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39824	a Stout helm of the Bear	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39825	Sound leggings	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39824	a Plain hood	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39829	a Keen tower shield of Breas	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	item	DaBot	50	39800	dungeon.are	39830	a Keen cloak of the Oak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797441803	coin	DaBot	50	39800	dungeon.are	+378562800	other	salvage	-	7999015073
+1797441803	cmd	DaBot	50	39800	dungeon.are	standing	99	4	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 378p 56g 28s.	-	-
+1797441803	coin	DaBot	50	39800	dungeon.are	-19285560	spent	combine	-	7979729513
+1797441803	item	DaBot	50	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797441803	item	DaBot	50	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797441803	item	DaBot	50	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797441803	got	DaBot	50	39800	dungeon.are	39907	a brilliant ruby	treasure	42	5142816	combine	-
+1797441803	cmd	DaBot	50	39800	dungeon.are	standing	99	2	-	combine	all ruby	You pay Mirabel 19p 28g 55s 60c, and she works down the tray: //   3 radiant rubies into a brilliant ruby	-	-
+1797441804	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	dungeon		You are not in a dungeon.  You may start another in 2 minutes. // Hero: 7018/7000 quest points (100%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797441805	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	sleep		You go to sleep.	-	-
