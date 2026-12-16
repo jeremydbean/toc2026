@@ -50512,3 +50512,24 @@
 1797441020	cmd	DaBot	50	40199	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (10/21 cleared), 115 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
 1797441021	cmd	DaBot	50	40200	dungeon.are	standing	100	0	-	east		A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // draught moves along the floor, though there is no door to let it in.  Old	-	+
 1797441022	cmd	DaBot	50	40201	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-8] // A narrow burial passage	-	+
+1797441023	cmd	DaBot	50	40201	dungeon.are	standing	88	1	-	kill	foe	Your slash <<< ERADICATES >>> the Death knight! [-161] // The Death knight parries your attack. // Your slash ^^^ DESTROYS ^^^ the Death knight! [-112]	-	-
+1797441037	got	DaBot	50	40201	dungeon.are	39823	a Sound breastplate	armor	50	13520100	autoloot	corpse of the Death knight
+1797441037	coin	DaBot	50	40201	dungeon.are	+2	loot	autoloot	corpse of the Death knight	7620447762
+1797441037	coin	DaBot	50	40201	dungeon.are	+96	loot	(violence)	corpse of the Death knight	7620447858
+1797441038	cmd	DaBot	50	40201	dungeon.are	standing	92	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (11/21 cleared), 115 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797441039	cmd	DaBot	50	40201	dungeon.are	standing	92	0	-	kill	foe	Your slash <<< ERADICATES >>> the wraith! [-165] // The wraith parries your attack. // The wraith dodges your attack.	-	-
+1797441043	coin	DaBot	50	40201	dungeon.are	+2	loot	autoloot	corpse of the wraith	7620447860
+1797441043	coin	DaBot	50	40201	dungeon.are	+94	loot	(violence)	corpse of the wraith	7620447954
+1797441044	cmd	DaBot	50	40201	dungeon.are	standing	96	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (12/21 cleared), 115 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797441045	cmd	DaBot	50	40202	dungeon.are	standing	96	0	-	north		A low vaulted crypt //   The air is cold and smells of wet stone and old incense.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1797441046	cmd	DaBot	50	40206	dungeon.are	standing	96	0	-	east		A row of empty niches //   Candle stubs line a ledge, every one burned to the stone.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1797441048	cmd	DaBot	50	40206	dungeon.are	standing	96	1	-	kill	foe	Your slash <<< ERADICATES >>> the wraith! [-181] // Your slash >>> ANNIHILATES <<< the wraith! [-208] // Your slash <<< ERADICATES >>> the wraith! [-153]	-	-
+1797441055	got	DaBot	50	40206	dungeon.are	39829	a Moth-eaten tower shield	armor	50	13520100	autoloot	corpse of the wraith
+1797441055	coin	DaBot	50	40206	dungeon.are	+2	loot	autoloot	corpse of the wraith	7620447956
+1797441055	coin	DaBot	50	40206	dungeon.are	+92	loot	(violence)	corpse of the wraith	7620448048
+1797441056	cmd	DaBot	50	40206	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (13/21 cleared), 115 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797441057	cmd	DaBot	50	40206	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Skeletal Warrior! [-113] // A Skeletal Warrior parries your attack. // Your slash === OBLITERATES === A Skeletal Warrior! [-125]	-	-
+1797441064	got	DaBot	50	40206	dungeon.are	39832	a Superior bracer of Draga	armor	50	27040200	autoloot	corpse of A Skeletal Warrior
+1797441064	coin	DaBot	50	40206	dungeon.are	+2	loot	autoloot	corpse of A Skeletal Warrior	7620448050
+1797441064	coin	DaBot	50	40206	dungeon.are	+94	loot	(violence)	corpse of A Skeletal Warrior	7620448144
+1797441065	cmd	DaBot	50	40206	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (14/21 cleared), 114 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
