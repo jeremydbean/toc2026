@@ -37354,3 +37354,30 @@
 1797385933	cmd	DaBot	37	40163	dungeon.are	standing	97	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-6] // A room that folds in on itself	-	+
 1797385934	cmd	DaBot	37	40162	dungeon.are	standing	96	0	-	west		A Healing Room //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.  This	-	+
 1797385936	cmd	DaBot	37	40162	dungeon.are	standing	96	0	-	sleep		You go to sleep.	-	-
+1797385952	cmd	DaBot	37	40162	dungeon.are	sleeping	96	0	-	restore	self		-	-
+1797385954	cmd	DaBot	37	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797385955	cmd	DaBot	37	40163	dungeon.are	standing	100	0	-	east		A room that folds in on itself //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1797385956	cmd	DaBot	37	40164	dungeon.are	standing	100	0	-	east		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.  The stones here	-	+
+1797385958	cmd	DaBot	37	40165	dungeon.are	standing	98	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-7] // A corridor that goes on too long	-	+
+1797385959	cmd	DaBot	37	40166	dungeon.are	standing	97	0	-	north		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797385960	cmd	DaBot	37	40167	dungeon.are	standing	97	0	-	north		A cavern lit by dead stars //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797385961	cmd	DaBot	37	40168	dungeon.are	standing	97	0	-	west		A spiral of hanging stones //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797385963	cmd	DaBot	37	40169	dungeon.are	standing	97	0	-	west		A spiral of hanging stones //   A whisper repeats your last words back to you, slightly wrong.  Shards of // rock hang in the air, turning slowly, never falling.	-	+
+1797385964	cmd	DaBot	37	40170	dungeon.are	standing	97	0	-	west		A narrow bridge over nothing //   Something vast moves in the black beyond the edge, and is gone.  The air // tastes of metal and of nothing, both at once.	-	+
+1797385965	cmd	DaBot	37	40171	dungeon.are	standing	97	0	-	west		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797385966	cmd	DaBot	37	40172	dungeon.are	standing	97	0	-	west		A hall of upside-down pillars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
+1797385968	cmd	DaBot	37	40173	dungeon.are	standing	97	0	-	west		A pocket of whispering dark //   Something vast moves in the black beyond the edge, and is gone.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797385969	cmd	DaBot	37	40173	dungeon.are	standing	97	0	-	east		An Orgeem Imp lunges into your path before you can get away! // You dodge an Orgeem Imp's attack.	-	-
+1797385969	cmd	DaBot	37	40173	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell MASSACRES an Orgeem Imp! [-51]	-	-
+1797385972	cmd	DaBot	37	40173	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** an Orgeem Imp! [-75]	-	-
+1797385975	cmd	DaBot	37	40173	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ an Orgeem Imp! [-90]	-	-
+1797385978	cmd	DaBot	37	40173	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell MASSACRES an Orgeem Imp! [-51]	-	-
+1797385980	level	DaBot	38	40173	dungeon.are	37	38	W	0	76038	541	(violence)
+1797385980	got	DaBot	38	40173	dungeon.are	39832	a Moth-eaten cuff	armor	38	581628	autoloot	corpse of an Orgeem Imp
+1797385980	coin	DaBot	38	40173	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	89585440
+1797385980	coin	DaBot	38	40173	dungeon.are	+76	loot	(violence)	corpse of an Orgeem Imp	89585516
+1797385981	cmd	DaBot	38	40173	dungeon.are	standing	92	0	-	dungeon		The Starless Reach (Nightmare 1), floor 1 of 5 at level 37 (12/20 cleared), 122 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1468 experience, 0 quest points.	-	+
+1797385982	cmd	DaBot	38	40173	dungeon.are	standing	92	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797385982	cmd	DaBot	38	40173	dungeon.are	standing	92	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797385983	cmd	DaBot	38	40172	dungeon.are	standing	92	0	-	east		A hall of upside-down pillars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
+1797385984	cmd	DaBot	38	40172	dungeon.are	standing	92	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-

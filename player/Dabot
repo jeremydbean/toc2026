@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797385930
+LogO 1797385980
 Vers 4
 Prom ~
 Race human~
@@ -24,16 +24,16 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 37
+Levl 38
 Tru  70
-Plyd 28705
+Plyd 28755
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 249 512 37
-MeleeRatio 1752 512
+SkillDamage 290 513 37
+MeleeRatio 1796 513
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,7 +41,7 @@ DRenown 498 498 0 20803 63 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  568 577 37 1523 316 316
+HMV  544 590 1383 1558 305 322
 NewGold 358
 NewPlat 86
 NewCopp 939
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797385930
+LastOut  1797385980
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,7 +129,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4003
-Exp  75938
+Exp  76038
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -159,8 +159,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 153
-Trai 43
+Prac 157
+Trai 44
 Tutorial 1 1877823
 TutSchool 1
 Save  -8
@@ -176,8 +176,8 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 519 1523 316
-Cond 0 45 45
+HMVP 532 1558 322
+Cond 0 100 100
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
