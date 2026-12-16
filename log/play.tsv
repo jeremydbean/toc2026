@@ -36416,3 +36416,19 @@
 1797384300	cmd	DaBot	34	40061	dungeon.are	standing	100	0	-	west		A cavern of broken columns //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
 1797384302	cmd	DaBot	34	40062	dungeon.are	standing	100	0	-	west		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
 1797384303	cmd	DaBot	34	40062	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell MUTILATES The nasty, old troll! [-37]	-	-
+1797384306	cmd	DaBot	34	40062	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ The nasty, old troll! [-81]	-	-
+1797384309	cmd	DaBot	34	40062	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell MUTILATES The nasty, old troll! [-39]	-	-
+1797384312	cmd	DaBot	34	40062	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell MUTILATES The nasty, old troll! [-39]	-	-
+1797384314	cmd	DaBot	34	40062	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell DISMEMBERS The nasty, old troll! [-45]	-	-
+1797384316	got	DaBot	34	40062	dungeon.are	39825	Plain greaves	armor	34	520404	autoloot	corpse of The nasty, old troll
+1797384316	coin	DaBot	34	40062	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	54654318
+1797384316	coin	DaBot	34	40062	dungeon.are	+68	loot	(violence)	corpse of The nasty, old troll	54654386
+1797384317	cmd	DaBot	34	40062	dungeon.are	standing	98	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 34 (2/23 cleared), 123 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4246 experience, 225 quest points.	-	+
+1797384318	cmd	DaBot	34	40063	dungeon.are	standing	98	0	-	north		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797384319	cmd	DaBot	34	40063	dungeon.are	standing	98	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** a goblin! [-62]	-	-
+1797384322	cmd	DaBot	34	40063	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell injures a goblin. [-16]	-	-
+1797384324	cmd	DaBot	34	40063	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates a goblin! [-26]	-	-
+1797384327	cmd	DaBot	34	40063	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a goblin! [-83]	-	-
+1797384330	cmd	DaBot	34	40063	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches a goblin. [-3]	-	-
+1797384333	cmd	DaBot	34	40063	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell hits a goblin. [-10]	-	-
+1797384336	cmd	DaBot	34	40063	dungeon.are	fighting	94	0	fight	quaff	mana	You quaff a pale mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
