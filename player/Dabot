@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797457568
+LogO 1797457592
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 80111
+Plyd 80135
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -37,7 +37,7 @@ SkillDamage 47 1000 54
 MeleeRatio 2164 1000
 Scro 22
 Room 39800
-Dungeon 0 1797457553 20803 1600 817
+Dungeon 75 1797458792 20803 1600 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 13
@@ -50,10 +50,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 HMV  1252 1442 14 2137 418 418
-NewGold 2938
-NewPlat 12226
-NewCopp 6507
-NewSilv 92
+NewGold 24
+NewPlat 12664
+NewCopp 31
+NewSilv 35
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797457568
+LastOut  1797457592
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -12261,25 +12261,6 @@ Repd 0
 End
 
 #O
-Vnum 39823
-Nest 0
-Name sturdy jerkin common~
-ShD  a Sturdy jerkin~
-Desc A Sturdy jerkin lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 74), 2026-12-16; serial 1797456402000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -12292,42 +12273,6 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain vambraces common~
-ShD  Plain vambraces~
-Desc Plain vambraces lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain vambraces common provenance~ Plain vambraces, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 74), 2026-12-16; serial 1797456444000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name battleworn kite shield junk~
-ShD  a Battleworn kite shield~
-Desc A Battleworn kite shield lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe battleworn kite shield junk provenance~ a Battleworn kite shield, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 74), 2026-12-16; serial 1797456462000.
-~
 End
 
 #O
@@ -12352,24 +12297,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name moth-eaten amulet junk~
-ShD  a Moth-eaten amulet~
-Desc A Moth-eaten amulet lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe moth-eaten amulet junk provenance~ a Moth-eaten amulet, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 74), 2026-12-16; serial 1797456477000.
-~
 End
 
 #O
@@ -12413,24 +12340,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name moth-eaten armguards junk~
-ShD  Moth-eaten armguards~
-Desc Moth-eaten armguards lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe moth-eaten armguards junk provenance~ Moth-eaten armguards, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 74), 2026-12-16; serial 1797456690000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -12440,49 +12349,12 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name moth-eaten greaves junk~
-ShD  Moth-eaten greaves~
-Desc Moth-eaten greaves lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten greaves junk provenance~ Moth-eaten greaves, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 74), 2026-12-16; serial 1797456711000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sound vambraces common~
-ShD  Sound vambraces~
-Desc Sound vambraces lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound vambraces common provenance~ Sound vambraces, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 74), 2026-12-16; serial 1797456775000.
-~
 End
 
 #O
@@ -12531,26 +12403,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name grim belt magic~
-ShD  a Grim belt~
-Desc A Grim belt lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-Affect -1 54 -1 3 19 0 0
-ExDe grim belt magic provenance~ a Grim belt, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 74), 2026-12-16; serial 1797456832000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -12563,66 +12415,6 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name ring oak magic~
-ShD  a ring of the Oak~
-Desc A ring of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 33 13 0 0
-ExDe ring oak magic provenance~ a ring of the Oak, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Echoing Deep (run 74), 2026-12-16; serial 1797456886000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name girdle valhalla magic~
-ShD  a girdle of Valhalla~
-Desc A girdle of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 3 18 0 0
-ExDe girdle valhalla magic provenance~ a girdle of Valhalla, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 74), 2026-12-16; serial 1797456931000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name rusted shortsword junk~
-ShD  a Rusted shortsword~
-Desc A Rusted shortsword lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  1 5 6 3 0
-ExDe rusted shortsword junk provenance~ a Rusted shortsword, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 74), 2026-12-16; serial 1797456952000.
-~
 End
 
 #O
@@ -12647,25 +12439,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound shield common~
-ShD  a Sound shield~
-Desc A Sound shield lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound shield common provenance~ a Sound shield, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 74), 2026-12-16; serial 1797456997000.
-~
 End
 
 #O
@@ -12727,25 +12500,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name sturdy legguards common~
-ShD  Sturdy legguards~
-Desc Sturdy legguards lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy legguards common provenance~ Sturdy legguards, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 74), 2026-12-16; serial 1797457129000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -12770,84 +12524,6 @@ Repd 0
 End
 
 #O
-Vnum 39831
-Nest 0
-Name moth-eaten girdle junk~
-ShD  a Moth-eaten girdle~
-Desc A Moth-eaten girdle lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe moth-eaten girdle junk provenance~ a Moth-eaten girdle, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 74), 2026-12-16; serial 1797457279000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sound morning star common~
-ShD  a Sound morning star~
-Desc A Sound morning star lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  4 5 9 7 0
-ExDe sound morning star common provenance~ a Sound morning star, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 74), 2026-12-16; serial 1797457309000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name warding sandals magic~
-ShD  Warding sandals~
-Desc Warding sandals lie here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 54 -1 -11 17 0 0
-ExDe warding sandals magic provenance~ Warding sandals, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 74), 2026-12-16; serial 1797457339000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name keen gauntlets valhalla magic~
-ShD  Keen gauntlets of Valhalla~
-Desc Keen gauntlets of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 3 18 0 0
-ExDe keen gauntlets valhalla magic provenance~ Keen gauntlets of Valhalla, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 74), 2026-12-16; serial 1797457351000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -12860,69 +12536,6 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name grim kite shield bear magic~
-ShD  a Grim kite shield of the Bear~
-Desc A Grim kite shield of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 2 1 0 0
-Affect -1 54 -1 3 19 0 0
-ExDe grim kite shield bear magic provenance~ a Grim kite shield of the Bear, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 74), 2026-12-16; serial 1797457432000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name champions cape draga magic~
-ShD  a Champion's cape of Draga~
-Desc A Champion's cape of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 54 -1 3 19 0 0
-ExDe champions cape draga magic provenance~ a Champion's cape of Draga, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 74), 2026-12-16; serial 1797457498000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name leggings hawk magic~
-ShD  leggings of the Hawk~
-Desc Leggings of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 1 2 0 0
-ExDe leggings hawk magic provenance~ leggings of the Hawk, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Echoing Deep (run 74), 2026-12-16; serial 1797457567000.
-~
 End
 
 #O
