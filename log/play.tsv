@@ -55168,3 +55168,8 @@
 1797454304	cmd	DaBot	54	40236	dungeon.are	standing	98	0	-	north		A soot-blackened gallery //   Statues of bearded smiths stand guard in alcoves, hammers raised. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
 1797454305	cmd	DaBot	54	40236	dungeon.are	standing	98	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
 1797454307	cmd	DaBot	54	40236	dungeon.are	standing	98	1	-	kill	foe	Morvayne the Oathless parries your attack. // Morvayne the Oathless dodges your attack. // Morvayne the Oathless parries your attack.	-	+
+1797454354	got	DaBot	54	40236	dungeon.are	39829	a Sturdy shield	armor	54	14601708	autoloot	corpse of Morvayne the Oathless
+1797454354	coin	DaBot	54	40236	dungeon.are	+29200000	loot	autoloot	corpse of Morvayne the Oathless	11323037086
+1797454354	coin	DaBot	54	40236	dungeon.are	+2	loot	autoloot	corpse of Morvayne the Oathless	11323037088
+1797454354	coin	DaBot	54	40236	dungeon.are	+108	loot	(violence)	corpse of Morvayne the Oathless	11323037196
+1797454361	cmd	DaBot	54	40236	dungeon.are	fighting	90	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death scratches A Magma Troll. [-2]	-	-
