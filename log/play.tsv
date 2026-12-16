@@ -38154,3 +38154,29 @@
 1797388155	cmd	DaBot	39	40200	dungeon.are	standing	99	0	-	west		A stair of floating stones //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
 1797388157	cmd	DaBot	39	40220	dungeon.are	standing	99	0	-	down		Found for you: a Superior amulet of Breas. // Not an upgrade: +5% toughness over Mirecharm, an amulet. // Found for you: Lucky sabatons of the Oak.	-	+
 1797388158	cmd	DaBot	39	40220	dungeon.are	standing	99	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797388160	cmd	DaBot	39	40221	dungeon.are	standing	99	0	-	north		A forgotten shrine //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.  A shrine of pale	-	+
+1797388161	cmd	DaBot	39	40221	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797388163	cmd	DaBot	39	40221	dungeon.are	standing	99	0	-	cast	'harm' foe	Your harm spell injures The Demi-Lich. [-14]	-	-
+1797388165	cmd	DaBot	39	40221	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes The Demi-Lich. [-5]	-	-
+1797388168	cmd	DaBot	39	40221	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes The Demi-Lich. [-6]	-	-
+1797388171	cmd	DaBot	39	40221	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims The Demi-Lich! [-35]	-	-
+1797388174	cmd	DaBot	39	40221	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS The Demi-Lich! [-44]	-	-
+1797388177	cmd	DaBot	39	40221	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS The Demi-Lich! [-48]	-	-
+1797388180	cmd	DaBot	39	40221	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures The Demi-Lich. [-15]	-	-
+1797388183	cmd	DaBot	39	40221	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The Demi-Lich! [-61]	-	-
+1797388184	got	DaBot	39	40221	dungeon.are	39837	a strong healing draught	potion	39	298467	autoloot	corpse of The Demi-Lich
+1797388184	coin	DaBot	39	40221	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	91328018
+1797388184	coin	DaBot	39	40221	dungeon.are	+86	loot	(violence)	corpse of The Demi-Lich	91328104
+1797388186	cmd	DaBot	39	40221	dungeon.are	standing	100	0	-	dungeon		The Starless Reach (Nightmare 1), floor 3 of 5 at level 39 (1/19 cleared), 85 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair	-	+
+1797388187	cmd	DaBot	39	40221	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell ^^^ DESTROYS ^^^ the guardian! [-98]	-	-
+1797388189	cmd	DaBot	39	40221	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MUTILATES the guardian! [-38]	-	-
+1797388192	cmd	DaBot	39	40221	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims the guardian! [-36]	-	-
+1797388195	cmd	DaBot	39	40221	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS the guardian! [-41]	-	-
+1797388198	cmd	DaBot	39	40221	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the guardian! [-62]	-	-
+1797388200	cmd	DaBot	39	40221	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell injures the guardian. [-14]	-	-
+1797388202	got	DaBot	39	40221	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the guardian
+1797388202	got	DaBot	39	40221	dungeon.are	39837	a strong mana draught	potion	39	298467	autoloot	corpse of the guardian
+1797388202	coin	DaBot	39	40221	dungeon.are	+1	loot	autoloot	corpse of the guardian	91328105
+1797388202	coin	DaBot	39	40221	dungeon.are	+78	loot	(violence)	corpse of the guardian	91328183
+1797388203	cmd	DaBot	39	40221	dungeon.are	standing	95	0	-	dungeon		The Starless Reach (Nightmare 1), floor 3 of 5 at level 39 (2/19 cleared), 85 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair	-	+
+1797388204	cmd	DaBot	39	40221	dungeon.are	standing	95	0	-	dungeon	shrine	The shrine is dark: its blessing is spent.	-	-
