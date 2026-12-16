@@ -37648,3 +37648,14 @@
 1797386729	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	east		A Healing Room //   Coal dust lies thick on every ledge, printed with heavy boots.  Rails for // ore carts run along the floor and vanish into the dark.  This is a	-	+
 1797386731	cmd	Trentlin	54	40003	dungeon.are	standing	98	0	-	east		A gallery of iron statues //   Heat breathes up through grates in the floor from fires far below.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
 1797386732	cmd	Trentlin	54	40003	dungeon.are	standing	98	0	-	kill	g	Your punch *** DEVASTATES *** a dwarven guard! // A dwarven guard parries your attack. // A dwarven guard parries your attack.	-	-
+1797386735	cmd	Trentlin	54	40003	dungeon.are	fighting	96	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury MUTILATES a dwarven guard! // Your frost-wreathed fists of fury wounds a dwarven guard.	-	+
+1797386737	coin	Trentlin	54	40003	dungeon.are	+1	loot	autogold	corpse of a dwarven guard	23409298803
+1797386743	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	look	in co	Corpse of a dwarven guard contains: //      a draught of deep mana	-	-
+1797386744	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1797386750	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
+1797386756	cmd	Trentlin	54	40003	dungeon.are	standing	96	0	-	scan		A Magma Troll                      -to the East. // a champion Tidy Dwarf              -to the far East. // A Magma Troll                      -to the far East.	-	-
+1797386758	cmd	Trentlin	54	40004	dungeon.are	standing	96	0	-	east		A gallery of iron statues //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797386759	cmd	Trentlin	54	40004	dungeon.are	standing	96	0	-	kill	tr	A Magma Troll parries your attack. // A Magma Troll dodges your attack. // Your punch ^^^ DESTROYS ^^^ A Magma Troll!	-	+
+1797386761	got	Trentlin	54	40004	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797386761	cmd	Trentlin	54	40004	dungeon.are	fighting	95	0	fight	get	all	You get a tarnished vault key.	-	-
+1797386763	cmd	Trentlin	54	40004	dungeon.are	fighting	95	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury *** DEVASTATES *** A Magma Troll! // Your knife-edged fists of fury injures A Magma Troll.	-	+
