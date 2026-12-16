@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797391646
+LogO 1797391705
 Vers 4
 Prom ~
 Race human~
@@ -24,16 +24,16 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 43
+Levl 44
 Tru  70
-Plyd 34421
+Plyd 34480
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 365 606 43
-MeleeRatio 1662 606
+SkillDamage 321 609 43
+MeleeRatio 1663 609
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  642 665 1182 1739 352 352
+HMV  559 679 557 1776 358 358
 NewGold 91
 NewPlat 146
-NewCopp 369
-NewSilv 26375
+NewCopp 634
+NewSilv 46118
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 635
+AchKills 638
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -122,7 +122,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797391646
+LastOut  1797391705
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -134,7 +134,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5071
-Exp  87779
+Exp  88079
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -164,8 +164,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 177
-Trai 49
+Prac 181
+Trai 50
 Tutorial 1 1877823
 TutSchool 1
 Save  -8
@@ -181,8 +181,8 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 607 1739 352
-Cond 0 48 48
+HMVP 621 1776 358
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -249,8 +249,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  42   5   0   0        128          0
-AffD 'haste'  41   5   4   2    2097152          0
+AffD 'sanctuary'  42   4   0   0        128          0
+AffD 'haste'  40   4   4   2    2097152          0
 End
 
 #O
@@ -2338,6 +2338,91 @@ Cond 100
 Repd 0
 Val  43 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name rusted jerkin junk~
+ShD  a Rusted jerkin~
+Desc A Rusted jerkin lies here.~
+Wear -1
+Lev  43
+Cost 658158
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe rusted jerkin junk provenance~ a Rusted jerkin, item level 43.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391653000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  43
+Cost 329079
+Cond 100
+Repd 0
+Val  43 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name fine cape common~
+ShD  a Fine cape~
+Desc A Fine cape lies here.~
+Wear -1
+Lev  43
+Cost 658158
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe fine cape common provenance~ a Fine cape, item level 43.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391680000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  44
+Cost 336732
+Cond 100
+Repd 0
+Val  44 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound bracer common~
+ShD  a Sound bracer~
+Desc A Sound bracer lies here.~
+Wear -1
+Lev  44
+Cost 673464
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound bracer common provenance~ a Sound bracer, item level 44.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797391704000.
+~
 End
 
 #END
