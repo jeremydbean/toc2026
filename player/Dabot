@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797437001
+LogO 1797437052
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 59544
+Plyd 59595
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 15 1000 50
-MeleeRatio 1924 1000
+SkillDamage 14 1000 50
+MeleeRatio 2068 1000
 Scro 22
 Room 39800
 Dungeon 59 1797438201 20803 911 889
@@ -46,10 +46,10 @@ DMastery cave 6
 DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
-HMV  1253 1253 64 1995 394 394
+HMV  1253 1253 20 1995 394 394
 NewGold 2
 NewPlat 6067
-NewCopp 28
+NewCopp 418
 NewSilv 72
 BankCP 0
 IntTime 1797429962
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1383
+AchKills 1387
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -141,7 +141,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797437001
+LastOut  1797437052
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -201,7 +201,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 7 7
+Cond 0 6 6
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -269,8 +269,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'   0  53   0   0        128          0
-AffD 'haste'   2  53   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'   1  59   3   2    2097152          0
 End
 
 #O
@@ -7369,6 +7369,43 @@ Lev  36
 Cost 3857112
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name dirk valhalla magic~
+ShD  a dirk of Valhalla~
+Desc A dirk of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  2 5 9 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 2 19 0 0
+Affect -1 50 -1 2 18 0 0
+ExDe dirk valhalla magic provenance~ a dirk of Valhalla, item level 50.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of Halls of the Long Winter (run 59), 2026-12-16; serial 1797437022000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
