@@ -37640,3 +37640,11 @@
 1797386715	cmd	Trentlin	54	4649	dresden.are	standing	98	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1797386715	area	Trentlin	54	39800	dungeon.are	dresden.are	dungeon.are	21	east
 1797386715	cmd	Trentlin	54	39800	dungeon.are	standing	98	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797386721	cmd	Trentlin	54	40000	dungeon.are	standing	98	8	-	dungeon	start	Found for you: Plain sandals. // Not an upgrade: -1% damage per round over a pair of pincer-toed boots. // Found for you: a Superior girdle of the Ox.	-	+
+1797386725	cmd	Trentlin	54	40000	dungeon.are	standing	98	0	-	scan		You don't see anything near you.	-	-
+1797386725	cmd	Trentlin	54	40001	dungeon.are	standing	98	0	-	east		A gallery of iron statues //   The air is hot and dry and tastes of iron and old coal smoke.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797386727	cmd	Trentlin	54	40001	dungeon.are	standing	98	0	-	scan		a dwarven guard                    -to the far East.	-	-
+1797386727	cmd	Trentlin	54	40001	dungeon.are	standing	98	0	-	scan		a dwarven guard                    -to the far East.	-	-
+1797386729	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	east		A Healing Room //   Coal dust lies thick on every ledge, printed with heavy boots.  Rails for // ore carts run along the floor and vanish into the dark.  This is a	-	+
+1797386731	cmd	Trentlin	54	40003	dungeon.are	standing	98	0	-	east		A gallery of iron statues //   Heat breathes up through grates in the floor from fires far below.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797386732	cmd	Trentlin	54	40003	dungeon.are	standing	98	0	-	kill	g	Your punch *** DEVASTATES *** a dwarven guard! // A dwarven guard parries your attack. // A dwarven guard parries your attack.	-	-
