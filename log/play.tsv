@@ -40325,3 +40325,36 @@
 1797393239	cmd	DaBot	46	40095	dungeon.are	standing	100	0	-	kill	foe	The nasty, old troll dodges your attack. // The nasty, old troll parries your attack. // The nasty, old troll parries your attack.	-	-
 1797393242	cmd	DaBot	46	40095	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell hits The nasty, old troll. [-10]	-	-
 1797393245	cmd	DaBot	46	40095	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell hits The nasty, old troll. [-10]	-	-
+1797393247	cmd	DaBot	46	40095	dungeon.are	fighting	100	0	fight	restore	self	DaBot restored.	-	-
+1797393248	cmd	DaBot	46	40095	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates The nasty, old troll! [-32]	-	-
+1797393250	cmd	DaBot	46	40095	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates The nasty, old troll! [-25]	-	-
+1797393253	cmd	DaBot	46	40095	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The nasty, old troll! [-62]	-	-
+1797393256	cmd	DaBot	46	40095	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates The nasty, old troll! [-25]	-	-
+1797393259	cmd	DaBot	46	40095	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes The nasty, old troll. [-6]	-	-
+1797393260	got	DaBot	46	40095	dungeon.are	39830	a Fine cape	armor	46	704076	autoloot	corpse of The nasty, old troll
+1797393260	coin	DaBot	46	40095	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	160127884
+1797393260	coin	DaBot	46	40095	dungeon.are	+88	loot	(violence)	corpse of The nasty, old troll	160127972
+1797393262	cmd	DaBot	46	40095	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 4 of 5 at level 45 (18/25 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.0 levels (cap 0), 6071 experience, 178 quest points.	-	+
+1797393262	cmd	DaBot	46	40095	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797393266	cmd	DaBot	46	40102	dungeon.are	standing	100	0	-	south		A wide grotto //   A cold wind breathes out of a crack too narrow to follow.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797393267	cmd	DaBot	46	40102	dungeon.are	standing	100	0	-	kill	foe	A Black Troll dodges your attack. // Your pound scratches a Black Troll. [-1] // Your pound ^^^ DESTROYS ^^^ a Black Troll! [-94]	-	+
+1797393270	cmd	DaBot	46	40102	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell MANGLES a Black Troll! [-55]	-	-
+1797393273	cmd	DaBot	46	40102	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a Black Troll! [-64]	-	-
+1797393275	cmd	DaBot	46	40102	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell DISMEMBERS a Black Troll! [-48]	-	-
+1797393278	cmd	DaBot	46	40102	dungeon.are	fighting	90	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a Black Troll! [-79]	-	-
+1797393281	cmd	DaBot	46	40102	dungeon.are	fighting	90	0	fight	cast	'harm'	Your harm spell wounds a Black Troll. [-17]	-	-
+1797393281	got	DaBot	46	40102	dungeon.are	39837	a draught of deep mana	potion	46	352038	autoloot	corpse of a Black Troll
+1797393281	coin	DaBot	46	40102	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	160127973
+1797393281	coin	DaBot	46	40102	dungeon.are	+92	loot	(violence)	corpse of a Black Troll	160128065
+1797393284	cmd	DaBot	46	40102	dungeon.are	standing	94	0	-	dungeon		The Hollow Deeps (Hard), floor 4 of 5 at level 45 (19/25 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.1 levels (cap 0), 6171 experience, 178 quest points.	-	+
+1797393284	cmd	DaBot	46	40102	dungeon.are	standing	94	0	-	unlock	south	*Click*	-	-
+1797393284	cmd	DaBot	46	40102	dungeon.are	standing	94	0	-	open	south	Ok.	-	-
+1797393285	cmd	DaBot	46	40103	dungeon.are	standing	96	0	-	south		A sealed hoard-hole //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.  A chest sits on a ledge, half buried	-	+
+1797393285	cmd	DaBot	46	40103	dungeon.are	standing	96	0	-	south		Alas, you cannot go that way.	-	-
+1797393286	cmd	DaBot	46	40103	dungeon.are	standing	96	0	-	open	chest	It's already open.	-	-
+1797393286	got	DaBot	46	40103	dungeon.are	39827	Champion's gloves of Draga	armor	45	1377540	get	an iron-bound chest
+1797393286	coin	DaBot	46	40103	dungeon.are	+2060000	loot	get	an iron-bound chest	162188065
+1797393286	cmd	DaBot	46	40103	dungeon.are	standing	96	0	-	get	all chest	You get Champion's gloves of Draga from an iron-bound chest. // Upgrade: +1% damage per round over the Starless gauntlets. // You get 206 gold coins from an iron-bound chest.	-	-
+1797393287	cmd	DaBot	46	40103	dungeon.are	standing	96	0	-	wear	'champions gloves draga'	You stop using the Starless gauntlets. // You wear Champion's gloves of Draga on your hands.	-	-
+1797393288	cmd	DaBot	46	40102	dungeon.are	standing	96	0	-	north		A wide grotto //   A cold wind breathes out of a crack too narrow to follow.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797393289	cmd	DaBot	46	40105	dungeon.are	standing	96	0	-	west		A sloping shaft of loose scree //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.	-	+
