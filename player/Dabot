@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797401919
+LogO 1797401984
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 44689
+Plyd 44754
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 15 755 50
-MeleeRatio 1888 755
+SkillDamage 11 759 50
+MeleeRatio 1867 759
 Scro 22
 Room 39800
 Dungeon 48 1797401352 20803 49 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1278 1278 17 1989 394 394
-NewGold 5803
-NewPlat 293
-NewCopp 6809
-NewSilv 618
+HMV  1209 1278 20 1989 394 394
+NewGold 5862
+NewPlat 296
+NewCopp 7209
+NewSilv 687
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 784
+AchKills 788
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797401919
+LastOut  1797401984
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -190,7 +190,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 16 13
+Cond 0 15 12
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -258,9 +258,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  50   7   3   2    2097152          0
-AffD 'luck'  44   2   9  26          0          0
-AffD 'sanctuary'  42  57   0   0        128          0
+AffD 'haste'  49   6   3   2    2097152          0
+AffD 'luck'  44   1   9  26          0          0
+AffD 'sanctuary'  42  56   0   0        128          0
 End
 
 #O
@@ -3211,6 +3211,37 @@ ExDe grim breastplate bear magic provenance~ a Grim breastplate of the Bear, ite
 Quality: magic; made for a warrior.
 Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401909001.
 ~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name keen gauntlets hawk magic~
+ShD  Keen gauntlets of the Hawk~
+Desc Keen gauntlets of the Hawk lie here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+Affect -1 50 -1 3 18 0 0
+Affect -1 50 -1 2 18 0 0
+Affect -1 50 -1 1 2 0 0
+ExDe keen gauntlets hawk magic provenance~ Keen gauntlets of the Hawk, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401921000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #END
