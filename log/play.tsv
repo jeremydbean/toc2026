@@ -46547,3 +46547,14 @@
 1797431568	cmd	DaBot	50	40041	dungeon.are	standing	95	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (9/20 cleared), 114 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair dow	-	+
 1797431569	cmd	DaBot	50	40042	dungeon.are	standing	95	0	-	north		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // Light bends around the corners of the room and pools on the ceiling.	-	+
 1797431571	cmd	DaBot	50	40042	dungeon.are	standing	95	0	-	kill	foe	A Night Gaunt parries your attack. // A Night Gaunt parries your attack. // A Night Gaunt parries your attack.	-	+
+1797431589	coin	DaBot	50	40042	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	3950068144
+1797431589	coin	DaBot	50	40042	dungeon.are	+92	loot	(violence)	corpse of A Night Gaunt	3950068236
+1797431589	cmd	DaBot	50	40042	dungeon.are	standing	94	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (10/20 cleared), 113 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair do	-	+
+1797431591	cmd	DaBot	50	40043	dungeon.are	standing	94	0	-	north		A chamber with no walls //   A whisper repeats your last words back to you, slightly wrong.  Faint, // dying stars drift past far below, too slow to watch.  A faint draught	-	+
+1797431591	laid	-	0	0	-	930	component	81	a vial of squid ink	20522	emerald.are	scatter
+1797431592	cmd	DaBot	50	40043	dungeon.are	standing	90	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death maims A Night Gaunt! [-36]	-	-
+1797431598	got	DaBot	50	40043	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of A Night Gaunt
+1797431598	coin	DaBot	50	40043	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	3950068238
+1797431598	coin	DaBot	50	40043	dungeon.are	+100	loot	(violence)	corpse of A Night Gaunt	3950068338
+1797431598	cmd	DaBot	50	40043	dungeon.are	standing	90	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (11/20 cleared), 113 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair do	-	+
+1797431599	cmd	DaBot	50	40042	dungeon.are	standing	90	0	-	south		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // Light bends around the corners of the room and pools on the ceiling.	-	+
