@@ -54303,3 +54303,27 @@
 1797451556	cmd	DaBot	53	40235	dungeon.are	standing	100	0	-	south		A half-sunken colonnade //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
 1797451557	cmd	DaBot	53	40235	dungeon.are	standing	100	3	-	kill	foe	A giant eel parries your attack. // Your slash <<< ERADICATES >>> a giant eel! [-168] // A giant eel parries your attack.	-	+
 1797451560	cmd	DaBot	53	40235	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MANGLES a giant eel! [-54]	-	-
+1797451570	got	DaBot	53	40235	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a giant eel
+1797451570	coin	DaBot	53	40235	dungeon.are	+2	loot	autoloot	corpse of a giant eel	10714499592
+1797451570	coin	DaBot	53	40235	dungeon.are	+98	loot	(violence)	corpse of a giant eel	10714499690
+1797451570	cmd	DaBot	53	40235	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (13/17 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5044 experience, 0 quest points.	-	+
+1797451571	cmd	DaBot	53	40236	dungeon.are	standing	100	0	-	south		A half-sunken colonnade //   Strands of black weed hang from the ceiling, dripping.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797451573	cmd	DaBot	53	40236	dungeon.are	standing	100	2	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a hopoacinth! [-99] // Your slash >>> ANNIHILATES <<< a hopoacinth! [-214] // Your slash >>> ANNIHILATES <<< a hopoacinth! [-241]	-	-
+1797451576	coin	DaBot	53	40236	dungeon.are	+2	loot	autoloot	corpse of a hopoacinth	10714499692
+1797451576	coin	DaBot	53	40236	dungeon.are	+98	loot	(violence)	corpse of a hopoacinth	10714499790
+1797451576	cmd	DaBot	53	40236	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (14/17 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5144 experience, 0 quest points.	-	+
+1797451577	got	DaBot	53	40236	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797451577	cmd	DaBot	53	40236	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797451578	cmd	DaBot	53	40237	dungeon.are	standing	100	0	-	south		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1797451579	cmd	DaBot	53	40237	dungeon.are	standing	100	1	-	kill	foe	A lacedon dodges your attack. // A lacedon dodges your attack. // A lacedon parries your attack.	-	-
+1797451597	coin	DaBot	53	40237	dungeon.are	+2	loot	autoloot	corpse of a lacedon	10714499792
+1797451597	coin	DaBot	53	40237	dungeon.are	+104	loot	(violence)	corpse of a lacedon	10714499896
+1797451597	cmd	DaBot	53	40237	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (15/17 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5286 experience, 0 quest points.	-	+
+1797451598	cmd	DaBot	53	40238	dungeon.are	standing	100	0	-	south		A drowned chapel //   The air is damp and heavy, and every sound echoes.  A broken statue lies // on its side, half sunk in silt.	-	+
+1797451599	cmd	DaBot	53	40238	dungeon.are	standing	100	2	-	kill	foe	A koalinth parries your attack. // Your slash === OBLITERATES === a koalinth! [-136] // Your slash <<< ERADICATES >>> a koalinth! [-155]	-	+
+1797451603	got	DaBot	53	40238	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of a koalinth
+1797451603	coin	DaBot	53	40238	dungeon.are	+2	loot	autoloot	corpse of a koalinth	10714499898
+1797451603	coin	DaBot	53	40238	dungeon.are	+98	loot	(violence)	corpse of a koalinth	10714499996
+1797451603	cmd	DaBot	53	40238	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (16/17 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5386 experience, 0 quest points.	-	+
+1797451604	cmd	DaBot	53	40239	dungeon.are	standing	100	0	-	south		A stair going down //   The floor is slick with green slime.  A tide line runs along the wall // well above your head.  Worn steps lead down into deeper, colder water.	-	+
+1797451605	cmd	DaBot	53	40239	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> Korvath the Black Warden! [-158] // Your slash === OBLITERATES === Korvath the Black Warden! [-146] // Korvath the Black Warden dodges your attack.	-	-
