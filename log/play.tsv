@@ -54586,3 +54586,8 @@
 1797452522	cmd	DaBot	53	40043	dungeon.are	standing	98	0	-	get	all chest	The chest is closed.	-	-
 1797452523	cmd	DaBot	53	40039	dungeon.are	standing	98	0	-	west		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.	-	+
 1797452525	cmd	DaBot	53	40042	dungeon.are	standing	98	0	-	west		A cavern lit by dead stars //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797452526	cmd	DaBot	53	40039	dungeon.are	standing	98	0	-	east		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797452527	cmd	DaBot	53	40039	dungeon.are	standing	98	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797452529	cmd	DaBot	53	40042	dungeon.are	standing	98	0	-	west		A cavern lit by dead stars //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797452531	cmd	DaBot	53	40042	dungeon.are	standing	98	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797452532	cmd	DaBot	53	40042	dungeon.are	standing	98	1	-	kill	foe	Your slash >>> ANNIHILATES <<< a champion towering, black scaled demon! [-214] // Your slash ^^^ DESTROYS ^^^ a champion towering, black scaled demon! [-110] // Your slash === OBLITERATES === a champion towering, black scaled demon! [-134]	-	+
