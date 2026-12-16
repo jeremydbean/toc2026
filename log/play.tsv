@@ -34529,3 +34529,33 @@
 1797379141	cmd	DaBot	28	40222	dungeon.are	standing	82	0	-	south		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
 1797379142	cmd	DaBot	28	40222	dungeon.are	standing	82	0	-	cast	'harm' foe	Your harm spell DISEMBOWELS the spectre! [-41]	-	-
 1797379145	cmd	DaBot	28	40222	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the spectre! [-82]	-	-
+1797379147	cmd	DaBot	28	40222	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell hits the spectre. [-11]	-	-
+1797379150	cmd	DaBot	28	40222	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the spectre! [-65]	-	-
+1797379153	cmd	DaBot	28	40222	dungeon.are	fighting	86	0	fight	cast	'harm'	Your harm spell MANGLES the spectre! [-54]	-	-
+1797379154	coin	DaBot	28	40222	dungeon.are	+1	loot	autoloot	corpse of the spectre	27249126
+1797379154	coin	DaBot	28	40222	dungeon.are	+58	loot	(violence)	corpse of the spectre	27249184
+1797379156	cmd	DaBot	28	40222	dungeon.are	standing	87	0	-	dungeon		The Unlit Expanse (Hard), floor 3 of 5 at level 28 (2/22 cleared), 125 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4352 experience, 265 quest points.	-	+
+1797379156	cmd	DaBot	28	40231	dungeon.are	standing	87	0	-	east		A shard of drifting rock //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797379157	cmd	DaBot	28	40231	dungeon.are	standing	87	0	-	kill	foe	Your slash wounds a Black Slayer. [-20] // Your slash MANGLES a Black Slayer! [-53] // A Black Slayer parries your attack.	-	+
+1797379159	cmd	DaBot	28	40231	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell MASSACRES a Black Slayer! [-49]	-	-
+1797379162	cmd	DaBot	28	40231	dungeon.are	fighting	90	0	fight	cast	'harm'	Your harm spell injures a Black Slayer. [-15]	-	-
+1797379165	cmd	DaBot	28	40231	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell devastates a Black Slayer! [-32]	-	-
+1797379168	cmd	DaBot	28	40231	dungeon.are	fighting	86	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797379170	cmd	DaBot	28	40231	dungeon.are	fighting	86	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a Black Slayer! [-64]	-	-
+1797379173	cmd	DaBot	28	40231	dungeon.are	fighting	80	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a Black Slayer! [-43]	-	-
+1797379176	cmd	DaBot	28	40231	dungeon.are	fighting	81	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a Black Slayer! [-70]	-	-
+1797379179	cmd	DaBot	28	40231	dungeon.are	fighting	81	0	fight	cast	'harm'	Your harm spell wounds a Black Slayer. [-20]	-	-
+1797379182	cmd	DaBot	28	40231	dungeon.are	fighting	81	0	fight	cast	'harm'	Your harm spell grazes a Black Slayer. [-7]	-	-
+1797379185	cmd	DaBot	28	40231	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell devastates a Black Slayer! [-31]	-	-
+1797379188	cmd	DaBot	28	40231	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell MUTILATES a Black Slayer! [-38]	-	-
+1797379191	cmd	DaBot	28	40231	dungeon.are	fighting	82	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797379194	level	DaBot	29	40231	dungeon.are	28	29	W	0	58025	404	cast
+1797379194	got	DaBot	29	40231	dungeon.are	39837	a healing draught	potion	29	148016	autoloot	corpse of a Black Slayer
+1797379194	coin	DaBot	29	40231	dungeon.are	+1	loot	autoloot	corpse of a Black Slayer	27249185
+1797379194	coin	DaBot	29	40231	dungeon.are	+60	loot	cast	corpse of a Black Slayer	27249245
+1797379194	cmd	DaBot	29	40231	dungeon.are	fighting	82	24	fight	cast	'harm'	Your harm spell grazes a Black Slayer. [-8] // A Black Slayer is DEAD!! // You receive 107 experience points.	-	+
+1797379197	cmd	DaBot	29	40231	dungeon.are	standing	79	0	-	dungeon		The Unlit Expanse (Hard), floor 3 of 5 at level 28 (3/22 cleared), 124 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4459 experience, 265 quest points.	-	+
+1797379198	cmd	DaBot	29	40231	dungeon.are	standing	79	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           6 mana  	-	+
+1797379198	cmd	DaBot	29	40241	dungeon.are	standing	79	0	-	east		A spiral of hanging stones //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797379198	cmd	DaBot	29	40241	dungeon.are	standing	79	0	-	east		Alas, you cannot go that way.	-	-
+1797379199	cmd	DaBot	29	40241	dungeon.are	standing	79	0	-	kill	foe	Your slash *** DEVASTATES *** an Orgeem Imp! [-62] // Your slash DISMEMBERS an Orgeem Imp! [-47] // An Orgeem Imp dodges your attack.	-	+
