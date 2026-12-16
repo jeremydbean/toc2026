@@ -55463,3 +55463,10 @@
 1797455131	cmd	DaBot	54	40000	dungeon.are	standing	95	4	-	wear	'vambraces valhalla'	You do not have that item.	-	-
 1797455134	cmd	DaBot	54	40000	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797455136	cmd	DaBot	54	40001	dungeon.are	standing	95	0	-	east		A chamber of puffball heaps //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797455137	cmd	DaBot	54	40001	dungeon.are	standing	95	1	-	kill	foe	The nasty, old troll dodges your attack. // Your slash === OBLITERATES === The nasty, old troll! [-141] // The nasty, old troll parries your attack.	-	+
+1797455144	got	DaBot	54	40001	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of The nasty, old troll
+1797455144	coin	DaBot	54	40001	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	11846538987
+1797455144	coin	DaBot	54	40001	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	11846539087
+1797455144	cmd	DaBot	54	40001	dungeon.are	standing	98	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (1/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455145	cmd	DaBot	54	40002	dungeon.are	standing	98	0	-	south		A chamber of puffball heaps //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797455146	cmd	DaBot	54	40002	dungeon.are	standing	98	1	-	kill	foe	A Dwarven Miner parries your attack. // Your slash <<< ERADICATES >>> A Dwarven Miner! [-187] // Your slash === OBLITERATES === A Dwarven Miner! [-130]	-	-
