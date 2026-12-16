@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797463578
+LogO 1797463597
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 86121
+Plyd 86140
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,26 +75,26 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 105 167 16
-MeleeRatio 1267 167
+SkillDamage 101 168 16
+MeleeRatio 1276 168
 Scro 22
 Room 39800
-Dungeon 78 1797463683 20803 1600 817
+Dungeon 0 1797463683 20803 1600 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
 DMastery cave 9
 DMastery bandit 2
-DMastery forge 3
+DMastery forge 4
 DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  313 398 401 547 291 291
+HMV  307 392 401 547 291 291
 NewGold 98
 NewPlat 12664
-NewCopp 1725
+NewCopp 1756
 NewSilv 4507
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2502
+AchKills 2503
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -182,9 +182,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 35
+AchCount dungeon-runs 36
 AchCount dungeon-floors 85
-AchCount dungeon-bosses 35
+AchCount dungeon-bosses 36
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 6
 AchCount gems-combined 31
@@ -193,7 +193,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797463578
+LastOut  1797463597
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -205,7 +205,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1631
-Exp  38276
+Exp  39082
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -241,11 +241,11 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -1
 Alig  -1000
-Hit   6
-Dam   4
-ACs 65 65 65 65
+Hit   7
+Dam   5
+ACs 52 52 52 52
 Attr 13 13 13 13 13 9
-AMod 2 10 10 6 10 0
+AMod 2 10 10 5 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -4532,7 +4532,7 @@ Name superior robe breas magic~
 ShD  a Superior robe of Breas~
 Desc A Superior robe of Breas lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  10
 Cost 102080
 Cond 100
@@ -5621,6 +5621,47 @@ ExDe shortsword draga magic provenance~ a shortsword of Draga, item level 16.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463547000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39823
+Nest 0
+Name keen jerkin draga magic~
+ShD  a Keen jerkin of Draga~
+Desc A Keen jerkin of Draga lies here.~
+ExtF 64
+Wear 5
+Lev  16
+Cost 163328
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 16 -1 1 18 0 0
+Affect -1 16 -1 1 19 0 0
+ExDe keen jerkin draga magic provenance~ a Keen jerkin of Draga, item level 16.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463596000.
+~
+End
+
+#O
+Vnum 39910
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
 End
 
 #STASH
