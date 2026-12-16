@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797400954
+LogO 1797400995
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 49
 Tru  70
-Plyd 43724
+Plyd 43765
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 508 715 49
-MeleeRatio 1616 715
+SkillDamage 413 717 49
+MeleeRatio 1629 717
 Scro 22
 Room 39800
 Dungeon 48 1797401352 0 0 889
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1268 1268 5 1953 388 388
-NewGold 901
-NewPlat 187
-NewCopp 2250
-NewSilv 91
+HMV  1268 1268 8 1953 388 388
+NewGold 945
+NewPlat 190
+NewCopp 2488
+NewSilv 129
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 744
+AchKills 746
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -129,7 +129,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797400954
+LastOut  1797400995
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -141,7 +141,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5870
-Exp  99335
+Exp  99551
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -189,7 +189,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1232 1953 388
-Cond 0 32 29
+Cond 0 31 28
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -257,9 +257,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  47  18   9  26          0          0
-AffD 'sanctuary'  47  59   0   0        128          0
-AffD 'haste'  45  59   4   2    2097152          0
+AffD 'luck'  47  17   9  26          0          0
+AffD 'sanctuary'  47  58   0   0        128          0
+AffD 'haste'  44  58   4   2    2097152          0
 End
 
 #O
@@ -2101,6 +2101,25 @@ Cond 100
 Repd 0
 Val  49 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sound hood common~
+ShD  a Sound hood~
+Desc A Sound hood lies here.~
+Wear -1
+Lev  49
+Cost 749994
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound hood common provenance~ a Sound hood, item level 49.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400960000.
+~
 End
 
 #END
