@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797441468
+LogO 1797441537
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 64011
+Plyd 64080
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2366 1000
+MeleeRatio 2283 1000
 Scro 22
 Room 39800
 Dungeon 62 1797441900 20803 1267 889
@@ -47,10 +47,10 @@ DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
 DMastery frost 2
-HMV  1284 1284 15 1995 394 394
+HMV  1284 1284 18 1995 394 394
 NewGold 2744
 NewPlat 7593
-NewCopp 4500
+NewCopp 4998
 NewSilv 60
 BankCP 0
 IntTime 1797429962
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1632
+AchKills 1637
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -143,7 +143,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797441468
+LastOut  1797441537
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 30 30
+Cond 0 29 29
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -271,10 +271,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  50   9   4  19          0          0
-AffD 'bless'  50   9   7  18          0          0
-AffD 'haste'  49  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'bless'  49   8   4  19          0          0
+AffD 'bless'  50   8   7  18          0          0
+AffD 'haste'  49  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -9004,6 +9004,40 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name plain boots common~
+ShD  Plain boots~
+Desc Plain boots lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain boots common provenance~ Plain boots, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441503000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #END
