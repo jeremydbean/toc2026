@@ -43493,3 +43493,17 @@
 1797403076	item	DaBot	50	40201	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797403076	cmd	DaBot	50	40201	dungeon.are	standing	94	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
 1797403078	cmd	DaBot	50	40201	dungeon.are	standing	94	0	-	kill	foe	Your pound *** DEVASTATES *** a champion Ash Wraith! [-62] // Your pound === OBLITERATES === a champion Ash Wraith! [-145] // Your pound misses a champion Ash Wraith. [-0]	-	-
+1797403105	got	DaBot	50	40201	dungeon.are	39826	Grim sandals	armor	50	27040200	autoloot	corpse of a champion Ash Wraith
+1797403105	coin	DaBot	50	40201	dungeon.are	+13520000	loot	autoloot	corpse of a champion Ash Wraith	1113461165
+1797403105	coin	DaBot	50	40201	dungeon.are	+1	loot	autoloot	corpse of a champion Ash Wraith	1113461166
+1797403105	coin	DaBot	50	40201	dungeon.are	+96	loot	(violence)	corpse of a champion Ash Wraith	1113461262
+1797403105	cmd	DaBot	50	40201	dungeon.are	standing	97	0	-	dungeon		Ossuary of the Drowned Kings, floor 2 of 4 at level 50 (14/18 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797403106	cmd	DaBot	50	40201	dungeon.are	standing	97	0	-	kill	foe	A Death Knight parries your attack. // Your pound === OBLITERATES === A Death Knight! [-127] // Your pound ^^^ DESTROYS ^^^ A Death Knight! [-100]	-	-
+1797403120	got	DaBot	50	40201	dungeon.are	39825	Keen greaves of Breas	armor	50	27040200	autoloot	corpse of A Death Knight
+1797403120	got	DaBot	50	40201	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of A Death Knight
+1797403120	coin	DaBot	50	40201	dungeon.are	+13520000	loot	autoloot	corpse of A Death Knight	1126981262
+1797403120	coin	DaBot	50	40201	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	1126981263
+1797403120	coin	DaBot	50	40201	dungeon.are	+98	loot	(violence)	corpse of A Death Knight	1126981361
+1797403120	cmd	DaBot	50	40201	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 2 of 4 at level 50 (15/18 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797403121	cmd	DaBot	50	40200	dungeon.are	standing	100	0	-	south		A stair going down //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.  A narrow stair	-	+
+1797403122	cmd	DaBot	50	40200	dungeon.are	standing	100	0	-	kill	foe	Your pound === OBLITERATES === Aldric the Bitter! [-133] // Aldric the Bitter dodges your attack. // Your pound ^^^ DESTROYS ^^^ Aldric the Bitter! [-105]	-	-
