@@ -44827,3 +44827,22 @@
 1797406787	cmd	DaBot	50	40230	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (9/20 cleared), 102 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1797406788	cmd	DaBot	50	40231	dungeon.are	standing	100	0	-	east		A treacherous passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.  The ledge here is	-	+
 1797406789	cmd	DaBot	50	40231	dungeon.are	standing	98	0	-	kill	foe	A Giant dodges your attack. // A Giant parries your attack. // A Giant parries your attack.	-	-
+1797406811	coin	DaBot	50	40231	dungeon.are	+1	loot	autoloot	corpse of a Giant	2277378068
+1797406811	coin	DaBot	50	40231	dungeon.are	+94	loot	(violence)	corpse of a Giant	2277378162
+1797406811	cmd	DaBot	50	40231	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (10/20 cleared), 102 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797406812	cmd	DaBot	50	40232	dungeon.are	standing	99	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-8] // A bat-haunted gallery	-	+
+1797406814	cmd	DaBot	50	40232	dungeon.are	standing	99	0	-	kill	foe	A goblin captain dodges your attack. // A goblin captain parries your attack. // A goblin captain parries your attack.	-	-
+1797406829	got	DaBot	50	40232	dungeon.are	39823	a Battleworn robe	armor	50	13520100	autoloot	corpse of a goblin captain
+1797406829	got	DaBot	50	40232	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a goblin captain
+1797406829	coin	DaBot	50	40232	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	2277378163
+1797406829	coin	DaBot	50	40232	dungeon.are	+98	loot	(violence)	corpse of a goblin captain	2277378261
+1797406829	cmd	DaBot	50	40232	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (11/20 cleared), 101 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797406830	got	DaBot	50	40232	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797406830	cmd	DaBot	50	40232	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797406831	cmd	DaBot	50	40233	dungeon.are	standing	100	0	-	north		A cramped side passage //   The rock sweats, and the air tastes of iron and earth.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797406833	cmd	DaBot	50	40233	dungeon.are	standing	100	0	-	kill	foe	A Giant dodges your attack. // A Giant dodges your attack. // A Giant parries your attack.	-	-
+1797406850	got	DaBot	50	40233	dungeon.are	39826	sabatons of Breas	armor	50	27040200	autoloot	corpse of a Giant
+1797406850	coin	DaBot	50	40233	dungeon.are	+1	loot	autoloot	corpse of a Giant	2277378262
+1797406850	coin	DaBot	50	40233	dungeon.are	+96	loot	(violence)	corpse of a Giant	2277378358
+1797406850	cmd	DaBot	50	40233	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (12/20 cleared), 101 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797406851	cmd	DaBot	50	40236	dungeon.are	standing	98	0	-	east		A wide grotto //   A crude fire pit holds ashes that are not quite cold.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
