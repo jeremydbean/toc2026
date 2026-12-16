@@ -55730,3 +55730,10 @@
 1797455847	cmd	DaBot	54	40068	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 54 (3/19 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797455848	cmd	DaBot	54	40072	dungeon.are	standing	100	0	-	east		A cave of glowing caps //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
 1797455849	cmd	DaBot	54	40072	dungeon.are	standing	100	1	-	kill	foe	A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack. // Your slash <<< ERADICATES >>> A Dwarven Miner! [-171]	-	-
+1797455865	got	DaBot	54	40072	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Dwarven Miner
+1797455865	coin	DaBot	54	40072	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846543225
+1797455865	coin	DaBot	54	40072	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	11846543325
+1797455865	cmd	DaBot	54	40072	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 54 (4/19 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455866	cmd	DaBot	54	40078	dungeon.are	standing	100	0	-	north		A spore-choked shaft going down //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Old mining timbers have rotted to sponge, bearded with grey mould.  A	-	+
+1797455867	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=47 mobs_fought=42 secs=900
+1797455867	cmd	DaBot	54	40078	dungeon.are	standing	100	1	-	kill	foe	Your slash === OBLITERATES === Rusk the Undying! [-124] // Rusk the Undying dodges your attack. // Your slash *** DEVASTATES *** Rusk the Undying! [-70]	-	+
