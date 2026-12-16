@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797389215
+LogO 1797389222
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 31990
+Plyd 31997
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -37,14 +37,14 @@ MeleeRatio 1562 566
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
-DRenown 512 512 0 20803 77 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+DRenown 519 519 0 20803 84 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  332 635 2 1668 334 340
+HMV  553 635 7 1668 340 340
 NewGold 711
 NewPlat 86
-NewCopp 5262
+NewCopp 5350
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 594
+AchKills 595
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -109,7 +109,7 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 AchCount repairs 33
 AchCount dungeon-runs 6
-AchCount dungeon-floors 18
+AchCount dungeon-floors 19
 AchCount dungeon-bosses 6
 AchCount dungeon-epics 3
 AchCount dungeon-legendaries 3
@@ -118,7 +118,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797389215
+LastOut  1797389222
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,7 +129,7 @@ SesKill  59
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4435
+QuestPnts 4665
 Exp  82116
 Act  66812
 AfBy 2097280
@@ -178,7 +178,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 577 1668 340
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -245,8 +245,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  40   6   0   0        128          0
-AffD 'haste'  39  10   4   2    2097152          0
+AffD 'sanctuary'  40   5   0   0        128          0
+AffD 'haste'  39   9   4   2    2097152          0
 End
 
 #O
@@ -3190,21 +3190,6 @@ ExDe grim armguards magic provenance~ Grim armguards, item level 40.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  40
-Cost 306120
-Cond 100
-Repd 0
-Val  40 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -3258,6 +3243,24 @@ Affect -1 40 -1 2 5 0 0
 ExDe warding ring ox magic provenance~ a Warding ring of the Ox, item level 40.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797389115000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name fine bracer common~
+ShD  a Fine bracer~
+Desc A Fine bracer lies here.~
+Wear -1
+Lev  41
+Cost 627546
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe fine bracer common provenance~ a Fine bracer, item level 41.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Starless Reach (run 44), 2026-12-16; serial 1797389215000.
 ~
 End
 
