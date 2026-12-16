@@ -48912,3 +48912,5 @@
 1797437448	cmd	DaBot	50	40047	dungeon.are	standing	100	0	-	north		A cave of black ice //   Your breath smokes in the air and freezes on your collar.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
 1797437450	cmd	DaBot	50	40047	dungeon.are	standing	100	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
 1797437451	cmd	DaBot	50	40047	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ Ombrel the Ironhide! [-95] // Ombrel the Ironhide parries your attack. // Your slash *** DEVASTATES *** Ombrel the Ironhide! [-74]	-	+
+1797437498	item	DaBot	50	40047	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=57 cond=100 inside=0	obj_update
+1797437498	item	DaBot	50	40047	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
