@@ -53344,3 +53344,15 @@
 1797448429	cmd	DaBot	52	40198	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 2 of 4 at level 52 (7/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2022 experience, 0 quest points.	-	+
 1797448430	cmd	DaBot	52	40199	dungeon.are	standing	100	0	-	east		A frost-rimed landing //   A low wind moans through the passages, bitterly cold.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
 1797448431	cmd	DaBot	52	40199	dungeon.are	standing	100	0	-	kill	foe	A Giant parries your attack. // Your slash ^^^ DESTROYS ^^^ a Giant! [-99] // Your slash === OBLITERATES === a Giant! [-148]	-	-
+1797448446	got	DaBot	52	40199	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of a Giant
+1797448446	coin	DaBot	52	40199	dungeon.are	+2	loot	autoloot	corpse of a Giant	10135038036
+1797448446	coin	DaBot	52	40199	dungeon.are	+104	loot	(violence)	corpse of a Giant	10135038140
+1797448447	cmd	DaBot	52	40199	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 2 of 4 at level 52 (8/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2169 experience, 0 quest points.	-	+
+1797448448	cmd	DaBot	52	40206	dungeon.are	standing	100	0	-	north		A frost-rimed landing //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Blue light seeps through the ice from somewhere far above.	-	+
+1797448449	cmd	DaBot	52	40206	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === A Blizzard Demon! [-131] // Your slash <<< ERADICATES >>> A Blizzard Demon! [-164] // A Blizzard Demon dodges your attack.	-	+
+1797448461	coin	DaBot	52	40206	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	10135038142
+1797448461	coin	DaBot	52	40206	dungeon.are	+104	loot	(violence)	corpse of A Blizzard Demon	10135038246
+1797448462	cmd	DaBot	52	40206	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 2 of 4 at level 52 (9/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2316 experience, 0 quest points.	-	+
+1797448463	cmd	DaBot	52	40207	dungeon.are	standing	100	0	-	north		A frozen stair going down //   Snow has drifted in through cracks above and lies knee deep.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.  Steps cut	-	+
+1797448464	cmd	DaBot	52	40207	dungeon.are	standing	100	0	-	kill	foe	Prydd Holder of the Way Down parries your attack. // Your slash >>> ANNIHILATES <<< Prydd Holder of the Way Down! [-236] // Your slash *** DEVASTATES *** Prydd Holder of the Way Down! [-61]	-	+
+1797448472	cmd	DaBot	52	40207	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES Prydd Holder of the Way Down! [-50]	-	-
