@@ -43878,3 +43878,13 @@
 1797403680	cmd	DaBot	50	40260	dungeon.are	fighting	96	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death hits Vessiane the Last Mourner. [-9]	-	-
 1797403683	cmd	DaBot	50	40260	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death devastates Vessiane the Last Mourner! [-29]	-	-
 1797403685	cmd	DaBot	50	40260	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MANGLES Vessiane the Last Mourner! [-56]	-	-
+1797403768	achieved	DaBot	50	40260	dungeon.are	dungeon-10	10	910	(violence)
+1797403768	got	DaBot	50	40260	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Vessiane the Last Mourner
+1797403768	got	DaBot	50	40260	dungeon.are	39830	a Superior cape	armor	50	27040200	autoloot	corpse of Vessiane the Last Mourner
+1797403768	got	DaBot	50	40260	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Vessiane the Last Mourner
+1797403768	coin	DaBot	50	40260	dungeon.are	+2	loot	autoloot	corpse of Vessiane the Last Mourner	1344374280
+1797403768	coin	DaBot	50	40260	dungeon.are	+100	loot	(violence)	corpse of Vessiane the Last Mourner	1344374380
+1797403769	cmd	DaBot	50	40260	dungeon.are	standing	97	0	-	dungeon		Ossuary of the Drowned Kings, floor 4 of 4 at level 50 (5/16 cleared), 100 min left. // This run: +0.0 levels (cap 0), 0 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797403769	item	DaBot	50	40260	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=37 cond=100 inside=0	dungeon
+1797403769	cmd	DaBot	50	39800	dungeon.are	standing	97	7	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797403769	cmd	DaBot	50	39800	dungeon.are	standing	97	0	-	dungeon	leave	You are not in a dungeon.	-	-

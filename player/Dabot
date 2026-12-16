@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797403736
+LogO 1797403769
 Vers 4
 Prom ~
 Race human~
@@ -26,27 +26,27 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 46506
+Plyd 46539
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 312 818 50
-MeleeRatio 1766 818
+SkillDamage 289 819 50
+MeleeRatio 1761 819
 Scro 22
 Room 39800
-Dungeon 49 1797403765 20803 146 889
-DRenown 610 610 0 20803 175 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+Dungeon 0 1797403765 20803 178 889
+DRenown 620 620 0 20803 185 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
-DMastery crypt 3
+DMastery crypt 4
 DMastery cave 4
 DMastery bandit 1
-HMV  1266 1278 21 1989 394 394
+HMV  1250 1278 21 1989 394 394
 NewGold 13936
 NewPlat 1205
-NewCopp 1978
+NewCopp 2080
 NewSilv 123
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 847
+AchKills 848
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -93,6 +93,7 @@ Achv repairs-25 1797385019
 Achv funny-sleepwalk 1797343658
 Achv holiday-gold 1797400393
 Achv dungeon-first 1797345222
+Achv dungeon-10 1797403768
 Achv floors-25 1797400549
 Achv boss-first 1797345222
 Achv theme-crypt 1797368624
@@ -122,9 +123,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 98
-AchCount dungeon-runs 9
+AchCount dungeon-runs 10
 AchCount dungeon-floors 28
-AchCount dungeon-bosses 9
+AchCount dungeon-bosses 10
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 4
 AchCount gems-combined 17
@@ -133,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797403736
+LastOut  1797403769
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -144,7 +145,7 @@ SesKill  664
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6016
+QuestPnts 6048
 Exp  100109
 Act  66812
 AfBy 2097280
@@ -3816,6 +3817,44 @@ ExDe keen sandals magic provenance~ Keen sandals, item level 50.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 4 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403666000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39830
+Nest 0
+Name superior cape magic~
+ShD  a Superior cape~
+Desc A Superior cape lies here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe superior cape magic provenance~ a Superior cape, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403768000.
+~
+End
+
+#O
+Vnum 39904
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #END
