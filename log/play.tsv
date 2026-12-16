@@ -55703,3 +55703,16 @@
 1797455724	cmd	DaBot	54	40052	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (20/21 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797455725	cmd	DaBot	54	40053	dungeon.are	standing	100	0	-	west		A spore-choked shaft going down //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Puffballs the size of barrels lean against each other, ready to burst.  A	-	+
 1797455726	cmd	DaBot	54	40053	dungeon.are	standing	100	1	-	kill	foe	Leofric the Doorbreaker dodges your attack. // Your slash *** DEVASTATES *** Leofric the Doorbreaker! [-69] // Leofric the Doorbreaker parries your attack.	-	-
+1797455792	got	DaBot	54	40053	dungeon.are	39832	a cuff of the Boar	armor	54	29203416	autoloot	corpse of Leofric the Doorbreaker
+1797455792	coin	DaBot	54	40053	dungeon.are	+2	loot	autoloot	corpse of Leofric the Doorbreaker	11846542803
+1797455792	coin	DaBot	54	40053	dungeon.are	+108	loot	(violence)	corpse of Leofric the Doorbreaker	11846542911
+1797455793	cmd	DaBot	54	40053	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (21/21 cleared), 109 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455794	cmd	DaBot	54	40060	dungeon.are	standing	100	1	-	down		Found for you: Bloodbrace armguards. // Upgrade: +1% damage per round over Grim armguards (+1 hidden). // Found for you: a Rusted cuff.	-	+
+1797455794	cmd	DaBot	54	40060	dungeon.are	standing	100	4	-	wear	'bloodbrace armguards'	You do not have that item.	-	-
+1797455795	cmd	DaBot	54	40060	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797455797	cmd	DaBot	54	40062	dungeon.are	standing	100	0	-	east		A narrow root-choked crawl //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797455798	cmd	DaBot	54	40063	dungeon.are	standing	100	0	-	east		A damp, spore-filled cavern //   Pale threads of fungus web the walls and creak softly when touched.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797455799	cmd	DaBot	54	40063	dungeon.are	standing	100	1	-	kill	foe	Your slash misses A Dwarven Miner. [-0] // Your slash <<< ERADICATES >>> A Dwarven Miner! [-192] // Your slash misses A Dwarven Miner. [-0]	-	-
+1797455813	got	DaBot	54	40063	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A Dwarven Miner
+1797455813	coin	DaBot	54	40063	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846542913
+1797455813	coin	DaBot	54	40063	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	11846543015
