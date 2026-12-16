@@ -42885,3 +42885,25 @@
 1797401553	cmd	DaBot	50	40080	dungeon.are	fighting	99	0	fight	wear	starless	You stop using fist wraps of Draga. // You wear the Starless gauntlets on your hands.	-	-
 1797401554	cmd	DaBot	50	40080	dungeon.are	fighting	99	0	fight	inventory		You are carrying: // ( 7) a draught of deep healing // (28) a draught of deep mana	-	+
 1797401559	cmd	DaBot	50	40080	dungeon.are	fighting	100	0	fight	equipment		You are using: // <worn on finger>    Graveloop, a signet // <worn on finger>    a signet of Draga	-	+
+1797401563	cmd	DaBot	50	40080	dungeon.are	fighting	100	0	fight	wear	cuff	You stop using a Warding cuff of Valhalla. // You wear Wrathcuff, a cuff around your left wrist.	-	-
+1797401564	got	DaBot	50	40080	dungeon.are	39823	a Fine hauberk	armor	50	13520100	autoloot	corpse of An Assassin
+1797401564	got	DaBot	50	40080	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of An Assassin
+1797401564	coin	DaBot	50	40080	dungeon.are	+67000000	loot	autoloot	corpse of An Assassin	291646080
+1797401564	coin	DaBot	50	40080	dungeon.are	+500	loot	autoloot	corpse of An Assassin	291646580
+1797401564	coin	DaBot	50	40080	dungeon.are	+1	loot	autoloot	corpse of An Assassin	291646581
+1797401564	coin	DaBot	50	40080	dungeon.are	+600000	loot	autoloot	corpse of An Assassin	292246581
+1797401564	coin	DaBot	50	40080	dungeon.are	+100	loot	(violence)	corpse of An Assassin	292246681
+1797401564	cmd	DaBot	50	40080	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (16/28 cleared), 97 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797401565	cmd	DaBot	50	40080	dungeon.are	standing	100	0	-	equipment		You are using: // <worn on finger>    Graveloop, a signet // <worn on finger>    a signet of Draga	-	+
+1797401566	cmd	DaBot	50	40081	dungeon.are	standing	100	0	-	west		A hall of dice tables //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797401567	cmd	DaBot	50	40081	dungeon.are	standing	100	0	-	kill	foe	Your pound === OBLITERATES === the warrior-woman! [-146] // Your pound ^^^ DESTROYS ^^^ the warrior-woman! [-97] // Your pound mauls the warrior-woman. [-21]	-	+
+1797401570	cmd	DaBot	50	40081	dungeon.are	fighting	100	1	fight	inventory		You are carrying: // ( 8) a draught of deep healing //      a Fine hauberk	-	+
+1797401577	cmd	DaBot	50	40081	dungeon.are	fighting	100	0	fight	equipment		You are using: // <worn on finger>    Graveloop, a signet // <worn on finger>    a signet of Draga	-	+
+1797401577	cmd	DaBot	50	40081	dungeon.are	fighting	100	0	fight	equipment		You are using: // <worn on finger>    Graveloop, a signet // <worn on finger>    a signet of Draga	-	+
+1797401582	cmd	DaBot	50	40081	dungeon.are	fighting	100	0	fight	remove	draga	You stop using a Grim kite shield of Draga.	-	-
+1797401582	got	DaBot	50	40081	dungeon.are	39831	a Keen girdle of the Bear	armor	50	27040200	autoloot	corpse of the warrior-woman
+1797401582	coin	DaBot	50	40081	dungeon.are	+1	loot	autoloot	corpse of the warrior-woman	292246682
+1797401582	coin	DaBot	50	40081	dungeon.are	+92	loot	(violence)	corpse of the warrior-woman	292246774
+1797401582	cmd	DaBot	50	40081	dungeon.are	standing	98	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (17/28 cleared), 97 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797401583	cmd	DaBot	50	40082	dungeon.are	standing	98	0	-	west		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797401585	cmd	DaBot	50	40081	dungeon.are	standing	98	0	-	east		Luck is with you: you slip past A Journeyman Assassin before it can lunge. // A hall of dice tables //   Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
