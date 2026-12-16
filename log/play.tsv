@@ -52208,3 +52208,25 @@
 1797445783	cmd	DaBot	51	40195	dungeon.are	standing	88	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (4/21 cleared), 117 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797445784	cmd	DaBot	51	40196	dungeon.are	standing	88	0	-	north		A glittering crystal pocket //   Veins of pale quartz catch what little light there is.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
 1797445785	cmd	DaBot	51	40196	dungeon.are	standing	88	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a giant spider! [-112] // Your slash === OBLITERATES === a giant spider! [-130] // A giant spider dodges your attack.	-	+
+1797445795	coin	DaBot	51	40196	dungeon.are	+2	loot	autoloot	corpse of a giant spider	9484638670
+1797445795	coin	DaBot	51	40196	dungeon.are	+96	loot	(violence)	corpse of a giant spider	9484638766
+1797445795	cmd	DaBot	51	40196	dungeon.are	standing	91	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (5/21 cleared), 117 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445796	cmd	DaBot	51	40196	dungeon.are	standing	91	0	-	open	chest	It's locked.	-	-
+1797445796	cmd	DaBot	51	40196	dungeon.are	standing	91	0	-	get	all chest	The chest is closed.	-	-
+1797445797	cmd	DaBot	51	40197	dungeon.are	standing	91	0	-	north		A narrow crawlway //   Loose stones shift underfoot, and the sound echoes away.  A crude fire // pit holds ashes that are not quite cold.  A faint draught stirs along one	-	+
+1797445799	cmd	DaBot	51	40197	dungeon.are	standing	91	0	-	kill	foe	A Giant parries your attack. // Your slash ^^^ DESTROYS ^^^ a Giant! [-82] // Your slash <<< ERADICATES >>> a Giant! [-174]	-	-
+1797445816	coin	DaBot	51	40197	dungeon.are	+2	loot	autoloot	corpse of a Giant	9484638768
+1797445816	coin	DaBot	51	40197	dungeon.are	+102	loot	(violence)	corpse of a Giant	9484638870
+1797445826	cmd	DaBot	51	40197	dungeon.are	standing	92	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (6/21 cleared), 116 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445827	cmd	DaBot	51	40198	dungeon.are	standing	92	0	-	west		A wide grotto //   Somewhere water runs, loud in the dark and never seen.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797445828	cmd	DaBot	51	40198	dungeon.are	standing	92	1	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-155] // An iron golem parries your attack. // An iron golem parries your attack.	-	+
+1797445840	coin	DaBot	51	40198	dungeon.are	+2	loot	autoloot	corpse of An iron golem	9484638872
+1797445840	coin	DaBot	51	40198	dungeon.are	+98	loot	(violence)	corpse of An iron golem	9484638970
+1797445840	cmd	DaBot	51	40198	dungeon.are	standing	93	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (7/21 cleared), 116 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445841	cmd	DaBot	51	40199	dungeon.are	standing	93	0	-	west		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  Loose // stones shift underfoot, and the sound echoes away.  A faint draught stirs	-	+
+1797445842	cmd	DaBot	51	40199	dungeon.are	standing	93	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Giant! [-85] // Your slash does UNSPEAKABLE things to a Giant! [-255] // Your slash ^^^ DESTROYS ^^^ a Giant! [-117]	-	-
+1797445848	got	DaBot	51	40199	dungeon.are	39824	a Warding coif of Branani	armor	51	27581004	autoloot	corpse of a Giant
+1797445848	got	DaBot	51	40199	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of a Giant
+1797445848	coin	DaBot	51	40199	dungeon.are	+2	loot	autoloot	corpse of a Giant	9484638972
+1797445848	coin	DaBot	51	40199	dungeon.are	+100	loot	cast	corpse of a Giant	9484639072
+1797445848	cmd	DaBot	51	40199	dungeon.are	fighting	98	2	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MANGLES a Giant! [-53] // A Giant is DEAD!!	-	+
