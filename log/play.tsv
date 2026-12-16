@@ -55114,3 +55114,10 @@
 1797454116	cmd	DaBot	54	40207	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 54 (20/27 cleared), 112 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797454117	cmd	DaBot	54	40208	dungeon.are	standing	100	0	-	south		A hall of broken moulds //   Statues of bearded smiths stand guard in alcoves, hammers raised. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
 1797454117	cmd	DaBot	54	40208	dungeon.are	standing	100	1	-	south		A Scorched Giant lunges into your path before you can get away! // You dodge A Scorched Giant's attack.	-	-
+1797454132	got	DaBot	54	40208	dungeon.are	39827	Sound gauntlets	armor	54	14601708	autoloot	corpse of A Scorched Giant
+1797454132	got	DaBot	54	40208	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of A Scorched Giant
+1797454132	coin	DaBot	54	40208	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	11293836328
+1797454132	coin	DaBot	54	40208	dungeon.are	+102	loot	(violence)	corpse of A Scorched Giant	11293836430
+1797454132	cmd	DaBot	54	40208	dungeon.are	standing	99	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 54 (21/27 cleared), 112 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797454133	cmd	DaBot	54	40209	dungeon.are	standing	99	0	-	south		A chamber of silent bellows //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797454134	cmd	DaBot	54	40209	dungeon.are	standing	99	1	-	kill	foe	Your slash <<< ERADICATES >>> A Dwarven Miner! [-158] // A Dwarven Miner dodges your attack. // Your slash === OBLITERATES === A Dwarven Miner! [-126]	-	+
