@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797462811
+LogO 1797462846
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 14
 Tru  70
-Plyd 85354
+Plyd 85389
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 51 128 13
-MeleeRatio 1164 128
+SkillDamage 49 129 14
+MeleeRatio 1137 129
 Scro 22
 Room 39800
 Dungeon 78 1797463683 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  350 368 371 494 270 277
+HMV  354 368 373 494 277 277
 NewGold 98
 NewPlat 12664
-NewCopp 473
+NewCopp 531
 NewSilv 68
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2456
+AchKills 2458
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -182,7 +182,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 35
-AchCount dungeon-floors 82
+AchCount dungeon-floors 83
 AchCount dungeon-bosses 35
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 6
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797462811
+LastOut  1797462846
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,8 +203,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1154
-Exp  32323
+QuestPnts 1291
+Exp  32478
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -311,8 +311,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  19  55   0   0        128          0
-AffD 'haste'  20  55   3   2    2097152          0
+AffD 'sanctuary'  19  59   0   0        128          0
+AffD 'haste'  20  59   3   2    2097152          0
 End
 
 #O
@@ -3815,7 +3815,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 117 0 0
+Val  0 0 116 0 0
 End
 
 #O
@@ -5155,6 +5155,25 @@ Val  1 1 1 1 0
 ExDe rusted armband junk provenance~ a Rusted armband, item level 13.
 Quality: junk; made for a thief.
 Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462733000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name champions armband magic~
+ShD  a Champion's armband~
+Desc A Champion's armband lies here.~
+ExtF 64
+Wear -1
+Lev  14
+Cost 142912
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe champions armband magic provenance~ a Champion's armband, item level 14.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462811000.
 ~
 End
 
