@@ -55901,3 +55901,15 @@
 1797456403	cmd	DaBot	54	40162	dungeon.are	standing	99	0	-	east		A Healing Room //   Veins of pale quartz catch what little light there is.  Stalactites hang // from the ceiling like teeth, dripping slowly.  This is a healing room.	-	+
 1797456405	cmd	DaBot	54	40163	dungeon.are	standing	99	0	-	east		A cramped side passage //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.	-	+
 1797456406	cmd	DaBot	54	40163	dungeon.are	standing	99	1	-	west		Belisande the Grim lunges into your path before you can get away! // You parry Belisande the Grim's attack.	-	-
+1797456444	got	DaBot	54	40163	dungeon.are	39828	Plain vambraces	armor	54	14601708	autoloot	corpse of Belisande the Grim
+1797456444	coin	DaBot	54	40163	dungeon.are	+29200000	loot	autoloot	corpse of Belisande the Grim	12255389444
+1797456444	coin	DaBot	54	40163	dungeon.are	+2	loot	autoloot	corpse of Belisande the Grim	12255389446
+1797456444	coin	DaBot	54	40163	dungeon.are	+108	loot	(violence)	corpse of Belisande the Grim	12255389554
+1797456444	cmd	DaBot	54	40163	dungeon.are	standing	93	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (3/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797456462	got	DaBot	54	40163	dungeon.are	39829	a Battleworn kite shield	armor	54	14601708	autoloot	corpse of An iron golem
+1797456462	got	DaBot	54	40163	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of An iron golem
+1797456462	coin	DaBot	54	40163	dungeon.are	+2	loot	autoloot	corpse of An iron golem	12255389556
+1797456462	coin	DaBot	54	40163	dungeon.are	+104	loot	(violence)	corpse of An iron golem	12255389660
+1797456462	cmd	DaBot	54	40163	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (4/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797456463	cmd	DaBot	54	40164	dungeon.are	standing	99	0	-	east		A bat-haunted gallery //   The walls are scored with claw marks, some of them fresh.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797456465	cmd	DaBot	54	40164	dungeon.are	standing	99	1	-	kill	foe	An iron golem parries your attack. // Your slash <<< ERADICATES >>> An iron golem! [-197] // An iron golem dodges your attack.	-	-
