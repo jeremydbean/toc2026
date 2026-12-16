@@ -40625,3 +40625,27 @@
 1797393745	cmd	DaBot	47	40137	dungeon.are	standing	100	0	-	north		A glittering crystal pocket //   A crude fire pit holds ashes that are not quite cold.  Somewhere water // runs, loud in the dark and never seen.	-	+
 1797393746	cmd	DaBot	47	40136	dungeon.are	standing	100	0	-	south		A cavern of broken columns //   The rock sweats, and the air tastes of iron and earth.  Pale fungus glows // faintly in the seams of the rock.	-	+
 1797393747	cmd	DaBot	47	40135	dungeon.are	standing	100	0	-	south		A low winding tunnel //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes // out of a crack too narrow to follow.	-	+
+1797393748	cmd	DaBot	47	40135	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell DISEMBOWELS a Black Troll! [-44]	-	-
+1797393751	cmd	DaBot	47	40135	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a Black Troll! [-71]	-	-
+1797393754	cmd	DaBot	47	40135	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS a Black Troll! [-45]	-	-
+1797393757	cmd	DaBot	47	40135	dungeon.are	fighting	100	0	fight	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797393759	cmd	DaBot	47	40135	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a Black Troll! [-82]	-	-
+1797393761	coin	DaBot	47	40135	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	164249882
+1797393761	coin	DaBot	47	40135	dungeon.are	+92	loot	(violence)	corpse of a Black Troll	164249974
+1797393762	cmd	DaBot	47	40135	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 47 (14/18 cleared), 104 min left. // Below waits Old Mother Skarr the Blind Matriarch: Vampiric, Summoner, Fire Enchanted. // This run: +4.3 levels (cap 0), 8596 experience, 421 quest points.	-	+
+1797393763	cmd	DaBot	47	40130	dungeon.are	standing	100	0	-	east		A narrow crawlway //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1797393764	cmd	DaBot	47	40130	dungeon.are	standing	100	0	-	kill	foe	Your pound *** DEVASTATES *** a giant spider! [-76] // A giant spider dodges your attack. // Your pound ^^^ DESTROYS ^^^ a giant spider! [-98]	-	-
+1797393767	cmd	DaBot	47	40130	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches a giant spider. [-4]	-	-
+1797393770	cmd	DaBot	47	40130	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a giant spider! [-81]	-	-
+1797393772	cmd	DaBot	47	40130	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a giant spider! [-101]	-	-
+1797393775	cmd	DaBot	47	40130	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell DISMEMBERS a giant spider! [-48]	-	-
+1797393778	cmd	DaBot	47	40130	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell grazes a giant spider. [-8]	-	-
+1797393781	cmd	DaBot	47	40130	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell grazes a giant spider. [-5]	-	-
+1797393783	level	DaBot	48	40130	dungeon.are	47	48	W	0	96032	403	(violence)
+1797393783	got	DaBot	48	40130	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a giant spider
+1797393783	got	DaBot	48	40130	dungeon.are	39837	a draught of deep mana	potion	48	367344	autoloot	corpse of a giant spider
+1797393783	coin	DaBot	48	40130	dungeon.are	+1	loot	autoloot	corpse of a giant spider	164249975
+1797393783	coin	DaBot	48	40130	dungeon.are	+94	loot	(violence)	corpse of a giant spider	164250069
+1797393784	cmd	DaBot	48	40130	dungeon.are	standing	94	0	-	dungeon		The Hollow Deeps (Hard), floor 5 of 5 at level 47 (15/18 cleared), 103 min left. // Below waits Old Mother Skarr the Blind Matriarch: Vampiric, Summoner, Fire Enchanted. // This run: +4.3 levels (cap 0), 8696 experience, 421 quest points.	-	+
+1797393784	cmd	DaBot	48	40130	dungeon.are	standing	94	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797393784	cmd	DaBot	48	40131	dungeon.are	standing	94	0	-	south		A cramped side passage //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
