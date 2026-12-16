@@ -50390,3 +50390,28 @@
 1797440703	cmd	DaBot	50	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797440705	cmd	DaBot	50	40161	dungeon.are	standing	100	0	-	east		A sunken mourning chapel //   Rusted iron rings are set into the walls at shoulder height.  Something // has gnawed the edges of the burial shelves.	-	+
 1797440706	cmd	DaBot	50	40161	dungeon.are	standing	100	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** A Death Knight! [-74]	-	-
+1797440719	got	DaBot	50	40161	dungeon.are	39830	a Keen cloak of the Oak	armor	50	27040200	autoloot	corpse of A Death Knight
+1797440719	got	DaBot	50	40161	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of A Death Knight
+1797440719	coin	DaBot	50	40161	dungeon.are	+2	loot	autoloot	corpse of A Death Knight	7593406080
+1797440719	coin	DaBot	50	40161	dungeon.are	+94	loot	(violence)	corpse of A Death Knight	7593406174
+1797440719	cmd	DaBot	50	40161	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 50 (1/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797440721	cmd	DaBot	50	40165	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797440722	cmd	DaBot	50	40165	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An Ash Wraith! [-111] // An Ash Wraith parries your attack. // Your slash >>> ANNIHILATES <<< An Ash Wraith! [-205]	-	-
+1797440728	got	DaBot	50	40165	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of An Ash Wraith
+1797440728	got	DaBot	50	40165	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of An Ash Wraith
+1797440728	coin	DaBot	50	40165	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	7593406176
+1797440728	coin	DaBot	50	40165	dungeon.are	+96	loot	(violence)	corpse of An Ash Wraith	7593406272
+1797440728	cmd	DaBot	50	40165	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 50 (2/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797440729	cmd	DaBot	50	40169	dungeon.are	standing	100	0	-	east		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797440731	cmd	DaBot	50	40169	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> A Skeletal Warrior! [-154] // A Skeletal Warrior dodges your attack. // Your slash === OBLITERATES === A Skeletal Warrior! [-142]	-	-
+1797440740	coin	DaBot	50	40169	dungeon.are	+2	loot	autoloot	corpse of A Skeletal Warrior	7593406274
+1797440740	coin	DaBot	50	40169	dungeon.are	+98	loot	(violence)	corpse of A Skeletal Warrior	7593406372
+1797440740	cmd	DaBot	50	40169	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 50 (3/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797440741	cmd	DaBot	50	40174	dungeon.are	standing	100	0	-	north		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797440743	cmd	DaBot	50	40169	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797440744	cmd	DaBot	50	40169	dungeon.are	standing	100	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797440746	cmd	DaBot	50	40174	dungeon.are	standing	100	0	-	north		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797440747	laid	-	0	0	-	2457	herb	42	a marjoram plant	4346	dresden_xmas.are	scatter
+1797440747	laid	-	0	0	-	2458	herb	39	a chervil leaf	4470	dresden_xmas.are	scatter
+1797440747	cmd	DaBot	50	40174	dungeon.are	standing	100	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797440749	cmd	DaBot	50	40174	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Vargath the Venomous! [-68]	-	-
