@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797449459
+LogO 1797449516
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 72002
+Plyd 72059
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 13 1000 52
-MeleeRatio 2477 1000
+SkillDamage 11 1000 52
+MeleeRatio 2451 1000
 Scro 22
 Room 39800
 Dungeon 69 1797450528 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 3
 DMastery fungal 1
-HMV  1258 1314 10 2067 406 406
+HMV  1314 1314 13 2067 406 406
 NewGold 77
 NewPlat 10343
-NewCopp 917
+NewCopp 1113
 NewSilv 11
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1954
+AchKills 1956
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797449459
+LastOut  1797449516
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -159,7 +159,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  125368
+Exp  125568
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -275,10 +275,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  52   8   4  19          0          0
-AffD 'bless'  52   8   7  18          0          0
-AffD 'haste'  35  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'bless'  52   7   4  19          0          0
+AffD 'bless'  52   7   7  18          0          0
+AffD 'haste'  35  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -10574,6 +10574,21 @@ ExDe sound broadsword common provenance~ a Sound broadsword, item level 52.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797449459000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
