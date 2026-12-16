@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797462714
+LogO 1797462777
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 85257
+Plyd 85320
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 48 125 13
-MeleeRatio 1202 125
+SkillDamage 55 127 13
+MeleeRatio 1170 127
 Scro 22
 Room 39800
 Dungeon 78 1797463683 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  353 353 369 468 270 270
+HMV  353 353 371 468 270 270
 NewGold 98
 NewPlat 12664
-NewCopp 429
+NewCopp 473
 NewSilv 68
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2454
+AchKills 2456
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797462714
+LastOut  1797462777
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1154
-Exp  31759
+Exp  31970
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -311,9 +311,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  12   0   0   0          0          0
-AffD 'sanctuary'  19  56   0   0        128          0
-AffD 'haste'  20  56   3   2    2097152          0
+AffD 'sanctuary'  19  55   0   0        128          0
+AffD 'haste'  20  55   3   2    2097152          0
 End
 
 #O
@@ -3816,7 +3815,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 118 0 0
+Val  0 0 117 0 0
 End
 
 #O
@@ -5139,6 +5138,24 @@ Cond 100
 Repd 0
 Val  13 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name rusted armband junk~
+ShD  a Rusted armband~
+Desc A Rusted armband lies here.~
+Wear -1
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe rusted armband junk provenance~ a Rusted armband, item level 13.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462733000.
+~
 End
 
 #STASH

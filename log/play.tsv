@@ -57549,3 +57549,14 @@
 1797462714	cmd	DaBot	13	40019	dungeon.are	standing	100	0	-	north		A gallery of iron statues //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
 1797462716	cmd	DaBot	13	40020	dungeon.are	standing	100	0	-	west		A narrow ore chute //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  A great chain hangs from the ceiling, its hook big enough to lift	-	+
 1797462717	cmd	DaBot	13	40020	dungeon.are	standing	100	0	-	kill	foe	Your stab hits the busy gnome. [-11] // The busy gnome parries your attack. // Your stab grazes the busy gnome. [-6]	-	+
+1797462724	coin	DaBot	13	40020	dungeon.are	+2	loot	autoloot	corpse of the busy gnome	12664987231
+1797462724	coin	DaBot	13	40020	dungeon.are	+18	loot	(violence)	corpse of the busy gnome	12664987249
+1797462724	cmd	DaBot	13	40020	dungeon.are	standing	100	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (16/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1930 experience, 0 quest points.	-	+
+1797462725	cmd	DaBot	13	40021	dungeon.are	standing	100	0	-	north		A storeroom of rusted ingots //   Runes of oath and warning are cut deep into the stone above the doors. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797462726	cmd	DaBot	13	40021	dungeon.are	standing	100	0	-	backstab	foe	Your backstab mauls a lesser golem. [-21] // Your backstab hits a lesser golem. [-10] // Your backstab wounds a lesser golem. [-18]	-	-
+1797462733	got	DaBot	13	40021	dungeon.are	39832	a Rusted armband	armor	13	66352	autoloot	corpse of a lesser golem
+1797462733	coin	DaBot	13	40021	dungeon.are	+2	loot	autoloot	corpse of a lesser golem	12664987251
+1797462733	coin	DaBot	13	40021	dungeon.are	+22	loot	(violence)	corpse of a lesser golem	12664987273
+1797462733	cmd	DaBot	13	40021	dungeon.are	standing	100	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (17/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2041 experience, 0 quest points.	-	+
+1797462734	cmd	DaBot	13	40022	dungeon.are	standing	100	0	-	east		A cart ramp going down //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797462736	cmd	DaBot	13	40022	dungeon.are	standing	100	0	-	backstab	foe	Your backstab injures Orsk the Forsaken. [-14] // Your backstab grazes Orsk the Forsaken. [-8] // Your backstab misses Orsk the Forsaken. [-0]	-	-
