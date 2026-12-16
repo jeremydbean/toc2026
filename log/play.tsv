@@ -55684,3 +55684,16 @@
 1797455688	cmd	DaBot	54	40049	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (17/21 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797455689	cmd	DaBot	54	40050	dungeon.are	standing	100	0	-	north		A cave of glowing caps //   Something has been dragged through here, leaving a trail of crushed caps. // The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
 1797455690	cmd	DaBot	54	40050	dungeon.are	standing	90	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! [-86] // A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack.	-	+
+1797455705	coin	DaBot	54	40050	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846542481
+1797455705	coin	DaBot	54	40050	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	11846542589
+1797455706	cmd	DaBot	54	40050	dungeon.are	standing	93	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (18/21 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455707	cmd	DaBot	54	40051	dungeon.are	standing	93	0	-	north		A tunnel furred with mould //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797455708	cmd	DaBot	54	40051	dungeon.are	standing	93	1	-	kill	foe	Your slash >>> ANNIHILATES <<< A Dwarven Miner! [-217] // Your slash <<< ERADICATES >>> A Dwarven Miner! [-176] // Your slash === OBLITERATES === A Dwarven Miner! [-143]	-	+
+1797455711	coin	DaBot	54	40051	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	11846542591
+1797455711	coin	DaBot	54	40051	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	11846542691
+1797455712	cmd	DaBot	54	40051	dungeon.are	standing	97	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (19/21 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797455712	item	DaBot	54	40051	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797455712	item	DaBot	54	40051	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=46 cond=100 inside=0	obj_update
+1797455712	item	DaBot	54	40051	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797455713	cmd	DaBot	54	40052	dungeon.are	standing	98	0	-	west		A forest of pale stalks //   The air is warm and wet, thick with a sweet, rotten smell.  Mushrooms as // tall as a man crowd the cavern, their caps glowing a faint blue.	-	+
+1797455714	cmd	DaBot	54	40052	dungeon.are	standing	98	1	-	kill	foe	Your slash misses A Dwarven Miner. [-0] // A Dwarven Miner parries your attack. // Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! [-81]	-	-
