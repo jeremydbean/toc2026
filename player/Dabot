@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797407667
+LogO 1797407685
 Vers 4
 Prom ~
 Race human~
@@ -26,27 +26,27 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 50437
+Plyd 50455
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 952 50
-MeleeRatio 1884 952
+SkillDamage 9 953 50
+MeleeRatio 1860 953
 Scro 22
 Room 39800
-Dungeon 51 1797406874 20803 340 889
-DRenown 650 650 0 20803 215 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+Dungeon 0 1797406874 20803 372 889
+DRenown 660 660 0 20803 225 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 4
-DMastery cave 5
+DMastery cave 6
 DMastery bandit 1
-HMV  1202 1264 5 1989 394 394
+HMV  1238 1264 5 1989 394 394
 NewGold 4137
 NewPlat 2236
-NewCopp 6673
+NewCopp 6775
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 981
+AchKills 982
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,9 +123,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 98
-AchCount dungeon-runs 11
+AchCount dungeon-runs 12
 AchCount dungeon-floors 33
-AchCount dungeon-bosses 11
+AchCount dungeon-bosses 12
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 4
 AchCount gems-combined 17
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797407667
+LastOut  1797407685
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -145,7 +145,7 @@ SesKill  664
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6210
+QuestPnts 6242
 Exp  100109
 Act  66812
 AfBy 2101888
@@ -5133,6 +5133,34 @@ ExDe plain hauberk common provenance~ a Plain hauberk, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 4 of The Echoing Deep (run 51), 2026-12-16; serial 1797407562000.
 ~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name sturdy signet common~
+ShD  a Sturdy signet~
+Desc A Sturdy signet lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sturdy signet common provenance~ a Sturdy signet, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Echoing Deep (run 51), 2026-12-16; serial 1797407685000.
+~
+End
+
+#O
+Vnum 39904
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #END
