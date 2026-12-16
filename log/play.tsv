@@ -51979,3 +51979,16 @@
 1797444807	cmd	DaBot	50	40055	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 50 (19/22 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797444808	cmd	DaBot	50	40054	dungeon.are	standing	100	0	-	west		A hall of upside-down pillars //   The air tastes of metal and of nothing, both at once.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
 1797444809	cmd	DaBot	50	40054	dungeon.are	standing	100	1	-	kill	foe	Your slash misses The Guardian. [-0] // The Guardian parries your attack. // The Guardian parries your attack.	-	-
+1797444818	got	DaBot	50	40054	dungeon.are	39824	a Sound coif	armor	50	13520100	autoloot	corpse of The Guardian
+1797444818	coin	DaBot	50	40054	dungeon.are	+2	loot	autoloot	corpse of The Guardian	9211800329
+1797444818	coin	DaBot	50	40054	dungeon.are	+96	loot	(violence)	corpse of The Guardian	9211800425
+1797444819	cmd	DaBot	50	40054	dungeon.are	standing	99	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 50 (20/22 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797444820	cmd	DaBot	50	40053	dungeon.are	standing	99	0	-	west		A crumbling causeway //   The air tastes of metal and of nothing, both at once.  Pale lines of // frost trace patterns no hand made on every surface.  The stones here	-	+
+1797444821	cmd	DaBot	50	40053	dungeon.are	standing	99	1	-	kill	foe	The Demi-Lich parries your attack. // Your slash === OBLITERATES === The Demi-Lich! [-138] // Your slash <<< ERADICATES >>> The Demi-Lich! [-154]	-	-
+1797444832	state	DaBot	50	40053	dungeon.are	lvl=50 hp=1283/1284 mana=19/1995 mv=393/394 align=-1000 exp=100109 coin=9211800425 bank=0 qp=7122 prac=205 train=2 stash=0/50 remorts=0
+1797444832	cmd	DaBot	50	40053	dungeon.are	fighting	99	0	fight	score		| Name:        DaBot | Level:           50 | Class:     Warrior | // | Played:   18 hours | Sex:           Male | Guild:     Warrior | // | Age:      17 years | Race:         Human | Castle:       None |	-	+
+1797444834	coin	DaBot	50	40053	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	9211800427
+1797444834	coin	DaBot	50	40053	dungeon.are	+96	loot	(violence)	corpse of The Demi-Lich	9211800523
+1797444834	cmd	DaBot	50	40053	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 50 (21/22 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797444835	cmd	DaBot	50	40052	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A stair of floating stones //   Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1797444836	cmd	DaBot	50	40052	dungeon.are	standing	100	1	-	kill	foe	Wilhelmina the Hungry dodges your attack. // Your slash <<< ERADICATES >>> Wilhelmina the Hungry! [-156] // Wilhelmina the Hungry dodges your attack.	-	+
