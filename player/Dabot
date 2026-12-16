@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797392981
+LogO 1797393043
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 46
 Tru  70
-Plyd 35756
+Plyd 35818
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 351 646 46
-MeleeRatio 1463 646
+SkillDamage 312 648 46
+MeleeRatio 1288 648
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  373 685 425 1848 370 370
+HMV  403 685 1364 1848 370 370
 NewGold 91
 NewPlat 146
-NewCopp 4028
+NewCopp 4222
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 675
+AchKills 677
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797392981
+LastOut  1797393043
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5249
-Exp  92407
+Exp  92607
 Act  66812
 AfBy 640
 Comm 24576
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 650 1848 370
-Cond 0 46 46
+Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,8 +250,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  44   6   0   0        128          0
-AffD 'infravision'  40  72   0   0        512          0
+AffD 'sanctuary'  44   5   0   0        128          0
+AffD 'infravision'  39  71   0   0        512          0
 End
 
 #O
@@ -988,7 +988,7 @@ ExtF 192
 Wear 16
 Lev  29
 Cost 1776192
-Cond 90
+Cond 89
 Repd 0
 Val  4 3 12 7 6
 AffD 'socket' 318 -1 2 0 0 0
@@ -2833,21 +2833,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  45
-Cost 344385
-Cond 100
-Repd 0
-Val  45 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion second wind~
 ShD  a draught of second wind~
 Desc A draught of second wind lies here.~
@@ -3001,6 +2986,76 @@ Cond 100
 Repd 0
 Val  46 80 -1 -1 0
 Spell 1 'identify'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  46
+Cost 352038
+Cond 100
+Repd 0
+Val  46 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name rusted bracer junk~
+ShD  a Rusted bracer~
+Desc A Rusted bracer lies here.~
+Wear -1
+Lev  46
+Cost 704076
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe rusted bracer junk provenance~ a Rusted bracer, item level 46.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393005000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name warding amulet branani magic~
+ShD  a Warding amulet of Branani~
+Desc A Warding amulet of Branani lies here.~
+ExtF 64
+Wear -1
+Lev  46
+Cost 1408152
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 46 -1 -12 17 0 0
+Affect -1 46 -1 -4 24 0 0
+ExDe warding amulet branani magic provenance~ a Warding amulet of Branani, item level 46.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393035000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  46
+Cost 352038
+Cond 100
+Repd 0
+Val  46 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
