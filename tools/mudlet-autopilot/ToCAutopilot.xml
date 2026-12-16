@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-15.13"
+AP.VERSION = "2026-12-15.14"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1500,6 +1500,11 @@ function AP:line(text)
     if self.last_socket_item and self.last_socket_gem then
       self.socket_rejected[self.last_socket_item .. "|" .. self.last_socket_gem] = true
     end
+  elseif has(text, "You can't remove") or has(text, "has no sockets to fill")
+      or has(text, "Every socket in") then
+    if self.last_socket_item then
+      self.socket_tried[self.last_socket_item] = 99
+    end
   elseif has(text, "You mispronounce a syllable.") then
     self.recite_failed = true
     if self.last_id_item then
@@ -1806,6 +1811,7 @@ function AP:tend_gear(do_compare)
           end
           self:say("identifying " .. name .. " with scroll of plain sight.")
           self:send("recite sight " .. target)
+          self:wait(4.5)
           return true
         elseif self:can_cast("identify") then
           self.id_tried[name] = true
@@ -1817,6 +1823,7 @@ function AP:tend_gear(do_compare)
           end
           self:say("identifying " .. name .. ".")
           self:send("cast 'identify' " .. target)
+          self:wait(3.5)
           return true
         elseif (self.sight_scrolls or 0) &gt; 0 then
           self.id_tried[name] = true
@@ -1829,6 +1836,7 @@ function AP:tend_gear(do_compare)
           end
           self:say("retrying scroll of plain sight on " .. name .. ".")
           self:send("recite sight " .. target)
+          self:wait(4.5)
           return true
         end
       end
@@ -2118,7 +2126,7 @@ function AP:decide_outside(now)
   -- In the hall: identify hidden items &amp; compare carried dungeon gear for
   -- upgrades BEFORE salvaging, then salvage, then combine 3+ gems, then socket.
   if not self.sleeping and self:tend_gear(true) then
-    self:wait(1.5)
+    if self.next_at &lt;= now then self:wait(1.5) end
     return
   end
   if cfg.salvage and not self.hall_salvaged and not self.sleeping then
@@ -2130,7 +2138,7 @@ function AP:decide_outside(now)
     return
   end
   if not self.sleeping and self:tend_sockets() then
-    self:wait(1.5)
+    self:wait(2.0)
     return
   end
   if self.gear_only then
