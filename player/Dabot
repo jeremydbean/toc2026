@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797385885
+LogO 1797385930
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 28660
+Plyd 28705
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 306 510 37
-MeleeRatio 1744 510
+SkillDamage 249 512 37
+MeleeRatio 1752 512
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 498 498 0 20803 63 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  574 577 32 1523 316 316
+HMV  568 577 37 1523 316 316
 NewGold 358
 NewPlat 86
-NewCopp 789
+NewCopp 939
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 539
+AchKills 541
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797385885
+LastOut  1797385930
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,7 +129,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4003
-Exp  75738
+Exp  75938
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -177,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 519 1523 316
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,8 +244,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  36   6   0   0        128          0
-AffD 'haste'  37   9   4   2    2097152          0
+AffD 'sanctuary'  36   5   0   0        128          0
+AffD 'haste'  37   8   4   2    2097152          0
 End
 
 #O
@@ -2193,6 +2193,60 @@ Cond 100
 Repd 0
 Val  37 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name irongrasp gauntlets rare~
+ShD  Irongrasp gauntlets~
+Desc Irongrasp gauntlets lie here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 313 -1 18 0 0 0
+Affect -1 37 -1 3 18 0 0
+ExDe irongrasp gauntlets rare provenance~ Irongrasp gauntlets, item level 37.
+Quality: rare; made for a thief.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385905000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  37
+Cost 283161
+Cond 100
+Repd 0
+Val  37 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sound cloak common~
+ShD  a Sound cloak~
+Desc A Sound cloak lies here.~
+Wear -1
+Lev  37
+Cost 566322
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sound cloak common provenance~ a Sound cloak, item level 37.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385929000.
+~
 End
 
 #END
