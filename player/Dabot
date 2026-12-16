@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797393855
+LogO 1797393934
 Vers 4
 Prom ~
 Race human~
@@ -26,26 +26,26 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 36630
+Plyd 36709
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 339 679 48
-MeleeRatio 1708 679
+SkillDamage 358 680 48
+MeleeRatio 1716 680
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
-DRenown 563 563 0 20803 128 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+DRenown 569 569 0 20803 134 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  677 713 290 1918 382 382
+HMV  713 713 107 1918 382 382
 NewGold 503
 NewPlat 146
-NewCopp 7164
+NewCopp 7266
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 708
+AchKills 709
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -114,7 +114,7 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 AchCount repairs 33
 AchCount dungeon-runs 7
-AchCount dungeon-floors 23
+AchCount dungeon-floors 24
 AchCount dungeon-bosses 7
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 4
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797393855
+LastOut  1797393934
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -134,8 +134,8 @@ SesKill  59
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5492
-Exp  96132
+QuestPnts 5693
+Exp  96400
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -164,7 +164,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 197
 Trai 54
 Tutorial 1 1877823
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 678 1918 382
-Cond 0 39 39
+Cond 0 38 38
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,11 +250,11 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  47   6   0   0        128          0
-AffD 'bless'  46   4   4  19          0          0
-AffD 'bless'  46   4   6  18          0          0
-AffD 'haste'  44   5   4   2    2097152          0
-AffD 'infravision'  36  58   0   0        512          0
+AffD 'sanctuary'  47   5   0   0        128          0
+AffD 'bless'  46   3   4  19          0          0
+AffD 'bless'  45   3   6  18          0          0
+AffD 'haste'  44   4   4   2    2097152          0
+AffD 'infravision'  35  57   0   0        512          0
 End
 
 #O
@@ -3389,6 +3389,45 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name champions greaves bear magic~
+ShD  Champion's greaves of the Bear~
+Desc Champion's greaves of the Bear lie here.~
+ExtF 64
+Wear -1
+Lev  48
+Cost 1469376
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 48 -1 2 1 0 0
+ExDe champions greaves bear magic provenance~ Champion's greaves of the Bear, item level 48.
+Quality: magic; made for a cleric.
+Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393882000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sturdy boots common~
+ShD  Sturdy boots~
+Desc Sturdy boots lie here.~
+Wear -1
+Lev  48
+Cost 734688
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe sturdy boots common provenance~ Sturdy boots, item level 48.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393882001.
+~
 End
 
 #END
