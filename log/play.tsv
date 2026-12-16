@@ -46025,3 +46025,12 @@
 1797429695	cmd	DaBot	50	40160	dungeon.are	standing	96	10	-	dungeon	start	Found for you: Plain boots. // Not an upgrade: -4% damage per round over Mirestride sandals. // Found for you: Sturdy sabatons.	-	+
 1797429698	cmd	DaBot	50	40160	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797429699	cmd	DaBot	50	40161	dungeon.are	standing	96	0	-	west		A Healing Room //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // floor is soft and gives underfoot, like walking on a wet sponge.  This is	-	+
+1797429701	cmd	DaBot	50	40162	dungeon.are	standing	96	0	-	south		A chamber of puffball heaps //   Puffballs the size of barrels lean against each other, ready to burst. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797429702	cmd	DaBot	50	40162	dungeon.are	standing	96	0	-	kill	foe	A Dwarven Miner parries your attack. // Your slash maims A Dwarven Miner! [-35] // A Dwarven Miner dodges your attack.	-	-
+1797429722	got	DaBot	50	40162	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of A Dwarven Miner
+1797429722	coin	DaBot	50	40162	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3585019681
+1797429722	coin	DaBot	50	40162	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	3585019781
+1797429722	cmd	DaBot	50	40162	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 50 (1/24 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797429723	cmd	DaBot	50	40163	dungeon.are	standing	100	0	-	east		A tunnel furred with mould //   Pale threads of fungus web the walls and creak softly when touched.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797429723	laid	-	0	0	-	1098	component	76	a vial of dragons blood	25223	mushroom.are	scatter
+1797429724	cmd	DaBot	50	40163	dungeon.are	standing	90	0	-	kill	foe	Your slash *** DEVASTATES *** a giant spider! [-62] // Your slash ^^^ DESTROYS ^^^ a giant spider! [-112] // A giant spider parries your attack.	-	-
