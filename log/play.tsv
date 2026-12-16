@@ -47181,3 +47181,23 @@
 1797433330	item	DaBot	50	40215	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797433330	laid	-	0	0	-	1192	herb	46	a juniper berry	25042	mountain.are	scatter
 1797433330	laid	-	0	0	-	1193	herb	39	a chervil leaf	25057	mountain.are	scatter
+1797433346	got	DaBot	50	40215	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Dagmar the Ashen
+1797433346	got	DaBot	50	40215	dungeon.are	39830	a mantle of Devota	armor	50	27040200	autoloot	corpse of Dagmar the Ashen
+1797433346	coin	DaBot	50	40215	dungeon.are	+13520000	loot	autoloot	corpse of Dagmar the Ashen	4788318167
+1797433346	coin	DaBot	50	40215	dungeon.are	+2	loot	autoloot	corpse of Dagmar the Ashen	4788318169
+1797433346	coin	DaBot	50	40215	dungeon.are	+100	loot	(violence)	corpse of Dagmar the Ashen	4788318269
+1797433346	cmd	DaBot	50	40215	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 50 (10/19 cleared), 110 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797433347	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	down		Found for you: Moth-eaten vambraces. // Not an upgrade: -2% damage per round over Grim armguards. // {0RSomething rare walks this floor: Gutter Pell.	-	+
+1797433349	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797433351	cmd	DaBot	50	40239	dungeon.are	standing	100	0	-	east		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797433352	cmd	DaBot	50	40239	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The bucaneer! [-114] // Your slash DISMEMBERS The bucaneer! [-45] // The bucaneer parries your attack.	-	+
+1797433367	census	-	0	0	-	herbs=38/150 components=18/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=31 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=35 mobs_fought=35 secs=900
+1797433367	coin	DaBot	50	40239	dungeon.are	+13520000	loot	autoloot	corpse of The bucaneer	4801838269
+1797433367	coin	DaBot	50	40239	dungeon.are	+2	loot	autoloot	corpse of The bucaneer	4801838271
+1797433367	coin	DaBot	50	40239	dungeon.are	+100	loot	(violence)	corpse of The bucaneer	4801838371
+1797433367	cmd	DaBot	50	40239	dungeon.are	standing	98	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (1/21 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797433368	cmd	DaBot	50	40242	dungeon.are	standing	98	0	-	east		A cellar of stolen crates //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797433370	cmd	DaBot	50	40242	dungeon.are	standing	98	0	-	kill	foe	The Hired Assassin Guard dodges your attack. // The Hired Assassin Guard dodges your attack. // The Hired Assassin Guard parries your attack.	-	+
+1797433376	laid	-	0	0	-	1206	herb	45	a sarsaparilla vine	15072	campus.are	scatter
+1797433376	laid	-	0	0	-	1207	herb	44	a sprig of aconite	15213	campus.are	scatter
+1797433376	laid	-	0	0	-	1208	component	59	a patch of lycanthrope fur	2329	mahntor.are	scatter
