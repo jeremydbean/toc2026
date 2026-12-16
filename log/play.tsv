@@ -46529,3 +46529,21 @@
 1797431511	cmd	DaBot	50	40038	dungeon.are	standing	95	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (6/20 cleared), 115 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair dow	-	+
 1797431512	cmd	DaBot	50	40039	dungeon.are	standing	95	0	-	west		A room that folds in on itself //   Pale lines of frost trace patterns no hand made on every surface.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
 1797431514	cmd	DaBot	50	40039	dungeon.are	standing	95	0	-	kill	foe	The guardian demon dodges your attack. // The guardian demon dodges your attack. // Your slash grazes the guardian demon. [-5]	-	-
+1797431538	got	DaBot	50	40039	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of the guardian demon
+1797431538	coin	DaBot	50	40039	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	3950067844
+1797431538	coin	DaBot	50	40039	dungeon.are	+100	loot	(violence)	corpse of the guardian demon	3950067944
+1797431538	cmd	DaBot	50	40039	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (7/20 cleared), 114 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair dow	-	+
+1797431539	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	west		A floating causeway of black stone //   Your shadow stretches the wrong way, toward nothing.  Shards of rock hang // in the air, turning slowly, never falling.	-	+
+1797431541	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	kill	foe	The Guardian dodges your attack. // The Guardian dodges your attack. // The Guardian parries your attack.	-	+
+1797431556	coin	DaBot	50	40040	dungeon.are	+2	loot	autoloot	corpse of The Guardian	3950067946
+1797431556	coin	DaBot	50	40040	dungeon.are	+96	loot	(violence)	corpse of The Guardian	3950068042
+1797431556	cmd	DaBot	50	40040	dungeon.are	standing	97	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (8/20 cleared), 114 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair dow	-	+
+1797431557	cmd	DaBot	50	40041	dungeon.are	standing	97	0	-	west		A narrow bridge over nothing //   Faint, dying stars drift past far below, too slow to watch.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797431559	cmd	DaBot	50	40041	dungeon.are	standing	97	0	-	kill	foe	The lost soul parries your attack. // Your slash DISEMBOWELS the lost soul! [-43] // Your slash ^^^ DESTROYS ^^^ the lost soul! [-81]	-	+
+1797431567	census	-	0	0	-	herbs=5/150 components=3/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=8 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=23 mobs_fought=21 secs=900
+1797431568	got	DaBot	50	40041	dungeon.are	39830	a Sound cape	armor	50	13520100	autoloot	corpse of the lost soul
+1797431568	coin	DaBot	50	40041	dungeon.are	+2	loot	autoloot	corpse of the lost soul	3950068044
+1797431568	coin	DaBot	50	40041	dungeon.are	+98	loot	(violence)	corpse of the lost soul	3950068142
+1797431568	cmd	DaBot	50	40041	dungeon.are	standing	95	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (9/20 cleared), 114 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair dow	-	+
+1797431569	cmd	DaBot	50	40042	dungeon.are	standing	95	0	-	north		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797431571	cmd	DaBot	50	40042	dungeon.are	standing	95	0	-	kill	foe	A Night Gaunt parries your attack. // A Night Gaunt parries your attack. // A Night Gaunt parries your attack.	-	+
