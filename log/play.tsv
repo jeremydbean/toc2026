@@ -48594,3 +48594,31 @@
 1797436668	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 4 of 4 at level 50 (2/18 cleared), 105 min left. // Below waits Ashka the Cinder Queen: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
 1797436669	cmd	DaBot	50	40254	dungeon.are	standing	100	0	-	north		A cinder-strewn gallery //   Every so often the floor trembles, and dust sifts down.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
 1797436670	cmd	DaBot	50	40254	dungeon.are	standing	100	1	-	kill	foe	An Ember Drake parries your attack. // An Ember Drake dodges your attack. // Your slash === OBLITERATES === An Ember Drake! [-122]	-	+
+1797436677	coin	DaBot	50	40254	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	5773972155
+1797436677	coin	DaBot	50	40254	dungeon.are	+96	loot	(violence)	corpse of An Ember Drake	5773972251
+1797436677	cmd	DaBot	50	40254	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 4 of 4 at level 50 (3/18 cleared), 105 min left. // Below waits Ashka the Cinder Queen: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797436678	cmd	DaBot	50	40255	dungeon.are	standing	100	0	-	east		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  A // channel of molten rock glows sullen red along one wall.	-	+
+1797436679	cmd	DaBot	50	40255	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An Ember Drake! [-95] // An Ember Drake dodges your attack. // Your slash ^^^ DESTROYS ^^^ An Ember Drake! [-115]	-	+
+1797436686	got	DaBot	50	40255	dungeon.are	39824	a Superior hood of Valhalla	armor	50	27040200	autoloot	corpse of An Ember Drake
+1797436686	coin	DaBot	50	40255	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	5773972253
+1797436686	coin	DaBot	50	40255	dungeon.are	+92	loot	(violence)	corpse of An Ember Drake	5773972345
+1797436686	cmd	DaBot	50	40255	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 4 of 4 at level 50 (4/18 cleared), 105 min left. // Below waits Ashka the Cinder Queen: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797436687	cmd	DaBot	50	40256	dungeon.are	standing	100	0	-	south		A cooling lava tube //   The stone underfoot is warm, and in places hot to the touch.  A broken // anvil lies half sunk in hardened slag.	-	+
+1797436688	cmd	DaBot	50	40256	dungeon.are	standing	100	0	-	kill	foe	A Scorched Giant parries your attack. // A Scorched Giant dodges your attack. // Your slash === OBLITERATES === A Scorched Giant! [-125]	-	-
+1797436701	got	DaBot	50	40256	dungeon.are	39825	Battleworn greaves	armor	50	13520100	autoloot	corpse of A Scorched Giant
+1797436701	got	DaBot	50	40256	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Scorched Giant
+1797436701	coin	DaBot	50	40256	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	5773972347
+1797436701	coin	DaBot	50	40256	dungeon.are	+98	loot	(violence)	corpse of A Scorched Giant	5773972445
+1797436701	cmd	DaBot	50	40256	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 4 of 4 at level 50 (5/18 cleared), 105 min left. // Below waits Ashka the Cinder Queen: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797436702	cmd	DaBot	50	40259	dungeon.are	standing	100	0	-	east		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  The // air shimmers with heat, and every breath burns.	-	+
+1797436703	cmd	DaBot	50	40259	dungeon.are	standing	100	0	-	west		A hellhound lunges into your path before you can get away! // You parry a hellhound's attack.	-	-
+1797436716	got	DaBot	50	40259	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a hellhound
+1797436716	coin	DaBot	50	40259	dungeon.are	+2	loot	autoloot	corpse of a hellhound	5773972447
+1797436716	coin	DaBot	50	40259	dungeon.are	+100	loot	(violence)	corpse of a hellhound	5773972547
+1797436716	cmd	DaBot	50	40259	dungeon.are	standing	95	0	-	dungeon		The Ember Deep, floor 4 of 4 at level 50 (6/18 cleared), 105 min left. // Below waits Ashka the Cinder Queen: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797436717	cmd	DaBot	50	40256	dungeon.are	standing	95	0	-	west		A cooling lava tube //   The stone underfoot is warm, and in places hot to the touch.  A broken // anvil lies half sunk in hardened slag.	-	+
+1797436718	cmd	DaBot	50	40256	dungeon.are	standing	95	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797436720	cmd	DaBot	50	40259	dungeon.are	standing	95	0	-	east		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  The // air shimmers with heat, and every breath burns.	-	+
+1797436720	laid	-	0	0	-	1755	component	54	eye of newt	9591	newthalo.are	scatter
+1797436722	cmd	DaBot	50	40259	dungeon.are	standing	96	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797436723	cmd	DaBot	50	40259	dungeon.are	standing	96	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death === OBLITERATES === a hellhound! [-121]	-	-
