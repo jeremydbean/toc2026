@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797449057
+LogO 1797449108
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 71600
+Plyd 71651
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 10 1000 52
-MeleeRatio 2659 1000
+SkillDamage 9 1000 52
+MeleeRatio 2635 1000
 Scro 22
 Room 39800
 Dungeon 68 1797449306 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1314 1314 16 2067 406 406
+HMV  1314 1314 19 2067 406 406
 NewGold 3
 NewPlat 10135
-NewCopp 5108
+NewCopp 5214
 NewSilv 63
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1943
+AchKills 1944
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -137,7 +137,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 26
-AchCount dungeon-floors 65
+AchCount dungeon-floors 66
 AchCount dungeon-bosses 26
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 5
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797449057
+LastOut  1797449108
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -159,7 +159,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  123076
+Exp  123393
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -275,8 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  37  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'  37  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -10714,6 +10714,26 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name superior leggings oak magic~
+ShD  Superior leggings of the Oak~
+Desc Superior leggings of the Oak lie here.~
+ExtF 64
+Wear -1
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+Affect -1 52 -1 32 13 0 0
+ExDe superior leggings oak magic provenance~ Superior leggings of the Oak, item level 52.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797449095000.
+~
 End
 
 #END
