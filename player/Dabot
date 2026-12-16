@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797380982
+LogO 1797381041
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 23757
+Plyd 23816
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 298 396 30
-MeleeRatio 1317 396
+SkillDamage 301 400 30
+MeleeRatio 1331 400
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
-DRenown 351 351 0 20803 6 20802 4 0 0 20803 2972 8 7 4 0 1 3 1 2 35 32 11 4 4 -
+DRenown 381 381 0 20803 6 20802 5 0 0 20803 2972 12 7 4 0 1 3 1 2 35 35 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  342 509 468 1272 274 274
+HMV  509 509 891 1272 274 274
 NewGold 24
 NewPlat 27
-NewCopp 4290
+NewCopp 4544
 NewSilv 17217
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 425
+AchKills 429
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -107,11 +107,11 @@ AchCount dungeon-bosses 4
 AchCount dungeon-epics 1
 AchCount dungeon-legendaries 2
 AchCount dungeon-hard 2
-AchCount dungeon-bounties 4
+AchCount dungeon-bounties 5
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797380982
+LastOut  1797381041
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -122,8 +122,8 @@ SesKill  59
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3094
-Exp  61403
+QuestPnts 3104
+Exp  61807
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 423 1272 274
-Cond 0 44 44
+Cond 0 48 48
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,8 +238,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  29   2   0   0        128          0
-AffD 'haste'  29   5   3   2    2097152          0
+AffD 'sanctuary'  29   1   0   0        128          0
+AffD 'haste'  28   4   3   2    2097152          0
 End
 
 #O
@@ -3100,6 +3100,88 @@ Affect -1 30 -1 25 13 0 0
 ExDe grim cloak oak magic provenance~ a Grim cloak of the Oak, item level 30.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380955000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  30
+Cost 229590
+Cond 100
+Repd 0
+Val  30 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  30
+Cost 229590
+Cond 100
+Repd 0
+Val  30 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39904
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  30
+Cost 229590
+Cond 100
+Repd 0
+Val  30 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name sound band common~
+ShD  a Sound band~
+Desc A Sound band lies here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe sound band common provenance~ a Sound band, item level 30.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381040000.
 ~
 End
 
