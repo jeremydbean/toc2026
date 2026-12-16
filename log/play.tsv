@@ -47543,3 +47543,73 @@
 1797434148	item	DaBot	50	40269	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797434148	item	DaBot	50	40269	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797434148	cmd	DaBot	50	39800	dungeon.are	standing	91	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797434153	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'signet valhalla'	A) a signet of Valhalla -- Magic, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797434155	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'rusted sabatons'	A) Rusted sabatons -- Junk, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797434157	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'grim greaves hawk'	A) Grim greaves of the Hawk -- Magic, item level 50 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797434159	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'fine sleeves'	A) Fine sleeves -- Common, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797434160	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'frayed stiletto'	A) a Frayed stiletto -- Junk, item level 50 // B) a Lucky shortsword of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797434162	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'grim gauntlets'	A) Grim gauntlets -- Magic, item level 50 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797434164	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'cracked armband'	A) a Cracked armband -- Junk, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797434166	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'rusted tower shield'	A) a Rusted tower shield -- Junk, item level 50 // B) Oakward, a tower shield -- Rare, item level 27 (worn) //                        A            B	-	+
+1797434167	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'moth-eaten mantle'	A) a Moth-eaten mantle -- Junk, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797434169	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'sturdy ring'	A) a Sturdy ring -- Common, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797434171	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'keen gloves valhalla'	A) Keen gloves of Valhalla -- Magic, item level 50 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797434172	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'mantle devota'	A) a mantle of Devota -- Magic, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797434174	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'fine ring'	A) a Fine ring -- Common, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797434176	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'sturdy morning star'	A) a Sturdy morning star -- Common, item level 50 // B) a Lucky shortsword of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797434177	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'champions bracer valhalla'	A) a Champion's bracer of Valhalla -- Magic, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797434179	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'cracked buckler'	A) a Cracked buckler -- Junk, item level 50 // B) Oakward, a tower shield -- Rare, item level 27 (worn) //                        A            B	-	+
+1797434180	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	compare	'girdle breas'	A) a girdle of Breas -- Magic, item level 50 // B) a sash of Draga -- Magic, item level 33 (worn) //                        A            B	-	+
+1797434182	item	DaBot	50	39800	dungeon.are	39833	a signet of Valhalla	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39826	Rusted sabatons	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39831	a Moth-eaten sash	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39825	Grim greaves of the Hawk	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39828	Fine sleeves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39820	a Frayed stiletto	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39827	Grim gauntlets	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39832	a Cracked armband	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39829	a Rusted tower shield	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39830	a Moth-eaten mantle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39833	a Sturdy ring	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39827	Keen gloves of Valhalla	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39830	a mantle of Devota	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39833	a Fine ring	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39820	a Sturdy morning star	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39832	a Champion's bracer of Valhalla	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39829	a Cracked buckler	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39831	a girdle of Breas	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797434182	item	DaBot	50	39800	dungeon.are	39833	a signet of Draga	type=armor level=11 worn=0 nested=0 timer=0 cond=93 inside=0	salvage
+1797434182	coin	DaBot	50	39800	dungeon.are	+338114788	other	salvage	-	5423876448
+1797434182	cmd	DaBot	50	39800	dungeon.are	standing	91	2	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 338p 11g 47s 88c.	-	-
+1797434182	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
+1797434182	cmd	DaBot	50	39800	dungeon.are	standing	91	1	-	socket	'radiant ruby' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'A radiant ruby is too fine a stone for Graveloop, a signet: it wants a piece of level 36 or more.'	-	-
+1797434183	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your right finger.	-	-
+1797434184	coin	DaBot	50	39800	dungeon.are	-2449920	spent	combine	-	5421426528
+1797434184	item	DaBot	50	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797434184	item	DaBot	50	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797434184	item	DaBot	50	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797434184	got	DaBot	50	39800	dungeon.are	39904	a flawless ruby	treasure	24	1224960	combine	-
+1797434184	cmd	DaBot	50	39800	dungeon.are	standing	91	1	-	combine	all ruby	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear rubies into a flawless ruby	-	-
+1797434186	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
+1797434186	cmd	DaBot	50	39800	dungeon.are	standing	91	1	-	socket	'perfect gloomstone' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'A perfect gloomstone is too fine a stone for Graveloop, a signet: it wants a piece of level 30 or more.'	-	-
+1797434186	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your right finger.	-	-
+1797434188	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
+1797434188	cmd	DaBot	50	39800	dungeon.are	standing	91	1	-	socket	'flawless emerald' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Graveloop, a signet (129% of the best of its kind; a rare piece holds 90%).'	-	-
+1797434188	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your right finger.	-	-
+1797434190	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	remove	'graveloop signet'	You stop using Graveloop, a signet.	-	-
+1797434190	cmd	DaBot	50	39800	dungeon.are	standing	91	1	-	socket	'clear emerald' 'graveloop signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Graveloop, a signet (129% of the best of its kind; a rare piece holds 90%).'	-	-
+1797434190	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	wear	'graveloop signet'	You wear Graveloop, a signet on your right finger.	-	-
+1797434192	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797434192	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	socket	'radiant ruby' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'A radiant ruby is too fine a stone for Oakward, a tower shield: it wants a piece of level 36 or more.'	-	-
+1797434193	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797434194	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797434194	cmd	DaBot	50	39800	dungeon.are	standing	91	1	-	socket	'perfect gloomstone' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'A perfect gloomstone is too fine a stone for Oakward, a tower shield: it wants a piece of level 30 or more.'	-	-
+1797434195	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797434196	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797434197	cmd	DaBot	50	39800	dungeon.are	standing	91	1	-	socket	'flawless emerald' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Oakward, a tower shield (97% of the best of its kind; a rare piece holds 90%).'	-	-
+1797434197	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797434198	cmd	DaBot	50	39800	dungeon.are	standing	91	0	-	remove	'oakward tower shield'	You stop using Oakward, a tower shield.	-	-
+1797434199	cmd	DaBot	50	39800	dungeon.are	standing	91	1	-	socket	'clear emerald' 'oakward tower shield'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Oakward, a tower shield (97% of the best of its kind; a rare piece holds 90%).'	-	-
+1797434199	cmd	DaBot	50	39800	dungeon.are	standing	92	0	-	wear	'oakward tower shield'	You wear Oakward, a tower shield as a shield.	-	-
+1797434200	cmd	DaBot	50	39800	dungeon.are	standing	92	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6587/7000 quest points (94%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797434202	cmd	DaBot	50	40000	dungeon.are	standing	92	8	-	dungeon	start	Found for you: a Stout belt. // About the same as a sash of Draga. // Hollis Vane unlocks the grille.  "The Deepforge of Khazrun," he says.	-	+
