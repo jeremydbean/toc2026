@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797460323
+LogO 1797460403
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 82866
+Plyd 82946
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 29 60 9
-MeleeRatio 1049 60
+SkillDamage 27 62 9
+MeleeRatio 1052 62
 Scro 22
 Room 39800
 Dungeon 77 1797461413 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  181 286 279 359 242 242
+HMV  179 286 282 359 242 242
 NewGold 25
 NewPlat 12664
-NewCopp 120
+NewCopp 158
 NewSilv 4
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2384
+AchKills 2386
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797460323
+LastOut  1797460403
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,8 +203,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 720
-Exp  21797
+QuestPnts 776
+Exp  22319
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -311,11 +311,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'   9   1   0   0          0          0
-AffD 'bless'   4   1   1  19          0          0
-AffD 'bless'   5   1   2  18          0          0
-AffD 'sanctuary'  25  58   0   0        128          0
-AffD 'haste'  25  58   3   2    2097152          0
+AffD 'poison'   9   0   0   0          0          0
+AffD 'bless'   3   0   1  19          0          0
+AffD 'bless'   4   0   2  18          0          0
+AffD 'sanctuary'  24  59   0   0        128          0
+AffD 'haste'  25  59   3   2    2097152          0
 End
 
 #O
@@ -3818,7 +3818,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 157 0 0
+Val  0 0 156 0 0
 End
 
 #O
@@ -4565,6 +4565,39 @@ Cond 100
 Repd 0
 Val  9 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name plain belt common~
+ShD  a Plain belt~
+Desc A Plain belt lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe plain belt common provenance~ a Plain belt, item level 9.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Starless Reach (run 77), 2026-12-16; serial 1797460384000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
