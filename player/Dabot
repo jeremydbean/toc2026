@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797428848
+LogO 1797428921
 Vers 4
 Prom ~
 Race human~
@@ -26,28 +26,28 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 51850
+Plyd 51923
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 59 1000 50
-MeleeRatio 2380 1000
+SkillDamage 49 1000 50
+MeleeRatio 2491 1000
 Scro 22
 Room 39800
-Dungeon 53 1797429336 20803 404 889
-DRenown 668 668 0 20803 233 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+Dungeon 53 1797429336 20803 426 889
+DRenown 672 672 0 20803 237 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
-HMV  1282 1282 9 1989 394 394
-NewGold 33823
+HMV  1282 1282 12 1989 394 394
+NewGold 36527
 NewPlat 2805
-NewCopp 3365
+NewCopp 3559
 NewSilv 90
 BankCP 0
 IntTime 1797343562
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1039
+AchKills 1041
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -126,7 +126,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 98
 AchCount dungeon-runs 12
-AchCount dungeon-floors 35
+AchCount dungeon-floors 36
 AchCount dungeon-bosses 12
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 4
@@ -136,7 +136,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797428848
+LastOut  1797428921
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -147,7 +147,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6274
+QuestPnts 6296
 Exp  100109
 Act  66812
 AfBy 2097792
@@ -184,8 +184,8 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -8
 Alig  -1000
-Hit   15
-Dam   55
+Hit   22
+Dam   59
 ACs 44 44 44 44
 Attr 13 13 13 13 13 9
 AMod 12 10 10 5 11 0
@@ -196,7 +196,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -264,9 +264,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'infravision'  41  58   0   0        512          0
-AffD 'haste'  33  53   3   2    2097152          0
-AffD 'sanctuary'  19  53   0   0        128          0
+AffD 'bless'  50   9   4  19          0          0
+AffD 'bless'  50   9   7  18          0          0
+AffD 'infravision'  41  57   0   0        512          0
+AffD 'haste'  32  59   3   2    2097152          0
+AffD 'sanctuary'  18  59   0   0        128          0
 End
 
 #O
@@ -5402,6 +5404,34 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name plain morning star common~
+ShD  a Plain morning star~
+Desc A Plain morning star lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  4 5 8 7 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain morning star common provenance~ a Plain morning star, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428902000.
+~
 End
 
 #END
