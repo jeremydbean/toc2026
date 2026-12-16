@@ -45129,3 +45129,13 @@
 1797407811	cmd	DaBot	50	40010	dungeon.are	standing	99	0	-	compare	'bloodguard sleeves'	A) Bloodguard sleeves -- Rare, item level 50 (+1 hidden) // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
 1797407811	cmd	DaBot	50	40017	dungeon.are	standing	99	0	-	south		A narrow water tunnel //   The air is damp and heavy, and every sound echoes.  The water here is // very still and very black.	-	+
 1797407813	cmd	DaBot	50	40017	dungeon.are	standing	99	0	-	kill	foe	A lacedon dodges your attack. // A lacedon parries your attack. // A lacedon parries your attack.	-	+
+1797407826	coin	DaBot	50	40017	dungeon.are	+1	loot	autoloot	corpse of a lacedon	2642995921
+1797407826	coin	DaBot	50	40017	dungeon.are	+96	loot	(violence)	corpse of a lacedon	2642996017
+1797407826	cmd	DaBot	50	40017	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (4/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797407828	cmd	DaBot	50	40010	dungeon.are	standing	100	0	-	north		A half-sunken colonnade //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.	-	+
+1797407829	cmd	DaBot	50	40007	dungeon.are	standing	100	0	-	west		A flooded corridor //   The walls are crusted with barnacles and pale coral.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  The water	-	+
+1797407831	cmd	DaBot	50	40003	dungeon.are	standing	99	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You injure yourself. [-13] // A barnacled stair landing	-	+
+1797407832	cmd	DaBot	50	40000	dungeon.are	standing	98	0	-	west		The foot of the flooded stair //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.  The stair you came down has	-	+
+1797407834	cmd	DaBot	50	40004	dungeon.are	standing	98	0	-	north		A Healing Room //   The walls are crusted with barnacles and pale coral.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  This is a	-	+
+1797407835	cmd	DaBot	50	40008	dungeon.are	standing	98	0	-	north		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797407837	cmd	DaBot	50	40008	dungeon.are	standing	98	0	-	kill	foe	Your slash misses a lacedon. [-0] // A lacedon dodges your attack. // Your slash ^^^ DESTROYS ^^^ a lacedon! [-116]	-	+
