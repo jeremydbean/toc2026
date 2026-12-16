@@ -54875,3 +54875,11 @@
 1797453441	cmd	DaBot	54	40110	dungeon.are	standing	99	0	-	dungeon		The Rift Below, floor 4 of 4 at level 53 (15/20 cleared), 102 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Xoth Hunger at the Edge: S	-	+
 1797453442	cmd	DaBot	54	40113	dungeon.are	standing	99	0	-	south		The heart of the rift //   The stone underfoot is cold and smooth, and holds no reflection.  The air // tastes of metal and of nothing, both at once.  A pit of perfect black	-	+
 1797453443	cmd	DaBot	54	40113	dungeon.are	standing	99	1	-	kill	foe	Your slash >>> ANNIHILATES <<< Xoth Hunger at the Edge! [-220] // Xoth Hunger at the Edge dodges your attack. // Xoth Hunger at the Edge dodges your attack.	-	-
+1797453570	got	DaBot	54	40113	dungeon.are	39820	Duskfang, a broadsword	weapon	54	58406832	autoloot	corpse of Xoth Hunger at the Edge
+1797453570	got	DaBot	54	40113	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Xoth Hunger at the Edge
+1797453570	coin	DaBot	54	40113	dungeon.are	+1	loot	autoloot	corpse of Xoth Hunger at the Edge	10948800118
+1797453570	coin	DaBot	54	40113	dungeon.are	+106	loot	(violence)	corpse of Xoth Hunger at the Edge	10948800224
+1797453570	cmd	DaBot	54	40113	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 4 of 4 at level 53 (15/20 cleared), 99 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This run: +0.3 levels (cap 0), 5773 exp	-	+
+1797453571	item	DaBot	54	40113	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=76 cond=100 inside=0	dungeon
+1797453571	cmd	DaBot	54	39800	dungeon.are	standing	100	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797453571	cmd	DaBot	54	39800	dungeon.are	standing	100	0	-	dungeon	leave	You are not in a dungeon.	-	-
