@@ -49765,3 +49765,63 @@
 1797439398	item	DaBot	50	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797439398	cmd	DaBot	50	39800	dungeon.are	standing	100	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797439398	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797439403	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	cast	'identify' 'hollowcrown helm'	Identifying it awakens a hidden power: +1 constitution. // Hollowcrown, a helm // Rare Armor                              Head	-	+
+1797439413	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'hollowcrown helm'	A) Hollowcrown, a helm -- Rare, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797439413	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'shield draga'	A) a shield of Draga -- Magic, item level 50 // B) Oakward, a tower shield -- Rare, item level 27 (worn) //                        A            B	-	+
+1797439413	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'plain vambraces'	A) Plain vambraces -- Common, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797439414	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'vambraces fox'	A) vambraces of the Fox -- Magic, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797439414	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'battleworn hauberk'	A) a Battleworn hauberk -- Junk, item level 50 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797439415	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'plain jerkin'	A) a Plain jerkin -- Common, item level 50 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797439417	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'battleworn signet'	A) a Battleworn signet -- Junk, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797439418	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'fine torc'	A) a Fine torc -- Common, item level 50 // B) Duskcharm, an amulet -- Rare, item level 50 (worn) //                        A            B	-	+
+1797439420	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'champions amulet'	A) a Champion's amulet -- Magic, item level 50 // B) Duskcharm, an amulet -- Rare, item level 50 (worn) //                        A            B	-	+
+1797439422	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sound circlet'	A) a Sound circlet -- Common, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797439423	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'frayed sandals'	A) Frayed sandals -- Junk, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797439425	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'keen spear valhalla'	A) a Keen spear of Valhalla -- Magic, item level 50 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797439427	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'plain sleeves'	A) Plain sleeves -- Common, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797439428	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sound band'	A) a Sound band -- Common, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797439430	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'fine armguards'	A) Fine armguards -- Common, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797439432	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'cracked helm'	A) a Cracked helm -- Junk, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797439434	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'rusted armband'	A) a Rusted armband -- Junk, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797439435	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'plain amulet'	A) a Plain amulet -- Common, item level 50 // B) Duskcharm, an amulet -- Rare, item level 50 (worn) //                        A            B	-	+
+1797439437	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sound halberd'	A) a Sound halberd -- Common, item level 50 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797439438	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'plain cape'	A) a Plain cape -- Common, item level 50 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
+1797439440	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sturdy band'	A) a Sturdy band -- Common, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797439441	item	DaBot	50	39800	dungeon.are	39829	a shield of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39828	Plain vambraces	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39828	vambraces of the Fox	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39828	Sound vambraces	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39823	a Battleworn hauberk	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39823	a Plain jerkin	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39833	a Battleworn signet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39834	a Fine torc	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39834	a Champion's amulet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39826	Fine sandals	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39828	Battleworn vambraces	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39824	a Sound circlet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39826	Frayed sandals	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39825	Plain legguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39820	a Keen spear of Valhalla	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39828	Plain sleeves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39833	a Sound band	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39828	Fine armguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39824	a Cracked helm	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39832	a Rusted armband	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39830	a Fine cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39834	a Plain amulet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39821	a Sound halberd	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39828	Sound sleeves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39830	a Plain cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39831	a Rusted girdle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39833	a Sturdy band	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	item	DaBot	50	39800	dungeon.are	39830	a Grim cloak of the Bear	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797439441	coin	DaBot	50	39800	dungeon.are	+420163908	other	salvage	-	7271367181
+1797439441	cmd	DaBot	50	39800	dungeon.are	standing	100	3	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 28 pieces: 420p 16g 39s 8c.	-	-
+1797439442	coin	DaBot	50	39800	dungeon.are	-2449920	spent	combine	-	7268917261
+1797439442	item	DaBot	50	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797439442	item	DaBot	50	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797439442	item	DaBot	50	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797439442	got	DaBot	50	39800	dungeon.are	39904	a flawless ruby	treasure	24	1224960	combine	-
+1797439442	cmd	DaBot	50	39800	dungeon.are	standing	100	1	-	combine	all ruby	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear rubies into a flawless ruby	-	-
+1797439443	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6922/7000 quest points (98%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797439445	cmd	DaBot	50	40000	dungeon.are	standing	100	25	-	dungeon	start	Found for you: a Fine cuff. // Not an upgrade: -2% damage per round over Wrathcuff, a cuff. // Found for you: Embergrasp gloves.	-	+
