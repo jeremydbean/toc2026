@@ -54490,3 +54490,38 @@
 1797452276	item	DaBot	53	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797452276	cmd	DaBot	53	39800	dungeon.are	standing	99	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797452281	cmd	DaBot	53	39800	dungeon.are	standing	99	0	-	cast	'identify' 'oakward kite shield'	Identifying it awakens a hidden power: +2 hit roll. // Oakward, a kite shield // Rare Armor                          Off hand	-	+
+1797452291	cmd	DaBot	53	39800	dungeon.are	standing	99	0	-	compare	'oakward kite shield'	A) Oakward, a kite shield -- Rare, item level 53 // B) Rimeward, a shield -- Rare, item level 50 (worn) //                        A            B	-	+
+1797452291	cmd	DaBot	53	39800	dungeon.are	standing	99	0	-	compare	'battleworn gloves'	A) Battleworn gloves -- Junk, item level 53 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797452291	cmd	DaBot	53	39800	dungeon.are	standing	99	0	-	compare	'flail oak'	A) a flail of the Oak -- Magic, item level 53 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797452291	cmd	DaBot	53	39800	dungeon.are	standing	99	0	-	compare	'warding greaves boar'	A) Warding greaves of the Boar -- Magic, item level 53 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797452292	cmd	DaBot	53	39800	dungeon.are	standing	99	0	-	compare	'fine sash'	A) a Fine sash -- Common, item level 53 // B) a Lucky sash of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797452293	cmd	DaBot	53	39800	dungeon.are	standing	99	0	-	compare	'fine kite shield'	A) a Fine kite shield -- Common, item level 53 // B) Rimeward, a shield -- Rare, item level 50 (worn) //                        A            B	-	+
+1797452295	cmd	DaBot	53	39800	dungeon.are	standing	99	0	-	compare	'frayed boots'	A) Frayed boots -- Junk, item level 53 // B) Embertread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797452297	cmd	DaBot	53	39800	dungeon.are	standing	99	0	-	compare	'sturdy belt'	A) a Sturdy belt -- Common, item level 53 // B) a Lucky sash of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797452298	cmd	DaBot	53	39800	dungeon.are	standing	99	0	-	compare	'champions legguards draga'	A) Champion's legguards of Draga -- Magic, item level 53 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797452300	cmd	DaBot	53	39800	dungeon.are	standing	99	0	-	compare	'superior leggings boar'	A) Superior leggings of the Boar -- Magic, item level 53 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797452302	item	DaBot	53	39800	dungeon.are	39827	Battleworn gloves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797452302	item	DaBot	53	39800	dungeon.are	39820	a flail of the Oak	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797452302	item	DaBot	53	39800	dungeon.are	39825	Warding greaves of the Boar	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797452302	item	DaBot	53	39800	dungeon.are	39831	a Fine sash	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797452302	item	DaBot	53	39800	dungeon.are	39829	a Fine kite shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797452302	item	DaBot	53	39800	dungeon.are	39826	Frayed boots	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797452302	item	DaBot	53	39800	dungeon.are	39831	a Sturdy belt	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797452302	item	DaBot	53	39800	dungeon.are	39825	Champion's legguards of Draga	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797452302	item	DaBot	53	39800	dungeon.are	39825	Moth-eaten leggings	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797452302	item	DaBot	53	39800	dungeon.are	39825	Superior leggings of the Boar	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797452302	item	DaBot	53	39800	dungeon.are	39833	a Sound band	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797452302	coin	DaBot	53	39800	dungeon.are	+214969590	other	salvage	-	10958132199
+1797452302	cmd	DaBot	53	39800	dungeon.are	standing	99	6	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 11 pieces: 214p 96g 95s 90c.	-	-
+1797452302	coin	DaBot	53	39800	dungeon.are	-9337620	spent	combine	-	10948794579
+1797452302	item	DaBot	53	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797452302	item	DaBot	53	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797452302	item	DaBot	53	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797452302	item	DaBot	53	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797452302	item	DaBot	53	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797452302	got	DaBot	53	39800	dungeon.are	39905	a perfect ruby	treasure	30	2755080	combine	-
+1797452302	cmd	DaBot	53	39800	dungeon.are	standing	99	4	-	combine	all ruby	You pay Mirabel 9p 33g 76s 20c, and she works down the tray: //   3 clear rubies into a flawless ruby //   3 flawless rubies into a perfect ruby	-	-
+1797452303	cmd	DaBot	53	39800	dungeon.are	standing	99	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
+1797452304	cmd	DaBot	53	40000	dungeon.are	standing	99	12	-	dungeon	start	Found for you: a Rusted torc. // Not an upgrade: -3% damage per round over Duskcharm, an amulet. // Found for you: Fine sleeves.	-	+
+1797452308	cmd	DaBot	53	40000	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797452309	cmd	DaBot	53	40001	dungeon.are	standing	99	0	-	east		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  The air // tastes of metal and of nothing, both at once.  This is a healing room.	-	+

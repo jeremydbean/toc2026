@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797452276
+LogO 1797452304
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 74819
+Plyd 74847
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -37,7 +37,7 @@ SkillDamage 9 1000 53
 MeleeRatio 1867 1000
 Scro 22
 Room 39800
-Dungeon 0 1797451932 20803 1600 817
+Dungeon 71 1797453504 20803 1600 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 12
@@ -49,11 +49,11 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1326 1337 19 2102 412 412
-NewGold 5815
-NewPlat 10685
-NewCopp 7109
-NewSilv 55
+HMV  1326 1337 5 2102 412 412
+NewGold 79
+NewPlat 10948
+NewCopp 79
+NewSilv 45
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -143,13 +143,13 @@ AchCount dungeon-floors 69
 AchCount dungeon-bosses 29
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 5
-AchCount gems-combined 29
+AchCount gems-combined 31
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797452276
+LastOut  1797452304
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -9679,16 +9679,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -10236,16 +10226,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -10750,109 +10730,11 @@ ExDe ravenward buckler rare provenance~ Ravenward, a buckler, item level 53.
 End
 
 #O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound band common~
-ShD  a Sound band~
-Desc A Sound band lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sound band common provenance~ a Sound band, item level 53.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797450828000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
-Repd 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name superior leggings boar magic~
-ShD  Superior leggings of the Boar~
-Desc Superior leggings of the Boar lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 53 -1 1 5 0 0
-Affect -1 53 -1 1 1 0 0
-ExDe superior leggings boar magic provenance~ Superior leggings of the Boar, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797450852000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name moth-eaten leggings junk~
-ShD  Moth-eaten leggings~
-Desc Moth-eaten leggings lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe moth-eaten leggings junk provenance~ Moth-eaten leggings, item level 53.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797450864000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name champions legguards draga magic~
-ShD  Champion's legguards of Draga~
-Desc Champion's legguards of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 3 19 0 0
-ExDe champions legguards draga magic provenance~ Champion's legguards of Draga, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797451014000.
-~
-End
-
-#O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
 Repd 0
 End
 
@@ -10971,42 +10853,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy belt common~
-ShD  a Sturdy belt~
-Desc A Sturdy belt lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe sturdy belt common provenance~ a Sturdy belt, item level 53.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797451303000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name frayed boots junk~
-ShD  Frayed boots~
-Desc Frayed boots lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe frayed boots junk provenance~ Frayed boots, item level 53.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797451327000.
-~
 End
 
 #O
@@ -11097,25 +10943,6 @@ Repd 0
 End
 
 #O
-Vnum 39829
-Nest 0
-Name fine kite shield common~
-ShD  a Fine kite shield~
-Desc A Fine kite shield lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine kite shield common provenance~ a Fine kite shield, item level 53.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797451540000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -11146,24 +10973,6 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe fine sash common provenance~ a Fine sash, item level 53.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797451702000.
-~
 End
 
 #O
@@ -11208,29 +11017,6 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name warding greaves boar magic~
-ShD  Warding greaves of the Boar~
-Desc Warding greaves of the Boar lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 1 5 0 0
-Affect -1 53 -1 1 1 0 0
-Affect -1 53 -1 -11 17 0 0
-ExDe warding greaves boar magic provenance~ Warding greaves of the Boar, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797451876000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -11303,26 +11089,6 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name flail oak magic~
-ShD  a flail of the Oak~
-Desc A flail of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  6 5 10 8 0
-Affect -1 53 -1 33 13 0 0
-ExDe flail oak magic provenance~ a flail of the Oak, item level 53.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797452062000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -11335,24 +11101,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name battleworn gloves junk~
-ShD  Battleworn gloves~
-Desc Battleworn gloves lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe battleworn gloves junk provenance~ Battleworn gloves, item level 53.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797452177000.
-~
 End
 
 #O
@@ -11368,7 +11116,7 @@ Cost 57325224
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 318 -1 2 0 0 0
+Affect -1 53 -1 2 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 53 -1 4 19 0 0
 Affect -1 53 -1 3 19 0 0
@@ -11380,11 +11128,11 @@ ExDe oakward kite shield rare provenance~ Oakward, a kite shield, item level 53.
 End
 
 #O
-Vnum 39904
+Vnum 39905
 Nest 0
 Wear -1
-Lev  24
-Cost 1224960
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
 End
