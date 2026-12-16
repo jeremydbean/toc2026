@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797463426
+LogO 1797463480
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 85969
+Plyd 86023
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 85 160 15
-MeleeRatio 1267 160
+SkillDamage 70 163 16
+MeleeRatio 1325 163
 Scro 22
 Room 39800
 Dungeon 78 1797463683 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  314 398 395 547 288 291
+HMV  313 398 397 547 291 291
 NewGold 98
 NewPlat 12664
-NewCopp 1439
+NewCopp 1575
 NewSilv 4507
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2492
+AchKills 2497
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797463426
+LastOut  1797463480
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1491
-Exp  36965
+Exp  37523
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -240,11 +240,11 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -1
 Alig  -1000
-Hit   5
+Hit   6
 Dam   4
 ACs 65 65 65 65
 Attr 13 13 13 13 13 9
-AMod 1 10 10 6 10 0
+AMod 2 10 10 6 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -311,10 +311,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  14   8   2  19          0          0
-AffD 'giant strength'  15   8   1   1          0          0
-AffD 'sanctuary'  18  58   0   0        128          0
-AffD 'haste'  19  58   3   2    2097152          0
+AffD 'giant strength'  14   7   2  19          0          0
+AffD 'giant strength'  15   7   1   1          0          0
+AffD 'sanctuary'  18  57   0   0        128          0
+AffD 'haste'  19  57   3   2    2097152          0
 End
 
 #O
@@ -3817,7 +3817,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 106 0 0
+Val  0 0 105 0 0
 End
 
 #O
@@ -4074,7 +4074,7 @@ Cost 2448
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 318 -1 1 0 0 0
+Affect -1 6 -1 1 18 0 0
 ExDe wrathcinch girdle rare provenance~ Wrathcinch, a girdle, item level 6.
 Quality: rare; made for a thief.
 Found by DaBot on floor 1 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459336000.
@@ -5439,7 +5439,7 @@ Nest 0
 Name frayed dirk junk~
 ShD  a Frayed dirk~
 Desc A Frayed dirk lies here.~
-Wear 16
+Wear -1
 Lev  15
 Cost 76560
 Cond 100
@@ -5512,6 +5512,27 @@ Affect -1 16 -1 1 18 0 0
 ExDe keen greaves magic provenance~ Keen greaves, item level 16.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463418000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name stiletto bear magic~
+ShD  a stiletto of the Bear~
+Desc A stiletto of the Bear lies here.~
+ExtF 64
+Wear 16
+Lev  16
+Cost 163328
+Cond 100
+Repd 0
+Val  2 2 10 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 16 -1 1 1 0 0
+ExDe stiletto bear magic provenance~ a stiletto of the Bear, item level 16.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463442000.
 ~
 End
 
