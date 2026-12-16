@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797402695
+LogO 1797402770
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 45465
+Plyd 45540
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 782 50
-MeleeRatio 2009 782
+SkillDamage 9 784 50
+MeleeRatio 1931 784
 Scro 22
 Room 39800
 Dungeon 49 1797403765 20803 81 889
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 3
 DMastery cave 4
 DMastery bandit 1
-HMV  1240 1278 22 1989 394 394
+HMV  1278 1278 25 1989 394 394
 NewGold 61
 NewPlat 883
-NewCopp 602
+NewCopp 798
 NewSilv 90
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 811
+AchKills 813
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -132,7 +132,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797402695
+LastOut  1797402770
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -192,7 +192,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 3 0
+Cond 0 2 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -260,8 +260,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  50  57   4   2    2097152          0
-AffD 'sanctuary'  42  57   0   0        128          0
+AffD 'haste'  50  56   4   2    2097152          0
+AffD 'sanctuary'  42  56   0   0        128          0
 End
 
 #O
@@ -2938,6 +2938,63 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sound torc common~
+ShD  a Sound torc~
+Desc A Sound torc lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe sound torc common provenance~ a Sound torc, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797402732000.
+~
 End
 
 #O
