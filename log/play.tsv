@@ -57790,3 +57790,19 @@
 1797463323	cmd	DaBot	15	40091	dungeon.are	standing	77	0	-	south		A smiths' shrine //   Rails for ore carts run along the floor and vanish into the dark.  Slag // has run and set in black glassy puddles across the floor.  A shrine of	-	+
 1797463324	cmd	DaBot	15	40092	dungeon.are	standing	77	0	-	south		A narrow ore chute //   Coal dust lies thick on every ledge, printed with heavy boots.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
 1797463325	cmd	DaBot	15	40091	dungeon.are	standing	77	0	-	north		A smiths' shrine //   Rails for ore carts run along the floor and vanish into the dark.  Slag // has run and set in black glassy puddles across the floor.  A shrine of	-	+
+1797463327	cmd	DaBot	15	40091	dungeon.are	standing	77	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797463329	cmd	DaBot	15	40092	dungeon.are	standing	77	0	-	south		A narrow ore chute //   Coal dust lies thick on every ledge, printed with heavy boots.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797463330	cmd	DaBot	15	40092	dungeon.are	standing	77	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797463331	cmd	DaBot	15	40092	dungeon.are	standing	77	0	-	backstab	foe	Your backstab scratches a HUGE elemental. [-4] // Your backstab grazes a HUGE elemental. [-7] // Your backstab decimates a HUGE elemental! [-27]	-	-
+1797463340	coin	DaBot	15	40092	dungeon.are	+2	loot	autoloot	corpse of a HUGE elemental	12665431913
+1797463340	coin	DaBot	15	40092	dungeon.are	+28	loot	(violence)	corpse of a HUGE elemental	12665431941
+1797463340	cmd	DaBot	15	40092	dungeon.are	standing	77	0	-	dungeon		The Forgotten Foundry, floor 4 of 4 at level 15 (2/19 cleared), 106 min left. // Below waits Brannoc Ironbeard the Last Deep Smith. // This run: +2.7 levels (cap 0), 6144 experience, 337 quest points.	-	+
+1797463341	cmd	DaBot	15	40092	dungeon.are	standing	77	0	-	backstab	foe	They aren't here.	-	-
+1797463342	cmd	DaBot	15	40097	dungeon.are	standing	77	0	-	east		A Healing Room //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1797463344	cmd	DaBot	15	40104	dungeon.are	standing	77	0	-	east		A hall of broken moulds //   Coal dust lies thick on every ledge, printed with heavy boots.  Runes of // oath and warning are cut deep into the stone above the doors.	-	+
+1797463345	cmd	DaBot	15	40104	dungeon.are	standing	77	0	-	kill	foe	The busy gnome parries your attack. // Your stab injures the busy gnome. [-16] // Your stab grazes the busy gnome. [-7]	-	+
+1797463367	coin	DaBot	15	40104	dungeon.are	+2	loot	autoloot	corpse of the busy gnome	12665431943
+1797463367	coin	DaBot	15	40104	dungeon.are	+30	loot	(violence)	corpse of the busy gnome	12665431973
+1797463367	cmd	DaBot	15	40104	dungeon.are	standing	79	0	-	dungeon		The Forgotten Foundry, floor 4 of 4 at level 15 (3/19 cleared), 106 min left. // Below waits Brannoc Ironbeard the Last Deep Smith. // This run: +2.7 levels (cap 0), 6308 experience, 337 quest points.	-	+
+1797463368	cmd	DaBot	15	40103	dungeon.are	standing	79	0	-	north		A forge-lit corridor //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Half-finished armour hangs on racks, waiting for hands that never	-	+
+1797463369	cmd	DaBot	15	40103	dungeon.are	standing	79	0	-	backstab	foe	Your backstab mauls a gnome guard. [-23] // Your backstab injures a gnome guard. [-15] // Your backstab grazes a gnome guard. [-8]	-	-

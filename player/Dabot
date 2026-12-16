@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797463296
+LogO 1797463364
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 85839
+Plyd 85907
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 72 152 15
-MeleeRatio 1284 152
+SkillDamage 72 154 15
+MeleeRatio 1283 154
 Scro 22
 Room 39800
 Dungeon 78 1797463683 20803 1600 817
@@ -91,11 +91,11 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  301 382 391 521 284 284
+HMV  302 382 393 521 284 284
 NewGold 98
 NewPlat 12664
-NewCopp 1157
-NewSilv 2211
+NewCopp 1241
+NewSilv 4507
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2482
+AchKills 2485
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -182,7 +182,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 35
-AchCount dungeon-floors 83
+AchCount dungeon-floors 84
 AchCount dungeon-bosses 35
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 6
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797463296
+LastOut  1797463364
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,8 +203,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1366
-Exp  35530
+QuestPnts 1491
+Exp  36073
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -241,10 +241,10 @@ TutSchool 1
 Save  -1
 Alig  -1000
 Hit   5
-Dam   2
-ACs 69 69 69 69
+Dam   4
+ACs 65 65 65 65
 Attr 13 13 13 13 13 9
-AMod 0 10 10 6 10 0
+AMod 1 10 10 6 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -311,8 +311,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  18  54   0   0        128          0
-AffD 'haste'  19  54   3   2    2097152          0
+AffD 'giant strength'  14   9   2  19          0          0
+AffD 'giant strength'  15   9   1   1          0          0
+AffD 'sanctuary'  18  59   0   0        128          0
+AffD 'haste'  19  59   3   2    2097152          0
 End
 
 #O
@@ -3815,7 +3817,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 108 0 0
+Val  0 0 107 0 0
 End
 
 #O
@@ -3996,7 +3998,7 @@ Nest 0
 Name plain gloves common~
 ShD  Plain gloves~
 Desc Plain gloves lie here.~
-Wear 9
+Wear -1
 Lev  5
 Cost 510
 Cond 100
@@ -5047,7 +5049,7 @@ Nest 0
 Name cracked dirk junk~
 ShD  a Cracked dirk~
 Desc A Cracked dirk lies here.~
-Wear 16
+Wear -1
 Lev  13
 Cost 66352
 Cond 100
@@ -5094,7 +5096,7 @@ Nest 0
 Name sturdy gauntlets common~
 ShD  Sturdy gauntlets~
 Desc Sturdy gauntlets lie here.~
-Wear -1
+Wear 9
 Lev  13
 Cost 66352
 Cond 100
@@ -5428,6 +5430,53 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe fine jerkin common provenance~ a Fine jerkin, item level 15.
 Quality: common; made for a thief.
 Found by DaBot on floor 3 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463217000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name frayed dirk junk~
+ShD  a Frayed dirk~
+Desc A Frayed dirk lies here.~
+Wear 16
+Lev  15
+Cost 76560
+Cond 100
+Repd 0
+Val  2 2 7 2 0
+ExDe frayed dirk junk provenance~ a Frayed dirk, item level 15.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463310000.
+~
+End
+
+#O
+Vnum 39911
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sturdy gauntlets common~
+ShD  Sturdy gauntlets~
+Desc Sturdy gauntlets lie here.~
+Wear -1
+Lev  15
+Cost 76560
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 15.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463311001.
 ~
 End
 
