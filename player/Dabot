@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797452705
+LogO 1797452768
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 75248
+Plyd 75311
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 53
-MeleeRatio 2318 1000
+MeleeRatio 2322 1000
 Scro 22
 Room 39800
 Dungeon 71 1797453504 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1337 1337 15 2102 412 412
+HMV  1337 1337 18 2102 412 412
 NewGold 79
 NewPlat 10948
-NewCopp 1851
+NewCopp 2065
 NewSilv 45
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2087
+AchKills 2089
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797452705
+LastOut  1797452768
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -161,7 +161,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  143533
+Exp  143970
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -198,10 +198,10 @@ TutSchool 1
 Save  -12
 Alig  -1000
 Hit   22
-Dam   81
+Dam   86
 ACs 28 28 28 28
 Attr 13 13 13 13 13 9
-AMod 21 10 10 7 15 0
+AMod 24 10 10 7 15 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -277,8 +277,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  47  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'giant strength'  52   9   5  19          0          0
+AffD 'giant strength'  53   9   3   1          0          0
+AffD 'haste'  47  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -11295,6 +11297,40 @@ Cond 100
 Repd 0
 Val  53 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name champions coif magic~
+ShD  a Champion's coif~
+Desc A Champion's coif lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  19 19 19 19 0
+ExDe champions coif magic provenance~ a Champion's coif, item level 53.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of The Rift Below (run 71), 2026-12-16; serial 1797452744000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
