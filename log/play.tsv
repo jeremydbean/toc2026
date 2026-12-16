@@ -52130,3 +52130,23 @@
 1797445336	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'torc breas'	A) a torc of Breas -- Magic, item level 50 // B) Duskcharm, an amulet -- Rare, item level 50 (worn) //                        A            B	-	+
 1797445338	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'moth-eaten pendant'	A) a Moth-eaten pendant -- Junk, item level 50 // B) Duskcharm, an amulet -- Rare, item level 50 (worn) //                        A            B	-	+
 1797445339	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	compare	'rusted armguards'	A) Rusted armguards -- Junk, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797445341	item	DaBot	51	39800	dungeon.are	39832	a Fine cuff	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39833	a Stout signet of the Bear	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39832	a Plain armband	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39827	Fine gauntlets	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39825	legguards of Branani	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39823	a Grim robe of Valhalla	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39824	a Sound coif	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39823	a Sturdy robe	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39830	a Battleworn cloak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39824	a Sturdy coif	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39828	Moth-eaten sleeves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39824	a Sound coif	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39834	a torc of Breas	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39834	a Moth-eaten pendant	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39828	Rusted armguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	item	DaBot	51	39800	dungeon.are	39825	Fine greaves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797445341	coin	DaBot	51	39800	dungeon.are	+272835618	other	salvage	-	9484637952
+1797445341	cmd	DaBot	51	39800	dungeon.are	standing	98	5	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 16 pieces: 272p 83g 56s 18c.	-	-
+1797445341	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	dungeon		You are not in a dungeon.  You may start another in 4 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, th	-	+
+1797445342	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	sleep		You go to sleep.	-	-
