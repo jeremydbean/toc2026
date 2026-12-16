@@ -39833,3 +39833,29 @@
 1797392282	cmd	DaBot	45	40043	dungeon.are	standing	98	0	-	west		A bat-haunted gallery //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.	-	+
 1797392283	cmd	DaBot	45	40042	dungeon.are	standing	100	0	-	west		A glittering crystal pocket //   Loose stones shift underfoot, and the sound echoes away.  The rock // sweats, and the air tastes of iron and earth.	-	+
 1797392284	cmd	DaBot	45	40042	dungeon.are	standing	100	0	-	kill	foe	A Black Troll parries your attack. // A Black Troll parries your attack. // A Black Troll parries your attack.	-	-
+1797392286	cmd	DaBot	45	40042	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims a Black Troll! [-36]	-	-
+1797392289	cmd	DaBot	45	40042	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a Black Troll! [-76]	-	-
+1797392292	cmd	DaBot	45	40042	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a Black Troll! [-86]	-	-
+1797392295	cmd	DaBot	45	40042	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a Black Troll! [-86]	-	-
+1797392297	cmd	DaBot	45	40042	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell mauls a Black Troll. [-23]	-	-
+1797392300	cmd	DaBot	45	40042	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures a Black Troll. [-16]	-	-
+1797392302	got	DaBot	45	40042	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Black Troll
+1797392302	coin	DaBot	45	40042	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	160125252
+1797392302	coin	DaBot	45	40042	dungeon.are	+92	loot	(violence)	corpse of a Black Troll	160125344
+1797392303	cmd	DaBot	45	40042	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 2 of 5 at level 44 (9/22 cleared), 128 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1797392303	cmd	DaBot	45	40041	dungeon.are	standing	100	0	-	south		A cramped side passage //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.	-	+
+1797392304	cmd	DaBot	45	40040	dungeon.are	standing	100	0	-	south		A shaft going down //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.  A black shaft drops away	-	+
+1797392305	cmd	DaBot	45	40040	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell ^^^ DESTROYS ^^^ Vorgath the Vigilant! [-90]	-	-
+1797392308	cmd	DaBot	45	40040	dungeon.are	fighting	88	0	fight	cast	'harm'	Your harm spell mauls Vorgath the Vigilant. [-21]	-	-
+1797392310	cmd	DaBot	45	40040	dungeon.are	fighting	90	0	fight	cast	'harm'	Your harm spell wounds Vorgath the Vigilant. [-19]	-	-
+1797392313	cmd	DaBot	45	40040	dungeon.are	fighting	90	0	fight	cast	'harm'	Your harm spell wounds Vorgath the Vigilant. [-20]	-	-
+1797392316	cmd	DaBot	45	40040	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell scratches Vorgath the Vigilant. [-1]	-	-
+1797392319	cmd	DaBot	45	40040	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell mauls Vorgath the Vigilant. [-22]	-	-
+1797392321	cmd	DaBot	45	40040	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell MASSACRES Vorgath the Vigilant! [-50]	-	-
+1797392324	cmd	DaBot	45	40040	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell MASSACRES Vorgath the Vigilant! [-50]	-	-
+1797392327	cmd	DaBot	45	40040	dungeon.are	fighting	86	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797392330	cmd	DaBot	45	40040	dungeon.are	fighting	75	0	fight	cast	'harm'	Your harm spell MUTILATES Vorgath the Vigilant! [-37]	-	-
+1797392333	cmd	DaBot	45	40040	dungeon.are	fighting	77	0	fight	cast	'harm'	Your harm spell scratches Vorgath the Vigilant. [-1]	-	-
+1797392336	cmd	DaBot	45	40040	dungeon.are	fighting	65	0	fight	cast	'harm'	Your harm spell decimates Vorgath the Vigilant! [-28]	-	-
+1797392339	cmd	DaBot	45	40040	dungeon.are	fighting	65	0	fight	cast	'harm'	Your harm spell MUTILATES Vorgath the Vigilant! [-37]	-	-
+1797392342	cmd	DaBot	45	40040	dungeon.are	fighting	67	0	fight	cast	'harm'	Your harm spell devastates Vorgath the Vigilant! [-29]	-	-
