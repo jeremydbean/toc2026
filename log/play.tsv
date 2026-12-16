@@ -42980,3 +42980,14 @@
 1797401728	cmd	DaBot	50	40086	dungeon.are	standing	100	0	-	south		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Torches gutter in iron brackets, filling the passage with greasy	-	+
 1797401729	cmd	DaBot	50	40087	dungeon.are	standing	100	0	-	west		A smugglers' stair going down //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.  A narrow stair	-	+
 1797401730	cmd	DaBot	50	40087	dungeon.are	standing	100	0	-	kill	foe	Your pound === OBLITERATES === Eldrith the Unbending! [-141] // Your pound ^^^ DESTROYS ^^^ Eldrith the Unbending! [-119] // Your pound hits Eldrith the Unbending. [-11]	-	+
+1797401798	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=37 mobs_fought=37 secs=900
+1797401811	cmd	DaBot	50	40087	dungeon.are	fighting	100	0	fight	look		A smugglers' stair going down //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.  A narrow stair	-	+
+1797401822	got	DaBot	50	40087	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Eldrith the Unbending
+1797401822	got	DaBot	50	40087	dungeon.are	39826	Plain sandals	armor	50	13520100	autoloot	corpse of Eldrith the Unbending
+1797401822	got	DaBot	50	40087	dungeon.are	39913	a clear emerald	treasure	18	367488	autoloot	corpse of Eldrith the Unbending
+1797401822	got	DaBot	50	40087	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of Eldrith the Unbending
+1797401822	coin	DaBot	50	40087	dungeon.are	+2	loot	autoloot	corpse of Eldrith the Unbending	340230865
+1797401822	coin	DaBot	50	40087	dungeon.are	+100	loot	(violence)	corpse of Eldrith the Unbending	340230965
+1797401823	cmd	DaBot	50	40087	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 50 (25/28 cleared), 93 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
+1797401824	cmd	DaBot	50	40090	dungeon.are	standing	100	0	-	down		Found for you: a Fine robe. // Not an upgrade: -11% damage per round over Oakmail, a breastplate. // Found for you: Stout sabatons of the Ox.	-	+
+1797401825	cmd	DaBot	50	40090	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
