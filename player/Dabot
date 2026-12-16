@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797392163
+LogO 1797392207
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 34938
+Plyd 34982
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 369 622 44
-MeleeRatio 1627 622
+SkillDamage 374 624 44
+MeleeRatio 1545 624
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  679 679 977 1776 358 358
+HMV  679 679 492 1776 358 358
 NewGold 91
 NewPlat 146
-NewCopp 1790
+NewCopp 1970
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 651
+AchKills 653
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -122,7 +122,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797392163
+LastOut  1797392207
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -134,7 +134,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5249
-Exp  89583
+Exp  89783
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -182,7 +182,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 621 1776 358
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -249,9 +249,9 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'infravision'  43  86   0   0        512          0
-AffD 'sanctuary'  43   8   0   0        128          0
-AffD 'haste'  43  12   4   2    2097152          0
+AffD 'infravision'  42  85   0   0        512          0
+AffD 'sanctuary'  42   7   0   0        128          0
+AffD 'haste'  42  11   4   2    2097152          0
 End
 
 #O
@@ -2656,6 +2656,21 @@ ExDe doomshroud valhalla robe epic provenance~ Doomshroud of Valhalla, item leve
 Quality: epic; made for a warrior.
 Found by DaBot on floor 2 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392146000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  44
+Cost 336732
+Cond 100
+Repd 0
+Val  44 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END

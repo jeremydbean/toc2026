@@ -39761,3 +39761,31 @@
 1797392163	item	DaBot	44	40032	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=64 cond=100 inside=0	obj_update
 1797392163	item	DaBot	44	40032	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797392164	cmd	DaBot	44	40032	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims a Black Troll! [-35]	-	-
+1797392167	cmd	DaBot	44	40032	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a Black Troll! [-87]	-	-
+1797392170	cmd	DaBot	44	40032	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures a Black Troll. [-14]	-	-
+1797392172	cmd	DaBot	44	40032	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell decimates a Black Troll! [-28]	-	-
+1797392175	cmd	DaBot	44	40032	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a Black Troll. [-19]	-	-
+1797392176	got	DaBot	44	40032	dungeon.are	39837	a strong healing draught	potion	44	336732	autoloot	corpse of a Black Troll
+1797392176	coin	DaBot	44	40032	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	160124791
+1797392176	coin	DaBot	44	40032	dungeon.are	+88	loot	(violence)	corpse of a Black Troll	160124879
+1797392178	cmd	DaBot	44	40032	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 2 of 5 at level 44 (4/22 cleared), 130 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1797392179	cmd	DaBot	44	40031	dungeon.are	standing	100	0	-	north		A low winding tunnel //   Stalactites hang from the ceiling like teeth, dripping slowly.  The floor // is slick with mud and the droppings of bats.	-	+
+1797392179	cmd	DaBot	44	40030	dungeon.are	standing	100	0	-	north		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.  The way you came in is a slope of	-	+
+1797392180	cmd	DaBot	44	40049	dungeon.are	standing	100	0	-	north		A Healing Room //   The ceiling drops so low here that you must stoop.  Stalactites hang from // the ceiling like teeth, dripping slowly.  This is a healing room.  Nothing	-	+
+1797392181	cmd	DaBot	44	40048	dungeon.are	standing	100	0	-	north		A narrow crawlway //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1797392182	cmd	DaBot	44	40048	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell ^^^ DESTROYS ^^^ a giant spider! [-98]	-	-
+1797392185	cmd	DaBot	44	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a giant spider. [-18]	-	-
+1797392188	cmd	DaBot	44	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a giant spider. [-20]	-	-
+1797392191	cmd	DaBot	44	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims a giant spider! [-34]	-	-
+1797392193	cmd	DaBot	44	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a giant spider. [-17]	-	-
+1797392196	cmd	DaBot	44	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a giant spider. [-19]	-	-
+1797392199	cmd	DaBot	44	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MASSACRES a giant spider! [-50]	-	-
+1797392202	cmd	DaBot	44	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a giant spider. [-20]	-	-
+1797392205	cmd	DaBot	44	40048	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches a giant spider. [-2]	-	-
+1797392206	coin	DaBot	44	40048	dungeon.are	+1	loot	autoloot	corpse of a giant spider	160124880
+1797392206	coin	DaBot	44	40048	dungeon.are	+90	loot	(violence)	corpse of a giant spider	160124970
+1797392208	cmd	DaBot	44	40048	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 2 of 5 at level 44 (5/22 cleared), 130 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1797392208	cmd	DaBot	44	40047	dungeon.are	standing	100	0	-	north		A bat-haunted gallery //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.	-	+
+1797392209	cmd	DaBot	44	40047	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797392210	cmd	DaBot	44	40047	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell devastates The nasty, old troll! [-29]	-	-
+1797392212	cmd	DaBot	44	40047	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell mauls The nasty, old troll. [-22]	-	-
