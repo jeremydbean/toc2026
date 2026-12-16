@@ -49153,3 +49153,44 @@
 1797438188	cmd	DaBot	50	39800	dungeon.are	standing	74	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1797438189	laid	-	0	0	-	1973	component	82	a vial of purple worm stinger poison	2463	dresden_xmas.are	scatter
 1797438193	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'keen breastplate'	A) a Keen breastplate -- Magic, item level 50 // B) Oakmail, a breastplate -- Rare, item level 45 (worn) //                        A            B	-	+
+1797438195	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'sturdy shield'	A) a Sturdy shield -- Common, item level 50 // B) Oakward, a tower shield -- Rare, item level 27 (worn) //                        A            B	-	+
+1797438196	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'champions cloak draga'	A) a Champion's cloak of Draga -- Magic, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797438198	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'grim coif draga'	A) a Grim coif of Draga -- Magic, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797438200	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'ring breas'	A) a ring of Breas -- Magic, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797438201	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'sound sleeves'	A) Sound sleeves -- Common, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797438203	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'plain helm'	A) a Plain helm -- Common, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797438205	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'frayed mantle'	A) a Frayed mantle -- Junk, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797438207	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'cracked kite shield'	A) a Cracked kite shield -- Junk, item level 50 // B) Oakward, a tower shield -- Rare, item level 27 (worn) //                        A            B	-	+
+1797438208	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'sound helm'	A) a Sound helm -- Common, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797438210	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'grim signet hawk'	A) a Grim signet of the Hawk -- Magic, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797438212	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'sound legguards'	A) Sound legguards -- Common, item level 50 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797438214	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'sound scourge'	A) a Sound scourge -- Common, item level 50 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797438215	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'battleworn mantle'	A) a Battleworn mantle -- Junk, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
+1797438217	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'sound ring'	A) a Sound ring -- Common, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797438218	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	compare	'dirk valhalla'	A) a dirk of Valhalla -- Magic, item level 50 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797438220	item	DaBot	50	39800	dungeon.are	39823	a Keen breastplate	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39829	a Sturdy shield	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39825	Rusted greaves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39830	a Champion's cloak of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39824	a Grim coif of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39828	Frayed armguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39833	a ring of Breas	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39828	Sound sleeves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39824	a Plain helm	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39830	a Frayed mantle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39829	a Cracked kite shield	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39824	a Sound helm	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39828	Sound vambraces	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39833	a Grim signet of the Hawk	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39825	Sound legguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39820	a Sound scourge	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39830	a Battleworn mantle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39827	Fine gauntlets	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39833	a Sound ring	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	item	DaBot	50	39800	dungeon.are	39820	a dirk of Valhalla	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797438220	coin	DaBot	50	39800	dungeon.are	+351522600	other	salvage	-	6472635720
+1797438220	cmd	DaBot	50	39800	dungeon.are	standing	76	3	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 20 pieces: 351p 52g 26s.	-	-
+1797438220	cmd	DaBot	50	39800	dungeon.are	standing	76	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6874/7000 quest points (98%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797438221	cmd	DaBot	50	40160	dungeon.are	standing	76	9	-	dungeon	start	Found for you: Grim sandals. // Not an upgrade: -2% damage per round over Mirestride sandals. // Found for you: a Superior breastplate of Draga.	-	+
+1797438224	cmd	DaBot	50	40160	dungeon.are	standing	76	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797438226	cmd	DaBot	50	40161	dungeon.are	standing	76	0	-	west		A forgotten shrine //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.  A shrine of pale stone	-	+
