@@ -35983,3 +35983,16 @@
 1797383497	cmd	DaBot	33	40003	dungeon.are	fighting	88	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1797383500	cmd	DaBot	33	40003	dungeon.are	fighting	90	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a Black Troll! [-41]	-	-
 1797383503	cmd	DaBot	33	40003	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell grazes a Black Troll. [-5]	-	-
+1797383505	coin	DaBot	33	40003	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	54652236
+1797383505	coin	DaBot	33	40003	dungeon.are	+66	loot	(violence)	corpse of a Black Troll	54652302
+1797383506	cmd	DaBot	33	40003	dungeon.are	standing	91	0	-	dungeon		The Hollow Deeps (Hard), floor 1 of 5 at level 32 (8/21 cleared), 137 min left. // Floor 1 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797383507	cmd	DaBot	33	40007	dungeon.are	standing	91	0	-	south		A chamber of fallen rock //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.	-	+
+1797383508	cmd	DaBot	33	40007	dungeon.are	standing	91	0	-	kill	foe	Your pound maims a giant spider! [-36] // A giant spider parries your attack. // A giant spider parries your attack.	-	-
+1797383511	cmd	DaBot	33	40007	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell injures a giant spider. [-14]	-	-
+1797383513	cmd	DaBot	33	40007	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell MUTILATES a giant spider! [-38]	-	-
+1797383516	cmd	DaBot	33	40007	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell decimates a giant spider! [-27]	-	-
+1797383519	cmd	DaBot	33	40007	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a giant spider! [-77]	-	-
+1797383520	got	DaBot	33	40007	dungeon.are	39962	a cut diamond	treasure	12	183744	autoloot	corpse of a giant spider
+1797383520	coin	DaBot	33	40007	dungeon.are	+1	loot	autoloot	corpse of a giant spider	54652303
+1797383520	coin	DaBot	33	40007	dungeon.are	+64	loot	(violence)	corpse of a giant spider	54652367
+1797383522	cmd	DaBot	33	40007	dungeon.are	standing	94	0	-	dungeon		The Hollow Deeps (Hard), floor 1 of 5 at level 32 (9/21 cleared), 137 min left. // Floor 1 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+

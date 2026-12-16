@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797383468
+LogO 1797383517
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 26243
+Plyd 26292
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 330 433 33
-MeleeRatio 1520 433
+SkillDamage 280 435 33
+MeleeRatio 1300 435
 Scro 22
 Room 39800
 Dungeon 43 1797384490 0 0 889
 DRenown 447 447 0 20803 42 20803 6 0 0 20803 2972 13 7 4 4 1 3 2 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
-HMV  437 550 597 1380 292 292
+HMV  531 550 585 1380 292 292
 NewGold 65
 NewPlat 54
-NewCopp 466
+NewCopp 602
 NewSilv 17
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 462
+AchKills 464
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 6
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797383468
+LastOut  1797383517
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -123,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3551
-Exp  66150
+Exp  66350
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 464 1380 292
-Cond 0 8 8
+Cond 0 7 7
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,8 +238,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  32   4   0   0        128          0
-AffD 'haste'  32   7   4   2    2097152          0
+AffD 'sanctuary'  32   3   0   0        128          0
+AffD 'haste'  31   6   4   2    2097152          0
 End
 
 #O
@@ -1048,21 +1048,6 @@ Cost 38280
 Cond 100
 Repd 0
 Val  15 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  16
-Cost 40832
-Cond 100
-Repd 0
-Val  16 107 -1 -1 2
 Spell 1 'restore mana'
 End
 
@@ -2381,6 +2366,26 @@ Affect -1 33 -1 27 13 0 0
 ExDe keen jerkin oak magic provenance~ a Keen jerkin of the Oak, item level 33.
 Quality: magic; made for a monk.
 Found by DaBot on floor 1 of The Hollow Deeps (run 43), 2026-12-16; serial 1797383418000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name superior torc draga magic~
+ShD  a Superior torc of Draga~
+Desc A Superior torc of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  33
+Cost 1010196
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+Affect -1 33 -1 3 19 0 0
+ExDe superior torc draga magic provenance~ a Superior torc of Draga, item level 33.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Deeps (run 43), 2026-12-16; serial 1797383487000.
 ~
 End
 
