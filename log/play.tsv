@@ -42302,3 +42302,42 @@
 1797400312	cmd	DaBot	48	40012	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death decimates The swashbuckler! [-25]	-	-
 1797400315	cmd	DaBot	48	40012	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ The swashbuckler! [-89]	-	-
 1797400317	cmd	DaBot	48	40012	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ The swashbuckler! [-87]	-	-
+1797400320	cmd	DaBot	48	40012	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes The swashbuckler. [-5]	-	-
+1797400323	got	DaBot	48	40012	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797400323	cmd	DaBot	48	40012	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797400323	got	DaBot	48	40012	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797400323	cmd	DaBot	48	40012	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797400323	got	DaBot	48	40012	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797400323	cmd	DaBot	48	40012	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797400324	got	DaBot	48	40012	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797400324	cmd	DaBot	48	40012	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797400324	got	DaBot	48	40012	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797400324	cmd	DaBot	48	40012	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797400324	cmd	DaBot	48	40012	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ The swashbuckler! [-81]	-	-
+1797400327	level	DaBot	49	40012	dungeon.are	48	49	W	0	98004	-1	(violence)
+1797400327	coin	DaBot	49	40012	dungeon.are	+1	loot	autoloot	corpse of The swashbuckler	180431538
+1797400327	coin	DaBot	49	40012	dungeon.are	+92	loot	(violence)	corpse of The swashbuckler	180431630
+1797400327	got	DaBot	49	40012	dungeon.are	29822	a four-leaf clover	food	0	0	load	corpse of The swashbuckler
+1797400327	cmd	DaBot	49	40012	dungeon.are	standing	97	0	-	load	obj 29822	You create a four-leaf clover.	-	-
+1797400327	got	DaBot	49	40012	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797400327	cmd	DaBot	49	40012	dungeon.are	standing	97	0	-	load	obj 29822	You create a four-leaf clover.	-	-
+1797400327	got	DaBot	49	40012	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797400327	cmd	DaBot	49	40012	dungeon.are	standing	97	0	-	load	obj 29822	You create a four-leaf clover.	-	-
+1797400328	got	DaBot	49	40012	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797400328	cmd	DaBot	49	40012	dungeon.are	standing	97	0	-	load	obj 29822	You create a four-leaf clover.	-	-
+1797400328	cmd	DaBot	49	40012	dungeon.are	standing	97	0	-	cast	'vortex'	Cast the spell on whom?	-	-
+1797400328	cmd	DaBot	49	40012	dungeon.are	standing	97	0	-	eat	clover	You eat a four-leaf clover. // You are full. // A warm, green luck settles over you.	-	+
+1797400328	cmd	DaBot	49	40012	dungeon.are	standing	97	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (8/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 910 experience, 0 quest points.	-	+
+1797400329	cmd	DaBot	49	40012	dungeon.are	standing	97	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797400329	cmd	DaBot	49	40012	dungeon.are	standing	97	0	-	eat	clover	You eat a four-leaf clover. // You are full. // A warm, green luck settles over you.	-	+
+1797400329	cmd	DaBot	49	40012	dungeon.are	standing	97	0	-	eat	clover	You eat a four-leaf clover. // You are full. // A warm, green luck settles over you.	-	+
+1797400329	cmd	DaBot	49	40012	dungeon.are	standing	97	0	-	unlock	east	*Click*	-	-
+1797400330	cmd	DaBot	49	40012	dungeon.are	standing	97	0	-	open	east	Ok.	-	-
+1797400330	cmd	DaBot	49	40013	dungeon.are	standing	97	0	-	east		A locked strongroom //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.  An iron-bound	-	+
+1797400330	cmd	DaBot	49	40013	dungeon.are	standing	97	0	-	east		Alas, you cannot go that way.	-	-
+1797400330	cmd	DaBot	49	40013	dungeon.are	standing	97	0	-	affect		You are affected by: // Spell: 'infravision' from the Deepdelver's lamp-helm, for as long as it is worn. // Spell: 'luck' -- +9 luck (at most +9), for 30 more hours.	-	+
+1797400331	cmd	DaBot	49	40013	dungeon.are	standing	97	0	-	open	chest	It's already open.	-	-
+1797400331	got	DaBot	49	40013	dungeon.are	39827	Thorngrip of Branani	armor	48	4408128	get	an iron-bound chest
+1797400331	achieved	DaBot	49	40013	dungeon.are	epic-5	30	815	get
+1797400331	coin	DaBot	49	40013	dungeon.are	+2200000	loot	get	an iron-bound chest	182631630
+1797400331	cmd	DaBot	49	40013	dungeon.are	standing	97	0	-	get	all chest	You get Thorngrip of Branani from an iron-bound chest. // Thorngrip of Branani binds itself to you. //                     ACHIEVEMENT EARNED	-	+

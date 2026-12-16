@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797400309
+LogO 1797400327
 Vers 4
 Prom ~
 Race human~
@@ -24,16 +24,16 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 48
+Levl 49
 Tru  70
-Plyd 43079
+Plyd 43097
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 431 703 48
-MeleeRatio 1604 703
+SkillDamage 451 704 48
+MeleeRatio 1548 704
 Scro 22
 Room 39800
 Dungeon 48 1797401352 0 0 889
@@ -42,7 +42,7 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  1254 1254 823 1918 382 382
+HMV  1242 1268 523 1953 382 388
 NewGold 243
 NewPlat 178
 NewCopp 837
@@ -126,7 +126,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797400309
+LastOut  1797400327
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -138,7 +138,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5693
-Exp  97902
+Exp  98004
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -168,7 +168,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 197
+Prac 201
+Trai 1
 Tutorial 1 1877823
 TutSchool 1
 Save  -8
@@ -184,7 +185,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 1218 1918 382
+HMVP 1232 1953 388
 Cond 0 41 41
 Alias / who~
 Sk 100 'earthquake'
@@ -1911,6 +1912,51 @@ ExDe grim hauberk magic provenance~ a Grim hauberk, item level 48.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 1 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400306000.
 ~
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
 End
 
 #END
