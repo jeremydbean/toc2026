@@ -58237,3 +58237,11 @@
 1797464282	cmd	DaBot	18	40250	dungeon.are	standing	71	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797464284	cmd	DaBot	18	40253	dungeon.are	standing	71	0	-	north		A Healing Room //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
 1797464285	cmd	DaBot	18	40272	dungeon.are	standing	71	0	-	north		A soot-blackened gallery //   Statues of bearded smiths stand guard in alcoves, hammers raised. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797464286	cmd	DaBot	18	40272	dungeon.are	standing	71	0	-	backstab	foe	Your backstab DISMEMBERS a gnome scientist! [-47] // Your backstab grazes a gnome scientist. [-8] // Your backstab misses a gnome scientist. [-0]	-	-
+1797464295	level	DaBot	19	40272	dungeon.are	18	19	T	1	43716	291	(violence)
+1797464295	coin	DaBot	19	40272	dungeon.are	+2	loot	autoloot	corpse of a gnome scientist	12667755996
+1797464295	coin	DaBot	19	40272	dungeon.are	+34	loot	(violence)	corpse of a gnome scientist	12667756030
+1797464295	cmd	DaBot	19	40272	dungeon.are	standing	68	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 18 (1/23 cleared), 111 min left. // Below waits Brannoc Ironbeard the Last Deep Smith. // This run: +2.0 levels (cap 0), 4634 experience, 258 quest points.	-	+
+1797464295	cmd	DaBot	19	40272	dungeon.are	standing	68	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797464296	cmd	DaBot	19	40270	dungeon.are	standing	68	0	-	west		A slag-run corridor //   Slag has run and set in black glassy puddles across the floor.  Rails for // ore carts run along the floor and vanish into the dark.  Molten slag	-	+
+1797464297	cmd	DaBot	19	40270	dungeon.are	standing	68	0	-	backstab	foe	Your backstab injures The dark dwarf. [-15] // Your backstab scratches The dark dwarf. [-4] // Your backstab wounds The dark dwarf. [-17]	-	-

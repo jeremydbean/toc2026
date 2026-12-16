@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797464252
+LogO 1797464295
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 18
+Levl 19
 Tru  70
-Plyd 86795
+Plyd 86838
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 120 195 18
-MeleeRatio 1169 195
+SkillDamage 118 197 18
+MeleeRatio 1216 197
 Scro 22
 Room 39800
 Dungeon 79 1797464913 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  311 421 434 608 305 305
+HMV  298 436 434 634 302 312
 NewGold 23
 NewPlat 12667
-NewCopp 1058
+NewCopp 1094
 NewSilv 5249
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2533
+AchKills 2534
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -184,7 +184,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 36
-AchCount dungeon-floors 85
+AchCount dungeon-floors 86
 AchCount dungeon-bosses 36
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 6
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797464252
+LastOut  1797464295
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -205,8 +205,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1755
-Exp  43299
+QuestPnts 1889
+Exp  43716
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -236,8 +236,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 300
-Trai 33
+Prac 305
+Trai 34
 Tutorial 1 2025279
 TutSchool 1
 Save  -2
@@ -253,7 +253,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 420 602 305
+HMVP 435 628 312
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'earthquake'
@@ -313,8 +313,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  18  55   0   0        128          0
-AffD 'haste'  16  55   3   2    2097152          0
+AffD 'sanctuary'  18  60   0   0        128          0
+AffD 'haste'  16  60   3   2    2097152          0
 End
 
 #O
@@ -5591,6 +5591,25 @@ Val  1 1 1 1 0
 ExDe frayed greaves junk provenance~ Frayed greaves, item level 18.
 Quality: junk; made for a thief.
 Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464181000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sturdy gloves common~
+ShD  Sturdy gloves~
+Desc Sturdy gloves lie here.~
+Wear -1
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy gloves common provenance~ Sturdy gloves, item level 18.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464280000.
 ~
 End
 
