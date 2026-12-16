@@ -49367,3 +49367,40 @@
 1797438588	cmd	DaBot	50	40195	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> A towering, black scaled demon! [-176] // Your slash misses A towering, black scaled demon. [-0] // Your slash <<< ERADICATES >>> A towering, black scaled demon! [-177]	-	-
 1797438589	laid	-	0	0	-	2062	herb	38	a foxglove flower	3212	school.are	scatter
 1797438589	laid	-	0	0	-	2063	component	78	a vial of demons blood	24543	abyss.are	scatter
+1797438599	got	DaBot	50	40195	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A towering, black scaled demon
+1797438599	coin	DaBot	50	40195	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	6472638278
+1797438599	coin	DaBot	50	40195	dungeon.are	+92	loot	(violence)	corpse of A towering, black scaled demon	6472638370
+1797438608	got	DaBot	50	40195	dungeon.are	39830	Stormmantle, a cloak	armor	50	54080400	autoloot	corpse of the guardian demon
+1797438608	coin	DaBot	50	40195	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	6472638372
+1797438608	coin	DaBot	50	40195	dungeon.are	+98	loot	(violence)	corpse of the guardian demon	6472638470
+1797438608	cmd	DaBot	50	40195	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 50 (8/20 cleared), 114 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797438608	cmd	DaBot	50	40195	dungeon.are	standing	100	0	-	wear	'stormmantle cloak'	You stop using a Grim cloak of the Bear. // You wear Stormmantle, a cloak about your body.	-	-
+1797438620	coin	DaBot	50	40195	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	6472638472
+1797438620	coin	DaBot	50	40195	dungeon.are	+94	loot	(violence)	corpse of A Night Gaunt	6472638566
+1797438620	cmd	DaBot	50	40195	dungeon.are	standing	99	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 50 (9/20 cleared), 114 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797438621	cmd	DaBot	50	40195	dungeon.are	standing	99	1	-	cast	'identify' 'stormmantle cloak'	Identifying it awakens a hidden power: +1 strength. // Stormmantle, a cloak // Rare Armor                        About body	-	+
+1797438628	cmd	DaBot	50	40196	dungeon.are	standing	99	0	-	east		A corridor that goes on too long //   Something vast moves in the black beyond the edge, and is gone.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797438629	cmd	DaBot	50	40195	dungeon.are	standing	99	0	-	west		A corridor that goes on too long //   Something vast moves in the black beyond the edge, and is gone.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797438631	cmd	DaBot	50	40202	dungeon.are	standing	99	0	-	north		A cavern lit by dead stars //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797438632	cmd	DaBot	50	40202	dungeon.are	standing	99	1	-	kill	foe	The Guardian parries your attack. // Your slash DISEMBOWELS The Guardian! [-44] // Your slash <<< ERADICATES >>> The Guardian! [-189]	-	+
+1797438635	got	DaBot	50	40202	dungeon.are	39828	Plain sleeves	armor	50	13520100	autoloot	corpse of The Guardian
+1797438635	got	DaBot	50	40202	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of The Guardian
+1797438635	coin	DaBot	50	40202	dungeon.are	+2	loot	autoloot	corpse of The Guardian	6472638568
+1797438635	coin	DaBot	50	40202	dungeon.are	+96	loot	(violence)	corpse of The Guardian	6472638664
+1797438635	cmd	DaBot	50	40202	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 50 (10/20 cleared), 114 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797438636	cmd	DaBot	50	40202	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797438636	cmd	DaBot	50	40202	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797438637	cmd	DaBot	50	40203	dungeon.are	standing	100	0	-	east		A sealed starvault //   Sound comes a moment late, as if the air must think about carrying it. // Pale lines of frost trace patterns no hand made on every surface.  An	-	+
+1797438638	cmd	DaBot	50	40203	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797438638	cmd	DaBot	50	40203	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797438640	cmd	DaBot	50	40202	dungeon.are	standing	100	0	-	west		A cavern lit by dead stars //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797438641	cmd	DaBot	50	40206	dungeon.are	standing	100	0	-	north		A spiral of hanging stones //   Beyond the edge of the floor there is nothing at all, not even darkness. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797438648	cmd	DaBot	50	40206	dungeon.are	fighting	89	0	fight	kill	foe	You do the best you can!	-	-
+1797438655	laid	-	0	0	-	2073	component	69	a basilisks tongue	9570	newthalo.are	scatter
+1797438656	got	DaBot	50	40206	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Night Gaunt
+1797438656	got	DaBot	50	40206	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Night Gaunt
+1797438656	coin	DaBot	50	40206	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	6472638666
+1797438656	coin	DaBot	50	40206	dungeon.are	+92	loot	(violence)	corpse of A Night Gaunt	6472638758
+1797438656	cmd	DaBot	50	40206	dungeon.are	standing	90	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 50 (11/20 cleared), 113 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797438657	cmd	DaBot	50	40209	dungeon.are	standing	90	0	-	west		A stair of floating stones //   Light bends around the corners of the room and pools on the ceiling.  A // whisper repeats your last words back to you, slightly wrong.  Stepping	-	+
+1797438659	cmd	DaBot	50	40209	dungeon.are	standing	90	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ Jorund the Hollow-Eyed! [-111] // Jorund the Hollow-Eyed parries your attack. // Jorund the Hollow-Eyed dodges your attack.	-	+
