@@ -44754,3 +44754,22 @@
 1797406484	cmd	DaBot	50	40197	dungeon.are	standing	98	0	-	north		A bat-haunted gallery //   Old bones lie in a heap, cracked open for the marrow.  Veins of pale // quartz catch what little light there is.	-	+
 1797406486	cmd	DaBot	50	40206	dungeon.are	standing	98	0	-	west		A shaft going down //   The ceiling drops so low here that you must stoop.  The floor is slick // with mud and the droppings of bats.  A black shaft drops away into deeper	-	+
 1797406487	cmd	DaBot	50	40206	dungeon.are	standing	98	0	-	kill	foe	Mabon Shield of the Deep dodges your attack. // Mabon Shield of the Deep dodges your attack. // Mabon Shield of the Deep dodges your attack.	-	-
+1797406571	got	DaBot	50	40206	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Mabon Shield of the Deep
+1797406571	got	DaBot	50	40206	dungeon.are	39834	a Stout amulet of the Oak	armor	50	27040200	autoloot	corpse of Mabon Shield of the Deep
+1797406571	coin	DaBot	50	40206	dungeon.are	+2	loot	autoloot	corpse of Mabon Shield of the Deep	2277377094
+1797406571	coin	DaBot	50	40206	dungeon.are	+100	loot	(violence)	corpse of Mabon Shield of the Deep	2277377194
+1797406571	cmd	DaBot	50	40206	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (17/18 cleared), 106 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797406572	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	down		Found for you: Plain gloves. // Not an upgrade: -11% damage per round over Stormgrasp gauntlets. // Found for you: a Rusted circlet.	-	+
+1797406573	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1797406578	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	look		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  The floor is // slick with mud and the droppings of bats.  The way you came in is a slope	-	+
+1797406578	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797406578	cmd	DaBot	50	40221	dungeon.are	standing	100	0	-	north		A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  Veins of // pale quartz catch what little light there is.  This is a healing room.	-	+
+1797406580	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	south		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  The floor is // slick with mud and the droppings of bats.  The way you came in is a slope	-	+
+1797406581	cmd	DaBot	50	40221	dungeon.are	standing	100	0	-	north		A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  Veins of // pale quartz catch what little light there is.  This is a healing room.	-	+
+1797406583	cmd	DaBot	50	40222	dungeon.are	standing	100	0	-	west		A den strewn with gnawed bones //   Veins of pale quartz catch what little light there is.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797406584	cmd	DaBot	50	40222	dungeon.are	standing	100	0	-	kill	foe	A Black Troll parries your attack. // A Black Troll parries your attack. // A Black Troll parries your attack.	-	-
+1797406616	coin	DaBot	50	40222	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	2277377195
+1797406616	coin	DaBot	50	40222	dungeon.are	+98	loot	(violence)	corpse of a Black Troll	2277377293
+1797406616	cmd	DaBot	50	40222	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (1/20 cleared), 105 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797406617	cmd	DaBot	50	40223	dungeon.are	standing	98	0	-	west		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797406619	cmd	DaBot	50	40223	dungeon.are	standing	98	0	-	kill	foe	An iron golem parries your attack. // An iron golem parries your attack. // Your slash <<< ERADICATES >>> An iron golem! [-173]	-	+
