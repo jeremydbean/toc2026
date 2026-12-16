@@ -44891,3 +44891,11 @@
 1797406979	cmd	DaBot	50	40242	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (19/21 cleared), 99 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1797406980	cmd	DaBot	50	40243	dungeon.are	standing	100	0	-	south		A shaft going down //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.  A black shaft drops away into	-	+
 1797406982	cmd	DaBot	50	40243	dungeon.are	standing	100	0	-	kill	foe	Skarn the Faithful parries your attack. // Your slash ^^^ DESTROYS ^^^ Skarn the Faithful! [-114] // Skarn the Faithful dodges your attack.	-	+
+1797407069	got	DaBot	50	40243	dungeon.are	39832	a Keen cuff	armor	50	27040200	autoloot	corpse of Skarn the Faithful
+1797407069	coin	DaBot	50	40243	dungeon.are	+2	loot	autoloot	corpse of Skarn the Faithful	2277379031
+1797407069	coin	DaBot	50	40243	dungeon.are	+100	loot	(violence)	corpse of Skarn the Faithful	2277379131
+1797407069	cmd	DaBot	50	40243	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (20/21 cleared), 97 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is right here: go DOWN.	-	+
+1797407071	cmd	DaBot	50	40250	dungeon.are	standing	98	1	-	down		Found for you: Graveguard armguards. // Not an upgrade: -2% damage per round over Grim armguards (+1 hidden). // Old Mother Skarr the Blind Matriarch waits on this floor: Fire Enchanted.	-	+
+1797407072	cmd	DaBot	50	40250	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797407074	cmd	DaBot	50	40251	dungeon.are	standing	98	0	-	west		A chamber of fallen rock //   The ceiling drops so low here that you must stoop.  Somewhere water runs, // loud in the dark and never seen.	-	+
+1797407076	cmd	DaBot	50	40251	dungeon.are	standing	98	0	-	kill	foe	Your slash === OBLITERATES === The nasty, old troll! [-150] // Your slash devastates The nasty, old troll! [-29] // Your slash ^^^ DESTROYS ^^^ The nasty, old troll! [-112]	-	+
