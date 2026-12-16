@@ -51429,3 +51429,12 @@
 1797443409	item	DaBot	50	40212	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797443409	laid	-	0	0	-	2864	component	64	a manticore's spine	5015	eastern.are	scatter
 1797443409	cmd	DaBot	50	40212	dungeon.are	standing	95	0	-	kill	foe	Revna the Chained parries your attack. // Revna the Chained parries your attack. // Your slash <<< ERADICATES >>> Revna the Chained! [-177]	-	+
+1797443458	got	DaBot	50	40212	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Revna the Chained
+1797443458	got	DaBot	50	40212	dungeon.are	39826	Fine boots	armor	50	13520100	autoloot	corpse of Revna the Chained
+1797443458	coin	DaBot	50	40212	dungeon.are	+2	loot	autoloot	corpse of Revna the Chained	8603391198
+1797443458	coin	DaBot	50	40212	dungeon.are	+100	loot	(violence)	corpse of Revna the Chained	8603391298
+1797443458	cmd	DaBot	50	40212	dungeon.are	standing	100	0	-	dungeon		The Sporewarren, floor 2 of 4 at level 50 (8/18 cleared), 115 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797443459	cmd	DaBot	50	40220	dungeon.are	standing	93	0	-	down		Found for you: a Grim kite shield. // Not an upgrade: -7% toughness over Rimeward, a shield. // Found for you: a ring of the Bear.	-	+
+1797443461	cmd	DaBot	50	40220	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797443462	cmd	DaBot	50	40235	dungeon.are	standing	93	0	-	east		A chamber of puffball heaps //   The air is warm and wet, thick with a sweet, rotten smell.  The floor is // soft and gives underfoot, like walking on a wet sponge.	-	+
+1797443464	cmd	DaBot	50	40235	dungeon.are	standing	93	1	-	kill	foe	The nasty, old troll parries your attack. // The nasty, old troll parries your attack. // The nasty, old troll parries your attack.	-	+
