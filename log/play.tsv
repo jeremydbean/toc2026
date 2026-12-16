@@ -43063,3 +43063,27 @@
 1797401997	cmd	DaBot	50	40099	dungeon.are	standing	95	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 50 (9/24 cleared), 90 min left. // Below waits Ironjaw Brask the Ransom-Taker: Frenzied. // This run: +1.5 levels (cap 0), 3015 experience, 226 quest points.	-	+
 1797401998	cmd	DaBot	50	40100	dungeon.are	standing	95	0	-	north		A barracks of filthy cots //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
 1797401999	cmd	DaBot	50	40100	dungeon.are	standing	95	0	-	kill	foe	Your pound ^^^ DESTROYS ^^^ An Assassin! [-92] // Your pound ^^^ DESTROYS ^^^ An Assassin! [-93] // Your pound injures An Assassin. [-16]	-	+
+1797402009	got	DaBot	50	40100	dungeon.are	39827	Battleworn gloves	armor	50	13520100	autoloot	corpse of An Assassin
+1797402009	got	DaBot	50	40100	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of An Assassin
+1797402009	coin	DaBot	50	40100	dungeon.are	+1	loot	autoloot	corpse of An Assassin	354696003
+1797402009	coin	DaBot	50	40100	dungeon.are	+98	loot	(violence)	corpse of An Assassin	354696101
+1797402009	cmd	DaBot	50	40100	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 50 (10/24 cleared), 90 min left. // Below waits Ironjaw Brask the Ransom-Taker: Frenzied. // This run: +1.5 levels (cap 0), 3015 experience, 226 quest points.	-	+
+1797402010	cmd	DaBot	50	40101	dungeon.are	standing	100	0	-	north		A cellar of stolen crates //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797402011	cmd	DaBot	50	40101	dungeon.are	standing	100	0	-	kill	foe	The swashbuckler parries your attack. // The swashbuckler parries your attack. // The swashbuckler parries your attack.	-	-
+1797402030	got	DaBot	50	40101	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of The swashbuckler
+1797402030	coin	DaBot	50	40101	dungeon.are	+3000000	loot	autoloot	corpse of The swashbuckler	357696101
+1797402030	coin	DaBot	50	40101	dungeon.are	+9900	loot	autoloot	corpse of The swashbuckler	357706001
+1797402030	coin	DaBot	50	40101	dungeon.are	+71	loot	autoloot	corpse of The swashbuckler	357706072
+1797402030	coin	DaBot	50	40101	dungeon.are	+740000	loot	autoloot	corpse of The swashbuckler	358446072
+1797402030	coin	DaBot	50	40101	dungeon.are	+98	loot	(violence)	corpse of The swashbuckler	358446170
+1797402030	cmd	DaBot	50	40101	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 50 (11/24 cleared), 89 min left. // Below waits Ironjaw Brask the Ransom-Taker: Frenzied. // This run: +1.5 levels (cap 0), 3015 experience, 226 quest points.	-	+
+1797402031	cmd	DaBot	50	40102	dungeon.are	standing	100	0	-	north		A rigged corridor //   Bedrolls and dirty blankets lie in heaps along the walls.  Arrow slits // look out onto nothing but rock and darkness.  Tripwires are strung low	-	+
+1797402032	cmd	DaBot	50	40102	dungeon.are	standing	100	0	-	kill	foe	Your pound wounds a goblin captain. [-17] // A goblin captain parries your attack. // Your pound *** DEVASTATES *** a goblin captain! [-62]	-	+
+1797402045	got	DaBot	50	40102	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a goblin captain
+1797402045	coin	DaBot	50	40102	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	358446171
+1797402045	coin	DaBot	50	40102	dungeon.are	+98	loot	(violence)	corpse of a goblin captain	358446269
+1797402045	cmd	DaBot	50	40102	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 50 (12/24 cleared), 89 min left. // Below waits Ironjaw Brask the Ransom-Taker: Frenzied. // This run: +1.5 levels (cap 0), 3015 experience, 226 quest points.	-	+
+1797402046	got	DaBot	50	40102	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797402046	cmd	DaBot	50	40102	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797402047	cmd	DaBot	50	40103	dungeon.are	standing	100	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison grazes you. [-7] // A drinking den	-	+
+1797402048	cmd	DaBot	50	40103	dungeon.are	standing	99	0	-	kill	foe	Your pound wounds The First Mate. [-19] // The First Mate parries your attack. // The First Mate parries your attack.	-	+
