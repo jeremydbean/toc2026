@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797399980
+LogO 1797400032
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 42750
+Plyd 42802
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -125,7 +125,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797399980
+LastOut  1797400032
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -172,9 +172,9 @@ Tutorial 1 1877823
 TutSchool 1
 Save  -8
 Alig  -1000
-Hit   17
-Dam   42
-ACs 66 66 66 66
+Hit   19
+Dam   47
+ACs 65 65 65 65
 Attr 13 13 13 13 13 9
 AMod 10 10 10 4 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1218 1918 382
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -783,9 +783,9 @@ Cost 1184128
 Cond 100
 Repd 2
 Val  1 1 1 1 0
-Affect -1 29 -1 2 19 0 0
-Affect -1 29 -1 2 19 0 0
 AffD 'socket' 0 -1 0 0 0 0
+Affect -1 29 -1 2 19 0 0
+Affect -1 29 -1 2 19 0 0
 ExDe graveloop signet rare provenance~ Graveloop, a signet, item level 29.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379328000.
@@ -875,7 +875,7 @@ Name starless gauntlets set epic~
 ShD  the Starless gauntlets~
 Desc The Starless gauntlets lie here.~
 ExtF 192
-Wear -1
+Wear 9
 Lev  30
 Cost 2755080
 Cond 100
