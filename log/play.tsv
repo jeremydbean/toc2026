@@ -56403,3 +56403,32 @@
 1797458823	cmd	DaBot	5	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
 1797458824	cmd	DaBot	5	40000	dungeon.are	standing	100	13	-	dungeon	start	Found for you: a Sound pendant. // Upgrade: +4% toughness over an empty slot. // Found for you: a Battleworn girdle.	-	+
 1797458824	cmd	DaBot	5	40000	dungeon.are	standing	100	0	-	wear	'sound pendant'	You do not have that item.	-	-
+1797458827	cmd	DaBot	5	40000	dungeon.are	standing	100	0	-	dungeon	return	You are in it already.	-	-
+1797458831	cmd	DaBot	5	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1797458833	cmd	DaBot	5	40001	dungeon.are	standing	100	0	-	north		A forgotten shrine //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.  A shrine of pale stone	-	+
+1797458834	cmd	DaBot	5	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797458836	cmd	DaBot	5	40002	dungeon.are	standing	100	0	-	north		A cavern lit by dead stars //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.	-	+
+1797458837	cmd	DaBot	5	40002	dungeon.are	standing	100	0	-	backstab	foe	Better go practice the skill some more. Might cut yourself.	-	-
+1797458838	cmd	DaBot	5	40002	dungeon.are	standing	100	0	-	kill	foe	Your pierce scratches An imprisoned githzerai. [-2] // Your pierce scratches An imprisoned githzerai. [-1] // Your pierce scratches An imprisoned githzerai. [-3]	-	-
+1797458841	got	DaBot	5	40002	dungeon.are	39832	a cuff	armor	5	1020	autoloot	corpse of An imprisoned githzerai
+1797458841	coin	DaBot	5	40002	dungeon.are	+2	loot	autoloot	corpse of An imprisoned githzerai	12664243855
+1797458841	coin	DaBot	5	40002	dungeon.are	+4	loot	(violence)	corpse of An imprisoned githzerai	12664243859
+1797458841	cmd	DaBot	5	40002	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 5 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797458841	cmd	DaBot	5	40002	dungeon.are	standing	100	0	-	wear	cuff	You wear a cuff around your left wrist.	-	-
+1797458842	cmd	DaBot	5	40003	dungeon.are	standing	100	0	-	north		A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797458844	cmd	DaBot	5	40003	dungeon.are	standing	100	0	-	backstab	foe	Better go practice the skill some more. Might cut yourself.	-	-
+1797458844	cmd	DaBot	5	40003	dungeon.are	standing	100	0	-	kill	foe	Your pierce misses An evil gish. [-0] // Your pierce scratches An evil gish. [-1] // Your pierce scratches An evil gish. [-3]	-	-
+1797458850	coin	DaBot	5	40003	dungeon.are	+2	loot	autoloot	corpse of An evil gish	12664243861
+1797458850	coin	DaBot	5	40003	dungeon.are	+2	loot	(violence)	corpse of An evil gish	12664243863
+1797458850	cmd	DaBot	5	40003	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 5 (2/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1797458851	cmd	DaBot	5	40004	dungeon.are	standing	100	0	-	north		A crumbling causeway //   Faint, dying stars drift past far below, too slow to watch.  Your shadow // stretches the wrong way, toward nothing.  The stones here crumble into	-	+
+1797458852	cmd	DaBot	5	40004	dungeon.are	standing	99	0	-	backstab	foe	Better go practice the skill some more. Might cut yourself.	-	-
+1797458853	cmd	DaBot	5	40004	dungeon.are	standing	99	0	-	kill	foe	Your pierce scratches a shadow. [-4] // Your pierce misses a shadow. [-0] // Your pierce scratches a shadow. [-1]	-	-
+1797458859	got	DaBot	5	40004	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a shadow
+1797458859	coin	DaBot	5	40004	dungeon.are	+2	loot	autoloot	corpse of a shadow	12664243865
+1797458859	coin	DaBot	5	40004	dungeon.are	+4	loot	(violence)	corpse of a shadow	12664243869
+1797458859	cmd	DaBot	5	40004	dungeon.are	standing	99	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 5 (3/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 300 experience, 0 quest points.	-	+
+1797458860	cmd	DaBot	5	40005	dungeon.are	standing	99	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A Healing Room	-	+
+1797458861	cmd	DaBot	5	40006	dungeon.are	standing	99	0	-	east		A cavern lit by dead stars //   Something vast moves in the black beyond the edge, and is gone.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797458863	cmd	DaBot	5	40006	dungeon.are	standing	99	0	-	backstab	foe	Better go practice the skill some more. Might cut yourself.	-	-
+1797458863	cmd	DaBot	5	40006	dungeon.are	standing	99	0	-	kill	foe	Your pierce scratches a beautiful star. [-1] // Your pierce scratches a beautiful star. [-1] // Your pierce scratches a beautiful star. [-1]	-	-
