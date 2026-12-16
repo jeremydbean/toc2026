@@ -48982,3 +48982,15 @@
 1797437639	cmd	DaBot	50	40065	dungeon.are	standing	100	0	-	south		The shore of a frozen lake //   Somewhere ice cracks with a sound like a breaking bone.  Every sound is // muffled, as if the cold swallows it.	-	+
 1797437640	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	south		A tunnel of blue ice //   Somewhere ice cracks with a sound like a breaking bone.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
 1797437641	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Giant! [-84] // Your slash <<< ERADICATES >>> a Giant! [-179] // Your slash ^^^ DESTROYS ^^^ a Giant! [-110]	-	+
+1797437650	coin	DaBot	50	40070	dungeon.are	+2	loot	autoloot	corpse of a Giant	6121110659
+1797437650	coin	DaBot	50	40070	dungeon.are	+92	loot	(violence)	corpse of a Giant	6121110751
+1797437650	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 50 (6/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797437651	cmd	DaBot	50	40069	dungeon.are	standing	100	0	-	east		A cold vaulted hall //   Your breath smokes in the air and freezes on your collar.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797437652	cmd	DaBot	50	40069	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Blizzard Demon! [-91] // A Blizzard Demon dodges your attack. // Your slash DISEMBOWELS A Blizzard Demon! [-43]	-	+
+1797437665	got	DaBot	50	40069	dungeon.are	39830	a Frayed mantle	armor	50	13520100	autoloot	corpse of A Blizzard Demon
+1797437665	coin	DaBot	50	40069	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	6121110753
+1797437665	coin	DaBot	50	40069	dungeon.are	+96	loot	(violence)	corpse of A Blizzard Demon	6121110849
+1797437665	cmd	DaBot	50	40069	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 50 (7/20 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797437666	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	west		A tunnel of blue ice //   Somewhere ice cracks with a sound like a breaking bone.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797437667	cmd	DaBot	50	40071	dungeon.are	standing	100	0	-	west		A drift-choked corridor //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797437668	cmd	DaBot	50	40071	dungeon.are	standing	100	1	-	kill	foe	Your slash *** DEVASTATES *** a Whitish Troll! [-70] // Your slash <<< ERADICATES >>> a Whitish Troll! [-176] // Your slash *** DEVASTATES *** a Whitish Troll! [-77]	-	-
