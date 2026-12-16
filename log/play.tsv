@@ -47006,3 +47006,20 @@
 1797432792	cmd	DaBot	50	40167	dungeon.are	standing	88	0	-	west		A Healing Room //   Bedrolls and dirty blankets lie in heaps along the walls.  Someone has // chalked a tally of shares on the wall, crossed out many times.  This is a	-	+
 1797432793	cmd	DaBot	50	40168	dungeon.are	standing	88	0	-	west		A watch post //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1797432794	cmd	DaBot	50	40168	dungeon.are	standing	88	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** a goblin captain! [-66]	-	-
+1797432817	got	DaBot	50	40168	dungeon.are	39829	a Cracked buckler	armor	50	13520100	autoloot	corpse of a goblin captain
+1797432817	got	DaBot	50	40168	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a goblin captain
+1797432817	coin	DaBot	50	40168	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	4666635909
+1797432817	coin	DaBot	50	40168	dungeon.are	+96	loot	(violence)	corpse of a goblin captain	4666636005
+1797432818	cmd	DaBot	50	40168	dungeon.are	standing	91	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 50 (4/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797432818	cmd	DaBot	50	40168	dungeon.are	standing	91	0	-	wear	'cracked buckler'	You wear a Cracked buckler as a shield.	-	-
+1797432819	cmd	DaBot	50	40169	dungeon.are	standing	91	0	-	west		A cellar of stolen crates //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.	-	+
+1797432820	cmd	DaBot	50	40169	dungeon.are	standing	91	0	-	kill	foe	The First Mate dodges your attack. // Your slash === OBLITERATES === The First Mate! [-139] // Your slash *** DEVASTATES *** The First Mate! [-74]	-	+
+1797432826	coin	DaBot	50	40169	dungeon.are	+2	loot	autoloot	corpse of The First Mate	4666636007
+1797432826	coin	DaBot	50	40169	dungeon.are	+92	loot	(violence)	corpse of The First Mate	4666636099
+1797432827	cmd	DaBot	50	40169	dungeon.are	standing	95	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 50 (5/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797432828	cmd	DaBot	50	40170	dungeon.are	standing	95	0	-	north		A kennel of iron cages //   A crude map of the trade roads is pinned up, the ambush spots circled. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797432829	cmd	DaBot	50	40170	dungeon.are	standing	95	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797432830	cmd	DaBot	50	40170	dungeon.are	standing	95	0	-	kill	foe	Your slash injures a champion pirate. [-15] // Your slash DISEMBOWELS a champion pirate! [-42] // Your slash ^^^ DESTROYS ^^^ a champion pirate! [-91]	-	-
+1797432844	laid	-	0	0	-	1109	herb	49	a pomegranate	11008	ancala.are	scatter
+1797432844	laid	-	0	0	-	1110	herb	43	a sprig of hyssop	11044	ancala.are	scatter
+1797432844	laid	-	0	0	-	1111	component	87	a vial of grey ooze	13501	hell.are	scatter

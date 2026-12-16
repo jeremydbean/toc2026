@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797432791
+LogO 1797432844
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 55334
+Plyd 55387
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 12 1000 50
-MeleeRatio 1957 1000
+SkillDamage 18 1000 50
+MeleeRatio 1976 1000
 Scro 22
 Room 39800
 Dungeon 56 1797433939 20803 620 889
@@ -45,10 +45,10 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
 DMastery forge 1
-HMV  1103 1251 27 1989 394 394
+HMV  1251 1251 5 1989 394 394
 NewGold 63
 NewPlat 4666
-NewCopp 307
+NewCopp 499
 NewSilv 56
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1186
+AchKills 1188
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -138,7 +138,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797432791
+LastOut  1797432844
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -152,7 +152,7 @@ SesQuest 0
 QuestPnts 6490
 Exp  100109
 Act  66812
-AfBy 2097792
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -188,7 +188,7 @@ Save  -5
 Alig  -1000
 Hit   17
 Dam   58
-ACs 63 63 63 63
+ACs 52 52 52 52
 Attr 13 13 13 13 13 9
 AMod 13 10 10 5 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -198,7 +198,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 28 28
+Cond 0 27 27
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -266,9 +266,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'   9  58   0   0        128          0
-AffD 'haste'  19  58   3   2    2097152          0
-AffD 'infravision'  35   0   0   0        512          0
+AffD 'sanctuary'   8  57   0   0        128          0
+AffD 'haste'  19  57   3   2    2097152          0
 End
 
 #O
@@ -6221,6 +6220,39 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name cracked buckler junk~
+ShD  a Cracked buckler~
+Desc A Cracked buckler lies here.~
+Wear 11
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe cracked buckler junk provenance~ a Cracked buckler, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Robbers' Roost (run 56), 2026-12-16; serial 1797432817000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
