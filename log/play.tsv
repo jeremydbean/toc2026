@@ -53586,3 +53586,36 @@
 1797449183	item	DaBot	52	40264	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=72 cond=100 inside=0	dungeon
 1797449183	item	DaBot	52	40264	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=43 cond=100 inside=0	dungeon
 1797449183	cmd	DaBot	52	39800	dungeon.are	standing	100	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797449188	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	compare	'grim poleaxe mahn-tor'	A) a Grim poleaxe of Mahn-Tor -- Magic, item level 52 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797449189	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	compare	'superior leggings oak'	A) Superior leggings of the Oak -- Magic, item level 52 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797449191	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	compare	'sound cloak'	A) a Sound cloak -- Common, item level 52 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
+1797449193	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	compare	'plain poleaxe'	A) a Plain poleaxe -- Common, item level 52 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797449194	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	compare	'cracked ring'	A) a Cracked ring -- Junk, item level 52 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
+1797449196	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	compare	'cracked lance'	A) a Cracked lance -- Junk, item level 52 // B) Emberbite, a shortsword -- Rare, item level 50 (worn) //                        A            B	-	+
+1797449198	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	compare	'superior pendant bear'	A) a Superior pendant of the Bear -- Magic, item level 52 // B) Duskcharm, an amulet -- Rare, item level 50 (worn) //                        A            B	-	+
+1797449199	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	compare	'warding leggings'	A) Warding leggings -- Magic, item level 52 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797449201	item	DaBot	52	39800	dungeon.are	39821	a Grim poleaxe of Mahn-Tor	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	item	DaBot	52	39800	dungeon.are	39825	Superior leggings of the Oak	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	item	DaBot	52	39800	dungeon.are	39832	a Frayed bracer	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	item	DaBot	52	39800	dungeon.are	39830	a Sound cloak	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	item	DaBot	52	39800	dungeon.are	39821	a Plain poleaxe	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	item	DaBot	52	39800	dungeon.are	39833	a Cracked ring	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	item	DaBot	52	39800	dungeon.are	39820	a Cracked lance	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	item	DaBot	52	39800	dungeon.are	39828	Sound vambraces	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	item	DaBot	52	39800	dungeon.are	39832	a Rusted armband	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	item	DaBot	52	39800	dungeon.are	39834	a Superior pendant of the Bear	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	item	DaBot	52	39800	dungeon.are	39828	Sound vambraces	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	item	DaBot	52	39800	dungeon.are	39827	Fine gloves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	item	DaBot	52	39800	dungeon.are	39825	Warding leggings	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797449201	coin	DaBot	52	39800	dungeon.are	+239035368	other	salvage	-	10374076987
+1797449201	cmd	DaBot	52	39800	dungeon.are	standing	100	6	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 13 pieces: 239p 3g 53s 68c.	-	-
+1797449201	coin	DaBot	52	39800	dungeon.are	-30305880	spent	combine	-	10343771107
+1797449201	item	DaBot	52	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797449201	item	DaBot	52	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797449201	item	DaBot	52	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797449201	item	DaBot	52	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797449201	item	DaBot	52	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797449201	got	DaBot	52	39800	dungeon.are	39907	a brilliant ruby	treasure	42	5142816	combine	-
+1797449201	cmd	DaBot	52	39800	dungeon.are	standing	100	4	-	combine	all ruby	You pay Mirabel 30p 30g 58s 80c, and she works down the tray: //   3 perfect rubies into a radiant ruby //   3 radiant rubies into a brilliant ruby	-	-
+1797449203	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  You may start another in 2 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, th	-	+
+1797449204	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-

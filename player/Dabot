@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797449183
+LogO 1797449220
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 71726
+Plyd 71763
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -48,11 +48,11 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 3
 DMastery fungal 1
-HMV  1314 1314 2 2067 406 406
-NewGold 3
-NewPlat 10135
-NewCopp 5319
-NewSilv 63
+HMV  1314 1314 20 2067 406 406
+NewGold 77
+NewPlat 10343
+NewCopp 7
+NewSilv 11
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -141,13 +141,13 @@ AchCount dungeon-floors 66
 AchCount dungeon-bosses 27
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 5
-AchCount gems-combined 27
+AchCount gems-combined 29
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797449183
+LastOut  1797449220
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -188,7 +188,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 213
 Trai 4
 Tutorial 1 1894207
@@ -275,8 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  36  53   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'haste'  36  52   3   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -7315,16 +7315,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39906
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -9135,16 +9125,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39905
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39954
 Nest 0
 Wear -1
@@ -9936,16 +9916,6 @@ ExDe ashedge war axe rare provenance~ Ashedge, a war axe, item level 51.
 End
 
 #O
-Vnum 39906
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39965
 Nest 0
 Wear -1
@@ -10185,16 +10155,6 @@ ExDe runegrip gloves rare provenance~ Runegrip gloves, item level 52.
 End
 
 #O
-Vnum 39905
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -10273,45 +10233,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name warding leggings magic~
-ShD  Warding leggings~
-Desc Warding leggings lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-Affect -1 52 -1 -11 17 0 0
-ExDe warding leggings magic provenance~ Warding leggings, item level 52.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797448230000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name fine gloves common~
-ShD  Fine gloves~
-Desc Fine gloves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine gloves common provenance~ Fine gloves, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797448332000.
-~
-End
-
-#O
 Vnum 39903
 Nest 0
 Wear -1
@@ -10328,25 +10249,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sound vambraces common~
-ShD  Sound vambraces~
-Desc Sound vambraces lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound vambraces common provenance~ Sound vambraces, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797448377000.
-~
 End
 
 #O
@@ -10390,50 +10292,12 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name superior pendant bear magic~
-ShD  a Superior pendant of the Bear~
-Desc A Superior pendant of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 52 -1 2 1 0 0
-ExDe superior pendant bear magic provenance~ a Superior pendant of the Bear, item level 52.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797448549000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name rusted armband junk~
-ShD  a Rusted armband~
-Desc A Rusted armband lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe rusted armband junk provenance~ a Rusted armband, item level 52.
-Quality: junk; made for a cleric.
-Found by DaBot on floor 3 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797448567000.
-~
 End
 
 #O
@@ -10452,60 +10316,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sound vambraces common~
-ShD  Sound vambraces~
-Desc Sound vambraces lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound vambraces common provenance~ Sound vambraces, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797448630000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name cracked lance junk~
-ShD  a Cracked lance~
-Desc A Cracked lance lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  3 5 4 11 0
-ExDe cracked lance junk provenance~ a Cracked lance, item level 52.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797448657000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name cracked ring junk~
-ShD  a Cracked ring~
-Desc A Cracked ring lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe cracked ring junk provenance~ a Cracked ring, item level 52.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797448687000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -10542,43 +10352,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39821
-Nest 0
-Name plain poleaxe common~
-ShD  a Plain poleaxe~
-Desc A Plain poleaxe lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  8 5 8 3 32
-ExDe plain poleaxe common provenance~ a Plain poleaxe, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797448807000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sound cloak common~
-ShD  a Sound cloak~
-Desc A Sound cloak lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound cloak common provenance~ a Sound cloak, item level 52.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797448831000.
-~
 End
 
 #O
@@ -10657,24 +10430,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name frayed bracer junk~
-ShD  a Frayed bracer~
-Desc A Frayed bracer lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe frayed bracer junk provenance~ a Frayed bracer, item level 52.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797448990000.
-~
 End
 
 #O
@@ -10717,26 +10472,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name superior leggings oak magic~
-ShD  Superior leggings of the Oak~
-Desc Superior leggings of the Oak lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 52 -1 32 13 0 0
-ExDe superior leggings oak magic provenance~ Superior leggings of the Oak, item level 52.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797449095000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -10746,32 +10481,11 @@ Repd 0
 End
 
 #O
-Vnum 39821
-Nest 0
-Name grim poleaxe mahn-tor magic~
-ShD  a Grim poleaxe of Mahn-Tor~
-Desc A Grim poleaxe of Mahn-Tor lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  8 5 10 3 34
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 3 19 0 0
-ExDe grim poleaxe mahn-tor magic provenance~ a Grim poleaxe of Mahn-Tor, item level 52.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Hoarfrost Cellars (run 68), 2026-12-16; serial 1797449182000.
-~
-End
-
-#O
-Vnum 39905
+Vnum 39907
 Nest 0
 Wear -1
-Lev  30
-Cost 2755080
+Lev  42
+Cost 5142816
 Cond 100
 Repd 0
 End
