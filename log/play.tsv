@@ -43721,3 +43721,30 @@
 1797403391	cmd	DaBot	50	40224	dungeon.are	standing	100	0	-	east		A sunken mourning chapel //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
 1797403393	cmd	DaBot	50	40235	dungeon.are	standing	100	0	-	east		A narrow burial passage //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
 1797403394	cmd	DaBot	50	40235	dungeon.are	standing	90	0	-	kill	foe	Your pound hits An Ash Wraith. [-10] // An Ash Wraith parries your attack. // Your pound MASSACRES An Ash Wraith! [-50]	-	-
+1797403420	coin	DaBot	50	40235	dungeon.are	+13520000	loot	autoloot	corpse of An Ash Wraith	1269579079
+1797403420	coin	DaBot	50	40235	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	1269579080
+1797403420	coin	DaBot	50	40235	dungeon.are	+100	loot	(violence)	corpse of An Ash Wraith	1269579180
+1797403420	cmd	DaBot	50	40235	dungeon.are	standing	94	0	-	dungeon		Ossuary of the Drowned Kings, floor 3 of 4 at level 50 (9/17 cleared), 106 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair do	-	+
+1797403421	cmd	DaBot	50	40235	dungeon.are	standing	94	0	-	restore	self	DaBot restored.	-	-
+1797403421	cmd	DaBot	50	40235	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death wounds An ominous mummy. [-18]	-	-
+1797403424	cmd	DaBot	50	40235	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ An ominous mummy! [-102]	-	-
+1797403427	cmd	DaBot	50	40235	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MUTILATES An ominous mummy! [-40]	-	-
+1797403430	cmd	DaBot	50	40235	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds An ominous mummy. [-20]	-	-
+1797403432	got	DaBot	50	40235	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of An ominous mummy
+1797403432	coin	DaBot	50	40235	dungeon.are	+3000000	loot	autoloot	corpse of An ominous mummy	1272579180
+1797403432	coin	DaBot	50	40235	dungeon.are	+300	loot	autoloot	corpse of An ominous mummy	1272579480
+1797403432	coin	DaBot	50	40235	dungeon.are	+81	loot	autoloot	corpse of An ominous mummy	1272579561
+1797403432	coin	DaBot	50	40235	dungeon.are	+520000	loot	autoloot	corpse of An ominous mummy	1273099561
+1797403432	coin	DaBot	50	40235	dungeon.are	+92	loot	(violence)	corpse of An ominous mummy	1273099653
+1797403432	cmd	DaBot	50	40235	dungeon.are	standing	100	0	-	cast	'vortex'	Cast the spell on whom?	-	-
+1797403433	cmd	DaBot	50	40235	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 3 of 4 at level 50 (10/17 cleared), 106 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair d	-	+
+1797403433	cmd	DaBot	50	40229	dungeon.are	standing	100	0	-	south		A low vaulted crypt //   Roots have pushed through the ceiling and hang down like grey hair.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797403435	cmd	DaBot	50	40231	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797403435	state	DaBot	50	40231	dungeon.are	lvl=50 hp=1278/1278 mana=1889/1989 mv=392/394 align=-1000 exp=100109 coin=1273099653 bank=0 qp=5989 prac=205 train=2 stash=0/50 remorts=0
+1797403435	cmd	DaBot	50	40231	dungeon.are	standing	100	0	-	score		| Name:        DaBot | Level:           50 | Class:     Warrior | // | Played:   12 hours | Sex:           Male | Guild:     Warrior | // | Age:      17 years | Race:         Human | Castle:       None |	-	+
+1797403436	cmd	DaBot	50	40229	dungeon.are	standing	100	0	-	north		Luck is with you: you slip past the wraith before it can lunge. // A low vaulted crypt //   Roots have pushed through the ceiling and hang down like grey hair.  The	-	+
+1797403437	cmd	DaBot	50	40229	dungeon.are	standing	100	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797403439	cmd	DaBot	50	40231	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797403440	cmd	DaBot	50	40231	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797403442	cmd	DaBot	50	40231	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** the wraith! [-58]	-	-
+1797403445	cmd	DaBot	50	40231	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS the wraith! [-45]	-	-
