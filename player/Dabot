@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797404467
+LogO 1797404527
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 47237
+Plyd 47297
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 31 842 50
-MeleeRatio 1815 842
+SkillDamage 24 845 50
+MeleeRatio 1725 845
 Scro 22
 Room 39800
 Dungeon 50 1797405038 20803 216 889
@@ -43,11 +43,11 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 4
 DMastery bandit 1
-HMV  1271 1279 21 1989 394 394
-NewGold 3193
-NewPlat 1672
-NewCopp 2595
-NewSilv 278
+HMV  1279 1279 24 1989 394 394
+NewGold 7301
+NewPlat 1675
+NewCopp 2966
+NewSilv 281
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 871
+AchKills 874
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797404467
+LastOut  1797404527
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 31 31
+Cond 0 30 30
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,9 +262,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  45   9   9  26          0          0
-AffD 'haste'  47  58   4   2    2097152          0
-AffD 'sanctuary'  36  58   0   0        128          0
+AffD 'luck'  45   8   9  26          0          0
+AffD 'haste'  47  57   4   2    2097152          0
+AffD 'sanctuary'  36  57   0   0        128          0
 End
 
 #O
@@ -3981,6 +3981,39 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name frayed armband junk~
+ShD  a Frayed armband~
+Desc A Frayed armband lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe frayed armband junk provenance~ a Frayed armband, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404413000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
