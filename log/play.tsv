@@ -50119,3 +50119,28 @@
 1797440029	cmd	DaBot	50	40055	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (21/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797440030	cmd	DaBot	50	40056	dungeon.are	standing	100	0	-	west		A frozen gallery //   Your breath smokes in the air and freezes on your collar.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
 1797440031	cmd	DaBot	50	40056	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === a Whitish Troll! [-149] // Your slash ^^^ DESTROYS ^^^ a Whitish Troll! [-84] // Your slash ^^^ DESTROYS ^^^ a Whitish Troll! [-83]	-	+
+1797440037	coin	DaBot	50	40056	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7295961209
+1797440037	coin	DaBot	50	40056	dungeon.are	+100	loot	(violence)	corpse of a Whitish Troll	7295961309
+1797440038	cmd	DaBot	50	40056	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (22/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797440039	cmd	DaBot	50	40055	dungeon.are	standing	100	0	-	east		A frost-rimed landing //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797440040	cmd	DaBot	50	40056	dungeon.are	standing	100	0	-	west		A frozen gallery //   Your breath smokes in the air and freezes on your collar.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797440041	cmd	DaBot	50	40057	dungeon.are	standing	100	0	-	south		A frozen stair going down //   Every sound is muffled, as if the cold swallows it.  Snow has drifted in // through cracks above and lies knee deep.  Steps cut into the ice spiral	-	+
+1797440043	cmd	DaBot	50	40057	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === Quillon the Unbroken! [-126] // Your slash <<< ERADICATES >>> Quillon the Unbroken! [-179] // Your slash misses Quillon the Unbroken. [-0]	-	+
+1797440091	got	DaBot	50	40057	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Quillon the Unbroken
+1797440091	got	DaBot	50	40057	dungeon.are	39828	Fine armguards	armor	50	13520100	autoloot	corpse of Quillon the Unbroken
+1797440091	coin	DaBot	50	40057	dungeon.are	+2	loot	autoloot	corpse of Quillon the Unbroken	7295961311
+1797440091	coin	DaBot	50	40057	dungeon.are	+100	loot	(violence)	corpse of Quillon the Unbroken	7295961411
+1797440092	cmd	DaBot	50	40057	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 50 (23/23 cleared), 110 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797440093	cmd	DaBot	50	40060	dungeon.are	standing	100	0	-	down		Found for you: a Sound robe. // Not an upgrade: -6% damage per round over Oakmail, a breastplate. // Found for you: a Sound cuff.	-	+
+1797440094	cmd	DaBot	50	40060	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797440096	cmd	DaBot	50	40062	dungeon.are	standing	100	0	-	north		A drift-choked corridor //   Old furs lie frozen stiff in a corner, their owner long gone.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1797440097	cmd	DaBot	50	40062	dungeon.are	standing	100	0	-	kill	foe	Your slash >>> ANNIHILATES <<< a Giant! [-208] // Your slash <<< ERADICATES >>> a Giant! [-188] // A Giant parries your attack.	-	+
+1797440103	laid	-	0	0	-	2365	herb	42	a marjoram plant	4656	dresden_xmas.are	scatter
+1797440103	laid	-	0	0	-	2366	herb	48	an alfalfa sprout	4315	dresden_xmas.are	scatter
+1797440103	laid	-	0	0	-	2367	component	73	a roper's tentacle	25041	mountain.are	scatter
+1797440103	got	DaBot	50	40062	dungeon.are	39831	Emberbinding, a sash	armor	50	54080400	autoloot	corpse of a Giant
+1797440103	got	DaBot	50	40062	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a Giant
+1797440103	coin	DaBot	50	40062	dungeon.are	+2	loot	autoloot	corpse of a Giant	7295961413
+1797440103	coin	DaBot	50	40062	dungeon.are	+92	loot	(violence)	corpse of a Giant	7295961505
+1797440104	cmd	DaBot	50	40062	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 50 (1/17 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797440105	cmd	DaBot	50	40062	dungeon.are	standing	100	0	-	cast	'identify' 'emberbinding sash'	Identifying it awakens a hidden power: +2 damage roll. // Emberbinding, a sash // Rare Armor                             Waist	-	+
