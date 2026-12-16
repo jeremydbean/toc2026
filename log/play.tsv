@@ -35626,3 +35626,30 @@
 1797382816	cmd	DaBot	32	40286	dungeon.are	standing	97	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
 1797382818	cmd	DaBot	32	40287	dungeon.are	standing	97	0	-	west		A gallery of frozen light //   Shards of rock hang in the air, turning slowly, never falling.  Your // shadow stretches the wrong way, toward nothing.	-	+
 1797382819	cmd	DaBot	32	40287	dungeon.are	standing	97	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797382821	cmd	DaBot	32	40287	dungeon.are	standing	97	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** a Shadow Daemon! [-76]	-	-
+1797382823	cmd	DaBot	32	40287	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims a Shadow Daemon! [-34]	-	-
+1797382826	cmd	DaBot	32	40287	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MUTILATES a Shadow Daemon! [-39]	-	-
+1797382829	cmd	DaBot	32	40287	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell DISMEMBERS a Shadow Daemon! [-47]	-	-
+1797382832	cmd	DaBot	32	40287	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell scratches a Shadow Daemon. [-4]	-	-
+1797382833	coin	DaBot	32	40287	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	34076566
+1797382833	coin	DaBot	32	40287	dungeon.are	+66	loot	(violence)	corpse of a Shadow Daemon	34076632
+1797382835	cmd	DaBot	32	40287	dungeon.are	standing	92	0	-	dungeon		The Unlit Expanse (Hard), floor 5 of 5 at level 31 (13/25 cleared), 64 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Xoth Hunger at the Edge: Vampiric, Stoneskin.	-	+
+1797382835	cmd	DaBot	32	40287	dungeon.are	standing	92	0	-	cast	'harm' foe	Your harm spell scratches a tortured soul. [-2]	-	-
+1797382838	cmd	DaBot	32	40287	dungeon.are	fighting	95	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797382839	cmd	DaBot	32	40287	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a tortured soul! [-99]	-	-
+1797382842	cmd	DaBot	32	40287	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a tortured soul! [-66]	-	-
+1797382845	got	DaBot	32	40287	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a tortured soul
+1797382845	got	DaBot	32	40287	dungeon.are	39830	a Rusted cloak	armor	32	489792	autoloot	corpse of a tortured soul
+1797382845	coin	DaBot	32	40287	dungeon.are	+1	loot	autoloot	corpse of a tortured soul	34076633
+1797382845	coin	DaBot	32	40287	dungeon.are	+66	loot	(violence)	corpse of a tortured soul	34076699
+1797382845	cmd	DaBot	32	40287	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse (Hard), floor 5 of 5 at level 31 (14/25 cleared), 63 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Xoth Hunger at the Edge: Vampiric, Stoneskin.	-	+
+1797382846	cmd	DaBot	32	40287	dungeon.are	standing	100	0	-	kill	foe	An Orgeem Imp parries your attack. // Your pound *** DEVASTATES *** an Orgeem Imp! [-66] // Your pound *** DEMOLISHES *** an Orgeem Imp! [-57]	-	-
+1797382849	cmd	DaBot	32	40287	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ an Orgeem Imp! [-89]	-	-
+1797382852	cmd	DaBot	32	40287	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** an Orgeem Imp! [-72]	-	-
+1797382854	got	DaBot	32	40287	dungeon.are	39826	Frayed boots	armor	32	489792	autoloot	corpse of an Orgeem Imp
+1797382854	coin	DaBot	32	40287	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	34076700
+1797382854	coin	DaBot	32	40287	dungeon.are	+62	loot	(violence)	corpse of an Orgeem Imp	34076762
+1797382855	cmd	DaBot	32	40287	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse (Hard), floor 5 of 5 at level 31 (15/25 cleared), 63 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Xoth Hunger at the Edge: Vampiric, Stoneskin.	-	+
+1797382855	cmd	DaBot	32	40288	dungeon.are	standing	100	0	-	west		A threshold of broken light //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.  Beyond a ring	-	+
+1797382856	cmd	DaBot	32	40288	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell DISMEMBERS Sabeth the Bone Warden! [-47]	-	-
+1797382859	cmd	DaBot	32	40288	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell mauls Sabeth the Bone Warden. [-24]	-	-
