@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797436851
+LogO 1797436887
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 59394
+Plyd 59430
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -46,11 +46,11 @@ DMastery cave 6
 DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
-HMV  1253 1253 10 1995 394 394
-NewGold 96
-NewPlat 5773
-NewCopp 6648
-NewSilv 63
+HMV  1253 1253 28 1995 394 394
+NewGold 2
+NewPlat 6067
+NewCopp 28
+NewSilv 72
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -135,13 +135,13 @@ AchCount dungeon-floors 49
 AchCount dungeon-bosses 17
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 5
-AchCount gems-combined 20
+AchCount gems-combined 22
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797436851
+LastOut  1797436887
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -182,7 +182,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 205
 Trai 2
 Tutorial 1 1894207
@@ -201,7 +201,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 10 10
+Cond 0 9 9
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -269,8 +269,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'haste'   2  56   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'   2  55   3   2    2097152          0
 End
 
 #O
@@ -6371,16 +6371,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6899,16 +6889,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39905
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39820
 Nest 0
 Name emberbite shortsword rare~
@@ -6960,31 +6940,11 @@ ExDe brananis long watch pendant legendary provenance~ Branani's Long Watch, ite
 End
 
 #O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39926
 Nest 0
 Wear -1
 Lev  36
 Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39905
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
 Cond 100
 Repd 0
 End
@@ -7063,60 +7023,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name cracked cuff junk~
-ShD  a Cracked cuff~
-Desc A Cracked cuff lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe cracked cuff junk provenance~ a Cracked cuff, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Ember Deep (run 58), 2026-12-16; serial 1797435893000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name frayed leggings junk~
-ShD  Frayed leggings~
-Desc Frayed leggings lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe frayed leggings junk provenance~ Frayed leggings, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Ember Deep (run 58), 2026-12-16; serial 1797435908000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sound greaves common~
-ShD  Sound greaves~
-Desc Sound greaves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe sound greaves common provenance~ Sound greaves, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Ember Deep (run 58), 2026-12-16; serial 1797435926000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -7169,34 +7075,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name frayed armguards junk~
-ShD  Frayed armguards~
-Desc Frayed armguards lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe frayed armguards junk provenance~ Frayed armguards, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Ember Deep (run 58), 2026-12-16; serial 1797436076000.
-~
-End
-
-#O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7233,43 +7111,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sound vambraces common~
-ShD  Sound vambraces~
-Desc Sound vambraces lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sound vambraces common provenance~ Sound vambraces, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Ember Deep (run 58), 2026-12-16; serial 1797436154000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine coif common~
-ShD  a Fine coif~
-Desc A Fine coif lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine coif common provenance~ a Fine coif, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Ember Deep (run 58), 2026-12-16; serial 1797436154001.
-~
 End
 
 #O
@@ -7292,25 +7133,6 @@ Repd 0
 End
 
 #O
-Vnum 39827
-Nest 0
-Name sturdy gauntlets common~
-ShD  Sturdy gauntlets~
-Desc Sturdy gauntlets lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Ember Deep (run 58), 2026-12-16; serial 1797436226000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -7329,67 +7151,12 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name cracked cape junk~
-ShD  a Cracked cape~
-Desc A Cracked cape lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe cracked cape junk provenance~ a Cracked cape, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Ember Deep (run 58), 2026-12-16; serial 1797436340000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name moth-eaten sleeves junk~
-ShD  Moth-eaten sleeves~
-Desc Moth-eaten sleeves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe moth-eaten sleeves junk provenance~ Moth-eaten sleeves, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Ember Deep (run 58), 2026-12-16; serial 1797436352000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cloak common~
-ShD  a Fine cloak~
-Desc A Fine cloak lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cloak common provenance~ a Fine cloak, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Ember Deep (run 58), 2026-12-16; serial 1797436358000.
-~
 End
 
 #O
@@ -7414,62 +7181,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sabatons draga magic~
-ShD  sabatons of Draga~
-Desc Sabatons of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 50 -1 2 19 0 0
-ExDe sabatons draga magic provenance~ sabatons of Draga, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Ember Deep (run 58), 2026-12-16; serial 1797436385000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy armguards common~
-ShD  Sturdy armguards~
-Desc Sturdy armguards lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy armguards common provenance~ Sturdy armguards, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Ember Deep (run 58), 2026-12-16; serial 1797436424000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name frayed helm junk~
-ShD  a Frayed helm~
-Desc A Frayed helm lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe frayed helm junk provenance~ a Frayed helm, item level 50.
-Quality: junk; made for a necromancer.
-Found by DaBot on floor 3 of The Ember Deep (run 58), 2026-12-16; serial 1797436430000.
-~
 End
 
 #O
@@ -7551,61 +7262,6 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name fine sabatons common~
-ShD  Fine sabatons~
-Desc Fine sabatons lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine sabatons common provenance~ Fine sabatons, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Ember Deep (run 58), 2026-12-16; serial 1797436532000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy ring common~
-ShD  a Sturdy ring~
-Desc A Sturdy ring lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy ring common provenance~ a Sturdy ring, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Ember Deep (run 58), 2026-12-16; serial 1797436547000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name cracked cape junk~
-ShD  a Cracked cape~
-Desc A Cracked cape lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe cracked cape junk provenance~ a Cracked cape, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Ember Deep (run 58), 2026-12-16; serial 1797436581000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7621,24 +7277,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name rusted sabatons junk~
-ShD  Rusted sabatons~
-Desc Rusted sabatons lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted sabatons junk provenance~ Rusted sabatons, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of The Ember Deep (run 58), 2026-12-16; serial 1797436644000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7651,46 +7289,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name superior hood valhalla magic~
-ShD  a Superior hood of Valhalla~
-Desc A Superior hood of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 2 19 0 0
-Affect -1 50 -1 2 18 0 0
-ExDe superior hood valhalla magic provenance~ a Superior hood of Valhalla, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Ember Deep (run 58), 2026-12-16; serial 1797436686000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name battleworn greaves junk~
-ShD  Battleworn greaves~
-Desc Battleworn greaves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe battleworn greaves junk provenance~ Battleworn greaves, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of The Ember Deep (run 58), 2026-12-16; serial 1797436701000.
-~
 End
 
 #O
@@ -7751,27 +7349,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name grim sandals magic~
-ShD  Grim sandals~
-Desc Grim sandals lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 1 19 0 0
-ExDe grim sandals magic provenance~ Grim sandals, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of The Ember Deep (run 58), 2026-12-16; serial 1797436851000.
-~
 End
 
 #O
@@ -7780,6 +7357,16 @@ Nest 0
 Wear -1
 Lev  18
 Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39906
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
 Cond 100
 Repd 0
 End

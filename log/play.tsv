@@ -48666,3 +48666,44 @@
 1797436861	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'cracked cape'	A) a Cracked cape -- Junk, item level 50 // B) a Grim cloak of the Bear -- Magic, item level 34 (worn) //                        A            B	-	+
 1797436863	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'fine sabatons'	A) Fine sabatons -- Common, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
 1797436864	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'frayed helm'	A) a Frayed helm -- Junk, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797436866	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sabatons draga'	A) sabatons of Draga -- Magic, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797436867	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'moth-eaten sleeves'	A) Moth-eaten sleeves -- Junk, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797436869	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'sturdy gauntlets'	A) Sturdy gauntlets -- Common, item level 50 // B) Stormgrasp gauntlets -- Rare, item level 50 (worn) //                        A            B	-	+
+1797436870	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'fine coif'	A) a Fine coif -- Common, item level 50 // B) a Grim circlet of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797436872	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'frayed armguards'	A) Frayed armguards -- Junk, item level 50 // B) Grim armguards -- Magic, item level 40 (worn) //                        A            B	-	+
+1797436873	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'frayed leggings'	A) Frayed leggings -- Junk, item level 50 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797436875	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	compare	'cracked cuff'	A) a Cracked cuff -- Junk, item level 50 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797436876	item	DaBot	50	39800	dungeon.are	39826	Grim sandals	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39825	Battleworn greaves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39824	a Superior hood of Valhalla	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39826	Rusted sabatons	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39830	a Cracked cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39833	a Sturdy ring	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39826	Fine sabatons	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39824	a Frayed helm	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39828	Sturdy armguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39826	sabatons of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39830	a Fine cloak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39828	Moth-eaten sleeves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39830	a Cracked cape	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39824	a Fine coif	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39828	Sound vambraces	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39828	Frayed armguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39825	Sound greaves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39825	Frayed leggings	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	item	DaBot	50	39800	dungeon.are	39832	a Cracked cuff	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797436876	coin	DaBot	50	39800	dungeon.are	+310962300	other	salvage	-	6084935248
+1797436876	cmd	DaBot	50	39800	dungeon.are	standing	100	2	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 20 pieces: 310p 96g 23s.	-	-
+1797436876	coin	DaBot	50	39800	dungeon.are	-17908020	spent	combine	-	6067027228
+1797436876	item	DaBot	50	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797436876	item	DaBot	50	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797436876	item	DaBot	50	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797436876	item	DaBot	50	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797436876	item	DaBot	50	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797436876	got	DaBot	50	39800	dungeon.are	39906	a radiant ruby	treasure	36	3857112	combine	-
+1797436876	cmd	DaBot	50	39800	dungeon.are	standing	100	1	-	combine	all ruby	You pay Mirabel 17p 90g 80s 20c, and she works down the tray: //   3 flawless rubies into a perfect ruby //   3 perfect rubies into a radiant ruby	-	-
+1797436878	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  You may start another in 2 minutes. // Hero: 6781/7000 quest points (96%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797436879	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797436887	laid	-	0	0	-	1765	herb	37	a sprig of catnip	37	connect.are	scatter
+1797436887	laid	-	0	0	-	1766	component	57	a trolls fingernail	623	ofcol.are	scatter
