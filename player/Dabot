@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797399844
+LogO 1797399886
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 42619
+Plyd 42661
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -42,7 +42,7 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  732 732 1794 1918 382 382
+HMV  964 964 1918 1918 382 382
 NewGold 59
 NewPlat 177
 NewCopp 62
@@ -123,16 +123,16 @@ AchCount gems-combined 17
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
-AchSet rooms 2494 3700 20113 ~
+AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797399844
-Rested 0 0
+LastOut  1797399886
+Rested 0 1
 Daily 0 0 0 0 0
-SesLogin 1797343526
-SesDur   1818
-SesExpG  18327
-SesLvlG  9
-SesKill  59
+SesLogin 1797359060
+SesDur   40826
+SesExpG  78767
+SesLvlG  39
+SesKill  664
 SesPK    0
 SesDead  0
 SesQuest 0
@@ -168,13 +168,13 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 197
-Trai 54
+Trai 29
 Tutorial 1 1877823
 TutSchool 1
 Save  -8
 Alig  -1000
-Hit   20
-Dam   42
+Hit   19
+Dam   47
 ACs 65 65 65 65
 Attr 13 13 13 13 13 9
 AMod 10 10 10 4 11 0
@@ -184,8 +184,8 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 678 1918 382
-Cond 0 28 28
+HMVP 928 1918 382
+Cond 0 100 100
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -895,7 +895,7 @@ Name starless gauntlets set epic~
 ShD  the Starless gauntlets~
 Desc The Starless gauntlets lie here.~
 ExtF 192
-Wear -1
+Wear 9
 Lev  30
 Cost 2755080
 Cond 100
@@ -1209,7 +1209,7 @@ Name irongrasp gauntlets rare~
 ShD  Irongrasp gauntlets~
 Desc Irongrasp gauntlets lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  37
 Cost 2265288
 Cond 100
