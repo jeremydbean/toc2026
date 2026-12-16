@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797441998
+LogO 1797442073
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 64541
+Plyd 64616
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 17 1000 50
-MeleeRatio 2198 1000
+SkillDamage 11 1000 50
+MeleeRatio 2201 1000
 Scro 22
 Room 39800
 Dungeon 63 1797443129 20803 1299 889
@@ -47,10 +47,10 @@ DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
 DMastery frost 2
-HMV  1259 1284 13 1995 394 394
+HMV  1284 1284 16 1995 394 394
 NewGold 72
 NewPlat 7979
-NewCopp 597
+NewCopp 1185
 NewSilv 95
 BankCP 0
 IntTime 1797429962
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1656
+AchKills 1662
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -143,7 +143,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797441998
+LastOut  1797442073
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 22 22
+Cond 0 21 21
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -271,10 +271,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  50   9   3   2    2097152          0
-AffD 'bless'  48   1   4  19          0          0
-AffD 'bless'  47   1   7  18          0          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  50   8   3   2    2097152          0
+AffD 'bless'  48   0   4  19          0          0
+AffD 'bless'  47   0   7  18          0          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -8712,21 +8712,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -8870,6 +8855,88 @@ ExDe sturdy cudgel common provenance~ a Sturdy cudgel, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of Where the Stars Went Out (run 63), 2026-12-16; serial 1797441986000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name stout tower shield breas magic~
+ShD  a Stout tower shield of Breas~
+Desc A Stout tower shield of Breas lies here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+Affect -1 50 -1 31 13 0 0
+Affect -1 50 -1 -8 17 0 0
+Affect -1 50 -1 23 13 0 0
+ExDe stout tower shield breas magic provenance~ a Stout tower shield of Breas, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of Where the Stars Went Out (run 63), 2026-12-16; serial 1797442007000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name bloodtread boots rare~
+ShD  Bloodtread boots~
+Desc Bloodtread boots lie here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 54080400
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 50 -1 2 19 0 0
+Affect -1 50 -1 2 19 0 0
+ExDe bloodtread boots rare provenance~ Bloodtread boots, item level 50.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 1 of Where the Stars Went Out (run 63), 2026-12-16; serial 1797442016000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #O
