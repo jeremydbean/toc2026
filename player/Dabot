@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797461826
+LogO 1797461902
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 84369
+Plyd 84445
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 33 93 11
-MeleeRatio 1245 93
+SkillDamage 30 94 11
+MeleeRatio 1218 94
 Scro 22
 Room 39800
 Dungeon 77 1797461413 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  258 325 337 413 256 256
+HMV  251 325 338 413 256 256
 NewGold 25
 NewPlat 12664
-NewCopp 756
+NewCopp 778
 NewSilv 4
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2419
+AchKills 2420
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797461826
+LastOut  1797461902
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 897
-Exp  26707
+Exp  26840
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -311,8 +311,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  21  55   0   0        128          0
-AffD 'haste'  22  55   3   2    2097152          0
+AffD 'sanctuary'  21  54   0   0        128          0
+AffD 'haste'  22  54   3   2    2097152          0
 End
 
 #O
@@ -3815,7 +3815,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 133 0 0
+Val  0 0 132 0 0
 End
 
 #O
@@ -4980,6 +4980,21 @@ Cond 100
 Repd 0
 Val  11 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #STASH
