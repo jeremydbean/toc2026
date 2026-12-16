@@ -38831,3 +38831,24 @@
 1797390054	cmd	DaBot	42	40253	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
 1797390059	cmd	DaBot	42	40262	dungeon.are	standing	100	0	-	south		A gallery of frozen light //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
 1797390060	cmd	DaBot	42	40263	dungeon.are	standing	100	0	-	west		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797390062	cmd	DaBot	42	40264	dungeon.are	standing	100	0	-	west		A chamber with no walls //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797390063	cmd	DaBot	42	40265	dungeon.are	standing	100	0	-	west		A chamber with no walls //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797390064	cmd	DaBot	42	40266	dungeon.are	standing	100	0	-	south		A hall of upside-down pillars //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1797390065	cmd	DaBot	42	40267	dungeon.are	standing	100	0	-	east		A crumbling causeway //   Sound comes a moment late, as if the air must think about carrying it. // Gravity leans a little to one side, then rights itself.  The stones here	-	+
+1797390067	cmd	DaBot	42	40268	dungeon.are	standing	98	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. [-7] // A narrow bridge over nothing	-	+
+1797390068	cmd	DaBot	42	40269	dungeon.are	standing	97	0	-	east		A stair of floating stones //   A whisper repeats your last words back to you, slightly wrong.  Something // vast moves in the black beyond the edge, and is gone.  Stepping stones	-	+
+1797390069	cmd	DaBot	42	40280	dungeon.are	standing	97	0	-	down		Found for you: a Plain pendant. // Not an upgrade: -4% damage per round over Mirecharm, an amulet. // Found for you: Rusted boots.	-	+
+1797390070	cmd	DaBot	42	40280	dungeon.are	standing	97	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797390072	cmd	DaBot	42	40281	dungeon.are	standing	97	0	-	south		A forgotten shrine //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.  A shrine of pale	-	+
+1797390074	cmd	DaBot	42	40281	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797390075	cmd	DaBot	42	40281	dungeon.are	standing	97	0	-	cast	'harm' foe	Your harm spell decimates the lost soul! [-25]	-	-
+1797390078	cmd	DaBot	42	40281	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell hits the lost soul. [-11]	-	-
+1797390081	cmd	DaBot	42	40281	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell grazes the lost soul. [-7]	-	-
+1797390083	cmd	DaBot	42	40281	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell devastates the lost soul! [-31]	-	-
+1797390086	cmd	DaBot	42	40281	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the lost soul! [-71]	-	-
+1797390089	cmd	DaBot	42	40281	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims the lost soul! [-34]	-	-
+1797390092	cmd	DaBot	42	40281	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims the lost soul! [-34]	-	-
+1797390095	cmd	DaBot	42	40281	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell DISEMBOWELS the lost soul! [-41]	-	-
+1797390098	cmd	DaBot	42	40281	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell maims the lost soul! [-34]	-	-
+1797390098	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=18 mobs_fought=16 secs=900
+1797390101	cmd	DaBot	42	40281	dungeon.are	fighting	86	0	fight	cast	'harm'	Your harm spell wounds the lost soul. [-20]	-	-
