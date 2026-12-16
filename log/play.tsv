@@ -56328,3 +56328,11 @@
 1797457605	cmd	DaBot	54	40002	dungeon.are	standing	92	0	-	east		A Healing Room //   Statues of bearded smiths stand guard in alcoves, hammers raised.  The // air is hot and dry and tastes of iron and old coal smoke.  This is a	-	+
 1797457606	cmd	DaBot	54	40003	dungeon.are	standing	92	0	-	east		A soot-blackened gallery //   Bellows the size of a house sag against the wall, their leather cracked. // Slag has run and set in black glassy puddles across the floor.	-	+
 1797457607	cmd	DaBot	54	40003	dungeon.are	standing	92	1	-	kill	foe	A Dwarven Guard parries your attack. // Your slash *** DEVASTATES *** A Dwarven Guard! [-80] // Your slash ^^^ DESTROYS ^^^ A Dwarven Guard! [-98]	-	+
+1797457630	coin	DaBot	54	40003	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Guard	12664243639
+1797457630	coin	DaBot	54	40003	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Guard	12664243745
+1797457631	cmd	DaBot	54	40003	dungeon.are	standing	99	0	-	dungeon		The Anvil Deeps, floor 1 of 4 at level 54 (2/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797457632	got	DaBot	54	40003	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797457632	cmd	DaBot	54	40003	dungeon.are	standing	99	0	-	get	key	You get a tarnished vault key.	-	-
+1797457633	cmd	DaBot	54	40004	dungeon.are	standing	99	0	-	east		A quenching hall //   Coal dust lies thick on every ledge, printed with heavy boots.  Runes of // oath and warning are cut deep into the stone above the doors.	-	+
+1797457635	cmd	DaBot	54	40005	dungeon.are	standing	99	0	-	east		A forge-lit corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797457636	cmd	DaBot	54	40005	dungeon.are	standing	99	1	-	kill	foe	A champion Scorched Giant parries your attack. // Your slash <<< ERADICATES >>> a champion Scorched Giant! [-151] // A champion Scorched Giant parries your attack.	-	+
