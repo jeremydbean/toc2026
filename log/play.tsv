@@ -38220,3 +38220,20 @@
 1797388274	cmd	DaBot	40	40225	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell maims A Night Gaunt! [-34]	-	-
 1797388277	cmd	DaBot	40	40225	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell mauls A Night Gaunt. [-22]	-	-
 1797388280	cmd	DaBot	40	40225	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell scratches A Night Gaunt. [-3]	-	-
+1797388283	cmd	DaBot	40	40225	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes A Night Gaunt. [-6]	-	-
+1797388283	got	DaBot	40	40225	dungeon.are	39820	a Battleworn flail	weapon	40	612240	autoloot	corpse of A Night Gaunt
+1797388283	coin	DaBot	40	40225	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	91328344
+1797388283	coin	DaBot	40	40225	dungeon.are	+82	loot	(violence)	corpse of A Night Gaunt	91328426
+1797388287	cmd	DaBot	40	40225	dungeon.are	standing	100	0	-	dungeon		The Starless Reach (Nightmare 1), floor 3 of 5 at level 39 (5/19 cleared), 83 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair	-	+
+1797388287	cmd	DaBot	40	40226	dungeon.are	standing	100	0	-	west		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797388287	cmd	DaBot	40	40227	dungeon.are	standing	100	0	-	west		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797388288	cmd	DaBot	40	40226	dungeon.are	standing	100	0	-	east		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797388289	cmd	DaBot	40	40226	dungeon.are	standing	100	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797388291	cmd	DaBot	40	40227	dungeon.are	standing	100	0	-	west		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797388293	cmd	DaBot	40	40227	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797388293	cmd	DaBot	40	40227	dungeon.are	standing	100	0	-	equipment		You are using: // <worn on finger>    Graveloop, a signet // <worn on finger>    a signet of Draga	-	+
+1797388294	cmd	DaBot	40	40227	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** A Black Guardian! [-68]	-	-
+1797388297	cmd	DaBot	40	40227	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MASSACRES A Black Guardian! [-52]	-	-
+1797388298	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=16 mobs_fought=16 secs=900
+1797388300	cmd	DaBot	40	40227	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell grazes A Black Guardian. [-7]	-	-
+1797388302	cmd	DaBot	40	40227	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEMOLISHES *** A Black Guardian! [-57]	-	-
