@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797429968
+LogO 1797430039
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 52970
+Plyd 53041
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2130 1000
+MeleeRatio 2050 1000
 Scro 22
 Room 39800
 Dungeon 54 1797430895 20803 485 889
@@ -45,10 +45,10 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
 DMastery forge 1
-HMV  1305 1305 8 1989 394 394
+HMV  1305 1305 11 1989 394 394
 NewGold 2705
 NewPlat 3585
-NewCopp 1430
+NewCopp 1919
 NewSilv 96
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1084
+AchKills 1089
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -138,7 +138,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797429968
+LastOut  1797430039
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -198,7 +198,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 19 19
+Cond 0 18 18
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -266,9 +266,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'infravision'  39  39   0   0        512          0
-AffD 'haste'  28  55   3   2    2097152          0
-AffD 'sanctuary'  15  55   0   0        128          0
+AffD 'infravision'  39  38   0   0        512          0
+AffD 'haste'  28  54   3   2    2097152          0
+AffD 'sanctuary'  15  54   0   0        128          0
 End
 
 #O
@@ -5631,6 +5631,40 @@ ExDe sturdy girdle common provenance~ a Sturdy girdle, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Mycelial Deep (run 54), 2026-12-16; serial 1797429950000.
 ~
+End
+
+#O
+Vnum 39914
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
