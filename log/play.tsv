@@ -45437,3 +45437,18 @@
 1797428253	cmd	DaBot	50	40002	dungeon.are	standing	95	0	-	north		A chamber of silent bellows //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
 1797428254	cmd	DaBot	50	40002	dungeon.are	standing	95	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death scratches a blacksmith. [-2]	-	-
 1797428257	cmd	DaBot	50	40002	dungeon.are	fighting	95	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a blacksmith! [-85]	-	-
+1797428260	cmd	DaBot	50	40002	dungeon.are	fighting	96	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds a blacksmith. [-17]	-	-
+1797428263	cmd	DaBot	50	40002	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** a blacksmith! [-74]	-	-
+1797428265	cmd	DaBot	50	40002	dungeon.are	fighting	94	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** a blacksmith! [-72]	-	-
+1797428268	cmd	DaBot	50	40002	dungeon.are	fighting	94	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death devastates a blacksmith! [-31]	-	-
+1797428271	got	DaBot	50	40002	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a blacksmith
+1797428271	got	DaBot	50	40002	dungeon.are	39933	a clear topaz	treasure	18	367488	autoloot	corpse of a blacksmith
+1797428271	coin	DaBot	50	40002	dungeon.are	+1	loot	autoloot	corpse of a blacksmith	2805239642
+1797428271	coin	DaBot	50	40002	dungeon.are	+98	loot	cast	corpse of a blacksmith	2805239740
+1797428271	cmd	DaBot	50	40002	dungeon.are	fighting	96	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** a blacksmith! [-58] // A blacksmith is DEAD!!	-	+
+1797428274	cmd	DaBot	50	40002	dungeon.are	standing	96	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 50 (7/16 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797428274	cmd	DaBot	50	40006	dungeon.are	standing	96	0	-	north		A chamber of silent bellows //   Slag has run and set in black glassy puddles across the floor.  Statues // of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797428275	cmd	DaBot	50	40006	dungeon.are	standing	96	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death wounds A Dwarven Guard. [-17]	-	-
+1797428277	cmd	DaBot	50	40006	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES A Dwarven Guard! [-52]	-	-
+1797428280	cmd	DaBot	50	40006	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death hits A Dwarven Guard. [-10]	-	-
+1797428283	cmd	DaBot	50	40006	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death hits A Dwarven Guard. [-12]	-	-
