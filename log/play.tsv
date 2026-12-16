@@ -44257,3 +44257,28 @@
 1797404691	cmd	DaBot	50	40077	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (13/24 cleared), 106 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
 1797404692	cmd	DaBot	50	40082	dungeon.are	standing	100	0	-	west		A narrow crawlway //   Old bones lie in a heap, cracked open for the marrow.  Somewhere water // runs, loud in the dark and never seen.	-	+
 1797404693	cmd	DaBot	50	40082	dungeon.are	standing	100	0	-	kill	foe	The nasty, old troll parries your attack. // Your pound ^^^ DESTROYS ^^^ The nasty, old troll! [-110] // The nasty, old troll parries your attack.	-	+
+1797404702	got	DaBot	50	40082	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of The nasty, old troll
+1797404702	coin	DaBot	50	40082	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	1822912794
+1797404702	coin	DaBot	50	40082	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	1822912894
+1797404703	cmd	DaBot	50	40082	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (14/24 cleared), 106 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797404704	cmd	DaBot	50	40077	dungeon.are	standing	100	0	-	east		A cave of dripping stone //   The rock sweats, and the air tastes of iron and earth.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797404705	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	east		A den strewn with gnawed bones //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.	-	+
+1797404706	cmd	DaBot	50	40066	dungeon.are	standing	100	0	-	south		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1797404708	cmd	DaBot	50	40062	dungeon.are	standing	100	0	-	south		A low winding tunnel //   The ceiling drops so low here that you must stoop.  Stalactites hang from // the ceiling like teeth, dripping slowly.	-	+
+1797404709	cmd	DaBot	50	40060	dungeon.are	standing	100	0	-	south		The foot of the scree //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.  The way you came in is a slope of	-	+
+1797404711	cmd	DaBot	50	40063	dungeon.are	standing	100	0	-	south		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  The floor is // slick with mud and the droppings of bats.  The ledge here is undercut and	-	+
+1797404712	cmd	DaBot	50	40063	dungeon.are	standing	98	0	-	kill	foe	A Giant parries your attack. // A Giant parries your attack. // Your pound *** DEVASTATES *** a Giant! [-65]	-	+
+1797404729	got	DaBot	50	40063	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Giant
+1797404729	got	DaBot	50	40063	dungeon.are	39826	Gloomtread sandals	armor	50	54080400	autoloot	corpse of a Giant
+1797404729	got	DaBot	50	40063	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a Giant
+1797404729	coin	DaBot	50	40063	dungeon.are	+67000000	loot	autoloot	corpse of a Giant	1889912894
+1797404729	coin	DaBot	50	40063	dungeon.are	+500	loot	autoloot	corpse of a Giant	1889913394
+1797404729	coin	DaBot	50	40063	dungeon.are	+1	loot	autoloot	corpse of a Giant	1889913395
+1797404729	coin	DaBot	50	40063	dungeon.are	+600000	loot	autoloot	corpse of a Giant	1890513395
+1797404729	coin	DaBot	50	40063	dungeon.are	+100	loot	(violence)	corpse of a Giant	1890513495
+1797404730	cmd	DaBot	50	40063	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (15/24 cleared), 106 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797404731	cmd	DaBot	50	40063	dungeon.are	standing	100	0	-	recite	sight 'gloomtread sandals'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797404738	cmd	DaBot	50	40063	dungeon.are	standing	100	0	-	recite	sight 'gloomtread sandals'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797404744	cmd	DaBot	50	40063	dungeon.are	standing	100	0	-	compare	'gloomtread sandals'	A) Gloomtread sandals -- Rare, item level 50 (+1 hidden) // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797404745	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. [-6] // A bat-haunted gallery	-	+
+1797404745	cmd	DaBot	50	40067	dungeon.are	standing	99	0	-	cast	'identify' 'gloomtread sandals'	Identifying it awakens a hidden power: +1 constitution. // Gloomtread sandals // Rare Armor                              Feet	-	+
