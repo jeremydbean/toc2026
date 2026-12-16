@@ -4660,6 +4660,80 @@ void do_wear( CHAR_DATA *ch, char *argument )
 
 	return;
     }
+    else if ( !IS_NPC(ch)
+         &&   ( !str_cmp( arg, "upgrade" ) || !str_cmp( arg, "upgrades" ) )
+         &&   get_obj_carry( ch, arg ) == NULL )
+    {
+	OBJ_DATA *tried[64];
+	int ntried = 0;
+	int equipped = 0;
+	bool recheck = false;
+	bool steel_fist = ( ch->class == CLASS_MONK
+	    && is_affected( ch, skill_lookup( "steel fist" ) ) );
+	int pass;
+
+	for ( pass = 0; pass < 30; pass++ )
+	{
+	    OBJ_DATA *best = NULL;
+	    double best_score = 0.0;
+	    int best_q = -2;
+
+	    for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
+	    {
+		double sc = 0.0;
+		int q, t;
+		bool skip = false;
+
+		if ( obj->wear_loc != WEAR_NONE || !can_see_obj( ch, obj ) )
+		    continue;
+		if ( steel_fist && obj->item_type == ITEM_WEAPON )
+		    continue;
+		for ( t = 0; t < ntried; t++ )
+		    if ( tried[t] == obj )
+		    {
+			skip = true;
+			break;
+		    }
+		if ( skip )
+		    continue;
+		if ( !gear_item_is_upgrade( ch, obj, &sc ) )
+		    continue;
+		q = dungeon_item_quality( obj );
+		if ( best == NULL || sc > best_score
+		||   ( sc == best_score && q > best_q ) )
+		{
+		    best = obj;
+		    best_score = sc;
+		    best_q = q;
+		}
+	    }
+	    if ( best == NULL )
+		break;
+	    if ( ntried < (int)(sizeof(tried) / sizeof(tried[0])) )
+		tried[ntried++] = best;
+	    {
+		bool metal = IS_SET( best->extra_flags, ITEM_METAL );
+
+		wear_obj( ch, best, true );
+		if ( best->carried_by != ch )
+		    break;
+		if ( best->wear_loc != WEAR_NONE )
+		{
+		    equipped++;
+		    if ( IS_AFFECTED( ch, AFF_SNEAK ) && metal )
+		    {
+			send_to_char( "But it sure will make it hard to sneak!\n\r", ch );
+			recheck = true;
+		    }
+		}
+	    }
+	}
+	if ( recheck )
+	    recheck_sneak( ch );
+	if ( equipped == 0 )
+	    send_to_char( "You are not carrying any gear upgrades.\n\r", ch );
+	return;
+    }
     else
     {
 	if ( ( obj = get_obj_carry( ch, arg ) ) == NULL )

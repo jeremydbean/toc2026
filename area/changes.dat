@@ -5,6 +5,12 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261216comparesets 2026-12-16
+COMPARE and Upgrade verdicts now account for gaining or losing dungeon item
+set bonuses (2-piece, 4-piece, and full-set bonuses) when evaluating a swap.
+Added WEAR UPGRADE (or WEAR UPGRADES) to automatically equip any carried gear
+upgrades (including rarer equal pieces and set-bonus upgrades).
+
 @ 20261216idscrolls 2026-12-16
 Identify scrolls (including dungeon Scrolls of Plain Sight) now always succeed
 when recited, even for characters without the Scrolls skill.

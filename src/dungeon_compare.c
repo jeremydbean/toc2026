@@ -823,6 +823,40 @@ bool identify_upgrade( CHAR_DATA *ch, OBJ_DATA *obj )
         && usable && score > DQ_EVEN;
 }
 
+bool gear_item_is_upgrade( CHAR_DATA *ch, OBJ_DATA *obj, double *score_out )
+{
+    GEAR_FIGURES a, b;
+    OBJ_DATA *worn = NULL;
+    double score, damage, tough;
+    bool usable = false;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL || obj == NULL
+    ||   obj->wear_loc != WEAR_NONE
+    ||   !ic_gear( obj ) )
+        return false;
+    if ( !gear_compare_figures( ch, obj, &worn, &a, &b, &score, &damage, &tough, &usable )
+    ||   !usable )
+        return false;
+    if ( score > DQ_EVEN )
+    {
+        if ( score_out != NULL )
+            *score_out = score;
+        return true;
+    }
+    if ( fabs( score ) <= DQ_EVEN )
+    {
+        int q_new  = dungeon_item_quality( obj );
+        int q_worn = worn != NULL ? dungeon_item_quality( worn ) : -1;
+        if ( q_new > q_worn )
+        {
+            if ( score_out != NULL )
+                *score_out = score + 1e-4 * ( q_new - q_worn );
+            return true;
+        }
+    }
+    return false;
+}
+
 /*
  * IDENTIFY's card (Dec 8, 2026; owner: "display like a World of Warcraft or
  * Diablo identify"): any item as a tooltip -- its name in its quality's

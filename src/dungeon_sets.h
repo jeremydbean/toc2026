@@ -45,6 +45,12 @@ void   dungeon_sets_tick       ( void );
 /* The Gear Finder's score of the set bonuses ch wears (dungeon_compare.c
    dungeon_gear_score adds it). */
 double dungeon_set_worn_score  ( CHAR_DATA *ch );
+/* Preview the set-bonus affects ch would wear if gone1/gone2/gone3 were
+   removed and added were equipped (any may be NULL). Pure, no mutation. */
+int    dungeon_set_preview     ( CHAR_DATA *ch,
+                                 const OBJ_DATA *gone1, const OBJ_DATA *gone2,
+                                 const OBJ_DATA *gone3, const OBJ_DATA *added,
+                                 AFFECT_DATA *out, int max );
 /* save.c: the pools to save, without what worn sets add (never saved). */
 void   dungeon_set_saved_pools ( CHAR_DATA *ch, int *hit, int *max_hit, long long *carry_hit,
                                  int *mana, int *max_mana, long long *carry_mana );

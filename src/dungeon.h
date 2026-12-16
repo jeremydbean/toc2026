@@ -220,6 +220,9 @@ void  dungeon_tooltip        ( CHAR_DATA *ch, OBJ_DATA *obj );
 void  identify_card          ( CHAR_DATA *ch, OBJ_DATA *obj );
 /* Would COMPARE call it an upgrade, for one who knows IDENTIFY? */
 bool  identify_upgrade       ( CHAR_DATA *ch, OBJ_DATA *obj );
+/* Whether carried item obj is a wearable upgrade for ch (better score, or
+   equal score with higher dungeon rarity); sets *score_out when non-NULL. */
+bool  gear_item_is_upgrade   ( CHAR_DATA *ch, OBJ_DATA *obj, double *score_out );
 /* "Upgrade: +9% damage per round over your longsword." on GET and when a
    personal drop lands; nothing for an item you could not wear. */
 void  dungeon_upgrade_line   ( CHAR_DATA *ch, OBJ_DATA *obj );

@@ -28,6 +28,7 @@
 #include "interp.h"
 #include "magic.h"
 #include "dungeon.h"
+#include "dungeon_sets.h"
 
 #define GEAR_TOUGH_WEIGHT   0.25    /* toughness, against damage at 1.0 */
 #define GEAR_EVEN           0.005   /* under half a percent is a tie */
@@ -66,6 +67,8 @@ struct gear_loadout
     long imm_flags;
     OBJ_DATA *main_weapon;
     OBJ_DATA *offhand;
+    OBJ_DATA *gone1;
+    OBJ_DATA *gone2;
     int hyrule_hero_tunic_count;
     int hyrule_blue_ring_count;
     int hyrule_red_ring_count;
@@ -702,6 +705,7 @@ static void gear_project_flags( CHAR_DATA *ch, OBJ_DATA *gone1,
                                 OBJ_DATA *gone2, GEAR_LOADOUT *loadout )
 {
     OBJ_DATA *obj;
+    AFFECT_DATA *paf;
     long all_aff = 0, all_aff2 = 0, all_imm = 0;
     long kept_aff = 0, kept_aff2 = 0, kept_imm = 0;
 
@@ -712,6 +716,26 @@ static void gear_project_flags( CHAR_DATA *ch, OBJ_DATA *gone1,
         gear_item_flags( obj, &all_aff, &all_aff2, &all_imm );
         if ( obj != gone1 && obj != gone2 )
             gear_item_flags( obj, &kept_aff, &kept_aff2, &kept_imm );
+    }
+    if ( gsn_dungeon_set > 0 )
+    {
+        for ( paf = ch->affected; paf != NULL; paf = paf->next )
+        {
+            if ( paf->type == gsn_dungeon_set )
+            {
+                if ( paf->bitvector != 0 )
+                    SET_BIT( all_aff, (long)(unsigned int)paf->bitvector );
+                else if ( paf->bitvector2 != 0 )
+                    SET_BIT( all_aff2, (long)(unsigned int)paf->bitvector2 );
+            }
+            else
+            {
+                if ( paf->bitvector != 0 )
+                    SET_BIT( kept_aff, (long)(unsigned int)paf->bitvector );
+                else if ( paf->bitvector2 != 0 )
+                    SET_BIT( kept_aff2, (long)(unsigned int)paf->bitvector2 );
+            }
+        }
     }
     loadout->affected_by = (ch->affected_by & ~all_aff) | kept_aff;
     loadout->affected_by2 = (ch->affected_by2 & ~all_aff2) | kept_aff2;
@@ -728,6 +752,7 @@ static void gear_base_loadout( CHAR_DATA *ch, OBJ_DATA *obj1, OBJ_DATA *obj2,
 {
     OBJ_DATA *gone1 = NULL;
     OBJ_DATA *gone2 = NULL;
+    AFFECT_DATA *paf;
 
     gear_loadout_from_char( ch, base );
     if ( obj1 != NULL && obj1->wear_loc != WEAR_NONE )
@@ -740,21 +765,41 @@ static void gear_base_loadout( CHAR_DATA *ch, OBJ_DATA *obj1, OBJ_DATA *obj2,
         gear_apply_item( ch, base, gone1, gone1->wear_loc, -1 );
     if ( gone2 != NULL )
         gear_apply_item( ch, base, gone2, gone2->wear_loc, -1 );
+    /* Strip live dungeon set bonuses from the base; gear_put_on re-evaluates
+       the exact set bonuses each candidate loadout activates. */
+    if ( gsn_dungeon_set > 0 )
+        for ( paf = ch->affected; paf != NULL; paf = paf->next )
+            if ( paf->type == gsn_dungeon_set )
+                gear_apply_affect( base, paf, -1 );
     gear_project_flags( ch, gone1, gone2, base );
+    base->gone1 = gone1;
+    base->gone2 = gone2;
 }
 
 static void gear_put_on( CHAR_DATA *ch, const GEAR_LOADOUT *base,
                          OBJ_DATA *obj, int slot, GEAR_LOADOUT *result )
 {
+    OBJ_DATA *gone3 = NULL;
+    AFFECT_DATA set_afs[64];
+    int nset, i;
+
     *result = *base;
-    if ( obj == NULL )
-        return;
-    /* A two-handed weapon takes the off hand with it. */
-    if ( slot == WEAR_WIELD && obj->item_type == ITEM_WEAPON
-        && IS_WEAPON_STAT( obj, WEAPON_TWO_HANDS )
-        && result->offhand != NULL )
-        gear_apply_item( ch, result, result->offhand, WEAR_SHIELD, -1 );
-    gear_apply_item( ch, result, obj, slot, 1 );
+    if ( obj != NULL )
+    {
+        /* A two-handed weapon takes the off hand with it. */
+        if ( slot == WEAR_WIELD && obj->item_type == ITEM_WEAPON
+            && IS_WEAPON_STAT( obj, WEAPON_TWO_HANDS )
+            && result->offhand != NULL )
+        {
+            gone3 = result->offhand;
+            gear_apply_item( ch, result, result->offhand, WEAR_SHIELD, -1 );
+        }
+        gear_apply_item( ch, result, obj, slot, 1 );
+    }
+    nset = dungeon_set_preview( ch, result->gone1, result->gone2, gone3, obj,
+                                set_afs, (int)(sizeof(set_afs) / sizeof(set_afs[0])) );
+    for ( i = 0; i < nset; i++ )
+        gear_apply_affect( result, &set_afs[i], 1 );
 }
 
 /* ------------------------------------------------------------------ */

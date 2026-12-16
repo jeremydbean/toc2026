@@ -1377,6 +1377,27 @@ test("wears rarer item when COMPARE says About the same", function()
   yes(not has(b.take(), "wear 'rusty helm'"), "does not wear lower-rarity equal item")
 end)
 
+test("warrior/thief/monk does not rest or quaff mana draughts for low mana", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { level = 30, class = "warrior" })
+  b.ap:gmcp("Char.Vitals", { hp = 500, maxhp = 500, mana = 10, maxmana = 200 })
+  b.ap:gmcp("Char.Items", {
+    inventory = { { name = "a dungeon mana draught" } },
+  })
+  b.ap:gmcp("Dungeon.Map", { run = 1, floor = 1, floors = 3, rooms = { { num = 40010, kind = "room" } } })
+  b.ap:gmcp("Room.Info", { num = 40010, name = "A corridor", exits = { n = 40011 } })
+  b.ap:gmcp("Room.Chars", { chars = {} })
+  b.ap.shrine_done = true
+  b.ap.shrine_pending = false
+  b.take()
+
+  b.tick(2)
+  local cmds = b.take()
+  yes(has(cmds, "n"), "keeps exploring instead of sleeping or drinking mana draught")
+  yes(not has(cmds, "sleep") and not has(cmds, "quaff mana"), "ignores low mana on warrior")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

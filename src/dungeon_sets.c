@@ -806,7 +806,7 @@ void dungeon_set_mark( OBJ_DATA *obj, int set_id, int run_id, CHAR_DATA *receive
 typedef struct dset_worn
 {
     const DSET *set;
-    OBJ_DATA *piece[DSET_PIECES];
+    const OBJ_DATA *piece[DSET_PIECES];
     int    n;
     double sumc;                    /* the counted pieces' summed ceilings */
 } DSET_WORN;
@@ -825,33 +825,46 @@ static int dset_class( const CHAR_DATA *ch )
 }
 
 /* The sets ch wears: a slot counts once, by its best piece. */
-static int dset_worn_sets( CHAR_DATA *ch, DSET_WORN *w, int max )
+static void dset_accum_piece( const OBJ_DATA *obj, DSET_WORN *w, int *n, int max )
+{
+    const DSET *s;
+    int id, i, k;
+
+    if ( obj == NULL || ( id = dungeon_set_of( obj ) ) <= 0
+    ||   ( s = dset_find( id ) ) == NULL
+    ||   ( k = dset_slot_index( s, dloot_piece_slot_name( obj ) ) ) < 0 )
+        return;
+    for ( i = 0; i < *n && w[i].set != s; i++ )
+        ;
+    if ( i == *n )
+    {
+        if ( *n >= max )
+            return;
+        memset( &w[*n], 0, sizeof(w[*n]) );
+        w[*n].set = s;
+        (*n)++;
+    }
+    if ( w[i].piece[k] == NULL || obj->level > w[i].piece[k]->level )
+        w[i].piece[k] = obj;
+}
+
+static int dset_worn_sets_ex( CHAR_DATA *ch,
+                              const OBJ_DATA *gone1, const OBJ_DATA *gone2,
+                              const OBJ_DATA *gone3, const OBJ_DATA *added,
+                              DSET_WORN *w, int max )
 {
     OBJ_DATA *obj;
     int n = 0, i, k, cls = dset_class( ch );
 
     for ( obj = ch->carrying; obj != NULL; obj = obj->next_content )
     {
-        const DSET *s;
-        int id;
-
-        if ( obj->wear_loc == WEAR_NONE || ( id = dungeon_set_of( obj ) ) <= 0
-        ||   ( s = dset_find( id ) ) == NULL
-        ||   ( k = dset_slot_index( s, dloot_piece_slot_name( obj ) ) ) < 0 )
+        if ( obj->wear_loc == WEAR_NONE
+        ||   obj == gone1 || obj == gone2 || obj == gone3 || obj == added )
             continue;
-        for ( i = 0; i < n && w[i].set != s; i++ )
-            ;
-        if ( i == n )
-        {
-            if ( n >= max )
-                continue;
-            memset( &w[n], 0, sizeof(w[n]) );
-            w[n].set = s;
-            n++;
-        }
-        if ( w[i].piece[k] == NULL || obj->level > w[i].piece[k]->level )
-            w[i].piece[k] = obj;
+        dset_accum_piece( obj, w, &n, max );
     }
+    if ( added != NULL )
+        dset_accum_piece( added, w, &n, max );
     for ( i = 0; i < n; i++ )
         for ( k = 0; k < w[i].set->npiece; k++ )
             if ( w[i].piece[k] != NULL )
@@ -860,6 +873,11 @@ static int dset_worn_sets( CHAR_DATA *ch, DSET_WORN *w, int max )
                 w[i].sumc += dloot_ceiling_for( w[i].piece[k], cls );
             }
     return n;
+}
+
+static int dset_worn_sets( CHAR_DATA *ch, DSET_WORN *w, int max )
+{
+    return dset_worn_sets_ex( ch, NULL, NULL, NULL, NULL, w, max );
 }
 
 /* What one point of a stat is worth to a class (the Gear Finder's). */
@@ -994,6 +1012,34 @@ double dungeon_set_worn_score( CHAR_DATA *ch )
         sum += sc;
     }
     return sum;
+}
+
+int dungeon_set_preview( CHAR_DATA *ch,
+                         const OBJ_DATA *gone1, const OBJ_DATA *gone2,
+                         const OBJ_DATA *gone3, const OBJ_DATA *added,
+                         AFFECT_DATA *out, int max )
+{
+    DSET_WORN w[DSET_MAX];
+    DSET_GIFT g[DSET_GIFTS];
+    int n, ng = 0, i, count = 0;
+
+    if ( ch == NULL || IS_NPC(ch) || ch->pcdata == NULL
+    ||   out == NULL || max <= 0 || gsn_dungeon_set <= 0 )
+        return 0;
+    n = dset_worn_sets_ex( ch, gone1, gone2, gone3, added, w, DSET_MAX );
+    for ( i = 0; i < n && ng < DSET_GIFTS; i++ )
+        ng += dset_gifts( w[i].set, w[i].n, w[i].sumc, dset_class( ch ),
+                          g + ng, DSET_GIFTS - ng, NULL );
+    for ( i = 0; i < ng && count < max; i++ )
+    {
+        memset( &out[count], 0, sizeof(out[count]) );
+        out[count].type = gsn_dungeon_set;
+        out[count].location = g[i].apply;
+        out[count].modifier = g[i].modifier;
+        out[count].bitvector = g[i].bitvector;
+        count++;
+    }
+    return count;
 }
 
 static void dset_strip( CHAR_DATA *ch )

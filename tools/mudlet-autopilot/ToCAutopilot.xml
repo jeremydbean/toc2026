@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-15.16"
+AP.VERSION = "2026-12-15.18"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -544,8 +544,17 @@ function AP:pct(cur, max)
   return math.floor(cur * 100 / max)
 end
 
+local NON_MANA_CLASSES = { warrior = true, thief = true, monk = true }
+
 function AP:hp_pct() return self:pct(self.hp, self.maxhp) end
 function AP:mana_pct() return self:pct(self.mana, self.maxmana) end
+
+function AP:uses_mana()
+  if not self.maxmana or self.maxmana &lt;= 0 then return false end
+  if not self.cfg.cast then return false end
+  if self.class and NON_MANA_CLASSES[self.class] then return false end
+  return true
+end
 
 function AP:in_dungeon()
   local r = self.room
@@ -1400,16 +1409,19 @@ function AP:line(text)
     self.waiting = nil
   elseif string.match(text, "^Found for you: .+%.$") then
     self.last_item = string.match(text, "^Found for you: (.+)%.$")
+    self.last_item_picked = false
   elseif string.match(text, "^You get .+ from ") and not string.match(text, "^You get %d+ %a+ coins?")
       and not string.match(text, "^You get %d+ %a+ coins? from") then
     self.last_item = string.match(text, "^You get (.+) from ")
+    self.last_item_picked = true
   elseif string.match(text, "^You get .+%.$") and not string.match(text, "^You get %d+ %a+ coins?") then
     self.last_item = string.match(text, "^You get (.+)%.$")
+    self.last_item_picked = true
   elseif string.match(text, "^Upgrade: ") and self.last_item then
     -- A dungeon piece better than what is worn: put it on using a precise
     -- multi-word target so WEAR hits this exact item instead of another
     -- piece sharing the last word (e.g. "of the bear").
-    if has(text, "(+1 hidden)") then
+    if has(text, "(+1 hidden)") and self.last_item_picked then
       self.hidden_items[#self.hidden_items + 1] = self.last_item
     end
     local target = item_target(self.last_item)
@@ -1418,13 +1430,15 @@ function AP:line(text)
       self:send("wear " .. target)
     end
     self.last_item = nil
+    self.last_item_picked = nil
   elseif string.match(text, "^Not an upgrade: ") and self.last_item then
-    if has(text, "(+1 hidden)") then
+    if has(text, "(+1 hidden)") and self.last_item_picked then
       self.hidden_items[#self.hidden_items + 1] = self.last_item
     end
     self.last_item = nil
+    self.last_item_picked = nil
   elseif string.match(text, "^About the same as ") and self.last_item then
-    if has(text, "(+1 hidden)") then
+    if has(text, "(+1 hidden)") and self.last_item_picked then
       self.hidden_items[#self.hidden_items + 1] = self.last_item
     end
     local worn_raw = string.match(text, "^About the same as (.+)%.$")
@@ -1556,6 +1570,11 @@ function AP:line(text)
       or has(text, "Every socket in") then
     if self.last_socket_item then
       self.socket_tried[self.last_socket_item] = 99
+    end
+  elseif has(text, "You can't find it.") or has(text, "You do not have that item.") then
+    if self.last_id_item then
+      self.compare_queue[self.last_id_item] = nil
+      self.last_id_item = nil
     end
   elseif has(text, "You mispronounce a syllable.") then
     self.recite_failed = true
@@ -2040,7 +2059,7 @@ function AP:decide(now)
       self:send("flee")
       self.need_rest = true
       self:wait(2)
-    elseif self.maxmana and self.maxmana &gt; 0 and self:mana_pct() &lt; self.cfg.rest_below_mana
+    elseif self:uses_mana() and self:mana_pct() &lt; self.cfg.rest_below_mana
         and self:quaff_draught(false, true) then
       self:wait(self.cfg.combat_every)
     elseif self:attack_spell() then
@@ -2079,7 +2098,7 @@ function AP:decide(now)
   if self.sleeping then
     local want = self.cfg.rest_until
     local mended = self:hp_pct() &gt;= want
-        and (self.maxmana == nil or self.maxmana &lt;= 0 or self:mana_pct() &gt;= want)
+        and (not self:uses_mana() or self:mana_pct() &gt;= want)
     local waiting_out_cooldown = not self:in_dungeon() and self.cooldown_until
         and now &lt; self.cooldown_until - 5
     if mended and not waiting_out_cooldown then
@@ -2506,12 +2525,12 @@ function AP:decide_dungeon(now)
   -- Hurt or drained: quaff a dropped healing/mana draught before sleeping.
   local low_hp = self:hp_pct() &lt; cfg.rest_below_hp
       or (self.need_rest and self:hp_pct() &lt; cfg.rest_until)
-  local low_mana = self.maxmana and self.maxmana &gt; 0
+  local low_mana = self:uses_mana()
       and (self:mana_pct() &lt; cfg.rest_below_mana
            or (self.need_rest and self:mana_pct() &lt; cfg.rest_until))
   if (low_hp or low_mana) and self:quaff_draught(low_hp, low_mana) then
     local mended_hp = self:hp_pct() &gt;= cfg.rest_until
-    local mended_mana = not (self.maxmana and self.maxmana &gt; 0) or self:mana_pct() &gt;= cfg.rest_until
+    local mended_mana = not self:uses_mana() or self:mana_pct() &gt;= cfg.rest_until
     if self.need_rest and mended_hp and mended_mana then
       self.need_rest = false
     end
@@ -2521,7 +2540,7 @@ function AP:decide_dungeon(now)
 
   -- Still hurt or drained with no draught left: mend, in the Healing Room when there is one.
   local low = self:hp_pct() &lt; cfg.rest_below_hp or self.tired or self.need_rest
-      or (self.maxmana and self.maxmana &gt; 0 and self:mana_pct() &lt; cfg.rest_below_mana)
+      or (self:uses_mana() and self:mana_pct() &lt; cfg.rest_below_mana)
   local heal = self:find_kind("healing", true)
   if low or ((self.hungry or self.thirsty) and heal) then
     -- Not found yet, and well enough to walk: look near the entry first.
