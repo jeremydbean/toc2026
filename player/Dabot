@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797458864
+LogO 1797458932
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 81407
+Plyd 81475
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 0 3 5
-MeleeRatio 1235 3
+SkillDamage 0 6 5
+MeleeRatio 994 6
 Scro 22
 Room 39800
 Dungeon 76 1797460024 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  227 227 252 252 214 214
+HMV  217 227 252 252 214 214
 NewGold 24
 NewPlat 12664
-NewCopp 369
+NewCopp 391
 NewSilv 35
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2317
+AchKills 2320
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797458864
+LastOut  1797458932
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  11800
+Exp  12155
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -242,7 +242,7 @@ Save  -1
 Alig  -1000
 Hit   2
 Dam   2
-ACs 78 78 78 82
+ACs 77 77 77 80
 Attr 13 13 13 13 13 9
 AMod 0 10 10 3 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -280,9 +280,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'   5   9 -15  17          0          0
-AffD 'sanctuary'  30  59   0   0        128          0
-AffD 'haste'  30  59   3   2    2097152          0
+AffD 'stone skin'   5   8 -15  17          0          0
+AffD 'sanctuary'  30  58   0   0        128          0
+AffD 'haste'  30  58   3   2    2097152          0
 End
 
 #O
@@ -3783,9 +3783,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 100
+Cond 99
 Repd 0
-Val  0 0 182 0 0
+Val  0 0 181 0 0
 End
 
 #O
@@ -3800,7 +3800,7 @@ End
 #O
 Vnum 3704
 Nest 0
-Wear 11
+Wear -1
 Cost 0
 Cond 100
 Repd 0
@@ -3841,6 +3841,40 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name shield magic~
+ShD  a shield~
+Desc A shield lies here.~
+ExtF 64
+Wear 11
+Lev  5
+Cost 1020
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe shield magic provenance~ a shield, item level 5.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Unlit Expanse (run 76), 2026-12-16; serial 1797458907000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #STASH
