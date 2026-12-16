@@ -57483,3 +57483,25 @@
 1797462601	cmd	DaBot	13	40006	dungeon.are	standing	60	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (5/20 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 665 experience, 0 quest points.	-	+
 1797462602	cmd	DaBot	13	40007	dungeon.are	standing	60	0	-	north		A slag-run corridor //   Heat breathes up through grates in the floor from fires far below. // Statues of bearded smiths stand guard in alcoves, hammers raised.  Molten	-	+
 1797462603	cmd	DaBot	13	40007	dungeon.are	standing	59	0	-	backstab	foe	Your backstab hits the elemental guardian. [-10] // Your backstab hits the elemental guardian. [-10] // Your backstab grazes the elemental guardian. [-6]	-	-
+1797462610	got	DaBot	13	40007	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the elemental guardian
+1797462610	coin	DaBot	13	40007	dungeon.are	+2	loot	autoloot	corpse of the elemental guardian	12664986999
+1797462610	coin	DaBot	13	40007	dungeon.are	+22	loot	(violence)	corpse of the elemental guardian	12664987021
+1797462610	cmd	DaBot	13	40007	dungeon.are	standing	59	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (6/20 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 776 experience, 0 quest points.	-	+
+1797462611	cmd	DaBot	13	40008	dungeon.are	standing	59	0	-	north		You choke and gag on noxious fumes that fill the air. // A furnace-warm passage //   Runes of oath and warning are cut deep into the stone above the doors.	-	+
+1797462612	cmd	DaBot	13	40008	dungeon.are	standing	49	0	-	backstab	foe	Your backstab hits a gnome scientist. [-9] // Your backstab scratches a gnome scientist. [-1] // Your backstab scratches a gnome scientist. [-1]	-	-
+1797462618	cmd	DaBot	13	40008	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797462618	cmd	DaBot	13	40008	dungeon.are	fighting	82	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797462622	coin	DaBot	13	40008	dungeon.are	+2	loot	autoloot	corpse of a gnome scientist	12664987023
+1797462622	coin	DaBot	13	40008	dungeon.are	+24	loot	(violence)	corpse of a gnome scientist	12664987047
+1797462622	cmd	DaBot	13	40008	dungeon.are	standing	100	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (7/20 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 909 experience, 0 quest points.	-	+
+1797462623	cmd	DaBot	13	40009	dungeon.are	standing	100	0	-	north		A quenching hall //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Heat breathes up through grates in the floor from fires far	-	+
+1797462624	cmd	DaBot	13	40010	dungeon.are	standing	100	0	-	west		A hall of cold anvils //   Heat breathes up through grates in the floor from fires far below. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797462626	cmd	DaBot	13	40013	dungeon.are	standing	100	0	-	north		A gallery of iron statues //   Heat breathes up through grates in the floor from fires far below.  Rails // for ore carts run along the floor and vanish into the dark.	-	+
+1797462627	cmd	DaBot	13	40013	dungeon.are	standing	100	0	-	kill	foe	A small elemental dodges your attack. // Your slash scratches a small elemental. [-4] // A small elemental parries your attack.	-	-
+1797462643	got	DaBot	13	40013	dungeon.are	39820	a Cracked dirk	weapon	13	66352	autoloot	corpse of a small elemental
+1797462643	coin	DaBot	13	40013	dungeon.are	+2	loot	autoloot	corpse of a small elemental	12664987049
+1797462643	coin	DaBot	13	40013	dungeon.are	+24	loot	(violence)	corpse of a small elemental	12664987073
+1797462643	cmd	DaBot	13	40013	dungeon.are	standing	99	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (8/20 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1042 experience, 0 quest points.	-	+
+1797462643	cmd	DaBot	13	40013	dungeon.are	standing	99	0	-	wear	'cracked dirk'	You stop using a Plain shortsword. // You wield a Cracked dirk. // A Cracked dirk feels like a part of you!	-	-
+1797462644	cmd	DaBot	13	40014	dungeon.are	standing	99	0	-	east		A gallery of iron statues //   The air is hot and dry and tastes of iron and old coal smoke.  Statues of // bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797462646	cmd	DaBot	13	40014	dungeon.are	standing	99	0	-	kill	foe	Your stab grazes the elemental guardian. [-7] // Your stab grazes the elemental guardian. [-6] // Your stab grazes the elemental guardian. [-6]	-	+
