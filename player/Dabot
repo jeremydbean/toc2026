@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797384890
+LogO 1797384947
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 27665
+Plyd 27722
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 349 485 35
-MeleeRatio 1465 485
+SkillDamage 336 488 36
+MeleeRatio 1602 488
 Scro 22
 Room 39800
 Dungeon 43 1797384490 0 0 889
 DRenown 483 483 0 20803 48 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
-HMV  444 563 729 1488 310 310
+HMV  509 563 589 1488 310 310
 NewGold 221
 NewPlat 54
-NewCopp 4134
+NewCopp 4369
 NewSilv 17
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 514
+AchKills 517
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -113,7 +113,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797384890
+LastOut  1797384947
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -125,9 +125,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3786
-Exp  72221
+Exp  72529
 Act  66812
-AfBy 2097152
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -161,11 +161,11 @@ Tutorial 1 1877823
 TutSchool 1
 Save  -8
 Alig  -1000
-Hit   2
-Dam   25
-ACs 57 57 57 57
+Hit   5
+Dam   30
+ACs 61 61 61 61
 Attr 13 13 13 13 13 9
-AMod 9 10 10 4 11 0
+AMod 7 10 10 4 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -173,7 +173,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 505 1488 310
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -240,7 +240,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  36  11   4   2    2097152          0
+AffD 'sanctuary'  35   8   0   0        128          0
+AffD 'haste'  35  10   4   2    2097152          0
 End
 
 #O
@@ -370,21 +371,6 @@ Cond 100
 Repd 0
 Val  7 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
@@ -1548,7 +1534,7 @@ ExtF 64
 Wear 7
 Lev  28
 Cost 571648
-Cond 100
+Cond 95
 Repd 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 28 -1 3 19 0 0
@@ -2013,7 +1999,7 @@ Name superior amulet bear magic~
 ShD  a Superior amulet of the Bear~
 Desc A Superior amulet of the Bear lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  32
 Cost 979584
 Cond 100
@@ -2372,7 +2358,7 @@ Name keen sabatons valhalla magic~
 ShD  Keen sabatons of Valhalla~
 Desc Keen sabatons of Valhalla lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  34
 Cost 1040808
 Cond 100
@@ -2445,7 +2431,7 @@ Nest 0
 Name plain sabatons common~
 ShD  Plain sabatons~
 Desc Plain sabatons lie here.~
-Wear 8
+Wear -1
 Lev  34
 Cost 520404
 Cond 100
@@ -2759,6 +2745,57 @@ ExDe grim hood valhalla magic provenance~ a Grim hood of Valhalla, item level 36
 Quality: magic; made for a warrior.
 Found by DaBot on floor 4 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384878000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name warding amulet draga magic~
+ShD  a Warding amulet of Draga~
+Desc A Warding amulet of Draga lies here.~
+ExtF 64
+Wear 3
+Lev  36
+Cost 1102032
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 36 -1 3 19 0 0
+Affect -1 36 -1 -6 17 0 0
+ExDe warding amulet draga magic provenance~ a Warding amulet of Draga, item level 36.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 5 of The Hollow Deeps (run 43), 2026-12-16; serial 1797384923000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  36
+Cost 275508
+Cond 100
+Repd 0
+Val  36 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  36
+Cost 275508
+Cond 100
+Repd 0
+Val  36 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
