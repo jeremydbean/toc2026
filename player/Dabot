@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797436720
+LogO 1797436791
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 59263
+Plyd 59334
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 9 1000 50
-MeleeRatio 2261 1000
+SkillDamage 16 1000 50
+MeleeRatio 1936 1000
 Scro 22
 Room 39800
 Dungeon 58 1797436961 20803 879 889
@@ -45,10 +45,10 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 2
 DMastery forge 2
-HMV  1209 1253 29 1995 394 394
+HMV  1253 1253 7 1995 394 394
 NewGold 96
 NewPlat 5773
-NewCopp 6247
+NewCopp 6547
 NewSilv 63
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1379
+AchKills 1382
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -139,7 +139,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797436720
+LastOut  1797436791
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -199,7 +199,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 12 12
+Cond 0 11 11
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -267,8 +267,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'haste'   2  58   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'   2  57   3   2    2097152          0
 End
 
 #O
@@ -7719,6 +7719,36 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
