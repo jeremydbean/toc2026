@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797445714
+LogO 1797445785
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 68257
+Plyd 68328
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 37 1000 51
-MeleeRatio 2143 1000
+SkillDamage 28 1000 51
+MeleeRatio 2016 1000
 Scro 22
 Room 39800
 Dungeon 66 1797446785 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1298 1298 16 2030 400 400
+HMV  1181 1298 19 2030 400 400
 NewGold 63
 NewPlat 9484
-NewCopp 456
+NewCopp 768
 NewSilv 79
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1819
+AchKills 1822
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -145,7 +145,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797445714
+LastOut  1797445785
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -157,7 +157,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  105877
+Exp  106273
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -273,8 +273,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  47  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  47  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -9730,6 +9730,39 @@ Val  15 15 15 15 0
 ExDe rusted kite shield junk provenance~ a Rusted kite shield, item level 51.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 1 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797445698000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name moth-eaten shield junk~
+ShD  a Moth-eaten shield~
+Desc A Moth-eaten shield lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe moth-eaten shield junk provenance~ a Moth-eaten shield, item level 51.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 2 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797445759000.
 ~
 End
 

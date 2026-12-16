@@ -52197,3 +52197,14 @@
 1797445738	cmd	DaBot	51	40193	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (2/21 cleared), 118 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797445739	cmd	DaBot	51	40194	dungeon.are	standing	100	0	-	north		A glittering crystal pocket //   Loose stones shift underfoot, and the sound echoes away.  A crude fire // pit holds ashes that are not quite cold.	-	+
 1797445740	cmd	DaBot	51	40194	dungeon.are	standing	100	0	-	kill	foe	Your slash >>> ANNIHILATES <<< a goblin captain! [-216] // Your slash DISEMBOWELS a goblin captain! [-41] // A goblin captain parries your attack.	-	-
+1797445759	got	DaBot	51	40194	dungeon.are	39829	a Moth-eaten shield	armor	51	13790502	autoloot	corpse of a goblin captain
+1797445759	coin	DaBot	51	40194	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	9484638462
+1797445759	coin	DaBot	51	40194	dungeon.are	+102	loot	(violence)	corpse of a goblin captain	9484638564
+1797445759	cmd	DaBot	51	40194	dungeon.are	standing	97	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (3/21 cleared), 118 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445760	cmd	DaBot	51	40195	dungeon.are	standing	97	0	-	north		A den strewn with gnawed bones //   A cold wind breathes out of a crack too narrow to follow.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1797445767	cmd	DaBot	51	40195	dungeon.are	fighting	85	0	fight	kill	foe	You do the best you can!	-	-
+1797445783	coin	DaBot	51	40195	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	9484638566
+1797445783	coin	DaBot	51	40195	dungeon.are	+102	loot	(violence)	corpse of a goblin captain	9484638668
+1797445783	cmd	DaBot	51	40195	dungeon.are	standing	88	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (4/21 cleared), 117 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797445784	cmd	DaBot	51	40196	dungeon.are	standing	88	0	-	north		A glittering crystal pocket //   Veins of pale quartz catch what little light there is.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797445785	cmd	DaBot	51	40196	dungeon.are	standing	88	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a giant spider! [-112] // Your slash === OBLITERATES === a giant spider! [-130] // A giant spider dodges your attack.	-	+
