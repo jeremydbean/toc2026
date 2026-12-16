@@ -43811,3 +43811,33 @@
 1797403561	cmd	DaBot	50	40253	dungeon.are	fighting	100	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a lacedon! [-89] // A lacedon is DEAD!!	-	+
 1797403564	cmd	DaBot	50	40253	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 4 of 4 at level 50 (2/16 cleared), 104 min left. // Below waits Vessiane the Last Mourner: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
 1797403564	cmd	DaBot	50	40254	dungeon.are	standing	100	0	-	east		A cold embalming room //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797403565	cmd	DaBot	50	40254	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death wounds An Ash Wraith. [-19]	-	-
+1797403568	cmd	DaBot	50	40254	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ An Ash Wraith! [-96]	-	-
+1797403571	cmd	DaBot	50	40254	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** An Ash Wraith! [-73]	-	-
+1797403574	cmd	DaBot	50	40254	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES An Ash Wraith! [-52]	-	-
+1797403576	got	DaBot	50	40254	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of An Ash Wraith
+1797403576	got	DaBot	50	40254	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of An Ash Wraith
+1797403576	coin	DaBot	50	40254	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	1273100043
+1797403576	coin	DaBot	50	40254	dungeon.are	+96	loot	cast	corpse of An Ash Wraith	1273100139
+1797403576	cmd	DaBot	50	40254	dungeon.are	fighting	100	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death === OBLITERATES === An Ash Wraith! [-121] // An Ash Wraith is DEAD!!	-	+
+1797403579	cmd	DaBot	50	40254	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 4 of 4 at level 50 (3/16 cleared), 104 min left. // Below waits Vessiane the Last Mourner: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797403580	cmd	DaBot	50	40255	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   The air is cold and smells of wet stone and old incense.  Faded paintings // of mourners walk in procession along the plaster.	-	+
+1797403581	cmd	DaBot	50	40256	dungeon.are	standing	100	0	-	east		A hall of stone coffins //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797403582	cmd	DaBot	50	40256	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death grazes An ominous mummy. [-6]	-	-
+1797403585	cmd	DaBot	50	40256	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death decimates An ominous mummy! [-26]	-	-
+1797403588	cmd	DaBot	50	40256	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** An ominous mummy! [-57]	-	-
+1797403590	cmd	DaBot	50	40256	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** An ominous mummy! [-69]	-	-
+1797403591	got	DaBot	50	40256	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of An ominous mummy
+1797403591	got	DaBot	50	40256	dungeon.are	39827	Stormgrasp gauntlets	armor	50	54080400	autoloot	corpse of An ominous mummy
+1797403591	got	DaBot	50	40256	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of An ominous mummy
+1797403591	coin	DaBot	50	40256	dungeon.are	+3000000	loot	autoloot	corpse of An ominous mummy	1276100139
+1797403591	coin	DaBot	50	40256	dungeon.are	+3400	loot	autoloot	corpse of An ominous mummy	1276103539
+1797403591	coin	DaBot	50	40256	dungeon.are	+41	loot	autoloot	corpse of An ominous mummy	1276103580
+1797403591	coin	DaBot	50	40256	dungeon.are	+670000	loot	autoloot	corpse of An ominous mummy	1276773580
+1797403591	coin	DaBot	50	40256	dungeon.are	+96	loot	(violence)	corpse of An ominous mummy	1276773676
+1797403593	cmd	DaBot	50	40256	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 4 of 4 at level 50 (4/16 cleared), 103 min left. // Below waits Vessiane the Last Mourner: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797403594	cmd	DaBot	50	40256	dungeon.are	standing	100	0	-	wear	'stormgrasp gauntlets'	You stop using the Starless gauntlets. // You wear Stormgrasp gauntlets on your hands.	-	-
+1797403594	cmd	DaBot	50	40256	dungeon.are	standing	100	0	-	recite	sight 'stormgrasp gauntlets'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797403598	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=35 mobs_fought=34 secs=900
+1797403600	cmd	DaBot	50	40256	dungeon.are	standing	100	0	-	compare	'stormgrasp gauntlets'	Stormgrasp gauntlets is not something you can wear.	-	-
+1797403600	cmd	DaBot	50	40256	dungeon.are	standing	100	0	-	cast	'identify' 'stormgrasp gauntlets'	Identifying it awakens a hidden power: +1 strength. // Stormgrasp gauntlets // Rare Armor                             Hands	-	+

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797403531
+LogO 1797403596
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 46301
+Plyd 46366
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 180 813 50
-MeleeRatio 1601 813
+SkillDamage 283 817 50
+MeleeRatio 1751 817
 Scro 22
 Room 39800
 Dungeon 49 1797403765 20803 146 889
@@ -43,11 +43,11 @@ DMastery void 8
 DMastery crypt 3
 DMastery cave 4
 DMastery bandit 1
-HMV  1273 1278 1173 1989 394 394
-NewGold 13809
-NewPlat 1135
-NewCopp 1448
-NewSilv 84
+HMV  1278 1278 704 1989 394 394
+NewGold 13876
+NewPlat 1138
+NewCopp 1876
+NewSilv 118
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 842
+AchKills 846
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797403531
+LastOut  1797403596
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -181,8 +181,8 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -3
 Alig  -1000
-Hit   24
-Dam   55
+Hit   22
+Dam   58
 ACs 57 57 57 57
 Attr 13 13 13 13 13 9
 AMod 8 10 10 7 12 9
@@ -193,7 +193,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -261,11 +261,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  50   5   4  19          0          0
-AffD 'bless'  48   5   7  18          0          0
-AffD 'luck'  49  24   9  26          0          0
-AffD 'haste'  50  59   4   2    2097152          0
-AffD 'sanctuary'  40  59   0   0        128          0
+AffD 'bless'  50   4   4  19          0          0
+AffD 'bless'  48   4   7  18          0          0
+AffD 'luck'  49  23   9  26          0          0
+AffD 'haste'  49  58   4   2    2097152          0
+AffD 'sanctuary'  40  58   0   0        128          0
 End
 
 #O
@@ -828,7 +828,7 @@ Name starless gauntlets set epic~
 ShD  the Starless gauntlets~
 Desc The Starless gauntlets lie here.~
 ExtF 192
-Wear 9
+Wear -1
 Lev  30
 Cost 2755080
 Cond 100
@@ -2583,21 +2583,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3725,6 +3710,92 @@ ExDe fine whip common provenance~ a Fine whip, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403525000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name stormgrasp gauntlets rare~
+ShD  Stormgrasp gauntlets~
+Desc Stormgrasp gauntlets lie here.~
+ExtF 64
+Wear 9
+Lev  50
+Cost 54080400
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 301 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 4 19 0 0
+Affect -1 50 -1 4 19 0 0
+ExDe stormgrasp gauntlets rare provenance~ Stormgrasp gauntlets, item level 50.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 4 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403591000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
