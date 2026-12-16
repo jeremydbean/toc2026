@@ -53794,3 +53794,14 @@
 1797449809	item	DaBot	53	40062	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797449809	cmd	DaBot	53	40063	dungeon.are	standing	100	0	-	east		A smoking corridor //   Black glass crunches underfoot where the rock once ran like water.  The // stink of sulphur hangs heavy here.  Vents in the floor hiss with scalding	-	+
 1797449811	cmd	DaBot	53	40063	dungeon.are	standing	99	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** the Great Red Dragon! [-60]	-	-
+1797449819	coin	DaBot	53	40063	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	10343773443
+1797449819	coin	DaBot	53	40063	dungeon.are	+100	loot	(violence)	corpse of the Great Red Dragon	10343773543
+1797449819	cmd	DaBot	53	40063	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 53 (2/22 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3177 experience, 0 quest points.	-	+
+1797449820	cmd	DaBot	53	40064	dungeon.are	standing	100	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-12] // A ruined forge	-	+
+1797449822	cmd	DaBot	53	40064	dungeon.are	standing	99	1	-	kill	foe	The Great Red Dragon dodges your attack. // The Great Red Dragon parries your attack. // Your slash === OBLITERATES === the Great Red Dragon! [-131]	-	+
+1797449834	coin	DaBot	53	40064	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	10343773545
+1797449834	coin	DaBot	53	40064	dungeon.are	+102	loot	(violence)	corpse of the Great Red Dragon	10343773647
+1797449834	cmd	DaBot	53	40064	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 53 (3/22 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3277 experience, 0 quest points.	-	+
+1797449835	cmd	DaBot	53	40065	dungeon.are	standing	100	0	-	east		A scorched tunnel //   Embers drift past on a hot wind from somewhere deeper.  Every so often // the floor trembles, and dust sifts down.	-	+
+1797449836	cmd	DaBot	53	40065	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797449838	cmd	DaBot	53	40065	dungeon.are	standing	100	1	-	kill	foe	Your slash *** DEVASTATES *** Cinderjaw! [-77] // Your slash ^^^ DESTROYS ^^^ Cinderjaw! [-102] // Cinderjaw parries your attack.	-	-
