@@ -39952,3 +39952,18 @@
 1797392499	cmd	DaBot	45	40061	dungeon.are	standing	66	0	-	south		A Healing Room //   Somewhere water runs, loud in the dark and never seen.  A cold wind // breathes out of a crack too narrow to follow.  This is a healing room.	-	+
 1797392500	cmd	DaBot	45	40064	dungeon.are	standing	66	0	-	south		A cavern of broken columns //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
 1797392501	cmd	DaBot	45	40064	dungeon.are	standing	66	0	-	cast	'harm' foe	Your harm spell injures a Giant. [-13]	-	-
+1797392504	cmd	DaBot	45	40064	dungeon.are	fighting	68	0	fight	cast	'harm'	Your harm spell wounds a Giant. [-19]	-	-
+1797392507	cmd	DaBot	45	40064	dungeon.are	fighting	69	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a Giant! [-76]	-	-
+1797392509	cmd	DaBot	45	40064	dungeon.are	fighting	72	0	fight	cast	'harm'	Your harm spell devastates a Giant! [-31]	-	-
+1797392512	cmd	DaBot	45	40064	dungeon.are	fighting	72	0	fight	cast	'harm'	Your harm spell devastates a Giant! [-30]	-	-
+1797392515	cmd	DaBot	45	40064	dungeon.are	fighting	73	0	fight	cast	'harm'	Your harm spell devastates a Giant! [-29]	-	-
+1797392518	cmd	DaBot	45	40064	dungeon.are	fighting	75	0	fight	cast	'harm'	Your harm spell hits a Giant. [-9]	-	-
+1797392518	got	DaBot	45	40064	dungeon.are	39825	Battleworn leggings	armor	45	688770	autoloot	corpse of a Giant
+1797392518	got	DaBot	45	40064	dungeon.are	39837	a draught of deep healing	potion	45	344385	autoloot	corpse of a Giant
+1797392518	coin	DaBot	45	40064	dungeon.are	+1	loot	autoloot	corpse of a Giant	160125720
+1797392518	coin	DaBot	45	40064	dungeon.are	+88	loot	(violence)	corpse of a Giant	160125808
+1797392521	cmd	DaBot	45	40064	dungeon.are	standing	75	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 45 (4/23 cleared), 124 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797392521	cmd	DaBot	45	40067	dungeon.are	standing	75	0	-	south		A narrow crawlway //   Somewhere water runs, loud in the dark and never seen.  Veins of pale // quartz catch what little light there is.	-	+
+1797392521	cmd	DaBot	45	40067	dungeon.are	standing	75	0	-	south		Alas, you cannot go that way.	-	-
+1797392522	cmd	DaBot	45	40067	dungeon.are	standing	75	0	-	kill	foe	A Giant dodges your attack. // A Giant dodges your attack. // A Giant parries your attack.	-	+
+1797392525	cmd	DaBot	45	40067	dungeon.are	fighting	78	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a Giant! [-43]	-	-
