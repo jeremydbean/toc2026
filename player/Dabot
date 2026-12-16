@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797454671
+LogO 1797454743
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 77214
+Plyd 77286
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 9 1000 54
-MeleeRatio 1936 1000
+SkillDamage 25 1000 54
+MeleeRatio 1982 1000
 Scro 22
 Room 39800
 Dungeon 72 1797454805 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1350 1352 21 2137 418 418
+HMV  1352 1352 7 2137 418 418
 NewGold 3003
 NewPlat 11293
-NewCopp 5484
+NewCopp 6010
 NewSilv 31
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2175
+AchKills 2180
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797454671
+LastOut  1797454743
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,9 +277,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  54   9   3   2    2097152          0
-AffD 'stone skin'  54   6 -64  17          0          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  53   8   3   2    2097152          0
+AffD 'stone skin'  54   5 -64  17          0          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -12228,6 +12228,30 @@ ExDe sound mantle common provenance~ a Sound mantle, item level 54.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797454618000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
