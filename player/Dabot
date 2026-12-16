@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797440181
+LogO 1797440232
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 62724
+Plyd 62775
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 1997 1000
+MeleeRatio 1911 1000
 Scro 22
 Room 39800
 Dungeon 61 1797440645 20803 1143 889
@@ -47,10 +47,10 @@ DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
 DMastery frost 1
-HMV  1253 1253 14 1995 394 394
+HMV  1245 1253 17 1995 394 394
 NewGold 2795
 NewPlat 7268
-NewCopp 4803
+NewCopp 4995
 NewSilv 72
 BankCP 0
 IntTime 1797429962
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1568
+AchKills 1570
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -143,7 +143,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797440181
+LastOut  1797440232
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 2 2
+Cond 0 1 1
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -271,12 +271,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'giant strength'  48   2   5  19          0          0
-AffD 'giant strength'  47   2   3   1          0          0
-AffD 'bless'  49   1   4  19          0          0
-AffD 'bless'  49   1   7  18          0          0
-AffD 'haste'  43  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'giant strength'  47   1   5  19          0          0
+AffD 'giant strength'  47   1   3   1          0          0
+AffD 'bless'  49   0   4  19          0          0
+AffD 'bless'  48   0   7  18          0          0
+AffD 'haste'  43  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -8547,6 +8547,15 @@ Cond 100
 Repd 0
 Val  50 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #END
