@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-15.11"
+AP.VERSION = "2026-12-15.12"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -2584,8 +2584,10 @@ function AP:command(arg)
     for _, name in ipairs(self.dungeon_gear or {}) do
       self.compare_queue[name] = true
     end
+    if self.cfg.cast and next(self.spells) == nil then self:read_spells() end
     self:send("inventory")
     self:send("equipment")
+    self:wait(1.5)
     self.last_said = nil
     if not self.running then
       self.gear_only = true
@@ -2667,12 +2669,22 @@ local function lookup(name)
   return node
 end
 
+local function subscribe_dungeon()
+  if type(sendGMCP) == "function" then
+    pcall(sendGMCP, 'Core.Supports.Add ["Dungeon 1"]')
+  end
+end
+
 for _, name in ipairs(PACKAGES) do
   M.ids.events[#M.ids.events + 1] = registerAnonymousEventHandler("gmcp." .. name, function()
     local ok, err = pcall(M.brain.gmcp, M.brain, name, lookup(name))
     if not ok then cecho("\n&lt;red&gt;[autopilot] " .. tostring(err) .. "&lt;reset&gt;\n") end
   end)
 end
+M.ids.events[#M.ids.events + 1] = registerAnonymousEventHandler("sysProtocolEnabled", function(_, proto)
+  if proto == "GMCP" then subscribe_dungeon() end
+end)
+subscribe_dungeon()
 
 M.ids.trigger = tempRegexTrigger("^(.*)$", function()
   local ok, err = pcall(M.brain.line, M.brain, line)
@@ -2700,6 +2712,9 @@ end
 M.ids.alias = tempAlias("^ap(?:\\s+(.*))?$", function()
   local arg = matches[2] or ""
   local low = arg:lower()
+  if low:match("^%s*gear") or low:match("^%s*start") or low:match("^%s*on") then
+    subscribe_dungeon()
+  end
   if low:match("^%s*gear") then prime() end
   M.brain:command(arg)
   if low:match("^%s*start") or low:match("^%s*on") then prime() end

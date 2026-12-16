@@ -33,12 +33,22 @@ local function lookup(name)
   return node
 end
 
+local function subscribe_dungeon()
+  if type(sendGMCP) == "function" then
+    pcall(sendGMCP, 'Core.Supports.Add ["Dungeon 1"]')
+  end
+end
+
 for _, name in ipairs(PACKAGES) do
   M.ids.events[#M.ids.events + 1] = registerAnonymousEventHandler("gmcp." .. name, function()
     local ok, err = pcall(M.brain.gmcp, M.brain, name, lookup(name))
     if not ok then cecho("\n<red>[autopilot] " .. tostring(err) .. "<reset>\n") end
   end)
 end
+M.ids.events[#M.ids.events + 1] = registerAnonymousEventHandler("sysProtocolEnabled", function(_, proto)
+  if proto == "GMCP" then subscribe_dungeon() end
+end)
+subscribe_dungeon()
 
 M.ids.trigger = tempRegexTrigger("^(.*)$", function()
   local ok, err = pcall(M.brain.line, M.brain, line)
@@ -66,6 +76,9 @@ end
 M.ids.alias = tempAlias("^ap(?:\\s+(.*))?$", function()
   local arg = matches[2] or ""
   local low = arg:lower()
+  if low:match("^%s*gear") or low:match("^%s*start") or low:match("^%s*on") then
+    subscribe_dungeon()
+  end
   if low:match("^%s*gear") then prime() end
   M.brain:command(arg)
   if low:match("^%s*start") or low:match("^%s*on") then prime() end

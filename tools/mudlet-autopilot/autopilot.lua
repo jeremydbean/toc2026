@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-15.11"
+AP.VERSION = "2026-12-15.12"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -2461,8 +2461,10 @@ function AP:command(arg)
     for _, name in ipairs(self.dungeon_gear or {}) do
       self.compare_queue[name] = true
     end
+    if self.cfg.cast and next(self.spells) == nil then self:read_spells() end
     self:send("inventory")
     self:send("equipment")
+    self:wait(1.5)
     self.last_said = nil
     if not self.running then
       self.gear_only = true
