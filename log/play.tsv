@@ -54219,3 +54219,22 @@
 1797451307	cmd	DaBot	53	40221	dungeon.are	standing	99	0	-	west		A forgotten shrine //   The floor is slick with green slime.  Strands of black weed hang from the // ceiling, dripping.  A shrine of pale stone glows faintly above the	-	+
 1797451308	cmd	DaBot	53	40221	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
 1797451310	cmd	DaBot	53	40221	dungeon.are	standing	99	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a koalinth! [-119] // Your slash === OBLITERATES === a koalinth! [-142] // A koalinth parries your attack.	-	+
+1797451327	got	DaBot	53	40221	dungeon.are	39826	Frayed boots	armor	53	14331306	autoloot	corpse of a koalinth
+1797451327	coin	DaBot	53	40221	dungeon.are	+2	loot	autoloot	corpse of a koalinth	10685838144
+1797451327	coin	DaBot	53	40221	dungeon.are	+102	loot	(violence)	corpse of a koalinth	10685838246
+1797451327	cmd	DaBot	53	40221	dungeon.are	standing	98	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (1/17 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3640 experience, 0 quest points.	-	+
+1797451328	cmd	DaBot	53	40222	dungeon.are	standing	98	0	-	west		A Healing Room //   Somewhere the tide booms against stone, far off and deep.  The water here // is very still and very black.  This is a healing room.  Nothing is placed	-	+
+1797451329	cmd	DaBot	53	40223	dungeon.are	standing	98	0	-	north		A narrow water tunnel //   The floor is slick with green slime.  Small things dart away through the // water at your feet.	-	+
+1797451330	cmd	DaBot	53	40223	dungeon.are	standing	98	1	-	kill	foe	Your slash === OBLITERATES === a koalinth! [-130] // Your slash <<< ERADICATES >>> a koalinth! [-171] // Your slash ^^^ DESTROYS ^^^ a koalinth! [-118]	-	+
+1797451345	coin	DaBot	53	40223	dungeon.are	+2	loot	autoloot	corpse of a koalinth	10685838248
+1797451345	coin	DaBot	53	40223	dungeon.are	+102	loot	(violence)	corpse of a koalinth	10685838350
+1797451345	cmd	DaBot	53	40223	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (2/17 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3758 experience, 0 quest points.	-	+
+1797451346	cmd	DaBot	53	40224	dungeon.are	standing	100	0	-	north		A flooded passage //   Cold water swirls about your knees, smelling of salt and rot.  Small // things dart away through the water at your feet.	-	+
+1797451348	cmd	DaBot	53	40224	dungeon.are	standing	100	3	-	kill	foe	A morkoth parries your attack. // A morkoth dodges your attack. // Your slash <<< ERADICATES >>> a morkoth! [-160]	-	-
+1797451349	item	DaBot	53	40224	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=74 cond=100 inside=0	obj_update
+1797451349	item	DaBot	53	40224	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797451354	got	DaBot	53	40224	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a morkoth
+1797451354	got	DaBot	53	40224	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of a morkoth
+1797451354	coin	DaBot	53	40224	dungeon.are	+2	loot	autoloot	corpse of a morkoth	10685838352
+1797451354	coin	DaBot	53	40224	dungeon.are	+98	loot	(violence)	corpse of a morkoth	10685838450
+1797451354	cmd	DaBot	53	40224	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (3/17 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3858 experience, 0 quest points.	-	+
