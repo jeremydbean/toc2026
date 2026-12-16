@@ -38311,3 +38311,13 @@
 1797388371	cmd	DaBot	40	40227	dungeon.are	standing	89	1	-	inventory		You are carrying: // (12) a strong healing draught //      a Rusted armband	-	+
 1797388372	cmd	DaBot	40	40227	dungeon.are	standing	89	0	-	kill	foe	Your pound *** DEVASTATES *** an Orgeem Imp! [-74] // An Orgeem Imp parries your attack. // Your pound ^^^ DESTROYS ^^^ an Orgeem Imp! [-96]	-	+
 1797388401	cmd	DaBot	40	40227	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS an Orgeem Imp! [-46]	-	-
+1797388410	coin	DaBot	40	40227	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	91328680
+1797388410	coin	DaBot	40	40227	dungeon.are	+80	loot	(violence)	corpse of an Orgeem Imp	91328760
+1797388410	cmd	DaBot	40	40227	dungeon.are	standing	91	0	-	dungeon		The Starless Reach (Nightmare 1), floor 3 of 5 at level 39 (9/21 cleared), 81 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair	-	+
+1797388411	cmd	DaBot	40	40227	dungeon.are	standing	91	0	-	kill	foe	The daemon parries your attack. // The daemon dodges your attack. // The daemon parries your attack.	-	-
+1797388443	got	DaBot	40	40227	dungeon.are	39825	Moth-eaten legguards	armor	40	612240	autoloot	corpse of the daemon
+1797388443	got	DaBot	40	40227	dungeon.are	39837	a strong healing draught	potion	40	306120	autoloot	corpse of the daemon
+1797388443	coin	DaBot	40	40227	dungeon.are	+1	loot	autoloot	corpse of the daemon	91328761
+1797388443	coin	DaBot	40	40227	dungeon.are	+86	loot	(violence)	corpse of the daemon	91328847
+1797388443	cmd	DaBot	40	40227	dungeon.are	standing	73	0	-	dungeon		The Starless Reach (Nightmare 1), floor 3 of 5 at level 39 (10/21 cleared), 81 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stai	-	+
+1797388444	cmd	DaBot	40	40227	dungeon.are	standing	73	0	-	kill	foe	The daemon parries your attack. // The daemon parries your attack. // The daemon dodges your attack.	-	+
