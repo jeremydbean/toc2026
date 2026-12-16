@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797450504
+LogO 1797450580
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 73047
+Plyd 73123
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -48,7 +48,7 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 3
 DMastery fungal 1
-HMV  1330 1330 19 2102 412 412
+HMV  1298 1330 22 2102 412 412
 NewGold 77
 NewPlat 10343
 NewCopp 5688
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797450504
+LastOut  1797450580
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -275,8 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  32  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  32  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
