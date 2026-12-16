@@ -43319,3 +43319,17 @@
 1797402588	cmd	DaBot	50	40163	dungeon.are	standing	100	0	-	east		A bone-lined gallery //   Rusted iron rings are set into the walls at shoulder height.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
 1797402589	cmd	DaBot	50	40164	dungeon.are	standing	100	0	-	east		A narrow burial passage //   Bones are stacked in the walls here, skulls facing out in neat rows. // Rusted iron rings are set into the walls at shoulder height.	-	+
 1797402591	cmd	DaBot	50	40164	dungeon.are	standing	100	0	-	kill	foe	The lost soul parries your attack. // Your pound ^^^ DESTROYS ^^^ the lost soul! [-98] // The lost soul parries your attack.	-	-
+1797402600	got	DaBot	50	40164	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of the lost soul
+1797402600	coin	DaBot	50	40164	dungeon.are	+1	loot	autoloot	corpse of the lost soul	883619112
+1797402600	coin	DaBot	50	40164	dungeon.are	+94	loot	(violence)	corpse of the lost soul	883619206
+1797402600	cmd	DaBot	50	40164	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 50 (2/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797402602	cmd	DaBot	50	40165	dungeon.are	standing	100	0	-	east		A hall of stone coffins //   A draught moves along the floor, though there is no door to let it in. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797402603	cmd	DaBot	50	40165	dungeon.are	standing	100	0	-	west		The Death knight lunges into your path before you can get away! // You dodge the Death knight's attack.	-	-
+1797402624	coin	DaBot	50	40165	dungeon.are	+1	loot	autoloot	corpse of the Death knight	883619207
+1797402624	coin	DaBot	50	40165	dungeon.are	+96	loot	(violence)	corpse of the Death knight	883619303
+1797402635	cmd	DaBot	50	40165	dungeon.are	fighting	100	1	fight	inventory		You are carrying: // (11) a draught of deep healing // ( 2) a cut emerald	-	+
+1797402648	got	DaBot	50	40165	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of the lost soul
+1797402648	coin	DaBot	50	40165	dungeon.are	+1	loot	autoloot	corpse of the lost soul	883619304
+1797402648	coin	DaBot	50	40165	dungeon.are	+98	loot	(violence)	corpse of the lost soul	883619402
+1797402648	cmd	DaBot	50	40165	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 50 (4/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797402649	cmd	DaBot	50	40166	dungeon.are	standing	100	0	-	east		A row of empty niches //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
