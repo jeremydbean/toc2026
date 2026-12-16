@@ -37622,3 +37622,15 @@
 1797386605	cmd	DaBot	38	40203	dungeon.are	standing	80	0	-	dungeon		The Starless Reach (Nightmare 1), floor 2 of 5 at level 38 (4/22 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3007 experience, 228 quest points.	-	+
 1797386606	cmd	DaBot	38	40201	dungeon.are	standing	80	0	-	south		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.  This is a	-	+
 1797386607	cmd	DaBot	38	40201	dungeon.are	standing	80	0	-	sleep		You go to sleep.	-	-
+1797386688	area	Trentlin	54	39800	dungeon.are	-	dungeon.are	-1	login
+1797386693	cmd	Trentlin	54	39800	dungeon.are	standing	96	0	-	up		Alas, you cannot go that way.	-	-
+1797386694	area	Trentlin	54	4649	dresden.are	dungeon.are	dresden.are	6	west
+1797386694	cmd	Trentlin	54	4649	dresden.are	standing	96	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797386694	spotted	Trentlin	54	2401	dresden.are	1361	herb	42	a marjoram plant	17867	1	scatter	arrive
+1797386694	cmd	Trentlin	54	2401	dresden.are	standing	96	0	-	up		Center of Oak Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // oak tree you have ever seen.  It must be at least 10 feet in diameter and one	-	+
+1797386696	picked	Trentlin	54	2401	dresden.are	1361	herb	42	a marjoram plant	17869	2	1	scatter	get
+1797386696	got	Trentlin	54	2401	dresden.are	42	a marjoram plant	herb	0	0	get	the floor
+1797386696	cmd	Trentlin	54	2401	dresden.are	standing	96	0	-	get	all	You get a marjoram plant.	-	-
+1797386701	got	Trentlin	54	2401	dresden.are	74	a sapphire container of tea	potion	54	1080	brew	-
+1797386701	craft	Trentlin	54	2401	dresden.are	1797386701-1	brew	cure critical	sapphire	42	74	cure critical,cure nightmare	54	75	75	made	0	saved
+1797386701	cmd	Trentlin	54	2401	dresden.are	standing	96	15	-	brew	mar	You set about making your herbal brew. // The herbs have brewed, and you pour the liquid into a container.	success:made	-
