@@ -45601,3 +45601,32 @@
 1797428577	laid	-	0	0	-	934	herb	47	a sprig of saffron	625	ofcol.are	scatter
 1797428577	laid	-	0	0	-	935	herb	37	a sprig of catnip	646	ofcol.are	scatter
 1797428577	laid	-	0	0	-	936	component	60	a rakshasa's claw	5251	oldthalo.are	scatter
+1797428586	got	DaBot	50	40038	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of A Slag Demon
+1797428586	coin	DaBot	50	40038	dungeon.are	+13520000	loot	autoloot	corpse of A Slag Demon	2886361003
+1797428586	coin	DaBot	50	40038	dungeon.are	+1	loot	autoloot	corpse of A Slag Demon	2886361004
+1797428586	coin	DaBot	50	40038	dungeon.are	+98	loot	(violence)	corpse of A Slag Demon	2886361102
+1797428613	got	DaBot	50	40038	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Slag Demon
+1797428613	got	DaBot	50	40038	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Slag Demon
+1797428613	coin	DaBot	50	40038	dungeon.are	+13520000	loot	autoloot	corpse of A Slag Demon	2899881102
+1797428613	coin	DaBot	50	40038	dungeon.are	+1	loot	autoloot	corpse of A Slag Demon	2899881103
+1797428613	coin	DaBot	50	40038	dungeon.are	+100	loot	(violence)	corpse of A Slag Demon	2899881203
+1797428614	cmd	DaBot	50	40038	dungeon.are	standing	96	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (7/20 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797428615	cmd	DaBot	50	40038	dungeon.are	standing	96	0	-	unlock	east	*Click*	-	-
+1797428615	cmd	DaBot	50	40038	dungeon.are	standing	96	0	-	open	east	Ok.	-	-
+1797428615	cmd	DaBot	50	40054	dungeon.are	standing	96	0	-	east		A sealed strongroom //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Heat breathes up through grates in the floor from fires far below.  An	-	+
+1797428617	cmd	DaBot	50	40054	dungeon.are	standing	96	0	-	open	chest	It's already open.	-	-
+1797428617	got	DaBot	50	40054	dungeon.are	39923	a clear amethyst	treasure	18	367488	get	an iron-bound chest
+1797428617	got	DaBot	50	40054	dungeon.are	39832	a Warding cuff of Draga	armor	50	27040200	get	an iron-bound chest
+1797428617	coin	DaBot	50	40054	dungeon.are	+40560000	loot	get	an iron-bound chest	2940441203
+1797428617	cmd	DaBot	50	40054	dungeon.are	standing	96	0	-	get	all chest	You get a clear amethyst from an iron-bound chest. // You get a Warding cuff of Draga from an iron-bound chest. // About the same as Wrathcuff, a cuff.	-	+
+1797428619	cmd	DaBot	50	40038	dungeon.are	standing	96	0	-	west		A chamber of silent bellows //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Slag // has run and set in black glassy puddles across the floor.	-	+
+1797428620	cmd	DaBot	50	40039	dungeon.are	standing	96	0	-	north		A narrow ore chute //   Bellows the size of a house sag against the wall, their leather cracked. // Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797428622	cmd	DaBot	50	40039	dungeon.are	standing	96	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Cinder Stalker! [-114] // Your slash === OBLITERATES === A Cinder Stalker! [-147] // A Cinder Stalker parries your attack.	-	+
+1797428635	got	DaBot	50	40039	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Cinder Stalker
+1797428635	got	DaBot	50	40039	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Cinder Stalker
+1797428635	coin	DaBot	50	40039	dungeon.are	+13520000	loot	autoloot	corpse of A Cinder Stalker	2953961203
+1797428635	coin	DaBot	50	40039	dungeon.are	+1	loot	autoloot	corpse of A Cinder Stalker	2953961204
+1797428635	coin	DaBot	50	40039	dungeon.are	+100	loot	(violence)	corpse of A Cinder Stalker	2953961304
+1797428635	cmd	DaBot	50	40039	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (8/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797428636	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	east		A furnace-warm passage //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797428637	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	kill	foe	A Dwarven Miner parries your attack. // Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! [-103] // Your slash maims A Dwarven Miner! [-36]	-	+
