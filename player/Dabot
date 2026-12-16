@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797463412
+LogO 1797463426
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 85955
+Plyd 85969
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  308 398 393 547 279 291
+HMV  314 398 395 547 288 291
 NewGold 98
 NewPlat 12664
-NewCopp 1387
+NewCopp 1439
 NewSilv 4507
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2490
+AchKills 2492
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797463412
+LastOut  1797463426
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1491
-Exp  36865
+Exp  36965
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -311,10 +311,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  14   9   2  19          0          0
-AffD 'giant strength'  15   9   1   1          0          0
-AffD 'sanctuary'  18  59   0   0        128          0
-AffD 'haste'  19  59   3   2    2097152          0
+AffD 'giant strength'  14   8   2  19          0          0
+AffD 'giant strength'  15   8   1   1          0          0
+AffD 'sanctuary'  18  58   0   0        128          0
+AffD 'haste'  19  58   3   2    2097152          0
 End
 
 #O
@@ -3817,7 +3817,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 107 0 0
+Val  0 0 106 0 0
 End
 
 #O
@@ -5477,6 +5477,41 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 15.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463311001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  16
+Cost 40832
+Cond 100
+Repd 0
+Val  16 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name keen greaves magic~
+ShD  Keen greaves~
+Desc Keen greaves lie here.~
+ExtF 64
+Wear -1
+Lev  16
+Cost 163328
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 16 -1 1 18 0 0
+ExDe keen greaves magic provenance~ Keen greaves, item level 16.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463418000.
 ~
 End
 
