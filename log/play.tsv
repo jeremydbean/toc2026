@@ -57089,3 +57089,10 @@
 1797461441	cmd	DaBot	10	40194	dungeon.are	standing	81	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 9 (13/16 cleared), 100 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is in A stair of floating stones, 4 room	-	+
 1797461441	cmd	DaBot	10	40193	dungeon.are	standing	81	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A corridor that goes on too long	-	+
 1797461443	cmd	DaBot	10	40192	dungeon.are	standing	81	0	-	south		A Healing Room //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.  This is a healing	-	+
+1797461444	cmd	DaBot	10	40210	dungeon.are	standing	81	0	-	south		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1797461445	cmd	DaBot	10	40210	dungeon.are	standing	81	0	-	kill	foe	An evil gish parries your attack. // Your slash scratches An evil gish. [-1] // Your slash scratches An evil gish. [-4]	-	-
+1797461463	got	DaBot	10	40210	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of An evil gish
+1797461463	coin	DaBot	10	40210	dungeon.are	+2	loot	autoloot	corpse of An evil gish	12664250772
+1797461463	coin	DaBot	10	40210	dungeon.are	+16	loot	(violence)	corpse of An evil gish	12664250788
+1797461463	cmd	DaBot	10	40210	dungeon.are	standing	81	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 9 (14/16 cleared), 100 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is in A stair of floating stones, 7 room	-	+
+1797461464	cmd	DaBot	10	40197	dungeon.are	standing	81	0	-	east		A spiral of hanging stones //   Your shadow stretches the wrong way, toward nothing.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
