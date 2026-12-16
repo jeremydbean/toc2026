@@ -35200,3 +35200,20 @@
 1797381124	got	DaBot	31	40269	dungeon.are	39830	a Warding cape of the Bear	armor	31	948972	autoloot	corpse of Lorcan the Silent
 1797381124	coin	DaBot	31	40269	dungeon.are	+2	loot	autoloot	corpse of Lorcan the Silent	28966313
 1797381124	coin	DaBot	31	40269	dungeon.are	+66	loot	(violence)	corpse of Lorcan the Silent	28966379
+1797381126	cmd	DaBot	31	40269	dungeon.are	standing	92	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (18/26 cleared), 92 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // The stair down is right here: go DOWN.	-	+
+1797381127	cmd	DaBot	31	40269	dungeon.are	standing	92	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797381127	cmd	DaBot	31	40268	dungeon.are	standing	92	0	-	east		A chamber of silent bells //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797381128	cmd	DaBot	31	40267	dungeon.are	standing	92	0	-	south		A room that folds in on itself //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797381129	cmd	DaBot	31	40256	dungeon.are	standing	92	0	-	south		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1797381131	cmd	DaBot	31	40270	dungeon.are	standing	92	0	-	south		A gallery of frozen light //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1797381132	cmd	DaBot	31	40270	dungeon.are	standing	92	0	-	north		A damned soul lunges into your path before you can get away! // You block a damned soul's attack with your shield.	-	-
+1797381132	cmd	DaBot	31	40270	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell DISMEMBERS a damned soul! [-45]	-	-
+1797381135	cmd	DaBot	31	40270	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell MUTILATES a damned soul! [-40]	-	-
+1797381138	cmd	DaBot	31	40270	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a damned soul! [-43]	-	-
+1797381141	cmd	DaBot	31	40270	dungeon.are	fighting	97	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797381145	cmd	DaBot	31	40270	dungeon.are	fighting	90	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a damned soul! [-43]	-	-
+1797381145	coin	DaBot	31	40270	dungeon.are	+1	loot	autoloot	corpse of a damned soul	28966380
+1797381145	coin	DaBot	31	40270	dungeon.are	+66	loot	(violence)	corpse of a damned soul	28966446
+1797381148	cmd	DaBot	31	40270	dungeon.are	standing	93	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (19/26 cleared), 92 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // The stair down is in A stair of floating stones, 4 rooms away: he	-	+
+1797381148	cmd	DaBot	31	40270	dungeon.are	fighting	95	0	fight	kill	foe	You do the best you can!	-	-
+1797381149	cmd	DaBot	31	40270	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell devastates the wraith! [-29]	-	-

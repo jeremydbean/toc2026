@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797381124
+LogO 1797381146
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 23899
+Plyd 23921
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 305 402 30
-MeleeRatio 1489 402
+SkillDamage 308 403 31
+MeleeRatio 1520 403
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
 DRenown 381 381 0 20803 6 20802 5 0 0 20803 2972 12 7 4 0 1 3 1 2 35 35 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  482 523 424 1309 274 280
+HMV  491 523 702 1309 280 280
 NewGold 24
 NewPlat 27
-NewCopp 4611
+NewCopp 4746
 NewSilv 17217
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 430
+AchKills 432
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 5
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797381124
+LastOut  1797381146
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -123,9 +123,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3104
-Exp  62223
+Exp  62323
 Act  66812
-AfBy 2097280
+AfBy 2097152
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 437 1309 280
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,8 +238,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  29   0   0   0        128          0
-AffD 'haste'  28   3   3   2    2097152          0
+AffD 'haste'  28   2   3   2    2097152          0
 End
 
 #O
@@ -3153,21 +3152,6 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a strong mana draught~
-Desc A strong mana draught lies here.~
-Wear -1
-Lev  30
-Cost 229590
-Cond 100
-Repd 0
-Val  30 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39833
 Nest 0
 Name sound band common~
@@ -3198,6 +3182,27 @@ Cond 100
 Repd 0
 Val  30 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name warding cape bear magic~
+ShD  a Warding cape of the Bear~
+Desc A Warding cape of the Bear lies here.~
+ExtF 64
+Wear -1
+Lev  31
+Cost 948972
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 31 -1 2 1 0 0
+Affect -1 31 -1 -9 17 0 0
+ExDe warding cape bear magic provenance~ a Warding cape of the Bear, item level 31.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797381124000.
+~
 End
 
 #END
