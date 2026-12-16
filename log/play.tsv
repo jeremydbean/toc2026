@@ -38480,3 +38480,24 @@
 1797388811	cmd	DaBot	40	40225	dungeon.are	standing	78	0	-	east		A spiral of hanging stones //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.	-	+
 1797388813	cmd	DaBot	40	40224	dungeon.are	standing	78	0	-	south		A Healing Room //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.  This is a	-	+
 1797388814	cmd	DaBot	40	40224	dungeon.are	standing	78	0	-	sleep		You go to sleep.	-	-
+1797388995	cmd	DaBot	40	40224	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1797388995	cmd	DaBot	40	40224	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797388996	cmd	DaBot	40	40224	dungeon.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797389001	cmd	DaBot	40	40224	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797389004	cmd	DaBot	40	40223	dungeon.are	standing	100	0	-	south		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1797389005	cmd	DaBot	40	40222	dungeon.are	standing	100	0	-	east		A crumbling causeway //   Something vast moves in the black beyond the edge, and is gone.  Light // bends around the corners of the room and pools on the ceiling.  The	-	+
+1797389006	cmd	DaBot	40	40221	dungeon.are	standing	98	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-8] // A forgotten shrine	-	+
+1797389007	cmd	DaBot	40	40221	dungeon.are	standing	97	0	-	dungeon	shrine	The shrine is dark: its blessing is spent.	-	-
+1797389009	cmd	DaBot	40	40220	dungeon.are	standing	97	0	-	south		The edge of the rift //   Pale lines of frost trace patterns no hand made on every surface.  Faint, // dying stars drift past far below, too slow to watch.  The way you came is	-	+
+1797389010	cmd	DaBot	40	40221	dungeon.are	standing	97	0	-	north		A forgotten shrine //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.  A shrine of pale	-	+
+1797389011	cmd	DaBot	40	40222	dungeon.are	standing	97	0	-	west		A crumbling causeway //   Something vast moves in the black beyond the edge, and is gone.  Light // bends around the corners of the room and pools on the ceiling.  The	-	+
+1797389013	cmd	DaBot	40	40223	dungeon.are	standing	95	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. [-7] // A shard of drifting rock	-	+
+1797389014	cmd	DaBot	40	40224	dungeon.are	standing	94	0	-	north		A Healing Room //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.  This is a	-	+
+1797389015	cmd	DaBot	40	40225	dungeon.are	standing	94	0	-	north		A spiral of hanging stones //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.	-	+
+1797389016	cmd	DaBot	40	40226	dungeon.are	standing	94	0	-	west		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797389018	cmd	DaBot	40	40227	dungeon.are	standing	94	0	-	west		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797389019	cmd	DaBot	40	40228	dungeon.are	standing	94	0	-	south		A chamber of silent bells //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.	-	+
+1797389020	cmd	DaBot	40	40229	dungeon.are	standing	97	0	-	south		A corridor that goes on too long //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797389021	cmd	DaBot	40	40230	dungeon.are	standing	97	0	-	west		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797389023	cmd	DaBot	40	40233	dungeon.are	standing	97	0	-	south		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797389024	cmd	DaBot	40	40234	dungeon.are	standing	97	0	-	south		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
