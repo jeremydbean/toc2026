@@ -36130,3 +36130,26 @@
 1797383773	cmd	DaBot	33	40035	dungeon.are	standing	96	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** a goblin! [-78]	-	-
 1797383776	cmd	DaBot	33	40035	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a goblin. [-19]	-	-
 1797383779	cmd	DaBot	33	40035	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds a goblin. [-20]	-	-
+1797383781	cmd	DaBot	33	40035	dungeon.are	fighting	100	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797383784	cmd	DaBot	33	40035	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS a goblin! [-48]	-	-
+1797383787	cmd	DaBot	33	40035	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell maims a goblin! [-35]	-	-
+1797383788	got	DaBot	33	40035	dungeon.are	39831	a Sturdy girdle	armor	33	505098	autoloot	corpse of a goblin
+1797383788	got	DaBot	33	40035	dungeon.are	39837	a strong mana draught	potion	33	252549	autoloot	corpse of a goblin
+1797383788	coin	DaBot	33	40035	dungeon.are	+1	loot	autoloot	corpse of a goblin	54652929
+1797383788	coin	DaBot	33	40035	dungeon.are	+70	loot	(violence)	corpse of a goblin	54652999
+1797383790	cmd	DaBot	33	40035	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps (Hard), floor 2 of 5 at level 33 (4/22 cleared), 132 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2071 experience, 0 quest points.	-	+
+1797383790	cmd	DaBot	33	40035	dungeon.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797383794	cmd	DaBot	33	40036	dungeon.are	standing	100	0	-	west		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797383795	cmd	DaBot	33	40035	dungeon.are	standing	100	0	-	east		A bat-haunted gallery //   A cold wind breathes out of a crack too narrow to follow.  Veins of pale // quartz catch what little light there is.	-	+
+1797383796	cmd	DaBot	33	40035	dungeon.are	standing	100	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797383798	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=27 mobs_fought=19 secs=900
+1797383798	cmd	DaBot	33	40036	dungeon.are	standing	100	0	-	west		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797383800	cmd	DaBot	33	40036	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797383801	cmd	DaBot	33	40036	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell MUTILATES a champion giant! [-37]	-	-
+1797383804	cmd	DaBot	33	40036	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** a champion giant! [-61]	-	-
+1797383807	cmd	DaBot	33	40036	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell decimates a champion giant! [-28]	-	-
+1797383810	cmd	DaBot	33	40036	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell wounds a champion giant. [-20]	-	-
+1797383813	cmd	DaBot	33	40036	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell MANGLES a champion giant! [-54]	-	-
+1797383816	cmd	DaBot	33	40036	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell scratches a champion giant. [-2]	-	-
+1797383819	cmd	DaBot	33	40036	dungeon.are	fighting	78	0	fight	cast	'harm'	Your harm spell *** DEMOLISHES *** a champion giant! [-58]	-	-
+1797383822	cmd	DaBot	33	40036	dungeon.are	fighting	76	0	fight	cast	'harm'	Your harm spell maims a champion giant! [-35]	-	-
