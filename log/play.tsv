@@ -52505,3 +52505,10 @@
 1797446903	cmd	DaBot	51	40015	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 51 (4/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 400 experience, 0 quest points.	-	+
 1797446904	cmd	DaBot	51	40018	dungeon.are	standing	99	0	-	north		A shaft going down //   The rock sweats, and the air tastes of iron and earth.  A crude fire pit // holds ashes that are not quite cold.  A black shaft drops away into	-	+
 1797446906	cmd	DaBot	51	40018	dungeon.are	standing	99	0	-	kill	foe	Your slash <<< ERADICATES >>> Jessamine the Bone Warden! [-161] // Your slash ^^^ DESTROYS ^^^ Jessamine the Bone Warden! [-93] // Your slash === OBLITERATES === Jessamine the Bone Warden! [-123]	-	+
+1797446984	got	DaBot	51	40018	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Jessamine the Bone Warden
+1797446984	got	DaBot	51	40018	dungeon.are	39824	a Sound hood	armor	51	13790502	autoloot	corpse of Jessamine the Bone Warden
+1797446984	coin	DaBot	51	40018	dungeon.are	+2	loot	autoloot	corpse of Jessamine the Bone Warden	9705290489
+1797446984	coin	DaBot	51	40018	dungeon.are	+102	loot	(violence)	corpse of Jessamine the Bone Warden	9705290591
+1797446984	cmd	DaBot	51	40018	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 51 (5/20 cleared), 118 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 717 experience, 0 quest points.	-	+
+1797446985	cmd	DaBot	51	40030	dungeon.are	standing	100	0	-	down		Found for you: Sturdy gloves. // Not an upgrade: -6% damage per round over Stormgrasp gauntlets. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797446987	cmd	DaBot	51	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
