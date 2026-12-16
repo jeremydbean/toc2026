@@ -46473,3 +46473,9 @@
 1797431331	cmd	DaBot	50	40018	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (11/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797431332	cmd	DaBot	50	40019	dungeon.are	standing	100	0	-	north		A stair of floating stones //   Something vast moves in the black beyond the edge, and is gone.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
 1797431334	cmd	DaBot	50	40019	dungeon.are	standing	100	0	-	kill	foe	Draxil the Patient parries your attack. // Your slash *** DEVASTATES *** Draxil the Patient! [-68] // Draxil the Patient parries your attack.	-	+
+1797431400	got	DaBot	50	40019	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Draxil the Patient
+1797431400	got	DaBot	50	40019	dungeon.are	39827	Superior gauntlets	armor	50	27040200	autoloot	corpse of Draxil the Patient
+1797431400	coin	DaBot	50	40019	dungeon.are	+2	loot	autoloot	corpse of Draxil the Patient	3950067144
+1797431400	coin	DaBot	50	40019	dungeon.are	+100	loot	(violence)	corpse of Draxil the Patient	3950067244
+1797431400	cmd	DaBot	50	40019	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (12/19 cleared), 116 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797431401	cmd	DaBot	50	40030	dungeon.are	standing	100	0	-	down		Found for you: a Grim mace of the Hawk. // Not an upgrade: -3% toughness over a Lucky shortsword of Draga. // Found for you: a Frayed bracer.	-	+
