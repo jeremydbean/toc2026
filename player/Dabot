@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797393801
+LogO 1797393855
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 36576
+Plyd 36630
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -42,7 +42,7 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  713 713 591 1918 382 382
+HMV  677 713 290 1918 382 382
 NewGold 503
 NewPlat 146
 NewCopp 7164
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797393801
+LastOut  1797393855
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 678 1918 382
-Cond 0 40 40
+Cond 0 39 39
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,11 +250,11 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  47   7   0   0        128          0
-AffD 'bless'  46   5   4  19          0          0
-AffD 'bless'  47   5   6  18          0          0
-AffD 'haste'  44   6   4   2    2097152          0
-AffD 'infravision'  36  59   0   0        512          0
+AffD 'sanctuary'  47   6   0   0        128          0
+AffD 'bless'  46   4   4  19          0          0
+AffD 'bless'  46   4   6  18          0          0
+AffD 'haste'  44   5   4   2    2097152          0
+AffD 'infravision'  36  58   0   0        512          0
 End
 
 #O
@@ -3389,21 +3389,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  48
-Cost 367344
-Cond 100
-Repd 0
-Val  48 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #END
