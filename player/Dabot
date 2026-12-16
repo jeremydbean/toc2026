@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797443877
+LogO 1797443918
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 66420
+Plyd 66461
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 32 1000 50
-MeleeRatio 1998 1000
+SkillDamage 25 1000 50
+MeleeRatio 1591 1000
 Scro 22
 Room 39800
 Dungeon 64 1797444345 20803 1461 817
@@ -47,10 +47,10 @@ DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
 DMastery frost 2
-HMV  1269 1284 5 1995 394 394
-NewGold 25726
+HMV  1071 1284 8 1995 394 394
+NewGold 32486
 NewPlat 8603
-NewCopp 4912
+NewCopp 5210
 NewSilv 92
 BankCP 0
 IntTime 1797429962
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1749
+AchKills 1752
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -143,7 +143,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797443877
+LastOut  1797443918
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 42 42
+Cond 0 41 41
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -271,8 +271,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  45  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'  45  53   3   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -9552,6 +9552,48 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39833
+Nest 0
+Name runeloop band rare~
+ShD  Runeloop, a band~
+Desc Runeloop, a band lies here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 54080400
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 301 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 3 19 0 0
+Affect -1 50 -1 1 18 0 0
+ExDe runeloop band rare provenance~ Runeloop, a band, item level 50.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 4 of The Sporewarren (run 64), 2026-12-16; serial 1797443896000.
+~
+End
+
+#O
+Vnum 39933
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #END
