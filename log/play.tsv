@@ -36497,3 +36497,17 @@
 1797384422	cmd	DaBot	35	40085	dungeon.are	standing	100	0	-	wear	bear	You stop using a Grim cloak of the Oak. // You wear a Grim cloak of the Bear about your body.	-	-
 1797384423	cmd	DaBot	35	40084	dungeon.are	standing	104	0	-	west		A cavern of broken columns //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.	-	+
 1797384424	cmd	DaBot	35	40083	dungeon.are	standing	104	0	-	north		A wide grotto //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797384425	cmd	DaBot	35	40083	dungeon.are	standing	104	0	-	cast	'harm' foe	Your harm spell ^^^ DESTROYS ^^^ The giant rock snake! [-82]	-	-
+1797384428	cmd	DaBot	35	40083	dungeon.are	fighting	94	0	fight	cast	'harm'	Your harm spell injures The giant rock snake. [-14]	-	-
+1797384431	cmd	DaBot	35	40083	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell wounds The giant rock snake. [-17]	-	-
+1797384434	cmd	DaBot	35	40083	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell DISEMBOWELS The giant rock snake! [-42]	-	-
+1797384437	cmd	DaBot	35	40083	dungeon.are	fighting	85	0	fight	quaff	mana	You quaff a strong mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797384440	cmd	DaBot	35	40083	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell mauls The giant rock snake. [-23]	-	-
+1797384442	achieved	DaBot	35	40083	dungeon.are	five-hundred-kills	15	605	(violence)
+1797384442	got	DaBot	35	40083	dungeon.are	39823	a Frayed breastplate	armor	35	535710	autoloot	corpse of The giant rock snake
+1797384442	coin	DaBot	35	40083	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	56214750
+1797384442	coin	DaBot	35	40083	dungeon.are	+72	loot	(violence)	corpse of The giant rock snake	56214822
+1797384443	cmd	DaBot	35	40083	dungeon.are	standing	91	0	-	dungeon		The Hollow Deeps (Hard), floor 3 of 5 at level 34 (8/23 cleared), 121 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 4867 experience, 225 quest points.	-	+
+1797384444	cmd	DaBot	35	40083	dungeon.are	standing	91	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797384448	cmd	DaBot	35	40082	dungeon.are	standing	94	0	-	east		A bat-haunted gallery //   The floor is slick with mud and the droppings of bats.  The ceiling drops // so low here that you must stoop.	-	+
+1797384450	cmd	DaBot	35	40083	dungeon.are	standing	94	0	-	west		A wide grotto //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
