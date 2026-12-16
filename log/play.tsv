@@ -45272,3 +45272,11 @@
 1797408251	cmd	DaBot	50	40033	dungeon.are	standing	100	0	-	east		A Healing Room //   Strands of black weed hang from the ceiling, dripping.  Somewhere the // tide booms against stone, far off and deep.  This is a healing room.	-	+
 1797408252	cmd	DaBot	50	40034	dungeon.are	standing	100	0	-	east		A tidal cistern //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.	-	+
 1797408253	cmd	DaBot	50	40034	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === the sirene! [-149] // The sirene dodges your attack. // The sirene parries your attack.	-	+
+1797408265	coin	DaBot	50	40034	dungeon.are	+1	loot	autoloot	corpse of the sirene	2642997668
+1797408265	coin	DaBot	50	40034	dungeon.are	+100	loot	(violence)	corpse of the sirene	2642997768
+1797408265	cmd	DaBot	50	40034	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 50 (3/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797408266	cmd	DaBot	50	40035	dungeon.are	standing	100	0	-	south		A flooded passage //   Cold water swirls about your knees, smelling of salt and rot.  The floor // is slick with green slime.	-	+
+1797408267	cmd	DaBot	50	40035	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797408269	cmd	DaBot	50	40035	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** a champion koalinth! [-62] // A champion koalinth dodges your attack. // Your slash === OBLITERATES === a champion koalinth! [-124]	-	-
+1797408291	item	DaBot	50	40035	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=75 cond=100 inside=0	obj_update
+1797408291	item	DaBot	50	40035	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
