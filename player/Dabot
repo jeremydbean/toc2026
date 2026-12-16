@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797460152
+LogO 1797460193
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 8
+Levl 9
 Tru  70
-Plyd 82695
+Plyd 82736
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,14 +75,14 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 26 55 8
-MeleeRatio 1050 55
+SkillDamage 25 56 8
+MeleeRatio 1060 56
 Scro 22
 Room 39800
-Dungeon 76 1797460024 20803 1600 817
+Dungeon 0 1797460024 20803 1600 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
-DMastery void 13
+DMastery void 14
 DMastery crypt 5
 DMastery cave 9
 DMastery bandit 2
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  179 270 274 333 235 235
+HMV  172 286 274 359 235 242
 NewGold 24
 NewPlat 12664
-NewCopp 1009
+NewCopp 1026
 NewSilv 35
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2378
+AchKills 2379
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -181,9 +181,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 33
+AchCount dungeon-runs 34
 AchCount dungeon-floors 79
-AchCount dungeon-bosses 33
+AchCount dungeon-bosses 34
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 6
 AchCount gems-combined 31
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797460152
+LastOut  1797460193
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,8 +203,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 575
-Exp  20235
+QuestPnts 720
+Exp  21175
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -234,8 +234,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 259
-Trai 21
+Prac 263
+Trai 22
 Tutorial 1 2025279
 TutSchool 1
 Save  -1
@@ -251,7 +251,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 270 333 235
+HMVP 286 359 242
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'earthquake'
@@ -4293,7 +4293,7 @@ Nest 0
 Name rusted cloak junk~
 ShD  a Rusted cloak~
 Desc A Rusted cloak lies here.~
-Wear 12
+Wear -1
 Lev  6
 Cost 612
 Cond 100
@@ -4582,6 +4582,33 @@ ExDe oakcrown hood rare provenance~ Oakcrown, a hood, item level 8.
 Quality: rare; made for a thief.
 Found by DaBot on floor 4 of The Unlit Expanse (run 76), 2026-12-16; serial 1797460117000.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name fine cloak common~
+ShD  a Fine cloak~
+Desc A Fine cloak lies here.~
+Wear 12
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+ExDe fine cloak common provenance~ a Fine cloak, item level 9.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of The Unlit Expanse (run 76), 2026-12-16; serial 1797460192000.
+~
+End
+
+#O
+Vnum 39910
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
 End
 
 #STASH
