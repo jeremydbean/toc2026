@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797441090
+LogO 1797441158
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 63633
+Plyd 63701
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2152 1000
+MeleeRatio 2079 1000
 Scro 22
 Room 39800
 Dungeon 62 1797441900 20803 1218 889
@@ -47,10 +47,10 @@ DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
 DMastery frost 2
-HMV  1197 1284 19 1995 394 394
+HMV  1284 1284 22 1995 394 394
 NewGold 2744
 NewPlat 7593
-NewCopp 2242
+NewCopp 2638
 NewSilv 60
 BankCP 0
 IntTime 1797429962
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1609
+AchKills 1613
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -143,7 +143,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797441090
+LastOut  1797441158
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 36 36
+Cond 0 35 35
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -271,8 +271,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  50   6   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  50   5   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -8860,6 +8860,34 @@ Val  11 11 11 11 0
 ExDe cracked sash junk provenance~ a Cracked sash, item level 50.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 2 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441079000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name fine hood common~
+ShD  a Fine hood~
+Desc A Fine hood lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine hood common provenance~ a Fine hood, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441142000.
 ~
 End
 

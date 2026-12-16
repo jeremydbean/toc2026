@@ -50556,3 +50556,19 @@
 1797441118	coin	DaBot	50	40210	dungeon.are	+96	loot	(violence)	corpse of the Death knight	7620448440
 1797441119	cmd	DaBot	50	40210	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (17/21 cleared), 114 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
 1797441120	cmd	DaBot	50	40210	dungeon.are	standing	100	0	-	kill	foe	Your slash >>> ANNIHILATES <<< The Demi-Lich! [-205] // Your slash ^^^ DESTROYS ^^^ The Demi-Lich! [-114] // The Demi-Lich parries your attack.	-	+
+1797441127	coin	DaBot	50	40210	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	7620448442
+1797441127	coin	DaBot	50	40210	dungeon.are	+96	loot	(violence)	corpse of The Demi-Lich	7620448538
+1797441128	cmd	DaBot	50	40210	dungeon.are	standing	98	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (18/21 cleared), 113 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797441129	cmd	DaBot	50	40211	dungeon.are	standing	98	0	-	north		A hall of stone coffins //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797441130	got	DaBot	50	40211	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797441130	cmd	DaBot	50	40211	dungeon.are	standing	98	0	-	get	key	You get a tarnished vault key.	-	-
+1797441131	cmd	DaBot	50	40212	dungeon.are	standing	98	0	-	west		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797441132	cmd	DaBot	50	40213	dungeon.are	standing	98	0	-	west		A cramped burial cell //   Names were carved over the niches once; the damp has taken most of them. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797441134	cmd	DaBot	50	40213	dungeon.are	standing	98	1	-	kill	foe	A Skeletal Warrior parries your attack. // Your slash misses A Skeletal Warrior. [-0] // A Skeletal Warrior dodges your attack.	-	-
+1797441142	got	DaBot	50	40213	dungeon.are	39824	a Fine hood	armor	50	13520100	autoloot	corpse of A Skeletal Warrior
+1797441142	coin	DaBot	50	40213	dungeon.are	+2	loot	autoloot	corpse of A Skeletal Warrior	7620448540
+1797441142	coin	DaBot	50	40213	dungeon.are	+98	loot	(violence)	corpse of A Skeletal Warrior	7620448638
+1797441143	cmd	DaBot	50	40213	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (19/21 cleared), 113 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797441144	cmd	DaBot	50	40214	dungeon.are	standing	100	0	-	west		A stair going down //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.  A narrow	-	+
+1797441145	cmd	DaBot	50	40214	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** Revna the Last Guard! [-66] // Revna the Last Guard parries your attack. // Revna the Last Guard dodges your attack.	-	+
+1797441158	laid	-	0	0	-	2530	herb	37	a sprig of catnip	17774	landoz.are	scatter
