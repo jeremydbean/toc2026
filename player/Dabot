@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797385738
+LogO 1797385807
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 28513
+Plyd 28582
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 289 504 37
-MeleeRatio 1497 504
+SkillDamage 314 507 37
+MeleeRatio 1529 507
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 498 498 0 20803 63 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  551 577 1286 1523 316 316
+HMV  489 577 589 1523 316 316
 NewGold 189
 NewPlat 86
-NewCopp 315
+NewCopp 542
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 533
+AchKills 536
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797385738
+LastOut  1797385807
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,7 +129,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4003
-Exp  74986
+Exp  75286
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -177,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 519 1523 316
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,8 +244,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  37   8   0   0        128          0
-AffD 'haste'  37  11   4   2    2097152          0
+AffD 'sanctuary'  37   7   0   0        128          0
+AffD 'haste'  37  10   4   2    2097152          0
 End
 
 #O
@@ -2010,6 +2010,59 @@ Affect -1 37 -1 -6 17 0 0
 ExDe champions sleeves breas magic provenance~ Champion's sleeves of Breas, item level 37.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385447002.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sound buckler common~
+ShD  a Sound buckler~
+Desc A Sound buckler lies here.~
+Wear -1
+Lev  37
+Cost 566322
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound buckler common provenance~ a Sound buckler, item level 37.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385770000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  37
+Cost 283161
+Cond 100
+Repd 0
+Val  37 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name plain hauberk common~
+ShD  a Plain hauberk~
+Desc A Plain hauberk lies here.~
+Wear -1
+Lev  37
+Cost 566322
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain hauberk common provenance~ a Plain hauberk, item level 37.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385791000.
 ~
 End
 
