@@ -54740,3 +54740,20 @@
 1797452958	cmd	DaBot	53	40076	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 3 of 4 at level 53 (14/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4099 experience, 0 quest points.	-	+
 1797452959	cmd	DaBot	53	40077	dungeon.are	standing	100	0	-	west		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.	-	+
 1797452960	cmd	DaBot	53	40077	dungeon.are	standing	100	1	-	kill	foe	Your slash does UNSPEAKABLE things to the lost soul! [-254] // The lost soul parries your attack. // Your slash *** DEVASTATES *** the lost soul! [-78]	-	-
+1797452963	coin	DaBot	53	40077	dungeon.are	+2	loot	autoloot	corpse of the lost soul	10948797919
+1797452963	coin	DaBot	53	40077	dungeon.are	+100	loot	(violence)	corpse of the lost soul	10948798019
+1797452964	cmd	DaBot	53	40077	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 3 of 4 at level 53 (15/20 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4199 experience, 0 quest points.	-	+
+1797452965	cmd	DaBot	53	40078	dungeon.are	standing	100	0	-	west		A cavern lit by dead stars //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a // little to one side, then rights itself.	-	+
+1797452966	cmd	DaBot	53	40077	dungeon.are	standing	100	0	-	east		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.	-	+
+1797452967	cmd	DaBot	53	40077	dungeon.are	standing	100	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797452969	cmd	DaBot	53	40078	dungeon.are	standing	100	0	-	west		A cavern lit by dead stars //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a // little to one side, then rights itself.	-	+
+1797452971	cmd	DaBot	53	40078	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797452972	cmd	DaBot	53	40078	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the guardian demon! [-81] // Your slash <<< ERADICATES >>> the guardian demon! [-189] // Your slash ^^^ DESTROYS ^^^ the guardian demon! [-100]	-	+
+1797452978	coin	DaBot	53	40078	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	10948798021
+1797452978	coin	DaBot	53	40078	dungeon.are	+102	loot	(violence)	corpse of the guardian demon	10948798123
+1797452996	got	DaBot	53	40078	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A Night Gaunt
+1797452996	coin	DaBot	53	40078	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	10948798125
+1797452996	coin	DaBot	53	40078	dungeon.are	+98	loot	(violence)	corpse of A Night Gaunt	10948798223
+1797452997	cmd	DaBot	53	40078	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 3 of 4 at level 53 (17/20 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4399 experience, 0 quest points.	-	+
+1797452998	cmd	DaBot	53	40079	dungeon.are	standing	100	0	-	south		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  The air tastes // of metal and of nothing, both at once.  A faint draught stirs along one	-	+
+1797452999	cmd	DaBot	53	40079	dungeon.are	standing	100	1	-	kill	foe	The Guardian dodges your attack. // Your slash *** DEVASTATES *** The Guardian! [-73] // The Guardian parries your attack.	-	+
