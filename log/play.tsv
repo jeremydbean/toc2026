@@ -56640,3 +56640,11 @@
 1797459467	tutorial	-	0	0	-	shown move=0 sign=0 consider=0 item=0 wear=0 fight=0 kill=0 death=0 level=0 walkto=0 guild=0 guild-remind=0 guild-auto=0 pkill=0 door=0 hunger=0 stash=0 quest=1 help=0 oracle=0 diploma=0	next=0 on=0 off=0 completed=0 school=0
 1797459468	cmd	DaBot	6	40043	dungeon.are	standing	71	0	-	backstab	foe	Better go practice the skill some more. Might cut yourself.	-	-
 1797459468	cmd	DaBot	6	40043	dungeon.are	standing	71	0	-	kill	foe	Your pierce grazes the nightmare. [-5] // Your pierce scratches the nightmare. [-1] // Your pierce scratches the nightmare. [-1]	-	-
+1797459483	got	DaBot	6	40043	dungeon.are	39825	Bloodguard greaves	armor	6	2448	autoloot	corpse of the nightmare
+1797459483	coin	DaBot	6	40043	dungeon.are	+2	loot	autoloot	corpse of the nightmare	12664244089
+1797459483	coin	DaBot	6	40043	dungeon.are	+8	loot	(violence)	corpse of the nightmare	12664244097
+1797459484	cmd	DaBot	6	40043	dungeon.are	standing	72	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 6 (10/18 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3776 experience, 143 quest points.	-	+
+1797459484	cmd	DaBot	6	40043	dungeon.are	standing	72	0	-	wear	'bloodguard greaves'	You wear Bloodguard greaves on your legs.	-	-
+1797459485	cmd	DaBot	6	40044	dungeon.are	standing	72	0	-	east		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797459486	cmd	DaBot	6	40044	dungeon.are	standing	72	0	-	backstab	foe	Better go practice the skill some more. Might cut yourself.	-	-
+1797459486	cmd	DaBot	6	40044	dungeon.are	standing	72	0	-	kill	foe	Your pierce misses A githyanki warrior. [-0] // Your pierce misses A githyanki warrior. [-0] // Your pierce grazes A githyanki warrior. [-6]	-	-
