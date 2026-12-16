@@ -56602,3 +56602,15 @@
 1797459380	cmd	DaBot	6	40035	dungeon.are	standing	73	0	-	west		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
 1797459381	cmd	DaBot	6	40035	dungeon.are	standing	73	0	-	backstab	foe	Better go practice the skill some more. Might cut yourself.	-	-
 1797459381	cmd	DaBot	6	40035	dungeon.are	standing	73	0	-	kill	foe	Your pierce scratches the senior mindflayer. [-4] // Your pierce scratches the senior mindflayer. [-3] // Your pierce misses the senior mindflayer. [-0]	-	-
+1797459399	coin	DaBot	6	40035	dungeon.are	+2	loot	autoloot	corpse of the senior mindflayer	12664244027
+1797459399	coin	DaBot	6	40035	dungeon.are	+12	loot	(violence)	corpse of the senior mindflayer	12664244039
+1797459400	cmd	DaBot	6	40035	dungeon.are	standing	74	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 6 (4/18 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 3004 experience, 143 quest points.	-	+
+1797459401	cmd	DaBot	6	40036	dungeon.are	standing	74	0	-	south		A crumbling causeway //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.  The stones here crumble	-	+
+1797459402	cmd	DaBot	6	40036	dungeon.are	standing	73	0	-	backstab	foe	Better go practice the skill some more. Might cut yourself.	-	-
+1797459402	cmd	DaBot	6	40036	dungeon.are	standing	73	0	-	kill	foe	Your pierce misses a tentacle. [-0] // Your pierce scratches a tentacle. [-3] // Your pierce scratches a tentacle. [-2]	-	-
+1797459402	got	DaBot	6	40036	dungeon.are	39837	a pale healing draught	potion	6	306	autoloot	corpse of a tentacle
+1797459402	coin	DaBot	6	40036	dungeon.are	+2	loot	autoloot	corpse of a tentacle	12664244041
+1797459402	coin	DaBot	6	40036	dungeon.are	+4	loot	(violence)	corpse of a tentacle	12664244045
+1797459407	cmd	DaBot	6	40037	dungeon.are	standing	73	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison misses you. [-0] // A hall of upside-down pillars	-	+
+1797459408	cmd	DaBot	6	40037	dungeon.are	standing	73	0	-	backstab	foe	Better go practice the skill some more. Might cut yourself.	-	-
+1797459408	cmd	DaBot	6	40037	dungeon.are	standing	73	0	-	kill	foe	Your pierce misses An imprisoned githzerai. [-0] // An imprisoned githzerai dodges your attack. // Your pierce scratches An imprisoned githzerai. [-3]	-	-
