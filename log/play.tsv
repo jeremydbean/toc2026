@@ -37203,3 +37203,28 @@
 1797385485	cmd	DaBot	37	40163	dungeon.are	fighting	87	0	fight	quaff	mana	You quaff a pale mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1797385487	cmd	DaBot	37	40163	dungeon.are	fighting	88	0	fight	cast	'harm'	Your harm spell maims The Demi-Lich! [-33]	-	-
 1797385490	cmd	DaBot	37	40163	dungeon.are	fighting	75	0	fight	cast	'harm'	Your harm spell devastates The Demi-Lich! [-29]	-	-
+1797385493	cmd	DaBot	37	40163	dungeon.are	fighting	75	0	fight	cast	'harm'	Your harm spell MASSACRES The Demi-Lich! [-51]	-	-
+1797385496	cmd	DaBot	37	40163	dungeon.are	fighting	75	0	fight	cast	'harm'	Your harm spell devastates The Demi-Lich! [-31]	-	-
+1797385499	cmd	DaBot	37	40163	dungeon.are	fighting	76	0	fight	cast	'harm'	Your harm spell wounds The Demi-Lich. [-17]	-	-
+1797385502	cmd	DaBot	37	40163	dungeon.are	fighting	77	0	fight	cast	'harm'	Your harm spell decimates The Demi-Lich! [-26]	-	-
+1797385505	cmd	DaBot	37	40163	dungeon.are	fighting	77	0	fight	cast	'harm'	Your harm spell DISEMBOWELS The Demi-Lich! [-44]	-	-
+1797385508	cmd	DaBot	37	40163	dungeon.are	fighting	80	0	fight	cast	'harm'	Your harm spell mauls The Demi-Lich. [-21]	-	-
+1797385508	got	DaBot	37	40163	dungeon.are	39827	Fine gauntlets	armor	37	566322	autoloot	corpse of The Demi-Lich
+1797385508	got	DaBot	37	40163	dungeon.are	39838	a scroll of plain sight	scroll	37	283161	autoloot	corpse of The Demi-Lich
+1797385508	coin	DaBot	37	40163	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	86204658
+1797385508	coin	DaBot	37	40163	dungeon.are	+82	loot	(violence)	corpse of The Demi-Lich	86204740
+1797385511	cmd	DaBot	37	40163	dungeon.are	standing	80	0	-	dungeon		The Starless Reach (Nightmare 1), floor 1 of 5 at level 37 (2/18 cleared), 129 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 316 experience, 0 quest points.	-	+
+1797385512	cmd	DaBot	37	40164	dungeon.are	standing	80	0	-	east		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.  The stones here	-	+
+1797385512	cmd	DaBot	37	40164	dungeon.are	standing	78	0	-	east		Alas, you cannot go that way.	-	-
+1797385513	cmd	DaBot	37	40164	dungeon.are	standing	78	0	-	cast	'harm' foe	Your harm spell wounds a Shadow Daemon. [-18]	-	-
+1797385516	cmd	DaBot	37	40164	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell devastates a Shadow Daemon! [-32]	-	-
+1797385518	cmd	DaBot	37	40164	dungeon.are	fighting	83	0	fight	cast	'harm'	Your harm spell decimates a Shadow Daemon! [-28]	-	-
+1797385521	cmd	DaBot	37	40164	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell scratches a Shadow Daemon. [-3]	-	-
+1797385524	cmd	DaBot	37	40164	dungeon.are	fighting	73	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a Shadow Daemon! [-89]	-	-
+1797385527	coin	DaBot	37	40164	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	86204741
+1797385527	coin	DaBot	37	40164	dungeon.are	+74	loot	cast	corpse of a Shadow Daemon	86204815
+1797385527	cmd	DaBot	37	40164	dungeon.are	fighting	75	1	fight	cast	'harm'	Your harm spell grazes a Shadow Daemon. [-6] // A Shadow Daemon is DEAD!! // You receive 100 experience points.	-	+
+1797385530	cmd	DaBot	37	40164	dungeon.are	standing	75	0	-	dungeon		The Starless Reach (Nightmare 1), floor 1 of 5 at level 37 (3/18 cleared), 129 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 416 experience, 0 quest points.	-	+
+1797385530	cmd	DaBot	37	40163	dungeon.are	standing	75	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You wound yourself. [-17] // A room that folds in on itself	-	+
+1797385530	cmd	DaBot	37	40162	dungeon.are	standing	72	0	-	west		A Healing Room //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.  This	-	+
+1797385531	cmd	DaBot	37	40162	dungeon.are	standing	72	0	-	sleep		You go to sleep.	-	-
