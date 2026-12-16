@@ -54278,3 +54278,28 @@
 1797451516	cmd	DaBot	53	40230	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (8/17 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4460 experience, 0 quest points.	-	+
 1797451517	cmd	DaBot	53	40231	dungeon.are	standing	100	0	-	east		A barnacled stair landing //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The floor is slick with green slime.	-	+
 1797451518	cmd	DaBot	53	40231	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> the kraken! [-164] // The kraken parries your attack. // Your slash === OBLITERATES === the kraken! [-142]	-	+
+1797451525	got	DaBot	53	40231	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of the kraken
+1797451525	coin	DaBot	53	40231	dungeon.are	+2	loot	autoloot	corpse of the kraken	10714499178
+1797451525	coin	DaBot	53	40231	dungeon.are	+100	loot	(violence)	corpse of the kraken	10714499278
+1797451525	cmd	DaBot	53	40231	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (9/17 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4560 experience, 0 quest points.	-	+
+1797451526	cmd	DaBot	53	40232	dungeon.are	standing	100	0	-	east		A pool-filled chamber //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
+1797451528	cmd	DaBot	53	40232	dungeon.are	standing	100	1	-	kill	foe	Your slash *** DEVASTATES *** a hopoacinth! [-69] // A hopoacinth parries your attack. // Your slash >>> ANNIHILATES <<< a hopoacinth! [-232]	-	-
+1797451540	got	DaBot	53	40232	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a hopoacinth
+1797451540	got	DaBot	53	40232	dungeon.are	39829	a Fine kite shield	armor	53	14331306	autoloot	corpse of a hopoacinth
+1797451540	coin	DaBot	53	40232	dungeon.are	+2	loot	autoloot	corpse of a hopoacinth	10714499280
+1797451540	coin	DaBot	53	40232	dungeon.are	+106	loot	(violence)	corpse of a hopoacinth	10714499386
+1797451540	cmd	DaBot	53	40232	dungeon.are	standing	97	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (10/17 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4726 experience, 0 quest points.	-	+
+1797451541	cmd	DaBot	53	40233	dungeon.are	standing	97	0	-	east		A flooded corridor //   Somewhere the tide booms against stone, far off and deep.  Small things // dart away through the water at your feet.  The water here hides sudden	-	+
+1797451542	cmd	DaBot	53	40233	dungeon.are	standing	96	2	-	kill	foe	A lacedon dodges your attack. // Your slash <<< ERADICATES >>> a lacedon! [-160] // A lacedon dodges your attack.	-	-
+1797451549	coin	DaBot	53	40233	dungeon.are	+2	loot	autoloot	corpse of a lacedon	10714499388
+1797451549	coin	DaBot	53	40233	dungeon.are	+98	loot	(violence)	corpse of a lacedon	10714499486
+1797451549	cmd	DaBot	53	40233	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (11/17 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4826 experience, 0 quest points.	-	+
+1797451550	cmd	DaBot	53	40234	dungeon.are	standing	100	0	-	south		You choke and gag on noxious fumes that fill the air. // A tidal cistern //   Carvings of fish-headed figures line the walls, worn smooth by the water.	-	+
+1797451551	cmd	DaBot	53	40234	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> a koalinth! [-193] // Your slash <<< ERADICATES >>> a koalinth! [-155] // A koalinth dodges your attack.	-	+
+1797451555	got	DaBot	53	40234	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a koalinth
+1797451555	coin	DaBot	53	40234	dungeon.are	+2	loot	autoloot	corpse of a koalinth	10714499488
+1797451555	coin	DaBot	53	40234	dungeon.are	+102	loot	(violence)	corpse of a koalinth	10714499590
+1797451555	cmd	DaBot	53	40234	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 53 (12/17 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4944 experience, 0 quest points.	-	+
+1797451556	cmd	DaBot	53	40235	dungeon.are	standing	100	0	-	south		A half-sunken colonnade //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1797451557	cmd	DaBot	53	40235	dungeon.are	standing	100	3	-	kill	foe	A giant eel parries your attack. // Your slash <<< ERADICATES >>> a giant eel! [-168] // A giant eel parries your attack.	-	+
+1797451560	cmd	DaBot	53	40235	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MANGLES a giant eel! [-54]	-	-
