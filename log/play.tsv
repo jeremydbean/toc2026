@@ -54769,3 +54769,12 @@
 1797453033	cmd	DaBot	53	40080	dungeon.are	standing	99	0	-	dungeon		The Rift Below, floor 3 of 4 at level 53 (19/20 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4677 experience, 0 quest points.	-	+
 1797453034	cmd	DaBot	53	40081	dungeon.are	standing	99	0	-	north		A stair of floating stones //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.  Stepping stones hang in	-	+
 1797453035	cmd	DaBot	53	40081	dungeon.are	standing	99	1	-	kill	foe	Eldrith the Grim parries your attack. // Your slash misses Eldrith the Grim. [-0] // Eldrith the Grim dodges your attack.	-	-
+1797453117	got	DaBot	53	40081	dungeon.are	39824	a Grim circlet of the Oak	armor	53	28662612	autoloot	corpse of Eldrith the Grim
+1797453117	got	DaBot	53	40081	dungeon.are	39915	a perfect emerald	treasure	30	2755080	autoloot	corpse of Eldrith the Grim
+1797453117	coin	DaBot	53	40081	dungeon.are	+2	loot	autoloot	corpse of Eldrith the Grim	10948798441
+1797453117	coin	DaBot	53	40081	dungeon.are	+106	loot	(violence)	corpse of Eldrith the Grim	10948798547
+1797453117	cmd	DaBot	53	40081	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 3 of 4 at level 53 (20/20 cleared), 107 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 4994 experience, 0 quest points.	-	+
+1797453118	cmd	DaBot	53	40090	dungeon.are	standing	100	1	-	down		Found for you: a Sound ring. // Not an upgrade: -2% damage per round over Thornloop, a band. // Xoth Hunger at the Edge waits on this floor: Stoneskin.	-	+
+1797453119	cmd	DaBot	53	40090	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797453121	cmd	DaBot	53	40108	dungeon.are	standing	100	0	-	east		A corridor that goes on too long //   The air tastes of metal and of nothing, both at once.  Shards of rock // hang in the air, turning slowly, never falling.	-	+
+1797453123	cmd	DaBot	53	40108	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> A towering, black scaled demon! [-174] // Your slash === OBLITERATES === A towering, black scaled demon! [-136] // Your slash >>> ANNIHILATES <<< A towering, black scaled demon! [-210]	-	+
