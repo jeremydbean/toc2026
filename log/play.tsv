@@ -55878,3 +55878,8 @@
 1797456283	cmd	DaBot	54	39800	dungeon.are	standing	97	8	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 20 pieces: 379p 64g 44s 8c.	-	-
 1797456284	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	dungeon		You are not in a dungeon.  You may start another in 1 minute. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, the	-	+
 1797456285	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	sleep		You go to sleep.	-	-
+1797456341	cmd	DaBot	54	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797456342	cmd	DaBot	54	39800	dungeon.are	standing	100	0	-	cast	'identify' 'duskmantle cloak'	Identifying it awakens a hidden power: +1 strength. // Duskmantle, a cloak // Rare Armor                        About body	-	+
+1797456352	cmd	DaBot	54	39800	dungeon.are	standing	100	0	-	compare	'duskmantle cloak'	A) Duskmantle, a cloak -- Rare, item level 54 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
+1797456352	cmd	DaBot	54	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
+1797456353	cmd	DaBot	54	40160	dungeon.are	standing	100	11	-	dungeon	start	Found for you: a Moth-eaten helm. // Not an upgrade: -3% damage per round over the Oathbound helm. // Found for you: a Frayed buckler.	-	+
