@@ -55967,3 +55967,14 @@
 1797456601	cmd	DaBot	54	40173	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (13/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797456602	cmd	DaBot	54	40174	dungeon.are	standing	100	0	-	north		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.	-	+
 1797456603	cmd	DaBot	54	40174	dungeon.are	standing	100	1	-	kill	foe	A goblin captain dodges your attack. // A goblin captain parries your attack. // Your slash <<< ERADICATES >>> a goblin captain! [-157]	-	+
+1797456609	got	DaBot	54	40174	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of a goblin captain
+1797456609	coin	DaBot	54	40174	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	12255390622
+1797456609	coin	DaBot	54	40174	dungeon.are	+100	loot	(violence)	corpse of a goblin captain	12255390722
+1797456610	cmd	DaBot	54	40174	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (14/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797456611	cmd	DaBot	54	40175	dungeon.are	standing	100	0	-	west		A den strewn with gnawed bones //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1797456612	cmd	DaBot	54	40175	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> The nasty, old troll! [-169] // The nasty, old troll parries your attack. // Your slash misses The nasty, old troll. [-0]	-	-
+1797456618	coin	DaBot	54	40175	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	12255390724
+1797456618	coin	DaBot	54	40175	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	12255390824
+1797456619	cmd	DaBot	54	40175	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (15/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797456620	cmd	DaBot	54	40176	dungeon.are	standing	100	0	-	south		A shaft going down //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.  A black shaft drops away into	-	+
+1797456621	cmd	DaBot	54	40176	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> Obrecht Warden of the Dark! [-184] // Your slash === OBLITERATES === Obrecht Warden of the Dark! [-126] // Obrecht Warden of the Dark parries your attack.	-	-
