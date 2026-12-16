@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797430380
+LogO 1797430440
 Vers 4
 Prom ~
 Race human~
@@ -13,7 +13,7 @@ Psionic  1
 PsiGrant 0
 PsiSpec ~
 PsiKnown torment,telekinesis,psionic armor,enervate~
-FeatUsed 354
+FeatUsed 358
 FeatHint 808
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 53382
+Plyd 53442
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,10 +34,10 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2091 1000
+MeleeRatio 2030 1000
 Scro 22
 Room 39800
-Dungeon 54 1797430895 20803 501 889
+Dungeon 54 1797430895 20803 523 889
 DRenown 690 690 0 20803 255 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
@@ -45,10 +45,10 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
 DMastery forge 1
-HMV  1305 1305 4 1989 394 394
+HMV  1305 1305 7 1989 394 394
 NewGold 10817
 NewPlat 3585
-NewCopp 2895
+NewCopp 3196
 NewSilv 96
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1099
+AchKills 1102
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -138,7 +138,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797430380
+LastOut  1797430440
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -149,7 +149,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6371
+QuestPnts 6393
 Exp  100109
 Act  66812
 AfBy 2097792
@@ -188,7 +188,7 @@ Save  -8
 Alig  -1000
 Hit   22
 Dam   58
-ACs 54 54 54 54
+ACs -6 -6 -6 -6
 Attr 13 13 13 13 13 9
 AMod 12 10 10 5 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -198,7 +198,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 13 13
+Cond 0 12 12
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -266,9 +266,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'infravision'  39  33   0   0        512          0
-AffD 'haste'  28  57   3   2    2097152          0
-AffD 'sanctuary'  14  57   0   0        128          0
+AffD 'stone skin'  49   9 -60  17          0          0
+AffD 'infravision'  39  32   0   0        512          0
+AffD 'haste'  27  59   3   2    2097152          0
+AffD 'sanctuary'  14  59   0   0        128          0
 End
 
 #O
@@ -5859,6 +5860,49 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name fine hatchet common~
+ShD  a Fine hatchet~
+Desc A Fine hatchet lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  5 5 8 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine hatchet common provenance~ a Fine hatchet, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Mycelial Deep (run 54), 2026-12-16; serial 1797430385000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END

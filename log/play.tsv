@@ -46235,3 +46235,35 @@
 1797430314	laid	-	0	0	-	1185	component	62	a nightmare's hoof clipping	25260	mushroom.are	scatter
 1797430315	cmd	DaBot	50	40206	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS Yrsa the Twice-Slain! [-45]	-	-
 1797430380	laid	-	0	0	-	1186	component	83	a vial of thessalhydra venom	5914	mid_ruin.are	scatter
+1797430385	got	DaBot	50	40206	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Yrsa the Twice-Slain
+1797430385	got	DaBot	50	40206	dungeon.are	39820	a Fine hatchet	weapon	50	13520100	autoloot	corpse of Yrsa the Twice-Slain
+1797430385	coin	DaBot	50	40206	dungeon.are	+1	loot	autoloot	corpse of Yrsa the Twice-Slain	3693182496
+1797430385	coin	DaBot	50	40206	dungeon.are	+100	loot	(violence)	corpse of Yrsa the Twice-Slain	3693182596
+1797430386	cmd	DaBot	50	40206	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 50 (8/19 cleared), 109 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
+1797430387	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	down		Found for you: Stormcuff, an armband. // Not an upgrade: +4% toughness over Wrathcuff, a cuff (+1 hidden). // Found for you: a Fine bracer.	-	+
+1797430388	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797430390	cmd	DaBot	50	40221	dungeon.are	standing	100	0	-	north		A forgotten shrine //   Every step raises a puff of drifting spores that glitter in the dark. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797430391	cmd	DaBot	50	40221	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797430393	cmd	DaBot	50	40221	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** A Dwarven Miner! [-80] // Your slash <<< ERADICATES >>> A Dwarven Miner! [-159] // A Dwarven Miner parries your attack.	-	+
+1797430406	got	DaBot	50	40221	dungeon.are	39837	a draught of second wind	potion	50	6760050	autoloot	corpse of A Dwarven Miner
+1797430406	coin	DaBot	50	40221	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3693182597
+1797430406	coin	DaBot	50	40221	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Miner	3693182695
+1797430407	cmd	DaBot	50	40221	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 50 (1/17 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797430408	cmd	DaBot	50	40222	dungeon.are	standing	100	0	-	north		A tunnel furred with mould //   A slow drip feeds a pool skinned over with a scum of yellow slime.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797430409	cmd	DaBot	50	40223	dungeon.are	standing	100	0	-	east		A Healing Room //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797430410	cmd	DaBot	50	40224	dungeon.are	standing	100	0	-	east		A damp, spore-filled cavern //   The air is warm and wet, thick with a sweet, rotten smell.  Puffballs the // size of barrels lean against each other, ready to burst.	-	+
+1797430411	cmd	DaBot	50	40224	dungeon.are	standing	100	0	-	kill	foe	Your slash misses a giant spider. [-0] // A giant spider dodges your attack. // A giant spider parries your attack.	-	+
+1797430427	coin	DaBot	50	40224	dungeon.are	+1	loot	autoloot	corpse of a giant spider	3693182696
+1797430427	coin	DaBot	50	40224	dungeon.are	+100	loot	(violence)	corpse of a giant spider	3693182796
+1797430428	cmd	DaBot	50	40224	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 50 (2/17 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797430429	cmd	DaBot	50	40225	dungeon.are	standing	100	0	-	south		A grotto of giant toadstools //   The air is warm and wet, thick with a sweet, rotten smell.  Every step // raises a puff of drifting spores that glitter in the dark.	-	+
+1797430430	cmd	DaBot	50	40225	dungeon.are	standing	100	0	-	kill	foe	Your slash misses a Black Troll. [-0] // A Black Troll parries your attack. // A Black Troll dodges your attack.	-	+
+1797430437	cmd	DaBot	50	40225	dungeon.are	fighting	100	0	fight	aquest		.-[ AQUEST Commands ]-----------------------------------------. // |  INFO      View quest status or summary // |  POINTS    Check your quest point balance	-	+
+1797430440	cmd	DaBot	50	40225	dungeon.are	fighting	100	0	fight	aquest	buy hero	There is no questmaster here.  Questor Thews waits at the very top of the great oak: // from the Oak Tree Square go UP four times.  AQUEST INFO works anywhere.	-	-
+1797430440	laid	-	0	0	-	1202	herb	36	a belladonna plant	18147	icekeep.are	scatter
+1797430442	got	DaBot	50	40225	dungeon.are	39827	Plain gauntlets	armor	50	13520100	autoloot	corpse of a Black Troll
+1797430442	got	DaBot	50	40225	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a Black Troll
+1797430442	coin	DaBot	50	40225	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	3693182797
+1797430442	coin	DaBot	50	40225	dungeon.are	+94	loot	(violence)	corpse of a Black Troll	3693182891
+1797430443	cmd	DaBot	50	40225	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 50 (3/17 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797430444	cmd	DaBot	50	40226	dungeon.are	standing	100	0	-	south		A cavern of ripe puffballs //   Every step raises a puff of drifting spores that glitter in the dark.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  The	-	+
