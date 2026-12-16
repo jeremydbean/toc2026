@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797456249
+LogO 1797456296
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 78792
+Plyd 78839
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -49,11 +49,11 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  1400 1442 3 2137 418 418
-NewGold 53
-NewPlat 11846
-NewCopp 5918
-NewSilv 89
+HMV  1442 1442 21 2137 418 418
+NewGold 18
+NewPlat 12226
+NewCopp 26
+NewSilv 92
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797456249
+LastOut  1797456296
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -190,7 +190,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 221
 Trai 6
 Tutorial 1 1894207
@@ -277,10 +277,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  52   6   4  19          0          0
-AffD 'bless'  52   6   7  18          0          0
-AffD 'haste'  54  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'bless'  52   5   4  19          0          0
+AffD 'bless'  52   5   7  18          0          0
+AffD 'haste'  53  53   3   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -11928,43 +11928,6 @@ ExDe bonegrasp gloves rare provenance~ Bonegrasp gloves, item level 54.
 End
 
 #O
-Vnum 39831
-Nest 0
-Name fine belt common~
-ShD  a Fine belt~
-Desc A Fine belt lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine belt common provenance~ a Fine belt, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455201000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name battleworn gloves junk~
-ShD  Battleworn gloves~
-Desc Battleworn gloves lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe battleworn gloves junk provenance~ Battleworn gloves, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455219000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -11974,51 +11937,12 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name keen hatchet bear magic~
-ShD  a Keen hatchet of the Bear~
-Desc A Keen hatchet of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  5 5 12 3 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 2 1 0 0
-ExDe keen hatchet bear magic provenance~ a Keen hatchet of the Bear, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455297000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name cracked gloves junk~
-ShD  Cracked gloves~
-Desc Cracked gloves lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe cracked gloves junk provenance~ Cracked gloves, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455405000.
-~
 End
 
 #O
@@ -12032,63 +11956,6 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name cracked legguards junk~
-ShD  Cracked legguards~
-Desc Cracked legguards lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe cracked legguards junk provenance~ Cracked legguards, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455414000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name moth-eaten band junk~
-ShD  a Moth-eaten band~
-Desc A Moth-eaten band lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe moth-eaten band junk provenance~ a Moth-eaten band, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455435000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name shield boar magic~
-ShD  a shield of the Boar~
-Desc A shield of the Boar lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-Affect -1 54 -1 1 5 0 0
-Affect -1 54 -1 1 1 0 0
-ExDe shield boar magic provenance~ a shield of the Boar, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455444000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -12104,29 +11971,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name grim girdle valhalla magic~
-ShD  a Grim girdle of Valhalla~
-Desc A Grim girdle of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 1 19 0 0
-ExDe grim girdle valhalla magic provenance~ a Grim girdle of Valhalla, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455486000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -12142,50 +11986,12 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name grim cuff magic~
-ShD  a Grim cuff~
-Desc A Grim cuff lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 54 -1 3 19 0 0
-ExDe grim cuff magic provenance~ a Grim cuff, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455561000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine girdle common~
-ShD  a Fine girdle~
-Desc A Fine girdle lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe fine girdle common provenance~ a Fine girdle, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455588000.
-~
 End
 
 #O
@@ -12222,40 +12028,18 @@ Repd 0
 End
 
 #O
-Vnum 39825
+Vnum 39837
 Nest 0
-Name moth-eaten greaves junk~
-ShD  Moth-eaten greaves~
-Desc Moth-eaten greaves lie here.~
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
 Wear -1
 Lev  54
-Cost 14601708
+Cost 7300854
 Cond 100
 Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten greaves junk provenance~ Moth-eaten greaves, item level 54.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455636000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy helm common~
-ShD  a Sturdy helm~
-Desc A Sturdy helm lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy helm common provenance~ a Sturdy helm, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455648000.
-~
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
@@ -12274,24 +12058,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name battleworn broadsword junk~
-ShD  a Battleworn broadsword~
-Desc A Battleworn broadsword lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  1 5 6 3 0
-ExDe battleworn broadsword junk provenance~ a Battleworn broadsword, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455687000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -12304,60 +12070,6 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cuff boar magic~
-ShD  a cuff of the Boar~
-Desc A cuff of the Boar lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 54 -1 1 5 0 0
-Affect -1 54 -1 1 1 0 0
-ExDe cuff boar magic provenance~ a cuff of the Boar, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455792000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name cracked mantle junk~
-ShD  a Cracked mantle~
-Desc A Cracked mantle lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe cracked mantle junk provenance~ a Cracked mantle, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455837000.
-~
 End
 
 #O
@@ -12373,24 +12085,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name cracked belt junk~
-ShD  a Cracked belt~
-Desc A Cracked belt lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe cracked belt junk provenance~ a Cracked belt, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 3 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455847000.
-~
 End
 
 #O
@@ -12453,28 +12147,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name lucky belt draga magic~
-ShD  a Lucky belt of Draga~
-Desc A Lucky belt of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 -3 24 0 0
-ExDe lucky belt draga magic provenance~ a Lucky belt of Draga, item level 54.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455958000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -12505,24 +12177,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name frayed circlet junk~
-ShD  a Frayed circlet~
-Desc A Frayed circlet lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe frayed circlet junk provenance~ a Frayed circlet, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797456015000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -12550,25 +12204,6 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sturdy armband common~
-ShD  a Sturdy armband~
-Desc A Sturdy armband lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy armband common provenance~ a Sturdy armband, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797456045000.
-~
 End
 
 #O
@@ -12584,24 +12219,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name rusted coif junk~
-ShD  a Rusted coif~
-Desc A Rusted coif lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe rusted coif junk provenance~ a Rusted coif, item level 54.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797456153000.
-~
 End
 
 #O

@@ -55837,3 +55837,44 @@
 1797456249	item	DaBot	54	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797456249	item	DaBot	54	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=72 cond=100 inside=0	dungeon
 1797456249	cmd	DaBot	54	39800	dungeon.are	standing	97	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797456254	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'duskmantle cloak'	A) Duskmantle, a cloak -- Rare, item level 54 (+1 hidden) // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
+1797456256	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'rusted coif'	A) a Rusted coif -- Junk, item level 54 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797456258	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'sturdy armband'	A) a Sturdy armband -- Common, item level 54 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797456259	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'frayed circlet'	A) a Frayed circlet -- Junk, item level 54 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797456261	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'lucky belt draga'	A) a Lucky belt of Draga -- Magic, item level 54 // B) a Lucky sash of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797456263	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'cracked belt'	A) a Cracked belt -- Junk, item level 54 // B) a Lucky sash of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797456265	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'cracked mantle'	A) a Cracked mantle -- Junk, item level 54 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
+1797456266	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'cuff boar'	A) a cuff of the Boar -- Magic, item level 54 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797456268	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'battleworn broadsword'	A) a Battleworn broadsword -- Junk, item level 54 // B) a Superior longsword of the Oak -- Magic, item level 54 (worn) //                        A            B	-	+
+1797456270	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'sturdy helm'	A) a Sturdy helm -- Common, item level 54 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797456271	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'moth-eaten greaves'	A) Moth-eaten greaves -- Junk, item level 54 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797456273	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'fine girdle'	A) a Fine girdle -- Common, item level 54 // B) a Lucky sash of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797456275	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'grim cuff'	A) a Grim cuff -- Magic, item level 54 // B) Wrathcuff, a cuff -- Rare, item level 49 (worn) //                        A            B	-	+
+1797456276	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'grim girdle valhalla'	A) a Grim girdle of Valhalla -- Magic, item level 54 // B) a Lucky sash of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797456278	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'shield boar'	A) a shield of the Boar -- Magic, item level 54 // B) Rimeward, a shield -- Rare, item level 50 (worn) //                        A            B	-	+
+1797456280	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'cracked legguards'	A) Cracked legguards -- Junk, item level 54 // B) Wrathguard leggings -- Rare, item level 50 (worn) //                        A            B	-	+
+1797456282	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	compare	'keen hatchet bear'	A) a Keen hatchet of the Bear -- Magic, item level 54 // B) a Superior longsword of the Oak -- Magic, item level 54 (worn) //                        A            B	-	+
+1797456283	item	DaBot	54	39800	dungeon.are	39824	a Rusted coif	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39832	a Sturdy armband	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39824	a Frayed circlet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39831	a Lucky belt of Draga	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39831	a Cracked belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39830	a Cracked mantle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39832	a cuff of the Boar	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39820	a Battleworn broadsword	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39824	a Sturdy helm	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39825	Moth-eaten greaves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39831	a Fine girdle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39832	a Grim cuff	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39831	a Grim girdle of Valhalla	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39829	a shield of the Boar	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39833	a Moth-eaten band	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39825	Cracked legguards	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39827	Cracked gloves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39820	a Keen hatchet of the Bear	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39827	Battleworn gloves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	item	DaBot	54	39800	dungeon.are	39831	a Fine belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797456283	coin	DaBot	54	39800	dungeon.are	+379644408	other	salvage	-	12226189226
+1797456283	cmd	DaBot	54	39800	dungeon.are	standing	97	8	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 20 pieces: 379p 64g 44s 8c.	-	-
+1797456284	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	dungeon		You are not in a dungeon.  You may start another in 1 minute. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, the	-	+
+1797456285	cmd	DaBot	54	39800	dungeon.are	standing	97	0	-	sleep		You go to sleep.	-	-
