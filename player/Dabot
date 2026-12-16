@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797380763
+LogO 1797380826
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 23538
+Plyd 23601
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 323 384 30
-MeleeRatio 1768 384
+SkillDamage 345 387 30
+MeleeRatio 1663 387
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
-DRenown 351 351 0 20803 6 20802 4 0 0 20803 2972 8 7 4 0 1 3 1 2 35 20 11 4 4 -
+DRenown 351 351 0 20803 6 20802 4 0 0 20803 2972 8 7 4 0 1 3 1 2 35 23 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  460 484 498 1272 267 274
+HMV  425 484 673 1272 274 274
 NewGold 24
 NewPlat 27
-NewCopp 3530
+NewCopp 3715
 NewSilv 17217
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 413
+AchKills 416
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797380763
+LastOut  1797380826
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -123,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3094
-Exp  60197
+Exp  60499
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 423 1272 274
-Cond 0 0 0
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,8 +238,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  30   6   0   0        128          0
-AffD 'haste'  30   9   3   2    2097152          0
+AffD 'sanctuary'  29   5   0   0        128          0
+AffD 'haste'  30   8   3   2    2097152          0
 End
 
 #O
@@ -1551,21 +1551,6 @@ Cond 100
 Repd 0
 Val  19 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  19
-Cost 48488
-Cond 100
-Repd 0
-Val  19 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
@@ -3032,6 +3017,39 @@ ExDe sound belt common provenance~ a Sound belt, item level 28.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-15; serial 1797379126000.
 ~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name frayed jerkin junk~
+ShD  a Frayed jerkin~
+Desc A Frayed jerkin lies here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe frayed jerkin junk provenance~ a Frayed jerkin, item level 30.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380772000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  30
+Cost 229590
+Cond 100
+Repd 0
+Val  30 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
