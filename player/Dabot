@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797455576
+LogO 1797455651
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 78119
+Plyd 78194
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 2308 1000
+MeleeRatio 2226 1000
 Scro 22
 Room 39800
 Dungeon 73 1797456331 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 1
 DMastery drowned 1
-HMV  1409 1409 15 2137 418 418
+HMV  1409 1409 4 2137 418 418
 NewGold 53
 NewPlat 11846
-NewCopp 2835
+NewCopp 3263
 NewSilv 89
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2221
+AchKills 2225
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797455576
+LastOut  1797455651
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,8 +277,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  54   7   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  54   6   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -11914,7 +11914,7 @@ Lev  54
 Cost 58406832
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -3 0 0 0
+Affect -1 54 -1 -3 24 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 54 -1 -15 17 0 0
 Affect -1 54 -1 4 18 0 0
@@ -12166,6 +12166,109 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine girdle common~
+ShD  a Fine girdle~
+Desc A Fine girdle lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe fine girdle common provenance~ a Fine girdle, item level 54.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455588000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name moth-eaten greaves junk~
+ShD  Moth-eaten greaves~
+Desc Moth-eaten greaves lie here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe moth-eaten greaves junk provenance~ Moth-eaten greaves, item level 54.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455636000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sturdy helm common~
+ShD  a Sturdy helm~
+Desc A Sturdy helm lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  19 19 19 19 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy helm common provenance~ a Sturdy helm, item level 54.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455648000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
