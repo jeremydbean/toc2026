@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797386441
+LogO 1797386507
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 29216
+Plyd 29282
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 241 522 38
-MeleeRatio 1681 522
+SkillDamage 231 523 38
+MeleeRatio 1612 523
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
@@ -41,10 +41,10 @@ DRenown 505 505 0 20803 70 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  590 590 1493 1558 322 322
+HMV  471 590 901 1558 322 322
 NewGold 358
 NewPlat 86
-NewCopp 1720
+NewCopp 1803
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 551
+AchKills 552
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -117,7 +117,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797386441
+LastOut  1797386507
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,9 +129,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4231
-Exp  77129
+Exp  77239
 Act  66812
-AfBy 2097280
+AfBy 128
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -169,7 +169,7 @@ Hit   7
 Dam   31
 ACs 66 66 66 66
 Attr 13 13 13 13 13 9
-AMod 6 10 10 4 11 0
+AMod 6 10 10 0 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -177,7 +177,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 532 1558 322
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -244,8 +244,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  38   9   0   0        128          0
-AffD 'haste'  35   0   4   2    2097152          0
+AffD 'sanctuary'  38   8   0   0        128          0
 End
 
 #O
@@ -2392,6 +2391,26 @@ Val  4 4 4 4 0
 ExDe battleworn sabatons junk provenance~ Battleworn sabatons, item level 38.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797386235000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name keen girdle magic~
+ShD  a Keen girdle~
+Desc A Keen girdle lies here.~
+ExtF 64
+Wear -1
+Lev  38
+Cost 1163256
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 38 -1 1 18 0 0
+ExDe keen girdle magic provenance~ a Keen girdle, item level 38.
+Quality: magic; made for a monk.
+Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797386491000.
 ~
 End
 
