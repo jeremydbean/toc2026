@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797403937
+LogO 1797404003
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 46707
+Plyd 46773
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 197 823 50
-MeleeRatio 1732 823
+SkillDamage 131 827 50
+MeleeRatio 2094 827
 Scro 22
 Room 39800
 Dungeon 50 1797405038 20803 178 889
@@ -43,11 +43,11 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 4
 DMastery bandit 1
-HMV  1279 1279 8 1989 394 394
-NewGold 125
-NewPlat 1590
-NewCopp 548
-NewSilv 64
+HMV  1279 1279 11 1989 394 394
+NewGold 244
+NewPlat 1660
+NewCopp 948
+NewSilv 138
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 852
+AchKills 856
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797403937
+LastOut  1797404003
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 40 40
+Cond 0 39 39
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,9 +262,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  47  18   9  26          0          0
-AffD 'haste'  49  58   4   2    2097152          0
-AffD 'sanctuary'  36  58   0   0        128          0
+AffD 'luck'  47  17   9  26          0          0
+AffD 'haste'  49  57   4   2    2097152          0
+AffD 'sanctuary'  36  57   0   0        128          0
 End
 
 #O
@@ -3630,6 +3630,74 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 80 -1 -1 0
+Spell 1 'identify'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name stout greaves magic~
+ShD  Stout greaves~
+Desc Stout greaves lie here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+Affect -1 50 -1 31 13 0 0
+ExDe stout greaves magic provenance~ Stout greaves, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Echoing Deep (run 50), 2026-12-16; serial 1797403949000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #O
