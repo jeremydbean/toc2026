@@ -37185,3 +37185,21 @@
 1797385452	cmd	DaBot	37	40161	dungeon.are	standing	85	0	-	cast	'harm' foe	Your harm spell DISMEMBERS The Guardian! [-48]	-	-
 1797385455	cmd	DaBot	37	40161	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ The Guardian! [-101]	-	-
 1797385458	cmd	DaBot	37	40161	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell maims The Guardian! [-35]	-	-
+1797385461	cmd	DaBot	37	40161	dungeon.are	fighting	79	0	fight	cast	'harm'	Your harm spell grazes The Guardian. [-6]	-	-
+1797385463	cmd	DaBot	37	40161	dungeon.are	fighting	79	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The Guardian! [-64]	-	-
+1797385466	cmd	DaBot	37	40161	dungeon.are	fighting	81	0	fight	cast	'harm'	Your harm spell DISMEMBERS The Guardian! [-46]	-	-
+1797385469	cmd	DaBot	37	40161	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell mauls The Guardian. [-24]	-	-
+1797385472	cmd	DaBot	37	40161	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell hits The Guardian. [-11]	-	-
+1797385475	cmd	DaBot	37	40161	dungeon.are	fighting	84	0	fight	cast	'harm'	Your harm spell devastates The Guardian! [-31]	-	-
+1797385475	coin	DaBot	37	40161	dungeon.are	+1	loot	autoloot	corpse of The Guardian	86204575
+1797385475	coin	DaBot	37	40161	dungeon.are	+82	loot	(violence)	corpse of The Guardian	86204657
+1797385478	cmd	DaBot	37	40161	dungeon.are	standing	85	0	-	dungeon		The Starless Reach (Nightmare 1), floor 1 of 5 at level 37 (1/18 cleared), 130 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 158 experience, 0 quest points.	-	+
+1797385478	got	DaBot	37	40161	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797385478	cmd	DaBot	37	40161	dungeon.are	standing	85	0	-	get	key	You get a tarnished vault key.	-	-
+1797385479	cmd	DaBot	37	40162	dungeon.are	standing	85	0	-	east		A Healing Room //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.  This	-	+
+1797385479	cmd	DaBot	37	40163	dungeon.are	standing	85	0	-	east		A room that folds in on itself //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1797385480	cmd	DaBot	37	40163	dungeon.are	standing	85	0	-	cast	'harm' foe	Your harm spell wounds The Demi-Lich. [-17]	-	-
+1797385483	cmd	DaBot	37	40163	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell grazes The Demi-Lich. [-8]	-	-
+1797385485	cmd	DaBot	37	40163	dungeon.are	fighting	87	0	fight	quaff	mana	You quaff a pale mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797385487	cmd	DaBot	37	40163	dungeon.are	fighting	88	0	fight	cast	'harm'	Your harm spell maims The Demi-Lich! [-33]	-	-
+1797385490	cmd	DaBot	37	40163	dungeon.are	fighting	75	0	fight	cast	'harm'	Your harm spell devastates The Demi-Lich! [-29]	-	-
