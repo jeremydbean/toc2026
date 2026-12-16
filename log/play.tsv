@@ -52466,3 +52466,11 @@
 1797446482	cmd	DaBot	51	39800	dungeon.are	standing	98	5	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 12 pieces: 220p 64g 80s 32c.	-	-
 1797446482	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	dungeon		You are not in a dungeon.  You may start another in 6 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, th	-	+
 1797446483	cmd	DaBot	51	39800	dungeon.are	standing	98	0	-	sleep		You go to sleep.	-	-
+1797446838	cmd	DaBot	51	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797446839	cmd	DaBot	51	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797446839	refused	DaBot	51	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797446844	cmd	DaBot	51	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797446845	cmd	DaBot	51	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
+1797446847	cmd	DaBot	51	40000	dungeon.are	standing	100	27	-	dungeon	start	Found for you: a Cracked glaive. // Not an upgrade: -54% toughness over Emberbite, a shortsword. // Found for you: Moth-eaten boots.	-	+
+1797446850	cmd	DaBot	51	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797446851	cmd	DaBot	51	40001	dungeon.are	standing	100	0	-	east		A treacherous passage //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.  The ledge here is undercut and	-	+
