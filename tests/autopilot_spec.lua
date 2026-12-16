@@ -1399,6 +1399,68 @@ test("warrior/thief/monk does not rest or quaff mana draughts for low mana", fun
   yes(not has(cmds, "sleep") and not has(cmds, "quaff mana"), "ignores low mana on warrior")
 end)
 
+test("auto-hero at level 50 walks to Questmaster, buys hero, and recalls", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { level = 50, class = "warrior" })
+  b.ap:gmcp("Room.Info", { num = 39800, name = "Hollis Vane's Hall", exits = { w = 4649 } })
+  b.ap.hall_salvaged = true
+  b.ap.hall_upgraded = true
+  b.take()
+
+  -- 1) Checks quest points first.
+  b.tick(2)
+  yes(has(b.take(), "aquest points"), "checks quest points at level 50")
+  b.ap:line("| Quest Points: 7100")
+
+  -- 2) Starts walking to Questmaster (39800 -> 4649 -> 2401 -> 2410 -> 2411 -> 2414 -> 2497).
+  b.tick(2)
+  b.take()
+  local steps = {
+    { 39800, "w" }, { 4649, "u" }, { 2401, "u" },
+    { 2410, "n" },  { 2411, "u" }, { 2414, "n" },
+  }
+  for _, s in ipairs(steps) do
+    b.ap:gmcp("Room.Info", { num = s[1], exits = {} })
+    b.tick(2)
+    yes(has(b.take(), s[2]), "walks " .. s[2] .. " from " .. s[1])
+  end
+
+  -- 3) Arrives at 2497, buys hero, recalls on level-up.
+  b.ap:gmcp("Room.Info", { num = 2497, exits = {} })
+  b.tick(2)
+  yes(has(b.take(), "aquest buy hero"), "buys hero at Questmaster")
+  b.ap:line("You raise a level!  ")
+  yes(has(b.take(), "recall"), "recalls after buying hero")
+end)
+
+test("auto-remort sends remort at cap, adapts to required level, and resets climb", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:command("remort testpass1 warrior warrior human")
+  b.ap:gmcp("Char.Status", { level = 54, class = "warrior" })
+  b.ap:gmcp("Room.Info", { num = 39800, name = "Hollis Vane's Hall", exits = {} })
+  b.ap.hall_salvaged = true
+  b.ap.hall_upgraded = true
+  b.ap.climb_idx = 3
+  b.take()
+
+  b.tick(2)
+  yes(has(b.take(), "remort testpass1 warrior warrior human"), "sends remort at level 54")
+
+  -- If already 1 remort, server says advance till 55 -> waits until 55.
+  b.ap:line("You need to advance till level 55.")
+  eq(b.ap.remort_at_level, 55, "updates target remort level to 55")
+
+  b.ap:gmcp("Char.Status", { level = 55, class = "warrior" })
+  b.tick(20)
+  yes(has(b.take(), "remort testpass1 warrior warrior human"), "sends remort at level 55")
+
+  -- Level drops back to 1 -> climb resets to normal.
+  b.ap:gmcp("Char.Status", { level = 1, class = "warrior" })
+  eq(b.ap.climb_idx, 1, "resets climb ladder after remort")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

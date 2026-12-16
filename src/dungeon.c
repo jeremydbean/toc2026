@@ -2443,11 +2443,17 @@ static int dungeon_hero_amount( const DUNGEON_RUN *run, int f )
     return dqp_hero_step( &run->tune, f + 1, run->hard, dungeon_run_tier( run->id ) );
 }
 
-/* The hero track's pay, through the daily cap. */
+/* The hero track's pay, through the daily cap. A level-50 character who has
+   not bought Hero yet is still on the pre-Hero grind: pay 2x without the
+   daily cap so finishing the last few hundred QP for Hero takes a couple of
+   runs instead of stalling at the daily cap. */
 static int dungeon_hero_pay( CHAR_DATA *ch, const DUNGEON_TUNING *tu, int amount )
 {
     long today = (long) ( current_time / 86400 );
     int counted;
+
+    if ( ch->level == 50 )
+        return amount > 0 ? amount * 2 : 0;
 
     if ( ch->pcdata->dungeon_qp_day != today )
     {

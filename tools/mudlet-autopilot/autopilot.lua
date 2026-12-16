@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-15.19"
+AP.VERSION = "2026-12-16.1"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -61,6 +61,15 @@ AP.defaults = {
   stuck_after = 120,        -- seconds with no progress before a re-sweep
   poll_hall = 60,           -- seconds between DUNGEON checks while waiting
   sleep_in_hall = true,
+  auto_hero = true,         -- at level 50 with enough QP, walk to Questmaster & buy Hero
+  remort_cmd = nil,         -- set via AP REMORT <password> <class> <guild> <race>
+}
+
+-- Shortest path from Hollis Vane's Hall (39800) to the Questmaster's Globe (2497).
+local QUESTMASTER_ROOM = 2497
+local TO_QUESTMASTER = {
+  [39800] = "w", [4649] = "u", [2401] = "u",
+  [2410] = "n",  [2411] = "u", [2414] = "n",
 }
 
 local CLIMB_LADDER = {
@@ -321,6 +330,13 @@ function AP:reset_all()
   self.started_at = nil
   self.milestone_50 = false
   self.milestone_51 = false
+  self.qp = nil
+  self.qp_checked_at = 0
+  self.hero_cost = 5000
+  self.going_hero = false
+  self.remort_at_level = 54
+  self.remort_tried_at = 0
+  self.hall_upgraded = false
   self.climb_idx = 1
   self.best_beaten = 1
   self.holding_at_best = false
@@ -345,6 +361,8 @@ function AP:reset_run()
   self.start_tries = 0
   self.has_vault_key = false
   self.hall_salvaged = false
+  self.hall_upgraded = false
+  self.qp_checked_at = 0
   self.combine_tried = {}
   self.socket_tried = {}
   self.last_socket_item = nil
@@ -612,8 +630,29 @@ function AP:gmcp(name, data)
   if name == "Char.Status" then
     if type(data.class) == "string" then self.class = data.class:lower() end
     if tonumber(data.level) then
+      local prev_lv = self.level
       local lv = tonumber(data.level)
       self.level = lv
+      if prev_lv and prev_lv >= 50 and lv < 10 then
+        -- Remorted back to level 1: reset climb ladder & hero/remort state.
+        self.climb_idx = 1
+        self.best_beaten = 1
+        self.holding_at_best = false
+        self.wins_at_best = 0
+        self.failed_at_level = nil
+        if self.cfg.climb then self.cfg.start_cmd = CLIMB_LADDER[1].cmd end
+        self.milestone_50 = false
+        self.milestone_51 = false
+        self.hero_cost = 5000
+        self.going_hero = false
+        self.qp = nil
+        self.qp_checked_at = 0
+        self.remort_at_level = math.min(58, (self.remort_at_level or 54) + 1)
+        self.spells = {}
+        if self.cfg.cast then self:read_spells() end
+        self.last_said = nil
+        self:say("remorted to level " .. lv .. " (next remort at level " .. self.remort_at_level .. ").")
+      end
       if self.running and self.started_at then
         if lv >= 50 and not self.milestone_50 then
           self.milestone_50 = true
@@ -1448,6 +1487,29 @@ function AP:line(text)
     if self.last_socket_item then
       self.socket_tried[self.last_socket_item] = 99
     end
+  elseif string.match(text, "Quest Points:%s*(%d+)") then
+    self.qp = tonumber(string.match(text, "Quest Points:%s*(%d+)"))
+  elseif has(text, "don't have enough quest points") then
+    if self.going_hero then
+      self.going_hero = false
+      self.hero_cost = 7000
+      self.qp_checked_at = self:now()
+      self:say("need 7000 QP for Hero (0-remort): heading back to the hall.")
+      self:send("recall")
+    end
+  elseif has(text, "You raise a level!") and self.going_hero then
+    self.going_hero = false
+    self.qp = nil
+    self:say("Hero unlocked! Heading back to the hall.")
+    self:send("recall")
+  elseif string.match(text, "You need to advance till level (%d+)%.") then
+    self.remort_at_level = tonumber(string.match(text, "You need to advance till level (%d+)%."))
+  elseif has(text, "You are not allowed to remort anymore.") then
+    self.cfg.remort_cmd = nil
+    self:say("max remorts reached; auto-remort disabled.")
+  elseif has(text, "Wrong password.") and self.cfg.remort_cmd then
+    self.cfg.remort_cmd = nil
+    self:say("auto-remort disabled (wrong password).")
   elseif has(text, "You can't find it.") or has(text, "You do not have that item.") then
     if self.last_id_item then
       self.compare_queue[self.last_id_item] = nil
@@ -2054,6 +2116,30 @@ function AP:decide_outside(now)
       return
     end
   end
+  -- Auto-Hero trip: walk from the hall to the Questmaster (2497) and buy Hero.
+  if self.going_hero then
+    if self.level and self.level >= 51 then
+      self.going_hero = false
+      self:send("recall")
+      self:wait(3)
+      return
+    end
+    if self.room == QUESTMASTER_ROOM then
+      self:say("buying Hero from the Questmaster.")
+      self:send("aquest buy hero")
+      self:wait(3)
+      return
+    end
+    local qdir = self.room and TO_QUESTMASTER[self.room]
+    if qdir then
+      self:send(qdir)
+      self.waiting = { kind = "move", from = self.room, dir = qdir,
+                       deadline = now + cfg.move_timeout }
+      return
+    end
+    -- Off the hall->questmaster path: fall through to walk to the hall first.
+  end
+
   if self.room ~= cfg.hall then
     local dir = self.room and cfg.to_hall[self.room]
     if dir then
@@ -2077,11 +2163,14 @@ function AP:decide_outside(now)
   end
   self.recall_tries = 0
 
-  -- In the hall: identify hidden items & compare carried dungeon gear for
-  -- upgrades BEFORE salvaging, then salvage, then combine 3+ gems, then socket.
+  -- In the hall: identify hidden items, run WEAR UPGRADE, salvage, combine 3+ gems, socket.
   if not self.sleeping and self:tend_gear(true) then
     if self.next_at <= now then self:wait(1.5) end
     return
+  end
+  if not self.hall_upgraded and not self.sleeping then
+    self.hall_upgraded = true
+    self:send("wear upgrade")
   end
   if cfg.salvage and not self.hall_salvaged and not self.sleeping then
     self.hall_salvaged = true
@@ -2098,6 +2187,32 @@ function AP:decide_outside(now)
   if self.gear_only then
     self.gear_only = false
     self:stop("gear check complete.")
+    return
+  end
+
+  -- Auto-Hero at level 50: check QP and walk to Questmaster when ready.
+  if cfg.auto_hero and self.level == 50 and not self.sleeping then
+    if self.qp == nil or now - (self.qp_checked_at or 0) > 60 then
+      self.qp_checked_at = now
+      self:send("aquest points")
+      self:wait(1.5)
+      return
+    end
+    if self.qp >= (self.hero_cost or 5000) then
+      self.going_hero = true
+      self:say("have " .. self.qp .. " QP at level 50: walking to Questmaster to buy Hero.")
+      self:wait(1)
+      return
+    end
+  end
+
+  -- Auto-Remort at level cap (54 + remorts) when configured via AP REMORT.
+  if cfg.remort_cmd and self.level and self.level >= (self.remort_at_level or 54)
+      and not self.sleeping and now - (self.remort_tried_at or 0) >= 15 then
+    self.remort_tried_at = now
+    self:say("reached level " .. self.level .. ": remorting.")
+    self:send(cfg.remort_cmd)
+    self:wait(4)
     return
   end
   if self.cooldown_until and now < self.cooldown_until then
@@ -2587,6 +2702,26 @@ function AP:command(arg)
     elseif w == "on" or w == "" then self.cfg.split = true end
     self.last_said = nil
     self:say("crowd splitting (lure/bow/shove): " .. (self.cfg.split and "on" or "off"))
+  elseif verb == "remort" then
+    local w = rest:lower()
+    if w == "off" or w == "none" then
+      self.cfg.remort_cmd = nil
+      self.last_said = nil
+      self:say("auto-remort: off.")
+    elseif w == "" then
+      self.last_said = nil
+      self:say("auto-remort: " .. (self.cfg.remort_cmd and ("on (at level " .. tostring(self.remort_at_level or 54) .. ")") or "off (use AP REMORT <password> <class> <guild> <race>)"))
+    else
+      local pw, cls, gld, rce = rest:match("^(%S+)%s+(%S+)%s+(%S+)%s+(%S+)$")
+      if not pw then
+        self.last_said = nil
+        self:say("usage: AP REMORT <password> <class> <guild> <race>  (or AP REMORT OFF)")
+      else
+        self.cfg.remort_cmd = "remort " .. pw .. " " .. cls .. " " .. gld .. " " .. rce
+        self.last_said = nil
+        self:say("auto-remort armed for " .. cls .. "/" .. gld .. "/" .. rce .. " (password hidden).")
+      end
+    end
   elseif verb == "gear" then
     self.id_tried = {}
     self.id_retries = {}
@@ -2601,6 +2736,7 @@ function AP:command(arg)
     self.last_socket_level = nil
     self.last_socket_grade = nil
     self.hall_salvaged = false
+    self.hall_upgraded = false
     for _, name in ipairs(self.dungeon_gear or {}) do
       self.compare_queue[name] = true
     end
