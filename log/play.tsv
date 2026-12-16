@@ -56827,3 +56827,12 @@
 1797459905	cmd	DaBot	8	40075	dungeon.are	standing	61	0	-	wear	'frayed hauberk'	You stop using a sub issue vest. // You wear a Frayed hauberk on your body.	-	-
 1797459905	cmd	DaBot	8	40075	dungeon.are	standing	61	0	-	wear	'frayed hauberk'	You do not have that item.	-	-
 1797459905	cmd	DaBot	8	40090	dungeon.are	standing	61	1	-	down		Found for you: the Starless vambraces. // Upgrade: +6% damage per round over Sturdy armguards (+1 hidden). // Found for you: a Cracked ring.	-	+
+1797459905	cmd	DaBot	8	40090	dungeon.are	standing	61	0	-	wear	'starless vambraces'	You do not have that item.	-	-
+1797459906	cmd	DaBot	8	40090	dungeon.are	standing	61	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797459908	cmd	DaBot	8	40091	dungeon.are	standing	61	0	-	east		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.  This is a	-	+
+1797459909	cmd	DaBot	8	40092	dungeon.are	standing	61	0	-	east		A pocket of whispering dark //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797459910	cmd	DaBot	8	40092	dungeon.are	standing	61	0	-	backstab	foe	Your backstab scratches A githyanki hunter. [-3] // Your backstab scratches A githyanki hunter. [-1] // Your backstab grazes A githyanki hunter. [-6]	-	-
+1797459919	got	DaBot	8	40092	dungeon.are	39826	Plain sabatons	armor	8	816	autoloot	corpse of A githyanki hunter
+1797459919	coin	DaBot	8	40092	dungeon.are	+2	loot	autoloot	corpse of A githyanki hunter	12664244347
+1797459919	coin	DaBot	8	40092	dungeon.are	+10	loot	(violence)	corpse of A githyanki hunter	12664244357
+1797459919	cmd	DaBot	8	40092	dungeon.are	standing	62	0	-	dungeon		The Unlit Expanse, floor 4 of 4 at level 8 (1/21 cleared), 102 min left. // Below waits Xoth Hunger at the Edge. // This run: +3.1 levels (cap 0), 7245 experience, 408 quest points.	-	+

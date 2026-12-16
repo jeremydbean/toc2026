@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797459904
+LogO 1797459914
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 8
 Tru  70
-Plyd 82447
+Plyd 82457
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  166 270 267 333 218 235
+HMV  170 270 268 333 227 235
 NewGold 24
 NewPlat 12664
-NewCopp 829
+NewCopp 845
 NewSilv 35
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2365
+AchKills 2366
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -182,7 +182,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 33
-AchCount dungeon-floors 78
+AchCount dungeon-floors 79
 AchCount dungeon-bosses 33
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 6
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797459904
+LastOut  1797459914
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,7 +203,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 441
+QuestPnts 575
 Exp  18645
 Act  66812
 AfBy 2097792
@@ -242,7 +242,7 @@ Save  -1
 Alig  -1000
 Hit   5
 Dam   5
-ACs 78 78 78 81
+ACs 78 78 78 78
 Attr 13 13 13 13 13 9
 AMod 1 10 10 4 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -311,12 +311,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'   7   9   1  19          0          0
-AffD 'bless'   7   9   2  18          0          0
-AffD 'giant strength'   6   1   1  19          0          0
-AffD 'giant strength'   3   1   1   1          0          0
-AffD 'sanctuary'  25  57   0   0        128          0
-AffD 'haste'  25  57   3   2    2097152          0
+AffD 'bless'   6   8   1  19          0          0
+AffD 'bless'   7   8   2  18          0          0
+AffD 'giant strength'   6   0   1  19          0          0
+AffD 'giant strength'   3   0   1   1          0          0
+AffD 'sanctuary'  25  59   0   0        128          0
+AffD 'haste'  25  59   3   2    2097152          0
 End
 
 #O
@@ -3819,13 +3819,13 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 165 0 0
+Val  0 0 164 0 0
 End
 
 #O
 Vnum 3703
 Nest 0
-Wear 5
+Wear -1
 Cost 0
 Cond 100
 Repd 0
@@ -4430,6 +4430,24 @@ Affect -1 7 -1 1 18 0 0
 ExDe signet hawk magic provenance~ a signet of the Hawk, item level 7.
 Quality: magic; made for a thief.
 Found by DaBot on floor 3 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459838000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name frayed hauberk junk~
+ShD  a Frayed hauberk~
+Desc A Frayed hauberk lies here.~
+Wear 5
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 8.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459904000.
 ~
 End
 
