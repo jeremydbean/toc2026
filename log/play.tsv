@@ -53785,3 +53785,12 @@
 1797449794	cmd	DaBot	53	40060	dungeon.are	standing	98	1	-	down		Found for you: a Keen cuff of the Bear. // Not an upgrade: -2% damage per round over Wrathcuff, a cuff. // Found for you: a Battleworn pendant.	-	+
 1797449795	cmd	DaBot	53	40060	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797449797	cmd	DaBot	53	40061	dungeon.are	standing	98	0	-	east		A hall of fused stone pillars //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797449798	cmd	DaBot	53	40061	dungeon.are	standing	98	0	-	kill	foe	The hellhound parries your attack. // Your slash <<< ERADICATES >>> the hellhound! [-198] // Your slash <<< ERADICATES >>> the hellhound! [-154]	-	+
+1797449807	coin	DaBot	53	40061	dungeon.are	+2	loot	autoloot	corpse of the hellhound	10343773337
+1797449807	coin	DaBot	53	40061	dungeon.are	+104	loot	(violence)	corpse of the hellhound	10343773441
+1797449807	cmd	DaBot	53	40061	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 53 (1/22 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3077 experience, 0 quest points.	-	+
+1797449808	cmd	DaBot	53	40062	dungeon.are	standing	100	0	-	east		A Healing Room //   Black glass crunches underfoot where the rock once ran like water.  The // stone underfoot is warm, and in places hot to the touch.  This is a	-	+
+1797449809	item	DaBot	53	40062	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797449809	item	DaBot	53	40062	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797449809	cmd	DaBot	53	40063	dungeon.are	standing	100	0	-	east		A smoking corridor //   Black glass crunches underfoot where the rock once ran like water.  The // stink of sulphur hangs heavy here.  Vents in the floor hiss with scalding	-	+
+1797449811	cmd	DaBot	53	40063	dungeon.are	standing	99	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** the Great Red Dragon! [-60]	-	-
