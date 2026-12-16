@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797435370
+LogO 1797435439
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 57913
+Plyd 57982
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2076 1000
+MeleeRatio 2070 1000
 Scro 22
 Room 39800
 Dungeon 57 1797435402 20803 782 889
@@ -45,10 +45,10 @@ DMastery crypt 4
 DMastery cave 6
 DMastery bandit 2
 DMastery forge 1
-HMV  1215 1251 3 1989 394 394
+HMV  1251 1251 9 1989 394 394
 NewGold 42
 NewPlat 5421
-NewCopp 5546
+NewCopp 6034
 NewSilv 65
 BankCP 0
 IntTime 1797429962
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1300
+AchKills 1305
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -138,7 +138,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797435370
+LastOut  1797435439
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -198,7 +198,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 34 34
+Cond 0 33 33
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -266,10 +266,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  50   9   4  19          0          0
-AffD 'bless'  50   9   7  18          0          0
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'haste'  10  58   3   2    2097152          0
+AffD 'bless'  50   8   4  19          0          0
+AffD 'bless'  49   8   7  18          0          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'   9  57   3   2    2097152          0
 End
 
 #O
@@ -7137,6 +7137,91 @@ ExDe sturdy robe common provenance~ a Sturdy robe, item level 50.
 Quality: common; made for a warrior.
 Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435367000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name battleworn torc junk~
+ShD  a Battleworn torc~
+Desc A Battleworn torc lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe battleworn torc junk provenance~ a Battleworn torc, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435397000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name fine cape common~
+ShD  a Fine cape~
+Desc A Fine cape lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine cape common provenance~ a Fine cape, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435409000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name cracked armband junk~
+ShD  a Cracked armband~
+Desc A Cracked armband lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe cracked armband junk provenance~ a Cracked armband, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435436000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
