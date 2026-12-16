@@ -55883,3 +55883,21 @@
 1797456352	cmd	DaBot	54	39800	dungeon.are	standing	100	0	-	compare	'duskmantle cloak'	A) Duskmantle, a cloak -- Rare, item level 54 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
 1797456352	cmd	DaBot	54	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
 1797456353	cmd	DaBot	54	40160	dungeon.are	standing	100	11	-	dungeon	start	Found for you: a Moth-eaten helm. // Not an upgrade: -3% damage per round over the Oathbound helm. // Found for you: a Frayed buckler.	-	+
+1797456356	cmd	DaBot	54	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797456357	cmd	DaBot	54	40161	dungeon.are	standing	100	0	-	east		A cave of dripping stone //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1797456359	cmd	DaBot	54	40160	dungeon.are	standing	100	0	-	west		The foot of the scree //   The floor is slick with mud and the droppings of bats.  The ceiling drops // so low here that you must stoop.  The way you came in is a slope of loose	-	+
+1797456360	cmd	DaBot	54	40160	dungeon.are	standing	100	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797456362	cmd	DaBot	54	40161	dungeon.are	standing	100	0	-	east		A cave of dripping stone //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1797456363	cmd	DaBot	54	40161	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797456365	cmd	DaBot	54	40161	dungeon.are	standing	100	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An iron golem! [-111] // An iron golem dodges your attack. // Your slash <<< ERADICATES >>> An iron golem! [-192]	-	+
+1797456387	coin	DaBot	54	40161	dungeon.are	+2	loot	autoloot	corpse of An iron golem	12226189228
+1797456387	coin	DaBot	54	40161	dungeon.are	+106	loot	(violence)	corpse of An iron golem	12226189334
+1797456402	got	DaBot	54	40161	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of An iron golem
+1797456402	got	DaBot	54	40161	dungeon.are	39823	a Sturdy jerkin	armor	54	14601708	autoloot	corpse of An iron golem
+1797456402	got	DaBot	54	40161	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of An iron golem
+1797456402	coin	DaBot	54	40161	dungeon.are	+2	loot	autoloot	corpse of An iron golem	12226189336
+1797456402	coin	DaBot	54	40161	dungeon.are	+108	loot	(violence)	corpse of An iron golem	12226189444
+1797456402	cmd	DaBot	54	40161	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (2/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797456403	cmd	DaBot	54	40162	dungeon.are	standing	99	0	-	east		A Healing Room //   Veins of pale quartz catch what little light there is.  Stalactites hang // from the ceiling like teeth, dripping slowly.  This is a healing room.	-	+
+1797456405	cmd	DaBot	54	40163	dungeon.are	standing	99	0	-	east		A cramped side passage //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797456406	cmd	DaBot	54	40163	dungeon.are	standing	99	1	-	west		Belisande the Grim lunges into your path before you can get away! // You parry Belisande the Grim's attack.	-	-
