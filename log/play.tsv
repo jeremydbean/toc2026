@@ -37682,3 +37682,15 @@
 1797386818	cmd	Trentlin	54	40014	dungeon.are	standing	92	0	-	unlock	ches	It's not closed.	-	-
 1797386820	cmd	Trentlin	54	40014	dungeon.are	standing	92	0	-	open	ches	It's already open.	-	-
 1797386822	cmd	Trentlin	54	40014	dungeon.are	standing	92	0	-	look	in ches	An iron-bound chest contains: //      Plain sandals //      4380 gold coins	-	-
+1797386826	coin	Trentlin	54	40014	dungeon.are	+43800000	loot	get	an iron-bound chest	23453098805
+1797386826	cmd	Trentlin	54	40014	dungeon.are	standing	92	0	-	get	gold ches	You get 4380 gold coins from an iron-bound chest.	-	-
+1797386826	cmd	Trentlin	54	40003	dungeon.are	standing	92	0	-	south		A gallery of iron statues //   Heat breathes up through grates in the floor from fires far below.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797386827	cmd	Trentlin	54	40002	dungeon.are	standing	92	0	-	west		A Healing Room //   Coal dust lies thick on every ledge, printed with heavy boots.  Rails for // ore carts run along the floor and vanish into the dark.  This is a	-	+
+1797386829	cmd	Trentlin	54	40002	dungeon.are	standing	92	0	-	unlock	north	*Click*	-	-
+1797386830	cmd	Trentlin	54	40002	dungeon.are	standing	92	0	-	open	nort	Ok.	-	-
+1797386830	cmd	Trentlin	54	40016	dungeon.are	standing	92	0	-	north		A sealed strongroom //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Coal // dust lies thick on every ledge, printed with heavy boots.  An iron-bound	-	+
+1797386833	cmd	Trentlin	54	40016	dungeon.are	standing	92	0	-	look	in ches	An iron-bound chest contains: //      (Magical) a Superior girdle of the Ox //      4380 gold coins	-	-
+1797386836	got	Trentlin	54	40016	dungeon.are	39831	a Superior girdle of the Ox	armor	54	29203416	get	an iron-bound chest
+1797386836	coin	Trentlin	54	40016	dungeon.are	+43800000	loot	get	an iron-bound chest	23496898805
+1797386836	cmd	Trentlin	54	40016	dungeon.are	standing	92	0	-	get	all ches	You get a Superior girdle of the Ox from an iron-bound chest. // Not an upgrade: -3% toughness over a lion-head girdle. // You get 4380 gold coins from an iron-bound chest.	-	-
+1797386837	cmd	Trentlin	54	40016	dungeon.are	standing	93	0	-	compare	gir	A) a Superior girdle of the Ox -- Magic, item level 54 // B) a lion-head girdle, item level 52 (worn) //                        A            B	-	+
