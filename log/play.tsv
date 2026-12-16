@@ -53970,3 +53970,21 @@
 1797450417	cmd	DaBot	53	40105	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 53 (5/23 cleared), 102 min left. // Below waits Vulcar the Ashen King: Fire Enchanted. // This run: +0.4 levels (cap 0), 6491 experience, 0 quest points.	-	+
 1797450418	cmd	DaBot	53	40115	dungeon.are	standing	100	0	-	south		A cinder-strewn gallery //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.	-	+
 1797450419	cmd	DaBot	53	40115	dungeon.are	standing	100	1	-	kill	foe	Your slash <<< ERADICATES >>> An Ember Drake! [-157] // An Ember Drake parries your attack. // Your slash <<< ERADICATES >>> An Ember Drake! [-160]	-	+
+1797450435	coin	DaBot	53	40115	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	10343776376
+1797450435	coin	DaBot	53	40115	dungeon.are	+104	loot	(violence)	corpse of An Ember Drake	10343776480
+1797450435	cmd	DaBot	53	40115	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 53 (6/23 cleared), 102 min left. // Below waits Vulcar the Ashen King: Fire Enchanted. // This run: +0.4 levels (cap 0), 6594 experience, 0 quest points.	-	+
+1797450436	cmd	DaBot	53	40105	dungeon.are	standing	99	0	-	north		A cooling lava tube //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797450437	cmd	DaBot	53	40107	dungeon.are	standing	99	0	-	west		A ledge above glowing rock //   Embers drift past on a hot wind from somewhere deeper.  Every so often // the floor trembles, and dust sifts down.	-	+
+1797450439	cmd	DaBot	53	40107	dungeon.are	standing	99	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An Ash Wraith! [-84] // An Ash Wraith parries your attack. // An Ash Wraith dodges your attack.	-	+
+1797450453	got	DaBot	53	40107	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of An Ash Wraith
+1797450453	coin	DaBot	53	40107	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	10343776482
+1797450453	coin	DaBot	53	40107	dungeon.are	+102	loot	(violence)	corpse of An Ash Wraith	10343776584
+1797450453	cmd	DaBot	53	40107	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 53 (7/23 cleared), 102 min left. // Below waits Vulcar the Ashen King: Fire Enchanted. // This run: +0.4 levels (cap 0), 6694 experience, 0 quest points.	-	+
+1797450454	cmd	DaBot	53	40107	dungeon.are	standing	99	0	-	unlock	north	*Click*	-	-
+1797450454	cmd	DaBot	53	40107	dungeon.are	standing	99	0	-	open	north	Ok.	-	-
+1797450454	cmd	DaBot	53	40109	dungeon.are	standing	99	0	-	north		A sealed ember vault //   Old chains hang from the walls, their links fused together by heat.  The // stink of sulphur hangs heavy here.  An iron-bound chest sits here, its	-	+
+1797450456	cmd	DaBot	53	40109	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797450456	cmd	DaBot	53	40109	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797450457	cmd	DaBot	53	40107	dungeon.are	standing	100	0	-	south		A ledge above glowing rock //   Embers drift past on a hot wind from somewhere deeper.  Every so often // the floor trembles, and dust sifts down.	-	+
+1797450458	cmd	DaBot	53	40110	dungeon.are	standing	100	0	-	south		A cooling lava tube //   A broken anvil lies half sunk in hardened slag.  Red light pulses dimly // through cracks in the rock.	-	+
+1797450460	cmd	DaBot	53	40110	dungeon.are	standing	100	1	-	kill	foe	A hellhound dodges your attack. // A hellhound parries your attack. // A hellhound dodges your attack.	-	+
