@@ -45580,3 +45580,24 @@
 1797428522	cmd	DaBot	50	40034	dungeon.are	standing	100	0	-	west		A Healing Room //   Runes of oath and warning are cut deep into the stone above the doors. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
 1797428523	cmd	DaBot	50	40035	dungeon.are	standing	100	0	-	west		A collapsed smelting room //   The air is hot and dry and tastes of iron and old coal smoke.  Slag has // run and set in black glassy puddles across the floor.	-	+
 1797428524	cmd	DaBot	50	40035	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a blacksmith! [-89] // A blacksmith dodges your attack. // A blacksmith dodges your attack.	-	-
+1797428538	got	DaBot	50	40035	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a blacksmith
+1797428538	coin	DaBot	50	40035	dungeon.are	+13520000	loot	autoloot	corpse of a blacksmith	2859320809
+1797428538	coin	DaBot	50	40035	dungeon.are	+1	loot	autoloot	corpse of a blacksmith	2859320810
+1797428538	coin	DaBot	50	40035	dungeon.are	+92	loot	(violence)	corpse of a blacksmith	2859320902
+1797428539	cmd	DaBot	50	40035	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (4/20 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797428540	cmd	DaBot	50	40036	dungeon.are	standing	100	0	-	west		A quenching hall //   Rails for ore carts run along the floor and vanish into the dark. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797428541	cmd	DaBot	50	40036	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a blacksmith! [-82] // Your slash ^^^ DESTROYS ^^^ a blacksmith! [-99] // Your slash *** DEVASTATES *** a blacksmith! [-64]	-	+
+1797428553	coin	DaBot	50	40036	dungeon.are	+13520000	loot	autoloot	corpse of a blacksmith	2872840902
+1797428553	coin	DaBot	50	40036	dungeon.are	+1	loot	autoloot	corpse of a blacksmith	2872840903
+1797428553	coin	DaBot	50	40036	dungeon.are	+100	loot	(violence)	corpse of a blacksmith	2872841003
+1797428554	cmd	DaBot	50	40036	dungeon.are	standing	98	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (5/20 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797428555	cmd	DaBot	50	40037	dungeon.are	standing	98	0	-	west		A forge-lit corridor //   Rails for ore carts run along the floor and vanish into the dark. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797428556	cmd	DaBot	50	40038	dungeon.are	standing	98	0	-	north		A chamber of silent bellows //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Slag // has run and set in black glassy puddles across the floor.	-	+
+1797428557	cmd	DaBot	50	40037	dungeon.are	standing	98	0	-	south		A forge-lit corridor //   Rails for ore carts run along the floor and vanish into the dark. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797428558	cmd	DaBot	50	40037	dungeon.are	standing	98	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797428560	cmd	DaBot	50	40038	dungeon.are	standing	98	0	-	north		A chamber of silent bellows //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Slag // has run and set in black glassy puddles across the floor.	-	+
+1797428562	cmd	DaBot	50	40038	dungeon.are	standing	98	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797428564	cmd	DaBot	50	40038	dungeon.are	standing	98	0	-	kill	foe	A Slag Demon parries your attack. // A Slag Demon parries your attack. // Your slash mauls A Slag Demon. [-23]	-	+
+1797428577	laid	-	0	0	-	934	herb	47	a sprig of saffron	625	ofcol.are	scatter
+1797428577	laid	-	0	0	-	935	herb	37	a sprig of catnip	646	ofcol.are	scatter
+1797428577	laid	-	0	0	-	936	component	60	a rakshasa's claw	5251	oldthalo.are	scatter
