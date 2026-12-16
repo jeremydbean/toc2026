@@ -54369,3 +54369,14 @@
 1797451842	cmd	DaBot	53	40255	dungeon.are	standing	90	0	-	cast	'identify' 'bonetread abyss'	Identifying it awakens a hidden power: +2 strength. // Bonetread of the Abyss // Epic Armor                              Feet	-	+
 1797451849	cmd	DaBot	53	40255	dungeon.are	standing	92	0	-	compare	'bonetread abyss'	A) Bonetread of the Abyss -- Epic, item level 53 // B) Embertread boots -- Rare, item level 53 (worn) //                        A            B	-	+
 1797451849	cmd	DaBot	53	40256	dungeon.are	standing	92	0	-	east		A drowned chapel //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1797451850	cmd	DaBot	53	40256	dungeon.are	standing	92	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797451852	cmd	DaBot	53	40256	dungeon.are	standing	92	0	-	kill	foe	A lacedon parries your attack. // A lacedon parries your attack. // A lacedon dodges your attack.	-	+
+1797451855	coin	DaBot	53	40256	dungeon.are	+2	loot	autoloot	corpse of a lacedon	10743160638
+1797451855	coin	DaBot	53	40256	dungeon.are	+102	loot	(violence)	corpse of a lacedon	10743160740
+1797451855	cmd	DaBot	53	40256	dungeon.are	standing	93	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 53 (5/22 cleared), 102 min left. // Below waits Oszrel Voice of the Deep Tide: Vampiric. // This run: +0.3 levels (cap 0), 6289 experience, 0 quest points.	-	+
+1797451856	cmd	DaBot	53	40256	dungeon.are	standing	93	0	-	kill	foe	Your slash <<< ERADICATES >>> a koalinth! [-162] // Your slash ^^^ DESTROYS ^^^ a koalinth! [-86] // Your slash <<< ERADICATES >>> a koalinth! [-184]	-	+
+1797451861	got	DaBot	53	40256	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a koalinth
+1797451861	coin	DaBot	53	40256	dungeon.are	+2	loot	autoloot	corpse of a koalinth	10743160742
+1797451861	coin	DaBot	53	40256	dungeon.are	+102	loot	(violence)	corpse of a koalinth	10743160844
+1797451861	cmd	DaBot	53	40256	dungeon.are	standing	96	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 53 (5/22 cleared), 102 min left. // Below waits Oszrel Voice of the Deep Tide: Vampiric. // This run: +0.3 levels (cap 0), 6289 experience, 0 quest points.	-	+
+1797451863	cmd	DaBot	53	40256	dungeon.are	standing	96	0	-	kill	foe	Your slash >>> ANNIHILATES <<< a giant crab! [-228] // A giant crab dodges your attack. // A giant crab dodges your attack.	-	-
