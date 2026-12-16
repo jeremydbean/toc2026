@@ -43841,3 +43841,12 @@
 1797403598	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=35 mobs_fought=34 secs=900
 1797403600	cmd	DaBot	50	40256	dungeon.are	standing	100	0	-	compare	'stormgrasp gauntlets'	Stormgrasp gauntlets is not something you can wear.	-	-
 1797403600	cmd	DaBot	50	40256	dungeon.are	standing	100	0	-	cast	'identify' 'stormgrasp gauntlets'	Identifying it awakens a hidden power: +1 strength. // Stormgrasp gauntlets // Rare Armor                             Hands	-	+
+1797403606	cmd	DaBot	50	40257	dungeon.are	standing	100	0	-	east		An antechamber of black stone //   Candle stubs line a ledge, every one burned to the stone.  The floor // slopes gently downward, worn smooth by a thousand funerals.  A great door	-	+
+1797403607	cmd	DaBot	50	40257	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797403608	cmd	DaBot	50	40257	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death decimates Malgorn Holder of the Way Down! [-27]	-	-
+1797403611	cmd	DaBot	50	40257	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES Malgorn Holder of the Way Down! [-51]	-	-
+1797403613	cmd	DaBot	50	40257	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Malgorn Holder of the Way Down! [-85]	-	-
+1797403616	cmd	DaBot	50	40257	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Malgorn Holder of the Way Down! [-85]	-	-
+1797403619	cmd	DaBot	50	40257	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISEMBOWELS Malgorn Holder of the Way Down! [-44]	-	-
+1797403622	cmd	DaBot	50	40257	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Malgorn Holder of the Way Down! [-97]	-	-
+1797403624	cmd	DaBot	50	40257	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes Malgorn Holder of the Way Down. [-6]	-	-
