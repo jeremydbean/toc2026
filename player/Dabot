@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797382962
+LogO 1797383012
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 25737
+Plyd 25787
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 42 1797379423 0 0 889
 DRenown 387 387 0 20803 12 20802 5 0 0 20803 2972 12 7 4 0 1 3 2 2 35 35 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  323 536 734 1345 286 286
+HMV  307 536 712 1345 286 286
 NewGold 440
 NewPlat 27
 NewCopp 6232
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 5
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797382962
+LastOut  1797383012
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 450 1345 286
-Cond 0 16 16
+Cond 0 15 15
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,7 +238,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  30   3   3   2    2097152          0
+AffD 'haste'  30   2   3   2    2097152          0
 End
 
 #O
@@ -246,7 +246,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 90
+Cond 81
 Repd 1
 End
 
@@ -1298,21 +1298,6 @@ ExDe embercharm pendant rare provenance~ Embercharm, a pendant, item level 17.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 2 of Charnel Deep (run 40), 2026-12-15; serial 1797369708000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  17
-Cost 43384
-Cond 100
-Repd 0
-Val  17 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
@@ -3278,21 +3263,6 @@ ExDe cracked armguards junk provenance~ Cracked armguards, item level 31.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  31
-Cost 237243
-Cond 100
-Repd 0
-Val  31 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39833
 Nest 0
 Name battleworn ring junk~
@@ -3398,21 +3368,6 @@ ExDe moth-eaten sandals junk provenance~ Moth-eaten sandals, item level 31.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 5 of The Unlit Expanse (run 42), 2026-12-16; serial 1797382718000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  31
-Cost 237243
-Cond 100
-Repd 0
-Val  31 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
