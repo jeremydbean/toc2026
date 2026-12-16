@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797441794
+LogO 1797441855
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 64337
+Plyd 64398
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -47,11 +47,11 @@ DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
 DMastery frost 2
-HMV  1274 1284 11 1995 394 394
-NewGold 2744
-NewPlat 7593
-NewCopp 6273
-NewSilv 60
+HMV  1284 1284 29 1995 394 394
+NewGold 72
+NewPlat 7979
+NewCopp 13
+NewSilv 95
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -137,13 +137,13 @@ AchCount dungeon-floors 60
 AchCount dungeon-bosses 21
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 5
-AchCount gems-combined 23
+AchCount gems-combined 24
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797441794
+LastOut  1797441855
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -184,7 +184,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 205
 Trai 2
 Tutorial 1 1894207
@@ -203,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 25 25
+Cond 0 24 24
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -271,10 +271,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  49   4   4  19          0          0
-AffD 'bless'  49   4   7  18          0          0
-AffD 'haste'  48  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'bless'  49   3   4  19          0          0
+AffD 'bless'  49   3   7  18          0          0
+AffD 'haste'  48  53   3   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -7598,16 +7598,6 @@ Repd 0
 End
 
 #O
-Vnum 39906
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -8521,26 +8511,6 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name keen cloak oak magic~
-ShD  a Keen cloak of the Oak~
-Desc A Keen cloak of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Affect -1 50 -1 31 13 0 0
-Affect -1 50 -1 3 18 0 0
-ExDe keen cloak oak magic provenance~ a Keen cloak of the Oak, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797440719000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -8580,47 +8550,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name keen tower shield breas magic~
-ShD  a Keen tower shield of Breas~
-Desc A Keen tower shield of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-Affect -1 50 -1 -8 17 0 0
-Affect -1 50 -1 23 13 0 0
-Affect -1 50 -1 3 18 0 0
-ExDe keen tower shield breas magic provenance~ a Keen tower shield of Breas, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797440779000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name plain hood common~
-ShD  a Plain hood~
-Desc A Plain hood lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain hood common provenance~ a Plain hood, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797440779001.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -8645,25 +8574,6 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name sound leggings common~
-ShD  Sound leggings~
-Desc Sound leggings lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound leggings common provenance~ Sound leggings, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797440863000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -8682,52 +8592,12 @@ Repd 0
 End
 
 #O
-Vnum 39824
-Nest 0
-Name stout helm bear magic~
-ShD  a Stout helm of the Bear~
-Desc A Stout helm of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 2 1 0 0
-Affect -1 50 -1 31 13 0 0
-ExDe stout helm bear magic provenance~ a Stout helm of the Bear, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797440911000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rusted amulet junk~
-ShD  a Rusted amulet~
-Desc A Rusted amulet lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe rusted amulet junk provenance~ a Rusted amulet, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797440956000.
-~
 End
 
 #O
@@ -8755,27 +8625,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name gauntlets ox magic~
-ShD  gauntlets of the Ox~
-Desc Gauntlets of the Ox lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 2 5 0 0
-ExDe gauntlets ox magic provenance~ gauntlets of the Ox, item level 50.
-Quality: magic; made for a cleric.
-Found by DaBot on floor 2 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797440989000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -8791,135 +8640,11 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name sound breastplate common~
-ShD  a Sound breastplate~
-Desc A Sound breastplate lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound breastplate common provenance~ a Sound breastplate, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441037000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name moth-eaten tower shield junk~
-ShD  a Moth-eaten tower shield~
-Desc A Moth-eaten tower shield lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe moth-eaten tower shield junk provenance~ a Moth-eaten tower shield, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441055000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name superior bracer draga magic~
-ShD  a Superior bracer of Draga~
-Desc A Superior bracer of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 3 19 0 0
-ExDe superior bracer draga magic provenance~ a Superior bracer of Draga, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441064000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name cracked sash junk~
-ShD  a Cracked sash~
-Desc A Cracked sash lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe cracked sash junk provenance~ a Cracked sash, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441079000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
-Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine hood common~
-ShD  a Fine hood~
-Desc A Fine hood lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine hood common provenance~ a Fine hood, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441142000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name shield bear magic~
-ShD  a shield of the Bear~
-Desc A shield of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-Affect -1 50 -1 2 1 0 0
-ExDe shield bear magic provenance~ a shield of the Bear, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 2 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441197000.
-~
-End
-
-#O
-Vnum 39906
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
 Repd 0
 End
 
@@ -8972,26 +8697,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name grim ring breas magic~
-ShD  a Grim ring of Breas~
-Desc A Grim ring of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Affect -1 50 -1 -4 17 0 0
-Affect -1 50 -1 3 19 0 0
-ExDe grim ring breas magic provenance~ a Grim ring of Breas, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441428000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -9004,25 +8709,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain boots common~
-ShD  Plain boots~
-Desc Plain boots lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain boots common provenance~ Plain boots, item level 50.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441503000.
-~
 End
 
 #O
@@ -9065,24 +8751,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name rusted hauberk junk~
-ShD  a Rusted hauberk~
-Desc A Rusted hauberk lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe rusted hauberk junk provenance~ a Rusted hauberk, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441563000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -9107,45 +8775,6 @@ Repd 0
 End
 
 #O
-Vnum 39824
-Nest 0
-Name hood bear magic~
-ShD  a hood of the Bear~
-Desc A hood of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 2 1 0 0
-ExDe hood bear magic provenance~ a hood of the Bear, item level 50.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441614000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name frayed sandals junk~
-ShD  Frayed sandals~
-Desc Frayed sandals lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed sandals junk provenance~ Frayed sandals, item level 50.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 4 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441626000.
-~
-End
-
-#O
 Vnum 39832
 Nest 0
 Name grim armband draga magic~
@@ -9167,31 +8796,11 @@ ExDe grim armband draga magic provenance~ a Grim armband of Draga, item level 50
 End
 
 #O
-Vnum 39831
-Nest 0
-Name superior belt magic~
-ShD  a Superior belt~
-Desc A Superior belt lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe superior belt magic provenance~ a Superior belt, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441767000.
-~
-End
-
-#O
-Vnum 39906
+Vnum 39907
 Nest 0
 Wear -1
-Lev  36
-Cost 3857112
+Lev  42
+Cost 5142816
 Cond 100
 Repd 0
 End
