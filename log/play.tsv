@@ -50383,3 +50383,10 @@
 1797440689	laid	-	0	0	-	2442	herb	39	a chervil leaf	29089	korzath1.are	scatter
 1797440691	cmd	DaBot	50	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797440692	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797440698	cmd	DaBot	50	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797440699	cmd	DaBot	50	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6970/7000 quest points (99%). // Best Normal clear: 15 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797440700	cmd	DaBot	50	40160	dungeon.are	standing	100	24	-	dungeon	start	Found for you: Gravecinch, a belt. // Upgrade: +2% toughness over a Lucky sash of Draga (+1 hidden). // Found for you: a Sturdy scourge.	-	+
+1797440700	cmd	DaBot	50	40160	dungeon.are	standing	100	1	-	wear	'gravecinch belt'	You do not have that item.	-	-
+1797440703	cmd	DaBot	50	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797440705	cmd	DaBot	50	40161	dungeon.are	standing	100	0	-	east		A sunken mourning chapel //   Rusted iron rings are set into the walls at shoulder height.  Something // has gnawed the edges of the burial shelves.	-	+
+1797440706	cmd	DaBot	50	40161	dungeon.are	standing	100	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** A Death Knight! [-74]	-	-
