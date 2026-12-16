@@ -1239,6 +1239,69 @@ test("hall routine identifies worn hidden gear, combines 3+ gems, and sockets em
   yes(has(b.take(), "socket 'flawed ruby' 'starless helm'"), "sockets combined gem into worn gear")
 end)
 
+test("dark room or dark floor casts infravision (or continual light) and looks", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Vitals", { hp = 500, maxhp = 500, mana = 500, maxmana = 500 })
+  b.ap:gmcp("Char.Affects", { affects = {} })
+  b.ap.spells = { ["infravision"] = { level = 10, mana = 5 }, ["continual light"] = { level = 10, mana = 7 } }
+  b.ap:gmcp("Dungeon.Map", { run = 1, floor = 2, floors = 3, rooms = { { num = 40030, kind = "entry" } } })
+  b.ap:gmcp("Room.Info", { num = 40030, name = "The foot of the scree", exits = { n = 40031 } })
+  b.ap:gmcp("Room.Chars", { chars = {} })
+  b.ap.shrine_done = true
+  b.ap.shrine_pending = false
+  b.take()
+
+  b.ap:line("Darkness swallows this floor: without a light or infravision you will see little.")
+  b.ap:line("It is pitch black ... ")
+  b.tick(10)
+  local cmds = b.take()
+  yes(has(cmds, "cast 'infravision'"), "casts infravision on dark floor")
+  yes(has(cmds, "look"), "looks after casting infravision")
+
+  -- Without infravision, falls back to continual light -> get ball / wear ball / look.
+  b.ap.spells = { ["continual light"] = { level = 10, mana = 7 } }
+  b.ap:line("It is pitch black ... ")
+  b.tick(10)
+  yes(has(b.take(), "cast 'continual light'"), "casts continual light when no infravision")
+  b.ap:line("You twiddle your thumbs and a bright ball of light appears.")
+  b.tick(3)
+  local ball_cmds = b.take()
+  yes(has(ball_cmds, "get ball"), "picks up conjured ball of light")
+  yes(has(ball_cmds, "wear ball"), "wears conjured ball of light")
+  yes(has(ball_cmds, "look"), "looks after equipping light")
+end)
+
+test("blinded casts cure blindness or waits for vision to return instead of walking", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Vitals", { hp = 500, maxhp = 500, mana = 500, maxmana = 500 })
+  b.ap:gmcp("Char.Affects", { affects = {} })
+  b.ap.spells = { ["cure blindness"] = { level = 10, mana = 5 } }
+  b.ap:gmcp("Dungeon.Map", { run = 1, floor = 1, floors = 3, rooms = { { num = 40010, kind = "room" } } })
+  b.ap:gmcp("Room.Info", { num = 40010, name = "A corridor", exits = { n = 40011 } })
+  b.ap:gmcp("Room.Chars", { chars = {} })
+  b.ap.shrine_done = true
+  b.ap.shrine_pending = false
+  b.take()
+
+  b.ap:line("You are blinded!")
+  b.tick(2)
+  yes(has(b.take(), "cast 'cure blindness'"), "casts cure blindness when known")
+
+  -- Without cure blindness (e.g. warrior with dirt in eyes): waits instead of walking off.
+  b.ap.spells = {}
+  b.ap:line("You can't see a thing!")
+  b.tick(3)
+  local waited = b.take()
+  yes(#waited == 0, "waits in place while blinded with no cure")
+
+  -- Once vision returns, resumes exploring.
+  b.ap:line("You rub the dirt out of your eyes.")
+  b.tick(4)
+  yes(has(b.take(), "n"), "resumes exploring once dirt wears off")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()

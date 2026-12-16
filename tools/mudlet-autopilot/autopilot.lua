@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-15.9"
+AP.VERSION = "2026-12-15.10"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -290,6 +290,13 @@ function AP:reset_all()
   self.socket_tried = {}    -- "item|gem" -> true once socket attempt made
   self.heal_potion_word = nil -- fallback non-draught healing potion noun
   self.mana_potion_word = nil -- fallback non-draught mana potion noun
+  self.blind_potion_word = nil -- carried cure-blindness potion target
+  self.infra_potion_word = nil -- carried infravision potion target
+  self.has_light = false    -- true when a light is equipped (slot 0)
+  self.light_item = nil     -- carried light item target (lantern/torch/ball)
+  self.blinded = false
+  self.blinded_since = nil
+  self.blinded_from_affects = false
   self.last_need_cmd = nil  -- "snack", "jug", "food", "drink", "heal_draught", "mana_draught", "heal_potion", "mana_potion"
   self.sleep_blocked_until = 0
   self.affects = nil        -- name -> true from Char.Affects (nil: none seen)
@@ -328,6 +335,9 @@ function AP:reset_run()
   self.hall_salvaged = false
   self.combine_tried = {}
   self.socket_tried = {}
+  self.blinded = false
+  self.blinded_since = nil
+  self.blinded_from_affects = false
   self:reset_floor()
 end
 
@@ -359,6 +369,10 @@ function AP:reset_floor()
   self.unfinished_rooms = {} -- room num -> true when we left/fled/pulled with foes still alive
   self.kill_sent = nil
   self.stair_blocked = false
+  self.dark_floor = false
+  self.dark_room = false
+  self.dark_tried_at = nil
+  self.light_ball_pending = false
   self.swept = 0
   self.progress_at = self:now()
   self.status_at = 0
@@ -595,12 +609,25 @@ function AP:gmcp(name, data)
     for _, a in ipairs(type(data.affects) == "table" and data.affects or {}) do
       if type(a) == "table" and a.name then self.affects[tostring(a.name):lower()] = true end
     end
+    if self.affects["blindness"] or self.affects["dirt kicking"] then
+      self.blinded = true
+      self.blinded_since = self.blinded_since or self:now()
+      self.blinded_from_affects = true
+    elseif self.blinded_from_affects then
+      self.blinded = false
+      self.blinded_since = nil
+      self.blinded_from_affects = false
+    end
+    if self.affects["infravision"] then
+      self.dark_room = false
+    end
   elseif name == "Char.Items" then
     if type(data.inventory) == "table" then
       local snack, jug = false, false
       local food_word, drink_word = nil, nil
       local hd, md = 0, 0
-      local hp_pot, mp_pot = nil, nil
+      local hp_pot, mp_pot, blind_pot, infra_pot = nil, nil, nil, nil
+      local light_item = nil
       local vkey = false
       local sights = 0
       local hidden_list, gear_list, gem_list = {}, {}, {}
@@ -640,13 +667,25 @@ function AP:gmcp(name, data)
           elseif string.find(low, "potion", 1, true) or string.find(low, "elixir", 1, true)
               or string.find(low, "vial", 1, true) then
             local w = string.match(low, "([%a%-]+)%W*$")
-            if not hp_pot and (string.find(low, "heal", 1, true)
+            if not blind_pot and string.find(low, "blind", 1, true) then
+              blind_pot = item_target(it.name) or w or "potion"
+            elseif not infra_pot and string.find(low, "infra", 1, true) then
+              infra_pot = item_target(it.name) or w or "potion"
+            elseif not hp_pot and (string.find(low, "heal", 1, true)
                 or string.find(low, "cure", 1, true)
                 or string.find(low, "restore", 1, true)) then
               hp_pot = w or "potion"
             elseif not mp_pot and string.find(low, "mana", 1, true) then
               mp_pot = w or "potion"
             end
+          elseif not light_item and (string.find(low, "lantern", 1, true)
+              or string.find(low, "torch", 1, true)
+              or string.find(low, "ball of light", 1, true)
+              or string.find(low, "orb of light", 1, true)
+              or string.find(low, "glowing ball", 1, true)
+              or string.find(low, "candle", 1, true)
+              or string.find(low, "lamp", 1, true)) then
+            light_item = item_target(it.name)
           end
         end
       end
@@ -664,13 +703,18 @@ function AP:gmcp(name, data)
       self.carried_gems = gem_list
       self.heal_potion_word = hp_pot
       self.mana_potion_word = mp_pot
+      self.blind_potion_word = blind_pot
+      self.infra_potion_word = infra_pot
+      self.light_item = light_item
     end
     if type(data.equipment) == "table" then
       local bow = false
+      local has_light = false
       local hidden_eq, sockets_list = {}, {}
       for _, it in ipairs(data.equipment) do
         if type(it) == "table" and type(it.name) == "string" then
           local low = it.name:lower()
+          if tonumber(it.slot) == 0 then has_light = true end
           if string.find(low, "%f[%a]bow%f[%A]")
               or string.find(low, "shortbow", 1, true)
               or string.find(low, "longbow", 1, true)
@@ -693,6 +737,7 @@ function AP:gmcp(name, data)
         end
       end
       self.wielding_bow = bow
+      self.has_light = has_light
       self.hidden_eq = hidden_eq
       self.open_sockets = sockets_list
     end
@@ -1327,6 +1372,26 @@ function AP:line(text)
     self.sleeping = false
   elseif has(text, "You go to sleep") then
     self.sleeping = true
+  elseif has(text, "You are blinded!") or has(text, "You can't see a thing!") then
+    self.blinded = true
+    self.blinded_since = self.blinded_since or self:now()
+    if self:in_dungeon() and self.room then self.visited[self.room] = nil end
+  elseif has(text, "Your vision returns!") or has(text, "You can see again.")
+      or has(text, "You rub the dirt out of your eyes.") then
+    self.blinded = false
+    self.blinded_since = nil
+    self.blinded_from_affects = false
+  elseif has(text, "Darkness swallows this floor") then
+    self.dark_floor = true
+    self.dark_room = true
+  elseif has(text, "It is pitch black") then
+    self.dark_room = true
+    if self:in_dungeon() and self.room then self.visited[self.room] = nil end
+  elseif has(text, "Your eyes glow red.") or has(text, "You can already see in the dark.") then
+    self.dark_room = false
+  elseif has(text, "You twiddle your thumbs and") then
+    self.light_ball_pending = true
+    self.dark_room = false
   elseif has(text, "You are too exhausted") then
     self.tired = true
     self:move_failed(false)
@@ -1705,6 +1770,13 @@ function AP:decide(now)
     elseif self:hp_pct() < self.cfg.heal_below_hp and self:heal_spell() then
       self:send("cast '" .. self:heal_spell() .. "'")
       self:wait(self.cfg.combat_every)
+    elseif self.blinded and self:can_cast("cure blindness") then
+      self.last_cast = "cure blindness"
+      self:send("cast 'cure blindness'")
+      self:wait(self.cfg.combat_every)
+    elseif self.blinded and self.blind_potion_word then
+      self:send("quaff " .. self.blind_potion_word)
+      self:wait(self.cfg.combat_every)
     elseif self:pack() >= self.cfg.pack_size and self:hp_pct() < self.cfg.pack_flee_hp then
       self:say(self:pack() .. " foes at once: fleeing to rest.")
       if self.room then self.visited[self.room] = nil end
@@ -1732,6 +1804,9 @@ function AP:decide(now)
   if self.dead then
     self.dead = false
     self.sleeping = false
+    self.blinded = false
+    self.blinded_since = nil
+    self.blinded_from_affects = false
     self.return_pending = self.corpse_room ~= nil
     self.return_tries = 0
     self:send("stand")
@@ -1921,6 +1996,79 @@ function AP:decide_dungeon(now)
     self:send("dungeon leave")
     self:wait(5)
     return
+  end
+
+  -- Pick up and wear a freshly conjured ball of light (continual light).
+  if self.light_ball_pending then
+    self.light_ball_pending = false
+    self:send("get ball")
+    self:send("wear ball")
+    self:send("look")
+    self:wait(1.5)
+    return
+  end
+
+  -- Blinded: cure it or wait for dirt/blindness to wear off before exploring,
+  -- otherwise Room.Chars is empty and we'd walk straight past mobs.
+  if self.blinded then
+    if self:can_cast("cure blindness") then
+      self.last_cast = "cure blindness"
+      self:say("blinded: casting cure blindness.")
+      self:send("cast 'cure blindness'")
+      self:wait(2)
+      return
+    elseif self.blind_potion_word then
+      self:say("blinded: quaffing cure blindness potion.")
+      self:send("quaff " .. self.blind_potion_word)
+      self:wait(2)
+      return
+    elseif now - (self.blinded_since or now) > 60 then
+      self.blinded = false
+      self.blinded_since = nil
+      self.blinded_from_affects = false
+      self:send("look")
+      self:wait(1.5)
+      return
+    else
+      self:say("blinded: waiting for vision to return.")
+      self:wait(3)
+      return
+    end
+  end
+
+  -- Dark room / dark floor mutator: cast infravision, equip a carried light,
+  -- conjure continual light, or quaff an infravision potion so we can see foes.
+  local need_sight = self.dark_room
+      or (self.dark_floor and not (self.affects and self.affects["infravision"]) and not self.has_light)
+  if need_sight and now - (self.dark_tried_at or 0) >= 8 then
+    self.dark_tried_at = now
+    self.dark_room = false
+    if self:can_cast("infravision") and not (self.affects and self.affects["infravision"]) then
+      self.last_cast = "infravision"
+      self:say("dark here: casting infravision.")
+      self:send("cast 'infravision'")
+      self:send("look")
+      self:wait(2)
+      return
+    elseif self.light_item and not self.has_light then
+      self:say("dark here: equipping a light.")
+      self:send("wear " .. self.light_item)
+      self:send("look")
+      self:wait(1.5)
+      return
+    elseif self:can_cast("continual light") and not self.has_light then
+      self.last_cast = "continual light"
+      self:say("dark here: casting continual light.")
+      self:send("cast 'continual light'")
+      self:wait(2)
+      return
+    elseif self.infra_potion_word then
+      self:say("dark here: quaffing infravision potion.")
+      self:send("quaff " .. self.infra_potion_word)
+      self:send("look")
+      self:wait(1.5)
+      return
+    end
   end
 
   -- 1) The warding shrine where the floor begins (Normal only: Hard and
