@@ -57560,3 +57560,12 @@
 1797462733	cmd	DaBot	13	40021	dungeon.are	standing	100	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (17/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2041 experience, 0 quest points.	-	+
 1797462734	cmd	DaBot	13	40022	dungeon.are	standing	100	0	-	east		A cart ramp going down //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
 1797462736	cmd	DaBot	13	40022	dungeon.are	standing	100	0	-	backstab	foe	Your backstab injures Orsk the Forsaken. [-14] // Your backstab grazes Orsk the Forsaken. [-8] // Your backstab misses Orsk the Forsaken. [-0]	-	-
+1797462811	level	DaBot	14	40022	dungeon.are	13	14	T	1	32323	357	(violence)
+1797462811	got	DaBot	14	40022	dungeon.are	39832	a Champion's armband	armor	14	142912	autoloot	corpse of Orsk the Forsaken
+1797462811	coin	DaBot	14	40022	dungeon.are	+2	loot	autoloot	corpse of Orsk the Forsaken	12664987275
+1797462811	coin	DaBot	14	40022	dungeon.are	+26	loot	(violence)	corpse of Orsk the Forsaken	12664987301
+1797462811	cmd	DaBot	14	40022	dungeon.are	standing	95	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (18/20 cleared), 115 min left. // The stair down is right here: go DOWN. // This run: +1.0 levels (cap 0), 2394 experience, 137 quest points.	-	+
+1797462812	cmd	DaBot	14	40022	dungeon.are	standing	95	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 12 mana   // Level 12: disguise             25 mana  	-	+
+1797462813	cmd	DaBot	14	40030	dungeon.are	standing	95	1	-	down		Found for you: a Plain shortsword. // Not an upgrade: -8% damage per round over a Cracked dirk. // Found for you: a Rusted belt.	-	+
+1797462814	cmd	DaBot	14	40030	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797462815	cmd	DaBot	14	40031	dungeon.are	standing	95	0	-	east		A hall of cold anvils //   Rails for ore carts run along the floor and vanish into the dark. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
