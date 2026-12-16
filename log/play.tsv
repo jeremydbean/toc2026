@@ -57439,3 +57439,21 @@
 1797462483	cmd	DaBot	13	40000	dungeon.are	standing	60	11	-	dungeon	start	Found for you: a sash. // Not an upgrade: -7% toughness over Wrathcinch, a girdle. // Hollis Vane unlocks the grille.  "The Forgotten Foundry," he says.	-	+
 1797462486	cmd	DaBot	13	40000	dungeon.are	standing	60	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797462488	cmd	DaBot	13	40001	dungeon.are	standing	60	0	-	north		A quenching hall //   Rows of anvils stand in the gloom, every one worn into a shallow bowl.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797462489	cmd	DaBot	13	40001	dungeon.are	standing	60	0	-	backstab	foe	Your backstab wounds a gnome man. [-17] // Your backstab misses a gnome man. [-0] // Your backstab injures a gnome man. [-15]	-	-
+1797462493	got	DaBot	13	40001	dungeon.are	39837	a pale mana draught	potion	13	33176	autoloot	corpse of a gnome man
+1797462493	coin	DaBot	13	40001	dungeon.are	+2	loot	autoloot	corpse of a gnome man	12664986875
+1797462493	coin	DaBot	13	40001	dungeon.are	+18	loot	(violence)	corpse of a gnome man	12664986893
+1797462495	cmd	DaBot	13	40001	dungeon.are	standing	60	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797462495	cmd	DaBot	13	40002	dungeon.are	standing	60	0	-	east		A Healing Room //   Bellows the size of a house sag against the wall, their leather cracked. // Coal dust lies thick on every ledge, printed with heavy boots.  This is a	-	+
+1797462496	cmd	DaBot	13	40003	dungeon.are	standing	60	0	-	east		A cart-track tunnel //   Slag has run and set in black glassy puddles across the floor.  Rows of // anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797462497	cmd	DaBot	13	40003	dungeon.are	standing	60	0	-	backstab	foe	Your backstab scratches the dwarven worker. [-3] // Your backstab scratches the dwarven worker. [-4] // Your backstab injures the dwarven worker. [-13]	-	-
+1797462503	refused	DaBot	13	40003	dungeon.are	fighting	60	1	fight	(unknown)		Huh?	refusal:unknown-command	-
+1797462506	state	DaBot	13	40003	dungeon.are	lvl=13 hp=215/353 mana=360/468 mv=267/270 align=-1000 exp=30029 coin=12664986893 bank=0 qp=1154 prac=279 train=27 stash=1/50 remorts=1
+1797462506	cmd	DaBot	13	40003	dungeon.are	fighting	60	0	fight	score		| Name:        DaBot | Level:         13 | Class:      Thief | // | Played:   23 hours | Sex:         Male | Guild:      Thief | // | Age:      18 years | Race:       Dwarf | Castle:      None |	-	+
+1797462510	cmd	DaBot	13	40003	dungeon.are	fighting	60	0	fight	set	char self	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
+1797462523	got	DaBot	13	40003	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the dwarven worker
+1797462523	got	DaBot	13	40003	dungeon.are	39825	Rusted legguards	armor	13	66352	autoloot	corpse of the dwarven worker
+1797462523	coin	DaBot	13	40003	dungeon.are	+2	loot	autoloot	corpse of the dwarven worker	12664986895
+1797462523	coin	DaBot	13	40003	dungeon.are	+26	loot	(violence)	corpse of the dwarven worker	12664986921
+1797462523	cmd	DaBot	13	40003	dungeon.are	standing	62	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 13 (2/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 255 experience, 0 quest points.	-	+
+1797462524	cmd	DaBot	13	40004	dungeon.are	standing	62	0	-	south		A gallery of iron statues //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
