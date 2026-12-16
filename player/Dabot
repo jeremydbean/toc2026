@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797383328
+LogO 1797383402
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 26103
+Plyd 26177
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 329 428 32
-MeleeRatio 1539 428
+SkillDamage 355 431 32
+MeleeRatio 1644 431
 Scro 22
 Room 39800
 Dungeon 43 1797384490 0 0 889
 DRenown 447 447 0 20803 42 20803 6 0 0 20803 2972 13 7 4 4 1 3 2 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
-HMV  502 536 625 1345 286 286
+HMV  522 536 426 1345 286 286
 NewGold 65
 NewPlat 54
-NewCopp 135
+NewCopp 328
 NewSilv 17
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 457
+AchKills 460
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 6
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797383328
+LastOut  1797383402
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -123,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3551
-Exp  65638
+Exp  65938
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 450 1345 286
-Cond 0 10 10
+Cond 0 9 9
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,8 +238,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  32   6   0   0        128          0
-AffD 'haste'  32   9   4   2    2097152          0
+AffD 'sanctuary'  32   5   0   0        128          0
+AffD 'haste'  32   8   4   2    2097152          0
 End
 
 #O
@@ -2298,6 +2298,82 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe fine armguards common provenance~ Fine armguards, item level 32.
 Quality: common; made for a warrior.
 Found by DaBot on floor 1 of The Hollow Deeps (run 43), 2026-12-16; serial 1797383316001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  32
+Cost 244896
+Cond 100
+Repd 0
+Val  32 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39834
+Nest 0
+Name superior amulet bear magic~
+ShD  a Superior amulet of the Bear~
+Desc A Superior amulet of the Bear lies here.~
+ExtF 64
+Wear -1
+Lev  32
+Cost 979584
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 32 -1 2 1 0 0
+ExDe superior amulet bear magic provenance~ a Superior amulet of the Bear, item level 32.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Deeps (run 43), 2026-12-16; serial 1797383355000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name superior ring boar magic~
+ShD  a Superior ring of the Boar~
+Desc A Superior ring of the Boar lies here.~
+ExtF 64
+Wear -1
+Lev  32
+Cost 979584
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+Affect -1 32 -1 1 5 0 0
+Affect -1 32 -1 1 1 0 0
+ExDe superior ring boar magic provenance~ a Superior ring of the Boar, item level 32.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Hollow Deeps (run 43), 2026-12-16; serial 1797383370000.
 ~
 End
 
