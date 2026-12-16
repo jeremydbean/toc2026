@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797446119
+LogO 1797446184
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 68662
+Plyd 68727
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 9 1000 51
-MeleeRatio 2486 1000
+SkillDamage 22 1000 51
+MeleeRatio 2475 1000
 Scro 22
 Room 39800
 Dungeon 66 1797446785 20803 1600 817
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1298 1298 20 2030 400 400
+HMV  1298 1298 6 2030 400 400
 NewGold 63
 NewPlat 9484
-NewCopp 2948
+NewCopp 3448
 NewSilv 79
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1844
+AchKills 1849
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -145,7 +145,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797446119
+LastOut  1797446184
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -157,7 +157,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 167
-Exp  108750
+Exp  109290
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -273,8 +273,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  47  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  47  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -9992,6 +9992,63 @@ ExDe warding armband draga magic provenance~ a Warding armband of Draga, item le
 Quality: magic; made for a warrior.
 Found by DaBot on floor 3 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797446116000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name cracked gloves junk~
+ShD  Cracked gloves~
+Desc Cracked gloves lie here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe cracked gloves junk provenance~ Cracked gloves, item level 51.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797446134000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
