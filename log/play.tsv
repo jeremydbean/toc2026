@@ -45904,3 +45904,25 @@
 1797429340	cmd	DaBot	50	40097	dungeon.are	standing	100	0	-	west		A forge-lit corridor //   Bellows the size of a house sag against the wall, their leather cracked. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
 1797429341	cmd	DaBot	50	40097	dungeon.are	standing	100	0	-	east		A blacksmith lunges into your path before you can get away! // You parry a blacksmith's attack.	-	-
 1797429349	laid	-	0	0	-	1060	component	59	a patch of lycanthrope fur	20529	emerald.are	scatter
+1797429364	got	DaBot	50	40097	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a blacksmith
+1797429364	coin	DaBot	50	40097	dungeon.are	+1	loot	autoloot	corpse of a blacksmith	3291964619
+1797429364	coin	DaBot	50	40097	dungeon.are	+96	loot	(violence)	corpse of a blacksmith	3291964715
+1797429365	cmd	DaBot	50	40097	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 50 (6/17 cleared), 100 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Mother Slag the Unfinished Golem: Vampir	-	+
+1797429366	cmd	DaBot	50	40096	dungeon.are	standing	100	0	-	east		A gallery of iron statues //   The air is hot and dry and tastes of iron and old coal smoke.  Slag has // run and set in black glassy puddles across the floor.	-	+
+1797429367	cmd	DaBot	50	40096	dungeon.are	standing	100	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797429369	cmd	DaBot	50	40097	dungeon.are	standing	100	0	-	west		A forge-lit corridor //   Bellows the size of a house sag against the wall, their leather cracked. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797429370	cmd	DaBot	50	40097	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797429372	cmd	DaBot	50	40097	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** A Slag Demon! [-74] // A Slag Demon parries your attack. // Your slash ^^^ DESTROYS ^^^ A Slag Demon! [-106]	-	-
+1797429382	got	DaBot	50	40097	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Slag Demon
+1797429382	coin	DaBot	50	40097	dungeon.are	+1	loot	autoloot	corpse of A Slag Demon	3291964716
+1797429382	coin	DaBot	50	40097	dungeon.are	+98	loot	(violence)	corpse of A Slag Demon	3291964814
+1797429383	cmd	DaBot	50	40097	dungeon.are	standing	98	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 50 (7/17 cleared), 100 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Mother Slag the Unfinished Golem: Vampir	-	+
+1797429384	cmd	DaBot	50	40097	dungeon.are	standing	98	0	-	kill	foe	A Slag Demon parries your attack. // Your slash *** DEVASTATES *** A Slag Demon! [-75] // Your slash ^^^ DESTROYS ^^^ A Slag Demon! [-117]	-	+
+1797429400	got	DaBot	50	40097	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Slag Demon
+1797429400	coin	DaBot	50	40097	dungeon.are	+1	loot	autoloot	corpse of A Slag Demon	3291964815
+1797429400	coin	DaBot	50	40097	dungeon.are	+98	loot	(violence)	corpse of A Slag Demon	3291964913
+1797429401	cmd	DaBot	50	40097	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 50 (8/17 cleared), 99 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Mother Slag the Unfinished Golem: Vampiri	-	+
+1797429402	cmd	DaBot	50	40098	dungeon.are	standing	100	0	-	west		A furnace-warm passage //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Half-finished armour hangs on racks, waiting for hands that never	-	+
+1797429403	cmd	DaBot	50	40099	dungeon.are	standing	100	0	-	west		A furnace-warm passage //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797429404	cmd	DaBot	50	40099	dungeon.are	standing	100	0	-	kill	foe	A Dwarven Miner parries your attack. // Your slash misses A Dwarven Miner. [-0] // Your slash <<< ERADICATES >>> A Dwarven Miner! [-154]	-	+
+1797429408	laid	-	0	0	-	1068	herb	47	a sprig of saffron	1711	wyvern.are	scatter

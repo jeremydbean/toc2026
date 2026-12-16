@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797429349
+LogO 1797429408
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 52351
+Plyd 52410
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 50
-MeleeRatio 2077 1000
+MeleeRatio 1887 1000
 Scro 22
 Room 39800
 Dungeon 53 1797429336 20803 453 889
@@ -44,10 +44,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
-HMV  1270 1282 14 1989 394 394
+HMV  1282 1282 17 1989 394 394
 NewGold 48695
 NewPlat 2805
-NewCopp 5618
+NewCopp 5913
 NewSilv 90
 BankCP 0
 IntTime 1797343562
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1062
+AchKills 1065
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -136,7 +136,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797429349
+LastOut  1797429408
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -196,7 +196,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 29 29
+Cond 0 28 28
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -264,11 +264,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  47   1   4  19          0          0
-AffD 'bless'  49   1   7  18          0          0
-AffD 'infravision'  41  49   0   0        512          0
-AffD 'haste'  30  58   3   2    2097152          0
-AffD 'sanctuary'  16  58   0   0        128          0
+AffD 'bless'  47   0   4  19          0          0
+AffD 'bless'  49   0   7  18          0          0
+AffD 'infravision'  40  48   0   0        512          0
+AffD 'haste'  30  57   3   2    2097152          0
+AffD 'sanctuary'  16  57   0   0        128          0
 End
 
 #O
@@ -276,7 +276,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 88
+Cond 84
 Repd 4
 End
 
@@ -5737,6 +5737,51 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
