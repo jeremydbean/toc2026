@@ -34824,3 +34824,16 @@
 1797379591	got	DaBot	30	40233	dungeon.are	39831	a Sound belt	armor	28	285824	get	an iron-bound chest
 1797379591	coin	DaBot	30	40233	dungeon.are	+857400	loot	get	an iron-bound chest	28965171
 1797379591	cmd	DaBot	30	40233	dungeon.are	standing	82	0	-	get	all chest	You get a Sound belt from an iron-bound chest. // About the same as Ironcinch, a girdle. // You get 8574 silver coins from an iron-bound chest.	-	-
+1797379592	cmd	DaBot	30	40225	dungeon.are	standing	82	0	-	east		A room that folds in on itself //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797379593	cmd	DaBot	30	40224	dungeon.are	standing	82	0	-	east		A chamber with no walls //   Pale lines of frost trace patterns no hand made on every surface.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797379595	cmd	DaBot	30	40223	dungeon.are	standing	82	0	-	east		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797379596	cmd	DaBot	30	40222	dungeon.are	standing	82	0	-	north		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797379598	cmd	DaBot	30	40231	dungeon.are	standing	82	0	-	east		A shard of drifting rock //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797379599	cmd	DaBot	30	40235	dungeon.are	standing	82	0	-	south		A cavern lit by dead stars //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1797379601	cmd	DaBot	30	40235	dungeon.are	standing	82	0	-	kill	foe	Your pound devastates a Githyanki! [-30] // Your pound MASSACRES a Githyanki! [-52] // Your pound DISEMBOWELS a Githyanki! [-42]	-	+
+1797379603	cmd	DaBot	30	40235	dungeon.are	fighting	89	0	fight	cast	'harm'	Your harm spell devastates a Githyanki! [-29]	-	-
+1797379604	coin	DaBot	30	40235	dungeon.are	+1	loot	autoloot	corpse of a Githyanki	28965172
+1797379604	coin	DaBot	30	40235	dungeon.are	+58	loot	(violence)	corpse of a Githyanki	28965230
+1797379606	cmd	DaBot	30	40235	dungeon.are	standing	90	0	-	dungeon		The Unlit Expanse (Hard), floor 3 of 5 at level 28 (23/23 cleared), 117 min left. // The stair down is in A stair of floating stones, 8 rooms away: head north from here, then go DOWN. // This run: +3.3 levels (cap 0), 6631 experience, 478 	-	+
+1797379607	got	DaBot	30	40235	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797379607	cmd	DaBot	30	40235	dungeon.are	standing	90	0	-	get	key	You get a tarnished vault key.	-	-
