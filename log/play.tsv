@@ -49934,3 +49934,26 @@
 1797439635	cmd	DaBot	50	40009	dungeon.are	standing	100	0	-	south		A frost-touched shrine //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.  A shrine of pale	-	+
 1797439636	cmd	DaBot	50	40009	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
 1797439637	cmd	DaBot	50	40009	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> a Giant! [-172] // A Giant parries your attack. // A Giant parries your attack.	-	-
+1797439653	got	DaBot	50	40009	dungeon.are	39820	a Moth-eaten cudgel	weapon	50	13520100	autoloot	corpse of a Giant
+1797439653	coin	DaBot	50	40009	dungeon.are	+2	loot	autoloot	corpse of a Giant	7268918635
+1797439653	coin	DaBot	50	40009	dungeon.are	+92	loot	(violence)	corpse of a Giant	7268918727
+1797439653	cmd	DaBot	50	40009	dungeon.are	standing	98	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 50 (15/17 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797439654	cmd	DaBot	50	40003	dungeon.are	standing	98	0	-	north		A tunnel of blue ice //   Every sound is muffled, as if the cold swallows it.  The floor is a sheet // of black ice, treacherous underfoot.	-	+
+1797439655	cmd	DaBot	50	40011	dungeon.are	standing	98	0	-	north		A wind-scoured passage //   The floor is a sheet of black ice, treacherous underfoot.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797439657	cmd	DaBot	50	40005	dungeon.are	standing	98	0	-	west		A cold vaulted hall //   Blue light seeps through the ice from somewhere far above.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797439658	cmd	DaBot	50	40004	dungeon.are	standing	98	0	-	west		A cave of packed snow //   Somewhere ice cracks with a sound like a breaking bone.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797439659	cmd	DaBot	50	40010	dungeon.are	standing	98	0	-	west		A cave of packed snow //   Your breath smokes in the air and freezes on your collar.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797439660	cmd	DaBot	50	40014	dungeon.are	standing	98	0	-	west		A frozen gallery //   Blue light seeps through the ice from somewhere far above.  The floor is // a sheet of black ice, treacherous underfoot.	-	+
+1797439662	cmd	DaBot	50	40014	dungeon.are	standing	98	0	-	kill	foe	Your slash <<< ERADICATES >>> a Giant! [-185] // Your slash *** DEVASTATES *** a Giant! [-69] // A Giant dodges your attack.	-	+
+1797439665	got	DaBot	50	40014	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Giant
+1797439665	got	DaBot	50	40014	dungeon.are	39820	a Rusted broadsword	weapon	50	13520100	autoloot	corpse of a Giant
+1797439665	got	DaBot	50	40014	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a Giant
+1797439665	coin	DaBot	50	40014	dungeon.are	+2	loot	autoloot	corpse of a Giant	7268918729
+1797439665	coin	DaBot	50	40014	dungeon.are	+96	loot	(violence)	corpse of a Giant	7268918825
+1797439665	cmd	DaBot	50	40014	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 50 (16/17 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797439666	cmd	DaBot	50	40010	dungeon.are	standing	100	0	-	east		A cave of packed snow //   Your breath smokes in the air and freezes on your collar.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797439667	census	-	0	0	-	herbs=130/150 components=74/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=28 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=61 mobs_fought=58 secs=900
+1797439668	cmd	DaBot	50	40006	dungeon.are	standing	100	0	-	south		A frozen gallery //   Frost feathers every surface in delicate white ferns.  Your breath smokes // in the air and freezes on your collar.	-	+
+1797439669	cmd	DaBot	50	40013	dungeon.are	standing	100	0	-	south		A cave of packed snow //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Blue light seeps through the ice from somewhere far above.	-	+
+1797439670	cmd	DaBot	50	40015	dungeon.are	standing	100	0	-	south		A frozen gallery //   Blue light seeps through the ice from somewhere far above.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797439672	cmd	DaBot	50	40019	dungeon.are	standing	100	0	-	west		A tunnel of blue ice //   Frozen footprints, far too large, lead off into the dark.  Frost feathers // every surface in delicate white ferns.	-	+
