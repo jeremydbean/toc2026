@@ -46267,3 +46267,29 @@
 1797430442	coin	DaBot	50	40225	dungeon.are	+94	loot	(violence)	corpse of a Black Troll	3693182891
 1797430443	cmd	DaBot	50	40225	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 50 (3/17 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
 1797430444	cmd	DaBot	50	40226	dungeon.are	standing	100	0	-	south		A cavern of ripe puffballs //   Every step raises a puff of drifting spores that glitter in the dark.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  The	-	+
+1797430445	cmd	DaBot	50	40226	dungeon.are	standing	99	22	-	at	questmaster aquest buy hero	No such location.	-	-
+1797430445	cmd	DaBot	50	40226	dungeon.are	standing	99	0	-	kill	foe	Your slash === OBLITERATES === a giant spider! [-130] // A giant spider dodges your attack. // Your slash ^^^ DESTROYS ^^^ a giant spider! [-88]	-	+
+1797430452	area	DaBot	50	29386	voyage.are	dungeon.are	voyage.are	2350	at
+1797430452	area	DaBot	50	40226	dungeon.are	voyage.are	dungeon.are	0	at
+1797430452	cmd	DaBot	50	40226	dungeon.are	fighting	99	4	fight	at	quest aquest buy hero	There is no questmaster here.  Questor Thews waits at the very top of the great oak: // from the Oak Tree Square go UP four times.  AQUEST INFO works anywhere.	-	-
+1797430455	coin	DaBot	50	40226	dungeon.are	+1	loot	autoloot	corpse of a giant spider	3693182892
+1797430455	coin	DaBot	50	40226	dungeon.are	+98	loot	(violence)	corpse of a giant spider	3693182990
+1797430455	cmd	DaBot	50	40226	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 50 (4/17 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797430456	cmd	DaBot	50	40227	dungeon.are	standing	100	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-4] // A bend of rotting timbers	-	+
+1797430457	cmd	DaBot	50	40227	dungeon.are	standing	99	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a giant spider! [-98] // Your slash === OBLITERATES === a giant spider! [-122] // Your slash DISEMBOWELS a giant spider! [-41]	-	+
+1797430470	got	DaBot	50	40227	dungeon.are	39838	a scroll of plain sight	scroll	50	6760050	autoloot	corpse of a giant spider
+1797430470	coin	DaBot	50	40227	dungeon.are	+1	loot	autoloot	corpse of a giant spider	3693182991
+1797430470	coin	DaBot	50	40227	dungeon.are	+100	loot	(violence)	corpse of a giant spider	3693183091
+1797430470	cmd	DaBot	50	40227	dungeon.are	standing	98	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 50 (5/17 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797430471	cmd	DaBot	50	40228	dungeon.are	standing	98	0	-	south		A tunnel furred with mould //   Every step raises a puff of drifting spores that glitter in the dark. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797430472	cmd	DaBot	50	40228	dungeon.are	standing	98	0	-	kill	foe	A giant spider parries your attack. // Your slash DISMEMBERS a giant spider! [-46] // A giant spider dodges your attack.	-	+
+1797430475	cmd	DaBot	50	40228	dungeon.are	fighting	100	0	fight	equipment		You are using: // <worn on finger>    a Lucky signet of the Oak // <worn on finger>    a signet of Draga	-	+
+1797430475	state	DaBot	50	40228	dungeon.are	lvl=50 hp=1305/1305 mana=7/1989 mv=391/394 align=-1000 exp=100109 coin=3693183091 bank=0 qp=6393 prac=205 train=2 stash=0/50 remorts=0
+1797430475	cmd	DaBot	50	40228	dungeon.are	fighting	100	0	fight	score		| Name:        DaBot | Level:           50 | Class:     Warrior | // | Played:   14 hours | Sex:           Male | Guild:     Warrior | // | Age:      17 years | Race:         Human | Castle:       None |	-	+
+1797430483	laid	-	0	0	-	1210	component	54	eye of newt	1373	htower.are	scatter
+1797430485	got	DaBot	50	40228	dungeon.are	39823	a Grim breastplate of Breas	armor	50	27040200	autoloot	corpse of a giant spider
+1797430485	coin	DaBot	50	40228	dungeon.are	+1	loot	autoloot	corpse of a giant spider	3693183092
+1797430485	coin	DaBot	50	40228	dungeon.are	+96	loot	(violence)	corpse of a giant spider	3693183188
+1797430485	cmd	DaBot	50	40228	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 50 (6/17 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797430486	cmd	DaBot	50	40229	dungeon.are	standing	100	0	-	south		A forest of pale stalks //   Pale threads of fungus web the walls and creak softly when touched.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797430487	cmd	DaBot	50	40229	dungeon.are	standing	100	0	-	kill	foe	A giant spider parries your attack. // Your slash ^^^ DESTROYS ^^^ a giant spider! [-91] // A giant spider parries your attack.	-	-
