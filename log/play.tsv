@@ -38065,3 +38065,6 @@
 1797387618	cmd	DaBot	39	40197	dungeon.are	standing	81	0	-	north		A hall of upside-down pillars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
 1797387620	cmd	DaBot	39	40201	dungeon.are	standing	81	0	-	east		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.  This is a	-	+
 1797387621	cmd	DaBot	39	40201	dungeon.are	standing	81	0	-	sleep		You go to sleep.	-	-
+1797388023	cmd	DaBot	39	40201	dungeon.are	sleeping	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797388023	cmd	DaBot	39	40201	dungeon.are	sleeping	100	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797388023	refused	DaBot	39	40201	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
