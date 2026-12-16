@@ -44773,3 +44773,28 @@
 1797406616	cmd	DaBot	50	40222	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (1/20 cleared), 105 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1797406617	cmd	DaBot	50	40223	dungeon.are	standing	98	0	-	west		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.	-	+
 1797406619	cmd	DaBot	50	40223	dungeon.are	standing	98	0	-	kill	foe	An iron golem parries your attack. // An iron golem parries your attack. // Your slash <<< ERADICATES >>> An iron golem! [-173]	-	+
+1797406631	coin	DaBot	50	40223	dungeon.are	+1	loot	autoloot	corpse of An iron golem	2277377294
+1797406631	coin	DaBot	50	40223	dungeon.are	+98	loot	(violence)	corpse of An iron golem	2277377392
+1797406631	cmd	DaBot	50	40223	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (2/20 cleared), 105 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797406632	cmd	DaBot	50	40224	dungeon.are	standing	98	0	-	west		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797406633	cmd	DaBot	50	40224	dungeon.are	standing	98	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Giant! [-114] // Your slash wounds a Giant. [-20] // Your slash ^^^ DESTROYS ^^^ a Giant! [-83]	-	+
+1797406646	got	DaBot	50	40224	dungeon.are	39832	a Rusted cuff	armor	50	13520100	autoloot	corpse of a Giant
+1797406646	got	DaBot	50	40224	dungeon.are	39925	a perfect amethyst	treasure	30	2755080	autoloot	corpse of a Giant
+1797406646	coin	DaBot	50	40224	dungeon.are	+1	loot	autoloot	corpse of a Giant	2277377393
+1797406646	coin	DaBot	50	40224	dungeon.are	+94	loot	(violence)	corpse of a Giant	2277377487
+1797406646	cmd	DaBot	50	40224	dungeon.are	standing	97	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (3/20 cleared), 104 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797406647	cmd	DaBot	50	40225	dungeon.are	standing	97	0	-	south		A den strewn with gnawed bones //   A cold wind breathes out of a crack too narrow to follow.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797406648	cmd	DaBot	50	40225	dungeon.are	standing	97	0	-	kill	foe	A Giant parries your attack. // A Giant dodges your attack. // A Giant parries your attack.	-	+
+1797406667	got	DaBot	50	40225	dungeon.are	39833	a Plain signet	armor	50	13520100	autoloot	corpse of a Giant
+1797406667	got	DaBot	50	40225	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a Giant
+1797406667	coin	DaBot	50	40225	dungeon.are	+1	loot	autoloot	corpse of a Giant	2277377488
+1797406667	coin	DaBot	50	40225	dungeon.are	+96	loot	(violence)	corpse of a Giant	2277377584
+1797406667	cmd	DaBot	50	40225	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (4/20 cleared), 104 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797406668	cmd	DaBot	50	40226	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   Somewhere water runs, loud in the dark and never seen.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797406669	cmd	DaBot	50	40226	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a goblin captain! [-86] // Your slash *** DEVASTATES *** a goblin captain! [-77] // A goblin captain dodges your attack.	-	-
+1797406682	got	DaBot	50	40226	dungeon.are	39833	Doomloop, a signet	armor	50	54080400	autoloot	corpse of a goblin captain
+1797406682	coin	DaBot	50	40226	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	2277377585
+1797406682	coin	DaBot	50	40226	dungeon.are	+96	loot	(violence)	corpse of a goblin captain	2277377681
+1797406682	cmd	DaBot	50	40226	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 50 (5/20 cleared), 104 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797406682	cmd	DaBot	50	40226	dungeon.are	standing	98	0	-	wear	'doomloop signet'	You stop using a signet of Valhalla. // You wear Doomloop, a signet on your left finger.	-	-
+1797406683	cmd	DaBot	50	40226	dungeon.are	standing	97	0	-	cast	'identify' 'doomloop signet'	Identifying it awakens a hidden power: +2 hit roll. // Doomloop, a signet // Rare Armor                            Finger	-	+

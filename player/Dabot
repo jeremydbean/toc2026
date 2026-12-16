@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797406625
+LogO 1797406681
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 49395
+Plyd 49451
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 912 50
-MeleeRatio 1946 912
+SkillDamage 9 915 50
+MeleeRatio 1931 915
 Scro 22
 Room 39800
 Dungeon 51 1797406874 20803 313 889
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 5
 DMastery bandit 1
-HMV  1247 1249 15 1989 394 394
+HMV  1248 1249 15 1989 394 394
 NewGold 4137
 NewPlat 2236
-NewCopp 2793
+NewCopp 3084
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 941
+AchKills 944
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797406625
+LastOut  1797406681
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 41 41
+Cond 0 40 40
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,10 +262,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'infravision'  49  99   0   0        512          0
-AffD 'poison'  46  84  -4   1       4096          0
-AffD 'haste'  43  59   3   2    2097152          0
-AffD 'sanctuary'  27  59   0   0        128          0
+AffD 'infravision'  48  98   0   0        512          0
+AffD 'poison'  46  83  -4   1       4096          0
+AffD 'haste'  43  58   3   2    2097152          0
+AffD 'sanctuary'  26  58   0   0        128          0
 End
 
 #O
@@ -4553,6 +4553,67 @@ ExDe stout amulet oak magic provenance~ a Stout amulet of the Oak, item level 50
 Quality: magic; made for a warrior.
 Found by DaBot on floor 2 of The Echoing Deep (run 51), 2026-12-16; serial 1797406571000.
 ~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name rusted cuff junk~
+ShD  a Rusted cuff~
+Desc A Rusted cuff lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe rusted cuff junk provenance~ a Rusted cuff, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Echoing Deep (run 51), 2026-12-16; serial 1797406646000.
+~
+End
+
+#O
+Vnum 39925
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39833
+Nest 0
+Name plain signet common~
+ShD  a Plain signet~
+Desc A Plain signet lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe plain signet common provenance~ a Plain signet, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 3 of The Echoing Deep (run 51), 2026-12-16; serial 1797406667000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
