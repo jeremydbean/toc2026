@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797399641
+LogO 1797399687
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 42416
+Plyd 42462
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -42,7 +42,7 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  713 713 1918 1918 382 382
+HMV  713 713 1915 1918 382 382
 NewGold 59
 NewPlat 177
 NewCopp 62
@@ -124,7 +124,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797399641
+LastOut  1797399687
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -172,7 +172,7 @@ Tutorial 1 1877823
 TutSchool 1
 Save  -10
 Alig  -1000
-Hit   8
+Hit   10
 Dam   44
 ACs 61 61 61 61
 Attr 13 13 13 13 13 9
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 678 1918 382
-Cond 0 32 32
+Cond 0 31 31
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -608,21 +608,6 @@ Cost 117392
 Cond 100
 Repd 0
 Val  23 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  24
-Cost 122496
-Cond 100
-Repd 0
-Val  24 80 -1 -1 0
 Spell 1 'identify'
 End
 
@@ -1729,7 +1714,7 @@ Cost 2755080
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 318 -1 2 0 0 0
+Affect -1 45 -1 2 18 0 0
 Affect -1 45 -1 2 2 0 0
 Affect -1 45 -1 4 19 0 0
 Affect -1 45 -1 4 19 0 0

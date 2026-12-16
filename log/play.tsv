@@ -41549,3 +41549,8 @@
 1797399307	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'lucky bracer breas'	Mirabel Ashgrove, jewel-wright tells you 'A perfect ruby is too fine a stone for a Lucky bracer of Breas: it wants a piece of level 30 or more.'	-	-
 1797399307	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	'lucky bracer breas'	You wear a Lucky bracer of Breas around your right wrist.	-	-
 1797399308	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	compare	'sash draga'	A sash of Draga is not something you can wear.	-	-
+1797399678	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797399678	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a cut gloomstone // ( 2) a cut emerald	-	+
+1797399678	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	equipment		You are using: // <worn on finger>    Graveloop, a signet // <worn on finger>    a signet of Draga	-	+
+1797399679	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	recite	sight 'oakmail breastplate'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797399687	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	cast	'identify' 'oakmail breastplate'	Identifying it awakens a hidden power: +2 hit roll. // Oakmail, a breastplate // Rare Armor                              Body	-	+
