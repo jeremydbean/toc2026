@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797447479
+LogO 1797447491
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 70022
+Plyd 70034
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -48,11 +48,11 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1309 1314 3 2067 404 406
-NewGold 29
-NewPlat 9705
-NewCopp 117
-NewSilv 20
+HMV  1314 1314 6 2067 406 406
+NewGold 48
+NewPlat 9882
+NewCopp 3
+NewSilv 1
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -135,7 +135,7 @@ Achv nightmare-1 1797391548
 Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
-AchCount repairs 198
+AchCount repairs 276
 AchCount dungeon-runs 25
 AchCount dungeon-floors 65
 AchCount dungeon-bosses 25
@@ -147,7 +147,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797447479
+LastOut  1797447491
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -197,7 +197,7 @@ Save  -12
 Alig  -1000
 Hit   22
 Dam   79
-ACs 28 28 28 28
+ACs 27 27 27 27
 Attr 13 13 13 13 13 9
 AMod 20 10 10 5 15 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -275,8 +275,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  41  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  41  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -284,8 +284,8 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 67
-Repd 4
+Cond 100
+Repd 5
 End
 
 #O
@@ -2904,14 +2904,12 @@ Nest 0
 Name hollowwall buckler rare~
 ShD  Hollowwall, a buckler~
 Desc Hollowwall, a buckler lies here.~
-ExtF 67108928
+ExtF 64
 Wear -1
 Lev  50
 Cost 54080400
-Cond 0
-Repd 1
-ArmorLost 1 1 1 1
-Val  -1 -1 -1 -1 0
+Cond 100
+Repd 2
 Affect -1 50 -1 4 19 0 0
 Affect -1 50 -1 3 18 0 0
 Affect -1 50 -1 3 19 0 0
@@ -2958,8 +2956,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3057,8 +3055,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3294,8 +3292,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3318,8 +3316,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3342,8 +3340,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3390,8 +3388,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3414,8 +3412,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3438,8 +3436,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3447,8 +3445,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3456,8 +3454,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3502,8 +3500,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3526,8 +3524,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3610,8 +3608,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3664,8 +3662,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3724,8 +3722,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3793,8 +3791,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3961,8 +3959,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4000,8 +3998,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4024,8 +4022,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4103,8 +4101,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4157,8 +4155,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4266,8 +4264,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4320,8 +4318,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4389,8 +4387,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4458,8 +4456,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4482,8 +4480,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4506,8 +4504,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4606,8 +4604,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4671,8 +4669,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4725,8 +4723,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4759,8 +4757,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4858,8 +4856,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4892,8 +4890,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4916,8 +4914,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4925,8 +4923,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -4949,8 +4947,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5011,8 +5009,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5065,8 +5063,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5074,8 +5072,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5173,8 +5171,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5212,8 +5210,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5357,13 +5355,13 @@ Nest 0
 Name doomwall buckler rare~
 ShD  Doomwall, a buckler~
 Desc Doomwall, a buckler lies here.~
-ExtF 67108928
+ExtF 64
 Wear -1
 Lev  50
 Cost 54080400
-Cond 0
-Repd 0
-ArmorLost 1 1 1 1
+Cond 100
+Repd 1
+Val  1 1 1 1 0
 Affect -1 50 -1 4 18 0 0
 Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 3 18 0 0
@@ -5424,8 +5422,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5473,8 +5471,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5542,8 +5540,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5611,8 +5609,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5726,8 +5724,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5735,8 +5733,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5819,8 +5817,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5858,8 +5856,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5912,8 +5910,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5921,8 +5919,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5940,8 +5938,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5949,8 +5947,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -5966,45 +5964,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
 End
 
 #O
@@ -6042,8 +6001,38 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
 Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
@@ -6051,8 +6040,17 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 1
 End
 
 #O
@@ -6135,8 +6133,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -6144,8 +6142,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -6153,8 +6151,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -6177,8 +6175,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -6186,8 +6184,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -6203,48 +6201,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
 End
 
 #O
@@ -6267,38 +6223,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
 Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
+Repd 1
 End
 
 #O
@@ -6306,53 +6232,17 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
-Vnum 39837
+Vnum 29901
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
 Wear -1
-Lev  50
-Cost 6760050
+Cost 10000
 Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
+Repd 1
 End
 
 #O
@@ -6375,38 +6265,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
 Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
+Repd 1
 End
 
 #O
@@ -6444,104 +6304,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
 Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
+Repd 1
 End
 
 #O
@@ -6592,6 +6356,240 @@ End
 #O
 Vnum 39837
 Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
 Name draught potion mana~
 ShD  a draught of deep mana~
 Desc A draught of deep mana lies here.~
@@ -6624,8 +6622,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -6663,8 +6661,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -8348,10 +8346,9 @@ ExtF 64
 Wear 11
 Lev  50
 Cost 54080400
-Cond 90
-Repd 0
-ArmorLost 1 1 1 1
-Val  7 7 7 7 0
+Cond 100
+Repd 1
+Val  8 8 8 8 0
 AffD 'socket' 136 -1 -2 24 0 0
 AffD 'socket' 36 -1 -4 17 0 0
 Affect -1 50 -1 1 5 0 0

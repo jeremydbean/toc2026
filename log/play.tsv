@@ -53047,3 +53047,15 @@
 1797447481	outcome	DaBot	52	2494	dresden_xmas.are	repair	success	-	-	vnum=39829 cond=0 ac=-1/-1/-1/-1 -> cond=100 ac=0/0/0/0 cost=56100602
 1797447481	area	DaBot	52	40094	dungeon.are	dresden_xmas.are	dungeon.are	0	at
 1797447481	cmd	DaBot	52	40094	dungeon.are	fighting	100	14	fight	at	weaponsmith repair all	The weaponsmith repairs your a small wrapped gift. // It cost you 10c to repair a small wrapped gift.  It's been repaired 1 times now. // The weaponsmith repairs your a small wrapped gift.	success:-	+
+1797447486	cmd	DaBot	52	40094	dungeon.are	fighting	100	12	fight	inventory		You are carrying: //      a Fine bracer //      a Battleworn belt	-	+
+1797447494	got	DaBot	52	40094	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of An iron golem
+1797447494	coin	DaBot	52	40094	dungeon.are	+2	loot	autoloot	corpse of An iron golem	9882480105
+1797447494	coin	DaBot	52	40094	dungeon.are	+104	loot	(violence)	corpse of An iron golem	9882480209
+1797447495	cmd	DaBot	52	40094	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 52 (4/21 cleared), 110 min left. // Below waits Grath the Bone-Gnawer: Frenzied. // This run: +0.3 levels (cap 0), 3897 experience, 0 quest points.	-	+
+1797447496	cmd	DaBot	52	40095	dungeon.are	standing	99	0	-	north		A cave of dripping stone //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1797447497	cmd	DaBot	52	40095	dungeon.are	standing	99	0	-	kill	foe	Your slash <<< ERADICATES >>> The nasty, old troll! [-178] // Your slash >>> ANNIHILATES <<< The nasty, old troll! [-245] // Your slash *** DEVASTATES *** The nasty, old troll! [-66]	-	-
+1797447500	cmd	DaBot	52	40095	dungeon.are	fighting	100	0	fight	equipment		You are using: // <worn on finger>    Thornloop, a band // <worn on finger>    Graveloop, a signet	-	+
+1797447500	got	DaBot	52	40095	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of The nasty, old troll
+1797447500	coin	DaBot	52	40095	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	9882480211
+1797447500	coin	DaBot	52	40095	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	9882480311
+1797447501	cmd	DaBot	52	40095	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 52 (5/21 cleared), 110 min left. // Below waits Grath the Bone-Gnawer: Frenzied. // This run: +0.3 levels (cap 0), 3997 experience, 0 quest points.	-	+
