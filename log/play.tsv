@@ -57402,3 +57402,13 @@
 1797462454	item	DaBot	13	40261	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797462454	cmd	DaBot	13	39800	dungeon.are	standing	58	12	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797462455	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797462459	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'nightmarch greaves'	A) Nightmarch greaves -- Rare, item level 13 (+1 hidden) // B) Bloodguard greaves -- Rare, item level 6 (worn) //                        A            B	-	+
+1797462461	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	armguards	A) armguards -- Magic, item level 12 // B) Sturdy armguards -- Common, item level 5 (worn) //                        A            B	-	+
+1797462462	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'fine gauntlets'	A) Fine gauntlets -- Common, item level 12 // B) Plain gloves -- Common, item level 5 (worn) //                        A            B	-	+
+1797462464	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'battleworn sandals'	A) Battleworn sandals -- Junk, item level 12 // B) Champion's sandals of the Fox -- Magic, item level 7 (worn) //                        A            B	-	+
+1797462465	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'frayed pendant'	A) a Frayed pendant -- Junk, item level 11 // B) a Moth-eaten amulet -- Junk, item level 6 (worn) //                        A            B	-	+
+1797462467	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'circlet breas'	A) a circlet of Breas -- Magic, item level 11 // B) Oakcrown, a hood -- Rare, item level 8 (worn) //                        A            B	-	+
+1797462468	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'champions torc'	A) a Champion's torc -- Magic, item level 10 // B) a Moth-eaten amulet -- Junk, item level 6 (worn) //                        A            B	-	+
+1797462470	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'hauberk valhalla'	A) a hauberk of Valhalla -- Magic, item level 10 // B) a Superior robe of Breas -- Magic, item level 10 (worn) //                        A            B	-	+
+1797462471	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'cracked sleeves'	A) Cracked sleeves -- Junk, item level 9 // B) Sturdy armguards -- Common, item level 5 (worn) //                        A            B	-	+
+1797462473	cmd	DaBot	13	39800	dungeon.are	standing	58	0	-	compare	'plain belt'	A) a Plain belt -- Common, item level 9 // B) Wrathcinch, a girdle -- Rare, item level 6 (worn) (+1 hidden) //                        A            B	-	+
