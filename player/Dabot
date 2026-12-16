@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797393095
+LogO 1797393147
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 46
 Tru  70
-Plyd 35870
+Plyd 35922
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 267 650 46
-MeleeRatio 1105 650
+SkillDamage 244 652 46
+MeleeRatio 1048 652
 Scro 22
 Room 39800
 Dungeon 46 1797392750 0 0 889
@@ -42,10 +42,10 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 2
-HMV  636 685 740 1848 370 370
+HMV  619 685 859 1848 370 370
 NewGold 91
 NewPlat 146
-NewCopp 4416
+NewCopp 4606
 NewSilv 132130
 BankCP 0
 IntTime 1797343562
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 679
+AchKills 681
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -123,7 +123,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797393095
+LastOut  1797393147
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5249
-Exp  92807
+Exp  93007
 Act  66812
 AfBy 640
 Comm 24576
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 650 1848 370
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,8 +250,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  43   4   0   0        128          0
-AffD 'infravision'  39  70   0   0        512          0
+AffD 'sanctuary'  43   3   0   0        128          0
+AffD 'infravision'  39  69   0   0        512          0
 End
 
 #O
@@ -3062,18 +3062,39 @@ ExDe plain band common provenance~ a Plain band, item level 46.
 End
 
 #O
-Vnum 39837
+Vnum 39826
 Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
+Name cracked sandals junk~
+ShD  Cracked sandals~
+Desc Cracked sandals lie here.~
 Wear -1
 Lev  46
-Cost 352038
+Cost 704076
 Cond 100
 Repd 0
-Val  46 107 -1 -1 2
-Spell 1 'restore mana'
+Val  4 4 4 4 0
+ExDe cracked sandals junk provenance~ Cracked sandals, item level 46.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393107000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name moth-eaten leggings junk~
+ShD  Moth-eaten leggings~
+Desc Moth-eaten leggings lie here.~
+Wear -1
+Lev  46
+Cost 704076
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe moth-eaten leggings junk provenance~ Moth-eaten leggings, item level 46.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Deeps (run 46), 2026-12-16; serial 1797393143000.
+~
 End
 
 #END
