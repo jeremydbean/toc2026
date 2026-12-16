@@ -46586,3 +46586,18 @@
 1797431643	coin	DaBot	50	40044	dungeon.are	+94	loot	(violence)	corpse of The Demi-Lich	3950068434
 1797431643	cmd	DaBot	50	40044	dungeon.are	standing	94	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (12/20 cleared), 112 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair do	-	+
 1797431644	cmd	DaBot	50	40045	dungeon.are	standing	94	0	-	north		A corridor that goes on too long //   Shards of rock hang in the air, turning slowly, never falling.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797431646	cmd	DaBot	50	40045	dungeon.are	standing	94	0	-	kill	foe	The guardian demon dodges your attack. // The guardian demon dodges your attack. // Your slash ^^^ DESTROYS ^^^ the guardian demon! [-98]	-	+
+1797431658	got	DaBot	50	40045	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of the guardian demon
+1797431658	coin	DaBot	50	40045	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	3950068436
+1797431658	coin	DaBot	50	40045	dungeon.are	+92	loot	(violence)	corpse of the guardian demon	3950068528
+1797431658	cmd	DaBot	50	40045	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 50 (13/20 cleared), 112 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair do	-	+
+1797431660	cmd	DaBot	50	40045	dungeon.are	standing	98	0	-	unlock	east	*Click*	-	-
+1797431660	cmd	DaBot	50	40045	dungeon.are	standing	98	0	-	open	east	Ok.	-	-
+1797431660	cmd	DaBot	50	40053	dungeon.are	standing	98	0	-	east		A sealed starvault //   Your shadow stretches the wrong way, toward nothing.  The air tastes of // metal and of nothing, both at once.  An iron-bound chest hangs here in	-	+
+1797431662	cmd	DaBot	50	40053	dungeon.are	standing	98	0	-	open	chest	It's locked.	-	-
+1797431662	cmd	DaBot	50	40053	dungeon.are	standing	98	0	-	get	all chest	The chest is closed.	-	-
+1797431663	cmd	DaBot	50	40045	dungeon.are	standing	98	0	-	west		A corridor that goes on too long //   Shards of rock hang in the air, turning slowly, never falling.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797431665	cmd	DaBot	50	40046	dungeon.are	standing	98	0	-	north		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  A whisper // repeats your last words back to you, slightly wrong.  The stones here	-	+
+1797431666	cmd	DaBot	50	40046	dungeon.are	standing	98	0	-	kill	foe	Your slash <<< ERADICATES >>> the lost soul! [-157] // Your slash ^^^ DESTROYS ^^^ the lost soul! [-111] // The lost soul dodges your attack.	-	+
+1797431667	laid	-	0	0	-	939	herb	49	a pomegranate	4327	dresden_xmas.are	scatter
+1797431667	laid	-	0	0	-	940	herb	42	a marjoram plant	4355	dresden_xmas.are	scatter
