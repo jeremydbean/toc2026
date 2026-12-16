@@ -47775,3 +47775,31 @@
 1797434643	laid	-	0	0	-	1394	herb	42	a marjoram plant	20121	prison.are	scatter
 1797434643	laid	-	0	0	-	1395	herb	45	a sarsaparilla vine	20148	prison.are	scatter
 1797434643	laid	-	0	0	-	1396	component	64	a manticore's spine	10095	glitter.are	scatter
+1797434655	coin	DaBot	50	40044	dungeon.are	+2	loot	autoloot	corpse of A Magma Troll	5421428708
+1797434655	coin	DaBot	50	40044	dungeon.are	+98	loot	(violence)	corpse of A Magma Troll	5421428806
+1797434656	cmd	DaBot	50	40044	dungeon.are	standing	99	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (9/24 cleared), 113 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797434657	cmd	DaBot	50	40044	dungeon.are	standing	99	0	-	unlock	south	*Click*	-	-
+1797434657	cmd	DaBot	50	40044	dungeon.are	standing	99	0	-	open	south	Ok.	-	-
+1797434657	cmd	DaBot	50	40050	dungeon.are	standing	99	0	-	south		A sealed strongroom //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Coal // dust lies thick on every ledge, printed with heavy boots.  An iron-bound	-	+
+1797434659	cmd	DaBot	50	40050	dungeon.are	standing	99	0	-	open	chest	It's locked.	-	-
+1797434659	cmd	DaBot	50	40050	dungeon.are	standing	99	0	-	get	all chest	The chest is closed.	-	-
+1797434660	cmd	DaBot	50	40044	dungeon.are	standing	99	0	-	north		A hall of cold anvils //   Bellows the size of a house sag against the wall, their leather cracked. // Coal dust lies thick on every ledge, printed with heavy boots.  A faint	-	+
+1797434662	cmd	DaBot	50	40042	dungeon.are	standing	99	0	-	west		A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked. // Runes of oath and warning are cut deep into the stone above the doors.	-	+
+1797434663	cmd	DaBot	50	40042	dungeon.are	standing	99	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Dwarven Guard! [-83] // Your slash MANGLES A Dwarven Guard! [-53] // A Dwarven Guard dodges your attack.	-	+
+1797434682	got	DaBot	50	40042	dungeon.are	39831	a Battleworn girdle	armor	50	13520100	autoloot	corpse of A Dwarven Guard
+1797434682	coin	DaBot	50	40042	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Guard	5421428808
+1797434682	coin	DaBot	50	40042	dungeon.are	+94	loot	(violence)	corpse of A Dwarven Guard	5421428902
+1797434683	cmd	DaBot	50	40042	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (10/24 cleared), 112 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797434684	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	north		A gallery of iron statues //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Bellows the size of a house sag against the wall, their leather	-	+
+1797434685	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Magma Troll! [-113] // A Magma Troll parries your attack. // A Magma Troll dodges your attack.	-	-
+1797434694	got	DaBot	50	40040	dungeon.are	39830	a Sound mantle	armor	50	13520100	autoloot	corpse of A Magma Troll
+1797434694	got	DaBot	50	40040	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of A Magma Troll
+1797434694	coin	DaBot	50	40040	dungeon.are	+2	loot	autoloot	corpse of A Magma Troll	5421428904
+1797434694	coin	DaBot	50	40040	dungeon.are	+100	loot	(violence)	corpse of A Magma Troll	5421429004
+1797434695	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (11/24 cleared), 112 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797434696	cmd	DaBot	50	40043	dungeon.are	standing	100	0	-	west		A hall of broken moulds //   Rails for ore carts run along the floor and vanish into the dark.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797434697	cmd	DaBot	50	40043	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797434699	cmd	DaBot	50	40043	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-161] // Your slash === OBLITERATES === An iron golem! [-147] // An iron golem parries your attack.	-	+
+1797434703	laid	-	0	0	-	1404	herb	38	a foxglove flower	7034	sewer.are	scatter
+1797434703	laid	-	0	0	-	1405	herb	46	a juniper berry	7115	sewer.are	scatter
+1797434703	laid	-	0	0	-	1406	component	68	a gorgon's horn	17751	landoz.are	scatter
