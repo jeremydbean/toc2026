@@ -50478,3 +50478,9 @@
 1797440943	cmd	DaBot	50	40196	dungeon.are	standing	100	0	-	south		A crooked stair landing //   Something has gnawed the edges of the burial shelves.  Rusted iron rings // are set into the walls at shoulder height.	-	+
 1797440944	cmd	DaBot	50	40197	dungeon.are	standing	100	0	-	south		A bone-lined gallery //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.	-	+
 1797440945	cmd	DaBot	50	40197	dungeon.are	standing	100	1	-	kill	foe	A Death Knight parries your attack. // A Death Knight parries your attack. // A Death Knight dodges your attack.	-	+
+1797440956	got	DaBot	50	40197	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Death Knight
+1797440956	got	DaBot	50	40197	dungeon.are	39834	a Rusted amulet	armor	50	13520100	autoloot	corpse of A Death Knight
+1797440956	coin	DaBot	50	40197	dungeon.are	+2	loot	autoloot	corpse of A Death Knight	7620447268
+1797440956	coin	DaBot	50	40197	dungeon.are	+96	loot	(violence)	corpse of A Death Knight	7620447364
+1797440957	cmd	DaBot	50	40197	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 50 (6/21 cleared), 116 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797440958	cmd	DaBot	50	40197	dungeon.are	standing	100	0	-	kill	foe	The lost soul parries your attack. // Your slash === OBLITERATES === the lost soul! [-129] // The lost soul dodges your attack.	-	-

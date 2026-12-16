@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797440900
+LogO 1797440951
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 63443
+Plyd 63494
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 15 1000 50
-MeleeRatio 2213 1000
+SkillDamage 12 1000 50
+MeleeRatio 2062 1000
 Scro 22
 Room 39800
 Dungeon 62 1797441900 20803 1218 889
@@ -47,10 +47,10 @@ DMastery bandit 2
 DMastery forge 2
 DMastery ember 1
 DMastery frost 2
-HMV  1284 1284 10 1995 394 394
+HMV  1284 1284 13 1995 394 394
 NewGold 2744
 NewPlat 7593
-NewCopp 970
+NewCopp 1266
 NewSilv 60
 BankCP 0
 IntTime 1797429962
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1596
+AchKills 1599
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -143,7 +143,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797440900
+LastOut  1797440951
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,7 +203,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 39 39
+Cond 0 38 38
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -271,8 +271,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  50   9   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  50   8   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -8677,6 +8677,28 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name stout helm bear magic~
+ShD  a Stout helm of the Bear~
+Desc A Stout helm of the Bear lies here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 2 1 0 0
+Affect -1 50 -1 31 13 0 0
+ExDe stout helm bear magic provenance~ a Stout helm of the Bear, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 2 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797440911000.
+~
 End
 
 #END
