@@ -45861,3 +45861,32 @@
 1797429172	cmd	DaBot	50	40081	dungeon.are	standing	100	0	-	kill	foe	Xandor the Unbending parries your attack. // Xandor the Unbending dodges your attack. // Your slash MASSACRES Xandor the Unbending! [-49]	-	-
 1797429202	laid	-	0	0	-	1036	component	63	a phoenix feather	7604	ultima.are	scatter
 1797429202	cmd	DaBot	50	40081	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES Xandor the Unbending! [-52]	-	-
+1797429256	got	DaBot	50	40081	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Xandor the Unbending
+1797429256	got	DaBot	50	40081	dungeon.are	39826	Cracked sabatons	armor	50	13520100	autoloot	corpse of Xandor the Unbending
+1797429256	coin	DaBot	50	40081	dungeon.are	+1	loot	autoloot	corpse of Xandor the Unbending	3291964031
+1797429256	coin	DaBot	50	40081	dungeon.are	+100	loot	(violence)	corpse of Xandor the Unbending	3291964131
+1797429256	cmd	DaBot	50	40081	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 50 (17/21 cleared), 102 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797429258	cmd	DaBot	50	40090	dungeon.are	standing	100	0	-	down		Found for you: a Grim signet of Branani. // Upgrade: +2% damage per round over a signet of Draga. // Found for you: a torc of the Bear.	-	+
+1797429258	cmd	DaBot	50	40090	dungeon.are	standing	100	0	-	wear	'grim signet branani'	You do not have that item.	-	-
+1797429259	cmd	DaBot	50	40090	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797429261	cmd	DaBot	50	40091	dungeon.are	standing	100	0	-	east		A collapsed smelting room //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797429262	cmd	DaBot	50	40091	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> A Dwarven Guard! [-156] // Your slash injures A Dwarven Guard. [-16] // Your slash ^^^ DESTROYS ^^^ A Dwarven Guard! [-112]	-	+
+1797429271	coin	DaBot	50	40091	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Guard	3291964132
+1797429271	coin	DaBot	50	40091	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Guard	3291964230
+1797429271	cmd	DaBot	50	40091	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 50 (1/17 cleared), 102 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Mother Slag the Unfinished Golem: Vampir	-	+
+1797429272	cmd	DaBot	50	40092	dungeon.are	standing	100	0	-	east		A Healing Room //   Heat breathes up through grates in the floor from fires far below.  Runes // of oath and warning are cut deep into the stone above the doors.  This is	-	+
+1797429274	cmd	DaBot	50	40093	dungeon.are	standing	100	0	-	east		A chamber of silent bellows //   Heat breathes up through grates in the floor from fires far below.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797429275	cmd	DaBot	50	40093	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** A Dwarven Miner! [-68] // A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack.	-	-
+1797429289	coin	DaBot	50	40093	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3291964231
+1797429289	coin	DaBot	50	40093	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	3291964331
+1797429289	cmd	DaBot	50	40093	dungeon.are	standing	98	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 50 (2/17 cleared), 101 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Mother Slag the Unfinished Golem: Vampir	-	+
+1797429291	cmd	DaBot	50	40093	dungeon.are	standing	98	0	-	kill	foe	Your slash *** DEMOLISHES *** An iron golem! [-59] // Your slash ^^^ DESTROYS ^^^ An iron golem! [-82] // An iron golem dodges your attack.	-	-
+1797429301	got	DaBot	50	40093	dungeon.are	39831	a Plain girdle	armor	50	13520100	autoloot	corpse of An iron golem
+1797429301	got	DaBot	50	40093	dungeon.are	39838	a scroll of plain sight	scroll	50	6760050	autoloot	corpse of An iron golem
+1797429301	coin	DaBot	50	40093	dungeon.are	+1	loot	autoloot	corpse of An iron golem	3291964332
+1797429301	coin	DaBot	50	40093	dungeon.are	+92	loot	(violence)	corpse of An iron golem	3291964424
+1797429301	cmd	DaBot	50	40093	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 50 (3/17 cleared), 101 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Mother Slag the Unfinished Golem: Vampir	-	+
+1797429303	cmd	DaBot	50	40094	dungeon.are	standing	100	0	-	south		A storeroom of rusted ingots //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797429303	laid	-	0	0	-	1052	herb	38	a foxglove flower	13020	lakes.are	scatter
+1797429303	laid	-	0	0	-	1053	herb	45	a sarsaparilla vine	13066	lakes.are	scatter
+1797429304	cmd	DaBot	50	40095	dungeon.are	standing	100	0	-	south		A cart-track tunnel //   The air is hot and dry and tastes of iron and old coal smoke. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
