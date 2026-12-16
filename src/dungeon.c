@@ -6579,6 +6579,20 @@ static void dungeon_floor_extras( DUNGEON_RUN *run, int f, int level, int foe, i
             snprintf( one, sizeof(one), "%s%d", chests[0] != '\0' ? "," : "", fl->room[rooms[k]]->vnum );
             toc_strlcat( chests, one, sizeof(chests) );
         }
+        /* Chests require the tarnished vault key; if this treasure floor has
+           no vault of its own, place a run-bound key on the floor too. */
+        if ( chests[0] != '\0' && fl->layout.vaults == 0 )
+        {
+            OBJ_INDEX_DATA *pkey = get_obj_index( OBJ_VNUM_DUNGEON_KEY );
+
+            if ( pkey != NULL )
+            {
+                OBJ_DATA *key = create_object( pkey, -level );
+
+                key->value[0] = run->id;
+                obj_to_room( key, fl->room[n > 0 ? rooms[n - 1] : fl->layout.entry] );
+            }
+        }
         break;
     }
     default:

@@ -194,6 +194,9 @@ class VaultRollTests(unittest.TestCase):
                 self.assertEqual(room_of(staff, "Zdvrthief"), f2["entry"])
                 vaults = vaults_of(shown, f2)
                 staff.sync(f"goto {vaults[0]['vault']}")
+                self.assertIn("closed", staff.sync("look in chest").lower())
+                self.assertIn("locked", staff.sync("open chest").lower())
+                staff.sync("set obj chest value1 0")
                 before = staff.sync("look in chest")
                 staff.sync(f"goto {HALL}")
                 with mud.connect() as pal:

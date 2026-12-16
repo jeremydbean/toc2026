@@ -721,13 +721,14 @@ test("picks up vault key, unlocks locked vault doors, and loots dungeon chests",
   eq(cmds[2], "open east", "opens vault door")
   eq(cmds[3], "e", "steps into the vault")
 
-  -- Inside the vault, opens and loots the iron-bound chest.
+  -- Inside the vault, unlocks, opens, and loots the iron-bound chest.
   b.room(40002, { w = 40001 })
   b.ap:line("An iron-bound chest sits in the middle of the floor.")
   b.tick(2)
   cmds = b.take()
-  eq(cmds[1], "open chest", "opens dungeon chest")
-  eq(cmds[2], "get all chest", "loots dungeon chest")
+  eq(cmds[1], "unlock chest", "unlocks dungeon chest")
+  eq(cmds[2], "open chest", "opens dungeon chest")
+  eq(cmds[3], "get all chest", "loots dungeon chest")
 end)
 
 test("remembers the healing room from room text or Dungeon.Room and walks back to sleep there", function()

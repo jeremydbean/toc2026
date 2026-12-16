@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261216lockedchests 2026-12-16
+Dungeon iron-bound chests now start closed and locked, requiring the floor's
+tarnished vault key to unlock and open (treasure-chest floors without a vault
+also spawn a tarnished vault key).
+
 @ 20261216comparesets 2026-12-16
 COMPARE and Upgrade verdicts now account for gaining or losing dungeon item
 set bonuses (2-piece, 4-piece, and full-set bonuses) when evaluating a swap.
