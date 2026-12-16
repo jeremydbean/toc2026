@@ -50795,3 +50795,13 @@
 1797441651	cmd	DaBot	50	40270	dungeon.are	standing	99	0	-	south		An antechamber of black stone //   Names were carved over the niches once; the damp has taken most of them. // The air is cold and smells of wet stone and old incense.  A great door to	-	+
 1797441653	cmd	DaBot	50	40270	dungeon.are	standing	99	0	-	kill	foe	Your slash === OBLITERATES === Drusilla the Oathbound! [-133] // Your slash >>> ANNIHILATES <<< Drusilla the Oathbound! [-227] // Your slash >>> ANNIHILATES <<< Drusilla the Oathbound! [-232]	-	-
 1797441664	laid	-	0	0	-	2635	component	76	a vial of dragons blood	18212	gelidia.are	scatter
+1797441666	cmd	DaBot	50	40270	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Drusilla the Oathbound! [-96]	-	-
+1797441695	got	DaBot	50	40270	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Drusilla the Oathbound
+1797441695	got	DaBot	50	40270	dungeon.are	39832	a Grim armband of Draga	armor	50	27040200	autoloot	corpse of Drusilla the Oathbound
+1797441695	coin	DaBot	50	40270	dungeon.are	+2	loot	autoloot	corpse of Drusilla the Oathbound	7620452072
+1797441695	coin	DaBot	50	40270	dungeon.are	+100	loot	(violence)	corpse of Drusilla the Oathbound	7620452172
+1797441695	cmd	DaBot	50	40270	dungeon.are	standing	100	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 50 (19/20 cleared), 104 min left. // Below waits Vessiane the Last Mourner: Extra Strong. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797441696	cmd	DaBot	50	40270	dungeon.are	standing	100	0	-	wear	'grim armband draga'	You wear a Grim armband of Draga around your right wrist.	-	-
+1797441696	cmd	DaBot	50	40270	dungeon.are	standing	100	2	-	wear	'grim armband draga'	You do not have that item.	-	-
+1797441696	cmd	DaBot	50	40271	dungeon.are	standing	100	0	-	west		The burial throne //   Something has gnawed the edges of the burial shelves.  Names were carved // over the niches once; the damp has taken most of them.  A throne of fused	-	+
+1797441698	cmd	DaBot	50	40271	dungeon.are	standing	100	0	-	kill	foe	Vessiane the Last Mourner parries your attack. // Vessiane the Last Mourner parries your attack. // Vessiane the Last Mourner dodges your attack.	-	+
