@@ -45372,3 +45372,17 @@
 1797428157	cmd	DaBot	50	40007	dungeon.are	standing	92	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The Tidy Dwarf! [-76]	-	-
 1797428160	cmd	DaBot	50	40007	dungeon.are	fighting	92	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ The Tidy Dwarf! [-88]	-	-
 1797428163	cmd	DaBot	50	40007	dungeon.are	fighting	93	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds The Tidy Dwarf. [-19]	-	-
+1797428165	cmd	DaBot	50	40007	dungeon.are	fighting	93	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The Tidy Dwarf! [-68]	-	-
+1797428168	cmd	DaBot	50	40007	dungeon.are	fighting	91	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death injures The Tidy Dwarf. [-16]	-	-
+1797428171	cmd	DaBot	50	40007	dungeon.are	fighting	92	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** The Tidy Dwarf! [-67]	-	-
+1797428174	cmd	DaBot	50	40007	dungeon.are	fighting	92	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death grazes The Tidy Dwarf. [-8]	-	-
+1797428177	got	DaBot	50	40007	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of The Tidy Dwarf
+1797428177	coin	DaBot	50	40007	dungeon.are	+1	loot	autoloot	corpse of The Tidy Dwarf	2805239159
+1797428177	coin	DaBot	50	40007	dungeon.are	+94	loot	cast	corpse of The Tidy Dwarf	2805239253
+1797428177	cmd	DaBot	50	40007	dungeon.are	fighting	92	1	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ The Tidy Dwarf! [-86] // The Tidy Dwarf is DEAD!!	-	+
+1797428179	laid	-	0	0	-	869	herb	38	a foxglove flower	4022	moria.are	scatter
+1797428179	laid	-	0	0	-	870	herb	48	an alfalfa sprout	4151	moria.are	scatter
+1797428180	cmd	DaBot	50	40007	dungeon.are	standing	94	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 50 (2/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797428180	cmd	DaBot	50	40013	dungeon.are	standing	94	0	-	north		A furnace-warm passage //   Statues of bearded smiths stand guard in alcoves, hammers raised.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797428180	cmd	DaBot	50	40013	dungeon.are	standing	94	0	-	north		A Dwarven Guard lunges into your path before you can get away! // You dodge A Dwarven Guard's attack.	-	-
+1797428182	cmd	DaBot	50	40013	dungeon.are	fighting	94	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS A Dwarven Guard! [-46]	-	-
