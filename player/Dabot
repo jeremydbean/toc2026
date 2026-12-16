@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797464146
+LogO 1797464196
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 86689
+Plyd 86739
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 132 191 18
-MeleeRatio 1203 191
+SkillDamage 133 194 18
+MeleeRatio 1155 194
 Scro 22
 Room 39800
 Dungeon 79 1797464913 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  334 421 430 608 305 305
+HMV  338 421 432 608 305 305
 NewGold 23
 NewPlat 12667
-NewCopp 926
+NewCopp 1024
 NewSilv 5249
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2529
+AchKills 2532
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797464146
+LastOut  1797464196
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -206,7 +206,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1755
-Exp  42804
+Exp  43167
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -313,8 +313,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  18  57   0   0        128          0
-AffD 'haste'  16  57   3   2    2097152          0
+AffD 'sanctuary'  18  56   0   0        128          0
+AffD 'haste'  16  56   3   2    2097152          0
 End
 
 #O
@@ -3817,7 +3817,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 94 0 0
+Val  0 0 93 0 0
 End
 
 #O
@@ -5539,6 +5539,58 @@ Val  1 1 1 1 0
 ExDe fine ring common provenance~ a Fine ring, item level 17.
 Quality: common; made for a thief.
 Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797463978000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  18
+Cost 45936
+Cond 100
+Repd 0
+Val  18 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sound leggings common~
+ShD  Sound leggings~
+Desc Sound leggings lie here.~
+Wear -1
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound leggings common provenance~ Sound leggings, item level 18.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464178000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name frayed greaves junk~
+ShD  Frayed greaves~
+Desc Frayed greaves lie here.~
+Wear -1
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe frayed greaves junk provenance~ Frayed greaves, item level 18.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464181000.
 ~
 End
 

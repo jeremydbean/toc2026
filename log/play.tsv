@@ -58203,3 +58203,24 @@
 1797464147	cmd	DaBot	18	40229	dungeon.are	standing	79	0	-	north		A gallery of iron statues //   Runes of oath and warning are cut deep into the stone above the doors. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
 1797464149	cmd	DaBot	18	40229	dungeon.are	standing	79	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
 1797464150	cmd	DaBot	18	40229	dungeon.are	standing	79	0	-	backstab	foe	Your backstab misses a champion gnome guard. [-0]	-	-
+1797464178	got	DaBot	18	40229	dungeon.are	39837	a healing draught	potion	18	45936	autoloot	corpse of a champion gnome guard
+1797464178	got	DaBot	18	40229	dungeon.are	39825	Sound leggings	armor	18	91872	autoloot	corpse of a champion gnome guard
+1797464178	coin	DaBot	18	40229	dungeon.are	+2	loot	autoloot	corpse of a champion gnome guard	12667755828
+1797464178	coin	DaBot	18	40229	dungeon.are	+34	loot	(violence)	corpse of a champion gnome guard	12667755862
+1797464178	cmd	DaBot	18	40229	dungeon.are	standing	78	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (12/17 cleared), 113 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797464179	cmd	DaBot	18	40229	dungeon.are	standing	78	0	-	backstab	foe	Your backstab DISEMBOWELS a small elemental! [-44] // Your backstab wounds a small elemental. [-20] // Your backstab wounds a small elemental. [-17]	-	-
+1797464181	got	DaBot	18	40229	dungeon.are	39825	Frayed greaves	armor	18	91872	autoloot	corpse of a small elemental
+1797464181	coin	DaBot	18	40229	dungeon.are	+2	loot	autoloot	corpse of a small elemental	12667755864
+1797464181	coin	DaBot	18	40229	dungeon.are	+28	loot	(violence)	corpse of a small elemental	12667755892
+1797464185	cmd	DaBot	18	40229	dungeon.are	standing	78	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (13/17 cleared), 113 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797464186	cmd	DaBot	18	40230	dungeon.are	standing	78	0	-	north		A quenching hall //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Runes of oath and warning are cut deep into the stone above the	-	+
+1797464186	cmd	DaBot	18	40231	dungeon.are	standing	78	0	-	north		A hall of broken moulds //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797464187	cmd	DaBot	18	40231	dungeon.are	standing	78	0	-	backstab	foe	Your backstab maims a HUGE elemental! [-34] // Your backstab hits a HUGE elemental. [-11] // Your backstab grazes a HUGE elemental. [-8]	-	-
+1797464190	coin	DaBot	18	40231	dungeon.are	+2	loot	autoloot	corpse of a HUGE elemental	12667755894
+1797464190	coin	DaBot	18	40231	dungeon.are	+30	loot	(violence)	corpse of a HUGE elemental	12667755924
+1797464193	cmd	DaBot	18	40231	dungeon.are	standing	79	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 17 (14/17 cleared), 112 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797464193	cmd	DaBot	18	40232	dungeon.are	standing	79	0	-	north		A soot-blackened gallery //   The air is hot and dry and tastes of iron and old coal smoke.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797464193	cmd	DaBot	18	40232	dungeon.are	standing	79	0	-	north		The gnome guard lunges into your path before you can get away! // You parry the gnome guard's attack.	-	-
+1797464196	item	DaBot	18	40232	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797464196	item	DaBot	18	40232	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=51 cond=100 inside=0	obj_update
+1797464196	item	DaBot	18	40232	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
