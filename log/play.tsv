@@ -57617,3 +57617,28 @@
 1797462913	cmd	DaBot	14	40046	dungeon.are	standing	90	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 14 (8/20 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3359 experience, 137 quest points.	-	+
 1797462914	cmd	DaBot	14	40047	dungeon.are	standing	90	0	-	north		A cart ramp going down //   Rails for ore carts run along the floor and vanish into the dark.  Coal // dust lies thick on every ledge, printed with heavy boots.  A steep cart	-	+
 1797462916	cmd	DaBot	14	40047	dungeon.are	standing	90	0	-	backstab	foe	Your backstab scratches Varga the Stairwarden. [-3] // Your backstab hits Varga the Stairwarden. [-11] // Your backstab hits Varga the Stairwarden. [-9]	-	-
+1797462994	got	DaBot	14	40047	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Varga the Stairwarden
+1797462994	got	DaBot	14	40047	dungeon.are	39824	a Champion's hood of the Ox	armor	14	142912	autoloot	corpse of Varga the Stairwarden
+1797462994	got	DaBot	14	40047	dungeon.are	39950	a chipped gloomstone	treasure	1	1	autoloot	corpse of Varga the Stairwarden
+1797462994	coin	DaBot	14	40047	dungeon.are	+2	loot	autoloot	corpse of Varga the Stairwarden	12664987505
+1797462994	coin	DaBot	14	40047	dungeon.are	+28	loot	(violence)	corpse of Varga the Stairwarden	12664987533
+1797462995	cmd	DaBot	14	40047	dungeon.are	standing	86	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 14 (9/20 cleared), 112 min left. // The stair down is right here: go DOWN. // This run: +1.6 levels (cap 0), 3712 experience, 212 quest points.	-	+
+1797462996	cmd	DaBot	14	40060	dungeon.are	standing	86	0	-	down		Found for you: Superior sabatons of Valhalla. // Upgrade: +15% damage per round over Champion's sandals of the Fox. // Found for you: a Sound signet.	-	+
+1797462996	cmd	DaBot	14	40060	dungeon.are	standing	86	0	-	wear	'superior sabatons valhalla'	You do not have that item.	-	-
+1797462997	cmd	DaBot	14	40060	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797462998	cmd	DaBot	14	40079	dungeon.are	standing	86	0	-	east		A Healing Room //   Rails for ore carts run along the floor and vanish into the dark. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797463000	cmd	DaBot	14	40083	dungeon.are	standing	86	0	-	north		A gallery of iron statues //   Slag has run and set in black glassy puddles across the floor.  Coal dust // lies thick on every ledge, printed with heavy boots.	-	+
+1797463001	cmd	DaBot	14	40068	dungeon.are	standing	86	0	-	north		A soot-blackened gallery //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797463002	cmd	DaBot	14	40068	dungeon.are	standing	86	0	-	backstab	foe	Your backstab scratches a HUGE elemental. [-3] // Your backstab misses a HUGE elemental. [-0] // Your backstab mauls a HUGE elemental. [-22]	-	-
+1797463015	got	DaBot	14	40068	dungeon.are	39831	a Fine sash	armor	14	71456	autoloot	corpse of a HUGE elemental
+1797463015	coin	DaBot	14	40068	dungeon.are	+2	loot	autoloot	corpse of a HUGE elemental	12664987535
+1797463015	coin	DaBot	14	40068	dungeon.are	+22	loot	(violence)	corpse of a HUGE elemental	12664987557
+1797463016	cmd	DaBot	14	40068	dungeon.are	standing	86	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 14 (1/19 cleared), 112 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797463017	cmd	DaBot	14	40068	dungeon.are	standing	86	0	-	unlock	east	*Click*	-	-
+1797463017	cmd	DaBot	14	40068	dungeon.are	standing	86	0	-	open	east	Ok.	-	-
+1797463017	cmd	DaBot	14	40082	dungeon.are	standing	86	0	-	east		A sealed strongroom //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Coal dust lies thick on every ledge, printed with heavy boots.  An	-	+
+1797463018	cmd	DaBot	14	40082	dungeon.are	standing	86	0	-	open	chest	It's locked.	-	-
+1797463019	cmd	DaBot	14	40082	dungeon.are	standing	86	0	-	get	all chest	The chest is closed.	-	-
+1797463020	cmd	DaBot	14	40068	dungeon.are	standing	86	0	-	west		A soot-blackened gallery //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797463021	cmd	DaBot	14	40069	dungeon.are	standing	86	0	-	north		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797463022	cmd	DaBot	14	40069	dungeon.are	standing	86	0	-	backstab	foe	Your backstab injures the gnome guard. [-16] // Your backstab hits the gnome guard. [-9] // Your backstab scratches the gnome guard. [-1]	-	-
