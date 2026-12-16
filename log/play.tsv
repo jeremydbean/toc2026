@@ -58429,3 +58429,10 @@
 1797465071	cmd	DaBot	20	40010	dungeon.are	standing	92	0	-	west		A hall of painted pillars //   Light falls in green shafts through holes in the broken roof.  Bright // birds scatter from the shadows, shrieking, and settle again.	-	+
 1797465072	cmd	DaBot	20	40010	dungeon.are	standing	92	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
 1797465074	cmd	DaBot	20	40010	dungeon.are	standing	92	0	-	backstab	foe	Your backstab *** DEVASTATES *** Quetza the Idol-Speaker! [-66] // Your backstab wounds Quetza the Idol-Speaker. [-18] // Your backstab ^^^ DESTROYS ^^^ Quetza the Idol-Speaker! [-86]	-	-
+1797465124	got	DaBot	20	40010	dungeon.are	39834	a Plain torc	armor	20	204160	autoloot	corpse of Quetza the Idol-Speaker
+1797465124	coin	DaBot	20	40010	dungeon.are	+1	loot	autoloot	corpse of Quetza the Idol-Speaker	12669568622
+1797465124	coin	DaBot	20	40010	dungeon.are	+38	loot	(violence)	corpse of Quetza the Idol-Speaker	12669568660
+1797465124	cmd	DaBot	20	40010	dungeon.are	standing	87	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 19 (6/21 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 959 experience, 0 quest points.	-	+
+1797465124	cmd	DaBot	20	40010	dungeon.are	standing	87	0	-	wear	'plain torc'	You stop using a Moth-eaten amulet. // You wear a Plain torc around your neck.	-	-
+1797465125	cmd	DaBot	20	40010	dungeon.are	standing	87	0	-	wear	'plain torc'	You do not have that item.	-	-
+1797465125	cmd	DaBot	20	40010	dungeon.are	standing	87	0	-	kill	foe	Your stab injures the winged serpent. [-15] // Your stab injures the winged serpent. [-14] // Your stab wounds the winged serpent. [-20]	-	-
