@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797398986
+LogO 1797399055
 Vers 4
 Prom ~
 Race human~
@@ -13,7 +13,7 @@ Psionic  1
 PsiGrant 0
 PsiSpec ~
 PsiKnown torment,telekinesis,psionic armor,enervate~
-FeatUsed 98
+FeatUsed 354
 FeatHint 808
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 41761
+Plyd 41830
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -42,11 +42,11 @@ DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
-HMV  713 713 1903 1918 382 382
-NewGold 58
-NewPlat 203
-NewCopp 31
-NewSilv 52
+HMV  713 713 1894 1918 382 382
+NewGold 91
+NewPlat 199
+NewCopp 30
+NewSilv 63
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -112,7 +112,7 @@ Achv bounty-first 1797344210
 Achv nightmare-1 1797391548
 Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
-AchCount repairs 33
+AchCount repairs 73
 AchCount dungeon-runs 8
 AchCount dungeon-floors 24
 AchCount dungeon-bosses 8
@@ -120,10 +120,10 @@ AchCount dungeon-epics 4
 AchCount dungeon-legendaries 4
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 7
-AchSet areas 1103516333 1674073230 ~
-AchSet rooms 2494 3700 ~
+AchSet areas 1103516333 1674073230 2101590810 ~
+AchSet rooms 2494 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797398986
+LastOut  1797399055
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -137,7 +137,7 @@ SesQuest 0
 QuestPnts 5693
 Exp  97094
 Act  66812
-AfBy 2097664
+AfBy 512
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -175,7 +175,7 @@ Hit   11
 Dam   45
 ACs 65 65 65 65
 Attr 13 13 13 13 13 9
-AMod 5 10 10 6 11 0
+AMod 5 10 10 2 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 678 1918 382
-Cond 0 42 42
+Cond 0 41 41
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -250,9 +250,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  45   3   4  19          0          0
-AffD 'bless'  46   3   6  18          0          0
-AffD 'haste'  44   0   4   2    2097152          0
+AffD 'bless'  45   2   4  19          0          0
+AffD 'bless'  46   2   6  18          0          0
 End
 
 #O
@@ -260,8 +259,8 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 68
-Repd 2
+Cond 100
+Repd 3
 End
 
 #O
@@ -369,8 +368,8 @@ ExtF 64
 Wear 2
 Lev  11
 Cost 112288
-Cond 77
-Repd 0
+Cond 100
+Repd 1
 Affect -1 11 -1 1 19 0 0
 ExDe signet draga magic provenance~ a signet of Draga, item level 11.
 Quality: magic; made for a warrior.
@@ -653,8 +652,8 @@ ExtF 64
 Wear 4
 Lev  25
 Cost 1020800
-Cond 85
-Repd 0
+Cond 100
+Repd 1
 Val  2 2 2 2 0
 AffD 'socket' 319 -1 1 0 0 0
 Affect -1 25 -1 3 19 0 0
@@ -689,8 +688,8 @@ ExtF 64
 Wear 15
 Lev  25
 Cost 510400
-Cond 69
-Repd 1
+Cond 100
+Repd 2
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 25 -1 -2 24 0 0
 Affect -1 25 -1 -5 17 0 0
@@ -735,15 +734,13 @@ Nest 0
 Name oakward tower shield rare~
 ShD  Oakward, a tower shield~
 Desc Oakward, a tower shield lies here.~
-ExtF 67108928
+ExtF 64
 Wear -1
 Lev  27
 Cost 1102464
-Cond 0
-Repd 1
-ArmorLost 1 1 1 1
-Val  -1 -1 -1 -1 0
-AffD 'socket' 318 -1 1 0 0 0
+Cond 100
+Repd 2
+Affect -1 27 -1 1 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 27 -1 -3 24 0 0
 Affect -1 27 -1 2 1 0 0
@@ -825,8 +822,8 @@ ExtF 64
 Wear 7
 Lev  28
 Cost 571648
-Cond 71
-Repd 1
+Cond 100
+Repd 2
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 28 -1 3 19 0 0
 ExDe grim leggings magic provenance~ Grim leggings, item level 28.
@@ -893,8 +890,8 @@ ExtF 64
 Wear 1
 Lev  29
 Cost 1184128
-Cond 97
-Repd 1
+Cond 100
+Repd 2
 Val  1 1 1 1 0
 AffD 'socket' 319 -1 2 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
@@ -924,8 +921,8 @@ ExtF 192
 Wear 16
 Lev  29
 Cost 1776192
-Cond 87
-Repd 0
+Cond 100
+Repd 1
 Val  4 3 12 7 6
 AffD 'socket' 318 -1 2 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
@@ -991,8 +988,8 @@ ExtF 192
 Wear -1
 Lev  30
 Cost 2755080
-Cond 90
-Repd 0
+Cond 100
+Repd 1
 Val  1 1 1 1 0
 AffD 'set bonus' 19 -1 0 0 0 0
 AffD 'socket' 319 -1 2 0 0 0
@@ -1128,8 +1125,8 @@ ExtF 64
 Wear 13
 Lev  33
 Cost 1010196
-Cond 88
-Repd 0
+Cond 100
+Repd 1
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 33 -1 1 19 0 0
 ExDe sash draga magic provenance~ a sash of Draga, item level 33.
@@ -1232,8 +1229,8 @@ ExtF 64
 Wear 12
 Lev  34
 Cost 1040808
-Cond 79
-Repd 0
+Cond 100
+Repd 1
 Val  1 1 1 1 0
 Affect -1 34 -1 3 19 0 0
 Affect -1 34 -1 2 1 0 0
@@ -1440,8 +1437,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1449,8 +1446,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1458,8 +1455,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1477,8 +1474,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1507,8 +1504,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1516,8 +1513,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1990,8 +1987,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1999,8 +1996,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2013,8 +2010,8 @@ ExtF 64
 Wear 10
 Lev  40
 Cost 1224480
-Cond 94
-Repd 0
+Cond 100
+Repd 1
 Val  3 3 3 3 0
 Affect -1 40 -1 2 19 0 0
 ExDe grim armguards magic provenance~ Grim armguards, item level 40.
@@ -2028,8 +2025,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2037,8 +2034,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2046,8 +2043,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2055,8 +2052,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2064,8 +2061,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2093,8 +2090,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2102,8 +2099,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2121,8 +2118,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2140,8 +2137,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2179,8 +2176,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2234,8 +2231,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2304,8 +2301,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2358,8 +2355,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2372,8 +2369,8 @@ ExtF 64
 Wear 9
 Lev  45
 Cost 1377540
-Cond 94
-Repd 0
+Cond 100
+Repd 1
 Val  1 1 1 1 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 45 -1 4 19 0 0
@@ -2388,8 +2385,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2412,8 +2409,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2421,8 +2418,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2430,8 +2427,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2439,8 +2436,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2448,8 +2445,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O

@@ -41266,3 +41266,93 @@
 1797399003	cmd	DaBot	48	39800	dungeon.are	standing	100	1	-	inventory		You are carrying: // ( 4) a flawless ruby // (50) (Glowing) a small wrapped gift	-	+
 1797399003	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	equipment		You are using: // <worn on finger>    Graveloop, a signet // <worn on finger>    a signet of Draga	-	+
 1797399004	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797399028	area	DaBot	48	20113	prison.are	dungeon.are	prison.are	14009	at
+1797399028	area	DaBot	48	39800	dungeon.are	prison.are	dungeon.are	0	at
+1797399028	cmd	DaBot	48	39800	dungeon.are	standing	100	1	-	at	weapon repair all	There's nobody here to repair that.	-	-
+1797399033	area	DaBot	48	2494	dresden.are	dungeon.are	dresden.are	5	at
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585221
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585211
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585201
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585191
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585181
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585171
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585161
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585151
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585141
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585131
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585121
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585111
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585101
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585091
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585081
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585071
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585061
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585051
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585041
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585031
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585021
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585011
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203585001
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203584991
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203584981
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203584971
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203584961
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=29901 cond=75 ac=0/3/0/0 -> cond=100 ac=0/3/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-10	spent	at	-	203584951
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=3715 cond=68 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1797399033	coin	DaBot	48	2494	dresden.are	-56298	spent	at	-	203528653
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=39833 cond=77 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=56298
+1797399033	coin	DaBot	48	2494	dresden.are	-120433	spent	at	-	203408220
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=39833 cond=97 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=120433
+1797399033	coin	DaBot	48	2494	dresden.are	-156150	spent	at	-	203252070
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=39834 cond=85 ac=2/2/2/2 -> cond=100 ac=2/2/2/2 cost=156150
+1797399033	coin	DaBot	48	2494	dresden.are	-156562	spent	at	-	203095508
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=39820 cond=87 ac=4/3/12/7 -> cond=100 ac=4/3/12/7 cost=156562
+1797399033	coin	DaBot	48	2494	dresden.are	-185692	spent	at	-	202909816
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=39827 cond=90 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=185692
+1797399033	coin	DaBot	48	2494	dresden.are	-244871	spent	at	-	202664945
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=39831 cond=88 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=244871
+1797399033	coin	DaBot	48	2494	dresden.are	-246916	spent	at	-	202418029
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=39828 cond=94 ac=3/3/3/3 -> cond=100 ac=3/3/3/3 cost=246916
+1797399033	coin	DaBot	48	2494	dresden.are	-277528	spent	at	-	202140501
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=39827 cond=94 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=277528
+1797399033	coin	DaBot	48	2494	dresden.are	-322710	spent	at	-	201817791
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=39832 cond=69 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=322710
+1797399033	coin	DaBot	48	2494	dresden.are	-337414	spent	at	-	201480377
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=39825 cond=71 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=337414
+1797399033	coin	DaBot	48	2494	dresden.are	-441381	spent	at	-	201038996
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=39830 cond=79 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=441381
+1797399033	coin	DaBot	48	2494	dresden.are	-1122666	spent	at	-	199916330
+1797399033	outcome	DaBot	48	2494	dresden.are	repair	success	-	-	vnum=39829 cond=0 ac=-1/-1/-1/-1 -> cond=100 ac=0/0/0/0 cost=1122666
+1797399033	area	DaBot	48	39800	dungeon.are	dresden.are	dungeon.are	0	at
+1797399033	cmd	DaBot	48	39800	dungeon.are	standing	100	3	-	at	weaponsm repair all	The weaponsmith repairs your a small wrapped gift. // It cost you 10c to repair a small wrapped gift.  It's been repaired 1 times now. // The weaponsmith repairs your a small wrapped gift.	success:-	+
+1797399035	cmd	DaBot	48	39800	dungeon.are	standing	100	1	-	inventory		You are carrying: // ( 4) a flawless ruby // (50) (Glowing) a small wrapped gift	-	+
+1797399042	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	look	oak	Oakmail, a breastplate, item level 45. // Quality: rare; made for a warrior. // Found by DaBot on floor 2 of The Hollow Deeps, 2026-12-16.	-	+
+1797399046	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	cast	id oak	Identifying it awakens a hidden power: +1 hit roll. // Oakward, a tower shield // Rare Armor                          Off hand	-	+
+1797399057	cmd	DaBot	48	39800	dungeon.are	standing	100	0	-	wear	oak	You wear Oakward, a tower shield as a shield.	-	-
