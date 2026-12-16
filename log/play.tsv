@@ -50312,3 +50312,13 @@
 1797440461	cmd	DaBot	50	40112	dungeon.are	standing	98	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 50 (8/21 cleared), 104 min left. // Below waits Vethra the White Wolf-Mother: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
 1797440462	cmd	DaBot	50	40113	dungeon.are	standing	98	0	-	south		A cracked ice corridor //   Frost feathers every surface in delicate white ferns.  Your breath smokes // in the air and freezes on your collar.  The ice underfoot is cracked and	-	+
 1797440463	cmd	DaBot	50	40113	dungeon.are	standing	97	1	-	kill	foe	A Storm Giant parries your attack. // A Storm Giant parries your attack. // Your slash ^^^ DESTROYS ^^^ a Storm Giant! [-93]	-	+
+1797440470	got	DaBot	50	40113	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Storm Giant
+1797440470	got	DaBot	50	40113	dungeon.are	39826	Grim sabatons	armor	50	27040200	autoloot	corpse of a Storm Giant
+1797440470	coin	DaBot	50	40113	dungeon.are	+2	loot	autoloot	corpse of a Storm Giant	7295963579
+1797440470	coin	DaBot	50	40113	dungeon.are	+96	loot	(violence)	corpse of a Storm Giant	7295963675
+1797440470	cmd	DaBot	50	40113	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 50 (9/21 cleared), 103 min left. // Below waits Vethra the White Wolf-Mother: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797440471	cmd	DaBot	50	40114	dungeon.are	standing	100	0	-	west		You sweat profusely, and your skin burns. // You hit yourself. [-11] // An antechamber of black ice	-	+
+1797440472	cmd	DaBot	50	40114	dungeon.are	standing	99	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ Dravna the Cold! [-95] // Dravna the Cold parries your attack. // Your slash <<< ERADICATES >>> Dravna the Cold! [-168]	-	+
+1797440492	state	DaBot	50	40114	dungeon.are	lvl=50 hp=1284/1284 mana=18/1995 mv=390/394 align=-1000 exp=100109 coin=7295963675 bank=0 qp=6954 prac=205 train=2 stash=0/50 remorts=0
+1797440492	cmd	DaBot	50	40114	dungeon.are	fighting	100	0	fight	score		| Name:        DaBot | Level:           50 | Class:     Warrior | // | Played:   17 hours | Sex:           Male | Guild:     Warrior | // | Age:      17 years | Race:         Human | Castle:       None |	-	+
+1797440504	laid	-	0	0	-	2434	herb	44	a sprig of aconite	17700	landoz.are	scatter
