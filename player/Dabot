@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797461438
+LogO 1797461506
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 83981
+Plyd 84049
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 29 73 10
-MeleeRatio 1077 73
+SkillDamage 27 77 10
+MeleeRatio 1241 77
 Scro 22
 Room 39800
 Dungeon 77 1797461413 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  253 309 325 386 249 249
+HMV  253 309 328 386 243 249
 NewGold 25
 NewPlat 12664
-NewCopp 358
+NewCopp 416
 NewSilv 4
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2397
+AchKills 2401
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -182,7 +182,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 34
-AchCount dungeon-floors 79
+AchCount dungeon-floors 80
 AchCount dungeon-bosses 34
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 6
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797461438
+LastOut  1797461506
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -203,8 +203,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 862
-Exp  24168
+QuestPnts 897
+Exp  24621
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -311,8 +311,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  21  42   0   0        128          0
-AffD 'haste'  22  42   3   2    2097152          0
+AffD 'sanctuary'  21  41   0   0        128          0
+AffD 'haste'  22  41   3   2    2097152          0
 End
 
 #O
@@ -3815,7 +3815,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 139 0 0
+Val  0 0 138 0 0
 End
 
 #O
@@ -4733,6 +4733,36 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
