@@ -53619,3 +53619,11 @@
 1797449201	cmd	DaBot	52	39800	dungeon.are	standing	100	4	-	combine	all ruby	You pay Mirabel 30p 30g 58s 80c, and she works down the tray: //   3 perfect rubies into a radiant ruby //   3 radiant rubies into a brilliant ruby	-	-
 1797449203	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  You may start another in 2 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, th	-	+
 1797449204	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797449319	cmd	DaBot	52	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797449320	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797449320	refused	DaBot	52	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797449325	cmd	DaBot	52	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797449327	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
+1797449328	cmd	DaBot	52	40000	dungeon.are	standing	100	10	-	dungeon	start	Found for you: a Champion's robe of Valhalla. // Not an upgrade: -4% damage per round over Oakmail, a breastplate. // Found for you: a Sturdy hood.	-	+
+1797449331	cmd	DaBot	52	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797449332	cmd	DaBot	52	40002	dungeon.are	standing	100	0	-	east		A scorched tunnel //   Every so often the floor trembles, and dust sifts down.  The stink of // sulphur hangs heavy here.	-	+
