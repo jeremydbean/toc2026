@@ -202,7 +202,7 @@ class RaiseDeadTransferTests(unittest.TestCase):
         self.assertEqual(states, ["pending", "committed"])
 
     def test_what_does_not_fit_falls_and_the_record_keeps_it_all(self) -> None:
-        many = "".join(obj(DAGGER) for _ in range(80))
+        many = "".join(obj(DAGGER) for _ in range(300))
         with LiveMud(extra_env=ENV) as mud:
             setup(mud, extra=many)
             with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as cleric, \
@@ -221,7 +221,7 @@ class RaiseDeadTransferTests(unittest.TestCase):
         self.assertIn("dagger", floor.lower())
         self.assertEqual(len(kept), 1, kept)
         # The held record is the whole corpse: every dagger, carried or fallen.
-        self.assertEqual(kept[0].count("Vnum %d" % DAGGER), 82, "whole record")
+        self.assertEqual(kept[0].count("Vnum %d" % DAGGER), 302, "whole record")
 
     def test_an_unsettled_death_is_refused_before_anything_moves(self) -> None:
         with LiveMud(extra_env=ENV) as mud:
