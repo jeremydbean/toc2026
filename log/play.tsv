@@ -35448,3 +35448,45 @@
 1797382562	cmd	DaBot	31	40256	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
 1797382564	cmd	DaBot	31	40257	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
 1797382565	cmd	DaBot	31	40258	dungeon.are	standing	100	0	-	east		A gallery of frozen light //   Pale lines of frost trace patterns no hand made on every surface.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797382566	cmd	DaBot	31	40257	dungeon.are	standing	100	0	-	west		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797382568	cmd	DaBot	31	40261	dungeon.are	standing	100	0	-	north		A hall of upside-down pillars //   The air tastes of metal and of nothing, both at once.  Light bends around // the corners of the room and pools on the ceiling.	-	+
+1797382569	cmd	DaBot	31	40257	dungeon.are	standing	100	0	-	south		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797382570	cmd	DaBot	31	40256	dungeon.are	standing	100	0	-	west		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1797382571	cmd	DaBot	31	40267	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797382573	cmd	DaBot	31	40268	dungeon.are	standing	100	0	-	north		A chamber of silent bells //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797382574	cmd	DaBot	31	40269	dungeon.are	standing	100	0	-	west		A stair of floating stones //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.  Stepping stones hang in the	-	+
+1797382575	cmd	DaBot	31	40280	dungeon.are	standing	100	0	-	down		Found for you: a Battleworn ring. // Not an upgrade: -2% damage per round over a signet of Draga. // Found for you: Frayed gauntlets.	-	+
+1797382576	cmd	DaBot	31	40280	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797382578	cmd	DaBot	31	40281	dungeon.are	standing	100	0	-	east		A Healing Room //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.  This is a healing room.	-	+
+1797382579	cmd	DaBot	31	40282	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   A whisper repeats your last words back to you, slightly wrong.  Gravity // leans a little to one side, then rights itself.  A faint draught stirs	-	+
+1797382580	cmd	DaBot	31	40282	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell *** DEVASTATES *** an Orgeem Imp! [-64]	-	-
+1797382583	cmd	DaBot	31	40282	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches an Orgeem Imp. [-2]	-	-
+1797382586	cmd	DaBot	31	40282	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ an Orgeem Imp! [-84]	-	-
+1797382589	cmd	DaBot	31	40282	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates an Orgeem Imp! [-31]	-	-
+1797382592	cmd	DaBot	31	40282	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ an Orgeem Imp! [-100]	-	-
+1797382594	cmd	DaBot	31	40282	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches an Orgeem Imp. [-3]	-	-
+1797382597	cmd	DaBot	31	40282	dungeon.are	fighting	100	0	fight	equipment		You are using: // <worn on finger>    Graveloop, a signet // <worn on finger>    a signet of Draga	-	+
+1797382597	cmd	DaBot	31	40282	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates an Orgeem Imp! [-31]	-	-
+1797382600	cmd	DaBot	31	40282	dungeon.are	fighting	91	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797382601	got	DaBot	31	40282	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of an Orgeem Imp
+1797382601	got	DaBot	31	40282	dungeon.are	39828	Cracked armguards	armor	31	474486	autoloot	corpse of an Orgeem Imp
+1797382601	got	DaBot	31	40282	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of an Orgeem Imp
+1797382601	coin	DaBot	31	40282	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	31706886
+1797382601	coin	DaBot	31	40282	dungeon.are	+60	loot	(violence)	corpse of an Orgeem Imp	31706946
+1797382602	cmd	DaBot	31	40282	dungeon.are	standing	82	0	-	dungeon		The Unlit Expanse (Hard), floor 5 of 5 at level 31 (1/21 cleared), 68 min left. // Floor 5 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Xoth Hunger at the Edge: Vampiric, Stoneskin.	-	+
+1797382603	cmd	DaBot	31	40282	dungeon.are	standing	82	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797382604	cmd	DaBot	31	40282	dungeon.are	standing	82	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797382609	cmd	DaBot	31	40282	dungeon.are	standing	82	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797382612	cmd	DaBot	31	40282	dungeon.are	standing	82	0	-	unlock	north	*Click*	-	-
+1797382612	cmd	DaBot	31	40282	dungeon.are	standing	82	0	-	open	north	Ok.	-	-
+1797382613	cmd	DaBot	31	40296	dungeon.are	standing	82	0	-	north		A sealed starvault //   A whisper repeats your last words back to you, slightly wrong.  Faint, // dying stars drift past far below, too slow to watch.  An iron-bound chest	-	+
+1797382614	cmd	DaBot	31	40296	dungeon.are	standing	82	0	-	open	chest	It's already open.	-	-
+1797382614	got	DaBot	31	40296	dungeon.are	39833	a Battleworn ring	armor	31	474486	get	an iron-bound chest
+1797382614	coin	DaBot	31	40296	dungeon.are	+1420000	loot	get	an iron-bound chest	33126946
+1797382614	cmd	DaBot	31	40296	dungeon.are	standing	82	0	-	get	all chest	You get a Battleworn ring from an iron-bound chest. // Not an upgrade: -2% damage per round over a signet of Draga. // You get 142 gold coins from an iron-bound chest.	-	-
+1797382615	cmd	DaBot	31	40282	dungeon.are	standing	82	0	-	south		A spiral of hanging stones //   A whisper repeats your last words back to you, slightly wrong.  Gravity // leans a little to one side, then rights itself.  A faint draught stirs	-	+
+1797382617	cmd	DaBot	31	40283	dungeon.are	standing	82	0	-	south		A crumbling causeway //   Beyond the edge of the floor there is nothing at all, not even darkness. // The air tastes of metal and of nothing, both at once.  The stones here	-	+
+1797382617	cmd	DaBot	31	40283	dungeon.are	standing	81	1	-	inventory		You are carrying: //      a Battleworn ring // ( 7) a strong healing draught	-	+
+1797382618	cmd	DaBot	31	40283	dungeon.are	standing	81	0	-	cast	'harm' foe	Your harm spell maims a damned soul! [-33]	-	-
+1797382621	cmd	DaBot	31	40283	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell mauls a damned soul. [-22]	-	-
+1797382623	cmd	DaBot	31	40283	dungeon.are	fighting	82	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a damned soul! [-85]	-	-
