@@ -53198,3 +53198,26 @@
 1797448105	cmd	DaBot	52	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
 1797448106	cmd	DaBot	52	40160	dungeon.are	standing	100	10	-	dungeon	start	Found for you: a Sturdy robe. // Not an upgrade: -6% damage per round over Oakmail, a breastplate. // Found for you: a Cracked kite shield.	-	+
 1797448109	cmd	DaBot	52	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797448111	cmd	DaBot	52	40161	dungeon.are	standing	100	0	-	north		A tunnel of blue ice //   Frozen footprints, far too large, lead off into the dark.  Icicles as // long as spears hang from the ceiling.	-	+
+1797448112	cmd	DaBot	52	40161	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ A Blizzard Demon! [-86]	-	-
+1797448115	cmd	DaBot	52	40161	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death decimates A Blizzard Demon! [-25]	-	-
+1797448118	cmd	DaBot	52	40161	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death decimates A Blizzard Demon! [-27]	-	-
+1797448120	cmd	DaBot	52	40161	dungeon.are	fighting	96	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS A Blizzard Demon! [-46]	-	-
+1797448123	cmd	DaBot	52	40161	dungeon.are	fighting	95	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MUTILATES A Blizzard Demon! [-38]	-	-
+1797448127	cmd	DaBot	52	40161	dungeon.are	fighting	95	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** A Blizzard Demon! [-58]	-	-
+1797448130	got	DaBot	52	40161	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Blizzard Demon
+1797448130	coin	DaBot	52	40161	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	10135036394
+1797448130	coin	DaBot	52	40161	dungeon.are	+102	loot	cast	corpse of A Blizzard Demon	10135036496
+1797448130	cmd	DaBot	52	40161	dungeon.are	fighting	97	2	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEMOLISHES *** A Blizzard Demon! [-59] // A Blizzard Demon is DEAD!!	-	+
+1797448133	cmd	DaBot	52	40161	dungeon.are	standing	97	0	-	dungeon		The Hoarfrost Cellars, floor 1 of 4 at level 52 (1/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 114 experience, 0 quest points.	-	+
+1797448133	cmd	DaBot	52	40162	dungeon.are	standing	97	0	-	north		A wind-scoured passage //   Somewhere ice cracks with a sound like a breaking bone.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797448133	cmd	DaBot	52	40162	dungeon.are	standing	97	0	-	north		A Giant lunges into your path before you can get away! // You dodge a Giant's attack.	-	-
+1797448134	cmd	DaBot	52	40162	dungeon.are	fighting	97	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death maims a Giant! [-36]	-	-
+1797448137	cmd	DaBot	52	40162	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death scratches a Giant. [-4]	-	-
+1797448140	cmd	DaBot	52	40162	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death mauls a Giant. [-24]	-	-
+1797448143	got	DaBot	52	40162	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Giant
+1797448143	got	DaBot	52	40162	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of a Giant
+1797448143	coin	DaBot	52	40162	dungeon.are	+2	loot	autoloot	corpse of a Giant	10135036498
+1797448143	coin	DaBot	52	40162	dungeon.are	+102	loot	(violence)	corpse of a Giant	10135036600
+1797448143	cmd	DaBot	52	40162	dungeon.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 1 of 4 at level 52 (2/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 228 experience, 0 quest points.	-	+
+1797448145	cmd	DaBot	52	40163	dungeon.are	standing	100	0	-	north		A cold vaulted hall //   Somewhere ice cracks with a sound like a breaking bone.  Icicles as long // as spears hang from the ceiling.	-	+
