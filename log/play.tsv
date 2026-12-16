@@ -44282,3 +44282,7 @@
 1797404744	cmd	DaBot	50	40063	dungeon.are	standing	100	0	-	compare	'gloomtread sandals'	A) Gloomtread sandals -- Rare, item level 50 (+1 hidden) // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
 1797404745	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. [-6] // A bat-haunted gallery	-	+
 1797404745	cmd	DaBot	50	40067	dungeon.are	standing	99	0	-	cast	'identify' 'gloomtread sandals'	Identifying it awakens a hidden power: +1 constitution. // Gloomtread sandals // Rare Armor                              Feet	-	+
+1797404751	cmd	DaBot	50	40067	dungeon.are	standing	99	0	-	compare	'gloomtread sandals'	A) Gloomtread sandals -- Rare, item level 50 // B) Mirestride sandals -- Rare, item level 39 (worn) //                        A            B	-	+
+1797404751	cmd	DaBot	50	40071	dungeon.are	standing	99	0	-	south		A den strewn with gnawed bones //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797404753	cmd	DaBot	50	40071	dungeon.are	standing	99	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797404754	cmd	DaBot	50	40071	dungeon.are	standing	99	0	-	kill	foe	A Death Knight parries your attack. // Your pound misses A Death Knight. [-0] // A Death Knight dodges your attack.	-	+
