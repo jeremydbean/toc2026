@@ -56949,3 +56949,20 @@
 1797460211	cmd	DaBot	9	39800	dungeon.are	standing	62	0	-	wear	'bloodguard greaves'	You wear Bloodguard greaves on your legs.	-	-
 1797460212	cmd	DaBot	9	39800	dungeon.are	standing	62	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 735 (300 of the 300 a day allows earned today).  Boun	-	+
 1797460213	cmd	DaBot	9	40160	dungeon.are	standing	62	13	-	dungeon	start	Found for you: a Sound hauberk. // About the same as a Frayed hauberk. // Found for you: a Sturdy band.	-	+
+1797460216	cmd	DaBot	9	40160	dungeon.are	standing	62	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797460218	cmd	DaBot	9	40161	dungeon.are	standing	62	0	-	east		A narrow bridge over nothing //   Pale lines of frost trace patterns no hand made on every surface.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797460219	cmd	DaBot	9	40161	dungeon.are	standing	62	0	-	backstab	foe	Your backstab hits the shadow. [-10] // Your backstab scratches the shadow. [-2] // Your backstab misses the shadow. [-0]	-	-
+1797460231	got	DaBot	9	40161	dungeon.are	39831	a Frayed belt	armor	9	918	autoloot	corpse of the shadow
+1797460231	got	DaBot	9	40161	dungeon.are	39838	a scroll of plain sight	scroll	9	459	autoloot	corpse of the shadow
+1797460231	coin	DaBot	9	40161	dungeon.are	+2	loot	autoloot	corpse of the shadow	12664250444
+1797460231	coin	DaBot	9	40161	dungeon.are	+16	loot	(violence)	corpse of the shadow	12664250460
+1797460232	cmd	DaBot	9	40161	dungeon.are	standing	61	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 9 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 141 experience, 0 quest points.	-	+
+1797460233	cmd	DaBot	9	40161	dungeon.are	standing	61	0	-	recite	sight 'oakcrown hood'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 dexterity. // Oakcrown, a hood	-	+
+1797460240	cmd	DaBot	9	40165	dungeon.are	standing	61	0	-	east		A hall of upside-down pillars //   Your shadow stretches the wrong way, toward nothing.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1797460241	cmd	DaBot	9	40165	dungeon.are	standing	61	0	-	backstab	foe	Your backstab scratches a tentacle. [-4] // Your backstab grazes a tentacle. [-6] // Your backstab hits a tentacle. [-9]	-	-
+1797460261	got	DaBot	9	40165	dungeon.are	39837	a pale mana draught	potion	9	459	autoloot	corpse of a tentacle
+1797460261	coin	DaBot	9	40165	dungeon.are	+2	loot	autoloot	corpse of a tentacle	12664250462
+1797460261	coin	DaBot	9	40165	dungeon.are	+18	loot	(violence)	corpse of a tentacle	12664250480
+1797460262	cmd	DaBot	9	40165	dungeon.are	standing	60	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 9 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 305 experience, 0 quest points.	-	+
+1797460263	cmd	DaBot	9	40169	dungeon.are	standing	60	0	-	east		A chamber with no walls //   Shards of rock hang in the air, turning slowly, never falling.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797460264	cmd	DaBot	9	40175	dungeon.are	standing	60	0	-	north		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling.  Your // shadow stretches the wrong way, toward nothing.	-	+
