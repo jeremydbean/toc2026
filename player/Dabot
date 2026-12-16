@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797403177
+LogO 1797403221
 Vers 4
 Prom ~
 Race human~
@@ -26,28 +26,28 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 45947
+Plyd 45991
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 800 50
-MeleeRatio 2082 800
+SkillDamage 10 801 50
+MeleeRatio 2070 801
 Scro 22
 Room 39800
-Dungeon 49 1797403765 20803 97 889
-DRenown 606 606 0 20803 171 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+Dungeon 49 1797403765 20803 119 889
+DRenown 610 610 0 20803 175 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 3
 DMastery cave 4
 DMastery bandit 1
-HMV  1278 1278 25 1989 394 394
-NewGold 24397
-NewPlat 883
-NewCopp 2361
-NewSilv 90
+HMV  1278 1278 0 1989 391 394
+NewGold 1418
+NewPlat 1059
+NewCopp 111
+NewSilv 4
 BankCP 0
 IntTime 1797343562
 IntTotal 0
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 829
+AchKills 830
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -121,9 +121,9 @@ Achv nightmare-1 1797391548
 Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
-AchCount repairs 73
+AchCount repairs 98
 AchCount dungeon-runs 9
-AchCount dungeon-floors 27
+AchCount dungeon-floors 28
 AchCount dungeon-bosses 9
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 4
@@ -133,7 +133,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797403177
+LastOut  1797403221
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -144,7 +144,7 @@ SesKill  664
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5967
+QuestPnts 5989
 Exp  100109
 Act  66812
 AfBy 2097280
@@ -181,8 +181,8 @@ Tutorial 1 1894207
 TutSchool 1
 Save  -3
 Alig  -1000
-Hit   12
-Dam   44
+Hit   17
+Dam   51
 ACs 57 57 57 57
 Attr 13 13 13 13 13 9
 AMod 8 10 10 7 12 0
@@ -261,8 +261,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  50  52   4   2    2097152          0
-AffD 'sanctuary'  42  52   0   0        128          0
+AffD 'haste'  50  60   4   2    2097152          0
+AffD 'sanctuary'  42  60   0   0        128          0
 End
 
 #O
@@ -270,8 +270,8 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 94
-Repd 3
+Cond 100
+Repd 4
 End
 
 #O
@@ -1739,8 +1739,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1758,8 +1758,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1767,8 +1767,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1868,8 +1868,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1928,8 +1928,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -1973,8 +1973,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2012,8 +2012,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2021,8 +2021,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2091,8 +2091,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2120,10 +2120,9 @@ ExtF 64
 Wear -1
 Lev  50
 Cost 27040200
-Cond 80
-Repd 0
-ArmorLost 2 2 2 2
-Val  9 9 9 9 0
+Cond 100
+Repd 1
+Val  11 11 11 11 0
 Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 3 19 0 0
 ExDe grim kite shield draga magic provenance~ a Grim kite shield of Draga, item level 50.
@@ -2152,8 +2151,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2191,8 +2190,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2645,8 +2644,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2709,8 +2708,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2718,8 +2717,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2727,8 +2726,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2781,8 +2780,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2790,8 +2789,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2814,8 +2813,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2838,8 +2837,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2887,8 +2886,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -2946,8 +2945,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3109,8 +3108,8 @@ Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
-Cond 75
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -3186,14 +3185,12 @@ Nest 0
 Name hollowwall buckler rare~
 ShD  Hollowwall, a buckler~
 Desc Hollowwall, a buckler lies here.~
-ExtF 67108928
-Wear -1
+ExtF 64
+Wear 11
 Lev  50
 Cost 54080400
-Cond 0
-Repd 0
-ArmorLost 1 1 1 1
-Val  -1 -1 -1 -1 0
+Cond 100
+Repd 1
 Affect -1 50 -1 2 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 50 -1 3 19 0 0
@@ -3275,6 +3272,150 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sound sabatons common~
+ShD  Sound sabatons~
+Desc Sound sabatons lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe sound sabatons common provenance~ Sound sabatons, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403204000.
+~
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Wear -1
+Cost 0
+Cond 100
+Repd 0
 End
 
 #END

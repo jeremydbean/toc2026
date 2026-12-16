@@ -43575,3 +43575,37 @@
 1797403204	coin	DaBot	50	40200	dungeon.are	+100	loot	(violence)	corpse of Aldric the Bitter	1073180511
 1797403204	cmd	DaBot	50	40200	dungeon.are	standing	100	0	-	dungeon		Ossuary of the Drowned Kings, floor 2 of 4 at level 50 (16/18 cleared), 110 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
 1797403205	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	down		Found for you: a Moth-eaten hood. // Not an upgrade: -3% damage per round over a Warding hood of Draga. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the 	-	+
+1797403206	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797403208	cmd	DaBot	50	40226	dungeon.are	standing	100	0	-	east		A Healing Room //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.  This is a	-	+
+1797403208	cmd	DaBot	50	40226	dungeon.are	standing	100	0	-	affect		You are affected by: // Spell: 'haste' modifies dexterity by 4 for 60 hours. // Spell: 'sanctuary' for 60 hours.	-	-
+1797403209	cmd	DaBot	50	40230	dungeon.are	standing	100	0	-	east		A low vaulted crypt //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797403211	cmd	DaBot	50	40230	dungeon.are	standing	100	0	-	kill	foe	The lost soul parries your attack. // Your pound *** DEMOLISHES *** the lost soul! [-59] // Your pound <<< ERADICATES >>> the lost soul! [-194]	-	+
+1797403215	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403215	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403216	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403216	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403216	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403216	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403217	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403217	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403217	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403217	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403218	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403218	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403218	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403218	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403218	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403218	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403219	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403219	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403219	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403219	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403219	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403219	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403219	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403219	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403220	got	DaBot	50	40230	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797403220	cmd	DaBot	50	40230	dungeon.are	fighting	100	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797403221	sightings	DaBot	50	40230	dungeon.are	mob	39801:1/0/0 39800:1/0/0 39810:100/100/14 39811:6/6/0 39818:1/1/0 39812:1/1/0
+1797403221	sightings	DaBot	50	40230	dungeon.are	item	39800:3/3 15:5/0 16:8/0 17:1/0 12:1/0
+1797403221	session	DaBot	50	40230	dungeon.are	linkdead	3329s	+2 levels	+3015 exp	+895587349 copper	107 kills	0 deaths	0 quests	1062 commands	2 refused	coin: loot 521p 15g 27s 29c, other 441p 75g 55s 72c, spent 67p 32g 9s 52c	spent on: at 67p 32g 9s 52c	exp: dungeon +3015
