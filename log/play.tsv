@@ -53627,3 +53627,12 @@
 1797449328	cmd	DaBot	52	40000	dungeon.are	standing	100	10	-	dungeon	start	Found for you: a Champion's robe of Valhalla. // Not an upgrade: -4% damage per round over Oakmail, a breastplate. // Found for you: a Sturdy hood.	-	+
 1797449331	cmd	DaBot	52	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797449332	cmd	DaBot	52	40002	dungeon.are	standing	100	0	-	east		A scorched tunnel //   Every so often the floor trembles, and dust sifts down.  The stink of // sulphur hangs heavy here.	-	+
+1797449334	cmd	DaBot	52	40002	dungeon.are	standing	100	1	-	west		The hellhound lunges into your path before you can get away! // You parry the hellhound's attack.	-	-
+1797449334	cmd	DaBot	52	40002	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death decimates the hellhound! [-28]	-	-
+1797449337	cmd	DaBot	52	40002	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds the hellhound. [-20]	-	-
+1797449344	got	DaBot	52	40002	dungeon.are	39820	a Sound axe	weapon	52	14060904	autoloot	corpse of the hellhound
+1797449344	coin	DaBot	52	40002	dungeon.are	+2	loot	autoloot	corpse of the hellhound	10343771109
+1797449344	coin	DaBot	52	40002	dungeon.are	+96	loot	(violence)	corpse of the hellhound	10343771205
+1797449345	cmd	DaBot	52	40002	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 52 (1/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797449346	cmd	DaBot	52	40006	dungeon.are	standing	99	0	-	east		A smoking fissure //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797449347	cmd	DaBot	52	40006	dungeon.are	standing	99	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
