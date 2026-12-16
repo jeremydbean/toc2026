@@ -35056,3 +35056,35 @@
 1797380882	cmd	DaBot	30	40256	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
 1797380883	cmd	DaBot	30	40255	dungeon.are	standing	100	0	-	west		A spiral of hanging stones //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
 1797380884	cmd	DaBot	30	40255	dungeon.are	standing	100	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797380886	cmd	DaBot	30	40256	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1797380888	cmd	DaBot	30	40256	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797380889	cmd	DaBot	30	40256	dungeon.are	standing	100	0	-	cast	'harm' foe	Your harm spell devastates The guardian! [-29]	-	-
+1797380892	cmd	DaBot	30	40256	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS The guardian! [-42]	-	-
+1797380895	cmd	DaBot	30	40256	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell devastates The guardian! [-32]	-	-
+1797380897	cmd	DaBot	30	40256	dungeon.are	fighting	93	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The guardian! [-62]	-	-
+1797380898	got	DaBot	30	40256	dungeon.are	39825	Cracked legguards	armor	30	459180	autoloot	corpse of The guardian
+1797380898	coin	DaBot	30	40256	dungeon.are	+1	loot	autoloot	corpse of The guardian	28965666
+1797380898	coin	DaBot	30	40256	dungeon.are	+62	loot	(violence)	corpse of The guardian	28965728
+1797380900	cmd	DaBot	30	40256	dungeon.are	standing	94	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (8/26 cleared), 96 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797380901	cmd	DaBot	30	40256	dungeon.are	standing	94	0	-	cast	'harm' foe	Your harm spell wounds a Githyanki. [-20]	-	-
+1797380903	cmd	DaBot	30	40256	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ a Githyanki! [-87]	-	-
+1797380906	cmd	DaBot	30	40256	dungeon.are	fighting	97	0	fight	cast	'harm'	Your harm spell mauls a Githyanki. [-24]	-	-
+1797380909	cmd	DaBot	30	40256	dungeon.are	fighting	99	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797380911	cmd	DaBot	30	40256	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS a Githyanki! [-42]	-	-
+1797380914	cmd	DaBot	30	40256	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell mauls a Githyanki. [-21]	-	-
+1797380916	coin	DaBot	30	40256	dungeon.are	+1	loot	autoloot	corpse of a Githyanki	28965729
+1797380916	coin	DaBot	30	40256	dungeon.are	+64	loot	(violence)	corpse of a Githyanki	28965793
+1797380917	cmd	DaBot	30	40256	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (9/26 cleared), 96 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797380918	cmd	DaBot	30	40257	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797380919	cmd	DaBot	30	40257	dungeon.are	standing	100	0	-	west		The Death Knight lunges into your path before you can get away! // You parry the Death Knight's attack.	-	-
+1797380920	cmd	DaBot	30	40257	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the Death Knight! [-72]	-	-
+1797380923	cmd	DaBot	30	40257	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell MUTILATES the Death Knight! [-37]	-	-
+1797380926	cmd	DaBot	30	40257	dungeon.are	fighting	95	0	fight	cast	'harm'	Your harm spell maims the Death Knight! [-36]	-	-
+1797380929	cmd	DaBot	30	40257	dungeon.are	fighting	96	0	fight	cast	'harm'	Your harm spell maims the Death Knight! [-33]	-	-
+1797380932	cmd	DaBot	30	40257	dungeon.are	fighting	91	0	fight	cast	'harm'	Your harm spell injures the Death Knight. [-15]	-	-
+1797380934	got	DaBot	30	40257	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the Death Knight
+1797380934	coin	DaBot	30	40257	dungeon.are	+1	loot	autoloot	corpse of the Death Knight	28965794
+1797380934	coin	DaBot	30	40257	dungeon.are	+66	loot	(violence)	corpse of the Death Knight	28965860
+1797380935	cmd	DaBot	30	40257	dungeon.are	standing	90	0	-	dungeon		The Unlit Expanse (Hard), floor 4 of 5 at level 30 (10/26 cleared), 95 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797380936	cmd	DaBot	30	40256	dungeon.are	standing	90	0	-	west		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1797380937	cmd	DaBot	30	40256	dungeon.are	standing	90	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797380880
+LogO 1797380932
 Vers 4
 Prom ~
 Race human~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 23655
+Plyd 23707
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 303 390 30
-MeleeRatio 1428 390
+SkillDamage 312 393 30
+MeleeRatio 1435 393
 Scro 22
 Room 39800
 Dungeon 42 1797379423 0 0 889
-DRenown 351 351 0 20803 6 20802 4 0 0 20803 2972 8 7 4 0 1 3 1 2 35 26 11 4 4 -
+DRenown 351 351 0 20803 6 20802 4 0 0 20803 2972 8 7 4 0 1 3 1 2 35 29 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  484 484 562 1272 274 274
+HMV  450 484 485 1272 274 274
 NewGold 24
 NewPlat 27
-NewCopp 3906
+NewCopp 4093
 NewSilv 17217
 BankCP 0
 IntTime 1797343562
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 419
+AchKills 422
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797380880
+LastOut  1797380932
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -123,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3094
-Exp  60799
+Exp  61099
 Act  66812
 AfBy 2097280
 Comm 24576
@@ -171,7 +171,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 423 1272 274
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -238,8 +238,8 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  29   4   0   0        128          0
-AffD 'haste'  29   7   3   2    2097152          0
+AffD 'sanctuary'  29   3   0   0        128          0
+AffD 'haste'  29   6   3   2    2097152          0
 End
 
 #O
@@ -1490,21 +1490,6 @@ Cost 45936
 Cond 100
 Repd 0
 Val  18 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  19
-Cost 48488
-Cond 100
-Repd 0
-Val  19 107 -1 -1 2
 Spell 1 'restore mana'
 End
 
@@ -3068,6 +3053,24 @@ Cond 100
 Repd 0
 Val  30 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name cracked legguards junk~
+ShD  Cracked legguards~
+Desc Cracked legguards lie here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe cracked legguards junk provenance~ Cracked legguards, item level 30.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380898000.
+~
 End
 
 #END
