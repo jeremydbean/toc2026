@@ -42394,3 +42394,28 @@
 1797400402	cmd	DaBot	49	40019	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death wounds the captain. [-17]	-	-
 1797400405	cmd	DaBot	49	40019	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death injures the captain. [-16]	-	-
 1797400408	cmd	DaBot	49	40019	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death devastates the captain! [-29]	-	-
+1797400410	cmd	DaBot	49	40019	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death devastates the captain! [-30]	-	-
+1797400413	cmd	DaBot	49	40019	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS the captain! [-46]	-	-
+1797400414	got	DaBot	49	40019	dungeon.are	39837	a draught of deep mana	potion	49	374997	autoloot	corpse of the captain
+1797400414	coin	DaBot	49	40019	dungeon.are	+1	loot	autoloot	corpse of the captain	186075758
+1797400414	coin	DaBot	49	40019	dungeon.are	+94	loot	(violence)	corpse of the captain	186075852
+1797400416	cmd	DaBot	49	40019	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (12/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1334 experience, 0 quest points.	-	+
+1797400416	cmd	DaBot	49	40019	dungeon.are	standing	100	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797400417	cmd	DaBot	49	40020	dungeon.are	standing	100	0	-	east		A drinking den //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797400418	cmd	DaBot	49	40020	dungeon.are	standing	100	0	-	kill	foe	A Journeyman Assassin dodges your attack. // Your pound DISEMBOWELS A Journeyman Assassin! [-44] // Your pound DISEMBOWELS A Journeyman Assassin! [-44]	-	+
+1797400421	cmd	DaBot	49	40020	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death hits A Journeyman Assassin. [-12]	-	-
+1797400424	cmd	DaBot	49	40020	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death DISMEMBERS A Journeyman Assassin! [-48]	-	-
+1797400427	cmd	DaBot	49	40020	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death MASSACRES A Journeyman Assassin! [-52]	-	-
+1797400429	got	DaBot	49	40020	dungeon.are	39838	a scroll of plain sight	scroll	49	374997	autoloot	corpse of A Journeyman Assassin
+1797400429	coin	DaBot	49	40020	dungeon.are	+1	loot	autoloot	corpse of A Journeyman Assassin	186075853
+1797400429	coin	DaBot	49	40020	dungeon.are	+90	loot	(violence)	corpse of A Journeyman Assassin	186075943
+1797400429	cmd	DaBot	49	40020	dungeon.are	standing	100	0	-	cast	'vortex'	Cast the spell on whom?	-	-
+1797400430	cmd	DaBot	49	40020	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 48 (13/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1434 experience, 0 quest points.	-	+
+1797400430	cmd	DaBot	49	40019	dungeon.are	standing	100	0	-	west		A cellar of stolen crates //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1797400431	cmd	DaBot	49	40018	dungeon.are	standing	100	0	-	south		A watch post //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797400433	cmd	DaBot	49	40015	dungeon.are	standing	100	0	-	west		A barracks of filthy cots //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.  A faint	-	+
+1797400434	cmd	DaBot	49	40016	dungeon.are	standing	100	0	-	north		A cellar of stolen crates //   A crude map of the trade roads is pinned up, the ambush spots circled. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797400435	cmd	DaBot	49	40016	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** a goblin captain! [-64]	-	-
+1797400438	cmd	DaBot	49	40016	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death maims a goblin captain! [-34]	-	-
+1797400441	cmd	DaBot	49	40016	dungeon.are	fighting	98	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** a goblin captain! [-64]	-	-
+1797400443	cmd	DaBot	49	40016	dungeon.are	fighting	99	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ a goblin captain! [-81]	-	-
