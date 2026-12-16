@@ -50951,3 +50951,10 @@
 1797442083	cmd	DaBot	50	40014	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (13/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797442084	cmd	DaBot	50	40015	dungeon.are	standing	100	0	-	west		A stair of floating stones //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.  Stepping	-	+
 1797442085	cmd	DaBot	50	40015	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === Wulfgar the Undying! [-121] // Wulfgar the Undying parries your attack. // Your slash === OBLITERATES === Wulfgar the Undying! [-121]	-	+
+1797442140	got	DaBot	50	40015	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Wulfgar the Undying
+1797442140	got	DaBot	50	40015	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Wulfgar the Undying
+1797442140	got	DaBot	50	40015	dungeon.are	39824	Duskbrow, a helm	armor	50	54080400	autoloot	corpse of Wulfgar the Undying
+1797442140	coin	DaBot	50	40015	dungeon.are	+2	loot	autoloot	corpse of Wulfgar the Undying	7979730783
+1797442140	coin	DaBot	50	40015	dungeon.are	+100	loot	(violence)	corpse of Wulfgar the Undying	7979730883
+1797442140	cmd	DaBot	50	40015	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 50 (14/19 cleared), 117 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797442141	cmd	DaBot	50	40015	dungeon.are	standing	100	0	-	cast	'identify' 'duskbrow helm'	Identifying it awakens a hidden power: +2 damage roll. // Duskbrow, a helm // Rare Armor                              Head	-	+
