@@ -50144,3 +50144,22 @@
 1797440103	coin	DaBot	50	40062	dungeon.are	+92	loot	(violence)	corpse of a Giant	7295961505
 1797440104	cmd	DaBot	50	40062	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 50 (1/17 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
 1797440105	cmd	DaBot	50	40062	dungeon.are	standing	100	0	-	cast	'identify' 'emberbinding sash'	Identifying it awakens a hidden power: +2 damage roll. // Emberbinding, a sash // Rare Armor                             Waist	-	+
+1797440112	cmd	DaBot	50	40062	dungeon.are	standing	100	0	-	compare	'emberbinding sash'	A) Emberbinding, a sash -- Rare, item level 50 // B) a Lucky sash of Draga -- Magic, item level 50 (worn) //                        A            B	-	+
+1797440112	cmd	DaBot	50	40065	dungeon.are	standing	100	0	-	north		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.	-	+
+1797440114	cmd	DaBot	50	40065	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Blizzard Demon! [-93] // Your slash *** DEVASTATES *** A Blizzard Demon! [-61] // A Blizzard Demon parries your attack.	-	+
+1797440124	got	DaBot	50	40065	dungeon.are	39837	a draught of second wind	potion	50	6760050	autoloot	corpse of A Blizzard Demon
+1797440124	coin	DaBot	50	40065	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	7295961507
+1797440124	coin	DaBot	50	40065	dungeon.are	+96	loot	(violence)	corpse of A Blizzard Demon	7295961603
+1797440125	cmd	DaBot	50	40065	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 50 (2/17 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797440126	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	north		A frost-rimed landing //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.	-	+
+1797440127	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	kill	foe	A Giant dodges your attack. // Your slash === OBLITERATES === a Giant! [-131] // A Giant dodges your attack.	-	+
+1797440139	coin	DaBot	50	40067	dungeon.are	+2	loot	autoloot	corpse of a Giant	7295961605
+1797440139	coin	DaBot	50	40067	dungeon.are	+100	loot	(violence)	corpse of a Giant	7295961705
+1797440140	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 50 (3/17 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797440141	cmd	DaBot	50	40073	dungeon.are	standing	100	0	-	west		A chamber of frozen pillars //   Old furs lie frozen stiff in a corner, their owner long gone.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
+1797440142	cmd	DaBot	50	40073	dungeon.are	standing	100	0	-	kill	foe	A Whitish Troll dodges your attack. // A Whitish Troll parries your attack. // A Whitish Troll dodges your attack.	-	+
+1797440154	coin	DaBot	50	40073	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7295961707
+1797440154	coin	DaBot	50	40073	dungeon.are	+96	loot	(violence)	corpse of a Whitish Troll	7295961803
+1797440155	cmd	DaBot	50	40073	dungeon.are	standing	97	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 50 (4/17 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797440156	cmd	DaBot	50	40076	dungeon.are	standing	97	0	-	south		A cave of black ice //   Somewhere ice cracks with a sound like a breaking bone.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797440157	cmd	DaBot	50	40076	dungeon.are	standing	97	0	-	kill	foe	A Whitish Troll parries your attack. // A Whitish Troll dodges your attack. // A Whitish Troll dodges your attack.	-	-
