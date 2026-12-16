@@ -47927,3 +47927,27 @@
 1797435074	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	north		A chamber of silent bellows //   Slag has run and set in black glassy puddles across the floor.  Rows of // anvils stand in the gloom, every one worn into a shallow bowl.	-	+
 1797435076	cmd	DaBot	50	40069	dungeon.are	standing	100	0	-	north		A soot-blackened gallery //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
 1797435077	cmd	DaBot	50	40069	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Cinder Stalker! [-85] // Your slash ^^^ DESTROYS ^^^ A Cinder Stalker! [-119] // Your slash === OBLITERATES === A Cinder Stalker! [-136]	-	+
+1797435085	coin	DaBot	50	40069	dungeon.are	+2	loot	autoloot	corpse of A Cinder Stalker	5421430566
+1797435085	coin	DaBot	50	40069	dungeon.are	+96	loot	(violence)	corpse of A Cinder Stalker	5421430662
+1797435085	cmd	DaBot	50	40069	dungeon.are	standing	99	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 50 (7/20 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797435086	cmd	DaBot	50	40068	dungeon.are	standing	99	0	-	west		A narrow ore chute //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797435087	cmd	DaBot	50	40068	dungeon.are	standing	99	0	-	kill	foe	Your slash === OBLITERATES === A Soot Gargoyle! [-143] // A Soot Gargoyle parries your attack. // A Soot Gargoyle dodges your attack.	-	+
+1797435097	got	DaBot	50	40068	dungeon.are	39828	armguards of Draga	armor	50	27040200	autoloot	corpse of A Soot Gargoyle
+1797435097	coin	DaBot	50	40068	dungeon.are	+2	loot	autoloot	corpse of A Soot Gargoyle	5421430664
+1797435097	coin	DaBot	50	40068	dungeon.are	+98	loot	(violence)	corpse of A Soot Gargoyle	5421430762
+1797435097	cmd	DaBot	50	40068	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 50 (8/20 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797435098	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	west		A hall of broken moulds //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797435100	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	kill	foe	They aren't here.	-	-
+1797435101	cmd	DaBot	50	40066	dungeon.are	standing	100	0	-	south		A hall of cold anvils //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Slag has run and set in black glassy puddles across the floor.	-	+
+1797435103	cmd	DaBot	50	40066	dungeon.are	standing	100	0	-	kill	foe	A blacksmith dodges your attack. // Your slash misses a blacksmith. [-0] // A blacksmith dodges your attack.	-	-
+1797435119	laid	-	0	0	-	1470	herb	53	a huckleberry	1808	haven.are	scatter
+1797435119	laid	-	0	0	-	1471	herb	34	an amaranth plant	1832	haven.are	scatter
+1797435119	laid	-	0	0	-	1472	component	77	a vial of medusa eye fluid	7632	ultima.are	scatter
+1797435121	got	DaBot	50	40066	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a blacksmith
+1797435121	coin	DaBot	50	40066	dungeon.are	+2	loot	autoloot	corpse of a blacksmith	5421430764
+1797435121	coin	DaBot	50	40066	dungeon.are	+100	loot	(violence)	corpse of a blacksmith	5421430864
+1797435121	cmd	DaBot	50	40066	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 50 (9/20 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797435122	got	DaBot	50	40066	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797435122	cmd	DaBot	50	40066	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797435123	cmd	DaBot	50	40065	dungeon.are	standing	100	0	-	south		A hall of cold anvils //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Heat breathes up through grates in the floor from fires far	-	+
+1797435125	cmd	DaBot	50	40065	dungeon.are	standing	100	0	-	kill	foe	Your slash MASSACRES A Dwarven Guard! [-52] // A Dwarven Guard parries your attack. // Your slash ^^^ DESTROYS ^^^ A Dwarven Guard! [-85]	-	+
