@@ -45176,3 +45176,18 @@
 1797407941	cmd	DaBot	50	40004	dungeon.are	standing	100	0	-	south		A Healing Room //   The walls are crusted with barnacles and pale coral.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  This is a	-	+
 1797407943	cmd	DaBot	50	40000	dungeon.are	standing	100	0	-	south		The foot of the flooded stair //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.  The stair you came down has	-	+
 1797407944	cmd	DaBot	50	40002	dungeon.are	standing	100	0	-	south		A barnacled stair landing //   A broken statue lies on its side, half sunk in silt.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797407945	cmd	DaBot	50	40006	dungeon.are	standing	100	0	-	south		A collapsed sea cave //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797407947	cmd	DaBot	50	40006	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the sirene! [-104] // Your slash === OBLITERATES === the sirene! [-141] // Your slash MUTILATES the sirene! [-40]	-	+
+1797407955	got	DaBot	50	40006	dungeon.are	39826	Sturdy sabatons	armor	50	13520100	autoloot	corpse of the sirene
+1797407955	coin	DaBot	50	40006	dungeon.are	+1	loot	autoloot	corpse of the sirene	2642996509
+1797407955	coin	DaBot	50	40006	dungeon.are	+100	loot	(violence)	corpse of the sirene	2642996609
+1797407956	cmd	DaBot	50	40006	dungeon.are	standing	99	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (10/19 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797407957	cmd	DaBot	50	40012	dungeon.are	standing	99	0	-	east		A temple hall knee-deep in water //   Cold water swirls about your knees, smelling of salt and rot.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1797407958	cmd	DaBot	50	40012	dungeon.are	standing	99	0	-	kill	foe	A morkoth parries your attack. // Your slash *** DEVASTATES *** a morkoth! [-61] // A morkoth dodges your attack.	-	+
+1797407970	got	DaBot	50	40012	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a morkoth
+1797407970	got	DaBot	50	40012	dungeon.are	39833	a Moth-eaten band	armor	50	13520100	autoloot	corpse of a morkoth
+1797407970	got	DaBot	50	40012	dungeon.are	39838	a scroll of plain sight	scroll	50	6760050	autoloot	corpse of a morkoth
+1797407970	coin	DaBot	50	40012	dungeon.are	+1	loot	autoloot	corpse of a morkoth	2642996610
+1797407970	coin	DaBot	50	40012	dungeon.are	+94	loot	(violence)	corpse of a morkoth	2642996704
+1797407971	cmd	DaBot	50	40012	dungeon.are	standing	98	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 50 (11/19 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797407972	cmd	DaBot	50	40012	dungeon.are	standing	98	0	-	recite	sight 'bloodguard sleeves'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +23 hp. // Bloodguard sleeves	-	+

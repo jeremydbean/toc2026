@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797407905
+LogO 1797407971
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 50675
+Plyd 50741
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 960 50
-MeleeRatio 1857 960
+SkillDamage 9 964 50
+MeleeRatio 2032 964
 Scro 22
 Room 39800
 Dungeon 52 1797408938 20803 372 889
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
-HMV  1265 1266 7 1989 393 394
+HMV  1243 1266 8 1989 391 394
 NewGold 99
 NewPlat 2642
-NewCopp 712
+NewCopp 1104
 NewSilv 56
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 989
+AchKills 993
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797407905
+LastOut  1797407971
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 19 19
+Cond 0 18 18
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,10 +262,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'infravision'  44  77   0   0        512          0
-AffD 'poison'  38  62  -4   1       4096          0
-AffD 'haste'  37  57   3   2    2097152          0
-AffD 'sanctuary'  21  57   0   0        128          0
+AffD 'infravision'  44  76   0   0        512          0
+AffD 'poison'  38  61  -4   1       4096          0
+AffD 'haste'  37  56   3   2    2097152          0
+AffD 'sanctuary'  21  56   0   0        128          0
 End
 
 #O
@@ -4861,6 +4861,114 @@ ExDe battleworn bracer junk provenance~ a Battleworn bracer, item level 50.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 1 of The Flooded Deep (run 52), 2026-12-16; serial 1797407895000.
 ~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name rusted legguards junk~
+ShD  Rusted legguards~
+Desc Rusted legguards lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe rusted legguards junk provenance~ Rusted legguards, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Flooded Deep (run 52), 2026-12-16; serial 1797407916000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sturdy sabatons common~
+ShD  Sturdy sabatons~
+Desc Sturdy sabatons lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 50.
+Quality: common; made for a warrior.
+Found by DaBot on floor 1 of The Flooded Deep (run 52), 2026-12-16; serial 1797407955000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39833
+Nest 0
+Name moth-eaten band junk~
+ShD  a Moth-eaten band~
+Desc A Moth-eaten band lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe moth-eaten band junk provenance~ a Moth-eaten band, item level 50.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 1 of The Flooded Deep (run 52), 2026-12-16; serial 1797407970000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #END
