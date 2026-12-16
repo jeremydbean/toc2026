@@ -42644,3 +42644,27 @@
 1797401126	cmd	DaBot	50	40034	dungeon.are	standing	98	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: identify             14 mana  lure                 10 mana   // Level 16: infravision           5 mana  	-	+
 1797401127	cmd	DaBot	50	40035	dungeon.are	standing	98	0	-	east		A watch post //   A crude map of the trade roads is pinned up, the ambush spots circled. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1797401128	cmd	DaBot	50	40035	dungeon.are	standing	98	0	-	kill	foe	A goblin captain dodges your attack. // A goblin captain dodges your attack. // Your pound === OBLITERATES === a goblin captain! [-126]	-	+
+1797401139	state	DaBot	50	40035	dungeon.are	lvl=50 hp=1283/1283 mana=16/1989 mv=386/394 align=-1000 exp=100109 coin=199465684 bank=0 qp=5870 prac=205 train=2 stash=0/50 remorts=0
+1797401139	cmd	DaBot	50	40035	dungeon.are	fighting	100	0	fight	score		| Name:        DaBot | Level:           50 | Class:     Warrior | // | Played:   12 hours | Sex:           Male | Guild:     Warrior | // | Age:      17 years | Race:         Human | Castle:       None |	-	+
+1797401141	got	DaBot	50	40035	dungeon.are	39828	Rusted sleeves	armor	50	13520100	autoloot	corpse of a goblin captain
+1797401141	coin	DaBot	50	40035	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	199465685
+1797401141	coin	DaBot	50	40035	dungeon.are	+98	loot	(violence)	corpse of a goblin captain	199465783
+1797401141	cmd	DaBot	50	40035	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 49 (5/20 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3015 experience, 177 quest points.	-	+
+1797401142	cmd	DaBot	50	40036	dungeon.are	standing	100	0	-	east		A watch post //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797401143	cmd	DaBot	50	40036	dungeon.are	standing	100	0	-	kill	foe	Your pound decimates The bucaneer! [-25] // The bucaneer parries your attack. // Your pound === OBLITERATES === The bucaneer! [-133]	-	+
+1797401150	got	DaBot	50	40036	dungeon.are	39838	a scroll of plain sight	scroll	50	6760050	autoloot	corpse of The bucaneer
+1797401150	coin	DaBot	50	40036	dungeon.are	+3000000	loot	autoloot	corpse of The bucaneer	202465783
+1797401150	coin	DaBot	50	40036	dungeon.are	+300	loot	autoloot	corpse of The bucaneer	202466083
+1797401150	coin	DaBot	50	40036	dungeon.are	+81	loot	autoloot	corpse of The bucaneer	202466164
+1797401150	coin	DaBot	50	40036	dungeon.are	+520000	loot	autoloot	corpse of The bucaneer	202986164
+1797401150	coin	DaBot	50	40036	dungeon.are	+92	loot	(violence)	corpse of The bucaneer	202986256
+1797401150	cmd	DaBot	50	40036	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 49 (6/20 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3015 experience, 177 quest points.	-	+
+1797401151	cmd	DaBot	50	40037	dungeon.are	standing	100	0	-	east		A narrow smugglers' passage //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.  A faint	-	+
+1797401152	cmd	DaBot	50	40037	dungeon.are	standing	100	0	-	kill	foe	Your pound *** DEMOLISHES *** The angry pirate! [-59] // The angry pirate dodges your attack. // The angry pirate parries your attack.	-	-
+1797401162	got	DaBot	50	40037	dungeon.are	39830	a Rusted cape	armor	50	13520100	autoloot	corpse of The angry pirate
+1797401162	got	DaBot	50	40037	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of The angry pirate
+1797401162	coin	DaBot	50	40037	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	202986257
+1797401162	coin	DaBot	50	40037	dungeon.are	+94	loot	(violence)	corpse of The angry pirate	202986351
+1797401162	cmd	DaBot	50	40037	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 49 (7/20 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3015 experience, 177 quest points.	-	+
+1797401163	cmd	DaBot	50	40046	dungeon.are	standing	100	0	-	north		A guardroom //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797401164	cmd	DaBot	50	40046	dungeon.are	standing	100	0	-	kill	foe	Your pound *** DEVASTATES *** The bucaneer! [-67] // Your pound ^^^ DESTROYS ^^^ The bucaneer! [-90] // The bucaneer dodges your attack.	-	+
