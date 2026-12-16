@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797457268
+LogO 1797457342
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 79811
+Plyd 79885
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 2522 1000
+MeleeRatio 2215 1000
 Scro 22
 Room 39800
 Dungeon 74 1797457553 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  1442 1442 13 2137 418 418
+HMV  1442 1442 19 2137 418 418
 NewGold 2938
 NewPlat 12226
-NewCopp 5128
+NewCopp 5662
 NewSilv 92
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2298
+AchKills 2303
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -139,7 +139,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 32
-AchCount dungeon-floors 75
+AchCount dungeon-floors 76
 AchCount dungeon-bosses 32
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 6
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797457268
+LastOut  1797457342
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,10 +277,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'giant strength'  52   3   5  19          0          0
-AffD 'giant strength'  51   3   3   1          0          0
-AffD 'haste'  49  52   3   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'giant strength'  52   2   5  19          0          0
+AffD 'giant strength'  51   2   3   1          0          0
+AffD 'haste'  49  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -12769,6 +12769,62 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name moth-eaten girdle junk~
+ShD  a Moth-eaten girdle~
+Desc A Moth-eaten girdle lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe moth-eaten girdle junk provenance~ a Moth-eaten girdle, item level 54.
+Quality: junk; made for a warrior.
+Found by DaBot on floor 3 of The Echoing Deep (run 74), 2026-12-16; serial 1797457279000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sound morning star common~
+ShD  a Sound morning star~
+Desc A Sound morning star lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  4 5 9 7 0
+ExDe sound morning star common provenance~ a Sound morning star, item level 54.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Echoing Deep (run 74), 2026-12-16; serial 1797457309000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name warding sandals magic~
+ShD  Warding sandals~
+Desc Warding sandals lie here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 54 -1 -11 17 0 0
+ExDe warding sandals magic provenance~ Warding sandals, item level 54.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of The Echoing Deep (run 74), 2026-12-16; serial 1797457339000.
+~
 End
 
 #END
