@@ -51230,3 +51230,13 @@
 1797442660	cmd	DaBot	50	40096	dungeon.are	standing	100	0	-	north		The heart of the rift //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.  A pit of	-	+
 1797442662	cmd	DaBot	50	40096	dungeon.are	standing	100	0	-	kill	foe	Xoth Hunger at the Edge parries your attack. // Xoth Hunger at the Edge parries your attack. // Your slash *** DEVASTATES *** Xoth Hunger at the Edge! [-75]	-	+
 1797442741	laid	-	0	0	-	2796	component	81	a vial of squid ink	2362	mahntor.are	scatter
+1797442746	got	DaBot	50	40096	dungeon.are	39830	a Lucky cape of the Sage	armor	50	27040200	autoloot	corpse of Xoth Hunger at the Edge
+1797442746	got	DaBot	50	40096	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Xoth Hunger at the Edge
+1797442746	coin	DaBot	50	40096	dungeon.are	+13520000	loot	autoloot	corpse of Xoth Hunger at the Edge	8277174207
+1797442746	coin	DaBot	50	40096	dungeon.are	+1	loot	autoloot	corpse of Xoth Hunger at the Edge	8277174208
+1797442746	coin	DaBot	50	40096	dungeon.are	+100	loot	(violence)	corpse of Xoth Hunger at the Edge	8277174308
+1797442746	cmd	DaBot	50	40096	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 4 of 4 at level 50 (7/18 cleared), 107 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This run: +0.0 levels (cap 0), 0 experience, 48 ques	-	+
+1797442747	cmd	DaBot	50	39800	dungeon.are	standing	98	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797442752	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'lucky cape sage'	A) a Lucky cape of the Sage -- Magic, item level 50 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
+1797442753	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'rusted cape'	A) a Rusted cape -- Junk, item level 50 // B) Stormmantle, a cloak -- Rare, item level 50 (worn) //                        A            B	-	+
+1797442755	cmd	DaBot	50	39800	dungeon.are	standing	98	0	-	compare	'moth-eaten ring'	A) a Moth-eaten ring -- Junk, item level 50 // B) Thornloop, a band -- Rare, item level 50 (worn) //                        A            B	-	+
