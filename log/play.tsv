@@ -43469,3 +43469,8 @@
 1797403024	coin	DaBot	50	40210	dungeon.are	+40560000	loot	get	an iron-bound chest	1086421072
 1797403024	cmd	DaBot	50	40210	dungeon.are	standing	100	0	-	get	all chest	You get Hollowwall, a buckler from an iron-bound chest. // Upgrade: +1% damage per round over a Grim kite shield of Draga (+1 hidden). // You get 4056 gold coins from an iron-bound chest.	-	-
 1797403024	cmd	DaBot	50	40210	dungeon.are	standing	100	0	-	wear	'hollowwall buckler'	You stop using a Grim kite shield of Draga. // You wear Hollowwall, a buckler as a shield.	-	-
+1797403025	cmd	DaBot	50	40210	dungeon.are	standing	100	0	-	recite	sight 'hollowwall buckler'	You recite a scroll of plain sight. // You mispronounce a syllable.	-	-
+1797403032	cmd	DaBot	50	40210	dungeon.are	standing	100	0	-	cast	'identify' 'hollowwall buckler'	Identifying it awakens a hidden power: +2 hit roll. // Hollowwall, a buckler // Rare Armor                          Off hand	-	+
+1797403038	cmd	DaBot	50	40209	dungeon.are	standing	100	0	-	west		A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  Faded // paintings of mourners walk in procession along the plaster.  Old pressure	-	+
+1797403039	cmd	DaBot	50	40208	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797403040	cmd	DaBot	50	40207	dungeon.are	standing	100	0	-	west		A crooked stair landing //   Rusted iron rings are set into the walls at shoulder height.  A draught // moves along the floor, though there is no door to let it in.	-	+
