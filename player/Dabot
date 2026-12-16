@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797457009
+LogO 1797457051
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 79552
+Plyd 79594
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
@@ -34,7 +34,7 @@ NoteSeq 70
 CarryN 1500
 CarryW 1500
 SkillDamage 9 1000 54
-MeleeRatio 2251 1000
+MeleeRatio 2139 1000
 Scro 22
 Room 39800
 Dungeon 74 1797457553 20803 1600 817
@@ -49,10 +49,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  1442 1442 12 2137 418 418
+HMV  1442 1442 18 2137 418 418
 NewGold 2938
 NewPlat 12226
-NewCopp 3546
+NewCopp 3862
 NewSilv 92
 BankCP 0
 IntTime 1797429962
@@ -61,7 +61,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2283
+AchKills 2286
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -149,7 +149,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797457009
+LastOut  1797457051
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -277,10 +277,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'giant strength'  53   8   5  19          0          0
-AffD 'giant strength'  53   8   3   1          0          0
-AffD 'haste'  51  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'giant strength'  52   7   5  19          0          0
+AffD 'giant strength'  53   7   3   1          0          0
+AffD 'haste'  50  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -12668,6 +12668,15 @@ ExDe sound shield common provenance~ a Sound shield, item level 54.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of The Echoing Deep (run 74), 2026-12-16; serial 1797456997000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #END
