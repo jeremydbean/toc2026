@@ -36092,3 +36092,9 @@
 1797383702	cmd	DaBot	33	40031	dungeon.are	standing	52	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797383703	cmd	DaBot	33	40032	dungeon.are	standing	86	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-6] // A Healing Room	-	+
 1797383705	cmd	DaBot	33	40033	dungeon.are	standing	85	0	-	north		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  Veins of pale // quartz catch what little light there is.	-	+
+1797383706	cmd	DaBot	33	40033	dungeon.are	standing	85	0	-	cast	'harm' foe	Your harm spell scratches A Goblin Alchemist. [-3]	-	-
+1797383709	cmd	DaBot	33	40033	dungeon.are	fighting	85	0	fight	cast	'harm'	Your harm spell grazes A Goblin Alchemist. [-8]	-	-
+1797383711	cmd	DaBot	33	40033	dungeon.are	fighting	88	0	fight	cast	'harm'	Your harm spell DISEMBOWELS A Goblin Alchemist! [-43]	-	-
+1797383714	cmd	DaBot	33	40033	dungeon.are	fighting	88	0	fight	cast	'harm'	Your harm spell hits A Goblin Alchemist. [-9]	-	-
+1797383717	cmd	DaBot	33	40033	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell DISEMBOWELS A Goblin Alchemist! [-41]	-	-
+1797383720	cmd	DaBot	33	40033	dungeon.are	fighting	92	0	fight	cast	'harm'	Your harm spell DISEMBOWELS A Goblin Alchemist! [-41]	-	-
