@@ -54208,3 +54208,14 @@
 1797451225	cmd	DaBot	53	40207	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 2 of 4 at level 53 (14/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3205 experience, 0 quest points.	-	+
 1797451226	cmd	DaBot	53	40208	dungeon.are	standing	100	0	-	west		A stair going down //   Cold water swirls about your knees, smelling of salt and rot.  Small // things dart away through the water at your feet.  Worn steps lead down	-	+
 1797451227	cmd	DaBot	53	40208	dungeon.are	standing	100	1	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death ^^^ DESTROYS ^^^ Edda the Pitiless! [-87]	-	-
+1797451303	got	DaBot	53	40208	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Edda the Pitiless
+1797451303	got	DaBot	53	40208	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Edda the Pitiless
+1797451303	got	DaBot	53	40208	dungeon.are	39831	a Sturdy belt	armor	53	14331306	autoloot	corpse of Edda the Pitiless
+1797451303	coin	DaBot	53	40208	dungeon.are	+2	loot	autoloot	corpse of Edda the Pitiless	10685838036
+1797451303	coin	DaBot	53	40208	dungeon.are	+106	loot	(violence)	corpse of Edda the Pitiless	10685838142
+1797451303	cmd	DaBot	53	40208	dungeon.are	standing	99	0	-	dungeon		Tidecaller's Grotto, floor 2 of 4 at level 53 (15/20 cleared), 111 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 3522 experience, 0 quest points.	-	+
+1797451304	cmd	DaBot	53	40220	dungeon.are	standing	99	0	-	down		Found for you: a Plain cudgel. // Not an upgrade: -7% damage per round over Emberbite, a shortsword. // Found for you: Frayed boots.	-	+
+1797451305	cmd	DaBot	53	40220	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797451307	cmd	DaBot	53	40221	dungeon.are	standing	99	0	-	west		A forgotten shrine //   The floor is slick with green slime.  Strands of black weed hang from the // ceiling, dripping.  A shrine of pale stone glows faintly above the	-	+
+1797451308	cmd	DaBot	53	40221	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797451310	cmd	DaBot	53	40221	dungeon.are	standing	99	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a koalinth! [-119] // Your slash === OBLITERATES === a koalinth! [-142] // A koalinth parries your attack.	-	+
