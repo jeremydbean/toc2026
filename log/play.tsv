@@ -51806,3 +51806,8 @@
 1797444465	cmd	DaBot	50	40014	dungeon.are	standing	100	0	-	north		A gallery of frozen light //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.	-	+
 1797444467	cmd	DaBot	50	40015	dungeon.are	standing	100	0	-	west		A crumbling causeway //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.  The stones here	-	+
 1797444468	cmd	DaBot	50	40015	dungeon.are	standing	99	1	-	kill	foe	The Guardian parries your attack. // The Guardian parries your attack. // Your slash <<< ERADICATES >>> The Guardian! [-166]	-	+
+1797444482	coin	DaBot	50	40015	dungeon.are	+2	loot	autoloot	corpse of The Guardian	9211797581
+1797444482	coin	DaBot	50	40015	dungeon.are	+98	loot	(violence)	corpse of The Guardian	9211797679
+1797444482	cmd	DaBot	50	40015	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 50 (12/20 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797444483	cmd	DaBot	50	40016	dungeon.are	standing	100	0	-	south		You sweat profusely, and your skin burns. // You hit yourself. [-10] // A corridor that goes on too long	-	+
+1797444485	cmd	DaBot	50	40016	dungeon.are	standing	99	1	-	kill	foe	The wraith dodges your attack. // Your slash <<< ERADICATES >>> the wraith! [-168] // Your slash ^^^ DESTROYS ^^^ the wraith! [-117]	-	-
