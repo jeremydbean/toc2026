@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797402885
+LogO 1797402937
 Vers 4
 Prom ~
 Race human~
@@ -26,14 +26,14 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 45655
+Plyd 45707
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 788 50
-MeleeRatio 1939 788
+SkillDamage 9 791 50
+MeleeRatio 1937 791
 Scro 22
 Room 39800
 Dungeon 49 1797403765 20803 97 889
@@ -43,10 +43,10 @@ DMastery void 8
 DMastery crypt 3
 DMastery cave 4
 DMastery bandit 1
-HMV  1253 1278 12 1989 394 394
-NewGold 4117
+HMV  1278 1278 15 1989 394 394
+NewGold 8173
 NewPlat 883
-NewCopp 1195
+NewCopp 1484
 NewSilv 90
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 817
+AchKills 820
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -132,7 +132,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797402885
+LastOut  1797402937
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -182,7 +182,7 @@ Save  -3
 Alig  -1000
 Hit   12
 Dam   50
-ACs 47 47 47 47
+ACs 48 48 48 48
 Attr 13 13 13 13 13 9
 AMod 8 10 10 7 12 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -192,7 +192,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 0 45
+Cond 0 47 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -260,8 +260,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  50  58   4   2    2097152          0
-AffD 'sanctuary'  42  58   0   0        128          0
+AffD 'haste'  50  57   4   2    2097152          0
+AffD 'sanctuary'  42  57   0   0        128          0
 End
 
 #O
@@ -2119,10 +2119,10 @@ ExtF 64
 Wear 11
 Lev  50
 Cost 27040200
-Cond 90
+Cond 80
 Repd 0
-ArmorLost 1 1 1 1
-Val  10 10 10 10 0
+ArmorLost 2 2 2 2
+Val  9 9 9 9 0
 Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 3 19 0 0
 ExDe grim kite shield draga magic provenance~ a Grim kite shield of Draga, item level 50.
@@ -3068,6 +3068,21 @@ Cond 100
 Repd 0
 Val  50 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
