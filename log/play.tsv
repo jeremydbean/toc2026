@@ -43364,3 +43364,14 @@
 1797402734	cmd	DaBot	50	40169	dungeon.are	standing	100	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-5] // A stair going down	-	+
 1797402735	cmd	DaBot	50	40169	dungeon.are	standing	99	0	-	kill	foe	Your pound ^^^ DESTROYS ^^^ Tarnwick the Bone Warden! [-84] // Tarnwick the Bone Warden parries your attack. // Tarnwick the Bone Warden parries your attack.	-	+
 1797402773	cmd	DaBot	50	40169	dungeon.are	fighting	100	0	fight	cast	'vortex'	You call forth the power of the winds! // Your swirling death *** DEVASTATES *** Tarnwick the Bone Warden! [-69]	-	-
+1797402819	got	DaBot	50	40169	dungeon.are	39824	a Fine helm	armor	50	13520100	autoloot	corpse of Tarnwick the Bone Warden
+1797402819	got	DaBot	50	40169	dungeon.are	39963	a clear diamond	treasure	18	367488	autoloot	corpse of Tarnwick the Bone Warden
+1797402819	coin	DaBot	50	40169	dungeon.are	+2	loot	autoloot	corpse of Tarnwick the Bone Warden	883619800
+1797402819	coin	DaBot	50	40169	dungeon.are	+100	loot	(violence)	corpse of Tarnwick the Bone Warden	883619900
+1797402820	cmd	DaBot	50	40169	dungeon.are	standing	98	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 50 (9/18 cleared), 116 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797402821	cmd	DaBot	50	40190	dungeon.are	standing	98	1	-	down		Found for you: Hollowwall, a buckler. // Upgrade: +1% damage per round over a Grim kite shield of Draga (+1 hidden). // Found for you: Champion's sleeves of the Bear.	-	+
+1797402821	cmd	DaBot	50	40190	dungeon.are	standing	98	0	-	wear	'hollowwall buckler'	You do not have that item.	-	-
+1797402822	cmd	DaBot	50	40190	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797402824	cmd	DaBot	50	40191	dungeon.are	standing	98	0	-	west		A forgotten shrine //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.  A shrine of pale stone glows	-	+
+1797402825	cmd	DaBot	50	40191	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1797402827	cmd	DaBot	50	40191	dungeon.are	standing	99	0	-	kill	foe	Your pound === OBLITERATES === A Skeletal Warrior! [-131] // A Skeletal Warrior dodges your attack. // A Skeletal Warrior parries your attack.	-	-
