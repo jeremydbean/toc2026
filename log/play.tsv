@@ -44593,3 +44593,33 @@
 1797405955	cmd	DaBot	50	40169	dungeon.are	standing	82	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 50 (7/18 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797405956	cmd	DaBot	50	40181	dungeon.are	standing	82	0	-	north		A shaft going down //   The rock sweats, and the air tastes of iron and earth.  Stalactites hang // from the ceiling like teeth, dripping slowly.  A black shaft drops away	-	+
 1797405957	cmd	DaBot	50	40181	dungeon.are	standing	82	0	-	kill	foe	Your slash *** DEMOLISHES *** Fyrsta Bane of Delvers! [-58] // Your slash <<< ERADICATES >>> Fyrsta Bane of Delvers! [-177] // Your slash wounds Fyrsta Bane of Delvers. [-18]	-	+
+1797406030	got	DaBot	50	40181	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Fyrsta Bane of Delvers
+1797406030	got	DaBot	50	40181	dungeon.are	39829	a Sound shield	armor	50	13520100	autoloot	corpse of Fyrsta Bane of Delvers
+1797406030	got	DaBot	50	40181	dungeon.are	39905	a perfect ruby	treasure	30	2755080	autoloot	corpse of Fyrsta Bane of Delvers
+1797406030	coin	DaBot	50	40181	dungeon.are	+2	loot	autoloot	corpse of Fyrsta Bane of Delvers	2236815344
+1797406030	coin	DaBot	50	40181	dungeon.are	+100	loot	(violence)	corpse of Fyrsta Bane of Delvers	2236815444
+1797406030	cmd	DaBot	50	40181	dungeon.are	standing	84	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 50 (8/18 cleared), 115 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797406030	cmd	DaBot	50	40181	dungeon.are	standing	84	0	-	wear	'sound shield'	You wear a Sound shield as a shield.	-	-
+1797406031	cmd	DaBot	50	40181	dungeon.are	standing	84	0	-	wear	'sound shield'	You do not have that item.	-	-
+1797406031	cmd	DaBot	50	40190	dungeon.are	standing	84	0	-	down		Found for you: a Sound torc. // Not an upgrade: -4% damage per round over Mirecharm, an amulet. // {0RSomething rare walks this floor: Old Gnasher.	-	+
+1797406033	cmd	DaBot	50	40190	dungeon.are	standing	84	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797406034	cmd	DaBot	50	40191	dungeon.are	standing	84	0	-	north		A Healing Room //   The walls are scored with claw marks, some of them fresh.  Old bones lie // in a heap, cracked open for the marrow.  This is a healing room.  Nothing	-	+
+1797406036	cmd	DaBot	50	40192	dungeon.are	standing	84	0	-	north		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.  The ledge here is undercut and	-	+
+1797406037	cmd	DaBot	50	40192	dungeon.are	standing	83	0	-	kill	foe	Your slash maims The nasty, old troll! [-33] // The nasty, old troll parries your attack. // The nasty, old troll parries your attack.	-	+
+1797406054	got	DaBot	50	40192	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of The nasty, old troll
+1797406054	coin	DaBot	50	40192	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	2236815445
+1797406054	coin	DaBot	50	40192	dungeon.are	+96	loot	(violence)	corpse of The nasty, old troll	2236815541
+1797406054	cmd	DaBot	50	40192	dungeon.are	standing	82	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (1/18 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797406055	cmd	DaBot	50	40193	dungeon.are	standing	82	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-6] // A wide grotto	-	+
+1797406056	cmd	DaBot	50	40193	dungeon.are	standing	82	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a giant spider! [-113] // A giant spider parries your attack. // Your slash *** DEVASTATES *** a giant spider! [-71]	-	+
+1797406069	got	DaBot	50	40193	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a giant spider
+1797406069	got	DaBot	50	40193	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a giant spider
+1797406069	coin	DaBot	50	40193	dungeon.are	+1	loot	autoloot	corpse of a giant spider	2236815542
+1797406069	coin	DaBot	50	40193	dungeon.are	+94	loot	(violence)	corpse of a giant spider	2236815636
+1797406069	cmd	DaBot	50	40193	dungeon.are	standing	86	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (2/18 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797406070	cmd	DaBot	50	40194	dungeon.are	standing	86	0	-	east		A wide grotto //   Old bones lie in a heap, cracked open for the marrow.  Veins of pale // quartz catch what little light there is.	-	+
+1797406072	cmd	DaBot	50	40194	dungeon.are	standing	86	0	-	kill	foe	Your slash === OBLITERATES === a giant spider! [-137] // A giant spider parries your attack. // A giant spider parries your attack.	-	+
+1797406084	got	DaBot	50	40194	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a giant spider
+1797406084	coin	DaBot	50	40194	dungeon.are	+1	loot	autoloot	corpse of a giant spider	2236815637
+1797406084	coin	DaBot	50	40194	dungeon.are	+96	loot	(violence)	corpse of a giant spider	2236815733
+1797406084	cmd	DaBot	50	40194	dungeon.are	standing	90	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 50 (3/18 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
