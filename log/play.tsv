@@ -48963,3 +48963,22 @@
 1797437614	cmd	DaBot	50	40068	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 50 (3/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
 1797437615	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	north		A wind-scoured passage //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.	-	+
 1797437616	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Whitish Troll! [-86] // A Whitish Troll dodges your attack. // A Whitish Troll parries your attack.	-	+
+1797437623	got	DaBot	50	40067	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a Whitish Troll
+1797437623	got	DaBot	50	40067	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a Whitish Troll
+1797437623	coin	DaBot	50	40067	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	6121110471
+1797437623	coin	DaBot	50	40067	dungeon.are	+92	loot	(violence)	corpse of a Whitish Troll	6121110563
+1797437623	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 50 (4/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797437624	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797437624	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797437624	cmd	DaBot	50	40085	dungeon.are	standing	100	0	-	east		A sealed ice vault //   Frozen footprints, far too large, lead off into the dark.  Every sound is // muffled, as if the cold swallows it.  An iron-bound chest sits frozen	-	+
+1797437626	cmd	DaBot	50	40085	dungeon.are	standing	100	0	-	open	chest	It's locked.	-	-
+1797437626	cmd	DaBot	50	40085	dungeon.are	standing	100	0	-	get	all chest	The chest is closed.	-	-
+1797437628	cmd	DaBot	50	40067	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.	-	+
+1797437629	cmd	DaBot	50	40066	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   A low wind moans through the passages, bitterly cold.  Frost feathers // every surface in delicate white ferns.	-	+
+1797437630	cmd	DaBot	50	40066	dungeon.are	standing	100	0	-	kill	foe	A Giant dodges your attack. // Your slash ^^^ DESTROYS ^^^ a Giant! [-112] // Your slash ^^^ DESTROYS ^^^ a Giant! [-96]	-	+
+1797437638	coin	DaBot	50	40066	dungeon.are	+2	loot	autoloot	corpse of a Giant	6121110565
+1797437638	coin	DaBot	50	40066	dungeon.are	+92	loot	(violence)	corpse of a Giant	6121110657
+1797437638	cmd	DaBot	50	40066	dungeon.are	standing	100	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 50 (5/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797437639	cmd	DaBot	50	40065	dungeon.are	standing	100	0	-	south		The shore of a frozen lake //   Somewhere ice cracks with a sound like a breaking bone.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797437640	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	south		A tunnel of blue ice //   Somewhere ice cracks with a sound like a breaking bone.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797437641	cmd	DaBot	50	40070	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Giant! [-84] // Your slash <<< ERADICATES >>> a Giant! [-179] // Your slash ^^^ DESTROYS ^^^ a Giant! [-110]	-	+
