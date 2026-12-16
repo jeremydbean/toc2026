@@ -47862,3 +47862,15 @@
 1797434822	cmd	DaBot	50	40041	dungeon.are	standing	100	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
 1797434823	laid	-	0	0	-	1427	component	62	a nightmare's hoof clipping	690	ofcol.are	scatter
 1797434824	cmd	DaBot	50	40052	dungeon.are	standing	100	0	-	north		A narrow ore chute //   Runes of oath and warning are cut deep into the stone above the doors. // Heat breathes up through grates in the floor from fires far below.	-	+
+1797434826	cmd	DaBot	50	40052	dungeon.are	standing	100	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797434827	cmd	DaBot	50	40052	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === A Scorched Giant! [-123] // Your slash ^^^ DESTROYS ^^^ A Scorched Giant! [-87] // A Scorched Giant parries your attack.	-	+
+1797434839	got	DaBot	50	40052	dungeon.are	39832	a Fine bracer	armor	50	13520100	autoloot	corpse of A Scorched Giant
+1797434839	coin	DaBot	50	40052	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	5421429678
+1797434839	coin	DaBot	50	40052	dungeon.are	+92	loot	(violence)	corpse of A Scorched Giant	5421429770
+1797434839	cmd	DaBot	50	40052	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (19/24 cleared), 110 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797434860	got	DaBot	50	40052	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Scorched Giant
+1797434860	coin	DaBot	50	40052	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	5421429772
+1797434860	coin	DaBot	50	40052	dungeon.are	+96	loot	(violence)	corpse of A Scorched Giant	5421429868
+1797434860	cmd	DaBot	50	40052	dungeon.are	standing	100	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 50 (20/24 cleared), 110 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797434861	cmd	DaBot	50	40053	dungeon.are	standing	100	0	-	east		A cart ramp going down //   Bellows the size of a house sag against the wall, their leather cracked. // Coal dust lies thick on every ledge, printed with heavy boots.  A steep	-	+
+1797434863	cmd	DaBot	50	40053	dungeon.are	standing	100	0	-	kill	foe	Bryndis the Unsleeping dodges your attack. // Bryndis the Unsleeping dodges your attack. // Bryndis the Unsleeping dodges your attack.	-	+
