@@ -48425,3 +48425,17 @@
 1797436253	cmd	DaBot	50	40199	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 50 (13/22 cleared), 112 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797436254	cmd	DaBot	50	40200	dungeon.are	standing	100	0	-	west		A stair going down //   The stink of sulphur hangs heavy here.  The air shimmers with heat, and // every breath burns.  Steps of black glass lead down toward a deeper,	-	+
 1797436256	cmd	DaBot	50	40200	dungeon.are	standing	100	0	-	kill	foe	Pyke the Long-Toothed dodges your attack. // Your slash misses Pyke the Long-Toothed. [-0] // Pyke the Long-Toothed dodges your attack.	-	+
+1797436340	got	DaBot	50	40200	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Pyke the Long-Toothed
+1797436340	got	DaBot	50	40200	dungeon.are	39830	a Cracked cape	armor	50	13520100	autoloot	corpse of Pyke the Long-Toothed
+1797436340	coin	DaBot	50	40200	dungeon.are	+2	loot	autoloot	corpse of Pyke the Long-Toothed	5773969817
+1797436340	coin	DaBot	50	40200	dungeon.are	+100	loot	(violence)	corpse of Pyke the Long-Toothed	5773969917
+1797436341	cmd	DaBot	50	40200	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 50 (14/22 cleared), 111 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
+1797436342	cmd	DaBot	50	40220	dungeon.are	standing	100	1	-	down		Found for you: Rimecoil, a band. // Not an upgrade: -2% damage per round over Thornloop, a band (+1 hidden). // Found for you: a Moth-eaten helm.	-	+
+1797436343	cmd	DaBot	50	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797436344	item	DaBot	50	40220	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=41 cond=100 inside=0	obj_update
+1797436344	item	DaBot	50	40220	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=75 cond=100 inside=0	obj_update
+1797436344	item	DaBot	50	40220	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797436344	laid	-	0	0	-	1671	herb	38	a foxglove flower	7621	ultima.are	scatter
+1797436344	laid	-	0	0	-	1672	herb	43	a sprig of hyssop	7702	ultima.are	scatter
+1797436344	cmd	DaBot	50	40221	dungeon.are	standing	100	0	-	west		A ruined forge //   The stone underfoot is warm, and in places hot to the touch.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797436346	cmd	DaBot	50	40221	dungeon.are	standing	100	0	-	cast	'vortex' foe	You call forth the power of the winds! // Your swirling death maims the Great Red Dragon! [-33]	-	-
