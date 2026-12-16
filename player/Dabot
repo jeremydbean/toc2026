@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797383183
+LogO 1797383262
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 25958
+Plyd 26037
 ListRemorts ~
 NumRemorts 0
 Note 0
@@ -40,7 +40,7 @@ Dungeon 42 1797379423 0 0 889
 DRenown 387 387 0 20803 12 20802 5 0 0 20803 2972 12 7 4 0 1 3 2 2 35 35 11 4 4 -
 DMastery void 3
 DMastery crypt 3
-HMV  358 536 527 1345 286 286
+HMV  329 536 706 1345 286 286
 NewGold 440
 NewPlat 27
 NewCopp 6232
@@ -111,7 +111,7 @@ AchCount dungeon-bounties 5
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797383183
+LastOut  1797383262
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -170,7 +170,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 450 1345 286
-Cond 0 12 12
+Cond 0 11 11
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -1123,21 +1123,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  16
-Cost 40832
-Cond 100
-Repd 0
-Val  16 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -1201,21 +1186,6 @@ Cond 100
 Repd 0
 Val  16 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  17
-Cost 43384
-Cond 100
-Repd 0
-Val  17 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
@@ -1762,7 +1732,7 @@ ExtF 64
 Wear 15
 Lev  25
 Cost 510400
-Cond 100
+Cond 98
 Repd 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 25 -1 -2 24 0 0
@@ -2347,21 +2317,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  28
-Cost 142912
-Cond 100
-Repd 0
-Val  28 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39830
 Nest 0
 Name rusted cape junk~
@@ -2445,21 +2400,6 @@ ExDe grim breastplate oak magic provenance~ a Grim breastplate of the Oak, item 
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  29
-Cost 148016
-Cond 100
-Repd 0
-Val  29 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -2505,7 +2445,7 @@ ExtF 64
 Wear 1
 Lev  29
 Cost 1184128
-Cond 100
+Cond 99
 Repd 0
 Val  1 1 1 1 0
 AffD 'socket' 319 -1 2 0 0 0
@@ -2615,21 +2555,6 @@ ExDe sturdy vambraces common provenance~ Sturdy vambraces, item level 29.
 Quality: common; made for a warrior.
 Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379454000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  29
-Cost 148016
-Cond 100
-Repd 0
-Val  29 38 -1 -1 1
-Spell 1 'cure serious'
 End
 
 #O
