@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797459789
+LogO 1797459863
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 82332
+Plyd 82406
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 22 40 7
-MeleeRatio 1072 40
+SkillDamage 17 43 7
+MeleeRatio 1206 43
 Scro 22
 Room 39800
 Dungeon 76 1797460024 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  173 255 266 306 226 228
+HMV  166 255 267 306 218 228
 NewGold 24
 NewPlat 12664
-NewCopp 779
+NewCopp 829
 NewSilv 35
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2360
+AchKills 2365
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797459789
+LastOut  1797459863
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 441
-Exp  17699
+Exp  18292
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -240,8 +240,8 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -1
 Alig  -1000
-Hit   2
-Dam   4
+Hit   5
+Dam   5
 ACs 78 78 78 81
 Attr 13 13 13 13 13 9
 AMod 1 10 10 4 10 0
@@ -311,10 +311,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'   6   2   1  19          0          0
-AffD 'giant strength'   3   2   1   1          0          0
-AffD 'sanctuary'  26  58   0   0        128          0
-AffD 'haste'  25  58   3   2    2097152          0
+AffD 'bless'   7   9   1  19          0          0
+AffD 'bless'   7   9   2  18          0          0
+AffD 'giant strength'   6   1   1  19          0          0
+AffD 'giant strength'   3   1   1   1          0          0
+AffD 'sanctuary'  25  57   0   0        128          0
+AffD 'haste'  25  57   3   2    2097152          0
 End
 
 #O
@@ -3817,7 +3819,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 166 0 0
+Val  0 0 165 0 0
 End
 
 #O
@@ -4410,6 +4412,25 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39833
+Nest 0
+Name signet hawk magic~
+ShD  a signet of the Hawk~
+Desc A signet of the Hawk lies here.~
+ExtF 64
+Wear 1
+Lev  7
+Cost 1428
+Cond 100
+Repd 0
+Affect -1 7 -1 1 18 0 0
+ExDe signet hawk magic provenance~ a signet of the Hawk, item level 7.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459838000.
+~
 End
 
 #STASH
