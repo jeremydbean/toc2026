@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797460270
+LogO 1797460323
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 82813
+Plyd 82866
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 25 58 9
-MeleeRatio 1061 58
+SkillDamage 29 60 9
+MeleeRatio 1049 60
 Scro 22
 Room 39800
 Dungeon 77 1797461413 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  178 286 278 359 242 242
+HMV  181 286 279 359 242 242
 NewGold 25
 NewPlat 12664
-NewCopp 80
+NewCopp 120
 NewSilv 4
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2381
+AchKills 2384
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797460270
+LastOut  1797460323
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -204,7 +204,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 720
-Exp  21480
+Exp  21797
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -240,8 +240,8 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -1
 Alig  -1000
-Hit   6
-Dam   4
+Hit   4
+Dam   2
 ACs 78 78 78 78
 Attr 13 13 13 13 13 9
 AMod 0 10 10 5 10 0
@@ -311,10 +311,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'   5   2   1  19          0          0
-AffD 'bless'   5   2   2  18          0          0
-AffD 'sanctuary'  25  59   0   0        128          0
-AffD 'haste'  25  59   3   2    2097152          0
+AffD 'poison'   9   1   0   0          0          0
+AffD 'bless'   4   1   1  19          0          0
+AffD 'bless'   5   1   2  18          0          0
+AffD 'sanctuary'  25  58   0   0        128          0
+AffD 'haste'  25  58   3   2    2097152          0
 End
 
 #O
@@ -3817,7 +3818,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 158 0 0
+Val  0 0 157 0 0
 End
 
 #O
@@ -3841,7 +3842,7 @@ End
 #O
 Vnum 3701
 Nest 0
-Wear 16
+Wear -1
 Cost 0
 Cond 100
 Repd 0
@@ -4516,6 +4517,54 @@ Cond 100
 Repd 0
 Val  9 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name plain shortsword common~
+ShD  a Plain shortsword~
+Desc A Plain shortsword lies here.~
+Wear 16
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 10 3 0
+ExDe plain shortsword common provenance~ a Plain shortsword, item level 9.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Starless Reach (run 77), 2026-12-16; serial 1797460288000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #STASH
