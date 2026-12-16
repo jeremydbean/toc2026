@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797405037
+LogO 1797405086
 Vers 4
 Prom ~
 Race human~
@@ -26,27 +26,27 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 47807
+Plyd 47856
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 9 864 50
-MeleeRatio 2026 864
+SkillDamage 9 866 50
+MeleeRatio 2012 866
 Scro 22
 Room 39800
-Dungeon 50 1797405038 20803 216 889
-DRenown 620 620 0 20803 185 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+Dungeon 50 1797405038 20803 243 889
+DRenown 624 624 0 20803 189 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 8
 DMastery crypt 4
 DMastery cave 4
 DMastery bandit 1
-HMV  1279 1279 15 1989 394 394
+HMV  1279 1279 27 1989 394 394
 NewGold 7718
 NewPlat 1834
-NewCopp 4984
+NewCopp 5187
 NewSilv 432
 BankCP 0
 IntTime 1797343562
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 893
+AchKills 895
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -124,7 +124,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 98
 AchCount dungeon-runs 10
-AchCount dungeon-floors 28
+AchCount dungeon-floors 29
 AchCount dungeon-bosses 10
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 4
@@ -134,7 +134,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797405037
+LastOut  1797405086
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797359060
@@ -145,7 +145,7 @@ SesKill  664
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6086
+QuestPnts 6113
 Exp  100109
 Act  66812
 AfBy 2097280
@@ -184,7 +184,7 @@ Save  -3
 Alig  -1000
 Hit   11
 Dam   45
-ACs 58 58 58 58
+ACs -2 -2 -2 -2
 Attr 13 13 13 13 13 9
 AMod 10 10 10 6 12 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -194,7 +194,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 21 21
+Cond 0 20 20
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -262,8 +262,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  50   7   3   2    2097152          0
-AffD 'sanctuary'  35  48   0   0        128          0
+AffD 'stone skin'  50   9 -60  17          0          0
+AffD 'haste'  50  59   3   2    2097152          0
+AffD 'sanctuary'  35  59   0   0        128          0
 End
 
 #O
@@ -4314,6 +4315,44 @@ Affect -1 50 -1 1 18 0 0
 ExDe signet valhalla magic provenance~ a signet of Valhalla, item level 50.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404967000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name warding cape boar magic~
+ShD  a Warding cape of the Boar~
+Desc A Warding cape of the Boar lies here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 1 5 0 0
+Affect -1 50 -1 1 1 0 0
+Affect -1 50 -1 -10 17 0 0
+ExDe warding cape boar magic provenance~ a Warding cape of the Boar, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797405060000.
 ~
 End
 
