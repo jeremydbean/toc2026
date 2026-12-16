@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797390894
+LogO 1797390961
 Vers 4
 Prom ~
 Race human~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 33669
+Plyd 33736
 ListRemorts ~
 NumRemorts 0
 Note 0
 CarryN 1500
 CarryW 1500
-SkillDamage 314 600 43
-MeleeRatio 1584 600
+SkillDamage 321 601 43
+MeleeRatio 1580 601
 Scro 22
 Room 39800
 Dungeon 44 1797386647 0 0 889
-DRenown 526 526 0 20803 91 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
+DRenown 533 533 0 20803 98 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DMastery void 5
 DMastery crypt 3
 DMastery cave 2
-HMV  665 665 817 1739 352 352
+HMV  662 665 87 1739 352 352
 NewGold 711
 NewPlat 86
-NewCopp 8341
+NewCopp 8435
 NewSilv 45
 BankCP 0
 IntTime 1797343562
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 629
+AchKills 630
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -109,7 +109,7 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 AchCount repairs 33
 AchCount dungeon-runs 6
-AchCount dungeon-floors 20
+AchCount dungeon-floors 21
 AchCount dungeon-bosses 6
 AchCount dungeon-epics 3
 AchCount dungeon-legendaries 3
@@ -118,7 +118,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2494 3700 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797390894
+LastOut  1797390961
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797343526
@@ -129,10 +129,10 @@ SesKill  59
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4841
-Exp  86335
+QuestPnts 5071
+Exp  86611
 Act  66812
-AfBy 2097280
+AfBy 128
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -170,7 +170,7 @@ Hit   7
 Dam   39
 ACs 56 56 56 56
 Attr 13 13 13 13 13 9
-AMod 5 10 10 4 11 0
+AMod 5 10 10 0 11 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -178,7 +178,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 607 1739 352
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -245,8 +245,7 @@ Grant 'torment'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'  41   7   0   0        128          0
-AffD 'haste'  40   0   4   2    2097152          0
+AffD 'sanctuary'  41   6   0   0        128          0
 End
 
 #O
@@ -3679,6 +3678,24 @@ Val  9 9 9 9 0
 ExDe moth-eaten boots junk provenance~ Moth-eaten boots, item level 43.
 Quality: junk; made for a warrior.
 Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390848000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name fine band common~
+ShD  a Fine band~
+Desc A Fine band lies here.~
+Wear -1
+Lev  43
+Cost 658158
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe fine band common provenance~ a Fine band, item level 43.
+Quality: common; made for a warrior.
+Found by DaBot on floor 5 of The Starless Reach (run 44), 2026-12-16; serial 1797390959000.
 ~
 End
 
