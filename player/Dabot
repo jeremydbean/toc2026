@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797445284
+LogO 1797445324
 Vers 4
 Prom ~
 Race human~
@@ -26,21 +26,21 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 67827
+Plyd 67867
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 14 1000 51
-MeleeRatio 2192 1000
+SkillDamage 13 1000 51
+MeleeRatio 2214 1000
 Scro 22
 Room 39800
-Dungeon 65 1797445551 20803 1558 817
+Dungeon 0 1797445551 20803 1590 817
 DRenown 735 735 0 20803 300 20803 7 0 0 20803 2972 15 7 4 4 1 3 3 2 35 35 11 4 4 -
 DungeonTier 1
-DMastery void 11
+DMastery void 12
 DMastery crypt 5
 DMastery cave 6
 DMastery bandit 2
@@ -48,10 +48,10 @@ DMastery forge 2
 DMastery ember 1
 DMastery frost 2
 DMastery fungal 1
-HMV  1298 1298 6 2030 400 400
+HMV  1267 1298 6 2030 400 400
 NewGold 79
 NewPlat 9211
-NewCopp 5731
+NewCopp 5834
 NewSilv 65
 BankCP 0
 IntTime 1797429962
@@ -60,7 +60,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1814
+AchKills 1815
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,9 +134,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 98
-AchCount dungeon-runs 23
+AchCount dungeon-runs 24
 AchCount dungeon-floors 64
-AchCount dungeon-bosses 23
+AchCount dungeon-bosses 24
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 5
 AchCount gems-combined 27
@@ -145,7 +145,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2497 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797445284
+LastOut  1797445324
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -156,8 +156,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 146
-Exp  104377
+QuestPnts 162
+Exp  105221
 Act  66812
 AfBy 2621568
 Comm 24576
@@ -195,7 +195,7 @@ Save  -12
 Alig  -1000
 Hit   22
 Dam   79
-ACs 27 27 27 27
+ACs 28 28 28 28
 Attr 13 13 13 13 13 9
 AMod 20 10 10 5 15 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -8346,9 +8346,10 @@ ExtF 64
 Wear 11
 Lev  50
 Cost 54080400
-Cond 100
+Cond 90
 Repd 0
-Val  8 8 8 8 0
+ArmorLost 1 1 1 1
+Val  7 7 7 7 0
 AffD 'socket' 136 -1 -2 24 0 0
 AffD 'socket' 36 -1 -4 17 0 0
 Affect -1 50 -1 1 5 0 0
@@ -9980,6 +9981,34 @@ ExDe stout signet bear magic provenance~ a Stout signet of the Bear, item level 
 Quality: magic; made for a warrior.
 Found by DaBot on floor 4 of The Hollow Between (run 65), 2026-12-16; serial 1797445242000.
 ~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name fine cuff common~
+ShD  a Fine cuff~
+Desc A Fine cuff lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe fine cuff common provenance~ a Fine cuff, item level 51.
+Quality: common; made for a warrior.
+Found by DaBot on floor 4 of The Hollow Between (run 65), 2026-12-16; serial 1797445323000.
+~
+End
+
+#O
+Vnum 39904
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #END

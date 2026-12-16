@@ -52114,3 +52114,11 @@
 1797445242	cmd	DaBot	51	40104	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 51 (4/17 cleared), 106 min left. // Below waits Xoth Hunger at the Edge: Vampiric. // This run: +0.2 levels (cap 0), 2377 experience, 32 quest points.	-	+
 1797445243	cmd	DaBot	51	40107	dungeon.are	standing	100	0	-	north		The heart of the rift //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.  A pit of	-	+
 1797445244	cmd	DaBot	51	40107	dungeon.are	standing	100	1	-	kill	foe	Your slash misses Xoth Hunger at the Edge. [-0] // Your slash MANGLES Xoth Hunger at the Edge! [-55] // Xoth Hunger at the Edge parries your attack.	-	+
+1797445323	got	DaBot	51	40107	dungeon.are	39832	a Fine cuff	armor	51	13790502	autoloot	corpse of Xoth Hunger at the Edge
+1797445323	got	DaBot	51	40107	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Xoth Hunger at the Edge
+1797445323	coin	DaBot	51	40107	dungeon.are	+1	loot	autoloot	corpse of Xoth Hunger at the Edge	9211802232
+1797445323	coin	DaBot	51	40107	dungeon.are	+102	loot	(violence)	corpse of Xoth Hunger at the Edge	9211802334
+1797445323	cmd	DaBot	51	40107	dungeon.are	standing	97	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 51 (4/17 cleared), 104 min left. // This run: +0.3 levels (cap 0), 3221 experience, 48 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797445324	item	DaBot	51	40107	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797445324	cmd	DaBot	51	39800	dungeon.are	standing	97	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797445324	cmd	DaBot	51	39800	dungeon.are	standing	97	0	-	dungeon	leave	You are not in a dungeon.	-	-
