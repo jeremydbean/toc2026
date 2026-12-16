@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797428179
+LogO 1797428252
 Vers 4
 Prom ~
 Race human~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 51181
+Plyd 51254
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 137 978 50
-MeleeRatio 1908 978
+SkillDamage 267 982 50
+MeleeRatio 1784 982
 Scro 22
 Room 39800
 Dungeon 53 1797429336 20803 388 889
@@ -44,10 +44,10 @@ DMastery void 8
 DMastery crypt 4
 DMastery cave 6
 DMastery bandit 1
-HMV  1206 1282 1720 1989 394 394
+HMV  1226 1282 1276 1989 394 394
 NewGold 23
 NewPlat 2805
-NewCopp 253
+NewCopp 641
 NewSilv 90
 BankCP 0
 IntTime 1797343562
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1007
+AchKills 1011
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -136,7 +136,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2494 2505 3700 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797428179
+LastOut  1797428252
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -196,7 +196,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 1247 1989 394
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
@@ -264,11 +264,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  50   6   4  19          0          0
-AffD 'bless'  50   6   7  18          0          0
-AffD 'infravision'  43  68   0   0        512          0
-AffD 'haste'  35  59   3   2    2097152          0
-AffD 'sanctuary'  21  59   0   0        128          0
+AffD 'bless'  49   5   4  19          0          0
+AffD 'bless'  50   5   7  18          0          0
+AffD 'infravision'  42  67   0   0        512          0
+AffD 'haste'  35  58   3   2    2097152          0
+AffD 'sanctuary'  21  58   0   0        128          0
 End
 
 #O
@@ -4909,6 +4909,50 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name superior gloves magic~
+ShD  Superior gloves~
+Desc Superior gloves lie here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe superior gloves magic provenance~ Superior gloves, item level 50.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of The Deepforge of Khazrun (run 53), 2026-12-16; serial 1797428214000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #O
