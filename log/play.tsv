@@ -34862,3 +34862,51 @@
 1797537605	cmd	DaBot	55	4501	dresden_xmas.are	standing	93	0	-	south		Before an open doorway. //   You are standing before an open doorway which has a few steps that lead down // into the stone building.  You think you see something etched into the stone by	-	+
 1797537605	area	DaBot	55	39800	dungeon.are	dresden_xmas.are	dungeon.are	39	goto
 1797537605	cmd	DaBot	55	39800	dungeon.are	standing	93	9	-	goto	dungeon	The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797537606	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'rimestride elestair'	A) Rimestride of Elestair -- Epic, item level 55 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797537608	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'stormbrow coif'	A) Stormbrow, a coif -- Rare, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797537609	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'grimmantle mahn-tor'	A) Grimmantle of Mahn-Tor -- Epic, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797537611	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'nightbite dirk'	A) Nightbite, a dirk -- Rare, item level 55 // B) Runereaver, a stiletto -- Rare, item level 55 (worn) //                        A            B	-	+
+1797537612	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'ironcinch girdle'	A) Ironcinch, a girdle -- Rare, item level 55 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797537614	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'gloomband bracer'	A) Gloomband, a bracer -- Rare, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797537616	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'hollowgrasp gauntlets'	A) Hollowgrasp gauntlets -- Rare, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797537617	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'grimmail hauberk'	A) Grimmail, a hauberk -- Rare, item level 54 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797537619	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'gloomstride sabatons'	A) Gloomstride sabatons -- Rare, item level 54 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797537620	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'hollowcuff bracer'	A) Hollowcuff, a bracer -- Rare, item level 54 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797537622	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'wrathcharm torc'	A) Wrathcharm, a torc -- Rare, item level 54 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797537623	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'oakcinch sash'	A) Oakcinch, a sash -- Rare, item level 53 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797537625	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'gloombrace armguards'	A) Gloombrace armguards -- Rare, item level 53 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797537626	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'hollowmantle cloak'	A) Hollowmantle, a cloak -- Rare, item level 53 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797537628	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'thornbinding sash'	A) Thornbinding, a sash -- Rare, item level 53 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797537629	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'duskedge hatchet'	A) Duskedge, a hatchet -- Rare, item level 53 // B) Runereaver, a stiletto -- Rare, item level 55 (worn) //                        A            B	-	+
+1797537631	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	compare	'gravebrow draga'	A) Gravebrow of Draga -- Epic, item level 53 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797537632	cmd	DaBot	55	39800	dungeon.are	standing	93	25	-	wear	upgrade	You stop using a cuff of Breas. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797537632	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797537633	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797537633	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	socket	'radiant emerald' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (122% of the best of its kind; a epic piece holds 96%).'	-	-
+1797537633	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797537634	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797537634	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	socket	'perfect amethyst' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (113% of the best of its kind; a epic piece holds 96%).'	-	-
+1797537635	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797537636	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797537636	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	socket	'flawless topaz' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (108% of the best of its kind; a epic piece holds 96%).'	-	-
+1797537637	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797537638	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797537638	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	socket	'clear topaz' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (108% of the best of its kind; a epic piece holds 96%).'	-	-
+1797537639	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797537640	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797537640	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	socket	'radiant emerald' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'A radiant emerald is too fine a stone for Wrathcoil, a signet: it wants a piece of level 36 or more.'	-	-
+1797537641	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797537642	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797537642	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	socket	'perfect amethyst' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Wrathcoil, a signet (133% of the best of its kind; a rare piece holds 90%).'	-	-
+1797537643	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797537644	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797537644	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	socket	'flawless topaz' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Wrathcoil, a signet (112% of the best of its kind; a rare piece holds 90%).'	-	-
+1797537645	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797537646	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797537646	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	socket	'clear topaz' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Wrathcoil, a signet (112% of the best of its kind; a rare piece holds 90%).'	-	-
+1797537647	cmd	DaBot	55	39800	dungeon.are	standing	93	1	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797537649	cmd	DaBot	55	39800	dungeon.are	standing	93	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797537649	area	DaBot	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	44	walkto
+1797537661	cmd	DaBot	55	4504	dresden_xmas.are	standing	93	0	-	practice		steal              100%  peek               100%  search             100%   // aggrostab          100%   // You have 89 practice sessions left.	-	-
+1797537662	cmd	DaBot	55	4504	dresden_xmas.are	standing	93	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797537665	cmd	DaBot	55	4507	dresden_xmas.are	standing	93	0	-	practice		dirt kicking       100%  second attack      100%  trip               100%   // backstab           100%   // You have 89 practice sessions left.	-	-
