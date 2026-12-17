@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797478827
+LogO 1797478892
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 101221
+Plyd 101286
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 293 618 48
-MeleeRatio 1471 618
+SkillDamage 278 621 48
+MeleeRatio 1589 621
 Scro 22
 Room 39800
 Dungeon 88 1797479157 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1082 1710 362 1417 515 515
-NewGold 596
-NewPlat 13037
-NewCopp 3622
-NewSilv 587
+HMV  1113 1710 365 1417 515 515
+NewGold 648
+NewPlat 13040
+NewCopp 3988
+NewSilv 590
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2998
+AchKills 3001
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797478827
+LastOut  1797478892
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5889
-Exp  111262
+Exp  111620
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  43   6   9  26          0          0
-AffD 'haste'  35  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'luck'  43   5   9  26          0          0
+AffD 'haste'  35  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -4822,6 +4822,39 @@ Val  8 8 8 8 0
 ExDe plain bracer common provenance~ a Plain bracer, item level 48.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of The Cinder Halls (run 88), 2026-12-17; serial 1797478812000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  48
+Cost 367344
+Cond 100
+Repd 0
+Val  48 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name battleworn armband junk~
+ShD  a Battleworn armband~
+Desc A Battleworn armband lies here.~
+Wear -1
+Lev  48
+Cost 734688
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe battleworn armband junk provenance~ a Battleworn armband, item level 48.
+Quality: junk; made for a thief.
+Found by DaBot on floor 4 of The Cinder Halls (run 88), 2026-12-17; serial 1797478881000.
 ~
 End
 
