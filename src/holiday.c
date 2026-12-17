@@ -52,6 +52,7 @@
 #include "merc.h"
 #include "interp.h"
 #include "list.h"
+#include "dungeon.h"
 #include "holiday_rules.h"
 
 enum { RULE_FIXED, RULE_EASTER, RULE_THANKSGIVING };
@@ -81,7 +82,7 @@ static const HOLIDAY holidays[] =
       "It is the Feast of Winter Veil! Tinsel the gift elf is in the Oak Tree "
       "Square, and every creature in the world carries a little gift.",
       "$n gestures to the small evergreen decorated behind the counter. 'Happy Winter Veil!'",
-      OBJ_VNUM_SEASONAL_GIFT, 15,
+      OBJ_VNUM_SEASONAL_GIFT, 2,
       MOB_VNUM_VENDOR_WINTER, { OBJ_VNUM_ELF_HAT, OBJ_VNUM_SPICED_CIDER, 0 },
       "Tinsel the Winter Veil gift elf has skipped into Dresden's Oak Tree "
       "Square with holiday gifts and treats for sale!",
@@ -623,6 +624,112 @@ void holiday_eaten( CHAR_DATA *ch, int vnum )
         }
         return;
     }
+}
+
+/* do_open on a Winter Veil wrapped gift (#29901): unwraps the present into
+   a festive surprise with a small chance of rare/epic gear or a rare item. */
+bool holiday_open_gift( CHAR_DATA *ch, OBJ_DATA *obj )
+{
+    char buf[MAX_STRING_LENGTH];
+    int roll, lv;
+
+    if ( ch == NULL || obj == NULL || obj->pIndexData == NULL
+    ||   obj->pIndexData->vnum != OBJ_VNUM_SEASONAL_GIFT )
+        return false;
+    if ( IS_NPC(ch) )
+        return true;
+    if ( obj->carried_by != ch )
+    {
+        act( "Pick up $p first before unwrapping it.", ch, obj, NULL, TO_CHAR );
+        return true;
+    }
+
+    act( "You pull the golden ribbon and unwrap $p!", ch, obj, NULL, TO_CHAR );
+    act( "$n pulls the golden ribbon and unwraps $p!", ch, obj, NULL, TO_ROOM );
+    extract_obj( obj );
+
+    lv = URANGE( 1, ch->level, 54 );
+    roll = number_range( 1, 100 );
+
+    if ( roll <= 6 )
+    {
+        /* 6%: Rare (80%) or Epic (20%) gear tailored to the player's class & level. */
+        int qual = number_percent() <= 20 ? DQUALITY_EPIC : DQUALITY_RARE;
+        OBJ_DATA *prize = dungeon_roll_loot( ch, lv, DLOOT_MINI, qual );
+
+        if ( prize != NULL )
+        {
+            obj_to_char( prize, ch );
+            act( "{0DA Winter Veil marvel!  Inside you find $p!{00", ch, prize, NULL, TO_CHAR );
+            act( "$n gasps in delight and lifts $p from the wrapping paper!", ch, prize, NULL, TO_ROOM );
+            dungeon_upgrade_line( ch, prize );
+            return true;
+        }
+    }
+
+    if ( roll <= 14 )
+    {
+        /* 8%: A gleaming dungeon gem or seasonal rare item (elf hat / spiced cider). */
+        OBJ_DATA *prize = NULL;
+
+        if ( number_percent() <= 50 )
+            prize = dungeon_roll_gem( ch, lv, DLOOT_MINI );
+        if ( prize == NULL )
+            prize = holiday_make( number_percent() <= 50 ? OBJ_VNUM_ELF_HAT : OBJ_VNUM_SPICED_CIDER );
+        if ( prize != NULL )
+        {
+            obj_to_char( prize, ch );
+            act( "{0CInside the wrapping paper you find $p!{00", ch, prize, NULL, TO_CHAR );
+            return true;
+        }
+    }
+
+    if ( roll <= 24 )
+    {
+        /* 10%: Winter Veil luck & festive blessing. */
+        luck_grant( ch, 2, 6, true );
+        holiday_cast( "bless", UMAX( 15, ch->level ), ch, ch );
+        holiday_cast( "haste", UMAX( 15, ch->level ), ch, ch );
+        snprintf( buf, sizeof(buf),
+                  "{0AA shimmering Winter Veil star rises from the paper and settles over you!{00\n\r"
+                  "Your luck is %+d (at most %+d) for the next %d hours.\n\r",
+                  luck_timed( ch ), LUCK_TIMED_MAX, luck_hours( ch ) );
+        send_to_char( buf, ch );
+        return true;
+    }
+
+    if ( roll <= 48 )
+    {
+        /* 24%: Pouch of quest points (15-45). */
+        int qp = number_range( 15, 45 );
+
+        ch->questpoints += qp;
+        snprintf( buf, sizeof(buf),
+                  "{0DInside you find a gleaming Winter Veil token worth %d quest points!{00\n\r",
+                  qp );
+        send_to_char( buf, ch );
+        return true;
+    }
+
+    if ( roll <= 76 )
+    {
+        /* 28%: Silver coins scaled by level. */
+        long silver = (long) UMAX( 25, number_range( lv * 2, lv * 5 ) );
+
+        ch->new_silver += silver;
+        snprintf( buf, sizeof(buf),
+                  "{06Inside you find a velvet pouch jingling with %ld silver coins!{00\n\r",
+                  silver );
+        send_to_char( buf, ch );
+        return true;
+    }
+
+    /* 24%: Cozy holiday treat & restoration. */
+    send_to_char( "{06Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you!{00\n\r", ch );
+    holiday_cast( "refresh", UMAX( 15, ch->level ), ch, ch );
+    holiday_cast( "cure serious", UMAX( 15, ch->level ), ch, ch );
+    holiday_cast( "bless", UMAX( 15, ch->level ), ch, ch );
+    return true;
 }
 
 /* do_give, once a thing has changed hands: a rose given to another

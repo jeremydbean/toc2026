@@ -2339,6 +2339,10 @@ void do_open( CHAR_DATA *ch, char *argument )
 	if ( hp_trial_envelope_look( ch, arg ) )
 	    return;
 
+	/* Winter Veil wrapped gifts unwrap to a festive surprise (holiday.c). */
+	if ( holiday_open_gift( ch, obj ) )
+	    return;
+
 	  if(obj->trapped != NULL)
 	  {
 	    CHAR_DATA *temp_ch;

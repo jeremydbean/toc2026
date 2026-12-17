@@ -5459,6 +5459,7 @@ void        holiday_corpse_drop     ( OBJ_DATA *corpse, CHAR_DATA *victim );
 void        holiday_eaten           ( CHAR_DATA *ch, int vnum );
 bool        holiday_snack           ( OBJ_DATA *obj );
 bool        holiday_given           ( CHAR_DATA *ch, CHAR_DATA *victim, OBJ_DATA *obj );
+bool        holiday_open_gift       ( CHAR_DATA *ch, OBJ_DATA *obj );
 bool        holiday_dropped         ( CHAR_DATA *ch, OBJ_DATA *obj );
 void        holiday_kill            ( CHAR_DATA *ch, CHAR_DATA *victim );
 /* luck.c: luck is the sixth stat, LCK (owner, 2026-12-03). LUCK_NEUTRAL
