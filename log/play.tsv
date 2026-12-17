@@ -33731,3 +33731,21 @@
 1797534968	cmd	DaBot	55	40199	dungeon.are	standing	99	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 55 (8/17 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797534969	cmd	DaBot	55	40200	dungeon.are	standing	99	0	-	north		A tidal cistern //   Shells crunch underfoot among the bones of drowned things.  The air is // damp and heavy, and every sound echoes.	-	+
 1797534970	cmd	DaBot	55	40200	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the kraken! [-262] // Your backstab >>> ANNIHILATES <<< the kraken! [-231] // Your backstab does UNSPEAKABLE things to the kraken! [-320]	-	-
+1797534982	got	DaBot	55	40200	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of the kraken
+1797534982	coin	DaBot	55	40200	dungeon.are	+2	loot	autoloot	corpse of the kraken	20680243217
+1797534982	coin	DaBot	55	40200	dungeon.are	+106	loot	(violence)	corpse of the kraken	20680243323
+1797534983	cmd	DaBot	55	40200	dungeon.are	standing	100	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 55 (9/17 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797534984	cmd	DaBot	55	40201	dungeon.are	standing	100	0	-	west		A collapsed sea cave //   Cold water swirls about your knees, smelling of salt and rot.  The water // here is very still and very black.	-	+
+1797534985	cmd	DaBot	55	40201	dungeon.are	standing	100	0	-	kill	foe	The kraken parries your attack. // The kraken parries your attack. // Your stab <<< ERADICATES >>> the kraken! [-151]	-	-
+1797535003	coin	DaBot	55	40201	dungeon.are	+2	loot	autoloot	corpse of the kraken	20680243325
+1797535003	coin	DaBot	55	40201	dungeon.are	+104	loot	(violence)	corpse of the kraken	20680243429
+1797535004	cmd	DaBot	55	40201	dungeon.are	standing	97	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 55 (10/17 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797535005	got	DaBot	55	40201	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797535005	cmd	DaBot	55	40201	dungeon.are	standing	97	0	-	get	key	You get a tarnished vault key.	-	-
+1797535006	cmd	DaBot	55	40202	dungeon.are	standing	97	0	-	west		A pool-filled chamber //   Shells crunch underfoot among the bones of drowned things.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1797535007	cmd	DaBot	55	40202	dungeon.are	standing	97	0	-	kill	foe	The kraken dodges your attack. // Your stab >>> ANNIHILATES <<< the kraken! [-233] // The kraken parries your attack.	-	+
+1797535018	coin	DaBot	55	40202	dungeon.are	+2	loot	autoloot	corpse of the kraken	20680243431
+1797535018	coin	DaBot	55	40202	dungeon.are	+108	loot	(violence)	corpse of the kraken	20680243539
+1797535019	cmd	DaBot	55	40202	dungeon.are	standing	99	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 55 (11/17 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797535020	cmd	DaBot	55	40203	dungeon.are	standing	99	0	-	north		A collapsed sea cave //   The walls are crusted with barnacles and pale coral.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797535021	cmd	DaBot	55	40203	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the carnivorous whale! [-280] // Your backstab does UNSPEAKABLE things to the carnivorous whale! [-357] // Your backstab misses the carnivorous whale. [-0]	-	-
