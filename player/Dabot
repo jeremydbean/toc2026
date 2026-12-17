@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797522094
+LogO 1797522132
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 144488
+Plyd 144526
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 179 972 53
 MeleeRatio 2052 972
 Scro 22
 Room 39800
-Dungeon 0 1797521589 20804 485 817
+Dungeon 95 1797523332 20804 485 817
 DRenown 1096 1096 0 20804 271 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1392 1806 1558 1558 550 550
-NewGold 8632
-NewPlat 16045
-NewCopp 6993
-NewSilv 421
+HMV  1402 1830 1549 1558 550 550
+NewGold 49
+NewPlat 16390
+NewCopp 57
+NewSilv 58
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797522094
+LastOut  1797522132
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -252,8 +252,8 @@ TutSchool 1
 Save  -6
 Alig  -1000
 Hit   33
-Dam   68
-ACs 19 19 19 19
+Dam   65
+ACs 11 11 11 11
 Attr 13 13 13 13 13 9
 AMod 3 10 10 12 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52   1   4  19          0          0
-AffD 'bless'  53   1   7  18          0          0
-AffD 'haste'  26  51   4   2    2097152          0
-AffD 'sanctuary'  21  51   0   0        128          0
+AffD 'bless'  52   0   4  19          0          0
+AffD 'bless'  53   0   7  18          0          0
+AffD 'haste'  26  50   4   2    2097152          0
+AffD 'sanctuary'  21  50   0   0        128          0
 End
 
 #O
@@ -3229,27 +3229,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sleeves draga magic~
-ShD  sleeves of Draga~
-Desc Sleeves of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  38
-Cost 1163256
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 38 -1 1 19 0 0
-AffD 'socket' 24 -1 1 2 0 0
-ExDe sleeves draga magic provenance~ sleeves of Draga, item level 38.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473554000.
-~
-End
-
-#O
 Vnum 39823
 Nest 0
 Name nighthide robe rare~
@@ -5461,7 +5440,7 @@ Name cuff breas magic~
 ShD  a cuff of Breas~
 Desc A cuff of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  53
 Cost 28662612
 Cond 100
@@ -5620,21 +5599,33 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
+Vnum 39837
 Nest 0
-Name plain armguards common~
-ShD  Plain armguards~
-Desc Plain armguards lie here.~
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
 Wear -1
 Lev  53
-Cost 14331306
+Cost 7165653
 Cond 100
 Repd 0
-Val  13 13 13 13 0
-ExDe plain armguards common provenance~ Plain armguards, item level 53.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Burning Below (run 94), 2026-12-17; serial 1797520470000.
-~
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
@@ -5653,112 +5644,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name frayed signet junk~
-ShD  a Frayed signet~
-Desc A Frayed signet lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe frayed signet junk provenance~ a Frayed signet, item level 53.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Burning Below (run 94), 2026-12-17; serial 1797520588000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  53
-Cost 7165653
-Cond 100
-Repd 0
-Val  53 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine torc common~
-ShD  a Fine torc~
-Desc A Fine torc lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine torc common provenance~ a Fine torc, item level 53.
-Quality: common; made for a monk.
-Found by DaBot on floor 1 of The Burning Below (run 94), 2026-12-17; serial 1797520627000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  53
-Cost 7165653
-Cond 100
-Repd 0
-Val  53 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name keen sabatons fox magic~
-ShD  Keen sabatons of the Fox~
-Desc Keen sabatons of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 3 18 0 0
-Affect -1 53 -1 2 2 0 0
-ExDe keen sabatons fox magic provenance~ Keen sabatons of the Fox, item level 53.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Burning Below (run 94), 2026-12-17; serial 1797520696000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name cracked hood junk~
-ShD  a Cracked hood~
-Desc A Cracked hood lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe cracked hood junk provenance~ a Cracked hood, item level 53.
-Quality: junk; made for a necromancer.
-Found by DaBot on floor 1 of The Burning Below (run 94), 2026-12-17; serial 1797520708000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5786,28 +5671,6 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name keen breastplate valhalla magic~
-ShD  a Keen breastplate of Valhalla~
-Desc A Keen breastplate of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 53 -1 3 18 0 0
-Affect -1 53 -1 2 19 0 0
-Affect -1 53 -1 2 18 0 0
-ExDe keen breastplate valhalla magic provenance~ a Keen breastplate of Valhalla, item level 53.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Burning Below (run 94), 2026-12-17; serial 1797520876000.
-~
 End
 
 #O
@@ -5833,25 +5696,6 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine mantle common~
-ShD  a Fine mantle~
-Desc A Fine mantle lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine mantle common provenance~ a Fine mantle, item level 53.
-Quality: common; made for a necromancer.
-Found by DaBot on floor 2 of The Burning Below (run 94), 2026-12-17; serial 1797520933000.
-~
 End
 
 #O
@@ -5882,27 +5726,6 @@ Cond 100
 Repd 0
 Val  53 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name grim cuff magic~
-ShD  a Grim cuff~
-Desc A Grim cuff lies here.~
-ExtF 64
-Wear 14
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 3 19 0 0
-ExDe grim cuff magic provenance~ a Grim cuff, item level 53.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Burning Below (run 94), 2026-12-17; serial 1797520996000.
-~
 End
 
 #O
@@ -5959,25 +5782,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name sound shield common~
-ShD  a Sound shield~
-Desc A Sound shield lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound shield common provenance~ a Sound shield, item level 53.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Burning Below (run 94), 2026-12-17; serial 1797521209000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6020,24 +5824,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name rusted tower shield junk~
-ShD  a Rusted tower shield~
-Desc A Rusted tower shield lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe rusted tower shield junk provenance~ a Rusted tower shield, item level 53.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Burning Below (run 94), 2026-12-17; serial 1797521362000.
-~
 End
 
 #O
@@ -6088,44 +5874,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy coif common~
-ShD  a Sturdy coif~
-Desc A Sturdy coif lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe sturdy coif common provenance~ a Sturdy coif, item level 53.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Burning Below (run 94), 2026-12-17; serial 1797521588000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name breastplate fox magic~
-ShD  a breastplate of the Fox~
-Desc A breastplate of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-Affect -1 53 -1 2 2 0 0
-ExDe breastplate fox magic provenance~ a breastplate of the Fox, item level 53.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Burning Below (run 94), 2026-12-17; serial 1797521603000.
-~
 End
 
 #O
@@ -6218,25 +5966,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name plain cloak common~
-ShD  a Plain cloak~
-Desc A Plain cloak lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain cloak common provenance~ a Plain cloak, item level 53.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Burning Below (run 94), 2026-12-17; serial 1797521497000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6252,25 +5981,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name plain sabatons common~
-ShD  Plain sabatons~
-Desc Plain sabatons lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain sabatons common provenance~ Plain sabatons, item level 53.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Burning Below (run 94), 2026-12-17; serial 1797521942000.
-~
-End
-
-#O
 Vnum 39830
 Nest 0
 Name hollowmantle cloak rare~
@@ -6283,7 +5993,7 @@ Cost 57325224
 Cond 100
 Repd 0
 Val  7 7 7 7 0
-AffD 'socket' 305 -1 1 0 0 0
+Affect -1 53 -1 1 5 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 53 -1 -4 24 0 0
 Affect -1 53 -1 -4 24 0 0
@@ -6292,6 +6002,16 @@ ExDe hollowmantle cloak rare provenance~ Hollowmantle, a cloak, item level 53.
 Quality: rare; made for a necromancer.
 Found by DaBot on floor 4 of The Burning Below (run 94), 2026-12-17; serial 1797522092000.
 ~
+End
+
+#O
+Vnum 39914
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #O

@@ -59834,3 +59834,35 @@
 1797522120	cmd	DaBot	53	39800	dungeon.are	standing	77	0	-	compare	'fine torc'	A) a Fine torc -- Common, item level 53 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
 1797522122	cmd	DaBot	53	39800	dungeon.are	standing	77	0	-	compare	'frayed signet'	A) a Frayed signet -- Junk, item level 53 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
 1797522124	cmd	DaBot	53	39800	dungeon.are	standing	77	0	-	compare	'plain armguards'	A) Plain armguards -- Common, item level 53 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797522125	cmd	DaBot	53	39800	dungeon.are	standing	77	0	-	compare	'cuff breas'	A) a cuff of Breas -- Magic, item level 53 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797522127	cmd	DaBot	53	39800	dungeon.are	standing	77	0	-	compare	'sleeves draga'	A) sleeves of Draga -- Magic, item level 38 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797522129	cmd	DaBot	53	39800	dungeon.are	standing	77	11	-	wear	upgrade	You stop using a Grim cuff. // You wear Doomband, a bracer around your left wrist. // You stop using Doomband, a bracer.	-	+
+1797522129	item	DaBot	53	39800	dungeon.are	39826	Plain sabatons	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39830	a Plain cloak	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39823	a breastplate of the Fox	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39824	a Sturdy coif	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39829	a Rusted tower shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39829	a Sound shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39832	a Grim cuff	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39830	a Fine mantle	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39823	a Keen breastplate of Valhalla	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39824	a Cracked hood	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39826	Keen sabatons of the Fox	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39834	a Fine torc	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39833	a Frayed signet	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	item	DaBot	53	39800	dungeon.are	39828	Plain armguards	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	got	DaBot	53	39800	dungeon.are	39914	a flawless emerald	treasure	24	1224960	salvage	-
+1797522129	item	DaBot	53	39800	dungeon.are	39828	sleeves of Draga	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797522129	coin	DaBot	53	39800	dungeon.are	+259126764	other	salvage	-	16390495857
+1797522129	cmd	DaBot	53	39800	dungeon.are	standing	76	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawless emerald. // 15 pieces: 259p 12g 67s 64c.	-	-
+1797522129	cmd	DaBot	53	39800	dungeon.are	standing	76	0	-	remove	'grim cuff'	You do not have that item.	-	-
+1797522129	cmd	DaBot	53	39800	dungeon.are	standing	76	0	-	socket	'radiant ruby' 'grim cuff'	Mirabel Ashgrove, jewel-wright tells you 'You carry nothing by that name.'	-	-
+1797522130	cmd	DaBot	53	39800	dungeon.are	standing	76	0	-	wear	'grim cuff'	You do not have that item.	-	-
+1797522131	cmd	DaBot	53	39800	dungeon.are	standing	76	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1096 (271 of the 300 a day allows earned today).  Bou	-	+
+1797522132	cmd	DaBot	53	40160	dungeon.are	standing	76	34	-	dungeon	start	Found for you: a Battleworn dagger. // Not an upgrade: -23% damage per round over Duskedge, a hatchet. // Hollis Vane unlocks the grille.  "The Hollow Between," he says.	-	+
+1797522135	cmd	DaBot	53	40160	dungeon.are	standing	76	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797522136	cmd	DaBot	53	40162	dungeon.are	standing	76	0	-	east		A chamber of silent bells //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797522138	cmd	DaBot	53	40162	dungeon.are	standing	76	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Black Guardian! [-203] // Your backstab ^^^ DESTROYS ^^^ A Black Guardian! [-106] // Your backstab >>> ANNIHILATES <<< A Black Guardian! [-209]	-	-
+1797522140	got	DaBot	53	40162	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A Black Guardian
+1797522140	coin	DaBot	53	40162	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	16390495859
+1797522140	coin	DaBot	53	40162	dungeon.are	+100	loot	(violence)	corpse of A Black Guardian	16390495959
