@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797474963
+LogO 1797475036
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 97506
+Plyd 97579
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 162 508 41
-MeleeRatio 1838 508
+SkillDamage 150 509 41
+MeleeRatio 1806 509
 Scro 22
 Room 39800
 Dungeon 86 1797475695 20803 1600 817
-DRenown 936 936 0 20804 111 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+DRenown 940 940 0 20804 115 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1549 1608 158 1232 466 466
+HMV  1582 1608 161 1232 466 466
 NewGold 411
 NewPlat 12876
-NewCopp 1367
+NewCopp 1449
 NewSilv 320
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2879
+AchKills 2880
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -187,7 +187,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 43
-AchCount dungeon-floors 96
+AchCount dungeon-floors 97
 AchCount dungeon-bosses 43
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797474963
+LastOut  1797475036
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,8 +209,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4691
-Exp  94797
+QuestPnts 4808
+Exp  95099
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -250,7 +250,7 @@ Hit   31
 Dam   38
 ACs 71 71 71 71
 Attr 13 13 13 13 13 9
-AMod 6 10 10 9 13 0
+AMod 6 10 10 9 13 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -319,10 +319,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  38   3   4  19          0          0
-AffD 'giant strength'  39   3   3   1          0          0
-AffD 'haste'  34  51   2   2    2097152          0
-AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'luck'  41  29   9  26          0          0
+AffD 'giant strength'  38   2   4  19          0          0
+AffD 'giant strength'  39   2   3   1          0          0
+AffD 'haste'  34  59   2   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -3150,42 +3151,6 @@ Repd 0
 End
 
 #O
-Vnum 29822
-Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 29822
-Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 29822
-Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4675,6 +4640,24 @@ Cond 100
 Repd 0
 Val  41 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name cracked band junk~
+ShD  a Cracked band~
+Desc A Cracked band lies here.~
+Wear -1
+Lev  41
+Cost 627546
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe cracked band junk provenance~ a Cracked band, item level 41.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797475011000.
+~
 End
 
 #STASH
