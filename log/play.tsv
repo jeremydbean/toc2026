@@ -36691,3 +36691,26 @@
 1797543184	cmd	DaBot	55	40174	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
 1797543185	cmd	DaBot	55	40174	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
 1797543185	cmd	DaBot	55	40179	dungeon.are	standing	100	0	-	north		A sealed hoard-hole //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.  A chest sits on a ledge,	-	+
+1797543186	cmd	DaBot	55	40179	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797543186	cmd	DaBot	55	40179	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797543187	got	DaBot	55	40179	dungeon.are	39832	a Keen armband of Valhalla	armor	55	29744220	get	an iron-bound chest
+1797543187	coin	DaBot	55	40179	dungeon.are	+44610000	loot	get	an iron-bound chest	23882838929
+1797543187	cmd	DaBot	55	40179	dungeon.are	standing	100	0	-	get	all chest	You get a Keen armband of Valhalla from an iron-bound chest. // Upgrade: +2% damage per round over a Keen bracer. // You get 4461 gold coins from an iron-bound chest.	-	-
+1797543187	cmd	DaBot	55	40179	dungeon.are	standing	100	0	-	wear	'keen armband valhalla'	You stop using a Warding bracer of the Bear. // You wear a Keen armband of Valhalla around your left wrist.	-	-
+1797543188	cmd	DaBot	55	40174	dungeon.are	standing	100	0	-	south		A muddy stream bank //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.	-	+
+1797543189	cmd	DaBot	55	40171	dungeon.are	standing	100	0	-	south		A chamber of fallen rock //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes // out of a crack too narrow to follow.	-	+
+1797543190	cmd	DaBot	55	40167	dungeon.are	standing	100	0	-	south		A sloping shaft of loose scree //   A crude fire pit holds ashes that are not quite cold.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797543192	cmd	DaBot	55	40164	dungeon.are	standing	100	0	-	west		A treacherous passage //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.  The ledge here is undercut and the	-	+
+1797543193	cmd	DaBot	55	40161	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A cave of dripping stone //   A crude fire pit holds ashes that are not quite cold.  Pale fungus glows	-	+
+1797543194	cmd	DaBot	55	40160	dungeon.are	standing	100	0	-	west		The foot of the scree //   The rock sweats, and the air tastes of iron and earth.  The floor is // slick with mud and the droppings of bats.  The way you came in is a slope	-	+
+1797543196	cmd	DaBot	55	40163	dungeon.are	standing	100	0	-	north		A Healing Room //   Old bones lie in a heap, cracked open for the marrow.  Somewhere water // runs, loud in the dark and never seen.  This is a healing room.  Nothing	-	+
+1797543197	cmd	DaBot	55	40166	dungeon.are	standing	100	0	-	north		A muddy stream bank //   A crude fire pit holds ashes that are not quite cold.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797543198	cmd	DaBot	55	40166	dungeon.are	standing	100	0	-	kill	foe	A goblin captain dodges your attack. // Your stab === OBLITERATES === a goblin captain! [-147] // A goblin captain parries your attack.	-	+
+1797543220	got	DaBot	55	40166	dungeon.are	39832	Emberband, an armband	armor	55	59488440	autoloot	corpse of a goblin captain
+1797543220	got	DaBot	55	40166	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a goblin captain
+1797543220	coin	DaBot	55	40166	dungeon.are	+14870000	loot	autoloot	corpse of a goblin captain	23897708929
+1797543220	coin	DaBot	55	40166	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	23897708931
+1797543220	coin	DaBot	55	40166	dungeon.are	+106	loot	(violence)	corpse of a goblin captain	23897709037
+1797543221	cmd	DaBot	55	40166	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (8/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797543221	cmd	DaBot	55	40166	dungeon.are	standing	99	0	-	wear	'emberband armband'	You stop using a Keen armband of Valhalla. // You wear Emberband, an armband around your left wrist.	-	-
+1797543222	cmd	DaBot	55	40166	dungeon.are	standing	99	2	-	cast	'identify' 'emberband armband'	Identifying it awakens a hidden power: +1 dexterity. // Emberband, an armband // Rare Armor                             Wrist	-	+
