@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797524615
+LogO 1797524682
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 147009
+Plyd 147076
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 764 1000 54
-MeleeRatio 1712 1000
+SkillDamage 955 1000 54
+MeleeRatio 1848 1000
 Scro 22
 Room 39800
 Dungeon 96 1797524863 20804 620 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1762 1905 1584 1584 557 557
-NewGold 33663
+HMV  1894 1905 1584 1584 557 557
+NewGold 39503
 NewPlat 16899
-NewCopp 4462
+NewCopp 4998
 NewSilv 18
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3465
+AchKills 3470
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797524615
+LastOut  1797524682
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1873
-Exp  171611
+Exp  172189
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  48  31  -6  24          0          0
-AffD 'bless'  47  31   6  18          0          0
-AffD 'haste'  47  59   3   2    2097152          0
-AffD 'sanctuary'  11  59   0   0        128          0
+AffD 'bless'  47  30  -6  24          0          0
+AffD 'bless'  47  30   6  18          0          0
+AffD 'haste'  47  58   3   2    2097152          0
+AffD 'sanctuary'  11  58   0   0        128          0
 End
 
 #O
@@ -1530,7 +1530,7 @@ ExtF 64
 Wear 15
 Lev  11
 Cost 112288
-Cond 92
+Cond 89
 Repd 0
 Affect -1 11 -1 1 18 0 0
 ExDe keen bracer magic provenance~ a Keen bracer, item level 11.
@@ -6791,6 +6791,36 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
