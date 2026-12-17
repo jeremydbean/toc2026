@@ -32143,3 +32143,40 @@
 1797529910	cmd	DaBot	55	40006	dungeon.are	standing	79	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (5/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797529911	cmd	DaBot	55	40007	dungeon.are	standing	79	0	-	north		A bat-haunted gallery //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
 1797529912	cmd	DaBot	55	40007	dungeon.are	standing	79	0	-	kill	foe	An iron golem parries your attack. // An iron golem parries your attack. // An iron golem parries your attack.	-	-
+1797529928	got	DaBot	55	40007	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of An iron golem
+1797529928	got	DaBot	55	40007	dungeon.are	39824	a Frayed helm	armor	55	14872110	autoloot	corpse of An iron golem
+1797529928	coin	DaBot	55	40007	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19025357302
+1797529928	coin	DaBot	55	40007	dungeon.are	+102	loot	(violence)	corpse of An iron golem	19025357404
+1797529928	cmd	DaBot	55	40007	dungeon.are	standing	79	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (6/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797529929	item	DaBot	55	40007	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797529929	got	DaBot	55	40007	dungeon.are	39934	a flawless topaz	treasure	24	1224960	open	-
+1797529929	cmd	DaBot	55	40007	dungeon.are	standing	79	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a flawless topaz!	-	-
+1797529930	got	DaBot	55	40007	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797529930	cmd	DaBot	55	40007	dungeon.are	standing	79	0	-	get	key	You get a tarnished vault key.	-	-
+1797529931	cmd	DaBot	55	40008	dungeon.are	standing	79	0	-	west		A low winding tunnel //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1797529933	cmd	DaBot	55	40008	dungeon.are	standing	79	0	-	kill	foe	An iron golem dodges your attack. // An iron golem dodges your attack. // An iron golem dodges your attack.	-	-
+1797529943	got	DaBot	55	40008	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of An iron golem
+1797529943	coin	DaBot	55	40008	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19025357406
+1797529943	coin	DaBot	55	40008	dungeon.are	+102	loot	(violence)	corpse of An iron golem	19025357508
+1797529943	cmd	DaBot	55	40008	dungeon.are	standing	81	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (7/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797529944	cmd	DaBot	55	40009	dungeon.are	standing	81	0	-	north		A cave of dripping stone //   The ceiling drops so low here that you must stoop.  The floor is slick // with mud and the droppings of bats.	-	+
+1797529946	cmd	DaBot	55	40009	dungeon.are	standing	81	0	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-191] // An iron golem dodges your attack. // An iron golem parries your attack.	-	+
+1797529958	coin	DaBot	55	40009	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19025357510
+1797529958	coin	DaBot	55	40009	dungeon.are	+106	loot	(violence)	corpse of An iron golem	19025357616
+1797529958	cmd	DaBot	55	40009	dungeon.are	standing	85	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (8/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797529959	cmd	DaBot	55	40009	dungeon.are	standing	85	0	-	unlock	east	*Click*	-	-
+1797529960	cmd	DaBot	55	40009	dungeon.are	standing	85	0	-	open	east	Ok.	-	-
+1797529960	cmd	DaBot	55	40010	dungeon.are	standing	85	0	-	east		A sealed hoard-hole //   The rock sweats, and the air tastes of iron and earth.  Loose stones // shift underfoot, and the sound echoes away.  A chest sits on a ledge,	-	+
+1797529961	cmd	DaBot	55	40010	dungeon.are	standing	85	0	-	unlock	chest	*Click*	-	-
+1797529961	cmd	DaBot	55	40010	dungeon.are	standing	85	0	-	open	chest	Ok.	-	-
+1797529962	got	DaBot	55	40010	dungeon.are	39830	a Plain cloak	armor	55	14872110	get	an iron-bound chest
+1797529962	coin	DaBot	55	40010	dungeon.are	+44610000	loot	get	an iron-bound chest	19069967616
+1797529962	cmd	DaBot	55	40010	dungeon.are	standing	85	0	-	get	all chest	You get a Plain cloak from an iron-bound chest. // Not an upgrade: -2% damage per round over a cape of Draga. // You get 4461 gold coins from an iron-bound chest.	-	-
+1797529963	cmd	DaBot	55	40009	dungeon.are	standing	85	0	-	west		A cave of dripping stone //   The ceiling drops so low here that you must stoop.  The floor is slick // with mud and the droppings of bats.	-	+
+1797529964	cmd	DaBot	55	40011	dungeon.are	standing	85	0	-	west		A narrow crawlway //   Loose stones shift underfoot, and the sound echoes away.  The ceiling // drops so low here that you must stoop.	-	+
+1797529965	cmd	DaBot	55	40011	dungeon.are	standing	85	0	-	kill	foe	Your slash <<< ERADICATES >>> a goblin captain! [-191] // Your slash ^^^ DESTROYS ^^^ a goblin captain! [-100] // A goblin captain parries your attack.	-	+
+1797529976	got	DaBot	55	40011	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a goblin captain
+1797529976	coin	DaBot	55	40011	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	19069967618
+1797529976	coin	DaBot	55	40011	dungeon.are	+104	loot	(violence)	corpse of a goblin captain	19069967722
+1797529976	cmd	DaBot	55	40011	dungeon.are	standing	88	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (9/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797529977	cmd	DaBot	55	40012	dungeon.are	standing	88	0	-	south		A chamber of fallen rock //   A crude fire pit holds ashes that are not quite cold.  Pale fungus glows // faintly in the seams of the rock.	-	+
