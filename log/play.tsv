@@ -59607,3 +59607,13 @@
 1797521271	cmd	DaBot	53	40063	dungeon.are	standing	97	0	-	north		A Healing Room //   A channel of molten rock glows sullen red along one wall.  A broken anvil // lies half sunk in hardened slag.  This is a healing room.  Nothing is	-	+
 1797521272	cmd	DaBot	53	40063	dungeon.are	standing	97	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
 1797521274	cmd	DaBot	53	40066	dungeon.are	standing	97	0	-	south		A cooling lava tube //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797521290	got	DaBot	53	40066	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of the hellhound
+1797521290	coin	DaBot	53	40066	dungeon.are	+2	loot	autoloot	corpse of the hellhound	16088352463
+1797521290	coin	DaBot	53	40066	dungeon.are	+98	loot	(violence)	corpse of the hellhound	16088352561
+1797521291	cmd	DaBot	53	40066	dungeon.are	standing	99	0	-	dungeon		The Burning Below, floor 3 of 4 at level 53 (4/16 cleared), 105 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797521292	cmd	DaBot	53	40066	dungeon.are	standing	99	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797521293	cmd	DaBot	53	40066	dungeon.are	standing	99	0	-	backstab	foe	Your backstab === OBLITERATES === the Great Red Dragon! [-132] // Your backstab <<< ERADICATES >>> the Great Red Dragon! [-194] // Your backstab >>> ANNIHILATES <<< the Great Red Dragon! [-220]	-	-
+1797521293	coin	DaBot	53	40066	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	16088352563
+1797521293	coin	DaBot	53	40066	dungeon.are	+100	loot	(violence)	corpse of the Great Red Dragon	16088352663
+1797521299	cmd	DaBot	53	40066	dungeon.are	fighting	100	0	fight	dungeon		The Burning Below, floor 3 of 4 at level 53 (5/16 cleared), 105 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797521299	refused	DaBot	53	40066	dungeon.are	fighting	100	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
