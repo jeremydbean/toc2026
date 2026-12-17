@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797522816
+LogO 1797522846
 Vers 4
 Prom ~
 Race dwarf~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 53
+Levl 54
 Tru  70
-Plyd 145210
+Plyd 145240
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,12 +77,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 501 998 53
-MeleeRatio 2030 998
+SkillDamage 644 1000 53
+MeleeRatio 1875 1000
 Scro 22
 Room 39800
-Dungeon 95 1797523332 20804 501 817
-DRenown 1100 1100 0 20804 275 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+Dungeon 95 1797523332 20804 523 817
+DRenown 1104 1104 0 20804 279 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
 DMastery crypt 6
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1830 1830 1558 1558 550 550
+HMV  1814 1845 1558 1584 544 557
 NewGold 4348
 NewPlat 16390
-NewCopp 2986
+NewCopp 3195
 NewSilv 291
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3392
+AchKills 3394
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 51
-AchCount dungeon-floors 117
+AchCount dungeon-floors 118
 AchCount dungeon-bosses 51
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797522816
+LastOut  1797522846
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,8 +214,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1754
-Exp  161814
+QuestPnts 1776
+Exp  162331
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -245,8 +245,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 81
-Trai 20
+Prac 85
+Trai 21
 Tutorial 1 2025279
 TutSchool 1
 Save  -6
@@ -262,7 +262,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 1748 1550 550
+HMVP 1763 1576 557
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'identify'
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  53   4   3   2    2097152          0
+AffD 'haste'  53  60   3   2    2097152          0
 AffD 'bless'  52   0   4  19          0          0
 AffD 'bless'  52   0   7  18          0          0
-AffD 'sanctuary'  17  54   0   0        128          0
+AffD 'sanctuary'  17  60   0   0        128          0
 End
 
 #O
@@ -6295,6 +6295,51 @@ ExDe rusted gloves junk provenance~ Rusted gloves, item level 53.
 Quality: junk; made for a thief.
 Found by DaBot on floor 2 of The Hollow Between (run 95), 2026-12-17; serial 1797522645000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name grim sleeves hawk magic~
+ShD  Grim sleeves of the Hawk~
+Desc Grim sleeves of the Hawk lie here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Affect -1 53 -1 2 18 0 0
+Affect -1 53 -1 3 19 0 0
+ExDe grim sleeves hawk magic provenance~ Grim sleeves of the Hawk, item level 53.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Hollow Between (run 95), 2026-12-17; serial 1797522819000.
+~
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #O

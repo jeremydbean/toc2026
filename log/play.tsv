@@ -30080,3 +30080,18 @@
 1797522834	cmd	DaBot	53	40234	dungeon.are	standing	99	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 53 (1/20 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4247 experience, 38 quest points.	-	+
 1797522835	cmd	DaBot	53	40233	dungeon.are	standing	99	0	-	north		A shard of drifting rock //   The stone underfoot is cold and smooth, and holds no reflection.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
 1797522837	cmd	DaBot	53	40233	dungeon.are	standing	99	0	-	backstab	foe	Your backstab === OBLITERATES === A Black Guardian! [-146] // Your backstab <<< ERADICATES >>> A Black Guardian! [-198] // Your backstab misses A Black Guardian. [-0]	-	-
+1797522846	level	DaBot	54	40233	dungeon.are	53	54	T	1	162331	3748	(violence)
+1797522846	coin	DaBot	54	40233	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	16433512297
+1797522846	coin	DaBot	54	40233	dungeon.are	+98	loot	(violence)	corpse of A Black Guardian	16433512395
+1797522846	cmd	DaBot	54	40233	dungeon.are	standing	98	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 53 (2/20 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4347 experience, 38 quest points.	-	+
+1797522847	cmd	DaBot	54	40233	dungeon.are	standing	98	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797522847	cmd	DaBot	54	40232	dungeon.are	standing	98	0	-	north		A spiral of hanging stones //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1797522849	cmd	DaBot	54	40232	dungeon.are	standing	98	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< The Demi-Lich! [-224] // Your backstab <<< ERADICATES >>> The Demi-Lich! [-195] // Your backstab <<< ERADICATES >>> The Demi-Lich! [-200]	-	-
+1797522852	got	DaBot	54	40232	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of The Demi-Lich
+1797522852	coin	DaBot	54	40232	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	16433512397
+1797522852	coin	DaBot	54	40232	dungeon.are	+100	loot	(violence)	corpse of The Demi-Lich	16433512497
+1797522855	cmd	DaBot	54	40232	dungeon.are	standing	98	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 53 (3/20 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4447 experience, 38 quest points.	-	+
+1797522855	cmd	DaBot	54	40232	dungeon.are	standing	98	0	-	unlock	east	*Click*	-	-
+1797522855	cmd	DaBot	54	40232	dungeon.are	standing	98	0	-	open	east	Ok.	-	-
+1797522855	cmd	DaBot	54	40237	dungeon.are	standing	98	0	-	east		A sealed starvault //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.  An	-	+
+1797522856	cmd	DaBot	54	40237	dungeon.are	standing	98	0	-	open	east	I see no door east here.	-	-
