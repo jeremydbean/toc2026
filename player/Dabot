@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797542867
+LogO 1797542943
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 165043
+Plyd 165119
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 442 1000 55
-MeleeRatio 1840 1000
+SkillDamage 421 1000 55
+MeleeRatio 1823 1000
 Scro 22
 Room 39800
 Dungeon 107 1797542329 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1876 1876 1612 1612 564 564
+HMV  1802 1876 1612 1612 564 564
 NewGold 7509
 NewPlat 23274
-NewCopp 7508
+NewCopp 7619
 NewSilv 4
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4136
+AchKills 4137
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 62
-AchCount dungeon-floors 143
+AchCount dungeon-floors 144
 AchCount dungeon-bosses 62
 AchCount dungeon-epics 13
 AchCount dungeon-legendaries 6
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797542867
+LastOut  1797542943
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  54  46  -6  24          0          0
-AffD 'bless'  50  46   6  18          0          0
-AffD 'haste'  54  52   3   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'bless'  54  45  -6  24          0          0
+AffD 'bless'  50  45   6  18          0          0
+AffD 'haste'  54  51   3   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -9910,6 +9910,27 @@ Cond 100
 Repd 0
 Val  55 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name hood bear magic~
+ShD  a hood of the Bear~
+Desc A hood of the Bear lies here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  19 19 19 19 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 2 1 0 0
+ExDe hood bear magic provenance~ a hood of the Bear, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542887000.
+~
 End
 
 #STASH
