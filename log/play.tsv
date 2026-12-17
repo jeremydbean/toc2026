@@ -30609,3 +30609,32 @@
 1797524459	cmd	DaBot	54	40052	dungeon.are	standing	98	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 54 (18/19 cleared), 107 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds 	-	+
 1797524460	cmd	DaBot	54	40053	dungeon.are	standing	98	0	-	north		A stair going down //   The floor is slick with green slime.  Carvings of fish-headed figures // line the walls, worn smooth by the water.  Worn steps lead down into	-	+
 1797524461	cmd	DaBot	54	40053	dungeon.are	standing	98	0	-	backstab	foe	Your backstab === OBLITERATES === Velka the Gaunt! [-139] // Your backstab <<< ERADICATES >>> Velka the Gaunt! [-171] // Your backstab >>> ANNIHILATES <<< Velka the Gaunt! [-248]	-	-
+1797524552	got	DaBot	54	40053	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Velka the Gaunt
+1797524552	got	DaBot	54	40053	dungeon.are	39826	Plain sandals	armor	54	14601708	autoloot	corpse of Velka the Gaunt
+1797524552	coin	DaBot	54	40053	dungeon.are	+14600000	loot	autoloot	corpse of Velka the Gaunt	17191835847
+1797524552	coin	DaBot	54	40053	dungeon.are	+1	loot	autoloot	corpse of Velka the Gaunt	17191835848
+1797524552	coin	DaBot	54	40053	dungeon.are	+108	loot	(violence)	corpse of Velka the Gaunt	17191835956
+1797524552	cmd	DaBot	54	40053	dungeon.are	standing	99	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 54 (19/19 cleared), 106 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is right here: go DOW	-	+
+1797524553	cmd	DaBot	54	40060	dungeon.are	standing	99	0	-	down		Found for you: a Keen circlet of the Hawk. // Not an upgrade: -9% damage per round over the Oathbound helm. // {0RSomething rare walks this floor: the Drowned Choirmaster.	-	+
+1797524555	cmd	DaBot	54	40060	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797524556	cmd	DaBot	54	40063	dungeon.are	standing	99	0	-	east		A drowned chapel //   Shells crunch underfoot among the bones of drowned things.  A tide line // runs along the wall well above your head.	-	+
+1797524558	cmd	DaBot	54	40063	dungeon.are	standing	89	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a koalinth! [-255] // Your backstab misses a koalinth. [-0] // Your backstab does UNSPEAKABLE things to a koalinth! [-273]	-	-
+1797524561	got	DaBot	54	40063	dungeon.are	39832	Hollowcuff, a bracer	armor	54	58406832	autoloot	corpse of a koalinth
+1797524561	coin	DaBot	54	40063	dungeon.are	+14600000	loot	autoloot	corpse of a koalinth	17206435956
+1797524561	coin	DaBot	54	40063	dungeon.are	+2	loot	autoloot	corpse of a koalinth	17206435958
+1797524561	coin	DaBot	54	40063	dungeon.are	+100	loot	(violence)	corpse of a koalinth	17206436058
+1797524564	cmd	DaBot	54	40063	dungeon.are	standing	90	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 54 (1/21 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4930 experience, 38 quest points.	-	+
+1797524564	cmd	DaBot	54	40063	dungeon.are	standing	90	0	-	wear	'hollowcuff bracer'	You stop using a cuff of Breas. // You wear Hollowcuff, a bracer around your left wrist.	-	-
+1797524564	cmd	DaBot	54	40063	dungeon.are	standing	91	1	-	recite	sight 'hollowcuff bracer'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +25 hp. // Hollowcuff, a bracer	-	+
+1797524570	cmd	DaBot	54	40063	dungeon.are	standing	90	0	-	compare	'hollowcuff bracer'	A) Hollowcuff, a bracer -- Rare, item level 54 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797524570	cmd	DaBot	54	40066	dungeon.are	standing	90	0	-	east		A coral-crusted gallery //   The walls are crusted with barnacles and pale coral.  The water here is // very still and very black.	-	+
+1797524572	cmd	DaBot	54	40066	dungeon.are	standing	90	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a giant eel! [-178] // Your backstab does UNSPEAKABLE things to a giant eel! [-289] // Your backstab === OBLITERATES === a giant eel! [-123]	-	-
+1797524576	got	DaBot	54	40066	dungeon.are	39834	a Moth-eaten torc	armor	54	14601708	autoloot	corpse of a giant eel
+1797524576	got	DaBot	54	40066	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of a giant eel
+1797524576	coin	DaBot	54	40066	dungeon.are	+14600000	loot	autoloot	corpse of a giant eel	17221036058
+1797524576	coin	DaBot	54	40066	dungeon.are	+2	loot	autoloot	corpse of a giant eel	17221036060
+1797524576	coin	DaBot	54	40066	dungeon.are	+100	loot	(violence)	corpse of a giant eel	17221036160
+1797524578	cmd	DaBot	54	40066	dungeon.are	standing	91	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 54 (2/21 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 5030 experience, 38 quest points.	-	+
+1797524578	cmd	DaBot	54	40069	dungeon.are	standing	91	0	-	south		A flooded corridor //   The floor is slick with green slime.  The walls are crusted with // barnacles and pale coral.  The water here hides sudden drops and sharp	-	+
+1797524579	cmd	DaBot	54	40074	dungeon.are	standing	91	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-7] // A weed-choked corridor	-	+
+1797524580	cmd	DaBot	54	40074	dungeon.are	standing	91	0	-	kill	foe	Your slash <<< ERADICATES >>> a koalinth! [-188] // Your slash misses a koalinth. [-0] // A koalinth parries your attack.	-	+
