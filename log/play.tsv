@@ -33624,3 +33624,27 @@
 1797534617	cmd	DaBot	55	40160	dungeon.are	standing	93	12	-	dungeon	start	Found for you: a Fine breastplate. // Not an upgrade: -4% damage per round over Nighthide, a robe. // Found for you: Cracked boots.	-	+
 1797534620	cmd	DaBot	55	40160	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797534622	cmd	DaBot	55	40161	dungeon.are	standing	93	0	-	east		A drowned chapel //   The walls are crusted with barnacles and pale coral.  The air is damp and // heavy, and every sound echoes.	-	+
+1797534623	cmd	DaBot	55	40161	dungeon.are	standing	93	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a hopoacinth! [-319] // Your backstab does UNSPEAKABLE things to a hopoacinth! [-392] // Your backstab does UNSPEAKABLE things to a hopoacinth! [-284]	-	-
+1797534628	got	DaBot	55	40161	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a hopoacinth
+1797534628	coin	DaBot	55	40161	dungeon.are	+2	loot	autoloot	corpse of a hopoacinth	20635631600
+1797534628	coin	DaBot	55	40161	dungeon.are	+102	loot	(violence)	corpse of a hopoacinth	20635631702
+1797534629	cmd	DaBot	55	40161	dungeon.are	standing	93	0	-	dungeon		The Drowned Temple, floor 1 of 4 at level 55 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797534629	cmd	DaBot	55	40162	dungeon.are	standing	93	0	-	east		A pool-filled chamber //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Small things dart away through the water at your feet.	-	+
+1797534631	cmd	DaBot	55	40162	dungeon.are	standing	93	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the carnivorous whale! [-369] // Your backstab does UNSPEAKABLE things to the carnivorous whale! [-429] // Your backstab does UNSPEAKABLE things to the carnivorous whale! [-297]	-	-
+1797534634	coin	DaBot	55	40162	dungeon.are	+2	loot	autoloot	corpse of the carnivorous whale	20635631704
+1797534634	coin	DaBot	55	40162	dungeon.are	+106	loot	(violence)	corpse of the carnivorous whale	20635631810
+1797534637	cmd	DaBot	55	40162	dungeon.are	standing	94	0	-	dungeon		The Drowned Temple, floor 1 of 4 at level 55 (2/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797534637	cmd	DaBot	55	40171	dungeon.are	standing	94	0	-	east		A temple hall knee-deep in water //   A broken statue lies on its side, half sunk in silt.  The air is damp and // heavy, and every sound echoes.	-	+
+1797534637	cmd	DaBot	55	40162	dungeon.are	standing	94	0	-	west		A pool-filled chamber //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Small things dart away through the water at your feet.	-	+
+1797534638	cmd	DaBot	55	40162	dungeon.are	standing	94	0	-	cast	'lure' east	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
+1797534641	cmd	DaBot	55	40162	dungeon.are	standing	94	0	-	cast	'lure' east	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
+1797534643	cmd	DaBot	55	40171	dungeon.are	standing	94	0	-	east		A temple hall knee-deep in water //   A broken statue lies on its side, half sunk in silt.  The air is damp and // heavy, and every sound echoes.	-	+
+1797534644	cmd	DaBot	55	40171	dungeon.are	standing	94	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a koalinth! [-202] // Your backstab does UNSPEAKABLE things to a koalinth! [-341] // Your backstab does UNSPEAKABLE things to a koalinth! [-391]	-	-
+1797534655	coin	DaBot	55	40171	dungeon.are	+2	loot	autoloot	corpse of a koalinth	20635631812
+1797534655	coin	DaBot	55	40171	dungeon.are	+102	loot	(violence)	corpse of a koalinth	20635631914
+1797534655	cmd	DaBot	55	40171	dungeon.are	standing	94	0	-	dungeon		The Drowned Temple, floor 1 of 4 at level 55 (3/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797534656	cmd	DaBot	55	40172	dungeon.are	standing	94	0	-	east		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797534658	cmd	DaBot	55	40171	dungeon.are	standing	94	0	-	west		A temple hall knee-deep in water //   A broken statue lies on its side, half sunk in silt.  The air is damp and // heavy, and every sound echoes.	-	+
+1797534659	cmd	DaBot	55	40171	dungeon.are	standing	94	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797534661	cmd	DaBot	55	40172	dungeon.are	standing	94	0	-	east		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797534662	cmd	DaBot	55	40172	dungeon.are	standing	95	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a lacedon! [-234] // Your backstab does UNSPEAKABLE things to a lacedon! [-278] // Your backstab does UNSPEAKABLE things to a lacedon! [-277]	-	-
