@@ -32399,3 +32399,16 @@
 1797530661	cmd	DaBot	55	40076	dungeon.are	standing	96	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (12/22 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 34 quest points.	-	+
 1797530662	cmd	DaBot	55	40081	dungeon.are	standing	96	0	-	west		You sweat profusely, and your skin burns. // You hit yourself. [-10] // A cavern of broken columns	-	+
 1797530663	cmd	DaBot	55	40081	dungeon.are	standing	96	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Giant! [-96] // A Giant dodges your attack. // A Giant dodges your attack.	-	+
+1797530679	got	DaBot	55	40081	dungeon.are	39828	Champion's sleeves of the Fox	armor	55	29744220	autoloot	corpse of a Giant
+1797530679	coin	DaBot	55	40081	dungeon.are	+2	loot	autoloot	corpse of a Giant	19114581178
+1797530679	coin	DaBot	55	40081	dungeon.are	+106	loot	(violence)	corpse of a Giant	19114581284
+1797530679	cmd	DaBot	55	40081	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (13/22 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 34 quest points.	-	+
+1797530680	got	DaBot	55	40081	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797530680	cmd	DaBot	55	40081	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797530681	cmd	DaBot	55	40076	dungeon.are	standing	100	0	-	east		A treacherous passage //   Old bones lie in a heap, cracked open for the marrow.  Veins of pale // quartz catch what little light there is.  The ledge here is undercut and	-	+
+1797530683	cmd	DaBot	55	40069	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You hit yourself. [-9] // A cramped side passage	-	+
+1797530684	cmd	DaBot	55	40066	dungeon.are	standing	99	0	-	south		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  Old bones lie // in a heap, cracked open for the marrow.  The ledge here is undercut and	-	+
+1797530685	cmd	DaBot	55	40062	dungeon.are	standing	99	0	-	south		You choke and gag on noxious fumes that fill the air. // A wide grotto //   Somewhere water runs, loud in the dark and never seen.  Veins of pale	-	+
+1797530686	cmd	DaBot	55	40060	dungeon.are	standing	99	0	-	south		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.  The way you came in is a slope of loose	-	+
+1797530688	cmd	DaBot	55	40064	dungeon.are	standing	99	0	-	south		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.  A faint draught stirs along one	-	+
+1797530689	cmd	DaBot	55	40064	dungeon.are	standing	99	0	-	kill	foe	Your slash >>> ANNIHILATES <<< a goblin captain! [-210] // Your slash >>> ANNIHILATES <<< a goblin captain! [-208] // A goblin captain dodges your attack.	-	-
