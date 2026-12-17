@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797475287
+LogO 1797475436
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 41
+Levl 42
 Tru  70
-Plyd 97830
+Plyd 97979
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 83 518 41
-MeleeRatio 1759 518
+SkillDamage 89 520 41
+MeleeRatio 1735 520
 Scro 22
 Room 39800
 Dungeon 86 1797475695 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1585 1608 173 1232 466 466
-NewGold 575
-NewPlat 12881
-NewCopp 2363
-NewSilv 38150
+HMV  1573 1621 179 1258 473 473
+NewGold 594
+NewPlat 12887
+NewCopp 2559
+NewSilv 50789
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2890
+AchKills 2892
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797475287
+LastOut  1797475436
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,8 +209,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4808
-Exp  96200
+QuestPnts 4891
+Exp  96686
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -240,8 +240,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 33
-Trai 8
+Prac 37
+Trai 9
 Tutorial 1 2025279
 TutSchool 1
 Save  -8
@@ -257,7 +257,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 1577 1225 466
+HMVP 1590 1251 473
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'earthquake'
@@ -319,9 +319,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  41  25   9  26          0          0
-AffD 'haste'  34  55   2   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'luck'  41  23   9  26          0          0
+AffD 'haste'  34  58   2   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -4725,6 +4725,39 @@ ExDe battleworn belt junk provenance~ a Battleworn belt, item level 41.
 Quality: junk; made for a necromancer.
 Found by DaBot on floor 2 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797475224000.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name frayed cape junk~
+ShD  a Frayed cape~
+Desc A Frayed cape lies here.~
+Wear -1
+Lev  41
+Cost 627546
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe frayed cape junk provenance~ a Frayed cape, item level 41.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797475347000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  42
+Cost 321426
+Cond 100
+Repd 0
+Val  42 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #STASH

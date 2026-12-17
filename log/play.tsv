@@ -32303,3 +32303,34 @@
 1797475267	cmd	DaBot	41	40052	dungeon.are	standing	100	0	-	west		A forge-lit corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
 1797475268	cmd	DaBot	41	40055	dungeon.are	standing	100	0	-	west		A cart ramp going down //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Coal dust lies thick on every ledge, printed with heavy boots.  A	-	+
 1797475270	cmd	DaBot	41	40055	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Ursel the Sleepless! [-93] // Your backstab === OBLITERATES === Ursel the Sleepless! [-132] // Your backstab decimates Ursel the Sleepless! [-27]	-	-
+1797475347	got	DaBot	41	40055	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Ursel the Sleepless
+1797475347	got	DaBot	41	40055	dungeon.are	39830	a Frayed cape	armor	41	627546	autoloot	corpse of Ursel the Sleepless
+1797475347	coin	DaBot	41	40055	dungeon.are	+627500	loot	autoloot	corpse of Ursel the Sleepless	12891194863
+1797475347	coin	DaBot	41	40055	dungeon.are	+3000000	loot	autoloot	corpse of Ursel the Sleepless	12894194863
+1797475347	coin	DaBot	41	40055	dungeon.are	+7700	loot	autoloot	corpse of Ursel the Sleepless	12894202563
+1797475347	coin	DaBot	41	40055	dungeon.are	+32	loot	autoloot	corpse of Ursel the Sleepless	12894202595
+1797475347	coin	DaBot	41	40055	dungeon.are	+130000	loot	autoloot	corpse of Ursel the Sleepless	12894332595
+1797475347	coin	DaBot	41	40055	dungeon.are	+82	loot	(violence)	corpse of Ursel the Sleepless	12894332677
+1797475347	cmd	DaBot	41	40055	dungeon.are	standing	92	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 41 (11/22 cleared), 106 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is right here: go DOWN.	-	+
+1797475348	cmd	DaBot	41	40055	dungeon.are	standing	92	0	-	open	1.gift	That's not a container.	-	-
+1797475349	cmd	DaBot	41	40060	dungeon.are	standing	92	0	-	down		Found for you: Bloodcharm, a torc. // Upgrade: +1% damage per round over Doomcharm, a torc (+1 hidden). // Luck is with you: what you turn up is finer than it might have been.	-	+
+1797475349	cmd	DaBot	41	40060	dungeon.are	standing	92	0	-	wear	'bloodcharm torc'	You do not have that item.	-	-
+1797475350	cmd	DaBot	41	40060	dungeon.are	standing	92	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797475352	cmd	DaBot	41	40061	dungeon.are	standing	92	0	-	east		A cart-track tunnel //   Coal dust lies thick on every ledge, printed with heavy boots.  The air // is hot and dry and tastes of iron and old coal smoke.	-	+
+1797475353	cmd	DaBot	41	40061	dungeon.are	standing	92	0	-	backstab	foe	Your backstab === OBLITERATES === The Tidy Dwarf! [-129] // Your backstab devastates The Tidy Dwarf! [-32] // Your backstab MASSACRES The Tidy Dwarf! [-51]	-	-
+1797475398	level	DaBot	42	40061	dungeon.are	41	42	T	1	96686	649	(violence)
+1797475398	got	DaBot	42	40061	dungeon.are	39837	a draught of second wind	potion	42	321426	autoloot	corpse of The Tidy Dwarf
+1797475398	coin	DaBot	42	40061	dungeon.are	+627500	loot	autoloot	corpse of The Tidy Dwarf	12894960177
+1797475398	coin	DaBot	42	40061	dungeon.are	+3000000	loot	autoloot	corpse of The Tidy Dwarf	12897960177
+1797475398	coin	DaBot	42	40061	dungeon.are	+1200	loot	autoloot	corpse of The Tidy Dwarf	12897961377
+1797475398	coin	DaBot	42	40061	dungeon.are	+2	loot	autoloot	corpse of The Tidy Dwarf	12897961379
+1797475398	coin	DaBot	42	40061	dungeon.are	+60000	loot	autoloot	corpse of The Tidy Dwarf	12898021379
+1797475398	coin	DaBot	42	40061	dungeon.are	+80	loot	(violence)	corpse of The Tidy Dwarf	12898021459
+1797475398	cmd	DaBot	42	40061	dungeon.are	standing	96	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 41 (1/20 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3630 experience, 200 quest points.	-	+
+1797475399	cmd	DaBot	42	40061	dungeon.are	standing	96	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797475399	cmd	DaBot	42	40062	dungeon.are	standing	96	0	-	east		A Healing Room //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Half-finished armour hangs on racks, waiting for hands that never	-	+
+1797475401	cmd	DaBot	42	40063	dungeon.are	standing	96	0	-	east		A forge-lit corridor //   Bellows the size of a house sag against the wall, their leather cracked. // Runes of oath and warning are cut deep into the stone above the doors.	-	+
+1797475402	cmd	DaBot	42	40063	dungeon.are	standing	96	0	-	backstab	foe	Your backstab DISMEMBERS a schlepper! [-45] // Your backstab mauls a schlepper. [-22] // Your backstab misses a schlepper. [-0]	-	-
+1797475436	sightings	DaBot	42	40063	dungeon.are	mob	39810:470/437/48 39870:5/0/0 39811:36/33/0 39812:9/9/0 39801:4/0/0 39800:4/0/0 39818:2/2/0 39871:4/0/0
+1797475436	sightings	DaBot	42	40063	dungeon.are	item	15:9/0 12:13/0 17:4/0 16:21/0 14:9/0 13:14/0 39800:15/15 29901:457/0
+1797475436	session	DaBot	42	40063	dungeon.are	shutdown	44309s	-8 levels	-3423 exp	+9204837303 copper	1776 kills	0 deaths	0 quests	8629 commands	17 refused	coin: loot 2193p 91g 55s 41c, other 6931p 48g 65s 72c, spent 215p 56g 48s 10c	spent on: combine 97p 75g 17s 96c, at 117p 81g 30s 14c	exp: dungeon +130268
