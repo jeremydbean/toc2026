@@ -33554,3 +33554,14 @@
 1797534313	cmd	DaBot	55	40097	dungeon.are	standing	70	0	-	north		A ruined forge //   Old chains hang from the walls, their links fused together by heat.  The // stone underfoot is warm, and in places hot to the touch.	-	+
 1797534314	cmd	DaBot	55	40099	dungeon.are	standing	70	0	-	north		A chamber of cracked basalt //   A channel of molten rock glows sullen red along one wall.  Embers drift // past on a hot wind from somewhere deeper.	-	+
 1797534315	cmd	DaBot	55	40099	dungeon.are	standing	70	1	-	kill	foe	Your stab *** DEVASTATES *** the Great Red Dragon! [-61] // The Great Red Dragon dodges your attack. // Your stab <<< ERADICATES >>> the Great Red Dragon! [-159]	-	-
+1797534325	coin	DaBot	55	40099	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	20431300019
+1797534325	coin	DaBot	55	40099	dungeon.are	+108	loot	(violence)	corpse of the Great Red Dragon	20431300127
+1797534325	cmd	DaBot	55	40099	dungeon.are	standing	74	0	-	dungeon		The Cinder Halls, floor 4 of 4 at level 55 (6/20 cleared), 103 min left. // Below waits Vulcar the Ashen King: Stoneskin. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797534326	cmd	DaBot	55	40105	dungeon.are	standing	74	0	-	east		A scorched tunnel //   A channel of molten rock glows sullen red along one wall.  Embers drift // past on a hot wind from somewhere deeper.	-	+
+1797534327	cmd	DaBot	55	40105	dungeon.are	standing	74	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Scorched Giant! [-438] // Your backstab does UNSPEAKABLE things to A Scorched Giant! [-272] // Your backstab >>> ANNIHILATES <<< A Scorched Giant! [-214]	-	-
+1797534334	got	DaBot	55	40105	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of A Scorched Giant
+1797534334	coin	DaBot	55	40105	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	20431300129
+1797534334	coin	DaBot	55	40105	dungeon.are	+106	loot	(violence)	corpse of A Scorched Giant	20431300235
+1797534334	cmd	DaBot	55	40105	dungeon.are	standing	74	0	-	dungeon		The Cinder Halls, floor 4 of 4 at level 55 (7/20 cleared), 103 min left. // Below waits Vulcar the Ashen King: Stoneskin. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797534335	cmd	DaBot	55	40111	dungeon.are	standing	74	0	-	east		An antechamber of black basalt //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.  A great doorway glows on a hotter	-	+
+1797534336	cmd	DaBot	55	40111	dungeon.are	standing	74	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Nyxa the Ever-Watching! [-285] // Your backstab >>> ANNIHILATES <<< Nyxa the Ever-Watching! [-201] // Your backstab does UNSPEAKABLE things to Nyxa the Ever-Watching! [-458]	-	-
