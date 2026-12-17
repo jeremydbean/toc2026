@@ -59054,3 +59054,28 @@
 1797519103	cmd	DaBot	53	40191	dungeon.are	standing	93	0	-	backstab	foe	Your backstab === OBLITERATES === a goblin captain! [-148] // Your backstab >>> ANNIHILATES <<< a goblin captain! [-223] // Your backstab ^^^ DESTROYS ^^^ a goblin captain! [-84]	-	-
 1797519124	item	DaBot	53	40191	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797519124	item	DaBot	53	40191	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797519131	got	DaBot	53	40191	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of a goblin captain
+1797519131	coin	DaBot	53	40191	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	15575387806
+1797519131	coin	DaBot	53	40191	dungeon.are	+106	loot	(violence)	corpse of a goblin captain	15575387912
+1797519131	cmd	DaBot	53	40191	dungeon.are	standing	93	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 53 (1/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2585 experience, 16 quest points.	-	+
+1797519132	cmd	DaBot	53	40197	dungeon.are	standing	93	0	-	north		A barracks of filthy cots //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1797519134	cmd	DaBot	53	40197	dungeon.are	standing	93	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The pirate! [-81] // Your backstab does UNSPEAKABLE things to The pirate! [-251] // Your backstab <<< ERADICATES >>> The pirate! [-195]	-	-
+1797519149	coin	DaBot	53	40197	dungeon.are	+2	loot	autoloot	corpse of The pirate	15575387914
+1797519149	coin	DaBot	53	40197	dungeon.are	+100	loot	(violence)	corpse of The pirate	15575388014
+1797519149	cmd	DaBot	53	40197	dungeon.are	standing	93	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 53 (2/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2685 experience, 16 quest points.	-	+
+1797519150	cmd	DaBot	53	40211	dungeon.are	standing	93	0	-	east		A storeroom of plunder //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797519152	cmd	DaBot	53	40211	dungeon.are	standing	93	0	-	backstab	foe	Your backstab MASSACRES The First Mate! [-50] // Your backstab does UNSPEAKABLE things to The First Mate! [-270] // Your backstab <<< ERADICATES >>> The First Mate! [-196]	-	-
+1797519164	coin	DaBot	53	40211	dungeon.are	+2	loot	autoloot	corpse of The First Mate	15575388016
+1797519164	coin	DaBot	53	40211	dungeon.are	+104	loot	(violence)	corpse of The First Mate	15575388120
+1797519164	cmd	DaBot	53	40211	dungeon.are	standing	91	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 53 (3/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2805 experience, 16 quest points.	-	+
+1797519165	cmd	DaBot	53	40197	dungeon.are	standing	91	0	-	west		A barracks of filthy cots //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1797519167	cmd	DaBot	53	40206	dungeon.are	standing	91	0	-	west		A cramped holding cell //   Rusty manacles hang from a ring in the wall above a pile of straw.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797519168	cmd	DaBot	53	40199	dungeon.are	standing	91	0	-	west		A rigged corridor //   Rusty manacles hang from a ring in the wall above a pile of straw. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797519169	cmd	DaBot	53	40199	dungeon.are	standing	91	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The Lookout! [-200] // Your backstab >>> ANNIHILATES <<< The Lookout! [-244] // Your backstab === OBLITERATES === The Lookout! [-127]	-	-
+1797519173	got	DaBot	53	40199	dungeon.are	39831	a Cracked sash	armor	53	14331306	autoloot	corpse of The Lookout
+1797519173	coin	DaBot	53	40199	dungeon.are	+2	loot	autoloot	corpse of The Lookout	15575388122
+1797519173	coin	DaBot	53	40199	dungeon.are	+98	loot	(violence)	corpse of The Lookout	15575388220
+1797519175	cmd	DaBot	53	40199	dungeon.are	standing	91	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 53 (4/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2905 experience, 16 quest points.	-	+
+1797519175	cmd	DaBot	53	40198	dungeon.are	standing	91	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. [-2] // A Healing Room	-	+
+1797519176	cmd	DaBot	53	40196	dungeon.are	standing	91	0	-	south		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797519177	cmd	DaBot	53	40196	dungeon.are	standing	91	0	-	kill	foe	Your stab MUTILATES a goblin captain! [-39] // A goblin captain dodges your attack. // Your stab ^^^ DESTROYS ^^^ a goblin captain! [-81]	-	+
