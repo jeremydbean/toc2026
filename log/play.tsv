@@ -31459,3 +31459,22 @@
 1797527276	cmd	DaBot	54	40047	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (7/22 cleared), 114 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797527277	cmd	DaBot	54	40048	dungeon.are	standing	99	0	-	east		A half-sunken colonnade //   The water here is very still and very black.  Shells crunch underfoot // among the bones of drowned things.	-	+
 1797527279	cmd	DaBot	54	40048	dungeon.are	standing	99	0	-	backstab	foe	Your backstab === OBLITERATES === a giant squid! [-144] // Your backstab === OBLITERATES === a giant squid! [-122] // Your backstab >>> ANNIHILATES <<< a giant squid! [-219]	-	-
+1797527288	got	DaBot	54	40048	dungeon.are	39838	a scroll of plain sight	scroll	54	7300854	autoloot	corpse of a giant squid
+1797527288	coin	DaBot	54	40048	dungeon.are	+2	loot	autoloot	corpse of a giant squid	18256652856
+1797527288	coin	DaBot	54	40048	dungeon.are	+104	loot	(violence)	corpse of a giant squid	18256652960
+1797527288	cmd	DaBot	54	40048	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (8/22 cleared), 114 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527289	cmd	DaBot	54	40048	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1797527290	cmd	DaBot	54	40048	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
+1797527290	cmd	DaBot	54	40049	dungeon.are	standing	100	0	-	south		A sealed tide vault //   A tide line runs along the wall well above your head.  The air is damp // and heavy, and every sound echoes.  An iron-bound chest sits on a dry	-	+
+1797527291	cmd	DaBot	54	40049	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797527291	cmd	DaBot	54	40049	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797527292	got	DaBot	54	40049	dungeon.are	39820	a Fine dagger	weapon	54	14601708	get	an iron-bound chest
+1797527292	coin	DaBot	54	40049	dungeon.are	+43800000	loot	get	an iron-bound chest	18300452960
+1797527292	cmd	DaBot	54	40049	dungeon.are	standing	100	0	-	get	all chest	You get a Fine dagger from an iron-bound chest. // Not an upgrade: -14% damage per round over Duskedge, a hatchet. // You get 4380 gold coins from an iron-bound chest.	-	-
+1797527293	cmd	DaBot	54	40048	dungeon.are	standing	100	0	-	north		A half-sunken colonnade //   The water here is very still and very black.  Shells crunch underfoot // among the bones of drowned things.	-	+
+1797527293	item	DaBot	54	40048	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797527293	item	DaBot	54	40048	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=77 cond=100 inside=0	obj_update
+1797527293	item	DaBot	54	40048	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797527294	cmd	DaBot	54	40047	dungeon.are	standing	100	0	-	west		A half-sunken colonnade //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Small things dart away through the water at your feet.	-	+
+1797527295	cmd	DaBot	54	40050	dungeon.are	standing	100	0	-	west		A drowned chapel //   A tide line runs along the wall well above your head.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797527297	cmd	DaBot	54	40050	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a hopoacinth! [-208] // Your backstab >>> ANNIHILATES <<< a hopoacinth! [-231] // Your backstab ^^^ DESTROYS ^^^ a hopoacinth! [-114]	-	-
