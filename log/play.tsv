@@ -31599,3 +31599,16 @@
 1797527748	cmd	DaBot	55	40076	dungeon.are	standing	96	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (11/22 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3386 experience, 38 quest points.	-	+
 1797527749	cmd	DaBot	55	40081	dungeon.are	standing	96	0	-	north		A coral-crusted gallery //   The water here is very still and very black.  Carvings of fish-headed // figures line the walls, worn smooth by the water.	-	+
 1797527750	cmd	DaBot	55	40081	dungeon.are	standing	96	0	-	kill	foe	Your slash === OBLITERATES === a morkoth! [-132] // Your slash MUTILATES a morkoth! [-39] // Your slash === OBLITERATES === a morkoth! [-146]	-	-
+1797527769	coin	DaBot	55	40081	dungeon.are	+2	loot	autoloot	corpse of a morkoth	18300454996
+1797527769	coin	DaBot	55	40081	dungeon.are	+108	loot	(violence)	corpse of a morkoth	18300455104
+1797527769	cmd	DaBot	55	40081	dungeon.are	standing	97	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (12/22 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3386 experience, 38 quest points.	-	+
+1797527770	cmd	DaBot	55	40082	dungeon.are	standing	97	0	-	east		A forgotten shrine //   Cold water swirls about your knees, smelling of salt and rot.  The air is // damp and heavy, and every sound echoes.  A shrine of pale stone glows	-	+
+1797527771	cmd	DaBot	55	40082	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797527773	got	DaBot	55	40082	dungeon.are	39834	a Keen torc of Breas	armor	55	29744220	autoloot	corpse of a giant crab
+1797527773	got	DaBot	55	40082	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a giant crab
+1797527773	coin	DaBot	55	40082	dungeon.are	+2	loot	autoloot	corpse of a giant crab	18300455106
+1797527773	coin	DaBot	55	40082	dungeon.are	+104	loot	backstab	corpse of a giant crab	18300455210
+1797527773	cmd	DaBot	55	40082	dungeon.are	standing	97	2	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a giant crab instantly!  *FATALITY* // A giant crab hits the ground ... DEAD. // You get a Keen torc of Breas from corpse of a giant crab.	-	+
+1797527775	cmd	DaBot	55	40081	dungeon.are	standing	97	0	-	west		A coral-crusted gallery //   The water here is very still and very black.  Carvings of fish-headed // figures line the walls, worn smooth by the water.	-	+
+1797527776	cmd	DaBot	55	40080	dungeon.are	standing	98	0	-	west		A temple hall knee-deep in water //   The air is damp and heavy, and every sound echoes.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797527777	cmd	DaBot	55	40080	dungeon.are	standing	98	0	-	kill	foe	A giant crab parries your attack. // A giant crab parries your attack. // A giant crab dodges your attack.	-	-

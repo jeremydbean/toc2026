@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797527709
+LogO 1797527776
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 150103
+Plyd 150170
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 718 1000 55
-MeleeRatio 1740 1000
+SkillDamage 587 1000 55
+MeleeRatio 1744 1000
 Scro 22
 Room 39800
 Dungeon 98 1797528107 20804 814 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1804 1893 1593 1612 564 564
+HMV  1858 1893 1599 1612 564 564
 NewGold 7345
 NewPlat 18227
-NewCopp 3676
+NewCopp 4110
 NewSilv 11
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3589
+AchKills 3593
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -204,7 +204,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797527709
+LastOut  1797527776
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -253,10 +253,10 @@ TutSchool 1
 Save  -9
 Alig  -1000
 Hit   26
-Dam   63
+Dam   68
 ACs 43 43 43 43
 Attr 13 13 13 13 13 9
-AMod 5 10 10 11 13 0
+AMod 8 10 10 11 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -320,9 +320,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'weaken'  53  21 -10   1   16777216          0
-AffD 'haste'  47  57   3   2    2097152          0
-AffD 'sanctuary'   4  57   0   0        128          0
+AffD 'giant strength'  55   9   5  19          0          0
+AffD 'giant strength'  55   9   3   1          0          0
+AffD 'weaken'  53  20 -10   1   16777216          0
+AffD 'haste'  47  56   3   2    2097152          0
+AffD 'sanctuary'   4  56   0   0        128          0
 End
 
 #O
@@ -7139,6 +7141,77 @@ Val  15 15 15 15 0
 ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 55.
 Quality: junk; made for a thief.
 Found by DaBot on floor 3 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527663000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name fine hauberk common~
+ShD  a Fine hauberk~
+Desc A Fine hauberk lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  16 16 16 16 0
+ExDe fine hauberk common provenance~ a Fine hauberk, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527726000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name keen torc breas magic~
+ShD  a Keen torc of Breas~
+Desc A Keen torc of Breas lies here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 3 18 0 0
+Affect -1 55 -1 -8 17 0 0
+Affect -1 55 -1 25 13 0 0
+ExDe keen torc breas magic provenance~ a Keen torc of Breas, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527773000.
 ~
 End
 
