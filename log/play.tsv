@@ -58615,3 +58615,14 @@
 1797516951	cmd	DaBot	52	40046	dungeon.are	standing	88	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (11/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2549 experience, 16 quest points.	-	+
 1797516952	cmd	DaBot	52	40047	dungeon.are	standing	88	0	-	south		You choke and gag on noxious fumes that fill the air. // A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
 1797516953	cmd	DaBot	52	40047	dungeon.are	standing	88	0	-	kill	foe	The lost soul parries your attack. // Your stab ^^^ DESTROYS ^^^ the lost soul! [-104] // The lost soul parries your attack.	-	-
+1797516981	coin	DaBot	52	40047	dungeon.are	+2	loot	autoloot	corpse of the lost soul	15162895428
+1797516981	coin	DaBot	52	40047	dungeon.are	+100	loot	(violence)	corpse of the lost soul	15162895528
+1797516981	cmd	DaBot	52	40047	dungeon.are	standing	88	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (12/20 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2649 experience, 16 quest points.	-	+
+1797516982	got	DaBot	52	40047	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797516982	cmd	DaBot	52	40047	dungeon.are	standing	88	0	-	get	key	You get a tarnished vault key.	-	-
+1797516983	cmd	DaBot	52	40048	dungeon.are	standing	88	0	-	west		A cramped burial cell //   The floor slopes gently downward, worn smooth by a thousand funerals. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797516984	cmd	DaBot	52	40049	dungeon.are	standing	88	0	-	west		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797516986	cmd	DaBot	52	40048	dungeon.are	standing	88	0	-	east		A cramped burial cell //   The floor slopes gently downward, worn smooth by a thousand funerals. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797516987	cmd	DaBot	52	40048	dungeon.are	standing	89	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797516989	cmd	DaBot	52	40049	dungeon.are	standing	89	0	-	west		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797516990	cmd	DaBot	52	40049	dungeon.are	standing	89	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
