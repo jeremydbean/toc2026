@@ -57907,3 +57907,59 @@
 1797514437	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'sound breastplate'	A) a Sound breastplate -- Common, item level 51 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
 1797514439	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'plain buckler'	A) a Plain buckler -- Common, item level 51 // B) Ashward, a shield -- Rare, item level 37 (worn) //                        A            B	-	+
 1797514441	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'plain stiletto'	A) a Plain stiletto -- Common, item level 51 // B) Hollowbite, a stiletto -- Rare, item level 49 (worn) //                        A            B	-	+
+1797514442	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'keen boots'	A) Keen boots -- Magic, item level 51 // B) Bloodstride of Branani -- Epic, item level 42 (worn) //                        A            B	-	+
+1797514444	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'cracked bracer'	A) a Cracked bracer -- Junk, item level 51 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797514445	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'moth-eaten tower shield'	A) a Moth-eaten tower shield -- Junk, item level 51 // B) Ashward, a shield -- Rare, item level 37 (worn) //                        A            B	-	+
+1797514447	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'doomband bracer'	A) Doomband, a bracer -- Rare, item level 40 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797514449	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'bonestride sandals'	A) Bonestride sandals -- Rare, item level 35 // B) Bloodstride of Branani -- Epic, item level 42 (worn) //                        A            B	-	+
+1797514451	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'wrathcrown helm'	A) Wrathcrown, a helm -- Rare, item level 29 // B) the Starless helm -- Legendary, item level 26 (worn) //                        A            B	-	+
+1797514452	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'ashgrasp gauntlets'	A) Ashgrasp gauntlets -- Rare, item level 28 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797514454	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'boneshroud robe'	A) Boneshroud, a robe -- Rare, item level 24 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797514455	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'oakgrip gauntlets'	A) Oakgrip gauntlets -- Rare, item level 24 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797514457	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'bonecrown helm'	A) Bonecrown, a helm -- Rare, item level 22 // B) the Starless helm -- Legendary, item level 26 (worn) //                        A            B	-	+
+1797514458	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	compare	'gravetread abyss'	A) Gravetread of the Abyss -- Epic, item level 19 // B) Bloodstride of Branani -- Epic, item level 42 (worn) //                        A            B	-	+
+1797514460	cmd	DaBot	51	39800	dungeon.are	standing	77	8	-	wear	upgrade	You stop using a Grim armband. // You wear Doomband, a bracer around your left wrist. // You stop using Doomband, a bracer.	-	+
+1797514460	item	DaBot	51	39800	dungeon.are	39826	Sturdy sandals	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39830	a cloak of Breas	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39831	a Fine sash	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39830	a Sound cape	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39824	a Sturdy coif	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39820	a Superior whip of Branani	type=weapon level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39831	a Fine girdle	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39828	Stout sleeves of the Hawk	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39834	a Sturdy torc	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39827	Sound gauntlets	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39823	a Grim breastplate	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39823	a Sound breastplate	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39829	a Plain buckler	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39820	a Plain stiletto	type=weapon level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39826	Keen boots	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39832	a Cracked bracer	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39829	a Moth-eaten tower shield	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	item	DaBot	51	39800	dungeon.are	39825	Grim greaves of Draga	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797514460	coin	DaBot	51	39800	dungeon.are	+303840196	other	salvage	-	14505089263
+1797514460	cmd	DaBot	51	39800	dungeon.are	standing	76	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 18 pieces: 303p 84g 1s 96c.	-	-
+1797514461	cmd	DaBot	51	39800	dungeon.are	standing	76	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797514461	cmd	DaBot	51	39800	dungeon.are	standing	76	0	-	socket	'perfect diamond' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Wrathcoil, a signet (114% of the best of its kind; a rare piece holds 90%).'	-	-
+1797514461	cmd	DaBot	51	39800	dungeon.are	standing	76	0	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797514462	cmd	DaBot	51	39800	dungeon.are	standing	76	0	-	compare	'nighthide robe'	A) Nighthide, a robe -- Rare, item level 38 // B) Doomshroud of Valhalla -- Epic, item level 44 (worn) //                        A            B	-	+
+1797514464	cmd	DaBot	51	39800	dungeon.are	standing	76	0	-	compare	'nightmarch greaves'	A) Nightmarch greaves -- Rare, item level 13 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797514466	cmd	DaBot	51	39800	dungeon.are	standing	76	0	-	compare	'doomcharm torc'	A) Doomcharm, a torc -- Rare, item level 12 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797514467	cmd	DaBot	51	39800	dungeon.are	standing	76	0	-	remove	'starless greaves'	The Starless Plate weakens: 1 of its 6 pieces worn. // You stop using the Starless greaves.	-	-
+1797514467	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	socket	'perfect diamond' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (109% of the best of its kind; a epic piece holds 96%).'	-	-
+1797514468	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs. // The Starless Plate awakens: 2 of its 6 pieces worn.	-	-
+1797514469	cmd	DaBot	51	39800	dungeon.are	standing	76	0	-	remove	'starless greaves'	The Starless Plate weakens: 1 of its 6 pieces worn. // You stop using the Starless greaves.	-	-
+1797514469	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	socket	'flawless amethyst' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (113% of the best of its kind; a epic piece holds 96%).'	-	-
+1797514470	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs. // The Starless Plate awakens: 2 of its 6 pieces worn.	-	-
+1797514471	cmd	DaBot	51	39800	dungeon.are	standing	76	0	-	remove	'starless greaves'	The Starless Plate weakens: 1 of its 6 pieces worn. // You stop using the Starless greaves.	-	-
+1797514471	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	socket	'clear topaz' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (108% of the best of its kind; a epic piece holds 96%).'	-	-
+1797514472	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs. // The Starless Plate awakens: 2 of its 6 pieces worn.	-	-
+1797514473	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	remove	'starless greaves'	The Starless Plate weakens: 1 of its 6 pieces worn. // You stop using the Starless greaves.	-	-
+1797514474	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	socket	'cut ruby' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (112% of the best of its kind; a epic piece holds 96%).'	-	-
+1797514474	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs. // The Starless Plate awakens: 2 of its 6 pieces worn.	-	-
+1797514475	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	remove	'starless greaves'	The Starless Plate weakens: 1 of its 6 pieces worn. // You stop using the Starless greaves.	-	-
+1797514476	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	socket	'flawed diamond' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (109% of the best of its kind; a epic piece holds 96%).'	-	-
+1797514476	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs. // The Starless Plate awakens: 2 of its 6 pieces worn.	-	-
+1797514477	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	remove	'starless greaves'	The Starless Plate weakens: 1 of its 6 pieces worn. // You stop using the Starless greaves.	-	-
+1797514478	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	socket	'chipped diamond' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (109% of the best of its kind; a epic piece holds 96%).'	-	-
+1797514478	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs. // The Starless Plate awakens: 2 of its 6 pieces worn.	-	-

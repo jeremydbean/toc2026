@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797514417
+LogO 1797514473
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 136811
+Plyd 136867
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1359 1751 1329 1504 536 536
-NewGold 4521
-NewPlat 14156
-NewCopp 5167
-NewSilv 339
+HMV  1369 1762 1334 1502 536 536
+NewGold 8
+NewPlat 14505
+NewCopp 63
+NewSilv 92
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797514417
+LastOut  1797514473
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesQuest 0
 QuestPnts 1322
 Exp  124405
 Act  66812
-AfBy 2622080
+AfBy 524928
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -247,13 +247,13 @@ Prac 73
 Trai 18
 Tutorial 1 2025279
 TutSchool 1
-Save  -12
+Save  -8
 Alig  -1000
-Hit   36
+Hit   47
 Dam   50
-ACs 55 55 55 55
+ACs 62 62 62 62
 Attr 13 13 13 13 13 9
-AMod 4 10 10 16 13 9
+AMod 4 10 10 10 13 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -317,11 +317,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  51  51  -6  24          0          0
-AffD 'bless'  51  51   6  18          0          0
-AffD 'luck'  50  21   9  26          0          0
-AffD 'haste'  48   0   3   2    2097152          0
-AffD 'sanctuary'  46  50   0   0        128          0
+AffD 'bless'  51  50  -6  24          0          0
+AffD 'bless'  51  50   6  18          0          0
+AffD 'luck'  49  20   9  26          0          0
+AffD 'sanctuary'  46  49   0   0        128          0
 End
 
 #O
@@ -551,7 +550,7 @@ Name doomshroud valhalla robe epic~
 ShD  Doomshroud of Valhalla~
 Desc Doomshroud of Valhalla lies here.~
 ExtF 192
-Wear -1
+Wear 5
 Lev  44
 Cost 4040784
 Cond 100
@@ -2266,27 +2265,6 @@ ExDe bonecrown helm rare provenance~ Bonecrown, a helm, item level 22.
 End
 
 #O
-Vnum 39825
-Nest 0
-Name grim greaves draga magic~
-ShD  Grim greaves of Draga~
-Desc Grim greaves of Draga lie here.~
-ExtF 64
-Wear 7
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 22 -1 2 19 0 0
-Affect -1 22 -1 2 19 0 0
-ExDe grim greaves draga magic provenance~ Grim greaves of Draga, item level 22.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Overgrown Ziggurat (run 80), 2026-12-17; serial 1797465751000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3276,7 +3254,7 @@ Name nighthide robe rare~
 ShD  Nighthide, a robe~
 Desc Nighthide, a robe lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  38
 Cost 2326512
 Cond 100
@@ -4518,15 +4496,15 @@ Name starless greaves set epic~
 ShD  the Starless greaves~
 Desc The Starless greaves lie here.~
 ExtF 192
-Wear -1
+Wear 7
 Lev  50
 Cost 81120600
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
 AffD 'set bonus' 19 -1 0 0 0 0
 Affect -1 50 -1 4 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 50 -1 4 18 0 0
 Affect -1 50 -1 3 18 0 0
 ExDe starless greaves set epic provenance~ the Starless greaves, item level 50.
@@ -4624,24 +4602,6 @@ ExDe grim armband magic provenance~ a Grim armband, item level 50.
 End
 
 #O
-Vnum 39829
-Nest 0
-Name moth-eaten tower shield junk~
-ShD  a Moth-eaten tower shield~
-Desc A Moth-eaten tower shield lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe moth-eaten tower shield junk provenance~ a Moth-eaten tower shield, item level 51.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797511971000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4654,43 +4614,6 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cracked bracer junk~
-ShD  a Cracked bracer~
-Desc A Cracked bracer lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe cracked bracer junk provenance~ a Cracked bracer, item level 51.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797511992000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name keen boots magic~
-ShD  Keen boots~
-Desc Keen boots lie here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Affect -1 51 -1 2 18 0 0
-ExDe keen boots magic provenance~ Keen boots, item level 51.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797512136000.
-~
 End
 
 #O
@@ -4744,25 +4667,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name plain stiletto common~
-ShD  a Plain stiletto~
-Desc A Plain stiletto lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  2 5 7 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain stiletto common provenance~ a Plain stiletto, item level 51.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797512193000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4778,24 +4682,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name plain buckler common~
-ShD  a Plain buckler~
-Desc A Plain buckler lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe plain buckler common provenance~ a Plain buckler, item level 51.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797512211000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4808,45 +4694,6 @@ Cond 100
 Repd 0
 Val  51 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound breastplate common~
-ShD  a Sound breastplate~
-Desc A Sound breastplate lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound breastplate common provenance~ a Sound breastplate, item level 51.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797512254000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name grim breastplate magic~
-ShD  a Grim breastplate~
-Desc A Grim breastplate lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 51 -1 3 19 0 0
-ExDe grim breastplate magic provenance~ a Grim breastplate, item level 51.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797512269000.
-~
 End
 
 #O
@@ -4880,25 +4727,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 51.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797512359000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4911,46 +4739,6 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy torc common~
-ShD  a Sturdy torc~
-Desc A Sturdy torc lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe sturdy torc common provenance~ a Sturdy torc, item level 51.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797512413000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name stout sleeves hawk magic~
-ShD  Stout sleeves of the Hawk~
-Desc Stout sleeves of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 51 -1 2 18 0 0
-Affect -1 51 -1 1 2 0 0
-Affect -1 51 -1 31 13 0 0
-ExDe stout sleeves hawk magic provenance~ Stout sleeves of the Hawk, item level 51.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797512458000.
-~
 End
 
 #O
@@ -4993,25 +4781,6 @@ ExDe ashbinding girdle rare provenance~ Ashbinding, a girdle, item level 51.
 End
 
 #O
-Vnum 39831
-Nest 0
-Name fine girdle common~
-ShD  a Fine girdle~
-Desc A Fine girdle lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine girdle common provenance~ a Fine girdle, item level 51.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797513653000.
-~
-End
-
-#O
 Vnum 39923
 Nest 0
 Wear -1
@@ -5022,27 +4791,6 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name superior whip branani magic~
-ShD  a Superior whip of Branani~
-Desc A Superior whip of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  7 5 9 4 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 -3 24 0 0
-ExDe superior whip branani magic provenance~ a Superior whip of Branani, item level 51.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797513833000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5058,25 +4806,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name sturdy coif common~
-ShD  a Sturdy coif~
-Desc A Sturdy coif lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy coif common provenance~ a Sturdy coif, item level 51.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797513835000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5089,25 +4818,6 @@ Cond 100
 Repd 0
 Val  51 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sound cape common~
-ShD  a Sound cape~
-Desc A Sound cape lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound cape common provenance~ a Sound cape, item level 51.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797513944000.
-~
 End
 
 #O
@@ -5141,25 +4851,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine sash common provenance~ a Fine sash, item level 51.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797514110000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5172,46 +4863,6 @@ Cond 100
 Repd 0
 Val  51 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name cloak breas magic~
-ShD  a cloak of Breas~
-Desc A cloak of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 -8 17 0 0
-Affect -1 51 -1 24 13 0 0
-ExDe cloak breas magic provenance~ a cloak of Breas, item level 51.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797514248000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sturdy sandals common~
-ShD  Sturdy sandals~
-Desc Sturdy sandals lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy sandals common provenance~ Sturdy sandals, item level 51.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797514413000.
-~
 End
 
 #O
