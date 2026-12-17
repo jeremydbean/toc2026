@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797468893
+LogO 1797468907
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 91436
+Plyd 91450
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 129 338 28
-MeleeRatio 1135 338
+SkillDamage 158 339 28
+MeleeRatio 1205 339
 Scro 22
 Room 39800
 Dungeon 82 1797469199 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  347 598 769 874 362 375
+HMV  342 598 771 874 375 375
 NewGold 117
 NewPlat 12684
-NewCopp 1962
+NewCopp 2014
 NewSilv 16420
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2693
+AchKills 2694
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797468893
+LastOut  1797468907
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3068
-Exp  65821
+Exp  65921
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -246,10 +246,10 @@ TutSchool 1
 Save  -1
 Alig  -1000
 Hit   18
-Dam   14
+Dam   15
 ACs 59 59 59 59
 Attr 13 13 13 13 13 9
-AMod 1 10 11 6 11 9
+AMod 0 10 11 7 10 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -261,6 +261,7 @@ Cond 0 -1 -1
 Alias / who~
 Sk 100 'earthquake'
 Sk 100 'harm'
+Sk 100 'identify'
 Sk 100 'infravision'
 Sk 100 'major globe'
 Sk 100 'plague'
@@ -312,15 +313,16 @@ Sk 100 'tumble'
 Sk 100 'lure'
 Sk 100 'disguise'
 Sk 100 'smoke cloud'
+Grant 'identify'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  28  10   2  19          0          0
-AffD 'bless'  28  10   4  18          0          0
-AffD 'luck'  28  28   9  26          0          0
-AffD 'sanctuary'   2  54   0   0        128          0
-AffD 'haste'   0  54   3   2    2097152          0
+AffD 'bless'  28   9   2  19          0          0
+AffD 'bless'  28   9   4  18          0          0
+AffD 'luck'  28  27   9  26          0          0
+AffD 'sanctuary'   2  53   0   0        128          0
+AffD 'haste'   0  53   3   2    2097152          0
 End
 
 #O
@@ -1006,7 +1008,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 14 0 0
+Val  0 0 13 0 0
 End
 
 #O
@@ -2269,7 +2271,7 @@ Name grim armband magic~
 ShD  a Grim armband~
 Desc A Grim armband lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  20
 Cost 408320
 Cond 100
@@ -2947,7 +2949,7 @@ Name armband boar magic~
 ShD  an armband of the Boar~
 Desc An armband of the Boar lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  27
 Cost 551232
 Cond 100
@@ -3458,6 +3460,24 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sturdy hauberk common provenance~ a Sturdy hauberk, item level 27.
 Quality: common; made for a thief.
 Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468525000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sturdy tower shield common~
+ShD  a Sturdy tower shield~
+Desc A Sturdy tower shield lies here.~
+Wear -1
+Lev  28
+Cost 285824
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe sturdy tower shield common provenance~ a Sturdy tower shield, item level 28.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468896000.
 ~
 End
 
