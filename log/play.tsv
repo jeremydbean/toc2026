@@ -31964,3 +31964,16 @@
 1797529162	coin	DaBot	55	40229	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Guard	18696795066
 1797529165	cmd	DaBot	55	40229	dungeon.are	standing	100	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 55 (3/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
 1797529165	cmd	DaBot	55	40236	dungeon.are	standing	100	0	-	east		A gallery of iron statues //   Bellows the size of a house sag against the wall, their leather cracked. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797529165	cmd	DaBot	55	40236	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> An iron golem! [-190] // Your backstab >>> ANNIHILATES <<< An iron golem! [-224] // Your backstab misses An iron golem. [-0]	-	-
+1797529177	got	DaBot	55	40236	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of An iron golem
+1797529177	coin	DaBot	55	40236	dungeon.are	+2	loot	autoloot	corpse of An iron golem	18696795068
+1797529177	coin	DaBot	55	40236	dungeon.are	+102	loot	(violence)	corpse of An iron golem	18696795170
+1797529177	cmd	DaBot	55	40236	dungeon.are	standing	99	0	-	dungeon		The Forgotten Foundry, floor 3 of 4 at level 55 (4/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797529178	cmd	DaBot	55	40238	dungeon.are	standing	99	0	-	east		A storeroom of rusted ingots //   Statues of bearded smiths stand guard in alcoves, hammers raised.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797529180	coin	DaBot	55	40238	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	18696795172
+1797529180	coin	DaBot	55	40238	dungeon.are	+102	loot	backstab	corpse of A Scorched Giant	18696795274
+1797529180	cmd	DaBot	55	40238	dungeon.are	standing	99	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing A Scorched Giant instantly!  *FATALITY* // A Scorched Giant spills its guts all over the floor. // You get 2 copper coins from corpse of A Scorched Giant.	-	+
+1797529182	got	DaBot	55	40238	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797529182	cmd	DaBot	55	40238	dungeon.are	standing	99	0	-	get	key	You get a tarnished vault key.	-	-
+1797529182	cmd	DaBot	55	40243	dungeon.are	standing	99	0	-	east		A cart ramp going down //   Bellows the size of a house sag against the wall, their leather cracked. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.  A	-	+
+1797529184	cmd	DaBot	55	40243	dungeon.are	standing	99	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Yngvar the Unbroken! [-217] // Your backstab does UNSPEAKABLE things to Yngvar the Unbroken! [-253] // Your backstab >>> ANNIHILATES <<< Yngvar the Unbroken! [-250]	-	-
