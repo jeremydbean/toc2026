@@ -35279,3 +35279,27 @@
 1797538857	cmd	DaBot	55	40075	dungeon.are	standing	97	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 55 (11/20 cleared), 109 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
 1797538858	cmd	DaBot	55	40090	dungeon.are	standing	97	0	-	down		Found for you: a Moth-eaten band. // Not an upgrade: -1% damage per round over Wrathcoil, a signet. // Grath the Bone-Gnawer waits on this floor: Frenzied.	-	+
 1797538860	cmd	DaBot	55	40090	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797538861	cmd	DaBot	55	40091	dungeon.are	standing	97	0	-	north		A miners' shrine //   The ceiling drops so low here that you must stoop.  Pale fungus glows // faintly in the seams of the rock.  A cairn of pale stone left by	-	+
+1797538862	cmd	DaBot	55	40091	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1797538864	cmd	DaBot	55	40091	dungeon.are	standing	97	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to a goblin captain! [-276] // Your backstab does UNSPEAKABLE things to a goblin captain! [-303] // Your backstab does UNSPEAKABLE things to a goblin captain! [-447]	-	-
+1797538869	coin	DaBot	55	40091	dungeon.are	+14870000	loot	autoloot	corpse of a goblin captain	21542798613
+1797538869	coin	DaBot	55	40091	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	21542798615
+1797538869	coin	DaBot	55	40091	dungeon.are	+104	loot	(violence)	corpse of a goblin captain	21542798719
+1797538870	cmd	DaBot	55	40091	dungeon.are	standing	98	0	-	dungeon		The Hollow Deeps, floor 4 of 4 at level 55 (1/20 cleared), 108 min left. // Below waits Grath the Bone-Gnawer: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797538870	cmd	DaBot	55	40092	dungeon.are	standing	98	0	-	north		A cavern of broken columns //   The ceiling drops so low here that you must stoop.  A cold wind breathes // out of a crack too narrow to follow.	-	+
+1797538871	cmd	DaBot	55	40092	dungeon.are	standing	98	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An iron golem! [-237] // Your backstab does UNSPEAKABLE things to An iron golem! [-407] // Your backstab <<< ERADICATES >>> An iron golem! [-197]	-	-
+1797538881	coin	DaBot	55	40092	dungeon.are	+14870000	loot	autoloot	corpse of An iron golem	21557668719
+1797538881	coin	DaBot	55	40092	dungeon.are	+2	loot	autoloot	corpse of An iron golem	21557668721
+1797538881	coin	DaBot	55	40092	dungeon.are	+104	loot	(violence)	corpse of An iron golem	21557668825
+1797538881	cmd	DaBot	55	40092	dungeon.are	standing	97	0	-	dungeon		The Hollow Deeps, floor 4 of 4 at level 55 (2/20 cleared), 108 min left. // Below waits Grath the Bone-Gnawer: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797538882	cmd	DaBot	55	40093	dungeon.are	standing	97	0	-	north		A Healing Room //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.  This is a healing room.  Nothing	-	+
+1797538883	cmd	DaBot	55	40094	dungeon.are	standing	97	0	-	north		A wide grotto //   Veins of pale quartz catch what little light there is.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797538884	cmd	DaBot	55	40094	dungeon.are	standing	97	1	-	kill	foe	An iron golem parries your attack. // An iron golem parries your attack. // An iron golem dodges your attack.	-	-
+1797538905	got	DaBot	55	40094	dungeon.are	39827	Frayed gauntlets	armor	55	14872110	autoloot	corpse of An iron golem
+1797538905	coin	DaBot	55	40094	dungeon.are	+14870000	loot	autoloot	corpse of An iron golem	21572538825
+1797538905	coin	DaBot	55	40094	dungeon.are	+2	loot	autoloot	corpse of An iron golem	21572538827
+1797538905	coin	DaBot	55	40094	dungeon.are	+104	loot	(violence)	corpse of An iron golem	21572538931
+1797538905	cmd	DaBot	55	40094	dungeon.are	standing	98	0	-	dungeon		The Hollow Deeps, floor 4 of 4 at level 55 (3/20 cleared), 108 min left. // Below waits Grath the Bone-Gnawer: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797538906	cmd	DaBot	55	40095	dungeon.are	standing	98	0	-	north		A cavern of broken columns //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797538907	cmd	DaBot	55	40096	dungeon.are	standing	98	0	-	east		A glittering crystal pocket //   Veins of pale quartz catch what little light there is.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797538908	cmd	DaBot	55	40096	dungeon.are	standing	98	1	-	kill	foe	An iron golem dodges your attack. // Your stab === OBLITERATES === An iron golem! [-127] // An iron golem dodges your attack.	-	-
