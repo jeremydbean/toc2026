@@ -37141,3 +37141,14 @@
 1797544734	cmd	DaBot	55	40003	dungeon.are	standing	83	0	-	south		A hall of shelf fungus //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
 1797544735	cmd	DaBot	55	40003	dungeon.are	standing	83	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! [-95] // Your stab === OBLITERATES === A Dwarven Miner! [-150] // Your stab <<< ERADICATES >>> A Dwarven Miner! [-165]	-	-
 1797544736	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=25 mobs_fought=25 secs=900
+1797544746	coin	DaBot	55	40003	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623363205
+1797544746	coin	DaBot	55	40003	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	24623363313
+1797544746	cmd	DaBot	55	40003	dungeon.are	standing	85	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 55 (9/17 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797544747	cmd	DaBot	55	40002	dungeon.are	standing	85	0	-	east		A hall of shelf fungus //   Pale threads of fungus web the walls and creak softly when touched.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797544749	cmd	DaBot	55	40002	dungeon.are	standing	85	0	-	kill	foe	Your stab === OBLITERATES === A Dwarven Miner! [-139] // Your stab *** DEVASTATES *** A Dwarven Miner! [-64] // A Dwarven Miner parries your attack.	-	+
+1797544758	got	DaBot	55	40002	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Dwarven Miner
+1797544758	coin	DaBot	55	40002	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623363315
+1797544758	coin	DaBot	55	40002	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	24623363417
+1797544758	cmd	DaBot	55	40002	dungeon.are	standing	87	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 55 (10/17 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797544759	cmd	DaBot	55	40001	dungeon.are	standing	87	0	-	east		A dripping fungal gallery //   Puffballs the size of barrels lean against each other, ready to burst.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  A	-	+
+1797544761	cmd	DaBot	55	40001	dungeon.are	standing	87	0	-	kill	foe	Your stab MASSACRES A Dwarven Miner! [-51] // Your stab *** DEVASTATES *** A Dwarven Miner! [-78] // A Dwarven Miner parries your attack.	-	-
