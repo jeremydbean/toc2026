@@ -59595,3 +59595,15 @@
 1797468539	cmd	DaBot	27	40042	dungeon.are	standing	79	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (1/20 cleared), 111 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797468540	cmd	DaBot	27	40036	dungeon.are	standing	79	0	-	north		A den strewn with gnawed bones //   The floor is slick with mud and the droppings of bats.  A cold wind // breathes out of a crack too narrow to follow.	-	+
 1797468541	cmd	DaBot	27	40036	dungeon.are	standing	79	0	-	backstab	foe	Your backstab *** DEVASTATES *** the goblin chief! [-65] // Your backstab MASSACRES the goblin chief! [-49] // Your backstab hits the goblin chief. [-9]	-	-
+1797468554	coin	DaBot	27	40036	dungeon.are	+2	loot	autoloot	corpse of the goblin chief	12683281270
+1797468554	coin	DaBot	27	40036	dungeon.are	+46	loot	(violence)	corpse of the goblin chief	12683281316
+1797468554	cmd	DaBot	27	40036	dungeon.are	standing	78	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (2/20 cleared), 111 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468555	cmd	DaBot	27	40043	dungeon.are	standing	78	0	-	north		A bat-haunted gallery //   Loose stones shift underfoot, and the sound echoes away.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797468556	cmd	DaBot	27	40043	dungeon.are	standing	78	0	-	backstab	foe	Your backstab misses The coral snake. [-0] // Your backstab *** DEMOLISHES *** The coral snake! [-58] // Your backstab MASSACRES The coral snake! [-49]	-	-
+1797468566	coin	DaBot	27	40043	dungeon.are	+2	loot	autoloot	corpse of The coral snake	12683281318
+1797468566	coin	DaBot	27	40043	dungeon.are	+52	loot	(violence)	corpse of The coral snake	12683281370
+1797468566	cmd	DaBot	27	40043	dungeon.are	standing	77	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (3/20 cleared), 111 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468566	item	DaBot	27	40043	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797468566	item	DaBot	27	40043	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797468567	cmd	DaBot	27	40038	dungeon.are	standing	78	0	-	west		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  A cold // wind breathes out of a crack too narrow to follow.	-	+
+1797468568	cmd	DaBot	27	40038	dungeon.are	standing	78	0	-	backstab	foe	Your backstab MUTILATES the monstrous snake! [-37] // Your backstab wounds the monstrous snake. [-17] // Your backstab decimates the monstrous snake! [-28]	-	-
