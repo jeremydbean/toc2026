@@ -59103,3 +59103,9 @@
 1797519290	coin	DaBot	53	40200	dungeon.are	+2	loot	autoloot	corpse of The bucaneer	15575388542
 1797519290	coin	DaBot	53	40200	dungeon.are	+102	loot	(violence)	corpse of The bucaneer	15575388644
 1797519290	cmd	DaBot	53	40200	dungeon.are	standing	92	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 53 (8/20 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3384 experience, 16 quest points.	-	+
+1797519291	cmd	DaBot	53	40205	dungeon.are	standing	92	0	-	east		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1797519293	cmd	DaBot	53	40200	dungeon.are	standing	92	0	-	west		A barracks of filthy cots //   Arrow slits look out onto nothing but rock and darkness.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1797519294	cmd	DaBot	53	40200	dungeon.are	standing	92	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797519296	cmd	DaBot	53	40205	dungeon.are	standing	92	0	-	east		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1797519297	cmd	DaBot	53	40205	dungeon.are	standing	92	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797519299	cmd	DaBot	53	40205	dungeon.are	standing	92	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Ishkar the Lantern-Eater! [-210] // Your backstab misses Ishkar the Lantern-Eater. [-0] // Your backstab <<< ERADICATES >>> Ishkar the Lantern-Eater! [-192]	-	-
