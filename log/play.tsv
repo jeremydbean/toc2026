@@ -36911,3 +36911,11 @@
 1797543842	cmd	DaBot	55	40235	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (5/22 cleared), 107 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797543844	cmd	DaBot	55	40236	dungeon.are	standing	100	0	-	south		A muddy stream bank //   The floor is slick with mud and the droppings of bats.  Veins of pale // quartz catch what little light there is.	-	+
 1797543845	cmd	DaBot	55	40236	dungeon.are	standing	100	0	-	kill	foe	An iron golem dodges your attack. // Your stab <<< ERADICATES >>> An iron golem! [-183] // An iron golem parries your attack.	-	-
+1797543875	coin	DaBot	55	40236	dungeon.are	+2	loot	autoloot	corpse of An iron golem	24209981647
+1797543875	coin	DaBot	55	40236	dungeon.are	+110	loot	(violence)	corpse of An iron golem	24209981757
+1797543875	cmd	DaBot	55	40236	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (6/22 cleared), 107 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797543876	cmd	DaBot	55	40237	dungeon.are	standing	98	0	-	south		A muddy stream bank //   The rock sweats, and the air tastes of iron and earth.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797543878	cmd	DaBot	55	40237	dungeon.are	standing	98	1	-	north		An iron golem lunges into your path before you can get away! // An iron golem's smash devastates you! [-31]	-	-
+1797543905	got	DaBot	55	40237	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of An iron golem
+1797543905	coin	DaBot	55	40237	dungeon.are	+2	loot	autoloot	corpse of An iron golem	24209981759
+1797543905	coin	DaBot	55	40237	dungeon.are	+110	loot	(violence)	corpse of An iron golem	24209981869
