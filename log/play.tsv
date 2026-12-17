@@ -37717,3 +37717,27 @@
 1797546737	cmd	DaBot	55	40183	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 55 (16/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797546739	cmd	DaBot	55	40184	dungeon.are	standing	100	0	-	west		A cart ramp going down //   The air is hot and dry and tastes of iron and old coal smoke.  Runes of // oath and warning are cut deep into the stone above the doors.  A steep	-	+
 1797546740	cmd	DaBot	55	40184	dungeon.are	standing	100	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to Ashka the Silent! [-410] // Your backstab misses Ashka the Silent. [-0] // Your backstab <<< ERADICATES >>> Ashka the Silent! [-196]	-	-
+1797546845	got	DaBot	55	40184	dungeon.are	39831	a Warding belt of the Bear	armor	55	29744220	autoloot	corpse of Ashka the Silent
+1797546845	coin	DaBot	55	40184	dungeon.are	+1	loot	autoloot	corpse of Ashka the Silent	25255964915
+1797546845	coin	DaBot	55	40184	dungeon.are	+110	loot	(violence)	corpse of Ashka the Silent	25255965025
+1797546846	cmd	DaBot	55	40184	dungeon.are	standing	99	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 55 (17/19 cleared), 115 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797546847	cmd	DaBot	55	40190	dungeon.are	standing	99	1	-	down		Found for you: Doomgrasp gloves. // Not an upgrade: -2% damage per round over Ravengrip gloves (+1 hidden). // Found for you: Runecharm, a pendant.	-	+
+1797546848	cmd	DaBot	55	40190	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797546850	cmd	DaBot	55	40191	dungeon.are	standing	99	0	-	east		A Healing Room //   Heat breathes up through grates in the floor from fires far below. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797546851	cmd	DaBot	55	40198	dungeon.are	standing	99	0	-	north		A hall of broken moulds //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Bellows the size of a house sag against the wall, their leather	-	+
+1797546852	cmd	DaBot	55	40198	dungeon.are	standing	99	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-272] // Your backstab >>> ANNIHILATES <<< A Dwarven Miner! [-245] // Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-261]	-	-
+1797546857	got	DaBot	55	40198	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Dwarven Miner
+1797546857	coin	DaBot	55	40198	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	25255965027
+1797546857	coin	DaBot	55	40198	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	25255965133
+1797546858	cmd	DaBot	55	40198	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 55 (1/17 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797546859	got	DaBot	55	40198	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797546859	cmd	DaBot	55	40198	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797546860	cmd	DaBot	55	40206	dungeon.are	standing	100	0	-	east		A smiths' shrine //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797546862	cmd	DaBot	55	40206	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797546863	cmd	DaBot	55	40206	dungeon.are	standing	100	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Cinder Stalker! [-211] // Your backstab does UNSPEAKABLE things to A Cinder Stalker! [-259] // Your backstab misses A Cinder Stalker. [-0]	-	-
+1797546875	got	DaBot	55	40206	dungeon.are	39825	Rusted legguards	armor	55	14872110	autoloot	corpse of A Cinder Stalker
+1797546875	coin	DaBot	55	40206	dungeon.are	+2	loot	autoloot	corpse of A Cinder Stalker	25255965135
+1797546875	coin	DaBot	55	40206	dungeon.are	+110	loot	(violence)	corpse of A Cinder Stalker	25255965245
+1797546876	cmd	DaBot	55	40206	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 55 (2/17 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797546877	cmd	DaBot	55	40198	dungeon.are	standing	100	0	-	west		A hall of broken moulds //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Bellows the size of a house sag against the wall, their leather	-	+
+1797546878	cmd	DaBot	55	40191	dungeon.are	standing	100	0	-	south		A Healing Room //   Heat breathes up through grates in the floor from fires far below. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+

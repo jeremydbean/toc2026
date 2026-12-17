@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797546804
+LogO 1797546873
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 168980
+Plyd 169049
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 559 1000 55
-MeleeRatio 2093 1000
+SkillDamage 857 1000 55
+MeleeRatio 2142 1000
 Scro 22
 Room 39800
 Dungeon 110 1797547694 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 4
 DMastery drowned 4
 DMastery jungle 2
-HMV  1876 1876 1609 1612 564 564
+HMV  1876 1876 1612 1612 564 564
 NewGold 96
 NewPlat 25255
-NewCopp 1814
+NewCopp 2033
 NewSilv 31
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4269
+AchKills 4271
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 65
-AchCount dungeon-floors 148
+AchCount dungeon-floors 149
 AchCount dungeon-bosses 65
 AchCount dungeon-epics 15
 AchCount dungeon-legendaries 6
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797546804
+LastOut  1797546873
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  41  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'  54   9   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -10190,6 +10190,42 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name warding belt bear magic~
+ShD  a Warding belt of the Bear~
+Desc A Warding belt of the Bear lies here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+Affect -1 55 -1 2 1 0 0
+Affect -1 55 -1 -11 17 0 0
+ExDe warding belt bear magic provenance~ a Warding belt of the Bear, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797546845000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
