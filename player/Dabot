@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797476779
+LogO 1797476842
 Vers 4
 Prom ~
 Race dwarf~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 43
+Levl 44
 Tru  70
-Plyd 99173
+Plyd 99236
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 210 551 43
-MeleeRatio 1429 551
+SkillDamage 170 555 43
+MeleeRatio 1143 555
 Scro 22
 Room 39800
 Dungeon 87 1797476805 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1165 1607 248 1284 480 480
-NewGold 903
-NewPlat 12928
-NewCopp 3277
-NewSilv 3054
+HMV  997 1622 258 1310 487 487
+NewGold 1109
+NewPlat 12931
+NewCopp 3693
+NewSilv 3206
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2926
+AchKills 2930
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -200,7 +200,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797476779
+LastOut  1797476842
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,7 +212,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5328
-Exp  101009
+Exp  101250
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -242,8 +242,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 41
-Trai 10
+Prac 45
+Trai 11
 Tutorial 1 2025279
 TutSchool 1
 Save  -10
@@ -259,7 +259,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 1606 1277 480
+HMVP 1621 1303 487
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'identify'
@@ -316,11 +316,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  39  56   3   2    2097152          0
-AffD 'bless'  39  28  -5  24          0          0
-AffD 'bless'  36  28   5  18          0          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'luck'  36   2   9  26          0          0
+AffD 'haste'  39  55   3   2    2097152          0
+AffD 'bless'  39  27  -5  24          0          0
+AffD 'bless'  36  27   5  18          0          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'luck'  36   1   9  26          0          0
 End
 
 #O
@@ -4703,6 +4703,24 @@ Cond 100
 Repd 0
 Val  43 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name battleworn cuff junk~
+ShD  a Battleworn cuff~
+Desc A Battleworn cuff lies here.~
+Wear -1
+Lev  43
+Cost 658158
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe battleworn cuff junk provenance~ a Battleworn cuff, item level 43.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476797000.
+~
 End
 
 #STASH
