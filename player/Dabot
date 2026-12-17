@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797525610
+LogO 1797525650
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 148004
+Plyd 148044
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 400 1000 54
 MeleeRatio 1453 1000
 Scro 22
 Room 39800
-Dungeon 0 1797524863 20804 679 817
+Dungeon 97 1797526850 20804 679 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 17
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1617 1905 1584 1584 557 557
-NewGold 51183
-NewPlat 16899
-NewCopp 9581
-NewSilv 139
+HMV  1617 1904 1584 1584 557 557
+NewGold 29
+NewPlat 17969
+NewCopp 73
+NewSilv 97
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -196,14 +196,14 @@ AchCount dungeon-floors 123
 AchCount dungeon-bosses 53
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
-AchCount gems-combined 46
+AchCount gems-combined 47
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797525610
+LastOut  1797525650
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -251,9 +251,9 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -12
 Alig  -1000
-Hit   35
-Dam   69
-ACs 55 55 55 55
+Hit   32
+Dam   63
+ACs 35 35 35 35
 Attr 13 13 13 13 13 9
 AMod 15 10 10 11 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -5410,7 +5410,7 @@ Name cuff breas magic~
 ShD  a cuff of Breas~
 Desc A cuff of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  53
 Cost 28662612
 Cond 100
@@ -6242,16 +6242,6 @@ Repd 0
 End
 
 #O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6267,27 +6257,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name warding ring magic~
-ShD  a Warding ring~
-Desc A Warding ring lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 -11 17 0 0
-ExDe warding ring magic provenance~ a Warding ring, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Flooded Deep (run 96), 2026-12-17; serial 1797523777000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6300,16 +6269,6 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
 End
 
 #O
@@ -6328,27 +6287,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name helm valhalla magic~
-ShD  a helm of Valhalla~
-Desc A helm of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 3 18 0 0
-ExDe helm valhalla magic provenance~ a helm of Valhalla, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Flooded Deep (run 96), 2026-12-17; serial 1797523849000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6361,24 +6299,6 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name moth-eaten dirk junk~
-ShD  a Moth-eaten dirk~
-Desc A Moth-eaten dirk lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  2 5 8 2 0
-ExDe moth-eaten dirk junk provenance~ a Moth-eaten dirk, item level 54.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Flooded Deep (run 96), 2026-12-17; serial 1797523867000.
-~
 End
 
 #O
@@ -6421,24 +6341,18 @@ ExDe wrathcharm torc rare provenance~ Wrathcharm, a torc, item level 54.
 End
 
 #O
-Vnum 39823
+Vnum 39837
 Nest 0
-Name grim breastplate fox magic~
-ShD  a Grim breastplate of the Fox~
-Desc A Grim breastplate of the Fox lies here.~
-ExtF 64
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
 Wear -1
 Lev  54
-Cost 29203416
+Cost 7300854
 Cond 100
 Repd 0
-Val  16 16 16 16 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 2 2 0 0
-ExDe grim breastplate fox magic provenance~ a Grim breastplate of the Fox, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Flooded Deep (run 96), 2026-12-17; serial 1797523894000.
-~
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
@@ -6457,61 +6371,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name cracked helm junk~
-ShD  a Cracked helm~
-Desc A Cracked helm lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe cracked helm junk provenance~ a Cracked helm, item level 54.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Flooded Deep (run 96), 2026-12-17; serial 1797523990000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound coif common~
-ShD  a Sound coif~
-Desc A Sound coif lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound coif common provenance~ a Sound coif, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Flooded Deep (run 96), 2026-12-17; serial 1797524068000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy pendant common~
-ShD  a Sturdy pendant~
-Desc A Sturdy pendant lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy pendant common provenance~ a Sturdy pendant, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Flooded Deep (run 96), 2026-12-17; serial 1797524153000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6524,76 +6383,6 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sturdy boots common~
-ShD  Sturdy boots~
-Desc Sturdy boots lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy boots common provenance~ Sturdy boots, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Flooded Deep (run 96), 2026-12-17; serial 1797524228000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain boots common~
-ShD  Plain boots~
-Desc Plain boots lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain boots common provenance~ Plain boots, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Flooded Deep (run 96), 2026-12-17; serial 1797524273000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name moth-eaten legguards junk~
-ShD  Moth-eaten legguards~
-Desc Moth-eaten legguards lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe moth-eaten legguards junk provenance~ Moth-eaten legguards, item level 54.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Flooded Deep (run 96), 2026-12-17; serial 1797524384000.
-~
 End
 
 #O
@@ -6637,24 +6426,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name frayed hauberk junk~
-ShD  a Frayed hauberk~
-Desc A Frayed hauberk lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 54.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Flooded Deep (run 96), 2026-12-17; serial 1797524411000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6670,51 +6441,13 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name keen gloves magic~
-ShD  Keen gloves~
-Desc Keen gloves lie here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 54 -1 3 18 0 0
-ExDe keen gloves magic provenance~ Keen gloves, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Flooded Deep (run 96), 2026-12-17; serial 1797524411001.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain sandals common~
-ShD  Plain sandals~
-Desc Plain sandals lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain sandals common provenance~ Plain sandals, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Flooded Deep (run 96), 2026-12-17; serial 1797524552000.
-~
-End
-
-#O
 Vnum 39832
 Nest 0
 Name hollowcuff bracer rare~
 ShD  Hollowcuff, a bracer~
 Desc Hollowcuff, a bracer lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  54
 Cost 58406832
 Cond 100
@@ -6732,24 +6465,6 @@ ExDe hollowcuff bracer rare provenance~ Hollowcuff, a bracer, item level 54.
 End
 
 #O
-Vnum 39834
-Nest 0
-Name moth-eaten torc junk~
-ShD  a Moth-eaten torc~
-Desc A Moth-eaten torc lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe moth-eaten torc junk provenance~ a Moth-eaten torc, item level 54.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Flooded Deep (run 96), 2026-12-17; serial 1797524576000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6762,25 +6477,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gloves common~
-ShD  Sturdy gloves~
-Desc Sturdy gloves lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy gloves common provenance~ Sturdy gloves, item level 54.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Flooded Deep (run 96), 2026-12-17; serial 1797524600000.
-~
 End
 
 #O
@@ -6839,87 +6535,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name keen circlet hawk magic~
-ShD  a Keen circlet of the Hawk~
-Desc A Keen circlet of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 1 2 0 0
-Affect -1 54 -1 3 18 0 0
-ExDe keen circlet hawk magic provenance~ a Keen circlet of the Hawk, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Flooded Deep (run 96), 2026-12-17; serial 1797524553000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name plain helm common~
-ShD  a Plain helm~
-Desc A Plain helm lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain helm common provenance~ a Plain helm, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Flooded Deep (run 96), 2026-12-17; serial 1797524753000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name amulet valhalla magic~
-ShD  an amulet of Valhalla~
-Desc An amulet of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 3 18 0 0
-ExDe amulet valhalla magic provenance~ an amulet of Valhalla, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Flooded Deep (run 96), 2026-12-17; serial 1797524840000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name cracked buckler junk~
-ShD  a Cracked buckler~
-Desc A Cracked buckler lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe cracked buckler junk provenance~ a Cracked buckler, item level 54.
-Quality: junk; made for a cleric.
-Found by DaBot on floor 3 of The Flooded Deep (run 96), 2026-12-17; serial 1797524948000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6935,24 +6550,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name plain dirk common~
-ShD  a Plain dirk~
-Desc A Plain dirk lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  2 5 10 2 0
-ExDe plain dirk common provenance~ a Plain dirk, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797525005000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6965,42 +6562,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name battleworn hood junk~
-ShD  a Battleworn hood~
-Desc A Battleworn hood lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe battleworn hood junk provenance~ a Battleworn hood, item level 54.
-Quality: junk; made for a necromancer.
-Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797525057000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name rusted ring junk~
-ShD  a Rusted ring~
-Desc A Rusted ring lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe rusted ring junk provenance~ a Rusted ring, item level 54.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797525072000.
-~
 End
 
 #O
@@ -7049,78 +6610,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name keen dirk abyss magic~
-ShD  a Keen dirk of the Abyss~
-Desc A Keen dirk of the Abyss lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  2 5 11 2 4
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 3 18 0 0
-ExDe keen dirk abyss magic provenance~ a Keen dirk of the Abyss, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797524950001.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name grim circlet breas magic~
-ShD  a Grim circlet of Breas~
-Desc A Grim circlet of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 -8 17 0 0
-Affect -1 54 -1 25 13 0 0
-ExDe grim circlet breas magic provenance~ a Grim circlet of Breas, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797525225000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name cracked whip junk~
-ShD  a Cracked whip~
-Desc A Cracked whip lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  7 5 7 4 0
-ExDe cracked whip junk provenance~ a Cracked whip, item level 54.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797525354000.
-~
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7133,69 +6622,6 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cuff hawk magic~
-ShD  a cuff of the Hawk~
-Desc A cuff of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 1 2 0 0
-ExDe cuff hawk magic provenance~ a cuff of the Hawk, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797525402000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name pendant valhalla magic~
-ShD  a pendant of Valhalla~
-Desc A pendant of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 3 18 0 0
-ExDe pendant valhalla magic provenance~ a pendant of Valhalla, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797525510000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name champions jerkin magic~
-ShD  a Champion's jerkin~
-Desc A Champion's jerkin lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe champions jerkin magic provenance~ a Champion's jerkin, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797525603000.
-~
 End
 
 #O
@@ -7204,6 +6630,16 @@ Nest 0
 Wear -1
 Lev  24
 Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39916
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
 Cond 100
 Repd 0
 End
