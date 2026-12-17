@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797522052
+LogO 1797522094
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 144446
+Plyd 144488
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,27 +77,27 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 192 971 53
-MeleeRatio 2103 971
+SkillDamage 179 972 53
+MeleeRatio 2052 972
 Scro 22
 Room 39800
-Dungeon 94 1797521589 20804 453 817
-DRenown 1086 1086 0 20804 261 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+Dungeon 0 1797521589 20804 485 817
+DRenown 1096 1096 0 20804 271 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
 DMastery crypt 6
 DMastery cave 11
 DMastery bandit 7
 DMastery forge 5
-DMastery ember 4
+DMastery ember 5
 DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1662 1806 1558 1558 550 550
+HMV  1392 1806 1558 1558 550 550
 NewGold 8632
 NewPlat 16045
-NewCopp 6885
+NewCopp 6993
 NewSilv 421
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3363
+AchKills 3364
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -191,9 +191,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 50
+AchCount dungeon-runs 51
 AchCount dungeon-floors 116
-AchCount dungeon-bosses 50
+AchCount dungeon-bosses 51
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
 AchCount gems-combined 44
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797522052
+LastOut  1797522094
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,8 +214,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1678
-Exp  157140
+QuestPnts 1738
+Exp  157984
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -6268,6 +6268,40 @@ ExDe plain sabatons common provenance~ Plain sabatons, item level 53.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of The Burning Below (run 94), 2026-12-17; serial 1797521942000.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name hollowmantle cloak rare~
+ShD  Hollowmantle, a cloak~
+Desc Hollowmantle, a cloak lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 57325224
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 305 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 -4 24 0 0
+Affect -1 53 -1 -4 24 0 0
+Affect -1 53 -1 43 12 0 0
+ExDe hollowmantle cloak rare provenance~ Hollowmantle, a cloak, item level 53.
+Quality: rare; made for a necromancer.
+Found by DaBot on floor 4 of The Burning Below (run 94), 2026-12-17; serial 1797522092000.
+~
+End
+
+#O
+Vnum 39914
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #STASH
