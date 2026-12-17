@@ -31378,3 +31378,20 @@
 1797472477	cmd	DaBot	36	40109	dungeon.are	standing	99	0	-	open	gift	That's not a container.	-	-
 1797472478	cmd	DaBot	36	40110	dungeon.are	standing	99	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-5] // A narrow smugglers' passage	-	+
 1797472480	cmd	DaBot	36	40110	dungeon.are	standing	98	0	-	kill	foe	Your pound MANGLES The sailor! [-56] // Your pound MANGLES The sailor! [-53] // Your pound DISMEMBERS The sailor! [-45]	-	-
+1797472497	coin	DaBot	36	40110	dungeon.are	+2000000	loot	autoloot	corpse of The sailor	12792463614
+1797472497	coin	DaBot	36	40110	dungeon.are	+2000	loot	autoloot	corpse of The sailor	12792465614
+1797472497	coin	DaBot	36	40110	dungeon.are	+22	loot	autoloot	corpse of The sailor	12792465636
+1797472497	coin	DaBot	36	40110	dungeon.are	+600000	loot	autoloot	corpse of The sailor	12793065636
+1797472497	coin	DaBot	36	40110	dungeon.are	+68	loot	(violence)	corpse of The sailor	12793065704
+1797472497	cmd	DaBot	36	40110	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 35 (11/19 cleared), 102 min left. // Below waits Mag Redhand Queen of Thieves: Frenzied. // This run: +3.0 levels (cap 0), 6956 experience, 315 quest points.	-	+
+1797472498	cmd	DaBot	36	40110	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
+1797472498	cmd	DaBot	36	40110	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
+1797472499	cmd	DaBot	36	40115	dungeon.are	standing	100	0	-	north		A locked strongroom //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797472500	cmd	DaBot	36	40115	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797472500	cmd	DaBot	36	40115	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797472500	got	DaBot	36	40115	dungeon.are	39826	Bonestride sandals	armor	35	2142840	get	an iron-bound chest
+1797472500	coin	DaBot	36	40115	dungeon.are	+1600000	loot	get	an iron-bound chest	12794665704
+1797472500	cmd	DaBot	36	40115	dungeon.are	standing	100	0	-	get	all chest	You get Bonestride sandals from an iron-bound chest. // About the same as Gravetread of the Abyss (+1 hidden). // You get 160 gold coins from an iron-bound chest.	-	-
+1797472501	cmd	DaBot	36	40110	dungeon.are	standing	100	0	-	south		A narrow smugglers' passage //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797472503	cmd	DaBot	36	40111	dungeon.are	standing	100	0	-	west		A torchlit tunnel //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797472504	cmd	DaBot	36	40111	dungeon.are	standing	100	0	-	kill	foe	The sailor parries your attack. // Your pound mauls The sailor. [-22] // The sailor dodges your attack.	-	+
