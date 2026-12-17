@@ -37756,3 +37756,15 @@
 1797547090	item	DaBot	55	40199	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797547384	cmd	DaBot	55	40199	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 55 (4/17 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797547385	cmd	DaBot	55	40202	dungeon.are	standing	100	0	-	south		A storeroom of rusted ingots //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797547387	cmd	DaBot	55	40202	dungeon.are	standing	100	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Guard! [-261] // Your backstab does UNSPEAKABLE things to A Dwarven Guard! [-251] // Your backstab >>> ANNIHILATES <<< A Dwarven Guard! [-214]	-	-
+1797547398	coin	DaBot	55	40202	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Guard	25255965467
+1797547398	coin	DaBot	55	40202	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Guard	25255965571
+1797547398	cmd	DaBot	55	40202	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 55 (5/17 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797547399	cmd	DaBot	55	40205	dungeon.are	standing	100	0	-	east		A hall of cold anvils //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797547401	cmd	DaBot	55	40205	dungeon.are	standing	100	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Tidy Dwarf! [-327] // Your backstab does UNSPEAKABLE things to The Tidy Dwarf! [-269] // Your backstab >>> ANNIHILATES <<< The Tidy Dwarf! [-213]	-	-
+1797547410	got	DaBot	55	40205	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of The Tidy Dwarf
+1797547410	coin	DaBot	55	40205	dungeon.are	+2	loot	autoloot	corpse of The Tidy Dwarf	25255965573
+1797547410	coin	DaBot	55	40205	dungeon.are	+110	loot	(violence)	corpse of The Tidy Dwarf	25255965683
+1797547410	cmd	DaBot	55	40205	dungeon.are	standing	98	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 55 (6/17 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797547411	cmd	DaBot	55	40208	dungeon.are	standing	98	0	-	east		A cart ramp going down //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Heat breathes up through grates in the floor from fires far below.	-	+
+1797547412	cmd	DaBot	55	40208	dungeon.are	standing	98	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Grisel the Bone Warden! [-244] // Your backstab does UNSPEAKABLE things to Grisel the Bone Warden! [-484] // Your backstab does UNSPEAKABLE things to Grisel the Bone Warden! [-331]	-	-
