@@ -31242,3 +31242,14 @@
 1797472052	cmd	DaBot	34	40052	dungeon.are	standing	100	0	-	south		A smugglers' stair going down //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.  A narrow	-	+
 1797472054	cmd	DaBot	34	40052	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Aldric the Cruel! [-99] // Your backstab maims Aldric the Cruel! [-34] // Your backstab *** DEVASTATES *** Aldric the Cruel! [-61]	-	-
 1797472067	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=38 mobs_fought=34 secs=900
+1797472157	level	DaBot	35	40052	dungeon.are	34	35	T	1	80545	408	(violence)
+1797472157	got	DaBot	35	40052	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Aldric the Cruel
+1797472157	got	DaBot	35	40052	dungeon.are	39831	a Warding sash of the Fox	armor	35	1071420	autoloot	corpse of Aldric the Cruel
+1797472157	coin	DaBot	35	40052	dungeon.are	+2	loot	autoloot	corpse of Aldric the Cruel	12767426912
+1797472157	coin	DaBot	35	40052	dungeon.are	+68	loot	(violence)	corpse of Aldric the Cruel	12767426980
+1797472158	cmd	DaBot	35	40052	dungeon.are	standing	97	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 34 (17/20 cleared), 107 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // The stair down is right here: go DOWN.	-	+
+1797472158	cmd	DaBot	35	40052	dungeon.are	standing	97	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797472159	cmd	DaBot	35	40052	dungeon.are	standing	97	0	-	open	1.gift	That's not a container.	-	-
+1797472160	cmd	DaBot	35	40060	dungeon.are	standing	97	1	-	down		Found for you: Sound gauntlets. // Not an upgrade: -9% damage per round over the Starless gauntlets. // Found for you: a Rusted girdle.	-	+
+1797472161	cmd	DaBot	35	40060	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797472163	cmd	DaBot	35	40061	dungeon.are	standing	97	0	-	east		A cramped holding cell //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
