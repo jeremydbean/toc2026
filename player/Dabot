@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797469409
+LogO 1797469452
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 91952
+Plyd 91995
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 194 345 28
-MeleeRatio 1260 345
+SkillDamage 215 347 29
+MeleeRatio 1360 347
 Scro 22
 Room 39800
 Dungeon 82 1797469199 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  494 626 715 902 382 382
+HMV  479 626 703 902 382 382
 NewGold 196
 NewPlat 12686
-NewCopp 2440
+NewCopp 2552
 NewSilv 27615
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2700
+AchKills 2702
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797469409
+LastOut  1797469452
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3217
-Exp  66862
+Exp  67103
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -245,8 +245,8 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -1
 Alig  -1000
-Hit   14
-Dam   15
+Hit   10
+Dam   13
 ACs 55 55 55 55
 Attr 13 13 13 13 13 9
 AMod 2 10 11 9 12 9
@@ -318,11 +318,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  28   0   2  19          0          0
-AffD 'bless'  27   0   4  18          0          0
-AffD 'luck'  27  25   9  26          0          0
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'haste'   0  58   3   2    2097152          0
+AffD 'luck'  27  24   9  26          0          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'   0  57   3   2    2097152          0
 End
 
 #O
@@ -1008,7 +1006,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 4 0 0
+Val  0 0 3 0 0
 End
 
 #O
@@ -3826,6 +3824,63 @@ Cond 100
 Repd 0
 Val  29 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name bracer magic~
+ShD  a bracer~
+Desc A bracer lies here.~
+ExtF 64
+Wear -1
+Lev  29
+Cost 592064
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe bracer magic provenance~ a bracer, item level 29.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469415000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  29
+Cost 148016
+Cond 100
+Repd 0
+Val  29 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name wrathcrown helm rare~
+ShD  Wrathcrown, a helm~
+Desc Wrathcrown, a helm lies here.~
+ExtF 64
+Wear -1
+Lev  29
+Cost 1184128
+Cond 100
+Repd 0
+Affect -1 29 -1 2 19 0 0
+Affect -1 29 -1 2 18 0 0
+Affect -1 29 -1 2 18 0 0
+Affect -1 29 -1 1 19 0 0
+ExDe wrathcrown helm rare provenance~ Wrathcrown, a helm, item level 29.
+Quality: rare; made for a thief.
+Found by DaBot on floor 3 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469434000.
+~
 End
 
 #STASH
