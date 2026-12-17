@@ -1525,15 +1525,10 @@ static const char *dummy_board_refusal( CHAR_DATA *ch, CHAR_DATA *dummy )
 
     const char *why;
 
-    /*
-     * By level, not trust -- deliberately the opposite of every staff
-     * permission test. A player trusted with staff commands still fights
-     * at their own level and pays lag like anybody else (comm.c's lag
-     * bypass reads the level too), so their run is a real one: the
-     * owner's ruling, 2026-10-01. Only an immortal's is not.
-     */
-    if ( IS_IMMORTAL( ch ) )
-        return "immortals are not ranked";
+    /* Staff (immortals and trusted staff alts) are excluded from the
+       benchmark board (owner, 2026-12-16). */
+    if ( is_staff( ch ) )
+        return "staff are not ranked";
     if ( ( why = dummy_unstandard_reason( ch, dummy ) ) != NULL )
         return why;
     if ( !pc->dummy_standard )

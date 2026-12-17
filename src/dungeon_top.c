@@ -214,7 +214,7 @@ int dungeon_top_record( CHAR_DATA *ch, const char *board, int secs, int tier, bo
 
     if ( improved != NULL )
         *improved = false;
-    if ( ch == NULL || IS_NPC(ch) || board == NULL || !dtop_name_ok( ch->name ) )
+    if ( ch == NULL || IS_NPC(ch) || is_staff( ch ) || board == NULL || !dtop_name_ok( ch->name ) )
         return 0;
     dtop_load();
     if ( ( b = dtop_board( board, true ) ) == NULL )

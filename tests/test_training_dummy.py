@@ -543,17 +543,13 @@ class TrainingDummyTests(unittest.TestCase):
         self.assertIn("dummy_unstandard_reason( ch, dummy ) == NULL",
                       run.split("\n}", 1)[0])
 
-    def test_immortals_are_not_ranked_but_trusted_players_are(self) -> None:
-        """By level, not trust -- the one place that deliberately does
-        not follow the staff-permission rule. A trusted player fights at
-        their own level and pays lag like anybody else, so their run is
-        a real one: the owner's ruling, 2026-10-01."""
+    def test_staff_are_not_ranked(self) -> None:
+        """Staff (immortals and trusted staff alts) are excluded from the
+        benchmark board (owner, 2026-12-16)."""
         refusal = without_comments(
             self.dummy.split("static const char *dummy_board_refusal(",
                              1)[1].split("\n}", 1)[0])
-        self.assertIn("IS_IMMORTAL( ch )", refusal)
-        self.assertNotIn("IS_TRUSTED", refusal)
-        self.assertNotIn("get_trust", refusal)
+        self.assertIn("is_staff( ch )", refusal)
 
     def test_a_dummy_changed_mid_run_is_not_ranked(self) -> None:
         """The dummy is shared; anybody can change it under you."""
