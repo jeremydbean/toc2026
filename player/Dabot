@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797543384
+LogO 1797543443
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 165560
+Plyd 165619
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 343 1000 55
-MeleeRatio 2068 1000
+SkillDamage 478 1000 55
+MeleeRatio 2008 1000
 Scro 22
 Room 39800
 Dungeon 108 1797544245 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 2
-HMV  1776 1876 1612 1612 564 564
-NewGold 16418
+HMV  1814 1876 1612 1612 564 564
+NewGold 20879
 NewPlat 23793
-NewCopp 1369
+NewCopp 1698
 NewSilv 81
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4150
+AchKills 4153
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797543384
+LastOut  1797543443
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -253,11 +253,11 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -11
 Alig  -1000
-Hit   57
-Dam   63
-ACs 33 33 33 33
+Hit   53
+Dam   66
+ACs 22 22 22 22
 Attr 20 13 13 18 19 9
-AMod 17 10 10 11 13 0
+AMod 17 10 10 10 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  53  38  -6  24          0          0
-AffD 'bless'  50  38   6  18          0          0
-AffD 'haste'  53  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'bless'  53  37  -6  24          0          0
+AffD 'bless'  49  37   6  18          0          0
+AffD 'haste'  53  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -9598,7 +9598,7 @@ Name emberband armband rare~
 ShD  Emberband, an armband~
 Desc Emberband, an armband lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  55
 Cost 59488440
 Cond 100
@@ -9642,6 +9642,45 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name rusted ring junk~
+ShD  a Rusted ring~
+Desc A Rusted ring lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe rusted ring junk provenance~ a Rusted ring, item level 55.
+Quality: junk; made for a monk.
+Found by DaBot on floor 1 of The Echoing Deep (run 108), 2026-12-17; serial 1797543392000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name armband valhalla magic~
+ShD  an armband of Valhalla~
+Desc An armband of Valhalla lies here.~
+ExtF 64
+Wear 14
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 55 -1 3 19 0 0
+Affect -1 55 -1 3 18 0 0
+ExDe armband valhalla magic provenance~ an armband of Valhalla, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Echoing Deep (run 108), 2026-12-17; serial 1797543404000.
+~
 End
 
 #STASH
