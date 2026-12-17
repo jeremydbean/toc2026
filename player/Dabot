@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797477248
+LogO 1797477323
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 99642
+Plyd 99717
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 252 567 44
-MeleeRatio 1574 567
+SkillDamage 293 569 44
+MeleeRatio 1571 569
 Scro 22
 Room 39800
 Dungeon 87 1797476805 20803 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1224 1622 278 1310 487 487
+HMV  1017 1622 281 1310 487 487
 NewGold 1410
 NewPlat 12949
-NewCopp 5064
+NewCopp 5238
 NewSilv 3363
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2943
+AchKills 2945
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -200,7 +200,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797477248
+LastOut  1797477323
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,7 +212,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5456
-Exp  102832
+Exp  103073
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -249,10 +249,10 @@ TutSchool 1
 Save  -10
 Alig  -1000
 Hit   41
-Dam   38
+Dam   42
 ACs 71 71 71 71
 Attr 13 13 13 13 13 9
-AMod 2 10 10 10 12 9
+AMod 5 10 10 10 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -316,11 +316,13 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  38  59   3   2    2097152          0
-AffD 'bless'  38  21  -5  24          0          0
-AffD 'bless'  36  21   5  18          0          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'luck'  35   1   9  26          0          0
+AffD 'giant strength'  43   9   4  19          0          0
+AffD 'giant strength'  43   9   3   1          0          0
+AffD 'haste'  38  58   3   2    2097152          0
+AffD 'bless'  38  20  -5  24          0          0
+AffD 'bless'  36  20   5  18          0          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'luck'  35   0   9  26          0          0
 End
 
 #O
@@ -4889,6 +4891,24 @@ Cond 100
 Repd 0
 Val  44 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name battleworn mantle junk~
+ShD  a Battleworn mantle~
+Desc A Battleworn mantle lies here.~
+Wear -1
+Lev  44
+Cost 673464
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe battleworn mantle junk provenance~ a Battleworn mantle, item level 44.
+Quality: junk; made for a thief.
+Found by DaBot on floor 4 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477292000.
+~
 End
 
 #STASH
