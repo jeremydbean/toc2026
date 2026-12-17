@@ -59972,3 +59972,19 @@
 1797469216	cmd	DaBot	28	40050	dungeon.are	standing	57	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A muddy stream bank	-	+
 1797469217	cmd	DaBot	28	40051	dungeon.are	standing	57	0	-	south		A miners' shrine //   Veins of pale quartz catch what little light there is.  The floor is // slick with mud and the droppings of bats.  A cairn of pale stone left by	-	+
 1797469219	cmd	DaBot	28	40051	dungeon.are	standing	57	0	-	dungeon	shrine	The shrine is dark: its blessing is spent.	-	-
+1797469220	cmd	DaBot	28	40050	dungeon.are	standing	57	0	-	north		A muddy stream bank //   A cold wind breathes out of a crack too narrow to follow.  The ceiling // drops so low here that you must stoop.	-	+
+1797469221	cmd	DaBot	28	40035	dungeon.are	standing	57	0	-	north		A treacherous passage //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.  The ledge here is undercut and	-	+
+1797469223	cmd	DaBot	28	40030	dungeon.are	standing	57	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-3] // The foot of the scree	-	+
+1797469224	cmd	DaBot	28	40031	dungeon.are	standing	56	0	-	north		A Healing Room //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.  This is a healing room.  Nothing	-	+
+1797469225	cmd	DaBot	28	40038	dungeon.are	standing	56	0	-	north		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  A cold // wind breathes out of a crack too narrow to follow.	-	+
+1797469226	cmd	DaBot	28	40040	dungeon.are	standing	56	0	-	north		A cave of dripping stone //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797469228	cmd	DaBot	28	40037	dungeon.are	standing	56	0	-	west		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1797469229	cmd	DaBot	28	40039	dungeon.are	standing	56	0	-	west		A low winding tunnel //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.  A faint draught stirs along one	-	+
+1797469230	cmd	DaBot	28	40046	dungeon.are	standing	56	0	-	north		A narrow crawlway //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797469231	cmd	DaBot	28	40047	dungeon.are	standing	56	0	-	west		A treacherous passage //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.  The ledge here is undercut and the	-	+
+1797469233	cmd	DaBot	28	40047	dungeon.are	standing	56	0	-	unlock	chest	*Click*	-	-
+1797469233	cmd	DaBot	28	40047	dungeon.are	standing	56	0	-	open	chest	Ok.	-	-
+1797469233	coin	DaBot	28	40047	dungeon.are	+551200	loot	get	an iron-bound chest	12687916516
+1797469233	cmd	DaBot	28	40047	dungeon.are	standing	56	0	-	get	all chest	You get 5512 silver coins from an iron-bound chest.	-	-
+1797469234	cmd	DaBot	28	40052	dungeon.are	standing	56	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-2] // A shaft going down	-	+
+1797469235	cmd	DaBot	28	40052	dungeon.are	standing	56	0	-	backstab	foe	Your backstab mauls Wulfgar the Stonehearted. [-24] // Your backstab *** DEVASTATES *** Wulfgar the Stonehearted! [-61] // Your backstab devastates Wulfgar the Stonehearted! [-29]	-	-
