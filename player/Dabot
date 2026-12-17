@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797478569
+LogO 1797478638
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 100963
+Plyd 101032
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 261 611 47
-MeleeRatio 1642 611
+SkillDamage 273 613 47
+MeleeRatio 1618 613
 Scro 22
 Room 39800
 Dungeon 88 1797479157 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1111 1696 350 1389 508 508
-NewGold 464
-NewPlat 13028
-NewCopp 2630
-NewSilv 473
+HMV  1123 1696 353 1389 508 508
+NewGold 552
+NewPlat 13034
+NewCopp 2913
+NewSilv 549
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2989
+AchKills 2991
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797478569
+LastOut  1797478638
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,8 +212,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5735
-Exp  109737
+QuestPnts 5836
+Exp  110190
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -250,10 +250,10 @@ TutSchool 1
 Save  -4
 Alig  -1000
 Hit   30
-Dam   44
+Dam   40
 ACs 63 63 63 63
 Attr 13 13 13 13 13 9
-AMod 4 10 11 10 12 9
+AMod 1 10 11 10 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -317,11 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  44   0   4  19          0          0
-AffD 'giant strength'  43   0   3   1          0          0
-AffD 'luck'  44  10   9  26          0          0
-AffD 'haste'  35  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'luck'  44   9   9  26          0          0
+AffD 'haste'  35  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -4733,6 +4731,25 @@ Cond 100
 Repd 0
 Val  47 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name fine greaves common~
+ShD  Fine greaves~
+Desc Fine greaves lie here.~
+Wear -1
+Lev  47
+Cost 719382
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine greaves common provenance~ Fine greaves, item level 47.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Cinder Halls (run 88), 2026-12-17; serial 1797478593000.
+~
 End
 
 #STASH
