@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797531189
+LogO 1797531255
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 153583
+Plyd 153649
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 170 1000 55
-MeleeRatio 2443 1000
+SkillDamage 138 1000 55
+MeleeRatio 2471 1000
 Scro 22
 Room 39800
 Dungeon 100 1797531017 20804 1035 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1893 1893 1601 1612 564 564
+HMV  1828 1893 1604 1612 564 564
 NewGold 17879
 NewPlat 19025
-NewCopp 7159
+NewCopp 7379
 NewSilv 67
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3720
+AchKills 3722
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797531189
+LastOut  1797531255
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  55   5   3   2    2097152          0
-AffD 'bless'  52  52  -6  24          0          0
-AffD 'bless'  53  52   6  18          0          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'  55   4   3   2    2097152          0
+AffD 'bless'  52  51  -6  24          0          0
+AffD 'bless'  53  51   6  18          0          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -7986,6 +7986,46 @@ ExDe plain amulet common provenance~ a Plain amulet, item level 55.
 Quality: common; made for a necromancer.
 Found by DaBot on floor 4 of The Echoing Deep (run 100), 2026-12-17; serial 1797531168000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39914
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
