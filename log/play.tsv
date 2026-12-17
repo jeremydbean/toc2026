@@ -30289,3 +30289,57 @@
 1797523624	item	DaBot	54	40273	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=32 cond=100 inside=0	dungeon
 1797523624	cmd	DaBot	54	39800	dungeon.are	standing	95	12	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797523625	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797523630	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'armguards valhalla'	A) armguards of Valhalla -- Magic, item level 54 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797523631	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'plain leggings'	A) Plain leggings -- Common, item level 54 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797523633	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'moth-eaten torc'	A) a Moth-eaten torc -- Junk, item level 54 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797523635	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'frayed robe'	A) a Frayed robe -- Junk, item level 54 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797523636	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'moth-eaten amulet'	A) a Moth-eaten amulet -- Junk, item level 54 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797523638	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'plain tower shield'	A) a Plain tower shield -- Common, item level 54 // B) nothing -- the slot is empty //                        A            B	-	+
+1797523639	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'sturdy boots'	A) Sturdy boots -- Common, item level 54 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797523641	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'rusted bracer'	A) a Rusted bracer -- Junk, item level 54 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797523643	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'stiletto fox'	A) a stiletto of the Fox -- Magic, item level 54 // B) Duskedge, a hatchet -- Rare, item level 53 (worn) //                        A            B	-	+
+1797523644	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'cracked ring'	A) a Cracked ring -- Junk, item level 53 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797523646	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'grim sleeves hawk'	A) Grim sleeves of the Hawk -- Magic, item level 53 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797523648	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'rusted gloves'	A) Rusted gloves -- Junk, item level 53 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797523649	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'sturdy hauberk'	A) a Sturdy hauberk -- Common, item level 53 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797523651	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'fine boots'	A) Fine boots -- Common, item level 53 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797523653	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'sturdy ring'	A) a Sturdy ring -- Common, item level 53 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797523655	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'frayed sleeves'	A) Frayed sleeves -- Junk, item level 53 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797523656	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'keen signet'	A) a Keen signet -- Magic, item level 53 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797523658	cmd	DaBot	54	39800	dungeon.are	standing	95	0	-	compare	'keen sandals valhalla'	A) Keen sandals of Valhalla -- Magic, item level 53 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797523660	cmd	DaBot	54	39800	dungeon.are	standing	95	14	-	wear	upgrade	You stop using a Grim circlet. // You wear the Oathbound helm on your head. // You stop using a cuff of Breas.	-	+
+1797523660	item	DaBot	54	39800	dungeon.are	39828	armguards of Valhalla	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39820	a Plain stiletto	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39825	Plain leggings	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39834	a Moth-eaten torc	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39823	a Frayed robe	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39834	a Moth-eaten amulet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39829	a Plain tower shield	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39826	Sturdy boots	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39832	a Rusted bracer	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39820	a stiletto of the Fox	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39833	a Cracked ring	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39828	Grim sleeves of the Hawk	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39827	Rusted gloves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39823	a Sturdy hauberk	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39826	Fine boots	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39833	a Sturdy ring	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39828	Frayed sleeves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39820	a Battleworn dagger	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39833	a Keen signet	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39826	Keen sandals of Valhalla	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	item	DaBot	54	39800	dungeon.are	39824	a Grim circlet	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797523660	coin	DaBot	54	39800	dungeon.are	+389649282	other	salvage	-	16909169451
+1797523660	cmd	DaBot	54	39800	dungeon.are	standing	92	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 21 pieces: 389p 64g 92s 82c.	-	-
+1797523661	coin	DaBot	54	39800	dungeon.are	-9337620	spent	combine	-	16899831831
+1797523661	item	DaBot	54	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797523661	item	DaBot	54	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797523661	item	DaBot	54	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797523661	item	DaBot	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797523661	item	DaBot	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797523661	got	DaBot	54	39800	dungeon.are	39915	a perfect emerald	treasure	30	2755080	combine	-
+1797523661	cmd	DaBot	54	39800	dungeon.are	standing	92	1	-	combine	all emerald	You pay Mirabel 9p 33g 76s 20c, and she works down the tray: //   3 clear emeralds into a flawless emerald //   3 flawless emeralds into a perfect emerald	-	-
+1797523662	cmd	DaBot	54	39800	dungeon.are	standing	92	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1118 (293 of the 300 a day allows earned today).  Bou	-	+
+1797523663	cmd	DaBot	54	40000	dungeon.are	standing	92	37	-	dungeon	start	Found for you: Plain gauntlets. // Not an upgrade: -6% damage per round over Ravengrip gloves. // Hollis Vane unlocks the grille.  "The Flooded Deep," he says.	-	+
+1797523666	cmd	DaBot	54	40000	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797523668	cmd	DaBot	54	40001	dungeon.are	standing	93	0	-	east		A tidal cistern //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
