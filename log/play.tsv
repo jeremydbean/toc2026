@@ -31705,3 +31705,13 @@
 1797473702	cmd	DaBot	38	40220	dungeon.are	standing	100	1	-	down		Found for you: a Stout dagger. // Not an upgrade: -9% damage per round over Ravenedge of Branani. // Found for you: a Cracked band.	-	+
 1797473704	cmd	DaBot	38	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797473705	cmd	DaBot	38	40221	dungeon.are	standing	100	0	-	south		A forgotten shrine //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.  A	-	+
+1797473706	cmd	DaBot	38	40221	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797473708	cmd	DaBot	38	40222	dungeon.are	standing	100	0	-	west		A Healing Room //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797473709	cmd	DaBot	38	40222	dungeon.are	standing	100	0	-	open	gift	That's not a container.	-	-
+1797473710	cmd	DaBot	38	40223	dungeon.are	standing	100	0	-	north		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797473711	got	DaBot	38	40223	dungeon.are	39837	a strong healing draught	potion	38	290814	autoloot	corpse of The drunk pirate
+1797473711	coin	DaBot	38	40223	dungeon.are	+2	loot	autoloot	corpse of The drunk pirate	12833994124
+1797473711	coin	DaBot	38	40223	dungeon.are	+74	loot	backstab	corpse of The drunk pirate	12833994198
+1797473711	cmd	DaBot	38	40223	dungeon.are	standing	100	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing The drunk pirate instantly!  *FATALITY* // You receive 158 experience points. // You hear The drunk pirate's death cry.	-	+
+1797473714	cmd	DaBot	38	40224	dungeon.are	standing	100	0	-	west		A rough-cut stair landing //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.	-	+
+1797473715	cmd	DaBot	38	40224	dungeon.are	standing	100	0	-	backstab	foe	Your backstab DISMEMBERS The sleepy pirate! [-46] // Your backstab misses The sleepy pirate. [-0] // Your backstab scratches The sleepy pirate. [-3]	-	-
