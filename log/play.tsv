@@ -31711,3 +31711,11 @@
 1797528172	cmd	DaBot	55	40093	dungeon.are	standing	100	0	-	south		You choke and gag on noxious fumes that fill the air. // A Healing Room //   Somewhere the tide booms against stone, far off and deep.  Cold water	-	+
 1797528173	cmd	DaBot	55	40096	dungeon.are	standing	100	0	-	west		A dripping grotto //   The walls are crusted with barnacles and pale coral.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
 1797528175	cmd	DaBot	55	40096	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a giant squid! [-239] // Your backstab does UNSPEAKABLE things to a giant squid! [-261] // Your backstab *** DEVASTATES *** a giant squid! [-70]	-	-
+1797528195	got	DaBot	55	40096	dungeon.are	39832	a Sound bracer	armor	55	14872110	autoloot	corpse of a giant squid
+1797528195	coin	DaBot	55	40096	dungeon.are	+2	loot	autoloot	corpse of a giant squid	18345066837
+1797528195	coin	DaBot	55	40096	dungeon.are	+110	loot	(violence)	corpse of a giant squid	18345066947
+1797528195	cmd	DaBot	55	40096	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 55 (11/16 cleared), 99 min left. // Below waits Corlagh the Pale Leviathan: Extra Strong. // This run: +0.1 levels (cap 0), 3386 experience, 65 quest points.	-	+
+1797528196	cmd	DaBot	55	40093	dungeon.are	standing	99	0	-	east		A Healing Room //   Somewhere the tide booms against stone, far off and deep.  Cold water // swirls about your knees, smelling of salt and rot.  This is a healing	-	+
+1797528197	cmd	DaBot	55	40090	dungeon.are	standing	99	0	-	south		The foot of the flooded stair //   The walls are crusted with barnacles and pale coral.  Somewhere the tide // booms against stone, far off and deep.  The stair you came down has	-	+
+1797528199	cmd	DaBot	55	40091	dungeon.are	standing	99	0	-	south		A narrow water tunnel //   Small things dart away through the water at your feet.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1797528200	cmd	DaBot	55	40091	dungeon.are	standing	99	0	-	kill	foe	The carnivorous whale dodges your attack. // Your slash misses the carnivorous whale. [-0] // The carnivorous whale parries your attack.	-	-

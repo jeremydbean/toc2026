@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797528157
+LogO 1797528201
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 150551
+Plyd 150595
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 315 1000 55
-MeleeRatio 2014 1000
+SkillDamage 337 1000 55
+MeleeRatio 1890 1000
 Scro 22
 Room 39800
 Dungeon 98 1797528107 20804 841 817
@@ -97,7 +97,7 @@ DMastery jungle 1
 HMV  1893 1893 1612 1612 564 564
 NewGold 11806
 NewPlat 18227
-NewCopp 5625
+NewCopp 5847
 NewSilv 11
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3607
+AchKills 3609
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -204,7 +204,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797528157
+LastOut  1797528201
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -320,11 +320,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  53   2   5  19          0          0
-AffD 'giant strength'  52   2   3   1          0          0
-AffD 'weaken'  51  13 -10   1   16777216          0
-AffD 'haste'  45  56   3   2    2097152          0
-AffD 'sanctuary'   3  56   0   0        128          0
+AffD 'giant strength'  53   1   5  19          0          0
+AffD 'giant strength'  52   1   3   1          0          0
+AffD 'weaken'  51  12 -10   1   16777216          0
+AffD 'haste'  44  55   3   2    2097152          0
+AffD 'sanctuary'   3  55   0   0        128          0
 End
 
 #O
@@ -7328,6 +7328,24 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe fine coif common provenance~ a Fine coif, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797528063000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound bracer common~
+ShD  a Sound bracer~
+Desc A Sound bracer lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe sound bracer common provenance~ a Sound bracer, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797528195000.
 ~
 End
 
