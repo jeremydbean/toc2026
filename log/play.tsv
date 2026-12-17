@@ -32572,3 +32572,15 @@
 1797531148	coin	DaBot	55	40115	dungeon.are	+44610000	loot	get	an iron-bound chest	19203803645
 1797531148	cmd	DaBot	55	40115	dungeon.are	standing	99	0	-	get	all chest	You get Ironcinch, a girdle from an iron-bound chest. // About the same as Thorncinch, a belt (+1 hidden). // You get 4461 gold coins from an iron-bound chest.	-	-
 1797531149	cmd	DaBot	55	40115	dungeon.are	standing	100	0	-	cast	'identify' 'ironcinch girdle'	Identifying it awakens a hidden power: +1 dexterity. // Ironcinch, a girdle // Rare Armor                             Waist	-	+
+1797531156	cmd	DaBot	55	40115	dungeon.are	standing	100	0	-	compare	'ironcinch girdle'	A) Ironcinch, a girdle -- Rare, item level 55 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797531156	cmd	DaBot	55	40104	dungeon.are	standing	100	0	-	west		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797531157	cmd	DaBot	55	40105	dungeon.are	standing	100	0	-	north		A den strewn with gnawed bones //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1797531159	cmd	DaBot	55	40105	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === a Giant! [-141] // Your slash === OBLITERATES === a Giant! [-148] // Your slash MANGLES a Giant! [-54]	-	-
+1797531168	got	DaBot	55	40105	dungeon.are	39834	a Plain amulet	armor	55	14872110	autoloot	corpse of a Giant
+1797531168	coin	DaBot	55	40105	dungeon.are	+2	loot	autoloot	corpse of a Giant	19203803647
+1797531168	coin	DaBot	55	40105	dungeon.are	+108	loot	(violence)	corpse of a Giant	19203803755
+1797531168	cmd	DaBot	55	40105	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 55 (14/20 cleared), 98 min left. // Below waits Ulgo King under the Stone: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 47 quest points.	-	+
+1797531169	cmd	DaBot	55	40106	dungeon.are	standing	100	0	-	north		A low winding tunnel //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1797531171	cmd	DaBot	55	40106	dungeon.are	standing	100	0	-	backstab	foe	They aren't here.	-	-
+1797531172	cmd	DaBot	55	40107	dungeon.are	standing	100	0	-	north		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  Stalactites // hang from the ceiling like teeth, dripping slowly.  The ledge here is	-	+
+1797531173	cmd	DaBot	55	40107	dungeon.are	standing	99	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An iron golem! [-92] // An iron golem parries your attack. // An iron golem parries your attack.	-	-
