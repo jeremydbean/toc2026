@@ -58702,3 +58702,15 @@
 1797517570	cmd	DaBot	52	40072	dungeon.are	standing	84	0	-	dungeon		Sunken Crypt, floor 3 of 4 at level 52 (7/19 cleared), 99 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4408 experience, 38 quest points.	-	+
 1797517571	cmd	DaBot	52	40071	dungeon.are	standing	84	0	-	south		A row of empty niches //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
 1797517572	cmd	DaBot	52	40071	dungeon.are	standing	84	0	-	kill	foe	A Death Knight parries your attack. // Your stab === OBLITERATES === A Death Knight! [-124] // Your stab === OBLITERATES === A Death Knight! [-130]	-	-
+1797517590	got	DaBot	52	40071	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of A Death Knight
+1797517590	coin	DaBot	52	40071	dungeon.are	+2	loot	autoloot	corpse of A Death Knight	15162896754
+1797517590	coin	DaBot	52	40071	dungeon.are	+96	loot	(violence)	corpse of A Death Knight	15162896850
+1797517591	cmd	DaBot	52	40071	dungeon.are	standing	86	0	-	dungeon		Sunken Crypt, floor 3 of 4 at level 52 (8/19 cleared), 99 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4508 experience, 38 quest points.	-	+
+1797517592	cmd	DaBot	52	40081	dungeon.are	standing	86	0	-	east		A low vaulted crypt //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797517593	cmd	DaBot	52	40081	dungeon.are	standing	86	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Skeletal Warrior! [-184] // Your backstab <<< ERADICATES >>> A Skeletal Warrior! [-199] // Your backstab === OBLITERATES === A Skeletal Warrior! [-127]	-	-
+1797517599	coin	DaBot	52	40081	dungeon.are	+2	loot	autoloot	corpse of A Skeletal Warrior	15162896852
+1797517599	coin	DaBot	52	40081	dungeon.are	+100	loot	(violence)	corpse of A Skeletal Warrior	15162896952
+1797517600	cmd	DaBot	52	40081	dungeon.are	standing	85	0	-	dungeon		Sunken Crypt, floor 3 of 4 at level 52 (9/19 cleared), 99 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4613 experience, 38 quest points.	-	+
+1797517601	cmd	DaBot	52	40071	dungeon.are	standing	85	0	-	west		A row of empty niches //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1797517602	cmd	DaBot	52	40070	dungeon.are	standing	85	0	-	south		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  Something // has gnawed the edges of the burial shelves.	-	+
+1797517603	cmd	DaBot	52	40070	dungeon.are	standing	85	0	-	kill	foe	The lost soul parries your attack. // The lost soul parries your attack. // Your stab MUTILATES the lost soul! [-40]	-	-
