@@ -31821,3 +31821,21 @@
 1797474015	cmd	DaBot	39	40235	dungeon.are	standing	99	0	-	open	1.gift	That's not a container.	-	-
 1797474016	cmd	DaBot	39	40238	dungeon.are	standing	99	0	-	east		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Rusty manacles hang from a ring in the wall above a pile of	-	+
 1797474017	cmd	DaBot	39	40238	dungeon.are	standing	99	0	-	backstab	foe	Your backstab === OBLITERATES === The midshipman! [-129] // Your backstab MUTILATES The midshipman! [-39] // Your backstab ^^^ DESTROYS ^^^ The midshipman! [-87]	-	-
+1797474032	got	DaBot	39	40238	dungeon.are	39837	a strong mana draught	potion	39	298467	autoloot	corpse of The midshipman
+1797474032	coin	DaBot	39	40238	dungeon.are	+1000	loot	autoloot	corpse of The midshipman	12841285718
+1797474032	coin	DaBot	39	40238	dungeon.are	+18	loot	autoloot	corpse of The midshipman	12841285736
+1797474032	coin	DaBot	39	40238	dungeon.are	+550000	loot	autoloot	corpse of The midshipman	12841835736
+1797474032	coin	DaBot	39	40238	dungeon.are	+72	loot	(violence)	corpse of The midshipman	12841835808
+1797474032	cmd	DaBot	39	40238	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 38 (15/17 cleared), 101 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797474033	cmd	DaBot	39	40238	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797474033	cmd	DaBot	39	40238	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797474034	cmd	DaBot	39	40239	dungeon.are	standing	100	0	-	east		A locked strongroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.  An iron-bound	-	+
+1797474035	cmd	DaBot	39	40239	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797474035	cmd	DaBot	39	40239	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797474035	got	DaBot	39	40239	dungeon.are	39942	a cut sapphire	treasure	12	183744	get	an iron-bound chest
+1797474035	got	DaBot	39	40239	dungeon.are	39833	a Cracked band	armor	38	581628	get	an iron-bound chest
+1797474035	coin	DaBot	39	40239	dungeon.are	+1740000	loot	get	an iron-bound chest	12843575808
+1797474035	cmd	DaBot	39	40239	dungeon.are	standing	100	0	-	get	all chest	You get a cut sapphire from an iron-bound chest. // You get a Cracked band from an iron-bound chest. // About the same as a signet of the Hawk.	-	+
+1797474036	cmd	DaBot	39	40238	dungeon.are	standing	100	0	-	west		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Rusty manacles hang from a ring in the wall above a pile of	-	+
+1797474038	cmd	DaBot	39	40237	dungeon.are	standing	100	0	-	south		A smugglers' stair going down //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Torches gutter in iron brackets, filling the passage with greasy	-	+
+1797474039	cmd	DaBot	39	40237	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Orsk the Sleepless! [-97] // Your backstab decimates Orsk the Sleepless! [-25] // Your backstab <<< ERADICATES >>> Orsk the Sleepless! [-177]	-	-

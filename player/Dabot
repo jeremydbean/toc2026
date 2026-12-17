@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797474014
+LogO 1797474064
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 39
 Tru  70
-Plyd 96557
+Plyd 96607
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 213 481 39
-MeleeRatio 1516 481
+SkillDamage 242 482 39
+MeleeRatio 1580 482
 Scro 22
 Room 39800
 Dungeon 85 1797474041 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1588 1595 101 1174 452 452
-NewGold 1223
+HMV  1587 1595 104 1174 452 452
+NewGold 1452
 NewPlat 12829
-NewCopp 3418
-NewSilv 513
+NewCopp 3508
+NewSilv 523
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2850
+AchKills 2851
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797474014
+LastOut  1797474064
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4459
-Exp  89974
+Exp  90079
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -319,9 +319,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  37   5   2   2    2097152          0
-AffD 'luck'  32  14   9  26          0          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'  37   4   2   2    2097152          0
+AffD 'luck'  32  13   9  26          0          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -4635,6 +4635,49 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  39
+Cost 298467
+Cond 100
+Repd 0
+Val  39 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39942
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39833
+Nest 0
+Name cracked band junk~
+ShD  a Cracked band~
+Desc A Cracked band lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe cracked band junk provenance~ a Cracked band, item level 38.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of Fort Ransom (run 85), 2026-12-17; serial 1797473702001.
+~
 End
 
 #STASH
