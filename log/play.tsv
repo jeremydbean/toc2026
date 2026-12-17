@@ -59897,3 +59897,20 @@
 1797522198	coin	DaBot	53	40163	dungeon.are	+104	loot	backstab	corpse of The Demi-Lich	16390496377
 1797522198	cmd	DaBot	53	40163	dungeon.are	standing	81	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing The Demi-Lich instantly!  *FATALITY* // You receive 151 experience points. // You hear The Demi-Lich's death cry.	-	+
 1797522200	cmd	DaBot	53	40166	dungeon.are	standing	81	0	-	south		A cavern lit by dead stars //   Something vast moves in the black beyond the edge, and is gone.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797522202	cmd	DaBot	53	40166	dungeon.are	standing	81	0	-	kill	foe	Your slash *** DEVASTATES *** the guardian demon! [-76] // Your slash === OBLITERATES === the guardian demon! [-123] // Your slash === OBLITERATES === the guardian demon! [-147]	-	+
+1797522209	got	DaBot	53	40166	dungeon.are	39826	Keen sandals of Valhalla	armor	53	28662612	autoloot	corpse of the guardian demon
+1797522209	got	DaBot	53	40166	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of the guardian demon
+1797522209	coin	DaBot	53	40166	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	16390496379
+1797522209	coin	DaBot	53	40166	dungeon.are	+98	loot	(violence)	corpse of the guardian demon	16390496477
+1797522210	cmd	DaBot	53	40166	dungeon.are	standing	82	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 53 (6/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 754 experience, 0 quest points.	-	+
+1797522211	cmd	DaBot	53	40171	dungeon.are	standing	82	0	-	east		A narrow bridge over nothing //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
+1797522212	cmd	DaBot	53	40171	dungeon.are	standing	82	0	-	backstab	foe	Your backstab === OBLITERATES === A Night Gaunt! [-144] // Your backstab <<< ERADICATES >>> A Night Gaunt! [-199] // Your backstab <<< ERADICATES >>> A Night Gaunt! [-171]	-	-
+1797522230	got	DaBot	53	40171	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of A Night Gaunt
+1797522230	got	DaBot	53	40171	dungeon.are	39833	a Keen signet	armor	53	28662612	autoloot	corpse of A Night Gaunt
+1797522230	coin	DaBot	53	40171	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	16390496479
+1797522230	coin	DaBot	53	40171	dungeon.are	+106	loot	(violence)	corpse of A Night Gaunt	16390496585
+1797522231	cmd	DaBot	53	40171	dungeon.are	standing	85	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 53 (7/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 931 experience, 0 quest points.	-	+
+1797522232	cmd	DaBot	53	40175	dungeon.are	standing	85	0	-	east		A forgotten shrine //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.  A	-	+
+1797522233	cmd	DaBot	53	40175	dungeon.are	standing	85	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797522235	cmd	DaBot	53	40175	dungeon.are	standing	85	0	-	kill	foe	The Demi-Lich parries your attack. // Your slash ^^^ DESTROYS ^^^ The Demi-Lich! [-111] // The Demi-Lich dodges your attack.	-	-
+1797522236	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=34 mobs_fought=33 secs=900
