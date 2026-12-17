@@ -31693,3 +31693,15 @@
 1797473602	cmd	DaBot	38	40207	dungeon.are	standing	99	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 37 (6/17 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3597 experience, 142 quest points.	-	+
 1797473603	cmd	DaBot	38	40208	dungeon.are	standing	99	0	-	north		A smugglers' stair going down //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // A crude map of the trade roads is pinned up, the ambush spots circled.  A	-	+
 1797473605	cmd	DaBot	38	40208	dungeon.are	standing	99	0	-	backstab	foe	Your backstab *** DEVASTATES *** Ishmar the Bitter! [-72] // Your backstab hits Ishmar the Bitter. [-11] // Your backstab === OBLITERATES === Ishmar the Bitter! [-129]	-	-
+1797473677	cmd	DaBot	38	40208	dungeon.are	fighting	100	0	fight	who		[38 Dwarf   T/T   ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
+1797473701	got	DaBot	38	40208	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Ishmar the Bitter
+1797473701	got	DaBot	38	40208	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Ishmar the Bitter
+1797473701	got	DaBot	38	40208	dungeon.are	39834	a torc of Valhalla	armor	38	1163256	autoloot	corpse of Ishmar the Bitter
+1797473701	coin	DaBot	38	40208	dungeon.are	+2	loot	autoloot	corpse of Ishmar the Bitter	12833994048
+1797473701	coin	DaBot	38	40208	dungeon.are	+74	loot	(violence)	corpse of Ishmar the Bitter	12833994122
+1797473701	cmd	DaBot	38	40208	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 37 (7/17 cleared), 106 min left. // The stair down is right here: go DOWN. // This run: +1.7 levels (cap 0), 3899 experience, 222 quest points.	-	+
+1797473702	cmd	DaBot	38	40208	dungeon.are	standing	100	0	-	wear	'torc valhalla'	You stop using a torc of the Oak. // You wear a torc of Valhalla around your neck.	-	-
+1797473702	cmd	DaBot	38	40208	dungeon.are	standing	100	0	-	wear	'torc valhalla'	You do not have that item.	-	-
+1797473702	cmd	DaBot	38	40220	dungeon.are	standing	100	1	-	down		Found for you: a Stout dagger. // Not an upgrade: -9% damage per round over Ravenedge of Branani. // Found for you: a Cracked band.	-	+
+1797473704	cmd	DaBot	38	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797473705	cmd	DaBot	38	40221	dungeon.are	standing	100	0	-	south		A forgotten shrine //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.  A	-	+
