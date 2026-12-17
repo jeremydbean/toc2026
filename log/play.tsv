@@ -31646,3 +31646,15 @@
 1797473462	cmd	DaBot	37	40196	dungeon.are	standing	100	0	-	east		A rough-cut stair landing //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
 1797473464	cmd	DaBot	37	40196	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
 1797473465	cmd	DaBot	37	40196	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> One-Eyed Jessa! [-159] // Your backstab *** DEVASTATES *** One-Eyed Jessa! [-73] // Your backstab *** DEVASTATES *** One-Eyed Jessa! [-61]	-	-
+1797473554	level	DaBot	38	40196	dungeon.are	37	38	T	1	87429	601	(violence)
+1797473554	got	DaBot	38	40196	dungeon.are	39828	sleeves of Draga	armor	38	1163256	autoloot	corpse of One-Eyed Jessa
+1797473554	coin	DaBot	38	40196	dungeon.are	+2000000	loot	autoloot	corpse of One-Eyed Jessa	12824514183
+1797473554	coin	DaBot	38	40196	dungeon.are	+1600	loot	autoloot	corpse of One-Eyed Jessa	12824515783
+1797473554	coin	DaBot	38	40196	dungeon.are	+11	loot	autoloot	corpse of One-Eyed Jessa	12824515794
+1797473554	coin	DaBot	38	40196	dungeon.are	+830000	loot	autoloot	corpse of One-Eyed Jessa	12825345794
+1797473554	coin	DaBot	38	40196	dungeon.are	+74	loot	(violence)	corpse of One-Eyed Jessa	12825345868
+1797473554	cmd	DaBot	38	40196	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 37 (2/17 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3134 experience, 142 quest points.	-	+
+1797473555	cmd	DaBot	38	40196	dungeon.are	standing	98	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797473555	cmd	DaBot	38	40196	dungeon.are	standing	98	0	-	wear	'sleeves draga'	You stop using sleeves of the Hawk. // You wear sleeves of Draga on your arms.	-	-
+1797473555	cmd	DaBot	38	40196	dungeon.are	standing	98	0	-	wear	'sleeves draga'	You do not have that item.	-	-
+1797473555	cmd	DaBot	38	40196	dungeon.are	standing	98	0	-	backstab	foe	Your backstab *** DEVASTATES *** The midshipman! [-80] // Your backstab mauls The midshipman. [-21] // Your backstab === OBLITERATES === The midshipman! [-133]	-	-
