@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797472822
+LogO 1797472841
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 95365
+Plyd 95384
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -79,7 +79,7 @@ SkillDamage 265 444 36
 MeleeRatio 1537 444
 Scro 22
 Room 39800
-Dungeon 0 1797472562 20803 1600 817
+Dungeon 85 1797474041 20803 1600 817
 DRenown 914 914 0 20804 89 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1386 1591 46 1092 431 431
-NewGold 1453
-NewPlat 12780
-NewCopp 4979
-NewSilv 1310
+HMV  1386 1592 46 1097 431 431
+NewGold 96
+NewPlat 12808
+NewCopp 85
+NewSilv 70
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797472822
+LastOut  1797472841
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -244,13 +244,13 @@ Prac 13
 Trai 3
 Tutorial 1 2025279
 TutSchool 1
-Save  -5
+Save  -6
 Alig  -1000
-Hit   24
+Hit   25
 Dam   23
 ACs 59 59 59 59
 Attr 13 13 13 13 13 9
-AMod 1 10 11 8 11 9
+AMod 1 10 11 10 11 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -1463,26 +1463,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name champions buckler hawk magic~
-ShD  a Champion's buckler of the Hawk~
-Desc A Champion's buckler of the Hawk lies here.~
-ExtF 64
-Wear 11
-Lev  10
-Cost 102080
-Cond 99
-Repd 0
-Val  1 1 1 1 0
-Affect -1 10 -1 1 18 0 0
-ExDe champions buckler hawk magic provenance~ a Champion's buckler of the Hawk, item level 10.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Starless Reach (run 77), 2026-12-16; serial 1797460517000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2220,27 +2200,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name grim armband magic~
-ShD  a Grim armband~
-Desc A Grim armband lies here.~
-ExtF 64
-Wear -1
-Lev  20
-Cost 408320
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 21 -1 1 2 0 0
-Affect -1 20 -1 1 19 0 0
-ExDe grim armband magic provenance~ a Grim armband, item level 20.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465148000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2684,16 +2643,6 @@ Nest 0
 Wear -1
 Lev  6
 Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39953
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
 Cond 100
 Repd 0
 End
@@ -3732,16 +3681,6 @@ Repd 0
 End
 
 #O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3763,43 +3702,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name frayed helm junk~
-ShD  a Frayed helm~
-Desc A Frayed helm lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe frayed helm junk provenance~ a Frayed helm, item level 33.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Fort Ransom (run 84), 2026-12-17; serial 1797471386000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cape common~
-ShD  a Fine cape~
-Desc A Fine cape lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cape common provenance~ a Fine cape, item level 33.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Fort Ransom (run 84), 2026-12-17; serial 1797471416000.
-~
 End
 
 #O
@@ -3813,24 +3715,6 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name battleworn legguards junk~
-ShD  Battleworn legguards~
-Desc Battleworn legguards lie here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn legguards junk provenance~ Battleworn legguards, item level 33.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Fort Ransom (run 84), 2026-12-17; serial 1797471428000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3852,25 +3736,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine greaves common~
-ShD  Fine greaves~
-Desc Fine greaves lie here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine greaves common provenance~ Fine greaves, item level 33.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Fort Ransom (run 84), 2026-12-17; serial 1797471461000.
-~
 End
 
 #O
@@ -3889,13 +3754,15 @@ Name keen buckler fox magic~
 ShD  a Keen buckler of the Fox~
 Desc A Keen buckler of the Fox lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  33
 Cost 1010196
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 163 -1 1 13 0 0
+AffD 'socket' 163 -1 -1 24 0 0
+AffD 'socket' 63 -1 5 12 0 0
 Affect -1 33 -1 2 18 0 0
 Affect -1 33 -1 1 2 0 0
 ExDe keen buckler fox magic provenance~ a Keen buckler of the Fox, item level 33.
@@ -3932,7 +3799,7 @@ Cost 1010196
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 24 -1 1 2 0 0
 Affect -1 33 -1 -2 24 0 0
 ExDe lucky bracer magic provenance~ a Lucky bracer, item level 33.
 Quality: magic; made for a thief.
@@ -3965,45 +3832,6 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name warding sabatons magic~
-ShD  Warding sabatons~
-Desc Warding sabatons lie here.~
-ExtF 64
-Wear -1
-Lev  34
-Cost 1040808
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 34 -1 -7 17 0 0
-ExDe warding sabatons magic provenance~ Warding sabatons, item level 34.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of Fort Ransom (run 84), 2026-12-17; serial 1797471749000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sturdy greaves common~
-ShD  Sturdy greaves~
-Desc Sturdy greaves lie here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy greaves common provenance~ Sturdy greaves, item level 34.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Fort Ransom (run 84), 2026-12-17; serial 1797471764000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4031,8 +3859,8 @@ Cost 2081616
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-Affect -1 34 -1 2 19 0 0
 AffD 'socket' 0 -1 0 0 0 0
+Affect -1 34 -1 2 19 0 0
 Affect -1 34 -1 1 18 0 0
 ExDe wrathcoil signet rare provenance~ Wrathcoil, a signet, item level 34.
 Quality: rare; made for a thief.
@@ -4087,42 +3915,6 @@ Repd 0
 End
 
 #O
-Vnum 39823
-Nest 0
-Name sound breastplate common~
-ShD  a Sound breastplate~
-Desc A Sound breastplate lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sound breastplate common provenance~ a Sound breastplate, item level 34.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Fort Ransom (run 84), 2026-12-17; serial 1797471855000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain sandals common~
-ShD  Plain sandals~
-Desc Plain sandals lie here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain sandals common provenance~ Plain sandals, item level 34.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Fort Ransom (run 84), 2026-12-17; serial 1797471872000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4135,43 +3927,6 @@ Cond 100
 Repd 0
 Val  34 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound robe common~
-ShD  a Sound robe~
-Desc A Sound robe lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound robe common provenance~ a Sound robe, item level 34.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Fort Ransom (run 84), 2026-12-17; serial 1797471962000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name plain armband common~
-ShD  a Plain armband~
-Desc A Plain armband lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe plain armband common provenance~ a Plain armband, item level 34.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Fort Ransom (run 84), 2026-12-17; serial 1797471964000.
-~
 End
 
 #O
@@ -4214,27 +3969,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name warding sash fox magic~
-ShD  a Warding sash of the Fox~
-Desc A Warding sash of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  35
-Cost 1071420
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 35 -1 -1 17 0 0
-Affect -1 35 -1 1 2 0 0
-ExDe warding sash fox magic provenance~ a Warding sash of the Fox, item level 35.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of Fort Ransom (run 84), 2026-12-17; serial 1797472157000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4250,90 +3984,12 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
-Wear -1
-Lev  35
-Cost 535710
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 35.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Fort Ransom (run 84), 2026-12-17; serial 1797472172000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name warding vambraces magic~
-ShD  Warding vambraces~
-Desc Warding vambraces lie here.~
-ExtF 64
-Wear -1
-Lev  35
-Cost 1071420
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 35 -1 -8 17 0 0
-ExDe warding vambraces magic provenance~ Warding vambraces, item level 35.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Fort Ransom (run 84), 2026-12-17; serial 1797472176000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name champions gauntlets valhalla magic~
-ShD  Champion's gauntlets of Valhalla~
-Desc Champion's gauntlets of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  35
-Cost 1071420
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 35 -1 2 18 0 0
-ExDe champions gauntlets valhalla magic provenance~ Champion's gauntlets of Valhalla, item level 35.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Fort Ransom (run 84), 2026-12-17; serial 1797472209000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name plain amulet common~
-ShD  a Plain amulet~
-Desc A Plain amulet lies here.~
-Wear -1
-Lev  35
-Cost 535710
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe plain amulet common provenance~ a Plain amulet, item level 35.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Fort Ransom (run 84), 2026-12-17; serial 1797472302000.
-~
 End
 
 #O
@@ -4362,25 +4018,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name fine armguards common~
-ShD  Fine armguards~
-Desc Fine armguards lie here.~
-Wear -1
-Lev  35
-Cost 535710
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine armguards common provenance~ Fine armguards, item level 35.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Fort Ransom (run 84), 2026-12-17; serial 1797472455000.
-~
-End
-
-#O
 Vnum 39826
 Nest 0
 Name bonestride sandals rare~
@@ -4405,23 +4042,13 @@ ExDe bonestride sandals rare provenance~ Bonestride sandals, item level 35.
 End
 
 #O
-Vnum 39831
+Vnum 39912
 Nest 0
-Name sash hawk magic~
-ShD  a sash of the Hawk~
-Desc A sash of the Hawk lies here.~
-ExtF 64
 Wear -1
-Lev  36
-Cost 1102032
+Lev  12
+Cost 183744
 Cond 100
 Repd 0
-Val  3 3 3 3 0
-Affect -1 36 -1 1 18 0 0
-ExDe sash hawk magic provenance~ a sash of the Hawk, item level 36.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Fort Ransom (run 84), 2026-12-17; serial 1797472557000.
-~
 End
 
 #O
@@ -4435,54 +4062,11 @@ Repd 0
 End
 
 #O
-Vnum 39823
-Nest 0
-Name jerkin valhalla magic~
-ShD  a jerkin of Valhalla~
-Desc A jerkin of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  36
-Cost 1102032
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 36 -1 2 19 0 0
-Affect -1 36 -1 2 18 0 0
-ExDe jerkin valhalla magic provenance~ a jerkin of Valhalla, item level 36.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Fort Ransom (run 84), 2026-12-17; serial 1797472656000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sabatons hawk magic~
-ShD  sabatons of the Hawk~
-Desc Sabatons of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  36
-Cost 1102032
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 36 -1 2 18 0 0
-Affect -1 36 -1 1 2 0 0
-ExDe sabatons hawk magic provenance~ sabatons of the Hawk, item level 36.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Fort Ransom (run 84), 2026-12-17; serial 1797472788000.
-~
-End
-
-#O
-Vnum 39912
+Vnum 39911
 Nest 0
 Wear -1
-Lev  12
-Cost 183744
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
 End
