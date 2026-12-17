@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797465945
+LogO 1797465995
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 88488
+Plyd 88538
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -80,7 +80,7 @@ MeleeRatio 1094 248
 Scro 22
 Room 39800
 Dungeon 0 1797466195 20803 1600 817
-DRenown 760 760 0 20804 25 20804 7 0 0 20804 2972 8 7 5 0 1 4 0 2 35 16 11 4 4 -
+DRenown 790 790 0 20804 25 20804 8 0 0 20804 2972 9 7 5 5 1 4 0 2 35 16 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  289 505 559 740 333 340
-NewGold 56
-NewPlat 12669
-NewCopp 1861
-NewSilv 84
+HMV  312 505 571 742 340 340
+NewGold 75
+NewPlat 12671
+NewCopp 33
+NewSilv 78
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -191,13 +191,13 @@ AchCount dungeon-floors 87
 AchCount dungeon-bosses 38
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
-AchCount gems-combined 32
+AchCount gems-combined 33
 AchCount dungeon-hard 6
-AchCount dungeon-bounties 7
+AchCount dungeon-bounties 8
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797465945
+LastOut  1797465995
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -208,7 +208,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2431
+QuestPnts 2441
 Exp  53119
 Act  66812
 AfBy 2098816
@@ -238,7 +238,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 321
 Trai 38
 Tutorial 1 2025279
@@ -247,9 +247,9 @@ Save  -1
 Alig  -1000
 Hit   5
 Dam   7
-ACs 35 35 35 35
+ACs 37 37 37 37
 Attr 13 13 13 13 13 9
-AMod 1 10 11 4 10 0
+AMod 1 10 12 8 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -316,10 +316,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'curse'  17  23   2  24       1024          0
-AffD 'curse'  15  23  -2  18       1024          0
-AffD 'sanctuary'  13  56   0   0        128          0
-AffD 'haste'   9  56   3   2    2097152          0
+AffD 'curse'  17  22   2  24       1024          0
+AffD 'curse'  15  22  -2  18       1024          0
+AffD 'sanctuary'  12  55   0   0        128          0
+AffD 'haste'   9  55   3   2    2097152          0
 End
 
 #O
@@ -3822,7 +3822,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 64 0 0
+Val  0 0 63 0 0
 End
 
 #O
@@ -3850,25 +3850,6 @@ Wear -1
 Cost 0
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cuff magic~
-ShD  a cuff~
-Desc A cuff lies here.~
-ExtF 64
-Wear -1
-Lev  5
-Cost 1020
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe cuff magic provenance~ a cuff, item level 5.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Unlit Expanse (run 76), 2026-12-16; serial 1797458841000.
-~
 End
 
 #O
@@ -4194,50 +4175,12 @@ Repd 0
 End
 
 #O
-Vnum 39834
-Nest 0
-Name moth-eaten amulet junk~
-ShD  a Moth-eaten amulet~
-Desc A Moth-eaten amulet lies here.~
-Wear -1
-Lev  6
-Cost 612
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe moth-eaten amulet junk provenance~ a Moth-eaten amulet, item level 6.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459510000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name champions sandals fox magic~
-ShD  Champion's sandals of the Fox~
-Desc Champion's sandals of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 7 -1 1 2 0 0
-ExDe champions sandals fox magic provenance~ Champion's sandals of the Fox, item level 7.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459664000.
-~
 End
 
 #O
@@ -4912,24 +4855,6 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name battleworn cloak junk~
-ShD  a Battleworn cloak~
-Desc A Battleworn cloak lies here.~
-Wear -1
-Lev  12
-Cost 61248
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn cloak junk provenance~ a Battleworn cloak, item level 12.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Starless Reach (run 77), 2026-12-16; serial 1797462346000.
-~
-End
-
-#O
 Vnum 39825
 Nest 0
 Name nightmarch greaves rare~
@@ -5429,13 +5354,14 @@ Name gravetread abyss boots epic~
 ShD  Gravetread of the Abyss~
 Desc Gravetread of the Abyss lie here.~
 ExtF 192
-Wear -1
+Wear 8
 Lev  19
 Cost 581856
 Cond 100
 Repd 0
+AffD 'socket' 141 -1 2 12 0 0
+AffD 'socket' 41 -1 1 4 0 0
 AffD 'socket' 313 -1 15 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 19 -1 1 18 0 0
 ExDe gravetread abyss boots epic provenance~ Gravetread of the Abyss, item level 19.
 Quality: epic; made for a thief.
@@ -5492,78 +5418,12 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39931
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name rusted sandals junk~
-ShD  Rusted sandals~
-Desc Rusted sandals lie here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe rusted sandals junk provenance~ Rusted sandals, item level 20.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465031000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name plain torc common~
-ShD  a Plain torc~
-Desc A Plain torc lies here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain torc common provenance~ a Plain torc, item level 20.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465124000.
-~
 End
 
 #O
@@ -5579,7 +5439,7 @@ Cost 408320
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 21 -1 1 2 0 0
 Affect -1 20 -1 1 19 0 0
 ExDe grim armband magic provenance~ a Grim armband, item level 20.
 Quality: magic; made for a thief.
@@ -5603,24 +5463,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name rusted gauntlets junk~
-ShD  Rusted gauntlets~
-Desc Rusted gauntlets lie here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe rusted gauntlets junk provenance~ Rusted gauntlets, item level 20.
-Quality: junk; made for a necromancer.
-Found by DaBot on floor 1 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465193000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -5636,24 +5478,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name rusted cloak junk~
-ShD  a Rusted cloak~
-Desc A Rusted cloak lies here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted cloak junk provenance~ a Rusted cloak, item level 20.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465256000.
-~
 End
 
 #O
@@ -5702,42 +5526,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name sturdy sabatons common~
-ShD  Sturdy sabatons~
-Desc Sturdy sabatons lie here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 21.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465349000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine boots common~
-ShD  Fine boots~
-Desc Fine boots lie here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe fine boots common provenance~ Fine boots, item level 21.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465382000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5765,7 +5553,7 @@ Cost 428736
 Cond 100
 Repd 0
 Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 22 -1 1 2 0 0
 Affect -1 21 -1 -5 17 0 0
 ExDe warding mantle magic provenance~ a Warding mantle, item level 21.
 Quality: magic; made for a thief.
@@ -5779,36 +5567,6 @@ Nest 0
 Wear -1
 Cost 10000
 Cond 75
-Repd 0
-End
-
-#O
-Vnum 39829
-Nest 0
-Name kite shield ox magic~
-ShD  a kite shield of the Ox~
-Desc A kite shield of the Ox lies here.~
-ExtF 64
-Wear -1
-Lev  21
-Cost 428736
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 21 -1 1 5 0 0
-ExDe kite shield ox magic provenance~ a kite shield of the Ox, item level 21.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465565000.
-~
-End
-
-#O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
 Repd 0
 End
 
@@ -5854,9 +5612,9 @@ Lev  22
 Cost 898304
 Cond 100
 Repd 0
+AffD 'socket' 22 -1 1 2 0 0
+AffD 'socket' 23 -1 1 2 0 0
 AffD 'socket' 324 -1 -1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 22 -1 -2 24 0 0
 Affect -1 22 -1 -7 17 0 0
 Affect -1 22 -1 1 1 0 0
@@ -5943,65 +5701,6 @@ Nest 0
 Wear -1
 Cost 10000
 Cond 75
-Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sound armguards common~
-ShD  Sound armguards~
-Desc Sound armguards lie here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sound armguards common provenance~ Sound armguards, item level 22.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Overgrown Ziggurat (run 80), 2026-12-17; serial 1797465822000.
-~
-End
-
-#O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name champions boots valhalla magic~
-ShD  Champion's boots of Valhalla~
-Desc Champion's boots of Valhalla lie here.~
-ExtF 64
-Wear 8
-Lev  23
-Cost 469568
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 23 -1 1 18 0 0
-ExDe champions boots valhalla magic provenance~ Champion's boots of Valhalla, item level 23.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Overgrown Ziggurat (run 80), 2026-12-17; serial 1797465944000.
-~
-End
-
-#O
-Vnum 39912
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
 Repd 0
 End
 
