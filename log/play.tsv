@@ -35426,3 +35426,14 @@
 1797539308	cmd	DaBot	55	40106	dungeon.are	standing	99	0	-	south		The great cavern //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.  The roof is lost in	-	+
 1797539310	cmd	DaBot	55	40106	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Grath the Bone-Gnawer! [-316] // Your backstab does UNSPEAKABLE things to Grath the Bone-Gnawer! [-278] // Your backstab does UNSPEAKABLE things to Grath the Bone-Gnawer! [-443]	-	-
 1797539336	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=34 mobs_fought=34 secs=900
+1797539409	got	DaBot	55	40106	dungeon.are	39827	Superior gloves	armor	55	29744220	autoloot	corpse of Grath the Bone-Gnawer
+1797539409	got	DaBot	55	40106	dungeon.are	39914	a flawless emerald	treasure	24	1224960	autoloot	corpse of Grath the Bone-Gnawer
+1797539409	coin	DaBot	55	40106	dungeon.are	+14870000	loot	autoloot	corpse of Grath the Bone-Gnawer	21884810560
+1797539409	coin	DaBot	55	40106	dungeon.are	+2	loot	autoloot	corpse of Grath the Bone-Gnawer	21884810562
+1797539409	coin	DaBot	55	40106	dungeon.are	+110	loot	(violence)	corpse of Grath the Bone-Gnawer	21884810672
+1797539409	cmd	DaBot	55	40106	dungeon.are	standing	79	0	-	dungeon		The Hollow Deeps, floor 4 of 4 at level 55 (16/22 cleared), 99 min left. // This run: +0.0 levels (cap 0), 0 experience, 48 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797539410	item	DaBot	55	40106	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=54 cond=100 inside=0	dungeon
+1797539410	item	DaBot	55	40106	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797539410	item	DaBot	55	40106	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=59 cond=100 inside=0	dungeon
+1797539410	cmd	DaBot	55	39800	dungeon.are	standing	79	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797539410	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	dungeon	leave	You are not in a dungeon.	-	-
