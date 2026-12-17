@@ -37806,3 +37806,19 @@
 1797547587	cmd	DaBot	55	40229	dungeon.are	standing	97	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 55 (5/24 cleared), 102 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
 1797547589	cmd	DaBot	55	40240	dungeon.are	standing	97	0	-	north		A soot-blackened gallery //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Half-finished armour hangs on racks, waiting for hands that never	-	+
 1797547590	cmd	DaBot	55	40240	dungeon.are	standing	97	1	-	kill	foe	Your stab === OBLITERATES === A Scorched Giant! [-147] // Your stab === OBLITERATES === A Scorched Giant! [-127] // A Scorched Giant dodges your attack.	-	+
+1797547605	got	DaBot	55	40240	dungeon.are	39825	Frayed leggings	armor	55	14872110	autoloot	corpse of A Scorched Giant
+1797547605	got	DaBot	55	40240	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Scorched Giant
+1797547605	coin	DaBot	55	40240	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	25255966336
+1797547605	coin	DaBot	55	40240	dungeon.are	+106	loot	(violence)	corpse of A Scorched Giant	25255966442
+1797547605	cmd	DaBot	55	40240	dungeon.are	standing	99	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 55 (6/24 cleared), 102 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797547607	cmd	DaBot	55	40239	dungeon.are	standing	99	0	-	north		A hall of broken moulds //   Bellows the size of a house sag against the wall, their leather cracked. // Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797547608	cmd	DaBot	55	40240	dungeon.are	standing	99	0	-	south		A soot-blackened gallery //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Half-finished armour hangs on racks, waiting for hands that never	-	+
+1797547609	cmd	DaBot	55	40240	dungeon.are	standing	99	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797547611	cmd	DaBot	55	40239	dungeon.are	standing	99	0	-	north		A hall of broken moulds //   Bellows the size of a house sag against the wall, their leather cracked. // Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797547613	cmd	DaBot	55	40239	dungeon.are	standing	99	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797547614	cmd	DaBot	55	40239	dungeon.are	standing	99	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to An Ash Wraith! [-332] // Your backstab does UNSPEAKABLE things to An Ash Wraith! [-254] // Your backstab >>> ANNIHILATES <<< An Ash Wraith! [-212]	-	-
+1797547623	got	DaBot	55	40239	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	autoloot	corpse of An Ash Wraith
+1797547623	coin	DaBot	55	40239	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	25255966444
+1797547623	coin	DaBot	55	40239	dungeon.are	+108	loot	(violence)	corpse of An Ash Wraith	25255966552
+1797547623	cmd	DaBot	55	40239	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 55 (7/24 cleared), 102 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797547624	cmd	DaBot	55	40239	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Guard! [-296] // Your backstab >>> ANNIHILATES <<< A Dwarven Guard! [-247] // Your backstab >>> ANNIHILATES <<< A Dwarven Guard! [-246]	-	-
