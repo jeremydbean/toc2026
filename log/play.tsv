@@ -37243,3 +37243,11 @@
 1797545098	cmd	DaBot	55	40034	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 55 (6/20 cleared), 111 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1797545099	cmd	DaBot	55	40035	dungeon.are	standing	100	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-5] // A hall of shelf fungus	-	+
 1797545100	cmd	DaBot	55	40035	dungeon.are	standing	99	1	-	kill	foe	Your stab === OBLITERATES === A Dwarven Miner! [-131] // A Dwarven Miner dodges your attack. // A Dwarven Miner dodges your attack.	-	+
+1797545114	item	DaBot	55	40035	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=42 cond=100 inside=0	obj_update
+1797545114	item	DaBot	55	40035	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797545115	got	DaBot	55	40035	dungeon.are	39829	a tower shield of the Hawk	armor	55	29744220	autoloot	corpse of A Dwarven Miner
+1797545115	coin	DaBot	55	40035	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623364824
+1797545115	coin	DaBot	55	40035	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	24623364926
+1797545116	cmd	DaBot	55	40035	dungeon.are	standing	99	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 55 (7/20 cleared), 111 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797545117	cmd	DaBot	55	40050	dungeon.are	standing	99	0	-	north		A cave of glowing caps //   Puffballs the size of barrels lean against each other, ready to burst. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797545118	cmd	DaBot	55	40050	dungeon.are	standing	99	0	-	kill	foe	Your stab === OBLITERATES === A Dwarven Miner! [-148] // A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack.	-	-
