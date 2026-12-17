@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797522874
+LogO 1797522941
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 145268
+Plyd 145335
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1088 1000 54
-MeleeRatio 1811 1000
+SkillDamage 964 1000 54
+MeleeRatio 1846 1000
 Scro 22
 Room 39800
 Dungeon 95 1797523332 20804 523 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1825 1845 1561 1584 557 557
-NewGold 8647
+HMV  1845 1845 1550 1584 557 557
+NewGold 12946
 NewPlat 16390
-NewCopp 3497
+NewCopp 3809
 NewSilv 291
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3397
+AchKills 3400
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797522874
+LastOut  1797522941
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1776
-Exp  162531
+Exp  162851
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -249,9 +249,9 @@ Prac 85
 Trai 21
 Tutorial 1 2025279
 TutSchool 1
-Save  -6
+Save  -12
 Alig  -1000
-Hit   26
+Hit   32
 Dam   61
 ACs 11 11 11 11
 Attr 13 13 13 13 13 9
@@ -319,8 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  53  59   3   2    2097152          0
-AffD 'sanctuary'  17  59   0   0        128          0
+AffD 'bless'  53  59  -6  24          0          0
+AffD 'bless'  54  59   6  18          0          0
+AffD 'haste'  52  58   3   2    2097152          0
+AffD 'sanctuary'  17  58   0   0        128          0
 End
 
 #O
@@ -6385,6 +6387,45 @@ Val  11 11 11 11 0
 ExDe cracked ring junk provenance~ a Cracked ring, item level 53.
 Quality: junk; made for a necromancer.
 Found by DaBot on floor 3 of The Hollow Between (run 95), 2026-12-17; serial 1797522820000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name oakcinch sash rare~
+ShD  Oakcinch, a sash~
+Desc Oakcinch, a sash lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 57325224
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+Affect -1 53 -1 1 2 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 2 2 0 0
+Affect -1 53 -1 3 18 0 0
+Affect -1 53 -1 2 2 0 0
+ExDe oakcinch sash rare provenance~ Oakcinch, a sash, item level 53.
+Quality: rare; made for a thief.
+Found by DaBot on floor 3 of The Hollow Between (run 95), 2026-12-17; serial 1797522820001.
 ~
 End
 

@@ -30117,3 +30117,28 @@
 1797522880	cmd	DaBot	54	40231	dungeon.are	standing	99	0	-	south		A chamber of silent bells //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.	-	+
 1797522882	cmd	DaBot	54	40230	dungeon.are	standing	99	0	-	west		A pocket of whispering dark //   Pale lines of frost trace patterns no hand made on every surface.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
 1797522883	cmd	DaBot	54	40230	dungeon.are	standing	99	0	-	backstab	foe	Your backstab === OBLITERATES === A towering, black scaled demon! [-130] // Your backstab does UNSPEAKABLE things to A towering, black scaled demon! [-279] // Your backstab DISMEMBERS A towering, black scaled demon! [-45]	-	-
+1797522909	got	DaBot	54	40230	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of A towering, black scaled demon
+1797522909	coin	DaBot	54	40230	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	16476502703
+1797522909	coin	DaBot	54	40230	dungeon.are	+106	loot	(violence)	corpse of A towering, black scaled demon	16476502809
+1797522909	cmd	DaBot	54	40230	dungeon.are	standing	99	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 53 (6/20 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4767 experience, 38 quest points.	-	+
+1797522911	cmd	DaBot	54	40230	dungeon.are	standing	99	0	-	unlock	south	*Click*	-	-
+1797522911	cmd	DaBot	54	40230	dungeon.are	standing	99	0	-	open	south	Ok.	-	-
+1797522911	cmd	DaBot	54	40243	dungeon.are	standing	99	0	-	south		A sealed starvault //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.  An iron-bound	-	+
+1797522912	cmd	DaBot	54	40243	dungeon.are	standing	99	0	-	unlock	chest	*Click*	-	-
+1797522913	cmd	DaBot	54	40243	dungeon.are	standing	99	0	-	open	chest	Ok.	-	-
+1797522913	got	DaBot	54	40243	dungeon.are	39831	Oakcinch, a sash	armor	53	57325224	get	an iron-bound chest
+1797522913	coin	DaBot	54	40243	dungeon.are	+42990000	loot	get	an iron-bound chest	16519492809
+1797522913	cmd	DaBot	54	40243	dungeon.are	standing	99	0	-	get	all chest	You get Oakcinch, a sash from an iron-bound chest. // Not an upgrade: -3% damage per round over Thorncinch, a belt (+1 hidden). // You get 4299 gold coins from an iron-bound chest.	-	-
+1797522914	cmd	DaBot	54	40243	dungeon.are	standing	99	0	-	cast	'identify' 'oakcinch sash'	Identifying it awakens a hidden power: +1 dexterity. // Oakcinch, a sash // Rare Armor                             Waist	-	+
+1797522921	cmd	DaBot	54	40243	dungeon.are	standing	99	0	-	compare	'oakcinch sash'	A) Oakcinch, a sash -- Rare, item level 53 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797522922	cmd	DaBot	54	40230	dungeon.are	standing	99	0	-	north		A pocket of whispering dark //   Pale lines of frost trace patterns no hand made on every surface.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797522923	cmd	DaBot	54	40229	dungeon.are	standing	99	0	-	west		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797522924	cmd	DaBot	54	40229	dungeon.are	standing	99	0	-	kill	foe	Your slash <<< ERADICATES >>> A Night Gaunt! [-166] // A Night Gaunt dodges your attack. // A Night Gaunt parries your attack.	-	+
+1797522936	got	DaBot	54	40229	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Night Gaunt
+1797522936	coin	DaBot	54	40229	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	16519492811
+1797522936	coin	DaBot	54	40229	dungeon.are	+98	loot	(violence)	corpse of A Night Gaunt	16519492909
+1797522936	cmd	DaBot	54	40229	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 53 (7/20 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4867 experience, 38 quest points.	-	+
+1797522937	item	DaBot	54	40229	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797522937	cmd	DaBot	54	40229	dungeon.are	standing	100	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797522939	cmd	DaBot	54	40228	dungeon.are	standing	100	0	-	west		A stair of floating stones //   A whisper repeats your last words back to you, slightly wrong.  Gravity // leans a little to one side, then rights itself.  Stepping stones hang in	-	+
+1797522940	cmd	DaBot	54	40228	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Rusk the Merciless! [-157] // Your backstab <<< ERADICATES >>> Rusk the Merciless! [-156] // Your backstab === OBLITERATES === Rusk the Merciless! [-142]	-	-
