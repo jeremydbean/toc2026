@@ -31840,3 +31840,10 @@
 1797528629	cmd	DaBot	55	40163	dungeon.are	standing	87	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing A Dwarven Guard instantly!  *FATALITY* // You hear A Dwarven Guard's death cry. // You get 2 copper coins from corpse of A Dwarven Guard.	-	+
 1797528631	cmd	DaBot	55	40164	dungeon.are	standing	87	0	-	east		You choke and gag on noxious fumes that fill the air. // A soot-blackened gallery //   Heat breathes up through grates in the floor from fires far below.  A	-	+
 1797528632	cmd	DaBot	55	40165	dungeon.are	standing	87	0	-	south		A quenching hall //   Slag has run and set in black glassy puddles across the floor.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797528634	cmd	DaBot	55	40165	dungeon.are	standing	87	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Magma Troll! [-197] // Your backstab >>> ANNIHILATES <<< A Magma Troll! [-221] // Your backstab === OBLITERATES === A Magma Troll! [-135]	-	-
+1797528645	got	DaBot	55	40165	dungeon.are	39832	a Plain armband	armor	55	14872110	autoloot	corpse of A Magma Troll
+1797528645	coin	DaBot	55	40165	dungeon.are	+2	loot	autoloot	corpse of A Magma Troll	18696793002
+1797528645	coin	DaBot	55	40165	dungeon.are	+102	loot	(violence)	corpse of A Magma Troll	18696793104
+1797528646	cmd	DaBot	55	40165	dungeon.are	standing	87	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 55 (3/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797528647	cmd	DaBot	55	40166	dungeon.are	standing	87	0	-	south		A soot-blackened gallery //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Runes of oath and warning are cut deep into the stone above the doors.	-	+
+1797528648	cmd	DaBot	55	40166	dungeon.are	standing	87	0	-	north		An iron golem lunges into your path before you can get away! // You parry An iron golem's attack.	-	-
