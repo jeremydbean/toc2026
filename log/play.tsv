@@ -36864,3 +36864,22 @@
 1797543639	cmd	DaBot	55	40208	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Ragnor the Gatekeeper! [-256] // Your backstab does UNSPEAKABLE things to Ragnor the Gatekeeper! [-331] // Your backstab <<< ERADICATES >>> Ragnor the Gatekeeper! [-175]	-	-
 1797543668	item	DaBot	55	40208	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797543668	item	DaBot	55	40208	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797543743	got	DaBot	55	40208	dungeon.are	39823	the Deepdelver's harness	armor	55	89232660	autoloot	corpse of Ragnor the Gatekeeper
+1797543743	coin	DaBot	55	40208	dungeon.are	+1	loot	autoloot	corpse of Ragnor the Gatekeeper	24209981003
+1797543743	coin	DaBot	55	40208	dungeon.are	+110	loot	(violence)	corpse of Ragnor the Gatekeeper	24209981113
+1797543743	cmd	DaBot	55	40208	dungeon.are	standing	95	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (14/17 cleared), 109 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797543744	cmd	DaBot	55	40208	dungeon.are	standing	95	0	-	cast	'identify' 'deepdelvers harness'	Identifying it awakens a hidden power: +2 dexterity. // the Deepdelver's harness // Epic Armor                              Body	-	+
+1797543752	cmd	DaBot	55	40208	dungeon.are	standing	95	0	-	compare	'deepdelvers harness'	A) the Deepdelver's harness -- Epic, item level 55 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797543752	cmd	DaBot	55	40220	dungeon.are	standing	95	0	-	down		Found for you: a belt of the Hawk. // Not an upgrade: -4% damage per round over Grimbinding, a belt. // Found for you: Rusted boots.	-	+
+1797543754	cmd	DaBot	55	40220	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797543755	cmd	DaBot	55	40221	dungeon.are	standing	95	0	-	west		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797543756	cmd	DaBot	55	40221	dungeon.are	standing	95	0	-	backstab	foe	Your backstab misses An iron golem. [-0]	-	-
+1797543776	got	DaBot	55	40221	dungeon.are	39825	Plain legguards	armor	55	14872110	autoloot	corpse of An iron golem
+1797543776	got	DaBot	55	40221	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of An iron golem
+1797543776	coin	DaBot	55	40221	dungeon.are	+2	loot	autoloot	corpse of An iron golem	24209981115
+1797543776	coin	DaBot	55	40221	dungeon.are	+102	loot	(violence)	corpse of An iron golem	24209981217
+1797543776	cmd	DaBot	55	40221	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (1/22 cleared), 108 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797543777	cmd	DaBot	55	40228	dungeon.are	standing	99	0	-	north		A muddy stream bank //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.	-	+
+1797543778	cmd	DaBot	55	40233	dungeon.are	standing	99	0	-	east		A narrow crawlway //   Old bones lie in a heap, cracked open for the marrow.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797543780	cmd	DaBot	55	40228	dungeon.are	standing	99	0	-	west		A muddy stream bank //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.	-	+
+1797543781	cmd	DaBot	55	40228	dungeon.are	standing	99	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-

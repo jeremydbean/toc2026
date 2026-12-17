@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797543714
+LogO 1797543776
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 165890
+Plyd 165952
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 300 1000 55
-MeleeRatio 2150 1000
+SkillDamage 263 1000 55
+MeleeRatio 2049 1000
 Scro 22
 Room 39800
 Dungeon 108 1797544245 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 2
-HMV  1876 1876 1610 1612 564 564
+HMV  1866 1876 1602 1612 564 564
 NewGold 41697
 NewPlat 23793
-NewCopp 2902
+NewCopp 3117
 NewSilv 81
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4164
+AchKills 4166
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,9 +194,9 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 63
-AchCount dungeon-floors 144
+AchCount dungeon-floors 145
 AchCount dungeon-bosses 63
-AchCount dungeon-epics 13
+AchCount dungeon-epics 14
 AchCount dungeon-legendaries 6
 AchCount gems-combined 57
 AchCount dungeon-hard 6
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797543714
+LastOut  1797543776
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52  33  -6  24          0          0
-AffD 'bless'  48  33   6  18          0          0
-AffD 'haste'  52  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'bless'  52  32  -6  24          0          0
+AffD 'bless'  47  32   6  18          0          0
+AffD 'haste'  52  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -9870,6 +9870,65 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name deepdelvers harness set epic~
+ShD  the Deepdelver's harness~
+Desc The Deepdelver's harness lies here.~
+ExtF 192
+Wear -1
+Lev  55
+Cost 89232660
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+AffD 'set bonus' 3 -1 0 0 0 0
+Affect -1 55 -1 2 2 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 3 1 0 0
+Affect -1 55 -1 3 2 0 0
+Affect -1 55 -1 5 19 0 0
+ExDe deepdelvers harness set epic provenance~ the Deepdelver's harness, item level 55.
+Quality: epic; made for a thief.
+Found by DaBot on floor 2 of The Echoing Deep (run 108), 2026-12-17; serial 1797543743000.
+One of The Deepdelver's Harness.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name plain legguards common~
+ShD  Plain legguards~
+Desc Plain legguards lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe plain legguards common provenance~ Plain legguards, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Echoing Deep (run 108), 2026-12-17; serial 1797543776000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
