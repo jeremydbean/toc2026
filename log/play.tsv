@@ -35417,3 +35417,12 @@
 1797539214	cmd	DaBot	55	40108	dungeon.are	standing	90	0	-	south		A glittering crystal pocket //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.	-	+
 1797539215	cmd	DaBot	55	40107	dungeon.are	standing	90	0	-	east		A wide cavern //   The rock sweats, and the air tastes of iron and earth.  A crude fire pit // holds ashes that are not quite cold.  At its far end a tunnel opens on a	-	+
 1797539217	cmd	DaBot	55	40107	dungeon.are	standing	90	1	-	backstab	foe	Your backstab <<< ERADICATES >>> Selvane the Undying! [-177] // Your backstab >>> ANNIHILATES <<< Selvane the Undying! [-230] // Your backstab does UNSPEAKABLE things to Selvane the Undying! [-327]	-	-
+1797539307	got	DaBot	55	40107	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Selvane the Undying
+1797539307	got	DaBot	55	40107	dungeon.are	39832	a Sturdy cuff	armor	55	14872110	autoloot	corpse of Selvane the Undying
+1797539307	coin	DaBot	55	40107	dungeon.are	+14870000	loot	autoloot	corpse of Selvane the Undying	21869940449
+1797539307	coin	DaBot	55	40107	dungeon.are	+1	loot	autoloot	corpse of Selvane the Undying	21869940450
+1797539307	coin	DaBot	55	40107	dungeon.are	+110	loot	(violence)	corpse of Selvane the Undying	21869940560
+1797539307	cmd	DaBot	55	40107	dungeon.are	standing	99	0	-	dungeon		The Hollow Deeps, floor 4 of 4 at level 55 (16/22 cleared), 101 min left. // Below waits Grath the Bone-Gnawer: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797539308	cmd	DaBot	55	40106	dungeon.are	standing	99	0	-	south		The great cavern //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.  The roof is lost in	-	+
+1797539310	cmd	DaBot	55	40106	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Grath the Bone-Gnawer! [-316] // Your backstab does UNSPEAKABLE things to Grath the Bone-Gnawer! [-278] // Your backstab does UNSPEAKABLE things to Grath the Bone-Gnawer! [-443]	-	-
+1797539336	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=34 mobs_fought=34 secs=900
