@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797522679
+LogO 1797522736
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 145073
+Plyd 145130
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 617 996 53
-MeleeRatio 2035 996
+SkillDamage 501 998 53
+MeleeRatio 2030 998
 Scro 22
 Room 39800
 Dungeon 95 1797523332 20804 501 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1803 1830 1558 1558 550 550
+HMV  1810 1830 1558 1558 550 550
 NewGold 4348
 NewPlat 16390
-NewCopp 2772
+NewCopp 2986
 NewSilv 291
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3390
+AchKills 3392
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797522679
+LastOut  1797522736
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1754
-Exp  161524
+Exp  161814
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  53   6   3   2    2097152          0
-AffD 'bless'  53   2   4  19          0          0
-AffD 'bless'  52   2   7  18          0          0
-AffD 'sanctuary'  17  56   0   0        128          0
+AffD 'haste'  53   5   3   2    2097152          0
+AffD 'bless'  53   1   4  19          0          0
+AffD 'bless'  52   1   7  18          0          0
+AffD 'sanctuary'  17  55   0   0        128          0
 End
 
 #O
@@ -6295,6 +6295,21 @@ ExDe rusted gloves junk provenance~ Rusted gloves, item level 53.
 Quality: junk; made for a thief.
 Found by DaBot on floor 2 of The Hollow Between (run 95), 2026-12-17; serial 1797522645000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
