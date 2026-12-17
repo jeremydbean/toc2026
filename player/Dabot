@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797527953
+LogO 1797527998
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 150347
+Plyd 150392
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 387 1000 55
-MeleeRatio 2027 1000
+SkillDamage 553 1000 55
+MeleeRatio 1976 1000
 Scro 22
 Room 39800
-Dungeon 98 1797528107 20804 814 817
+Dungeon 98 1797528107 20804 841 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 17
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1812 1893 1611 1612 564 564
+HMV  1886 1893 1612 1612 564 564
 NewGold 11806
 NewPlat 18227
-NewCopp 4546
+NewCopp 4871
 NewSilv 11
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3597
+AchKills 3600
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -193,7 +193,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 54
-AchCount dungeon-floors 124
+AchCount dungeon-floors 125
 AchCount dungeon-bosses 54
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
@@ -204,7 +204,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797527953
+LastOut  1797527998
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2067
+QuestPnts 2094
 Exp  187576
 Act  66812
 AfBy 19399296
@@ -320,11 +320,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  54   6   5  19          0          0
-AffD 'giant strength'  54   6   3   1          0          0
-AffD 'weaken'  53  17 -10   1   16777216          0
-AffD 'haste'  46  53   3   2    2097152          0
-AffD 'sanctuary'   3  53   0   0        128          0
+AffD 'giant strength'  54   5   5  19          0          0
+AffD 'giant strength'  53   5   3   1          0          0
+AffD 'weaken'  52  16 -10   1   16777216          0
+AffD 'haste'  46  59   3   2    2097152          0
+AffD 'sanctuary'   3  59   0   0        128          0
 End
 
 #O
@@ -7246,6 +7246,40 @@ ExDe sturdy fist wraps common provenance~ Sturdy fist wraps, item level 55.
 Quality: common; made for a monk.
 Found by DaBot on floor 3 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527571000.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name fine cloak common~
+ShD  a Fine cloak~
+Desc A Fine cloak lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine cloak common provenance~ a Fine cloak, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527958000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #STASH
