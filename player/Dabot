@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797476024
+LogO 1797476070
 Vers 4
 Prom ~
 Race dwarf~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 42
+Levl 43
 Tru  70
-Plyd 98418
+Plyd 98464
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 239 531 42
-MeleeRatio 1583 531
+SkillDamage 209 533 42
+MeleeRatio 1583 533
 Scro 22
 Room 39800
 Dungeon 87 1797476805 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1558 1621 207 1258 473 473
-NewGold 640
-NewPlat 12911
-NewCopp 1338
-NewSilv 2674
+HMV  1602 1637 207 1284 471 480
+NewGold 730
+NewPlat 12913
+NewCopp 1542
+NewSilv 2755
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2905
+AchKills 2907
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -200,7 +200,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797476024
+LastOut  1797476070
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,7 +212,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5183
-Exp  98555
+Exp  98910
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -242,8 +242,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 37
-Trai 9
+Prac 41
+Trai 10
 Tutorial 1 2025279
 TutSchool 1
 Save  -13
@@ -259,7 +259,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 1590 1251 473
+HMVP 1606 1277 480
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'identify'
@@ -4431,6 +4431,26 @@ ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 42.
 Quality: junk; made for a thief.
 Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475978000.
 ~
+End
+
+#O
+Vnum 39924
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39915
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
 End
 
 #STASH
