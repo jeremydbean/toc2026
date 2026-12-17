@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797520229
+LogO 1797520287
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 142623
+Plyd 142681
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -94,7 +94,7 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1423 1816 1558 1558 550 550
+HMV  1334 1816 1558 1558 550 550
 NewGold 11502
 NewPlat 15575
 NewCopp 5761
@@ -202,7 +202,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797520229
+LastOut  1797520287
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -318,10 +318,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52   2   4  19          0          0
-AffD 'bless'  51   2   7  18          0          0
-AffD 'haste'  34  52   4   2    2097152          0
-AffD 'sanctuary'  25  52   0   0        128          0
+AffD 'bless'  52   1   4  19          0          0
+AffD 'bless'  51   1   7  18          0          0
+AffD 'haste'  34  51   4   2    2097152          0
+AffD 'sanctuary'  25  51   0   0        128          0
 End
 
 #O
@@ -329,7 +329,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 61
+Cond 56
 Repd 5
 End
 
@@ -2962,7 +2962,7 @@ ExtF 64
 Wear 2
 Lev  34
 Cost 2081616
-Cond 100
+Cond 98
 Repd 0
 Val  2 2 2 2 0
 AffD 'socket' 0 -1 0 0 0 0
@@ -5926,21 +5926,6 @@ ExDe sturdy vambraces common provenance~ Sturdy vambraces, item level 53.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797520035000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  53
-Cost 7165653
-Cond 100
-Repd 0
-Val  53 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #O
