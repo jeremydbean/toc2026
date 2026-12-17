@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797519732
+LogO 1797519805
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 142126
+Plyd 142199
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 635 886 53
-MeleeRatio 1600 886
+SkillDamage 648 889 53
+MeleeRatio 1604 889
 Scro 22
 Room 39800
-Dungeon 93 1797519758 20804 329 817
+Dungeon 93 1797519758 20804 356 817
 DRenown 1060 1060 0 20804 235 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1054 1816 1558 1558 550 550
+HMV  1097 1816 1558 1558 550 550
 NewGold 7203
 NewPlat 15575
-NewCopp 3485
+NewCopp 3804
 NewSilv 60
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3275
+AchKills 3278
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -202,7 +202,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797519732
+LastOut  1797519805
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,8 +213,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1554
-Exp  144523
+QuestPnts 1581
+Exp  145072
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -250,8 +250,8 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -6
 Alig  -1000
-Hit   22
-Dam   56
+Hit   29
+Dam   60
 ACs 11 11 11 11
 Attr 13 13 13 13 13 9
 AMod 3 10 10 13 13 0
@@ -318,8 +318,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  35  57   4   2    2097152          0
-AffD 'sanctuary'  28  57   0   0        128          0
+AffD 'bless'  53   9   4  19          0          0
+AffD 'bless'  53   9   7  18          0          0
+AffD 'haste'  35  59   4   2    2097152          0
+AffD 'sanctuary'  28  59   0   0        128          0
 End
 
 #O
@@ -5719,6 +5721,54 @@ ExDe grim sandals valhalla magic provenance~ Grim sandals of Valhalla, item leve
 Quality: magic; made for a thief.
 Found by DaBot on floor 3 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519583001.
 ~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name cracked armband junk~
+ShD  a Cracked armband~
+Desc A Cracked armband lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe cracked armband junk provenance~ a Cracked armband, item level 53.
+Quality: junk; made for a cleric.
+Found by DaBot on floor 3 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519759000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
