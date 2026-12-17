@@ -59359,3 +59359,27 @@
 1797468042	cmd	DaBot	26	40003	dungeon.are	fighting	70	0	fight	who		[26 Dwarf   T/T   ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
 1797468049	state	DaBot	26	40003	dungeon.are	lvl=26 hp=393/569 mana=733/822 mv=361/361 align=-1000 exp=61956 coin=12682484160 bank=0 qp=2937 prac=333 train=41 stash=1/50 remorts=1
 1797468049	cmd	DaBot	26	40003	dungeon.are	fighting	69	0	fight	score		| Name:        DaBot | Level:         26 | Class:      Thief | // | Played:   25 hours | Sex:         Male | Guild:      Thief | // | Age:      18 years | Race:       Dwarf | Castle:      None |	-	+
+1797468064	coin	DaBot	26	40003	dungeon.are	+2	loot	autoloot	corpse of the hill giant	12682484162
+1797468064	coin	DaBot	26	40003	dungeon.are	+46	loot	(violence)	corpse of the hill giant	12682484208
+1797468064	cmd	DaBot	26	40003	dungeon.are	standing	68	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 26 (3/20 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 344 experience, 0 quest points.	-	+
+1797468064	cmd	DaBot	26	40003	dungeon.are	standing	68	0	-	inventory		You are carrying: //      a Moth-eaten jerkin //      a tattered dungeon map	-	+
+1797468065	cmd	DaBot	26	40004	dungeon.are	standing	68	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-5] // A cave of dripping stone	-	+
+1797468066	cmd	DaBot	26	40005	dungeon.are	standing	67	0	-	east		A Healing Room //   Somewhere water runs, loud in the dark and never seen.  A cold wind // breathes out of a crack too narrow to follow.  This is a healing room.	-	+
+1797468068	cmd	DaBot	26	40022	dungeon.are	standing	67	0	-	east		A low winding tunnel //   A crude fire pit holds ashes that are not quite cold.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797468069	cmd	DaBot	26	40021	dungeon.are	standing	67	0	-	east		A muddy stream bank //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1797468070	cmd	DaBot	26	40021	dungeon.are	standing	67	0	-	kill	foe	Your stab MUTILATES the orc! [-40] // Your stab devastates the orc! [-32] // Your stab wounds the orc. [-19]	-	+
+1797468073	cmd	DaBot	26	40021	dungeon.are	fighting	68	0	fight	look	in bag	Hermione's beaded handbag contains: //      Nothing.	-	-
+1797468076	cmd	DaBot	26	40021	dungeon.are	fighting	68	0	fight	inventory		You are carrying: //      a Moth-eaten jerkin //      a tattered dungeon map	-	+
+1797468085	cmd	DaBot	26	40021	dungeon.are	fighting	69	3	fight	look	wrapped	You do not see that here.	-	-
+1797468088	level	DaBot	27	40021	dungeon.are	26	27	T	1	62167	435	(violence)
+1797468088	got	DaBot	27	40021	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the orc
+1797468088	coin	DaBot	27	40021	dungeon.are	+2	loot	autoloot	corpse of the orc	12682484210
+1797468088	coin	DaBot	27	40021	dungeon.are	+48	loot	(violence)	corpse of the orc	12682484258
+1797468088	cmd	DaBot	27	40021	dungeon.are	standing	66	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 26 (4/20 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 455 experience, 0 quest points.	-	+
+1797468089	cmd	DaBot	27	40021	dungeon.are	standing	66	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797468089	cmd	DaBot	27	40021	dungeon.are	standing	66	0	-	open	wrapped	I see no wrapped here.	-	-
+1797468090	cmd	DaBot	27	40024	dungeon.are	standing	66	0	-	east		A den strewn with gnawed bones //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797468091	coin	DaBot	27	40024	dungeon.are	+2	loot	autoloot	corpse of the giant	12682484260
+1797468091	coin	DaBot	27	40024	dungeon.are	+52	loot	backstab	corpse of the giant	12682484312
+1797468091	cmd	DaBot	27	40024	dungeon.are	standing	66	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing the giant instantly!  *FATALITY* // You receive 133 experience points. // You hear the giant's death cry.	-	+
+1797468093	cmd	DaBot	27	40024	dungeon.are	standing	66	0	-	open	gift	That's not a container.	-	-
