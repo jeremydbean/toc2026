@@ -59661,3 +59661,17 @@
 1797521480	cmd	DaBot	53	40077	dungeon.are	standing	98	0	-	wear	'duskedge hatchet'	You stop using Hollowedge, a whip. // You wield Duskedge, a hatchet. // Duskedge, a hatchet feels like a part of you!	-	-
 1797521480	cmd	DaBot	53	40077	dungeon.are	standing	100	0	-	wear	'duskedge hatchet'	You do not have that item.	-	-
 1797521481	cmd	DaBot	53	40077	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === A Scorched Giant! [-122] // Your slash <<< ERADICATES >>> A Scorched Giant! [-181] // Your slash ^^^ DESTROYS ^^^ A Scorched Giant! [-99]	-	+
+1797521489	coin	DaBot	53	40077	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	16088353386
+1797521489	coin	DaBot	53	40077	dungeon.are	+100	loot	(violence)	corpse of A Scorched Giant	16088353486
+1797521489	cmd	DaBot	53	40077	dungeon.are	standing	100	0	-	dungeon		The Burning Below, floor 3 of 4 at level 53 (13/16 cleared), 102 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // The stair down is right here: go DOWN.	-	+
+1797521490	cmd	DaBot	53	40077	dungeon.are	standing	100	0	-	cast	'identify' 'duskedge hatchet'	Identifying it awakens a hidden power: +24 hp. // Duskedge, a hatchet // Rare Axe                           Main hand	-	+
+1797521497	cmd	DaBot	53	40090	dungeon.are	standing	99	0	-	down		Found for you: a Plain cloak. // Not an upgrade: -2% damage per round over a cape of Draga. // Pyrrha the Undying Flame waits on this floor: Frenzied.	-	+
+1797521499	cmd	DaBot	53	40090	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797521500	cmd	DaBot	53	40091	dungeon.are	standing	99	0	-	west		A forgotten fire shrine //   Every so often the floor trembles, and dust sifts down.  The stone // underfoot is warm, and in places hot to the touch.  A shrine of pale	-	+
+1797521501	cmd	DaBot	53	40091	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797521503	cmd	DaBot	53	40091	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the Great Red Dragon! [-107] // Your backstab *** DEVASTATES *** the Great Red Dragon! [-63] // Your backstab <<< ERADICATES >>> the Great Red Dragon! [-199]	-	-
+1797521522	coin	DaBot	53	40091	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	16088353488
+1797521522	coin	DaBot	53	40091	dungeon.are	+104	loot	(violence)	corpse of the Great Red Dragon	16088353592
+1797521522	cmd	DaBot	53	40091	dungeon.are	standing	99	0	-	dungeon		The Burning Below, floor 4 of 4 at level 53 (1/22 cleared), 102 min left. // Below waits Pyrrha the Undying Flame: Frenzied. // This run: +0.3 levels (cap 0), 5796 experience, 65 quest points.	-	+
+1797521523	cmd	DaBot	53	40092	dungeon.are	standing	99	0	-	north		A hall of black glass //   Every so often the floor trembles, and dust sifts down.  Red light pulses // dimly through cracks in the rock.	-	+
+1797521524	cmd	DaBot	53	40092	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the hellhound! [-110] // Your backstab === OBLITERATES === the hellhound! [-146] // Your backstab >>> ANNIHILATES <<< the hellhound! [-222]	-	-
