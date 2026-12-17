@@ -38075,3 +38075,13 @@
 1797548505	cmd	DaBot	55	40000	dungeon.are	standing	90	41	-	dungeon	start	Found for you: Warding boots. // Not an upgrade: -4% damage per round over Miretread boots. // Hollis Vane unlocks the grille.  "Halls beneath the Tide," he says.	-	+
 1797548508	cmd	DaBot	55	40000	dungeon.are	standing	90	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797548509	cmd	DaBot	55	40001	dungeon.are	standing	90	0	-	east		A dripping grotto //   A tide line runs along the wall well above your head.  The water here is // very still and very black.	-	+
+1797548511	cmd	DaBot	55	40001	dungeon.are	standing	90	1	-	backstab	foe	Your backstab <<< ERADICATES >>> a morkoth! [-196] // Your backstab >>> ANNIHILATES <<< a morkoth! [-226] // Your backstab does UNSPEAKABLE things to a morkoth! [-307]	-	-
+1797548521	got	DaBot	55	40001	dungeon.are	39830	a Plain mantle	armor	55	14872110	autoloot	corpse of a morkoth
+1797548521	coin	DaBot	55	40001	dungeon.are	+2	loot	autoloot	corpse of a morkoth	25594702816
+1797548521	coin	DaBot	55	40001	dungeon.are	+106	loot	(violence)	corpse of a morkoth	25594702922
+1797548521	cmd	DaBot	55	40001	dungeon.are	standing	91	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (1/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797548522	cmd	DaBot	55	40002	dungeon.are	standing	91	0	-	south		A flooded corridor //   Small things dart away through the water at your feet.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  The water	-	+
+1797548524	got	DaBot	55	40002	dungeon.are	39831	a Superior belt of Valhalla	armor	55	29744220	autoloot	corpse of the kraken
+1797548524	coin	DaBot	55	40002	dungeon.are	+2	loot	autoloot	corpse of the kraken	25594702924
+1797548524	coin	DaBot	55	40002	dungeon.are	+108	loot	backstab	corpse of the kraken	25594703032
+1797548524	cmd	DaBot	55	40002	dungeon.are	standing	91	2	-	backstab	foe	Your vicious attack has pieced a vital organ, killing the kraken instantly!  *FATALITY* // You hear the kraken's death cry. // You get a Superior belt of Valhalla from corpse of the kraken.	-	+
