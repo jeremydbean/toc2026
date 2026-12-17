@@ -32015,3 +32015,21 @@
 1797474487	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	socket	'perfect diamond' 'nighthide robe'	Mirabel sets a perfect diamond with a few quick turns of her pliers. // Nighthide, a robe has 1 socket: //   1) a perfect diamond	-	-
 1797474487	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	wear	'nighthide robe'	You wear Nighthide, a robe on your body.	-	-
 1797474488	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	remove	'sleeves draga'	You stop using sleeves of Draga.	-	-
+1797474489	item	DaBot	40	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797474489	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	socket	'flawless emerald' 'sleeves draga'	Mirabel sets a flawless emerald with a few quick turns of her pliers. // Sleeves of Draga has 1 socket: //   1) a flawless emerald	-	-
+1797474489	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	wear	'sleeves draga'	You wear sleeves of Draga on your arms.	-	-
+1797474490	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	remove	'ashward shield'	You stop using Ashward, a shield.	-	-
+1797474491	item	DaBot	40	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797474491	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	socket	'flawless emerald' 'ashward shield'	Mirabel sets a flawless emerald with a few quick turns of her pliers. // Ashward, a shield has 1 socket: //   1) a flawless emerald	-	-
+1797474491	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	wear	'ashward shield'	You wear Ashward, a shield as a shield.	-	-
+1797474492	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	remove	'bonestride sandals'	You stop using Bonestride sandals.	-	-
+1797474493	item	DaBot	40	39800	dungeon.are	39953	a clear gloomstone	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797474493	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	socket	'clear gloomstone' 'bonestride sandals'	Mirabel sets a clear gloomstone with a few quick turns of her pliers. // Bonestride sandals has 1 socket: //   1) a clear gloomstone	-	-
+1797474493	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	wear	'bonestride sandals'	You wear Bonestride sandals on your feet.	-	-
+1797474494	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 4691/5000 quest points (93%). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797474495	cmd	DaBot	40	40000	dungeon.are	standing	80	33	-	dungeon	start	Found for you: a bracer of the Hawk. // About the same as a Keen bracer. // Found for you: a Sound signet.	-	+
+1797474498	cmd	DaBot	40	40000	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797474500	cmd	DaBot	40	40011	dungeon.are	standing	80	0	-	east		A Healing Room //   Heat breathes up through grates in the floor from fires far below. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797474501	cmd	DaBot	40	40019	dungeon.are	standing	80	0	-	east		A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797474503	cmd	DaBot	40	40020	dungeon.are	standing	80	0	-	north		A storeroom of rusted ingots //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Bellows the size of a house sag against the wall, their leather	-	+
+1797474504	cmd	DaBot	40	40020	dungeon.are	standing	80	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The Tidy Dwarf! [-87] // Your backstab ^^^ DESTROYS ^^^ The Tidy Dwarf! [-115] // Your backstab misses The Tidy Dwarf. [-0]	-	-

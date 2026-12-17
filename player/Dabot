@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797474480
+LogO 1797474526
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 97023
+Plyd 97069
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -79,7 +79,7 @@ SkillDamage 165 495 40
 MeleeRatio 1690 495
 Scro 22
 Room 39800
-Dungeon 0 1797474041 20803 1600 817
+Dungeon 86 1797475695 20803 1600 817
 DRenown 936 936 0 20804 111 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1289 1609 129 1201 459 459
-NewGold 1920
-NewPlat 12839
-NewCopp 4915
-NewSilv 811
+HMV  1311 1595 132 1206 459 459
+NewGold 50
+NewPlat 12868
+NewCopp 87
+NewSilv 97
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -191,14 +191,14 @@ AchCount dungeon-floors 96
 AchCount dungeon-bosses 43
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
-AchCount gems-combined 35
+AchCount gems-combined 37
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797474480
+LastOut  1797474526
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -244,13 +244,13 @@ Prac 29
 Trai 7
 Tutorial 1 2025279
 TutSchool 1
-Save  -6
+Save  -8
 Alig  -1000
-Hit   28
+Hit   31
 Dam   34
-ACs 72 72 72 72
+ACs 71 71 71 71
 Attr 13 13 13 13 13 9
-AMod 2 10 11 6 13 9
+AMod 3 10 10 9 13 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -319,9 +319,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  37  53   2   2    2097152          0
-AffD 'luck'  31   6   9  26          0          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'haste'  36  59   2   2    2097152          0
+AffD 'luck'  31   5   9  26          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -2152,7 +2152,7 @@ Name gravetread abyss boots epic~
 ShD  Gravetread of the Abyss~
 Desc Gravetread of the Abyss lie here.~
 ExtF 192
-Wear 8
+Wear -1
 Lev  19
 Cost 581856
 Cond 100
@@ -2273,27 +2273,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name warding mantle magic~
-ShD  a Warding mantle~
-Desc A Warding mantle lies here.~
-ExtF 64
-Wear -1
-Lev  21
-Cost 428736
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 22 -1 1 2 0 0
-Affect -1 21 -1 -5 17 0 0
-ExDe warding mantle magic provenance~ a Warding mantle, item level 21.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465397000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2365,26 +2344,6 @@ Affect -1 22 -1 2 19 0 0
 ExDe grim greaves draga magic provenance~ Grim greaves of Draga, item level 22.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of The Overgrown Ziggurat (run 80), 2026-12-17; serial 1797465751000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name torc oak magic~
-ShD  a torc of the Oak~
-Desc A torc of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 22 -1 15 13 0 0
-ExDe torc oak magic provenance~ a torc of the Oak, item level 22.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Overgrown Ziggurat (run 80), 2026-12-17; serial 1797465769000.
 ~
 End
 
@@ -3351,27 +3310,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sleeves hawk magic~
-ShD  sleeves of the Hawk~
-Desc Sleeves of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  29
-Cost 592064
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 23 -1 1 2 0 0
-Affect -1 29 -1 1 18 0 0
-ExDe sleeves hawk magic provenance~ sleeves of the Hawk, item level 29.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469893000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -3710,30 +3648,6 @@ Repd 0
 End
 
 #O
-Vnum 39829
-Nest 0
-Name keen buckler fox magic~
-ShD  a Keen buckler of the Fox~
-Desc A Keen buckler of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  33
-Cost 1010196
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 163 -1 1 13 0 0
-AffD 'socket' 163 -1 -1 24 0 0
-AffD 'socket' 63 -1 5 12 0 0
-Affect -1 33 -1 2 18 0 0
-Affect -1 33 -1 1 2 0 0
-ExDe keen buckler fox magic provenance~ a Keen buckler of the Fox, item level 33.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of Fort Ransom (run 84), 2026-12-17; serial 1797471518000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3746,27 +3660,6 @@ Cond 100
 Repd 0
 Val  33 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name lucky bracer magic~
-ShD  a Lucky bracer~
-Desc A Lucky bracer lies here.~
-ExtF 64
-Wear -1
-Lev  33
-Cost 1010196
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 24 -1 1 2 0 0
-Affect -1 33 -1 -2 24 0 0
-ExDe lucky bracer magic provenance~ a Lucky bracer, item level 33.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of Fort Ransom (run 84), 2026-12-17; serial 1797471596000.
-~
 End
 
 #O
@@ -3986,14 +3879,16 @@ Name bonestride sandals rare~
 ShD  Bonestride sandals~
 Desc Bonestride sandals lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  35
 Cost 2142840
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 163 -1 1 13 0 0
+AffD 'socket' 163 -1 -1 24 0 0
+AffD 'socket' 63 -1 5 12 0 0
 Affect -1 35 -1 1 1 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 35 -1 1 2 0 0
 Affect -1 35 -1 2 18 0 0
 Affect -1 35 -1 2 18 0 0
@@ -4001,26 +3896,6 @@ ExDe bonestride sandals rare provenance~ Bonestride sandals, item level 35.
 Quality: rare; made for a thief.
 Found by DaBot on floor 4 of Fort Ransom (run 84), 2026-12-17; serial 1797472303001.
 ~
-End
-
-#O
-Vnum 39912
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39912
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
 End
 
 #O
@@ -4034,43 +3909,6 @@ Repd 0
 End
 
 #O
-Vnum 39829
-Nest 0
-Name fine shield common~
-ShD  a Fine shield~
-Desc A Fine shield lies here.~
-Wear -1
-Lev  36
-Cost 551016
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine shield common provenance~ a Fine shield, item level 36.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Fort Ransom (run 85), 2026-12-17; serial 1797472884000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name champions greaves magic~
-ShD  Champion's greaves~
-Desc Champion's greaves lie here.~
-ExtF 64
-Wear -1
-Lev  36
-Cost 1102032
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe champions greaves magic provenance~ Champion's greaves, item level 36.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of Fort Ransom (run 85), 2026-12-17; serial 1797472938000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4098,24 +3936,6 @@ Cond 100
 Repd 0
 Val  37 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain band common~
-ShD  a Plain band~
-Desc A Plain band lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain band common provenance~ a Plain band, item level 37.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Fort Ransom (run 85), 2026-12-17; serial 1797473070000.
-~
 End
 
 #O
@@ -4149,42 +3969,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine amulet common~
-ShD  a Fine amulet~
-Desc A Fine amulet lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe fine amulet common provenance~ a Fine amulet, item level 37.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Fort Ransom (run 85), 2026-12-17; serial 1797473200000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound bracer common~
-ShD  a Sound bracer~
-Desc A Sound bracer lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound bracer common provenance~ a Sound bracer, item level 37.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Fort Ransom (run 85), 2026-12-17; serial 1797473230000.
-~
 End
 
 #O
@@ -4230,32 +4014,14 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 24 -1 1 2 0 0
 AffD 'socket' 318 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 37 -1 3 18 0 0
 Affect -1 37 -1 1 1 0 0
 Affect -1 37 -1 3 19 0 0
 ExDe ashward shield rare provenance~ Ashward, a shield, item level 37.
 Quality: rare; made for a thief.
 Found by DaBot on floor 1 of Fort Ransom (run 85), 2026-12-17; serial 1797473407000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name plain cuff common~
-ShD  a Plain cuff~
-Desc A Plain cuff lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain cuff common provenance~ a Plain cuff, item level 37.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473461000.
 ~
 End
 
@@ -4287,30 +4053,11 @@ Cost 1163256
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 24 -1 1 2 0 0
 Affect -1 38 -1 1 19 0 0
 ExDe sleeves draga magic provenance~ sleeves of Draga, item level 38.
 Quality: magic; made for a thief.
 Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473554000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sound legguards common~
-ShD  Sound legguards~
-Desc Sound legguards lie here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound legguards common provenance~ Sound legguards, item level 38.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473569000.
 ~
 End
 
@@ -4327,8 +4074,9 @@ Cost 2326512
 Cond 100
 Repd 0
 Val  2 2 2 2 0
+AffD 'socket' 175 -1 -1 24 0 0
+AffD 'socket' 75 -1 2 12 0 0
 AffD 'socket' 302 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 38 -1 3 19 0 0
 Affect -1 38 -1 3 18 0 0
 Affect -1 38 -1 2 2 0 0
@@ -4469,34 +4217,6 @@ ExDe cape draga magic provenance~ a cape of Draga, item level 38.
 End
 
 #O
-Vnum 39965
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name frayed legguards junk~
-ShD  Frayed legguards~
-Desc Frayed legguards lie here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed legguards junk provenance~ Frayed legguards, item level 38.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of Fort Ransom (run 85), 2026-12-17; serial 1797473830000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4545,24 +4265,6 @@ Repd 0
 End
 
 #O
-Vnum 39824
-Nest 0
-Name frayed coif junk~
-ShD  a Frayed coif~
-Desc A Frayed coif lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe frayed coif junk provenance~ a Frayed coif, item level 38.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of Fort Ransom (run 85), 2026-12-17; serial 1797473962000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4590,27 +4292,6 @@ Cond 100
 Repd 0
 Val  39 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name stout dagger magic~
-ShD  a Stout dagger~
-Desc A Stout dagger lies here.~
-ExtF 64
-Wear -1
-Lev  38
-Cost 1163256
-Cond 100
-Repd 0
-Val  2 4 8 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 38 -1 24 13 0 0
-ExDe stout dagger magic provenance~ a Stout dagger, item level 38.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Fort Ransom (run 85), 2026-12-17; serial 1797473702000.
-~
 End
 
 #O
@@ -4663,42 +4344,6 @@ Repd 0
 End
 
 #O
-Vnum 39833
-Nest 0
-Name cracked band junk~
-ShD  a Cracked band~
-Desc A Cracked band lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked band junk provenance~ a Cracked band, item level 38.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of Fort Ransom (run 85), 2026-12-17; serial 1797473702001.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name moth-eaten bracer junk~
-ShD  a Moth-eaten bracer~
-Desc A Moth-eaten bracer lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe moth-eaten bracer junk provenance~ a Moth-eaten bracer, item level 39.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of Fort Ransom (run 85), 2026-12-17; serial 1797474110000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4720,24 +4365,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name rusted hood junk~
-ShD  a Rusted hood~
-Desc A Rusted hood lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe rusted hood junk provenance~ a Rusted hood, item level 39.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of Fort Ransom (run 85), 2026-12-17; serial 1797474160000.
-~
 End
 
 #O
@@ -4789,26 +4416,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name keen gauntlets magic~
-ShD  Keen gauntlets~
-Desc Keen gauntlets lie here.~
-ExtF 64
-Wear -1
-Lev  40
-Cost 1224480
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 40 -1 2 18 0 0
-ExDe keen gauntlets magic provenance~ Keen gauntlets, item level 40.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Fort Ransom (run 85), 2026-12-17; serial 1797474355000.
-~
 End
 
 #O
@@ -4832,16 +4439,6 @@ ExDe doomband bracer rare provenance~ Doomband, a bracer, item level 40.
 Quality: rare; made for a thief.
 Found by DaBot on floor 4 of Fort Ransom (run 85), 2026-12-17; serial 1797474452000.
 ~
-End
-
-#O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
 End
 
 #STASH
