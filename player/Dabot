@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797470038
+LogO 1797470074
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 92581
+Plyd 92617
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,16 +75,16 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 116 361 30
-MeleeRatio 1260 361
+SkillDamage 108 362 30
+MeleeRatio 1267 362
 Scro 22
 Room 39800
-Dungeon 82 1797469199 20803 1600 817
-DRenown 876 876 0 20804 51 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+Dungeon 0 1797469199 20803 1600 817
+DRenown 886 886 0 20804 61 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
-DMastery cave 9
+DMastery cave 10
 DMastery bandit 3
 DMastery forge 5
 DMastery ember 2
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  432 640 731 929 389 389
-NewGold 302
-NewPlat 12689
-NewCopp 3438
-NewSilv 36726
+HMV  378 640 731 929 389 389
+NewGold 350
+NewPlat 12690
+NewCopp 3557
+NewSilv 36727
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2716
+AchKills 2717
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -186,9 +186,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 39
+AchCount dungeon-runs 40
 AchCount dungeon-floors 91
-AchCount dungeon-bosses 39
+AchCount dungeon-bosses 40
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
 AchCount gems-combined 33
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797470038
+LastOut  1797470074
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -208,8 +208,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3299
-Exp  69181
+QuestPnts 3420
+Exp  69987
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -4012,6 +4012,35 @@ ExDe sleeves hawk magic provenance~ sleeves of the Hawk, item level 29.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469893000.
 ~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sturdy gauntlets common~
+ShD  Sturdy gauntlets~
+Desc Sturdy gauntlets lie here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 30.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797470073000.
+~
+End
+
+#O
+Vnum 39912
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
 End
 
 #STASH
