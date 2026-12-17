@@ -33789,3 +33789,24 @@
 1797535221	cmd	DaBot	55	40233	dungeon.are	standing	92	0	-	north		A Healing Room //   The water here is very still and very black.  The floor is slick with // green slime.  This is a healing room.  Nothing is placed to hunt here,	-	+
 1797535222	cmd	DaBot	55	40232	dungeon.are	standing	92	0	-	north		A temple hall knee-deep in water //   The floor is slick with green slime.  Small things dart away through the // water at your feet.	-	+
 1797535223	cmd	DaBot	55	40232	dungeon.are	standing	92	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a giant squid! [-343] // Your backstab does UNSPEAKABLE things to a giant squid! [-308] // Your backstab does UNSPEAKABLE things to a giant squid! [-471]	-	-
+1797535235	got	DaBot	55	40232	dungeon.are	39827	Champion's gauntlets of the Bear	armor	55	29744220	autoloot	corpse of a giant squid
+1797535235	coin	DaBot	55	40232	dungeon.are	+2	loot	autoloot	corpse of a giant squid	20680244186
+1797535235	coin	DaBot	55	40232	dungeon.are	+110	loot	(violence)	corpse of a giant squid	20680244296
+1797535235	cmd	DaBot	55	40232	dungeon.are	standing	90	0	-	dungeon		The Drowned Temple, floor 3 of 4 at level 55 (1/18 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797535236	cmd	DaBot	55	40235	dungeon.are	standing	90	0	-	east		A drowned chapel //   Somewhere the tide booms against stone, far off and deep.  A tide line // runs along the wall well above your head.	-	+
+1797535237	cmd	DaBot	55	40235	dungeon.are	standing	90	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the kraken! [-313] // Your backstab <<< ERADICATES >>> the kraken! [-193] // Your backstab does UNSPEAKABLE things to the kraken! [-319]	-	-
+1797535247	got	DaBot	55	40235	dungeon.are	39830	a Cracked mantle	armor	55	14872110	autoloot	corpse of the kraken
+1797535247	got	DaBot	55	40235	dungeon.are	39837	a draught of second wind	potion	55	7436055	autoloot	corpse of the kraken
+1797535247	coin	DaBot	55	40235	dungeon.are	+2	loot	autoloot	corpse of the kraken	20680244298
+1797535247	coin	DaBot	55	40235	dungeon.are	+106	loot	(violence)	corpse of the kraken	20680244404
+1797535247	cmd	DaBot	55	40235	dungeon.are	standing	88	0	-	dungeon		The Drowned Temple, floor 3 of 4 at level 55 (2/18 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797535248	got	DaBot	55	40235	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797535248	cmd	DaBot	55	40235	dungeon.are	standing	88	0	-	get	key	You get a tarnished vault key.	-	-
+1797535249	cmd	DaBot	55	40232	dungeon.are	standing	88	0	-	west		A temple hall knee-deep in water //   The floor is slick with green slime.  Small things dart away through the // water at your feet.	-	+
+1797535251	cmd	DaBot	55	40238	dungeon.are	standing	88	0	-	north		A flooded passage //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1797535252	cmd	DaBot	55	40238	dungeon.are	standing	88	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the undead captain! [-369] // Your backstab does UNSPEAKABLE things to the undead captain! [-258] // Your backstab does UNSPEAKABLE things to the undead captain! [-319]	-	-
+1797535259	got	DaBot	55	40238	dungeon.are	39834	a Keen torc of Draga	armor	55	29744220	autoloot	corpse of the undead captain
+1797535259	coin	DaBot	55	40238	dungeon.are	+2	loot	autoloot	corpse of the undead captain	20680244406
+1797535259	coin	DaBot	55	40238	dungeon.are	+108	loot	(violence)	corpse of the undead captain	20680244514
+1797535259	cmd	DaBot	55	40238	dungeon.are	standing	86	0	-	dungeon		The Drowned Temple, floor 3 of 4 at level 55 (3/18 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797535260	cmd	DaBot	55	40238	dungeon.are	standing	86	0	-	kill	foe	A giant squid dodges your attack. // Your stab <<< ERADICATES >>> a giant squid! [-152] // Your stab === OBLITERATES === a giant squid! [-131]	-	+
