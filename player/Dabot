@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797513936
+LogO 1797514010
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 136330
+Plyd 136404
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 869 733 51
-MeleeRatio 1623 733
+SkillDamage 635 736 51
+MeleeRatio 1584 736
 Scro 22
 Room 39800
 Dungeon 90 1797513142 20804 65 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1570 1751 1303 1504 536 536
-NewGold 4227
-NewPlat 13870
-NewCopp 4002
-NewSilv 264
+HMV  1657 1751 1306 1504 536 536
+NewGold 4366
+NewPlat 14021
+NewCopp 4344
+NewSilv 309
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3118
+AchKills 3121
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797513936
+LastOut  1797514010
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1290
-Exp  122162
+Exp  122514
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  51  29   9  26          0          0
-AffD 'haste'  49   8   3   2    2097152          0
-AffD 'sanctuary'  47  58   0   0        128          0
+AffD 'luck'  51  28   9  26          0          0
+AffD 'haste'  49   7   3   2    2097152          0
+AffD 'sanctuary'  47  57   0   0        128          0
 End
 
 #O
@@ -5087,6 +5087,55 @@ Cond 100
 Repd 0
 Val  51 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sound cape common~
+ShD  a Sound cape~
+Desc A Sound cape lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound cape common provenance~ a Sound cape, item level 51.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797513944000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #STASH
