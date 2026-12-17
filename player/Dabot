@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797529490
+LogO 1797529566
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 151884
+Plyd 151960
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 808 1000 55
-MeleeRatio 1707 1000
+SkillDamage 640 1000 55
+MeleeRatio 1719 1000
 Scro 22
 Room 39800
 Dungeon 99 1797529795 20804 938 817
@@ -97,7 +97,7 @@ DMastery jungle 1
 HMV  1917 1917 1614 1614 564 564
 NewGold 3053
 NewPlat 18696
-NewCopp 3773
+NewCopp 4099
 NewSilv 27
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3649
+AchKills 3652
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797529490
+LastOut  1797529566
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  42  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  42  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -7348,6 +7348,26 @@ Affect -1 55 -1 3 18 0 0
 ExDe lucky knife valhalla magic provenance~ a Lucky knife of Valhalla, item level 55.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797529456000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name champions armguards magic~
+ShD  Champion's armguards~
+Desc Champion's armguards lie here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe champions armguards magic provenance~ Champion's armguards, item level 55.
+Quality: magic; made for a necromancer.
+Found by DaBot on floor 4 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797529549000.
 ~
 End
 
