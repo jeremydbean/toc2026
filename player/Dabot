@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797477168
+LogO 1797477248
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 99562
+Plyd 99642
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,12 +77,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 178 564 44
-MeleeRatio 1463 564
+SkillDamage 252 567 44
+MeleeRatio 1574 567
 Scro 22
 Room 39800
 Dungeon 87 1797476805 20803 1600 817
-DRenown 944 944 0 20804 119 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+DRenown 948 948 0 20804 123 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  868 1622 273 1310 487 487
-NewGold 1375
-NewPlat 12943
-NewCopp 4721
-NewSilv 3344
+HMV  1224 1622 278 1310 487 487
+NewGold 1410
+NewPlat 12949
+NewCopp 5064
+NewSilv 3363
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2940
+AchKills 2943
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -189,7 +189,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 43
-AchCount dungeon-floors 98
+AchCount dungeon-floors 99
 AchCount dungeon-bosses 43
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
@@ -200,7 +200,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797477168
+LastOut  1797477248
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -211,8 +211,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5328
-Exp  102330
+QuestPnts 5456
+Exp  102832
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -316,11 +316,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  39  50   3   2    2097152          0
-AffD 'bless'  38  22  -5  24          0          0
-AffD 'bless'  36  22   5  18          0          0
-AffD 'sanctuary'   0  50   0   0        128          0
-AffD 'luck'  35   2   9  26          0          0
+AffD 'haste'  38  59   3   2    2097152          0
+AffD 'bless'  38  21  -5  24          0          0
+AffD 'bless'  36  21   5  18          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'luck'  35   1   9  26          0          0
 End
 
 #O
@@ -1743,7 +1743,7 @@ ExtF 64
 Wear 4
 Lev  12
 Cost 244992
-Cond 100
+Cond 99
 Repd 0
 Affect -1 12 -1 1 19 0 0
 Affect -1 12 -1 1 18 0 0
@@ -4814,21 +4814,6 @@ ExDe rusted cloak junk provenance~ a Rusted cloak, item level 43.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  44
-Cost 336732
-Cond 100
-Repd 0
-Val  44 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39827
 Nest 0
 Name grim gloves magic~
@@ -4846,6 +4831,64 @@ ExDe grim gloves magic provenance~ Grim gloves, item level 44.
 Quality: magic; made for a thief.
 Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477103000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine amulet common~
+ShD  a Fine amulet~
+Desc A Fine amulet lies here.~
+Wear -1
+Lev  44
+Cost 673464
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe fine amulet common provenance~ a Fine amulet, item level 44.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477199000.
+~
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  44
+Cost 336732
+Cond 100
+Repd 0
+Val  44 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  44
+Cost 336732
+Cond 100
+Repd 0
+Val  44 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #STASH
