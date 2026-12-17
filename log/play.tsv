@@ -31499,3 +31499,12 @@
 1797472841	cmd	DaBot	36	40160	dungeon.are	standing	87	11	-	dungeon	start	Luck is with you: what you turn up is finer than it might have been. // Found for you: Rimecrown, a circlet. // Not an upgrade: -2% damage per round over the Starless helm (+1 hidden).	-	+
 1797472844	cmd	DaBot	36	40160	dungeon.are	standing	87	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797472845	cmd	DaBot	36	40166	dungeon.are	standing	87	0	-	east		A narrow smugglers' passage //   Stolen crates are stacked to the ceiling, their markings scraped off. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797472846	cmd	DaBot	36	40166	dungeon.are	standing	87	0	-	backstab	foe	Your backstab === OBLITERATES === a rogue noble! [-130] // Your backstab MANGLES a rogue noble! [-56] // Your backstab maims a rogue noble! [-36]	-	-
+1797472854	got	DaBot	36	40166	dungeon.are	39838	a scroll of plain sight	scroll	36	275508	autoloot	corpse of a rogue noble
+1797472854	coin	DaBot	36	40166	dungeon.are	+2	loot	autoloot	corpse of a rogue noble	12808967087
+1797472854	coin	DaBot	36	40166	dungeon.are	+66	loot	(violence)	corpse of a rogue noble	12808967153
+1797472854	cmd	DaBot	36	40166	dungeon.are	standing	88	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 36 (1/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 112 experience, 0 quest points.	-	+
+1797472856	cmd	DaBot	36	40166	dungeon.are	standing	88	0	-	recite	sight 'bonestride sandals'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 strength. // Bonestride sandals	-	+
+1797472863	cmd	DaBot	36	40166	dungeon.are	standing	88	0	-	compare	'bonestride sandals'	A) Bonestride sandals -- Rare, item level 35 // B) Gravetread of the Abyss -- Epic, item level 19 (worn) //                        A            B	-	+
+1797472863	cmd	DaBot	36	40167	dungeon.are	standing	88	0	-	east		A forgotten shrine //   A crude map of the trade roads is pinned up, the ambush spots circled. // Bedrolls and dirty blankets lie in heaps along the walls.  A shrine of	-	+
+1797472865	cmd	DaBot	36	40167	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
