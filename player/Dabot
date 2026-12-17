@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797545350
+LogO 1797545392
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 167526
+Plyd 167568
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 299 1000 55
-MeleeRatio 1842 1000
+SkillDamage 219 1000 55
+MeleeRatio 1914 1000
 Scro 22
 Room 39800
 Dungeon 109 1797545753 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 2
-HMV  1721 1876 1612 1612 564 564
+HMV  1836 1876 1612 1612 564 564
 NewGold 36
 NewPlat 24623
-NewCopp 3295
+NewCopp 3617
 NewSilv 23
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4216
+AchKills 4219
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797545350
+LastOut  1797545392
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -254,10 +254,10 @@ TutSchool 1
 Save  -13
 Alig  -1000
 Hit   53
-Dam   72
+Dam   67
 ACs 36 36 36 36
 Attr 20 13 13 18 19 9
-AMod 20 10 10 13 13 0
+AMod 17 10 10 13 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,12 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  53   0   5  19          0          0
-AffD 'giant strength'  52   0   3   1          0          0
-AffD 'bless'  51   6  -6  24          0          0
-AffD 'bless'  41   6   6  18          0          0
-AffD 'haste'  45  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'bless'  51   5  -6  24          0          0
+AffD 'bless'  41   5   6  18          0          0
+AffD 'haste'  45  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -10100,6 +10098,58 @@ ExDe sturdy buckler common provenance~ a Sturdy buckler, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 3 of The Mycelial Deep (run 109), 2026-12-17; serial 1797545326000.
 ~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name battleworn leggings junk~
+ShD  Battleworn leggings~
+Desc Battleworn leggings lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe battleworn leggings junk provenance~ Battleworn leggings, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of The Mycelial Deep (run 109), 2026-12-17; serial 1797545353000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sound kite shield common~
+ShD  a Sound kite shield~
+Desc A Sound kite shield lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound kite shield common provenance~ a Sound kite shield, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Mycelial Deep (run 109), 2026-12-17; serial 1797545371000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
