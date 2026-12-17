@@ -31164,3 +31164,14 @@
 1797471836	cmd	DaBot	34	40035	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 34 (4/20 cleared), 113 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
 1797471838	cmd	DaBot	34	40035	dungeon.are	standing	98	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
 1797471839	cmd	DaBot	34	40035	dungeon.are	standing	98	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the captain! [-106] // Your backstab wounds the captain. [-20] // Your backstab ^^^ DESTROYS ^^^ the captain! [-111]	-	-
+1797471854	coin	DaBot	34	40035	dungeon.are	+2	loot	autoloot	corpse of the captain	12759192296
+1797471854	coin	DaBot	34	40035	dungeon.are	+60	loot	(violence)	corpse of the captain	12759192356
+1797471854	cmd	DaBot	34	40035	dungeon.are	standing	96	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 34 (5/20 cleared), 112 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797471855	got	DaBot	34	40035	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Vargath the Bonecutter
+1797471855	got	DaBot	34	40035	dungeon.are	39823	a Sound breastplate	armor	34	520404	autoloot	corpse of Vargath the Bonecutter
+1797471855	coin	DaBot	34	40035	dungeon.are	+1040000	loot	autoloot	corpse of Vargath the Bonecutter	12760232356
+1797471855	coin	DaBot	34	40035	dungeon.are	+2	loot	autoloot	corpse of Vargath the Bonecutter	12760232358
+1797471855	coin	DaBot	34	40035	dungeon.are	+68	loot	backstab	corpse of Vargath the Bonecutter	12760232426
+1797471855	cmd	DaBot	34	40035	dungeon.are	standing	96	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing Vargath the Bonecutter instantly!  *FATALITY* // You receive 155 experience points. // Found for you: a Sound breastplate.	-	+
+1797471858	cmd	DaBot	34	40036	dungeon.are	standing	96	0	-	east		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.	-	+
+1797471859	cmd	DaBot	34	40037	dungeon.are	standing	96	0	-	east		A narrow smugglers' passage //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
