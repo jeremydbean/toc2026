@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797468293
+LogO 1797468367
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 90836
+Plyd 90910
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 201 317 27
-MeleeRatio 1205 317
+SkillDamage 191 320 27
+MeleeRatio 1225 320
 Scro 22
 Room 39800
 Dungeon 82 1797469199 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  346 584 743 848 368 368
+HMV  509 584 745 848 368 368
 NewGold 48
 NewPlat 12682
-NewCopp 664
+NewCopp 812
 NewSilv 40
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2670
+AchKills 2673
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797468293
+LastOut  1797468367
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2937
-Exp  63055
+Exp  63366
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -316,8 +316,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   5  55   0   0        128          0
-AffD 'haste'   0  55   3   2    2097152          0
+AffD 'sanctuary'   5  54   0   0        128          0
+AffD 'haste'   0  54   3   2    2097152          0
 End
 
 #O
@@ -1003,7 +1003,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 24 0 0
+Val  0 0 23 0 0
 End
 
 #O
@@ -2180,7 +2180,7 @@ Nest 0
 Name plain dagger common~
 ShD  a Plain dagger~
 Desc A Plain dagger lies here.~
-Wear 16
+Wear -1
 Lev  18
 Cost 91872
 Cond 100
@@ -2810,21 +2810,6 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  27
-Cost 137808
-Cond 100
-Repd 0
-Val  27 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39824
 Nest 0
 Name fine hood common~
@@ -2859,6 +2844,69 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe plain sandals common provenance~ Plain sandals, item level 27.
 Quality: common; made for a thief.
 Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468268000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name moth-eaten dirk junk~
+ShD  a Moth-eaten dirk~
+Desc A Moth-eaten dirk lies here.~
+Wear -1
+Lev  27
+Cost 275616
+Cond 100
+Repd 0
+Val  2 3 5 2 0
+ExDe moth-eaten dirk junk provenance~ a Moth-eaten dirk, item level 27.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468313000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sturdy cloak common~
+ShD  a Sturdy cloak~
+Desc A Sturdy cloak lies here.~
+Wear -1
+Lev  27
+Cost 275616
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe sturdy cloak common provenance~ a Sturdy cloak, item level 27.
+Quality: common; made for a mage.
+Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468322000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sound knife common~
+ShD  a Sound knife~
+Desc A Sound knife lies here.~
+Wear 16
+Lev  27
+Cost 275616
+Cond 100
+Repd 0
+Val  2 3 8 2 0
+ExDe sound knife common provenance~ a Sound knife, item level 27.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468343000.
 ~
 End
 

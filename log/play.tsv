@@ -59541,3 +59541,20 @@
 1797468345	cmd	DaBot	27	40019	dungeon.are	standing	54	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797468346	cmd	DaBot	27	40020	dungeon.are	standing	86	0	-	north		A cave of dripping stone //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.	-	+
 1797468347	cmd	DaBot	27	40020	dungeon.are	standing	86	0	-	backstab	foe	Your backstab *** DEMOLISHES *** the cyclops! [-59] // Your backstab grazes the cyclops. [-8] // Your backstab decimates the cyclops! [-27]	-	-
+1797468367	coin	DaBot	27	40020	dungeon.are	+2	loot	autoloot	corpse of the cyclops	12682484814
+1797468367	coin	DaBot	27	40020	dungeon.are	+52	loot	(violence)	corpse of the cyclops	12682484866
+1797468368	cmd	DaBot	27	40020	dungeon.are	standing	87	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 26 (16/20 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1787 experience, 0 quest points.	-	+
+1797468369	cmd	DaBot	27	40021	dungeon.are	standing	87	0	-	north		A muddy stream bank //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1797468370	cmd	DaBot	27	40022	dungeon.are	standing	87	0	-	west		A low winding tunnel //   A crude fire pit holds ashes that are not quite cold.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797468371	cmd	DaBot	27	40022	dungeon.are	standing	87	0	-	unlock	south	*Click*	-	-
+1797468371	cmd	DaBot	27	40022	dungeon.are	standing	87	0	-	open	south	Ok.	-	-
+1797468372	cmd	DaBot	27	40023	dungeon.are	standing	87	0	-	south		A sealed hoard-hole //   A cold wind breathes out of a crack too narrow to follow.  The walls are // scored with claw marks, some of them fresh.  A chest sits on a ledge,	-	+
+1797468373	cmd	DaBot	27	40023	dungeon.are	standing	87	0	-	unlock	chest	*Click*	-	-
+1797468373	cmd	DaBot	27	40023	dungeon.are	standing	87	0	-	open	chest	Ok.	-	-
+1797468373	got	DaBot	27	40023	dungeon.are	39831	a Frayed sash	armor	26	265408	get	an iron-bound chest
+1797468373	coin	DaBot	27	40023	dungeon.are	+796200	loot	get	an iron-bound chest	12683281066
+1797468373	cmd	DaBot	27	40023	dungeon.are	standing	87	0	-	get	all chest	You get a Frayed sash from an iron-bound chest. // About the same as Wrathcinch, a girdle. // You get 7962 silver coins from an iron-bound chest.	-	-
+1797468374	cmd	DaBot	27	40022	dungeon.are	standing	87	0	-	north		A low winding tunnel //   A crude fire pit holds ashes that are not quite cold.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797468376	cmd	DaBot	27	40005	dungeon.are	standing	87	0	-	west		A Healing Room //   Somewhere water runs, loud in the dark and never seen.  A cold wind // breathes out of a crack too narrow to follow.  This is a healing room.	-	+
+1797468377	cmd	DaBot	27	40006	dungeon.are	standing	87	0	-	south		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.	-	+
+1797468378	cmd	DaBot	27	40006	dungeon.are	standing	87	0	-	backstab	foe	Your backstab maims a green troll! [-36] // Your backstab injures a green troll. [-15] // Your backstab DISEMBOWELS a green troll! [-41]	-	-
