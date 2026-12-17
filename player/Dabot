@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797534802
+LogO 1797534865
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 157196
+Plyd 157259
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1622 1000 55
-MeleeRatio 1458 1000
+SkillDamage 1330 1000 55
+MeleeRatio 1501 1000
 Scro 22
 Room 39800
-Dungeon 103 1797535817 20804 1261 817
+Dungeon 103 1797535817 20804 1277 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 18
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1882 1893 1612 1612 564 564
+HMV  1872 1893 1612 1612 564 564
 NewGold 63
 NewPlat 20635
-NewCopp 740
+NewCopp 963
 NewSilv 15
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3854
+AchKills 3856
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797534802
+LastOut  1797534865
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -216,7 +216,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2408
+QuestPnts 2416
 Exp  187576
 Act  66812
 AfBy 2622080
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  42  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  42  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -8189,6 +8189,24 @@ Val  11 11 11 11 0
 ExDe battleworn band junk provenance~ a Battleworn band, item level 55.
 Quality: junk; made for a thief.
 Found by DaBot on floor 1 of The Drowned Temple (run 103), 2026-12-17; serial 1797534700000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name fine gloves common~
+ShD  Fine gloves~
+Desc Fine gloves lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe fine gloves common provenance~ Fine gloves, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Drowned Temple (run 103), 2026-12-17; serial 1797534808000.
 ~
 End
 
