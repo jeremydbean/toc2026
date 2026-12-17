@@ -58018,3 +58018,8 @@
 1797514517	cmd	DaBot	51	40160	dungeon.are	standing	77	13	-	dungeon	start	Luck is with you: what you turn up is finer than it might have been. // Found for you: a Champion's dagger of Draga. // Not an upgrade: -2% damage per round over Hollowbite, a stiletto.	-	+
 1797514520	cmd	DaBot	51	40160	dungeon.are	standing	77	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // The ward will hold for an hour.  Go carefully.	-	-
 1797514522	cmd	DaBot	51	40161	dungeon.are	standing	77	0	-	east		A Healing Room //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  This	-	+
+1797514523	cmd	DaBot	51	40162	dungeon.are	standing	77	0	-	east		A damp, spore-filled cavern //   Puffballs the size of barrels lean against each other, ready to burst.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797514525	cmd	DaBot	51	40162	dungeon.are	standing	77	0	-	backstab	foe	Your backstab misses A Dwarven Miner. [-0] // Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-260] // Your backstab <<< ERADICATES >>> A Dwarven Miner! [-159]	-	-
+1797514536	coin	DaBot	51	40162	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	14505089265
+1797514536	coin	DaBot	51	40162	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Miner	14505089363
+1797514536	cmd	DaBot	51	40162	dungeon.are	standing	79	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 51 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
