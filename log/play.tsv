@@ -32136,3 +32136,16 @@
 1797474822	cmd	DaBot	41	40014	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 40 (13/18 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1741 experience, 0 quest points.	-	+
 1797474823	cmd	DaBot	41	40022	dungeon.are	standing	100	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-3] // A cart ramp going down	-	+
 1797474824	cmd	DaBot	41	40022	dungeon.are	standing	99	0	-	backstab	foe	Your backstab DISMEMBERS Oriel the Bitter! [-47] // Your backstab === OBLITERATES === Oriel the Bitter! [-143] // Your backstab DISEMBOWELS Oriel the Bitter! [-43]	-	-
+1797474938	area	Trentlin	54	39800	dungeon.are	-	dungeon.are	-1	login
+1797474940	area	Trentlin	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	west
+1797474940	cmd	Trentlin	54	4649	dresden_xmas.are	standing	73	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797474941	cmd	Trentlin	54	2401	dresden_xmas.are	standing	73	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797474947	cmd	Trentlin	54	2401	dresden_xmas.are	standing	73	0	-	list		[Lv Price] Item // [ 0        30g] a cup of hot spiced cider. // [ 0     1p 20g] a jaunty felt elf hat.	-	+
+1797474951	cmd	Trentlin	54	2410	dresden_xmas.are	standing	73	0	-	up		Climbing the Christmas Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1797474952	cmd	Trentlin	54	2411	dresden_xmas.are	standing	73	0	-	up		Up in the Christmas Tree. //   You must be at the heart of the tree now. The surrounding leaves are blocking // any light from penetrating. You hold tightly to the nearest branch as a breeze	-	+
+1797474953	cmd	Trentlin	54	2414	dresden_xmas.are	standing	73	0	-	up		Top of the tree. //   The branches begin to get smaller and the leaf cover thinner as you climb // higher.  When you look up you are almost blinded by a brilliant light	-	+
+1797474953	cmd	Trentlin	54	2497	dresden_xmas.are	standing	73	0	-	up		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797474958	quest	Trentlin	54	2497	dresden_xmas.are	rush	kill	20578	a fiendish donkey	20	emerald.are	7
+1797474958	cmd	Trentlin	54	2497	dresden_xmas.are	standing	73	25	-	aquest	request	You approach Questor Thews and ask for a quest. // Questor Thews says 'Your timing is perfect, Trentlin. I have just the task for you.' // Questor Thews tells you 'a fiendish donkey threatens the peace of the realm!'	-	+
+1797474962	cmd	Trentlin	54	2401	dresden_xmas.are	standing	73	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1797474963	coin	Trentlin	54	2401	dresden_xmas.are	+40542906	bank	interest	bank	23668852381
