@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797520181
+LogO 1797520229
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 142575
+Plyd 142623
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,12 +77,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 562 907 53
-MeleeRatio 1963 907
+SkillDamage 519 908 53
+MeleeRatio 1938 908
 Scro 22
 Room 39800
 Dungeon 93 1797519758 20804 356 817
-DRenown 1060 1060 0 20804 235 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+DRenown 1064 1064 0 20804 239 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
 DMastery crypt 6
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1479 1816 1558 1558 550 550
+HMV  1423 1816 1558 1558 550 550
 NewGold 11502
 NewPlat 15575
-NewCopp 5654
+NewCopp 5761
 NewSilv 60
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3296
+AchKills 3297
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -191,7 +191,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 49
-AchCount dungeon-floors 112
+AchCount dungeon-floors 113
 AchCount dungeon-bosses 49
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 6
@@ -202,7 +202,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797520181
+LastOut  1797520229
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,7 +214,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1581
-Exp  146950
+Exp  148111
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -318,10 +318,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52   3   4  19          0          0
-AffD 'bless'  51   3   7  18          0          0
-AffD 'haste'  34  53   4   2    2097152          0
-AffD 'sanctuary'  25  53   0   0        128          0
+AffD 'bless'  52   2   4  19          0          0
+AffD 'bless'  51   2   7  18          0          0
+AffD 'haste'  34  52   4   2    2097152          0
+AffD 'sanctuary'  25  52   0   0        128          0
 End
 
 #O
@@ -5941,6 +5941,24 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name frayed shortsword junk~
+ShD  a Frayed shortsword~
+Desc A Frayed shortsword lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  1 5 5 3 0
+ExDe frayed shortsword junk provenance~ a Frayed shortsword, item level 53.
+Quality: junk; made for a thief.
+Found by DaBot on floor 4 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797520191000.
+~
 End
 
 #STASH
