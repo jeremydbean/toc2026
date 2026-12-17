@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797532862
+LogO 1797532902
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 155256
+Plyd 155296
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 851 1000 55
-MeleeRatio 2216 1000
+SkillDamage 873 1000 55
+MeleeRatio 2078 1000
 Scro 22
 Room 39800
 Dungeon 101 1797532739 20804 1132 817
@@ -97,7 +97,7 @@ DMastery jungle 1
 HMV  1904 1904 1610 1610 564 564
 NewGold 31
 NewPlat 19732
-NewCopp 7037
+NewCopp 7149
 NewSilv 27
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3790
+AchKills 3791
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797532862
+LastOut  1797532902
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  55   6   5  19          0          0
-AffD 'giant strength'  52   6   3   1          0          0
-AffD 'haste'  50  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'giant strength'  55   5   5  19          0          0
+AffD 'giant strength'  52   5   3   1          0          0
+AffD 'haste'  50  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -8329,6 +8329,42 @@ ExDe plain torc common provenance~ a Plain torc, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532853000.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name cloak hawk magic~
+ShD  a cloak of the Hawk~
+Desc A cloak of the Hawk lies here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 55 -1 3 18 0 0
+Affect -1 55 -1 1 2 0 0
+ExDe cloak hawk magic provenance~ a cloak of the Hawk, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532898000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
