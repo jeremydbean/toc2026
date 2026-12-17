@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797466998
+LogO 1797467044
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 24
 Tru  70
-Plyd 89541
+Plyd 89587
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 108 268 24
-MeleeRatio 1267 268
+SkillDamage 114 270 24
+MeleeRatio 1353 270
 Scro 22
 Room 39800
 Dungeon 81 1797467707 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  467 521 685 768 347 347
+HMV  462 521 687 766 347 347
 NewGold 75
 NewPlat 12671
-NewCopp 1131
+NewCopp 1225
 NewSilv 78
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2620
+AchKills 2622
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797466998
+LastOut  1797467044
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2589
-Exp  56387
+Exp  56676
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -245,11 +245,11 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -1
 Alig  -1000
-Hit   9
+Hit   13
 Dam   9
-ACs 37 37 37 37
+ACs 40 40 40 40
 Attr 13 13 13 13 13 9
-AMod 1 10 12 8 10 0
+AMod 1 10 11 8 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -316,12 +316,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  23   4   2  19          0          0
-AffD 'bless'  21   4   4  18          0          0
-AffD 'curse'  16   6   2  24       1024          0
-AffD 'curse'  13   6  -2  18       1024          0
-AffD 'sanctuary'   9  58   0   0        128          0
-AffD 'haste'   7  58   3   2    2097152          0
+AffD 'bless'  23   3   2  19          0          0
+AffD 'bless'  21   3   4  18          0          0
+AffD 'curse'  16   5   2  24       1024          0
+AffD 'curse'  13   5  -2  18       1024          0
+AffD 'sanctuary'   9  57   0   0        128          0
+AffD 'haste'   7  57   3   2    2097152          0
 End
 
 #O
@@ -3824,7 +3824,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 47 0 0
+Val  0 0 46 0 0
 End
 
 #O
@@ -4907,7 +4907,7 @@ Nest 0
 Name sturdy gauntlets common~
 ShD  Sturdy gauntlets~
 Desc Sturdy gauntlets lie here.~
-Wear 9
+Wear -1
 Lev  13
 Cost 66352
 Cond 100
@@ -5981,6 +5981,28 @@ Cond 100
 Repd 0
 Val  24 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name oakgrip gauntlets rare~
+ShD  Oakgrip gauntlets~
+Desc Oakgrip gauntlets lie here.~
+ExtF 64
+Wear 9
+Lev  24
+Cost 979968
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 301 -1 1 0 0 0
+Affect -1 24 -1 2 18 0 0
+Affect -1 24 -1 2 18 0 0
+ExDe oakgrip gauntlets rare provenance~ Oakgrip gauntlets, item level 24.
+Quality: rare; made for a thief.
+Found by DaBot on floor 2 of Blackrook Hold (run 81), 2026-12-17; serial 1797467010000.
+~
 End
 
 #STASH

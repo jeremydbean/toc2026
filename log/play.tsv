@@ -58966,3 +58966,17 @@
 1797466997	cmd	DaBot	24	40198	dungeon.are	standing	88	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a scout instantly!  *FATALITY* // You receive 100 experience points. // You hear a scout's death cry.	-	+
 1797467000	cmd	DaBot	24	40199	dungeon.are	standing	89	0	-	east		A rigged corridor //   Rusty manacles hang from a ring in the wall above a pile of straw. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
 1797467002	cmd	DaBot	24	40199	dungeon.are	standing	89	0	-	kill	foe	Your stab grazes a scout. [-8] // A scout dodges your attack. // Your stab wounds a scout. [-20]	-	+
+1797467010	got	DaBot	24	40199	dungeon.are	39827	Oakgrip gauntlets	armor	24	979968	autoloot	corpse of a scout
+1797467010	coin	DaBot	24	40199	dungeon.are	+2	loot	autoloot	corpse of a scout	12671758933
+1797467010	coin	DaBot	24	40199	dungeon.are	+42	loot	(violence)	corpse of a scout	12671758975
+1797467010	cmd	DaBot	24	40199	dungeon.are	standing	90	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 24 (7/17 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3373 experience, 138 quest points.	-	+
+1797467010	cmd	DaBot	24	40199	dungeon.are	standing	90	0	-	wear	'oakgrip gauntlets'	You stop using Sturdy gauntlets. // You wear Oakgrip gauntlets on your hands.	-	-
+1797467011	got	DaBot	24	40199	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797467011	cmd	DaBot	24	40199	dungeon.are	standing	90	0	-	get	key	You get a tarnished vault key.	-	-
+1797467012	cmd	DaBot	24	40209	dungeon.are	standing	90	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-4] // A kennel of iron cages	-	+
+1797467013	cmd	DaBot	24	40209	dungeon.are	standing	90	0	-	backstab	foe	Your backstab grazes a hunter. [-5] // Your backstab *** DEVASTATES *** a hunter! [-68] // Your backstab MANGLES a hunter! [-56]	-	-
+1797467028	coin	DaBot	24	40209	dungeon.are	+2	loot	autoloot	corpse of a hunter	12671758977
+1797467028	coin	DaBot	24	40209	dungeon.are	+48	loot	(violence)	corpse of a hunter	12671759025
+1797467028	cmd	DaBot	24	40209	dungeon.are	standing	86	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 24 (8/17 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3557 experience, 138 quest points.	-	+
+1797467029	cmd	DaBot	24	40210	dungeon.are	standing	86	0	-	south		A smugglers' stair going down //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.  A narrow stair winds	-	+
+1797467030	cmd	DaBot	24	40210	dungeon.are	standing	86	0	-	backstab	foe	Your backstab *** DEVASTATES *** Gorrim the Stubborn! [-67] // Your backstab MUTILATES Gorrim the Stubborn! [-40] // Your backstab mauls Gorrim the Stubborn. [-24]	-	-
