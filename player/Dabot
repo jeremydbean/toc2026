@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797546404
+LogO 1797546451
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 168580
+Plyd 168627
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 70 1000 55
-MeleeRatio 1834 1000
+SkillDamage 63 1000 55
+MeleeRatio 1875 1000
 Scro 22
 Room 39800
-Dungeon 109 1797545753 20804 1600 817
+Dungeon 0 1797545753 20804 1600 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 19
@@ -91,13 +91,13 @@ DMastery bandit 7
 DMastery forge 7
 DMastery ember 6
 DMastery frost 3
-DMastery fungal 3
+DMastery fungal 4
 DMastery drowned 4
 DMastery jungle 2
-HMV  1726 1876 1612 1612 564 564
-NewGold 25315
+HMV  1607 1876 1612 1612 564 564
+NewGold 26802
 NewPlat 24623
-NewCopp 7208
+NewCopp 7320
 NewSilv 208
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4252
+AchKills 4253
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -193,9 +193,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 64
+AchCount dungeon-runs 65
 AchCount dungeon-floors 148
-AchCount dungeon-bosses 64
+AchCount dungeon-bosses 65
 AchCount dungeon-epics 15
 AchCount dungeon-legendaries 6
 AchCount gems-combined 59
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797546404
+LastOut  1797546451
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  44  49   3   2    2097152          0
-AffD 'sanctuary'   0  49   0   0        128          0
+AffD 'haste'  44  48   3   2    2097152          0
+AffD 'sanctuary'   0  48   0   0        128          0
 End
 
 #O
@@ -10445,6 +10445,34 @@ ExDe sound jerkin common provenance~ a Sound jerkin, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of The Mycelial Deep (run 109), 2026-12-17; serial 1797546296000.
 ~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sound legguards common~
+ShD  Sound legguards~
+Desc Sound legguards lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+ExDe sound legguards common provenance~ Sound legguards, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of The Mycelial Deep (run 109), 2026-12-17; serial 1797546446000.
+~
+End
+
+#O
+Vnum 39917
+Nest 0
+Wear -1
+Lev  42
+Cost 5142816
+Cond 100
+Repd 0
 End
 
 #STASH

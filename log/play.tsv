@@ -37541,3 +37541,15 @@
 1797546296	cmd	DaBot	55	40105	dungeon.are	standing	99	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 55 (18/20 cleared), 91 min left. // Below waits Szelgaroth the Mind in the Mould: Stoneskin. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797546297	cmd	DaBot	55	40109	dungeon.are	standing	99	0	-	north		The heart of the bloom //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Shelf fungus juts from the rock in tiers like the steps of a stair.  A	-	+
 1797546298	cmd	DaBot	55	40109	dungeon.are	standing	99	0	-	backstab	foe	Your vicious attack has pieced a vital organ, killing Szelgaroth the Mind in the Mould instantly!  *FATALITY* // Szelgaroth the Mind in the Mould reels from the blow, but will not fall to it: it must be worn down.	-	-
+1797546446	got	DaBot	55	40109	dungeon.are	39825	Sound legguards	armor	55	14872110	autoloot	corpse of Szelgaroth the Mind in the Mould
+1797546446	got	DaBot	55	40109	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	autoloot	corpse of Szelgaroth the Mind in the Mould
+1797546446	coin	DaBot	55	40109	dungeon.are	+14870000	loot	autoloot	corpse of Szelgaroth the Mind in the Mould	24891048008
+1797546446	coin	DaBot	55	40109	dungeon.are	+2	loot	autoloot	corpse of Szelgaroth the Mind in the Mould	24891048010
+1797546446	coin	DaBot	55	40109	dungeon.are	+110	loot	(violence)	corpse of Szelgaroth the Mind in the Mould	24891048120
+1797546446	cmd	DaBot	55	40109	dungeon.are	standing	85	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 55 (18/20 cleared), 89 min left. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797546446	item	DaBot	55	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=49 cond=100 inside=0	dungeon
+1797546446	item	DaBot	55	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=52 cond=100 inside=0	dungeon
+1797546446	item	DaBot	55	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=23 cond=100 inside=0	dungeon
+1797546446	cmd	DaBot	55	39800	dungeon.are	standing	85	12	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797546447	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797546452	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'sound legguards'	A) Sound legguards -- Common, item level 55 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
