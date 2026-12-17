@@ -59079,3 +59079,19 @@
 1797519175	cmd	DaBot	53	40198	dungeon.are	standing	91	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. [-2] // A Healing Room	-	+
 1797519176	cmd	DaBot	53	40196	dungeon.are	standing	91	0	-	south		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
 1797519177	cmd	DaBot	53	40196	dungeon.are	standing	91	0	-	kill	foe	Your stab MUTILATES a goblin captain! [-39] // A goblin captain dodges your attack. // Your stab ^^^ DESTROYS ^^^ a goblin captain! [-81]	-	+
+1797519209	coin	DaBot	53	40196	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	15575388222
+1797519209	coin	DaBot	53	40196	dungeon.are	+104	loot	(violence)	corpse of a goblin captain	15575388326
+1797519209	cmd	DaBot	53	40196	dungeon.are	standing	92	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 53 (5/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3025 experience, 16 quest points.	-	+
+1797519210	cmd	DaBot	53	40192	dungeon.are	standing	92	0	-	east		A storeroom of plunder //   Arrow slits look out onto nothing but rock and darkness.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1797519212	cmd	DaBot	53	40192	dungeon.are	standing	92	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The swashbuckler! [-178] // Your backstab does UNSPEAKABLE things to The swashbuckler! [-278] // Your backstab does UNSPEAKABLE things to The swashbuckler! [-265]	-	-
+1797519224	got	DaBot	53	40192	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of The swashbuckler
+1797519224	coin	DaBot	53	40192	dungeon.are	+2	loot	autoloot	corpse of The swashbuckler	15575388328
+1797519224	coin	DaBot	53	40192	dungeon.are	+104	loot	(violence)	corpse of The swashbuckler	15575388432
+1797519224	cmd	DaBot	53	40192	dungeon.are	standing	94	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 53 (6/20 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3145 experience, 16 quest points.	-	+
+1797519226	cmd	DaBot	53	40194	dungeon.are	standing	94	0	-	east		A barracks of filthy cots //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797519227	cmd	DaBot	53	40200	dungeon.are	standing	94	0	-	south		A barracks of filthy cots //   Arrow slits look out onto nothing but rock and darkness.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1797519229	cmd	DaBot	53	40194	dungeon.are	standing	94	0	-	north		A barracks of filthy cots //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797519230	cmd	DaBot	53	40194	dungeon.are	standing	94	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797519232	cmd	DaBot	53	40200	dungeon.are	standing	94	0	-	south		A barracks of filthy cots //   Arrow slits look out onto nothing but rock and darkness.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1797519233	cmd	DaBot	53	40200	dungeon.are	standing	94	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797519235	cmd	DaBot	53	40200	dungeon.are	standing	94	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a champion Captain! [-251] // Your backstab ^^^ DESTROYS ^^^ a champion Captain! [-105] // Your backstab >>> ANNIHILATES <<< a champion Captain! [-212]	-	-

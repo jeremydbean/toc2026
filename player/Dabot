@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797519196
+LogO 1797519238
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 141590
+Plyd 141632
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 969 875 53
-MeleeRatio 1664 875
+SkillDamage 929 877 53
+MeleeRatio 1669 877
 Scro 22
 Room 39800
 Dungeon 93 1797519758 20804 307 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1626 1749 1538 1560 550 550
+HMV  1647 1749 1541 1560 550 550
 NewGold 38
 NewPlat 15575
-NewCopp 2220
+NewCopp 2432
 NewSilv 60
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3263
+AchKills 3265
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -202,7 +202,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797519196
+LastOut  1797519238
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,7 +214,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1532
-Exp  142869
+Exp  143109
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -318,8 +318,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  38  58   4   2    2097152          0
-AffD 'sanctuary'  30  58   0   0        128          0
+AffD 'haste'  38  57   4   2    2097152          0
+AffD 'sanctuary'  30  57   0   0        128          0
 End
 
 #O
@@ -5580,6 +5580,21 @@ ExDe cracked sash junk provenance~ a Cracked sash, item level 53.
 Quality: junk; made for a thief.
 Found by DaBot on floor 2 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519173000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
