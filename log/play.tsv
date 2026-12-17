@@ -34059,3 +34059,14 @@
 1797480365	got	DaBot	50	40080	dungeon.are	39825	Cracked leggings	armor	50	13520100	get	an iron-bound chest
 1797480365	coin	DaBot	50	40080	dungeon.are	+40560000	loot	get	an iron-bound chest	13498222205
 1797480365	cmd	DaBot	50	40080	dungeon.are	standing	97	0	-	get	all chest	You get Cracked leggings from an iron-bound chest. // Not an upgrade: -1% damage per round over Nightmarch greaves. // You get 4056 gold coins from an iron-bound chest.	-	-
+1797480366	cmd	DaBot	50	40079	dungeon.are	standing	97	0	-	west		A hall of upside-down pillars //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797480367	cmd	DaBot	50	40078	dungeon.are	standing	97	0	-	south		A pocket of whispering dark //   Faint, dying stars drift past far below, too slow to watch.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797480369	cmd	DaBot	50	40078	dungeon.are	standing	97	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Black Guardian! [-199] // Your backstab === OBLITERATES === A Black Guardian! [-146] // Your backstab <<< ERADICATES >>> A Black Guardian! [-184]	-	-
+1797480377	got	DaBot	50	40078	dungeon.are	39830	a Fine mantle	armor	50	13520100	autoloot	corpse of A Black Guardian
+1797480377	got	DaBot	50	40078	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of A Black Guardian
+1797480377	coin	DaBot	50	40078	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	13498222207
+1797480377	coin	DaBot	50	40078	dungeon.are	+100	loot	(violence)	corpse of A Black Guardian	13498222307
+1797480377	cmd	DaBot	50	40078	dungeon.are	standing	97	0	-	dungeon		The Rift Below, floor 3 of 4 at level 50 (13/17 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 76 quest points.	-	+
+1797480378	cmd	DaBot	50	40077	dungeon.are	standing	97	0	-	west		A stair of floating stones //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.  Stepping stones	-	+
+1797480379	cmd	DaBot	50	40077	dungeon.are	standing	97	0	-	backstab	foe	Your backstab misses Xandor the Black Warden. [-0]	-	-
+1797480409	laid	-	0	0	-	1451	component	80	a glass encased wing of a fairy	789	camelot.are	scatter
