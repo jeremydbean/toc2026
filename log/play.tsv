@@ -59550,3 +59550,22 @@
 1797521029	cmd	DaBot	53	40037	dungeon.are	standing	100	0	-	dungeon		The Burning Below, floor 2 of 4 at level 53 (7/21 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3257 experience, 16 quest points.	-	+
 1797521030	cmd	DaBot	53	40047	dungeon.are	standing	100	0	-	north		A smoking fissure //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
 1797521033	cmd	DaBot	53	40047	dungeon.are	standing	100	0	-	kill	foe	Your whip DISMEMBERS An Ash Wraith! [-48] // Your whip DISMEMBERS An Ash Wraith! [-45] // Your whip === OBLITERATES === An Ash Wraith! [-142]	-	-
+1797521056	got	DaBot	53	40047	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of An Ash Wraith
+1797521056	got	DaBot	53	40047	dungeon.are	39838	a scroll of plain sight	scroll	53	7165653	autoloot	corpse of An Ash Wraith
+1797521056	coin	DaBot	53	40047	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	16045342926
+1797521056	coin	DaBot	53	40047	dungeon.are	+106	loot	(violence)	corpse of An Ash Wraith	16045343032
+1797521056	cmd	DaBot	53	40047	dungeon.are	standing	98	0	-	dungeon		The Burning Below, floor 2 of 4 at level 53 (8/21 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3389 experience, 16 quest points.	-	+
+1797521057	item	DaBot	53	40047	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797521057	cmd	DaBot	53	40047	dungeon.are	standing	98	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 188 silver coins!	-	-
+1797521059	cmd	DaBot	53	40047	dungeon.are	standing	98	0	-	unlock	north	*Click*	-	-
+1797521059	cmd	DaBot	53	40047	dungeon.are	standing	98	0	-	open	north	Ok.	-	-
+1797521059	cmd	DaBot	53	40048	dungeon.are	standing	98	0	-	north		A sealed ember vault //   Embers drift past on a hot wind from somewhere deeper.  The stone // underfoot is warm, and in places hot to the touch.  An iron-bound chest	-	+
+1797521060	cmd	DaBot	53	40048	dungeon.are	standing	98	0	-	unlock	chest	*Click*	-	-
+1797521061	cmd	DaBot	53	40048	dungeon.are	standing	98	0	-	open	chest	Ok.	-	-
+1797521061	got	DaBot	53	40048	dungeon.are	39824	Gravebrow of Draga	armor	53	85987836	get	an iron-bound chest
+1797521061	coin	DaBot	53	40048	dungeon.are	+42990000	loot	get	an iron-bound chest	16088351832
+1797521061	cmd	DaBot	53	40048	dungeon.are	standing	98	0	-	get	all chest	You get Gravebrow of Draga from an iron-bound chest. // Gravebrow of Draga binds itself to you. // Not an upgrade: -2% toughness over a Grim circlet (+1 hidden).	-	+
+1797521062	cmd	DaBot	53	40048	dungeon.are	standing	98	0	-	recite	sight 'gravebrow draga'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: -4 save vs spell. // Gravebrow of Draga	-	+
+1797521070	cmd	DaBot	53	40048	dungeon.are	standing	98	0	-	compare	'gravebrow draga'	A) Gravebrow of Draga -- Epic, item level 53 // B) a Grim circlet -- Magic, item level 52 (worn) //                        A            B	-	+
+1797521070	cmd	DaBot	53	40047	dungeon.are	standing	98	0	-	south		A smoking fissure //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797521071	cmd	DaBot	53	40037	dungeon.are	standing	98	0	-	south		A cinder-strewn gallery //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.	-	+
