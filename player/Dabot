@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797538360
+LogO 1797538430
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 160536
+Plyd 160606
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1411 1000 55
-MeleeRatio 1810 1000
+SkillDamage 1310 1000 55
+MeleeRatio 1740 1000
 Scro 22
 Room 39800
 Dungeon 105 1797539348 20804 1412 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1914 1933 1612 1612 366 564
+HMV  1853 1933 1612 1612 388 564
 NewGold 92
 NewPlat 21527
-NewCopp 753
+NewCopp 1179
 NewSilv 57
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3961
+AchKills 3965
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797538360
+LastOut  1797538430
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'haste'  23  59   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  22  58   3   2    2097152          0
 End
 
 #O
@@ -8728,6 +8728,46 @@ ExDe sturdy bracer common provenance~ a Sturdy bracer, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 1 of The Hollow Deeps (run 105), 2026-12-17; serial 1797538355000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name warding vambraces magic~
+ShD  Warding vambraces~
+Desc Warding vambraces lie here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 -11 17 0 0
+ExDe warding vambraces magic provenance~ Warding vambraces, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Hollow Deeps (run 105), 2026-12-17; serial 1797538376000.
+~
+End
+
+#O
+Vnum 39914
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39904
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #STASH
