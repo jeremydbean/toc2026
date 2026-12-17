@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797469355
+LogO 1797469409
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 28
+Levl 29
 Tru  70
-Plyd 91898
+Plyd 91952
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 135 342 28
-MeleeRatio 1148 342
+SkillDamage 194 345 28
+MeleeRatio 1260 345
 Scro 22
 Room 39800
 Dungeon 82 1797469199 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  510 613 713 874 375 375
-NewGold 154
-NewPlat 12685
-NewCopp 2252
-NewSilv 27524
+HMV  494 626 715 902 382 382
+NewGold 196
+NewPlat 12686
+NewCopp 2440
+NewSilv 27615
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2697
+AchKills 2700
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797469355
+LastOut  1797469409
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3217
-Exp  66434
+Exp  66862
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -239,8 +239,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 341
-Trai 43
+Prac 345
+Trai 44
 Tutorial 1 2025279
 TutSchool 1
 Save  -1
@@ -256,7 +256,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 562 872 375
+HMVP 575 900 382
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'earthquake'
@@ -318,11 +318,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  28   1   2  19          0          0
-AffD 'bless'  27   1   4  18          0          0
-AffD 'luck'  27  26   9  26          0          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'haste'   0  59   3   2    2097152          0
+AffD 'bless'  28   0   2  19          0          0
+AffD 'bless'  27   0   4  18          0          0
+AffD 'luck'  27  25   9  26          0          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'   0  58   3   2    2097152          0
 End
 
 #O
@@ -1008,7 +1008,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 5 0 0
+Val  0 0 4 0 0
 End
 
 #O
@@ -3759,6 +3759,73 @@ ExDe ashgrasp gauntlets rare provenance~ Ashgrasp gauntlets, item level 28.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469337000.
 ~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sound sash common~
+ShD  a Sound sash~
+Desc A Sound sash lies here.~
+Wear -1
+Lev  28
+Cost 285824
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound sash common provenance~ a Sound sash, item level 28.
+Quality: common; made for a necromancer.
+Found by DaBot on floor 3 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469376000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name frayed buckler junk~
+ShD  a Frayed buckler~
+Desc A Frayed buckler lies here.~
+Wear -1
+Lev  28
+Cost 285824
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe frayed buckler junk provenance~ a Frayed buckler, item level 28.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469382000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  28
+Cost 142912
+Cond 100
+Repd 0
+Val  28 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  29
+Cost 148016
+Cond 100
+Repd 0
+Val  29 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
