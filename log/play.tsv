@@ -37869,3 +37869,22 @@
 1797547741	cmd	DaBot	55	40221	dungeon.are	standing	100	0	-	south		A narrow ore chute //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Slag has run and set in black glassy puddles across the floor.	-	+
 1797547742	cmd	DaBot	55	40221	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
 1797547744	cmd	DaBot	55	40221	dungeon.are	standing	100	1	-	backstab	foe	Your backstab misses Ombrel the Unbowed. [-0] // Your backstab <<< ERADICATES >>> Ombrel the Unbowed! [-198] // Your backstab does UNSPEAKABLE things to Ombrel the Unbowed! [-372]	-	-
+1797547809	got	DaBot	55	40221	dungeon.are	39834	Stormcharm, an amulet	armor	55	59488440	autoloot	corpse of Ombrel the Unbowed
+1797547809	coin	DaBot	55	40221	dungeon.are	+29740000	loot	autoloot	corpse of Ombrel the Unbowed	25285707304
+1797547809	coin	DaBot	55	40221	dungeon.are	+2	loot	autoloot	corpse of Ombrel the Unbowed	25285707306
+1797547809	coin	DaBot	55	40221	dungeon.are	+110	loot	(violence)	corpse of Ombrel the Unbowed	25285707416
+1797547810	cmd	DaBot	55	40221	dungeon.are	standing	93	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 55 (15/24 cleared), 99 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797547811	coin	DaBot	55	40221	dungeon.are	+2	loot	autoloot	corpse of A Cinder Stalker	25285707418
+1797547811	coin	DaBot	55	40221	dungeon.are	+106	loot	backstab	corpse of A Cinder Stalker	25285707524
+1797547811	cmd	DaBot	55	40221	dungeon.are	standing	93	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Cinder Stalker! [-390] // Your backstab does UNSPEAKABLE things to A Cinder Stalker! [-275] // A Cinder Stalker is DEAD!!	-	+
+1797547813	refused	DaBot	55	40221	dungeon.are	fighting	93	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797547827	coin	DaBot	55	40221	dungeon.are	+2	loot	autoloot	corpse of A Soot Gargoyle	25285707526
+1797547827	coin	DaBot	55	40221	dungeon.are	+106	loot	(violence)	corpse of A Soot Gargoyle	25285707632
+1797547828	cmd	DaBot	55	40221	dungeon.are	standing	93	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 55 (15/24 cleared), 98 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797547829	cmd	DaBot	55	40221	dungeon.are	standing	93	0	-	kill	foe	Your stab <<< ERADICATES >>> An iron golem! [-194] // Your stab >>> ANNIHILATES <<< An iron golem! [-211] // An iron golem parries your attack.	-	+
+1797547836	got	DaBot	55	40221	dungeon.are	39820	a Fine stiletto	weapon	55	14872110	autoloot	corpse of An iron golem
+1797547836	coin	DaBot	55	40221	dungeon.are	+2	loot	autoloot	corpse of An iron golem	25285707634
+1797547836	coin	DaBot	55	40221	dungeon.are	+102	loot	(violence)	corpse of An iron golem	25285707736
+1797547837	cmd	DaBot	55	40221	dungeon.are	standing	95	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 55 (16/24 cleared), 98 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797547838	cmd	DaBot	55	40221	dungeon.are	standing	95	0	-	cast	'identify' 'stormcharm amulet'	Identifying it awakens a hidden power: +3 damage roll. // Stormcharm, an amulet // Rare Armor                              Neck	-	+
+1797547845	cmd	DaBot	55	40221	dungeon.are	standing	95	0	-	compare	'stormcharm amulet'	A) Stormcharm, an amulet -- Rare, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
