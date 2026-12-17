@@ -58541,3 +58541,17 @@
 1797516479	cmd	DaBot	52	40018	dungeon.are	standing	100	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (9/22 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 934 experience, 0 quest points.	-	+
 1797516481	cmd	DaBot	52	40017	dungeon.are	standing	100	0	-	west		A stair going down //   Names were carved over the niches once; the damp has taken most of them. // A draught moves along the floor, though there is no door to let it in.  A	-	+
 1797516482	cmd	DaBot	52	40017	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Grimald the Bloodsworn! [-115] // Your backstab <<< ERADICATES >>> Grimald the Bloodsworn! [-186] // Your backstab <<< ERADICATES >>> Grimald the Bloodsworn! [-155]	-	-
+1797516638	got	DaBot	52	40017	dungeon.are	39829	a shield of the Fox	armor	52	28121808	autoloot	corpse of Grimald the Bloodsworn
+1797516638	coin	DaBot	52	40017	dungeon.are	+1	loot	autoloot	corpse of Grimald the Bloodsworn	15134774186
+1797516638	coin	DaBot	52	40017	dungeon.are	+104	loot	(violence)	corpse of Grimald the Bloodsworn	15134774290
+1797516639	cmd	DaBot	52	40017	dungeon.are	standing	100	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (10/22 cleared), 115 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 1251 experience, 16 quest points.	-	+
+1797516640	cmd	DaBot	52	40030	dungeon.are	standing	100	0	-	down		Found for you: Emberbrace armguards. // Not an upgrade: -1% damage per round over sleeves of Draga (+1 hidden). // {0RSomething rare walks this floor: Sexton Mordaunt.	-	+
+1797516640	cmd	DaBot	52	40030	dungeon.are	standing	100	0	-	wear	'hollowfang whip'	You do not have that item.	-	-
+1797516641	cmd	DaBot	52	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797516643	cmd	DaBot	52	40031	dungeon.are	standing	100	0	-	north		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797516644	cmd	DaBot	52	40031	dungeon.are	standing	100	0	-	backstab	foe	Your backstab === OBLITERATES === An Ash Wraith! [-140] // Your backstab <<< ERADICATES >>> An Ash Wraith! [-179] // Your backstab <<< ERADICATES >>> An Ash Wraith! [-173]	-	-
+1797516662	coin	DaBot	52	40031	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	15134774292
+1797516662	coin	DaBot	52	40031	dungeon.are	+102	loot	(violence)	corpse of An Ash Wraith	15134774394
+1797516663	cmd	DaBot	52	40031	dungeon.are	standing	100	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (1/20 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1371 experience, 16 quest points.	-	+
+1797516664	cmd	DaBot	52	40034	dungeon.are	standing	100	0	-	east		A bone-lined gallery //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797516665	cmd	DaBot	52	40034	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses a lacedon. [-0] // Your backstab === OBLITERATES === a lacedon! [-145] // Your backstab <<< ERADICATES >>> a lacedon! [-200]	-	-
