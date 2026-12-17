@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797518763
+LogO 1797518843
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 141157
+Plyd 141237
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 578 860 52
-MeleeRatio 1537 860
+SkillDamage 918 866 52
+MeleeRatio 1753 866
 Scro 22
 Room 39800
 Dungeon 93 1797519758 20804 291 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1481 1734 1532 1532 543 543
+HMV  1576 1734 1532 1532 543 543
 NewGold 38
 NewPlat 15575
-NewCopp 693
+NewCopp 1297
 NewSilv 60
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3248
+AchKills 3254
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -202,7 +202,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797518763
+LastOut  1797518843
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,7 +214,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1516
-Exp  140935
+Exp  141640
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -318,8 +318,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  40  56   4   2    2097152          0
-AffD 'sanctuary'  31  56   0   0        128          0
+AffD 'haste'  40  55   4   2    2097152          0
+AffD 'sanctuary'  30  55   0   0        128          0
 End
 
 #O
@@ -5373,6 +5373,98 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39963
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name cracked robe junk~
+ShD  a Cracked robe~
+Desc A Cracked robe lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe cracked robe junk provenance~ a Cracked robe, item level 52.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797518819000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sturdy bracer common~
+ShD  a Sturdy bracer~
+Desc A Sturdy bracer lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy bracer common provenance~ a Sturdy bracer, item level 52.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797518843000.
+~
 End
 
 #STASH

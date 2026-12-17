@@ -59004,3 +59004,11 @@
 1797518822	cmd	DaBot	52	40171	dungeon.are	standing	88	0	-	north		Alas, you cannot go that way.	-	-
 1797518823	cmd	DaBot	52	40168	dungeon.are	standing	88	0	-	south		A rough-cut stair landing //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
 1797518824	cmd	DaBot	52	40166	dungeon.are	standing	88	0	-	south		A cramped holding cell //   Rusty manacles hang from a ring in the wall above a pile of straw. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797518826	cmd	DaBot	52	40169	dungeon.are	standing	88	0	-	south		A narrow smugglers' passage //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797518827	cmd	DaBot	52	40169	dungeon.are	standing	88	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The angry pirate! [-312] // Your backstab === OBLITERATES === The angry pirate! [-128] // Your backstab ^^^ DESTROYS ^^^ The angry pirate! [-90]	-	-
+1797518843	got	DaBot	52	40169	dungeon.are	39832	a Sturdy bracer	armor	52	14060904	autoloot	corpse of The angry pirate
+1797518843	coin	DaBot	52	40169	dungeon.are	+2	loot	autoloot	corpse of The angry pirate	15575387193
+1797518843	coin	DaBot	52	40169	dungeon.are	+104	loot	(violence)	corpse of The angry pirate	15575387297
+1797518843	cmd	DaBot	52	40169	dungeon.are	standing	90	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 52 (11/16 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1676 experience, 0 quest points.	-	+
+1797518844	cmd	DaBot	52	40180	dungeon.are	standing	90	0	-	east		A storeroom of plunder //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797518845	cmd	DaBot	52	40180	dungeon.are	standing	90	0	-	kill	foe	Your stab misses The First Mate. [-0] // The First Mate dodges your attack. // The First Mate parries your attack.	-	+
