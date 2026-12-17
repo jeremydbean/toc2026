@@ -1623,5 +1623,31 @@ test("bag full mid-dungeon: opens portal, salvages/sells, and returns via dungeo
   yes(has(b.take(), "dungeon return"), "returns to active dungeon after clearing bags")
 end)
 
+test("side vault floor transition preserves parent floor map and never loops back in", function()
+  local b = bot()
+  b.ap:start()
+  -- On floor 2, walk 40069 -> 40070 (north leads to side vault 40150 on floor 6; east is unvisited 40071).
+  b.ap:gmcp("Dungeon.Map", { run = 12, floor = 2, floors = 4, rooms = { { num = 40069, kind = "entry" } } })
+  b.room(40069, { n = 40070 })
+  b.tick(2); b.take()
+  b.room(40070, { s = 40069, n = 40150, e = 40071 })
+  b.tick(2); b.take()
+  -- Step north into side vault (floor 6): server sends Dungeon.End(floor) then Dungeon.Map(floor=6).
+  b.ap:gmcp("Dungeon.End", { run = 12, floor = 2, reason = "floor" })
+  b.ap:gmcp("Dungeon.Map", { run = 12, floor = 6, floors = 4, rooms = { { num = 40150, kind = "room" } } })
+  b.room(40150, { s = 40070 })
+  b.tick(2); b.take()
+  -- Step back south to floor 2 (40070): server sends Dungeon.End(floor) then Dungeon.Map(floor=2).
+  b.ap:gmcp("Dungeon.End", { run = 12, floor = 6, reason = "floor" })
+  b.ap:gmcp("Dungeon.Map", { run = 12, floor = 2, floors = 4, rooms = {
+    { num = 40069, kind = "entry", visited = true },
+    { num = 40070, kind = "room", visited = true },
+  } })
+  b.room(40070, { s = 40069, n = 40150, e = 40071 })
+  b.tick(2)
+  local sent = b.take()
+  yes(has(sent, "e") and not has(sent, "n"), "continues exploring floor 2 (east) instead of looping back into 40150")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)

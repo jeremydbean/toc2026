@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-17.2"
+AP.VERSION = "2026-12-17.3"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -564,6 +564,8 @@ end
 function AP:reset_run()
   self.in_run = false
   self.floor, self.floors, self.run_id = nil, nil, nil
+  self.floor_cache = {}
+  self.run_visited = {}
   self.boss_slain = false
   self.run_won = false
   self.run_failed = false
@@ -589,6 +591,54 @@ function AP:reset_run()
   self.blinded_since = nil
   self.blinded_from_affects = false
   self:reset_floor()
+end
+
+function AP:save_floor_state(fl)
+  if not fl then return end
+  self.floor_cache = self.floor_cache or {}
+  self.floor_cache[fl] = {
+    rooms = self.rooms,
+    visited = self.visited,
+    kinds = self.kinds,
+    chests_looted = self.chests_looted,
+    floor_looted = self.floor_looted,
+    shrines_used = self.shrines_used,
+    shrine_done = self.shrine_done,
+    shrine_pending = self.shrine_pending,
+    cleared = self.cleared,
+    stair_blocked = self.stair_blocked,
+    unfinished_rooms = self.unfinished_rooms,
+    bad = self.bad,
+    no_foe = self.no_foe,
+    pull_failed = self.pull_failed,
+    shove_failed = self.shove_failed,
+  }
+end
+
+function AP:restore_floor_state(fl)
+  local st = fl and self.floor_cache and self.floor_cache[fl]
+  if not st then return false end
+  self.rooms = st.rooms or {}
+  self.visited = st.visited or {}
+  self.kinds = st.kinds or {}
+  self.chests_looted = st.chests_looted or {}
+  self.floor_looted = st.floor_looted or {}
+  self.shrines_used = st.shrines_used or {}
+  self.shrine_done = st.shrine_done or false
+  self.shrine_pending = st.shrine_pending or false
+  self.cleared = st.cleared or false
+  self.stair_blocked = st.stair_blocked or false
+  self.unfinished_rooms = st.unfinished_rooms or {}
+  self.bad = st.bad or {}
+  self.no_foe = st.no_foe or {}
+  self.pull_failed = st.pull_failed or {}
+  self.shove_failed = st.shove_failed or {}
+  -- Keep every room already visited in this run (such as a completed side vault
+  -- wing) marked visited so returning to the parent floor never loops back in.
+  for rnum in pairs(self.run_visited or {}) do
+    self.visited[rnum] = true
+  end
+  return true
 end
 
 function AP:reset_floor()
@@ -1110,8 +1160,16 @@ function AP:gmcp(name, data)
     self:on_room(data)
   elseif name == "Dungeon.Map" or name == "Dungeon.Room" then
     if name == "Dungeon.Map" then
+      local same_run = self.run_id ~= nil and self.run_id == data.run
       if self.run_id ~= data.run or self.floor ~= data.floor then
-        if self.floor and self.floor ~= data.floor then self:reset_floor() end
+        if self.floor and self.floor ~= data.floor then
+          if same_run and next(self.rooms or {}) ~= nil then
+            self:save_floor_state(self.floor)
+          end
+          if not (same_run and self:restore_floor_state(data.floor)) then
+            self:reset_floor()
+          end
+        end
         if not self.in_run then
           self.run_started_at = self:now()
           self:say("in the run: " .. tostring(data.name or ""))
@@ -1131,6 +1189,11 @@ function AP:gmcp(name, data)
       if rnum and r.kind and (r.kind ~= "room" or self.kinds[rnum] == nil) then
         self.kinds[rnum] = r.kind
       end
+      if rnum and r.visited == true then
+        self.visited[rnum] = true
+        self.run_visited = self.run_visited or {}
+        self.run_visited[rnum] = true
+      end
     end
     if data.num and data.kind then
       local rnum = tonumber(data.num)
@@ -1140,6 +1203,7 @@ function AP:gmcp(name, data)
     end
   elseif name == "Dungeon.End" then
     if data.reason == "floor" then
+      self:save_floor_state(tonumber(data.floor) or self.floor)
       self:reset_floor()
       self.floor = (tonumber(data.floor) or self.floor or 0) + 1
     elseif self.boss_slain or self.run_won then
@@ -1375,6 +1439,8 @@ function AP:on_room(data)
     end
     self.rooms[num] = { exits = exits, doors = doors }
     self.visited[num] = true
+    self.run_visited = self.run_visited or {}
+    self.run_visited[num] = true
     self.last_dungeon_room = num
     if type(data.name) == "string" then
       local low = data.name:lower()
