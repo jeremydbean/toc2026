@@ -30047,3 +30047,18 @@
 1797469442	cmd	DaBot	29	40075	dungeon.are	standing	77	0	-	compare	'wrathcrown helm'	A) Wrathcrown, a helm -- Rare, item level 29 // B) the Starless helm -- Legendary, item level 26 (worn) //                        A            B	-	+
 1797469442	cmd	DaBot	29	40074	dungeon.are	standing	77	0	-	north		A narrow crawlway //   The rock sweats, and the air tastes of iron and earth.  The floor is // slick with mud and the droppings of bats.	-	+
 1797469444	cmd	DaBot	29	40074	dungeon.are	standing	77	0	-	kill	foe	Your stab devastates A swamp troll! [-31] // Your stab hits A swamp troll. [-11] // A swamp troll parries your attack.	-	+
+1797469482	coin	DaBot	29	40074	dungeon.are	+2	loot	autoloot	corpse of A swamp troll	12690724054
+1797469482	coin	DaBot	29	40074	dungeon.are	+56	loot	(violence)	corpse of A swamp troll	12690724110
+1797469482	cmd	DaBot	29	40074	dungeon.are	standing	75	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 28 (6/19 cleared), 96 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 5532 experience, 270 quest points.	-	+
+1797469483	cmd	DaBot	29	40074	dungeon.are	standing	75	0	-	open	1.gift	That's not a container.	-	-
+1797469484	got	DaBot	29	40074	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797469484	cmd	DaBot	29	40074	dungeon.are	standing	75	0	-	get	key	You get a tarnished vault key.	-	-
+1797469485	cmd	DaBot	29	40073	dungeon.are	standing	75	0	-	north		A sloping shaft of loose scree //   Somewhere water runs, loud in the dark and never seen.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797469486	cmd	DaBot	29	40073	dungeon.are	standing	75	0	-	backstab	foe	Your backstab DISMEMBERS a goblin! [-47] // Your backstab DISEMBOWELS a goblin! [-44] // Your backstab devastates a goblin! [-30]	-	-
+1797469497	got	DaBot	29	40073	dungeon.are	39828	Battleworn sleeves	armor	29	296032	autoloot	corpse of a goblin
+1797469497	got	DaBot	29	40073	dungeon.are	39837	a mana draught	potion	29	148016	autoloot	corpse of a goblin
+1797469497	coin	DaBot	29	40073	dungeon.are	+2	loot	autoloot	corpse of a goblin	12690724112
+1797469497	coin	DaBot	29	40073	dungeon.are	+54	loot	(violence)	corpse of a goblin	12690724166
+1797469497	cmd	DaBot	29	40073	dungeon.are	standing	74	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 28 (7/19 cleared), 96 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5649 experience, 270 quest points.	-	+
+1797469498	cmd	DaBot	29	40072	dungeon.are	standing	74	0	-	north		A narrow crawlway //   The ceiling drops so low here that you must stoop.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797469499	cmd	DaBot	29	40072	dungeon.are	standing	75	0	-	kill	foe	A goblin dodges your attack. // A goblin parries your attack. // Your stab DISEMBOWELS a goblin! [-42]	-	-

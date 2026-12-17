@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797469452
+LogO 1797469498
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 91995
+Plyd 92041
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 215 347 29
-MeleeRatio 1360 347
+SkillDamage 204 349 29
+MeleeRatio 1378 349
 Scro 22
 Room 39800
 Dungeon 82 1797469199 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  479 626 703 902 382 382
+HMV  472 626 707 902 382 382
 NewGold 196
 NewPlat 12686
-NewCopp 2552
+NewCopp 2666
 NewSilv 27615
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2702
+AchKills 2704
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797469452
+LastOut  1797469498
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3217
-Exp  67103
+Exp  67361
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -318,9 +318,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  27  24   9  26          0          0
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'haste'   0  57   3   2    2097152          0
+AffD 'luck'  27  23   9  26          0          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'   0  56   3   2    2097152          0
 End
 
 #O
@@ -1006,7 +1006,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 3 0 0
+Val  0 0 2 0 0
 End
 
 #O
@@ -3881,6 +3881,39 @@ ExDe wrathcrown helm rare provenance~ Wrathcrown, a helm, item level 29.
 Quality: rare; made for a thief.
 Found by DaBot on floor 3 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469434000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name battleworn sleeves junk~
+ShD  Battleworn sleeves~
+Desc Battleworn sleeves lie here.~
+Wear -1
+Lev  29
+Cost 296032
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe battleworn sleeves junk provenance~ Battleworn sleeves, item level 29.
+Quality: junk; made for a mage.
+Found by DaBot on floor 3 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469497000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  29
+Cost 148016
+Cond 100
+Repd 0
+Val  29 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
