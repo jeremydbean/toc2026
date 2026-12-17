@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797520960
+LogO 1797521007
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 143354
+Plyd 143401
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 205 931 53
-MeleeRatio 1764 931
+SkillDamage 340 934 53
+MeleeRatio 1868 934
 Scro 22
 Room 39800
 Dungeon 94 1797521589 20804 404 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1820 1820 1558 1558 550 550
+HMV  1796 1796 1558 1558 550 550
 NewGold 34
 NewPlat 16045
-NewCopp 2502
+NewCopp 2816
 NewSilv 0
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3321
+AchKills 3324
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797520960
+LastOut  1797521007
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1629
-Exp  151748
+Exp  152080
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -251,9 +251,9 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -6
 Alig  -1000
-Hit   32
-Dam   63
-ACs 13 13 13 13
+Hit   25
+Dam   62
+ACs 21 21 21 21
 Attr 13 13 13 13 13 9
 AMod 3 10 10 14 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -319,10 +319,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  50   0   4  19          0          0
-AffD 'bless'  50   0   7  18          0          0
-AffD 'haste'  31  58   4   2    2097152          0
-AffD 'sanctuary'  24  58   0   0        128          0
+AffD 'haste'  31  57   4   2    2097152          0
+AffD 'sanctuary'  24  57   0   0        128          0
 End
 
 #O
@@ -5461,7 +5459,7 @@ Name cuff breas magic~
 ShD  a cuff of Breas~
 Desc A cuff of Breas lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  53
 Cost 28662612
 Cond 100
@@ -5882,6 +5880,42 @@ Cond 100
 Repd 0
 Val  53 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name grim cuff magic~
+ShD  a Grim cuff~
+Desc A Grim cuff lies here.~
+ExtF 64
+Wear 14
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 3 19 0 0
+ExDe grim cuff magic provenance~ a Grim cuff, item level 53.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Burning Below (run 94), 2026-12-17; serial 1797520996000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
