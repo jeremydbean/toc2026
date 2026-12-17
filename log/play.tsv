@@ -32299,3 +32299,9 @@
 1797530319	cmd	DaBot	55	40043	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (9/21 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
 1797530320	cmd	DaBot	55	40049	dungeon.are	standing	100	0	-	north		A low winding tunnel //   Old bones lie in a heap, cracked open for the marrow.  Veins of pale // quartz catch what little light there is.	-	+
 1797530321	cmd	DaBot	55	40049	dungeon.are	standing	100	0	-	kill	foe	Your slash >>> ANNIHILATES <<< a goblin captain! [-241] // A goblin captain dodges your attack. // A goblin captain parries your attack.	-	+
+1797530336	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=40 mobs_fought=37 secs=900
+1797530336	coin	DaBot	55	40049	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	19114579671
+1797530336	coin	DaBot	55	40049	dungeon.are	+104	loot	(violence)	corpse of a goblin captain	19114579775
+1797530337	cmd	DaBot	55	40049	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (10/21 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797530338	cmd	DaBot	55	40052	dungeon.are	standing	100	0	-	east		A shaft going down //   The walls are scored with claw marks, some of them fresh.  The rock // sweats, and the air tastes of iron and earth.  A black shaft drops away	-	+
+1797530339	cmd	DaBot	55	40052	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Durnak Shield of the Deep! [-159] // Your backstab >>> ANNIHILATES <<< Durnak Shield of the Deep! [-212] // Your backstab misses Durnak Shield of the Deep. [-0]	-	-
