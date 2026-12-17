@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797476654
+LogO 1797476704
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 99048
+Plyd 99098
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 122 546 43
-MeleeRatio 1446 546
+SkillDamage 161 549 43
+MeleeRatio 1404 549
 Scro 22
 Room 39800
 Dungeon 87 1797476805 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1614 1637 242 1284 480 480
-NewGold 838
-NewPlat 12925
-NewCopp 2831
-NewSilv 2973
+HMV  1547 1607 245 1284 480 480
+NewGold 903
+NewPlat 12928
+NewCopp 3111
+NewSilv 3054
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2921
+AchKills 2924
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -200,7 +200,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797476654
+LastOut  1797476704
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,7 +212,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5328
-Exp  100489
+Exp  100789
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -246,13 +246,13 @@ Prac 41
 Trai 10
 Tutorial 1 2025279
 TutSchool 1
-Save  -13
+Save  -10
 Alig  -1000
-Hit   36
-Dam   34
+Hit   41
+Dam   38
 ACs 71 71 71 71
 Attr 13 13 13 13 13 9
-AMod 3 10 10 10 13 9
+AMod 2 10 10 10 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -316,11 +316,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  39  58   3   2    2097152          0
-AffD 'bless'  39  30  -5  24          0          0
-AffD 'bless'  37  30   5  18          0          0
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'luck'  36   4   9  26          0          0
+AffD 'haste'  39  57   3   2    2097152          0
+AffD 'bless'  39  29  -5  24          0          0
+AffD 'bless'  36  29   5  18          0          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'luck'  36   3   9  26          0          0
 End
 
 #O
@@ -412,7 +412,7 @@ Name ravenedge branani morning star epic~
 ShD  Ravenedge of Branani~
 Desc Ravenedge of Branani lies here.~
 ExtF 192
-Wear 16
+Wear -1
 Lev  29
 Cost 1776192
 Cond 100
@@ -497,7 +497,7 @@ Name gravefang elestair war axe epic~
 ShD  Gravefang of Elestair~
 Desc Gravefang of Elestair lies here.~
 ExtF 192
-Wear -1
+Wear 16
 Lev  37
 Cost 3397932
 Cond 100
@@ -4616,6 +4616,57 @@ Cond 100
 Repd 0
 Val  43 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sound dirk common~
+ShD  a Sound dirk~
+Desc A Sound dirk lies here.~
+Wear -1
+Lev  43
+Cost 658158
+Cond 100
+Repd 0
+Val  2 4 9 2 0
+ExDe sound dirk common provenance~ a Sound dirk, item level 43.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476659000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  43
+Cost 329079
+Cond 100
+Repd 0
+Val  43 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name frayed dirk junk~
+ShD  a Frayed dirk~
+Desc A Frayed dirk lies here.~
+Wear -1
+Lev  43
+Cost 658158
+Cond 100
+Repd 0
+Val  2 4 5 2 0
+ExDe frayed dirk junk provenance~ a Frayed dirk, item level 43.
+Quality: junk; made for a mage.
+Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476677000.
+~
 End
 
 #STASH
