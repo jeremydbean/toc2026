@@ -36761,3 +36761,26 @@
 1797543434	cmd	DaBot	55	40193	dungeon.are	standing	95	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (2/17 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797543435	cmd	DaBot	55	40196	dungeon.are	standing	95	0	-	north		A wide grotto //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.	-	+
 1797543436	cmd	DaBot	55	40196	dungeon.are	standing	95	0	-	kill	foe	An iron golem parries your attack. // An iron golem parries your attack. // Your stab <<< ERADICATES >>> An iron golem! [-167]	-	+
+1797543455	got	DaBot	55	40196	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of An iron golem
+1797543455	coin	DaBot	55	40196	dungeon.are	+14870000	loot	autoloot	corpse of An iron golem	24016669798
+1797543455	coin	DaBot	55	40196	dungeon.are	+2	loot	autoloot	corpse of An iron golem	24016669800
+1797543455	coin	DaBot	55	40196	dungeon.are	+106	loot	(violence)	corpse of An iron golem	24016669906
+1797543455	cmd	DaBot	55	40196	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (3/17 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797543456	cmd	DaBot	55	40198	dungeon.are	standing	98	0	-	north		A den strewn with gnawed bones //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797543468	cmd	DaBot	55	40198	dungeon.are	fighting	89	0	fight	kill	foe	You do the best you can!	-	-
+1797543476	got	DaBot	55	40198	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of An iron golem
+1797543476	coin	DaBot	55	40198	dungeon.are	+14870000	loot	autoloot	corpse of An iron golem	24031539906
+1797543476	coin	DaBot	55	40198	dungeon.are	+2	loot	autoloot	corpse of An iron golem	24031539908
+1797543476	coin	DaBot	55	40198	dungeon.are	+110	loot	(violence)	corpse of An iron golem	24031540018
+1797543476	cmd	DaBot	55	40198	dungeon.are	standing	87	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (4/17 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797543477	item	DaBot	55	40198	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797543477	cmd	DaBot	55	40198	dungeon.are	standing	87	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797543478	cmd	DaBot	55	40201	dungeon.are	standing	88	0	-	east		A muddy stream bank //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797543480	got	DaBot	55	40201	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of a Giant
+1797543480	coin	DaBot	55	40201	dungeon.are	+14870000	loot	autoloot	corpse of a Giant	24046410018
+1797543480	coin	DaBot	55	40201	dungeon.are	+2	loot	autoloot	corpse of a Giant	24046410020
+1797543480	coin	DaBot	55	40201	dungeon.are	+108	loot	backstab	corpse of a Giant	24046410128
+1797543480	cmd	DaBot	55	40201	dungeon.are	standing	88	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a Giant instantly!  *FATALITY* // A Giant hits the ground ... DEAD. // You get a draught of deep healing from corpse of a Giant.	-	+
+1797543482	cmd	DaBot	55	40204	dungeon.are	standing	88	0	-	east		A wide grotto //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797543483	cmd	DaBot	55	40201	dungeon.are	standing	88	0	-	west		A muddy stream bank //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797543485	cmd	DaBot	55	40201	dungeon.are	standing	88	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
