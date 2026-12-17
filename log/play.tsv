@@ -36883,3 +36883,24 @@
 1797543778	cmd	DaBot	55	40233	dungeon.are	standing	99	0	-	east		A narrow crawlway //   Old bones lie in a heap, cracked open for the marrow.  Pale fungus glows // faintly in the seams of the rock.	-	+
 1797543780	cmd	DaBot	55	40228	dungeon.are	standing	99	0	-	west		A muddy stream bank //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.	-	+
 1797543781	cmd	DaBot	55	40228	dungeon.are	standing	99	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797543783	cmd	DaBot	55	40233	dungeon.are	standing	99	0	-	east		A narrow crawlway //   Old bones lie in a heap, cracked open for the marrow.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797543785	cmd	DaBot	55	40233	dungeon.are	standing	99	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797543786	cmd	DaBot	55	40233	dungeon.are	standing	99	0	-	backstab	foe	Your backstab <<< ERADICATES >>> An iron golem! [-194] // Your backstab does UNSPEAKABLE things to An iron golem! [-369] // Your backstab does UNSPEAKABLE things to An iron golem! [-365]	-	-
+1797543797	got	DaBot	55	40233	dungeon.are	39831	a Rusted sash	armor	55	14872110	autoloot	corpse of An iron golem
+1797543797	coin	DaBot	55	40233	dungeon.are	+2	loot	autoloot	corpse of An iron golem	24209981219
+1797543797	coin	DaBot	55	40233	dungeon.are	+106	loot	(violence)	corpse of An iron golem	24209981325
+1797543797	cmd	DaBot	55	40233	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (2/22 cleared), 108 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797543815	got	DaBot	55	40233	dungeon.are	39826	Sturdy boots	armor	55	14872110	autoloot	corpse of a goblin captain
+1797543815	coin	DaBot	55	40233	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	24209981327
+1797543815	coin	DaBot	55	40233	dungeon.are	+104	loot	(violence)	corpse of a goblin captain	24209981431
+1797543815	cmd	DaBot	55	40233	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (3/22 cleared), 108 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797543816	got	DaBot	55	40233	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797543816	cmd	DaBot	55	40233	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797543818	cmd	DaBot	55	40234	dungeon.are	standing	100	0	-	east		A glittering crystal pocket //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797543819	cmd	DaBot	55	40234	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a goblin captain! [-277] // Your backstab misses a goblin captain. [-0] // Your backstab does UNSPEAKABLE things to a goblin captain! [-328]	-	-
+1797543827	coin	DaBot	55	40234	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	24209981433
+1797543827	coin	DaBot	55	40234	dungeon.are	+104	loot	(violence)	corpse of a goblin captain	24209981537
+1797543827	cmd	DaBot	55	40234	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (4/22 cleared), 107 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797543828	cmd	DaBot	55	40235	dungeon.are	standing	100	0	-	east		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.  A faint draught stirs along	-	+
+1797543830	cmd	DaBot	55	40235	dungeon.are	standing	100	0	-	kill	foe	An iron golem parries your attack. // Your stab *** DEVASTATES *** An iron golem! [-73] // An iron golem dodges your attack.	-	-
+1797543836	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=32 mobs_fought=31 secs=900
