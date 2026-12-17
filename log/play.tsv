@@ -59753,3 +59753,26 @@
 1797468780	cmd	DaBot	28	40032	dungeon.are	standing	67	0	-	cast	'lure' west	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
 1797468782	cmd	DaBot	28	40032	dungeon.are	standing	67	0	-	cast	'lure' west	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
 1797468784	cmd	DaBot	28	40048	dungeon.are	standing	67	0	-	west		A glittering crystal pocket //   Old bones lie in a heap, cracked open for the marrow.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797468785	cmd	DaBot	28	40048	dungeon.are	standing	67	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797468786	cmd	DaBot	28	40048	dungeon.are	standing	67	0	-	kill	foe	Your stab grazes the giant. [-6] // The giant dodges your attack. // The giant parries your attack.	-	-
+1797468824	coin	DaBot	28	40048	dungeon.are	+1000000	loot	autoloot	corpse of the giant	12685659914
+1797468824	coin	DaBot	28	40048	dungeon.are	+7000	loot	autoloot	corpse of the giant	12685666914
+1797468824	coin	DaBot	28	40048	dungeon.are	+42	loot	autoloot	corpse of the giant	12685666956
+1797468824	coin	DaBot	28	40048	dungeon.are	+320000	loot	autoloot	corpse of the giant	12685986956
+1797468824	coin	DaBot	28	40048	dungeon.are	+52	loot	(violence)	corpse of the giant	12685987008
+1797468824	cmd	DaBot	28	40048	dungeon.are	standing	61	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (13/20 cleared), 107 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468825	cmd	DaBot	28	40049	dungeon.are	standing	61	0	-	south		A narrow crawlway //   Pale fungus glows faintly in the seams of the rock.  A crude fire pit // holds ashes that are not quite cold.  A faint draught stirs along one	-	+
+1797468826	got	DaBot	28	40049	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the cyclops
+1797468826	got	DaBot	28	40049	dungeon.are	39837	a mana draught	potion	28	142912	autoloot	corpse of the cyclops
+1797468826	coin	DaBot	28	40049	dungeon.are	+2	loot	autoloot	corpse of the cyclops	12685987010
+1797468826	coin	DaBot	28	40049	dungeon.are	+54	loot	backstab	corpse of the cyclops	12685987064
+1797468826	cmd	DaBot	28	40049	dungeon.are	standing	61	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing the cyclops instantly!  *FATALITY* // You receive 133 experience points. // The cyclops hits the ground ... DEAD.	-	+
+1797468829	cmd	DaBot	28	40049	dungeon.are	standing	61	0	-	unlock	chest	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1797468829	cmd	DaBot	28	40049	dungeon.are	standing	61	0	-	open	chest	It's locked.	-	-
+1797468829	cmd	DaBot	28	40049	dungeon.are	standing	61	0	-	get	all chest	The chest is closed.	-	-
+1797468829	cmd	DaBot	28	40048	dungeon.are	standing	61	0	-	north		A glittering crystal pocket //   Old bones lie in a heap, cracked open for the marrow.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797468831	cmd	DaBot	28	40032	dungeon.are	standing	61	0	-	east		A cave of dripping stone //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797468832	cmd	DaBot	28	40030	dungeon.are	standing	61	0	-	east		The foot of the scree //   Stalactites hang from the ceiling like teeth, dripping slowly.  Loose // stones shift underfoot, and the sound echoes away.  The way you came in	-	+
+1797468833	cmd	DaBot	28	40035	dungeon.are	standing	61	0	-	south		A treacherous passage //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.  The ledge here is undercut and	-	+
+1797468834	cmd	DaBot	28	40050	dungeon.are	standing	60	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-4] // A muddy stream bank	-	+
+1797468836	cmd	DaBot	28	40050	dungeon.are	standing	60	0	-	backstab	foe	Your backstab *** DEVASTATES *** the rock wolf! [-61] // Your backstab misses the rock wolf. [-0] // Your backstab *** DEVASTATES *** the rock wolf! [-65]	-	-
