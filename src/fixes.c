@@ -357,6 +357,89 @@ static bool fix_shout_ban_bit( CHAR_DATA *ch )
     return true;
 }
 
+/* Whether sn belongs to any group other than `skip_gn` that ch knows. */
+static bool fix_spell_in_other_known_group( const CHAR_DATA *ch, int sn, int skip_gn )
+{
+    int gn, i;
+
+    if ( sn <= 0 || sn >= MAX_SKILL || skill_table[sn].name == NULL )
+        return false;
+    for ( gn = 0; gn < MAX_GROUP; gn++ )
+    {
+        if ( gn == skip_gn || !ch->pcdata->group_known[gn] || group_table[gn].name == NULL )
+            continue;
+        for ( i = 0; i < MAX_IN_GROUP && group_table[gn].spells[i] != NULL; i++ )
+            if ( !str_cmp( group_table[gn].spells[i], skill_table[sn].name ) )
+                return true;
+    }
+    return false;
+}
+
+/* Arcane studies was restricted to mages and clerics (owner, 2026-12-16).
+   Remove it and its spells from any non-mage/non-cleric who does not have
+   them from another known group (e.g. cleric/mage guild or prior life), and
+   refund the 8 trains plus estimated practices spent on those spells. */
+static bool fix_arcane_studies( CHAR_DATA *ch )
+{
+    static const char *const spells[] = {
+        "earthquake", "plague", "harm", "major globe", "vortex"
+    };
+    int gn, i, removed = 0, trains = 0, pracs = 0;
+    bool had_group = false;
+
+    if ( ch->class == CLASS_MAGE || ch->class == CLASS_CLERIC )
+        return false;
+    gn = group_lookup( "arcane studies" );
+    if ( gn >= 0 && ch->pcdata->group_known[gn] )
+    {
+        ch->pcdata->group_known[gn] = false;
+        had_group = true;
+        trains = 8;
+        ch->train = sh_int_clamp( ch->train + trains );
+    }
+    for ( i = 0; i < (int)( sizeof(spells) / sizeof(spells[0]) ); i++ )
+    {
+        int sn = skill_lookup( spells[i] );
+
+        if ( sn <= 0 || ch->pcdata->learned[sn] <= 0 )
+            continue;
+        if ( ch->pcdata->granted[sn] )
+            continue;
+        if ( fix_spell_in_other_known_group( ch, sn, gn ) )
+            continue;
+        if ( had_group && ch->pcdata->learned[sn] > 1 )
+        {
+            int step = UMAX( 10, int_app[get_curr_stat( ch, STAT_INT )].learn );
+            int spent = ( ch->pcdata->learned[sn] - 1 + step - 1 ) / step;
+
+            pracs += spent;
+        }
+        ch->pcdata->learned[sn] = 0;
+        removed++;
+    }
+    if ( !had_group && removed == 0 )
+        return false;
+    if ( pracs > 0 )
+        ch->practice = sh_int_clamp( ch->practice + pracs );
+    {
+        char buf[MAX_STRING_LENGTH];
+
+        if ( trains > 0 || pracs > 0 )
+            snprintf( buf, sizeof(buf),
+                      "{0BA correction:{00 Arcane Studies is now for mages and clerics only.  "
+                      "It has been removed from your character, and %d train%s and %d practice%s "
+                      "have been refunded.\n\r",
+                      trains, trains == 1 ? "" : "s",
+                      pracs, pracs == 1 ? "" : "s" );
+        else
+            snprintf( buf, sizeof(buf),
+                      "{0BA correction:{00 Arcane Studies spells are now for mages and clerics only "
+                      "and have been removed from your character.\n\r" );
+        send_to_char( buf, ch );
+    }
+    return true;
+}
+
 static const PLAYER_FIX player_fixes[] =
 {
     /* Creation gave every new non-mage the mage's starting groups,
@@ -408,6 +491,10 @@ static const PLAYER_FIX player_fixes[] =
        immortal can be shout-banned by a higher one. */
     { "20261201-shout-ban", "a shout ban saved in the old shouts-off bit",
       fix_shout_ban_bit, true },
+    /* Arcane studies restricted to mages and clerics (owner, 2026-12-16):
+       remove from non-mage/cleric characters and refund trains/practices. */
+    { "20261216-arcane-studies", "arcane studies removed from non-mage/cleric with refund",
+      fix_arcane_studies, true },
 };
 
 #define PLAYER_FIX_COUNT ( (int)( sizeof(player_fixes) / sizeof(player_fixes[0]) ) )

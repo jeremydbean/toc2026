@@ -4787,14 +4787,12 @@ const   struct  group_type      group_table     [MAX_GROUP]     =
      * enhancement" and the monk never has the spell.
      */
     /*
-     * Spells the class sheet gives a mage, thief or warrior a level for
-     * that no group of theirs held, so nobody could ever learn them (owner,
-     * 2026-10-04: cross-class spells can be taught). Dawn the Wand Maker
-     * sells it in any guild. The spells HELP keeps to one class -- the
-     * necromancer's, M/M's and C/C's own -- are not in it.
+     * Cross-class arcane spells (earthquake, plague, harm, major globe,
+     * vortex), restricted to mages and clerics (owner, 2026-12-16). Dawn
+     * the Wand Maker sells it to mages and clerics of any guild.
      */
     {
-	"arcane studies",         { 6, -1, 8, 8, -1, -1 },
+	"arcane studies",         { 6, 6, -1, -1, -1, -1 },
 	{
 	  "earthquake",      "plague",           "harm",
 	  "major globe",     "vortex"

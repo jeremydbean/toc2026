@@ -58,7 +58,11 @@ class SourceTests(unittest.TestCase):
 class LiveTests(unittest.TestCase):
     def test_any_guild_buys_from_dawn_and_a_traitor_is_refused(self) -> None:
         with LiveMud() as mud:
-            # A warrior in the warriors' guild: never let into the University.
+            # A mage in the warriors' guild: Dawn serves any guild, and arcane
+            # studies is for mages and clerics only (owner, 2026-12-16).
+            make(mud, "Zfmage", Cla=0, Gui=3, Levl=10, Trai=20, Room=DAWN_ROOM)
+            # A warrior in the warriors' guild: Dawn serves any guild, but
+            # arcane studies is not offered to warriors.
             make(mud, "Zfwarrior", Cla=3, Gui=3, Levl=10, Trai=20, Room=DAWN_ROOM)
             # Away from the guild guard at DAWN_ROOM, who knocks a traitor
             # into the wall before any trainer could refuse one.
@@ -66,7 +70,7 @@ class LiveTests(unittest.TestCase):
                  Room=QUIET, Act=PLR_TRAITOR)
             make(mud, "Zfstaff", Levl=70, Room=QUIET)
             with mud.connect(timeout=120) as pc:
-                login(pc, "Zfwarrior", PW)
+                login(pc, "Zfmage", PW)
                 pc.sync("scroll 0")
                 self.assertIn("The wand maker is here", pc.sync("look"))
                 listed = pc.sync("gain list")
@@ -79,7 +83,16 @@ class LiveTests(unittest.TestCase):
                 pc.send("quit")
                 self.assertTrue(pc.wait_closed())
             self.assertIn("'vortex'",
-                          (mud.player_dir / "Zfwarrior").read_text(encoding="latin-1"))
+                          (mud.player_dir / "Zfmage").read_text(encoding="latin-1"))
+
+            with mud.connect(timeout=120) as pc:
+                login(pc, "Zfwarrior", PW)
+                pc.sync("scroll 0")
+                listed = pc.sync("gain list")
+                self.assertNotIn("only train members", listed)
+                self.assertNotIn("arcane studies", listed, listed)
+                pc.send("quit")
+                self.assertTrue(pc.wait_closed())
 
             with mud.connect(timeout=120) as staff, mud.connect(timeout=120) as pc:
                 login(staff, "Zfstaff", PW)
