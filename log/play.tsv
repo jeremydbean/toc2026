@@ -33767,3 +33767,13 @@
 1797535062	cmd	DaBot	55	40206	dungeon.are	standing	100	0	-	north		A flooded corridor //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The floor is slick with green slime.  The water here hides sudden drops	-	+
 1797535063	cmd	DaBot	55	40207	dungeon.are	standing	99	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. [-3] // A weed-choked corridor	-	+
 1797535065	cmd	DaBot	55	40207	dungeon.are	standing	99	0	-	kill	foe	The kraken parries your attack. // The kraken parries your attack. // The kraken dodges your attack.	-	+
+1797535078	coin	DaBot	55	40207	dungeon.are	+2	loot	autoloot	corpse of the kraken	20680243861
+1797535078	coin	DaBot	55	40207	dungeon.are	+108	loot	(violence)	corpse of the kraken	20680243969
+1797535079	cmd	DaBot	55	40207	dungeon.are	standing	100	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 55 (15/17 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797535080	cmd	DaBot	55	40208	dungeon.are	standing	100	0	-	east		A drowned chapel //   A tide line runs along the wall well above your head.  Small things dart // away through the water at your feet.	-	+
+1797535081	cmd	DaBot	55	40208	dungeon.are	standing	100	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a morkoth! [-203] // Your backstab does UNSPEAKABLE things to a morkoth! [-329] // Your backstab does UNSPEAKABLE things to a morkoth! [-295]	-	-
+1797535084	coin	DaBot	55	40208	dungeon.are	+2	loot	autoloot	corpse of a morkoth	20680243971
+1797535084	coin	DaBot	55	40208	dungeon.are	+102	loot	(violence)	corpse of a morkoth	20680244073
+1797535087	cmd	DaBot	55	40208	dungeon.are	standing	100	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 55 (16/17 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797535087	cmd	DaBot	55	40209	dungeon.are	standing	100	0	-	east		A stair going down //   The water here is very still and very black.  Shells crunch underfoot // among the bones of drowned things.  Worn steps lead down into deeper,	-	+
+1797535087	cmd	DaBot	55	40209	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Tybalt the Barred Way! [-288] // Your backstab does UNSPEAKABLE things to Tybalt the Barred Way! [-283] // Your backstab >>> ANNIHILATES <<< Tybalt the Barred Way! [-235]	-	-
