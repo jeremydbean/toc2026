@@ -31417,3 +31417,12 @@
 1797472657	cmd	DaBot	36	40114	dungeon.are	standing	100	0	-	south		The bandit lord's hall //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
 1797472659	cmd	DaBot	36	40114	dungeon.are	standing	100	0	-	backstab	foe	Your backstab MUTILATES Mag Redhand Queen of Thieves! [-40] // Your backstab ^^^ DESTROYS ^^^ Mag Redhand Queen of Thieves! [-90] // Your backstab *** DEVASTATES *** Mag Redhand Queen of Thieves! [-78]	-	-
 1797472681	cmd	DaBot	36	40114	dungeon.are	fighting	95	0	fight	equipment		You are using: // <worn on finger>    a signet of the Hawk // <worn on finger>    Wrathcoil, a signet	-	+
+1797472788	got	DaBot	36	40114	dungeon.are	39826	sabatons of the Hawk	armor	36	1102032	autoloot	corpse of Mag Redhand Queen of Thieves
+1797472788	got	DaBot	36	40114	dungeon.are	39912	a cut emerald	treasure	12	183744	autoloot	corpse of Mag Redhand Queen of Thieves
+1797472788	coin	DaBot	36	40114	dungeon.are	+1	loot	autoloot	corpse of Mag Redhand Queen of Thieves	12794665909
+1797472788	coin	DaBot	36	40114	dungeon.are	+70	loot	(violence)	corpse of Mag Redhand Queen of Thieves	12794665979
+1797472788	cmd	DaBot	36	40114	dungeon.are	standing	86	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 35 (14/19 cleared), 97 min left. // This run: +3.6 levels (cap 0), 8264 experience, 472 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797472789	cmd	DaBot	36	40114	dungeon.are	standing	86	0	-	open	1.gift	That's not a container.	-	-
+1797472789	item	DaBot	36	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=69 cond=100 inside=0	dungeon
+1797472789	item	DaBot	36	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=39 cond=100 inside=0	dungeon
+1797472789	cmd	DaBot	36	39800	dungeon.are	standing	86	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797472748
+LogO 1797472789
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 95291
+Plyd 95332
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,27 +75,27 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 289 443 36
-MeleeRatio 1552 443
+SkillDamage 265 444 36
+MeleeRatio 1537 444
 Scro 22
 Room 39800
-Dungeon 84 1797472562 20803 1600 817
-DRenown 904 904 0 20804 79 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+Dungeon 0 1797472562 20803 1600 817
+DRenown 914 914 0 20804 89 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
 DMastery cave 11
-DMastery bandit 3
+DMastery bandit 4
 DMastery forge 5
 DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1500 1591 42 1092 431 431
+HMV  1377 1591 42 1092 431 431
 NewGold 1453
 NewPlat 12780
-NewCopp 4908
+NewCopp 4979
 NewSilv 1310
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2811
+AchKills 2812
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -186,9 +186,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 41
+AchCount dungeon-runs 42
 AchCount dungeon-floors 93
-AchCount dungeon-bosses 41
+AchCount dungeon-bosses 42
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
 AchCount gems-combined 35
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797472748
+LastOut  1797472789
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,8 +209,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4080
-Exp  83489
+QuestPnts 4237
+Exp  84295
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -4454,6 +4454,37 @@ ExDe jerkin valhalla magic provenance~ a jerkin of Valhalla, item level 36.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of Fort Ransom (run 84), 2026-12-17; serial 1797472656000.
 ~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sabatons hawk magic~
+ShD  sabatons of the Hawk~
+Desc Sabatons of the Hawk lie here.~
+ExtF 64
+Wear -1
+Lev  36
+Cost 1102032
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 36 -1 2 18 0 0
+Affect -1 36 -1 1 2 0 0
+ExDe sabatons hawk magic provenance~ sabatons of the Hawk, item level 36.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of Fort Ransom (run 84), 2026-12-17; serial 1797472788000.
+~
+End
+
+#O
+Vnum 39912
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
 End
 
 #STASH
