@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797466881
+LogO 1797466946
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 24
 Tru  70
-Plyd 89424
+Plyd 89489
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 117 264 23
-MeleeRatio 1337 264
+SkillDamage 133 266 24
+MeleeRatio 1300 266
 Scro 22
 Room 39800
 Dungeon 81 1797467707 20803 1600 817
-DRenown 790 790 0 20804 25 20804 8 0 0 20804 2972 9 7 5 5 1 4 0 2 35 32 11 4 4 -
+DRenown 824 824 0 20804 29 20804 9 0 0 20804 2972 13 7 5 5 1 4 1 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  493 521 679 768 340 347
+HMV  482 521 681 768 344 347
 NewGold 75
 NewPlat 12671
-NewCopp 761
+NewCopp 991
 NewSilv 78
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2612
+AchKills 2617
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -187,17 +187,17 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 38
-AchCount dungeon-floors 87
+AchCount dungeon-floors 88
 AchCount dungeon-bosses 38
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
 AchCount gems-combined 33
 AchCount dungeon-hard 6
-AchCount dungeon-bounties 8
+AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797466881
+LastOut  1797466946
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -208,8 +208,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2441
-Exp  55227
+QuestPnts 2589
+Exp  55945
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -316,12 +316,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  23   6   2  19          0          0
-AffD 'bless'  21   6   4  18          0          0
-AffD 'curse'  16   8   2  24       1024          0
-AffD 'curse'  13   8  -2  18       1024          0
-AffD 'sanctuary'   9  54   0   0        128          0
-AffD 'haste'   7  54   3   2    2097152          0
+AffD 'bless'  23   5   2  19          0          0
+AffD 'bless'  21   5   4  18          0          0
+AffD 'curse'  16   7   2  24       1024          0
+AffD 'curse'  13   7  -2  18       1024          0
+AffD 'sanctuary'   9  59   0   0        128          0
+AffD 'haste'   7  59   3   2    2097152          0
 End
 
 #O
@@ -3824,7 +3824,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 49 0 0
+Val  0 0 48 0 0
 End
 
 #O
@@ -5866,6 +5866,61 @@ Cond 100
 Repd 0
 Val  23 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  24
+Cost 122496
+Cond 100
+Repd 0
+Val  24 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name mantle branani magic~
+ShD  a mantle of Branani~
+Desc A mantle of Branani lies here.~
+ExtF 64
+Wear -1
+Lev  24
+Cost 489984
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 24 -1 -2 24 0 0
+ExDe mantle branani magic provenance~ a mantle of Branani, item level 24.
+Quality: magic; made for a cleric.
+Found by DaBot on floor 1 of Blackrook Hold (run 81), 2026-12-17; serial 1797466883000.
+~
+End
+
+#O
+Vnum 39911
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #STASH
