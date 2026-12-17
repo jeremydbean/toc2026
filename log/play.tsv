@@ -35944,3 +35944,21 @@
 1797540641	cmd	DaBot	55	40246	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 55 (26/27 cleared), 102 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797540642	cmd	DaBot	55	40247	dungeon.are	standing	100	0	-	north		A stair of floating stones //   Light bends around the corners of the room and pools on the ceiling.  The // stone underfoot is cold and smooth, and holds no reflection.  Stepping	-	+
 1797540643	cmd	DaBot	55	40247	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses Garrick the Unbending. [-0]	-	-
+1797540758	got	DaBot	55	40247	dungeon.are	39823	a Grim breastplate of the Bear	armor	55	29744220	autoloot	corpse of Garrick the Unbending
+1797540758	coin	DaBot	55	40247	dungeon.are	+14870000	loot	autoloot	corpse of Garrick the Unbending	22731375652
+1797540758	coin	DaBot	55	40247	dungeon.are	+1	loot	autoloot	corpse of Garrick the Unbending	22731375653
+1797540758	coin	DaBot	55	40247	dungeon.are	+110	loot	(violence)	corpse of Garrick the Unbending	22731375763
+1797540758	cmd	DaBot	55	40247	dungeon.are	standing	97	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 55 (27/27 cleared), 100 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
+1797540759	cmd	DaBot	55	40250	dungeon.are	standing	97	1	-	down		Found for you: a Sound robe. // Not an upgrade: -4% damage per round over Nighthide, a robe. // Found for you: greaves of the Hawk.	-	+
+1797540760	cmd	DaBot	55	40250	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797540762	cmd	DaBot	55	40251	dungeon.are	standing	97	0	-	east		A pocket of whispering dark //   Shards of rock hang in the air, turning slowly, never falling.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797540763	cmd	DaBot	55	40251	dungeon.are	standing	97	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Black Guardian! [-178] // Your backstab <<< ERADICATES >>> A Black Guardian! [-186] // Your backstab does UNSPEAKABLE things to A Black Guardian! [-334]	-	-
+1797540770	got	DaBot	55	40251	dungeon.are	39829	a Battleworn kite shield	armor	55	14872110	autoloot	corpse of A Black Guardian
+1797540770	got	DaBot	55	40251	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Black Guardian
+1797540770	coin	DaBot	55	40251	dungeon.are	+14870000	loot	autoloot	corpse of A Black Guardian	22746245763
+1797540770	coin	DaBot	55	40251	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	22746245765
+1797540770	coin	DaBot	55	40251	dungeon.are	+108	loot	(violence)	corpse of A Black Guardian	22746245873
+1797540770	cmd	DaBot	55	40251	dungeon.are	standing	99	0	-	dungeon		The Starless Reach, floor 4 of 4 at level 55 (1/20 cleared), 100 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Sereth Unmade the Last Astronomer: Extra Strong.	-	+
+1797540771	cmd	DaBot	55	40252	dungeon.are	standing	99	0	-	east		A Healing Room //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.  This is	-	+
+1797540772	cmd	DaBot	55	40253	dungeon.are	standing	99	0	-	east		A cavern lit by dead stars //   A whisper repeats your last words back to you, slightly wrong.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797540773	cmd	DaBot	55	40253	dungeon.are	standing	99	1	-	west		A champion Black Guardian lunges into your path before you can get away! // You parry a champion Black Guardian's attack.	-	-
