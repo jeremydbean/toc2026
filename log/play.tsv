@@ -36741,3 +36741,17 @@
 1797543293	cmd	DaBot	55	40181	dungeon.are	standing	96	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (12/18 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797543294	cmd	DaBot	55	40182	dungeon.are	standing	96	0	-	south		A shaft going down //   The floor is slick with mud and the droppings of bats.  The walls are // scored with claw marks, some of them fresh.  A black shaft drops away	-	+
 1797543295	cmd	DaBot	55	40182	dungeon.are	standing	96	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Kesh the Chained! [-294] // Your backstab >>> ANNIHILATES <<< Kesh the Chained! [-249] // Your backstab does UNSPEAKABLE things to Kesh the Chained! [-321]	-	-
+1797543392	got	DaBot	55	40182	dungeon.are	39833	a Rusted ring	armor	55	14872110	autoloot	corpse of Kesh the Chained
+1797543392	coin	DaBot	55	40182	dungeon.are	+14870000	loot	autoloot	corpse of Kesh the Chained	23972059469
+1797543392	coin	DaBot	55	40182	dungeon.are	+1	loot	autoloot	corpse of Kesh the Chained	23972059470
+1797543392	coin	DaBot	55	40182	dungeon.are	+110	loot	(violence)	corpse of Kesh the Chained	23972059580
+1797543392	cmd	DaBot	55	40182	dungeon.are	standing	94	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (13/18 cleared), 115 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797543393	cmd	DaBot	55	40190	dungeon.are	standing	94	1	-	down		Found for you: a Sturdy band. // Not an upgrade: -1% damage per round over Wrathcoil, a signet. // Found for you: a Superior bracer.	-	+
+1797543395	cmd	DaBot	55	40190	dungeon.are	standing	94	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797543396	cmd	DaBot	55	40193	dungeon.are	standing	94	0	-	north		A glittering crystal pocket //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.	-	+
+1797543397	cmd	DaBot	55	40193	dungeon.are	standing	94	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An iron golem! [-224] // Your backstab <<< ERADICATES >>> An iron golem! [-153] // Your backstab does UNSPEAKABLE things to An iron golem! [-314]	-	-
+1797543404	got	DaBot	55	40193	dungeon.are	39832	an armband of Valhalla	armor	55	29744220	autoloot	corpse of An iron golem
+1797543404	coin	DaBot	55	40193	dungeon.are	+14870000	loot	autoloot	corpse of An iron golem	23986929580
+1797543404	coin	DaBot	55	40193	dungeon.are	+2	loot	autoloot	corpse of An iron golem	23986929582
+1797543404	coin	DaBot	55	40193	dungeon.are	+104	loot	(violence)	corpse of An iron golem	23986929686
+1797543404	cmd	DaBot	55	40193	dungeon.are	fighting	96	0	fight	wear	'armband valhalla'	You stop using Emberband, an armband. // You wear an armband of Valhalla around your left wrist.	-	-
