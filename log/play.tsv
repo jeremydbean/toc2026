@@ -55963,3 +55963,44 @@
 1797509944	cmd	Alaric	57	13282	solace.are	standing	100	0	-	south		Outside the Inn of the Last Home. //   The Inn of the Last Home rests within the trunk of a huge vallenwood tree. // Warm laughter tumbles from the inn. The worn steps wind around the heavy	-	+
 1797509945	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
 1797509945	cmd	Alaric	57	13282	solace.are	standing	100	0	-	west		The door is closed.	-	-
+1797509946	cmd	Alaric	57	13282	solace.are	standing	100	0	-	open		Ok.	-	-
+1797509946	cmd	Alaric	57	13281	solace.are	standing	100	0	-	west		Inn of the Last Home. //   The Inn of the Last Home never changes. The polished wooden bar curves // around several living branches. An old man weaves stories in the corner and	-	+
+1797509946	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509948	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509948	cmd	Alaric	57	13282	solace.are	standing	100	0	-	east		Outside the Inn of the Last Home. //   The Inn of the Last Home rests within the trunk of a huge vallenwood tree. // Warm laughter tumbles from the inn. The worn steps wind around the heavy	-	+
+1797509948	cmd	Alaric	57	13292	solace.are	standing	100	0	-	north		Captain's Office. //   This is the office of the Captain of the Guard. Leather couches // and a solid marble desk sit against the far wall. A weapons	-	+
+1797509949	cmd	Alaric	57	13302	solace.are	standing	100	0	-	north		Captain's Meeting room. //   You are standing in the meeting room of the Captain of the Guard. This // is where he holds his administrative meetings and other official functions.	-	+
+1797509949	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509950	cmd	Alaric	57	13302	solace.are	standing	100	0	-	north		The doors is closed.	-	-
+1797509951	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509951	cmd	Alaric	57	13302	solace.are	standing	100	0	-	open		Ok.	-	-
+1797509952	cmd	Alaric	57	13312	solace.are	standing	100	0	-	north		Captain's Waiting Room. //   This is the Reception area for the Captain of the Guard.  A large portrait // of the Captain is on the north wall.  With the amount of extravagance and	-	+
+1797509952	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509953	cmd	Alaric	57	13312	solace.are	standing	100	0	-	open		Ok.	-	-
+1797509953	cmd	Alaric	57	13313	solace.are	standing	100	0	-	east		Administration Hallway //   The hallway is just as extravagant as all the others in this building. // Gem mosaics cover the walls, and intricate patterns are carved in the	-	+
+1797509953	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509955	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509955	cmd	Alaric	57	13314	solace.are	standing	100	0	-	east		Administration Hallway //   The hallway is just as extravagant as all the others in this building. // Gem mosaics cover the walls, and intricate patterns are carved in the	-	+
+1797509956	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509957	cmd	Alaric	57	13314	solace.are	standing	100	0	-	open		Ok.	-	-
+1797509957	cmd	Alaric	57	13304	solace.are	standing	100	0	-	south		Guards Room. //   There are many barrels and chests of food in here. All of it looks spoiled. // This is where the town guards hang out when not on duty.	-	+
+1797509958	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509959	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509959	got	Alaric	57	13304	solace.are	25039	The Amulet of Soulcrusher	trash	59	0	get	the floor
+1797509959	cmd	Alaric	57	13304	solace.are	standing	100	0	-	get	all	You get The Amulet of Soulcrusher.	-	-
+1797509960	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509961	area	Alaric	57	2497	dresden_xmas.are	solace.are	dresden_xmas.are	30	recall
+1797509961	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797509962	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509962	coin	Alaric	57	2497	dresden_xmas.are	+92477484	quests	aquest	-	34273332021
+1797509962	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=3942->3942 offered=35 daily=4->4 coin=+92477484 kill=15412914 streak=4 level=57 target=0
+1797509962	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	27	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Amulet of Soulcrusher to Questor Thews. // Questor Thews says 'Splendid - you've returned victorious!'	success:-	+
+1797509963	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509963	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	7	-	aquest	ga no	You safely collect 35 quest points.	-	-
+1797509964	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509965	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=244/1083 align=950 exp=252749 coin=329298436 bank=33944033585 qp=3977 prac=29 train=76 stash=93/350 remorts=3
+1797509965	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   327 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797509966	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509967	sightings	Alaric	57	2497	dresden_xmas.are	mob	201:1/0/0 4458:1/0/0 2434:3/0/0 4468:1/0/0 2411:1/0/0 4456:1/0/0 6003:2/0/0 13003:1/0/0 13001:1/0/0 13215:16/0/0 13241:1/0/0 13201:1/0/0 13228:1/0/0 13227:1/0/0 13206:1/0/0 13236:1/0/0 13235:1/0/0 13234:1/0/0 13233:1/0/0 13246:1/0/0 13245:1/0/0 13247:1/0/0 13204:4/0/0
+1797509967	sightings	Alaric	57	2497	dresden_xmas.are	item	25039:1/1
+1797509967	session	Alaric	57	2497	dresden_xmas.are	quit	58s	+0 levels	+0 exp	+92477484 copper	0 kills	0 deaths	1 quests	68 commands	0 refused	coin: quests 92p 47g 74s 84c	spent on: none	exp: none
