@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797469310
+LogO 1797469355
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 91853
+Plyd 91898
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 146 341 28
-MeleeRatio 1152 341
+SkillDamage 135 342 28
+MeleeRatio 1148 342
 Scro 22
 Room 39800
 Dungeon 82 1797469199 20803 1600 817
-DRenown 842 842 0 20804 47 20804 9 0 0 20804 2972 13 7 5 5 1 4 3 2 35 35 11 4 4 -
+DRenown 876 876 0 20804 51 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  510 613 725 874 375 375
-NewGold 117
-NewPlat 12684
-NewCopp 2116
-NewSilv 27444
+HMV  510 613 713 874 375 375
+NewGold 154
+NewPlat 12685
+NewCopp 2252
+NewSilv 27524
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2696
+AchKills 2697
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -187,17 +187,17 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 39
-AchCount dungeon-floors 90
+AchCount dungeon-floors 91
 AchCount dungeon-bosses 39
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
 AchCount gems-combined 33
 AchCount dungeon-hard 6
-AchCount dungeon-bounties 9
+AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797469310
+LastOut  1797469355
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -208,8 +208,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3068
-Exp  66132
+QuestPnts 3217
+Exp  66434
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -245,11 +245,11 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -1
 Alig  -1000
-Hit   18
-Dam   14
-ACs 59 59 59 59
+Hit   14
+Dam   15
+ACs 55 55 55 55
 Attr 13 13 13 13 13 9
-AMod 2 10 11 7 11 9
+AMod 2 10 11 9 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -318,11 +318,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  28   2   2  19          0          0
-AffD 'bless'  27   2   4  18          0          0
-AffD 'luck'  28  27   9  26          0          0
-AffD 'sanctuary'   0  46   0   0        128          0
-AffD 'haste'   0  46   3   2    2097152          0
+AffD 'bless'  28   1   2  19          0          0
+AffD 'bless'  27   1   4  18          0          0
+AffD 'luck'  27  26   9  26          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'   0  59   3   2    2097152          0
 End
 
 #O
@@ -1008,7 +1008,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 6 0 0
+Val  0 0 5 0 0
 End
 
 #O
@@ -2598,7 +2598,7 @@ Name oakgrip gauntlets rare~
 ShD  Oakgrip gauntlets~
 Desc Oakgrip gauntlets lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  24
 Cost 979968
 Cond 100
@@ -3724,6 +3724,40 @@ Val  8 8 8 8 0
 ExDe fine breastplate common provenance~ a Fine breastplate, item level 27.
 Quality: common; made for a thief.
 Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468525003.
+~
+End
+
+#O
+Vnum 39912
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name ashgrasp gauntlets rare~
+ShD  Ashgrasp gauntlets~
+Desc Ashgrasp gauntlets lie here.~
+ExtF 64
+Wear 9
+Lev  28
+Cost 1143296
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+Affect -1 28 -1 1 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 28 -1 1 5 0 0
+Affect -1 28 -1 1 1 0 0
+Affect -1 28 -1 2 2 0 0
+ExDe ashgrasp gauntlets rare provenance~ Ashgrasp gauntlets, item level 28.
+Quality: rare; made for a thief.
+Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469337000.
 ~
 End
 
