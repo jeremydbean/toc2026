@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797477897
+LogO 1797477902
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 46
 Tru  70
-Plyd 100291
+Plyd 100296
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -94,7 +94,7 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1006 1650 308 1364 494 501
+HMV  1015 1650 313 1364 501 501
 NewGold 1858
 NewPlat 12967
 NewCopp 7147
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797477897
+LastOut  1797477902
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -250,10 +250,10 @@ TutSchool 1
 Save  -10
 Alig  -1000
 Hit   40
-Dam   41
+Dam   37
 ACs 69 69 69 69
 Attr 13 13 13 13 13 9
-AMod 5 10 10 11 12 9
+AMod 2 10 10 11 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -317,13 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  45  22   9  26          0          0
-AffD 'giant strength'  43   0   4  19          0          0
-AffD 'giant strength'  41   0   3   1          0          0
-AffD 'haste'  36  49   3   2    2097152          0
-AffD 'bless'  35  11  -5  24          0          0
-AffD 'bless'  36  11   5  18          0          0
-AffD 'sanctuary'   0  49   0   0        128          0
+AffD 'luck'  45  21   9  26          0          0
+AffD 'haste'  36  48   3   2    2097152          0
+AffD 'bless'  35  10  -5  24          0          0
+AffD 'bless'  36  10   5  18          0          0
+AffD 'sanctuary'   0  48   0   0        128          0
 End
 
 #O

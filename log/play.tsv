@@ -33097,3 +33097,15 @@
 1797477897	item	DaBot	46	40112	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797477897	cmd	DaBot	46	39800	dungeon.are	standing	60	11	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797477901	cmd	DaBot	46	39800	dungeon.are	standing	60	0	-	compare	'sound signet'	A) a Sound signet -- Common, item level 45 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797477902	laid	-	0	0	-	1110	herb	37	a sprig of catnip	24242	crypt.are	scatter
+1797477902	laid	-	0	0	-	1111	component	80	a glass encased wing of a fairy	3908	dresden_xmas.are	scatter
+1797477903	cmd	DaBot	46	39800	dungeon.are	standing	61	0	-	compare	'sturdy torc'	A) a Sturdy torc -- Common, item level 45 // B) Doomcharm, a torc -- Rare, item level 12 (worn) //                        A            B	-	+
+1797477904	cmd	DaBot	46	39800	dungeon.are	standing	61	0	-	compare	'bonebinding belt'	A) Bonebinding, a belt -- Rare, item level 45 (+1 hidden) // B) the Deepdelver's girdle -- Legendary, item level 32 (worn) //                        A            B	-	+
+1797477906	cmd	DaBot	46	39800	dungeon.are	standing	61	0	-	compare	'champions sash fox'	A) a Champion's sash of the Fox -- Magic, item level 44 // B) the Deepdelver's girdle -- Legendary, item level 32 (worn) //                        A            B	-	+
+1797477907	cmd	DaBot	46	39800	dungeon.are	standing	61	0	-	compare	'lucky cuff'	A) a Lucky cuff -- Magic, item level 44 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797477909	cmd	DaBot	46	39800	dungeon.are	standing	61	0	-	compare	'battleworn mantle'	A) a Battleworn mantle -- Junk, item level 44 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797477910	cmd	DaBot	46	39800	dungeon.are	standing	61	0	-	compare	'grim gloves'	A) Grim gloves -- Magic, item level 44 // B) the Starless gauntlets -- Epic, item level 30 (worn) //                        A            B	-	+
+1797477912	cmd	DaBot	46	39800	dungeon.are	standing	61	0	-	compare	'rusted cloak'	A) a Rusted cloak -- Junk, item level 43 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797477913	cmd	DaBot	46	39800	dungeon.are	standing	61	0	-	compare	'grim leggings'	A) Grim leggings -- Magic, item level 44 // B) Grim greaves of Draga -- Magic, item level 22 (worn) //                        A            B	-	+
+1797477915	cmd	DaBot	46	39800	dungeon.are	standing	61	0	-	compare	'rusted sash'	A) a Rusted sash -- Junk, item level 44 // B) the Deepdelver's girdle -- Legendary, item level 32 (worn) //                        A            B	-	+
+1797477916	cmd	DaBot	46	39800	dungeon.are	standing	61	0	-	compare	'stormmantle cape'	A) Stormmantle, a cape -- Rare, item level 44 (+1 hidden) // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
