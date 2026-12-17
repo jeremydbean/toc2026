@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797536616
+LogO 1797536673
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 159010
+Plyd 159067
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1094 1000 55
-MeleeRatio 1562 1000
+SkillDamage 1044 1000 55
+MeleeRatio 1780 1000
 Scro 22
 Room 39800
 Dungeon 104 1797537272 20804 1374 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1873 1893 1612 1612 564 564
-NewGold 63
+HMV  1893 1893 1612 1612 564 564
+NewGold 4524
 NewPlat 21215
-NewCopp 2909
+NewCopp 3347
 NewSilv 8
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3929
+AchKills 3933
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797536616
+LastOut  1797536673
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52   1   4  19          0          0
-AffD 'bless'  51   1   7  18          0          0
-AffD 'haste'  31  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'bless'  51   0   4  19          0          0
+AffD 'bless'  51   0   7  18          0          0
+AffD 'haste'  31  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -8542,6 +8542,97 @@ ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536571000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name battleworn cloak junk~
+ShD  a Battleworn cloak~
+Desc A Battleworn cloak lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe battleworn cloak junk provenance~ a Battleworn cloak, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536572000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name plain dirk common~
+ShD  a Plain dirk~
+Desc A Plain dirk lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  2 5 10 2 0
+ExDe plain dirk common provenance~ a Plain dirk, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536649000.
+~
+End
+
+#O
+Vnum 39964
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH

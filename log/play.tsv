@@ -34268,3 +34268,24 @@
 1797536639	cmd	DaBot	55	40040	dungeon.are	standing	99	0	-	south		A collapsed sea cave //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.	-	+
 1797536640	cmd	DaBot	55	40041	dungeon.are	standing	99	0	-	south		A drowned chapel //   A broken statue lies on its side, half sunk in silt.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
 1797536641	cmd	DaBot	55	40041	dungeon.are	standing	99	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the kraken! [-196] // Your backstab does UNSPEAKABLE things to the kraken! [-254] // Your backstab does UNSPEAKABLE things to the kraken! [-301]	-	-
+1797536649	got	DaBot	55	40041	dungeon.are	39820	a Plain dirk	weapon	55	14872110	autoloot	corpse of the kraken
+1797536649	got	DaBot	55	40041	dungeon.are	39964	a flawless diamond	treasure	24	1224960	autoloot	corpse of the kraken
+1797536649	got	DaBot	55	40041	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the kraken
+1797536649	coin	DaBot	55	40041	dungeon.are	+2	loot	autoloot	corpse of the kraken	21260243823
+1797536649	coin	DaBot	55	40041	dungeon.are	+108	loot	(violence)	corpse of the kraken	21260243931
+1797536649	cmd	DaBot	55	40041	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (6/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797536650	cmd	DaBot	55	40042	dungeon.are	standing	99	0	-	east		A pool-filled chamber //   The water here is very still and very black.  Shells crunch underfoot // among the bones of drowned things.	-	+
+1797536652	cmd	DaBot	55	40042	dungeon.are	standing	99	0	-	backstab	foe	Your backstab misses the carnivorous whale. [-0] // Your backstab does UNSPEAKABLE things to the carnivorous whale! [-269] // Your backstab does UNSPEAKABLE things to the carnivorous whale! [-280]	-	-
+1797536661	got	DaBot	55	40042	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of the carnivorous whale
+1797536661	coin	DaBot	55	40042	dungeon.are	+2	loot	autoloot	corpse of the carnivorous whale	21260243933
+1797536661	coin	DaBot	55	40042	dungeon.are	+110	loot	(violence)	corpse of the carnivorous whale	21260244043
+1797536661	cmd	DaBot	55	40042	dungeon.are	standing	98	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (7/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797536663	cmd	DaBot	55	40043	dungeon.are	standing	98	0	-	north		A weed-choked corridor //   The walls are crusted with barnacles and pale coral.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1797536664	cmd	DaBot	55	40043	dungeon.are	standing	98	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ the undead captain! [-104] // Your stab ^^^ DESTROYS ^^^ the undead captain! [-81] // Your stab === OBLITERATES === the undead captain! [-123]	-	+
+1797536673	coin	DaBot	55	40043	dungeon.are	+2	loot	autoloot	corpse of the undead captain	21260244045
+1797536673	coin	DaBot	55	40043	dungeon.are	+102	loot	(violence)	corpse of the undead captain	21260244147
+1797536673	cmd	DaBot	55	40043	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (8/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797536673	item	DaBot	55	40043	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797536673	item	DaBot	55	40043	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797536674	cmd	DaBot	55	40044	dungeon.are	standing	100	0	-	north		A tidal cistern //   Shells crunch underfoot among the bones of drowned things.  The floor is // slick with green slime.	-	+
+1797536676	cmd	DaBot	55	40044	dungeon.are	standing	100	0	-	south		The undead captain lunges into your path before you can get away! // You parry the undead captain's attack.	-	-
