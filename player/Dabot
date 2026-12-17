@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797544758
+LogO 1797544806
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 166934
+Plyd 166982
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 204 1000 55
-MeleeRatio 1886 1000
+SkillDamage 150 1000 55
+MeleeRatio 2002 1000
 Scro 22
 Room 39800
 Dungeon 109 1797545753 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 2
-HMV  1641 1876 1612 1612 564 564
+HMV  1813 1876 1612 1612 564 564
 NewGold 36
 NewPlat 24623
-NewCopp 1013
+NewCopp 1335
 NewSilv 23
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4195
+AchKills 4198
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797544758
+LastOut  1797544806
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -254,10 +254,10 @@ TutSchool 1
 Save  -13
 Alig  -1000
 Hit   57
-Dam   63
+Dam   68
 ACs 29 29 29 29
 Attr 20 13 13 18 19 9
-AMod 17 10 10 11 13 0
+AMod 20 10 10 11 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,10 +321,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52  16  -6  24          0          0
-AffD 'bless'  44  16   6  18          0          0
-AffD 'haste'  49  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'giant strength'  55   9   5  19          0          0
+AffD 'giant strength'  55   9   3   1          0          0
+AffD 'bless'  52  15  -6  24          0          0
+AffD 'bless'  44  15   6  18          0          0
+AffD 'haste'  49  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -9900,6 +9902,36 @@ ExDe sound gloves common provenance~ Sound gloves, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 1 of The Mycelial Deep (run 109), 2026-12-17; serial 1797544731000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #STASH
