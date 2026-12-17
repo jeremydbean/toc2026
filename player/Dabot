@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797465532
+LogO 1797465603
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 88075
+Plyd 88146
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 168 236 21
-MeleeRatio 1122 236
+SkillDamage 139 238 21
+MeleeRatio 1152 238
 Scro 22
 Room 39800
 Dungeon 80 1797466195 20803 1600 817
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  335 460 543 684 326 326
+HMV  276 460 545 684 326 326
 NewGold 56
 NewPlat 12669
-NewCopp 1112
+NewCopp 1198
 NewSilv 84
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2578
+AchKills 2580
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797465532
+LastOut  1797465603
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -205,8 +205,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2177
-Exp  49514
+QuestPnts 2246
+Exp  50016
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -313,10 +313,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'curse'  18  30   2  24       1024          0
-AffD 'curse'  16  30  -2  18       1024          0
-AffD 'sanctuary'  15  57   0   0        128          0
-AffD 'haste'   9  57   3   2    2097152          0
+AffD 'curse'  18  29   2  24       1024          0
+AffD 'curse'  16  29  -2  18       1024          0
+AffD 'sanctuary'  14  59   0   0        128          0
+AffD 'haste'   9  59   3   2    2097152          0
 End
 
 #O
@@ -3819,7 +3819,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 71 0 0
+Val  0 0 70 0 0
 End
 
 #O
@@ -5777,6 +5777,51 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name kite shield ox magic~
+ShD  a kite shield of the Ox~
+Desc A kite shield of the Ox lies here.~
+ExtF 64
+Wear -1
+Lev  21
+Cost 428736
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+Affect -1 21 -1 1 5 0 0
+ExDe kite shield ox magic provenance~ a kite shield of the Ox, item level 21.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Overgrown Ziggurat (run 80), 2026-12-16; serial 1797465565000.
+~
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  21
+Cost 107184
+Cond 100
+Repd 0
+Val  21 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #STASH
