@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797479699
+LogO 1797479760
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 102093
+Plyd 102154
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 637 650 50
-MeleeRatio 1767 650
+SkillDamage 779 652 50
+MeleeRatio 1793 652
 Scro 22
 Room 39800
 Dungeon 89 1797480617 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1679 1722 408 1469 529 529
-NewGold 307
-NewPlat 13053
-NewCopp 1412
-NewSilv 212
+HMV  1723 1723 411 1475 529 529
+NewGold 381
+NewPlat 13060
+NewCopp 1736
+NewSilv 259
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3030
+AchKills 3032
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797479699
+LastOut  1797479760
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesQuest 0
 QuestPnts 6063
 Exp  115082
 Act  66812
-AfBy 2097792
+AfBy 2622080
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -247,13 +247,13 @@ Prac 69
 Trai 17
 Tutorial 1 2025279
 TutSchool 1
-Save  -4
+Save  -5
 Alig  -1000
-Hit   38
-Dam   36
+Hit   32
+Dam   44
 ACs 66 66 66 66
 Attr 13 13 13 13 13 9
-AMod 1 10 10 9 12 9
+AMod 4 10 10 9 15 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  49  24   9  26          0          0
-AffD 'haste'  33  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'luck'  49  23   9  26          0          0
+AffD 'haste'  33  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -921,7 +921,7 @@ Name brananis long watch pendant legendary~
 ShD  Branani's Long Watch~
 Desc Branani's Long Watch lies here.~
 ExtF 192
-Wear -1
+Wear 3
 Lev  50
 Cost 81120600
 Cond 100
@@ -1720,7 +1720,7 @@ Name doomcharm torc rare~
 ShD  Doomcharm, a torc~
 Desc Doomcharm, a torc lies here.~
 ExtF 64
-Wear 4
+Wear -1
 Lev  12
 Cost 244992
 Cond 99
@@ -1770,7 +1770,7 @@ Name nightmarch greaves rare~
 ShD  Nightmarch greaves~
 Desc Nightmarch greaves lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  13
 Cost 265408
 Cond 100
@@ -3715,7 +3715,7 @@ Name torc valhalla magic~
 ShD  a torc of Valhalla~
 Desc A torc of Valhalla lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  38
 Cost 1163256
 Cond 100
@@ -4100,7 +4100,7 @@ Name ravenmarch branani greaves epic~
 ShD  Ravenmarch of Branani~
 Desc Ravenmarch of Branani lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  42
 Cost 3857112
 Cond 100

@@ -33796,3 +33796,38 @@
 1797479699	laid	-	0	0	-	1359	herb	42	a marjoram plant	28117	azeroth.are	scatter
 1797479699	laid	-	0	0	-	1360	herb	39	a chervil leaf	28137	azeroth.are	scatter
 1797479702	cmd	DaBot	50	40034	dungeon.are	fighting	97	0	fight	wear	'Branani's Long Watch'	You stop using a torc of Valhalla. // You wear Branani's Long Watch around your neck.	-	-
+1797479706	cmd	DaBot	50	40034	dungeon.are	fighting	98	1	fight	inventory		You are carrying: // ( 8) a draught of deep mana //      greaves of the Boar	-	+
+1797479714	cmd	DaBot	50	40034	dungeon.are	fighting	99	0	fight	equipment		You are using: // <worn on finger>    a Grim band of the Hawk // <worn on finger>    Wrathcoil, a signet	-	+
+1797479719	cmd	DaBot	50	40034	dungeon.are	fighting	99	0	fight	remove	doomcharm	You stop using Doomcharm, a torc.	-	-
+1797479719	coin	DaBot	50	40034	dungeon.are	+4000000	loot	autoloot	corpse of A towering, black scaled demon	13060092612
+1797479719	coin	DaBot	50	40034	dungeon.are	+4400	loot	autoloot	corpse of A towering, black scaled demon	13060097012
+1797479719	coin	DaBot	50	40034	dungeon.are	+58	loot	autoloot	corpse of A towering, black scaled demon	13060097070
+1797479719	coin	DaBot	50	40034	dungeon.are	+220000	loot	autoloot	corpse of A towering, black scaled demon	13060317070
+1797479719	coin	DaBot	50	40034	dungeon.are	+92	loot	(violence)	corpse of A towering, black scaled demon	13060317162
+1797479719	cmd	DaBot	50	40034	dungeon.are	standing	99	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (4/18 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479720	cmd	DaBot	50	40034	dungeon.are	standing	99	1	-	inventory		You are carrying: // ( 8) a draught of deep mana //      greaves of the Boar	-	+
+1797479720	cmd	DaBot	50	40035	dungeon.are	standing	99	0	-	west		A crumbling causeway //   Pale lines of frost trace patterns no hand made on every surface.  Beyond // the edge of the floor there is nothing at all, not even darkness.  The	-	+
+1797479722	cmd	DaBot	50	40035	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ A Black Guardian! [-118] // Your backstab >>> ANNIHILATES <<< A Black Guardian! [-206] // Your backstab >>> ANNIHILATES <<< A Black Guardian! [-202]	-	-
+1797479725	coin	DaBot	50	40035	dungeon.are	+3000000	loot	autoloot	corpse of A Black Guardian	13063317162
+1797479725	coin	DaBot	50	40035	dungeon.are	+300	loot	autoloot	corpse of A Black Guardian	13063317462
+1797479725	coin	DaBot	50	40035	dungeon.are	+82	loot	autoloot	corpse of A Black Guardian	13063317544
+1797479725	coin	DaBot	50	40035	dungeon.are	+520000	loot	autoloot	corpse of A Black Guardian	13063837544
+1797479725	coin	DaBot	50	40035	dungeon.are	+92	loot	(violence)	corpse of A Black Guardian	13063837636
+1797479727	cmd	DaBot	50	40035	dungeon.are	standing	100	0	-	wear	night	You stop using Nighthide, a robe. // You wear Nightmail, a jerkin on your body.	-	-
+1797479728	cmd	DaBot	50	40035	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (5/18 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479728	cmd	DaBot	50	40036	dungeon.are	standing	98	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-3] // A floating causeway of black stone	-	+
+1797479728	cmd	DaBot	50	40036	dungeon.are	standing	98	0	-	west		Alas, you cannot go that way.	-	-
+1797479729	cmd	DaBot	50	40036	dungeon.are	standing	98	0	-	backstab	foe	Your backstab misses The Demi-Lich. [-0]	-	-
+1797479735	cmd	DaBot	50	40036	dungeon.are	fighting	97	1	fight	inventory		You are carrying: // ( 8) a draught of deep mana //      greaves of the Boar	-	+
+1797479742	cmd	DaBot	50	40036	dungeon.are	fighting	98	0	fight	wear	bonesh	You stop using Nightmail, a jerkin. // You wear Boneshroud, a robe on your body.	-	-
+1797479746	cmd	DaBot	50	40036	dungeon.are	fighting	99	1	fight	inventory		You are carrying: // ( 8) a draught of deep mana //      greaves of the Boar	-	+
+1797479752	cmd	DaBot	50	40036	dungeon.are	fighting	98	0	fight	wear	nighthi	You stop using Boneshroud, a robe. // You wear Nighthide, a robe on your body.	-	-
+1797479753	cmd	DaBot	50	40036	dungeon.are	fighting	99	1	fight	inventory		You are carrying: // ( 8) a draught of deep mana //      greaves of the Boar	-	+
+1797479758	cmd	DaBot	50	40036	dungeon.are	fighting	99	0	fight	wear	nightmarch	You stop using Ravenmarch of Branani. // You wear Nightmarch greaves on your legs.	-	-
+1797479760	cmd	DaBot	50	40036	dungeon.are	fighting	100	1	fight	inventory		You are carrying: // ( 8) a draught of deep mana //      greaves of the Boar	-	+
+1797479761	got	DaBot	50	40036	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of The Demi-Lich
+1797479761	coin	DaBot	50	40036	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	13063837638
+1797479761	coin	DaBot	50	40036	dungeon.are	+100	loot	(violence)	corpse of The Demi-Lich	13063837738
+1797479761	cmd	DaBot	50	40036	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (6/18 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479762	cmd	DaBot	50	40037	dungeon.are	standing	98	0	-	south		A floating causeway of black stone //   Shards of rock hang in the air, turning slowly, never falling.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1797479763	cmd	DaBot	50	40037	dungeon.are	standing	98	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the lost soul! [-158] // Your backstab ^^^ DESTROYS ^^^ the lost soul! [-114] // Your backstab <<< ERADICATES >>> the lost soul! [-194]	-	-
