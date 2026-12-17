@@ -32701,3 +32701,23 @@
 1797531544	cmd	DaBot	55	40161	dungeon.are	standing	71	0	-	south		A forgotten shrine //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.  A shrine of pale	-	+
 1797531545	cmd	DaBot	55	40161	dungeon.are	standing	71	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
 1797531547	cmd	DaBot	55	40161	dungeon.are	standing	71	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Black Guardian! [-250] // Your backstab <<< ERADICATES >>> A Black Guardian! [-175] // Your backstab <<< ERADICATES >>> A Black Guardian! [-189]	-	-
+1797531559	got	DaBot	55	40161	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Black Guardian
+1797531559	got	DaBot	55	40161	dungeon.are	39825	Sound leggings	armor	55	14872110	autoloot	corpse of A Black Guardian
+1797531559	got	DaBot	55	40161	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Black Guardian
+1797531559	coin	DaBot	55	40161	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	19732312788
+1797531559	coin	DaBot	55	40161	dungeon.are	+108	loot	(violence)	corpse of A Black Guardian	19732312896
+1797531559	cmd	DaBot	55	40161	dungeon.are	standing	68	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 55 (1/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797531560	item	DaBot	55	40161	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797531560	cmd	DaBot	55	40161	dungeon.are	standing	68	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797531561	cmd	DaBot	55	40162	dungeon.are	standing	69	0	-	south		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797531563	cmd	DaBot	55	40161	dungeon.are	standing	69	0	-	north		A forgotten shrine //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.  A shrine of pale	-	+
+1797531564	cmd	DaBot	55	40161	dungeon.are	standing	69	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797531566	cmd	DaBot	55	40162	dungeon.are	standing	69	0	-	south		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797531568	cmd	DaBot	55	40162	dungeon.are	standing	69	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797531569	cmd	DaBot	55	40162	dungeon.are	standing	69	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Guardian! [-305] // Your backstab <<< ERADICATES >>> The Guardian! [-197] // Your backstab >>> ANNIHILATES <<< The Guardian! [-226]	-	-
+1797531583	coin	DaBot	55	40162	dungeon.are	+2	loot	autoloot	corpse of The Guardian	19732312898
+1797531583	coin	DaBot	55	40162	dungeon.are	+104	loot	(violence)	corpse of The Guardian	19732313002
+1797531604	coin	DaBot	55	40162	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	19732313004
+1797531604	coin	DaBot	55	40162	dungeon.are	+106	loot	(violence)	corpse of A Black Guardian	19732313110
+1797531604	cmd	DaBot	55	40162	dungeon.are	standing	72	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 55 (3/22 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797531605	cmd	DaBot	55	40163	dungeon.are	standing	72	0	-	south		A floating causeway of black stone //   Pale lines of frost trace patterns no hand made on every surface.  Faint, // dying stars drift past far below, too slow to watch.	-	+
