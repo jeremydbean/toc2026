@@ -31445,3 +31445,7 @@
 1797527225	coin	DaBot	54	40045	dungeon.are	+2	loot	autoloot	corpse of a morkoth	18256652536
 1797527225	coin	DaBot	54	40045	dungeon.are	+104	loot	(violence)	corpse of a morkoth	18256652640
 1797527225	cmd	DaBot	54	40045	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (5/22 cleared), 115 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527226	cmd	DaBot	54	40045	dungeon.are	standing	100	0	-	cast	'identify' 'grimmail hauberk'	Identifying it awakens a hidden power: +1 strength. // Grimmail, a hauberk // Rare Armor                              Body	-	+
+1797527234	cmd	DaBot	54	40045	dungeon.are	standing	100	0	-	compare	'grimmail hauberk'	A) Grimmail, a hauberk -- Rare, item level 54 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797527234	cmd	DaBot	54	40046	dungeon.are	standing	100	0	-	north		A barnacled stair landing //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.	-	+
+1797527235	cmd	DaBot	54	40046	dungeon.are	standing	100	0	-	kill	foe	The kraken dodges your attack. // The kraken parries your attack. // Your slash *** DEMOLISHES *** the kraken! [-60]	-	+
