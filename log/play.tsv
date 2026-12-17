@@ -34083,3 +34083,18 @@
 1797536124	cmd	DaBot	55	40002	dungeon.are	standing	81	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (4/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797536125	cmd	DaBot	55	40005	dungeon.are	standing	81	0	-	north		A collapsed sea cave //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
 1797536126	cmd	DaBot	55	40005	dungeon.are	standing	81	0	-	south		A hopoacinth lunges into your path before you can get away! // A hopoacinth's blast mauls you. [-22]	-	-
+1797536129	cmd	DaBot	55	40005	dungeon.are	fighting	80	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797536129	cmd	DaBot	55	40005	dungeon.are	fighting	80	0	fight	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797536130	state	DaBot	55	40005	dungeon.are	lvl=55 hp=1528/1893 mana=1612/1612 mv=563/564 align=-1000 exp=187576 coin=21215631300 bank=0 qp=2456 prac=89 train=22 stash=1/50 remorts=1
+1797536130	cmd	DaBot	55	40005	dungeon.are	fighting	80	0	fight	score		| Name:        DaBot | Level:           55 | Class:     Thief | // | Played:   44 hours | Sex:           Male | Guild:     Thief | // | Age:      19 years | Race:         Dwarf | Castle:     None |	-	+
+1797536130	cmd	DaBot	55	40005	dungeon.are	fighting	81	0	fight	practice		identify           100%  infravision        100%  ventriloquate      100%   // psionic armor        1%  enervate             1%  telekinesis          1%   // torment              1%  axe                100%  dagger             100%  	-	+
+1797536130	cmd	DaBot	55	40005	dungeon.are	fighting	81	0	fight	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (4/23 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797536145	coin	DaBot	55	40005	dungeon.are	+2	loot	autoloot	corpse of a hopoacinth	21215631302
+1797536145	coin	DaBot	55	40005	dungeon.are	+108	loot	(violence)	corpse of a hopoacinth	21215631410
+1797536145	cmd	DaBot	55	40005	dungeon.are	standing	83	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (5/23 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797536146	cmd	DaBot	55	40005	dungeon.are	standing	83	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797536147	cmd	DaBot	55	40005	dungeon.are	standing	83	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a lacedon! [-189] // Your backstab does UNSPEAKABLE things to a lacedon! [-343] // Your backstab does UNSPEAKABLE things to a lacedon! [-379]	-	-
+1797536163	coin	DaBot	55	40005	dungeon.are	+2	loot	autoloot	corpse of a lacedon	21215631412
+1797536163	coin	DaBot	55	40005	dungeon.are	+110	loot	(violence)	corpse of a lacedon	21215631522
+1797536163	cmd	DaBot	55	40005	dungeon.are	standing	86	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (6/23 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797536164	cmd	DaBot	55	40002	dungeon.are	standing	86	0	-	south		A coral-crusted gallery //   Somewhere the tide booms against stone, far off and deep.  The walls are // crusted with barnacles and pale coral.	-	+
