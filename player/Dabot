@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797518122
+LogO 1797518174
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 140516
+Plyd 140568
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 672 849 52
-MeleeRatio 1202 849
+SkillDamage 491 852 52
+MeleeRatio 1354 852
 Scro 22
 Room 39800
 Dungeon 92 1797517496 20804 259 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1221 1734 1516 1532 543 543
-NewGold 2889
+HMV  1225 1734 1519 1532 543 543
+NewGold 7107
 NewPlat 15134
-NewCopp 5579
+NewCopp 5881
 NewSilv 32
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3237
+AchKills 3240
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797518122
+LastOut  1797518174
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1484
-Exp  138483
+Exp  138803
 Act  66812
 AfBy 19399296
 Comm 24576
@@ -249,11 +249,11 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -6
 Alig  -1000
-Hit   37
-Dam   52
-ACs 56 56 56 56
+Hit   32
+Dam   49
+ACs 57 57 57 57
 Attr 13 13 13 13 13 9
-AMod -6 10 10 16 13 0
+AMod -7 10 10 15 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'weaken'  47   6 -10   1   16777216          0
-AffD 'haste'  42  54   4   2    2097152          0
-AffD 'sanctuary'  32  54   0   0        128          0
+AffD 'weaken'  47   5 -10   1   16777216          0
+AffD 'haste'  42  53   4   2    2097152          0
+AffD 'sanctuary'  32  53   0   0        128          0
 End
 
 #O
@@ -3192,13 +3192,13 @@ Nest 0
 Name ashward shield rare~
 ShD  Ashward, a shield~
 Desc Ashward, a shield lies here.~
-ExtF 64
-Wear 11
+ExtF 67108928
+Wear -1
 Lev  37
 Cost 2265288
-Cond 100
+Cond 0
 Repd 0
-Val  1 1 1 1 0
+ArmorLost 1 1 1 1
 Affect -1 37 -1 3 19 0 0
 Affect -1 37 -1 1 1 0 0
 Affect -1 37 -1 3 18 0 0
@@ -5683,6 +5683,39 @@ Affect -1 52 -1 3 19 0 0
 ExDe grim gauntlets bear magic provenance~ Grim gauntlets of the Bear, item level 52.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of Sunken Crypt (run 92), 2026-12-17; serial 1797518083000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name moth-eaten sleeves junk~
+ShD  Moth-eaten sleeves~
+Desc Moth-eaten sleeves lie here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe moth-eaten sleeves junk provenance~ Moth-eaten sleeves, item level 52.
+Quality: junk; made for a thief.
+Found by DaBot on floor 4 of Sunken Crypt (run 92), 2026-12-17; serial 1797517769000.
 ~
 End
 
