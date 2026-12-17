@@ -32860,3 +32860,20 @@
 1797532078	got	DaBot	55	40195	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Night Gaunt
 1797532078	coin	DaBot	55	40195	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	19732315301
 1797532078	coin	DaBot	55	40195	dungeon.are	+104	loot	(violence)	corpse of A Night Gaunt	19732315405
+1797532081	cmd	DaBot	55	40195	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 55 (4/19 cleared), 111 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still	-	+
+1797532081	cmd	DaBot	55	40196	dungeon.are	standing	98	0	-	west		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797532081	cmd	DaBot	55	40196	dungeon.are	standing	98	0	-	west		Alas, you cannot go that way.	-	-
+1797532082	cmd	DaBot	55	40196	dungeon.are	standing	98	1	-	backstab	foe	Your backstab <<< ERADICATES >>> the lost soul! [-163] // Your backstab >>> ANNIHILATES <<< the lost soul! [-243] // Your backstab <<< ERADICATES >>> the lost soul! [-175]	-	-
+1797532096	coin	DaBot	55	40196	dungeon.are	+2	loot	autoloot	corpse of the lost soul	19732315407
+1797532096	coin	DaBot	55	40196	dungeon.are	+108	loot	(violence)	corpse of the lost soul	19732315515
+1797532096	cmd	DaBot	55	40196	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 55 (5/19 cleared), 111 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still	-	+
+1797532097	cmd	DaBot	55	40197	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797532099	cmd	DaBot	55	40197	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A towering, black scaled demon! [-197] // Your backstab <<< ERADICATES >>> A towering, black scaled demon! [-188] // Your backstab does UNSPEAKABLE things to A towering, black scaled demon! [-398]	-	-
+1797532105	got	DaBot	55	40197	dungeon.are	39832	a Frayed cuff	armor	55	14872110	autoloot	corpse of A towering, black scaled demon
+1797532105	coin	DaBot	55	40197	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	19732315517
+1797532105	coin	DaBot	55	40197	dungeon.are	+104	loot	(violence)	corpse of A towering, black scaled demon	19732315621
+1797532105	cmd	DaBot	55	40197	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 55 (6/19 cleared), 111 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still	-	+
+1797532106	cmd	DaBot	55	40198	dungeon.are	standing	100	0	-	west		A cavern lit by dead stars //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1797532108	cmd	DaBot	55	40198	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Demi-Lich! [-260] // Your backstab does UNSPEAKABLE things to The Demi-Lich! [-258] // Your backstab >>> ANNIHILATES <<< The Demi-Lich! [-210]	-	-
+1797532115	item	DaBot	55	40198	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=42 cond=100 inside=0	obj_update
+1797532115	item	DaBot	55	40198	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
