@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797524045
+LogO 1797524107
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 146439
+Plyd 146501
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,12 +77,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 410 1000 54
-MeleeRatio 1842 1000
+SkillDamage 691 1000 54
+MeleeRatio 1891 1000
 Scro 22
 Room 39800
-Dungeon 96 1797524863 20804 582 817
-DRenown 1118 1118 0 20804 293 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+Dungeon 96 1797524863 20804 598 817
+DRenown 1122 1122 0 20804 297 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 17
 DMastery crypt 6
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1819 1904 1584 1584 557 557
-NewGold 83
+HMV  1876 1904 1584 1584 557 557
+NewGold 3003
 NewPlat 16899
-NewCopp 1937
+NewCopp 2260
 NewSilv 18
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3441
+AchKills 3444
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 52
-AchCount dungeon-floors 119
+AchCount dungeon-floors 120
 AchCount dungeon-bosses 52
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797524045
+LastOut  1797524107
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,8 +214,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1835
-Exp  168383
+QuestPnts 1851
+Exp  168947
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  51  41  -6  24          0          0
-AffD 'bless'  49  41   6  18          0          0
-AffD 'haste'  48  54   3   2    2097152          0
-AffD 'sanctuary'  12  54   0   0        128          0
+AffD 'bless'  50  40  -6  24          0          0
+AffD 'bless'  49  40   6  18          0          0
+AffD 'haste'  48  59   3   2    2097152          0
+AffD 'sanctuary'  12  59   0   0        128          0
 End
 
 #O
@@ -330,7 +330,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 56
+Cond 52
 Repd 5
 End
 
@@ -6487,6 +6487,25 @@ Cond 100
 Repd 0
 Val  54 80 -1 -1 0
 Spell 1 'identify'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sound coif common~
+ShD  a Sound coif~
+Desc A Sound coif lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  19 19 19 19 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound coif common provenance~ a Sound coif, item level 54.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Flooded Deep (run 96), 2026-12-17; serial 1797524068000.
+~
 End
 
 #STASH
