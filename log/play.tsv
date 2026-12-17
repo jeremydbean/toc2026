@@ -36273,3 +36273,11 @@
 1797541683	coin	DaBot	55	40041	dungeon.are	+102	loot	(violence)	corpse of the Treant	23274743375
 1797541683	cmd	DaBot	55	40041	dungeon.are	standing	100	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 55 (11/17 cleared), 111 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
 1797541684	cmd	DaBot	55	40036	dungeon.are	standing	100	0	-	north		A hall of painted pillars //   The stones here are carved with a calendar that ends in a picture of // fangs.  Water drips everywhere and runs down the steps in little green	-	+
+1797541686	cmd	DaBot	55	40035	dungeon.are	standing	100	0	-	east		A collapsed step-court //   Faded paintings show priests feeding something in a pit.  Carved serpents // coil along the walls, their eyes set with dull green stone.	-	+
+1797541687	cmd	DaBot	55	40035	dungeon.are	standing	100	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797541689	cmd	DaBot	55	40036	dungeon.are	standing	100	0	-	west		A hall of painted pillars //   The stones here are carved with a calendar that ends in a picture of // fangs.  Water drips everywhere and runs down the steps in little green	-	+
+1797541691	cmd	DaBot	55	40036	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797541692	cmd	DaBot	55	40036	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Zephrine the Venomous! [-319] // Your backstab does UNSPEAKABLE things to Zephrine the Venomous! [-353] // Your backstab does UNSPEAKABLE things to Zephrine the Venomous! [-372]	-	-
+1797541726	item	DaBot	55	40036	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797541726	item	DaBot	55	40036	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=57 cond=100 inside=0	obj_update
+1797541726	item	DaBot	55	40036	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
