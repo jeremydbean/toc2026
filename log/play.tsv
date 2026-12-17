@@ -33249,3 +33249,12 @@
 1797478066	cmd	DaBot	46	40175	dungeon.are	standing	64	0	-	help	ennervate	No help on that word.  Did you mean: ENERVATE? // (Tip: Stuck on a question? Type PRAY to visit the Oracle and ask her in plain English (HELP ORACLE).  [HINTS OFF to silence tips])	-	-
 1797478067	cmd	DaBot	46	40175	dungeon.are	standing	64	0	-	kill	foe	The hellhound parries your attack. // The hellhound dodges your attack. // Your slash DISMEMBERS the hellhound! [-45]	-	+
 1797478073	cmd	DaBot	46	40175	dungeon.are	fighting	62	0	fight	help	enervate	ENERVATE // Syntax: enervate [victim] // Tears away a victim's movement and then their health, each from your	-	+
+1797478091	got	DaBot	46	40175	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the hellhound
+1797478091	coin	DaBot	46	40175	dungeon.are	+2	loot	autoloot	corpse of the hellhound	13018101651
+1797478091	coin	DaBot	46	40175	dungeon.are	+92	loot	(violence)	corpse of the hellhound	13018101743
+1797478091	cmd	DaBot	46	40175	dungeon.are	standing	63	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 46 (8/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1061 experience, 0 quest points.	-	+
+1797478092	cmd	DaBot	46	40176	dungeon.are	standing	63	0	-	south		A smoking corridor //   Every so often the floor trembles, and dust sifts down.  Ash drifts down // from cracks in the ceiling like grey snow.  Vents in the floor hiss with	-	+
+1797478094	cmd	DaBot	46	40176	dungeon.are	standing	63	0	-	kill	foe	Your slash === OBLITERATES === an Efreet! [-146] // An Efreet parries your attack. // Your slash *** DEVASTATES *** an Efreet! [-68]	-	-
+1797478096	laid	-	0	0	-	1144	herb	41	a sprig of mistletoe	29077	korzath1.are	scatter
+1797478096	laid	-	0	0	-	1145	herb	39	a chervil leaf	29104	korzath1.are	scatter
+1797478096	laid	-	0	0	-	1146	component	80	a glass encased wing of a fairy	18144	icekeep.are	scatter
