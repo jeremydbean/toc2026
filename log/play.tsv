@@ -32256,3 +32256,15 @@
 1797475095	cmd	DaBot	41	40049	dungeon.are	standing	92	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
 1797475096	cmd	DaBot	41	40049	dungeon.are	standing	92	0	-	backstab	foe	Your backstab maims The Tidy Dwarf! [-33] // Your backstab *** DEVASTATES *** The Tidy Dwarf! [-72] // Your backstab === OBLITERATES === The Tidy Dwarf! [-131]	-	-
 1797475106	item	DaBot	41	40049	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797475131	coin	DaBot	41	40049	dungeon.are	+627500	loot	autoloot	corpse of The Tidy Dwarf	12884291645
+1797475131	coin	DaBot	41	40049	dungeon.are	+2	loot	autoloot	corpse of The Tidy Dwarf	12884291647
+1797475131	coin	DaBot	41	40049	dungeon.are	+80	loot	(violence)	corpse of The Tidy Dwarf	12884291727
+1797475131	cmd	DaBot	41	40049	dungeon.are	standing	92	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 41 (5/22 cleared), 110 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797475132	cmd	DaBot	41	40048	dungeon.are	standing	92	0	-	east		A hall of broken moulds //   Heat breathes up through grates in the floor from fires far below.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797475133	cmd	DaBot	41	40042	dungeon.are	standing	92	0	-	east		A cart-track tunnel //   The air is hot and dry and tastes of iron and old coal smoke.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797475134	cmd	DaBot	41	40037	dungeon.are	standing	92	0	-	north		A storeroom of rusted ingots //   Rails for ore carts run along the floor and vanish into the dark.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797475136	cmd	DaBot	41	40035	dungeon.are	standing	92	0	-	west		A Healing Room //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Runes of oath and warning are cut deep into the stone above the	-	+
+1797475137	cmd	DaBot	41	40032	dungeon.are	standing	92	0	-	west		A narrow ore chute //   Rails for ore carts run along the floor and vanish into the dark.  Slag // has run and set in black glassy puddles across the floor.	-	+
+1797475138	cmd	DaBot	41	40030	dungeon.are	standing	92	0	-	west		The foot of the forge stair //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Statues of bearded smiths stand guard in alcoves, hammers raised.  The	-	+
+1797475139	cmd	DaBot	41	40031	dungeon.are	standing	92	0	-	south		A cart-track tunnel //   Heat breathes up through grates in the floor from fires far below.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797475141	cmd	DaBot	41	40031	dungeon.are	standing	92	0	-	kill	foe	A blacksmith parries your attack. // A blacksmith dodges your attack. // A blacksmith dodges your attack.	-	-
