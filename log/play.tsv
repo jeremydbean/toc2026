@@ -31617,3 +31617,5 @@
 1797473276	cmd	DaBot	37	40169	dungeon.are	standing	99	0	-	west		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1797473277	cmd	DaBot	37	40171	dungeon.are	standing	99	0	-	south		A smugglers' stair going down //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
 1797473278	cmd	DaBot	37	40171	dungeon.are	standing	99	0	-	backstab	foe	Your backstab maims Cinder the Bone Warden! [-33] // Your backstab ^^^ DESTROYS ^^^ Cinder the Bone Warden! [-113] // Your backstab ^^^ DESTROYS ^^^ Cinder the Bone Warden! [-104]	-	-
+1797473388	item	DaBot	37	40171	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797473388	item	DaBot	37	40171	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
