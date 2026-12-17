@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797522186
+LogO 1797522265
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 144580
+Plyd 144659
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 448 974 53
-MeleeRatio 2052 974
+SkillDamage 441 978 53
+MeleeRatio 1982 978
 Scro 22
 Room 39800
 Dungeon 95 1797523332 20804 485 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1505 1830 1552 1558 550 550
+HMV  1674 1830 1555 1558 550 550
 NewGold 49
 NewPlat 16390
-NewCopp 365
+NewCopp 889
 NewSilv 58
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3367
+AchKills 3372
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797522186
+LastOut  1797522265
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1738
-Exp  158336
+Exp  159041
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -251,8 +251,8 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -6
 Alig  -1000
-Hit   26
-Dam   61
+Hit   33
+Dam   65
 ACs 11 11 11 11
 Attr 13 13 13 13 13 9
 AMod 3 10 10 12 13 0
@@ -319,8 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  26  59   4   2    2097152          0
-AffD 'sanctuary'  21  59   0   0        128          0
+AffD 'bless'  53   9   4  19          0          0
+AffD 'bless'  52   9   7  18          0          0
+AffD 'haste'  26  58   4   2    2097152          0
+AffD 'sanctuary'  21  58   0   0        128          0
 End
 
 #O
@@ -6035,6 +6037,78 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name keen sandals valhalla magic~
+ShD  Keen sandals of Valhalla~
+Desc Keen sandals of Valhalla lie here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 53 -1 3 18 0 0
+Affect -1 53 -1 2 19 0 0
+Affect -1 53 -1 2 18 0 0
+ExDe keen sandals valhalla magic provenance~ Keen sandals of Valhalla, item level 53.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Hollow Between (run 95), 2026-12-17; serial 1797522209000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name keen signet magic~
+ShD  a Keen signet~
+Desc A Keen signet lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+Affect -1 53 -1 3 18 0 0
+ExDe keen signet magic provenance~ a Keen signet, item level 53.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Hollow Between (run 95), 2026-12-17; serial 1797522230000.
+~
 End
 
 #O
