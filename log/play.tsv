@@ -58484,3 +58484,21 @@
 1797516302	cmd	DaBot	52	40001	dungeon.are	standing	89	0	-	west		A forgotten shrine //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.  A shrine of pale	-	+
 1797516304	cmd	DaBot	52	40001	dungeon.are	standing	89	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
 1797516305	cmd	DaBot	52	40001	dungeon.are	standing	89	0	-	backstab	foe	Your backstab misses A Skeletal Warrior. [-0] // Your backstab >>> ANNIHILATES <<< A Skeletal Warrior! [-246] // Your backstab misses A Skeletal Warrior. [-0]	-	-
+1797516326	got	DaBot	52	40001	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of A Skeletal Warrior
+1797516326	coin	DaBot	52	40001	dungeon.are	+2	loot	autoloot	corpse of A Skeletal Warrior	15134773271
+1797516326	coin	DaBot	52	40001	dungeon.are	+100	loot	(violence)	corpse of A Skeletal Warrior	15134773371
+1797516326	cmd	DaBot	52	40001	dungeon.are	standing	90	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (1/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797516327	cmd	DaBot	52	40002	dungeon.are	standing	90	0	-	west		A choked tomb corridor //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.	-	+
+1797516329	cmd	DaBot	52	40003	dungeon.are	standing	90	0	-	west		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.  This is a	-	+
+1797516330	cmd	DaBot	52	40004	dungeon.are	standing	90	0	-	north		A cramped burial cell //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.	-	+
+1797516332	cmd	DaBot	52	40004	dungeon.are	standing	90	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the lost soul! [-207] // Your backstab *** DEVASTATES *** the lost soul! [-62] // Your backstab >>> ANNIHILATES <<< the lost soul! [-214]	-	-
+1797516335	coin	DaBot	52	40004	dungeon.are	+2	loot	autoloot	corpse of the lost soul	15134773373
+1797516335	coin	DaBot	52	40004	dungeon.are	+98	loot	(violence)	corpse of the lost soul	15134773471
+1797516338	cmd	DaBot	52	40004	dungeon.are	standing	91	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (2/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 200 experience, 0 quest points.	-	+
+1797516338	cmd	DaBot	52	40026	dungeon.are	standing	91	0	-	east		A dripping catacomb //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.	-	+
+1797516338	cmd	DaBot	52	40026	dungeon.are	standing	91	0	-	kill	foe	A Skeletal Warrior parries your attack. // Your stab mauls A Skeletal Warrior. [-23] // Your stab mauls A Skeletal Warrior. [-21]	-	-
+1797516359	coin	DaBot	52	40026	dungeon.are	+2	loot	autoloot	corpse of A Skeletal Warrior	15134773473
+1797516359	coin	DaBot	52	40026	dungeon.are	+98	loot	(violence)	corpse of A Skeletal Warrior	15134773571
+1797516359	cmd	DaBot	52	40026	dungeon.are	standing	93	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (3/22 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 300 experience, 0 quest points.	-	+
+1797516361	cmd	DaBot	52	40025	dungeon.are	standing	93	0	-	north		A hall of stone coffins //   Water drips from the ceiling and pools between the flagstones.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797516362	cmd	DaBot	52	40025	dungeon.are	standing	93	0	-	kill	foe	A Skeletal Warrior dodges your attack. // Your stab maims A Skeletal Warrior! [-33] // A Skeletal Warrior dodges your attack.	-	+
