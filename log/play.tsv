@@ -33290,3 +33290,24 @@
 1797533382	cmd	DaBot	55	40011	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 55 (7/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797533383	cmd	DaBot	55	40012	dungeon.are	standing	100	0	-	south		A stair going down //   Embers drift past on a hot wind from somewhere deeper.  Old chains hang // from the walls, their links fused together by heat.  Steps of black glass	-	+
 1797533384	cmd	DaBot	55	40012	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Uther the Hungry! [-190] // Your backstab does UNSPEAKABLE things to Uther the Hungry! [-349] // Your backstab does UNSPEAKABLE things to Uther the Hungry! [-257]	-	-
+1797533487	got	DaBot	55	40012	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Uther the Hungry
+1797533487	got	DaBot	55	40012	dungeon.are	39820	a Grim knife of the Hawk	weapon	55	29744220	autoloot	corpse of Uther the Hungry
+1797533487	coin	DaBot	55	40012	dungeon.are	+1	loot	autoloot	corpse of Uther the Hungry	20356945671
+1797533487	coin	DaBot	55	40012	dungeon.are	+110	loot	(violence)	corpse of Uther the Hungry	20356945781
+1797533487	cmd	DaBot	55	40012	dungeon.are	standing	96	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 55 (8/16 cleared), 117 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797533488	cmd	DaBot	55	40030	dungeon.are	standing	96	1	-	down		Found for you: a Cracked band. // Not an upgrade: -1% damage per round over Wrathcoil, a signet. // Found for you: a Fine pendant.	-	+
+1797533489	cmd	DaBot	55	40030	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797533491	cmd	DaBot	55	40031	dungeon.are	standing	96	0	-	north		A forgotten fire shrine //   Every so often the floor trembles, and dust sifts down.  Old chains hang // from the walls, their links fused together by heat.  A shrine of pale	-	+
+1797533492	cmd	DaBot	55	40031	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797533494	cmd	DaBot	55	40031	dungeon.are	standing	96	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Lava Horror! [-209] // Your backstab does UNSPEAKABLE things to A Lava Horror! [-288] // Your backstab does UNSPEAKABLE things to A Lava Horror! [-259]	-	-
+1797533499	coin	DaBot	55	40031	dungeon.are	+2	loot	autoloot	corpse of A Lava Horror	20356945783
+1797533499	coin	DaBot	55	40031	dungeon.are	+104	loot	(violence)	corpse of A Lava Horror	20356945887
+1797533500	cmd	DaBot	55	40031	dungeon.are	standing	98	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 55 (1/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797533500	cmd	DaBot	55	40032	dungeon.are	standing	98	0	-	north		A chamber of cracked basalt //   Old chains hang from the walls, their links fused together by heat.  Black // glass crunches underfoot where the rock once ran like water.	-	+
+1797533501	cmd	DaBot	55	40032	dungeon.are	standing	98	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the Great Red Dragon! [-222] // Your backstab does UNSPEAKABLE things to the Great Red Dragon! [-279] // Your backstab does UNSPEAKABLE things to the Great Red Dragon! [-327]	-	-
+1797533505	got	DaBot	55	40032	dungeon.are	39833	a Cracked ring	armor	55	14872110	autoloot	corpse of the Great Red Dragon
+1797533505	coin	DaBot	55	40032	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	20356945889
+1797533505	coin	DaBot	55	40032	dungeon.are	+108	loot	(violence)	corpse of the Great Red Dragon	20356945997
+1797533507	cmd	DaBot	55	40032	dungeon.are	standing	98	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 55 (2/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797533507	cmd	DaBot	55	40033	dungeon.are	standing	98	0	-	east		A smoking fissure //   Red light pulses dimly through cracks in the rock.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797533507	cmd	DaBot	55	40033	dungeon.are	standing	98	0	-	east		A hellhound lunges into your path before you can get away! // You dodge a hellhound's attack.	-	-

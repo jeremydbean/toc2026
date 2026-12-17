@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797533440
+LogO 1797533509
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 155834
+Plyd 155903
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 844 1000 55
-MeleeRatio 1952 1000
+SkillDamage 1387 1000 55
+MeleeRatio 1980 1000
 Scro 22
 Room 39800
-Dungeon 102 1797534478 20804 1164 817
+Dungeon 102 1797534478 20804 1180 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 18
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1853 1893 1612 1612 564 564
+HMV  1886 1893 1612 1612 564 564
 NewGold 94
 NewPlat 20356
-NewCopp 770
+NewCopp 1097
 NewSilv 49
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3804
+AchKills 3807
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797533440
+LastOut  1797533509
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -216,7 +216,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2360
+QuestPnts 2368
 Exp  187576
 Act  66812
 AfBy 2622080
@@ -254,10 +254,10 @@ TutSchool 1
 Save  -6
 Alig  -1000
 Hit   31
-Dam   59
+Dam   64
 ACs 26 26 26 26
 Attr 13 13 13 13 13 9
-AMod 17 10 10 11 13 0
+AMod 20 10 10 11 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,8 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  47  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'giant strength'  55   9   5  19          0          0
+AffD 'giant strength'  55   9   3   1          0          0
+AffD 'haste'  46  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -7998,6 +8000,46 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name grim knife hawk magic~
+ShD  a Grim knife of the Hawk~
+Desc A Grim knife of the Hawk lies here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  2 5 12 2 0
+Affect -1 55 -1 3 18 0 0
+Affect -1 55 -1 1 2 0 0
+Affect -1 55 -1 3 19 0 0
+ExDe grim knife hawk magic provenance~ a Grim knife of the Hawk, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Cinder Halls (run 102), 2026-12-17; serial 1797533487000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name cracked ring junk~
+ShD  a Cracked ring~
+Desc A Cracked ring lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe cracked ring junk provenance~ a Cracked ring, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of The Cinder Halls (run 102), 2026-12-17; serial 1797533505000.
+~
 End
 
 #STASH
