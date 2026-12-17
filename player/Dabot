@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797548106
+LogO 1797548148
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 170282
+Plyd 170324
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -94,7 +94,7 @@ DMastery frost 3
 DMastery fungal 4
 DMastery drowned 4
 DMastery jungle 2
-HMV  1772 1876 1612 1612 564 564
+HMV  1723 1876 1612 1612 564 564
 NewGold 3070
 NewPlat 25255
 NewCopp 5709
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797548106
+LastOut  1797548148
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -253,8 +253,8 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -12
 Alig  -1000
-Hit   47
-Dam   71
+Hit   40
+Dam   67
 ACs 26 26 26 26
 Attr 20 13 13 18 19 9
 AMod 17 0 0 13 3 0
@@ -321,10 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  55   0   4  19          0          0
-AffD 'bless'  52   0   7  18          0          0
-AffD 'haste'  52  58   4   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  51  57   4   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -1534,7 +1532,7 @@ ExtF 64
 Wear 15
 Lev  11
 Cost 112288
-Cond 73
+Cond 67
 Repd 0
 Affect -1 11 -1 1 18 0 0
 ExDe keen bracer magic provenance~ a Keen bracer, item level 11.
