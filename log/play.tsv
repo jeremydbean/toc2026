@@ -31401,3 +31401,36 @@
 1797527021	cmd	DaBot	54	40015	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (8/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 925 experience, 0 quest points.	-	+
 1797527022	cmd	DaBot	54	40016	dungeon.are	standing	99	0	-	north		A stair going down //   Small things dart away through the water at your feet.  Cold water swirls // about your knees, smelling of salt and rot.  Worn steps lead down into	-	+
 1797527023	cmd	DaBot	54	40016	dungeon.are	standing	99	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Magda the Long-Toothed! [-177] // Your backstab ^^^ DESTROYS ^^^ Magda the Long-Toothed! [-99] // Your backstab <<< ERADICATES >>> Magda the Long-Toothed! [-165]	-	-
+1797527111	got	DaBot	54	40016	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Magda the Long-Toothed
+1797527111	got	DaBot	54	40016	dungeon.are	39832	a Plain bracer	armor	54	14601708	autoloot	corpse of Magda the Long-Toothed
+1797527111	got	DaBot	54	40016	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	autoloot	corpse of Magda the Long-Toothed
+1797527111	coin	DaBot	54	40016	dungeon.are	+1	loot	autoloot	corpse of Magda the Long-Toothed	18227452000
+1797527111	coin	DaBot	54	40016	dungeon.are	+108	loot	(violence)	corpse of Magda the Long-Toothed	18227452108
+1797527111	cmd	DaBot	54	40016	dungeon.are	standing	93	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (9/19 cleared), 117 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 1242 experience, 16 quest points.	-	+
+1797527112	cmd	DaBot	54	40030	dungeon.are	standing	93	0	-	down		Found for you: a Fine dagger. // Not an upgrade: -15% damage per round over Duskedge, a hatchet. // {0RSomething rare walks this floor: the Drowned Choirmaster.	-	+
+1797527113	cmd	DaBot	54	40030	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797527115	cmd	DaBot	54	40031	dungeon.are	standing	93	0	-	west		A forgotten shrine //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.  A	-	+
+1797527116	cmd	DaBot	54	40031	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797527118	cmd	DaBot	54	40032	dungeon.are	standing	93	0	-	south		A collapsed sea cave //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Strands of black weed hang from the ceiling, dripping.	-	+
+1797527119	cmd	DaBot	54	40033	dungeon.are	standing	93	0	-	east		A collapsed sea cave //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.	-	+
+1797527120	cmd	DaBot	54	40033	dungeon.are	standing	93	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the kraken! [-186] // Your backstab >>> ANNIHILATES <<< the kraken! [-234] // Your backstab >>> ANNIHILATES <<< the kraken! [-208]	-	-
+1797527126	coin	DaBot	54	40033	dungeon.are	+2	loot	autoloot	corpse of the kraken	18227452110
+1797527126	coin	DaBot	54	40033	dungeon.are	+100	loot	(violence)	corpse of the kraken	18227452210
+1797527126	cmd	DaBot	54	40033	dungeon.are	standing	94	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (1/22 cleared), 117 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527127	got	DaBot	54	40033	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797527127	cmd	DaBot	54	40033	dungeon.are	standing	94	0	-	get	key	You get a tarnished vault key.	-	-
+1797527128	cmd	DaBot	54	40033	dungeon.are	standing	94	0	-	unlock	chest	*Click*	-	-
+1797527129	cmd	DaBot	54	40033	dungeon.are	standing	94	0	-	open	chest	Ok.	-	-
+1797527129	coin	DaBot	54	40033	dungeon.are	+29200000	loot	get	an iron-bound chest	18256652210
+1797527129	cmd	DaBot	54	40033	dungeon.are	standing	94	0	-	get	all chest	You get 2920 gold coins from an iron-bound chest.	-	-
+1797527130	cmd	DaBot	54	40042	dungeon.are	standing	94	0	-	east		A Healing Room //   Cold water swirls about your knees, smelling of salt and rot.  The water // here is very still and very black.  This is a healing room.  Nothing is	-	+
+1797527131	cmd	DaBot	54	40043	dungeon.are	standing	94	0	-	east		A temple hall knee-deep in water //   A broken statue lies on its side, half sunk in silt.  The walls are // crusted with barnacles and pale coral.	-	+
+1797527133	cmd	DaBot	54	40043	dungeon.are	standing	94	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a morkoth! [-196] // Your backstab <<< ERADICATES >>> a morkoth! [-152] // Your backstab === OBLITERATES === a morkoth! [-143]	-	-
+1797527144	coin	DaBot	54	40043	dungeon.are	+2	loot	autoloot	corpse of a morkoth	18256652212
+1797527144	coin	DaBot	54	40043	dungeon.are	+108	loot	(violence)	corpse of a morkoth	18256652320
+1797527144	cmd	DaBot	54	40043	dungeon.are	standing	96	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (2/22 cleared), 117 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527145	cmd	DaBot	54	40044	dungeon.are	standing	96	0	-	north		A coral-crusted gallery //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1797527146	cmd	DaBot	54	40044	dungeon.are	standing	96	0	-	kill	foe	Your slash <<< ERADICATES >>> the kraken! [-182] // Your slash <<< ERADICATES >>> the kraken! [-151] // The kraken parries your attack.	-	-
+1797527165	coin	DaBot	54	40044	dungeon.are	+2	loot	autoloot	corpse of the kraken	18256652322
+1797527165	coin	DaBot	54	40044	dungeon.are	+106	loot	(violence)	corpse of the kraken	18256652428
+1797527165	cmd	DaBot	54	40044	dungeon.are	standing	98	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (3/22 cleared), 116 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
