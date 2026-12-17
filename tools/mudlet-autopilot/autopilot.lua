@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-16.1"
+AP.VERSION = "2026-12-16.2"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -288,6 +288,11 @@ function AP:reset_all()
   self.heal_draughts = 0    -- carried dungeon healing draughts (Char.Items)
   self.mana_draughts = 0    -- carried dungeon mana draughts (Char.Items)
   self.sight_scrolls = 0    -- carried scrolls of plain sight (Char.Items)
+  self.clovers = 0          -- carried four-leaf clovers (Char.Items)
+  self.gifts = 0            -- carried Winter Veil wrapped gifts (Char.Items)
+  self.gift_alt = false     -- alternate "open gift" / "open 1.gift" to avoid repeat cap
+  self.clover_alt = false   -- alternate "eat clover" / "eat 1.clover"
+  self.gift_open_blocked_until = 0
   self.hidden_items = {}    -- carried/worn item names with unrevealed hidden affixes
   self.dungeon_gear = {}    -- carried dungeon equipment names (Char.Items)
   self.item_rank = {}       -- item name (lower) -> dungeon quality rank (0..5)
@@ -694,6 +699,7 @@ function AP:gmcp(name, data)
       local light_item = nil
       local vkey = false
       local sights = 0
+      local clovers, gifts = 0, 0
       local hidden_list, gear_list, gem_list = {}, {}, {}
       for _, it in ipairs(data.inventory) do
         if type(it) == "table" and type(it.name) == "string" then
@@ -702,6 +708,8 @@ function AP:gmcp(name, data)
           if string.find(low, "endless water", 1, true) then jug = true end
           if string.find(low, "vault key", 1, true) then vkey = true end
           if string.find(low, "plain sight", 1, true) then sights = sights + 1 end
+          if string.find(low, "four-leaf clover", 1, true) then clovers = clovers + 1 end
+          if string.find(low, "wrapped gift", 1, true) then gifts = gifts + 1 end
           if type(it.dungeon) == "table" then
             if tonumber(it.dungeon.rank) then
               self.item_rank[low] = tonumber(it.dungeon.rank)
@@ -768,6 +776,8 @@ function AP:gmcp(name, data)
       self.heal_draughts = hd
       self.mana_draughts = md
       self.sight_scrolls = sights
+      self.clovers = clovers
+      self.gifts = gifts
       self.hidden_inv = hidden_list
       self.dungeon_gear = gear_list
       self.carried_gems = gem_list
@@ -1330,9 +1340,15 @@ function AP:line(text)
       and not string.match(text, "^You get %d+ %a+ coins? from") then
     self.last_item = string.match(text, "^You get (.+) from ")
     self.last_item_picked = true
+    local low_it = self.last_item:lower()
+    if string.find(low_it, "four-leaf clover", 1, true) then self.clovers = (self.clovers or 0) + 1 end
+    if string.find(low_it, "wrapped gift", 1, true) then self.gifts = (self.gifts or 0) + 1 end
   elseif string.match(text, "^You get .+%.$") and not string.match(text, "^You get %d+ %a+ coins?") then
     self.last_item = string.match(text, "^You get (.+)%.$")
     self.last_item_picked = true
+    local low_it = self.last_item:lower()
+    if string.find(low_it, "four-leaf clover", 1, true) then self.clovers = (self.clovers or 0) + 1 end
+    if string.find(low_it, "wrapped gift", 1, true) then self.gifts = (self.gifts or 0) + 1 end
   elseif string.match(text, "^Upgrade: ") and self.last_item then
     -- A dungeon piece better than what is worn: put it on using a precise
     -- multi-word target so WEAR hits this exact item instead of another
@@ -1510,6 +1526,8 @@ function AP:line(text)
   elseif has(text, "Wrong password.") and self.cfg.remort_cmd then
     self.cfg.remort_cmd = nil
     self:say("auto-remort disabled (wrong password).")
+  elseif has(text, "It's not a container.") then
+    self.gift_open_blocked_until = self:now() + 300
   elseif has(text, "You can't find it.") or has(text, "You do not have that item.") then
     if self.last_id_item then
       self.compare_queue[self.last_id_item] = nil
@@ -2067,6 +2085,24 @@ function AP:decide(now)
       self:wait(1)
       return
     end
+  end
+
+  -- 3c. Holiday drops: eat four-leaf clovers for luck and unwrap Winter Veil gifts.
+  if (self.clovers or 0) > 0 then
+    self.clovers = self.clovers - 1
+    self.clover_alt = not self.clover_alt
+    self:say("eating a four-leaf clover for luck.")
+    self:send(self.clover_alt and "eat clover" or "eat 1.clover")
+    self:wait(1)
+    return
+  end
+  if (self.gifts or 0) > 0 and now >= (self.gift_open_blocked_until or 0) then
+    self.gifts = self.gifts - 1
+    self.gift_alt = not self.gift_alt
+    self:say("unwrapping a Winter Veil gift.")
+    self:send(self.gift_alt and "open gift" or "open 1.gift")
+    self:wait(1)
+    return
   end
 
   if self:in_dungeon() then

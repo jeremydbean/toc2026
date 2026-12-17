@@ -1461,6 +1461,27 @@ test("auto-remort sends remort at cap, adapts to required level, and resets clim
   eq(b.ap.climb_idx, 1, "resets climb ladder after remort")
 end)
 
+test("eats four-leaf clovers and unwraps Winter Veil gifts automatically", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Room.Info", { num = 39800, name = "Hollis Vane's Hall", exits = {} })
+  b.ap:gmcp("Char.Items", {
+    inventory = {
+      { name = "a four-leaf clover" },
+      { name = "a small wrapped gift" },
+      { name = "a small wrapped gift" },
+    },
+  })
+  b.take()
+
+  b.tick(2)
+  yes(has(b.take(), "eat clover"), "eats four-leaf clover")
+  b.tick(2)
+  yes(has(b.take(), "open gift"), "opens first wrapped gift")
+  b.tick(2)
+  yes(has(b.take(), "open 1.gift"), "alternates command on second wrapped gift to avoid repeat cap")
+end)
+
 test("the package script loads in a stubbed Mudlet and answers AP", function()
   local f = assert(io.open(root .. "/tools/mudlet-autopilot/ToCAutopilot.xml"))
   local xml = f:read("*a"); f:close()
