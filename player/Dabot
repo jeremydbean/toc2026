@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797539687
+LogO 1797539765
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 161863
+Plyd 161941
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 834 1000 55
-MeleeRatio 1612 1000
+SkillDamage 549 1000 55
+MeleeRatio 1725 1000
 Scro 22
 Room 39800
 Dungeon 106 1797540752 20804 1493 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1795 1900 1612 1612 564 564
+HMV  1900 1900 1612 1612 564 564
 NewGold 65
 NewPlat 22240
-NewCopp 860
+NewCopp 1284
 NewSilv 97
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4008
+AchKills 4012
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797539687
+LastOut  1797539765
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'haste'  17  57   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  17  56   3   2    2097152          0
 End
 
 #O
@@ -8932,6 +8932,75 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name keen legguards magic~
+ShD  Keen legguards~
+Desc Keen legguards lie here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 3 18 0 0
+ExDe keen legguards magic provenance~ Keen legguards, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Starless Reach (run 106), 2026-12-17; serial 1797539701000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name frayed sandals junk~
+ShD  Frayed sandals~
+Desc Frayed sandals lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe frayed sandals junk provenance~ Frayed sandals, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Starless Reach (run 106), 2026-12-17; serial 1797539722000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
