@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797520365
+LogO 1797520389
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 142759
+Plyd 142783
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 468 909 53
 MeleeRatio 1914 909
 Scro 22
 Room 39800
-Dungeon 0 1797519758 20804 388 817
+Dungeon 94 1797521589 20804 388 817
 DRenown 1074 1074 0 20804 249 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  953 1816 1549 1558 550 550
-NewGold 11502
-NewPlat 15575
-NewCopp 5869
-NewSilv 60
+HMV  953 1820 1549 1558 550 550
+NewGold 34
+NewPlat 16045
+NewCopp 97
+NewSilv 0
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797520365
+LastOut  1797520389
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -251,8 +251,8 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -6
 Alig  -1000
-Hit   30
-Dam   61
+Hit   32
+Dam   63
 ACs 13 13 13 13
 Attr 13 13 13 13 13 9
 AMod 3 10 10 14 13 0
@@ -4583,27 +4583,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name grim armband magic~
-ShD  a Grim armband~
-Desc A Grim armband lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 27 -1 2 2 0 0
-Affect -1 50 -1 3 19 0 0
-ExDe grim armband magic provenance~ a Grim armband, item level 50.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Rift Below (run 89), 2026-12-17; serial 1797480932000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5261,16 +5240,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39906
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5331,24 +5300,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name plain amulet common~
-ShD  a Plain amulet~
-Desc A Plain amulet lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain amulet common provenance~ a Plain amulet, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797518738000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5404,24 +5355,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name cracked robe junk~
-ShD  a Cracked robe~
-Desc A Cracked robe lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe cracked robe junk provenance~ a Cracked robe, item level 52.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797518819000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5434,25 +5367,6 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sturdy bracer common~
-ShD  a Sturdy bracer~
-Desc A Sturdy bracer lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy bracer common provenance~ a Sturdy bracer, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797518843000.
-~
 End
 
 #O
@@ -5486,48 +5400,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name signet valhalla magic~
-ShD  a signet of Valhalla~
-Desc A signet of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 2 19 0 0
-Affect -1 52 -1 2 18 0 0
-ExDe signet valhalla magic provenance~ a signet of Valhalla, item level 52.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797518930000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name girdle draga magic~
-ShD  a girdle of Draga~
-Desc A girdle of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-Affect -1 53 -1 3 19 0 0
-ExDe girdle draga magic provenance~ a girdle of Draga, item level 53.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519098000.
-~
-End
-
-#O
 Vnum 39904
 Nest 0
 Wear -1
@@ -5550,24 +5422,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name cracked sash junk~
-ShD  a Cracked sash~
-Desc A Cracked sash lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe cracked sash junk provenance~ a Cracked sash, item level 53.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519173000.
-~
 End
 
 #O
@@ -5634,9 +5488,10 @@ Cost 57325224
 Cond 100
 Repd 0
 Val  7 5 11 4 2
+AffD 'socket' 27 -1 2 18 0 0
+AffD 'socket' 116 -1 4 13 0 0
+AffD 'socket' 16 -1 2 19 0 0
 Affect -1 53 -1 1 2 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 53 -1 3 19 0 0
 Affect -1 53 -1 3 18 0 0
 Affect -1 53 -1 4 19 0 0
@@ -5644,45 +5499,6 @@ Affect -1 53 -1 43 13 0 0
 ExDe hollowedge whip rare provenance~ Hollowedge, a whip, item level 53.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519428000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name champions signet ox magic~
-ShD  a Champion's signet of the Ox~
-Desc A Champion's signet of the Ox lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 2 5 0 0
-ExDe champions signet ox magic provenance~ a Champion's signet of the Ox, item level 53.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519582000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name cracked boots junk~
-ShD  Cracked boots~
-Desc Cracked boots lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe cracked boots junk provenance~ Cracked boots, item level 53.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519587000.
 ~
 End
 
@@ -5699,47 +5515,6 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name grim sandals valhalla magic~
-ShD  Grim sandals of Valhalla~
-Desc Grim sandals of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 3 19 0 0
-Affect -1 53 -1 2 19 0 0
-Affect -1 53 -1 2 18 0 0
-ExDe grim sandals valhalla magic provenance~ Grim sandals of Valhalla, item level 53.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519583001.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cracked armband junk~
-ShD  a Cracked armband~
-Desc A Cracked armband lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe cracked armband junk provenance~ a Cracked armband, item level 53.
-Quality: junk; made for a cleric.
-Found by DaBot on floor 3 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519759000.
-~
 End
 
 #O
@@ -5788,24 +5563,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name frayed cloak junk~
-ShD  a Frayed cloak~
-Desc A Frayed cloak lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe frayed cloak junk provenance~ a Frayed cloak, item level 53.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519852000.
-~
-End
-
-#O
 Vnum 39905
 Nest 0
 Wear -1
@@ -5813,86 +5570,6 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name grim gauntlets valhalla magic~
-ShD  Grim gauntlets of Valhalla~
-Desc Grim gauntlets of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-Affect -1 53 -1 3 19 0 0
-Affect -1 53 -1 2 19 0 0
-Affect -1 53 -1 2 18 0 0
-ExDe grim gauntlets valhalla magic provenance~ Grim gauntlets of Valhalla, item level 53.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519760000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name fine armguards common~
-ShD  Fine armguards~
-Desc Fine armguards lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine armguards common provenance~ Fine armguards, item level 53.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519930000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sound sash common~
-ShD  a Sound sash~
-Desc A Sound sash lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe sound sash common provenance~ a Sound sash, item level 53.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519945000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name champions amulet hawk magic~
-ShD  a Champion's amulet of the Hawk~
-Desc A Champion's amulet of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 2 18 0 0
-Affect -1 53 -1 1 2 0 0
-ExDe champions amulet hawk magic provenance~ a Champion's amulet of the Hawk, item level 53.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519993000.
-~
 End
 
 #O
@@ -5908,43 +5585,6 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy vambraces common~
-ShD  Sturdy vambraces~
-Desc Sturdy vambraces lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy vambraces common provenance~ Sturdy vambraces, item level 53.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797520035000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name frayed shortsword junk~
-ShD  a Frayed shortsword~
-Desc A Frayed shortsword lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  1 5 5 3 0
-ExDe frayed shortsword junk provenance~ a Frayed shortsword, item level 53.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797520191000.
-~
 End
 
 #O

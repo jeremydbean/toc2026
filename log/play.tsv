@@ -59336,3 +59336,45 @@
 1797520366	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	compare	'cracked boots'	A) Cracked boots -- Junk, item level 53 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
 1797520367	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	compare	'champions signet ox'	A) a Champion's signet of the Ox -- Magic, item level 53 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
 1797520369	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	compare	'cracked sash'	A) a Cracked sash -- Junk, item level 53 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797520371	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	compare	'girdle draga'	A) a girdle of Draga -- Magic, item level 53 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797520372	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	compare	'signet valhalla'	A) a signet of Valhalla -- Magic, item level 52 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797520374	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	compare	'sturdy bracer'	A) a Sturdy bracer -- Common, item level 52 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797520376	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	compare	'cracked robe'	A) a Cracked robe -- Junk, item level 52 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797520377	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	compare	'plain amulet'	A) a Plain amulet -- Common, item level 52 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797520379	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	compare	'ravenstride sandals'	A) Ravenstride sandals -- Rare, item level 52 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797520381	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	compare	'grim armband'	A) a Grim armband -- Magic, item level 50 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797520382	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	compare	'hollowbite stiletto'	A) Hollowbite, a stiletto -- Rare, item level 49 // B) Hollowedge, a whip -- Rare, item level 53 (worn) //                        A            B	-	+
+1797520384	cmd	DaBot	53	39800	dungeon.are	standing	52	10	-	wear	upgrade	You stop using a cuff of Breas. // You wear Doomband, a bracer around your left wrist. // You stop using Doomband, a bracer.	-	+
+1797520384	item	DaBot	53	39800	dungeon.are	39820	a Frayed shortsword	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39828	Sturdy vambraces	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39834	a Champion's amulet of the Hawk	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39831	a Sound sash	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39828	Fine armguards	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39827	Grim gauntlets of Valhalla	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39830	a Frayed cloak	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39832	a Cracked armband	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39826	Grim sandals of Valhalla	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39826	Cracked boots	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39833	a Champion's signet of the Ox	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39831	a Cracked sash	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39831	a girdle of Draga	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39833	a signet of Valhalla	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39832	a Sturdy bracer	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39823	a Cracked robe	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	item	DaBot	53	39800	dungeon.are	39834	a Plain amulet	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	got	DaBot	53	39800	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	salvage	-
+1797520384	item	DaBot	53	39800	dungeon.are	39832	a Grim armband	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797520384	coin	DaBot	53	39800	dungeon.are	+355308228	other	salvage	-	16045340097
+1797520384	cmd	DaBot	53	39800	dungeon.are	standing	52	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a brilliant emerald. // 18 pieces: 355p 30g 82s 28c.	-	-
+1797520385	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	remove	'hollowedge whip'	You stop using Hollowedge, a whip.	-	-
+1797520385	item	DaBot	53	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797520385	cmd	DaBot	53	39800	dungeon.are	standing	53	0	-	socket	'radiant ruby' 'hollowedge whip'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // Hollowedge, a whip has 2 sockets: //   1) a radiant ruby	-	+
+1797520385	cmd	DaBot	53	39800	dungeon.are	standing	53	0	-	wear	'hollowedge whip'	You wield Hollowedge, a whip. // Hollowedge, a whip feels like a part of you!	-	-
+1797520386	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	remove	'hollowedge whip'	You stop using Hollowedge, a whip.	-	-
+1797520386	item	DaBot	53	39800	dungeon.are	39917	a brilliant emerald	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797520386	cmd	DaBot	53	39800	dungeon.are	standing	53	0	-	socket	'brilliant emerald' 'hollowedge whip'	Mirabel sets a brilliant emerald with a few quick turns of her pliers. // Hollowedge, a whip has 2 sockets: //   1) a brilliant emerald	-	+
+1797520387	cmd	DaBot	53	39800	dungeon.are	standing	53	0	-	wear	'hollowedge whip'	You wield Hollowedge, a whip. // Hollowedge, a whip feels like a part of you!	-	-
+1797520388	cmd	DaBot	53	39800	dungeon.are	standing	52	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1074 (249 of the 300 a day allows earned today).  Bou	-	+
+1797520389	cmd	DaBot	53	40000	dungeon.are	standing	52	12	-	dungeon	start	Found for you: a Fine broadsword. // Not an upgrade: -22% damage per round over Hollowedge, a whip. // Found for you: a Plain belt.	-	+
+1797520392	cmd	DaBot	53	40000	dungeon.are	standing	52	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797520394	cmd	DaBot	53	40000	dungeon.are	standing	52	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
