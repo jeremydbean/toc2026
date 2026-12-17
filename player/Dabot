@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797466946
+LogO 1797466998
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 24
 Tru  70
-Plyd 89489
+Plyd 89541
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 133 266 24
-MeleeRatio 1300 266
+SkillDamage 108 268 24
+MeleeRatio 1267 268
 Scro 22
 Room 39800
 Dungeon 81 1797467707 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  482 521 681 768 344 347
+HMV  467 521 685 768 347 347
 NewGold 75
 NewPlat 12671
-NewCopp 991
+NewCopp 1131
 NewSilv 78
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2617
+AchKills 2620
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797466946
+LastOut  1797466998
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2589
-Exp  55945
+Exp  56387
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -316,12 +316,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  23   5   2  19          0          0
-AffD 'bless'  21   5   4  18          0          0
-AffD 'curse'  16   7   2  24       1024          0
-AffD 'curse'  13   7  -2  18       1024          0
-AffD 'sanctuary'   9  59   0   0        128          0
-AffD 'haste'   7  59   3   2    2097152          0
+AffD 'bless'  23   4   2  19          0          0
+AffD 'bless'  21   4   4  18          0          0
+AffD 'curse'  16   6   2  24       1024          0
+AffD 'curse'  13   6  -2  18       1024          0
+AffD 'sanctuary'   9  58   0   0        128          0
+AffD 'haste'   7  58   3   2    2097152          0
 End
 
 #O
@@ -3824,7 +3824,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 48 0 0
+Val  0 0 47 0 0
 End
 
 #O
@@ -5921,6 +5921,66 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name rusted bracer junk~
+ShD  a Rusted bracer~
+Desc A Rusted bracer lies here.~
+Wear -1
+Lev  24
+Cost 244992
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe rusted bracer junk provenance~ a Rusted bracer, item level 24.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of Blackrook Hold (run 81), 2026-12-17; serial 1797466962000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name sturdy jerkin common~
+ShD  a Sturdy jerkin~
+Desc A Sturdy jerkin lies here.~
+Wear -1
+Lev  24
+Cost 244992
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 24.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of Blackrook Hold (run 81), 2026-12-17; serial 1797466995000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  24
+Cost 122496
+Cond 100
+Repd 0
+Val  24 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
