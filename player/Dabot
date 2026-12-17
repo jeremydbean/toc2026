@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797479524
+LogO 1797479580
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 101918
+Plyd 101974
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 301 644 49
-MeleeRatio 1856 644
+SkillDamage 337 646 50
+MeleeRatio 1803 646
 Scro 22
 Room 39800
 Dungeon 89 1797480617 20803 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1602 1737 399 1471 521 529
+HMV  1561 1737 402 1471 529 529
 NewGold 255
 NewPlat 13050
-NewCopp 647
+NewCopp 941
 NewSilv 209
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3023
+AchKills 3026
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797479524
+LastOut  1797479580
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  49  27   9  26          0          0
-AffD 'haste'  33  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'luck'  49  26   9  26          0          0
+AffD 'haste'  33  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -4678,6 +4678,36 @@ ExDe keen girdle magic provenance~ a Keen girdle, item level 49.
 Quality: magic; made for a thief.
 Found by DaBot on floor 1 of The Rift Below (run 89), 2026-12-17; serial 1797479512000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH

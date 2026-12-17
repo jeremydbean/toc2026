@@ -33736,3 +33736,12 @@
 1797479542	cmd	DaBot	50	40007	dungeon.are	standing	91	0	-	dungeon		The Rift Below, floor 1 of 4 at level 49 (7/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 0 quest points.	-	+
 1797479543	cmd	DaBot	50	40008	dungeon.are	standing	91	0	-	east		A crumbling causeway //   The air tastes of metal and of nothing, both at once.  Shards of rock // hang in the air, turning slowly, never falling.  The stones here crumble	-	+
 1797479544	cmd	DaBot	50	40008	dungeon.are	standing	91	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the wraith! [-102] // Your backstab === OBLITERATES === the wraith! [-144] // Your backstab >>> ANNIHILATES <<< the wraith! [-224]	-	-
+1797479557	got	DaBot	50	40008	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of the wraith
+1797479557	coin	DaBot	50	40008	dungeon.are	+2	loot	autoloot	corpse of the wraith	13052571747
+1797479557	coin	DaBot	50	40008	dungeon.are	+94	loot	(violence)	corpse of the wraith	13052571841
+1797479557	cmd	DaBot	50	40008	dungeon.are	standing	88	0	-	dungeon		The Rift Below, floor 1 of 4 at level 49 (8/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 0 quest points.	-	+
+1797479558	cmd	DaBot	50	40009	dungeon.are	standing	88	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-6] // A stair of floating stones	-	+
+1797479559	cmd	DaBot	50	40009	dungeon.are	standing	88	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Kragg the Last Door! [-185] // Your backstab MASSACRES Kragg the Last Door! [-52] // Your backstab ^^^ DESTROYS ^^^ Kragg the Last Door! [-100]	-	-
+1797479569	cmd	DaBot	50	40009	dungeon.are	fighting	88	1	fight	inventory		You are carrying: // ( 7) a draught of deep mana // (11) a draught of second wind	-	+
+1797479580	laid	-	0	0	-	1341	herb	34	an amaranth plant	2512	dresden_xmas.are	scatter
+1797479581	refused	DaBot	50	40009	dungeon.are	fighting	89	1	fight	(unknown)		Huh? Did you mean WEAR?	refusal:unknown-command	-
