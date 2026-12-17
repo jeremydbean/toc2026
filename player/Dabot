@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797537545
+LogO 1797537602
 Vers 4
 Prom ~
 Race dwarf~
@@ -14,7 +14,7 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown torment,telekinesis,psionic armor,enervate~
 PsiNotice 1
-FeatUsed 358
+FeatUsed 374
 FeatHint 4024
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 159939
+Plyd 159996
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -80,7 +80,7 @@ CarryW 1500
 SkillDamage 1893 1000 55
 MeleeRatio 1797 1000
 Scro 22
-Room 4652
+Room 4506
 Dungeon 0 1797537272 20804 1396 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
@@ -94,7 +94,7 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1760 1893 1612 1612 553 564
+HMV  1810 1933 1612 1612 543 564
 NewGold 94
 NewPlat 21527
 NewCopp 24
@@ -202,10 +202,11 @@ AchCount gems-combined 54
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1674073230 2101590810 ~
-AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649-4650 4652 4721 4804 19109 20113 ~
+AchSet rooms 2401 2403-2404 2410 2420-2421 2427 2441-2445 2494 2497 2505 3700 4201-4202 4207 4328 4460 4501-4504 4506-4507 4510-4512 4517-4518 4521 4528 4531 4639 4649-4650 4652 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
-AchSet bestiary-seen 19106-19108 ~
-LastOut  1797537545
+AchSet bestiary-seen 2430-2434 4458-4459 19106-19108 ~
+AchSet bestiary-holiday-seen 202433-202434 204458-204459 ~
+LastOut  1797537602
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -248,7 +249,6 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 89
-Trai 13
 Tutorial 1 2025279
 TutSchool 1
 Save  -6
@@ -256,7 +256,7 @@ Alig  -1000
 Hit   34
 Dam   62
 ACs 16 16 16 16
-Attr 17 13 13 18 13 9
+Attr 20 13 13 18 19 9
 AMod 17 10 10 13 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
@@ -264,7 +264,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 1776 1604 564
+HMVP 1816 1604 564
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'identify'
@@ -321,9 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  55   0   0   0          0          0
-AffD 'haste'  25  49   3   2    2097152          0
-AffD 'sanctuary'   0  49   0   0        128          0
+AffD 'haste'  25  48   3   2    2097152          0
+AffD 'sanctuary'   0  48   0   0        128          0
 End
 
 #O
