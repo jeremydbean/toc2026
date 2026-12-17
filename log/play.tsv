@@ -36191,3 +36191,14 @@
 1797541386	cmd	DaBot	55	40019	dungeon.are	standing	92	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 55 (15/18 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797541387	cmd	DaBot	55	40020	dungeon.are	standing	92	0	-	north		A priests' stair going down //   Light falls in green shafts through holes in the broken roof.  A snake's // shed skin, longer than a rope, lies coiled in the corner.  Steep, worn	-	+
 1797541388	cmd	DaBot	55	40020	dungeon.are	standing	92	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Pyke the Stairwarden! [-329] // Your backstab does UNSPEAKABLE things to Pyke the Stairwarden! [-260] // Your backstab does UNSPEAKABLE things to Pyke the Stairwarden! [-354]	-	-
+1797541490	got	DaBot	55	40020	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Pyke the Stairwarden
+1797541490	got	DaBot	55	40020	dungeon.are	39832	a Warding bracer of the Bear	armor	55	29744220	autoloot	corpse of Pyke the Stairwarden
+1797541490	coin	DaBot	55	40020	dungeon.are	+1	loot	autoloot	corpse of Pyke the Stairwarden	23274742087
+1797541490	coin	DaBot	55	40020	dungeon.are	+110	loot	(violence)	corpse of Pyke the Stairwarden	23274742197
+1797541491	cmd	DaBot	55	40020	dungeon.are	standing	99	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 55 (16/18 cleared), 114 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 5 quest points.	-	+
+1797541491	cmd	DaBot	55	40020	dungeon.are	standing	99	0	-	wear	'warding bracer bear'	You stop using a cuff of Breas. // You wear a Warding bracer of the Bear around your left wrist.	-	-
+1797541491	cmd	DaBot	55	40020	dungeon.are	standing	100	2	-	wear	'warding bracer bear'	You do not have that item.	-	-
+1797541492	cmd	DaBot	55	40030	dungeon.are	standing	100	0	-	down		Found for you: a Fine circlet. // Not an upgrade: -4% damage per round over the Oathbound helm. // Found for you: Sturdy boots.	-	+
+1797541493	cmd	DaBot	55	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797541495	cmd	DaBot	55	40031	dungeon.are	standing	100	0	-	north		A vine-choked corridor //   Bright birds scatter from the shadows, shrieking, and settle again.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797541496	cmd	DaBot	55	40031	dungeon.are	standing	100	0	-	south		The High Priest lunges into your path before you can get away! // The High Priest's claw misses you. [-0]	-	-
