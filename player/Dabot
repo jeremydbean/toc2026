@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797526403
+LogO 1797526451
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 148797
+Plyd 148845
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 745 1000 54
-MeleeRatio 1894 1000
+SkillDamage 783 1000 54
+MeleeRatio 1918 1000
 Scro 22
 Room 39800
 Dungeon 97 1797526850 20804 744 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1871 1904 1584 1584 557 557
+HMV  1904 1904 1584 1584 557 557
 NewGold 29
 NewPlat 17969
-NewCopp 3910
+NewCopp 4234
 NewSilv 97
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3549
+AchKills 3552
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797526403
+LastOut  1797526451
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1997
-Exp  182455
+Exp  182887
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -251,8 +251,8 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -6
 Alig  -1000
-Hit   33
-Dam   67
+Hit   26
+Dam   63
 ACs 35 35 35 35
 Attr 13 13 13 13 13 9
 AMod 15 10 10 11 13 0
@@ -319,10 +319,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  53   0   4  19          0          0
-AffD 'bless'  53   0   7  18          0          0
-AffD 'haste'  50  59   3   2    2097152          0
-AffD 'sanctuary'   7  59   0   0        128          0
+AffD 'haste'  50  58   3   2    2097152          0
+AffD 'sanctuary'   7  58   0   0        128          0
 End
 
 #O
@@ -7034,6 +7032,42 @@ Val  14 14 14 14 0
 ExDe fine armband common provenance~ a Fine armband, item level 54.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of The Molten Holds (run 97), 2026-12-17; serial 1797526396000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name warding armguards bear magic~
+ShD  Warding armguards of the Bear~
+Desc Warding armguards of the Bear lie here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 2 1 0 0
+Affect -1 54 -1 -7 17 0 0
+ExDe warding armguards bear magic provenance~ Warding armguards of the Bear, item level 54.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Molten Holds (run 97), 2026-12-17; serial 1797526438000.
 ~
 End
 
