@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797526997
+LogO 1797527044
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 149391
+Plyd 149438
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1024 1000 54
-MeleeRatio 1776 1000
+SkillDamage 830 1000 54
+MeleeRatio 1726 1000
 Scro 22
 Room 39800
 Dungeon 98 1797528107 20804 776 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1889 1904 1584 1584 557 557
+HMV  1882 1904 1584 1584 557 557
 NewGold 45
 NewPlat 18227
-NewCopp 685
+NewCopp 899
 NewSilv 11
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3561
+AchKills 3563
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797526997
+LastOut  1797527044
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2029
-Exp  184868
+Exp  185115
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,8 +319,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  49  58   3   2    2097152          0
-AffD 'sanctuary'   5  58   0   0        128          0
+AffD 'haste'  49  57   3   2    2097152          0
+AffD 'sanctuary'   5  57   0   0        128          0
 End
 
 #O
@@ -6883,6 +6883,21 @@ ExDe cracked pendant junk provenance~ a Cracked pendant, item level 54.
 Quality: junk; made for a thief.
 Found by DaBot on floor 1 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797526961000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
