@@ -31390,3 +31390,8 @@
 1797526973	cmd	DaBot	54	40007	dungeon.are	standing	97	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (6/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 678 experience, 0 quest points.	-	+
 1797526974	cmd	DaBot	54	40008	dungeon.are	standing	97	0	-	east		A half-sunken colonnade //   The water here is very still and very black.  Small things dart away // through the water at your feet.	-	+
 1797526975	cmd	DaBot	54	40008	dungeon.are	standing	97	0	-	kill	foe	Your slash <<< ERADICATES >>> the undead captain! [-170] // Your slash *** DEVASTATES *** the undead captain! [-62] // Your slash ^^^ DESTROYS ^^^ the undead captain! [-109]	-	+
+1797527000	coin	DaBot	54	40008	dungeon.are	+2	loot	autoloot	corpse of the undead captain	18227451787
+1797527000	coin	DaBot	54	40008	dungeon.are	+102	loot	(violence)	corpse of the undead captain	18227451889
+1797527000	cmd	DaBot	54	40008	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (7/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 778 experience, 0 quest points.	-	+
+1797527001	cmd	DaBot	54	40015	dungeon.are	standing	99	0	-	north		A coral-crusted gallery //   The floor is slick with green slime.  The water here is very still and // very black.	-	+
+1797527002	cmd	DaBot	54	40015	dungeon.are	standing	99	0	-	kill	foe	The undead captain dodges your attack. // Your slash ^^^ DESTROYS ^^^ the undead captain! [-105] // The undead captain parries your attack.	-	-
