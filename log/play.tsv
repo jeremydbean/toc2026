@@ -36714,3 +36714,11 @@
 1797543221	cmd	DaBot	55	40166	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (8/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797543221	cmd	DaBot	55	40166	dungeon.are	standing	99	0	-	wear	'emberband armband'	You stop using a Keen armband of Valhalla. // You wear Emberband, an armband around your left wrist.	-	-
 1797543222	cmd	DaBot	55	40166	dungeon.are	standing	99	2	-	cast	'identify' 'emberband armband'	Identifying it awakens a hidden power: +1 dexterity. // Emberband, an armband // Rare Armor                             Wrist	-	+
+1797543229	cmd	DaBot	55	40169	dungeon.are	standing	100	0	-	north		A chamber of fallen rock //   Loose stones shift underfoot, and the sound echoes away.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797543231	cmd	DaBot	55	40169	dungeon.are	standing	100	0	-	kill	foe	Your stab === OBLITERATES === a Giant! [-128] // Your stab ^^^ DESTROYS ^^^ a Giant! [-104] // A Giant dodges your attack.	-	+
+1797543238	coin	DaBot	55	40169	dungeon.are	+14870000	loot	autoloot	corpse of a Giant	23912579037
+1797543238	coin	DaBot	55	40169	dungeon.are	+2	loot	autoloot	corpse of a Giant	23912579039
+1797543238	coin	DaBot	55	40169	dungeon.are	+102	loot	(violence)	corpse of a Giant	23912579141
+1797543239	cmd	DaBot	55	40169	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (9/18 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797543240	cmd	DaBot	55	40173	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   Veins of pale quartz catch what little light there is.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797543241	cmd	DaBot	55	40173	dungeon.are	standing	90	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ a Giant! [-104] // Your stab *** DEVASTATES *** a Giant! [-65] // Your stab ^^^ DESTROYS ^^^ a Giant! [-109]	-	-
