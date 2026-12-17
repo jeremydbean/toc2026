@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797521303
+LogO 1797521350
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 143697
+Plyd 143744
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 454 944 53
-MeleeRatio 1672 944
+SkillDamage 601 948 53
+MeleeRatio 1828 948
 Scro 22
 Room 39800
 Dungeon 94 1797521589 20804 426 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1796 1796 1558 1558 550 550
+HMV  1739 1796 1558 1558 550 550
 NewGold 4333
 NewPlat 16045
-NewCopp 3863
+NewCopp 4273
 NewSilv 188
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3334
+AchKills 3338
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797521303
+LastOut  1797521350
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1651
-Exp  153522
+Exp  153999
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,8 +319,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  28  58   4   2    2097152          0
-AffD 'sanctuary'  23  58   0   0        128          0
+AffD 'haste'  28  57   4   2    2097152          0
+AffD 'sanctuary'  23  57   0   0        128          0
 End
 
 #O
@@ -5973,6 +5973,36 @@ ExDe sound shield common provenance~ a Sound shield, item level 53.
 Quality: common; made for a thief.
 Found by DaBot on floor 2 of The Burning Below (run 94), 2026-12-17; serial 1797521209000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
