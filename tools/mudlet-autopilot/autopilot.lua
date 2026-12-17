@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-17.3"
+AP.VERSION = "2026-12-17.4"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1427,9 +1427,14 @@ function AP:line(text)
   elseif has(text, "not enough practice sessions") then
     self.practices = 0
   elseif has(text, "You can't practice that.") or has(text, "wrong class to train")
-      or has(text, "only train members of my guild") or has(text, "knowledge is beyond mine") then
+      or has(text, "only train members of my guild") or has(text, "knowledge is beyond mine")
+      or has(text, "no one here to teach you") or has(text, "You can't practice") then
     if self.errand and self.errand.kind == "practice" then
-      self.errand.skip_gm = true
+      if self.last_prac_skill and self.gm_skills and has(text, "You can't practice") then
+        self.gm_skills[self.last_prac_skill] = 75
+      else
+        self.errand.skip_gm = true
+      end
     end
   elseif string.match(text, "^You sell ") then
     self.stats.items_sold = (self.stats.items_sold or 0) + 1
@@ -2523,9 +2528,10 @@ function AP:run_errand(now)
     end
     if best_sk and (self.practices or 0) > 0 then
       self.last_prac_skill = best_sk
-      self:say("practicing " .. best_sk .. " (" .. best_pct .. "%).")
-      self:send("practice '" .. best_sk .. "'")
-      self:wait(1)
+      self.gm_skills[best_sk] = 75
+      self:say("practicing " .. best_sk .. " (" .. best_pct .. "%) to adept.")
+      self:send("practice " .. best_sk .. " max")
+      self:wait(1.2)
       return true
     end
     -- Done with this guildmaster; advance immediately to next.

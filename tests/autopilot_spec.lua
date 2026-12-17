@@ -1566,7 +1566,7 @@ test("town errands: practices skills at class guildmasters via walkto", function
   yes(has(b.take(), "practice"), "checks what guildmaster teaches")
   b.ap:line("backstab           25%")
   b.tick(2)
-  yes(has(b.take(), "practice 'backstab'"), "practices lowest skill < 75%")
+  yes(has(b.take(), "practice backstab max"), "practices lowest skill < 75% without quotes using max")
   b.ap:line("You practice backstab.")
   b.ap:line("You are now learned at backstab.")
   b.tick(2)
