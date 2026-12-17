@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797524892
+LogO 1797524948
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 147286
+Plyd 147342
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 769 1000 54
-MeleeRatio 1932 1000
+SkillDamage 704 1000 54
+MeleeRatio 1936 1000
 Scro 22
 Room 39800
-Dungeon 96 1797524863 20804 620 817
+Dungeon 96 1797524863 20804 647 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 17
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1850 1905 1584 1584 557 557
+HMV  1892 1905 1584 1584 557 557
 NewGold 43883
 NewPlat 16899
-NewCopp 6381
+NewCopp 6490
 NewSilv 139
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3483
+AchKills 3484
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 52
-AchCount dungeon-floors 121
+AchCount dungeon-floors 122
 AchCount dungeon-bosses 52
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797524892
+LastOut  1797524948
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,8 +214,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1873
-Exp  173844
+QuestPnts 1900
+Exp  174161
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  54   8   3   2    2097152          0
-AffD 'bless'  46  26  -6  24          0          0
-AffD 'bless'  47  26   6  18          0          0
-AffD 'sanctuary'  10  54   0   0        128          0
+AffD 'haste'  54   7   3   2    2097152          0
+AffD 'bless'  46  25  -6  24          0          0
+AffD 'bless'  47  25   6  18          0          0
+AffD 'sanctuary'  10  53   0   0        128          0
 End
 
 #O
@@ -6898,6 +6898,24 @@ Affect -1 54 -1 3 18 0 0
 ExDe amulet valhalla magic provenance~ an amulet of Valhalla, item level 54.
 Quality: magic; made for a thief.
 Found by DaBot on floor 3 of The Flooded Deep (run 96), 2026-12-17; serial 1797524840000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name cracked buckler junk~
+ShD  a Cracked buckler~
+Desc A Cracked buckler lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe cracked buckler junk provenance~ a Cracked buckler, item level 54.
+Quality: junk; made for a cleric.
+Found by DaBot on floor 3 of The Flooded Deep (run 96), 2026-12-17; serial 1797524948000.
 ~
 End
 
