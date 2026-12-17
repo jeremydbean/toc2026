@@ -31768,3 +31768,13 @@
 1797528556	item	DaBot	55	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797528556	cmd	DaBot	55	39800	dungeon.are	standing	86	13	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797528556	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797528561	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'lucky sash'	A) a Lucky sash -- Magic, item level 55 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797528563	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'rusted pendant'	A) a Rusted pendant -- Junk, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797528564	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'frayed armguards'	A) Frayed armguards -- Junk, item level 55 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797528566	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'sound bracer'	A) a Sound bracer -- Common, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797528567	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'fine coif'	A) a Fine coif -- Common, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797528569	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'fine cloak'	A) a Fine cloak -- Common, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797528571	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'sturdy fist wraps'	A) Sturdy fist wraps -- Common, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797528572	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'keen torc breas'	A) a Keen torc of Breas -- Magic, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797528574	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'fine hauberk'	A) a Fine hauberk -- Common, item level 55 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797528576	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'moth-eaten mantle'	A) a Moth-eaten mantle -- Junk, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
