@@ -57658,3 +57658,17 @@
 1797512647	cmd	DaBot	51	40056	dungeon.are	standing	98	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 51 (19/22 cleared), 109 min left. // The stair down is right here: go DOWN. // This run: +0.3 levels (cap 0), 3096 experience, 38 quest points.	-	+
 1797512648	cmd	DaBot	51	40060	dungeon.are	standing	98	0	-	down		Found for you: Plain greaves. // Not an upgrade: -4% damage per round over Grim greaves of Draga. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
 1797512649	cmd	DaBot	51	40060	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797512651	cmd	DaBot	51	40061	dungeon.are	standing	98	0	-	east		A Healing Room //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.  This is a healing room.  Nothing is placed to	-	+
+1797512652	cmd	DaBot	51	40062	dungeon.are	standing	98	0	-	east		A hall of fused stone pillars //   Red light pulses dimly through cracks in the rock.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1797512653	cmd	DaBot	51	40062	dungeon.are	standing	98	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the Great Red Dragon! [-248] // Your backstab MANGLES the Great Red Dragon! [-56] // Your backstab grazes the Great Red Dragon. [-6]	-	-
+1797512671	coin	DaBot	51	40062	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	13870928999
+1797512671	coin	DaBot	51	40062	dungeon.are	+98	loot	(violence)	corpse of the Great Red Dragon	13870929097
+1797512671	cmd	DaBot	51	40062	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 51 (1/20 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3196 experience, 38 quest points.	-	+
+1797512673	cmd	DaBot	51	40063	dungeon.are	standing	99	0	-	east		A hall of black glass //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.	-	+
+1797512674	cmd	DaBot	51	40064	dungeon.are	standing	99	0	-	east		A chamber of cracked basalt //   A channel of molten rock glows sullen red along one wall.  Embers drift // past on a hot wind from somewhere deeper.	-	+
+1797512675	cmd	DaBot	51	40064	dungeon.are	standing	99	0	-	backstab	foe	Your backstab <<< ERADICATES >>> An Ember Drake! [-192] // Your backstab devastates An Ember Drake! [-30] // Your backstab >>> ANNIHILATES <<< An Ember Drake! [-210]	-	-
+1797512689	coin	DaBot	51	40064	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	13870929099
+1797512689	coin	DaBot	51	40064	dungeon.are	+94	loot	(violence)	corpse of An Ember Drake	13870929193
+1797512689	cmd	DaBot	51	40064	dungeon.are	standing	98	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 51 (2/20 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3296 experience, 38 quest points.	-	+
+1797512690	cmd	DaBot	51	40065	dungeon.are	standing	99	0	-	east		A ledge above glowing rock //   The stone underfoot is warm, and in places hot to the touch.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1797512692	cmd	DaBot	51	40065	dungeon.are	standing	99	0	-	kill	foe	Your stab *** DEVASTATES *** An Ember Drake! [-72] // Your stab wounds An Ember Drake. [-20] // Your stab scratches An Ember Drake. [-1]	-	+
