@@ -37921,3 +37921,15 @@
 1797547915	cmd	DaBot	55	40231	dungeon.are	standing	98	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 55 (21/24 cleared), 97 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
 1797547916	cmd	DaBot	55	40237	dungeon.are	standing	98	0	-	west		A cart ramp going down //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Coal // dust lies thick on every ledge, printed with heavy boots.  A steep cart	-	+
 1797547918	cmd	DaBot	55	40237	dungeon.are	standing	98	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to Morvane the Bitter! [-306] // Your backstab does UNSPEAKABLE things to Morvane the Bitter! [-387] // Your backstab does UNSPEAKABLE things to Morvane the Bitter! [-317]	-	-
+1797548017	got	DaBot	55	40237	dungeon.are	39825	Sound leggings	armor	55	14872110	autoloot	corpse of Morvane the Bitter
+1797548017	coin	DaBot	55	40237	dungeon.are	+1	loot	autoloot	corpse of Morvane the Bitter	25285708271
+1797548017	coin	DaBot	55	40237	dungeon.are	+110	loot	(violence)	corpse of Morvane the Bitter	25285708381
+1797548017	cmd	DaBot	55	40237	dungeon.are	standing	94	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 55 (22/24 cleared), 95 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // The stair down is right here: go DOWN.	-	+
+1797548018	cmd	DaBot	55	40250	dungeon.are	standing	94	1	-	down		Found for you: a Sound robe. // Not an upgrade: -4% damage per round over Nighthide, a robe. // {0RSomething rare walks this floor: Gearwright Pim.	-	+
+1797548019	cmd	DaBot	55	40250	dungeon.are	standing	94	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797548021	cmd	DaBot	55	40252	dungeon.are	standing	94	0	-	north		A soot-blackened gallery //   The air is hot and dry and tastes of iron and old coal smoke.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797548022	cmd	DaBot	55	40250	dungeon.are	standing	94	0	-	south		The foot of the forge stair //   The air is hot and dry and tastes of iron and old coal smoke.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.  The	-	+
+1797548024	cmd	DaBot	55	40250	dungeon.are	standing	94	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797548026	cmd	DaBot	55	40252	dungeon.are	standing	94	0	-	north		A soot-blackened gallery //   The air is hot and dry and tastes of iron and old coal smoke.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797548027	cmd	DaBot	55	40252	dungeon.are	standing	94	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797548029	cmd	DaBot	55	40252	dungeon.are	standing	94	1	-	backstab	foe	Your backstab <<< ERADICATES >>> An iron golem! [-196] // Your backstab >>> ANNIHILATES <<< An iron golem! [-225] // Your backstab misses An iron golem. [-0]	-	-
