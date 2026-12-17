@@ -32472,3 +32472,16 @@
 1797475736	cmd	DaBot	42	40004	dungeon.are	standing	100	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 136 silver coins!	-	-
 1797475737	item	DaBot	42	40004	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
 1797475737	cmd	DaBot	42	40004	dungeon.are	standing	100	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 158 silver coins!	-	-
+1797475738	item	DaBot	42	40004	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797475738	cmd	DaBot	42	40004	dungeon.are	standing	100	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
+1797475739	cmd	DaBot	42	40005	dungeon.are	standing	100	0	-	east		A torchlit tunnel //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797475740	cmd	DaBot	42	40005	dungeon.are	standing	100	0	-	kill	foe	The sleepy pirate parries your attack. // Your pound devastates The sleepy pirate! [-32] // The sleepy pirate dodges your attack.	-	-
+1797475761	got	DaBot	42	40005	dungeon.are	39834	a Sturdy torc	armor	42	642852	autoloot	corpse of The sleepy pirate
+1797475761	coin	DaBot	42	40005	dungeon.are	+2	loot	autoloot	corpse of The sleepy pirate	12910200475
+1797475761	coin	DaBot	42	40005	dungeon.are	+76	loot	(violence)	corpse of The sleepy pirate	12910200551
+1797475761	cmd	DaBot	42	40005	dungeon.are	standing	99	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 42 (5/21 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 649 experience, 0 quest points.	-	+
+1797475762	cmd	DaBot	42	40006	dungeon.are	standing	99	0	-	east		A barracks of filthy cots //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797475763	cmd	DaBot	42	40006	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The swashbuckler! [-105] // Your backstab ^^^ DESTROYS ^^^ The swashbuckler! [-111] // Your backstab ^^^ DESTROYS ^^^ The swashbuckler! [-111]	-	-
+1797475776	laid	-	0	0	-	881	herb	49	a pomegranate	17771	landoz.are	scatter
+1797475776	laid	-	0	0	-	882	herb	34	an amaranth plant	17741	landoz.are	scatter
+1797475776	laid	-	0	0	-	883	component	76	a vial of dragons blood	3573	midennir_xmas.are	scatter
