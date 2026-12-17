@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797544915
+LogO 1797544982
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 167091
+Plyd 167158
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 99 1000 55
-MeleeRatio 2034 1000
+SkillDamage 108 1000 55
+MeleeRatio 2000 1000
 Scro 22
 Room 39800
 Dungeon 109 1797545753 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 2
-HMV  1818 1876 1612 1612 564 564
+HMV  1811 1876 1612 1612 564 564
 NewGold 36
 NewPlat 24623
-NewCopp 1763
+NewCopp 1874
 NewSilv 23
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4202
+AchKills 4203
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 64
-AchCount dungeon-floors 145
+AchCount dungeon-floors 146
 AchCount dungeon-bosses 64
 AchCount dungeon-epics 14
 AchCount dungeon-legendaries 6
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797544915
+LastOut  1797544982
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,12 +321,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  54   7   5  19          0          0
-AffD 'giant strength'  54   7   3   1          0          0
-AffD 'bless'  52  13  -6  24          0          0
-AffD 'bless'  43  13   6  18          0          0
-AffD 'haste'  48  53   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'giant strength'  54   6   5  19          0          0
+AffD 'giant strength'  54   6   3   1          0          0
+AffD 'bless'  52  12  -6  24          0          0
+AffD 'bless'  43  12   6  18          0          0
+AffD 'haste'  48  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -9985,6 +9985,24 @@ Val  14 14 14 14 0
 ExDe fine bracer common provenance~ a Fine bracer, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 1 of The Mycelial Deep (run 109), 2026-12-17; serial 1797544869000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name cracked hood junk~
+ShD  a Cracked hood~
+Desc A Cracked hood lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe cracked hood junk provenance~ a Cracked hood, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Mycelial Deep (run 109), 2026-12-17; serial 1797544977000.
 ~
 End
 
