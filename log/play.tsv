@@ -30532,3 +30532,20 @@
 1797524211	cmd	DaBot	54	40044	dungeon.are	standing	100	0	-	west		A drowned chapel //   The air is damp and heavy, and every sound echoes.  Somewhere the tide // booms against stone, far off and deep.	-	+
 1797524211	cmd	DaBot	54	40044	dungeon.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
 1797524213	cmd	DaBot	54	40044	dungeon.are	standing	100	0	-	kill	foe	A giant eel parries your attack. // Your slash <<< ERADICATES >>> a giant eel! [-174] // A giant eel parries your attack.	-	-
+1797524228	got	DaBot	54	40044	dungeon.are	39826	Sturdy boots	armor	54	14601708	autoloot	corpse of a giant eel
+1797524228	coin	DaBot	54	40044	dungeon.are	+14600000	loot	autoloot	corpse of a giant eel	17045834786
+1797524228	coin	DaBot	54	40044	dungeon.are	+2	loot	autoloot	corpse of a giant eel	17045834788
+1797524228	coin	DaBot	54	40044	dungeon.are	+102	loot	(violence)	corpse of a giant eel	17045834890
+1797524228	cmd	DaBot	54	40044	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 54 (10/19 cleared), 111 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds 	-	+
+1797524229	cmd	DaBot	54	40045	dungeon.are	standing	100	0	-	south		A flooded passage //   Small things dart away through the water at your feet.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1797524230	cmd	DaBot	54	40045	dungeon.are	standing	100	0	-	kill	foe	A koalinth parries your attack. // Your slash <<< ERADICATES >>> a koalinth! [-164] // Your slash ^^^ DESTROYS ^^^ a koalinth! [-93]	-	+
+1797524240	got	DaBot	54	40045	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a koalinth
+1797524240	coin	DaBot	54	40045	dungeon.are	+14600000	loot	autoloot	corpse of a koalinth	17060434890
+1797524240	coin	DaBot	54	40045	dungeon.are	+2	loot	autoloot	corpse of a koalinth	17060434892
+1797524240	coin	DaBot	54	40045	dungeon.are	+102	loot	(violence)	corpse of a koalinth	17060434994
+1797524240	cmd	DaBot	54	40045	dungeon.are	standing	98	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 54 (11/19 cleared), 111 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds 	-	+
+1797524241	item	DaBot	54	40045	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797524241	cmd	DaBot	54	40045	dungeon.are	standing	98	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
+1797524242	cmd	DaBot	54	40046	dungeon.are	standing	98	0	-	west		A coral-crusted gallery //   Shells crunch underfoot among the bones of drowned things.  The air is // damp and heavy, and every sound echoes.	-	+
+1797524243	cmd	DaBot	54	40046	dungeon.are	standing	98	0	-	kill	foe	Your slash === OBLITERATES === a lacedon! [-137] // Your slash ^^^ DESTROYS ^^^ a lacedon! [-82] // A lacedon parries your attack.	-	+
+1797524257	item	DaBot	54	40046	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
