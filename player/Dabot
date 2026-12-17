@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797523736
+LogO 1797523809
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 146130
+Plyd 146203
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 399 1000 54
-MeleeRatio 1809 1000
+SkillDamage 590 1000 54
+MeleeRatio 1823 1000
 Scro 22
 Room 39800
 Dungeon 96 1797524863 20804 582 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1755 1904 1584 1584 557 557
+HMV  1883 1904 1584 1584 557 557
 NewGold 83
 NewPlat 16899
-NewCopp 347
+NewCopp 879
 NewSilv 18
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3426
+AchKills 3431
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797523736
+LastOut  1797523809
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1835
-Exp  166789
+Exp  167341
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  51  46  -6  24          0          0
-AffD 'bless'  49  46   6  18          0          0
-AffD 'haste'  49  59   3   2    2097152          0
-AffD 'sanctuary'  13  59   0   0        128          0
+AffD 'bless'  51  45  -6  24          0          0
+AffD 'bless'  49  45   6  18          0          0
+AffD 'haste'  49  58   3   2    2097152          0
+AffD 'sanctuary'  13  58   0   0        128          0
 End
 
 #O
@@ -6264,6 +6264,57 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name warding ring magic~
+ShD  a Warding ring~
+Desc A Warding ring lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 -11 17 0 0
+ExDe warding ring magic provenance~ a Warding ring, item level 54.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Flooded Deep (run 96), 2026-12-17; serial 1797523777000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
