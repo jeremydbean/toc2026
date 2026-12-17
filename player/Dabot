@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797530671
+LogO 1797530721
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 153065
+Plyd 153115
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 341 1000 55
-MeleeRatio 2159 1000
+SkillDamage 277 1000 55
+MeleeRatio 2165 1000
 Scro 22
 Room 39800
 Dungeon 100 1797531017 20804 1008 817
@@ -97,7 +97,7 @@ DMastery jungle 1
 HMV  1893 1893 1612 1612 564 564
 NewGold 8957
 NewPlat 19025
-NewCopp 4476
+NewCopp 4692
 NewSilv 67
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3695
+AchKills 3697
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797530671
+LastOut  1797530721
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -251,13 +251,13 @@ Prac 89
 Trai 22
 Tutorial 1 2025279
 TutSchool 1
-Save  -6
+Save  -12
 Alig  -1000
-Hit   33
+Hit   39
 Dam   69
 ACs 52 52 52 52
 Attr 13 13 13 13 13 9
-AMod 16 10 10 15 13 0
+AMod 16 10 10 15 13 2
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,8 +321,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  41  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'bless'  54  60  -6  24          0          0
+AffD 'bless'  55  60   6  18          0          0
+AffD 'luck'  55   5   2  26          0          0
+AffD 'haste'  41  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -7640,6 +7643,26 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe plain dirk common provenance~ a Plain dirk, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530661000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name champions sleeves fox magic~
+ShD  Champion's sleeves of the Fox~
+Desc Champion's sleeves of the Fox lie here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 55 -1 2 2 0 0
+ExDe champions sleeves fox magic provenance~ Champion's sleeves of the Fox, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530679000.
 ~
 End
 

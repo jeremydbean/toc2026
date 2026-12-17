@@ -32412,3 +32412,11 @@
 1797530686	cmd	DaBot	55	40060	dungeon.are	standing	99	0	-	south		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.  The way you came in is a slope of loose	-	+
 1797530688	cmd	DaBot	55	40064	dungeon.are	standing	99	0	-	south		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.  A faint draught stirs along one	-	+
 1797530689	cmd	DaBot	55	40064	dungeon.are	standing	99	0	-	kill	foe	Your slash >>> ANNIHILATES <<< a goblin captain! [-210] // Your slash >>> ANNIHILATES <<< a goblin captain! [-208] // A goblin captain dodges your attack.	-	-
+1797530706	got	DaBot	55	40064	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a goblin captain
+1797530706	coin	DaBot	55	40064	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	19114581286
+1797530706	coin	DaBot	55	40064	dungeon.are	+106	loot	(violence)	corpse of a goblin captain	19114581392
+1797530706	cmd	DaBot	55	40064	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (14/22 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 34 quest points.	-	+
+1797530707	item	DaBot	55	40064	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797530707	cmd	DaBot	55	40064	dungeon.are	standing	100	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // You feel righteous. // You can't move any faster!	-	+
+1797530708	cmd	DaBot	55	40068	dungeon.are	standing	100	0	-	south		A den strewn with gnawed bones //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797530709	cmd	DaBot	55	40068	dungeon.are	standing	100	0	-	kill	foe	A goblin captain dodges your attack. // Your slash ^^^ DESTROYS ^^^ a goblin captain! [-83] // A goblin captain parries your attack.	-	+
