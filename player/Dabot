@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797532278
+LogO 1797532348
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 154672
+Plyd 154742
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 926 1000 55
-MeleeRatio 1737 1000
+SkillDamage 676 1000 55
+MeleeRatio 1844 1000
 Scro 22
 Room 39800
 Dungeon 101 1797532739 20804 1083 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1904 1904 1610 1610 564 564
+HMV  1863 1904 1610 1610 564 564
 NewGold 31
 NewPlat 19732
-NewCopp 3897
+NewCopp 4223
 NewSilv 27
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3761
+AchKills 3764
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797532278
+LastOut  1797532348
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  51  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'  51  53   3   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -7950,6 +7950,76 @@ ExDe sound sleeves common provenance~ Sound sleeves, item level 55.
 Quality: common; made for a monk.
 Found by DaBot on floor 2 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532270001.
 ~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name keen robe magic~
+ShD  a Keen robe~
+Desc A Keen robe lies here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  16 16 16 16 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 3 18 0 0
+ExDe keen robe magic provenance~ a Keen robe, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532288000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name plain gauntlets common~
+ShD  Plain gauntlets~
+Desc Plain gauntlets lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain gauntlets common provenance~ Plain gauntlets, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532309000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
