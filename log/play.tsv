@@ -33002,3 +33002,24 @@
 1797532511	cmd	DaBot	55	40234	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 55 (6/22 cleared), 104 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair dow	-	+
 1797532512	cmd	DaBot	55	40233	dungeon.are	standing	98	0	-	north		A narrow bridge over nothing //   Faint, dying stars drift past far below, too slow to watch.  Gravity // leans a little to one side, then rights itself.	-	+
 1797532513	cmd	DaBot	55	40233	dungeon.are	standing	98	0	-	kill	foe	Your stab === OBLITERATES === the lost soul! [-138] // The lost soul parries your attack. // The lost soul parries your attack.	-	-
+1797532526	got	DaBot	55	40233	dungeon.are	39828	Plain sleeves	armor	55	14872110	autoloot	corpse of the lost soul
+1797532526	coin	DaBot	55	40233	dungeon.are	+2	loot	autoloot	corpse of the lost soul	19732317680
+1797532526	coin	DaBot	55	40233	dungeon.are	+104	loot	(violence)	corpse of the lost soul	19732317784
+1797532526	cmd	DaBot	55	40233	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 55 (7/22 cleared), 104 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair dow	-	+
+1797532527	cmd	DaBot	55	40232	dungeon.are	standing	100	0	-	north		A chamber with no walls //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
+1797532529	cmd	DaBot	55	40232	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Night Gaunt! [-268] // Your backstab >>> ANNIHILATES <<< A Night Gaunt! [-218] // Your backstab <<< ERADICATES >>> A Night Gaunt! [-173]	-	-
+1797532535	got	DaBot	55	40232	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Night Gaunt
+1797532535	coin	DaBot	55	40232	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	19732317786
+1797532535	coin	DaBot	55	40232	dungeon.are	+102	loot	(violence)	corpse of A Night Gaunt	19732317888
+1797532535	cmd	DaBot	55	40232	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 55 (8/22 cleared), 104 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair dow	-	+
+1797532536	cmd	DaBot	55	40231	dungeon.are	standing	100	0	-	north		A corridor that goes on too long //   Beyond the edge of the floor there is nothing at all, not even darkness. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797532537	cmd	DaBot	55	40231	dungeon.are	standing	90	1	-	kill	foe	The lost soul parries your attack. // Your stab === OBLITERATES === the lost soul! [-126] // Your stab <<< ERADICATES >>> the lost soul! [-154]	-	+
+1797532547	got	DaBot	55	40231	dungeon.are	39827	Plain gloves	armor	55	14872110	autoloot	corpse of the lost soul
+1797532547	got	DaBot	55	40231	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the lost soul
+1797532547	coin	DaBot	55	40231	dungeon.are	+2	loot	autoloot	corpse of the lost soul	19732317890
+1797532547	coin	DaBot	55	40231	dungeon.are	+108	loot	(violence)	corpse of the lost soul	19732317998
+1797532547	cmd	DaBot	55	40231	dungeon.are	standing	91	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 55 (9/22 cleared), 104 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair dow	-	+
+1797532548	got	DaBot	55	40231	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797532548	cmd	DaBot	55	40231	dungeon.are	standing	91	0	-	get	key	You get a tarnished vault key.	-	-
+1797532549	cmd	DaBot	55	40230	dungeon.are	standing	91	0	-	west		A stair of floating stones //   Faint, dying stars drift past far below, too slow to watch.  A whisper // repeats your last words back to you, slightly wrong.  Stepping stones	-	+
+1797532550	cmd	DaBot	55	40230	dungeon.are	standing	91	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Varnak the Stonehearted! [-235] // Your backstab does UNSPEAKABLE things to Varnak the Stonehearted! [-258] // Your backstab does UNSPEAKABLE things to Varnak the Stonehearted! [-303]	-	-
