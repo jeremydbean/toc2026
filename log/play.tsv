@@ -36631,3 +36631,10 @@
 1797543045	cmd	DaBot	55	40160	dungeon.are	standing	94	2	-	wear	'keen armband valhalla'	You do not have that item.	-	-
 1797543048	cmd	DaBot	55	40160	dungeon.are	standing	94	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797543050	cmd	DaBot	55	40161	dungeon.are	standing	94	0	-	east		A cave of dripping stone //   A crude fire pit holds ashes that are not quite cold.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797543051	cmd	DaBot	55	40161	dungeon.are	standing	94	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An iron golem! [-214] // Your backstab does UNSPEAKABLE things to An iron golem! [-302] // Your backstab does UNSPEAKABLE things to An iron golem! [-274]	-	-
+1797543061	got	DaBot	55	40161	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of An iron golem
+1797543061	coin	DaBot	55	40161	dungeon.are	+2	loot	autoloot	corpse of An iron golem	23793618165
+1797543061	coin	DaBot	55	40161	dungeon.are	+108	loot	(violence)	corpse of An iron golem	23793618273
+1797543061	cmd	DaBot	55	40161	dungeon.are	standing	96	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (1/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797543063	cmd	DaBot	55	40164	dungeon.are	standing	96	0	-	east		A treacherous passage //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.  The ledge here is undercut and the	-	+
+1797543064	cmd	DaBot	55	40167	dungeon.are	standing	96	0	-	east		You choke and gag on noxious fumes that fill the air. // A sloping shaft of loose scree //   A crude fire pit holds ashes that are not quite cold.  A cold wind	-	+
