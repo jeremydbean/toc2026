@@ -32817,3 +32817,9 @@
 1797531893	cmd	DaBot	55	40183	dungeon.are	standing	99	0	-	wear	'runereaver stiletto'	You stop using Duskedge, a hatchet. // You wield Runereaver, a stiletto. // Runereaver, a stiletto feels like a part of you!	-	-
 1797531894	cmd	DaBot	55	40183	dungeon.are	standing	100	1	-	cast	'identify' 'runereaver stiletto'	Identifying it awakens a hidden power: +3 hit roll. // Runereaver, a stiletto // Rare Dagger                        Main hand	-	+
 1797531901	cmd	DaBot	55	40184	dungeon.are	standing	100	0	-	east		A shard of drifting rock //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1797531903	cmd	DaBot	55	40184	dungeon.are	standing	100	1	-	kill	foe	The Guardian dodges your attack. // The Guardian parries your attack. // Your stab === OBLITERATES === The Guardian! [-141]	-	+
+1797531916	coin	DaBot	55	40184	dungeon.are	+2	loot	autoloot	corpse of The Guardian	19732314756
+1797531916	coin	DaBot	55	40184	dungeon.are	+106	loot	(violence)	corpse of The Guardian	19732314862
+1797531916	cmd	DaBot	55	40184	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 55 (19/22 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797531918	cmd	DaBot	55	40185	dungeon.are	standing	100	0	-	south		A stair of floating stones //   Faint, dying stars drift past far below, too slow to watch.  Something // vast moves in the black beyond the edge, and is gone.  Stepping stones	-	+
+1797531919	cmd	DaBot	55	40185	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Isolt the Stair-Bound! [-284] // Your backstab does UNSPEAKABLE things to Isolt the Stair-Bound! [-334] // Your backstab does UNSPEAKABLE things to Isolt the Stair-Bound! [-399]	-	-
