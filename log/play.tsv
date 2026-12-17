@@ -59928,3 +59928,22 @@
 1797522267	cmd	DaBot	53	40170	dungeon.are	standing	91	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 53 (9/16 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1157 experience, 0 quest points.	-	+
 1797522268	cmd	DaBot	53	40174	dungeon.are	standing	91	0	-	west		A spiral of hanging stones //   A whisper repeats your last words back to you, slightly wrong.  Light // bends around the corners of the room and pools on the ceiling.	-	+
 1797522269	cmd	DaBot	53	40174	dungeon.are	standing	91	0	-	kill	foe	The Guardian parries your attack. // The Guardian parries your attack. // The Guardian parries your attack.	-	+
+1797522287	coin	DaBot	53	40174	dungeon.are	+2	loot	autoloot	corpse of The Guardian	16390496791
+1797522287	coin	DaBot	53	40174	dungeon.are	+104	loot	(violence)	corpse of The Guardian	16390496895
+1797522288	cmd	DaBot	53	40174	dungeon.are	standing	93	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 53 (10/16 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1308 experience, 0 quest points.	-	+
+1797522289	cmd	DaBot	53	40174	dungeon.are	standing	93	0	-	unlock	west	*Click*	-	-
+1797522289	cmd	DaBot	53	40174	dungeon.are	standing	93	0	-	open	west	Ok.	-	-
+1797522289	cmd	DaBot	53	40179	dungeon.are	standing	93	0	-	west		A sealed starvault //   Faint, dying stars drift past far below, too slow to watch.  Sound comes // a moment late, as if the air must think about carrying it.  An iron-bound	-	+
+1797522290	cmd	DaBot	53	40179	dungeon.are	standing	93	0	-	unlock	chest	*Click*	-	-
+1797522291	cmd	DaBot	53	40179	dungeon.are	standing	93	0	-	open	chest	Ok.	-	-
+1797522291	got	DaBot	53	40179	dungeon.are	39923	a clear amethyst	treasure	18	367488	get	an iron-bound chest
+1797522291	got	DaBot	53	40179	dungeon.are	39820	a Battleworn dagger	weapon	53	14331306	get	an iron-bound chest
+1797522291	coin	DaBot	53	40179	dungeon.are	+42990000	loot	get	an iron-bound chest	16433486895
+1797522291	cmd	DaBot	53	40179	dungeon.are	standing	93	0	-	get	all chest	You get a clear amethyst from an iron-bound chest. // You get a Battleworn dagger from an iron-bound chest. // Not an upgrade: -23% damage per round over Duskedge, a hatchet.	-	+
+1797522292	cmd	DaBot	53	40174	dungeon.are	standing	93	0	-	east		A spiral of hanging stones //   A whisper repeats your last words back to you, slightly wrong.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797522294	cmd	DaBot	53	40170	dungeon.are	standing	93	0	-	east		A spiral of hanging stones //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797522295	cmd	DaBot	53	40166	dungeon.are	standing	93	0	-	east		A cavern lit by dead stars //   Something vast moves in the black beyond the edge, and is gone.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797522297	cmd	DaBot	53	40163	dungeon.are	standing	93	0	-	north		A hall of upside-down pillars //   Sound comes a moment late, as if the air must think about carrying it. // Shards of rock hang in the air, turning slowly, never falling.	-	+
+1797522298	cmd	DaBot	53	40160	dungeon.are	standing	93	0	-	north		The edge of the rift //   Pale lines of frost trace patterns no hand made on every surface.  A // whisper repeats your last words back to you, slightly wrong.  The way you	-	+
+1797522299	cmd	DaBot	53	40161	dungeon.are	standing	93	0	-	west		A crumbling causeway //   Your shadow stretches the wrong way, toward nothing.  A whisper repeats // your last words back to you, slightly wrong.  The stones here crumble	-	+
+1797522301	cmd	DaBot	53	40161	dungeon.are	standing	93	0	-	kill	foe	Your slash === OBLITERATES === the guardian demon! [-143] // The guardian demon parries your attack. // The guardian demon dodges your attack.	-	-
