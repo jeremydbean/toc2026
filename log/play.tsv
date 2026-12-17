@@ -32115,3 +32115,11 @@
 1797474750	cmd	DaBot	41	40007	dungeon.are	standing	99	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
 1797474751	cmd	DaBot	41	40002	dungeon.are	standing	99	0	-	west		A soot-blackened gallery //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Half-finished armour hangs on racks, waiting for hands that never	-	+
 1797474752	cmd	DaBot	41	40002	dungeon.are	standing	99	0	-	kill	foe	A blacksmith parries your attack. // Your pound ^^^ DESTROYS ^^^ a blacksmith! [-84] // Your pound *** DEVASTATES *** a blacksmith! [-64]	-	+
+1797474764	got	DaBot	41	40002	dungeon.are	39831	a girdle of the Fox	armor	41	1255092	autoloot	corpse of a blacksmith
+1797474764	got	DaBot	41	40002	dungeon.are	39837	a strong healing draught	potion	41	313773	autoloot	corpse of a blacksmith
+1797474764	coin	DaBot	41	40002	dungeon.are	+2	loot	autoloot	corpse of a blacksmith	12880143137
+1797474764	coin	DaBot	41	40002	dungeon.are	+74	loot	(violence)	corpse of a blacksmith	12880143211
+1797474765	cmd	DaBot	41	40002	dungeon.are	standing	98	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 40 (11/18 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1492 experience, 0 quest points.	-	+
+1797474766	cmd	DaBot	41	40004	dungeon.are	standing	98	0	-	south		A narrow ore chute //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797474767	cmd	DaBot	41	40004	dungeon.are	standing	98	0	-	kill	foe	Your pound ^^^ DESTROYS ^^^ a metalurgist! [-84] // Your pound maims a metalurgist! [-34] // Your pound ^^^ DESTROYS ^^^ a metalurgist! [-92]	-	+
+1797474767	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=37 mobs_fought=33 secs=900
