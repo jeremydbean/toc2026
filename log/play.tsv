@@ -32779,3 +32779,22 @@
 1797476842	laid	-	0	0	-	998	component	63	a phoenix feather	15211	campus.are	scatter
 1797476843	cmd	DaBot	44	40063	dungeon.are	standing	61	0	-	south		A hall of dice tables //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
 1797476844	cmd	DaBot	44	40063	dungeon.are	standing	61	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797476845	cmd	DaBot	44	40063	dungeon.are	standing	61	0	-	backstab	foe	Your backstab misses The sailor. [-0]	-	-
+1797476866	got	DaBot	44	40063	dungeon.are	39830	Stormmantle, a cape	armor	44	2693856	autoloot	corpse of The sailor
+1797476866	coin	DaBot	44	40063	dungeon.are	+3000000	loot	autoloot	corpse of The sailor	12945414293
+1797476866	coin	DaBot	44	40063	dungeon.are	+7700	loot	autoloot	corpse of The sailor	12945421993
+1797476866	coin	DaBot	44	40063	dungeon.are	+32	loot	autoloot	corpse of The sailor	12945422025
+1797476866	coin	DaBot	44	40063	dungeon.are	+130000	loot	autoloot	corpse of The sailor	12945552025
+1797476866	coin	DaBot	44	40063	dungeon.are	+82	loot	(violence)	corpse of The sailor	12945552107
+1797476866	cmd	DaBot	44	40063	dungeon.are	standing	60	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 43 (9/22 cleared), 99 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4664 experience, 212 quest points.	-	+
+1797476867	cmd	DaBot	44	40063	dungeon.are	standing	60	0	-	backstab	foe	Your backstab *** DEVASTATES *** a champion warrior-woman! [-62] // Your backstab *** DEVASTATES *** a champion warrior-woman! [-77] // Your backstab ^^^ DESTROYS ^^^ a champion warrior-woman! [-109]	-	-
+1797476884	coin	DaBot	44	40063	dungeon.are	+3000000	loot	autoloot	corpse of a champion warrior-woman	12948552107
+1797476884	coin	DaBot	44	40063	dungeon.are	+4200	loot	autoloot	corpse of a champion warrior-woman	12948556307
+1797476884	coin	DaBot	44	40063	dungeon.are	+62	loot	autoloot	corpse of a champion warrior-woman	12948556369
+1797476884	coin	DaBot	44	40063	dungeon.are	+210000	loot	autoloot	corpse of a champion warrior-woman	12948766369
+1797476884	coin	DaBot	44	40063	dungeon.are	+84	loot	(violence)	corpse of a champion warrior-woman	12948766453
+1797476884	cmd	DaBot	44	40063	dungeon.are	standing	58	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 43 (10/22 cleared), 99 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4764 experience, 212 quest points.	-	+
+1797476885	got	DaBot	44	40063	dungeon.are	39831	a Rusted sash	armor	44	673464	autoloot	corpse of a goblin captain
+1797476885	coin	DaBot	44	40063	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	12948766455
+1797476885	coin	DaBot	44	40063	dungeon.are	+86	loot	backstab	corpse of a goblin captain	12948766541
+1797476885	cmd	DaBot	44	40063	dungeon.are	standing	58	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a goblin captain instantly!  *FATALITY* // You receive 120 experience points. // A goblin captain's arm is sliced from its dead body.	-	+
