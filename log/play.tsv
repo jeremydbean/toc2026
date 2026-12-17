@@ -32956,3 +32956,19 @@
 1797532325	cmd	DaBot	55	40211	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 55 (18/19 cleared), 107 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) stil	-	+
 1797532326	cmd	DaBot	55	40212	dungeon.are	standing	100	0	-	east		A stair of floating stones //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.  Stepping	-	+
 1797532327	cmd	DaBot	55	40212	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Ossian the Unbroken! [-368] // Your backstab does UNSPEAKABLE things to Ossian the Unbroken! [-293] // Your backstab does UNSPEAKABLE things to Ossian the Unbroken! [-340]	-	-
+1797532403	got	DaBot	55	40212	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Ossian the Unbroken
+1797532403	got	DaBot	55	40212	dungeon.are	39820	a Battleworn knife	weapon	55	14872110	autoloot	corpse of Ossian the Unbroken
+1797532403	coin	DaBot	55	40212	dungeon.are	+1	loot	autoloot	corpse of Ossian the Unbroken	19732316924
+1797532403	coin	DaBot	55	40212	dungeon.are	+110	loot	(violence)	corpse of Ossian the Unbroken	19732317034
+1797532403	cmd	DaBot	55	40212	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 55 (19/19 cleared), 106 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is right here	-	+
+1797532404	cmd	DaBot	55	40220	dungeon.are	standing	100	0	-	down		Found for you: a Keen tower shield of the Fox. // Not an upgrade: +3% toughness over an empty slot. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall	-	+
+1797532405	cmd	DaBot	55	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797532407	cmd	DaBot	55	40239	dungeon.are	standing	100	0	-	east		A Healing Room //   Something vast moves in the black beyond the edge, and is gone.  Faint, // dying stars drift past far below, too slow to watch.  This is a healing	-	+
+1797532408	cmd	DaBot	55	40238	dungeon.are	standing	100	0	-	east		A narrow bridge over nothing //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.	-	+
+1797532409	cmd	DaBot	55	40238	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Black Guardian! [-416] // Your backstab <<< ERADICATES >>> A Black Guardian! [-180] // Your backstab does UNSPEAKABLE things to A Black Guardian! [-302]	-	-
+1797532415	got	DaBot	55	40238	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of A Black Guardian
+1797532415	coin	DaBot	55	40238	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	19732317036
+1797532415	coin	DaBot	55	40238	dungeon.are	+106	loot	(violence)	corpse of A Black Guardian	19732317142
+1797532415	cmd	DaBot	55	40238	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 55 (1/22 cleared), 106 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair dow	-	+
+1797532416	cmd	DaBot	55	40237	dungeon.are	standing	98	0	-	east		A pocket of whispering dark //   Your shadow stretches the wrong way, toward nothing.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1797532417	cmd	DaBot	55	40237	dungeon.are	standing	98	0	-	kill	foe	Your stab <<< ERADICATES >>> A Black Guardian! [-152] // Your stab >>> ANNIHILATES <<< A Black Guardian! [-226] // Your stab === OBLITERATES === A Black Guardian! [-150]	-	-
