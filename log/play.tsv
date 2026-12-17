@@ -59265,3 +59265,73 @@
 1797467941	item	DaBot	26	40262	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797467941	cmd	DaBot	26	39800	dungeon.are	standing	79	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797467942	cmd	DaBot	26	39800	dungeon.are	standing	79	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797467947	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'fine cape'	A) a Fine cape -- Common, item level 26 // B) a Warding mantle -- Magic, item level 21 (worn) //                        A            B	-	+
+1797467948	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'plain vambraces'	A) Plain vambraces -- Common, item level 26 // B) Sturdy armguards -- Common, item level 5 (worn) //                        A            B	-	+
+1797467950	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'plain jerkin'	A) a Plain jerkin -- Common, item level 25 // B) Boneshroud, a robe -- Rare, item level 24 (worn) (+1 hidden) //                        A            B	-	+
+1797467952	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'rusted belt'	A) a Rusted belt -- Junk, item level 25 // B) Wrathcinch, a girdle -- Rare, item level 6 (worn) //                        A            B	-	+
+1797467953	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'keen girdle'	A) a Keen girdle -- Magic, item level 25 // B) Wrathcinch, a girdle -- Rare, item level 6 (worn) //                        A            B	-	+
+1797467955	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'warding legguards breas'	A) Warding legguards of Breas -- Magic, item level 25 // B) Grim greaves of Draga -- Magic, item level 22 (worn) //                        A            B	-	+
+1797467957	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'sturdy belt'	A) a Sturdy belt -- Common, item level 25 // B) Wrathcinch, a girdle -- Rare, item level 6 (worn) //                        A            B	-	+
+1797467959	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'superior amulet breas'	A) a Superior amulet of Breas -- Magic, item level 24 // B) a torc of the Oak -- Magic, item level 22 (worn) //                        A            B	-	+
+1797467960	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'robe draga'	A) a robe of Draga -- Magic, item level 25 // B) Boneshroud, a robe -- Rare, item level 24 (worn) (+1 hidden) //                        A            B	-	+
+1797467962	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 25 // B) Oakgrip gauntlets -- Rare, item level 24 (worn) (+1 hidden) //                        A            B	-	+
+1797467963	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'sturdy band'	A) a Sturdy band -- Common, item level 25 // B) a signet of the Hawk -- Magic, item level 7 (worn) //                        A            B	-	+
+1797467965	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'fine gloves'	A) Fine gloves -- Common, item level 25 // B) Oakgrip gauntlets -- Rare, item level 24 (worn) (+1 hidden) //                        A            B	-	+
+1797467966	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'sound band'	A) a Sound band -- Common, item level 25 // B) a signet of the Hawk -- Magic, item level 7 (worn) //                        A            B	-	+
+1797467968	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'plain amulet'	A) a Plain amulet -- Common, item level 25 // B) a torc of the Oak -- Magic, item level 22 (worn) //                        A            B	-	+
+1797467970	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'keen band'	A) a Keen band -- Magic, item level 25 // B) a signet of the Hawk -- Magic, item level 7 (worn) //                        A            B	-	+
+1797467971	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'cracked bracer'	A) a Cracked bracer -- Junk, item level 24 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797467973	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'plain mantle'	A) a Plain mantle -- Common, item level 24 // B) a Warding mantle -- Magic, item level 21 (worn) //                        A            B	-	+
+1797467975	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'sturdy jerkin'	A) a Sturdy jerkin -- Common, item level 24 // B) Boneshroud, a robe -- Rare, item level 24 (worn) (+1 hidden) //                        A            B	-	+
+1797467977	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'rusted bracer'	A) a Rusted bracer -- Junk, item level 24 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797467978	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'mantle branani'	A) a mantle of Branani -- Magic, item level 24 // B) a Warding mantle -- Magic, item level 21 (worn) //                        A            B	-	+
+1797467980	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'moth-eaten pendant'	A) a Moth-eaten pendant -- Junk, item level 23 // B) a torc of the Oak -- Magic, item level 22 (worn) //                        A            B	-	+
+1797467982	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'sound torc'	A) a Sound torc -- Common, item level 23 // B) a torc of the Oak -- Magic, item level 22 (worn) //                        A            B	-	+
+1797467984	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'moth-eaten vambraces'	A) Moth-eaten vambraces -- Junk, item level 23 // B) Sturdy armguards -- Common, item level 5 (worn) //                        A            B	-	+
+1797467985	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'moth-eaten signet'	A) a Moth-eaten signet -- Junk, item level 23 // B) a signet of the Hawk -- Magic, item level 7 (worn) //                        A            B	-	+
+1797467987	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	compare	'fine breastplate'	A) a Fine breastplate -- Common, item level 23 // B) Boneshroud, a robe -- Rare, item level 24 (worn) (+1 hidden) //                        A            B	-	+
+1797467989	cmd	DaBot	26	39800	dungeon.are	standing	81	13	-	wear	upgrade	You stop using Bonecrown, a helm. // You wear the Starless helm on your head.	-	-
+1797467989	item	DaBot	26	39800	dungeon.are	39830	a Fine cape	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39828	Plain vambraces	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39823	a Plain jerkin	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39824	a Fine helm	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39831	a Rusted belt	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39831	a Keen girdle	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39825	Warding legguards of Breas	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39831	a Sturdy belt	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39834	a Superior amulet of Breas	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39823	a robe of Draga	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39827	Plain gauntlets	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39833	a Sturdy band	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39827	Fine gloves	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39833	a Sound band	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39834	a Plain amulet	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39830	a Rusted cloak	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39833	a Keen band	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39832	a Cracked bracer	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39830	a Plain mantle	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39823	a Sturdy jerkin	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39832	a Rusted bracer	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39830	a mantle of Branani	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39834	a Moth-eaten pendant	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39834	a Sound torc	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39828	Moth-eaten vambraces	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39833	a Moth-eaten signet	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	item	DaBot	26	39800	dungeon.are	39823	a Fine breastplate	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	got	DaBot	26	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	salvage	-
+1797467989	item	DaBot	26	39800	dungeon.are	39823	a Keen jerkin of Draga	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	got	DaBot	26	39800	dungeon.are	39931	a flawed topaz	treasure	6	1224	salvage	-
+1797467989	item	DaBot	26	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797467989	coin	DaBot	26	39800	dungeon.are	+8487952	other	salvage	-	12682484058
+1797467989	cmd	DaBot	26	39800	dungeon.are	standing	81	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawed emerald, a flawed topaz. // 29 pieces: 8p 48g 79s 52c.	-	-
+1797467989	cmd	DaBot	26	39800	dungeon.are	standing	81	0	-	remove	'boneshroud robe'	You stop using Boneshroud, a robe.	-	-
+1797467990	item	DaBot	26	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797467990	cmd	DaBot	26	39800	dungeon.are	standing	84	0	-	socket	'clear emerald' 'boneshroud robe'	Mirabel sets a clear emerald with a few quick turns of her pliers. // Boneshroud, a robe has 1 socket: //   1) a clear emerald	-	-
+1797467990	cmd	DaBot	26	39800	dungeon.are	standing	84	0	-	wear	'boneshroud robe'	You wear Boneshroud, a robe on your body.	-	-
+1797467991	cmd	DaBot	26	39800	dungeon.are	standing	82	0	-	remove	'starless helm'	You stop using the Starless helm.	-	-
+1797467991	cmd	DaBot	26	39800	dungeon.are	standing	82	0	-	socket	'cut topaz' 'starless helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless helm (112% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797467992	cmd	DaBot	26	39800	dungeon.are	standing	82	0	-	wear	'starless helm'	You wear the Starless helm on your head.	-	-
+1797467993	cmd	DaBot	26	39800	dungeon.are	standing	82	0	-	remove	'starless helm'	You stop using the Starless helm.	-	-
+1797467994	cmd	DaBot	26	39800	dungeon.are	standing	82	0	-	socket	'flawed emerald' 'starless helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless helm (115% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797467994	cmd	DaBot	26	39800	dungeon.are	standing	82	0	-	wear	'starless helm'	You wear the Starless helm on your head.	-	-
+1797467995	cmd	DaBot	26	39800	dungeon.are	standing	82	0	-	remove	'starless helm'	You stop using the Starless helm.	-	-

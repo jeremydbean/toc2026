@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797467944
+LogO 1797467990
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 90487
+Plyd 90533
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  462 569 727 822 361 361
-NewGold 75
-NewPlat 12671
-NewCopp 2906
-NewSilv 22432
+HMV  470 569 731 822 361 361
+NewGold 48
+NewPlat 12682
+NewCopp 58
+NewSilv 40
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797467944
+LastOut  1797467990
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -243,13 +243,13 @@ Prac 333
 Trai 41
 Tutorial 1 2025279
 TutSchool 1
-Save  -3
+Save  -1
 Alig  -1000
-Hit   10
-Dam   10
-ACs 52 52 52 52
+Hit   14
+Dam   13
+ACs 59 59 59 59
 Attr 13 13 13 13 13 9
-AMod 1 10 11 8 10 0
+AMod 0 10 11 7 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -316,8 +316,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   5  53   0   0        128          0
-AffD 'haste'   3  53   3   2    2097152          0
+AffD 'sanctuary'   5  52   0   0        128          0
+AffD 'haste'   2  52   3   2    2097152          0
 End
 
 #O
@@ -381,7 +381,7 @@ Name starless helm set legendary~
 ShD  the Starless helm~
 Desc The Starless helm lies here.~
 ExtF 192
-Wear -1
+Wear 6
 Lev  26
 Cost 1592448
 Cond 100
@@ -3820,7 +3820,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 30 0 0
+Val  0 0 29 0 0
 End
 
 #O
@@ -4898,26 +4898,6 @@ Repd 0
 End
 
 #O
-Vnum 39827
-Nest 0
-Name sturdy gauntlets common~
-ShD  Sturdy gauntlets~
-Desc Sturdy gauntlets lie here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 141 -1 2 12 0 0
-AffD 'socket' 41 -1 1 4 0 0
-ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 13.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797462697000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5089,28 +5069,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name keen jerkin draga magic~
-ShD  a Keen jerkin of Draga~
-Desc A Keen jerkin of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  16
-Cost 163328
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 21 -1 1 2 0 0
-Affect -1 16 -1 1 18 0 0
-Affect -1 16 -1 1 19 0 0
-ExDe keen jerkin draga magic provenance~ a Keen jerkin of Draga, item level 16.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 78), 2026-12-16; serial 1797463596000.
-~
 End
 
 #O
@@ -5605,7 +5563,7 @@ Name bonecrown helm rare~
 ShD  Bonecrown, a helm~
 Desc Bonecrown, a helm lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  22
 Cost 898304
 Cond 100
@@ -5703,24 +5661,6 @@ Repd 0
 End
 
 #O
-Vnum 39823
-Nest 0
-Name fine breastplate common~
-ShD  a Fine breastplate~
-Desc A Fine breastplate lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine breastplate common provenance~ a Fine breastplate, item level 23.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Blackrook Hold (run 81), 2026-12-17; serial 1797466598000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -5745,66 +5685,12 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name moth-eaten signet junk~
-ShD  a Moth-eaten signet~
-Desc A Moth-eaten signet lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe moth-eaten signet junk provenance~ a Moth-eaten signet, item level 23.
-Quality: junk; made for a cleric.
-Found by DaBot on floor 1 of Blackrook Hold (run 81), 2026-12-17; serial 1797466658000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name moth-eaten vambraces junk~
-ShD  Moth-eaten vambraces~
-Desc Moth-eaten vambraces lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe moth-eaten vambraces junk provenance~ Moth-eaten vambraces, item level 23.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Blackrook Hold (run 81), 2026-12-17; serial 1797466728000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sound torc common~
-ShD  a Sound torc~
-Desc A Sound torc lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sound torc common provenance~ a Sound torc, item level 23.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Blackrook Hold (run 81), 2026-12-17; serial 1797466770000.
-~
 End
 
 #O
@@ -5820,24 +5706,6 @@ Cond 100
 Repd 0
 Val  23 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name moth-eaten pendant junk~
-ShD  a Moth-eaten pendant~
-Desc A Moth-eaten pendant lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 23.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Blackrook Hold (run 81), 2026-12-17; serial 1797466794000.
-~
 End
 
 #O
@@ -5880,27 +5748,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name mantle branani magic~
-ShD  a mantle of Branani~
-Desc A mantle of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  24
-Cost 489984
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 24 -1 -2 24 0 0
-ExDe mantle branani magic provenance~ a mantle of Branani, item level 24.
-Quality: magic; made for a cleric.
-Found by DaBot on floor 1 of Blackrook Hold (run 81), 2026-12-17; serial 1797466883000.
-~
-End
-
-#O
 Vnum 39911
 Nest 0
 Wear -1
@@ -5926,42 +5773,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name rusted bracer junk~
-ShD  a Rusted bracer~
-Desc A Rusted bracer lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe rusted bracer junk provenance~ a Rusted bracer, item level 24.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of Blackrook Hold (run 81), 2026-12-17; serial 1797466962000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy jerkin common~
-ShD  a Sturdy jerkin~
-Desc A Sturdy jerkin lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 24.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Blackrook Hold (run 81), 2026-12-17; serial 1797466995000.
-~
 End
 
 #O
@@ -6002,62 +5813,6 @@ ExDe oakgrip gauntlets rare provenance~ Oakgrip gauntlets, item level 24.
 End
 
 #O
-Vnum 39830
-Nest 0
-Name plain mantle common~
-ShD  a Plain mantle~
-Desc A Plain mantle lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain mantle common provenance~ a Plain mantle, item level 24.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Blackrook Hold (run 81), 2026-12-17; serial 1797467118000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cracked bracer junk~
-ShD  a Cracked bracer~
-Desc A Cracked bracer lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe cracked bracer junk provenance~ a Cracked bracer, item level 24.
-Quality: junk; made for a cleric.
-Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467148000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name keen band magic~
-ShD  a Keen band~
-Desc A Keen band lies here.~
-ExtF 64
-Wear -1
-Lev  25
-Cost 510400
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 25 -1 1 18 0 0
-ExDe keen band magic provenance~ a Keen band, item level 25.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467181000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -6067,39 +5822,18 @@ Repd 0
 End
 
 #O
-Vnum 39830
+Vnum 39837
 Nest 0
-Name rusted cloak junk~
-ShD  a Rusted cloak~
-Desc A Rusted cloak lies here.~
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
 Wear -1
 Lev  25
-Cost 255200
+Cost 127600
 Cond 100
 Repd 0
-Val  3 3 3 3 0
-ExDe rusted cloak junk provenance~ a Rusted cloak, item level 25.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467208000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name plain amulet common~
-ShD  a Plain amulet~
-Desc A Plain amulet lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain amulet common provenance~ a Plain amulet, item level 25.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467235000.
-~
+Val  25 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
@@ -6118,24 +5852,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name sound band common~
-ShD  a Sound band~
-Desc A Sound band lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sound band common provenance~ a Sound band, item level 25.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467322000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6148,96 +5864,6 @@ Cond 100
 Repd 0
 Val  25 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name fine gloves common~
-ShD  Fine gloves~
-Desc Fine gloves lie here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe fine gloves common provenance~ Fine gloves, item level 25.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467364000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy band common~
-ShD  a Sturdy band~
-Desc A Sturdy band lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy band common provenance~ a Sturdy band, item level 25.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467385000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  25
-Cost 127600
-Cond 100
-Repd 0
-Val  25 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 25.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467397000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name robe draga magic~
-ShD  a robe of Draga~
-Desc A robe of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  25
-Cost 510400
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 25 -1 2 19 0 0
-ExDe robe draga magic provenance~ a robe of Draga, item level 25.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467421000.
-~
 End
 
 #O
@@ -6278,8 +5904,8 @@ Cost 979968
 Cond 100
 Repd 0
 Val  2 2 2 2 0
+AffD 'socket' 23 -1 1 2 0 0
 AffD 'socket' 302 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 24 -1 2 19 0 0
 Affect -1 24 -1 1 2 0 0
 Affect -1 24 -1 21 13 0 0
@@ -6287,89 +5913,6 @@ Affect -1 24 -1 2 19 0 0
 ExDe boneshroud robe rare provenance~ Boneshroud, a robe, item level 24.
 Quality: rare; made for a thief.
 Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467119001.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name superior amulet breas magic~
-ShD  a Superior amulet of Breas~
-Desc A Superior amulet of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  24
-Cost 489984
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 24 -1 -4 17 0 0
-Affect -1 24 -1 12 13 0 0
-ExDe superior amulet breas magic provenance~ a Superior amulet of Breas, item level 24.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467119000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy belt common~
-ShD  a Sturdy belt~
-Desc A Sturdy belt lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy belt common provenance~ a Sturdy belt, item level 25.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467532000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name warding legguards breas magic~
-ShD  Warding legguards of Breas~
-Desc Warding legguards of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  25
-Cost 510400
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 25 -1 -4 17 0 0
-Affect -1 25 -1 12 13 0 0
-Affect -1 25 -1 -6 17 0 0
-ExDe warding legguards breas magic provenance~ Warding legguards of Breas, item level 25.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467541000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name keen girdle magic~
-ShD  a Keen girdle~
-Desc A Keen girdle lies here.~
-ExtF 64
-Wear -1
-Lev  25
-Cost 510400
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 25 -1 1 18 0 0
-ExDe keen girdle magic provenance~ a Keen girdle, item level 25.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Blackrook Hold (run 81), 2026-12-17; serial 1797467565000.
 ~
 End
 
@@ -6383,42 +5926,6 @@ Repd 0
 End
 
 #O
-Vnum 39831
-Nest 0
-Name rusted belt junk~
-ShD  a Rusted belt~
-Desc A Rusted belt lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted belt junk provenance~ a Rusted belt, item level 25.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of Blackrook Hold (run 81), 2026-12-17; serial 1797467617000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine helm common~
-ShD  a Fine helm~
-Desc A Fine helm lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe fine helm common provenance~ a Fine helm, item level 25.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Blackrook Hold (run 81), 2026-12-17; serial 1797467641000.
-~
-End
-
-#O
 Vnum 39961
 Nest 0
 Wear -1
@@ -6426,25 +5933,6 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name plain jerkin common~
-ShD  a Plain jerkin~
-Desc A Plain jerkin lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain jerkin common provenance~ a Plain jerkin, item level 25.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Blackrook Hold (run 81), 2026-12-17; serial 1797467543001.
-~
 End
 
 #O
@@ -6472,75 +5960,48 @@ Repd 0
 End
 
 #O
-Vnum 39828
+Vnum 29901
 Nest 0
-Name plain vambraces common~
-ShD  Plain vambraces~
-Desc Plain vambraces lie here.~
 Wear -1
-Lev  26
-Cost 265408
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39911
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain vambraces common provenance~ Plain vambraces, item level 26.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Blackrook Hold (run 81), 2026-12-17; serial 1797467722000.
-~
 End
 
 #O
-Vnum 29901
+Vnum 39931
 Nest 0
 Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cape common~
-ShD  a Fine cape~
-Desc A Fine cape lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe fine cape common provenance~ a Fine cape, item level 26.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Blackrook Hold (run 81), 2026-12-17; serial 1797467941000.
-~
-End
-
-#O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
 End
