@@ -58562,3 +58562,24 @@
 1797516687	cmd	DaBot	52	40034	dungeon.are	standing	98	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (2/20 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1510 experience, 16 quest points.	-	+
 1797516688	cmd	DaBot	52	40035	dungeon.are	standing	98	0	-	east		A hall of stone coffins //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
 1797516689	cmd	DaBot	52	40035	dungeon.are	standing	98	0	-	west		Ombrel the Flayer lunges into your path before you can get away! // You parry Ombrel the Flayer's attack.	-	-
+1797516797	got	DaBot	52	40035	dungeon.are	39831	a Fine girdle	armor	52	14060904	autoloot	corpse of Ombrel the Flayer
+1797516797	coin	DaBot	52	40035	dungeon.are	+28120000	loot	autoloot	corpse of Ombrel the Flayer	15162894500
+1797516797	coin	DaBot	52	40035	dungeon.are	+2	loot	autoloot	corpse of Ombrel the Flayer	15162894502
+1797516797	coin	DaBot	52	40035	dungeon.are	+104	loot	(violence)	corpse of Ombrel the Flayer	15162894606
+1797516798	cmd	DaBot	52	40035	dungeon.are	standing	82	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (3/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1649 experience, 16 quest points.	-	+
+1797516799	cmd	DaBot	52	40035	dungeon.are	standing	82	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Demi-Lich! [-304] // Your backstab ^^^ DESTROYS ^^^ The Demi-Lich! [-86] // Your backstab >>> ANNIHILATES <<< The Demi-Lich! [-245]	-	-
+1797516809	got	DaBot	52	40035	dungeon.are	39820	a Frayed sabre	weapon	52	14060904	autoloot	corpse of The Demi-Lich
+1797516809	got	DaBot	52	40035	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of The Demi-Lich
+1797516809	coin	DaBot	52	40035	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	15162894608
+1797516809	coin	DaBot	52	40035	dungeon.are	+102	loot	(violence)	corpse of The Demi-Lich	15162894710
+1797516810	cmd	DaBot	52	40035	dungeon.are	standing	83	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (4/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1769 experience, 16 quest points.	-	+
+1797516811	cmd	DaBot	52	40038	dungeon.are	standing	83	0	-	east		A bone-lined gallery //   Water drips from the ceiling and pools between the flagstones.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797516812	cmd	DaBot	52	40038	dungeon.are	standing	83	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Skeletal Warrior! [-161] // Your backstab <<< ERADICATES >>> A Skeletal Warrior! [-172] // Your backstab does UNSPEAKABLE things to A Skeletal Warrior! [-268]	-	-
+1797516816	got	DaBot	52	40038	dungeon.are	39826	Warding boots of the Fox	armor	52	28121808	autoloot	corpse of A Skeletal Warrior
+1797516816	coin	DaBot	52	40038	dungeon.are	+2	loot	autoloot	corpse of A Skeletal Warrior	15162894712
+1797516816	coin	DaBot	52	40038	dungeon.are	+100	loot	(violence)	corpse of A Skeletal Warrior	15162894812
+1797516818	cmd	DaBot	52	40038	dungeon.are	standing	84	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (5/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1869 experience, 16 quest points.	-	+
+1797516818	cmd	DaBot	52	40039	dungeon.are	standing	84	0	-	north		A hall of stone coffins //   The floor slopes gently downward, worn smooth by a thousand funerals. // Something has gnawed the edges of the burial shelves.	-	+
+1797516819	cmd	DaBot	52	40039	dungeon.are	standing	84	0	-	north		Alas, you cannot go that way.	-	-
+1797516820	cmd	DaBot	52	40039	dungeon.are	standing	84	0	-	backstab	foe	Your backstab === OBLITERATES === the lost soul! [-148] // Your backstab >>> ANNIHILATES <<< the lost soul! [-224] // Your backstab misses the lost soul. [-0]	-	-
+1797516836	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=20 mobs_fought=20 secs=900

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797516763
+LogO 1797516834
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 139157
+Plyd 139228
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 521 808 52
-MeleeRatio 1570 808
+SkillDamage 694 811 52
+MeleeRatio 1498 811
 Scro 22
 Room 39800
 Dungeon 92 1797517496 20804 210 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1469 1734 1443 1532 543 543
-NewGold 77
+HMV  1461 1734 1446 1532 543 543
+NewGold 2889
 NewPlat 15134
-NewCopp 1300
+NewCopp 1612
 NewSilv 32
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3195
+AchKills 3198
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797516763
+LastOut  1797516834
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1435
-Exp  133245
+Exp  133604
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  50   2 -62  17          0          0
-AffD 'haste'  45  58   4   2    2097152          0
-AffD 'sanctuary'  38  58   0   0        128          0
+AffD 'stone skin'  50   1 -62  17          0          0
+AffD 'haste'  45  57   4   2    2097152          0
+AffD 'sanctuary'  37  57   0   0        128          0
 End
 
 #O
@@ -1527,7 +1527,7 @@ ExtF 64
 Wear 15
 Lev  11
 Cost 112288
-Cond 94
+Cond 93
 Repd 0
 Affect -1 11 -1 1 18 0 0
 ExDe keen bracer magic provenance~ a Keen bracer, item level 11.
@@ -5242,6 +5242,79 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine girdle common~
+ShD  a Fine girdle~
+Desc A Fine girdle lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine girdle common provenance~ a Fine girdle, item level 52.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of Sunken Crypt (run 92), 2026-12-17; serial 1797516797000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name frayed sabre junk~
+ShD  a Frayed sabre~
+Desc A Frayed sabre lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  1 5 7 3 0
+ExDe frayed sabre junk provenance~ a Frayed sabre, item level 52.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of Sunken Crypt (run 92), 2026-12-17; serial 1797516809000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name warding boots fox magic~
+ShD  Warding boots of the Fox~
+Desc Warding boots of the Fox lie here.~
+ExtF 64
+Wear -1
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 52 -1 -11 17 0 0
+Affect -1 52 -1 2 2 0 0
+ExDe warding boots fox magic provenance~ Warding boots of the Fox, item level 52.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of Sunken Crypt (run 92), 2026-12-17; serial 1797516816000.
+~
 End
 
 #STASH
