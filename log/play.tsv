@@ -59776,3 +59776,46 @@
 1797468833	cmd	DaBot	28	40035	dungeon.are	standing	61	0	-	south		A treacherous passage //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.  The ledge here is undercut and	-	+
 1797468834	cmd	DaBot	28	40050	dungeon.are	standing	60	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-4] // A muddy stream bank	-	+
 1797468836	cmd	DaBot	28	40050	dungeon.are	standing	60	0	-	backstab	foe	Your backstab *** DEVASTATES *** the rock wolf! [-61] // Your backstab misses the rock wolf. [-0] // Your backstab *** DEVASTATES *** the rock wolf! [-65]	-	-
+1797468851	got	DaBot	28	40050	dungeon.are	39837	a mana draught	potion	28	142912	autoloot	corpse of the rock wolf
+1797468851	coin	DaBot	28	40050	dungeon.are	+2	loot	autoloot	corpse of the rock wolf	12685987066
+1797468851	coin	DaBot	28	40050	dungeon.are	+46	loot	(violence)	corpse of the rock wolf	12685987112
+1797468851	cmd	DaBot	28	40050	dungeon.are	standing	60	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (15/20 cleared), 106 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468852	got	DaBot	28	40050	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797468852	cmd	DaBot	28	40050	dungeon.are	standing	60	0	-	get	key	You get a tarnished vault key.	-	-
+1797468853	cmd	DaBot	28	40051	dungeon.are	standing	60	0	-	south		A miners' shrine //   Veins of pale quartz catch what little light there is.  The floor is // slick with mud and the droppings of bats.  A cairn of pale stone left by	-	+
+1797468854	cmd	DaBot	28	40051	dungeon.are	standing	60	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797468856	cmd	DaBot	28	40051	dungeon.are	standing	60	0	-	backstab	foe	Your backstab *** DEVASTATES *** a marsh giant! [-64] // Your backstab misses a marsh giant. [-0] // Your backstab MUTILATES a marsh giant! [-38]	-	-
+1797468869	coin	DaBot	28	40051	dungeon.are	+2	loot	autoloot	corpse of a marsh giant	12685987114
+1797468869	coin	DaBot	28	40051	dungeon.are	+48	loot	(violence)	corpse of a marsh giant	12685987162
+1797468869	cmd	DaBot	28	40051	dungeon.are	standing	58	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (16/20 cleared), 106 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468870	cmd	DaBot	28	40050	dungeon.are	standing	58	0	-	north		A muddy stream bank //   A cold wind breathes out of a crack too narrow to follow.  The ceiling // drops so low here that you must stoop.	-	+
+1797468872	cmd	DaBot	28	40035	dungeon.are	standing	58	0	-	north		A treacherous passage //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.  The ledge here is undercut and	-	+
+1797468873	cmd	DaBot	28	40030	dungeon.are	standing	57	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-4] // The foot of the scree	-	+
+1797468874	cmd	DaBot	28	40031	dungeon.are	standing	56	0	-	north		A Healing Room //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.  This is a healing room.  Nothing	-	+
+1797468875	cmd	DaBot	28	40038	dungeon.are	standing	56	0	-	north		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  A cold // wind breathes out of a crack too narrow to follow.	-	+
+1797468877	cmd	DaBot	28	40040	dungeon.are	standing	56	0	-	north		A cave of dripping stone //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797468878	cmd	DaBot	28	40041	dungeon.are	standing	56	0	-	east		A den strewn with gnawed bones //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797468879	cmd	DaBot	28	40041	dungeon.are	standing	56	0	-	unlock	east	*Click*	-	-
+1797468879	cmd	DaBot	28	40041	dungeon.are	standing	56	0	-	open	east	Ok.	-	-
+1797468880	cmd	DaBot	28	40045	dungeon.are	standing	56	0	-	east		A sealed hoard-hole //   The rock sweats, and the air tastes of iron and earth.  Veins of pale // quartz catch what little light there is.  A chest sits on a ledge, half	-	+
+1797468881	cmd	DaBot	28	40045	dungeon.are	standing	56	0	-	unlock	chest	*Click*	-	-
+1797468881	cmd	DaBot	28	40045	dungeon.are	standing	56	0	-	open	chest	Ok.	-	-
+1797468881	got	DaBot	28	40045	dungeon.are	39902	a cut ruby	treasure	12	183744	get	an iron-bound chest
+1797468881	got	DaBot	28	40045	dungeon.are	39823	a Sturdy hauberk	armor	27	275616	get	an iron-bound chest
+1797468881	coin	DaBot	28	40045	dungeon.are	+826800	loot	get	an iron-bound chest	12686813962
+1797468881	cmd	DaBot	28	40045	dungeon.are	standing	56	0	-	get	all chest	You get a cut ruby from an iron-bound chest. // You get a Sturdy hauberk from an iron-bound chest. // Not an upgrade: -12% damage per round over Boneshroud, a robe.	-	+
+1797468882	cmd	DaBot	28	40041	dungeon.are	standing	56	0	-	west		A den strewn with gnawed bones //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797468884	cmd	DaBot	28	40040	dungeon.are	standing	56	0	-	west		A cave of dripping stone //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797468885	cmd	DaBot	28	40037	dungeon.are	standing	56	0	-	west		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1797468886	cmd	DaBot	28	40037	dungeon.are	standing	56	0	-	inventory		You are carrying: //      a Sturdy hauberk //      a cut ruby	-	+
+1797468886	cmd	DaBot	28	40039	dungeon.are	standing	56	0	-	west		A low winding tunnel //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.  A faint draught stirs along one	-	+
+1797468888	cmd	DaBot	28	40039	dungeon.are	standing	56	0	-	backstab	foe	Your backstab mauls the giant snake. [-24] // Your backstab ^^^ DESTROYS ^^^ the giant snake! [-84] // Your backstab wounds the giant snake. [-20]	-	-
+1797468893	cmd	DaBot	28	40039	dungeon.are	fighting	58	32	fight	set	char self identify 100	Syntax: //   set char <name> <field> <value> //   Field being one of:	-	+
+1797468896	got	DaBot	28	40039	dungeon.are	39829	a Sturdy tower shield	armor	28	285824	autoloot	corpse of the giant snake
+1797468896	coin	DaBot	28	40039	dungeon.are	+2	loot	autoloot	corpse of the giant snake	12686813964
+1797468896	coin	DaBot	28	40039	dungeon.are	+50	loot	(violence)	corpse of the giant snake	12686814014
+1797468896	cmd	DaBot	28	40039	dungeon.are	standing	58	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (17/20 cleared), 106 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468897	cmd	DaBot	28	40039	dungeon.are	standing	58	0	-	set	skill self identify 100	Your identify skill is now 100.	-	-
+1797468897	cmd	DaBot	28	40046	dungeon.are	standing	58	0	-	north		A narrow crawlway //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797468898	cmd	DaBot	28	40046	dungeon.are	standing	58	1	-	inventory		You are carrying: //      a Sturdy tower shield //      a Sturdy hauberk	-	+
+1797468898	cmd	DaBot	28	40046	dungeon.are	standing	58	0	-	kill	foe	Your stab scratches A swamp troll. [-1] // Your stab scratches A swamp troll. [-2] // A swamp troll dodges your attack.	-	+

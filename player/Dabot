@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797468842
+LogO 1797468893
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 91385
+Plyd 91436
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 112 336 28
-MeleeRatio 1149 336
+SkillDamage 129 338 28
+MeleeRatio 1135 338
 Scro 22
 Room 39800
 Dungeon 82 1797469199 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  369 598 769 874 375 375
+HMV  347 598 769 874 362 375
 NewGold 117
 NewPlat 12684
-NewCopp 1864
-NewSilv 8152
+NewCopp 1962
+NewSilv 16420
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2691
+AchKills 2693
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797468842
+LastOut  1797468893
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3068
-Exp  65621
+Exp  65821
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -245,8 +245,8 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -1
 Alig  -1000
-Hit   14
-Dam   12
+Hit   18
+Dam   14
 ACs 59 59 59 59
 Attr 13 13 13 13 13 9
 AMod 1 10 11 6 11 9
@@ -316,6 +316,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
+AffD 'bless'  28  10   2  19          0          0
+AffD 'bless'  28  10   4  18          0          0
 AffD 'luck'  28  28   9  26          0          0
 AffD 'sanctuary'   2  54   0   0        128          0
 AffD 'haste'   0  54   3   2    2097152          0
@@ -3413,6 +3415,50 @@ Cond 100
 Repd 0
 Val  28 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  28
+Cost 142912
+Cond 100
+Repd 0
+Val  28 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39902
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39823
+Nest 0
+Name sturdy hauberk common~
+ShD  a Sturdy hauberk~
+Desc A Sturdy hauberk lies here.~
+Wear -1
+Lev  27
+Cost 275616
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy hauberk common provenance~ a Sturdy hauberk, item level 27.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468525000.
+~
 End
 
 #STASH
