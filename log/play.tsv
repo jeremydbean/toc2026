@@ -31534,3 +31534,12 @@
 1797472940	cmd	DaBot	36	40163	dungeon.are	standing	92	0	-	west		A torchlit tunnel //   A crude map of the trade roads is pinned up, the ambush spots circled. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1797472941	cmd	DaBot	36	40168	dungeon.are	standing	93	0	-	north		A cellar of stolen crates //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1797472942	cmd	DaBot	36	40168	dungeon.are	standing	93	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The drunk pirate! [-95] // Your backstab === OBLITERATES === The drunk pirate! [-122] // Your backstab === OBLITERATES === The drunk pirate! [-122]	-	-
+1797472953	level	DaBot	37	40168	dungeon.are	36	37	T	1	85139	477	(violence)
+1797472953	got	DaBot	37	40168	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of The drunk pirate
+1797472953	got	DaBot	37	40168	dungeon.are	39837	a strong healing draught	potion	37	283161	autoloot	corpse of The drunk pirate
+1797472953	coin	DaBot	37	40168	dungeon.are	+2	loot	autoloot	corpse of The drunk pirate	12814477537
+1797472953	coin	DaBot	37	40168	dungeon.are	+68	loot	(violence)	corpse of The drunk pirate	12814477605
+1797472954	cmd	DaBot	37	40168	dungeon.are	standing	95	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 36 (5/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 844 experience, 0 quest points.	-	+
+1797472954	cmd	DaBot	37	40168	dungeon.are	standing	95	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797472955	cmd	DaBot	37	40174	dungeon.are	standing	95	0	-	north		A storeroom of plunder //   Bedrolls and dirty blankets lie in heaps along the walls.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1797472956	cmd	DaBot	37	40174	dungeon.are	standing	95	0	-	backstab	foe	Your backstab MANGLES The sailor! [-56] // Your backstab injures The sailor. [-13] // Your backstab *** DEVASTATES *** The sailor! [-68]	-	-
