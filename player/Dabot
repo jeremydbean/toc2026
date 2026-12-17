@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797530197
+LogO 1797530256
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 152591
+Plyd 152650
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 438 1000 55
-MeleeRatio 2146 1000
+SkillDamage 395 1000 55
+MeleeRatio 1926 1000
 Scro 22
 Room 39800
 Dungeon 100 1797531017 20804 986 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1917 1917 1612 1612 564 564
+HMV  1897 1917 1612 1612 564 564
 NewGold 8957
 NewPlat 19025
-NewCopp 2431
+NewCopp 2643
 NewSilv 67
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3676
+AchKills 3678
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797530197
+LastOut  1797530256
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  41  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  41  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -7392,6 +7392,39 @@ ExDe helm valhalla magic provenance~ a helm of Valhalla, item level 55.
 Quality: magic; made for a thief.
 Found by DaBot on floor 2 of The Echoing Deep (run 100), 2026-12-17; serial 1797530119000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine torc common~
+ShD  a Fine torc~
+Desc A Fine torc lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe fine torc common provenance~ a Fine torc, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Echoing Deep (run 100), 2026-12-17; serial 1797530246000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH

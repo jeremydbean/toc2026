@@ -32272,3 +32272,14 @@
 1797530197	cmd	DaBot	55	40034	dungeon.are	standing	100	0	-	south		A sloping shaft of loose scree //   A cold wind breathes out of a crack too narrow to follow.  Loose stones // shift underfoot, and the sound echoes away.	-	+
 1797530198	cmd	DaBot	55	40034	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
 1797530200	cmd	DaBot	55	40034	dungeon.are	standing	100	0	-	backstab	foe	Your backstab === OBLITERATES === a goblin captain! [-129] // Your backstab does UNSPEAKABLE things to a goblin captain! [-301] // Your backstab misses a goblin captain. [-0]	-	-
+1797530228	coin	DaBot	55	40034	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	19114579133
+1797530228	coin	DaBot	55	40034	dungeon.are	+104	loot	(violence)	corpse of a goblin captain	19114579237
+1797530228	cmd	DaBot	55	40034	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (5/21 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797530229	cmd	DaBot	55	40034	dungeon.are	standing	98	0	-	kill	foe	An iron golem parries your attack. // Your slash mauls An iron golem. [-24] // Your slash === OBLITERATES === An iron golem! [-129]	-	-
+1797530246	got	DaBot	55	40034	dungeon.are	39834	a Fine torc	armor	55	14872110	autoloot	corpse of An iron golem
+1797530246	got	DaBot	55	40034	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of An iron golem
+1797530246	coin	DaBot	55	40034	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19114579239
+1797530246	coin	DaBot	55	40034	dungeon.are	+104	loot	(violence)	corpse of An iron golem	19114579343
+1797530246	cmd	DaBot	55	40034	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (6/21 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797530247	cmd	DaBot	55	40037	dungeon.are	standing	100	0	-	south		A sloping shaft of loose scree //   Pale fungus glows faintly in the seams of the rock.  The ceiling drops so // low here that you must stoop.  A faint draught stirs along one wall.	-	+
+1797530249	cmd	DaBot	55	40037	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** An iron golem! [-79] // An iron golem dodges your attack. // Your slash *** DEVASTATES *** An iron golem! [-61]	-	-
