@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797512471
+LogO 1797512530
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 134865
+Plyd 134924
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 371 716 51
-MeleeRatio 1640 716
+SkillDamage 301 718 51
+MeleeRatio 1722 718
 Scro 22
 Room 39800
 Dungeon 90 1797513142 20804 16 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1709 1720 1504 1504 523 536
+HMV  1716 1720 1504 1504 536 536
 NewGold 90
 NewPlat 13870
-NewCopp 2294
+NewCopp 2494
 NewSilv 264
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3101
+AchKills 3103
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797512471
+LastOut  1797512530
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1241
-Exp  119853
+Exp  120079
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,8 +317,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  50  53   0   0        128          0
-AffD 'haste'  50  53   4   2    2097152          0
+AffD 'sanctuary'  50  52   0   0        128          0
+AffD 'haste'  49  52   4   2    2097152          0
 End
 
 #O
@@ -4975,6 +4975,21 @@ ExDe stout sleeves hawk magic provenance~ Stout sleeves of the Hawk, item level 
 Quality: magic; made for a thief.
 Found by DaBot on floor 2 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797512458000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
