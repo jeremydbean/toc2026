@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797474787
+LogO 1797474830
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 97330
+Plyd 97373
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 198 506 41
-MeleeRatio 1774 506
+SkillDamage 162 508 41
+MeleeRatio 1838 508
 Scro 22
 Room 39800
 Dungeon 86 1797475695 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1608 1608 149 1232 466 466
+HMV  1608 1608 152 1232 466 466
 NewGold 411
 NewPlat 12876
-NewCopp 1211
+NewCopp 1367
 NewSilv 320
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2877
+AchKills 2879
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797474787
+LastOut  1797474830
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4691
-Exp  94548
+Exp  94797
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -250,7 +250,7 @@ Hit   31
 Dam   38
 ACs 71 71 71 71
 Attr 13 13 13 13 13 9
-AMod 6 10 10 9 13 9
+AMod 6 10 10 9 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -319,11 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  38   6   4  19          0          0
-AffD 'giant strength'  39   6   3   1          0          0
-AffD 'haste'  34  54   2   2    2097152          0
-AffD 'luck'  30   0   9  26          0          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'giant strength'  38   5   4  19          0          0
+AffD 'giant strength'  39   5   3   1          0          0
+AffD 'haste'  34  53   2   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -4643,6 +4642,39 @@ Cond 100
 Repd 0
 Val  41 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name plain torc common~
+ShD  a Plain torc~
+Desc A Plain torc lies here.~
+Wear -1
+Lev  41
+Cost 627546
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe plain torc common provenance~ a Plain torc, item level 41.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474800000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  41
+Cost 313773
+Cond 100
+Repd 0
+Val  41 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
