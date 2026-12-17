@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797531617
+LogO 1797531674
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 154011
+Plyd 154068
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 518 1000 55
-MeleeRatio 2062 1000
+SkillDamage 535 1000 55
+MeleeRatio 2100 1000
 Scro 22
 Room 39800
 Dungeon 101 1797532739 20804 1067 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1397 1928 1610 1610 564 564
+HMV  1638 1928 1610 1610 564 564
 NewGold 31
 NewPlat 19732
-NewCopp 520
+NewCopp 840
 NewSilv 27
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3730
+AchKills 3733
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797531617
+LastOut  1797531674
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  55   8   4  19          0          0
-AffD 'bless'  55   8   7  18          0          0
-AffD 'haste'  53  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'bless'  54   7   4  19          0          0
+AffD 'bless'  55   7   7  18          0          0
+AffD 'haste'  53  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -7562,6 +7562,58 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name sturdy breastplate common~
+ShD  a Sturdy breastplate~
+Desc A Sturdy breastplate lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  16 16 16 16 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy breastplate common provenance~ a Sturdy breastplate, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797531631000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sturdy leggings common~
+ShD  Sturdy leggings~
+Desc Sturdy leggings lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe sturdy leggings common provenance~ Sturdy leggings, item level 55.
+Quality: common; made for a necromancer.
+Found by DaBot on floor 1 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797531661000.
+~
 End
 
 #STASH
