@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797467523
+LogO 1797467589
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 90066
+Plyd 90132
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 116 288 25
-MeleeRatio 1348 288
+SkillDamage 125 292 25
+MeleeRatio 1251 292
 Scro 22
 Room 39800
 Dungeon 81 1797467707 20803 1600 817
-DRenown 824 824 0 20804 29 20804 9 0 0 20804 2972 13 7 5 5 1 4 1 2 35 35 11 4 4 -
+DRenown 828 828 0 20804 33 20804 9 0 0 20804 2972 13 7 5 5 1 4 2 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  427 555 707 794 354 354
+HMV  417 555 709 794 354 354
 NewGold 75
 NewPlat 12671
-NewCopp 2051
+NewCopp 2235
 NewSilv 14776
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2640
+AchKills 2644
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -187,7 +187,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 38
-AchCount dungeon-floors 88
+AchCount dungeon-floors 89
 AchCount dungeon-bosses 38
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797467523
+LastOut  1797467589
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -208,8 +208,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2675
-Exp  58883
+QuestPnts 2798
+Exp  59485
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -316,8 +316,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   7  52   0   0        128          0
-AffD 'haste'   4  52   3   2    2097152          0
+AffD 'sanctuary'   7  59   0   0        128          0
+AffD 'haste'   4  59   3   2    2097152          0
 End
 
 #O
@@ -3820,7 +3820,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 37 0 0
+Val  0 0 36 0 0
 End
 
 #O
@@ -6323,6 +6323,68 @@ Affect -1 24 -1 12 13 0 0
 ExDe superior amulet breas magic provenance~ a Superior amulet of Breas, item level 24.
 Quality: magic; made for a thief.
 Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467119000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sturdy belt common~
+ShD  a Sturdy belt~
+Desc A Sturdy belt lies here.~
+Wear -1
+Lev  25
+Cost 255200
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe sturdy belt common provenance~ a Sturdy belt, item level 25.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467532000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name warding legguards breas magic~
+ShD  Warding legguards of Breas~
+Desc Warding legguards of Breas lie here.~
+ExtF 64
+Wear -1
+Lev  25
+Cost 510400
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 25 -1 -4 17 0 0
+Affect -1 25 -1 12 13 0 0
+Affect -1 25 -1 -6 17 0 0
+ExDe warding legguards breas magic provenance~ Warding legguards of Breas, item level 25.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467541000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name keen girdle magic~
+ShD  a Keen girdle~
+Desc A Keen girdle lies here.~
+ExtF 64
+Wear -1
+Lev  25
+Cost 510400
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 25 -1 1 18 0 0
+ExDe keen girdle magic provenance~ a Keen girdle, item level 25.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of Blackrook Hold (run 81), 2026-12-17; serial 1797467565000.
 ~
 End
 
