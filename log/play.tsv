@@ -37272,3 +37272,19 @@
 1797545221	cmd	DaBot	55	40049	dungeon.are	standing	98	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 55 (11/20 cleared), 109 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1797545222	cmd	DaBot	55	40053	dungeon.are	standing	98	0	-	south		You choke and gag on noxious fumes that fill the air. // A spore-choked shaft going down //   The air is warm and wet, thick with a sweet, rotten smell.  Something has	-	+
 1797545223	cmd	DaBot	55	40053	dungeon.are	standing	98	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Sythra the Sleepless! [-109] // Your backstab >>> ANNIHILATES <<< Sythra the Sleepless! [-222] // Your backstab >>> ANNIHILATES <<< Sythra the Sleepless! [-207]	-	-
+1797545308	got	DaBot	55	40053	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Sythra the Sleepless
+1797545308	got	DaBot	55	40053	dungeon.are	39820	a Cracked stiletto	weapon	55	14872110	autoloot	corpse of Sythra the Sleepless
+1797545308	coin	DaBot	55	40053	dungeon.are	+1	loot	autoloot	corpse of Sythra the Sleepless	24623365373
+1797545308	coin	DaBot	55	40053	dungeon.are	+110	loot	(violence)	corpse of Sythra the Sleepless	24623365483
+1797545308	cmd	DaBot	55	40053	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 55 (12/20 cleared), 108 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is right here: go DOWN.	-	+
+1797545309	cmd	DaBot	55	40060	dungeon.are	standing	100	0	-	down		Found for you: a Sturdy pendant. // Not an upgrade: -7% damage per round over Branani's Long Watch. // {0RSomething rare walks this floor: the Gloomcap Shrieker.	-	+
+1797545310	cmd	DaBot	55	40060	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797545312	cmd	DaBot	55	40061	dungeon.are	standing	100	0	-	south		A narrow root-choked crawl //   Puffballs the size of barrels lean against each other, ready to burst. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797545313	cmd	DaBot	55	40061	dungeon.are	standing	90	0	-	backstab	foe	Your backstab misses A Dwarven Miner. [-0] // Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-346] // Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-411]	-	-
+1797545326	got	DaBot	55	40061	dungeon.are	39829	a Sturdy buckler	armor	55	14872110	autoloot	corpse of A Dwarven Miner
+1797545326	coin	DaBot	55	40061	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623365485
+1797545326	coin	DaBot	55	40061	dungeon.are	+110	loot	(violence)	corpse of A Dwarven Miner	24623365595
+1797545326	cmd	DaBot	55	40061	dungeon.are	standing	88	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 55 (1/18 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797545327	cmd	DaBot	55	40062	dungeon.are	standing	88	0	-	south		A Healing Room //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797545328	cmd	DaBot	55	40063	dungeon.are	standing	88	0	-	south		A grotto of giant toadstools //   The air is warm and wet, thick with a sweet, rotten smell.  Mushrooms as // tall as a man crowd the cavern, their caps glowing a faint blue.	-	+
+1797545329	cmd	DaBot	55	40063	dungeon.are	standing	88	0	-	kill	foe	Your stab === OBLITERATES === A Dwarven Miner! [-131] // A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack.	-	+
