@@ -32233,3 +32233,14 @@
 1797530120	cmd	DaBot	55	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797530122	cmd	DaBot	55	40032	dungeon.are	standing	100	0	-	east		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  Old bones lie in // a heap, cracked open for the marrow.	-	+
 1797530123	cmd	DaBot	55	40032	dungeon.are	standing	100	0	-	west		An iron golem lunges into your path before you can get away! // An iron golem's smash decimates you! [-26]	-	-
+1797530150	got	DaBot	55	40032	dungeon.are	39823	a Fine breastplate	armor	55	14872110	autoloot	corpse of An iron golem
+1797530150	coin	DaBot	55	40032	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19069968703
+1797530150	coin	DaBot	55	40032	dungeon.are	+106	loot	(violence)	corpse of An iron golem	19069968809
+1797530150	cmd	DaBot	55	40032	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (1/20 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797530151	cmd	DaBot	55	40032	dungeon.are	standing	99	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An iron golem! [-209] // Your backstab does UNSPEAKABLE things to An iron golem! [-287] // Your backstab <<< ERADICATES >>> An iron golem! [-155]	-	-
+1797530159	got	DaBot	55	40032	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of An iron golem
+1797530159	coin	DaBot	55	40032	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19069968811
+1797530159	coin	DaBot	55	40032	dungeon.are	+104	loot	(violence)	corpse of An iron golem	19069968915
+1797530159	cmd	DaBot	55	40032	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (2/20 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797530160	cmd	DaBot	55	40035	dungeon.are	standing	98	0	-	east		A low winding tunnel //   Loose stones shift underfoot, and the sound echoes away.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797530162	cmd	DaBot	55	40035	dungeon.are	standing	98	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a goblin captain! [-179] // Your backstab <<< ERADICATES >>> a goblin captain! [-169] // Your backstab <<< ERADICATES >>> a goblin captain! [-180]	-	-
