@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797475157
+LogO 1797475223
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 97700
+Plyd 97766
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 138 513 41
-MeleeRatio 1819 513
+SkillDamage 113 515 41
+MeleeRatio 1827 515
 Scro 22
 Room 39800
 Dungeon 86 1797475695 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1479 1608 167 1232 466 466
+HMV  1581 1608 170 1232 466 466
 NewGold 562
 NewPlat 12878
-NewCopp 1927
-NewSilv 6698
+NewCopp 2089
+NewSilv 19248
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2885
+AchKills 2887
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797475157
+LastOut  1797475223
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4808
-Exp  95639
+Exp  95859
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -247,10 +247,10 @@ TutSchool 1
 Save  -8
 Alig  -1000
 Hit   31
-Dam   38
+Dam   34
 ACs 71 71 71 71
 Attr 13 13 13 13 13 9
-AMod 6 10 10 9 13 9
+AMod 3 10 10 9 13 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -319,11 +319,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  41  27   9  26          0          0
-AffD 'giant strength'  38   0   4  19          0          0
-AffD 'giant strength'  38   0   3   1          0          0
-AffD 'haste'  34  57   2   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'luck'  41  26   9  26          0          0
+AffD 'haste'  34  56   2   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
