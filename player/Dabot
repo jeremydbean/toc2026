@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797537500
+LogO 1797537545
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 159894
+Plyd 159939
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -80,7 +80,7 @@ CarryW 1500
 SkillDamage 1893 1000 55
 MeleeRatio 1797 1000
 Scro 22
-Room 39800
+Room 4652
 Dungeon 0 1797537272 20804 1396 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1750 1893 1612 1612 529 564
-NewGold 4524
-NewPlat 21215
-NewCopp 5744
-NewSilv 8
+HMV  1760 1893 1612 1612 553 564
+NewGold 94
+NewPlat 21527
+NewCopp 24
+NewSilv 45
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -202,10 +202,10 @@ AchCount gems-combined 54
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1674073230 2101590810 ~
-AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
+AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649-4650 4652 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797537500
+LastOut  1797537545
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -248,7 +248,7 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 89
-Trai 22
+Trai 13
 Tutorial 1 2025279
 TutSchool 1
 Save  -6
@@ -256,7 +256,7 @@ Alig  -1000
 Hit   34
 Dam   62
 ACs 16 16 16 16
-Attr 13 13 13 13 13 9
+Attr 17 13 13 18 13 9
 AMod 17 10 10 13 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
@@ -321,10 +321,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  55   1   0   0          0          0
 AffD 'poison'  55   0   0   0          0          0
-AffD 'haste'  25  50   3   2    2097152          0
-AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'haste'  25  49   3   2    2097152          0
+AffD 'sanctuary'   0  49   0   0        128          0
 End
 
 #O
@@ -8311,42 +8310,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name moth-eaten gloves junk~
-ShD  Moth-eaten gloves~
-Desc Moth-eaten gloves lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe moth-eaten gloves junk provenance~ Moth-eaten gloves, item level 55.
-Quality: junk; made for a mage.
-Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536124000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name plain stiletto common~
-ShD  a Plain stiletto~
-Desc A Plain stiletto lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  2 5 10 2 0
-ExDe plain stiletto common provenance~ a Plain stiletto, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536238000.
-~
-End
-
-#O
 Vnum 39924
 Nest 0
 Wear -1
@@ -8372,21 +8335,18 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39833
+Vnum 39837
 Nest 0
-Name sound ring common~
-ShD  a Sound ring~
-Desc A Sound ring lies here.~
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
 Wear -1
 Lev  55
-Cost 14872110
+Cost 7436055
 Cond 100
 Repd 0
-Val  11 11 11 11 0
-ExDe sound ring common provenance~ a Sound ring, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536301000.
-~
+Val  55 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
@@ -8405,44 +8365,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name superior gloves magic~
-ShD  Superior gloves~
-Desc Superior gloves lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe superior gloves magic provenance~ Superior gloves, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536349000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound tower shield common~
-ShD  a Sound tower shield~
-Desc A Sound tower shield lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound tower shield common provenance~ a Sound tower shield, item level 55.
-Quality: common; made for a monk.
-Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536367000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -8455,60 +8377,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name grim vambraces breas magic~
-ShD  Grim vambraces of Breas~
-Desc Grim vambraces of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Affect -1 55 -1 -8 17 0 0
-Affect -1 55 -1 5 13 0 0
-Affect -1 55 -1 3 19 0 0
-ExDe grim vambraces breas magic provenance~ Grim vambraces of Breas, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536403000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sturdy cape common~
-ShD  a Sturdy cape~
-Desc A Sturdy cape lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy cape common provenance~ a Sturdy cape, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536472000.
-~
 End
 
 #O
@@ -8527,24 +8395,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name sturdy sabatons common~
-ShD  Sturdy sabatons~
-Desc Sturdy sabatons lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536571000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -8557,42 +8407,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name battleworn cloak junk~
-ShD  a Battleworn cloak~
-Desc A Battleworn cloak lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn cloak junk provenance~ a Battleworn cloak, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536572000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name plain dirk common~
-ShD  a Plain dirk~
-Desc A Plain dirk lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  2 5 10 2 0
-ExDe plain dirk common provenance~ a Plain dirk, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536649000.
-~
 End
 
 #O
@@ -8666,24 +8480,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name moth-eaten shortsword junk~
-ShD  a Moth-eaten shortsword~
-Desc A Moth-eaten shortsword lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  1 5 7 3 0
-ExDe moth-eaten shortsword junk provenance~ a Moth-eaten shortsword, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536775000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -8737,24 +8533,6 @@ ExDe rimestride elestair sandals epic provenance~ Rimestride of Elestair, item l
 End
 
 #O
-Vnum 39827
-Nest 0
-Name battleworn gauntlets junk~
-ShD  Battleworn gauntlets~
-Desc Battleworn gauntlets lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe battleworn gauntlets junk provenance~ Battleworn gauntlets, item level 55.
-Quality: junk; made for a necromancer.
-Found by DaBot on floor 3 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536965000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -8767,46 +8545,6 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy vambraces common~
-ShD  Sturdy vambraces~
-Desc Sturdy vambraces lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy vambraces common provenance~ Sturdy vambraces, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536977000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name boots hawk magic~
-ShD  boots of the Hawk~
-Desc Boots of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 1 2 0 0
-ExDe boots hawk magic provenance~ boots of the Hawk, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797537007000.
-~
 End
 
 #O
@@ -8882,25 +8620,6 @@ Cond 100
 Repd 0
 Val  55 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine coif common~
-ShD  a Fine coif~
-Desc A Fine coif lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine coif common provenance~ a Fine coif, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797537127000.
-~
 End
 
 #STASH

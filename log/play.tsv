@@ -34754,3 +34754,65 @@
 1797537503	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	compare	'hollowcuff bracer'	A) Hollowcuff, a bracer -- Rare, item level 54 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
 1797537504	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	compare	'wrathcharm torc'	A) Wrathcharm, a torc -- Rare, item level 54 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
 1797537506	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	compare	'oakcinch sash'	A) Oakcinch, a sash -- Rare, item level 53 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797537507	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	compare	'gloombrace armguards'	A) Gloombrace armguards -- Rare, item level 53 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797537509	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	compare	'hollowmantle cloak'	A) Hollowmantle, a cloak -- Rare, item level 53 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797537510	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	compare	'thornbinding sash'	A) Thornbinding, a sash -- Rare, item level 53 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797537512	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	compare	'duskedge hatchet'	A) Duskedge, a hatchet -- Rare, item level 53 // B) Runereaver, a stiletto -- Rare, item level 55 (worn) //                        A            B	-	+
+1797537513	cmd	DaBot	55	39800	dungeon.are	standing	92	28	-	wear	upgrade	You stop using a cuff of Breas. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797537514	item	DaBot	55	39800	dungeon.are	39824	a Fine coif	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39826	boots of the Hawk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39828	Sturdy vambraces	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39827	Battleworn gauntlets	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39820	a Moth-eaten shortsword	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39820	a Plain dirk	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39830	a Battleworn cloak	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39830	a Sturdy cape	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39828	Grim vambraces of Breas	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39829	a Sound tower shield	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39827	Superior gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39833	a Sound ring	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39820	a Plain stiletto	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	item	DaBot	55	39800	dungeon.are	39827	Moth-eaten gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797537514	coin	DaBot	55	39800	dungeon.are	+267697980	other	salvage	-	21527944524
+1797537514	cmd	DaBot	55	39800	dungeon.are	standing	92	3	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 15 pieces: 267p 69g 79s 80c.	-	-
+1797537514	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797537514	cmd	DaBot	55	39800	dungeon.are	standing	92	1	-	socket	'radiant emerald' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (122% of the best of its kind; a epic piece holds 96%).'	-	-
+1797537514	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797537515	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	compare	'gravebrow draga'	A) Gravebrow of Draga -- Epic, item level 53 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797537517	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797537517	cmd	DaBot	55	39800	dungeon.are	standing	92	1	-	socket	'perfect amethyst' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (113% of the best of its kind; a epic piece holds 96%).'	-	-
+1797537517	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797537519	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797537519	cmd	DaBot	55	39800	dungeon.are	standing	92	1	-	socket	'flawless topaz' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (108% of the best of its kind; a epic piece holds 96%).'	-	-
+1797537519	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797537521	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797537521	cmd	DaBot	55	39800	dungeon.are	standing	92	1	-	socket	'clear topaz' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (108% of the best of its kind; a epic piece holds 96%).'	-	-
+1797537521	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797537523	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797537523	cmd	DaBot	55	39800	dungeon.are	standing	92	1	-	socket	'radiant emerald' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'A radiant emerald is too fine a stone for Wrathcoil, a signet: it wants a piece of level 36 or more.'	-	-
+1797537523	cmd	DaBot	55	39800	dungeon.are	standing	92	1	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797537525	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797537525	cmd	DaBot	55	39800	dungeon.are	standing	92	1	-	socket	'perfect amethyst' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Wrathcoil, a signet (133% of the best of its kind; a rare piece holds 90%).'	-	-
+1797537525	cmd	DaBot	55	39800	dungeon.are	standing	92	1	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797537527	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797537527	cmd	DaBot	55	39800	dungeon.are	standing	92	1	-	socket	'flawless topaz' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Wrathcoil, a signet (112% of the best of its kind; a rare piece holds 90%).'	-	-
+1797537527	cmd	DaBot	55	39800	dungeon.are	standing	92	1	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797537529	cmd	DaBot	55	39800	dungeon.are	standing	92	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797537529	cmd	DaBot	55	39800	dungeon.are	standing	92	1	-	socket	'clear topaz' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Wrathcoil, a signet (112% of the best of its kind; a rare piece holds 90%).'	-	-
+1797537529	cmd	DaBot	55	39800	dungeon.are	standing	92	1	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797537532	area	DaBot	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	25645	west
+1797537532	cmd	DaBot	55	4649	dresden_xmas.are	standing	92	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797537533	cmd	DaBot	55	4650	dresden_xmas.are	standing	92	0	-	north		Hall of Relaxation //   This is a large comfortal room.  There are quite a few couches, sofa's, // and recliners placed in an orderly manner about the room.  There are several	-	+
+1797537534	cmd	DaBot	55	4652	dresden_xmas.are	standing	92	0	-	east		Chamber of Training. //   As you enter this room, your attention is immediately drawn to a figure in // the center of the room.  He appears to be ageless, and yet ancient at the	-	+
+1797537536	cmd	DaBot	55	4652	dresden_xmas.are	standing	92	0	-	train	dex	Your dexterity increases!	-	-
+1797537536	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=29 mobs_fought=25 secs=900
+1797537537	cmd	DaBot	55	4652	dresden_xmas.are	standing	92	0	-	train	dex	Your dexterity increases!	-	-
+1797537538	cmd	DaBot	55	4652	dresden_xmas.are	standing	92	0	-	train	dex	(Tip: TRAIN <stat> <number> trains several at once.) // Your dexterity increases!	-	-
+1797537539	cmd	DaBot	55	4652	dresden_xmas.are	standing	92	0	-	train	dex	Your dexterity increases!	-	-
+1797537540	cmd	DaBot	55	4652	dresden_xmas.are	standing	92	0	-	train	dex	Your dexterity increases!	-	-
+1797537541	cmd	DaBot	55	4652	dresden_xmas.are	standing	92	0	-	train	dex	Your dexterity is already at maximum.	-	-
+1797537542	cmd	DaBot	55	4652	dresden_xmas.are	standing	92	0	-	train	str	Your strength increases!	-	-
+1797537543	cmd	DaBot	55	4652	dresden_xmas.are	standing	92	0	-	train	str	Your strength increases!	-	-
+1797537544	cmd	DaBot	55	4652	dresden_xmas.are	standing	92	0	-	train	str	(Tip: TRAIN <stat> <number> trains several at once.) // Your strength increases!	-	-
+1797537545	cmd	DaBot	55	4652	dresden_xmas.are	standing	92	0	-	train	str	Your strength increases!	-	-
