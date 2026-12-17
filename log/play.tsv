@@ -31024,3 +31024,43 @@
 1797471484	cmd	DaBot	33	40012	dungeon.are	standing	100	1	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (7/22 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 822 experience, 0 quest points.	-	+
 1797471485	cmd	DaBot	33	40013	dungeon.are	standing	100	0	-	north		A storeroom of plunder //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
 1797471485	cmd	DaBot	33	40013	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797471486	cmd	DaBot	33	40013	dungeon.are	standing	100	0	-	backstab	foe	Your backstab *** DEVASTATES *** the captain! [-73] // Your backstab ^^^ DESTROYS ^^^ the captain! [-105] // Your backstab ^^^ DESTROYS ^^^ the captain! [-115]	-	-
+1797471492	cmd	DaBot	33	40013	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell wounds the captain. [-20]	-	-
+1797471495	cmd	DaBot	33	40013	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell devastates the captain! [-31]	-	-
+1797471497	got	DaBot	33	40013	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the captain
+1797471497	coin	DaBot	33	40013	dungeon.are	+4400	loot	autoloot	corpse of the captain	12748512190
+1797471497	coin	DaBot	33	40013	dungeon.are	+88	loot	autoloot	corpse of the captain	12748512278
+1797471497	coin	DaBot	33	40013	dungeon.are	+470000	loot	autoloot	corpse of the captain	12748982278
+1797471497	coin	DaBot	33	40013	dungeon.are	+62	loot	(violence)	corpse of the captain	12748982340
+1797471497	cmd	DaBot	33	40013	dungeon.are	standing	100	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797471498	cmd	DaBot	33	40013	dungeon.are	standing	100	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797471498	cmd	DaBot	33	40013	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (8/22 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 922 experience, 0 quest points.	-	+
+1797471498	cmd	DaBot	33	40013	dungeon.are	standing	100	0	-	open	1.gift	That's not a container.	-	-
+1797471499	cmd	DaBot	33	40014	dungeon.are	standing	100	0	-	west		A torchlit tunnel //   Somewhere a dog barks, and somebody curses it into silence.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1797471501	cmd	DaBot	33	40014	dungeon.are	standing	100	0	-	kill	foe	Your pound *** DEVASTATES *** the thief! [-72] // Your pound DISMEMBERS the thief! [-47] // The thief parries your attack.	-	-
+1797471503	cmd	DaBot	33	40014	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the thief! [-100]	-	-
+1797471506	cmd	DaBot	33	40014	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell MUTILATES the thief! [-39]	-	-
+1797471509	cmd	DaBot	33	40014	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell *** DEMOLISHES *** the thief! [-60]	-	-
+1797471512	cmd	DaBot	33	40014	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell DISMEMBERS the thief! [-48]	-	-
+1797471514	cmd	DaBot	33	40014	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell scratches the thief. [-1]	-	-
+1797471517	cmd	DaBot	33	40014	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell injures the thief. [-13]	-	-
+1797471518	got	DaBot	33	40014	dungeon.are	39829	a Keen buckler of the Fox	armor	33	1010196	autoloot	corpse of the thief
+1797471518	got	DaBot	33	40014	dungeon.are	39837	a strong mana draught	potion	33	252549	autoloot	corpse of the thief
+1797471518	coin	DaBot	33	40014	dungeon.are	+2	loot	autoloot	corpse of the thief	12748982342
+1797471518	coin	DaBot	33	40014	dungeon.are	+60	loot	(violence)	corpse of the thief	12748982402
+1797471520	cmd	DaBot	33	40014	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (9/22 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 1022 experience, 0 quest points.	-	+
+1797471520	cmd	DaBot	33	40015	dungeon.are	standing	100	0	-	west		A narrow smugglers' passage //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797471521	cmd	DaBot	33	40015	dungeon.are	standing	100	0	-	west		The captain lunges into your path before you can get away! // You parry the captain's attack.	-	-
+1797471522	cmd	DaBot	33	40015	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISEMBOWELS the captain! [-43]	-	-
+1797471525	cmd	DaBot	33	40015	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** the captain! [-73]	-	-
+1797471528	cmd	DaBot	33	40015	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ the captain! [-88]	-	-
+1797471530	got	DaBot	33	40015	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the captain
+1797471530	coin	DaBot	33	40015	dungeon.are	+9700	loot	autoloot	corpse of the captain	12748992102
+1797471530	coin	DaBot	33	40015	dungeon.are	+94	loot	autoloot	corpse of the captain	12748992196
+1797471530	coin	DaBot	33	40015	dungeon.are	+480000	loot	autoloot	corpse of the captain	12749472196
+1797471530	coin	DaBot	33	40015	dungeon.are	+64	loot	(violence)	corpse of the captain	12749472260
+1797471531	cmd	DaBot	33	40015	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (10/22 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1142 experience, 0 quest points.	-	+
+1797471531	cmd	DaBot	33	40016	dungeon.are	standing	100	0	-	west		A kennel of iron cages //   The smell of stale ale and old sweat hangs heavy in the air.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.  A	-	+
+1797471532	cmd	DaBot	33	40016	dungeon.are	standing	100	0	-	kill	foe	Your pound wounds the captain. [-20] // The captain dodges your attack. // Your pound *** DEVASTATES *** the captain! [-72]	-	-
+1797471535	cmd	DaBot	33	40016	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell DISMEMBERS the captain! [-48]	-	-
+1797471538	cmd	DaBot	33	40016	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell DISMEMBERS the captain! [-45]	-	-
