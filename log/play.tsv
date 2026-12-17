@@ -59131,3 +59131,22 @@
 1797519437	cmd	DaBot	53	40209	dungeon.are	standing	70	0	-	south		A smugglers' stair going down //   Bedrolls and dirty blankets lie in heaps along the walls.  Somewhere a // dog barks, and somebody curses it into silence.  A narrow stair winds	-	+
 1797519438	cmd	DaBot	53	40209	dungeon.are	standing	70	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Jorund the Scarred! [-93] // Your backstab <<< ERADICATES >>> Jorund the Scarred! [-153] // Your backstab misses Jorund the Scarred. [-0]	-	-
 1797519536	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=24 mobs_fought=24 secs=900
+1797519582	got	DaBot	53	40209	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Jorund the Scarred
+1797519582	got	DaBot	53	40209	dungeon.are	39833	a Champion's signet of the Ox	armor	53	28662612	autoloot	corpse of Jorund the Scarred
+1797519582	coin	DaBot	53	40209	dungeon.are	+1	loot	autoloot	corpse of Jorund the Scarred	15604048959
+1797519582	coin	DaBot	53	40209	dungeon.are	+106	loot	(violence)	corpse of Jorund the Scarred	15604049065
+1797519582	cmd	DaBot	53	40209	dungeon.are	standing	63	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 53 (12/20 cleared), 103 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 4060 experience, 38 quest points.	-	+
+1797519583	cmd	DaBot	53	40220	dungeon.are	standing	63	0	-	down		Found for you: a Rusted dirk. // Not an upgrade: -21% damage per round over Hollowedge, a whip. // Found for you: Grim sandals of Valhalla.	-	+
+1797519583	cmd	DaBot	53	40220	dungeon.are	standing	63	0	-	wear	'grim sandals valhalla'	You do not have that item.	-	-
+1797519584	cmd	DaBot	53	40220	dungeon.are	standing	63	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797519586	cmd	DaBot	53	40221	dungeon.are	standing	63	0	-	east		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797519587	got	DaBot	53	40221	dungeon.are	39826	Cracked boots	armor	53	14331306	autoloot	corpse of an insane lieutenant
+1797519587	got	DaBot	53	40221	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of an insane lieutenant
+1797519587	coin	DaBot	53	40221	dungeon.are	+2	loot	autoloot	corpse of an insane lieutenant	15604049067
+1797519587	coin	DaBot	53	40221	dungeon.are	+98	loot	backstab	corpse of an insane lieutenant	15604049165
+1797519587	cmd	DaBot	53	40221	dungeon.are	standing	63	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing an insane lieutenant instantly!  *FATALITY* // You receive 100 experience points. // You hear an insane lieutenant's death cry.	-	+
+1797519589	cmd	DaBot	53	40227	dungeon.are	standing	63	0	-	east		A drinking den //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797519591	cmd	DaBot	53	40227	dungeon.are	standing	63	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The First Mate! [-194] // Your backstab *** DEVASTATES *** The First Mate! [-72] // Your backstab <<< ERADICATES >>> The First Mate! [-176]	-	-
+1797519600	coin	DaBot	53	40227	dungeon.are	+2	loot	autoloot	corpse of The First Mate	15604049167
+1797519600	coin	DaBot	53	40227	dungeon.are	+104	loot	(violence)	corpse of The First Mate	15604049271
+1797519600	cmd	DaBot	53	40227	dungeon.are	standing	63	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 53 (2/19 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4286 experience, 38 quest points.	-	+

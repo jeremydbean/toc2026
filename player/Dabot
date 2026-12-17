@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797519543
+LogO 1797519595
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 141937
+Plyd 141989
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 685 882 53
-MeleeRatio 1421 882
+SkillDamage 622 883 53
+MeleeRatio 1436 883
 Scro 22
 Room 39800
-Dungeon 93 1797519758 20804 307 817
+Dungeon 93 1797519758 20804 329 817
 DRenown 1060 1060 0 20804 235 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1227 1816 1558 1558 550 550
+HMV  1154 1816 1558 1558 550 550
 NewGold 2904
 NewPlat 15575
-NewCopp 2958
+NewCopp 3165
 NewSilv 60
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3270
+AchKills 3272
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -202,7 +202,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797519543
+LastOut  1797519595
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,8 +213,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1532
-Exp  143707
+QuestPnts 1554
+Exp  144124
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -318,8 +318,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  35  52   4   2    2097152          0
-AffD 'sanctuary'  28  52   0   0        128          0
+AffD 'haste'  35  59   4   2    2097152          0
+AffD 'sanctuary'  28  59   0   0        128          0
 End
 
 #O
@@ -5642,6 +5642,60 @@ ExDe hollowedge whip rare provenance~ Hollowedge, a whip, item level 53.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519428000.
 ~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name champions signet ox magic~
+ShD  a Champion's signet of the Ox~
+Desc A Champion's signet of the Ox lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 2 5 0 0
+ExDe champions signet ox magic provenance~ a Champion's signet of the Ox, item level 53.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519582000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name cracked boots junk~
+ShD  Cracked boots~
+Desc Cracked boots lie here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe cracked boots junk provenance~ Cracked boots, item level 53.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519587000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
