@@ -59191,3 +59191,23 @@
 1797467656	coin	DaBot	26	40270	dungeon.are	+765600	loot	get	an iron-bound chest	12673995579
 1797467656	cmd	DaBot	26	40270	dungeon.are	standing	68	0	-	get	all chest	You get a flawed diamond from an iron-bound chest. // You get a Plain jerkin from an iron-bound chest. // Not an upgrade: -14% damage per round over Boneshroud, a robe.	-	+
 1797467657	cmd	DaBot	26	40269	dungeon.are	standing	68	0	-	south		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797467658	cmd	DaBot	26	40268	dungeon.are	standing	68	0	-	south		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1797467660	cmd	DaBot	26	40268	dungeon.are	standing	68	0	-	backstab	foe	Your backstab *** DEVASTATES *** a sailor! [-66] // Your backstab *** DEVASTATES *** a sailor! [-65] // Your backstab DISMEMBERS a sailor! [-45]	-	-
+1797467665	got	DaBot	26	40268	dungeon.are	39837	a draught of second wind	potion	26	132704	autoloot	corpse of a sailor
+1797467665	coin	DaBot	26	40268	dungeon.are	+2	loot	autoloot	corpse of a sailor	12673995581
+1797467665	coin	DaBot	26	40268	dungeon.are	+44	loot	(violence)	corpse of a sailor	12673995625
+1797467666	cmd	DaBot	26	40268	dungeon.are	standing	69	0	-	dungeon		Blackrook Hold, floor 4 of 4 at level 25 (6/18 cleared), 101 min left. // Below waits Mag Redhand Queen of Thieves: Summoner. // This run: +3.0 levels (cap 0), 6839 experience, 347 quest points.	-	+
+1797467666	cmd	DaBot	26	40267	dungeon.are	standing	69	0	-	south		A storeroom of plunder //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1797467667	cmd	DaBot	26	40267	dungeon.are	standing	69	0	-	backstab	foe	Your backstab *** DEVASTATES *** A dog faced warrior! [-74] // Your backstab maims A dog faced warrior! [-36] // Your backstab *** DEVASTATES *** A dog faced warrior! [-80]	-	-
+1797467671	got	DaBot	26	40267	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A dog faced warrior
+1797467671	coin	DaBot	26	40267	dungeon.are	+2	loot	autoloot	corpse of A dog faced warrior	12673995627
+1797467671	coin	DaBot	26	40267	dungeon.are	+44	loot	(violence)	corpse of A dog faced warrior	12673995671
+1797467673	cmd	DaBot	26	40267	dungeon.are	standing	69	0	-	dungeon		Blackrook Hold, floor 4 of 4 at level 25 (7/18 cleared), 101 min left. // Below waits Mag Redhand Queen of Thieves: Summoner. // This run: +3.0 levels (cap 0), 6939 experience, 347 quest points.	-	+
+1797467674	cmd	DaBot	26	40266	dungeon.are	standing	69	0	-	west		A hall of dice tables //   Somewhere a dog barks, and somebody curses it into silence.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1797467675	cmd	DaBot	26	40266	dungeon.are	standing	69	0	-	east		The gang leader lunges into your path before you can get away! // You parry the gang leader's attack.	-	-
+1797467695	coin	DaBot	26	40266	dungeon.are	+2	loot	autoloot	corpse of the gang leader	12673995673
+1797467695	coin	DaBot	26	40266	dungeon.are	+46	loot	(violence)	corpse of the gang leader	12673995719
+1797467695	cmd	DaBot	26	40266	dungeon.are	standing	62	0	-	dungeon		Blackrook Hold, floor 4 of 4 at level 25 (8/18 cleared), 101 min left. // Below waits Mag Redhand Queen of Thieves: Summoner. // This run: +3.1 levels (cap 0), 7039 experience, 347 quest points.	-	+
+1797467696	cmd	DaBot	26	40267	dungeon.are	standing	62	0	-	east		A storeroom of plunder //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1797467697	cmd	DaBot	26	40267	dungeon.are	standing	63	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797467699	cmd	DaBot	26	40266	dungeon.are	standing	63	0	-	west		A hall of dice tables //   Somewhere a dog barks, and somebody curses it into silence.  Arrow slits // look out onto nothing but rock and darkness.	-	+
