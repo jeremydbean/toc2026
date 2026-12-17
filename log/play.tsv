@@ -35691,3 +35691,6 @@
 1797540001	cmd	DaBot	55	40196	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 55 (5/17 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797540002	cmd	DaBot	55	40199	dungeon.are	standing	100	0	-	north		A cavern lit by dead stars //   A whisper repeats your last words back to you, slightly wrong.  Faint, // dying stars drift past far below, too slow to watch.	-	+
 1797540003	cmd	DaBot	55	40199	dungeon.are	standing	100	0	-	kill	foe	Your stab === OBLITERATES === A Black Guardian! [-149] // A Black Guardian dodges your attack. // Your stab <<< ERADICATES >>> A Black Guardian! [-157]	-	+
+1797540020	item	DaBot	55	40199	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797540020	item	DaBot	55	40199	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797540020	item	DaBot	55	40199	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
