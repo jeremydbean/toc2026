@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797523522
+LogO 1797523600
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 145916
+Plyd 145994
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,12 +77,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 342 1000 54
-MeleeRatio 1887 1000
+SkillDamage 331 1000 54
+MeleeRatio 1951 1000
 Scro 22
 Room 39800
 Dungeon 95 1797523332 20804 550 817
-DRenown 1104 1104 0 20804 279 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+DRenown 1108 1108 0 20804 283 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
 DMastery crypt 6
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1815 1845 1583 1584 557 557
+HMV  1802 1845 1584 1584 557 557
 NewGold 12946
 NewPlat 16390
-NewCopp 6050
+NewCopp 6159
 NewSilv 539
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3421
+AchKills 3422
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 51
-AchCount dungeon-floors 118
+AchCount dungeon-floors 119
 AchCount dungeon-bosses 51
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797523522
+LastOut  1797523600
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1803
-Exp  165320
+Exp  165637
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  51  49  -6  24          0          0
-AffD 'bless'  51  49   6  18          0          0
-AffD 'haste'  50  51   3   2    2097152          0
-AffD 'sanctuary'  15  51   0   0        128          0
+AffD 'bless'  51  48  -6  24          0          0
+AffD 'bless'  50  48   6  18          0          0
+AffD 'haste'  50  50   3   2    2097152          0
+AffD 'sanctuary'  15  50   0   0        128          0
 End
 
 #O
@@ -6648,6 +6648,24 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name plain stiletto common~
+ShD  a Plain stiletto~
+Desc A Plain stiletto lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  2 5 10 2 0
+ExDe plain stiletto common provenance~ a Plain stiletto, item level 54.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of The Hollow Between (run 95), 2026-12-17; serial 1797523525000.
+~
 End
 
 #STASH
