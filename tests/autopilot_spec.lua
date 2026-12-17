@@ -1461,12 +1461,16 @@ test("auto-remort sends remort at cap, adapts to required level, and resets clim
   eq(b.ap.climb_idx, 1, "resets climb ladder after remort")
 end)
 
-test("eats four-leaf clovers and unwraps Winter Veil gifts automatically", function()
+test("eats up to 3 four-leaf clovers until luck wears off and unwraps Winter Veil gifts", function()
   local b = bot()
   b.ap:start()
   b.ap:gmcp("Room.Info", { num = 39800, name = "Hollis Vane's Hall", exits = {} })
+  b.ap:gmcp("Char.Affects", { affects = { { name = "luck" } } })
   b.ap:gmcp("Char.Items", {
     inventory = {
+      { name = "a four-leaf clover" },
+      { name = "a four-leaf clover" },
+      { name = "a four-leaf clover" },
       { name = "a four-leaf clover" },
       { name = "a small wrapped gift" },
       { name = "a small wrapped gift" },
@@ -1474,12 +1478,16 @@ test("eats four-leaf clovers and unwraps Winter Veil gifts automatically", funct
   })
   b.take()
 
-  b.tick(2)
-  yes(has(b.take(), "eat clover"), "eats four-leaf clover")
-  b.tick(2)
-  yes(has(b.take(), "open gift"), "opens first wrapped gift")
-  b.tick(2)
-  yes(has(b.take(), "open 1.gift"), "alternates command on second wrapped gift to avoid repeat cap")
+  b.tick(2); yes(has(b.take(), "eat clover"), "eats 1st clover")
+  b.tick(2); yes(has(b.take(), "eat 1.clover"), "eats 2nd clover")
+  b.tick(2); yes(has(b.take(), "eat clover"), "eats 3rd clover")
+  -- 4th clover must NOT be eaten; moves straight on to opening gifts.
+  b.tick(2); yes(has(b.take(), "open gift"), "stops at 3 clovers and opens 1st gift")
+  b.tick(2); yes(has(b.take(), "open 1.gift"), "alternates command on 2nd gift")
+
+  -- Once luck wears off in Char.Affects, eats the remaining clover.
+  b.ap:gmcp("Char.Affects", { affects = {} })
+  b.tick(2); yes(has(b.take(), "eat 1.clover"), "re-eats clover once luck wears off")
 end)
 
 test("the package script loads in a stubbed Mudlet and answers AP", function()

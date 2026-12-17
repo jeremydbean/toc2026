@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-16.2"
+AP.VERSION = "2026-12-16.3"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -289,6 +289,8 @@ function AP:reset_all()
   self.mana_draughts = 0    -- carried dungeon mana draughts (Char.Items)
   self.sight_scrolls = 0    -- carried scrolls of plain sight (Char.Items)
   self.clovers = 0          -- carried four-leaf clovers (Char.Items)
+  self.clovers_eaten = 0    -- clovers eaten since luck last wore off (cap at 3)
+  self.clover_maxed = false -- true once luck reached its max ("at most +N")
   self.gifts = 0            -- carried Winter Veil wrapped gifts (Char.Items)
   self.gift_alt = false     -- alternate "open gift" / "open 1.gift" to avoid repeat cap
   self.clover_alt = false   -- alternate "eat clover" / "eat 1.clover"
@@ -689,6 +691,10 @@ function AP:gmcp(name, data)
     end
     if self.affects["infravision"] then
       self.dark_room = false
+    end
+    if not self.affects["luck"] then
+      self.clovers_eaten = 0
+      self.clover_maxed = false
     end
   elseif name == "Char.Items" then
     if type(data.inventory) == "table" then
@@ -1526,6 +1532,11 @@ function AP:line(text)
   elseif has(text, "Wrong password.") and self.cfg.remort_cmd then
     self.cfg.remort_cmd = nil
     self:say("auto-remort disabled (wrong password).")
+  elseif string.match(text, "Your luck is %+(%d+) %(at most %+(%d+)%)") then
+    local cur, mx = string.match(text, "Your luck is %+(%d+) %(at most %+(%d+)%)")
+    if tonumber(cur) and tonumber(mx) and tonumber(cur) >= tonumber(mx) then
+      self.clover_maxed = true
+    end
   elseif has(text, "It's not a container.") then
     self.gift_open_blocked_until = self:now() + 300
   elseif has(text, "You can't find it.") or has(text, "You do not have that item.") then
@@ -2087,9 +2098,11 @@ function AP:decide(now)
     end
   end
 
-  -- 3c. Holiday drops: eat four-leaf clovers for luck and unwrap Winter Veil gifts.
-  if (self.clovers or 0) > 0 then
+  -- 3c. Holiday drops: eat up to 3 four-leaf clovers until luck is maxed
+  -- (re-eating only when the "luck" affect wears off), and unwrap Winter Veil gifts.
+  if (self.clovers or 0) > 0 and not self.clover_maxed and (self.clovers_eaten or 0) < 3 then
     self.clovers = self.clovers - 1
+    self.clovers_eaten = (self.clovers_eaten or 0) + 1
     self.clover_alt = not self.clover_alt
     self:say("eating a four-leaf clover for luck.")
     self:send(self.clover_alt and "eat clover" or "eat 1.clover")
