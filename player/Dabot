@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797522338
+LogO 1797522407
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 144732
+Plyd 144801
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 323 981 53
-MeleeRatio 2101 981
+SkillDamage 304 983 53
+MeleeRatio 2008 983
 Scro 22
 Room 39800
 Dungeon 95 1797523332 20804 485 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1786 1830 1558 1558 550 550
+HMV  1754 1830 1547 1558 550 550
 NewGold 4348
 NewPlat 16390
-NewCopp 1201
+NewCopp 1413
 NewSilv 291
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3375
+AchKills 3377
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797522338
+LastOut  1797522407
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1738
-Exp  159443
+Exp  159746
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -320,10 +320,12 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
 AffD 'poison'  53   1   0   0          0          0
-AffD 'bless'  53   8   4  19          0          0
-AffD 'bless'  52   8   7  18          0          0
-AffD 'haste'  26  57   4   2    2097152          0
-AffD 'sanctuary'  20  57   0   0        128          0
+AffD 'poison'  53   1   0   0          0          0
+AffD 'poison'  52   0   0   0          0          0
+AffD 'bless'  53   7   4  19          0          0
+AffD 'bless'  52   7   7  18          0          0
+AffD 'haste'  26  56   4   2    2097152          0
+AffD 'sanctuary'  20  56   0   0        128          0
 End
 
 #O
@@ -6167,6 +6169,47 @@ Val  2 5 7 2 0
 ExDe battleworn dagger junk provenance~ a Battleworn dagger, item level 53.
 Quality: junk; made for a thief.
 Found by DaBot on floor 1 of The Hollow Between (run 95), 2026-12-17; serial 1797522132000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name gloombrace armguards rare~
+ShD  Gloombrace armguards~
+Desc Gloombrace armguards lie here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 57325224
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 53 -1 1 2 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 1 19 0 0
+Affect -1 53 -1 3 18 0 0
+ExDe gloombrace armguards rare provenance~ Gloombrace armguards, item level 53.
+Quality: rare; made for a thief.
+Found by DaBot on floor 1 of The Hollow Between (run 95), 2026-12-17; serial 1797522342000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name frayed sleeves junk~
+ShD  Frayed sleeves~
+Desc Frayed sleeves lie here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe frayed sleeves junk provenance~ Frayed sleeves, item level 53.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Hollow Between (run 95), 2026-12-17; serial 1797522375000.
 ~
 End
 
