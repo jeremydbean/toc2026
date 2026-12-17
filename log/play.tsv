@@ -58720,3 +58720,26 @@
 1797517622	cmd	DaBot	52	40083	dungeon.are	standing	87	0	-	east		A stair going down //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.  A	-	+
 1797517623	cmd	DaBot	52	40083	dungeon.are	standing	87	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Tarnwick the Merciless! [-254] // Your backstab >>> ANNIHILATES <<< Tarnwick the Merciless! [-246] // Your backstab >>> ANNIHILATES <<< Tarnwick the Merciless! [-246]	-	-
 1797517736	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=22 mobs_fought=22 secs=900
+1797517768	got	DaBot	52	40083	dungeon.are	39824	a Fine hood	armor	52	14060904	autoloot	corpse of Tarnwick the Merciless
+1797517768	coin	DaBot	52	40083	dungeon.are	+1	loot	autoloot	corpse of Tarnwick the Merciless	15162897051
+1797517768	coin	DaBot	52	40083	dungeon.are	+104	loot	(violence)	corpse of Tarnwick the Merciless	15162897155
+1797517768	cmd	DaBot	52	40083	dungeon.are	standing	76	0	-	dungeon		Sunken Crypt, floor 3 of 4 at level 52 (11/19 cleared), 96 min left. // The stair down is right here: go DOWN. // This run: +0.3 levels (cap 0), 5030 experience, 65 quest points.	-	+
+1797517769	cmd	DaBot	52	40090	dungeon.are	standing	76	1	-	down		Found for you: Moth-eaten sleeves. // Not an upgrade: -1% damage per round over sleeves of Draga. // Found for you: a stiletto of the Bear.	-	+
+1797517770	cmd	DaBot	52	40090	dungeon.are	standing	76	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797517772	cmd	DaBot	52	40091	dungeon.are	standing	76	0	-	east		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797517773	cmd	DaBot	52	40091	dungeon.are	standing	76	0	-	backstab	foe	Your backstab === OBLITERATES === the lost soul! [-136] // Your backstab <<< ERADICATES >>> the lost soul! [-191] // Your backstab >>> ANNIHILATES <<< the lost soul! [-220]	-	-
+1797517780	coin	DaBot	52	40091	dungeon.are	+2	loot	autoloot	corpse of the lost soul	15162897157
+1797517780	coin	DaBot	52	40091	dungeon.are	+100	loot	(violence)	corpse of the lost soul	15162897257
+1797517780	cmd	DaBot	52	40091	dungeon.are	standing	77	0	-	dungeon		Sunken Crypt, floor 4 of 4 at level 52 (1/20 cleared), 96 min left. // Below waits Vessiane the Last Mourner: Vampiric. // This run: +0.3 levels (cap 0), 5130 experience, 65 quest points.	-	+
+1797517781	cmd	DaBot	52	40092	dungeon.are	standing	77	0	-	east		A bone-lined gallery //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797517782	cmd	DaBot	52	40091	dungeon.are	standing	77	0	-	west		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797517783	cmd	DaBot	52	40091	dungeon.are	standing	77	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797517785	cmd	DaBot	52	40092	dungeon.are	standing	77	0	-	east		A bone-lined gallery //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797517787	cmd	DaBot	52	40092	dungeon.are	standing	77	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797517788	coin	DaBot	52	40092	dungeon.are	+2	loot	autoloot	corpse of A Skeletal Warrior	15162897259
+1797517788	coin	DaBot	52	40092	dungeon.are	+102	loot	backstab	corpse of A Skeletal Warrior	15162897361
+1797517788	cmd	DaBot	52	40092	dungeon.are	standing	77	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing A Skeletal Warrior instantly!  *FATALITY* // You receive 120 experience points. // A Skeletal Warrior's heart is torn from its chest.	-	+
+1797517791	cmd	DaBot	52	40092	dungeon.are	standing	77	0	-	backstab	foe	They aren't here.	-	-
+1797517792	cmd	DaBot	52	40093	dungeon.are	standing	77	0	-	east		A Healing Room //   Rusted iron rings are set into the walls at shoulder height.  Water drips // from the ceiling and pools between the flagstones.  This is a healing	-	+
+1797517793	cmd	DaBot	52	40094	dungeon.are	standing	77	0	-	east		A narrow burial passage //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797517800	refused	DaBot	52	40094	dungeon.are	fighting	67	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
