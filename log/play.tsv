@@ -59586,3 +59586,12 @@
 1797468523	coin	DaBot	27	40014	dungeon.are	+52	loot	(violence)	corpse of Revna the Unbroken	12683281216
 1797468524	cmd	DaBot	27	40014	dungeon.are	standing	80	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 26 (19/20 cleared), 112 min left. // The stair down is right here: go DOWN. // This run: +1.0 levels (cap 0), 2289 experience, 131 quest points.	-	+
 1797468525	cmd	DaBot	27	40030	dungeon.are	standing	80	1	-	down		Found for you: a Sturdy hauberk. // Not an upgrade: -12% damage per round over Boneshroud, a robe. // Found for you: Plain sleeves.	-	+
+1797468526	cmd	DaBot	27	40030	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797468528	cmd	DaBot	27	40042	dungeon.are	standing	80	0	-	east		A cavern of broken columns //   The floor is slick with mud and the droppings of bats.  The ceiling drops // so low here that you must stoop.	-	+
+1797468529	cmd	DaBot	27	40042	dungeon.are	standing	80	0	-	backstab	foe	Your backstab devastates the giant! [-32] // Your backstab injures the giant. [-16] // Your backstab *** DEVASTATES *** the giant! [-75]	-	-
+1797468539	got	DaBot	27	40042	dungeon.are	39832	a Sturdy bracer	armor	27	275616	autoloot	corpse of the giant
+1797468539	coin	DaBot	27	40042	dungeon.are	+2	loot	autoloot	corpse of the giant	12683281218
+1797468539	coin	DaBot	27	40042	dungeon.are	+50	loot	(violence)	corpse of the giant	12683281268
+1797468539	cmd	DaBot	27	40042	dungeon.are	standing	79	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (1/20 cleared), 111 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468540	cmd	DaBot	27	40036	dungeon.are	standing	79	0	-	north		A den strewn with gnawed bones //   The floor is slick with mud and the droppings of bats.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797468541	cmd	DaBot	27	40036	dungeon.are	standing	79	0	-	backstab	foe	Your backstab *** DEVASTATES *** the goblin chief! [-65] // Your backstab MASSACRES the goblin chief! [-49] // Your backstab hits the goblin chief. [-9]	-	-
