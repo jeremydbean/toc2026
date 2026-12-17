@@ -33243,3 +33243,14 @@
 1797533281	cmd	DaBot	55	40000	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797533283	cmd	DaBot	55	40001	dungeon.are	standing	95	0	-	east		A ledge above glowing rock //   Black glass crunches underfoot where the rock once ran like water.  The // stone underfoot is warm, and in places hot to the touch.	-	+
 1797533284	cmd	DaBot	55	40001	dungeon.are	standing	95	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An Ember Drake! [-242] // Your backstab >>> ANNIHILATES <<< An Ember Drake! [-212] // Your backstab >>> ANNIHILATES <<< An Ember Drake! [-201]	-	-
+1797533295	coin	DaBot	55	40001	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	20356944912
+1797533295	coin	DaBot	55	40001	dungeon.are	+106	loot	(violence)	corpse of An Ember Drake	20356945018
+1797533295	cmd	DaBot	55	40001	dungeon.are	standing	97	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 55 (1/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797533296	cmd	DaBot	55	40002	dungeon.are	standing	97	0	-	east		A scorched tunnel //   A channel of molten rock glows sullen red along one wall.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797533297	cmd	DaBot	55	40002	dungeon.are	standing	97	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a hellhound! [-277] // Your backstab >>> ANNIHILATES <<< a hellhound! [-211] // Your backstab does UNSPEAKABLE things to a hellhound! [-373]	-	-
+1797533307	coin	DaBot	55	40002	dungeon.are	+2	loot	autoloot	corpse of a hellhound	20356945020
+1797533307	coin	DaBot	55	40002	dungeon.are	+104	loot	(violence)	corpse of a hellhound	20356945124
+1797533307	cmd	DaBot	55	40002	dungeon.are	standing	97	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 55 (2/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797533308	cmd	DaBot	55	40003	dungeon.are	standing	97	0	-	east		A Healing Room //   The stone underfoot is warm, and in places hot to the touch.  Embers // drift past on a hot wind from somewhere deeper.  This is a healing room.	-	+
+1797533309	cmd	DaBot	55	40004	dungeon.are	standing	97	0	-	east		A hall of black glass //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.	-	+
+1797533310	cmd	DaBot	55	40004	dungeon.are	standing	98	0	-	kill	foe	Your stab === OBLITERATES === a hellhound! [-146] // A hellhound parries your attack. // A hellhound parries your attack.	-	+
