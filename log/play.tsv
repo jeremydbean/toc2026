@@ -32197,3 +32197,15 @@
 1797475039	cmd	DaBot	41	40035	dungeon.are	standing	99	0	-	east		A Healing Room //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Runes of oath and warning are cut deep into the stone above the	-	+
 1797475040	cmd	DaBot	41	40037	dungeon.are	standing	99	0	-	east		A storeroom of rusted ingots //   Rails for ore carts run along the floor and vanish into the dark.  Heat // breathes up through grates in the floor from fires far below.	-	+
 1797475041	cmd	DaBot	41	40037	dungeon.are	standing	99	0	-	kill	foe	Your pound ^^^ DESTROYS ^^^ a schlepper! [-87] // A schlepper dodges your attack. // A schlepper dodges your attack.	-	+
+1797475042	cmd	Trentlin	54	20550	emerald.are	standing	78	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1797475045	cmd	Trentlin	54	20550	emerald.are	standing	78	0	-	scan		the pumpkin man                    -to the North. // Demon-Elf                          -to the South. // the pumpkin man                    -to the West.	-	+
+1797475047	cmd	Trentlin	54	20551	emerald.are	standing	78	0	-	west		The Dead Moors //   Everything is black here.  These bleak moorlands are where the witches  // plant the bodies of their victims, where the rotted corpses will rise by 	-	+
+1797475048	cmd	Trentlin	54	20591	emerald.are	standing	78	0	-	west		The Dead Moors //   Everything is black here.  These bleak moorlands are where the witches  // plant the bodies of their victims, where the rotted corpses will rise by 	-	+
+1797475050	coin	Trentlin	54	20591	emerald.are	+100	loot	autogold	corpse of a fiendish donkey	23668852885
+1797475050	coin	Trentlin	54	20591	emerald.are	+1	loot	autogold	corpse of a fiendish donkey	23668852886
+1797475050	cmd	Trentlin	54	20591	emerald.are	standing	78	11	-	kill	d	Your punch >>> ANNIHILATES <<< a fiendish donkey! // Your punch <<< ERADICATES >>> a fiendish donkey! // A fiendish donkey is DEAD!!	-	+
+1797475054	area	Trentlin	54	4207	dresden_xmas.are	emerald.are	dresden_xmas.are	71	recall
+1797475054	cmd	Trentlin	54	4207	dresden_xmas.are	standing	78	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797475055	cmd	Trentlin	54	4202	dresden_xmas.are	standing	78	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797475055	cmd	Trentlin	54	4201	dresden_xmas.are	standing	78	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797475056	cmd	Trentlin	54	2427	dresden_xmas.are	standing	78	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
