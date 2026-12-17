@@ -36934,3 +36934,16 @@
 1797543944	cmd	DaBot	55	40238	dungeon.are	standing	100	0	-	south		A cavern of broken columns //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
 1797543945	cmd	DaBot	55	40239	dungeon.are	standing	100	0	-	south		A shaft going down //   The ceiling drops so low here that you must stoop.  Somewhere water runs, // loud in the dark and never seen.  A black shaft drops away into deeper	-	+
 1797543946	cmd	DaBot	55	40239	dungeon.are	standing	100	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to Wilhelmina the Patient! [-280] // Your backstab does UNSPEAKABLE things to Wilhelmina the Patient! [-369] // Your backstab misses Wilhelmina the Patient. [-0]	-	-
+1797544037	got	DaBot	55	40239	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of Wilhelmina the Patient
+1797544037	got	DaBot	55	40239	dungeon.are	39833	a Sturdy signet	armor	55	14872110	autoloot	corpse of Wilhelmina the Patient
+1797544037	got	DaBot	55	40239	dungeon.are	39907	a brilliant ruby	treasure	42	5142816	autoloot	corpse of Wilhelmina the Patient
+1797544037	coin	DaBot	55	40239	dungeon.are	+1	loot	autoloot	corpse of Wilhelmina the Patient	24209982078
+1797544037	coin	DaBot	55	40239	dungeon.are	+110	loot	(violence)	corpse of Wilhelmina the Patient	24209982188
+1797544038	cmd	DaBot	55	40239	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (10/22 cleared), 104 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
+1797544039	item	DaBot	55	40239	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797544039	cmd	DaBot	55	40239	dungeon.are	standing	98	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797544040	cmd	DaBot	55	40250	dungeon.are	standing	99	1	-	down		Found for you: Frayed gauntlets. // Not an upgrade: -6% damage per round over Ravengrip gloves. // Found for you: Sturdy sabatons.	-	+
+1797544041	cmd	DaBot	55	40250	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797544043	cmd	DaBot	55	40259	dungeon.are	standing	99	0	-	east		A Healing Room //   The rock sweats, and the air tastes of iron and earth.  Old bones lie in // a heap, cracked open for the marrow.  This is a healing room.  Nothing is	-	+
+1797544044	cmd	DaBot	55	40267	dungeon.are	standing	99	0	-	east		A sloping shaft of loose scree //   The floor is slick with mud and the droppings of bats.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797544045	cmd	DaBot	55	40267	dungeon.are	standing	99	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to a Giant! [-267] // Your backstab >>> ANNIHILATES <<< a Giant! [-224] // Your backstab <<< ERADICATES >>> a Giant! [-189]	-	-
