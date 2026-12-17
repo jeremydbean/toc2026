@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797535456
+LogO 1797535508
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 157850
+Plyd 157902
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1121 1000 55
-MeleeRatio 1492 1000
+SkillDamage 1022 1000 55
+MeleeRatio 1535 1000
 Scro 22
 Room 39800
-Dungeon 103 1797535817 20804 1299 817
+Dungeon 103 1797535817 20804 1326 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 18
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1893 1893 1612 1612 564 564
+HMV  1834 1893 1612 1612 564 564
 NewGold 8985
 NewPlat 20635
-NewCopp 3774
+NewCopp 4103
 NewSilv 15
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3882
+AchKills 3885
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797535456
+LastOut  1797535508
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -216,7 +216,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2427
+QuestPnts 2440
 Exp  187576
 Act  66812
 AfBy 2622080
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  54   1   4  19          0          0
-AffD 'bless'  51   1   7  18          0          0
-AffD 'haste'  39  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'bless'  54   0   4  19          0          0
+AffD 'bless'  51   0   7  18          0          0
+AffD 'haste'  39  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -8452,6 +8452,49 @@ Val  13 13 13 13 0
 ExDe rusted mantle junk provenance~ a Rusted mantle, item level 55.
 Quality: junk; made for a necromancer.
 Found by DaBot on floor 3 of The Drowned Temple (run 103), 2026-12-17; serial 1797535218000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine pendant common~
+ShD  a Fine pendant~
+Desc A Fine pendant lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe fine pendant common provenance~ a Fine pendant, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Drowned Temple (run 103), 2026-12-17; serial 1797535466000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name stormbrow coif rare~
+ShD  Stormbrow, a coif~
+Desc Stormbrow, a coif lies here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 59488440
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 302 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 2 2 0 0
+Affect -1 55 -1 5 19 0 0
+Affect -1 55 -1 -15 17 0 0
+ExDe stormbrow coif rare provenance~ Stormbrow, a coif, item level 55.
+Quality: rare; made for a thief.
+Found by DaBot on floor 4 of The Drowned Temple (run 103), 2026-12-17; serial 1797535508000.
 ~
 End
 
