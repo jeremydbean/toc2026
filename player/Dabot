@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797518920
+LogO 1797518998
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 141314
+Plyd 141392
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 903 869 52
-MeleeRatio 1779 869
+SkillDamage 813 870 52
+MeleeRatio 1742 870
 Scro 22
 Room 39800
 Dungeon 93 1797519758 20804 291 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1640 1734 1532 1532 543 543
+HMV  1707 1734 1532 1532 543 543
 NewGold 38
 NewPlat 15575
-NewCopp 1601
+NewCopp 1699
 NewSilv 60
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3257
+AchKills 3258
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -202,7 +202,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797518920
+LastOut  1797518998
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,7 +214,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1516
-Exp  141993
+Exp  142093
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -318,8 +318,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  40  54   4   2    2097152          0
-AffD 'sanctuary'  30  54   0   0        128          0
+AffD 'haste'  40  53   4   2    2097152          0
+AffD 'sanctuary'  30  53   0   0        128          0
 End
 
 #O
@@ -5495,6 +5495,28 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name signet valhalla magic~
+ShD  a signet of Valhalla~
+Desc A signet of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 52 -1 2 19 0 0
+Affect -1 52 -1 2 18 0 0
+ExDe signet valhalla magic provenance~ a signet of Valhalla, item level 52.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797518930000.
+~
 End
 
 #STASH
