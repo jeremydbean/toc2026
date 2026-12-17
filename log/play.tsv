@@ -59653,3 +59653,11 @@
 1797521381	cmd	DaBot	53	40076	dungeon.are	standing	98	0	-	dungeon		The Burning Below, floor 3 of 4 at level 53 (11/16 cleared), 104 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
 1797521382	cmd	DaBot	53	40077	dungeon.are	standing	98	0	-	north		A stair going down //   Old chains hang from the walls, their links fused together by heat.  A // channel of molten rock glows sullen red along one wall.  Steps of black	-	+
 1797521383	cmd	DaBot	53	40077	dungeon.are	standing	98	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Mirka the Pitiless! [-172] // Your backstab <<< ERADICATES >>> Mirka the Pitiless! [-171] // Your backstab misses Mirka the Pitiless. [-0]	-	-
+1797521480	got	DaBot	53	40077	dungeon.are	39820	Duskedge, a hatchet	weapon	53	57325224	autoloot	corpse of Mirka the Pitiless
+1797521480	got	DaBot	53	40077	dungeon.are	39943	a clear sapphire	treasure	18	367488	autoloot	corpse of Mirka the Pitiless
+1797521480	coin	DaBot	53	40077	dungeon.are	+1	loot	autoloot	corpse of Mirka the Pitiless	16088353278
+1797521480	coin	DaBot	53	40077	dungeon.are	+106	loot	(violence)	corpse of Mirka the Pitiless	16088353384
+1797521480	cmd	DaBot	53	40077	dungeon.are	standing	98	0	-	dungeon		The Burning Below, floor 3 of 4 at level 53 (12/16 cleared), 102 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // The stair down is right here: go DOWN.	-	+
+1797521480	cmd	DaBot	53	40077	dungeon.are	standing	98	0	-	wear	'duskedge hatchet'	You stop using Hollowedge, a whip. // You wield Duskedge, a hatchet. // Duskedge, a hatchet feels like a part of you!	-	-
+1797521480	cmd	DaBot	53	40077	dungeon.are	standing	100	0	-	wear	'duskedge hatchet'	You do not have that item.	-	-
+1797521481	cmd	DaBot	53	40077	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === A Scorched Giant! [-122] // Your slash <<< ERADICATES >>> A Scorched Giant! [-181] // Your slash ^^^ DESTROYS ^^^ A Scorched Giant! [-99]	-	+
