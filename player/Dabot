@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797470378
+LogO 1797470407
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 30
+Levl 31
 Tru  70
-Plyd 92921
+Plyd 92950
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 277 368 30
-MeleeRatio 1297 368
+SkillDamage 276 370 30
+MeleeRatio 1303 370
 Scro 22
 Room 39800
 Dungeon 83 1797471351 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  496 670 747 929 389 389
+HMV  516 684 747 957 387 396
 NewGold 117
 NewPlat 12707
-NewCopp 525
+NewCopp 587
 NewSilv 200
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2724
+AchKills 2725
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797470378
+LastOut  1797470407
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -208,8 +208,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3420
-Exp  70849
+QuestPnts 3489
+Exp  71302
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -239,8 +239,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 349
-Trai 45
+Prac 353
+Trai 46
 Tutorial 1 2025279
 TutSchool 1
 Save  -3
@@ -256,7 +256,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 589 927 389
+HMVP 603 955 396
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'earthquake'
@@ -319,8 +319,8 @@ Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
 AffD 'luck'  25   9   9  26          0          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'haste'   0  56   3   2    2097152          0
+AffD 'sanctuary'   0  60   0   0        128          0
+AffD 'haste'   0  60   3   2    2097152          0
 End
 
 #O
@@ -3597,6 +3597,35 @@ ExDe plain gauntlets common provenance~ Plain gauntlets, item level 30.
 Quality: common; made for a thief.
 Found by DaBot on floor 1 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470268000.
 ~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name armband valhalla magic~
+ShD  an armband of Valhalla~
+Desc An armband of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  30
+Cost 918360
+Cond 100
+Repd 0
+Affect -1 30 -1 1 18 0 0
+ExDe armband valhalla magic provenance~ an armband of Valhalla, item level 30.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470392000.
+~
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #STASH

@@ -30343,3 +30343,19 @@
 1797470394	cmd	DaBot	30	40190	dungeon.are	standing	72	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797470396	cmd	DaBot	30	40191	dungeon.are	standing	72	0	-	east		A den strewn with gnawed bones //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
 1797470397	cmd	DaBot	30	40191	dungeon.are	standing	72	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a Black Troll! [-101] // Your backstab ^^^ DESTROYS ^^^ a Black Troll! [-84] // Your backstab misses a Black Troll. [-0]	-	-
+1797470407	level	DaBot	31	40191	dungeon.are	30	31	T	1	71302	484	(violence)
+1797470407	coin	DaBot	31	40191	dungeon.are	+1000000	loot	autoloot	corpse of a Black Troll	12709190587
+1797470407	coin	DaBot	31	40191	dungeon.are	+100	loot	autoloot	corpse of a Black Troll	12709190687
+1797470407	coin	DaBot	31	40191	dungeon.are	+62	loot	autoloot	corpse of a Black Troll	12709190749
+1797470407	coin	DaBot	31	40191	dungeon.are	+480000	loot	autoloot	corpse of a Black Troll	12709670749
+1797470407	coin	DaBot	31	40191	dungeon.are	+58	loot	(violence)	corpse of a Black Troll	12709670807
+1797470407	cmd	DaBot	31	40191	dungeon.are	standing	75	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 30 (1/27 cleared), 116 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797470407	cmd	DaBot	31	40191	dungeon.are	standing	75	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797470408	cmd	DaBot	31	40192	dungeon.are	standing	75	0	-	east		A glittering crystal pocket //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797470409	cmd	DaBot	31	40192	dungeon.are	standing	75	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ A swamp troll! [-83] // Your backstab ^^^ DESTROYS ^^^ A swamp troll! [-83] // Your backstab MASSACRES A swamp troll! [-52]	-	-
+1797470413	coin	DaBot	31	40192	dungeon.are	+2	loot	autoloot	corpse of A swamp troll	12709670809
+1797470413	coin	DaBot	31	40192	dungeon.are	+56	loot	(violence)	corpse of A swamp troll	12709670865
+1797470415	cmd	DaBot	31	40192	dungeon.are	standing	79	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 30 (2/27 cleared), 116 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797470415	cmd	DaBot	31	40193	dungeon.are	standing	79	0	-	east		A narrow crawlway //   A cold wind breathes out of a crack too narrow to follow.  The floor is // slick with mud and the droppings of bats.	-	+
+1797470416	cmd	DaBot	31	40193	dungeon.are	standing	79	0	-	east		Alas, you cannot go that way.	-	-
+1797470417	cmd	DaBot	31	40193	dungeon.are	standing	79	0	-	backstab	foe	Your backstab === OBLITERATES === a giant spider! [-133] // Your backstab ^^^ DESTROYS ^^^ a giant spider! [-111] // Your backstab ^^^ DESTROYS ^^^ a giant spider! [-83]	-	-
