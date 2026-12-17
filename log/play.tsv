@@ -33386,3 +33386,24 @@
 1797478569	item	DaBot	47	40210	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797478569	laid	-	0	0	-	1207	herb	47	a sprig of saffron	10081	glitter.are	scatter
 1797478569	laid	-	0	0	-	1208	component	80	a glass encased wing of a fairy	15123	campus.are	scatter
+1797478593	got	DaBot	47	40210	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Ilsabet the Barred Way
+1797478593	got	DaBot	47	40210	dungeon.are	39825	Fine greaves	armor	47	719382	autoloot	corpse of Ilsabet the Barred Way
+1797478593	coin	DaBot	47	40210	dungeon.are	+3000000	loot	autoloot	corpse of Ilsabet the Barred Way	13035689930
+1797478593	coin	DaBot	47	40210	dungeon.are	+6900	loot	autoloot	corpse of Ilsabet the Barred Way	13035696830
+1797478593	coin	DaBot	47	40210	dungeon.are	+11	loot	autoloot	corpse of Ilsabet the Barred Way	13035696841
+1797478593	coin	DaBot	47	40210	dungeon.are	+590000	loot	autoloot	corpse of Ilsabet the Barred Way	13036286841
+1797478593	coin	DaBot	47	40210	dungeon.are	+94	loot	(violence)	corpse of Ilsabet the Barred Way	13036286935
+1797478593	cmd	DaBot	47	40210	dungeon.are	standing	66	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 47 (11/18 cleared), 110 min left. // The stair down is right here: go DOWN. // This run: +1.7 levels (cap 0), 3988 experience, 228 quest points.	-	+
+1797478594	cmd	DaBot	47	40220	dungeon.are	standing	66	0	-	down		Found for you: a bracer of the Hawk. // About the same as a Keen bracer. // Found for you: a Frayed jerkin.	-	+
+1797478595	cmd	DaBot	47	40220	dungeon.are	standing	66	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797478597	cmd	DaBot	47	40221	dungeon.are	standing	66	0	-	east		A cooling lava tube //   Ash drifts down from cracks in the ceiling like grey snow.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797478598	cmd	DaBot	47	40221	dungeon.are	standing	66	0	-	backstab	foe	Your backstab *** DEVASTATES *** the hellhound! [-67] // Your backstab *** DEVASTATES *** the hellhound! [-72] // Your backstab *** DEVASTATES *** the hellhound! [-75]	-	-
+1797478608	coin	DaBot	47	40221	dungeon.are	+3000000	loot	autoloot	corpse of the hellhound	13039286935
+1797478608	coin	DaBot	47	40221	dungeon.are	+700	loot	autoloot	corpse of the hellhound	13039287635
+1797478608	coin	DaBot	47	40221	dungeon.are	+92	loot	autoloot	corpse of the hellhound	13039287727
+1797478608	coin	DaBot	47	40221	dungeon.are	+290000	loot	autoloot	corpse of the hellhound	13039577727
+1797478608	coin	DaBot	47	40221	dungeon.are	+86	loot	(violence)	corpse of the hellhound	13039577813
+1797478608	cmd	DaBot	47	40221	dungeon.are	standing	67	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 47 (1/19 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 4088 experience, 228 quest points.	-	+
+1797478609	cmd	DaBot	47	40227	dungeon.are	standing	67	0	-	east		A ruined forge //   A channel of molten rock glows sullen red along one wall.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797478610	cmd	DaBot	47	40227	dungeon.are	standing	67	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797478612	cmd	DaBot	47	40227	dungeon.are	standing	67	0	-	backstab	foe	Your backstab *** DEVASTATES *** a champion Ember Drake! [-66] // Your backstab ^^^ DESTROYS ^^^ a champion Ember Drake! [-100] // Your backstab <<< ERADICATES >>> a champion Ember Drake! [-151]	-	-
