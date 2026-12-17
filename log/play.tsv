@@ -31299,3 +31299,11 @@
 1797526576	cmd	DaBot	54	40261	dungeon.are	standing	94	0	-	compare	'gloomstride sabatons'	A) Gloomstride sabatons -- Rare, item level 54 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
 1797526576	cmd	DaBot	54	40262	dungeon.are	standing	94	0	-	south		The great forge //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Half-finished armour hangs on racks, waiting for hands that never	-	+
 1797526578	cmd	DaBot	54	40262	dungeon.are	standing	94	0	-	backstab	foe	Your backstab === OBLITERATES === Mother Slag the Unfinished Golem! [-131] // Your backstab === OBLITERATES === Mother Slag the Unfinished Golem! [-146] // Your backstab <<< ERADICATES >>> Mother Slag the Unfinished Golem! [-193]	-	-
+1797526675	got	DaBot	54	40262	dungeon.are	39830	a Sound mantle	armor	54	14601708	autoloot	corpse of Mother Slag the Unfinished Golem
+1797526675	got	DaBot	54	40262	dungeon.are	39914	a flawless emerald	treasure	24	1224960	autoloot	corpse of Mother Slag the Unfinished Golem
+1797526675	coin	DaBot	54	40262	dungeon.are	+2	loot	autoloot	corpse of Mother Slag the Unfinished Golem	17969304153
+1797526675	coin	DaBot	54	40262	dungeon.are	+108	loot	(violence)	corpse of Mother Slag the Unfinished Golem	17969304261
+1797526676	cmd	DaBot	54	40262	dungeon.are	standing	90	0	-	dungeon		The Molten Holds, floor 4 of 4 at level 54 (7/17 cleared), 103 min left. // This run: +0.3 levels (cap 0), 6568 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797526676	item	DaBot	54	40262	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797526676	item	DaBot	54	40262	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=63 cond=100 inside=0	dungeon
+1797526676	cmd	DaBot	54	39800	dungeon.are	standing	90	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
