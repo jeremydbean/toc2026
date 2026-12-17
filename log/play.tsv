@@ -59866,3 +59866,21 @@
 1797522140	got	DaBot	53	40162	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A Black Guardian
 1797522140	coin	DaBot	53	40162	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	16390495859
 1797522140	coin	DaBot	53	40162	dungeon.are	+100	loot	(violence)	corpse of A Black Guardian	16390495959
+1797522144	cmd	DaBot	53	40162	dungeon.are	standing	78	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 53 (1/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 101 experience, 0 quest points.	-	+
+1797522144	got	DaBot	53	40162	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797522144	cmd	DaBot	53	40162	dungeon.are	standing	78	0	-	get	key	You get a tarnished vault key.	-	-
+1797522144	cmd	DaBot	53	40165	dungeon.are	standing	78	0	-	east		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.  This is a healing room.	-	+
+1797522144	cmd	DaBot	53	40165	dungeon.are	standing	78	0	-	east		Alas, you cannot go that way.	-	-
+1797522145	cmd	DaBot	53	40169	dungeon.are	standing	78	0	-	north		A narrow bridge over nothing //   A whisper repeats your last words back to you, slightly wrong.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797522147	cmd	DaBot	53	40169	dungeon.are	standing	78	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the lost soul! [-194] // Your backstab === OBLITERATES === the lost soul! [-131] // Your backstab >>> ANNIHILATES <<< the lost soul! [-245]	-	-
+1797522161	got	DaBot	53	40169	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of the lost soul
+1797522161	coin	DaBot	53	40169	dungeon.are	+2	loot	autoloot	corpse of the lost soul	16390495961
+1797522161	coin	DaBot	53	40169	dungeon.are	+104	loot	(violence)	corpse of the lost soul	16390496065
+1797522162	cmd	DaBot	53	40169	dungeon.are	standing	80	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 53 (2/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 252 experience, 0 quest points.	-	+
+1797522163	cmd	DaBot	53	40173	dungeon.are	standing	80	0	-	north		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1797522164	cmd	DaBot	53	40173	dungeon.are	standing	80	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the guardian demon! [-241] // Your backstab <<< ERADICATES >>> the guardian demon! [-160] // Your backstab misses the guardian demon. [-0]	-	-
+1797522167	coin	DaBot	53	40173	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	16390496067
+1797522167	coin	DaBot	53	40173	dungeon.are	+98	loot	(violence)	corpse of the guardian demon	16390496165
+1797522170	cmd	DaBot	53	40173	dungeon.are	standing	81	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 53 (3/16 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 352 experience, 0 quest points.	-	+
+1797522171	cmd	DaBot	53	40178	dungeon.are	standing	81	0	-	north		A pocket of whispering dark //   Something vast moves in the black beyond the edge, and is gone.  The air // tastes of metal and of nothing, both at once.	-	+
+1797522171	cmd	DaBot	53	40178	dungeon.are	standing	81	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< The Guardian! [-211] // Your backstab >>> ANNIHILATES <<< The Guardian! [-242] // Your backstab >>> ANNIHILATES <<< The Guardian! [-213]	-	-
