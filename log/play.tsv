@@ -36161,3 +36161,16 @@
 1797541256	cmd	DaBot	55	40013	dungeon.are	standing	100	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 55 (10/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797541257	cmd	DaBot	55	40014	dungeon.are	standing	100	0	-	east		A sunken offering pool //   Flowers the size of shields open slowly, breathing out a heavy perfume. // The air is hot, wet and loud with the drone of insects.	-	+
 1797541259	cmd	DaBot	55	40015	dungeon.are	standing	100	0	-	east		A chamber of fallen idols //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Water drips everywhere and runs down the steps in little green streams.	-	+
+1797541268	got	DaBot	55	40015	dungeon.are	39916	a radiant emerald	treasure	36	3857112	autoloot	corpse of The Master Cat
+1797541268	coin	DaBot	55	40015	dungeon.are	+2	loot	autoloot	corpse of The Master Cat	23274741538
+1797541268	coin	DaBot	55	40015	dungeon.are	+108	loot	(violence)	corpse of The Master Cat	23274741646
+1797541269	cmd	DaBot	55	40015	dungeon.are	standing	90	0	-	backstab	foe	They aren't here.	-	-
+1797541269	cmd	DaBot	55	40015	dungeon.are	standing	90	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 55 (11/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797541270	cmd	DaBot	55	40016	dungeon.are	standing	90	0	-	east		A moss-slick tunnel //   The air is hot, wet and loud with the drone of insects.  Light falls in // green shafts through holes in the broken roof.	-	+
+1797541270	cmd	DaBot	55	40017	dungeon.are	standing	90	0	-	east		A corridor of loose flagstones //   Light falls in green shafts through holes in the broken roof.  Carved // serpents coil along the walls, their eyes set with dull green stone.  Some	-	+
+1797541271	cmd	DaBot	55	40017	dungeon.are	standing	90	1	-	kill	foe	Your stab >>> ANNIHILATES <<< A towering, black scaled demon! [-235] // Your stab misses A towering, black scaled demon. [-0] // A towering, black scaled demon dodges your attack.	-	+
+1797541283	coin	DaBot	55	40017	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	23274741648
+1797541283	coin	DaBot	55	40017	dungeon.are	+108	loot	(violence)	corpse of A towering, black scaled demon	23274741756
+1797541284	cmd	DaBot	55	40017	dungeon.are	standing	92	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 55 (12/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797541285	cmd	DaBot	55	40018	dungeon.are	standing	92	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. [-4] // A collapsed step-court	-	+
+1797541286	cmd	DaBot	55	40018	dungeon.are	standing	92	1	-	south		A champion towering, black scaled demon lunges into your path before you can get away! // A champion towering, black scaled demon's flaming bite mauls you. [-21]	-	-
