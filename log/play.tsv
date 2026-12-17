@@ -32984,3 +32984,10 @@
 1797532433	cmd	DaBot	55	40234	dungeon.are	standing	100	0	-	north		A corridor that goes on too long //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
 1797532434	cmd	DaBot	55	40235	dungeon.are	standing	100	0	-	south		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.	-	+
 1797532435	cmd	DaBot	55	40235	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Guardian! [-319] // Your backstab does UNSPEAKABLE things to The Guardian! [-358] // Your backstab does UNSPEAKABLE things to The Guardian! [-310]	-	-
+1797532448	coin	DaBot	55	40235	dungeon.are	+2	loot	autoloot	corpse of The Guardian	19732317354
+1797532448	coin	DaBot	55	40235	dungeon.are	+104	loot	(violence)	corpse of The Guardian	19732317458
+1797532448	cmd	DaBot	55	40235	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 55 (4/22 cleared), 105 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair dow	-	+
+1797532449	cmd	DaBot	55	40235	dungeon.are	standing	100	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797532451	cmd	DaBot	55	40234	dungeon.are	standing	100	0	-	north		A corridor that goes on too long //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797532453	cmd	DaBot	55	40234	dungeon.are	standing	100	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797532456	cmd	DaBot	55	40234	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a champion Black Guardian! [-287] // Your backstab does UNSPEAKABLE things to a champion Black Guardian! [-297] // Your backstab <<< ERADICATES >>> a champion Black Guardian! [-188]	-	-
