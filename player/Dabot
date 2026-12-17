@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797480530
+LogO 1797480602
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 102924
+Plyd 102996
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 578 681 50
-MeleeRatio 1513 681
+SkillDamage 576 685 50
+MeleeRatio 1452 685
 Scro 22
 Room 39800
 Dungeon 89 1797480617 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1694 1723 452 1475 529 529
-NewGold 15816
+HMV  1715 1723 457 1475 529 529
+NewGold 15887
 NewPlat 13340
-NewCopp 5192
-NewSilv 576
+NewCopp 5666
+NewSilv 669
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3063
+AchKills 3067
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797480530
+LastOut  1797480602
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -317,11 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  49   2   5  19          0          0
-AffD 'giant strength'  49   2   3   1          0          0
-AffD 'luck'  46  10   9  26          0          0
-AffD 'haste'  31  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'giant strength'  49   1   5  19          0          0
+AffD 'giant strength'  49   1   3   1          0          0
+AffD 'luck'  45   9   9  26          0          0
+AffD 'haste'  31  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -5366,6 +5366,21 @@ ExDe oakbrace vambraces rare provenance~ Oakbrace vambraces, item level 50.
 Quality: rare; made for a thief.
 Found by DaBot on floor 4 of The Rift Below (run 89), 2026-12-17; serial 1797480527000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
