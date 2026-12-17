@@ -31395,3 +31395,9 @@
 1797527000	cmd	DaBot	54	40008	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (7/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 778 experience, 0 quest points.	-	+
 1797527001	cmd	DaBot	54	40015	dungeon.are	standing	99	0	-	north		A coral-crusted gallery //   The floor is slick with green slime.  The water here is very still and // very black.	-	+
 1797527002	cmd	DaBot	54	40015	dungeon.are	standing	99	0	-	kill	foe	The undead captain dodges your attack. // Your slash ^^^ DESTROYS ^^^ the undead captain! [-105] // The undead captain parries your attack.	-	-
+1797527021	got	DaBot	54	40015	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of the undead captain
+1797527021	coin	DaBot	54	40015	dungeon.are	+2	loot	autoloot	corpse of the undead captain	18227451891
+1797527021	coin	DaBot	54	40015	dungeon.are	+108	loot	(violence)	corpse of the undead captain	18227451999
+1797527021	cmd	DaBot	54	40015	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (8/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 925 experience, 0 quest points.	-	+
+1797527022	cmd	DaBot	54	40016	dungeon.are	standing	99	0	-	north		A stair going down //   Small things dart away through the water at your feet.  Cold water swirls // about your knees, smelling of salt and rot.  Worn steps lead down into	-	+
+1797527023	cmd	DaBot	54	40016	dungeon.are	standing	99	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Magda the Long-Toothed! [-177] // Your backstab ^^^ DESTROYS ^^^ Magda the Long-Toothed! [-99] // Your backstab <<< ERADICATES >>> Magda the Long-Toothed! [-165]	-	-
