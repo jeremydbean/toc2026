@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797469498
+LogO 1797469572
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 92041
+Plyd 92115
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 204 349 29
-MeleeRatio 1378 349
+SkillDamage 183 351 29
+MeleeRatio 1292 351
 Scro 22
 Room 39800
 Dungeon 82 1797469199 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  472 626 707 902 382 382
-NewGold 196
-NewPlat 12686
-NewCopp 2666
-NewSilv 27615
+HMV  460 626 709 902 382 382
+NewGold 223
+NewPlat 12687
+NewCopp 2770
+NewSilv 27675
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2704
+AchKills 2706
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797469498
+LastOut  1797469572
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3217
-Exp  67361
+Exp  67561
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -318,9 +318,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  27  23   9  26          0          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'haste'   0  56   3   2    2097152          0
+AffD 'luck'  27  22   9  26          0          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'   0  55   3   2    2097152          0
 End
 
 #O
@@ -1006,7 +1006,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 2 0 0
+Val  0 0 1 0 0
 End
 
 #O
