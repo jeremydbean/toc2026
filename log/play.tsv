@@ -32554,3 +32554,21 @@
 1797531114	cmd	DaBot	55	40102	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 55 (11/20 cleared), 99 min left. // Below waits Ulgo King under the Stone: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 47 quest points.	-	+
 1797531115	cmd	DaBot	55	40103	dungeon.are	standing	100	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-11] // A wide grotto	-	+
 1797531117	cmd	DaBot	55	40103	dungeon.are	standing	99	0	-	kill	foe	An iron golem dodges your attack. // An iron golem parries your attack. // An iron golem dodges your attack.	-	+
+1797531135	got	DaBot	55	40103	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of An iron golem
+1797531135	coin	DaBot	55	40103	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19159193431
+1797531135	coin	DaBot	55	40103	dungeon.are	+106	loot	(violence)	corpse of An iron golem	19159193537
+1797531135	cmd	DaBot	55	40103	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 55 (12/20 cleared), 99 min left. // Below waits Ulgo King under the Stone: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 47 quest points.	-	+
+1797531136	cmd	DaBot	55	40104	dungeon.are	standing	100	0	-	north		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797531138	cmd	DaBot	55	40104	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An iron golem! [-90] // Your slash >>> ANNIHILATES <<< An iron golem! [-224] // Your slash ^^^ DESTROYS ^^^ An iron golem! [-119]	-	-
+1797531144	coin	DaBot	55	40104	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19159193539
+1797531144	coin	DaBot	55	40104	dungeon.are	+106	loot	(violence)	corpse of An iron golem	19159193645
+1797531144	cmd	DaBot	55	40104	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 55 (13/20 cleared), 98 min left. // Below waits Ulgo King under the Stone: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 47 quest points.	-	+
+1797531145	cmd	DaBot	55	40104	dungeon.are	standing	99	0	-	unlock	east	*Click*	-	-
+1797531146	cmd	DaBot	55	40104	dungeon.are	standing	99	0	-	open	east	Ok.	-	-
+1797531146	cmd	DaBot	55	40115	dungeon.are	standing	99	0	-	east		A sealed hoard-hole //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.  A chest sits on a ledge, half	-	+
+1797531147	cmd	DaBot	55	40115	dungeon.are	standing	99	0	-	unlock	chest	*Click*	-	-
+1797531147	cmd	DaBot	55	40115	dungeon.are	standing	99	0	-	open	chest	Ok.	-	-
+1797531148	got	DaBot	55	40115	dungeon.are	39831	Ironcinch, a girdle	armor	55	59488440	get	an iron-bound chest
+1797531148	coin	DaBot	55	40115	dungeon.are	+44610000	loot	get	an iron-bound chest	19203803645
+1797531148	cmd	DaBot	55	40115	dungeon.are	standing	99	0	-	get	all chest	You get Ironcinch, a girdle from an iron-bound chest. // About the same as Thorncinch, a belt (+1 hidden). // You get 4461 gold coins from an iron-bound chest.	-	-
+1797531149	cmd	DaBot	55	40115	dungeon.are	standing	100	0	-	cast	'identify' 'ironcinch girdle'	Identifying it awakens a hidden power: +1 dexterity. // Ironcinch, a girdle // Rare Armor                             Waist	-	+
