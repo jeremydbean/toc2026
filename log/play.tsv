@@ -30696,3 +30696,20 @@
 1797524684	cmd	DaBot	54	40077	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 54 (9/21 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 5822 experience, 38 quest points.	-	+
 1797524686	cmd	DaBot	54	40082	dungeon.are	standing	100	0	-	north		A dripping grotto //   A tide line runs along the wall well above your head.  Small things dart // away through the water at your feet.	-	+
 1797524687	cmd	DaBot	54	40082	dungeon.are	standing	100	0	-	kill	foe	A giant eel dodges your attack. // Your slash ^^^ DESTROYS ^^^ a giant eel! [-115] // Your slash <<< ERADICATES >>> a giant eel! [-166]	-	+
+1797524693	coin	DaBot	54	40082	dungeon.are	+2	loot	autoloot	corpse of a giant eel	17294036908
+1797524693	coin	DaBot	54	40082	dungeon.are	+100	loot	(violence)	corpse of a giant eel	17294037008
+1797524693	cmd	DaBot	54	40082	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 54 (10/21 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 5922 experience, 38 quest points.	-	+
+1797524694	cmd	DaBot	54	40082	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
+1797524695	cmd	DaBot	54	40082	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
+1797524695	cmd	DaBot	54	40084	dungeon.are	standing	100	0	-	north		A sealed tide vault //   The water here is very still and very black.  Cold water swirls about // your knees, smelling of salt and rot.  An iron-bound chest sits on a dry	-	+
+1797524696	cmd	DaBot	54	40084	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797524696	cmd	DaBot	54	40084	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797524697	got	DaBot	54	40084	dungeon.are	39824	a Keen circlet of the Hawk	armor	54	29203416	get	an iron-bound chest
+1797524697	coin	DaBot	54	40084	dungeon.are	+43800000	loot	get	an iron-bound chest	17337837008
+1797524697	cmd	DaBot	54	40084	dungeon.are	standing	100	0	-	get	all chest	You get a Keen circlet of the Hawk from an iron-bound chest. // Not an upgrade: -8% damage per round over the Oathbound helm. // You get 4380 gold coins from an iron-bound chest.	-	-
+1797524698	cmd	DaBot	54	40082	dungeon.are	standing	100	0	-	south		A dripping grotto //   A tide line runs along the wall well above your head.  Small things dart // away through the water at your feet.	-	+
+1797524699	cmd	DaBot	54	40077	dungeon.are	standing	100	0	-	south		A pool-filled chamber //   The air is damp and heavy, and every sound echoes.  The walls are crusted // with barnacles and pale coral.	-	+
+1797524701	cmd	DaBot	54	40072	dungeon.are	standing	100	0	-	east		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797524702	cmd	DaBot	54	40068	dungeon.are	standing	100	0	-	east		A pool-filled chamber //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.	-	+
+1797524704	cmd	DaBot	54	40065	dungeon.are	standing	100	0	-	north		A Healing Room //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.  This is a healing room.	-	+
+1797524705	cmd	DaBot	54	40062	dungeon.are	standing	100	0	-	north		A drowned chapel //   A broken statue lies on its side, half sunk in silt.  Somewhere the tide // booms against stone, far off and deep.	-	+
