@@ -31449,3 +31449,13 @@
 1797527234	cmd	DaBot	54	40045	dungeon.are	standing	100	0	-	compare	'grimmail hauberk'	A) Grimmail, a hauberk -- Rare, item level 54 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
 1797527234	cmd	DaBot	54	40046	dungeon.are	standing	100	0	-	north		A barnacled stair landing //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.	-	+
 1797527235	cmd	DaBot	54	40046	dungeon.are	standing	100	0	-	kill	foe	The kraken dodges your attack. // The kraken parries your attack. // Your slash *** DEMOLISHES *** the kraken! [-60]	-	+
+1797527258	coin	DaBot	54	40046	dungeon.are	+2	loot	autoloot	corpse of the kraken	18256652642
+1797527258	coin	DaBot	54	40046	dungeon.are	+106	loot	(violence)	corpse of the kraken	18256652748
+1797527258	cmd	DaBot	54	40046	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (6/22 cleared), 115 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527259	cmd	DaBot	54	40047	dungeon.are	standing	99	0	-	north		A half-sunken colonnade //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Small things dart away through the water at your feet.	-	+
+1797527260	cmd	DaBot	54	40047	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the undead captain! [-110] // Your backstab >>> ANNIHILATES <<< the undead captain! [-219] // Your backstab <<< ERADICATES >>> the undead captain! [-188]	-	-
+1797527276	coin	DaBot	54	40047	dungeon.are	+2	loot	autoloot	corpse of the undead captain	18256652750
+1797527276	coin	DaBot	54	40047	dungeon.are	+104	loot	(violence)	corpse of the undead captain	18256652854
+1797527276	cmd	DaBot	54	40047	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (7/22 cleared), 114 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527277	cmd	DaBot	54	40048	dungeon.are	standing	99	0	-	east		A half-sunken colonnade //   The water here is very still and very black.  Shells crunch underfoot // among the bones of drowned things.	-	+
+1797527279	cmd	DaBot	54	40048	dungeon.are	standing	99	0	-	backstab	foe	Your backstab === OBLITERATES === a giant squid! [-144] // Your backstab === OBLITERATES === a giant squid! [-122] // Your backstab >>> ANNIHILATES <<< a giant squid! [-219]	-	-
