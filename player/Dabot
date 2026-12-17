@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797515418
+LogO 1797515469
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 137812
+Plyd 137863
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 418 774 52
-MeleeRatio 1678 774
+SkillDamage 669 776 52
+MeleeRatio 1586 776
 Scro 22
 Room 39800
 Dungeon 91 1797515717 20804 162 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1655 1776 1370 1530 543 543
+HMV  1653 1776 1373 1530 543 543
 NewGold 4969
 NewPlat 14688
-NewCopp 3746
+NewCopp 3950
 NewSilv 811
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3161
+AchKills 3163
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797515418
+LastOut  1797515469
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1387
-Exp  128499
+Exp  128714
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,12 +317,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  52   9 -62  17          0          0
-AffD 'bless'  51   5   4  19          0          0
-AffD 'bless'  49   5   7  18          0          0
-AffD 'haste'  50  59   4   2    2097152          0
-AffD 'luck'  46   4   9  26          0          0
-AffD 'sanctuary'  45  59   0   0        128          0
+AffD 'stone skin'  52   8 -62  17          0          0
+AffD 'bless'  51   4   4  19          0          0
+AffD 'bless'  49   4   7  18          0          0
+AffD 'haste'  50  58   4   2    2097152          0
+AffD 'luck'  46   3   9  26          0          0
+AffD 'sanctuary'  45  58   0   0        128          0
 End
 
 #O
@@ -5189,6 +5189,54 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sound sandals common~
+ShD  Sound sandals~
+Desc Sound sandals lie here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe sound sandals common provenance~ Sound sandals, item level 52.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515449000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
