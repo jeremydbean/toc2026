@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797479580
+LogO 1797479624
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 101974
+Plyd 102018
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -94,7 +94,7 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1561 1737 402 1471 529 529
+HMV  1586 1737 405 1471 529 529
 NewGold 255
 NewPlat 13050
 NewCopp 941
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797479580
+LastOut  1797479624
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -249,9 +249,9 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -4
 Alig  -1000
-Hit   25
-Dam   40
-ACs 63 63 63 63
+Hit   30
+Dam   37
+ACs 65 65 65 65
 Attr 13 13 13 13 13 9
 AMod 1 10 11 9 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  49  26   9  26          0          0
-AffD 'haste'  33  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'luck'  49  25   9  26          0          0
+AffD 'haste'  33  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -1770,7 +1770,7 @@ Name nightmarch greaves rare~
 ShD  Nightmarch greaves~
 Desc Nightmarch greaves lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  13
 Cost 265408
 Cond 100
@@ -2297,7 +2297,7 @@ Name grim greaves draga magic~
 ShD  Grim greaves of Draga~
 Desc Grim greaves of Draga lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  22
 Cost 449152
 Cond 100
@@ -4573,7 +4573,7 @@ Name champions broadsword mahn-tor magic~
 ShD  a Champion's broadsword of Mahn-Tor~
 Desc A Champion's broadsword of Mahn-Tor lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  48
 Cost 1469376
 Cond 100
@@ -4624,7 +4624,7 @@ Name hollowbite stiletto rare~
 ShD  Hollowbite, a stiletto~
 Desc Hollowbite, a stiletto lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  49
 Cost 2999976
 Cond 100
