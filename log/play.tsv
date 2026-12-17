@@ -30343,3 +30343,21 @@
 1797523663	cmd	DaBot	54	40000	dungeon.are	standing	92	37	-	dungeon	start	Found for you: Plain gauntlets. // Not an upgrade: -6% damage per round over Ravengrip gloves. // Hollis Vane unlocks the grille.  "The Flooded Deep," he says.	-	+
 1797523666	cmd	DaBot	54	40000	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797523668	cmd	DaBot	54	40001	dungeon.are	standing	93	0	-	east		A tidal cistern //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797523669	cmd	DaBot	54	40001	dungeon.are	standing	93	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a koalinth! [-254] // Your backstab === OBLITERATES === a koalinth! [-126] // Your backstab <<< ERADICATES >>> a koalinth! [-154]	-	-
+1797523681	coin	DaBot	54	40001	dungeon.are	+2	loot	autoloot	corpse of a koalinth	16899831833
+1797523681	coin	DaBot	54	40001	dungeon.are	+100	loot	(violence)	corpse of a koalinth	16899831933
+1797523681	cmd	DaBot	54	40001	dungeon.are	standing	92	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 54 (1/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797523682	cmd	DaBot	54	40002	dungeon.are	standing	92	0	-	east		A weed-choked corridor //   The walls are crusted with barnacles and pale coral.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1797523684	cmd	DaBot	54	40002	dungeon.are	standing	92	0	-	backstab	foe	Your backstab misses a giant squid. [-0]	-	-
+1797523699	coin	DaBot	54	40002	dungeon.are	+2	loot	autoloot	corpse of a giant squid	16899831935
+1797523699	coin	DaBot	54	40002	dungeon.are	+104	loot	(violence)	corpse of a giant squid	16899832039
+1797523699	cmd	DaBot	54	40002	dungeon.are	standing	92	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 54 (2/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 200 experience, 0 quest points.	-	+
+1797523701	cmd	DaBot	54	40003	dungeon.are	standing	92	0	-	north		A temple hall knee-deep in water //   The water here is very still and very black.  Cold water swirls about // your knees, smelling of salt and rot.	-	+
+1797523702	cmd	DaBot	54	40003	dungeon.are	standing	92	0	-	backstab	foe	Your backstab === OBLITERATES === the carnivorous whale! [-134] // Your backstab <<< ERADICATES >>> the carnivorous whale! [-188] // Your backstab does UNSPEAKABLE things to the carnivorous whale! [-298]	-	-
+1797523720	got	DaBot	54	40003	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the carnivorous whale
+1797523720	coin	DaBot	54	40003	dungeon.are	+2	loot	autoloot	corpse of the carnivorous whale	16899832041
+1797523720	coin	DaBot	54	40003	dungeon.are	+106	loot	(violence)	corpse of the carnivorous whale	16899832147
+1797523720	cmd	DaBot	54	40003	dungeon.are	standing	91	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 54 (3/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 308 experience, 0 quest points.	-	+
+1797523721	cmd	DaBot	54	40004	dungeon.are	standing	91	0	-	west		A Healing Room //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.  This is	-	+
+1797523723	cmd	DaBot	54	40005	dungeon.are	standing	91	0	-	west		A weed-choked corridor //   The air is damp and heavy, and every sound echoes.  Strands of black weed // hang from the ceiling, dripping.	-	+
+1797523724	cmd	DaBot	54	40005	dungeon.are	standing	91	0	-	backstab	foe	Your backstab === OBLITERATES === the undead captain! [-124] // Your backstab <<< ERADICATES >>> the undead captain! [-187] // Your backstab misses the undead captain. [-0]	-	-
