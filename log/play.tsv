@@ -33492,3 +33492,24 @@
 1797478902	cmd	DaBot	48	40258	dungeon.are	standing	62	0	-	dungeon		The Cinder Halls, floor 4 of 4 at level 48 (6/21 cleared), 105 min left. // Below waits Vulcar the Ashen King: Stoneskin. // This run: +2.4 levels (cap 0), 5618 experience, 281 quest points.	-	+
 1797478904	cmd	DaBot	48	40259	dungeon.are	standing	62	0	-	west		A cinder-strewn gallery //   Red light pulses dimly through cracks in the rock.  The stone underfoot // is warm, and in places hot to the touch.	-	+
 1797478905	cmd	DaBot	48	40259	dungeon.are	standing	62	0	-	kill	foe	Your slash wounds a hellhound. [-17] // Your slash mauls a hellhound. [-21] // A hellhound dodges your attack.	-	-
+1797478935	coin	DaBot	48	40259	dungeon.are	+2	loot	autoloot	corpse of a hellhound	13049910400
+1797478935	coin	DaBot	48	40259	dungeon.are	+94	loot	(violence)	corpse of a hellhound	13049910494
+1797478935	cmd	DaBot	48	40259	dungeon.are	standing	65	0	-	dungeon		The Cinder Halls, floor 4 of 4 at level 48 (7/21 cleared), 104 min left. // Below waits Vulcar the Ashen King: Stoneskin. // This run: +2.5 levels (cap 0), 5744 experience, 281 quest points.	-	+
+1797478937	cmd	DaBot	48	40260	dungeon.are	standing	65	0	-	north		A chamber of cracked basalt //   Red light pulses dimly through cracks in the rock.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797478938	cmd	DaBot	48	40261	dungeon.are	standing	65	0	-	north		A cooling lava tube //   The air shimmers with heat, and every breath burns.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1797478940	cmd	DaBot	48	40261	dungeon.are	standing	65	0	-	kill	foe	Your slash DISEMBOWELS a hellhound! [-44] // A hellhound parries your attack. // A hellhound dodges your attack.	-	+
+1797478959	coin	DaBot	48	40261	dungeon.are	+2	loot	autoloot	corpse of a hellhound	13049910496
+1797478959	coin	DaBot	48	40261	dungeon.are	+90	loot	(violence)	corpse of a hellhound	13049910586
+1797478959	cmd	DaBot	48	40261	dungeon.are	standing	60	0	-	dungeon		The Cinder Halls, floor 4 of 4 at level 48 (8/21 cleared), 104 min left. // Below waits Vulcar the Ashen King: Stoneskin. // This run: +2.5 levels (cap 0), 5844 experience, 281 quest points.	-	+
+1797478960	got	DaBot	48	40261	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797478960	cmd	DaBot	48	40261	dungeon.are	standing	60	0	-	get	key	You get a tarnished vault key.	-	-
+1797478961	cmd	DaBot	48	40261	dungeon.are	standing	60	0	-	unlock	north	*Click*	-	-
+1797478962	cmd	DaBot	48	40261	dungeon.are	standing	60	0	-	open	north	Ok.	-	-
+1797478962	cmd	DaBot	48	40278	dungeon.are	standing	60	0	-	north		A sealed ember vault //   A broken anvil lies half sunk in hardened slag.  The air shimmers with // heat, and every breath burns.  An iron-bound chest sits here, its bands	-	+
+1797478963	cmd	DaBot	48	40278	dungeon.are	standing	61	0	-	unlock	chest	*Click*	-	-
+1797478964	cmd	DaBot	48	40278	dungeon.are	standing	61	0	-	open	chest	Ok.	-	-
+1797478964	got	DaBot	48	40278	dungeon.are	39827	Sturdy gauntlets	armor	48	734688	get	an iron-bound chest
+1797478964	coin	DaBot	48	40278	dungeon.are	+2200000	loot	get	an iron-bound chest	13052110586
+1797478964	cmd	DaBot	48	40278	dungeon.are	standing	61	0	-	get	all chest	You get Sturdy gauntlets from an iron-bound chest. // Not an upgrade: -10% damage per round over Ravengrip gloves. // You get 220 gold coins from an iron-bound chest.	-	-
+1797478965	cmd	DaBot	48	40261	dungeon.are	standing	61	0	-	south		A cooling lava tube //   The air shimmers with heat, and every breath burns.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1797478967	cmd	DaBot	48	40262	dungeon.are	standing	61	0	-	west		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  The stone // underfoot is warm, and in places hot to the touch.	-	+
