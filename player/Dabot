@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797475956
+LogO 1797476024
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 42
 Tru  70
-Plyd 98350
+Plyd 98418
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 230 529 42
-MeleeRatio 1604 529
+SkillDamage 239 531 42
+MeleeRatio 1583 531
 Scro 22
 Room 39800
 Dungeon 87 1797476805 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1573 1621 204 1258 473 473
-NewGold 94
-NewPlat 12909
-NewCopp 881
-NewSilv 2600
+HMV  1558 1621 207 1258 473 473
+NewGold 640
+NewPlat 12911
+NewCopp 1338
+NewSilv 2674
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2901
+AchKills 2905
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -200,7 +200,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797475956
+LastOut  1797476024
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -211,8 +211,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5098
-Exp  97814
+QuestPnts 5183
+Exp  98555
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -252,7 +252,7 @@ Hit   36
 Dam   34
 ACs 71 71 71 71
 Attr 13 13 13 13 13 9
-AMod 3 10 10 9 13 9
+AMod 3 10 10 10 13 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -316,11 +316,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  41  42  -5  24          0          0
-AffD 'bless'  41  42   5  18          0          0
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'haste'  33  54   2   2    2097152          0
-AffD 'luck'  38  16   9  26          0          0
+AffD 'haste'  42   9   3   2    2097152          0
+AffD 'bless'  41  41  -5  24          0          0
+AffD 'bless'  41  41   5  18          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'luck'  38  15   9  26          0          0
 End
 
 #O
@@ -4320,6 +4320,116 @@ Affect -1 42 -1 26 13 0 0
 ExDe superior leggings oak magic provenance~ Superior leggings of the Oak, item level 42.
 Quality: magic; made for a mage.
 Found by DaBot on floor 1 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475863000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name rusted signet junk~
+ShD  a Rusted signet~
+Desc A Rusted signet lies here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe rusted signet junk provenance~ a Rusted signet, item level 42.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475977000.
+~
+End
+
+#O
+Vnum 39933
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39834
+Nest 0
+Name moth-eaten torc junk~
+ShD  a Moth-eaten torc~
+Desc A Moth-eaten torc lies here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe moth-eaten torc junk provenance~ a Moth-eaten torc, item level 42.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475978001.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name gloves hawk magic~
+ShD  gloves of the Hawk~
+Desc Gloves of the Hawk lie here.~
+ExtF 64
+Wear -1
+Lev  42
+Cost 1285704
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 42 -1 1 18 0 0
+ExDe gloves hawk magic provenance~ gloves of the Hawk, item level 42.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476004000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  42
+Cost 321426
+Cond 100
+Repd 0
+Val  42 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39915
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name moth-eaten belt junk~
+ShD  a Moth-eaten belt~
+Desc A Moth-eaten belt lies here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 42.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475978000.
 ~
 End
 
