@@ -59035,3 +59035,16 @@
 1797467209	cmd	DaBot	25	40228	dungeon.are	standing	79	0	-	north		A barracks of filthy cots //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
 1797467211	cmd	DaBot	25	40229	dungeon.are	standing	79	0	-	west		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
 1797467212	cmd	DaBot	25	40229	dungeon.are	standing	79	0	-	backstab	foe	Your backstab misses a scout. [-0] // Your backstab mauls a scout. [-22] // Your backstab decimates a scout! [-26]	-	-
+1797467235	got	DaBot	25	40229	dungeon.are	39834	a Plain amulet	armor	25	255200	autoloot	corpse of a scout
+1797467235	coin	DaBot	25	40229	dungeon.are	+2	loot	autoloot	corpse of a scout	12671759395
+1797467235	coin	DaBot	25	40229	dungeon.are	+48	loot	(violence)	corpse of a scout	12671759443
+1797467235	cmd	DaBot	25	40229	dungeon.are	standing	82	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 24 (8/20 cleared), 108 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797467236	cmd	DaBot	25	40228	dungeon.are	standing	82	0	-	east		A barracks of filthy cots //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1797467238	cmd	DaBot	25	40228	dungeon.are	standing	82	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797467240	cmd	DaBot	25	40229	dungeon.are	standing	82	0	-	west		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797467241	cmd	DaBot	25	40229	dungeon.are	standing	82	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797467242	cmd	DaBot	25	40229	dungeon.are	standing	82	0	-	backstab	foe	Your backstab *** DEVASTATES *** the thief! [-62] // Your backstab hits the thief. [-9] // Your backstab decimates the thief! [-25]	-	-
+1797467253	coin	DaBot	25	40229	dungeon.are	+2	loot	autoloot	corpse of the thief	12671759445
+1797467253	coin	DaBot	25	40229	dungeon.are	+44	loot	(violence)	corpse of the thief	12671759489
+1797467253	cmd	DaBot	25	40229	dungeon.are	standing	80	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 24 (9/20 cleared), 108 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797467254	cmd	DaBot	25	40229	dungeon.are	standing	80	0	-	kill	foe	Your stab mauls the thief. [-21] // The thief dodges your attack. // The thief parries your attack.	-	+
