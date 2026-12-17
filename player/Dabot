@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797527551
+LogO 1797527561
 Vers 4
 Prom ~
 Race dwarf~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 54
+Levl 55
 Tru  70
-Plyd 149945
+Plyd 149955
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 502 1000 54
-MeleeRatio 1664 1000
+SkillDamage 483 1000 54
+MeleeRatio 1717 1000
 Scro 22
 Room 39800
 Dungeon 98 1797528107 20804 792 817
@@ -94,7 +94,7 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1880 1880 1584 1584 557 557
+HMV  1880 1893 1584 1612 557 564
 NewGold 7345
 NewPlat 18227
 NewCopp 2611
@@ -121,6 +121,7 @@ Achv level-25 1797376153
 Achv level-30 1797379586
 Achv level-40 1797388268
 Achv level-50 1797401126
+Achv level-55 1797527561
 Achv first-remort 1797457691
 Achv day-played 1797463891
 Achv first-kill 1797343679
@@ -203,7 +204,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797527551
+LastOut  1797527561
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +216,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2045
-Exp  187259
+Exp  187576
 Act  66812
 AfBy 19399296
 Comm 24576
@@ -245,8 +246,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 85
-Trai 21
+Prac 89
+Trai 22
 Tutorial 1 2025279
 TutSchool 1
 Save  -9
@@ -262,7 +263,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 1763 1576 557
+HMVP 1776 1604 564
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'identify'

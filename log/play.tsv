@@ -31522,3 +31522,11 @@
 1797527495	cmd	DaBot	54	40056	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (14/22 cleared), 111 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797527496	cmd	DaBot	54	40057	dungeon.are	standing	99	0	-	west		A stair going down //   Small things dart away through the water at your feet.  The walls are // crusted with barnacles and pale coral.  Worn steps lead down into deeper,	-	+
 1797527498	cmd	DaBot	54	40057	dungeon.are	standing	99	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Sorrel the Vigilant! [-208] // Your backstab >>> ANNIHILATES <<< Sorrel the Vigilant! [-240] // Your backstab >>> ANNIHILATES <<< Sorrel the Vigilant! [-233]	-	-
+1797527561	achieved	DaBot	55	40057	dungeon.are	level-55	25	1295	(violence)
+1797527561	level	DaBot	55	40057	dungeon.are	54	55	T	1	187576	4715	(violence)
+1797527561	got	DaBot	55	40057	dungeon.are	39827	Hollowgrasp gauntlets	armor	55	59488440	autoloot	corpse of Sorrel the Vigilant
+1797527561	coin	DaBot	55	40057	dungeon.are	+1	loot	autoloot	corpse of Sorrel the Vigilant	18300453712
+1797527561	coin	DaBot	55	40057	dungeon.are	+108	loot	(violence)	corpse of Sorrel the Vigilant	18300453820
+1797527562	cmd	DaBot	55	40057	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (15/22 cleared), 110 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // The stair down is right here: go DOWN.	-	+
+1797527562	cmd	DaBot	55	40057	dungeon.are	standing	99	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797527563	cmd	DaBot	55	40057	dungeon.are	standing	99	0	-	recite	sight 'hollowgrasp gauntlets'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +25 hp. // Hollowgrasp gauntlets	-	+
