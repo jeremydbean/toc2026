@@ -31503,3 +31503,10 @@
 1797527431	cmd	DaBot	54	40053	dungeon.are	standing	98	0	-	get	all chest	The chest is closed.	-	-
 1797527432	cmd	DaBot	54	40054	dungeon.are	standing	98	0	-	south		A tidal cistern //   The water here is very still and very black.  The walls are crusted with // barnacles and pale coral.	-	+
 1797527434	cmd	DaBot	54	40054	dungeon.are	standing	98	0	-	kill	foe	The undead captain dodges your attack. // The undead captain parries your attack. // Your slash MUTILATES the undead captain! [-39]	-	+
+1797527456	got	DaBot	54	40054	dungeon.are	39832	a Lucky armband	armor	54	29203416	autoloot	corpse of the undead captain
+1797527456	coin	DaBot	54	40054	dungeon.are	+2	loot	autoloot	corpse of the undead captain	18300453391
+1797527456	coin	DaBot	54	40054	dungeon.are	+108	loot	(violence)	corpse of the undead captain	18300453499
+1797527456	cmd	DaBot	54	40054	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (12/22 cleared), 111 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527457	cmd	DaBot	54	40054	dungeon.are	standing	100	0	-	wear	'lucky armband'	You stop using a cuff of Breas. // You wear a Lucky armband around your left wrist.	-	-
+1797527457	cmd	DaBot	54	40055	dungeon.are	standing	101	0	-	west		A flooded passage //   Strands of black weed hang from the ceiling, dripping.  The water here is // very still and very black.	-	+
+1797527459	cmd	DaBot	54	40055	dungeon.are	standing	101	0	-	kill	foe	The undead captain parries your attack. // Your slash === OBLITERATES === the undead captain! [-134] // Your slash misses the undead captain. [-0]	-	+
