@@ -59494,3 +59494,13 @@
 1797520768	cmd	DaBot	53	40022	dungeon.are	standing	99	0	-	dungeon		The Burning Below, floor 1 of 4 at level 53 (19/20 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2116 experience, 0 quest points.	-	+
 1797520769	cmd	DaBot	53	40023	dungeon.are	standing	99	0	-	north		A stair going down //   Embers drift past on a hot wind from somewhere deeper.  Old chains hang // from the walls, their links fused together by heat.  Steps of black glass	-	+
 1797520771	cmd	DaBot	53	40023	dungeon.are	standing	99	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Arnulf the Stairwarden! [-151] // Your backstab does UNSPEAKABLE things to Arnulf the Stairwarden! [-252] // Your backstab >>> ANNIHILATES <<< Arnulf the Stairwarden! [-226]	-	-
+1797520876	got	DaBot	53	40023	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Arnulf the Stairwarden
+1797520876	got	DaBot	53	40023	dungeon.are	39823	a Keen breastplate of Valhalla	armor	53	28662612	autoloot	corpse of Arnulf the Stairwarden
+1797520876	got	DaBot	53	40023	dungeon.are	39933	a clear topaz	treasure	18	367488	autoloot	corpse of Arnulf the Stairwarden
+1797520876	coin	DaBot	53	40023	dungeon.are	+1	loot	autoloot	corpse of Arnulf the Stairwarden	16045342076
+1797520876	coin	DaBot	53	40023	dungeon.are	+106	loot	(violence)	corpse of Arnulf the Stairwarden	16045342182
+1797520876	cmd	DaBot	53	40023	dungeon.are	standing	99	0	-	dungeon		The Burning Below, floor 1 of 4 at level 53 (20/20 cleared), 112 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 2433 experience, 16 quest points.	-	+
+1797520877	cmd	DaBot	53	40030	dungeon.are	standing	99	0	-	down		Found for you: Gravebrow of Draga. // Not an upgrade: -2% toughness over a Grim circlet (+1 hidden). // Found for you: a Plain circlet.	-	+
+1797520879	cmd	DaBot	53	40030	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797520880	cmd	DaBot	53	40031	dungeon.are	standing	99	0	-	east		A hall of black glass //   The air shimmers with heat, and every breath burns.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
+1797520881	cmd	DaBot	53	40031	dungeon.are	standing	99	0	-	west		A Lava Horror lunges into your path before you can get away! // You dodge A Lava Horror's attack.	-	-

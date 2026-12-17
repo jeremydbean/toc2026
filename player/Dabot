@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797520849
+LogO 1797520894
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 143243
+Plyd 143288
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,12 +77,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 242 927 53
-MeleeRatio 1902 927
+SkillDamage 236 928 53
+MeleeRatio 1894 928
 Scro 22
 Room 39800
-Dungeon 94 1797521589 20804 388 817
-DRenown 1074 1074 0 20804 249 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+Dungeon 94 1797521589 20804 404 817
+DRenown 1078 1078 0 20804 253 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
 DMastery crypt 6
@@ -97,7 +97,7 @@ DMastery jungle 1
 HMV  1820 1820 1558 1558 550 550
 NewGold 34
 NewPlat 16045
-NewCopp 2075
+NewCopp 2182
 NewSilv 0
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3317
+AchKills 3318
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 50
-AchCount dungeon-floors 113
+AchCount dungeon-floors 114
 AchCount dungeon-bosses 50
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 6
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797520849
+LastOut  1797520894
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,8 +214,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1613
-Exp  151071
+QuestPnts 1629
+Exp  151388
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  50   2   4  19          0          0
-AffD 'bless'  50   2   7  18          0          0
-AffD 'haste'  32  52   4   2    2097152          0
-AffD 'sanctuary'  24  52   0   0        128          0
+AffD 'bless'  50   1   4  19          0          0
+AffD 'bless'  50   1   7  18          0          0
+AffD 'haste'  32  59   4   2    2097152          0
+AffD 'sanctuary'  24  59   0   0        128          0
 End
 
 #O
@@ -5786,6 +5786,38 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name keen breastplate valhalla magic~
+ShD  a Keen breastplate of Valhalla~
+Desc A Keen breastplate of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+Affect -1 53 -1 3 18 0 0
+Affect -1 53 -1 2 19 0 0
+Affect -1 53 -1 2 18 0 0
+ExDe keen breastplate valhalla magic provenance~ a Keen breastplate of Valhalla, item level 53.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Burning Below (run 94), 2026-12-17; serial 1797520876000.
+~
+End
+
+#O
+Vnum 39933
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #STASH
