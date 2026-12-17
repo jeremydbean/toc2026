@@ -30640,3 +30640,59 @@
 1797471212	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	compare	'cracked sash'	A) a Cracked sash -- Junk, item level 31 // B) Wrathcinch, a girdle -- Rare, item level 6 (worn) //                        A            B	-	+
 1797471214	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	compare	'fine sash'	A) a Fine sash -- Common, item level 31 // B) Wrathcinch, a girdle -- Rare, item level 6 (worn) //                        A            B	-	+
 1797471215	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	compare	'keen sleeves'	A) Keen sleeves -- Magic, item level 31 // B) sleeves of the Hawk -- Magic, item level 29 (worn) //                        A            B	-	+
+1797471217	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	compare	'sturdy band'	A) a Sturdy band -- Common, item level 31 // B) a signet of the Hawk -- Magic, item level 7 (worn) //                        A            B	-	+
+1797471218	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	compare	'champions cape'	A) a Champion's cape -- Magic, item level 31 // B) a Warding mantle -- Magic, item level 21 (worn) //                        A            B	-	+
+1797471220	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	compare	'armband valhalla'	A) an armband of Valhalla -- Magic, item level 30 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797471221	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 30 // B) the Starless gauntlets -- Epic, item level 30 (worn) //                        A            B	-	+
+1797471223	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	compare	'cracked hauberk'	A) a Cracked hauberk -- Junk, item level 30 // B) Boneshroud, a robe -- Rare, item level 24 (worn) //                        A            B	-	+
+1797471224	cmd	DaBot	33	39800	dungeon.are	standing	80	3	-	wear	upgrade	You stop using Wrathcinch, a girdle. // You wear the Deepdelver's girdle about your waist.	-	-
+1797471224	item	DaBot	33	39800	dungeon.are	39833	a band of Breas	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39824	a Battleworn coif	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39828	Sturdy armguards	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39828	Sound sleeves	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39831	a belt	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39828	Sturdy sleeves	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39824	a Sturdy hood	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39833	a ring of the Bear	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39824	a Battleworn helm	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39824	a Fine hood	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39820	a Fine knife	type=weapon level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39827	Moth-eaten gauntlets	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39823	a hauberk of the Fox	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39825	greaves of the Boar	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39831	a Cracked sash	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39831	a Fine sash	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39828	Keen sleeves	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39833	a Sturdy band	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39830	a Champion's cape	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39832	an armband of Valhalla	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39827	Plain gauntlets	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39831	a Battleworn girdle	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39823	a Cracked hauberk	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	item	DaBot	33	39800	dungeon.are	39831	a Fine sash	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797471224	coin	DaBot	33	39800	dungeon.are	+15290694	other	salvage	-	12736726238
+1797471224	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 24 pieces: 15p 29g 6s 94c.	-	-
+1797471225	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	remove	'starless gauntlets'	The Starless Plate weakens: 1 of its 6 pieces worn. // You stop using the Starless gauntlets.	-	-
+1797471225	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	socket	'flawless emerald' 'starless gauntlets'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless gauntlets (114% of the best of its kind; a epic piece holds 96%).'	-	-
+1797471225	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	wear	'starless gauntlets'	You wear the Starless gauntlets on your hands. // The Starless Plate awakens: 2 of its 6 pieces worn.	-	-
+1797471226	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	compare	'wrathcinch girdle'	A) Wrathcinch, a girdle -- Rare, item level 6 // B) the Deepdelver's girdle -- Legendary, item level 32 (worn) //                        A            B	-	+
+1797471228	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	remove	'deepdelvers girdle'	You stop using the Deepdelver's girdle.	-	-
+1797471228	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	socket	'flawless emerald' 'deepdelvers girdle'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's girdle (300% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797471228	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	wear	'deepdelvers girdle'	You wear the Deepdelver's girdle about your waist.	-	-
+1797471230	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	remove	'deepdelvers girdle'	You stop using the Deepdelver's girdle.	-	-
+1797471230	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	socket	'clear gloomstone' 'deepdelvers girdle'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's girdle (294% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797471230	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	wear	'deepdelvers girdle'	You wear the Deepdelver's girdle about your waist.	-	-
+1797471232	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	remove	'deepdelvers girdle'	You stop using the Deepdelver's girdle.	-	-
+1797471232	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	socket	'cut ruby' 'deepdelvers girdle'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's girdle (323% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797471232	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	wear	'deepdelvers girdle'	You wear the Deepdelver's girdle about your waist.	-	-
+1797471234	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	remove	'deepdelvers girdle'	You stop using the Deepdelver's girdle.	-	-
+1797471234	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	socket	'flawed diamond' 'deepdelvers girdle'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's girdle (291% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797471234	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	wear	'deepdelvers girdle'	You wear the Deepdelver's girdle about your waist.	-	-
+1797471236	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	remove	'deepdelvers girdle'	You stop using the Deepdelver's girdle.	-	-
+1797471236	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	socket	'chipped emerald' 'deepdelvers girdle'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's girdle (300% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797471236	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	wear	'deepdelvers girdle'	You wear the Deepdelver's girdle about your waist.	-	-
+1797471238	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	remove	'starless helm'	The Starless Plate weakens: 1 of its 6 pieces worn. // You stop using the Starless helm.	-	-
+1797471238	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	socket	'flawless emerald' 'starless helm'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless helm (115% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797471238	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	wear	'starless helm'	You wear the Starless helm on your head. // The Starless Plate awakens: 2 of its 6 pieces worn.	-	-
+1797471240	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	dungeon		You are not in a dungeon.  You may start another in 2 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 896 (71 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, the	-	+
+1797471241	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	sleep		You go to sleep.	-	-
