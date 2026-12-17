@@ -33679,3 +33679,21 @@
 1797479414	cmd	DaBot	49	39800	dungeon.are	standing	96	0	-	wear	'deepdelvers girdle'	You wear the Deepdelver's girdle about your waist.	-	-
 1797479416	cmd	DaBot	49	39800	dungeon.are	standing	96	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6031/5000 quest points (100%). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
 1797479417	cmd	DaBot	49	40000	dungeon.are	standing	96	12	-	dungeon	start	Found for you: a Fine helm. // Not an upgrade: -3% damage per round over the Starless helm. // Found for you: Oakloop of Devota.	-	+
+1797479420	cmd	DaBot	49	40000	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797479422	cmd	DaBot	49	40001	dungeon.are	standing	96	0	-	east		A gallery of frozen light //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797479424	cmd	DaBot	49	40001	dungeon.are	standing	96	0	-	backstab	foe	Your backstab *** DEVASTATES *** an Orgeem Imp! [-61] // Your backstab mauls an Orgeem Imp. [-21] // Your backstab === OBLITERATES === an Orgeem Imp! [-129]	-	-
+1797479440	got	DaBot	49	40001	dungeon.are	39820	Hollowbite, a stiletto	weapon	49	2999976	autoloot	corpse of an Orgeem Imp
+1797479440	coin	DaBot	49	40001	dungeon.are	+3000000	loot	autoloot	corpse of an Orgeem Imp	13044856869
+1797479440	coin	DaBot	49	40001	dungeon.are	+3800	loot	autoloot	corpse of an Orgeem Imp	13044860669
+1797479440	coin	DaBot	49	40001	dungeon.are	+52	loot	autoloot	corpse of an Orgeem Imp	13044860721
+1797479440	coin	DaBot	49	40001	dungeon.are	+440000	loot	autoloot	corpse of an Orgeem Imp	13045300721
+1797479440	coin	DaBot	49	40001	dungeon.are	+90	loot	(violence)	corpse of an Orgeem Imp	13045300811
+1797479440	cmd	DaBot	49	40001	dungeon.are	standing	96	0	-	dungeon		The Rift Below, floor 1 of 4 at level 49 (1/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797479441	cmd	DaBot	49	40002	dungeon.are	standing	96	0	-	east		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Faint, // dying stars drift past far below, too slow to watch.  This is a healing	-	+
+1797479443	cmd	DaBot	49	40003	dungeon.are	standing	96	0	-	east		A narrow bridge over nothing //   The stone underfoot is cold and smooth, and holds no reflection.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797479444	cmd	DaBot	49	40003	dungeon.are	standing	96	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The Demi-Lich! [-81] // Your backstab <<< ERADICATES >>> The Demi-Lich! [-153] // Your backstab >>> ANNIHILATES <<< The Demi-Lich! [-226]	-	-
+1797479458	coin	DaBot	49	40003	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	13045300813
+1797479458	coin	DaBot	49	40003	dungeon.are	+94	loot	(violence)	corpse of The Demi-Lich	13045300907
+1797479458	cmd	DaBot	49	40003	dungeon.are	standing	94	0	-	dungeon		The Rift Below, floor 1 of 4 at level 49 (2/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 224 experience, 0 quest points.	-	+
+1797479459	cmd	DaBot	49	40004	dungeon.are	standing	94	0	-	east		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.  A faint draught stirs	-	+
+1797479460	cmd	DaBot	49	40004	dungeon.are	standing	94	0	-	backstab	foe	Your backstab === OBLITERATES === the guardian demon! [-143] // Your backstab mauls the guardian demon. [-22] // Your backstab === OBLITERATES === the guardian demon! [-127]	-	-
