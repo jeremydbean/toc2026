@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797513882
+LogO 1797513936
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 136276
+Plyd 136330
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 800 730 51
-MeleeRatio 1522 730
+SkillDamage 869 733 51
+MeleeRatio 1623 733
 Scro 22
 Room 39800
 Dungeon 90 1797513142 20804 65 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1747 1751 1300 1504 536 536
+HMV  1570 1751 1303 1504 536 536
 NewGold 4227
 NewPlat 13870
-NewCopp 3698
+NewCopp 4002
 NewSilv 264
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3115
+AchKills 3118
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797513882
+LastOut  1797513936
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1290
-Exp  121805
+Exp  122162
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -253,7 +253,7 @@ Hit   30
 Dam   50
 ACs 55 55 55 55
 Attr 13 13 13 13 13 9
-AMod 4 10 10 16 13 0
+AMod 4 10 10 16 13 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -317,8 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  50   9   3   2    2097152          0
-AffD 'sanctuary'  47  59   0   0        128          0
+AffD 'luck'  51  29   9  26          0          0
+AffD 'haste'  49   8   3   2    2097152          0
+AffD 'sanctuary'  47  58   0   0        128          0
 End
 
 #O
@@ -668,33 +669,6 @@ ExDe thorngrip branani gloves epic provenance~ Thorngrip of Branani, item level 
 Quality: epic; made for a warrior.
 Found by DaBot on floor 1 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400152000.
 ~
-End
-
-#O
-Vnum 29822
-Nest 0
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 29822
-Nest 0
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 29822
-Nest 0
-Wear -1
-Cost 0
-Cond 100
-Repd 0
 End
 
 #O
