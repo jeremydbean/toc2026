@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797527101
+LogO 1797527178
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 149495
+Plyd 149572
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 830 1000 54
-MeleeRatio 1726 1000
+SkillDamage 919 1000 54
+MeleeRatio 1718 1000
 Scro 22
 Room 39800
-Dungeon 98 1797528107 20804 776 817
+Dungeon 98 1797528107 20804 792 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 17
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1766 1904 1584 1584 557 557
-NewGold 45
+HMV  1904 1904 1584 1584 557 557
+NewGold 2965
 NewPlat 18227
-NewCopp 899
+NewCopp 1328
 NewSilv 11
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3563
+AchKills 3567
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797527101
+LastOut  1797527178
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,8 +214,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2029
-Exp  185115
+QuestPnts 2045
+Exp  185766
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -251,8 +251,8 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -6
 Alig  -1000
-Hit   26
-Dam   63
+Hit   33
+Dam   67
 ACs 35 35 35 35
 Attr 13 13 13 13 13 9
 AMod 15 10 10 11 13 0
@@ -319,8 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  48  56   3   2    2097152          0
-AffD 'sanctuary'   5  56   0   0        128          0
+AffD 'bless'  53   9   4  19          0          0
+AffD 'bless'  53   9   7  18          0          0
+AffD 'haste'  48  59   3   2    2097152          0
+AffD 'sanctuary'   5  59   0   0        128          0
 End
 
 #O
@@ -6913,6 +6915,34 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name plain bracer common~
+ShD  a Plain bracer~
+Desc A Plain bracer lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe plain bracer common provenance~ a Plain bracer, item level 54.
+Quality: common; made for a mage.
+Found by DaBot on floor 1 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527111000.
+~
+End
+
+#O
+Vnum 39917
+Nest 0
+Wear -1
+Lev  42
+Cost 5142816
+Cond 100
+Repd 0
 End
 
 #STASH
