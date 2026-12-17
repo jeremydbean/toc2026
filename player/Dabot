@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797475585
+LogO 1797475605
 Vers 4
 Prom ~
 Race dwarf~
@@ -13,6 +13,7 @@ Psionic  1
 PsiGrant 0
 PsiSpec ~
 PsiKnown torment,telekinesis,psionic armor,enervate~
+PsiNotice 1
 FeatUsed 358
 FeatHint 1960
 ChangesSeen ~
@@ -26,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 42
 Tru  70
-Plyd 97979
+Plyd 97999
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -80,7 +81,7 @@ SkillDamage 89 520 41
 MeleeRatio 1735 520
 Scro 22
 Room 39800
-Dungeon 0 0 20803 1600 817
+Dungeon 87 1797476805 20803 1600 817
 DRenown 940 940 0 20804 115 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
@@ -93,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1573 1621 179 1258 473 473
-NewGold 594
-NewPlat 12887
-NewCopp 2559
-NewSilv 50789
+HMV  1582 1621 184 1258 473 473
+NewGold 73
+NewPlat 12906
+NewCopp 73
+NewSilv 5
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -199,7 +200,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797475585
+LastOut  1797475605
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -315,9 +316,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'haste'  34  58   2   2    2097152          0
-AffD 'luck'  41  23   9  26          0          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  33  57   2   2    2097152          0
+AffD 'luck'  41  22   9  26          0          0
 End
 
 #O
@@ -4333,24 +4334,6 @@ ExDe doomband bracer rare provenance~ Doomband, a bracer, item level 40.
 End
 
 #O
-Vnum 39825
-Nest 0
-Name cracked leggings junk~
-ShD  Cracked leggings~
-Desc Cracked leggings lie here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe cracked leggings junk provenance~ Cracked leggings, item level 40.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474545000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4363,24 +4346,6 @@ Cond 100
 Repd 0
 Val  40 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sound torc common~
-ShD  a Sound torc~
-Desc A Sound torc lies here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sound torc common provenance~ a Sound torc, item level 40.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474599000.
-~
 End
 
 #O
@@ -4403,25 +4368,6 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name plain bracer common~
-ShD  a Plain bracer~
-Desc A Plain bracer lies here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain bracer common provenance~ a Plain bracer, item level 40.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474647000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4434,27 +4380,6 @@ Cond 100
 Repd 0
 Val  40 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name champions breastplate fox magic~
-ShD  a Champion's breastplate of the Fox~
-Desc A Champion's breastplate of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  40
-Cost 1224480
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-Affect -1 40 -1 1 2 0 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe champions breastplate fox magic provenance~ a Champion's breastplate of the Fox, item level 40.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474716000.
-~
 End
 
 #O
@@ -4482,44 +4407,6 @@ Repd 0
 End
 
 #O
-Vnum 39824
-Nest 0
-Name rusted circlet junk~
-ShD  a Rusted circlet~
-Desc A Rusted circlet lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe rusted circlet junk provenance~ a Rusted circlet, item level 41.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474749000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name girdle fox magic~
-ShD  a girdle of the Fox~
-Desc A girdle of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  41
-Cost 1255092
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 41 -1 1 2 0 0
-ExDe girdle fox magic provenance~ a girdle of the Fox, item level 41.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474764000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4532,24 +4419,6 @@ Cond 100
 Repd 0
 Val  41 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name plain torc common~
-ShD  a Plain torc~
-Desc A Plain torc lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe plain torc common provenance~ a Plain torc, item level 41.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474800000.
-~
 End
 
 #O
@@ -4568,42 +4437,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name cracked band junk~
-ShD  a Cracked band~
-Desc A Cracked band lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe cracked band junk provenance~ a Cracked band, item level 41.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797475011000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name moth-eaten greaves junk~
-ShD  Moth-eaten greaves~
-Desc Moth-eaten greaves lie here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe moth-eaten greaves junk provenance~ Moth-eaten greaves, item level 41.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797475059000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4616,60 +4449,6 @@ Cond 100
 Repd 0
 Val  41 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine belt common~
-ShD  a Fine belt~
-Desc A Fine belt lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine belt common provenance~ a Fine belt, item level 41.
-Quality: common; made for a cleric.
-Found by DaBot on floor 2 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797475091000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name battleworn belt junk~
-ShD  a Battleworn belt~
-Desc A Battleworn belt lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe battleworn belt junk provenance~ a Battleworn belt, item level 41.
-Quality: junk; made for a necromancer.
-Found by DaBot on floor 2 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797475224000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name frayed cape junk~
-ShD  a Frayed cape~
-Desc A Frayed cape lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe frayed cape junk provenance~ a Frayed cape, item level 41.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797475347000.
-~
 End
 
 #O
