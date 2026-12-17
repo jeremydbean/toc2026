@@ -32798,3 +32798,18 @@
 1797476885	coin	DaBot	44	40063	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	12948766455
 1797476885	coin	DaBot	44	40063	dungeon.are	+86	loot	backstab	corpse of a goblin captain	12948766541
 1797476885	cmd	DaBot	44	40063	dungeon.are	standing	58	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a goblin captain instantly!  *FATALITY* // You receive 120 experience points. // A goblin captain's arm is sliced from its dead body.	-	+
+1797476887	cmd	DaBot	44	40062	dungeon.are	standing	58	0	-	east		A rigged corridor //   Bedrolls and dirty blankets lie in heaps along the walls.  Someone has // chalked a tally of shares on the wall, crossed out many times.  Tripwires	-	+
+1797476889	cmd	DaBot	44	40062	dungeon.are	standing	58	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The midshipman! [-110] // Your backstab === OBLITERATES === The midshipman! [-128] // Your backstab ^^^ DESTROYS ^^^ The midshipman! [-111]	-	-
+1797476896	coin	DaBot	44	40062	dungeon.are	+2	loot	autoloot	corpse of The midshipman	12948766543
+1797476896	coin	DaBot	44	40062	dungeon.are	+86	loot	(violence)	corpse of The midshipman	12948766629
+1797476896	cmd	DaBot	44	40062	dungeon.are	standing	57	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 43 (12/22 cleared), 99 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 5004 experience, 212 quest points.	-	+
+1797476897	cmd	DaBot	44	40063	dungeon.are	standing	57	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-5] // A hall of dice tables	-	+
+1797476898	cmd	DaBot	44	40065	dungeon.are	standing	57	0	-	south		A watch post //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Torches gutter in iron brackets, filling the passage with greasy	-	+
+1797476900	cmd	DaBot	44	40065	dungeon.are	standing	57	0	-	kill	foe	The midshipman parries your attack. // Your slash scratches The midshipman. [-2] // Your slash ^^^ DESTROYS ^^^ The midshipman! [-83]	-	-
+1797476923	got	DaBot	44	40065	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of The midshipman
+1797476923	got	DaBot	44	40065	dungeon.are	39825	Grim leggings	armor	44	1346928	autoloot	corpse of The midshipman
+1797476923	coin	DaBot	44	40065	dungeon.are	+2	loot	autoloot	corpse of The midshipman	12948766631
+1797476923	coin	DaBot	44	40065	dungeon.are	+86	loot	(violence)	corpse of The midshipman	12948766717
+1797476923	cmd	DaBot	44	40065	dungeon.are	standing	56	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 43 (13/22 cleared), 99 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 5124 experience, 212 quest points.	-	+
+1797476924	item	DaBot	44	40065	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797476924	cmd	DaBot	44	40065	dungeon.are	standing	56	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
