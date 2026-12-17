@@ -37201,3 +37201,24 @@
 1797544980	cmd	DaBot	55	40030	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797544982	cmd	DaBot	55	40045	dungeon.are	standing	96	0	-	east		A cave of glowing caps //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The floor is soft and gives underfoot, like walking on a wet	-	+
 1797544984	cmd	DaBot	55	40045	dungeon.are	standing	96	0	-	backstab	foe	Your backstab === OBLITERATES === A Dwarven Miner! [-135] // Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-274] // Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-303]	-	-
+1797544995	got	DaBot	55	40045	dungeon.are	39831	Runecinch of Devota	armor	55	89232660	autoloot	corpse of A Dwarven Miner
+1797544995	got	DaBot	55	40045	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of A Dwarven Miner
+1797544995	coin	DaBot	55	40045	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623364176
+1797544995	coin	DaBot	55	40045	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	24623364284
+1797544996	cmd	DaBot	55	40045	dungeon.are	standing	96	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 55 (1/20 cleared), 113 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797544996	cmd	DaBot	55	40045	dungeon.are	standing	96	0	-	wear	'runecinch devota'	You stop using Grimbinding, a belt. // You wear Runecinch of Devota about your waist.	-	-
+1797544996	cmd	DaBot	55	40045	dungeon.are	standing	96	2	-	wear	'runecinch devota'	You do not have that item.	-	-
+1797544997	cmd	DaBot	55	40045	dungeon.are	standing	96	2	-	cast	'identify' 'runecinch devota'	Identifying it awakens a hidden power: +2 dexterity. // Runecinch of Devota // Epic Armor                             Waist	-	+
+1797545004	cmd	DaBot	55	40047	dungeon.are	standing	96	0	-	north		A tunnel furred with mould //   Pale threads of fungus web the walls and creak softly when touched.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797545006	cmd	DaBot	55	40047	dungeon.are	standing	96	0	-	kill	foe	A Dwarven Miner parries your attack. // Your stab <<< ERADICATES >>> A Dwarven Miner! [-157] // Your stab <<< ERADICATES >>> A Dwarven Miner! [-173]	-	-
+1797545019	coin	DaBot	55	40047	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623364286
+1797545019	coin	DaBot	55	40047	dungeon.are	+110	loot	(violence)	corpse of A Dwarven Miner	24623364396
+1797545020	cmd	DaBot	55	40047	dungeon.are	standing	99	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 55 (2/20 cleared), 113 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797545021	cmd	DaBot	55	40045	dungeon.are	standing	99	0	-	south		A cave of glowing caps //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The floor is soft and gives underfoot, like walking on a wet	-	+
+1797545022	cmd	DaBot	55	40030	dungeon.are	standing	99	0	-	west		The foot of the root stair //   Old mining timbers have rotted to sponge, bearded with grey mould. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797545023	cmd	DaBot	55	40031	dungeon.are	standing	99	0	-	north		A chamber of puffball heaps //   Pale threads of fungus web the walls and creak softly when touched.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797545024	cmd	DaBot	55	40030	dungeon.are	standing	99	0	-	south		The foot of the root stair //   Old mining timbers have rotted to sponge, bearded with grey mould. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797545026	cmd	DaBot	55	40030	dungeon.are	standing	99	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797545028	cmd	DaBot	55	40031	dungeon.are	standing	99	0	-	north		A chamber of puffball heaps //   Pale threads of fungus web the walls and creak softly when touched.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797545029	cmd	DaBot	55	40031	dungeon.are	standing	99	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797545031	cmd	DaBot	55	40031	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-293] // Your backstab <<< ERADICATES >>> A Dwarven Miner! [-170] // Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-282]	-	-
