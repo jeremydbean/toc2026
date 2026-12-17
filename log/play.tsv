@@ -57484,3 +57484,23 @@
 1797511942	cmd	DaBot	51	40000	dungeon.are	standing	100	0	-	wear	'champions sabatons branani'	You do not have that item.	-	-
 1797511945	cmd	DaBot	51	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1797511946	cmd	DaBot	51	40002	dungeon.are	standing	100	0	-	east		A scorched tunnel //   Old chains hang from the walls, their links fused together by heat.  A // channel of molten rock glows sullen red along one wall.	-	+
+1797511948	coin	DaBot	51	40002	dungeon.are	+2	loot	autoloot	corpse of the hellhound	13870905693
+1797511948	coin	DaBot	51	40002	dungeon.are	+96	loot	backstab	corpse of the hellhound	13870905789
+1797511948	cmd	DaBot	51	40002	dungeon.are	standing	100	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing the hellhound instantly!  *FATALITY* // You receive 100 experience points. // The hellhound hits the ground ... DEAD.	-	+
+1797511950	cmd	DaBot	51	40006	dungeon.are	standing	100	0	-	east		A cinder-strewn gallery //   The stone underfoot is warm, and in places hot to the touch.  Every so // often the floor trembles, and dust sifts down.	-	+
+1797511951	cmd	DaBot	51	40006	dungeon.are	standing	100	0	-	backstab	foe	Your backstab === OBLITERATES === A Scorched Giant! [-141] // Your backstab === OBLITERATES === A Scorched Giant! [-147] // Your backstab === OBLITERATES === A Scorched Giant! [-136]	-	-
+1797511959	coin	DaBot	51	40006	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	13870905791
+1797511959	coin	DaBot	51	40006	dungeon.are	+96	loot	(violence)	corpse of A Scorched Giant	13870905887
+1797511959	cmd	DaBot	51	40006	dungeon.are	standing	98	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 51 (2/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 200 experience, 0 quest points.	-	+
+1797511960	cmd	DaBot	51	40009	dungeon.are	standing	98	0	-	east		A smoking fissure //   The air shimmers with heat, and every breath burns.  Old chains hang from // the walls, their links fused together by heat.	-	+
+1797511962	cmd	DaBot	51	40009	dungeon.are	standing	98	0	-	kill	foe	Your stab MUTILATES the hellhound! [-38] // The hellhound dodges your attack. // Your stab MUTILATES the hellhound! [-37]	-	-
+1797511971	got	DaBot	51	40009	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the hellhound
+1797511971	got	DaBot	51	40009	dungeon.are	39829	a Moth-eaten tower shield	armor	51	13790502	autoloot	corpse of the hellhound
+1797511971	got	DaBot	51	40009	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of the hellhound
+1797511971	coin	DaBot	51	40009	dungeon.are	+2	loot	autoloot	corpse of the hellhound	13870905889
+1797511971	coin	DaBot	51	40009	dungeon.are	+96	loot	(violence)	corpse of the hellhound	13870905985
+1797511971	cmd	DaBot	51	40009	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 51 (3/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 300 experience, 0 quest points.	-	+
+1797511973	item	DaBot	51	40009	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797511973	cmd	DaBot	51	40009	dungeon.are	standing	100	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 208 silver coins!	-	-
+1797511974	cmd	DaBot	51	40016	dungeon.are	standing	100	0	-	north		A scorched tunnel //   Old chains hang from the walls, their links fused together by heat.  Red // light pulses dimly through cracks in the rock.	-	+
+1797511975	cmd	DaBot	51	40016	dungeon.are	standing	100	0	-	kill	foe	The hellhound parries your attack. // Your stab *** DEMOLISHES *** the hellhound! [-57] // Your stab *** DEVASTATES *** the hellhound! [-66]	-	-
