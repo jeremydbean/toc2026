@@ -30106,3 +30106,21 @@
 1797469692	coin	DaBot	29	40109	dungeon.are	+2	loot	autoloot	corpse of a goblin	12693429568
 1797469692	coin	DaBot	29	40109	dungeon.are	+52	loot	(violence)	corpse of a goblin	12693429620
 1797469692	cmd	DaBot	29	40109	dungeon.are	standing	68	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 29 (3/20 cleared), 92 min left. // Below waits Old Mother Skarr the Blind Matriarch: Fire Enchanted. // This run: +2.8 levels (cap 0), 6539 experience, 352 quest points.	-	+
+1797469693	cmd	DaBot	29	40103	dungeon.are	standing	68	0	-	west		A cavern of broken columns //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.	-	+
+1797469694	cmd	DaBot	29	40102	dungeon.are	standing	68	0	-	north		A glittering crystal pocket //   A crude fire pit holds ashes that are not quite cold.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797469696	cmd	DaBot	29	40102	dungeon.are	standing	68	0	-	kill	foe	Your stab mauls An orc grunt. [-21] // Your stab maims An orc grunt! [-34] // Your stab MASSACRES An orc grunt! [-50]	-	-
+1797469716	coin	DaBot	29	40102	dungeon.are	+2	loot	autoloot	corpse of An orc grunt	12693429622
+1797469716	coin	DaBot	29	40102	dungeon.are	+56	loot	(violence)	corpse of An orc grunt	12693429678
+1797469716	cmd	DaBot	29	40102	dungeon.are	standing	64	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 29 (4/20 cleared), 92 min left. // Below waits Old Mother Skarr the Blind Matriarch: Fire Enchanted. // This run: +2.9 levels (cap 0), 6672 experience, 352 quest points.	-	+
+1797469717	cmd	DaBot	29	40102	dungeon.are	standing	64	0	-	unlock	east	*Click*	-	-
+1797469718	cmd	DaBot	29	40102	dungeon.are	standing	64	0	-	open	east	Ok.	-	-
+1797469718	cmd	DaBot	29	40112	dungeon.are	standing	64	0	-	east		A sealed hoard-hole //   A cold wind breathes out of a crack too narrow to follow.  The ceiling // drops so low here that you must stoop.  A chest sits on a ledge, half	-	+
+1797469719	cmd	DaBot	29	40112	dungeon.are	standing	64	0	-	unlock	chest	*Click*	-	-
+1797469719	cmd	DaBot	29	40112	dungeon.are	standing	64	0	-	open	chest	Ok.	-	-
+1797469720	got	DaBot	29	40112	dungeon.are	39901	a flawed ruby	treasure	6	1224	get	an iron-bound chest
+1797469720	got	DaBot	29	40112	dungeon.are	39831	a Warding girdle	armor	29	592064	get	an iron-bound chest
+1797469720	coin	DaBot	29	40112	dungeon.are	+888000	loot	get	an iron-bound chest	12694317678
+1797469720	cmd	DaBot	29	40112	dungeon.are	standing	64	0	-	get	all chest	You get a flawed ruby from an iron-bound chest. // You get a Warding girdle from an iron-bound chest. // About the same as Wrathcinch, a girdle.	-	+
+1797469721	cmd	DaBot	29	40102	dungeon.are	standing	64	0	-	west		A glittering crystal pocket //   A crude fire pit holds ashes that are not quite cold.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797469722	cmd	DaBot	29	40101	dungeon.are	standing	64	0	-	north		A treacherous passage //   The walls are scored with claw marks, some of them fresh.  Old bones lie // in a heap, cracked open for the marrow.  The ledge here is undercut and	-	+
+1797469724	cmd	DaBot	29	40101	dungeon.are	standing	63	0	-	backstab	foe	Your backstab hits The giant rock snake. [-9] // Your backstab DISEMBOWELS The giant rock snake! [-42] // Your backstab MUTILATES The giant rock snake! [-38]	-	-
