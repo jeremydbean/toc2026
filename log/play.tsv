@@ -31149,3 +31149,18 @@
 1797471786	cmd	DaBot	34	40033	dungeon.are	standing	96	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the gangster! [-89] // Your backstab misses the gangster. [-0] // Your backstab *** DEMOLISHES *** the gangster! [-57]	-	-
 1797471793	item	DaBot	34	40033	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=75 cond=100 inside=0	obj_update
 1797471793	item	DaBot	34	40033	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797471812	coin	DaBot	34	40033	dungeon.are	+2	loot	autoloot	corpse of the gangster	12759192160
+1797471812	coin	DaBot	34	40033	dungeon.are	+66	loot	(violence)	corpse of the gangster	12759192226
+1797471812	cmd	DaBot	34	40033	dungeon.are	standing	97	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 34 (3/20 cleared), 113 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797471814	cmd	DaBot	34	40033	dungeon.are	standing	97	0	-	open	gift	That's not a container.	-	-
+1797471815	cmd	DaBot	34	40033	dungeon.are	standing	97	0	-	recite	sight 'wrathcoil signet'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 damage roll. // Wrathcoil, a signet	-	+
+1797471822	cmd	DaBot	34	40034	dungeon.are	standing	97	0	-	east		You choke and gag on noxious fumes that fill the air. // A rigged corridor //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones	-	+
+1797471823	cmd	DaBot	34	40035	dungeon.are	standing	97	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-6] // A drinking den	-	+
+1797471824	cmd	DaBot	34	40035	dungeon.are	standing	97	0	-	backstab	foe	Your backstab === OBLITERATES === a rogue noble! [-139] // Your backstab ^^^ DESTROYS ^^^ a rogue noble! [-116] // Your backstab *** DEMOLISHES *** a rogue noble! [-58]	-	-
+1797471836	got	DaBot	34	40035	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a rogue noble
+1797471836	got	DaBot	34	40035	dungeon.are	39823	Nightmail, a jerkin	armor	34	2081616	autoloot	corpse of a rogue noble
+1797471836	coin	DaBot	34	40035	dungeon.are	+2	loot	autoloot	corpse of a rogue noble	12759192228
+1797471836	coin	DaBot	34	40035	dungeon.are	+66	loot	(violence)	corpse of a rogue noble	12759192294
+1797471836	cmd	DaBot	34	40035	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 34 (4/20 cleared), 113 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797471838	cmd	DaBot	34	40035	dungeon.are	standing	98	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797471839	cmd	DaBot	34	40035	dungeon.are	standing	98	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the captain! [-106] // Your backstab wounds the captain. [-20] // Your backstab ^^^ DESTROYS ^^^ the captain! [-111]	-	-
