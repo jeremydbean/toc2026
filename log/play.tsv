@@ -34006,3 +34006,11 @@
 1797536040	item	DaBot	55	40268	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=67 cond=100 inside=0	dungeon
 1797536040	item	DaBot	55	40268	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797536040	cmd	DaBot	55	39800	dungeon.are	standing	76	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797536045	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'hauberk hawk'	A) a hauberk of the Hawk -- Magic, item level 55 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797536047	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'armguards breas'	A) armguards of Breas -- Magic, item level 55 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797536048	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'frayed dirk'	A) a Frayed dirk -- Junk, item level 55 // B) Runereaver, a stiletto -- Rare, item level 55 (worn) //                        A            B	-	+
+1797536050	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'sturdy hood'	A) a Sturdy hood -- Common, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797536051	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'rusted mantle'	A) a Rusted mantle -- Junk, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797536053	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'keen gauntlets hawk'	A) Keen gauntlets of the Hawk -- Magic, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797536055	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'keen torc draga'	A) a Keen torc of Draga -- Magic, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797536056	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'cracked mantle'	A) a Cracked mantle -- Junk, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
