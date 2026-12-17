@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797470151
+LogO 1797470196
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 92694
+Plyd 92739
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 108 362 30
-MeleeRatio 1267 362
+SkillDamage 321 364 30
+MeleeRatio 1297 364
 Scro 22
 Room 39800
 Dungeon 83 1797471351 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  394 670 739 929 389 389
+HMV  481 670 741 929 389 389
 NewGold 46
 NewPlat 12704
-NewCopp 99
+NewCopp 269
 NewSilv 50
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2717
+AchKills 2720
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797470151
+LastOut  1797470196
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3420
-Exp  69987
+Exp  70304
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -318,9 +318,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  25  13   9  26          0          0
-AffD 'sanctuary'   0  51   0   0        128          0
-AffD 'haste'   0  51   3   2    2097152          0
+AffD 'luck'  25  12   9  26          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'   0  59   3   2    2097152          0
 End
 
 #O
@@ -3490,6 +3490,61 @@ Affect -1 29 -1 1 18 0 0
 ExDe sleeves hawk magic provenance~ sleeves of the Hawk, item level 29.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469893000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine sash common~
+ShD  a Fine sash~
+Desc A Fine sash lies here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine sash common provenance~ a Fine sash, item level 30.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470160000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39823
+Nest 0
+Name cracked hauberk junk~
+ShD  a Cracked hauberk~
+Desc A Cracked hauberk lies here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe cracked hauberk junk provenance~ a Cracked hauberk, item level 30.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470172000.
 ~
 End
 
