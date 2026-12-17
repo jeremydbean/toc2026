@@ -58198,3 +58198,20 @@
 1797515239	cmd	DaBot	51	40203	dungeon.are	standing	83	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-4] // A forest of pale stalks	-	+
 1797515241	cmd	DaBot	51	40204	dungeon.are	standing	82	0	-	south		A grotto of giant toadstools //   Old mining timbers have rotted to sponge, bearded with grey mould.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
 1797515242	cmd	DaBot	51	40204	dungeon.are	standing	82	0	-	kill	foe	A Black Troll dodges your attack. // Your stab ^^^ DESTROYS ^^^ a Black Troll! [-95] // Your stab *** DEMOLISHES *** a Black Troll! [-59]	-	-
+1797515275	coin	DaBot	51	40204	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	14647801380
+1797515275	coin	DaBot	51	40204	dungeon.are	+98	loot	(violence)	corpse of a Black Troll	14647801478
+1797515275	cmd	DaBot	51	40204	dungeon.are	standing	83	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 51 (19/21 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 2821 experience, 16 quest points.	-	+
+1797515276	cmd	DaBot	51	40205	dungeon.are	standing	83	0	-	east		A spore-choked shaft going down //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Every // step raises a puff of drifting spores that glitter in the dark.  A shaft	-	+
+1797515277	level	DaBot	52	40205	dungeon.are	51	52	T	1	127543	3394	backstab
+1797515277	got	DaBot	52	40205	dungeon.are	39828	Moth-eaten sleeves	armor	52	14060904	autoloot	corpse of Faelan the Black Warden
+1797515277	coin	DaBot	52	40205	dungeon.are	+68000000	loot	autoloot	corpse of Faelan the Black Warden	14715801478
+1797515277	coin	DaBot	52	40205	dungeon.are	+2500	loot	autoloot	corpse of Faelan the Black Warden	14715803978
+1797515277	coin	DaBot	52	40205	dungeon.are	+11	loot	autoloot	corpse of Faelan the Black Warden	14715803989
+1797515277	coin	DaBot	52	40205	dungeon.are	+950000	loot	autoloot	corpse of Faelan the Black Warden	14716753989
+1797515277	coin	DaBot	52	40205	dungeon.are	+102	loot	backstab	corpse of Faelan the Black Warden	14716754091
+1797515277	cmd	DaBot	52	40205	dungeon.are	standing	83	70	-	backstab	foe	Your vicious attack has pieced a vital organ, killing Faelan the Black Warden instantly!  *FATALITY* // You receive 317 experience points. // You raise a level!!  Your gain is: 14/1780 hp, 28/1530 m, 7/543 end 4/77 prac.	-	+
+1797515278	cmd	DaBot	52	40205	dungeon.are	standing	82	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797515279	cmd	DaBot	52	40220	dungeon.are	standing	82	1	-	down		Found for you: a Superior bracer of the Bear. // Upgrade: +1% toughness over a Keen bracer. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797515279	cmd	DaBot	52	40220	dungeon.are	standing	82	0	-	wear	'superior bracer bear'	You do not have that item.	-	-
+1797515280	cmd	DaBot	52	40220	dungeon.are	standing	82	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797515282	cmd	DaBot	52	40240	dungeon.are	standing	82	0	-	east		A cave of glowing caps //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
