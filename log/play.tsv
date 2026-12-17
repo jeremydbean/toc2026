@@ -31436,3 +31436,12 @@
 1797527165	cmd	DaBot	54	40044	dungeon.are	standing	98	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (3/22 cleared), 116 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797527166	cmd	DaBot	54	40045	dungeon.are	standing	98	0	-	west		A collapsed sea cave //   A broken statue lies on its side, half sunk in silt.  Small things dart // away through the water at your feet.	-	+
 1797527168	cmd	DaBot	54	40045	dungeon.are	standing	98	0	-	east		A champion morkoth lunges into your path before you can get away! // You parry a champion morkoth's attack.	-	-
+1797527201	got	DaBot	54	40045	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a champion morkoth
+1797527201	coin	DaBot	54	40045	dungeon.are	+2	loot	autoloot	corpse of a champion morkoth	18256652430
+1797527201	coin	DaBot	54	40045	dungeon.are	+104	loot	(violence)	corpse of a champion morkoth	18256652534
+1797527201	cmd	DaBot	54	40045	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (4/22 cleared), 116 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527202	cmd	DaBot	54	40045	dungeon.are	standing	99	0	-	kill	foe	Your slash === OBLITERATES === a morkoth! [-131] // Your slash === OBLITERATES === a morkoth! [-133] // A morkoth dodges your attack.	-	-
+1797527225	got	DaBot	54	40045	dungeon.are	39823	Grimmail, a hauberk	armor	54	58406832	autoloot	corpse of a morkoth
+1797527225	coin	DaBot	54	40045	dungeon.are	+2	loot	autoloot	corpse of a morkoth	18256652536
+1797527225	coin	DaBot	54	40045	dungeon.are	+104	loot	(violence)	corpse of a morkoth	18256652640
+1797527225	cmd	DaBot	54	40045	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (5/22 cleared), 115 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
