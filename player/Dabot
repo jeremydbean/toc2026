@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797470407
+LogO 1797470457
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 92950
+Plyd 93000
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 276 370 30
-MeleeRatio 1303 370
+SkillDamage 410 373 31
+MeleeRatio 1310 373
 Scro 22
 Room 39800
 Dungeon 83 1797471351 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  516 684 747 957 387 396
-NewGold 117
-NewPlat 12707
-NewCopp 587
-NewSilv 200
+HMV  563 684 749 957 396 396
+NewGold 165
+NewPlat 12708
+NewCopp 885
+NewSilv 201
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2725
+AchKills 2729
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797470407
+LastOut  1797470457
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3489
-Exp  71302
+Exp  71602
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -318,9 +318,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  25   9   9  26          0          0
-AffD 'sanctuary'   0  60   0   0        128          0
-AffD 'haste'   0  60   3   2    2097152          0
+AffD 'luck'  25   8   9  26          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'   0  59   3   2    2097152          0
 End
 
 #O
@@ -3626,6 +3626,21 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  31
+Cost 237243
+Cond 100
+Repd 0
+Val  31 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #STASH

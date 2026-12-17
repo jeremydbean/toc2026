@@ -30359,3 +30359,21 @@
 1797470415	cmd	DaBot	31	40193	dungeon.are	standing	79	0	-	east		A narrow crawlway //   A cold wind breathes out of a crack too narrow to follow.  The floor is // slick with mud and the droppings of bats.	-	+
 1797470416	cmd	DaBot	31	40193	dungeon.are	standing	79	0	-	east		Alas, you cannot go that way.	-	-
 1797470417	cmd	DaBot	31	40193	dungeon.are	standing	79	0	-	backstab	foe	Your backstab === OBLITERATES === a giant spider! [-133] // Your backstab ^^^ DESTROYS ^^^ a giant spider! [-111] // Your backstab ^^^ DESTROYS ^^^ a giant spider! [-83]	-	-
+1797470437	got	DaBot	31	40193	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of a giant spider
+1797470437	coin	DaBot	31	40193	dungeon.are	+2	loot	autoloot	corpse of a giant spider	12709670867
+1797470437	coin	DaBot	31	40193	dungeon.are	+60	loot	(violence)	corpse of a giant spider	12709670927
+1797470437	cmd	DaBot	31	40193	dungeon.are	standing	82	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 30 (3/27 cleared), 116 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797470438	cmd	DaBot	31	40194	dungeon.are	standing	82	0	-	south		A treacherous passage //   The walls are scored with claw marks, some of them fresh.  The rock // sweats, and the air tastes of iron and earth.  The ledge here is undercut	-	+
+1797470439	cmd	DaBot	31	40193	dungeon.are	standing	82	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A narrow crawlway	-	+
+1797470441	cmd	DaBot	31	40193	dungeon.are	standing	82	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797470443	cmd	DaBot	31	40194	dungeon.are	standing	82	0	-	south		A treacherous passage //   The walls are scored with claw marks, some of them fresh.  The rock // sweats, and the air tastes of iron and earth.  The ledge here is undercut	-	+
+1797470444	cmd	DaBot	31	40194	dungeon.are	standing	81	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797470445	cmd	DaBot	31	40194	dungeon.are	standing	81	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The giant rock snake! [-105] // Your backstab ^^^ DESTROYS ^^^ The giant rock snake! [-105] // Your backstab devastates The giant rock snake! [-29]	-	-
+1797470452	coin	DaBot	31	40194	dungeon.are	+2	loot	autoloot	corpse of The giant rock snake	12709670929
+1797470452	coin	DaBot	31	40194	dungeon.are	+56	loot	(violence)	corpse of The giant rock snake	12709670985
+1797470452	cmd	DaBot	31	40194	dungeon.are	standing	80	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 30 (4/27 cleared), 115 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797470453	cmd	DaBot	31	40194	dungeon.are	standing	80	0	-	backstab	foe	Your backstab *** DEVASTATES *** The giant rock snake! [-66] // Your backstab ^^^ DESTROYS ^^^ The giant rock snake! [-93] // Your backstab DISEMBOWELS The giant rock snake! [-41]	-	-
+1797470461	coin	DaBot	31	40194	dungeon.are	+2	loot	autoloot	corpse of The giant rock snake	12709670987
+1797470461	coin	DaBot	31	40194	dungeon.are	+54	loot	(violence)	corpse of The giant rock snake	12709671041
+1797470461	cmd	DaBot	31	40194	dungeon.are	standing	84	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 30 (5/27 cleared), 115 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797470462	cmd	DaBot	31	40195	dungeon.are	standing	84	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A cavern of broken columns	-	+
