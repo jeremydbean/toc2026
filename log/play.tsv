@@ -37171,3 +37171,18 @@
 1797544817	cmd	DaBot	55	40011	dungeon.are	standing	94	0	-	east		A cavern of ripe puffballs //   Every step raises a puff of drifting spores that glitter in the dark.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  The	-	+
 1797544818	cmd	DaBot	55	40002	dungeon.are	standing	94	0	-	north		You sweat profusely, and your skin burns. // You graze yourself. [-7] // A hall of shelf fungus	-	+
 1797544819	cmd	DaBot	55	40003	dungeon.are	standing	94	0	-	west		A hall of shelf fungus //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797544821	cmd	DaBot	55	40004	dungeon.are	standing	94	0	-	north		A tunnel furred with mould //   The air is warm and wet, thick with a sweet, rotten smell.  Something has // been dragged through here, leaving a trail of crushed caps.	-	+
+1797544822	cmd	DaBot	55	40010	dungeon.are	standing	94	0	-	west		A cave of glowing caps //   Something has been dragged through here, leaving a trail of crushed caps. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797544824	cmd	DaBot	55	40010	dungeon.are	standing	94	0	-	kill	foe	A Dwarven Miner dodges your attack. // Your stab DISEMBOWELS A Dwarven Miner! [-42] // A Dwarven Miner parries your attack.	-	-
+1797544836	got	DaBot	55	40010	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of A Dwarven Miner
+1797544836	coin	DaBot	55	40010	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623363741
+1797544836	coin	DaBot	55	40010	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	24623363849
+1797544836	cmd	DaBot	55	40010	dungeon.are	standing	95	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 55 (14/17 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797544838	cmd	DaBot	55	40015	dungeon.are	standing	95	0	-	west		A dripping fungal gallery //   The air is warm and wet, thick with a sweet, rotten smell.  Old mining // timbers have rotted to sponge, bearded with grey mould.	-	+
+1797544839	cmd	DaBot	55	40015	dungeon.are	standing	95	1	-	kill	foe	Your stab === OBLITERATES === A Dwarven Miner! [-140] // Your stab <<< ERADICATES >>> A Dwarven Miner! [-176] // Your stab <<< ERADICATES >>> A Dwarven Miner! [-163]	-	+
+1797544851	got	DaBot	55	40015	dungeon.are	39831	a sash of the Fox	armor	55	29744220	autoloot	corpse of A Dwarven Miner
+1797544851	coin	DaBot	55	40015	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623363851
+1797544851	coin	DaBot	55	40015	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	24623363957
+1797544851	cmd	DaBot	55	40015	dungeon.are	standing	98	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 55 (15/17 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797544852	cmd	DaBot	55	40019	dungeon.are	standing	98	0	-	north		A chamber of puffball heaps //   Something has been dragged through here, leaving a trail of crushed caps. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797544854	cmd	DaBot	55	40019	dungeon.are	standing	98	1	-	kill	foe	Your stab *** DEVASTATES *** A Dwarven Miner! [-76] // A Dwarven Miner parries your attack. // Your stab <<< ERADICATES >>> A Dwarven Miner! [-158]	-	+
