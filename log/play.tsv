@@ -36784,3 +36784,16 @@
 1797543482	cmd	DaBot	55	40204	dungeon.are	standing	88	0	-	east		A wide grotto //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.	-	+
 1797543483	cmd	DaBot	55	40201	dungeon.are	standing	88	0	-	west		A muddy stream bank //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.	-	+
 1797543485	cmd	DaBot	55	40201	dungeon.are	standing	88	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797543487	cmd	DaBot	55	40204	dungeon.are	standing	88	0	-	east		A wide grotto //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797543488	cmd	DaBot	55	40204	dungeon.are	standing	88	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797543490	cmd	DaBot	55	40204	dungeon.are	standing	88	0	-	backstab	foe	Your backstab === OBLITERATES === a champion Giant! [-149] // Your backstab >>> ANNIHILATES <<< a champion Giant! [-224] // Your backstab misses a champion Giant. [-0]	-	-
+1797543518	coin	DaBot	55	40204	dungeon.are	+14870000	loot	autoloot	corpse of a champion Giant	24061280128
+1797543518	got	DaBot	55	40204	dungeon.are	39834	Bloodcharm, an amulet	armor	55	59488440	autoloot	corpse of a champion Giant
+1797543518	got	DaBot	55	40204	dungeon.are	39925	a perfect amethyst	treasure	30	2755080	autoloot	corpse of a champion Giant
+1797543518	coin	DaBot	55	40204	dungeon.are	+2	loot	autoloot	corpse of a champion Giant	24061280130
+1797543518	coin	DaBot	55	40204	dungeon.are	+110	loot	(violence)	corpse of a champion Giant	24061280240
+1797543518	cmd	DaBot	55	40204	dungeon.are	standing	87	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (6/17 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797543519	cmd	DaBot	55	40204	dungeon.are	standing	87	0	-	backstab	foe	Your backstab misses a goblin captain. [-0] // Your backstab does UNSPEAKABLE things to a goblin captain! [-350] // Your backstab >>> ANNIHILATES <<< a goblin captain! [-235]	-	-
+1797543527	coin	DaBot	55	40204	dungeon.are	+14870000	loot	autoloot	corpse of a goblin captain	24076150240
+1797543527	coin	DaBot	55	40204	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	24076150242
+1797543527	coin	DaBot	55	40204	dungeon.are	+108	loot	(violence)	corpse of a goblin captain	24076150350
