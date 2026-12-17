@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797477500
+LogO 1797477579
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 45
 Tru  70
-Plyd 99894
+Plyd 99973
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 335 576 45
-MeleeRatio 1331 576
+SkillDamage 296 580 45
+MeleeRatio 1334 580
 Scro 22
 Room 39800
 Dungeon 87 1797476805 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1145 1636 290 1336 494 494
-NewGold 1677
-NewPlat 12955
-NewCopp 6056
-NewSilv 3443
+HMV  1173 1636 293 1336 494 494
+NewGold 1780
+NewPlat 12958
+NewCopp 6494
+NewSilv 3550
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2953
+AchKills 2957
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -200,7 +200,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797477500
+LastOut  1797477579
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,7 +212,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5456
-Exp  103994
+Exp  104454
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -316,13 +316,13 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  45  28   9  26          0          0
-AffD 'giant strength'  43   6   4  19          0          0
-AffD 'giant strength'  41   6   3   1          0          0
-AffD 'haste'  37  55   3   2    2097152          0
-AffD 'bless'  37  17  -5  24          0          0
-AffD 'bless'  36  17   5  18          0          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'luck'  45  27   9  26          0          0
+AffD 'giant strength'  43   5   4  19          0          0
+AffD 'giant strength'  41   5   3   1          0          0
+AffD 'haste'  37  54   3   2    2097152          0
+AffD 'bless'  37  16  -5  24          0          0
+AffD 'bless'  36  16   5  18          0          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -4957,6 +4957,57 @@ ExDe grim band hawk magic provenance~ a Grim band of the Hawk, item level 45.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477445000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  45
+Cost 344385
+Cond 100
+Repd 0
+Val  45 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name bonebinding belt rare~
+ShD  Bonebinding, a belt~
+Desc Bonebinding, a belt lies here.~
+ExtF 64
+Wear -1
+Lev  45
+Cost 2755080
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 324 -1 -2 0 0 0
+Affect -1 45 -1 2 18 0 0
+ExDe bonebinding belt rare provenance~ Bonebinding, a belt, item level 45.
+Quality: rare; made for a thief.
+Found by DaBot on floor 4 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477551000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  45
+Cost 344385
+Cond 100
+Repd 0
+Val  45 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
