@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797518010
+LogO 1797518073
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 140404
+Plyd 140467
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 647 844 52
-MeleeRatio 1361 844
+SkillDamage 795 847 52
+MeleeRatio 1364 847
 Scro 22
 Room 39800
 Dungeon 92 1797517496 20804 259 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1162 1734 1510 1532 543 543
+HMV  1169 1734 1513 1532 543 543
 NewGold 2889
 NewPlat 15134
-NewCopp 5069
+NewCopp 5375
 NewSilv 32
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3232
+AchKills 3235
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797518010
+LastOut  1797518073
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1484
-Exp  137983
+Exp  138283
 Act  66812
 AfBy 19399296
 Comm 24576
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'weaken'  48   8 -10   1   16777216          0
-AffD 'haste'  42  56   4   2    2097152          0
-AffD 'sanctuary'  32  56   0   0        128          0
+AffD 'weaken'  48   7 -10   1   16777216          0
+AffD 'haste'  42  55   4   2    2097152          0
+AffD 'sanctuary'  32  55   0   0        128          0
 End
 
 #O
@@ -327,7 +327,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 66
+Cond 64
 Repd 5
 End
 
@@ -5652,6 +5652,16 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39906
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
+Cond 100
+Repd 0
 End
 
 #STASH
