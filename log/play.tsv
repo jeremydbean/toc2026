@@ -59515,3 +59515,29 @@
 1797468292	cmd	DaBot	27	40011	dungeon.are	standing	57	0	-	look		A bat-haunted gallery //   Loose stones shift underfoot, and the sound echoes away.  The walls are // scored with claw marks, some of them fresh.	-	+
 1797468293	cmd	DaBot	27	40010	dungeon.are	standing	57	0	-	north		A chamber of fallen rock //   Somewhere water runs, loud in the dark and never seen.  The floor is // slick with mud and the droppings of bats.	-	+
 1797468294	cmd	DaBot	27	40010	dungeon.are	standing	59	0	-	kill	foe	Your stab wounds a bear. [-20] // A bear parries your attack. // Your stab grazes a bear. [-6]	-	-
+1797468299	state	DaBot	27	40010	dungeon.are	lvl=27 hp=335/584 mana=743/848 mv=368/368 align=-1000 exp=63055 coin=12682484664 bank=0 qp=2937 prac=337 train=42 stash=1/50 remorts=1
+1797468299	cmd	DaBot	27	40010	dungeon.are	fighting	57	0	fight	score		| Name:        DaBot | Level:         27 | Class:      Thief | // | Played:   25 hours | Sex:         Male | Guild:      Thief | // | Age:      18 years | Race:       Dwarf | Castle:      None |	-	+
+1797468313	got	DaBot	27	40010	dungeon.are	39820	a Moth-eaten dirk	weapon	27	275616	autoloot	corpse of a bear
+1797468313	coin	DaBot	27	40010	dungeon.are	+2	loot	autoloot	corpse of a bear	12682484666
+1797468313	coin	DaBot	27	40010	dungeon.are	+50	loot	(violence)	corpse of a bear	12682484716
+1797468314	cmd	DaBot	27	40010	dungeon.are	standing	55	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 26 (13/20 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1454 experience, 0 quest points.	-	+
+1797468315	cmd	DaBot	27	40009	dungeon.are	standing	55	0	-	west		A den strewn with gnawed bones //   A cold wind breathes out of a crack too narrow to follow.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1797468316	cmd	DaBot	27	40009	dungeon.are	standing	55	0	-	backstab	foe	Your backstab decimates the goblin chief! [-25] // Your backstab *** DEMOLISHES *** the goblin chief! [-59] // Your backstab *** DEVASTATES *** the goblin chief! [-65]	-	-
+1797468322	got	DaBot	27	40009	dungeon.are	39830	a Sturdy cloak	armor	27	275616	autoloot	corpse of the goblin chief
+1797468322	coin	DaBot	27	40009	dungeon.are	+2	loot	autoloot	corpse of the goblin chief	12682484718
+1797468322	coin	DaBot	27	40009	dungeon.are	+44	loot	(violence)	corpse of the goblin chief	12682484762
+1797468323	cmd	DaBot	27	40009	dungeon.are	standing	55	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 26 (14/20 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1554 experience, 0 quest points.	-	+
+1797468324	got	DaBot	27	40009	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797468324	cmd	DaBot	27	40009	dungeon.are	standing	55	0	-	get	key	You get a tarnished vault key.	-	-
+1797468325	cmd	DaBot	27	40008	dungeon.are	standing	55	0	-	north		A glittering crystal pocket //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1797468326	cmd	DaBot	27	40019	dungeon.are	standing	55	0	-	east		A glittering crystal pocket //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
+1797468327	cmd	DaBot	27	40019	dungeon.are	standing	55	0	-	kill	foe	Your stab decimates the troll! [-28] // Your stab wounds the troll. [-20] // The troll parries your attack.	-	+
+1797468343	got	DaBot	27	40019	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the troll
+1797468343	got	DaBot	27	40019	dungeon.are	39820	a Sound knife	weapon	27	275616	autoloot	corpse of the troll
+1797468343	coin	DaBot	27	40019	dungeon.are	+2	loot	autoloot	corpse of the troll	12682484764
+1797468343	coin	DaBot	27	40019	dungeon.are	+48	loot	(violence)	corpse of the troll	12682484812
+1797468344	cmd	DaBot	27	40019	dungeon.are	standing	54	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 26 (15/20 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1654 experience, 0 quest points.	-	+
+1797468344	cmd	DaBot	27	40019	dungeon.are	standing	54	0	-	wear	'sound knife'	You stop using a Plain dagger. // You wield a Sound knife. // A Sound knife feels like a part of you!	-	-
+1797468345	cmd	DaBot	27	40019	dungeon.are	standing	54	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797468346	cmd	DaBot	27	40020	dungeon.are	standing	86	0	-	north		A cave of dripping stone //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1797468347	cmd	DaBot	27	40020	dungeon.are	standing	86	0	-	backstab	foe	Your backstab *** DEMOLISHES *** the cyclops! [-59] // Your backstab grazes the cyclops. [-8] // Your backstab decimates the cyclops! [-27]	-	-
