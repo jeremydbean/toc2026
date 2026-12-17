@@ -59060,3 +59060,19 @@
 1797467292	coin	DaBot	25	40241	dungeon.are	+40	loot	(violence)	corpse of the warrior	12671759579
 1797467292	cmd	DaBot	25	40241	dungeon.are	standing	79	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 24 (11/20 cleared), 107 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
 1797467293	cmd	DaBot	25	40241	dungeon.are	standing	79	0	-	kill	foe	Your stab wounds the gang leader. [-19] // The gang leader parries your attack. // Your stab injures the gang leader. [-15]	-	+
+1797467322	got	DaBot	25	40241	dungeon.are	39833	a Sound band	armor	25	255200	autoloot	corpse of the gang leader
+1797467322	coin	DaBot	25	40241	dungeon.are	+2	loot	autoloot	corpse of the gang leader	12671759581
+1797467322	coin	DaBot	25	40241	dungeon.are	+46	loot	(violence)	corpse of the gang leader	12671759627
+1797467322	cmd	DaBot	25	40241	dungeon.are	standing	77	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 24 (12/20 cleared), 107 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797467324	cmd	DaBot	25	40240	dungeon.are	standing	77	0	-	west		A guardroom //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797467325	cmd	DaBot	25	40239	dungeon.are	standing	77	0	-	west		A rough-cut stair landing //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797467326	cmd	DaBot	25	40239	dungeon.are	standing	77	0	-	kill	foe	Your stab devastates A dog faced warrior! [-32] // Your stab MUTILATES A dog faced warrior! [-37] // Your stab decimates A dog faced warrior! [-28]	-	-
+1797467334	got	DaBot	25	40239	dungeon.are	39837	a mana draught	potion	25	127600	autoloot	corpse of A dog faced warrior
+1797467334	coin	DaBot	25	40239	dungeon.are	+2	loot	autoloot	corpse of A dog faced warrior	12671759629
+1797467334	coin	DaBot	25	40239	dungeon.are	+40	loot	(violence)	corpse of A dog faced warrior	12671759669
+1797467334	cmd	DaBot	25	40239	dungeon.are	standing	78	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 24 (13/20 cleared), 107 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797467335	cmd	DaBot	25	40240	dungeon.are	standing	78	0	-	east		A guardroom //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797467337	cmd	DaBot	25	40240	dungeon.are	standing	78	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797467339	cmd	DaBot	25	40239	dungeon.are	standing	78	0	-	west		A rough-cut stair landing //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797467340	cmd	DaBot	25	40239	dungeon.are	standing	78	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797467342	cmd	DaBot	25	40239	dungeon.are	standing	78	0	-	backstab	foe	Your backstab misses A dog faced warrior. [-0] // Your backstab DISMEMBERS A dog faced warrior! [-45] // Your backstab MUTILATES A dog faced warrior! [-38]	-	-
