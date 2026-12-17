@@ -31014,3 +31014,13 @@
 1797471464	cmd	DaBot	33	40012	dungeon.are	standing	99	0	-	north		A narrow smugglers' passage //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
 1797471465	cmd	DaBot	33	40012	dungeon.are	standing	99	0	-	kill	foe	Your pound grazes The midshipman. [-6] // The midshipman parries your attack. // The midshipman parries your attack.	-	-
 1797471468	cmd	DaBot	33	40012	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The midshipman! [-76]	-	-
+1797471470	cmd	DaBot	33	40012	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The midshipman! [-70]	-	-
+1797471473	cmd	DaBot	33	40012	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell maims The midshipman! [-36]	-	-
+1797471476	cmd	DaBot	33	40012	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches The midshipman. [-4]	-	-
+1797471479	cmd	DaBot	33	40012	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell hits The midshipman. [-11]	-	-
+1797471481	coin	DaBot	33	40012	dungeon.are	+2	loot	autoloot	corpse of The midshipman	12748507728
+1797471481	coin	DaBot	33	40012	dungeon.are	+62	loot	cast	corpse of The midshipman	12748507790
+1797471481	cmd	DaBot	33	40012	dungeon.are	fighting	100	1	fight	cast	'harm'	Your harm spell grazes The midshipman. [-7] // The midshipman is DEAD!! // You receive 100 experience points.	-	+
+1797471484	cmd	DaBot	33	40012	dungeon.are	standing	100	1	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (7/22 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 822 experience, 0 quest points.	-	+
+1797471485	cmd	DaBot	33	40013	dungeon.are	standing	100	0	-	north		A storeroom of plunder //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797471485	cmd	DaBot	33	40013	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
