@@ -30410,3 +30410,28 @@
 1797523849	cmd	DaBot	54	40014	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 54 (11/22 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 1168 experience, 0 quest points.	-	+
 1797523851	cmd	DaBot	54	40015	dungeon.are	standing	100	0	-	south		A half-sunken colonnade //   The air is damp and heavy, and every sound echoes.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
 1797523852	cmd	DaBot	54	40015	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a giant eel! [-177] // Your backstab <<< ERADICATES >>> a giant eel! [-189] // Your backstab ^^^ DESTROYS ^^^ a giant eel! [-104]	-	-
+1797523867	got	DaBot	54	40015	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a giant eel
+1797523867	got	DaBot	54	40015	dungeon.are	39820	a Moth-eaten dirk	weapon	54	14601708	autoloot	corpse of a giant eel
+1797523867	got	DaBot	54	40015	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a giant eel
+1797523867	coin	DaBot	54	40015	dungeon.are	+2	loot	autoloot	corpse of a giant eel	16899833001
+1797523867	coin	DaBot	54	40015	dungeon.are	+104	loot	(violence)	corpse of a giant eel	16899833105
+1797523867	cmd	DaBot	54	40015	dungeon.are	standing	99	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 54 (12/22 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1268 experience, 0 quest points.	-	+
+1797523868	item	DaBot	54	40015	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797523868	got	DaBot	54	40015	dungeon.are	39834	Wrathcharm, a torc	armor	54	58406832	open	-
+1797523868	cmd	DaBot	54	40015	dungeon.are	standing	99	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // A Winter Veil marvel!  Inside you find Wrathcharm, a torc! // Not an upgrade: -8% damage per round over Branani's Long Watch (+1 hidden).	-	-
+1797523870	cmd	DaBot	54	40015	dungeon.are	standing	99	0	-	recite	sight 'wrathcharm torc'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 dexterity. // Wrathcharm, a torc	-	+
+1797523877	cmd	DaBot	54	40015	dungeon.are	standing	99	0	-	compare	'wrathcharm torc'	A) Wrathcharm, a torc -- Rare, item level 54 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797523877	cmd	DaBot	54	40016	dungeon.are	standing	99	0	-	south		A drowned chapel //   The water here is very still and very black.  Carvings of fish-headed // figures line the walls, worn smooth by the water.	-	+
+1797523879	cmd	DaBot	54	40016	dungeon.are	standing	89	0	-	kill	foe	A morkoth dodges your attack. // Your slash >>> ANNIHILATES <<< a morkoth! [-204] // A morkoth dodges your attack.	-	+
+1797523894	got	DaBot	54	40016	dungeon.are	39823	a Grim breastplate of the Fox	armor	54	29203416	autoloot	corpse of a morkoth
+1797523894	got	DaBot	54	40016	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a morkoth
+1797523894	coin	DaBot	54	40016	dungeon.are	+2	loot	autoloot	corpse of a morkoth	16899833107
+1797523894	coin	DaBot	54	40016	dungeon.are	+102	loot	(violence)	corpse of a morkoth	16899833209
+1797523895	cmd	DaBot	54	40016	dungeon.are	standing	93	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 54 (13/22 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1368 experience, 0 quest points.	-	+
+1797523896	cmd	DaBot	54	40017	dungeon.are	standing	93	0	-	east		A collapsed sea cave //   Shells crunch underfoot among the bones of drowned things.  The floor is // slick with green slime.	-	+
+1797523897	cmd	DaBot	54	40017	dungeon.are	standing	93	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the kraken! [-90] // Your slash misses the kraken. [-0] // The kraken dodges your attack.	-	-
+1797523912	coin	DaBot	54	40017	dungeon.are	+2	loot	autoloot	corpse of the kraken	16899833211
+1797523912	coin	DaBot	54	40017	dungeon.are	+106	loot	(violence)	corpse of the kraken	16899833317
+1797523913	cmd	DaBot	54	40017	dungeon.are	standing	94	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 54 (14/22 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1476 experience, 0 quest points.	-	+
+1797523914	cmd	DaBot	54	40018	dungeon.are	standing	94	0	-	east		A flooded corridor //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.  The	-	+
+1797523915	cmd	DaBot	54	40018	dungeon.are	standing	94	0	-	kill	foe	Your slash <<< ERADICATES >>> a hopoacinth! [-192] // Your slash <<< ERADICATES >>> a hopoacinth! [-174] // A hopoacinth dodges your attack.	-	+

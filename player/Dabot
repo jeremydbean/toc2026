@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797523857
+LogO 1797523917
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 146251
+Plyd 146311
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 576 1000 54
-MeleeRatio 1902 1000
+SkillDamage 484 1000 54
+MeleeRatio 1922 1000
 Scro 22
 Room 39800
 Dungeon 96 1797524863 20804 582 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1904 1904 1584 1584 557 557
+HMV  1817 1904 1584 1584 557 557
 NewGold 83
 NewPlat 16899
-NewCopp 1199
+NewCopp 1517
 NewSilv 18
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3434
+AchKills 3437
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797523857
+LastOut  1797523917
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1835
-Exp  167649
+Exp  167957
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  51  44  -6  24          0          0
-AffD 'bless'  49  44   6  18          0          0
-AffD 'haste'  49  57   3   2    2097152          0
-AffD 'sanctuary'  13  57   0   0        128          0
+AffD 'bless'  51  43  -6  24          0          0
+AffD 'bless'  49  43   6  18          0          0
+AffD 'haste'  48  56   3   2    2097152          0
+AffD 'sanctuary'  13  56   0   0        128          0
 End
 
 #O
@@ -6202,21 +6202,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6360,6 +6345,99 @@ Affect -1 54 -1 3 18 0 0
 ExDe helm valhalla magic provenance~ a helm of Valhalla, item level 54.
 Quality: magic; made for a thief.
 Found by DaBot on floor 1 of The Flooded Deep (run 96), 2026-12-17; serial 1797523849000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name moth-eaten dirk junk~
+ShD  a Moth-eaten dirk~
+Desc A Moth-eaten dirk lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  2 5 8 2 0
+ExDe moth-eaten dirk junk provenance~ a Moth-eaten dirk, item level 54.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Flooded Deep (run 96), 2026-12-17; serial 1797523867000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name wrathcharm torc rare~
+ShD  Wrathcharm, a torc~
+Desc Wrathcharm, a torc lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 58406832
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 54 -1 1 2 0 0
+Affect -1 54 -1 -4 24 0 0
+Affect -1 54 -1 2 2 0 0
+Affect -1 54 -1 3 18 0 0
+Affect -1 54 -1 2 2 0 0
+ExDe wrathcharm torc rare provenance~ Wrathcharm, a torc, item level 54.
+Quality: rare; made for a thief.
+Made in the warden's hall, 2026-12-17; serial 1797523868000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name grim breastplate fox magic~
+ShD  a Grim breastplate of the Fox~
+Desc A Grim breastplate of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  16 16 16 16 0
+Affect -1 54 -1 3 19 0 0
+Affect -1 54 -1 2 2 0 0
+ExDe grim breastplate fox magic provenance~ a Grim breastplate of the Fox, item level 54.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Flooded Deep (run 96), 2026-12-17; serial 1797523894000.
 ~
 End
 
