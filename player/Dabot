@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797528906
+LogO 1797528977
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 151300
+Plyd 151371
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 365 1000 55
-MeleeRatio 1750 1000
+SkillDamage 339 1000 55
+MeleeRatio 1667 1000
 Scro 22
 Room 39800
 Dungeon 99 1797529795 20804 889 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1837 1917 1614 1614 564 564
+HMV  1917 1917 1614 1614 564 564
 NewGold 79
 NewPlat 18696
-NewCopp 1165
+NewCopp 1597
 NewSilv 27
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3625
+AchKills 3629
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797528906
+LastOut  1797528977
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -219,7 +219,7 @@ SesQuest 0
 QuestPnts 2142
 Exp  187576
 Act  66812
-AfBy 19399296
+AfBy 2622080
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -257,7 +257,7 @@ Hit   38
 Dam   65
 ACs 28 28 28 28
 Attr 13 13 13 13 13 9
-AMod 7 10 10 10 13 0
+AMod 17 10 10 10 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,11 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  55   6   4  19          0          0
-AffD 'bless'  55   6   7  18          0          0
-AffD 'weaken'  48   0 -10   1   16777216          0
-AffD 'haste'  43  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'bless'  55   5   4  19          0          0
+AffD 'bless'  55   5   7  18          0          0
+AffD 'haste'  43  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -7142,6 +7141,57 @@ Affect -1 55 -1 3 18 0 0
 ExDe keen signet valhalla magic provenance~ a Keen signet of Valhalla, item level 55.
 Quality: magic; made for a thief.
 Found by DaBot on floor 1 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797528871000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name plain belt common~
+ShD  a Plain belt~
+Desc A Plain belt lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe plain belt common provenance~ a Plain belt, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797528931000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name plain torc common~
+ShD  a Plain torc~
+Desc A Plain torc lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe plain torc common provenance~ a Plain torc, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797528958000.
 ~
 End
 
