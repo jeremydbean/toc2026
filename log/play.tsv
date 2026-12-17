@@ -32813,3 +32813,23 @@
 1797476923	cmd	DaBot	44	40065	dungeon.are	standing	56	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 43 (13/22 cleared), 99 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 5124 experience, 212 quest points.	-	+
 1797476924	item	DaBot	44	40065	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
 1797476924	cmd	DaBot	44	40065	dungeon.are	standing	56	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
+1797476925	cmd	DaBot	44	40067	dungeon.are	standing	56	0	-	east		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Arrow slits look out onto nothing but rock and darkness.	-	+
+1797476927	cmd	DaBot	44	40067	dungeon.are	standing	56	0	-	backstab	foe	Your backstab maims The Lookout! [-35] // Your backstab MANGLES The Lookout! [-53] // Your backstab MASSACRES The Lookout! [-52]	-	-
+1797476938	coin	DaBot	44	40067	dungeon.are	+3000000	loot	autoloot	corpse of The Lookout	12951766717
+1797476938	coin	DaBot	44	40067	dungeon.are	+700	loot	autoloot	corpse of The Lookout	12951767417
+1797476938	coin	DaBot	44	40067	dungeon.are	+92	loot	autoloot	corpse of The Lookout	12951767509
+1797476938	coin	DaBot	44	40067	dungeon.are	+290000	loot	autoloot	corpse of The Lookout	12952057509
+1797476938	coin	DaBot	44	40067	dungeon.are	+86	loot	(violence)	corpse of The Lookout	12952057595
+1797476938	cmd	DaBot	44	40067	dungeon.are	standing	58	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 43 (14/22 cleared), 98 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 5244 experience, 212 quest points.	-	+
+1797476939	cmd	DaBot	44	40067	dungeon.are	standing	58	0	-	unlock	east	*Click*	-	-
+1797476939	cmd	DaBot	44	40067	dungeon.are	standing	58	0	-	open	east	Ok.	-	-
+1797476940	cmd	DaBot	44	40072	dungeon.are	standing	58	0	-	east		A locked strongroom //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Dice, bones and empty bottles litter a table scarred with knife	-	+
+1797476941	cmd	DaBot	44	40072	dungeon.are	standing	58	0	-	unlock	chest	*Click*	-	-
+1797476941	cmd	DaBot	44	40072	dungeon.are	standing	58	0	-	open	chest	Ok.	-	-
+1797476941	got	DaBot	44	40072	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	get	an iron-bound chest
+1797476941	got	DaBot	44	40072	dungeon.are	39830	a Rusted cloak	armor	43	658158	get	an iron-bound chest
+1797476941	coin	DaBot	44	40072	dungeon.are	+1970000	loot	get	an iron-bound chest	12954027595
+1797476941	cmd	DaBot	44	40072	dungeon.are	standing	58	0	-	get	all chest	You get a flawless amethyst from an iron-bound chest. // You get a Rusted cloak from an iron-bound chest. // Not an upgrade: -4% damage per round over a cape of Draga.	-	+
+1797476942	cmd	DaBot	44	40067	dungeon.are	standing	58	0	-	west		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Arrow slits look out onto nothing but rock and darkness.	-	+
+1797476944	cmd	DaBot	44	40065	dungeon.are	standing	58	0	-	west		A watch post //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Torches gutter in iron brackets, filling the passage with greasy	-	+
+1797476945	cmd	DaBot	44	40063	dungeon.are	standing	58	0	-	north		A hall of dice tables //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
