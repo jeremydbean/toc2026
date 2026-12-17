@@ -59041,3 +59041,14 @@
 1797518930	cmd	DaBot	52	40175	dungeon.are	standing	93	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 52 (15/16 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2129 experience, 0 quest points.	-	+
 1797518931	cmd	DaBot	52	40176	dungeon.are	standing	93	0	-	north		A smugglers' stair going down //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
 1797518932	cmd	DaBot	52	40176	dungeon.are	standing	93	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Drogo the Watchful! [-226] // Your backstab <<< ERADICATES >>> Drogo the Watchful! [-166] // Your backstab <<< ERADICATES >>> Drogo the Watchful! [-176]	-	-
+1797519098	level	DaBot	53	40176	dungeon.are	52	53	T	1	142410	3821	(violence)
+1797519098	got	DaBot	53	40176	dungeon.are	39831	a girdle of Draga	armor	53	28662612	autoloot	corpse of Drogo the Watchful
+1797519098	got	DaBot	53	40176	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Drogo the Watchful
+1797519098	coin	DaBot	53	40176	dungeon.are	+1	loot	autoloot	corpse of Drogo the Watchful	15575387700
+1797519098	coin	DaBot	53	40176	dungeon.are	+104	loot	(violence)	corpse of Drogo the Watchful	15575387804
+1797519098	cmd	DaBot	53	40176	dungeon.are	standing	93	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 52 (16/16 cleared), 111 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 2446 experience, 16 quest points.	-	+
+1797519098	cmd	DaBot	53	40176	dungeon.are	standing	93	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797519099	cmd	DaBot	53	40190	dungeon.are	standing	93	1	-	down		Found for you: a Keen robe of the Fox. // Not an upgrade: -6% damage per round over Nighthide, a robe. // Found for you: a Sound sash.	-	+
+1797519100	cmd	DaBot	53	40190	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797519102	cmd	DaBot	53	40191	dungeon.are	standing	93	0	-	east		A narrow smugglers' passage //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797519103	cmd	DaBot	53	40191	dungeon.are	standing	93	0	-	backstab	foe	Your backstab === OBLITERATES === a goblin captain! [-148] // Your backstab >>> ANNIHILATES <<< a goblin captain! [-223] // Your backstab ^^^ DESTROYS ^^^ a goblin captain! [-84]	-	-
