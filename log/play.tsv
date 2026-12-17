@@ -31829,3 +31829,14 @@
 1797528595	cmd	DaBot	55	40160	dungeon.are	standing	85	1	-	wear	'grim bracer bear'	You do not have that item.	-	-
 1797528598	cmd	DaBot	55	40160	dungeon.are	standing	85	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797528600	cmd	DaBot	55	40161	dungeon.are	standing	85	0	-	east		A cart-track tunnel //   The air is hot and dry and tastes of iron and old coal smoke.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797528601	cmd	DaBot	55	40161	dungeon.are	standing	85	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Soot Gargoyle! [-226] // Your backstab === OBLITERATES === A Soot Gargoyle! [-132] // Your backstab does UNSPEAKABLE things to A Soot Gargoyle! [-268]	-	-
+1797528624	coin	DaBot	55	40161	dungeon.are	+2	loot	autoloot	corpse of A Soot Gargoyle	18696792782
+1797528624	coin	DaBot	55	40161	dungeon.are	+110	loot	(violence)	corpse of A Soot Gargoyle	18696792892
+1797528625	cmd	DaBot	55	40161	dungeon.are	standing	86	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 55 (1/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797528626	cmd	DaBot	55	40162	dungeon.are	standing	86	0	-	east		A Healing Room //   Slag has run and set in black glassy puddles across the floor. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797528627	cmd	DaBot	55	40163	dungeon.are	standing	86	0	-	east		A slag-run corridor //   Statues of bearded smiths stand guard in alcoves, hammers raised. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797528629	coin	DaBot	55	40163	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Guard	18696792894
+1797528629	coin	DaBot	55	40163	dungeon.are	+106	loot	backstab	corpse of A Dwarven Guard	18696793000
+1797528629	cmd	DaBot	55	40163	dungeon.are	standing	87	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing A Dwarven Guard instantly!  *FATALITY* // You hear A Dwarven Guard's death cry. // You get 2 copper coins from corpse of A Dwarven Guard.	-	+
+1797528631	cmd	DaBot	55	40164	dungeon.are	standing	87	0	-	east		You choke and gag on noxious fumes that fill the air. // A soot-blackened gallery //   Heat breathes up through grates in the floor from fires far below.  A	-	+
+1797528632	cmd	DaBot	55	40165	dungeon.are	standing	87	0	-	south		A quenching hall //   Slag has run and set in black glassy puddles across the floor.  Heat // breathes up through grates in the floor from fires far below.	-	+
