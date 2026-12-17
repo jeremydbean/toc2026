@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797516619
+LogO 1797516684
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 139013
+Plyd 139078
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 558 805 52
-MeleeRatio 1587 805
+SkillDamage 530 807 52
+MeleeRatio 1552 807
 Scro 22
 Room 39800
-Dungeon 92 1797517496 20804 194 817
+Dungeon 92 1797517496 20804 210 817
 DRenown 1038 1038 0 20804 213 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1734 1734 1437 1532 543 543
+HMV  1702 1734 1440 1532 543 543
 NewGold 77
 NewPlat 15134
-NewCopp 985
+NewCopp 1194
 NewSilv 32
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3192
+AchKills 3194
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797516619
+LastOut  1797516684
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,8 +212,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1419
-Exp  132669
+QuestPnts 1435
+Exp  133106
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  51   4 -62  17          0          0
-AffD 'haste'  45  54   4   2    2097152          0
-AffD 'sanctuary'  38  54   0   0        128          0
+AffD 'stone skin'  50   3 -62  17          0          0
+AffD 'haste'  45  59   4   2    2097152          0
+AffD 'sanctuary'  38  59   0   0        128          0
 End
 
 #O
@@ -5188,6 +5188,27 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name shield fox magic~
+ShD  a shield of the Fox~
+Desc A shield of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 52 -1 2 2 0 0
+ExDe shield fox magic provenance~ a shield of the Fox, item level 52.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of Sunken Crypt (run 92), 2026-12-17; serial 1797516638000.
+~
 End
 
 #STASH
