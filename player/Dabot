@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797547839
+LogO 1797547886
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 170015
+Plyd 170062
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 729 1000 55
-MeleeRatio 1436 1000
+SkillDamage 954 1000 55
+MeleeRatio 1549 1000
 Scro 22
 Room 39800
 Dungeon 110 1797547694 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 4
 DMastery drowned 4
 DMastery jungle 2
-HMV  1800 1876 1603 1612 564 564
+HMV  1843 1876 1606 1612 564 564
 NewGold 3070
 NewPlat 25255
-NewCopp 4636
+NewCopp 4956
 NewSilv 31
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4295
+AchKills 4298
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797547839
+LastOut  1797547886
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  55   5   4  19          0          0
-AffD 'bless'  54   5   7  18          0          0
-AffD 'haste'  53  54   4   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'bless'  55   4   4  19          0          0
+AffD 'bless'  53   4   7  18          0          0
+AffD 'haste'  53  53   4   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -10479,6 +10479,45 @@ Val  2 5 10 2 0
 ExDe fine stiletto common provenance~ a Fine stiletto, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 3 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797547836000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sturdy mantle common~
+ShD  a Sturdy mantle~
+Desc A Sturdy mantle lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797547869000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name torc oak magic~
+ShD  a torc of the Oak~
+Desc A torc of the Oak lies here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 55 -1 34 13 0 0
+ExDe torc oak magic provenance~ a torc of the Oak, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797547881000.
 ~
 End
 
