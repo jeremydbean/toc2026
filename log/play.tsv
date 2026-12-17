@@ -30613,3 +30613,19 @@
 1797471067	cmd	DaBot	32	40267	dungeon.are	standing	96	0	-	backstab	foe	Your backstab misses Bogrot Lord of the Dripping Dark. [-0]	-	-
 1797471160	cmd	DaBot	32	40267	dungeon.are	fighting	87	0	fight	who		[32 Dwarf   T/T   ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
 1797471167	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=34 mobs_fought=31 secs=900
+1797471187	level	DaBot	33	40267	dungeon.are	32	33	T	1	76031	414	(violence)
+1797471187	got	DaBot	33	40267	dungeon.are	39833	a band of Breas	armor	33	1010196	autoloot	corpse of Bogrot Lord of the Dripping Dark
+1797471187	got	DaBot	33	40267	dungeon.are	39914	a flawless emerald	treasure	24	1224960	autoloot	corpse of Bogrot Lord of the Dripping Dark
+1797471187	got	DaBot	33	40267	dungeon.are	39837	a strong healing draught	potion	33	252549	autoloot	corpse of Bogrot Lord of the Dripping Dark
+1797471187	coin	DaBot	33	40267	dungeon.are	+1	loot	autoloot	corpse of Bogrot Lord of the Dripping Dark	12721435480
+1797471187	coin	DaBot	33	40267	dungeon.are	+64	loot	(violence)	corpse of Bogrot Lord of the Dripping Dark	12721435544
+1797471188	cmd	DaBot	33	40267	dungeon.are	standing	79	0	-	dungeon		The Hollow Deeps, floor 4 of 4 at level 32 (8/27 cleared), 103 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // This run: +2.6 levels (cap 0), 6044 experience, 345 quest points.	-	+
+1797471188	cmd	DaBot	33	40267	dungeon.are	standing	79	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797471188	cmd	DaBot	33	40267	dungeon.are	standing	79	0	-	open	gift	That's not a container.	-	-
+1797471189	item	DaBot	33	40267	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797471189	item	DaBot	33	40267	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=60 cond=100 inside=0	dungeon
+1797471189	cmd	DaBot	33	39800	dungeon.are	standing	79	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797471194	cmd	DaBot	33	39800	dungeon.are	standing	79	0	-	compare	'band breas'	A) a band of Breas -- Magic, item level 33 // B) a signet of the Hawk -- Magic, item level 7 (worn) //                        A            B	-	+
+1797471195	cmd	DaBot	33	39800	dungeon.are	standing	79	0	-	compare	'battleworn coif'	A) a Battleworn coif -- Junk, item level 32 // B) the Starless helm -- Legendary, item level 26 (worn) //                        A            B	-	+
+1797471197	cmd	DaBot	33	39800	dungeon.are	standing	79	0	-	compare	'sound sleeves'	A) Sound sleeves -- Common, item level 32 // B) sleeves of the Hawk -- Magic, item level 29 (worn) //                        A            B	-	+
+1797471198	cmd	DaBot	33	39800	dungeon.are	standing	79	0	-	compare	belt	A) a belt -- Magic, item level 32 // B) Wrathcinch, a girdle -- Rare, item level 6 (worn) //                        A            B	-	+
