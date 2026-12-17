@@ -30505,3 +30505,14 @@
 1797470756	cmd	DaBot	31	40242	dungeon.are	standing	95	0	-	east		A cavern of broken columns //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.	-	+
 1797470758	cmd	DaBot	31	40241	dungeon.are	standing	95	0	-	south		A glittering crystal pocket //   The walls are scored with claw marks, some of them fresh.  Veins of pale // quartz catch what little light there is.	-	+
 1797470759	cmd	DaBot	31	40241	dungeon.are	standing	95	0	-	kill	foe	Your pound DISEMBOWELS An orc grunt! [-44] // An orc grunt parries your attack. // An orc grunt parries your attack.	-	+
+1797470773	level	DaBot	32	40241	dungeon.are	31	32	T	1	73636	366	(violence)
+1797470773	coin	DaBot	32	40241	dungeon.are	+1000000	loot	autoloot	corpse of An orc grunt	12719576581
+1797470773	coin	DaBot	32	40241	dungeon.are	+9100	loot	autoloot	corpse of An orc grunt	12719585681
+1797470773	coin	DaBot	32	40241	dungeon.are	+22	loot	autoloot	corpse of An orc grunt	12719585703
+1797470773	coin	DaBot	32	40241	dungeon.are	+420000	loot	autoloot	corpse of An orc grunt	12720005703
+1797470773	coin	DaBot	32	40241	dungeon.are	+56	loot	(violence)	corpse of An orc grunt	12720005759
+1797470773	cmd	DaBot	32	40241	dungeon.are	standing	97	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 31 (10/20 cleared), 110 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds 	-	+
+1797470773	cmd	DaBot	32	40241	dungeon.are	standing	97	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797470774	cmd	DaBot	32	40240	dungeon.are	standing	97	0	-	east		A muddy stream bank //   Veins of pale quartz catch what little light there is.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797470775	cmd	DaBot	32	40240	dungeon.are	standing	97	0	-	kill	foe	Your pound *** DEVASTATES *** a goblin! [-63] // Your pound *** DEVASTATES *** a goblin! [-77] // Your pound DISMEMBERS a goblin! [-48]	-	-
+1797470778	cmd	DaBot	32	40240	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches a goblin. [-4]	-	-
