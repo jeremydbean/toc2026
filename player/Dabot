@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797541089
+LogO 1797541129
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 163265
+Plyd 163305
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 685 1000 55
 MeleeRatio 2105 1000
 Scro 22
 Room 39800
-Dungeon 0 1797540752 20804 1590 817
+Dungeon 107 1797542329 20804 1590 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 19
@@ -95,10 +95,10 @@ DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
 HMV  1900 1900 1604 1612 564 564
-NewGold 61032
-NewPlat 22240
-NewCopp 7270
-NewSilv 97
+NewGold 74
+NewPlat 23274
+NewCopp 60
+NewSilv 4
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -198,7 +198,7 @@ AchCount dungeon-floors 140
 AchCount dungeon-bosses 62
 AchCount dungeon-epics 13
 AchCount dungeon-legendaries 6
-AchCount gems-combined 54
+AchCount gems-combined 55
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1424519770 1674073230 2101590810 ~
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797541089
+LastOut  1797541129
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -8657,16 +8657,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39904
 Nest 0
 Wear -1
@@ -8819,16 +8809,6 @@ ExDe ravencrown hood rare provenance~ Ravencrown, a hood, item level 55.
 End
 
 #O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39916
 Nest 0
 Wear -1
@@ -8854,42 +8834,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name frayed coif junk~
-ShD  a Frayed coif~
-Desc A Frayed coif lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe frayed coif junk provenance~ a Frayed coif, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Starless Reach (run 106), 2026-12-17; serial 1797539610000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sound stiletto common~
-ShD  a Sound stiletto~
-Desc A Sound stiletto lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  2 5 11 2 0
-ExDe sound stiletto common provenance~ a Sound stiletto, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Starless Reach (run 106), 2026-12-17; serial 1797539619000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -8935,45 +8879,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name keen legguards magic~
-ShD  Keen legguards~
-Desc Keen legguards lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe keen legguards magic provenance~ Keen legguards, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Starless Reach (run 106), 2026-12-17; serial 1797539701000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name frayed sandals junk~
-ShD  Frayed sandals~
-Desc Frayed sandals lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe frayed sandals junk provenance~ Frayed sandals, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Starless Reach (run 106), 2026-12-17; serial 1797539722000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -9016,25 +8921,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sturdy greaves common~
-ShD  Sturdy greaves~
-Desc Sturdy greaves lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy greaves common provenance~ Sturdy greaves, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Starless Reach (run 106), 2026-12-17; serial 1797539923000.
-~
 End
 
 #O
@@ -9048,25 +8934,6 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name sound dirk common~
-ShD  a Sound dirk~
-Desc A Sound dirk lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  2 5 9 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound dirk common provenance~ a Sound dirk, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Starless Reach (run 106), 2026-12-17; serial 1797539928000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -9079,100 +8946,6 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name moth-eaten helm junk~
-ShD  a Moth-eaten helm~
-Desc A Moth-eaten helm lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe moth-eaten helm junk provenance~ a Moth-eaten helm, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Starless Reach (run 106), 2026-12-17; serial 1797540046000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name rusted mantle junk~
-ShD  a Rusted mantle~
-Desc A Rusted mantle lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe rusted mantle junk provenance~ a Rusted mantle, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Starless Reach (run 106), 2026-12-17; serial 1797540193000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sabre valhalla magic~
-ShD  a sabre of Valhalla~
-Desc A sabre of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  1 5 9 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 19 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe sabre valhalla magic provenance~ a sabre of Valhalla, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540205000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound band common~
-ShD  a Sound band~
-Desc A Sound band lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sound band common provenance~ a Sound band, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540220000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name cracked amulet junk~
-ShD  a Cracked amulet~
-Desc A Cracked amulet lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe cracked amulet junk provenance~ a Cracked amulet, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540250000.
-~
 End
 
 #O
@@ -9206,57 +8979,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name fine pendant common~
-ShD  a Fine pendant~
-Desc A Fine pendant lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine pendant common provenance~ a Fine pendant, item level 55.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540346000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name rusted knife junk~
-ShD  a Rusted knife~
-Desc A Rusted knife lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  2 5 7 2 0
-ExDe rusted knife junk provenance~ a Rusted knife, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540382000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -9287,21 +9009,18 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39827
+Vnum 39837
 Nest 0
-Name sturdy gauntlets common~
-ShD  Sturdy gauntlets~
-Desc Sturdy gauntlets lie here.~
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
 Wear -1
 Lev  55
-Cost 14872110
+Cost 7436055
 Cond 100
 Repd 0
-Val  13 13 13 13 0
-ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 55.
-Quality: common; made for a necromancer.
-Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540421000.
-~
+Val  55 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
@@ -9388,24 +9107,6 @@ ExDe starless cloak set epic provenance~ the Starless cloak, item level 55.
 End
 
 #O
-Vnum 39827
-Nest 0
-Name rusted gloves junk~
-ShD  Rusted gloves~
-Desc Rusted gloves lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe rusted gloves junk provenance~ Rusted gloves, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540529000.
-~
-End
-
-#O
 Vnum 39831
 Nest 0
 Name nightcinch belt rare~
@@ -9461,82 +9162,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name fine amulet common~
-ShD  a Fine amulet~
-Desc A Fine amulet lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine amulet common provenance~ a Fine amulet, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540626000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name plain armband common~
-ShD  a Plain armband~
-Desc A Plain armband lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe plain armband common provenance~ a Plain armband, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540641000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name grim breastplate bear magic~
-ShD  a Grim breastplate of the Bear~
-Desc A Grim breastplate of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 19 0 0
-Affect -1 55 -1 2 1 0 0
-ExDe grim breastplate bear magic provenance~ a Grim breastplate of the Bear, item level 55.
-Quality: magic; made for a monk.
-Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540758000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name battleworn kite shield junk~
-ShD  a Battleworn kite shield~
-Desc A Battleworn kite shield lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe battleworn kite shield junk provenance~ a Battleworn kite shield, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Starless Reach (run 106), 2026-12-17; serial 1797540770000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -9549,44 +9174,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name superior jerkin fox magic~
-ShD  a Superior jerkin of the Fox~
-Desc A Superior jerkin of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-Affect -1 55 -1 2 2 0 0
-ExDe superior jerkin fox magic provenance~ a Superior jerkin of the Fox, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Starless Reach (run 106), 2026-12-17; serial 1797540810000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sound armguards common~
-ShD  Sound armguards~
-Desc Sound armguards lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound armguards common provenance~ Sound armguards, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Starless Reach (run 106), 2026-12-17; serial 1797540833000.
-~
 End
 
 #O
@@ -9620,65 +9207,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name sound robe common~
-ShD  a Sound robe~
-Desc A Sound robe lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound robe common provenance~ a Sound robe, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Starless Reach (run 106), 2026-12-17; serial 1797540759000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name grim jerkin fox magic~
-ShD  a Grim jerkin of the Fox~
-Desc A Grim jerkin of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 2 2 0 0
-Affect -1 55 -1 3 19 0 0
-ExDe grim jerkin fox magic provenance~ a Grim jerkin of the Fox, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Starless Reach (run 106), 2026-12-17; serial 1797540881000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy sash common~
-ShD  a Sturdy sash~
-Desc A Sturdy sash lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe sturdy sash common provenance~ a Sturdy sash, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Starless Reach (run 106), 2026-12-17; serial 1797540962000.
-~
-End
-
-#O
 Vnum 39826
 Nest 0
 Name bloodtread sabatons rare~
@@ -9702,11 +9230,11 @@ ExDe bloodtread sabatons rare provenance~ Bloodtread sabatons, item level 55.
 End
 
 #O
-Vnum 39914
+Vnum 39915
 Nest 0
 Wear -1
-Lev  24
-Cost 1224960
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
 End
