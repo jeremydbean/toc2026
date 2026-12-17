@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797528566
+LogO 1797528595
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 150960
+Plyd 150989
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 219 1000 55
 MeleeRatio 1919 1000
 Scro 22
 Room 39800
-Dungeon 0 1797528107 20804 873 817
+Dungeon 99 1797529795 20804 873 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 17
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1644 1893 1612 1612 564 564
-NewGold 16267
-NewPlat 18227
-NewCopp 6496
-NewSilv 11
+HMV  1644 1917 1612 1614 564 564
+NewGold 79
+NewPlat 18696
+NewCopp 80
+NewSilv 27
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -173,6 +173,7 @@ Achv early-fortune 1797369798
 Achv gem-first 1797344210
 Achv gem-perfect 1797391147
 Achv full-sockets 1797399790
+Achv combine-50 1797528585
 Achv theme-cave 1797385439
 Achv theme-frost 1797438187
 Achv theme-ember 1797436851
@@ -197,14 +198,14 @@ AchCount dungeon-floors 126
 AchCount dungeon-bosses 55
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
-AchCount gems-combined 48
+AchCount gems-combined 50
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797528566
+LastOut  1797528595
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -250,13 +251,13 @@ Prac 89
 Trai 22
 Tutorial 1 2025279
 TutSchool 1
-Save  -9
+Save  -7
 Alig  -1000
-Hit   26
-Dam   63
-ACs 43 43 43 43
+Hit   27
+Dam   61
+ACs 32 32 32 32
 Attr 13 13 13 13 13 9
-AMod 5 10 10 11 13 0
+AMod 7 10 10 10 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -925,15 +926,16 @@ Name bonetread abyss sabatons epic~
 ShD  Bonetread of the Abyss~
 Desc Bonetread of the Abyss lie here.~
 ExtF 192
-Wear -1
+Wear 8
 Lev  53
 Cost 85987836
 Cond 100
 Repd 0
+AffD 'socket' 175 -1 -1 24 0 0
+AffD 'socket' 75 -1 2 12 0 0
 Affect -1 53 -1 4 19 0 0
 Affect -1 53 -1 -3 17 0 0
 Affect -1 53 -1 4 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 53 -1 2 1 0 0
 ExDe bonetread abyss sabatons epic provenance~ Bonetread of the Abyss, item level 53.
 Quality: epic; made for a warrior.
@@ -4577,16 +4579,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39965
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5410,7 +5402,7 @@ Name cuff breas magic~
 ShD  a cuff of Breas~
 Desc A cuff of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  53
 Cost 28662612
 Cond 100
@@ -5528,7 +5520,7 @@ Name miretread boots rare~
 ShD  Miretread boots~
 Desc Miretread boots lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  53
 Cost 57325224
 Cond 100
@@ -6615,16 +6607,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6637,16 +6619,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
 End
 
 #O
@@ -6817,16 +6789,6 @@ ExDe gloomstride sabatons rare provenance~ Gloomstride sabatons, item level 54.
 End
 
 #O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39917
 Nest 0
 Wear -1
@@ -6834,24 +6796,6 @@ Lev  42
 Cost 5142816
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name fine armguards common~
-ShD  Fine armguards~
-Desc Fine armguards lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine armguards common provenance~ Fine armguards, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797526928000.
-~
 End
 
 #O
@@ -6870,24 +6814,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name cracked pendant junk~
-ShD  a Cracked pendant~
-Desc A Cracked pendant lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe cracked pendant junk provenance~ a Cracked pendant, item level 54.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797526961000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6915,24 +6841,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name plain bracer common~
-ShD  a Plain bracer~
-Desc A Plain bracer lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe plain bracer common provenance~ a Plain bracer, item level 54.
-Quality: common; made for a mage.
-Found by DaBot on floor 1 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527111000.
-~
 End
 
 #O
@@ -6984,91 +6892,6 @@ ExDe grimmail hauberk rare provenance~ Grimmail, a hauberk, item level 54.
 End
 
 #O
-Vnum 39820
-Nest 0
-Name fine dagger common~
-ShD  a Fine dagger~
-Desc A Fine dagger lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  2 5 9 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine dagger common provenance~ a Fine dagger, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527112000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound signet common~
-ShD  a Sound signet~
-Desc A Sound signet lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sound signet common provenance~ a Sound signet, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527309000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sound legguards common~
-ShD  Sound legguards~
-Desc Sound legguards lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound legguards common provenance~ Sound legguards, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527429000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name lucky armband magic~
-ShD  a Lucky armband~
-Desc A Lucky armband lies here.~
-ExtF 64
-Wear 14
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 54 -1 -3 24 0 0
-ExDe lucky armband magic provenance~ a Lucky armband, item level 54.
-Quality: magic; made for a necromancer.
-Found by DaBot on floor 2 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527456000.
-~
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7107,39 +6930,18 @@ ExDe hollowgrasp gauntlets rare provenance~ Hollowgrasp gauntlets, item level 55
 End
 
 #O
-Vnum 39830
+Vnum 39837
 Nest 0
-Name moth-eaten mantle junk~
-ShD  a Moth-eaten mantle~
-Desc A Moth-eaten mantle lies here.~
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
 Wear -1
 Lev  55
-Cost 14872110
+Cost 7436055
 Cond 100
 Repd 0
-Val  8 8 8 8 0
-ExDe moth-eaten mantle junk provenance~ a Moth-eaten mantle, item level 55.
-Quality: junk; made for a cleric.
-Found by DaBot on floor 3 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527642000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name moth-eaten belt junk~
-ShD  a Moth-eaten belt~
-Desc A Moth-eaten belt lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527663000.
-~
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
@@ -7158,24 +6960,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name fine hauberk common~
-ShD  a Fine hauberk~
-Desc A Fine hauberk lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe fine hauberk common provenance~ a Fine hauberk, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527726000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -7188,81 +6972,6 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name keen torc breas magic~
-ShD  a Keen torc of Breas~
-Desc A Keen torc of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 -8 17 0 0
-Affect -1 55 -1 25 13 0 0
-ExDe keen torc breas magic provenance~ a Keen torc of Breas, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527773000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39822
-Nest 0
-Name sturdy fist wraps common~
-ShD  Sturdy fist wraps~
-Desc Sturdy fist wraps lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sturdy fist wraps common provenance~ Sturdy fist wraps, item level 55.
-Quality: common; made for a monk.
-Found by DaBot on floor 3 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527571000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cloak common~
-ShD  a Fine cloak~
-Desc A Fine cloak lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cloak common provenance~ a Fine cloak, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527958000.
-~
 End
 
 #O
@@ -7311,123 +7020,11 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name fine coif common~
-ShD  a Fine coif~
-Desc A Fine coif lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine coif common provenance~ a Fine coif, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797528063000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound bracer common~
-ShD  a Sound bracer~
-Desc A Sound bracer lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sound bracer common provenance~ a Sound bracer, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797528195000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name frayed armguards junk~
-ShD  Frayed armguards~
-Desc Frayed armguards lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe frayed armguards junk provenance~ Frayed armguards, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797528258000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rusted pendant junk~
-ShD  a Rusted pendant~
-Desc A Rusted pendant lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe rusted pendant junk provenance~ a Rusted pendant, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527959000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name plain leggings common~
-ShD  Plain leggings~
-Desc Plain leggings lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain leggings common provenance~ Plain leggings, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797528414000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name lucky sash magic~
-ShD  a Lucky sash~
-Desc A Lucky sash lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-Affect -1 55 -1 -3 24 0 0
-ExDe lucky sash magic provenance~ a Lucky sash, item level 55.
-Quality: magic; made for a cleric.
-Found by DaBot on floor 4 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797528555000.
-~
-End
-
-#O
-Vnum 39914
+Vnum 39916
 Nest 0
 Wear -1
-Lev  24
-Cost 1224960
+Lev  36
+Cost 3857112
 Cond 100
 Repd 0
 End

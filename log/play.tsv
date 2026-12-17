@@ -31778,3 +31778,54 @@
 1797528572	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'keen torc breas'	A) a Keen torc of Breas -- Magic, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
 1797528574	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'fine hauberk'	A) a Fine hauberk -- Common, item level 55 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
 1797528576	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'moth-eaten mantle'	A) a Moth-eaten mantle -- Junk, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797528577	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'sound legguards'	A) Sound legguards -- Common, item level 54 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797528579	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'sound signet'	A) a Sound signet -- Common, item level 54 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797528581	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'fine dagger'	A) a Fine dagger -- Common, item level 54 // B) Duskedge, a hatchet -- Rare, item level 53 (worn) //                        A            B	-	+
+1797528582	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	compare	'cracked pendant'	A) a Cracked pendant -- Junk, item level 54 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797528584	cmd	DaBot	55	39800	dungeon.are	standing	86	28	-	wear	upgrade	You stop using a Lucky armband. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797528584	item	DaBot	55	39800	dungeon.are	39831	a Lucky sash	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39825	Plain leggings	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39834	a Rusted pendant	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39828	Frayed armguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39832	a Sound bracer	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39824	a Fine coif	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39830	a Fine cloak	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39822	Sturdy fist wraps	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39834	a Keen torc of Breas	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39823	a Fine hauberk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39831	a Moth-eaten belt	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39830	a Moth-eaten mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39832	a Lucky armband	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39825	Sound legguards	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39833	a Sound signet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39820	a Fine dagger	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39832	a Plain bracer	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39834	a Cracked pendant	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	item	DaBot	55	39800	dungeon.are	39828	Fine armguards	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797528584	coin	DaBot	55	39800	dungeon.are	+325023204	other	salvage	-	18714700800
+1797528584	cmd	DaBot	55	39800	dungeon.are	standing	85	2	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 325p 2g 32s 4c.	-	-
+1797528585	coin	DaBot	55	39800	dungeon.are	-17908020	spent	combine	-	18696792780
+1797528585	item	DaBot	55	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797528585	item	DaBot	55	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797528585	item	DaBot	55	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797528585	item	DaBot	55	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797528585	item	DaBot	55	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797528585	got	DaBot	55	39800	dungeon.are	39916	a radiant emerald	treasure	36	3857112	combine	-
+1797528585	achieved	DaBot	55	39800	dungeon.are	combine-50	20	1315	combine
+1797528585	cmd	DaBot	55	39800	dungeon.are	standing	85	1	-	combine	all emerald	You pay Mirabel 17p 90g 80s 20c, and she works down the tray: //   3 flawless emeralds into a perfect emerald //   3 perfect emeralds into a radiant emerald	-	+
+1797528586	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'miretread boots'	A) Miretread boots -- Rare, item level 53 // B) Bonetread of the Abyss -- Epic, item level 53 (worn) //                        A            B	-	+
+1797528587	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	remove	'bonetread abyss'	You stop using Bonetread of the Abyss.	-	-
+1797528587	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	socket	'brilliant emerald' 'bonetread abyss'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Bonetread of the Abyss (98% of the best of its kind; a epic piece holds 96%).'	-	-
+1797528588	cmd	DaBot	55	39800	dungeon.are	standing	85	1	-	wear	'bonetread abyss'	You wear Bonetread of the Abyss on your feet.	-	-
+1797528590	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	remove	'bonetread abyss'	You stop using Bonetread of the Abyss.	-	-
+1797528590	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	socket	'radiant emerald' 'bonetread abyss'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Bonetread of the Abyss (98% of the best of its kind; a epic piece holds 96%).'	-	-
+1797528590	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	wear	'bonetread abyss'	You wear Bonetread of the Abyss on your feet.	-	-
+1797528592	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	remove	'bonetread abyss'	You stop using Bonetread of the Abyss.	-	-
+1797528592	item	DaBot	55	39800	dungeon.are	39965	a perfect diamond	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797528592	cmd	DaBot	55	39800	dungeon.are	standing	85	1	-	socket	'perfect diamond' 'bonetread abyss'	Mirabel sets a perfect diamond with a few quick turns of her pliers. // Bonetread of the Abyss has 1 socket: //   1) a perfect diamond	-	-
+1797528592	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	wear	'bonetread abyss'	You wear Bonetread of the Abyss on your feet.	-	-
+1797528594	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (300 of the 300 a day allows earned today).  Bou	-	+
+1797528595	cmd	DaBot	55	40160	dungeon.are	standing	85	13	-	dungeon	start	Found for you: a Grim bracer of the Bear. // Upgrade: +3% damage per round over a Keen bracer. // Found for you: a Moth-eaten signet.	-	+
+1797528595	cmd	DaBot	55	40160	dungeon.are	standing	85	1	-	wear	'grim bracer bear'	You do not have that item.	-	-
+1797528598	cmd	DaBot	55	40160	dungeon.are	standing	85	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797528600	cmd	DaBot	55	40161	dungeon.are	standing	85	0	-	east		A cart-track tunnel //   The air is hot and dry and tastes of iron and old coal smoke.  Heat // breathes up through grates in the floor from fires far below.	-	+
