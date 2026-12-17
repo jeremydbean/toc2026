@@ -32353,3 +32353,17 @@
 1797530522	cmd	DaBot	55	40065	dungeon.are	standing	98	0	-	south		A cavern of broken columns //   Stalactites hang from the ceiling like teeth, dripping slowly.  Loose // stones shift underfoot, and the sound echoes away.  A faint draught stirs	-	+
 1797530524	cmd	DaBot	55	40071	dungeon.are	standing	98	0	-	south		A narrow crawlway //   Pale fungus glows faintly in the seams of the rock.  Old bones lie in a // heap, cracked open for the marrow.	-	+
 1797530525	cmd	DaBot	55	40071	dungeon.are	standing	98	0	-	kill	foe	A goblin captain parries your attack. // A goblin captain dodges your attack. // A goblin captain parries your attack.	-	-
+1797530547	got	DaBot	55	40071	dungeon.are	39824	a Sturdy circlet	armor	55	14872110	autoloot	corpse of a goblin captain
+1797530547	coin	DaBot	55	40071	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	19114580432
+1797530547	coin	DaBot	55	40071	dungeon.are	+104	loot	(violence)	corpse of a goblin captain	19114580536
+1797530547	cmd	DaBot	55	40071	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (6/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 34 quest points.	-	+
+1797530548	cmd	DaBot	55	40075	dungeon.are	standing	99	0	-	south		A glittering crystal pocket //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797530549	cmd	DaBot	55	40075	dungeon.are	standing	99	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An iron golem! [-99] // An iron golem parries your attack. // An iron golem parries your attack.	-	+
+1797530568	got	DaBot	55	40075	dungeon.are	39832	Gloomband, a bracer	armor	55	59488440	autoloot	corpse of An iron golem
+1797530568	coin	DaBot	55	40075	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19114580538
+1797530568	coin	DaBot	55	40075	dungeon.are	+106	loot	(violence)	corpse of An iron golem	19114580644
+1797530568	cmd	DaBot	55	40075	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (7/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 34 quest points.	-	+
+1797530568	cmd	DaBot	55	40075	dungeon.are	standing	100	0	-	wear	'gloomband bracer'	You stop using a cuff of Breas. // You wear Gloomband, a bracer around your left wrist.	-	-
+1797530569	cmd	DaBot	55	40075	dungeon.are	standing	101	1	-	recite	sight 'gloomband bracer'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 strength. // Gloomband, a bracer	-	+
+1797530576	cmd	DaBot	55	40084	dungeon.are	standing	101	0	-	east		A den strewn with gnawed bones //   Old bones lie in a heap, cracked open for the marrow.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797530578	cmd	DaBot	55	40084	dungeon.are	standing	101	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An iron golem! [-83] // An iron golem parries your attack. // Your slash === OBLITERATES === An iron golem! [-130]	-	+
