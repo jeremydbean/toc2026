@@ -37933,3 +37933,13 @@
 1797548026	cmd	DaBot	55	40252	dungeon.are	standing	94	0	-	north		A soot-blackened gallery //   The air is hot and dry and tastes of iron and old coal smoke.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
 1797548027	cmd	DaBot	55	40252	dungeon.are	standing	94	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
 1797548029	cmd	DaBot	55	40252	dungeon.are	standing	94	1	-	backstab	foe	Your backstab <<< ERADICATES >>> An iron golem! [-196] // Your backstab >>> ANNIHILATES <<< An iron golem! [-225] // Your backstab misses An iron golem. [-0]	-	-
+1797548047	got	DaBot	55	40252	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of An iron golem
+1797548047	coin	DaBot	55	40252	dungeon.are	+2	loot	autoloot	corpse of An iron golem	25285708383
+1797548047	coin	DaBot	55	40252	dungeon.are	+102	loot	(violence)	corpse of An iron golem	25285708485
+1797548047	cmd	DaBot	55	40252	dungeon.are	standing	94	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 55 (1/24 cleared), 95 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Brannoc Ironbeard the Last Deep Smith: Vampiric.	-	+
+1797548048	cmd	DaBot	55	40252	dungeon.are	standing	94	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Magma Troll! [-497] // Your backstab does UNSPEAKABLE things to A Magma Troll! [-348] // Your backstab does UNSPEAKABLE things to A Magma Troll! [-296]	-	-
+1797548050	coin	DaBot	55	40252	dungeon.are	+2	loot	autoloot	corpse of A Magma Troll	25285708487
+1797548050	coin	DaBot	55	40252	dungeon.are	+108	loot	(violence)	corpse of A Magma Troll	25285708595
+1797548054	cmd	DaBot	55	40252	dungeon.are	standing	95	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 55 (2/24 cleared), 94 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Brannoc Ironbeard the Last Deep Smith: Vampiric.	-	+
+1797548054	cmd	DaBot	55	40255	dungeon.are	standing	95	0	-	north		A soot-blackened gallery //   Bellows the size of a house sag against the wall, their leather cracked. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797548056	cmd	DaBot	55	40255	dungeon.are	standing	95	1	-	kill	foe	Your stab misses A Magma Troll. [-0] // Your stab ^^^ DESTROYS ^^^ A Magma Troll! [-87] // Your stab <<< ERADICATES >>> A Magma Troll! [-155]	-	+
