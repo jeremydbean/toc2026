@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797478379
+LogO 1797478435
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 100773
+Plyd 100829
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 336 605 47
-MeleeRatio 1613 605
+SkillDamage 295 608 47
+MeleeRatio 1713 608
 Scro 22
 Room 39800
 Dungeon 88 1797479157 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1076 1696 341 1389 508 508
-NewGold 244
-NewPlat 13019
-NewCopp 1872
-NewSilv 282
+HMV  1132 1696 344 1389 508 508
+NewGold 405
+NewPlat 13025
+NewCopp 2334
+NewSilv 404
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2983
+AchKills 2986
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797478379
+LastOut  1797478435
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5735
-Exp  108867
+Exp  109240
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -317,13 +317,13 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  44   3   4  19          0          0
-AffD 'giant strength'  43   3   3   1          0          0
-AffD 'luck'  45  13   9  26          0          0
-AffD 'haste'  35  58   3   2    2097152          0
-AffD 'bless'  34   2  -5  24          0          0
-AffD 'bless'  36   2   5  18          0          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'giant strength'  44   2   4  19          0          0
+AffD 'giant strength'  43   2   3   1          0          0
+AffD 'luck'  45  12   9  26          0          0
+AffD 'haste'  35  57   3   2    2097152          0
+AffD 'bless'  33   1  -5  24          0          0
+AffD 'bless'  36   1   5  18          0          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
