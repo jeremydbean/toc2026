@@ -32936,3 +32936,21 @@
 1797532271	cmd	DaBot	55	40207	dungeon.are	standing	97	0	-	wear	'signet valhalla'	You stop using a Keen signet of Valhalla. // You wear a signet of Valhalla on your left finger.	-	-
 1797532272	cmd	DaBot	55	40208	dungeon.are	standing	97	0	-	south		A chamber with no walls //   Shards of rock hang in the air, turning slowly, never falling.  Your // shadow stretches the wrong way, toward nothing.	-	+
 1797532273	cmd	DaBot	55	40208	dungeon.are	standing	97	0	-	kill	foe	A Night Gaunt parries your attack. // A Night Gaunt dodges your attack. // A Night Gaunt dodges your attack.	-	+
+1797532288	got	DaBot	55	40208	dungeon.are	39823	a Keen robe	armor	55	29744220	autoloot	corpse of A Night Gaunt
+1797532288	coin	DaBot	55	40208	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	19732316599
+1797532288	coin	DaBot	55	40208	dungeon.are	+108	loot	(violence)	corpse of A Night Gaunt	19732316707
+1797532289	cmd	DaBot	55	40208	dungeon.are	standing	96	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 55 (16/19 cleared), 108 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) stil	-	+
+1797532290	cmd	DaBot	55	40209	dungeon.are	standing	96	0	-	south		A hall of upside-down pillars //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797532291	cmd	DaBot	55	40210	dungeon.are	standing	96	0	-	east		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797532292	cmd	DaBot	55	40210	dungeon.are	standing	96	0	-	kill	foe	The guardian demon parries your attack. // Your stab === OBLITERATES === the guardian demon! [-143] // The guardian demon dodges your attack.	-	-
+1797532309	got	DaBot	55	40210	dungeon.are	39827	Plain gauntlets	armor	55	14872110	autoloot	corpse of the guardian demon
+1797532309	coin	DaBot	55	40210	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	19732316709
+1797532309	coin	DaBot	55	40210	dungeon.are	+110	loot	(violence)	corpse of the guardian demon	19732316819
+1797532310	cmd	DaBot	55	40210	dungeon.are	standing	99	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 55 (17/19 cleared), 108 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) stil	-	+
+1797532311	cmd	DaBot	55	40211	dungeon.are	standing	99	0	-	east		A chamber of silent bells //   The stone underfoot is cold and smooth, and holds no reflection.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797532312	cmd	DaBot	55	40211	dungeon.are	standing	99	0	-	kill	foe	The Guardian dodges your attack. // Your stab <<< ERADICATES >>> The Guardian! [-196] // The Guardian parries your attack.	-	+
+1797532324	got	DaBot	55	40211	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of The Guardian
+1797532324	got	DaBot	55	40211	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of The Guardian
+1797532324	coin	DaBot	55	40211	dungeon.are	+2	loot	autoloot	corpse of The Guardian	19732316821
+1797532324	coin	DaBot	55	40211	dungeon.are	+102	loot	(violence)	corpse of The Guardian	19732316923
+1797532325	cmd	DaBot	55	40211	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 55 (18/19 cleared), 107 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) stil	-	+
