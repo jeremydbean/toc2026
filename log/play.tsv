@@ -33164,3 +33164,18 @@
 1797533115	cmd	DaBot	55	40270	dungeon.are	standing	92	0	-	dungeon		Where the Stars Went Out, floor 4 of 4 at level 55 (21/21 cleared), 94 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Nyzhal the Unborn Star: Fire Enchante	-	+
 1797533116	cmd	DaBot	55	40271	dungeon.are	standing	92	0	-	south		The heart of the rift //   A whisper repeats your last words back to you, slightly wrong.  The air // tastes of metal and of nothing, both at once.  A pit of perfect black	-	+
 1797533117	cmd	DaBot	55	40271	dungeon.are	standing	92	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Nyzhal the Unborn Star! [-280] // Your backstab does UNSPEAKABLE things to Nyzhal the Unborn Star! [-362] // Your backstab does UNSPEAKABLE things to Nyzhal the Unborn Star! [-311]	-	-
+1797533225	got	DaBot	55	40271	dungeon.are	39827	Lucky gauntlets of the Hawk	armor	55	29744220	autoloot	corpse of Nyzhal the Unborn Star
+1797533225	got	DaBot	55	40271	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	autoloot	corpse of Nyzhal the Unborn Star
+1797533225	coin	DaBot	55	40271	dungeon.are	+2	loot	autoloot	corpse of Nyzhal the Unborn Star	19762060400
+1797533225	coin	DaBot	55	40271	dungeon.are	+110	loot	(violence)	corpse of Nyzhal the Unborn Star	19762060510
+1797533226	cmd	DaBot	55	40271	dungeon.are	standing	94	0	-	dungeon		Where the Stars Went Out, floor 4 of 4 at level 55 (21/21 cleared), 92 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This run: +0.0 levels (cap 0), 0 experience, 48 q	-	+
+1797533226	item	DaBot	55	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797533226	item	DaBot	55	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797533226	item	DaBot	55	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=47 cond=100 inside=0	dungeon
+1797533226	cmd	DaBot	55	39800	dungeon.are	standing	94	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797533231	cmd	DaBot	55	39800	dungeon.are	standing	94	0	-	compare	'lucky gauntlets hawk'	A) Lucky gauntlets of the Hawk -- Magic, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797533232	cmd	DaBot	55	39800	dungeon.are	standing	94	0	-	compare	'plain signet'	A) a Plain signet -- Common, item level 55 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797533234	cmd	DaBot	55	39800	dungeon.are	standing	94	0	-	compare	'battleworn kite shield'	A) a Battleworn kite shield -- Junk, item level 55 // B) nothing -- the slot is empty //                        A            B	-	+
+1797533236	cmd	DaBot	55	39800	dungeon.are	standing	94	0	-	compare	'frayed sandals'	A) Frayed sandals -- Junk, item level 55 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797533238	cmd	DaBot	55	39800	dungeon.are	standing	94	0	-	compare	'fine gloves'	A) Fine gloves -- Common, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797533239	cmd	DaBot	55	39800	dungeon.are	standing	94	0	-	compare	'cloak hawk'	A) a cloak of the Hawk -- Magic, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
