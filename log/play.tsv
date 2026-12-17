@@ -37602,3 +37602,17 @@
 1797546484	item	DaBot	55	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
 1797546484	got	DaBot	55	39800	dungeon.are	39915	a perfect emerald	treasure	30	2755080	combine	-
 1797546484	cmd	DaBot	55	39800	dungeon.are	standing	85	2	-	combine	all emerald	You pay Mirabel 6p 88g 77s, and she works down the tray: //   3 flawless emeralds into a perfect emerald	-	-
+1797546486	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	remove	'runecinch devota'	You stop using Runecinch of Devota.	-	-
+1797546486	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	socket	'brilliant ruby' 'runecinch devota'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Runecinch of Devota (97% of the best of its kind; a epic piece holds 96%).'	-	-
+1797546486	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	wear	'runecinch devota'	You wear Runecinch of Devota about your waist.	-	-
+1797546488	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	remove	'runecinch devota'	You stop using Runecinch of Devota.	-	-
+1797546488	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	socket	'radiant amethyst' 'runecinch devota'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Runecinch of Devota (98% of the best of its kind; a epic piece holds 96%).'	-	-
+1797546488	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	wear	'runecinch devota'	You wear Runecinch of Devota about your waist.	-	-
+1797546490	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	remove	'runecinch devota'	You stop using Runecinch of Devota.	-	-
+1797546490	item	DaBot	55	39800	dungeon.are	39925	a perfect amethyst	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797546490	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	socket	'perfect amethyst' 'runecinch devota'	Mirabel sets a perfect amethyst with a few quick turns of her pliers. // Runecinch of Devota has 1 socket: //   1) a perfect amethyst	-	-
+1797546491	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	wear	'runecinch devota'	You wear Runecinch of Devota about your waist.	-	-
+1797546493	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (300 of the 300 a day allows earned today).  Bou	-	+
+1797546494	cmd	DaBot	55	40160	dungeon.are	standing	85	12	-	dungeon	start	Found for you: a Battleworn bracer. // About the same as a Keen bracer. // Hollis Vane unlocks the grille.  "Halls of the Iron Oath," he says.	-	+
+1797546497	cmd	DaBot	55	40160	dungeon.are	standing	85	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797546499	cmd	DaBot	55	40161	dungeon.are	standing	85	0	-	north		A Healing Room //   Coal dust lies thick on every ledge, printed with heavy boots.  Statues // of bearded smiths stand guard in alcoves, hammers raised.  This is a	-	+
