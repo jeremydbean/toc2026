@@ -37257,3 +37257,8 @@
 1797545132	cmd	DaBot	55	40035	dungeon.are	standing	99	0	-	south		A hall of shelf fungus //   Puffballs the size of barrels lean against each other, ready to burst. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
 1797545133	cmd	DaBot	55	40036	dungeon.are	standing	99	0	-	south		A slime-slick passage //   The floor is soft and gives underfoot, like walking on a wet sponge.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
 1797545134	cmd	DaBot	55	40036	dungeon.are	standing	99	0	-	kill	foe	A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack. // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! [-108]	-	-
+1797545170	coin	DaBot	55	40036	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623365038
+1797545170	coin	DaBot	55	40036	dungeon.are	+110	loot	(violence)	corpse of A Dwarven Miner	24623365148
+1797545170	cmd	DaBot	55	40036	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 55 (9/20 cleared), 110 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797545171	cmd	DaBot	55	40044	dungeon.are	standing	100	0	-	east		A slime-slick passage //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.  A faint draught	-	+
+1797545172	cmd	DaBot	55	40044	dungeon.are	standing	100	1	-	kill	foe	A Dwarven Miner parries your attack. // Your stab === OBLITERATES === A Dwarven Miner! [-136] // A Dwarven Miner parries your attack.	-	-
