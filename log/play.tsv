@@ -34249,3 +34249,93 @@
 1797480962	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	compare	'mantle breas'	A) a mantle of Breas -- Magic, item level 50 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
 1797480964	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	compare	'sturdy boots'	A) Sturdy boots -- Common, item level 50 // B) Bloodstride of Branani -- Epic, item level 42 (worn) (+1 hidden) //                        A            B	-	+
 1797480965	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	compare	'plain tower shield'	A) a Plain tower shield -- Common, item level 50 // B) Ashward, a shield -- Rare, item level 37 (worn) (+1 hidden) //                        A            B	-	+
+1797480967	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	compare	'sound girdle'	A) a Sound girdle -- Common, item level 50 // B) Thorncinch, a belt -- Rare, item level 50 (worn) (+1 hidden) //                        A            B	-	+
+1797480968	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	compare	'keen girdle'	A) a Keen girdle -- Magic, item level 49 // B) Thorncinch, a belt -- Rare, item level 50 (worn) (+1 hidden) //                        A            B	-	+
+1797480970	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	compare	'champions broadsword mahn-tor'	A) a Champion's broadsword of Mahn-Tor -- Magic, item level 48 // B) Hollowbite, a stiletto -- Rare, item level 49 (worn) (+1 hidden) //                        A            B	-	+
+1797480971	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	compare	'doomband bracer'	A) Doomband, a bracer -- Rare, item level 40 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797480973	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	compare	'torc valhalla'	A) a torc of Valhalla -- Magic, item level 38 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797480974	cmd	DaBot	50	39800	dungeon.are	standing	99	8	-	wear	upgrade	You stop using a Grim armband. // You wear Doomband, a bracer around your left wrist. // You stop using Doomband, a bracer.	-	+
+1797480975	item	DaBot	50	39800	dungeon.are	39824	a Champion's circlet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39832	a Superior cuff of the Hawk	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39820	a Frayed dagger	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39826	boots of Breas	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39830	a Fine mantle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39825	Cracked leggings	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39834	a Battleworn pendant	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39823	a Rusted breastplate	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39828	Plain armguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39829	a Plain buckler	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39827	Rusted gloves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39834	an amulet of Draga	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39828	Cracked sleeves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39820	a Sturdy dirk	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39830	a Fine mantle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39830	a mantle of Breas	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39826	Sturdy boots	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39829	a Plain tower shield	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39825	greaves of the Boar	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39831	a Sound girdle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39831	a Keen girdle	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39827	Plain gauntlets	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39820	a Champion's broadsword of Mahn-Tor	type=weapon level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	item	DaBot	50	39800	dungeon.are	39834	a torc of Valhalla	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797480975	coin	DaBot	50	39800	dungeon.are	+356405214	other	salvage	-	13873355611
+1797480975	cmd	DaBot	50	39800	dungeon.are	standing	99	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 24 pieces: 356p 40g 52s 14c.	-	-
+1797480975	coin	DaBot	50	39800	dungeon.are	-2449920	spent	combine	-	13870905691
+1797480975	item	DaBot	50	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797480975	item	DaBot	50	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797480975	item	DaBot	50	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797480975	got	DaBot	50	39800	dungeon.are	39914	a flawless emerald	treasure	24	1224960	combine	-
+1797480975	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	combine	all emerald	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear emeralds into a flawless emerald	-	-
+1797480976	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	remove	'grim armband'	You stop using a Grim armband.	-	-
+1797480976	item	DaBot	50	39800	dungeon.are	39917	a brilliant emerald	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797480976	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	socket	'brilliant emerald' 'grim armband'	Mirabel sets a brilliant emerald with a few quick turns of her pliers. // A Grim armband has 1 socket: //   1) a brilliant emerald	-	-
+1797480976	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	wear	'grim armband'	You wear a Grim armband around your left wrist.	-	-
+1797480978	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	remove	'thorncinch belt'	You stop using Thorncinch, a belt.	-	-
+1797480978	item	DaBot	50	39800	dungeon.are	39925	a perfect amethyst	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797480978	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	socket	'perfect amethyst' 'thorncinch belt'	Mirabel sets a perfect amethyst with a few quick turns of her pliers. // Thorncinch, a belt has 1 socket: //   1) a perfect amethyst	-	-
+1797480978	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	wear	'thorncinch belt'	You wear Thorncinch, a belt about your waist.	-	-
+1797480980	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	remove	'hollowbite stiletto'	You stop using Hollowbite, a stiletto.	-	-
+1797480980	item	DaBot	50	39800	dungeon.are	39945	a perfect sapphire	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797480980	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	socket	'perfect sapphire' 'hollowbite stiletto'	Mirabel sets a perfect sapphire with a few quick turns of her pliers. // Hollowbite, a stiletto has 2 sockets: //   1) a perfect sapphire	-	+
+1797480980	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	wear	'hollowbite stiletto'	You wield Hollowbite, a stiletto. // Hollowbite, a stiletto feels like a part of you!	-	-
+1797480982	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	remove	'hollowbite stiletto'	You stop using Hollowbite, a stiletto.	-	-
+1797480982	item	DaBot	50	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797480982	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	socket	'perfect emerald' 'hollowbite stiletto'	Mirabel sets a perfect emerald with a few quick turns of her pliers. // Hollowbite, a stiletto has 2 sockets: //   1) a perfect sapphire	-	+
+1797480982	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	wear	'hollowbite stiletto'	You wield Hollowbite, a stiletto. // Hollowbite, a stiletto feels like a part of you!	-	-
+1797480984	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	remove	'bloodstride branani'	You stop using Bloodstride of Branani.	-	-
+1797480984	item	DaBot	50	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797480984	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	socket	'flawless emerald' 'bloodstride branani'	Mirabel sets a flawless emerald with a few quick turns of her pliers. // Bloodstride of Branani has 1 socket: //   1) a flawless emerald	-	-
+1797480984	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	wear	'bloodstride branani'	You wear Bloodstride of Branani on your feet.	-	-
+1797480986	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	aquest	points	Quest Points: 6225	-	-
+1797480988	area	DaBot	50	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	5403	west
+1797480988	cmd	DaBot	50	4649	dresden_xmas.are	standing	99	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797480990	rare-seen	DaBot	50	2401	dresden_xmas.are	hermie	98	1522	arrive
+1797480990	cmd	DaBot	50	2401	dresden_xmas.are	standing	99	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797480991	rare-passed	DaBot	50	2410	dresden_xmas.are	hermie	98	1522	1	left
+1797480991	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	up		Climbing the Christmas Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1797480992	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797480993	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797480995	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797480996	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797480997	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797480998	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481000	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481001	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481002	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481004	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481005	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481006	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481008	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481009	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481010	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481011	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481013	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481014	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481015	cmd	DaBot	50	2410	dresden_xmas.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797481016	laid	-	0	0	-	1526	herb	43	a sprig of hyssop	7629	ultima.are	scatter
+1797481016	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797481018	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797481019	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797481020	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797481021	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-

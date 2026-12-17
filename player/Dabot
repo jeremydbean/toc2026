@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797480960
+LogO 1797481016
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 103354
+Plyd 103410
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -80,7 +80,7 @@ CarryW 1500
 SkillDamage 425 696 50
 MeleeRatio 1786 696
 Scro 22
-Room 39800
+Room 2410
 Dungeon 0 1797480617 20803 1600 817
 DRenown 1002 1002 0 20804 177 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1703 1704 479 1475 529 529
-NewGold 16184
-NewPlat 13355
-NewCopp 7197
-NewSilv 1032
+HMV  1704 1704 484 1477 529 529
+NewGold 90
+NewPlat 13870
+NewCopp 91
+NewSilv 56
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -194,14 +194,14 @@ AchCount dungeon-floors 105
 AchCount dungeon-bosses 46
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 6
-AchCount gems-combined 41
+AchCount gems-combined 42
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1674073230 2101590810 ~
-AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
+AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797480960
+LastOut  1797481016
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -247,13 +247,13 @@ Prac 69
 Trai 17
 Tutorial 1 2025279
 TutSchool 1
-Save  -5
+Save  -6
 Alig  -1000
 Hit   28
-Dam   47
-ACs 59 59 59 59
+Dam   50
+ACs 55 55 55 55
 Attr 13 13 13 13 13 9
-AMod 4 10 10 9 13 9
+AMod 4 10 10 12 13 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  45   3   9  26          0          0
-AffD 'haste'  29  52   3   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'luck'  45   2   9  26          0          0
+AffD 'haste'  29  51   3   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -1770,7 +1770,7 @@ Name nightmarch greaves rare~
 ShD  Nightmarch greaves~
 Desc Nightmarch greaves lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  13
 Cost 265408
 Cond 99
@@ -2297,7 +2297,7 @@ Name grim greaves draga magic~
 ShD  Grim greaves of Draga~
 Desc Grim greaves of Draga lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  22
 Cost 449152
 Cond 100
@@ -3073,16 +3073,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3709,27 +3699,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name torc valhalla magic~
-ShD  a torc of Valhalla~
-Desc A torc of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  38
-Cost 1163256
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 38 -1 2 18 0 0
-Affect -1 38 -1 2 19 0 0
-ExDe torc valhalla magic provenance~ a torc of Valhalla, item level 38.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473701000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4073,24 +4042,14 @@ Cost 3857112
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 24 -1 1 2 0 0
 AffD 'socket' 313 -1 31 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 42 -1 3 18 0 0
 Affect -1 42 -1 3 18 0 0
 ExDe bloodstride branani sabatons epic provenance~ Bloodstride of Branani, item level 42.
 Quality: epic; made for a thief.
 Made in the warden's hall, 2026-12-17; serial 1797475654000.
 ~
-End
-
-#O
-Vnum 39925
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
 End
 
 #O
@@ -4415,16 +4374,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39945
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -4567,25 +4516,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name champions broadsword mahn-tor magic~
-ShD  a Champion's broadsword of Mahn-Tor~
-Desc A Champion's broadsword of Mahn-Tor lies here.~
-ExtF 64
-Wear -1
-Lev  48
-Cost 1469376
-Cond 100
-Repd 0
-Val  1 5 10 3 2
-ExDe champions broadsword mahn-tor magic provenance~ a Champion's broadsword of Mahn-Tor, item level 48.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Cinder Halls (run 88), 2026-12-17; serial 1797479037000.
-~
-End
-
-#O
 Vnum 39833
 Nest 0
 Name wrathloop signet rare~
@@ -4608,16 +4538,6 @@ ExDe wrathloop signet rare provenance~ Wrathloop, a signet, item level 49.
 End
 
 #O
-Vnum 39917
-Nest 0
-Wear -1
-Lev  42
-Cost 5142816
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39820
 Nest 0
 Name hollowbite stiletto rare~
@@ -4630,53 +4550,14 @@ Cost 2999976
 Cond 100
 Repd 0
 Val  2 5 9 2 2
+AffD 'socket' 25 -1 1 18 0 0
+AffD 'socket' 55 -1 2 12 0 0
 AffD 'socket' 302 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 3 18 0 0
 Affect -1 49 -1 1 18 0 0
 ExDe hollowbite stiletto rare provenance~ Hollowbite, a stiletto, item level 49.
 Quality: rare; made for a thief.
 Found by DaBot on floor 1 of The Rift Below (run 89), 2026-12-17; serial 1797479440000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 49.
-Quality: common; made for a mage.
-Found by DaBot on floor 1 of The Rift Below (run 89), 2026-12-17; serial 1797479473000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name keen girdle magic~
-ShD  a Keen girdle~
-Desc A Keen girdle lies here.~
-ExtF 64
-Wear -1
-Lev  49
-Cost 1499988
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 3 18 0 0
-ExDe keen girdle magic provenance~ a Keen girdle, item level 49.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Rift Below (run 89), 2026-12-17; serial 1797479512000.
 ~
 End
 
@@ -4711,47 +4592,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name sound girdle common~
-ShD  a Sound girdle~
-Desc A Sound girdle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound girdle common provenance~ a Sound girdle, item level 50.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Rift Below (run 89), 2026-12-17; serial 1797479662000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name greaves boar magic~
-ShD  greaves of the Boar~
-Desc Greaves of the Boar lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 1 5 0 0
-Affect -1 50 -1 1 1 0 0
-ExDe greaves boar magic provenance~ greaves of the Boar, item level 50.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Rift Below (run 89), 2026-12-17; serial 1797479695000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4782,43 +4622,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name plain tower shield common~
-ShD  a Plain tower shield~
-Desc A Plain tower shield lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain tower shield common provenance~ a Plain tower shield, item level 50.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Rift Below (run 89), 2026-12-17; serial 1797479800000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sturdy boots common~
-ShD  Sturdy boots~
-Desc Sturdy boots lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy boots common provenance~ Sturdy boots, item level 50.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Rift Below (run 89), 2026-12-17; serial 1797479663001.
-~
-End
-
-#O
 Vnum 39831
 Nest 0
 Name thorncinch belt rare~
@@ -4830,8 +4633,9 @@ Lev  50
 Cost 54080400
 Cond 100
 Repd 0
+AffD 'socket' 135 -1 -1 24 0 0
+AffD 'socket' 35 -1 -2 17 0 0
 AffD 'socket' 302 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 50 -1 4 19 0 0
 Affect -1 50 -1 -3 17 0 0
 Affect -1 50 -1 3 18 0 0
@@ -4873,38 +4677,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name mantle breas magic~
-ShD  a mantle of Breas~
-Desc A mantle of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 -8 17 0 0
-Affect -1 50 -1 23 13 0 0
-ExDe mantle breas magic provenance~ a mantle of Breas, item level 50.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Rift Below (run 89), 2026-12-17; serial 1797479663000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4935,52 +4707,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name fine mantle common~
-ShD  a Fine mantle~
-Desc A Fine mantle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine mantle common provenance~ a Fine mantle, item level 50.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Rift Below (run 89), 2026-12-17; serial 1797480013000.
-~
-End
-
-#O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sturdy dirk common~
-ShD  a Sturdy dirk~
-Desc A Sturdy dirk lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  2 5 8 2 0
-ExDe sturdy dirk common provenance~ a Sturdy dirk, item level 50.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Rift Below (run 89), 2026-12-17; serial 1797480025000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4993,24 +4719,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name cracked sleeves junk~
-ShD  Cracked sleeves~
-Desc Cracked sleeves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked sleeves junk provenance~ Cracked sleeves, item level 50.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Rift Below (run 89), 2026-12-17; serial 1797480145000.
-~
 End
 
 #O
@@ -5039,63 +4747,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name amulet draga magic~
-ShD  an amulet of Draga~
-Desc An amulet of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-Affect -1 50 -1 3 19 0 0
-ExDe amulet draga magic provenance~ an amulet of Draga, item level 50.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Rift Below (run 89), 2026-12-17; serial 1797480190000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name rusted gloves junk~
-ShD  Rusted gloves~
-Desc Rusted gloves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe rusted gloves junk provenance~ Rusted gloves, item level 50.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Rift Below (run 89), 2026-12-17; serial 1797480232000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name plain buckler common~
-ShD  a Plain buckler~
-Desc A Plain buckler lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain buckler common provenance~ a Plain buckler, item level 50.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Rift Below (run 89), 2026-12-17; serial 1797480256000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5108,24 +4759,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain armguards common~
-ShD  Plain armguards~
-Desc Plain armguards lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain armguards common provenance~ Plain armguards, item level 50.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Rift Below (run 89), 2026-12-17; serial 1797480299000.
-~
 End
 
 #O
@@ -5159,42 +4792,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name rusted breastplate junk~
-ShD  a Rusted breastplate~
-Desc A Rusted breastplate lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe rusted breastplate junk provenance~ a Rusted breastplate, item level 50.
-Quality: junk; made for a mage.
-Found by DaBot on floor 3 of The Rift Below (run 89), 2026-12-17; serial 1797480347000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name battleworn pendant junk~
-ShD  a Battleworn pendant~
-Desc A Battleworn pendant lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe battleworn pendant junk provenance~ a Battleworn pendant, item level 50.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Rift Below (run 89), 2026-12-17; serial 1797480362000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5207,43 +4804,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name cracked leggings junk~
-ShD  Cracked leggings~
-Desc Cracked leggings lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe cracked leggings junk provenance~ Cracked leggings, item level 50.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Rift Below (run 89), 2026-12-17; serial 1797480147000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine mantle common~
-ShD  a Fine mantle~
-Desc A Fine mantle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine mantle common provenance~ a Fine mantle, item level 50.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Rift Below (run 89), 2026-12-17; serial 1797480377000.
-~
 End
 
 #O
@@ -5326,26 +4886,6 @@ ExDe starless greaves set epic provenance~ the Starless greaves, item level 50.
 End
 
 #O
-Vnum 39826
-Nest 0
-Name boots breas magic~
-ShD  boots of Breas~
-Desc Boots of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Affect -1 50 -1 -8 17 0 0
-Affect -1 50 -1 10 13 0 0
-ExDe boots breas magic provenance~ boots of Breas, item level 50.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Rift Below (run 89), 2026-12-17; serial 1797480518000.
-~
-End
-
-#O
 Vnum 39828
 Nest 0
 Name oakbrace vambraces rare~
@@ -5397,46 +4937,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name frayed dagger junk~
-ShD  a Frayed dagger~
-Desc A Frayed dagger lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  2 5 6 2 0
-ExDe frayed dagger junk provenance~ a Frayed dagger, item level 50.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Rift Below (run 89), 2026-12-17; serial 1797480647000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name superior cuff hawk magic~
-ShD  a Superior cuff of the Hawk~
-Desc A Superior cuff of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 2 18 0 0
-Affect -1 50 -1 1 2 0 0
-ExDe superior cuff hawk magic provenance~ a Superior cuff of the Hawk, item level 50.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Rift Below (run 89), 2026-12-17; serial 1797480656000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5452,26 +4952,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name champions circlet magic~
-ShD  a Champion's circlet~
-Desc A Champion's circlet lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe champions circlet magic provenance~ a Champion's circlet, item level 50.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Rift Below (run 89), 2026-12-17; serial 1797480833000.
-~
-End
-
-#O
 Vnum 39832
 Nest 0
 Name grim armband magic~
@@ -5484,22 +4964,12 @@ Cost 27040200
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 27 -1 2 2 0 0
 Affect -1 50 -1 3 19 0 0
 ExDe grim armband magic provenance~ a Grim armband, item level 50.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of The Rift Below (run 89), 2026-12-17; serial 1797480932000.
 ~
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
 End
 
 #STASH
