@@ -36314,3 +36314,28 @@
 1797541906	cmd	DaBot	55	40061	dungeon.are	standing	99	0	-	north		A forgotten shrine //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // stones here are carved with a calendar that ends in a picture of fangs.  A	-	+
 1797541907	cmd	DaBot	55	40061	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
 1797541909	cmd	DaBot	55	40061	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Prism Cat! [-260] // Your backstab does UNSPEAKABLE things to A Prism Cat! [-413] // Your backstab does UNSPEAKABLE things to A Prism Cat! [-319]	-	-
+1797541923	coin	DaBot	55	40061	dungeon.are	+2	loot	autoloot	corpse of A Prism Cat	23304483918
+1797541923	coin	DaBot	55	40061	dungeon.are	+110	loot	(violence)	corpse of A Prism Cat	23304484028
+1797541923	cmd	DaBot	55	40061	dungeon.are	standing	100	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 55 (1/19 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 5 quest points.	-	+
+1797541924	cmd	DaBot	55	40062	dungeon.are	standing	100	0	-	west		A hall of painted pillars //   Bright birds scatter from the shadows, shrieking, and settle again.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797541926	cmd	DaBot	55	40062	dungeon.are	standing	100	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to the High Priest! [-251] // Your backstab does UNSPEAKABLE things to the High Priest! [-283] // Your backstab does UNSPEAKABLE things to the High Priest! [-356]	-	-
+1797541932	got	DaBot	55	40062	dungeon.are	39820	a Plain whip	weapon	55	14872110	autoloot	corpse of the High Priest
+1797541932	coin	DaBot	55	40062	dungeon.are	+2	loot	autoloot	corpse of the High Priest	23304484030
+1797541932	coin	DaBot	55	40062	dungeon.are	+104	loot	(violence)	corpse of the High Priest	23304484134
+1797541932	cmd	DaBot	55	40062	dungeon.are	standing	100	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 55 (2/19 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 5 quest points.	-	+
+1797541933	cmd	DaBot	55	40063	dungeon.are	standing	100	0	-	west		A steaming, overgrown passage //   Light falls in green shafts through holes in the broken roof.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1797541935	cmd	DaBot	55	40063	dungeon.are	standing	100	0	-	backstab	foe	Your backstab === OBLITERATES === the guardian demon! [-122] // Your backstab does UNSPEAKABLE things to the guardian demon! [-261] // Your backstab does UNSPEAKABLE things to the guardian demon! [-422]	-	-
+1797541944	got	DaBot	55	40063	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the guardian demon
+1797541944	got	DaBot	55	40063	dungeon.are	39831	a Cracked sash	armor	55	14872110	autoloot	corpse of the guardian demon
+1797541944	coin	DaBot	55	40063	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	23304484136
+1797541944	coin	DaBot	55	40063	dungeon.are	+110	loot	(violence)	corpse of the guardian demon	23304484246
+1797541944	cmd	DaBot	55	40063	dungeon.are	standing	100	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 55 (3/19 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 5 quest points.	-	+
+1797541945	item	DaBot	55	40063	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797541945	cmd	DaBot	55	40063	dungeon.are	standing	100	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797541946	cmd	DaBot	55	40064	dungeon.are	standing	100	0	-	west		A Healing Room //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
+1797541948	cmd	DaBot	55	40065	dungeon.are	standing	100	0	-	west		A root-split chamber //   The air is hot, wet and loud with the drone of insects.  Bright birds // scatter from the shadows, shrieking, and settle again.	-	+
+1797541949	cmd	DaBot	55	40064	dungeon.are	standing	100	0	-	east		A Healing Room //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
+1797541950	cmd	DaBot	55	40064	dungeon.are	standing	100	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797541952	cmd	DaBot	55	40065	dungeon.are	standing	100	0	-	west		A root-split chamber //   The air is hot, wet and loud with the drone of insects.  Bright birds // scatter from the shadows, shrieking, and settle again.	-	+
+1797541953	cmd	DaBot	55	40065	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797541955	cmd	DaBot	55	40065	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the Painted Stalker! [-336] // Your backstab does UNSPEAKABLE things to the Painted Stalker! [-342] // Your backstab >>> ANNIHILATES <<< the Painted Stalker! [-218]	-	-
