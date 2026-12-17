@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797470457
+LogO 1797470501
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 93000
+Plyd 93044
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 410 373 31
-MeleeRatio 1310 373
+SkillDamage 446 376 31
+MeleeRatio 1272 376
 Scro 22
 Room 39800
 Dungeon 83 1797471351 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  563 684 749 957 396 396
-NewGold 165
-NewPlat 12708
-NewCopp 885
-NewSilv 201
+HMV  621 684 751 957 396 396
+NewGold 250
+NewPlat 12710
+NewCopp 1251
+NewSilv 282
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2729
+AchKills 2733
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797470457
+LastOut  1797470501
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3489
-Exp  71602
+Exp  72002
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -318,9 +318,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  25   8   9  26          0          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'haste'   0  59   3   2    2097152          0
+AffD 'luck'  25   7   9  26          0          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'   0  58   3   2    2097152          0
 End
 
 #O
@@ -3641,6 +3641,68 @@ Cond 100
 Repd 0
 Val  31 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  31
+Cost 237243
+Cond 100
+Repd 0
+Val  31 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name champions cape magic~
+ShD  a Champion's cape~
+Desc A Champion's cape lies here.~
+ExtF 64
+Wear -1
+Lev  31
+Cost 948972
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe champions cape magic provenance~ a Champion's cape, item level 31.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470479000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name sturdy band common~
+ShD  a Sturdy band~
+Desc A Sturdy band lies here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe sturdy band common provenance~ a Sturdy band, item level 31.
+Quality: common; made for a warrior.
+Found by DaBot on floor 2 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470479001.
+~
 End
 
 #STASH
