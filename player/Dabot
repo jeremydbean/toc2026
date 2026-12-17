@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797472873
+LogO 1797472941
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 95416
+Plyd 95484
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 312 445 36
-MeleeRatio 1626 445
+SkillDamage 329 448 36
+MeleeRatio 1609 448
 Scro 22
 Room 39800
 Dungeon 85 1797474041 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1444 1592 48 1097 431 431
-NewGold 96
-NewPlat 12808
-NewCopp 153
-NewSilv 70
+HMV  1484 1592 52 1097 431 431
+NewGold 246
+NewPlat 12812
+NewCopp 535
+NewSilv 170
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2813
+AchKills 2816
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797472873
+LastOut  1797472941
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4237
-Exp  84407
+Exp  84998
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -319,11 +319,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  36   9   2   2    2097152          0
-AffD 'bless'  35   1   3  19          0          0
-AffD 'bless'  31   1   5  18          0          0
-AffD 'luck'  30   2   9  26          0          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  36   8   2   2    2097152          0
+AffD 'bless'  34   0   3  19          0          0
+AffD 'bless'  31   0   5  18          0          0
+AffD 'luck'  30   1   9  26          0          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -4069,6 +4069,43 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name fine shield common~
+ShD  a Fine shield~
+Desc A Fine shield lies here.~
+Wear -1
+Lev  36
+Cost 551016
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe fine shield common provenance~ a Fine shield, item level 36.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of Fort Ransom (run 85), 2026-12-17; serial 1797472884000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name champions greaves magic~
+ShD  Champion's greaves~
+Desc Champion's greaves lie here.~
+ExtF 64
+Wear -1
+Lev  36
+Cost 1102032
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe champions greaves magic provenance~ Champion's greaves, item level 36.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of Fort Ransom (run 85), 2026-12-17; serial 1797472938000.
+~
 End
 
 #STASH
