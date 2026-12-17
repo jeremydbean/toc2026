@@ -59701,3 +59701,22 @@
 1797521589	cmd	DaBot	53	40098	dungeon.are	standing	94	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing A Lava Horror instantly!  *FATALITY* // You receive 100 experience points. // You hear A Lava Horror's death cry.	-	+
 1797521591	cmd	DaBot	53	40097	dungeon.are	standing	94	0	-	south		A hall of fused stone pillars //   Black glass crunches underfoot where the rock once ran like water.  A // channel of molten rock glows sullen red along one wall.	-	+
 1797521592	cmd	DaBot	53	40097	dungeon.are	standing	94	0	-	kill	foe	An Ash Wraith dodges your attack. // Your slash <<< ERADICATES >>> An Ash Wraith! [-159] // An Ash Wraith dodges your attack.	-	+
+1797521603	got	DaBot	53	40097	dungeon.are	39823	a breastplate of the Fox	armor	53	28662612	autoloot	corpse of An Ash Wraith
+1797521603	got	DaBot	53	40097	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of An Ash Wraith
+1797521603	coin	DaBot	53	40097	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	16088354110
+1797521603	coin	DaBot	53	40097	dungeon.are	+100	loot	(violence)	corpse of An Ash Wraith	16088354210
+1797521603	cmd	DaBot	53	40097	dungeon.are	standing	97	0	-	dungeon		The Burning Below, floor 4 of 4 at level 53 (7/22 cleared), 100 min left. // Below waits Pyrrha the Undying Flame: Frenzied. // This run: +0.3 levels (cap 0), 6396 experience, 65 quest points.	-	+
+1797521604	cmd	DaBot	53	40096	dungeon.are	standing	97	0	-	west		A ledge above glowing rock //   Ash drifts down from cracks in the ceiling like grey snow.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797521605	cmd	DaBot	53	40095	dungeon.are	standing	97	0	-	west		A ledge above glowing rock //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797521607	cmd	DaBot	53	40095	dungeon.are	standing	97	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a hellhound! [-291] // Your backstab <<< ERADICATES >>> a hellhound! [-154] // Your backstab <<< ERADICATES >>> a hellhound! [-182]	-	-
+1797521624	got	DaBot	53	40095	dungeon.are	39831	Thornbinding, a sash	armor	53	57325224	autoloot	corpse of a hellhound
+1797521624	got	DaBot	53	40095	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of a hellhound
+1797521624	coin	DaBot	53	40095	dungeon.are	+2	loot	autoloot	corpse of a hellhound	16088354212
+1797521624	coin	DaBot	53	40095	dungeon.are	+106	loot	(violence)	corpse of a hellhound	16088354318
+1797521624	cmd	DaBot	53	40095	dungeon.are	standing	100	0	-	dungeon		The Burning Below, floor 4 of 4 at level 53 (8/22 cleared), 100 min left. // Below waits Pyrrha the Undying Flame: Frenzied. // This run: +0.3 levels (cap 0), 6522 experience, 65 quest points.	-	+
+1797521625	cmd	DaBot	53	40095	dungeon.are	standing	100	0	-	cast	'identify' 'thornbinding sash'	Identifying it awakens a hidden power: +2 damage roll. // Thornbinding, a sash // Rare Armor                             Waist	-	+
+1797521633	cmd	DaBot	53	40095	dungeon.are	standing	100	0	-	compare	'thornbinding sash'	A) Thornbinding, a sash -- Rare, item level 53 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797521633	cmd	DaBot	53	40096	dungeon.are	standing	100	0	-	east		A ledge above glowing rock //   Ash drifts down from cracks in the ceiling like grey snow.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797521634	cmd	DaBot	53	40099	dungeon.are	standing	100	0	-	north		A Healing Room //   The stink of sulphur hangs heavy here.  The stone underfoot is warm, and // in places hot to the touch.  This is a healing room.  Nothing is placed	-	+
+1797521635	cmd	DaBot	53	40100	dungeon.are	standing	100	0	-	north		A furnace-hot vault //   A broken anvil lies half sunk in hardened slag.  The stone underfoot is // warm, and in places hot to the touch.	-	+
+1797521637	cmd	DaBot	53	40100	dungeon.are	standing	100	1	-	kill	foe	The Great Red Dragon dodges your attack. // The Great Red Dragon parries your attack. // Your slash ^^^ DESTROYS ^^^ the Great Red Dragon! [-88]	-	-
