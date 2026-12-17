@@ -33265,3 +33265,21 @@
 1797533343	coin	DaBot	55	40006	dungeon.are	+108	loot	(violence)	corpse of An Ash Wraith	20356945338
 1797533343	cmd	DaBot	55	40006	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 55 (4/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797533344	cmd	DaBot	55	40007	dungeon.are	standing	100	0	-	east		A cavern of ash //   A broken anvil lies half sunk in hardened slag.  The walls are streaked // with soot in the shape of reaching hands.	-	+
+1797533345	cmd	DaBot	55	40007	dungeon.are	standing	100	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to the Great Red Dragon! [-267] // Your backstab does UNSPEAKABLE things to the Great Red Dragon! [-305] // Your backstab does UNSPEAKABLE things to the Great Red Dragon! [-338]	-	-
+1797533346	got	DaBot	55	40007	dungeon.are	39823	a Lucky jerkin of Breas	armor	55	29744220	autoloot	corpse of the Great Red Dragon
+1797533346	got	DaBot	55	40007	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the Great Red Dragon
+1797533346	coin	DaBot	55	40007	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	20356945340
+1797533346	coin	DaBot	55	40007	dungeon.are	+108	loot	(violence)	corpse of the Great Red Dragon	20356945448
+1797533351	cmd	DaBot	55	40007	dungeon.are	standing	99	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 55 (5/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797533351	cmd	DaBot	55	40008	dungeon.are	standing	99	0	-	east		A smoking corridor //   The walls are streaked with soot in the shape of reaching hands.  The // stone underfoot is warm, and in places hot to the touch.  Vents in the	-	+
+1797533352	cmd	DaBot	55	40008	dungeon.are	standing	99	1	-	kill	foe	An Ash Wraith dodges your attack. // Your stab maims An Ash Wraith! [-34] // Your stab <<< ERADICATES >>> An Ash Wraith! [-173]	-	+
+1797533367	got	DaBot	55	40008	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of An Ash Wraith
+1797533367	got	DaBot	55	40008	dungeon.are	39834	a pendant of the Boar	armor	55	29744220	autoloot	corpse of An Ash Wraith
+1797533367	got	DaBot	55	40008	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of An Ash Wraith
+1797533367	coin	DaBot	55	40008	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	20356945450
+1797533367	coin	DaBot	55	40008	dungeon.are	+110	loot	(violence)	corpse of An Ash Wraith	20356945560
+1797533367	cmd	DaBot	55	40008	dungeon.are	standing	99	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 55 (6/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797533368	item	DaBot	55	40008	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797533368	cmd	DaBot	55	40008	dungeon.are	standing	99	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 26 quest points!	-	-
+1797533369	cmd	DaBot	55	40011	dungeon.are	standing	99	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-8] // A sulphur-choked passage	-	+
+1797533371	cmd	DaBot	55	40011	dungeon.are	standing	99	1	-	kill	foe	The Great Red Dragon parries your attack. // The Great Red Dragon dodges your attack. // Your stab <<< ERADICATES >>> the Great Red Dragon! [-196]	-	+
