@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797476070
+LogO 1797476076
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 98464
+Plyd 98470
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1602 1637 207 1284 471 480
+HMV  1622 1637 210 1284 480 480
 NewGold 730
 NewPlat 12913
-NewCopp 1542
+NewCopp 1622
 NewSilv 2755
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2907
+AchKills 2908
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -200,7 +200,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797476070
+LastOut  1797476076
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -316,11 +316,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  42   9   3   2    2097152          0
-AffD 'bless'  41  41  -5  24          0          0
-AffD 'bless'  41  41   5  18          0          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'luck'  38  15   9  26          0          0
+AffD 'haste'  41   8   3   2    2097152          0
+AffD 'bless'  41  40  -5  24          0          0
+AffD 'bless'  41  40   5  18          0          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'luck'  37  14   9  26          0          0
 End
 
 #O
@@ -4451,6 +4451,39 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sound hood common~
+ShD  a Sound hood~
+Desc A Sound hood lies here.~
+Wear -1
+Lev  43
+Cost 658158
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe sound hood common provenance~ a Sound hood, item level 43.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476070000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  43
+Cost 329079
+Cond 100
+Repd 0
+Val  43 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #STASH
