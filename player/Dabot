@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797468590
+LogO 1797468607
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 91133
+Plyd 91150
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  457 598 757 874 367 375
+HMV  469 598 759 874 375 375
 NewGold 48
 NewPlat 12682
-NewCopp 1170
+NewCopp 1224
 NewSilv 8002
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2680
+AchKills 2681
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797468590
+LastOut  1797468607
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -316,8 +316,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   4  59   0   0        128          0
-AffD 'haste'   0  59   3   2    2097152          0
+AffD 'sanctuary'   4  58   0   0        128          0
+AffD 'haste'   0  58   3   2    2097152          0
 End
 
 #O
@@ -1003,7 +1003,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 19 0 0
+Val  0 0 18 0 0
 End
 
 #O
@@ -3003,6 +3003,15 @@ ExDe sturdy bracer common provenance~ a Sturdy bracer, item level 27.
 Quality: common; made for a thief.
 Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468539000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #STASH
