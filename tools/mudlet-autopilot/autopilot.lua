@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-17.1"
+AP.VERSION = "2026-12-17.2"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -63,6 +63,66 @@ AP.defaults = {
   sleep_in_hall = true,
   auto_hero = true,         -- at level 50 with enough QP, walk to Questmaster & buy Hero
   remort_cmd = nil,         -- set via AP REMORT <password> <class> <guild> <race>
+  town_errands = true,      -- train stats, practice skills, buy food/water/recalls, sell when full
+}
+
+-- Verified paths from Hollis Vane's Hall (39800) to Dresden errands (identical in
+-- dresden.are, dresden_xmas.are, and dresden_halloween.are).
+local ERRAND_PATHS = {
+  freddy = {
+    room = 4652,
+    steps = { [39800] = "w", [4649] = "n", [4650] = "e" },
+  },
+  grocer = {
+    room = 2493,
+    steps = { [39800] = "w", [4649] = "u", [2401] = "n", [2402] = "n",
+              [2415] = "e",  [2485] = "e", [2486] = "s" },
+  },
+  baker = {
+    room = 2488,
+    steps = { [39800] = "w", [4649] = "u", [2401] = "n", [2402] = "n",
+              [2415] = "n",  [2496] = "n", [2416] = "e", [2479] = "n" },
+  },
+  bidom = {
+    room = 2474,
+    steps = { [39800] = "w", [4649] = "u", [2401] = "n", [2402] = "n",
+              [2415] = "w",  [2470] = "w", [2471] = "w", [2472] = "n", [2473] = "w" },
+  },
+  weaponsmith = {
+    room = 2494,
+    steps = { [39800] = "w", [4649] = "u", [2401] = "n", [2402] = "n",
+              [2415] = "e",  [2485] = "s" },
+  },
+  leather = {
+    room = 2452,
+    steps = { [39800] = "w", [4649] = "u", [2401] = "e", [2403] = "e",
+              [2420] = "e",  [2421] = "s", [2441] = "e", [2442] = "n" },
+  },
+}
+
+local CLASS_TRAIN_STATS = {
+  warrior     = { "str", "con", "dex", "hp" },
+  thief       = { "dex", "str", "con", "hp" },
+  monk        = { "dex", "wis", "con", "str", "hp" },
+  mage        = { "int", "wis", "con", "mana", "hp" },
+  cleric      = { "wis", "int", "con", "mana", "hp" },
+  necromancer = { "int", "wis", "con", "mana", "hp" },
+}
+
+-- Guildmasters in area/walkto.dat per class (reached via WALKTO <name>).
+local CLASS_GUILDMASTERS = {
+  warrior     = { { 4411, "geko" }, { 4412, "dolonar" }, { 4421, "breark" },
+                  { 4468, "vladamir" }, { 2405, "rakar" } },
+  thief       = { { 4504, "quickfingers" }, { 4507, "nihi" }, { 4521, "stout" },
+                  { 4532, "mizry" }, { 4519, "warder" }, { 2405, "rakar" } },
+  mage        = { { 4301, "danko" }, { 4332, "creole" }, { 4355, "diemos" },
+                  { 4368, "flame" }, { 4343, "kilar" }, { 4366, "tranis" } },
+  cleric      = { { 4605, "grill" }, { 4642, "fredar" }, { 4635, "qualo" },
+                  { 4639, "tempora" }, { 4640, "dominic" } },
+  monk        = { { 4805, "grand monk" }, { 4806, "silent master" },
+                  { 4807, "master movement" } },
+  necromancer = { { 4702, "necromantic warrior" }, { 4710, "soul trapper" },
+                  { 4721, "necro guild master" } },
 }
 
 -- Shortest path from Hollis Vane's Hall (39800) to the Questmaster's Globe (2497).
@@ -333,6 +393,32 @@ function AP:reset_all()
   self.can_shove = nil      -- nil=unknown, false if told skill not learned
   self.can_shoot = nil      -- nil=unknown, false if told archery not learned
   self.wielding_bow = false -- true when Char.Items.equipment shows a bow
+  -- Real-player town loop & baseline metrics.
+  self.trains = nil
+  self.practices = nil
+  self.gold = nil
+  self.platinum = nil
+  self.skill_pct = {}
+  self.gm_skills = nil
+  self.reading_practice_until = 0
+  self.stat_maxed = {}
+  self.last_train_stat = nil
+  self.last_prac_skill = nil
+  self.pracs_visited_lv = nil
+  self.town_checked_lv = nil
+  self.broke_until = 0
+  self.food_count = 0
+  self.recall_scrolls = 0
+  self.vendor_junk = {}
+  self.bag_full = false
+  self.return_to_dungeon = false
+  self.portal_tried_at = nil
+  self.errand = nil
+  self.stats = {
+    deaths = 0, flees = 0, sleeps = 0, potions_used = 0,
+    town_trips = 0, bag_full_trips = 0, trains_spent = 0,
+    pracs_spent = 0, items_sold = 0, start_level = nil,
+  }
   self.last_split_cmd = nil
   self.started_at = nil
   self.milestone_50 = false
@@ -586,6 +672,11 @@ function AP:start(mode)
     self:send("autolist")
   end
   self:read_spells()
+  if self.cfg.town_errands then
+    self:send("score")
+    self.reading_practice_until = self:now() + 3
+    self:send("practice")
+  end
   self:send("dungeon")
   self:wait(2)
 end
@@ -674,6 +765,12 @@ function AP:gmcp(name, data)
                    .. " (" .. self.runs .. " runs).")
         end
       end
+      if self.stats and not self.stats.start_level then
+        self.stats.start_level = lv
+      end
+      if self.town_checked_lv == nil then
+        self.town_checked_lv = lv
+      end
     end
   elseif name == "Char.Affects" then
     self.affects = {}
@@ -707,16 +804,23 @@ function AP:gmcp(name, data)
       local sights = 0
       local clovers, gifts = 0, 0
       local hidden_list, gear_list, gem_list = {}, {}, {}
+      local food_count, recall_scrolls = 0, 0
+      local vendor_junk = {}
       for _, it in ipairs(data.inventory) do
         if type(it) == "table" and type(it.name) == "string" then
           local low = it.name:lower()
-          if string.find(low, "endless snack", 1, true) then snack = true end
-          if string.find(low, "endless water", 1, true) then jug = true end
-          if string.find(low, "vault key", 1, true) then vkey = true end
-          if string.find(low, "plain sight", 1, true) then sights = sights + 1 end
-          if string.find(low, "four-leaf clover", 1, true) then clovers = clovers + 1 end
-          if string.find(low, "wrapped gift", 1, true) then gifts = gifts + 1 end
+          local is_keep = false
+          if string.find(low, "endless snack", 1, true) then snack = true; is_keep = true end
+          if string.find(low, "endless water", 1, true) then jug = true; is_keep = true end
+          if string.find(low, "vault key", 1, true) then vkey = true; is_keep = true end
+          if string.find(low, "plain sight", 1, true) then sights = sights + 1; is_keep = true end
+          if string.find(low, "four-leaf clover", 1, true) then clovers = clovers + 1; is_keep = true end
+          if string.find(low, "wrapped gift", 1, true) then gifts = gifts + 1; is_keep = true end
+          if string.find(low, "scroll", 1, true) and string.find(low, "recall", 1, true) then
+            recall_scrolls = recall_scrolls + 1; is_keep = true
+          end
           if type(it.dungeon) == "table" then
+            is_keep = true
             if tonumber(it.dungeon.rank) then
               self.item_rank[low] = tonumber(it.dungeon.rank)
             end
@@ -737,19 +841,30 @@ function AP:gmcp(name, data)
               end
             end
           end
-          if not food_word and not string.find(low, "endless snack", 1, true) then
-            food_word = match_word_list(low, FOOD_WORDS)
+          if not string.find(low, "endless snack", 1, true) then
+            local fw = match_word_list(low, FOOD_WORDS)
+            if fw then
+              food_count = food_count + 1
+              is_keep = true
+              if not food_word then food_word = fw end
+            end
           end
-          if not drink_word and not string.find(low, "endless water", 1, true)
+          if not string.find(low, "endless water", 1, true)
               and not string.find(low, "potion", 1, true)
               and not string.find(low, "draught", 1, true) then
-            drink_word = match_word_list(low, DRINK_WORDS)
+            local dw = match_word_list(low, DRINK_WORDS)
+            if dw then
+              is_keep = true
+              if not drink_word then drink_word = dw end
+            end
           end
           if string.find(low, "draught", 1, true) then
+            is_keep = true
             if string.find(low, "healing", 1, true) then hd = hd + 1 end
             if string.find(low, "mana", 1, true) then md = md + 1 end
           elseif string.find(low, "potion", 1, true) or string.find(low, "elixir", 1, true)
               or string.find(low, "vial", 1, true) then
+            is_keep = true
             local w = string.match(low, "([%a%-]+)%W*$")
             if not blind_pot and string.find(low, "blind", 1, true) then
               blind_pot = item_target(it.name) or w or "potion"
@@ -762,14 +877,23 @@ function AP:gmcp(name, data)
             elseif not mp_pot and string.find(low, "mana", 1, true) then
               mp_pot = w or "potion"
             end
-          elseif not light_item and (string.find(low, "lantern", 1, true)
+          elseif (string.find(low, "lantern", 1, true)
               or string.find(low, "torch", 1, true)
               or string.find(low, "ball of light", 1, true)
               or string.find(low, "orb of light", 1, true)
               or string.find(low, "glowing ball", 1, true)
               or string.find(low, "candle", 1, true)
               or string.find(low, "lamp", 1, true)) then
-            light_item = item_target(it.name)
+            is_keep = true
+            if not light_item then light_item = item_target(it.name) end
+          elseif string.find(low, "key", 1, true) or string.find(low, "bag", 1, true)
+              or string.find(low, "backpack", 1, true) or string.find(low, "pouch", 1, true)
+              or string.find(low, "token", 1, true) or string.find(low, "scroll", 1, true)
+              or string.find(low, "compass", 1, true) or string.find(low, "map", 1, true) then
+            is_keep = true
+          end
+          if not is_keep then
+            vendor_junk[#vendor_junk + 1] = it.name
           end
         end
       end
@@ -777,6 +901,9 @@ function AP:gmcp(name, data)
       self.has_jug = jug
       self.food_word = food_word
       self.drink_word = drink_word
+      self.food_count = food_count
+      self.recall_scrolls = recall_scrolls
+      self.vendor_junk = vendor_junk
       self.has_vault_key = vkey
       table.sort(gem_list, function(a, b) return a.level > b.level end)
       self.heal_draughts = hd
@@ -1171,6 +1298,92 @@ function AP:line(text)
     self:read_spells()
   end
   -- Hunger and thirst can appear together on one line (update.c hunger_thirst_tick).
+  -- Reading PRACTICE output (either global list or a guildmaster's teachable list).
+  if self:now() <= (self.reading_practice_until or 0) then
+    for sk, pct_s in string.gmatch(text, "([%a][%a%s%-]-)%s+(%d+)%%") do
+      local clean = sk:gsub("^%s+", ""):gsub("%s+$", ""):lower()
+      local pct = tonumber(pct_s)
+      if clean ~= "" and pct then
+        self.skill_pct[clean] = pct
+        if self.errand and self.errand.kind == "practice" and self.errand.arrived then
+          self.gm_skills = self.gm_skills or {}
+          self.gm_skills[clean] = pct
+        end
+      end
+    end
+  end
+  -- SCORE & PRACTICE session/coin counters (can appear on the same line as other text).
+  local tr_s = string.match(text, "Trains:%s*(%d+)")
+  if tr_s then self.trains = tonumber(tr_s) end
+  local pr_s = string.match(text, "Pracs:%s*(%d+)")
+      or string.match(text, "You have (%d+) practice sessions? left%.")
+  if pr_s then self.practices = tonumber(pr_s) end
+  local g_s = string.match(text, "Gold:%s*(%d+)")
+  if g_s then self.gold = tonumber(g_s) end
+  local p_s = string.match(text, "Platinum:%s*(%d+)")
+  if p_s then self.platinum = tonumber(p_s) end
+  if has(text, "You raise a level!") then
+    self.pracs_visited_lv = nil
+    self.town_checked_lv = nil
+    if self.trains then self.trains = self.trains + 1 end
+    if self.practices then self.practices = self.practices + 3 end
+  end
+  if has(text, "You can't carry that many items.") or has(text, "You can't carry that much weight.")
+      or has(text, "cannot carry that much weight") or has(text, "too heavy for you to carry") then
+    self.bag_full = true
+  end
+  if has(text, "You have been KILLED!!") or has(text, "You have died") then
+    self.stats.deaths = (self.stats.deaths or 0) + 1
+  end
+  if has(text, "You flee from combat!") then
+    self.stats.flees = (self.stats.flees or 0) + 1
+  end
+  if has(text, "You go to sleep.") then
+    self.stats.sleeps = (self.stats.sleeps or 0) + 1
+  end
+  if has(text, "You quaff ") then
+    self.stats.potions_used = (self.stats.potions_used or 0) + 1
+  end
+  if string.match(text, "^Your .+ increases!$") then
+    if self.trains and self.trains > 0 then self.trains = self.trains - 1 end
+    self.stats.trains_spent = (self.stats.trains_spent or 0) + 1
+  elseif has(text, "already at maximum") and self.last_train_stat then
+    self.stat_maxed[self.last_train_stat] = true
+  elseif has(text, "don't have enough training sessions") then
+    self.trains = 0
+  elseif string.match(text, "^You practice ") then
+    if self.practices and self.practices > 0 then self.practices = self.practices - 1 end
+    self.stats.pracs_spent = (self.stats.pracs_spent or 0) + 1
+  elseif (has(text, "You are now learned at ") or has(text, "You are already learned at "))
+      and self.last_prac_skill then
+    self.skill_pct[self.last_prac_skill] = 75
+    if self.gm_skills then self.gm_skills[self.last_prac_skill] = 75 end
+  elseif has(text, "not enough practice sessions") then
+    self.practices = 0
+  elseif has(text, "You can't practice that.") or has(text, "wrong class to train")
+      or has(text, "only train members of my guild") or has(text, "knowledge is beyond mine") then
+    if self.errand and self.errand.kind == "practice" then
+      self.errand.skip_gm = true
+    end
+  elseif string.match(text, "^You sell ") then
+    self.stats.items_sold = (self.stats.items_sold or 0) + 1
+  elseif has(text, "You can't afford it.") or has(text, "can't afford") then
+    self.broke_until = self:now() + 900
+    if self.errand and (self.errand.kind == "baker" or self.errand.kind == "grocer" or self.errand.kind == "bidom") then
+      self.errand = nil
+    end
+  elseif has(text, "You have arrived") or has(text, "You are already there") then
+    if self.errand and self.errand.walkto then
+      self.errand.arrived = true
+    end
+  elseif (has(text, "No path") or has(text, "cannot walk") or has(text, "can't walk")
+      or has(text, "only members") or has(text, "Nobody has told you")
+      or has(text, "doesn't match any")) and self.errand and self.errand.walkto then
+    self.errand.skip_gm = true
+  elseif has(text, "That run is over") or has(text, "You are not in a dungeon.") then
+    self.return_to_dungeon = false
+  end
+
   if has(text, "You are hungry.") or has(text, "stomach cramps with hunger")
       or has(text, "weak from hunger") or has(text, "starving, and your body is wasting away") then
     self.hungry = true
@@ -1622,6 +1835,16 @@ function AP:move_failed(bad_exit)
         self.hero_move_fails = 0
         self.qp_checked_at = self:now()
         self:say("blocked on the way to the Questmaster from room " .. tostring(w.from) .. ": recalling to the hall.")
+        self:send("recall")
+        self:wait(3)
+        return
+      end
+    end
+    if self.errand and not self.errand.walkto then
+      self.errand.step_fails = (self.errand.step_fails or 0) + 1
+      if self.errand.step_fails >= 3 then
+        self:say("blocked on errand (" .. tostring(self.errand.kind) .. ") from room " .. tostring(w.from) .. ": returning to the hall.")
+        self.errand = nil
         self:send("recall")
         self:wait(3)
         return
@@ -2135,6 +2358,315 @@ function AP:decide(now)
   return self:decide_outside(now)
 end
 
+function AP:has_unlearned_skill()
+  for _, pct in pairs(self.skill_pct or {}) do
+    if pct < 75 then return true end
+  end
+  return false
+end
+
+function AP:start_errand(kind, opts)
+  opts = opts or {}
+  local e = {
+    kind = kind,
+    room = opts.room,
+    steps = opts.steps,
+    walkto = opts.walkto,
+    walkto_sent = false,
+    arrived = false,
+    step_fails = 0,
+    started_at = self:now(),
+    gm_idx = opts.gm_idx or 1,
+    gms = opts.gms,
+    checked_gm = false,
+    shop_idx = opts.shop_idx or 1,
+    shops = opts.shops,
+    bought = 0,
+    want = opts.want or 1,
+    buy_word = opts.buy_word,
+    sold_here = false,
+  }
+  self.errand = e
+  self.stats.town_trips = (self.stats.town_trips or 0) + 1
+  return true
+end
+
+function AP:run_errand(now)
+  local e = self.errand
+  if not e then return false end
+  local cfg = self.cfg
+
+  -- Safety timeout so no errand can ever hang the autopilot.
+  if now - (e.started_at or now) > 90 then
+    self:say("errand (" .. tostring(e.kind) .. ") timed out: heading back to the hall.")
+    self.errand = nil
+    return false
+  end
+
+  -- Practice errand: visit class guildmasters via WALKTO <name>.
+  if e.kind == "practice" then
+    local gm = e.gms and e.gms[e.gm_idx]
+    if not gm or (self.practices or 0) <= 0 then
+      self.pracs_visited_lv = self.level or 0
+      self.errand = nil
+      return false
+    end
+    if e.skip_gm then
+      e.skip_gm = nil
+      e.gm_idx = e.gm_idx + 1
+      e.walkto_sent = false
+      e.arrived = false
+      e.checked_gm = false
+      self.gm_skills = nil
+      self:wait(0.5)
+      return true
+    end
+    local gm_room, gm_name = gm[1], gm[2]
+    if self.room == gm_room then e.arrived = true end
+    if not e.arrived then
+      if not e.walkto_sent then
+        e.walkto_sent = true
+        e.walkto = gm_name
+        e.walkto_at = now
+        self:say("walking to " .. gm_name .. " to practice skills.")
+        self:send("walkto " .. gm_name)
+        self:wait(2)
+        return true
+      end
+      if now - (e.walkto_at or now) > 25 then
+        e.skip_gm = true
+      else
+        self:wait(1.5)
+      end
+      return true
+    end
+    -- Arrived at guildmaster: read what they teach, then practice lowest < 75%.
+    if not e.checked_gm then
+      e.checked_gm = true
+      self.gm_skills = {}
+      self.reading_practice_until = now + 3
+      self:send("practice")
+      self:wait(1.5)
+      return true
+    end
+    local best_sk, best_pct = nil, 75
+    for sk, pct in pairs(self.gm_skills or {}) do
+      if pct < best_pct then
+        best_sk, best_pct = sk, pct
+      end
+    end
+    if best_sk and (self.practices or 0) > 0 then
+      self.last_prac_skill = best_sk
+      self:say("practicing " .. best_sk .. " (" .. best_pct .. "%).")
+      self:send("practice '" .. best_sk .. "'")
+      self:wait(1)
+      return true
+    end
+    -- Done with this guildmaster; advance immediately to next.
+    e.gm_idx = e.gm_idx + 1
+    e.walkto_sent = false
+    e.arrived = false
+    e.checked_gm = false
+    self.gm_skills = nil
+    self:wait(0.5)
+    return true
+  end
+
+  -- Fixed-path errands (Freddy trainer, Baker, Grocer, Bidom, Sell shops).
+  if self.room == e.room then
+    if e.kind == "train" then
+      if (self.trains or 0) <= 0 then
+        self.errand = nil
+        return false
+      end
+      local cls = (self.class or ""):lower()
+      local order = CLASS_TRAIN_STATS[cls] or { "con", "str", "dex", "hp" }
+      for _, st in ipairs(order) do
+        if not self.stat_maxed[st] then
+          self.last_train_stat = st
+          self:say("training " .. st .. " (" .. tostring(self.trains) .. " left).")
+          self:send("train " .. st)
+          self:wait(1)
+          return true
+        end
+      end
+      self.trains = 0
+      self.errand = nil
+      return false
+    elseif e.kind == "baker" or e.kind == "grocer" or e.kind == "bidom" then
+      if e.bought < e.want then
+        e.bought = e.bought + 1
+        self:say("buying " .. e.buy_word .. " (" .. e.bought .. "/" .. e.want .. ").")
+        self:send("buy " .. e.buy_word)
+        self:wait(1)
+        return true
+      end
+      self.errand = nil
+      return false
+    elseif e.kind == "sell" then
+      if not e.sold_here then
+        e.sold_here = true
+        local n = 0
+        for _, name in ipairs(self.vendor_junk or {}) do
+          local t = item_target(name)
+          if t then
+            self:send("sell " .. t)
+            n = n + 1
+            if n >= 12 then break end
+          end
+        end
+        if n > 0 then
+          self:say("selling " .. n .. " non-dungeon item(s).")
+          self:wait(1.5)
+          return true
+        end
+      end
+      -- Try next shop in the sell list if we still have vendor junk.
+      if e.shops and e.shop_idx < #e.shops and #(self.vendor_junk or {}) > 0 then
+        e.shop_idx = e.shop_idx + 1
+        local nxt = ERRAND_PATHS[e.shops[e.shop_idx]]
+        e.room = nxt.room
+        e.steps = nxt.steps
+        e.sold_here = false
+        e.step_fails = 0
+        self:wait(1)
+        return true
+      end
+      self.bag_full = false
+      self.errand = nil
+      return false
+    end
+    self.errand = nil
+    return false
+  end
+
+  local dir = self.room and e.steps and e.steps[self.room]
+  if dir then
+    self:send(dir)
+    self.waiting = { kind = "move", from = self.room, dir = dir,
+                     deadline = now + cfg.move_timeout }
+    return true
+  end
+  -- Off the errand path (e.g., switching shops): fall through to walk back to the hall first.
+  return false
+end
+
+function AP:tend_errands(now)
+  -- 1. Mid-dungeon bag-full clearing: salvage rares too, then sell non-dungeon junk if needed.
+  if self.bag_full then
+    if not self.hall_salvaged_rare then
+      self.hall_salvaged_rare = true
+      self:send("salvage rare all")
+      self:wait(1.5)
+      return true
+    end
+    if #(self.vendor_junk or {}) > 0 then
+      local first = ERRAND_PATHS.grocer
+      self:say("bags full: heading to Dresden shops to sell " .. #self.vendor_junk .. " item(s).")
+      self:start_errand("sell", {
+        room = first.room, steps = first.steps,
+        shops = { "grocer", "weaponsmith", "leather" }, shop_idx = 1,
+      })
+      self:wait(1)
+      return true
+    end
+    self.bag_full = false
+    self.hall_salvaged_rare = false
+  end
+
+  -- 2. If we left an active dungeon to clear bags, return to it right away.
+  if self.return_to_dungeon then
+    self.return_to_dungeon = false
+    self:say("inventory cleared: returning to the dungeon.")
+    self:send("dungeon return")
+    self:wait(3)
+    return true
+  end
+
+  -- 3. Refresh SCORE and PRACTICE once per level in the hall.
+  if self.level and self.town_checked_lv ~= self.level then
+    self.town_checked_lv = self.level
+    self.reading_practice_until = now + 3
+    self:send("score")
+    self:send("practice")
+    self:wait(1.5)
+    return true
+  end
+
+  -- 4. Train stats at Freddy Krugar (4652) when holding training sessions.
+  if (self.trains or 0) > 0 then
+    local p = ERRAND_PATHS.freddy
+    self:say("have " .. self.trains .. " train(s): walking to Freddy Krugar.")
+    self:start_errand("train", { room = p.room, steps = p.steps })
+    self:wait(1)
+    return true
+  end
+
+  -- 5. Practice skills at class guildmasters when holding >= 3 practices and skills < 75%.
+  local cls = (self.class or ""):lower()
+  local gms = CLASS_GUILDMASTERS[cls]
+  if gms and (self.practices or 0) >= 3 and self:has_unlearned_skill()
+      and self.pracs_visited_lv ~= (self.level or 0) then
+    self:say("have " .. self.practices .. " practice(s): visiting " .. cls .. " guildmasters.")
+    self:start_errand("practice", { gms = gms, gm_idx = 1 })
+    self:wait(1)
+    return true
+  end
+
+  -- 6. Buy essential supplies (food, water, recall scrolls) if missing and not broke.
+  if now >= (self.broke_until or 0) then
+    if self.has_snack == false and (self.food_count or 0) < 2 then
+      local p = ERRAND_PATHS.baker
+      local need = math.max(1, 3 - (self.food_count or 0))
+      self:say("low on food: walking to the Bakery.")
+      self:start_errand("baker", { room = p.room, steps = p.steps, buy_word = "bread", want = need })
+      self:wait(1)
+      return true
+    end
+    if self.has_jug == false and not self.drink_word then
+      local p = ERRAND_PATHS.grocer
+      self:say("no water container: walking to the Grocer.")
+      self:start_errand("grocer", { room = p.room, steps = p.steps, buy_word = "skin", want = 1 })
+      self:wait(1)
+      return true
+    end
+    if (self.recall_scrolls or 0) < 2 and (self.level or 1) >= 5
+        and ((self.gold or 0) + (self.platinum or 0) * 100) >= 200 then
+      local p = ERRAND_PATHS.bidom
+      local need = math.max(1, 2 - (self.recall_scrolls or 0))
+      self:say("low on recall scrolls: walking to Bidom's Magic Shop.")
+      self:start_errand("bidom", { room = p.room, steps = p.steps, buy_word = "recall", want = need })
+      self:wait(1)
+      return true
+    end
+  end
+
+  return false
+end
+
+function AP:print_stats()
+  local s = self.stats or {}
+  local parts = {
+    "lv " .. tostring(s.start_level or "?") .. "->" .. tostring(self.level or "?"),
+    tostring(self.runs or 0) .. " runs",
+    tostring(s.deaths or 0) .. " deaths",
+    tostring(s.flees or 0) .. " flees",
+    tostring(s.sleeps or 0) .. " sleeps",
+    tostring(s.potions_used or 0) .. " potions",
+    tostring(s.town_trips or 0) .. " town trips (" .. tostring(s.bag_full_trips or 0) .. " bag-full)",
+    "trains=" .. tostring(s.trains_spent or 0) .. " pracs=" .. tostring(s.pracs_spent or 0),
+    "sold=" .. tostring(s.items_sold or 0),
+  }
+  if self.gold or self.platinum then
+    parts[#parts + 1] = tostring(self.platinum or 0) .. "p " .. tostring(self.gold or 0) .. "g"
+  end
+  if self.started_at then
+    parts[#parts + 1] = "elapsed " .. format_elapsed(self:now() - self.started_at)
+  end
+  self.last_said = nil
+  self:say("stats: " .. table.concat(parts, ", "))
+end
+
 function AP:decide_outside(now)
   local cfg = self.cfg
   if self.room == nil then
@@ -2198,6 +2730,11 @@ function AP:decide_outside(now)
       return
     end
     -- Off the hall->questmaster path: fall through to walk to the hall first.
+  end
+
+  -- Active town errand (train, practice, buy supplies, sell junk).
+  if self.errand and self:run_errand(now) then
+    return
   end
 
   if self.room ~= cfg.hall then
@@ -2275,6 +2812,12 @@ function AP:decide_outside(now)
     self:wait(4)
     return
   end
+
+  -- Town errands: bag-full clearing/return, training stats, practicing skills, buying supplies.
+  if cfg.town_errands and not self.sleeping and self:tend_errands(now) then
+    return
+  end
+
   if self.cooldown_until and now < self.cooldown_until then
     if cfg.sleep_in_hall and not self.sleeping and now >= (self.sleep_blocked_until or 0) then
       self:tend_needs(false)
@@ -2575,6 +3118,23 @@ function AP:decide_dungeon(now)
     return
   end
 
+  -- Bags full mid-dungeon: pop to town (portal or recall) to salvage/sell, then DUNGEON RETURN.
+  if cfg.town_errands and self.bag_full and not self.fighting and not self.sleeping then
+    self.return_to_dungeon = true
+    if not self.portal_tried_at or now - self.portal_tried_at > 30 then
+      self.portal_tried_at = now
+      self.stats.bag_full_trips = (self.stats.bag_full_trips or 0) + 1
+      self:say("bags full: opening dungeon portal to clear inventory.")
+      self:send("dungeon portal")
+      self:wait(3)
+    else
+      self:say("bags full: recalling to clear inventory.")
+      self:send("recall")
+      self:wait(4)
+    end
+    return
+  end
+
   -- Hurt or drained: quaff a dropped healing/mana draught before sleeping.
   local low_hp = self:hp_pct() < cfg.rest_below_hp
       or (self.need_rest and self:hp_pct() < cfg.rest_until)
@@ -2839,6 +3399,18 @@ function AP:command(arg)
     self.cfg.flee_below_hp = tonumber(rest)
     self.last_said = nil
     self:say("flees below " .. self.cfg.flee_below_hp .. "% hp")
+  elseif verb == "errands" then
+    local w = rest:lower()
+    if w == "off" or w == "none" then
+      self.cfg.town_errands = false
+      self.errand = nil
+    elseif w == "on" or w == "" then
+      self.cfg.town_errands = true
+    end
+    self.last_said = nil
+    self:say("town errands (train/practice/supplies/sell): " .. (self.cfg.town_errands and "on" or "off"))
+  elseif verb == "stats" then
+    self:print_stats()
   elseif verb == "status" or verb == "" then
     self:status()
   else
