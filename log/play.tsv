@@ -31619,3 +31619,22 @@
 1797473278	cmd	DaBot	37	40171	dungeon.are	standing	99	0	-	backstab	foe	Your backstab maims Cinder the Bone Warden! [-33] // Your backstab ^^^ DESTROYS ^^^ Cinder the Bone Warden! [-113] // Your backstab ^^^ DESTROYS ^^^ Cinder the Bone Warden! [-104]	-	-
 1797473388	item	DaBot	37	40171	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797473388	item	DaBot	37	40171	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797473407	got	DaBot	37	40171	dungeon.are	39829	Ashward, a shield	armor	37	2265288	autoloot	corpse of Cinder the Bone Warden
+1797473407	coin	DaBot	37	40171	dungeon.are	+2000000	loot	autoloot	corpse of Cinder the Bone Warden	12821758883
+1797473407	coin	DaBot	37	40171	dungeon.are	+5000	loot	autoloot	corpse of Cinder the Bone Warden	12821763883
+1797473407	coin	DaBot	37	40171	dungeon.are	+82	loot	autoloot	corpse of Cinder the Bone Warden	12821763965
+1797473407	coin	DaBot	37	40171	dungeon.are	+750000	loot	autoloot	corpse of Cinder the Bone Warden	12822513965
+1797473407	coin	DaBot	37	40171	dungeon.are	+72	loot	(violence)	corpse of Cinder the Bone Warden	12822514037
+1797473407	cmd	DaBot	37	40171	dungeon.are	standing	99	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 36 (16/16 cleared), 111 min left. // The stair down is right here: go DOWN. // This run: +1.1 levels (cap 0), 2491 experience, 142 quest points.	-	+
+1797473407	cmd	DaBot	37	40171	dungeon.are	standing	99	0	-	wear	'ashward shield'	You stop using a Keen buckler of the Fox. // You wear Ashward, a shield as a shield.	-	-
+1797473408	cmd	DaBot	37	40171	dungeon.are	standing	99	0	-	wear	'ashward shield'	You do not have that item.	-	-
+1797473408	cmd	DaBot	37	40171	dungeon.are	standing	99	0	-	open	1.gift	That's not a container.	-	-
+1797473409	cmd	DaBot	37	40190	dungeon.are	standing	99	1	-	down		Luck is with you: what you turn up is finer than it might have been. // Found for you: Grim leggings of Valhalla. // Not an upgrade: -3% damage per round over Grim greaves of Draga.	-	+
+1797473411	cmd	DaBot	37	40190	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797473412	cmd	DaBot	37	40193	dungeon.are	standing	99	0	-	east		A narrow smugglers' passage //   Bedrolls and dirty blankets lie in heaps along the walls.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1797473413	cmd	DaBot	37	40193	dungeon.are	standing	99	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797473415	cmd	DaBot	37	40193	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a rogue noble! [-94] // Your backstab *** DEVASTATES *** a rogue noble! [-69] // Your backstab ^^^ DESTROYS ^^^ a rogue noble! [-111]	-	-
+1797473428	coin	DaBot	37	40193	dungeon.are	+2	loot	autoloot	corpse of a rogue noble	12822514039
+1797473428	coin	DaBot	37	40193	dungeon.are	+70	loot	(violence)	corpse of a rogue noble	12822514109
+1797473428	cmd	DaBot	37	40193	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 37 (1/17 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2623 experience, 142 quest points.	-	+
+1797473429	cmd	DaBot	37	40193	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses The sailor. [-0]	-	-

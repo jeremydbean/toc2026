@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797473388
+LogO 1797473443
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 95931
+Plyd 95986
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 182 459 37
-MeleeRatio 1537 459
+SkillDamage 207 461 37
+MeleeRatio 1554 461
 Scro 22
 Room 39800
 Dungeon 85 1797474041 20803 1600 817
-DRenown 914 914 0 20804 89 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+DRenown 918 918 0 20804 93 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1588 1606 72 1124 438 438
-NewGold 373
-NewPlat 12816
-NewCopp 1483
-NewSilv 274
+HMV  1605 1605 74 1119 438 438
+NewGold 448
+NewPlat 12818
+NewCopp 1709
+NewSilv 324
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2827
+AchKills 2829
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -187,7 +187,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 42
-AchCount dungeon-floors 93
+AchCount dungeon-floors 94
 AchCount dungeon-bosses 42
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797473388
+LastOut  1797473443
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,8 +209,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4237
-Exp  86484
+QuestPnts 4379
+Exp  86918
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -244,13 +244,13 @@ Prac 17
 Trai 4
 Tutorial 1 2025279
 TutSchool 1
-Save  -6
+Save  -5
 Alig  -1000
-Hit   20
-Dam   20
+Hit   21
+Dam   23
 ACs 59 59 59 59
 Attr 13 13 13 13 13 9
-AMod 1 10 11 9 11 9
+AMod 2 10 11 8 11 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -319,9 +319,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  35  24   9  26          0          0
-AffD 'haste'  36   0   2   2    2097152          0
-AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'luck'  35  23   9  26          0          0
+AffD 'haste'  35  59   2   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -3716,7 +3716,7 @@ Name keen buckler fox magic~
 ShD  a Keen buckler of the Fox~
 Desc A Keen buckler of the Fox lies here.~
 ExtF 64
-Wear 11
+Wear -1
 Lev  33
 Cost 1010196
 Cond 100
@@ -4215,6 +4215,30 @@ Cond 100
 Repd 0
 Val  37 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name ashward shield rare~
+ShD  Ashward, a shield~
+Desc Ashward, a shield lies here.~
+ExtF 64
+Wear 11
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 318 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 3 18 0 0
+Affect -1 37 -1 1 1 0 0
+Affect -1 37 -1 3 19 0 0
+ExDe ashward shield rare provenance~ Ashward, a shield, item level 37.
+Quality: rare; made for a thief.
+Found by DaBot on floor 1 of Fort Ransom (run 85), 2026-12-17; serial 1797473407000.
+~
 End
 
 #STASH
