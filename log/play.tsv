@@ -35642,3 +35642,27 @@
 1797539824	cmd	DaBot	55	40178	dungeon.are	standing	92	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 55 (16/17 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797539825	cmd	DaBot	55	40179	dungeon.are	standing	92	0	-	east		A stair of floating stones //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.  Stepping	-	+
 1797539826	cmd	DaBot	55	40179	dungeon.are	standing	92	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Tarnwick the Faithful! [-243] // Your backstab <<< ERADICATES >>> Tarnwick the Faithful! [-184] // Your backstab <<< ERADICATES >>> Tarnwick the Faithful! [-180]	-	-
+1797539923	got	DaBot	55	40179	dungeon.are	39825	Sturdy greaves	armor	55	14872110	autoloot	corpse of Tarnwick the Faithful
+1797539923	got	DaBot	55	40179	dungeon.are	39954	a flawless gloomstone	treasure	24	1224960	autoloot	corpse of Tarnwick the Faithful
+1797539923	coin	DaBot	55	40179	dungeon.are	+1	loot	autoloot	corpse of Tarnwick the Faithful	22240661421
+1797539923	coin	DaBot	55	40179	dungeon.are	+110	loot	(violence)	corpse of Tarnwick the Faithful	22240661531
+1797539928	cmd	DaBot	55	40179	dungeon.are	standing	98	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 55 (17/17 cleared), 114 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797539928	cmd	DaBot	55	40190	dungeon.are	standing	98	0	-	down		Found for you: a Sound dirk. // Not an upgrade: -21% damage per round over Runereaver, a stiletto. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797539930	cmd	DaBot	55	40190	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797539931	cmd	DaBot	55	40191	dungeon.are	standing	98	0	-	south		A forgotten shrine //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.  A shrine of pale	-	+
+1797539932	cmd	DaBot	55	40191	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797539934	cmd	DaBot	55	40191	dungeon.are	standing	98	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Demi-Lich! [-381] // Your backstab does UNSPEAKABLE things to The Demi-Lich! [-321] // Your backstab <<< ERADICATES >>> The Demi-Lich! [-162]	-	-
+1797539938	coin	DaBot	55	40191	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	22240661533
+1797539938	coin	DaBot	55	40191	dungeon.are	+102	loot	(violence)	corpse of The Demi-Lich	22240661635
+1797539940	cmd	DaBot	55	40191	dungeon.are	standing	99	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 55 (1/17 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797539940	cmd	DaBot	55	40191	dungeon.are	standing	99	0	-	unlock	east	*Click*	-	-
+1797539941	cmd	DaBot	55	40191	dungeon.are	standing	99	0	-	open	east	Ok.	-	-
+1797539941	cmd	DaBot	55	40210	dungeon.are	standing	99	0	-	east		A sealed starvault //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.  An iron-bound	-	+
+1797539941	cmd	DaBot	55	40210	dungeon.are	standing	99	0	-	east		Alas, you cannot go that way.	-	-
+1797539942	cmd	DaBot	55	40210	dungeon.are	standing	99	0	-	unlock	chest	*Click*	-	-
+1797539942	cmd	DaBot	55	40210	dungeon.are	standing	99	0	-	open	chest	Ok.	-	-
+1797539943	got	DaBot	55	40210	dungeon.are	39820	a Sound dirk	weapon	55	14872110	get	an iron-bound chest
+1797539943	coin	DaBot	55	40210	dungeon.are	+44610000	loot	get	an iron-bound chest	22285271635
+1797539943	cmd	DaBot	55	40210	dungeon.are	standing	99	0	-	get	all chest	You get a Sound dirk from an iron-bound chest. // Not an upgrade: -20% damage per round over Runereaver, a stiletto. // You get 4461 gold coins from an iron-bound chest.	-	-
+1797539944	cmd	DaBot	55	40191	dungeon.are	standing	99	0	-	west		A forgotten shrine //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.  A shrine of pale	-	+
+1797539945	cmd	DaBot	55	40192	dungeon.are	standing	99	0	-	south		A narrow bridge over nothing //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
