@@ -33666,3 +33666,11 @@
 1797534709	cmd	DaBot	55	40179	dungeon.are	standing	99	0	-	dungeon		The Drowned Temple, floor 1 of 4 at level 55 (6/20 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797534709	cmd	DaBot	55	40183	dungeon.are	standing	99	0	-	north		You sweat profusely, and your skin burns. // You hit yourself. [-10] // A stair going down	-	+
 1797534709	cmd	DaBot	55	40183	dungeon.are	standing	99	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Nimue Keeper of Keys! [-196] // Your backstab === OBLITERATES === Nimue Keeper of Keys! [-137] // Your backstab >>> ANNIHILATES <<< Nimue Keeper of Keys! [-221]	-	-
+1797534808	got	DaBot	55	40183	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Nimue Keeper of Keys
+1797534808	got	DaBot	55	40183	dungeon.are	39827	Fine gloves	armor	55	14872110	autoloot	corpse of Nimue Keeper of Keys
+1797534808	coin	DaBot	55	40183	dungeon.are	+1	loot	autoloot	corpse of Nimue Keeper of Keys	20635632241
+1797534808	coin	DaBot	55	40183	dungeon.are	+110	loot	(violence)	corpse of Nimue Keeper of Keys	20635632351
+1797534808	cmd	DaBot	55	40183	dungeon.are	standing	100	0	-	dungeon		The Drowned Temple, floor 1 of 4 at level 55 (7/20 cleared), 117 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797534810	cmd	DaBot	55	40190	dungeon.are	standing	100	0	-	down		Found for you: a Champion's armband of the Fox. // About the same as a Keen bracer. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797534811	cmd	DaBot	55	40190	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797534813	cmd	DaBot	55	40191	dungeon.are	standing	100	0	-	north		A Healing Room //   Strands of black weed hang from the ceiling, dripping.  The walls are // crusted with barnacles and pale coral.  This is a healing room.  Nothing	-	+
