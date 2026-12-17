@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797543017
+LogO 1797543045
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 165193
+Plyd 165221
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 400 1000 55
 MeleeRatio 1852 1000
 Scro 22
 Room 39800
-Dungeon 0 1797542329 20804 1600 817
+Dungeon 108 1797544245 20804 1600 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 19
@@ -95,10 +95,10 @@ DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 2
 HMV  1777 1876 1612 1612 564 564
-NewGold 7509
-NewPlat 23274
-NewCopp 7731
-NewSilv 4
+NewGold 61
+NewPlat 23793
+NewCopp 63
+NewSilv 81
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -198,7 +198,7 @@ AchCount dungeon-floors 144
 AchCount dungeon-bosses 63
 AchCount dungeon-epics 13
 AchCount dungeon-legendaries 6
-AchCount gems-combined 55
+AchCount gems-combined 57
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1424519770 1674073230 2101590810 ~
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797543017
+LastOut  1797543045
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -257,7 +257,7 @@ Hit   50
 Dam   63
 ACs 10 10 10 10
 Attr 20 13 13 18 19 9
-AMod 19 10 10 10 13 0
+AMod 19 10 10 12 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -5366,27 +5366,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name cuff breas magic~
-ShD  a cuff of Breas~
-Desc A cuff of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 53 -1 24 13 0 0
-Affect -1 53 -1 -8 17 0 0
-ExDe cuff breas magic provenance~ a cuff of Breas, item level 53.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519392000.
-~
-End
-
-#O
 Vnum 39820
 Nest 0
 Name hollowedge whip rare~
@@ -8265,16 +8244,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -8811,16 +8780,6 @@ ExDe ravencrown hood rare provenance~ Ravencrown, a hood, item level 55.
 End
 
 #O
-Vnum 39916
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -9232,59 +9191,6 @@ ExDe bloodtread sabatons rare provenance~ Bloodtread sabatons, item level 55.
 End
 
 #O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name keen hatchet oak magic~
-ShD  a Keen hatchet of the Oak~
-Desc A Keen hatchet of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  5 5 10 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 34 13 0 0
-ExDe keen hatchet oak magic provenance~ a Keen hatchet of the Oak, item level 55.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 1 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541172000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name stout mantle branani magic~
-ShD  a Stout mantle of Branani~
-Desc A Stout mantle of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-Affect -1 55 -1 -3 24 0 0
-Affect -1 55 -1 34 13 0 0
-ExDe stout mantle branani magic provenance~ a Stout mantle of Branani, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541178000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -9297,52 +9203,6 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name battleworn circlet junk~
-ShD  a Battleworn circlet~
-Desc A Battleworn circlet lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe battleworn circlet junk provenance~ a Battleworn circlet, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541247000.
-~
-End
-
-#O
-Vnum 39916
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name plain stiletto common~
-ShD  a Plain stiletto~
-Desc A Plain stiletto lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  2 5 10 2 0
-ExDe plain stiletto common provenance~ a Plain stiletto, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541337000.
-~
 End
 
 #O
@@ -9383,7 +9243,7 @@ Cost 29744220
 Cond 100
 Repd 0
 Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 27 -1 2 2 0 0
 Affect -1 55 -1 -11 17 0 0
 Affect -1 55 -1 2 1 0 0
 ExDe warding bracer bear magic provenance~ a Warding bracer of the Bear, item level 55.
@@ -9405,46 +9265,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name rusted leggings junk~
-ShD  Rusted leggings~
-Desc Rusted leggings lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe rusted leggings junk provenance~ Rusted leggings, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541581000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name warding torc bear magic~
-ShD  a Warding torc of the Bear~
-Desc A Warding torc of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 -11 17 0 0
-Affect -1 55 -1 2 1 0 0
-ExDe warding torc bear magic provenance~ a Warding torc of the Bear, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541608000.
-~
 End
 
 #O
@@ -9478,103 +9298,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name stout knife magic~
-ShD  a Stout knife~
-Desc A Stout knife lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  2 5 12 2 0
-Affect -1 55 -1 34 13 0 0
-ExDe stout knife magic provenance~ a Stout knife, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541665000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name superior armband hawk magic~
-ShD  a Superior armband of the Hawk~
-Desc A Superior armband of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 1 2 0 0
-ExDe superior armband hawk magic provenance~ a Superior armband of the Hawk, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541683000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name cracked torc junk~
-ShD  a Cracked torc~
-Desc A Cracked torc lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe cracked torc junk provenance~ a Cracked torc, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541743000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound sandals common~
-ShD  Sound sandals~
-Desc Sound sandals lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound sandals common provenance~ Sound sandals, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541761000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name cracked sleeves junk~
-ShD  Cracked sleeves~
-Desc Cracked sleeves lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe cracked sleeves junk provenance~ Cracked sleeves, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541902000.
-~
-End
-
-#O
 Vnum 39926
 Nest 0
 Wear -1
@@ -9582,61 +9305,6 @@ Lev  36
 Cost 3857112
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name plain whip common~
-ShD  a Plain whip~
-Desc A Plain whip lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  7 5 9 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain whip common provenance~ a Plain whip, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541932000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name cracked sash junk~
-ShD  a Cracked sash~
-Desc A Cracked sash lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe cracked sash junk provenance~ a Cracked sash, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541944000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine sabatons common~
-ShD  Fine sabatons~
-Desc Fine sabatons lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine sabatons common provenance~ Fine sabatons, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542061000.
-~
 End
 
 #O
@@ -9665,24 +9333,6 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name plain sabatons common~
-ShD  Plain sabatons~
-Desc Plain sabatons lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain sabatons common provenance~ Plain sabatons, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542151000.
-~
-End
-
-#O
 Vnum 39831
 Nest 0
 Name grimbinding belt rare~
@@ -9705,24 +9355,6 @@ ExDe grimbinding belt rare provenance~ Grimbinding, a belt, item level 55.
 End
 
 #O
-Vnum 39820
-Nest 0
-Name sound sabre common~
-ShD  a Sound sabre~
-Desc A Sound sabre lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  1 5 8 3 0
-ExDe sound sabre common provenance~ a Sound sabre, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542202000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -9768,52 +9400,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name sound longsword common~
-ShD  a Sound longsword~
-Desc A Sound longsword lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  1 5 9 3 0
-ExDe sound longsword common provenance~ a Sound longsword, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542406000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name frayed pendant junk~
-ShD  a Frayed pendant~
-Desc A Frayed pendant lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe frayed pendant junk provenance~ a Frayed pendant, item level 55.
-Quality: junk; made for a cleric.
-Found by DaBot on floor 4 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542427000.
-~
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -9841,45 +9427,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name frayed sash junk~
-ShD  a Frayed sash~
-Desc A Frayed sash lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe frayed sash junk provenance~ a Frayed sash, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542408000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name armguards breas magic~
-ShD  armguards of Breas~
-Desc Armguards of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 55 -1 -8 17 0 0
-Affect -1 55 -1 25 13 0 0
-ExDe armguards breas magic provenance~ armguards of Breas, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542755000.
-~
 End
 
 #O
@@ -9910,48 +9457,6 @@ Cond 100
 Repd 0
 Val  55 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name hood bear magic~
-ShD  a hood of the Bear~
-Desc A hood of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 2 1 0 0
-ExDe hood bear magic provenance~ a hood of the Bear, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542887000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name warding band fox magic~
-ShD  a Warding band of the Fox~
-Desc A Warding band of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-Affect -1 55 -1 2 2 0 0
-Affect -1 55 -1 -11 17 0 0
-ExDe warding band fox magic provenance~ a Warding band of the Fox, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542998000.
-~
 End
 
 #O
