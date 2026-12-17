@@ -30459,3 +30459,25 @@
 1797523993	cmd	DaBot	54	40025	dungeon.are	standing	98	0	-	north		A stair going down //   Cold water swirls about your knees, smelling of salt and rot.  Shells // crunch underfoot among the bones of drowned things.  Worn steps lead down	-	+
 1797523995	cmd	DaBot	54	40025	dungeon.are	standing	98	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Pellam the Unsleeping! [-160] // Your backstab === OBLITERATES === Pellam the Unsleeping! [-128] // Your backstab <<< ERADICATES >>> Pellam the Unsleeping! [-195]	-	-
 1797524036	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=34 mobs_fought=34 secs=900
+1797524068	got	DaBot	54	40025	dungeon.are	39824	a Sound coif	armor	54	14601708	autoloot	corpse of Pellam the Unsleeping
+1797524068	coin	DaBot	54	40025	dungeon.are	+1	loot	autoloot	corpse of Pellam the Unsleeping	16899833738
+1797524068	coin	DaBot	54	40025	dungeon.are	+108	loot	(violence)	corpse of Pellam the Unsleeping	16899833846
+1797524069	cmd	DaBot	54	40025	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 54 (19/22 cleared), 114 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 2219 experience, 16 quest points.	-	+
+1797524070	cmd	DaBot	54	40030	dungeon.are	standing	100	0	-	down		Found for you: a Cracked ring. // Not an upgrade: -2% damage per round over Wrathcoil, a signet. // Found for you: a Sturdy ring.	-	+
+1797524071	cmd	DaBot	54	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797524073	cmd	DaBot	54	40031	dungeon.are	standing	100	0	-	east		A forgotten shrine //   Strands of black weed hang from the ceiling, dripping.  A broken statue // lies on its side, half sunk in silt.  A shrine of pale stone glows	-	+
+1797524074	cmd	DaBot	54	40031	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1797524076	cmd	DaBot	54	40031	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the kraken! [-286] // Your backstab >>> ANNIHILATES <<< the kraken! [-207] // Your backstab *** DEVASTATES *** the kraken! [-79]	-	-
+1797524083	coin	DaBot	54	40031	dungeon.are	+14600000	loot	autoloot	corpse of the kraken	16914433846
+1797524083	coin	DaBot	54	40031	dungeon.are	+2	loot	autoloot	corpse of the kraken	16914433848
+1797524083	coin	DaBot	54	40031	dungeon.are	+108	loot	(violence)	corpse of the kraken	16914433956
+1797524084	cmd	DaBot	54	40031	dungeon.are	standing	99	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 54 (1/19 cleared), 113 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1797524085	cmd	DaBot	54	40032	dungeon.are	standing	99	0	-	north		A half-sunken colonnade //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.	-	+
+1797524086	cmd	DaBot	54	40032	dungeon.are	standing	99	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a giant crab! [-209] // Your backstab <<< ERADICATES >>> a giant crab! [-191] // Your backstab >>> ANNIHILATES <<< a giant crab! [-217]	-	-
+1797524092	coin	DaBot	54	40032	dungeon.are	+14600000	loot	autoloot	corpse of a giant crab	16929033956
+1797524092	coin	DaBot	54	40032	dungeon.are	+2	loot	autoloot	corpse of a giant crab	16929033958
+1797524092	coin	DaBot	54	40032	dungeon.are	+102	loot	(violence)	corpse of a giant crab	16929034060
+1797524093	cmd	DaBot	54	40032	dungeon.are	standing	98	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 54 (2/19 cleared), 113 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1797524094	cmd	DaBot	54	40033	dungeon.are	standing	98	0	-	east		A Healing Room //   Cold water swirls about your knees, smelling of salt and rot.  The walls // are crusted with barnacles and pale coral.  This is a healing room.	-	+
+1797524095	cmd	DaBot	54	40034	dungeon.are	standing	98	0	-	south		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797524096	cmd	DaBot	54	40034	dungeon.are	standing	98	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a giant eel! [-166] // Your backstab >>> ANNIHILATES <<< a giant eel! [-231] // Your backstab <<< ERADICATES >>> a giant eel! [-170]	-	-
