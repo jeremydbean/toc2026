@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797547594
+LogO 1797547670
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 169770
+Plyd 169846
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1327 1000 55
-MeleeRatio 1790 1000
+SkillDamage 1412 1000 55
+MeleeRatio 1888 1000
 Scro 22
 Room 39800
 Dungeon 110 1797547694 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 4
 DMastery drowned 4
 DMastery jungle 2
-HMV  1836 1876 1612 1612 564 564
+HMV  1876 1876 1612 1612 564 564
 NewGold 96
 NewPlat 25255
-NewCopp 3234
+NewCopp 3882
 NewSilv 31
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4282
+AchKills 4288
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797547594
+LastOut  1797547670
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  55   9   4  19          0          0
-AffD 'bless'  55   9   7  18          0          0
-AffD 'haste'  55  58   4   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'bless'  55   8   4  19          0          0
+AffD 'bless'  55   8   7  18          0          0
+AffD 'haste'  54  57   4   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -10330,6 +10330,100 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name frayed leggings junk~
+ShD  Frayed leggings~
+Desc Frayed leggings lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe frayed leggings junk provenance~ Frayed leggings, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797547605000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39924
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name moth-eaten gloves junk~
+ShD  Moth-eaten gloves~
+Desc Moth-eaten gloves lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe moth-eaten gloves junk provenance~ Moth-eaten gloves, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797547647000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sound girdle common~
+ShD  a Sound girdle~
+Desc A Sound girdle lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe sound girdle common provenance~ a Sound girdle, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797547665000.
+~
 End
 
 #STASH
