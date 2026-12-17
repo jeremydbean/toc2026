@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797535662
+LogO 1797535726
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 158056
+Plyd 158120
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 971 1000 55
-MeleeRatio 1534 1000
+SkillDamage 709 1000 55
+MeleeRatio 1719 1000
 Scro 22
 Room 39800
 Dungeon 103 1797535817 20804 1326 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1893 1893 1612 1612 564 564
-NewGold 8985
+HMV  1796 1893 1612 1612 564 564
+NewGold 13446
 NewPlat 20635
-NewCopp 4973
+NewCopp 5309
 NewSilv 15
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3893
+AchKills 3896
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797535662
+LastOut  1797535726
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -253,9 +253,9 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -6
 Alig  -1000
-Hit   31
-Dam   59
-ACs 26 26 26 26
+Hit   34
+Dam   62
+ACs 16 16 16 16
 Attr 13 13 13 13 13 9
 AMod 17 10 10 11 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -321,9 +321,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  54   1   0   0          0          0
-AffD 'haste'  37  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'poison'  53   0   0   0          0          0
+AffD 'haste'  37  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -8548,6 +8548,68 @@ Val  2 5 7 2 0
 ExDe frayed dirk junk provenance~ a Frayed dirk, item level 55.
 Quality: junk; made for a thief.
 Found by DaBot on floor 4 of The Drowned Temple (run 103), 2026-12-17; serial 1797535595000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name armguards breas magic~
+ShD  armguards of Breas~
+Desc Armguards of Breas lie here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+Affect -1 55 -1 -8 17 0 0
+Affect -1 55 -1 25 13 0 0
+ExDe armguards breas magic provenance~ armguards of Breas, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Drowned Temple (run 103), 2026-12-17; serial 1797535667000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sturdy mantle common~
+ShD  a Sturdy mantle~
+Desc A Sturdy mantle lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of The Drowned Temple (run 103), 2026-12-17; serial 1797535467000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name warding buckler valhalla magic~
+ShD  a Warding buckler of Valhalla~
+Desc A Warding buckler of Valhalla lies here.~
+ExtF 64
+Wear 11
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 -10 17 0 0
+Affect -1 55 -1 3 19 0 0
+Affect -1 55 -1 3 18 0 0
+ExDe warding buckler valhalla magic provenance~ a Warding buckler of Valhalla, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Drowned Temple (run 103), 2026-12-17; serial 1797535724000.
 ~
 End
 
