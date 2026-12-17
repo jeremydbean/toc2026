@@ -59607,3 +59607,11 @@
 1797468566	item	DaBot	27	40043	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797468567	cmd	DaBot	27	40038	dungeon.are	standing	78	0	-	west		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  A cold // wind breathes out of a crack too narrow to follow.	-	+
 1797468568	cmd	DaBot	27	40038	dungeon.are	standing	78	0	-	backstab	foe	Your backstab MUTILATES the monstrous snake! [-37] // Your backstab wounds the monstrous snake. [-17] // Your backstab decimates the monstrous snake! [-28]	-	-
+1797468590	level	DaBot	28	40038	dungeon.are	27	28	T	1	64478	502	(violence)
+1797468590	got	DaBot	28	40038	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the monstrous snake
+1797468590	coin	DaBot	28	40038	dungeon.are	+2	loot	autoloot	corpse of the monstrous snake	12683281372
+1797468590	coin	DaBot	28	40038	dungeon.are	+52	loot	(violence)	corpse of the monstrous snake	12683281424
+1797468590	cmd	DaBot	28	40038	dungeon.are	standing	76	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (4/20 cleared), 111 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468590	cmd	DaBot	28	40038	dungeon.are	standing	76	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797468591	cmd	DaBot	28	40040	dungeon.are	standing	76	0	-	north		A cave of dripping stone //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797468592	cmd	DaBot	28	40040	dungeon.are	standing	76	0	-	backstab	foe	Your backstab scratches The cave fisher. [-2] // Your backstab wounds The cave fisher. [-18] // Your backstab misses The cave fisher. [-0]	-	-
