@@ -32420,3 +32420,30 @@
 1797530707	cmd	DaBot	55	40064	dungeon.are	standing	100	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // You feel righteous. // You can't move any faster!	-	+
 1797530708	cmd	DaBot	55	40068	dungeon.are	standing	100	0	-	south		A den strewn with gnawed bones //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.	-	+
 1797530709	cmd	DaBot	55	40068	dungeon.are	standing	100	0	-	kill	foe	A goblin captain dodges your attack. // Your slash ^^^ DESTROYS ^^^ a goblin captain! [-83] // A goblin captain parries your attack.	-	+
+1797530727	got	DaBot	55	40068	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of a goblin captain
+1797530727	coin	DaBot	55	40068	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	19114581394
+1797530727	coin	DaBot	55	40068	dungeon.are	+102	loot	(violence)	corpse of a goblin captain	19114581496
+1797530727	cmd	DaBot	55	40068	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (15/22 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 34 quest points.	-	+
+1797530728	cmd	DaBot	55	40068	dungeon.are	standing	99	0	-	unlock	east	*Click*	-	-
+1797530728	cmd	DaBot	55	40068	dungeon.are	standing	99	0	-	open	east	Ok.	-	-
+1797530728	cmd	DaBot	55	40074	dungeon.are	standing	99	0	-	east		A sealed hoard-hole //   The ceiling drops so low here that you must stoop.  A cold wind breathes // out of a crack too narrow to follow.  A chest sits on a ledge, half	-	+
+1797530730	cmd	DaBot	55	40074	dungeon.are	standing	99	0	-	unlock	chest	*Click*	-	-
+1797530730	cmd	DaBot	55	40074	dungeon.are	standing	99	0	-	open	chest	Ok.	-	-
+1797530730	got	DaBot	55	40074	dungeon.are	39827	Grim gauntlets of the Hawk	armor	55	29744220	get	an iron-bound chest
+1797530730	coin	DaBot	55	40074	dungeon.are	+44610000	loot	get	an iron-bound chest	19159191496
+1797530730	cmd	DaBot	55	40074	dungeon.are	standing	99	0	-	get	all chest	You get Grim gauntlets of the Hawk from an iron-bound chest. // Not an upgrade: -4% damage per round over Ravengrip gloves. // You get 4461 gold coins from an iron-bound chest.	-	-
+1797530732	cmd	DaBot	55	40068	dungeon.are	standing	99	0	-	west		A den strewn with gnawed bones //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797530733	cmd	DaBot	55	40073	dungeon.are	standing	99	0	-	west		A glittering crystal pocket //   Old bones lie in a heap, cracked open for the marrow.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797530735	cmd	DaBot	55	40079	dungeon.are	standing	99	0	-	west		A bat-haunted gallery //   Loose stones shift underfoot, and the sound echoes away.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797530736	cmd	DaBot	55	40073	dungeon.are	standing	99	0	-	east		A glittering crystal pocket //   Old bones lie in a heap, cracked open for the marrow.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797530737	cmd	DaBot	55	40068	dungeon.are	standing	99	0	-	east		A den strewn with gnawed bones //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797530738	cmd	DaBot	55	40064	dungeon.are	standing	99	0	-	north		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.  A faint draught stirs along one	-	+
+1797530740	cmd	DaBot	55	40060	dungeon.are	standing	99	0	-	north		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.  The way you came in is a slope of loose	-	+
+1797530741	cmd	DaBot	55	40063	dungeon.are	standing	99	0	-	west		A Healing Room //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.  This is a healing room.  Nothing	-	+
+1797530742	cmd	DaBot	55	40067	dungeon.are	standing	99	0	-	west		A low winding tunnel //   Veins of pale quartz catch what little light there is.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797530743	cmd	DaBot	55	40067	dungeon.are	standing	99	0	-	kill	foe	An iron golem parries your attack. // Your slash *** DEMOLISHES *** An iron golem! [-59] // Your slash === OBLITERATES === An iron golem! [-149]	-	-
+1797530754	coin	DaBot	55	40067	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19159191498
+1797530754	coin	DaBot	55	40067	dungeon.are	+104	loot	(violence)	corpse of An iron golem	19159191602
+1797530754	cmd	DaBot	55	40067	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (16/22 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 34 quest points.	-	+
+1797530755	cmd	DaBot	55	40070	dungeon.are	standing	100	0	-	west		A chamber of fallen rock //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797530756	cmd	DaBot	55	40070	dungeon.are	standing	100	0	-	kill	foe	Your slash >>> ANNIHILATES <<< An iron golem! [-231] // An iron golem parries your attack. // Your slash misses An iron golem. [-0]	-	-
