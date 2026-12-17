@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797537117
+LogO 1797537174
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 159511
+Plyd 159568
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1860 1000 55
-MeleeRatio 1742 1000
+SkillDamage 1893 1000 55
+MeleeRatio 1797 1000
 Scro 22
 Room 39800
 Dungeon 104 1797537272 20804 1396 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1651 1893 1612 1612 564 564
+HMV  1706 1893 1612 1612 564 564
 NewGold 4524
 NewPlat 21215
-NewCopp 5638
+NewCopp 5744
 NewSilv 8
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3954
+AchKills 3955
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797537117
+LastOut  1797537174
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  29  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  28  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -8880,6 +8880,25 @@ Cond 100
 Repd 0
 Val  55 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name fine coif common~
+ShD  a Fine coif~
+Desc A Fine coif lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  19 19 19 19 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine coif common provenance~ a Fine coif, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797537127000.
+~
 End
 
 #STASH
