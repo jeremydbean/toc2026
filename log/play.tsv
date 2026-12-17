@@ -30061,3 +30061,15 @@
 1797522725	cmd	DaBot	53	40211	dungeon.are	standing	100	0	-	backstab	foe	Your backstab DISEMBOWELS Leofric the Ashen! [-43] // Your backstab <<< ERADICATES >>> Leofric the Ashen! [-156] // Your backstab >>> ANNIHILATES <<< Leofric the Ashen! [-222]	-	-
 1797522736	item	DaBot	53	40211	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797522736	item	DaBot	53	40211	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797522819	got	DaBot	53	40211	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Leofric the Ashen
+1797522819	got	DaBot	53	40211	dungeon.are	39828	Grim sleeves of the Hawk	armor	53	28662612	autoloot	corpse of Leofric the Ashen
+1797522819	got	DaBot	53	40211	dungeon.are	39913	a clear emerald	treasure	18	367488	autoloot	corpse of Leofric the Ashen
+1797522819	coin	DaBot	53	40211	dungeon.are	+1	loot	autoloot	corpse of Leofric the Ashen	16433512087
+1797522819	coin	DaBot	53	40211	dungeon.are	+106	loot	(violence)	corpse of Leofric the Ashen	16433512193
+1797522819	cmd	DaBot	53	40211	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 53 (15/18 cleared), 109 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 4147 experience, 38 quest points.	-	+
+1797522820	cmd	DaBot	53	40220	dungeon.are	standing	100	0	-	down		Found for you: a Cracked ring. // Not an upgrade: -2% damage per round over Wrathcoil, a signet. // Found for you: Oakcinch, a sash.	-	+
+1797522822	cmd	DaBot	53	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797522823	cmd	DaBot	53	40238	dungeon.are	standing	100	0	-	east		A Healing Room //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.  This is a healing	-	+
+1797522824	cmd	DaBot	53	40220	dungeon.are	standing	100	0	-	west		The edge of the rift //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.  The way	-	+
+1797522826	cmd	DaBot	53	40235	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   Shards of rock hang in the air, turning slowly, never falling.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797522827	cmd	DaBot	53	40234	dungeon.are	standing	100	0	-	north		A hall of upside-down pillars //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
