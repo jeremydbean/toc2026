@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797467381
+LogO 1797467424
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 89924
+Plyd 89967
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 149 285 25
-MeleeRatio 1336 285
+SkillDamage 116 288 25
+MeleeRatio 1348 288
 Scro 22
 Room 39800
 Dungeon 81 1797467707 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  432 534 699 794 354 354
+HMV  456 534 703 794 354 354
 NewGold 75
 NewPlat 12671
-NewCopp 1913
+NewCopp 2051
 NewSilv 78
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2637
+AchKills 2640
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797467381
+LastOut  1797467424
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2675
-Exp  58550
+Exp  58883
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -245,11 +245,11 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -3
 Alig  -1000
-Hit   11
-Dam   7
-ACs 40 40 40 40
+Hit   10
+Dam   8
+ACs 31 31 31 31
 Attr 13 13 13 13 13 9
-AMod 1 10 11 8 10 0
+AMod 1 10 11 7 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -316,8 +316,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   8  55   0   0        128          0
-AffD 'haste'   5  55   3   2    2097152          0
+AffD 'sanctuary'   8  54   0   0        128          0
+AffD 'haste'   5  54   3   2    2097152          0
 End
 
 #O
@@ -3820,7 +3820,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 40 0 0
+Val  0 0 39 0 0
 End
 
 #O
@@ -5098,7 +5098,7 @@ Name keen jerkin draga magic~
 ShD  a Keen jerkin of Draga~
 Desc A Keen jerkin of Draga lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  16
 Cost 163328
 Cond 100
@@ -6181,6 +6181,93 @@ ExDe fine gloves common provenance~ Fine gloves, item level 25.
 Quality: common; made for a thief.
 Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467364000.
 ~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name sturdy band common~
+ShD  a Sturdy band~
+Desc A Sturdy band lies here.~
+Wear -1
+Lev  25
+Cost 255200
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe sturdy band common provenance~ a Sturdy band, item level 25.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467385000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  25
+Cost 127600
+Cond 100
+Repd 0
+Val  25 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name plain gauntlets common~
+ShD  Plain gauntlets~
+Desc Plain gauntlets lie here.~
+Wear -1
+Lev  25
+Cost 255200
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain gauntlets common provenance~ Plain gauntlets, item level 25.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467397000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name robe draga magic~
+ShD  a robe of Draga~
+Desc A robe of Draga lies here.~
+ExtF 64
+Wear 5
+Lev  25
+Cost 510400
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+Affect -1 25 -1 2 19 0 0
+ExDe robe draga magic provenance~ a robe of Draga, item level 25.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467421000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  25
+Cost 127600
+Cond 100
+Repd 0
+Val  25 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH

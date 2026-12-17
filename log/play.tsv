@@ -59098,3 +59098,22 @@
 1797467399	cmd	DaBot	25	40232	dungeon.are	standing	82	0	-	east		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
 1797467400	cmd	DaBot	25	40231	dungeon.are	standing	82	0	-	south		A guardroom //   Somewhere a dog barks, and somebody curses it into silence.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
 1797467401	cmd	DaBot	25	40231	dungeon.are	standing	82	0	-	kill	foe	Your stab wounds the thief. [-19] // Your stab scratches the thief. [-2] // Your stab scratches the thief. [-3]	-	-
+1797467421	got	DaBot	25	40231	dungeon.are	39823	a robe of Draga	armor	25	510400	autoloot	corpse of the thief
+1797467421	got	DaBot	25	40231	dungeon.are	39837	a mana draught	potion	25	127600	autoloot	corpse of the thief
+1797467421	coin	DaBot	25	40231	dungeon.are	+2	loot	autoloot	corpse of the thief	12671759807
+1797467421	coin	DaBot	25	40231	dungeon.are	+44	loot	(violence)	corpse of the thief	12671759851
+1797467422	cmd	DaBot	25	40231	dungeon.are	standing	83	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 24 (17/20 cleared), 105 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797467422	cmd	DaBot	25	40231	dungeon.are	standing	83	0	-	wear	'robe draga'	You stop using a Keen jerkin of Draga. // You wear a robe of Draga on your body.	-	-
+1797467423	cmd	DaBot	25	40230	dungeon.are	standing	83	0	-	east		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797467424	cmd	DaBot	25	40231	dungeon.are	standing	85	0	-	west		A guardroom //   Somewhere a dog barks, and somebody curses it into silence.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1797467425	cmd	DaBot	25	40231	dungeon.are	standing	85	0	-	unlock	west	*Click*	-	-
+1797467425	cmd	DaBot	25	40231	dungeon.are	standing	85	0	-	open	west	Ok.	-	-
+1797467426	cmd	DaBot	25	40244	dungeon.are	standing	85	0	-	west		A locked strongroom //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.  An	-	+
+1797467427	cmd	DaBot	25	40244	dungeon.are	standing	85	0	-	unlock	chest	*Click*	-	-
+1797467427	cmd	DaBot	25	40244	dungeon.are	standing	85	0	-	open	chest	Ok.	-	-
+1797467428	got	DaBot	25	40244	dungeon.are	39932	a cut topaz	treasure	12	183744	get	an iron-bound chest
+1797467428	got	DaBot	25	40244	dungeon.are	39823	Boneshroud, a robe	armor	24	979968	get	an iron-bound chest
+1797467428	coin	DaBot	25	40244	dungeon.are	+734900	loot	get	an iron-bound chest	12672494751
+1797467428	cmd	DaBot	25	40244	dungeon.are	standing	85	0	-	get	all chest	You get a cut topaz from an iron-bound chest. // You get Boneshroud, a robe from an iron-bound chest. // Upgrade: +7% damage per round over a robe of Draga (+1 hidden).	-	+
+1797467428	cmd	DaBot	25	40244	dungeon.are	standing	85	0	-	wear	'boneshroud robe'	You stop using a robe of Draga. // You wear Boneshroud, a robe on your body.	-	-
+1797467429	cmd	DaBot	25	40231	dungeon.are	standing	82	0	-	east		A guardroom //   Somewhere a dog barks, and somebody curses it into silence.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
