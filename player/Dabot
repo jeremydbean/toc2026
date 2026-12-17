@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797541726
+LogO 1797541793
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 163902
+Plyd 163969
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 772 1000 55
-MeleeRatio 1992 1000
+SkillDamage 778 1000 55
+MeleeRatio 1875 1000
 Scro 22
 Room 39800
 Dungeon 107 1797542329 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1857 1876 1612 1612 564 564
-NewGold 74
+HMV  1876 1876 1612 1612 564 564
+NewGold 3048
 NewPlat 23274
-NewCopp 2975
+NewCopp 3405
 NewSilv 4
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4094
+AchKills 4098
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797541726
+LastOut  1797541793
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'haste'  14  56   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'  14  55   3   2    2097152          0
 End
 
 #O
@@ -9514,6 +9514,43 @@ Affect -1 55 -1 1 2 0 0
 ExDe superior armband hawk magic provenance~ a Superior armband of the Hawk, item level 55.
 Quality: magic; made for a thief.
 Found by DaBot on floor 2 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541683000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name cracked torc junk~
+ShD  a Cracked torc~
+Desc A Cracked torc lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe cracked torc junk provenance~ a Cracked torc, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541743000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sound sandals common~
+ShD  Sound sandals~
+Desc Sound sandals lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound sandals common provenance~ Sound sandals, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541761000.
 ~
 End
 
