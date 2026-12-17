@@ -31884,3 +31884,15 @@
 1797528871	got	DaBot	55	40169	dungeon.are	39833	a Keen signet of Valhalla	armor	55	29744220	autoloot	corpse of Leofric the Iron Warden
 1797528871	coin	DaBot	55	40169	dungeon.are	+1	loot	autoloot	corpse of Leofric the Iron Warden	18696793647
 1797528871	coin	DaBot	55	40169	dungeon.are	+110	loot	(violence)	corpse of Leofric the Iron Warden	18696793757
+1797528871	cmd	DaBot	55	40169	dungeon.are	standing	91	0	-	dungeon		The Forgotten Foundry, floor 1 of 4 at level 55 (9/18 cleared), 116 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797528871	cmd	DaBot	55	40169	dungeon.are	standing	91	0	-	wear	'keen signet valhalla'	You stop using a Grim band of the Hawk. // You wear a Keen signet of Valhalla on your left finger.	-	-
+1797528871	cmd	DaBot	55	40169	dungeon.are	standing	91	1	-	wear	'keen signet valhalla'	You do not have that item.	-	-
+1797528872	cmd	DaBot	55	40190	dungeon.are	standing	91	0	-	down		Found for you: Fine sleeves. // Not an upgrade: -2% damage per round over Grim vambraces of the Oak. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hal	-	+
+1797528873	cmd	DaBot	55	40190	dungeon.are	standing	91	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797528875	cmd	DaBot	55	40191	dungeon.are	standing	91	0	-	east		A hall of cold anvils //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Bellows the size of a house sag against the wall, their leather	-	+
+1797528876	cmd	DaBot	55	40191	dungeon.are	standing	91	0	-	backstab	foe	Your backstab === OBLITERATES === A Cinder Stalker! [-134] // Your backstab <<< ERADICATES >>> A Cinder Stalker! [-157] // Your backstab does UNSPEAKABLE things to A Cinder Stalker! [-267]	-	-
+1797528892	coin	DaBot	55	40191	dungeon.are	+2	loot	autoloot	corpse of A Cinder Stalker	18696793759
+1797528892	coin	DaBot	55	40191	dungeon.are	+106	loot	(violence)	corpse of A Cinder Stalker	18696793865
+1797528892	cmd	DaBot	55	40191	dungeon.are	standing	92	0	-	dungeon		The Forgotten Foundry, floor 2 of 4 at level 55 (1/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797528893	cmd	DaBot	55	40192	dungeon.are	standing	92	0	-	east		A cart-track tunnel //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797528894	cmd	DaBot	55	40192	dungeon.are	standing	92	0	-	kill	foe	A Cinder Stalker dodges your attack. // A Cinder Stalker dodges your attack. // Your slash ^^^ DESTROYS ^^^ A Cinder Stalker! [-95]	-	+
