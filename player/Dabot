@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797525038
+LogO 1797525112
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 147432
+Plyd 147506
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 571 1000 54
-MeleeRatio 1817 1000
+SkillDamage 727 1000 54
+MeleeRatio 1636 1000
 Scro 22
 Room 39800
 Dungeon 96 1797524863 20804 647 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1610 1905 1584 1584 557 557
+HMV  1579 1905 1584 1584 557 557
 NewGold 43883
 NewPlat 16899
-NewCopp 6706
+NewCopp 7338
 NewSilv 139
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3486
+AchKills 3492
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797525038
+LastOut  1797525112
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1900
-Exp  174361
+Exp  174961
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  53  58   3   2    2097152          0
-AffD 'bless'  46  23  -6  24          0          0
-AffD 'bless'  47  23   6  18          0          0
-AffD 'sanctuary'  10  58   0   0        128          0
+AffD 'haste'  53  57   3   2    2097152          0
+AffD 'bless'  45  22  -6  24          0          0
+AffD 'bless'  47  22   6  18          0          0
+AffD 'sanctuary'  10  57   0   0        128          0
 End
 
 #O
@@ -1530,7 +1530,7 @@ ExtF 64
 Wear 15
 Lev  11
 Cost 112288
-Cond 89
+Cond 88
 Repd 0
 Affect -1 11 -1 1 18 0 0
 ExDe keen bracer magic provenance~ a Keen bracer, item level 11.
@@ -6965,6 +6965,87 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name battleworn hood junk~
+ShD  a Battleworn hood~
+Desc A Battleworn hood lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe battleworn hood junk provenance~ a Battleworn hood, item level 54.
+Quality: junk; made for a necromancer.
+Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797525057000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name rusted ring junk~
+ShD  a Rusted ring~
+Desc A Rusted ring lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe rusted ring junk provenance~ a Rusted ring, item level 54.
+Quality: junk; made for a thief.
+Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797525072000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
