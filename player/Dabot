@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797539599
+LogO 1797539646
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 161775
+Plyd 161822
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 699 1000 55
-MeleeRatio 1549 1000
+SkillDamage 1022 1000 55
+MeleeRatio 1601 1000
 Scro 22
 Room 39800
 Dungeon 106 1797540752 20804 1493 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1600 1900 1612 1612 560 564
+HMV  1686 1900 1612 1612 564 564
 NewGold 65
 NewPlat 22240
-NewCopp 222
+NewCopp 542
 NewSilv 97
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4002
+AchKills 4005
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797539599
+LastOut  1797539646
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'haste'  18  59   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  18  58   3   2    2097152          0
 End
 
 #O
@@ -8836,6 +8836,72 @@ Lev  36
 Cost 3857112
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name frayed coif junk~
+ShD  a Frayed coif~
+Desc A Frayed coif lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe frayed coif junk provenance~ a Frayed coif, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Starless Reach (run 106), 2026-12-17; serial 1797539610000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sound stiletto common~
+ShD  a Sound stiletto~
+Desc A Sound stiletto lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  2 5 11 2 0
+ExDe sound stiletto common provenance~ a Sound stiletto, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Starless Reach (run 106), 2026-12-17; serial 1797539619000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
