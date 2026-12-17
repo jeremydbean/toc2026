@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797519595
+LogO 1797519668
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 141989
+Plyd 142062
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 622 883 53
-MeleeRatio 1436 883
+SkillDamage 635 886 53
+MeleeRatio 1600 886
 Scro 22
 Room 39800
 Dungeon 93 1797519758 20804 329 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1154 1816 1558 1558 550 550
-NewGold 2904
+HMV  1161 1816 1558 1558 550 550
+NewGold 7203
 NewPlat 15575
-NewCopp 3165
+NewCopp 3485
 NewSilv 60
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3272
+AchKills 3275
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -202,7 +202,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797519595
+LastOut  1797519668
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,7 +214,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1554
-Exp  144124
+Exp  144523
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -250,9 +250,9 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -6
 Alig  -1000
-Hit   26
-Dam   53
-ACs 12 12 12 12
+Hit   22
+Dam   56
+ACs 11 11 11 11
 Attr 13 13 13 13 13 9
 AMod 3 10 10 13 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -318,8 +318,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  35  59   4   2    2097152          0
-AffD 'sanctuary'  28  59   0   0        128          0
+AffD 'haste'  35  58   4   2    2097152          0
+AffD 'sanctuary'  28  58   0   0        128          0
 End
 
 #O
@@ -5047,7 +5047,7 @@ Name ravenstride sandals rare~
 ShD  Ravenstride sandals~
 Desc Ravenstride sandals lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  52
 Cost 56243616
 Cond 100
@@ -5696,6 +5696,29 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name grim sandals valhalla magic~
+ShD  Grim sandals of Valhalla~
+Desc Grim sandals of Valhalla lie here.~
+ExtF 64
+Wear 8
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 3 19 0 0
+Affect -1 53 -1 2 19 0 0
+Affect -1 53 -1 2 18 0 0
+ExDe grim sandals valhalla magic provenance~ Grim sandals of Valhalla, item level 53.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519583001.
+~
 End
 
 #STASH
