@@ -59150,3 +59150,25 @@
 1797519600	coin	DaBot	53	40227	dungeon.are	+2	loot	autoloot	corpse of The First Mate	15604049167
 1797519600	coin	DaBot	53	40227	dungeon.are	+104	loot	(violence)	corpse of The First Mate	15604049271
 1797519600	cmd	DaBot	53	40227	dungeon.are	standing	63	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 53 (2/19 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4286 experience, 38 quest points.	-	+
+1797519601	cmd	DaBot	53	40230	dungeon.are	standing	63	0	-	east		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797519602	cmd	DaBot	53	40230	dungeon.are	standing	63	0	-	backstab	foe	Your backstab MASSACRES An Assassin! [-51] // Your backstab <<< ERADICATES >>> An Assassin! [-176] // Your backstab *** DEMOLISHES *** An Assassin! [-60]	-	-
+1797519624	coin	DaBot	53	40230	dungeon.are	+2	loot	autoloot	corpse of An Assassin	15604049273
+1797519624	coin	DaBot	53	40230	dungeon.are	+106	loot	(violence)	corpse of An Assassin	15604049379
+1797519624	cmd	DaBot	53	40230	dungeon.are	standing	63	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 53 (3/19 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4433 experience, 38 quest points.	-	+
+1797519625	cmd	DaBot	53	40230	dungeon.are	standing	63	0	-	unlock	north	*Click*	-	-
+1797519625	cmd	DaBot	53	40230	dungeon.are	standing	63	0	-	open	north	Ok.	-	-
+1797519626	cmd	DaBot	53	40242	dungeon.are	standing	63	0	-	north		A locked strongroom //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.  An iron-bound chest sits	-	+
+1797519628	cmd	DaBot	53	40242	dungeon.are	standing	63	0	-	unlock	chest	*Click*	-	-
+1797519628	cmd	DaBot	53	40242	dungeon.are	standing	63	0	-	open	chest	Ok.	-	-
+1797519628	got	DaBot	53	40242	dungeon.are	39826	Grim sandals of Valhalla	armor	53	28662612	get	an iron-bound chest
+1797519628	coin	DaBot	53	40242	dungeon.are	+42990000	loot	get	an iron-bound chest	15647039379
+1797519628	cmd	DaBot	53	40242	dungeon.are	standing	63	0	-	get	all chest	You get Grim sandals of Valhalla from an iron-bound chest. // Upgrade: +3% damage per round over Ravenstride sandals. // You get 4299 gold coins from an iron-bound chest.	-	-
+1797519628	cmd	DaBot	53	40242	dungeon.are	standing	63	0	-	wear	'grim sandals valhalla'	You stop using Ravenstride sandals. // You wear Grim sandals of Valhalla on your feet.	-	-
+1797519629	cmd	DaBot	53	40230	dungeon.are	standing	63	0	-	south		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797519631	cmd	DaBot	53	40224	dungeon.are	standing	63	0	-	south		A kennel of iron cages //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Stolen crates are stacked to the ceiling, their markings scraped	-	+
+1797519632	cmd	DaBot	53	40224	dungeon.are	standing	63	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the Captain! [-196] // Your backstab *** DEVASTATES *** the Captain! [-67] // Your backstab <<< ERADICATES >>> the Captain! [-156]	-	-
+1797519651	coin	DaBot	53	40224	dungeon.are	+2	loot	autoloot	corpse of the Captain	15647039381
+1797519651	coin	DaBot	53	40224	dungeon.are	+104	loot	(violence)	corpse of the Captain	15647039485
+1797519651	cmd	DaBot	53	40224	dungeon.are	standing	61	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 53 (4/19 cleared), 102 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4559 experience, 38 quest points.	-	+
+1797519652	cmd	DaBot	53	40231	dungeon.are	standing	61	0	-	south		A smugglers' stair going down //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Dice, bones and empty bottles litter a table scarred with knife marks.  A	-	+
+1797519654	cmd	DaBot	53	40231	dungeon.are	standing	61	0	-	backstab	foe	Your backstab === OBLITERATES === Pyke Bane of Delvers! [-128] // Your backstab === OBLITERATES === Pyke Bane of Delvers! [-122] // Your backstab === OBLITERATES === Pyke Bane of Delvers! [-149]	-	-
