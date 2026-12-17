@@ -57684,3 +57684,11 @@
 1797513507	cmd	DaBot	51	40066	dungeon.are	fighting	100	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
 1797513508	cmd	DaBot	51	40066	dungeon.are	fighting	100	0	fight	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
 1797513508	cmd	DaBot	51	40066	dungeon.are	fighting	100	0	fight	dungeon		Forge of the Ashen King, floor 3 of 4 at level 51 (3/20 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3396 experience, 38 quest points.	-	+
+1797513518	coin	DaBot	51	40066	dungeon.are	+2	loot	autoloot	corpse of A Lava Horror	13870929295
+1797513518	coin	DaBot	51	40066	dungeon.are	+100	loot	(violence)	corpse of A Lava Horror	13870929395
+1797513518	cmd	DaBot	51	40066	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 51 (4/20 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 3516 experience, 38 quest points.	-	+
+1797513519	cmd	DaBot	51	40066	dungeon.are	standing	99	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797513521	cmd	DaBot	51	40066	dungeon.are	standing	99	0	-	cast	'identify' 'thorncinch belt'	Identifying it awakens a hidden power: +1 dexterity. // Thorncinch, a belt // Rare Armor                             Waist	-	+
+1797513528	cmd	DaBot	51	40066	dungeon.are	standing	99	0	-	cast	'identify' 'hollowbite stiletto'	Identifying it awakens a hidden power: +1 dexterity. // Hollowbite, a stiletto // Rare Dagger                        Main hand	-	+
+1797513534	cmd	DaBot	51	40066	dungeon.are	standing	99	0	-	cast	'identify' 'ravengrip gloves'	Identifying it awakens a hidden power: +1 dexterity. // Ravengrip gloves // Rare Armor                             Hands	-	+
+1797513540	cmd	DaBot	51	40066	dungeon.are	standing	99	0	-	cast	'identify' 'bloodstride branani'	Identifying it awakens a hidden power: +31 hp. // Bloodstride of Branani // Epic Armor                              Feet	-	+
