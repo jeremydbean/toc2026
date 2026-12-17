@@ -36668,3 +36668,26 @@
 1797543147	cmd	DaBot	55	40170	dungeon.are	standing	100	0	-	west		A low winding tunnel //   Loose stones shift underfoot, and the sound echoes away.  The rock // sweats, and the air tastes of iron and earth.	-	+
 1797543148	cmd	DaBot	55	40177	dungeon.are	standing	100	0	-	west		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
 1797543149	cmd	DaBot	55	40177	dungeon.are	standing	100	1	-	kill	foe	Your stab === OBLITERATES === An iron golem! [-142] // An iron golem dodges your attack. // Your stab <<< ERADICATES >>> An iron golem! [-167]	-	-
+1797543163	coin	DaBot	55	40177	dungeon.are	+14870000	loot	autoloot	corpse of An iron golem	23823358709
+1797543163	coin	DaBot	55	40177	dungeon.are	+2	loot	autoloot	corpse of An iron golem	23823358711
+1797543163	coin	DaBot	55	40177	dungeon.are	+106	loot	(violence)	corpse of An iron golem	23823358817
+1797543164	cmd	DaBot	55	40177	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (6/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797543165	cmd	DaBot	55	40180	dungeon.are	standing	99	0	-	west		A low winding tunnel //   The rock sweats, and the air tastes of iron and earth.  The floor is // slick with mud and the droppings of bats.	-	+
+1797543166	cmd	DaBot	55	40180	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a goblin captain! [-261] // Your backstab does UNSPEAKABLE things to a goblin captain! [-372] // Your backstab >>> ANNIHILATES <<< a goblin captain! [-211]	-	-
+1797543175	got	DaBot	55	40180	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a goblin captain
+1797543175	got	DaBot	55	40180	dungeon.are	39823	a Cracked robe	armor	55	14872110	autoloot	corpse of a goblin captain
+1797543175	got	DaBot	55	40180	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a goblin captain
+1797543175	coin	DaBot	55	40180	dungeon.are	+14870000	loot	autoloot	corpse of a goblin captain	23838228817
+1797543175	coin	DaBot	55	40180	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	23838228819
+1797543175	coin	DaBot	55	40180	dungeon.are	+110	loot	(violence)	corpse of a goblin captain	23838228929
+1797543176	cmd	DaBot	55	40180	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (7/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797543177	got	DaBot	55	40180	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797543177	cmd	DaBot	55	40180	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797543178	cmd	DaBot	55	40177	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797543179	cmd	DaBot	55	40170	dungeon.are	standing	100	0	-	east		A low winding tunnel //   Loose stones shift underfoot, and the sound echoes away.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797543180	cmd	DaBot	55	40167	dungeon.are	standing	100	0	-	north		A sloping shaft of loose scree //   A crude fire pit holds ashes that are not quite cold.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797543182	cmd	DaBot	55	40171	dungeon.are	standing	100	0	-	north		A chamber of fallen rock //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes // out of a crack too narrow to follow.	-	+
+1797543183	cmd	DaBot	55	40174	dungeon.are	standing	100	0	-	north		A muddy stream bank //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.	-	+
+1797543184	cmd	DaBot	55	40174	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
+1797543185	cmd	DaBot	55	40174	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
+1797543185	cmd	DaBot	55	40179	dungeon.are	standing	100	0	-	north		A sealed hoard-hole //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.  A chest sits on a ledge,	-	+
