@@ -32541,3 +32541,16 @@
 1797531079	cmd	DaBot	55	40100	dungeon.are	standing	98	0	-	west		A den strewn with gnawed bones //   The floor is slick with mud and the droppings of bats.  Old bones lie in // a heap, cracked open for the marrow.	-	+
 1797531081	cmd	DaBot	55	40101	dungeon.are	standing	98	0	-	north		A cavern of broken columns //   Loose stones shift underfoot, and the sound echoes away.  The ceiling // drops so low here that you must stoop.	-	+
 1797531082	cmd	DaBot	55	40101	dungeon.are	standing	98	0	-	kill	foe	An iron golem dodges your attack. // An iron golem dodges your attack. // An iron golem parries your attack.	-	-
+1797531102	got	DaBot	55	40101	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of An iron golem
+1797531102	coin	DaBot	55	40101	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19159193215
+1797531102	coin	DaBot	55	40101	dungeon.are	+106	loot	(violence)	corpse of An iron golem	19159193321
+1797531102	cmd	DaBot	55	40101	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 55 (10/20 cleared), 99 min left. // Below waits Ulgo King under the Stone: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 47 quest points.	-	+
+1797531103	cmd	DaBot	55	40102	dungeon.are	standing	100	0	-	east		A treacherous passage //   The ceiling drops so low here that you must stoop.  Old bones lie in a // heap, cracked open for the marrow.  The ledge here is undercut and the	-	+
+1797531105	cmd	DaBot	55	40102	dungeon.are	standing	99	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a Giant! [-204] // Your backstab *** DEMOLISHES *** a Giant! [-60] // Your backstab >>> ANNIHILATES <<< a Giant! [-219]	-	-
+1797531114	got	DaBot	55	40102	dungeon.are	39827	Frayed gauntlets	armor	55	14872110	autoloot	corpse of a Giant
+1797531114	got	DaBot	55	40102	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a Giant
+1797531114	coin	DaBot	55	40102	dungeon.are	+2	loot	autoloot	corpse of a Giant	19159193323
+1797531114	coin	DaBot	55	40102	dungeon.are	+106	loot	(violence)	corpse of a Giant	19159193429
+1797531114	cmd	DaBot	55	40102	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 55 (11/20 cleared), 99 min left. // Below waits Ulgo King under the Stone: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 47 quest points.	-	+
+1797531115	cmd	DaBot	55	40103	dungeon.are	standing	100	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-11] // A wide grotto	-	+
+1797531117	cmd	DaBot	55	40103	dungeon.are	standing	99	0	-	kill	foe	An iron golem dodges your attack. // An iron golem parries your attack. // An iron golem dodges your attack.	-	+
