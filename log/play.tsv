@@ -34394,3 +34394,16 @@
 1797537027	cmd	DaBot	55	40067	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (6/20 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
 1797537027	cmd	DaBot	55	40068	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A flooded passage //   Cold water swirls about your knees, smelling of salt and rot.  Strands of	-	+
 1797537028	cmd	DaBot	55	40068	dungeon.are	standing	90	0	-	north		A lacedon lunges into your path before you can get away! // A lacedon's claw decimates you! [-28]	-	-
+1797537055	got	DaBot	55	40068	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of a lacedon
+1797537055	coin	DaBot	55	40068	dungeon.are	+2	loot	autoloot	corpse of a lacedon	21260245888
+1797537055	coin	DaBot	55	40068	dungeon.are	+110	loot	(violence)	corpse of a lacedon	21260245998
+1797537055	cmd	DaBot	55	40068	dungeon.are	standing	86	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (7/20 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797537056	cmd	DaBot	55	40069	dungeon.are	standing	86	0	-	north		A barnacled stair landing //   A broken statue lies on its side, half sunk in silt.  Small things dart // away through the water at your feet.	-	+
+1797537057	cmd	DaBot	55	40069	dungeon.are	standing	86	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the carnivorous whale! [-246] // Your backstab >>> ANNIHILATES <<< the carnivorous whale! [-249] // Your backstab does UNSPEAKABLE things to the carnivorous whale! [-357]	-	-
+1797537061	got	DaBot	55	40069	dungeon.are	39838	a scroll of plain sight	scroll	55	7436055	autoloot	corpse of the carnivorous whale
+1797537061	coin	DaBot	55	40069	dungeon.are	+2	loot	autoloot	corpse of the carnivorous whale	21260246000
+1797537061	coin	DaBot	55	40069	dungeon.are	+108	loot	(violence)	corpse of the carnivorous whale	21260246108
+1797537063	cmd	DaBot	55	40069	dungeon.are	standing	87	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (8/20 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797537063	cmd	DaBot	55	40070	dungeon.are	standing	87	0	-	north		A drowned chapel //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The floor is slick with green slime.  A narrow crawlway leads north into	-	+
+1797537064	cmd	DaBot	55	40150	dungeon.are	standing	87	0	-	north		Found for you: a Rusted cape. // Not an upgrade: -2% damage per round over a cape of Draga. // You squeeze along the crawlway into a hidden vault level.  Its hoard lies at the far end; south from where you came in leads back.	-	+
+1797537065	cmd	DaBot	55	40150	dungeon.are	standing	87	0	-	dungeon	shrine	There is no shrine here.	-	-
