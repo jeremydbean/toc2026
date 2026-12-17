@@ -31510,3 +31510,15 @@
 1797527457	cmd	DaBot	54	40054	dungeon.are	standing	100	0	-	wear	'lucky armband'	You stop using a cuff of Breas. // You wear a Lucky armband around your left wrist.	-	-
 1797527457	cmd	DaBot	54	40055	dungeon.are	standing	101	0	-	west		A flooded passage //   Strands of black weed hang from the ceiling, dripping.  The water here is // very still and very black.	-	+
 1797527459	cmd	DaBot	54	40055	dungeon.are	standing	101	0	-	kill	foe	The undead captain parries your attack. // Your slash === OBLITERATES === the undead captain! [-134] // Your slash misses the undead captain. [-0]	-	+
+1797527471	got	DaBot	54	40055	dungeon.are	39915	a perfect emerald	treasure	30	2755080	autoloot	corpse of the undead captain
+1797527471	coin	DaBot	54	40055	dungeon.are	+2	loot	autoloot	corpse of the undead captain	18300453501
+1797527471	coin	DaBot	54	40055	dungeon.are	+100	loot	(violence)	corpse of the undead captain	18300453601
+1797527471	cmd	DaBot	54	40055	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (13/22 cleared), 111 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527472	cmd	DaBot	54	40056	dungeon.are	standing	100	0	-	south		A pool-filled chamber //   The air is damp and heavy, and every sound echoes.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1797527474	cmd	DaBot	54	40056	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** a giant squid! [-71] // A giant squid parries your attack. // A giant squid dodges your attack.	-	+
+1797527495	got	DaBot	54	40056	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a giant squid
+1797527495	coin	DaBot	54	40056	dungeon.are	+2	loot	autoloot	corpse of a giant squid	18300453603
+1797527495	coin	DaBot	54	40056	dungeon.are	+108	loot	(violence)	corpse of a giant squid	18300453711
+1797527495	cmd	DaBot	54	40056	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (14/22 cleared), 111 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527496	cmd	DaBot	54	40057	dungeon.are	standing	99	0	-	west		A stair going down //   Small things dart away through the water at your feet.  The walls are // crusted with barnacles and pale coral.  Worn steps lead down into deeper,	-	+
+1797527498	cmd	DaBot	54	40057	dungeon.are	standing	99	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Sorrel the Vigilant! [-208] // Your backstab >>> ANNIHILATES <<< Sorrel the Vigilant! [-240] // Your backstab >>> ANNIHILATES <<< Sorrel the Vigilant! [-233]	-	-
