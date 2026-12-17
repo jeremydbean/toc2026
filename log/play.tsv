@@ -57883,3 +57883,13 @@
 1797514248	cmd	DaBot	51	40098	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 51 (16/19 cleared), 82 min left. // Below waits Smeltgrim Lord of the Slag: Frenzied. // This run: +0.6 levels (cap 0), 6261 experience, 65 quest points.	-	+
 1797514249	cmd	DaBot	51	40099	dungeon.are	standing	99	0	-	west		The heart of the forge //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.  A throne of	-	+
 1797514250	cmd	DaBot	51	40099	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Smeltgrim Lord of the Slag! [-87] // Your backstab *** DEVASTATES *** Smeltgrim Lord of the Slag! [-63] // Your backstab does UNSPEAKABLE things to Smeltgrim Lord of the Slag! [-325]	-	-
+1797514413	got	DaBot	51	40099	dungeon.are	39826	Sturdy sandals	armor	51	13790502	autoloot	corpse of Smeltgrim Lord of the Slag
+1797514413	got	DaBot	51	40099	dungeon.are	39913	a clear emerald	treasure	18	367488	autoloot	corpse of Smeltgrim Lord of the Slag
+1797514413	coin	DaBot	51	40099	dungeon.are	+2	loot	autoloot	corpse of Smeltgrim Lord of the Slag	14201248965
+1797514413	coin	DaBot	51	40099	dungeon.are	+102	loot	(violence)	corpse of Smeltgrim Lord of the Slag	14201249067
+1797514413	cmd	DaBot	51	40099	dungeon.are	standing	77	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 51 (16/19 cleared), 79 min left. // This run: +0.7 levels (cap 0), 7105 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797514413	item	DaBot	51	40099	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797514413	item	DaBot	51	40099	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797514413	item	DaBot	51	40099	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=29 cond=100 inside=0	dungeon
+1797514413	cmd	DaBot	51	39800	dungeon.are	standing	77	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797514414	cmd	DaBot	51	39800	dungeon.are	standing	77	0	-	dungeon	leave	You are not in a dungeon.	-	-
