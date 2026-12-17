@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797475436
+LogO 1797475585
 Vers 4
 Prom ~
 Race dwarf~
@@ -18,7 +18,7 @@ FeatHint 1960
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
-Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban~
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies~
 AbilVer 4
 KitVer 1
 BestVer 2
@@ -71,6 +71,7 @@ LegacyPct 1 100 'throat jab'
 LegacyPct 1 100 'lure'
 LegacyPct 1 100 'disguise'
 LegacyPct 1 100 'smoke cloud'
+LegacyFlags 0 1
 Note 1544841593
 NoteSeq 70
 CarryN 1500
@@ -79,7 +80,7 @@ SkillDamage 89 520 41
 MeleeRatio 1735 520
 Scro 22
 Room 39800
-Dungeon 86 1797475695 20803 1600 817
+Dungeon 0 0 20803 1600 817
 DRenown 940 940 0 20804 115 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
@@ -198,7 +199,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797475436
+LastOut  1797475585
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -260,13 +261,8 @@ LLev 0
 HMVP 1590 1251 473
 Cond 0 -1 -1
 Alias / who~
-Sk 100 'earthquake'
-Sk 100 'harm'
 Sk 100 'identify'
 Sk 100 'infravision'
-Sk 100 'major globe'
-Sk 100 'plague'
-Sk 100 'vortex'
 Sk 100 'ventriloquate'
 Sk 1 'psionic armor'
 Sk 1 'enervate'
@@ -319,9 +315,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  41  23   9  26          0          0
-AffD 'haste'  34  58   2   2    2097152          0
 AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  34  58   2   2    2097152          0
+AffD 'luck'  41  23   9  26          0          0
 End
 
 #O
@@ -366,10 +362,10 @@ Cost 551232
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'set bonus' 1 -1 0 0 0 0
-Affect -1 18 -1 2 18 0 0
 Affect -1 18 -1 1 19 0 0
+Affect -1 18 -1 2 18 0 0
+AffD 'set bonus' 1 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe gravewardens greaves set legendary provenance~ the Gravewarden's greaves, item level 18.
   "found where the stair met black water."
 Quality: legendary; made for a warrior.
@@ -390,14 +386,14 @@ Lev  26
 Cost 1592448
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'set bonus' 19 -1 0 0 0 0
-Affect -1 26 -1 3 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 26 -1 0 0 512 0
-Affect -1 26 -1 1 18 0 0
 Affect -1 26 -1 3 18 0 0
+Affect -1 26 -1 1 18 0 0
+Affect -1 26 -1 0 0 512 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 26 -1 3 19 0 0
+AffD 'set bonus' 19 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe starless helm set legendary provenance~ the Starless helm, item level 26.
   "still rimed after a thousand thaws."
 Quality: legendary; made for a warrior.
@@ -419,12 +415,12 @@ Cost 1776192
 Cond 100
 Repd 1
 Val  4 3 12 7 6
-AffD 'socket' 33 -1 0 0 0 0
-Affect -1 29 -1 2 18 0 0
-Affect -1 29 -1 1 5 0 0
-Affect -1 29 -1 1 1 0 0
-Affect -1 29 -1 -3 24 0 0
 Affect -1 29 -1 30 13 0 0
+Affect -1 29 -1 -3 24 0 0
+Affect -1 29 -1 1 1 0 0
+Affect -1 29 -1 1 5 0 0
+Affect -1 29 -1 2 18 0 0
+AffD 'socket' 33 -1 0 0 0 0
 ExDe ravenedge branani morning star epic provenance~ Ravenedge of Branani, item level 29.
 Quality: epic; made for a warrior.
 Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379416000.
@@ -444,11 +440,11 @@ Cost 2755080
 Cond 100
 Repd 1
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'set bonus' 19 -1 0 0 0 0
-Affect -1 30 -1 2 19 0 0
-Affect -1 30 -1 3 19 0 0
 Affect -1 30 -1 2 18 0 0
+Affect -1 30 -1 3 19 0 0
+Affect -1 30 -1 2 19 0 0
+AffD 'set bonus' 19 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe starless gauntlets set epic provenance~ the Starless gauntlets, item level 30.
 Quality: epic; made for a warrior.
 Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380755001.
@@ -468,11 +464,11 @@ Lev  32
 Cost 2938752
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'set bonus' 3 -1 0 0 0 0
-Affect -1 32 -1 4 18 0 0
-Affect -1 32 -1 0 0 512 0
 Affect -1 32 -1 1 19 0 0
+Affect -1 32 -1 0 0 512 0
+Affect -1 32 -1 4 18 0 0
+AffD 'set bonus' 3 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe deepdelvers girdle set legendary provenance~ the Deepdelver's girdle, item level 32.
   "it binds as the roots bind the square's stones."
 Quality: legendary; made for a warrior.
@@ -504,10 +500,10 @@ Cost 3397932
 Cond 100
 Repd 0
 Val  5 4 9 3 2
-Affect -1 37 -1 3 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 4 19 0 0
 Affect -1 37 -1 4 18 0 0
+Affect -1 37 -1 4 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 3 18 0 0
 ExDe gravefang elestair war axe epic provenance~ Gravefang of Elestair, item level 37.
 Quality: epic; made for a warrior.
 Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385812000.
@@ -556,13 +552,13 @@ Lev  44
 Cost 4040784
 Cond 100
 Repd 0
-Affect -1 44 -1 3 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 44 -1 11 13 0 0
-Affect -1 44 -1 4 18 0 0
-Affect -1 44 -1 3 19 0 0
 Affect -1 44 -1 3 18 0 0
+Affect -1 44 -1 3 19 0 0
+Affect -1 44 -1 4 18 0 0
+Affect -1 44 -1 11 13 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 44 -1 3 19 0 0
 ExDe doomshroud valhalla robe epic provenance~ Doomshroud of Valhalla, item level 44.
 Quality: epic; made for a warrior.
 Found by DaBot on floor 2 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392146000.
@@ -582,11 +578,11 @@ Cost 4132620
 Cond 100
 Repd 0
 AffD 'socket' 0 -1 0 0 0 0
-AffD 'set bonus' 3 -1 0 0 0 0
-Affect -1 45 -1 5 18 0 0
-Affect -1 45 -1 0 0 512 0
-Affect -1 45 -1 2 18 0 0
 Affect -1 45 -1 3 19 0 0
+Affect -1 45 -1 2 18 0 0
+Affect -1 45 -1 0 0 512 0
+Affect -1 45 -1 5 18 0 0
+AffD 'set bonus' 3 -1 0 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
 ExDe deepdelvers lamp-helm set legendary provenance~ the Deepdelver's lamp-helm, item level 45.
   "he wore it as the crypt filled."
@@ -663,10 +659,10 @@ Cost 4408128
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 48 -1 5 18 0 0
-Affect -1 48 -1 3 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 48 -1 35 13 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 48 -1 3 19 0 0
+Affect -1 48 -1 5 18 0 0
 ExDe thorngrip branani gloves epic provenance~ Thorngrip of Branani, item level 48.
 Quality: epic; made for a warrior.
 Found by DaBot on floor 1 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400152000.
@@ -928,15 +924,15 @@ Lev  50
 Cost 81120600
 Cond 100
 Repd 0
-AffD 'socket' 165 -1 1 13 0 0
-AffD 'socket' 165 -1 -1 24 0 0
-AffD 'socket' 65 -1 6 12 0 0
-Affect -1 50 -1 3 5 0 0
-Affect -1 50 -1 0 0 524288 0
-Affect -1 50 -1 3 1 0 0
+Affect -1 50 -1 5 19 0 0
+Affect -1 50 -1 5 19 0 0
 Affect -1 50 -1 -1 17 0 0
-Affect -1 50 -1 5 19 0 0
-Affect -1 50 -1 5 19 0 0
+Affect -1 50 -1 3 1 0 0
+Affect -1 50 -1 0 0 524288 0
+Affect -1 50 -1 3 5 0 0
+AffD 'socket' 65 -1 6 12 0 0
+AffD 'socket' 165 -1 -1 24 0 0
+AffD 'socket' 165 -1 1 13 0 0
 ExDe brananis long watch pendant legendary provenance~ Branani's Long Watch, item level 50.
   "an amulet that never sleeps."
 Quality: legendary; made for a warrior.
@@ -956,11 +952,11 @@ Lev  53
 Cost 85987836
 Cond 100
 Repd 0
-Affect -1 53 -1 2 1 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 4 18 0 0
-Affect -1 53 -1 -3 17 0 0
 Affect -1 53 -1 4 19 0 0
+Affect -1 53 -1 -3 17 0 0
+Affect -1 53 -1 4 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 2 1 0 0
 ExDe bonetread abyss sabatons epic provenance~ Bonetread of the Abyss, item level 53.
 Quality: epic; made for a warrior.
 Found by DaBot on floor 4 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797451837000.
@@ -980,18 +976,18 @@ Cost 87610248
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 116 -1 2 13 0 0
-AffD 'socket' 16 -1 2 1 0 0
-AffD 'socket' 116 -1 2 13 0 0
-AffD 'socket' 16 -1 2 1 0 0
-AffD 'socket' 117 -1 2 13 0 0
-AffD 'socket' 17 -1 2 1 0 0
-AffD 'set bonus' 13 -1 0 0 0 0
 Affect -1 54 -1 3 1 0 0
-Affect -1 54 -1 0 0 512 0
-Affect -1 54 -1 53 13 0 0
 Affect -1 54 -1 5 19 0 0
+Affect -1 54 -1 53 13 0 0
+Affect -1 54 -1 0 0 512 0
 Affect -1 54 -1 3 1 0 0
+AffD 'set bonus' 13 -1 0 0 0 0
+AffD 'socket' 17 -1 2 1 0 0
+AffD 'socket' 117 -1 2 13 0 0
+AffD 'socket' 16 -1 2 1 0 0
+AffD 'socket' 116 -1 2 13 0 0
+AffD 'socket' 16 -1 2 1 0 0
+AffD 'socket' 116 -1 2 13 0 0
 ExDe oathbound helm set legendary provenance~ the Oathbound helm, item level 54.
   "still rimed after a thousand thaws."
 Quality: legendary; made for a warrior.
@@ -1240,10 +1236,10 @@ Cost 2448
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 160 -1 1 13 0 0
-AffD 'socket' 160 -1 -1 24 0 0
-AffD 'socket' 60 -1 4 12 0 0
 Affect -1 6 -1 1 19 0 0
+AffD 'socket' 60 -1 4 12 0 0
+AffD 'socket' 160 -1 -1 24 0 0
+AffD 'socket' 160 -1 1 13 0 0
 ExDe bloodguard greaves rare provenance~ Bloodguard greaves, item level 6.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459483000.
@@ -1367,8 +1363,8 @@ Cost 3264
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 8 -1 1 2 0 0
 Affect -1 8 -1 1 18 0 0
+Affect -1 8 -1 1 2 0 0
 ExDe oakcrown hood rare provenance~ Oakcrown, a hood, item level 8.
 Quality: rare; made for a thief.
 Found by DaBot on floor 4 of The Unlit Expanse (run 76), 2026-12-16; serial 1797460117000.
@@ -1746,8 +1742,8 @@ Lev  12
 Cost 244992
 Cond 100
 Repd 0
-Affect -1 12 -1 1 18 0 0
 Affect -1 12 -1 1 19 0 0
+Affect -1 12 -1 1 18 0 0
 ExDe doomcharm torc rare provenance~ Doomcharm, a torc, item level 12.
 Quality: rare; made for a thief.
 Found by DaBot on floor 4 of The Starless Reach (run 77), 2026-12-16; serial 1797462081000.
@@ -1797,8 +1793,8 @@ Cost 265408
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 13 -1 1 19 0 0
 Affect -1 13 -1 1 18 0 0
+Affect -1 13 -1 1 19 0 0
 ExDe nightmarch greaves rare provenance~ Nightmarch greaves, item level 13.
 Quality: rare; made for a thief.
 Found by DaBot on floor 4 of The Starless Reach (run 77), 2026-12-16; serial 1797462454000.
@@ -1899,7 +1895,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  15
@@ -1914,7 +1909,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  15
@@ -1929,7 +1923,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  15
@@ -1944,7 +1937,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  16
@@ -1959,7 +1951,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  16
@@ -2004,7 +1995,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  17
@@ -2019,7 +2009,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  17
@@ -2049,7 +2038,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  17
@@ -2064,7 +2052,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  17
@@ -2079,7 +2066,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  18
@@ -2134,7 +2120,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  18
@@ -2157,10 +2142,10 @@ Lev  19
 Cost 581856
 Cond 100
 Repd 0
-AffD 'socket' 141 -1 2 12 0 0
-AffD 'socket' 41 -1 1 4 0 0
-Affect -1 19 -1 15 13 0 0
 Affect -1 19 -1 1 18 0 0
+Affect -1 19 -1 15 13 0 0
+AffD 'socket' 41 -1 1 4 0 0
+AffD 'socket' 141 -1 2 12 0 0
 ExDe gravetread abyss boots epic provenance~ Gravetread of the Abyss, item level 19.
 Quality: epic; made for a thief.
 Found by DaBot on floor 4 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464316000.
@@ -2186,7 +2171,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  19
@@ -2201,7 +2185,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  20
@@ -2246,7 +2229,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  21
@@ -2261,7 +2243,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  21
@@ -2314,12 +2295,12 @@ Lev  22
 Cost 898304
 Cond 100
 Repd 0
-AffD 'socket' 22 -1 1 2 0 0
-AffD 'socket' 23 -1 1 2 0 0
-Affect -1 22 -1 -1 24 0 0
-Affect -1 22 -1 -2 24 0 0
-Affect -1 22 -1 -7 17 0 0
 Affect -1 22 -1 1 1 0 0
+Affect -1 22 -1 -7 17 0 0
+Affect -1 22 -1 -2 24 0 0
+Affect -1 22 -1 -1 24 0 0
+AffD 'socket' 23 -1 1 2 0 0
+AffD 'socket' 22 -1 1 2 0 0
 ExDe bonecrown helm rare provenance~ Bonecrown, a helm, item level 22.
 Quality: rare; made for a thief.
 Found by DaBot on floor 3 of The Overgrown Ziggurat (run 80), 2026-12-17; serial 1797465736000.
@@ -2351,7 +2332,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  22
@@ -2366,7 +2346,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  22
@@ -2396,7 +2375,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  23
@@ -2411,7 +2389,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  23
@@ -2426,7 +2403,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  24
@@ -2465,9 +2441,9 @@ Cost 979968
 Cond 100
 Repd 0
 Val  2 2 2 2 0
+Affect -1 24 -1 2 18 0 0
+Affect -1 24 -1 2 18 0 0
 Affect -1 24 -1 1 1 0 0
-Affect -1 24 -1 2 18 0 0
-Affect -1 24 -1 2 18 0 0
 ExDe oakgrip gauntlets rare provenance~ Oakgrip gauntlets, item level 24.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of Blackrook Hold (run 81), 2026-12-17; serial 1797467010000.
@@ -2557,12 +2533,12 @@ Cost 979968
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 23 -1 1 2 0 0
-Affect -1 24 -1 1 2 0 0
 Affect -1 24 -1 2 19 0 0
-Affect -1 24 -1 1 2 0 0
 Affect -1 24 -1 21 13 0 0
+Affect -1 24 -1 1 2 0 0
 Affect -1 24 -1 2 19 0 0
+Affect -1 24 -1 1 2 0 0
+AffD 'socket' 23 -1 1 2 0 0
 ExDe boneshroud robe rare provenance~ Boneshroud, a robe, item level 24.
 Quality: rare; made for a thief.
 Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467119001.
@@ -2959,9 +2935,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -2971,9 +2944,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -2983,9 +2953,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -2995,9 +2962,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3007,9 +2971,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3019,9 +2980,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3031,9 +2989,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3043,9 +2998,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3055,9 +3007,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3067,9 +3016,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3079,9 +3025,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3091,9 +3034,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3103,9 +3043,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3115,9 +3052,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3127,9 +3061,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3139,9 +3070,6 @@ End
 #O
 Vnum 29822
 Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
 Wear -1
 Cost 0
 Cond 100
@@ -3176,11 +3104,11 @@ Cost 1143296
 Cond 100
 Repd 0
 Val  6 6 6 6 0
-Affect -1 28 -1 1 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 28 -1 1 5 0 0
-Affect -1 28 -1 1 1 0 0
 Affect -1 28 -1 2 2 0 0
+Affect -1 28 -1 1 1 0 0
+Affect -1 28 -1 1 5 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 28 -1 1 19 0 0
 ExDe ashgrasp gauntlets rare provenance~ Ashgrasp gauntlets, item level 28.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469337000.
@@ -3191,7 +3119,6 @@ End
 Vnum 39837
 Nest 0
 Name draught potion healing~
-ShD  a healing draught~
 Desc A healing draught lies here.~
 Wear -1
 Lev  28
@@ -3229,10 +3156,10 @@ Lev  29
 Cost 1184128
 Cond 100
 Repd 0
-Affect -1 29 -1 2 19 0 0
-Affect -1 29 -1 2 18 0 0
-Affect -1 29 -1 2 18 0 0
 Affect -1 29 -1 1 19 0 0
+Affect -1 29 -1 2 18 0 0
+Affect -1 29 -1 2 18 0 0
+Affect -1 29 -1 2 19 0 0
 ExDe wrathcrown helm rare provenance~ Wrathcrown, a helm, item level 29.
 Quality: rare; made for a thief.
 Found by DaBot on floor 3 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469434000.
@@ -3678,9 +3605,9 @@ Cost 2081616
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 34 -1 2 19 0 0
 Affect -1 34 -1 1 18 0 0
+Affect -1 34 -1 2 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe wrathcoil signet rare provenance~ Wrathcoil, a signet, item level 34.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of Fort Ransom (run 84), 2026-12-17; serial 1797471785000.
@@ -3709,15 +3636,15 @@ Cost 2081616
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 318 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 34 -1 2 18 0 0
-Affect -1 34 -1 1 2 0 0
-Affect -1 34 -1 3 18 0 0
-Affect -1 34 -1 2 19 0 0
-Affect -1 34 -1 2 18 0 0
 Affect -1 34 -1 29 13 0 0
+Affect -1 34 -1 2 18 0 0
+Affect -1 34 -1 2 19 0 0
+Affect -1 34 -1 3 18 0 0
+Affect -1 34 -1 1 2 0 0
+Affect -1 34 -1 2 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 2 0 0 0
 ExDe nightmail jerkin rare provenance~ Nightmail, a jerkin, item level 34.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of Fort Ransom (run 84), 2026-12-17; serial 1797471836000.
@@ -3849,13 +3776,13 @@ Cost 2142840
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 163 -1 1 13 0 0
-AffD 'socket' 163 -1 -1 24 0 0
-AffD 'socket' 63 -1 5 12 0 0
-Affect -1 35 -1 1 1 0 0
+Affect -1 35 -1 2 18 0 0
+Affect -1 35 -1 2 18 0 0
 Affect -1 35 -1 1 2 0 0
-Affect -1 35 -1 2 18 0 0
-Affect -1 35 -1 2 18 0 0
+Affect -1 35 -1 1 1 0 0
+AffD 'socket' 63 -1 5 12 0 0
+AffD 'socket' 163 -1 -1 24 0 0
+AffD 'socket' 163 -1 1 13 0 0
 ExDe bonestride sandals rare provenance~ Bonestride sandals, item level 35.
 Quality: rare; made for a thief.
 Found by DaBot on floor 4 of Fort Ransom (run 84), 2026-12-17; serial 1797472303001.
@@ -3978,11 +3905,11 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 24 -1 1 2 0 0
-AffD 'socket' 318 -1 2 0 0 0
-Affect -1 37 -1 3 18 0 0
-Affect -1 37 -1 1 1 0 0
 Affect -1 37 -1 3 19 0 0
+Affect -1 37 -1 1 1 0 0
+Affect -1 37 -1 3 18 0 0
+AffD 'socket' 318 -1 2 0 0 0
+AffD 'socket' 24 -1 1 2 0 0
 ExDe ashward shield rare provenance~ Ashward, a shield, item level 37.
 Quality: rare; made for a thief.
 Found by DaBot on floor 1 of Fort Ransom (run 85), 2026-12-17; serial 1797473407000.
@@ -4017,8 +3944,8 @@ Cost 1163256
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 24 -1 1 2 0 0
 Affect -1 38 -1 1 19 0 0
+AffD 'socket' 24 -1 1 2 0 0
 ExDe sleeves draga magic provenance~ sleeves of Draga, item level 38.
 Quality: magic; made for a thief.
 Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473554000.
@@ -4038,14 +3965,14 @@ Cost 2326512
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 175 -1 -1 24 0 0
-AffD 'socket' 75 -1 2 12 0 0
-AffD 'socket' 302 -1 1 0 0 0
-Affect -1 38 -1 3 19 0 0
-Affect -1 38 -1 3 18 0 0
-Affect -1 38 -1 2 2 0 0
-Affect -1 38 -1 3 19 0 0
 Affect -1 38 -1 -3 24 0 0
+Affect -1 38 -1 3 19 0 0
+Affect -1 38 -1 2 2 0 0
+Affect -1 38 -1 3 18 0 0
+Affect -1 38 -1 3 19 0 0
+AffD 'socket' 302 -1 1 0 0 0
+AffD 'socket' 75 -1 2 12 0 0
+AffD 'socket' 175 -1 -1 24 0 0
 ExDe nighthide robe rare provenance~ Nighthide, a robe, item level 38.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473581000.
@@ -4080,10 +4007,10 @@ Cost 2326512
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 313 -1 18 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 38 -1 3 18 0 0
 Affect -1 38 -1 1 19 0 0
+Affect -1 38 -1 3 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 313 -1 18 0 0 0
 ExDe rimebrow coif rare provenance~ Rimebrow, a coif, item level 38.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473590000.
@@ -4127,8 +4054,8 @@ Cost 1163256
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 38 -1 2 19 0 0
 Affect -1 38 -1 2 18 0 0
+Affect -1 38 -1 2 19 0 0
 ExDe torc valhalla magic provenance~ a torc of Valhalla, item level 38.
 Quality: magic; made for a thief.
 Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473701000.
@@ -4394,11 +4321,11 @@ Lev  40
 Cost 2448960
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 19 0 0 0
-Affect -1 40 -1 2 2 0 0
-Affect -1 40 -1 2 5 0 0
-Affect -1 40 -1 3 19 0 0
 Affect -1 40 -1 3 18 0 0
+Affect -1 40 -1 3 19 0 0
+Affect -1 40 -1 2 5 0 0
+Affect -1 40 -1 2 2 0 0
+AffD 'socket' 313 -1 19 0 0 0
 ExDe doomband bracer rare provenance~ Doomband, a bracer, item level 40.
 Quality: rare; made for a thief.
 Found by DaBot on floor 4 of Fort Ransom (run 85), 2026-12-17; serial 1797474452000.
@@ -4522,8 +4449,8 @@ Cost 1224480
 Cond 100
 Repd 0
 Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 40 -1 1 2 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe champions breastplate fox magic provenance~ a Champion's breastplate of the Fox, item level 40.
 Quality: magic; made for a thief.
 Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474716000.
@@ -5036,9 +4963,9 @@ Cost 58406832
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 54 -1 1 1 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 54 -1 4 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 1 1 0 0
 ExDe duskmantle cloak rare provenance~ Duskmantle, a cloak, item level 54.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 4 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797456249000.
@@ -5297,11 +5224,11 @@ Lev  54
 Cost 58406832
 Cond 100
 Repd 0
-Affect -1 54 -1 -3 24 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 -15 17 0 0
-Affect -1 54 -1 4 18 0 0
 Affect -1 54 -1 2 1 0 0
+Affect -1 54 -1 4 18 0 0
+Affect -1 54 -1 -15 17 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 -3 24 0 0
 ExDe bonegrasp gloves rare provenance~ Bonegrasp gloves, item level 54.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of Caverns of the Pale Bloom (run 73), 2026-12-16; serial 1797455171000.
@@ -5470,12 +5397,12 @@ Lev  54
 Cost 58406832
 Cond 100
 Repd 0
-Affect -1 54 -1 1 1 0 0
-Affect -1 54 -1 44 13 0 0
-Affect -1 54 -1 2 5 0 0
-Affect -1 54 -1 2 1 0 0
-Affect -1 54 -1 27 13 0 0
 Affect -1 54 -1 4 18 0 0
+Affect -1 54 -1 27 13 0 0
+Affect -1 54 -1 2 1 0 0
+Affect -1 54 -1 2 5 0 0
+Affect -1 54 -1 44 13 0 0
+Affect -1 54 -1 1 1 0 0
 ExDe rimemarch legguards rare provenance~ Rimemarch legguards, item level 54.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 3 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797454396000.
@@ -5550,13 +5477,13 @@ Cost 58406832
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 15 -1 1 1 0 0
-Affect -1 54 -1 -3 24 0 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 2 2 0 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 3 18 0 0
 Affect -1 54 -1 4 19 0 0
+Affect -1 54 -1 3 18 0 0
+Affect -1 54 -1 3 19 0 0
+Affect -1 54 -1 2 2 0 0
+Affect -1 54 -1 3 18 0 0
+Affect -1 54 -1 -3 24 0 0
+AffD 'socket' 15 -1 1 1 0 0
 ExDe ravenloop ring rare provenance~ Ravenloop, a ring, item level 54.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 2 of Halls of the Iron Oath (run 72), 2026-12-16; serial 1797453951000.
@@ -5666,11 +5593,11 @@ Cost 58406832
 Cond 100
 Repd 0
 Val  1 5 11 3 1
-Affect -1 54 -1 3 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 -4 24 0 0
 Affect -1 54 -1 2 1 0 0
+Affect -1 54 -1 -4 24 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 3 19 0 0
 ExDe duskfang broadsword rare provenance~ Duskfang, a broadsword, item level 54.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 4 of The Rift Below (run 71), 2026-12-16; serial 1797453570000.
@@ -5925,11 +5852,11 @@ Cost 57325224
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 53 -1 2 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 4 19 0 0
-Affect -1 53 -1 3 19 0 0
 Affect -1 53 -1 3 18 0 0
+Affect -1 53 -1 3 19 0 0
+Affect -1 53 -1 4 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 2 18 0 0
 ExDe oakward kite shield rare provenance~ Oakward, a kite shield, item level 53.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 4 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797452276000.
@@ -6053,12 +5980,12 @@ Lev  53
 Cost 57325224
 Cond 100
 Repd 0
-Affect -1 53 -1 2 19 0 0
-Affect -1 53 -1 3 18 0 0
-Affect -1 53 -1 2 2 0 0
-Affect -1 53 -1 7 13 0 0
-Affect -1 53 -1 4 19 0 0
 Affect -1 53 -1 2 1 0 0
+Affect -1 53 -1 4 19 0 0
+Affect -1 53 -1 7 13 0 0
+Affect -1 53 -1 2 2 0 0
+Affect -1 53 -1 3 18 0 0
+Affect -1 53 -1 2 19 0 0
 ExDe embertread boots rare provenance~ Embertread boots, item level 53.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 3 of Tidecaller's Grotto (run 70), 2026-12-16; serial 1797451420000.
@@ -6183,9 +6110,9 @@ Cost 57325224
 Cond 100
 Repd 0
 Val  13 13 13 13 0
-Affect -1 53 -1 24 13 0 0
-Affect -1 53 -1 4 18 0 0
 Affect -1 53 -1 4 19 0 0
+Affect -1 53 -1 4 18 0 0
+Affect -1 53 -1 24 13 0 0
 ExDe ravenward buckler rare provenance~ Ravenward, a buckler, item level 53.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 4 of Forge of the Ashen King (run 69), 2026-12-16; serial 1797450693000.
@@ -6575,12 +6502,12 @@ Cost 56243616
 Cond 100
 Repd 0
 Val  6 6 6 6 0
-Affect -1 52 -1 2 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 4 19 0 0
-Affect -1 52 -1 2 5 0 0
-Affect -1 52 -1 2 1 0 0
 Affect -1 52 -1 43 13 0 0
+Affect -1 52 -1 2 1 0 0
+Affect -1 52 -1 2 5 0 0
+Affect -1 52 -1 4 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 52 -1 2 18 0 0
 ExDe runegrip gloves rare provenance~ Runegrip gloves, item level 52.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 4 of The Echoing Deep (run 67), 2026-12-16; serial 1797447717000.
@@ -6660,11 +6587,11 @@ Cost 56243616
 Cond 100
 Repd 0
 Val  9 9 9 9 0
-Affect -1 52 -1 2 18 0 0
-Affect -1 52 -1 43 13 0 0
-Affect -1 52 -1 2 1 0 0
-Affect -1 52 -1 -11 17 0 0
 Affect -1 52 -1 32 13 0 0
+Affect -1 52 -1 -11 17 0 0
+Affect -1 52 -1 2 1 0 0
+Affect -1 52 -1 43 13 0 0
+Affect -1 52 -1 2 18 0 0
 ExDe gloombinding sash rare provenance~ Gloombinding, a sash, item level 52.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 3 of The Echoing Deep (run 67), 2026-12-16; serial 1797447272000.
@@ -6769,12 +6696,12 @@ Cost 55162008
 Cond 100
 Repd 0
 Val  5 5 8 3 0
-Affect -1 51 -1 2 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 51 -1 3 19 0 0
 Affect -1 51 -1 3 18 0 0
 Affect -1 51 -1 3 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 51 -1 2 18 0 0
 ExDe ashedge war axe rare provenance~ Ashedge, a war axe, item level 51.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 4 of Gloomwater Caverns (run 66), 2026-12-16; serial 1797446458000.
@@ -7139,10 +7066,10 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 50 -1 1 1 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 1 18 0 0
+Affect -1 50 -1 3 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 1 1 0 0
 ExDe runeloop band rare provenance~ Runeloop, a band, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 4 of The Sporewarren (run 64), 2026-12-16; serial 1797443896000.
@@ -7343,8 +7270,6 @@ End
 Vnum 39838
 Nest 1
 Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  50
 Cost 6760050
@@ -7367,9 +7292,9 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 50 -1 -8 17 0 0
-Affect -1 50 -1 2 18 0 0
 Affect -1 50 -1 3 19 0 0
+Affect -1 50 -1 2 18 0 0
+Affect -1 50 -1 -8 17 0 0
 ExDe ravenmantle cape rare provenance~ Ravenmantle, a cape, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 2 of Where the Stars Went Out (run 63), 2026-12-16; serial 1797442425000.
@@ -7509,10 +7434,10 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  8 8 8 8 0
-Affect -1 50 -1 2 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 4 19 0 0
 Affect -1 50 -1 2 1 0 0
+Affect -1 50 -1 4 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 2 19 0 0
 ExDe duskbrow helm rare provenance~ Duskbrow, a helm, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of Where the Stars Went Out (run 63), 2026-12-16; serial 1797442140000.
@@ -7638,8 +7563,8 @@ Cost 27040200
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 2 19 0 0
+Affect -1 50 -1 3 19 0 0
 ExDe grim armband draga magic provenance~ a Grim armband of Draga, item level 50.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 4 of Vaults of the Last Vigil (run 62), 2026-12-16; serial 1797441695000.
@@ -7855,13 +7780,13 @@ Cond 80
 Repd 1
 ArmorLost 2 2 2 2
 Val  6 6 6 6 0
-AffD 'socket' 136 -1 -2 24 0 0
-AffD 'socket' 36 -1 -4 17 0 0
-Affect -1 50 -1 1 5 0 0
-Affect -1 50 -1 -10 17 0 0
-Affect -1 50 -1 31 13 0 0
-Affect -1 50 -1 4 19 0 0
 Affect -1 50 -1 -4 24 0 0
+Affect -1 50 -1 4 19 0 0
+Affect -1 50 -1 31 13 0 0
+Affect -1 50 -1 -10 17 0 0
+Affect -1 50 -1 1 5 0 0
+AffD 'socket' 36 -1 -4 17 0 0
+AffD 'socket' 136 -1 -2 24 0 0
 ExDe rimeward shield rare provenance~ Rimeward, a shield, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 3 of The Frozen Deep (run 61), 2026-12-16; serial 1797440272000.
@@ -7926,12 +7851,12 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  11 11 11 11 0
-Affect -1 50 -1 2 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 -10 17 0 0
-Affect -1 50 -1 31 13 0 0
-Affect -1 50 -1 2 5 0 0
 Affect -1 50 -1 2 1 0 0
+Affect -1 50 -1 2 5 0 0
+Affect -1 50 -1 31 13 0 0
+Affect -1 50 -1 -10 17 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 2 19 0 0
 ExDe emberbinding sash rare provenance~ Emberbinding, a sash, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 3 of The Frozen Deep (run 61), 2026-12-16; serial 1797440103000.
@@ -8086,11 +8011,11 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 50 -1 1 5 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 50 -1 3 18 0 0
-Affect -1 50 -1 2 19 0 0
 Affect -1 50 -1 3 19 0 0
+Affect -1 50 -1 2 19 0 0
+Affect -1 50 -1 3 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 1 5 0 0
 ExDe hollowcrown helm rare provenance~ Hollowcrown, a helm, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 4 of The Starless Reach (run 60), 2026-12-16; serial 1797439398000.
@@ -8274,10 +8199,10 @@ Lev  50
 Cost 54080400
 Cond 100
 Repd 0
-Affect -1 50 -1 1 1 0 0
-Affect -1 50 -1 -4 17 0 0
-Affect -1 50 -1 2 1 0 0
 Affect -1 50 -1 4 19 0 0
+Affect -1 50 -1 2 1 0 0
+Affect -1 50 -1 -4 17 0 0
+Affect -1 50 -1 1 1 0 0
 ExDe stormmantle cloak rare provenance~ Stormmantle, a cloak, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 2 of The Starless Reach (run 60), 2026-12-16; serial 1797438608000.
@@ -8758,8 +8683,6 @@ End
 Vnum 39838
 Nest 1
 Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  50
 Cost 6760050
@@ -8907,10 +8830,10 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  1 5 10 3 1
-Affect -1 50 -1 2 18 0 0
-Affect -1 50 -1 4 19 0 0
-Affect -1 50 -1 4 18 0 0
 Affect -1 50 -1 2 1 0 0
+Affect -1 50 -1 4 18 0 0
+Affect -1 50 -1 4 19 0 0
+Affect -1 50 -1 2 18 0 0
 ExDe emberbite shortsword rare provenance~ Emberbite, a shortsword, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435622000.
@@ -8945,10 +8868,10 @@ Cost 27040200
 Cond 100
 Repd 0
 Val  11 11 11 11 0
-AffD 'socket' 116 -1 2 13 0 0
-AffD 'socket' 16 -1 2 1 0 0
-Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 -3 24 0 0
+Affect -1 50 -1 3 19 0 0
+AffD 'socket' 16 -1 2 1 0 0
+AffD 'socket' 116 -1 2 13 0 0
 ExDe lucky sash draga magic provenance~ a Lucky sash of Draga, item level 50.
 Quality: magic; made for a warrior.
 Found by DaBot on floor 4 of The Deepforge of Khazrun (run 57), 2026-12-16; serial 1797435460000.
@@ -9469,8 +9392,6 @@ End
 Vnum 39838
 Nest 1
 Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
 Wear -1
 Lev  50
 Cost 6760050
@@ -9847,9 +9768,9 @@ Lev  50
 Cost 54080400
 Cond 100
 Repd 0
-Affect -1 50 -1 1 1 0 0
-Affect -1 50 -1 2 18 0 0
 Affect -1 50 -1 3 19 0 0
+Affect -1 50 -1 2 18 0 0
+Affect -1 50 -1 1 1 0 0
 ExDe thornloop band rare provenance~ Thornloop, a band, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of Where the Stars Went Out (run 55), 2026-12-16; serial 1797431220000.
@@ -10114,10 +10035,10 @@ Cost 54080400
 Cond 100
 Repd 1
 Val  1 1 1 1 0
-Affect -1 50 -1 4 18 0 0
-Affect -1 50 -1 3 19 0 0
-Affect -1 50 -1 3 18 0 0
 Affect -1 50 -1 23 13 0 0
+Affect -1 50 -1 3 18 0 0
+Affect -1 50 -1 3 19 0 0
+Affect -1 50 -1 4 18 0 0
 ExDe doomwall buckler rare provenance~ Doomwall, a buckler, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of The Mycelial Deep (run 54), 2026-12-16; serial 1797429806000.
@@ -10792,9 +10713,9 @@ Lev  50
 Cost 54080400
 Cond 100
 Repd 0
-Affect -1 50 -1 14 12 0 0
-Affect -1 50 -1 2 4 0 0
 Affect -1 50 -1 23 13 0 0
+Affect -1 50 -1 2 4 0 0
+Affect -1 50 -1 14 12 0 0
 ExDe bloodguard sleeves rare provenance~ Bloodguard sleeves, item level 50.
 Quality: rare; made for a mage.
 Found by DaBot on floor 4 of The Echoing Deep (run 51), 2026-12-16; serial 1797407396000.
@@ -11040,8 +10961,8 @@ Cond 100
 Repd 0
 Val  1 1 1 1 0
 Affect -1 50 -1 2 18 0 0
-Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 4 19 0 0
+Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 2 18 0 0
 ExDe wrathguard leggings rare provenance~ Wrathguard leggings, item level 50.
 Quality: rare; made for a warrior.
@@ -11061,10 +10982,10 @@ Lev  50
 Cost 54080400
 Cond 100
 Repd 0
-Affect -1 50 -1 -14 17 0 0
-Affect -1 50 -1 15 13 0 0
-Affect -1 50 -1 2 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 2 18 0 0
+Affect -1 50 -1 15 13 0 0
+Affect -1 50 -1 -14 17 0 0
 ExDe doomloop signet rare provenance~ Doomloop, a signet, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 3 of The Echoing Deep (run 51), 2026-12-16; serial 1797406682000.
@@ -11299,11 +11220,11 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  11 11 11 11 0
-Affect -1 50 -1 2 1 0 0
-Affect -1 50 -1 4 19 0 0
-Affect -1 50 -1 2 18 0 0
-AffD 'socket' 36 -1 -4 17 0 0
 AffD 'socket' 136 -1 -2 24 0 0
+AffD 'socket' 36 -1 -4 17 0 0
+Affect -1 50 -1 2 18 0 0
+Affect -1 50 -1 4 19 0 0
+Affect -1 50 -1 2 1 0 0
 ExDe duskcharm amulet rare provenance~ Duskcharm, an amulet, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 4 of The Echoing Deep (run 50), 2026-12-16; serial 1797405615000.
@@ -11533,8 +11454,8 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-Affect -1 50 -1 2 19 0 0
 Affect -1 50 -1 1 5 0 0
+Affect -1 50 -1 2 19 0 0
 ExDe gloomtread sandals rare provenance~ Gloomtread sandals, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 3 of The Echoing Deep (run 50), 2026-12-16; serial 1797404729000.
@@ -11689,9 +11610,9 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-Affect -1 50 -1 1 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 50 -1 2 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 1 18 0 0
 ExDe duskstride sabatons rare provenance~ Duskstride sabatons, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 2 of The Echoing Deep (run 50), 2026-12-16; serial 1797404150001.
@@ -11771,11 +11692,11 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 50 -1 4 19 0 0
-Affect -1 50 -1 4 19 0 0
-Affect -1 50 -1 1 1 0 0
-AffD 'socket' 15 -1 1 1 0 0
 AffD 'socket' 115 -1 1 13 0 0
+AffD 'socket' 15 -1 1 1 0 0
+Affect -1 50 -1 1 1 0 0
+Affect -1 50 -1 4 19 0 0
+Affect -1 50 -1 4 19 0 0
 ExDe stormgrasp gauntlets rare provenance~ Stormgrasp gauntlets, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 4 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797403591000.
@@ -11929,11 +11850,11 @@ Lev  50
 Cost 54080400
 Cond 100
 Repd 2
-Affect -1 50 -1 4 19 0 0
-Affect -1 50 -1 3 18 0 0
-Affect -1 50 -1 3 19 0 0
-Affect -1 50 -1 2 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 2 18 0 0
+Affect -1 50 -1 3 19 0 0
+Affect -1 50 -1 3 18 0 0
+Affect -1 50 -1 4 19 0 0
 ExDe hollowwall buckler rare provenance~ Hollowwall, a buckler, item level 50.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 2 of Ossuary of the Drowned Kings (run 49), 2026-12-16; serial 1797402821000.
@@ -12827,9 +12748,9 @@ Lev  49
 Cost 2999976
 Cond 100
 Repd 0
-Affect -1 49 -1 3 19 0 0
-Affect -1 49 -1 3 18 0 0
 Affect -1 49 -1 1 5 0 0
+Affect -1 49 -1 3 18 0 0
+Affect -1 49 -1 3 19 0 0
 ExDe wrathcuff cuff rare provenance~ Wrathcuff, a cuff, item level 49.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 2 of The Robbers' Roost (run 48), 2026-12-16; serial 1797401065000.
@@ -12879,8 +12800,8 @@ Cost 2999976
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 23 13 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe runeguard sleeves rare provenance~ Runeguard sleeves, item level 49.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of The Robbers' Roost (run 48), 2026-12-16; serial 1797400549000.
@@ -12975,11 +12896,11 @@ Cost 2755080
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-Affect -1 45 -1 2 18 0 0
-Affect -1 45 -1 2 2 0 0
-Affect -1 45 -1 4 19 0 0
-Affect -1 45 -1 4 19 0 0
 Affect -1 45 -1 2 1 0 0
+Affect -1 45 -1 4 19 0 0
+Affect -1 45 -1 4 19 0 0
+Affect -1 45 -1 2 2 0 0
+Affect -1 45 -1 2 18 0 0
 ExDe oakmail breastplate rare provenance~ Oakmail, a breastplate, item level 45.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 2 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392410001.
@@ -12998,9 +12919,9 @@ Lev  44
 Cost 2693856
 Cond 100
 Repd 0
-Affect -1 44 -1 21 13 0 0
-Affect -1 44 -1 4 18 0 0
 Affect -1 44 -1 1 19 0 0
+Affect -1 44 -1 4 18 0 0
+Affect -1 44 -1 21 13 0 0
 ExDe bonecrown helm rare provenance~ Bonecrown, a helm, item level 44.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of The Hollow Deeps (run 46), 2026-12-16; serial 1797392044000.
@@ -13149,9 +13070,9 @@ Lev  39
 Cost 2387736
 Cond 100
 Repd 0
-Affect -1 39 -1 1 1 0 0
-Affect -1 39 -1 3 18 0 0
 Affect -1 39 -1 4 19 0 0
+Affect -1 39 -1 3 18 0 0
+Affect -1 39 -1 1 1 0 0
 ExDe mirestride sandals rare provenance~ Mirestride sandals, item level 39.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 2 of The Starless Reach (run 44), 2026-12-16; serial 1797387611001.
@@ -13186,8 +13107,8 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 37 -1 18 13 0 0
 Affect -1 37 -1 3 18 0 0
+Affect -1 37 -1 18 13 0 0
 ExDe irongrasp gauntlets rare provenance~ Irongrasp gauntlets, item level 37.
 Quality: rare; made for a thief.
 Found by DaBot on floor 1 of The Starless Reach (run 44), 2026-12-16; serial 1797385905000.
@@ -13237,9 +13158,9 @@ Cost 1184128
 Cond 100
 Repd 2
 Val  1 1 1 1 0
+Affect -1 29 -1 2 19 0 0
+Affect -1 29 -1 2 19 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 29 -1 2 19 0 0
-Affect -1 29 -1 2 19 0 0
 ExDe graveloop signet rare provenance~ Graveloop, a signet, item level 29.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 3 of The Unlit Expanse (run 42), 2026-12-16; serial 1797379328000.
@@ -13288,12 +13209,12 @@ Lev  27
 Cost 1102464
 Cond 100
 Repd 2
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 27 -1 1 18 0 0
-Affect -1 27 -1 -3 24 0 0
-Affect -1 27 -1 2 1 0 0
-Affect -1 27 -1 2 19 0 0
 Affect -1 27 -1 2 18 0 0
+Affect -1 27 -1 2 19 0 0
+Affect -1 27 -1 2 1 0 0
+Affect -1 27 -1 -3 24 0 0
+Affect -1 27 -1 1 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe oakward tower shield rare provenance~ Oakward, a tower shield, item level 27.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of The Unlit Expanse (run 42), 2026-12-15; serial 1797378517000.
@@ -13313,8 +13234,8 @@ Cost 1020800
 Cond 100
 Repd 1
 Val  2 2 2 2 0
-Affect -1 25 -1 1 19 0 0
 Affect -1 25 -1 3 19 0 0
+Affect -1 25 -1 1 19 0 0
 ExDe mirecharm amulet rare provenance~ Mirecharm, an amulet, item level 25.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 5 of The Rift Below (run 41), 2026-12-15; serial 1797377135001.
