@@ -59387,3 +59387,10 @@
 1797468095	cmd	DaBot	27	40025	dungeon.are	standing	66	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a bear! [-87] // Your backstab devastates a bear! [-32] // Your backstab *** DEVASTATES *** a bear! [-78]	-	-
 1797468101	cmd	DaBot	27	40025	dungeon.are	fighting	67	0	fight	look	gift	It is a small gift wrapped in red paper and tied with a golden ribbon. // A tiny card reads: "Happy Winter Veil!"	-	-
 1797468107	cmd	DaBot	27	40025	dungeon.are	fighting	67	0	fight	open	gift	That's not a container.	-	-
+1797468108	cmd	DaBot	27	40025	dungeon.are	fighting	67	0	fight	inventory		You are carrying: // (364) (Glowing) a small wrapped gift //      a Moth-eaten jerkin	-	+
+1797468118	got	DaBot	27	40025	dungeon.are	39837	a healing draught	potion	27	137808	autoloot	corpse of a bear
+1797468118	coin	DaBot	27	40025	dungeon.are	+2	loot	autoloot	corpse of a bear	12682484314
+1797468118	coin	DaBot	27	40025	dungeon.are	+46	loot	(violence)	corpse of a bear	12682484360
+1797468118	cmd	DaBot	27	40025	dungeon.are	standing	65	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 26 (6/20 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 688 experience, 0 quest points.	-	+
+1797468119	cmd	DaBot	27	40026	dungeon.are	standing	65	0	-	east		A cavern of broken columns //   Loose stones shift underfoot, and the sound echoes away.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797468121	cmd	DaBot	27	40026	dungeon.are	standing	65	0	-	backstab	foe	Your backstab injures An orc grunt. [-16] // Your backstab decimates An orc grunt! [-26] // Your backstab *** DEVASTATES *** An orc grunt! [-65]	-	-
