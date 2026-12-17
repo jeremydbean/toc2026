@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797474684
+LogO 1797474744
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 97227
+Plyd 97287
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 278 501 40
-MeleeRatio 1603 501
+SkillDamage 244 504 40
+MeleeRatio 1625 504
 Scro 22
 Room 39800
 Dungeon 86 1797475695 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1583 1595 143 1206 459 459
-NewGold 238
-NewPlat 12872
-NewCopp 675
-NewSilv 224
+HMV  1595 1595 146 1206 459 459
+NewGold 313
+NewPlat 12874
+NewCopp 985
+NewSilv 274
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2872
+AchKills 2875
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797474684
+LastOut  1797474744
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4691
-Exp  93925
+Exp  94299
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -319,11 +319,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  39   8   4  19          0          0
-AffD 'giant strength'  39   8   3   1          0          0
-AffD 'haste'  35  56   2   2    2097152          0
-AffD 'luck'  31   2   9  26          0          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'giant strength'  39   7   4  19          0          0
+AffD 'giant strength'  39   7   3   1          0          0
+AffD 'haste'  35  55   2   2    2097152          0
+AffD 'luck'  30   1   9  26          0          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -4530,6 +4530,66 @@ ExDe plain bracer common provenance~ a Plain bracer, item level 40.
 Quality: common; made for a thief.
 Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474647000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  40
+Cost 306120
+Cond 100
+Repd 0
+Val  40 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name champions breastplate fox magic~
+ShD  a Champion's breastplate of the Fox~
+Desc A Champion's breastplate of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  40
+Cost 1224480
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 40 -1 1 2 0 0
+ExDe champions breastplate fox magic provenance~ a Champion's breastplate of the Fox, item level 40.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474716000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  40
+Cost 306120
+Cond 100
+Repd 0
+Val  40 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #STASH
