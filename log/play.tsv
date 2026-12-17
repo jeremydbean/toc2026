@@ -37014,3 +37014,13 @@
 1797544395	cmd	DaBot	55	40255	dungeon.are	standing	64	0	-	south		A wide cavern //   Loose stones shift underfoot, and the sound echoes away.  Veins of pale // quartz catch what little light there is.  At its far end a tunnel opens	-	+
 1797544396	cmd	DaBot	55	40261	dungeon.are	standing	64	0	-	south		The great cavern //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.  The roof is lost in	-	+
 1797544397	cmd	DaBot	55	40261	dungeon.are	standing	64	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to Bogrot Lord of the Dripping Dark! [-413] // Your backstab >>> ANNIHILATES <<< Bogrot Lord of the Dripping Dark! [-236] // Your backstab does UNSPEAKABLE things to Bogrot Lord of the Dripping Dark! [	-	+
+1797544506	got	DaBot	55	40261	dungeon.are	39826	Sturdy sabatons	armor	55	14872110	autoloot	corpse of Bogrot Lord of the Dripping Dark
+1797544506	got	DaBot	55	40261	dungeon.are	39915	a perfect emerald	treasure	30	2755080	autoloot	corpse of Bogrot Lord of the Dripping Dark
+1797544506	coin	DaBot	55	40261	dungeon.are	+2	loot	autoloot	corpse of Bogrot Lord of the Dripping Dark	24239723281
+1797544506	coin	DaBot	55	40261	dungeon.are	+110	loot	(violence)	corpse of Bogrot Lord of the Dripping Dark	24239723391
+1797544506	cmd	DaBot	55	40261	dungeon.are	standing	74	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 55 (10/19 cleared), 96 min left. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797544506	item	DaBot	55	40261	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=56 cond=100 inside=0	dungeon
+1797544506	item	DaBot	55	40261	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797544506	cmd	DaBot	55	39800	dungeon.are	standing	74	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797544512	cmd	DaBot	55	39800	dungeon.are	standing	74	0	-	compare	'sturdy sabatons'	A) Sturdy sabatons -- Common, item level 55 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797544514	cmd	DaBot	55	39800	dungeon.are	standing	74	0	-	compare	'plain shortsword'	A) a Plain shortsword -- Common, item level 55 // B) Runereaver, a stiletto -- Rare, item level 55 (worn) //                        A            B	-	+
