@@ -58638,3 +58638,15 @@
 1797517191	cmd	DaBot	52	40049	dungeon.are	standing	90	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (13/20 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3066 experience, 16 quest points.	-	+
 1797517192	cmd	DaBot	52	40050	dungeon.are	standing	90	0	-	south		A trapped corridor //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.  Old pressure	-	+
 1797517193	cmd	DaBot	52	40050	dungeon.are	standing	90	0	-	kill	foe	Your stab *** DEMOLISHES *** An Ash Wraith! [-58] // Your stab misses An Ash Wraith. [-0] // An Ash Wraith parries your attack.	-	-
+1797517221	got	DaBot	52	40050	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of An Ash Wraith
+1797517221	coin	DaBot	52	40050	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	15162895735
+1797517221	coin	DaBot	52	40050	dungeon.are	+100	loot	(violence)	corpse of An Ash Wraith	15162895835
+1797517221	cmd	DaBot	52	40050	dungeon.are	standing	91	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (14/20 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3166 experience, 16 quest points.	-	+
+1797517222	cmd	DaBot	52	40051	dungeon.are	standing	91	0	-	south		You sweat profusely, and your skin burns. // You hit yourself. [-10] // A sunken mourning chapel	-	+
+1797517223	cmd	DaBot	52	40052	dungeon.are	standing	90	0	-	west		A row of empty niches //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.  A faint	-	+
+1797517225	cmd	DaBot	52	40052	dungeon.are	standing	90	0	-	kill	foe	Your stab *** DEVASTATES *** An Ash Wraith! [-79] // An Ash Wraith dodges your attack. // An Ash Wraith parries your attack.	-	-
+1797517239	coin	DaBot	52	40052	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	15162895837
+1797517239	coin	DaBot	52	40052	dungeon.are	+96	loot	(violence)	corpse of An Ash Wraith	15162895933
+1797517239	cmd	DaBot	52	40052	dungeon.are	standing	92	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (15/20 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3266 experience, 16 quest points.	-	+
+1797517240	cmd	DaBot	52	40053	dungeon.are	standing	92	0	-	north		A stair going down //   Something has gnawed the edges of the burial shelves.  Roots have pushed // through the ceiling and hang down like grey hair.  A narrow stair winds	-	+
+1797517241	cmd	DaBot	52	40053	dungeon.are	standing	92	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Mordreth the Ashen! [-181] // Your backstab === OBLITERATES === Mordreth the Ashen! [-134] // Your backstab ^^^ DESTROYS ^^^ Mordreth the Ashen! [-105]	-	-
