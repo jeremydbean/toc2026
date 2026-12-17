@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797514528
+LogO 1797514601
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 136922
+Plyd 136995
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 560 744 51
-MeleeRatio 1517 744
+SkillDamage 598 747 51
+MeleeRatio 1461 747
 Scro 22
 Room 39800
 Dungeon 91 1797515717 20804 97 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1377 1762 1337 1502 536 536
-NewGold 8
-NewPlat 14505
-NewCopp 63
-NewSilv 92
+HMV  1419 1762 1340 1502 536 536
+NewGold 82
+NewPlat 14508
+NewCopp 435
+NewSilv 191
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3129
+AchKills 3132
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797514528
+LastOut  1797514601
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1322
-Exp  124405
+Exp  124725
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,11 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  51  59   4   2    2097152          0
-AffD 'bless'  51  49  -6  24          0          0
-AffD 'bless'  51  49   6  18          0          0
-AffD 'luck'  49  19   9  26          0          0
-AffD 'sanctuary'  46  59   0   0        128          0
+AffD 'haste'  51  58   4   2    2097152          0
+AffD 'bless'  51  48  -6  24          0          0
+AffD 'bless'  50  48   6  18          0          0
+AffD 'luck'  49  18   9  26          0          0
+AffD 'sanctuary'  46  58   0   0        128          0
 End
 
 #O
@@ -4874,6 +4874,21 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
