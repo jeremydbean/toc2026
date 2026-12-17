@@ -57573,3 +57573,18 @@
 1797512256	cmd	DaBot	51	40038	dungeon.are	standing	100	0	-	west		A cinder-strewn gallery //   Embers drift past on a hot wind from somewhere deeper.  The air shimmers // with heat, and every breath burns.	-	+
 1797512257	cmd	DaBot	51	40034	dungeon.are	standing	100	0	-	south		A sulphur-choked passage //   Old chains hang from the walls, their links fused together by heat.  A // broken anvil lies half sunk in hardened slag.	-	+
 1797512259	cmd	DaBot	51	40030	dungeon.are	standing	100	0	-	south		The foot of the cinder stair //   A channel of molten rock glows sullen red along one wall.  Black glass // crunches underfoot where the rock once ran like water.  The stair you	-	+
+1797512260	cmd	DaBot	51	40031	dungeon.are	standing	100	0	-	south		A ruined forge //   Black glass crunches underfoot where the rock once ran like water.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797512261	cmd	DaBot	51	40031	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a hellhound! [-188] // Your backstab <<< ERADICATES >>> a hellhound! [-172] // Your backstab === OBLITERATES === a hellhound! [-122]	-	-
+1797512269	got	DaBot	51	40031	dungeon.are	39823	a Grim breastplate	armor	51	27581004	autoloot	corpse of a hellhound
+1797512269	got	DaBot	51	40031	dungeon.are	39837	a draught of second wind	potion	51	6895251	autoloot	corpse of a hellhound
+1797512269	coin	DaBot	51	40031	dungeon.are	+2	loot	autoloot	corpse of a hellhound	13870927788
+1797512269	coin	DaBot	51	40031	dungeon.are	+96	loot	(violence)	corpse of a hellhound	13870927884
+1797512269	cmd	DaBot	51	40031	dungeon.are	standing	98	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 51 (8/22 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 1677 experience, 16 quest points.	-	+
+1797512270	cmd	DaBot	51	40035	dungeon.are	standing	98	0	-	south		A cooling lava tube //   Old chains hang from the walls, their links fused together by heat.  The // air shimmers with heat, and every breath burns.	-	+
+1797512271	cmd	DaBot	51	40035	dungeon.are	standing	98	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Lava Horror! [-230] // Your backstab ^^^ DESTROYS ^^^ A Lava Horror! [-114] // Your backstab >>> ANNIHILATES <<< A Lava Horror! [-209]	-	-
+1797512281	coin	DaBot	51	40035	dungeon.are	+2	loot	autoloot	corpse of A Lava Horror	13870927886
+1797512281	coin	DaBot	51	40035	dungeon.are	+100	loot	(violence)	corpse of A Lava Horror	13870927986
+1797512281	cmd	DaBot	51	40035	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 51 (9/22 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 1785 experience, 16 quest points.	-	+
+1797512282	cmd	DaBot	51	40042	dungeon.are	standing	99	0	-	east		A hall of black glass //   Embers drift past on a hot wind from somewhere deeper.  Every so often // the floor trembles, and dust sifts down.	-	+
+1797512283	cmd	DaBot	51	40042	dungeon.are	standing	99	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797512285	cmd	DaBot	51	40042	dungeon.are	standing	99	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a champion hellhound! [-170] // Your backstab >>> ANNIHILATES <<< a champion hellhound! [-249] // Your backstab does UNSPEAKABLE things to a champion hellhound! [-301]	-	-
