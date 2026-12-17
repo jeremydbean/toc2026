@@ -59729,3 +59729,27 @@
 1797468739	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
 1797468740	got	DaBot	28	40033	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
 1797468740	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797468741	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	eat	clov	You eat a four-leaf clover. // A warm, green luck settles over you. // Your luck is +3 (at most +9) for the next 30 hours: SCORE and AFFECTS show it.	-	+
+1797468741	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	eat	clov	You eat a four-leaf clover. // A warm, green luck settles over you. // Your luck is +6 (at most +9) for the next 30 hours: SCORE and AFFECTS show it.	-	+
+1797468741	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	eat	clov	You eat a four-leaf clover. // A warm, green luck settles over you. // Your luck is +9 (at most +9) for the next 30 hours: SCORE and AFFECTS show it.	-	+
+1797468744	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	affect		You are affected by: // Spell: 'infravision' from the Starless helm, for as long as it is worn. // Spell: 'luck' -- +9 luck (at most +9), for 30 more hours.	-	+
+1797468749	got	DaBot	28	40033	dungeon.are	39820	a Sound knife	weapon	28	285824	autoloot	corpse of A swamp troll
+1797468749	coin	DaBot	28	40033	dungeon.are	+1000000	loot	autoloot	corpse of A swamp troll	12684281722
+1797468749	coin	DaBot	28	40033	dungeon.are	+8000	loot	autoloot	corpse of A swamp troll	12684289722
+1797468749	coin	DaBot	28	40033	dungeon.are	+82	loot	autoloot	corpse of A swamp troll	12684289804
+1797468749	coin	DaBot	28	40033	dungeon.are	+370000	loot	autoloot	corpse of A swamp troll	12684659804
+1797468749	coin	DaBot	28	40033	dungeon.are	+54	loot	(violence)	corpse of A swamp troll	12684659858
+1797468749	cmd	DaBot	28	40033	dungeon.are	standing	66	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (11/20 cleared), 108 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468750	cmd	DaBot	28	40031	dungeon.are	standing	66	0	-	east		A Healing Room //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.  This is a healing room.  Nothing	-	+
+1797468751	cmd	DaBot	28	40033	dungeon.are	standing	66	0	-	west		A wide grotto //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1797468752	cmd	DaBot	28	40032	dungeon.are	standing	66	0	-	south		A cave of dripping stone //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797468754	cmd	DaBot	28	40032	dungeon.are	standing	66	0	-	kill	foe	A swamp troll parries your attack. // Your stab devastates A swamp troll! [-30] // Your stab maims A swamp troll! [-34]	-	+
+1797468776	got	DaBot	28	40032	dungeon.are	39823	a Fine robe	armor	28	285824	autoloot	corpse of A swamp troll
+1797468776	coin	DaBot	28	40032	dungeon.are	+2	loot	autoloot	corpse of A swamp troll	12684659860
+1797468776	coin	DaBot	28	40032	dungeon.are	+54	loot	(violence)	corpse of A swamp troll	12684659914
+1797468776	cmd	DaBot	28	40032	dungeon.are	standing	66	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (12/20 cleared), 108 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468777	cmd	DaBot	28	40048	dungeon.are	standing	66	0	-	west		A glittering crystal pocket //   Old bones lie in a heap, cracked open for the marrow.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797468778	cmd	DaBot	28	40032	dungeon.are	standing	66	0	-	east		Luck is with you: you slip past the giant before it can lunge. // A cave of dripping stone //   The rock sweats, and the air tastes of iron and earth.  The walls are	-	+
+1797468780	cmd	DaBot	28	40032	dungeon.are	standing	67	0	-	cast	'lure' west	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
+1797468782	cmd	DaBot	28	40032	dungeon.are	standing	67	0	-	cast	'lure' west	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
+1797468784	cmd	DaBot	28	40048	dungeon.are	standing	67	0	-	west		A glittering crystal pocket //   Old bones lie in a heap, cracked open for the marrow.  The walls are // scored with claw marks, some of them fresh.	-	+
