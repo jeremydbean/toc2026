@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797519124
+LogO 1797519196
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 141518
+Plyd 141590
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 742 871 52
-MeleeRatio 1705 871
+SkillDamage 969 875 53
+MeleeRatio 1664 875
 Scro 22
 Room 39800
 Dungeon 93 1797519758 20804 307 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1627 1749 1535 1560 550 550
+HMV  1626 1749 1538 1560 550 550
 NewGold 38
 NewPlat 15575
-NewCopp 1804
+NewCopp 2220
 NewSilv 60
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3259
+AchKills 3263
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -202,7 +202,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797519124
+LastOut  1797519196
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,7 +214,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1532
-Exp  142410
+Exp  142869
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -318,8 +318,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  39  59   4   2    2097152          0
-AffD 'sanctuary'  30  59   0   0        128          0
+AffD 'haste'  38  58   4   2    2097152          0
+AffD 'sanctuary'  30  58   0   0        128          0
 End
 
 #O
@@ -5547,6 +5547,39 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name cracked sash junk~
+ShD  a Cracked sash~
+Desc A Cracked sash lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe cracked sash junk provenance~ a Cracked sash, item level 53.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519173000.
+~
 End
 
 #STASH
