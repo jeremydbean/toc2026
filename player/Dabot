@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797531539
+LogO 1797531547
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 153933
+Plyd 153941
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -94,7 +94,7 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1370 1928 1610 1610 564 564
+HMV  1380 1928 1610 1610 564 564
 NewGold 31
 NewPlat 19732
 NewCopp 86
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797531539
+LastOut  1797531547
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -251,10 +251,10 @@ Prac 89
 Trai 22
 Tutorial 1 2025279
 TutSchool 1
-Save  -8
+Save  -2
 Alig  -1000
-Hit   40
-Dam   63
+Hit   41
+Dam   67
 ACs 37 37 37 37
 Attr 13 13 13 13 13 9
 AMod 15 10 10 10 13 0
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  54   0   3   2    2097152          0
-AffD 'bless'  51  47  -6  24          0          0
-AffD 'bless'  53  47   6  18          0          0
-AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'bless'  55   9   4  19          0          0
+AffD 'bless'  55   9   7  18          0          0
+AffD 'haste'  53  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
