@@ -32064,3 +32064,19 @@
 1797474623	cmd	DaBot	40	40001	dungeon.are	standing	91	0	-	south		A smiths' shrine //   The air is hot and dry and tastes of iron and old coal smoke.  Heat // breathes up through grates in the floor from fires far below.  A shrine	-	+
 1797474625	cmd	DaBot	40	40001	dungeon.are	standing	91	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
 1797474626	cmd	DaBot	40	40001	dungeon.are	standing	91	0	-	kill	foe	The stone golem parries your attack. // The stone golem dodges your attack. // Your pound ^^^ DESTROYS ^^^ the stone golem! [-114]	-	+
+1797474635	coin	DaBot	40	40001	dungeon.are	+2	loot	autoloot	corpse of the stone golem	12871494779
+1797474635	coin	DaBot	40	40001	dungeon.are	+78	loot	(violence)	corpse of the stone golem	12871494857
+1797474635	cmd	DaBot	40	40001	dungeon.are	standing	94	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 40 (5/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 745 experience, 0 quest points.	-	+
+1797474636	cmd	DaBot	40	40001	dungeon.are	standing	94	0	-	open	1.gift	That's not a container.	-	-
+1797474637	cmd	DaBot	40	40006	dungeon.are	standing	94	0	-	east		A soot-blackened gallery //   The air is hot and dry and tastes of iron and old coal smoke. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797474639	cmd	DaBot	40	40006	dungeon.are	standing	94	0	-	backstab	foe	Your backstab === OBLITERATES === a metalurgist! [-147] // Your backstab *** DEVASTATES *** a metalurgist! [-70] // Your backstab ^^^ DESTROYS ^^^ a metalurgist! [-118]	-	-
+1797474647	got	DaBot	40	40006	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a metalurgist
+1797474647	got	DaBot	40	40006	dungeon.are	39832	a Plain bracer	armor	40	612240	autoloot	corpse of a metalurgist
+1797474647	coin	DaBot	40	40006	dungeon.are	+2000000	loot	autoloot	corpse of a metalurgist	12873494857
+1797474647	coin	DaBot	40	40006	dungeon.are	+8100	loot	autoloot	corpse of a metalurgist	12873502957
+1797474647	coin	DaBot	40	40006	dungeon.are	+42	loot	autoloot	corpse of a metalurgist	12873502999
+1797474647	coin	DaBot	40	40006	dungeon.are	+900000	loot	autoloot	corpse of a metalurgist	12874402999
+1797474647	coin	DaBot	40	40006	dungeon.are	+76	loot	(violence)	corpse of a metalurgist	12874403075
+1797474647	cmd	DaBot	40	40006	dungeon.are	standing	97	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 40 (6/18 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 869 experience, 0 quest points.	-	+
+1797474648	cmd	DaBot	40	40017	dungeon.are	standing	97	0	-	east		A hall of broken moulds //   The air is hot and dry and tastes of iron and old coal smoke.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797474650	cmd	DaBot	40	40017	dungeon.are	standing	97	0	-	kill	foe	A metalurgist parries your attack. // Your pound ^^^ DESTROYS ^^^ a metalurgist! [-111] // A metalurgist parries your attack.	-	-
