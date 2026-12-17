@@ -59021,3 +59021,17 @@
 1797467183	cmd	DaBot	25	40226	dungeon.are	standing	82	0	-	south		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
 1797467184	cmd	DaBot	25	40226	dungeon.are	standing	82	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
 1797467186	cmd	DaBot	25	40227	dungeon.are	standing	82	0	-	north		A watch post //   A crude map of the trade roads is pinned up, the ambush spots circled. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797467187	cmd	DaBot	25	40227	dungeon.are	standing	82	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797467189	cmd	DaBot	25	40227	dungeon.are	standing	82	0	-	backstab	foe	Your backstab MASSACRES the gangster! [-49] // Your backstab *** DEVASTATES *** the gangster! [-66] // Your backstab decimates the gangster! [-25]	-	-
+1797467193	coin	DaBot	25	40227	dungeon.are	+2	loot	autoloot	corpse of the gangster	12671759305
+1797467193	coin	DaBot	25	40227	dungeon.are	+42	loot	(violence)	corpse of the gangster	12671759347
+1797467195	cmd	DaBot	25	40227	dungeon.are	standing	83	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 24 (6/20 cleared), 109 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797467195	cmd	DaBot	25	40227	dungeon.are	standing	83	0	-	kill	foe	The gangster parries your attack. // Your stab maims the gangster! [-35] // The gangster dodges your attack.	-	+
+1797467208	got	DaBot	25	40227	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the gangster
+1797467208	got	DaBot	25	40227	dungeon.are	39830	a Rusted cloak	armor	25	255200	autoloot	corpse of the gangster
+1797467208	coin	DaBot	25	40227	dungeon.are	+2	loot	autoloot	corpse of the gangster	12671759349
+1797467208	coin	DaBot	25	40227	dungeon.are	+44	loot	(violence)	corpse of the gangster	12671759393
+1797467208	cmd	DaBot	25	40227	dungeon.are	standing	79	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 24 (7/20 cleared), 109 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797467209	cmd	DaBot	25	40228	dungeon.are	standing	79	0	-	north		A barracks of filthy cots //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1797467211	cmd	DaBot	25	40229	dungeon.are	standing	79	0	-	west		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797467212	cmd	DaBot	25	40229	dungeon.are	standing	79	0	-	backstab	foe	Your backstab misses a scout. [-0] // Your backstab mauls a scout. [-22] // Your backstab decimates a scout! [-26]	-	-

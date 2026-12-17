@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797467181
+LogO 1797467220
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 89724
+Plyd 89763
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 189 276 24
-MeleeRatio 1455 276
+SkillDamage 216 278 25
+MeleeRatio 1427 278
 Scro 22
 Room 39800
 Dungeon 81 1797467707 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  443 534 691 794 345 354
+HMV  435 534 693 794 353 354
 NewGold 75
 NewPlat 12671
-NewCopp 1453
+NewCopp 1593
 NewSilv 78
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2627
+AchKills 2630
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797467181
+LastOut  1797467220
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2675
-Exp  57595
+Exp  57795
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -316,12 +316,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  22   1   2  19          0          0
-AffD 'bless'  21   1   4  18          0          0
-AffD 'curse'  16   3   2  24       1024          0
-AffD 'curse'  12   3  -2  18       1024          0
-AffD 'sanctuary'   9  59   0   0        128          0
-AffD 'haste'   6  59   3   2    2097152          0
+AffD 'bless'  22   0   2  19          0          0
+AffD 'bless'  20   0   4  18          0          0
+AffD 'curse'  16   2   2  24       1024          0
+AffD 'curse'  11   2  -2  18       1024          0
+AffD 'sanctuary'   8  58   0   0        128          0
+AffD 'haste'   6  58   3   2    2097152          0
 End
 
 #O
@@ -3824,7 +3824,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 44 0 0
+Val  0 0 43 0 0
 End
 
 #O
@@ -6038,6 +6038,53 @@ Val  5 5 5 5 0
 ExDe cracked bracer junk provenance~ a Cracked bracer, item level 24.
 Quality: junk; made for a cleric.
 Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467148000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name keen band magic~
+ShD  a Keen band~
+Desc A Keen band lies here.~
+ExtF 64
+Wear -1
+Lev  25
+Cost 510400
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 25 -1 1 18 0 0
+ExDe keen band magic provenance~ a Keen band, item level 25.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467181000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39830
+Nest 0
+Name rusted cloak junk~
+ShD  a Rusted cloak~
+Desc A Rusted cloak lies here.~
+Wear -1
+Lev  25
+Cost 255200
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe rusted cloak junk provenance~ a Rusted cloak, item level 25.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of Blackrook Hold (run 81), 2026-12-17; serial 1797467208000.
 ~
 End
 
