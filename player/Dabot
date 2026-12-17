@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797520287
+LogO 1797520342
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 142681
+Plyd 142736
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,27 +77,27 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 519 908 53
-MeleeRatio 1938 908
+SkillDamage 468 909 53
+MeleeRatio 1914 909
 Scro 22
 Room 39800
-Dungeon 93 1797519758 20804 356 817
-DRenown 1064 1064 0 20804 239 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+Dungeon 0 1797519758 20804 388 817
+DRenown 1074 1074 0 20804 249 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
 DMastery crypt 6
 DMastery cave 11
-DMastery bandit 6
+DMastery bandit 7
 DMastery forge 5
 DMastery ember 4
 DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1334 1816 1558 1558 550 550
+HMV  943 1816 1558 1558 550 550
 NewGold 11502
 NewPlat 15575
-NewCopp 5761
+NewCopp 5869
 NewSilv 60
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3297
+AchKills 3298
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -151,6 +151,7 @@ Achv funny-sleepwalk 1797343658
 Achv holiday-gold 1797400393
 Achv dungeon-first 1797345222
 Achv dungeon-10 1797403768
+Achv dungeon-50 1797520341
 Achv floors-25 1797400549
 Achv floors-100 1797477797
 Achv boss-first 1797345222
@@ -190,9 +191,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 49
+AchCount dungeon-runs 50
 AchCount dungeon-floors 113
-AchCount dungeon-bosses 49
+AchCount dungeon-bosses 50
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 6
 AchCount gems-combined 44
@@ -202,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797520287
+LastOut  1797520342
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,8 +214,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1581
-Exp  148111
+QuestPnts 1613
+Exp  148955
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -250,9 +251,9 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -6
 Alig  -1000
-Hit   29
-Dam   60
-ACs 11 11 11 11
+Hit   30
+Dam   61
+ACs 13 13 13 13
 Attr 13 13 13 13 13 9
 AMod 3 10 10 13 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -5707,7 +5708,7 @@ Name grim sandals valhalla magic~
 ShD  Grim sandals of Valhalla~
 Desc Grim sandals of Valhalla lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  53
 Cost 28662612
 Cond 100
@@ -5944,6 +5945,38 @@ ExDe frayed shortsword junk provenance~ a Frayed shortsword, item level 53.
 Quality: junk; made for a thief.
 Found by DaBot on floor 4 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797520191000.
 ~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name miretread boots rare~
+ShD  Miretread boots~
+Desc Miretread boots lie here.~
+ExtF 64
+Wear 8
+Lev  53
+Cost 57325224
+Cond 100
+Repd 0
+AffD 'socket' 302 -1 1 0 0 0
+Affect -1 53 -1 3 18 0 0
+Affect -1 53 -1 3 19 0 0
+Affect -1 53 -1 3 19 0 0
+ExDe miretread boots rare provenance~ Miretread boots, item level 53.
+Quality: rare; made for a thief.
+Found by DaBot on floor 4 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797520341000.
+~
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #STASH
