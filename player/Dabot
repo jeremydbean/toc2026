@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797517754
+LogO 1797517834
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 140148
+Plyd 140228
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 559 833 52
-MeleeRatio 1449 833
+SkillDamage 585 836 52
+MeleeRatio 1453 836
 Scro 22
 Room 39800
-Dungeon 92 1797517496 20804 232 817
+Dungeon 92 1797517496 20804 259 817
 DRenown 1042 1042 0 20804 217 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1363 1734 1496 1532 543 543
+HMV  1146 1734 1499 1532 543 543
 NewGold 2889
 NewPlat 15134
-NewCopp 3850
+NewCopp 4259
 NewSilv 32
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3220
+AchKills 3224
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797517754
+LastOut  1797517834
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,8 +212,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1457
-Exp  136448
+QuestPnts 1484
+Exp  137085
 Act  66812
 AfBy 19399296
 Comm 24576
@@ -317,9 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'weaken'  50  12 -10   1   16777216          0
-AffD 'haste'  44  54   4   2    2097152          0
-AffD 'sanctuary'  32  54   0   0        128          0
+AffD 'poison'  52   1   0   0          0          0
+AffD 'poison'  52   1   0   0          0          0
+AffD 'weaken'  50  11 -10   1   16777216          0
+AffD 'haste'  43  59   4   2    2097152          0
+AffD 'sanctuary'  32  59   0   0        128          0
 End
 
 #O
@@ -5501,6 +5503,39 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name fine hood common~
+ShD  a Fine hood~
+Desc A Fine hood lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe fine hood common provenance~ a Fine hood, item level 52.
+Quality: common; made for a monk.
+Found by DaBot on floor 3 of Sunken Crypt (run 92), 2026-12-17; serial 1797517768000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
