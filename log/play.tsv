@@ -33997,3 +33997,12 @@
 1797535905	cmd	DaBot	55	40267	dungeon.are	standing	100	0	-	dungeon		The Drowned Temple, floor 4 of 4 at level 55 (19/19 cleared), 99 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Oszrel Voice of the Dee	-	+
 1797535906	cmd	DaBot	55	40268	dungeon.are	standing	100	0	-	south		The drowned sanctum //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.  A throne of coral and bone rises from a black pool	-	+
 1797535907	cmd	DaBot	55	40268	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Oszrel Voice of the Deep Tide! [-278] // Your backstab does UNSPEAKABLE things to Oszrel Voice of the Deep Tide! [-346] // Your backstab does UNSPEAKABLE things to Oszrel Voice of the Deep Tide! [-2	-	+
+1797536040	got	DaBot	55	40268	dungeon.are	39823	a hauberk of the Hawk	armor	55	29744220	autoloot	corpse of Oszrel Voice of the Deep Tide
+1797536040	got	DaBot	55	40268	dungeon.are	39915	a perfect emerald	treasure	30	2755080	autoloot	corpse of Oszrel Voice of the Deep Tide
+1797536040	got	DaBot	55	40268	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of Oszrel Voice of the Deep Tide
+1797536040	coin	DaBot	55	40268	dungeon.are	+2	loot	autoloot	corpse of Oszrel Voice of the Deep Tide	20769467470
+1797536040	coin	DaBot	55	40268	dungeon.are	+110	loot	(violence)	corpse of Oszrel Voice of the Deep Tide	20769467580
+1797536040	cmd	DaBot	55	40268	dungeon.are	standing	76	0	-	dungeon		The Drowned Temple, floor 4 of 4 at level 55 (19/19 cleared), 97 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This run: +0.0 levels (cap 0), 0 ex	-	+
+1797536040	item	DaBot	55	40268	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=67 cond=100 inside=0	dungeon
+1797536040	item	DaBot	55	40268	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797536040	cmd	DaBot	55	39800	dungeon.are	standing	76	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
