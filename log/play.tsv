@@ -59086,3 +59086,15 @@
 1797467385	coin	DaBot	25	40239	dungeon.are	+2	loot	autoloot	corpse of a sailor	12671759715
 1797467385	coin	DaBot	25	40239	dungeon.are	+48	loot	(violence)	corpse of a sailor	12671759763
 1797467385	cmd	DaBot	25	40239	dungeon.are	standing	81	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 24 (15/20 cleared), 106 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797467386	got	DaBot	25	40239	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797467386	cmd	DaBot	25	40239	dungeon.are	standing	81	0	-	get	key	You get a tarnished vault key.	-	-
+1797467388	cmd	DaBot	25	40234	dungeon.are	standing	81	0	-	south		A kennel of iron cages //   Dice, bones and empty bottles litter a table scarred with knife marks. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797467389	cmd	DaBot	25	40233	dungeon.are	standing	81	0	-	south		A hall of dice tables //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797467390	cmd	DaBot	25	40233	dungeon.are	standing	81	0	-	kill	foe	A sailor parries your attack. // Your stab MASSACRES a sailor! [-50] // A sailor dodges your attack.	-	+
+1797467397	got	DaBot	25	40233	dungeon.are	39827	Plain gauntlets	armor	25	255200	autoloot	corpse of a sailor
+1797467397	coin	DaBot	25	40233	dungeon.are	+2	loot	autoloot	corpse of a sailor	12671759765
+1797467397	coin	DaBot	25	40233	dungeon.are	+40	loot	(violence)	corpse of a sailor	12671759805
+1797467398	cmd	DaBot	25	40233	dungeon.are	standing	82	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 24 (16/20 cleared), 106 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797467399	cmd	DaBot	25	40232	dungeon.are	standing	82	0	-	east		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797467400	cmd	DaBot	25	40231	dungeon.are	standing	82	0	-	south		A guardroom //   Somewhere a dog barks, and somebody curses it into silence.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1797467401	cmd	DaBot	25	40231	dungeon.are	standing	82	0	-	kill	foe	Your stab wounds the thief. [-19] // Your stab scratches the thief. [-2] // Your stab scratches the thief. [-3]	-	-
