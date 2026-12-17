@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797541580
+LogO 1797541658
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 163756
+Plyd 163834
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 974 1000 55
-MeleeRatio 1757 1000
+SkillDamage 952 1000 55
+MeleeRatio 2033 1000
 Scro 22
 Room 39800
 Dungeon 107 1797542329 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1857 1876 1612 1612 564 564
+HMV  1876 1876 1612 1612 564 564
 NewGold 74
 NewPlat 23274
-NewCopp 2113
+NewCopp 2767
 NewSilv 4
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4086
+AchKills 4092
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797541580
+LastOut  1797541658
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'haste'  14  58   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  14  57   3   2    2097152          0
 End
 
 #O
@@ -9403,6 +9403,76 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name rusted leggings junk~
+ShD  Rusted leggings~
+Desc Rusted leggings lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe rusted leggings junk provenance~ Rusted leggings, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541581000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name warding torc bear magic~
+ShD  a Warding torc of the Bear~
+Desc A Warding torc of the Bear lies here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 -11 17 0 0
+Affect -1 55 -1 2 1 0 0
+ExDe warding torc bear magic provenance~ a Warding torc of the Bear, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541608000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
