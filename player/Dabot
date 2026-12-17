@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797534578
+LogO 1797534589
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 156972
+Plyd 156983
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1051 1000 55
-MeleeRatio 1523 1000
+SkillDamage 958 1000 55
+MeleeRatio 1585 1000
 Scro 22
 Room 39800
-Dungeon 102 1797534478 20804 1229 817
+Dungeon 0 1797534478 20804 1261 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 18
@@ -89,15 +89,15 @@ DMastery crypt 6
 DMastery cave 12
 DMastery bandit 7
 DMastery forge 7
-DMastery ember 5
+DMastery ember 6
 DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1758 1893 1612 1612 564 564
+HMV  1768 1893 1612 1612 564 564
 NewGold 7529
 NewPlat 20356
-NewCopp 5446
+NewCopp 5558
 NewSilv 49
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3847
+AchKills 3848
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -193,10 +193,10 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 58
+AchCount dungeon-runs 59
 AchCount dungeon-floors 134
-AchCount dungeon-bosses 58
-AchCount dungeon-epics 10
+AchCount dungeon-bosses 59
+AchCount dungeon-epics 11
 AchCount dungeon-legendaries 6
 AchCount gems-combined 51
 AchCount dungeon-hard 6
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797534578
+LastOut  1797534589
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -216,7 +216,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2392
+QuestPnts 2408
 Exp  187576
 Act  66812
 AfBy 2622080
@@ -8407,6 +8407,38 @@ ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of The Cinder Halls (run 102), 2026-12-17; serial 1797534430000.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name grimmantle mahn-tor cape epic~
+ShD  Grimmantle of Mahn-Tor~
+Desc Grimmantle of Mahn-Tor lies here.~
+ExtF 192
+Wear -1
+Lev  55
+Cost 89232660
+Cond 100
+Repd 0
+AffD 'socket' 317 -1 -13 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 1 2 0 0
+Affect -1 55 -1 4 18 0 0
+ExDe grimmantle mahn-tor cape epic provenance~ Grimmantle of Mahn-Tor, item level 55.
+Quality: epic; made for a thief.
+Found by DaBot on floor 4 of The Cinder Halls (run 102), 2026-12-17; serial 1797534589000.
+~
+End
+
+#O
+Vnum 39916
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
+Cond 100
+Repd 0
 End
 
 #STASH
