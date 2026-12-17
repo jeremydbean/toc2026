@@ -33848,3 +33848,29 @@
 1797479800	cmd	DaBot	50	40039	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (8/18 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
 1797479801	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	south		A floating causeway of black stone //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.	-	+
 1797479802	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	kill	foe	Your stab DISMEMBERS A towering, black scaled demon! [-47] // Your stab === OBLITERATES === A towering, black scaled demon! [-126] // A towering, black scaled demon parries your attack.	-	-
+1797479830	coin	DaBot	50	40040	dungeon.are	+67000000	loot	autoloot	corpse of A towering, black scaled demon	13130837938
+1797479830	coin	DaBot	50	40040	dungeon.are	+500	loot	autoloot	corpse of A towering, black scaled demon	13130838438
+1797479830	coin	DaBot	50	40040	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	13130838440
+1797479830	coin	DaBot	50	40040	dungeon.are	+600000	loot	autoloot	corpse of A towering, black scaled demon	13131438440
+1797479830	coin	DaBot	50	40040	dungeon.are	+100	loot	(violence)	corpse of A towering, black scaled demon	13131438540
+1797479830	cmd	DaBot	50	40040	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (9/18 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479832	cmd	DaBot	50	40040	dungeon.are	standing	98	0	-	unlock	east	*Click*	-	-
+1797479832	cmd	DaBot	50	40040	dungeon.are	standing	98	0	-	open	east	Ok.	-	-
+1797479832	cmd	DaBot	50	40050	dungeon.are	standing	98	0	-	east		A sealed starvault //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.  An	-	+
+1797479833	cmd	DaBot	50	40050	dungeon.are	standing	98	0	-	unlock	chest	*Click*	-	-
+1797479834	cmd	DaBot	50	40050	dungeon.are	standing	98	0	-	open	chest	Ok.	-	-
+1797479834	got	DaBot	50	40050	dungeon.are	39826	Sturdy boots	armor	50	13520100	get	an iron-bound chest
+1797479834	coin	DaBot	50	40050	dungeon.are	+40560000	loot	get	an iron-bound chest	13171998540
+1797479834	cmd	DaBot	50	40050	dungeon.are	standing	98	0	-	get	all chest	You get Sturdy boots from an iron-bound chest. // About the same as Bloodstride of Branani. // You get 4056 gold coins from an iron-bound chest.	-	-
+1797479835	cmd	DaBot	50	40040	dungeon.are	standing	98	0	-	west		A floating causeway of black stone //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.	-	+
+1797479836	cmd	DaBot	50	40041	dungeon.are	standing	98	0	-	west		A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797479837	cmd	DaBot	50	40041	dungeon.are	standing	98	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the wraith! [-185] // Your backstab *** DEVASTATES *** the wraith! [-76] // Your backstab >>> ANNIHILATES <<< the wraith! [-231]	-	-
+1797479842	got	DaBot	50	40041	dungeon.are	39831	Thorncinch, a belt	armor	50	54080400	autoloot	corpse of the wraith
+1797479842	got	DaBot	50	40041	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of the wraith
+1797479842	coin	DaBot	50	40041	dungeon.are	+2	loot	autoloot	corpse of the wraith	13171998542
+1797479842	coin	DaBot	50	40041	dungeon.are	+94	loot	(violence)	corpse of the wraith	13171998636
+1797479843	cmd	DaBot	50	40041	dungeon.are	standing	96	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (10/18 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479844	cmd	DaBot	50	40041	dungeon.are	standing	96	0	-	wear	'thorncinch belt'	You stop using the Deepdelver's girdle. // You wear Thorncinch, a belt about your waist.	-	-
+1797479844	cmd	DaBot	50	40042	dungeon.are	standing	96	0	-	north		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
+1797479844	cmd	DaBot	50	40042	dungeon.are	standing	96	0	-	north		Alas, you cannot go that way.	-	-
+1797479845	cmd	DaBot	50	40042	dungeon.are	standing	96	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797479760
+LogO 1797479840
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 102154
+Plyd 102234
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 779 652 50
-MeleeRatio 1793 652
+SkillDamage 626 656 50
+MeleeRatio 1619 656
 Scro 22
 Room 39800
 Dungeon 89 1797480617 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1723 1723 411 1475 529 529
-NewGold 381
-NewPlat 13060
-NewCopp 1736
-NewSilv 259
+HMV  1692 1723 414 1475 529 529
+NewGold 4497
+NewPlat 13127
+NewCopp 2140
+NewSilv 264
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3032
+AchKills 3036
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797479760
+LastOut  1797479840
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  49  23   9  26          0          0
-AffD 'haste'  33  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'luck'  49  22   9  26          0          0
+AffD 'haste'  33  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -4764,6 +4764,58 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name plain tower shield common~
+ShD  a Plain tower shield~
+Desc A Plain tower shield lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain tower shield common provenance~ a Plain tower shield, item level 50.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Rift Below (run 89), 2026-12-17; serial 1797479800000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sturdy boots common~
+ShD  Sturdy boots~
+Desc Sturdy boots lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe sturdy boots common provenance~ Sturdy boots, item level 50.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Rift Below (run 89), 2026-12-17; serial 1797479663001.
+~
 End
 
 #STASH
