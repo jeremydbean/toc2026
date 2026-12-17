@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797543088
+LogO 1797543145
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 165264
+Plyd 165321
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 502 1000 55
-MeleeRatio 1768 1000
+SkillDamage 505 1000 55
+MeleeRatio 1751 1000
 Scro 22
 Room 39800
 Dungeon 108 1797544245 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 2
-HMV  1846 1876 1612 1612 564 564
+HMV  1876 1876 1612 1612 564 564
 NewGold 61
 NewPlat 23793
-NewCopp 281
+NewCopp 497
 NewSilv 81
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4140
+AchKills 4142
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797543088
+LastOut  1797543145
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  54  43  -6  24          0          0
-AffD 'bless'  50  43   6  18          0          0
-AffD 'haste'  54  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'bless'  54  42  -6  24          0          0
+AffD 'bless'  50  42   6  18          0          0
+AffD 'haste'  54  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -9501,6 +9501,39 @@ ExDe sturdy whip common provenance~ a Sturdy whip, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 1 of The Echoing Deep (run 108), 2026-12-17; serial 1797543085000.
 ~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name plain signet common~
+ShD  a Plain signet~
+Desc A Plain signet lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe plain signet common provenance~ a Plain signet, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Echoing Deep (run 108), 2026-12-17; serial 1797543103000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
