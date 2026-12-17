@@ -31535,3 +31535,23 @@
 1797527572	cmd	DaBot	55	40060	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797527574	cmd	DaBot	55	40061	dungeon.are	standing	99	0	-	north		A flooded passage //   A tide line runs along the wall well above your head.  The water here is // very still and very black.	-	+
 1797527575	cmd	DaBot	55	40061	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a koalinth! [-82] // Your backstab does UNSPEAKABLE things to a koalinth! [-338] // Your backstab <<< ERADICATES >>> a koalinth! [-194]	-	-
+1797527585	coin	DaBot	55	40061	dungeon.are	+2	loot	autoloot	corpse of a koalinth	18300453822
+1797527585	coin	DaBot	55	40061	dungeon.are	+102	loot	(violence)	corpse of a koalinth	18300453924
+1797527586	cmd	DaBot	55	40061	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (1/22 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3386 experience, 38 quest points.	-	+
+1797527587	cmd	DaBot	55	40062	dungeon.are	standing	100	0	-	west		A Healing Room //   The walls are crusted with barnacles and pale coral.  Small things dart // away through the water at your feet.  This is a healing room.  Nothing is	-	+
+1797527588	cmd	DaBot	55	40063	dungeon.are	standing	100	0	-	north		A coral-crusted gallery //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.	-	+
+1797527589	coin	DaBot	55	40063	dungeon.are	+2	loot	autoloot	corpse of a hopoacinth	18300453926
+1797527589	coin	DaBot	55	40063	dungeon.are	+106	loot	backstab	corpse of a hopoacinth	18300454032
+1797527589	cmd	DaBot	55	40063	dungeon.are	standing	100	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a hopoacinth instantly!  *FATALITY* // You hear a hopoacinth's death cry. // You get 2 copper coins from corpse of a hopoacinth.	-	+
+1797527591	cmd	DaBot	55	40064	dungeon.are	standing	100	0	-	north		A dripping grotto //   Strands of black weed hang from the ceiling, dripping.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797527593	coin	DaBot	55	40064	dungeon.are	+2	loot	autoloot	corpse of the undead captain	18300454034
+1797527593	coin	DaBot	55	40064	dungeon.are	+108	loot	backstab	corpse of the undead captain	18300454142
+1797527593	cmd	DaBot	55	40064	dungeon.are	standing	100	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing the undead captain instantly!  *FATALITY* // The undead captain's arm is sliced from its dead body. // You get 2 copper coins from corpse of the undead captain.	-	+
+1797527595	cmd	DaBot	55	40067	dungeon.are	standing	100	0	-	east		A pool-filled chamber //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.	-	+
+1797527597	cmd	DaBot	55	40066	dungeon.are	standing	100	0	-	north		A flooded passage //   Small things dart away through the water at your feet.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1797527598	cmd	DaBot	55	40066	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a lacedon! [-164] // Your backstab <<< ERADICATES >>> a lacedon! [-194] // Your backstab >>> ANNIHILATES <<< a lacedon! [-207]	-	-
+1797527612	coin	DaBot	55	40066	dungeon.are	+2	loot	autoloot	corpse of a lacedon	18300454144
+1797527612	coin	DaBot	55	40066	dungeon.are	+102	loot	(violence)	corpse of a lacedon	18300454246
+1797527613	cmd	DaBot	55	40066	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (4/22 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3386 experience, 38 quest points.	-	+
+1797527614	cmd	DaBot	55	40069	dungeon.are	standing	100	0	-	north		A flooded corridor //   The floor is slick with green slime.  The walls are crusted with // barnacles and pale coral.  The water here hides sudden drops and sharp	-	+
+1797527615	cmd	DaBot	55	40069	dungeon.are	standing	99	0	-	kill	foe	The undead captain parries your attack. // Your slash misses the undead captain. [-0] // Your slash *** DEVASTATES *** the undead captain! [-73]	-	-
