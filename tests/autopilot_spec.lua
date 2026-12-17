@@ -1418,7 +1418,7 @@ test("auto-hero at level 50 walks to Questmaster, buys hero, and recalls", funct
   b.take()
   local steps = {
     { 39800, "w" }, { 4649, "u" }, { 2401, "u" },
-    { 2410, "n" },  { 2411, "u" }, { 2414, "n" },
+    { 2410, "u" },  { 2411, "u" }, { 2414, "u" },
   }
   for _, s in ipairs(steps) do
     b.ap:gmcp("Room.Info", { num = s[1], exits = {} })

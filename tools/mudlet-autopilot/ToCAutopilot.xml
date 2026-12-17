@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-16.4"
+AP.VERSION = "2026-12-17.1"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -192,7 +192,7 @@ AP.defaults = {
 local QUESTMASTER_ROOM = 2497
 local TO_QUESTMASTER = {
   [39800] = "w", [4649] = "u", [2401] = "u",
-  [2410] = "n",  [2411] = "u", [2414] = "n",
+  [2410] = "u",  [2411] = "u", [2414] = "u",
 }
 
 local CLIMB_LADDER = {
@@ -1738,6 +1738,18 @@ function AP:move_failed(bad_exit)
   if bad_exit then
     local key = tostring(w.from) .. ":" .. w.dir
     self.bad[key] = (self.bad[key] or 0) + 3
+    if self.going_hero then
+      self.hero_move_fails = (self.hero_move_fails or 0) + 1
+      if self.hero_move_fails &gt;= 3 then
+        self.going_hero = false
+        self.hero_move_fails = 0
+        self.qp_checked_at = self:now()
+        self:say("blocked on the way to the Questmaster from room " .. tostring(w.from) .. ": recalling to the hall.")
+        self:send("recall")
+        self:wait(3)
+        return
+      end
+    end
   elseif w.reopen then
     self:send("open " .. DIR_WORD[w.dir])
   end
@@ -2059,12 +2071,11 @@ function AP:tend_sockets()
   local gems = self.carried_gems or {}
   local pieces = self.open_sockets or {}
   if #gems == 0 or #pieces == 0 then return false end
-  local lv = self.level or 999
   for _, item_name in ipairs(pieces) do
     local tries = self.socket_tried[item_name] or 0
     if tries &lt; 8 then
       local item_t = item_target(item_name)
-      local max_lv = math.min(lv, (self.socket_max_level and self.socket_max_level[item_name]) or 999)
+      local max_lv = (self.socket_max_level and self.socket_max_level[item_name]) or 999
       if item_t then
         for _, gem in ipairs(gems) do
           local key = item_name .. "|" .. gem.name

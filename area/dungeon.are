@@ -565,10 +565,10 @@ Seven stones drop in the dungeons, each some class's best:
   diamond     anyone       mana and saves, a backup that always fits
 
 Ten grades, each a step up: chipped, flawed, cut, clear, flawless,
-perfect, radiant, brilliant, exalted and Devotan.  A grade fits a piece
-of its level or more: 1, 6, 12, 18, 24, 30, 36, 42, 48 and 54.  The top
-grades of topaz, sapphire and gloomstone also make a weapon flaming,
-frosty or vampiric.  LOOK at a gem to see exactly what it gives.
+perfect, radiant, brilliant, exalted and Devotan.  Any grade fits any
+open socket, regardless of item level or quality.  The top grades of
+topaz, sapphire and gloomstone also make a weapon flaming, frosty or
+vampiric.  LOOK at a gem to see exactly what it gives.
 
 Gems drop low -- at most two grades below what your level allows, never
 exalted or Devotan -- and mostly your own class's stones.  The boss
@@ -613,9 +613,8 @@ Warden's hall (from the centre of the Oak Tree Square, DOWN then EAST).
     swaps: the old stone comes back to you, for the unsocket fee.
   - Taking a stone out costs five kills' worth of coin at the piece's
     level, and the stone comes back whole, for your next piece.
-  - A stone must fit the piece's level (HELP GEMS), and no stone may
-    carry a piece past its quality's share (HELP LOOT QUALITY): she says
-    so if it would.  Take a piece off before she works on it.
+  - Any stone fits any open socket, regardless of item level or quality.
+    Take a piece off before she works on it.
   - Shops will not buy a piece with stones in it: unsocket them first.
   - COMBINE: three stones of a grade become one of the next, for a fee
     that rises with the grade (HELP GEMS).  Exalted and Devotan stones
@@ -623,7 +622,6 @@ Warden's hall (from the centre of the Oak Tree Square, DOWN then EAST).
   - ADD SOCKET: sixty kills' worth of coin at the piece's level cuts one
     more socket in a magic, rare, epic or legendary piece, up to the most
     its quality may have (HELP LOOT QUALITY); never in junk or common.
-    A stone that would carry the piece past its share is still refused.
     A warden's socket token, if you carry one, pays instead of the coin
     (HELP MARKS).
   - IDENTIFY <item>: three kills' worth of coin at the piece's level

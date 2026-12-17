@@ -160,12 +160,11 @@ static void jeweler_log( CHAR_DATA *ch, const char *what, const OBJ_DATA *obj, i
 void do_socket( CHAR_DATA *ch, char *argument )
 {
     char arg1[MAX_INPUT_LENGTH], arg2[MAX_INPUT_LENGTH], arg3[MAX_INPUT_LENGTH];
-    char buf[MAX_STRING_LENGTH], name[64], price[64];
+    char buf[MAX_STRING_LENGTH], price[64];
     CHAR_DATA *jeweler;
     OBJ_DATA *gem, *obj;
     int ids[DLOOT_MAX_SOCKETS + 4], n, index, id, old;
     long fee = 0;
-    double pct;
 
     if ( IS_NPC(ch) )
         return;
@@ -205,14 +204,6 @@ void do_socket( CHAR_DATA *ch, char *argument )
         jeweler_say( jeweler, ch, "$p has no sockets to fill.", obj );
         return;
     }
-    if ( dgem_min_level( id ) > obj->level )
-    {
-        snprintf( buf, sizeof(buf), "%s is too fine a stone for $p: it wants a piece of level "
-                  "%d or more.", dgem_name( id, name, sizeof(name) ), dgem_min_level( id ) );
-        buf[0] = UPPER( buf[0] );
-        jeweler_say( jeweler, ch, buf, obj );
-        return;
-    }
     if ( ( index = jeweler_index( ids, n, arg3, true ) ) < 0 )
     {
         jeweler_say( jeweler, ch, arg3[0] != '\0' ? "$p has no socket by that number."
@@ -232,15 +223,6 @@ void do_socket( CHAR_DATA *ch, char *argument )
             jeweler_say( jeweler, ch, buf, obj );
             return;
         }
-    }
-    if ( !dloot_socket_fits( obj, index, id, ch, &pct ) )
-    {
-        snprintf( buf, sizeof(buf), "This stone would overwhelm $p (%.0f%% of the best of its "
-                  "kind; a %s piece holds %.0f%%).", pct,
-                  dloot_quality_name( dloot_quality( obj ) ),
-                  dloot_top_share( UMAX( 0, dloot_quality( obj ) ) ) );
-        jeweler_say( jeweler, ch, buf, obj );
-        return;
     }
     if ( old > 0 )
     {

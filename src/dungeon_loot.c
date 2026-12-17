@@ -2736,8 +2736,8 @@ bool dloot_card( CHAR_DATA *ch, OBJ_DATA *obj, bool reader )
                                                   "In jewellery" };
 
         dl_load();
-        snprintf( text, sizeof(text), "%s, set by the jeweler in a piece of item level %d or more",
-                  dgem_name( id, name, sizeof(name) ), dgem_min_level( id ) );
+        snprintf( text, sizeof(text), "%s, set by the jeweler in any open socket",
+                  dgem_name( id, name, sizeof(name) ) );
         dl_card_line( ch, reader, "Gem", text );
         for ( place = 0; place < GP_N; place++ )
         {

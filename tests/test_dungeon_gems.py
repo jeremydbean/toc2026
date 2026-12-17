@@ -181,9 +181,11 @@ class JewelerTests(unittest.TestCase):
                     staff.must(f"give {what} zdgjmort", "You give")
                 piece = re.search(r"You make (.+?) \(legendary", made).group(1)
 
-                # What the sockets hold; a stone too fine; setting is free.
+                # What the sockets hold; even a Devotan stone fits a level-30
+                # piece; setting into an empty socket is free.
                 self.assertEqual(listing(mort.must("socket legendary", "socket")), ["empty"] * n)
-                mort.must("socket devotan legendary", "too fine a stone")
+                mort.must("socket devotan legendary", "sets a Devotan diamond")
+                mort.must("unsocket legendary 1", "prises a Devotan diamond out of")
                 before = carried_copper(mort)
                 mort.must("socket perfect legendary", "sets a perfect emerald")
                 mort.must("socket perfect legendary", "sets a perfect emerald")
@@ -248,13 +250,10 @@ class JewelerTests(unittest.TestCase):
                 held = listing(mort.must("socket legendary", "socket"))
                 self.assertIn("a flawed ruby", held)
 
-                # A stone that would carry the piece past its share is
-                # refused: with the legendary share cut to 50%, any is.
-                # Socket 1 named: a 2-socket roll (the loop above takes 2 or
-                # 3) is full by now, and "every socket is filled" would
-                # answer before the share is measured (CI, 2026-12-02).
+                # Stones are no longer refused for exceeding a quality share:
+                # even with the legendary share cut to 50%, swapping succeeds.
                 staff.must("dungeon tune set ceiling legendary 40 50", "Tuning now")
-                mort.must("socket perfect legendary 1", "would overwhelm")
+                mort.must("socket perfect legendary 1", "sets a perfect emerald")
                 staff.must("dungeon tune reset ceiling", "")
 
 
