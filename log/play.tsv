@@ -32801,3 +32801,19 @@
 1797531829	cmd	DaBot	55	40178	dungeon.are	standing	99	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 55 (16/22 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797531830	cmd	DaBot	55	40179	dungeon.are	standing	99	0	-	north		A floating causeway of black stone //   Faint, dying stars drift past far below, too slow to watch.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
 1797531831	cmd	DaBot	55	40179	dungeon.are	standing	99	0	-	kill	foe	A Black Guardian dodges your attack. // A Black Guardian parries your attack. // Your slash >>> ANNIHILATES <<< A Black Guardian! [-216]	-	+
+1797531853	got	DaBot	55	40179	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Black Guardian
+1797531853	coin	DaBot	55	40179	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	19732314532
+1797531853	coin	DaBot	55	40179	dungeon.are	+110	loot	(violence)	corpse of A Black Guardian	19732314642
+1797531853	cmd	DaBot	55	40179	dungeon.are	standing	100	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 55 (17/22 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797531854	item	DaBot	55	40179	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797531854	cmd	DaBot	55	40179	dungeon.are	standing	100	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797531855	cmd	DaBot	55	40180	dungeon.are	standing	100	0	-	north		A corridor that goes on too long //   Light bends around the corners of the room and pools on the ceiling.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797531857	cmd	DaBot	55	40183	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection.  Faint, // dying stars drift past far below, too slow to watch.  A faint draught	-	+
+1797531858	cmd	DaBot	55	40183	dungeon.are	standing	100	0	-	kill	foe	The Demi-Lich dodges your attack. // The Demi-Lich parries your attack. // Your slash DISMEMBERS The Demi-Lich! [-47]	-	+
+1797531892	got	DaBot	55	40183	dungeon.are	39820	Runereaver, a stiletto	weapon	55	59488440	autoloot	corpse of The Demi-Lich
+1797531892	coin	DaBot	55	40183	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	19732314644
+1797531892	coin	DaBot	55	40183	dungeon.are	+110	loot	(violence)	corpse of The Demi-Lich	19732314754
+1797531893	cmd	DaBot	55	40183	dungeon.are	standing	99	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 55 (18/22 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797531893	cmd	DaBot	55	40183	dungeon.are	standing	99	0	-	wear	'runereaver stiletto'	You stop using Duskedge, a hatchet. // You wield Runereaver, a stiletto. // Runereaver, a stiletto feels like a part of you!	-	-
+1797531894	cmd	DaBot	55	40183	dungeon.are	standing	100	1	-	cast	'identify' 'runereaver stiletto'	Identifying it awakens a hidden power: +3 hit roll. // Runereaver, a stiletto // Rare Dagger                        Main hand	-	+
+1797531901	cmd	DaBot	55	40184	dungeon.are	standing	100	0	-	east		A shard of drifting rock //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
