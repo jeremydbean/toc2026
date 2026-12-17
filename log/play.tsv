@@ -35742,3 +35742,18 @@
 1797540206	cmd	DaBot	55	40221	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 55 (1/27 cleared), 110 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797540207	cmd	DaBot	55	40222	dungeon.are	standing	100	0	-	west		A Healing Room //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.  This is a	-	+
 1797540207	cmd	DaBot	55	40222	dungeon.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797540208	cmd	DaBot	55	40223	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   Gravity leans a little to one side, then rights itself.  Shards of rock // hang in the air, turning slowly, never falling.	-	+
+1797540209	cmd	DaBot	55	40223	dungeon.are	standing	100	0	-	kill	foe	Your stab <<< ERADICATES >>> A Night Gaunt! [-177] // Your stab === OBLITERATES === A Night Gaunt! [-127] // A Night Gaunt dodges your attack.	-	+
+1797540220	got	DaBot	55	40223	dungeon.are	39833	a Sound band	armor	55	14872110	autoloot	corpse of A Night Gaunt
+1797540220	coin	DaBot	55	40223	dungeon.are	+14870000	loot	autoloot	corpse of A Night Gaunt	22315012942
+1797540220	coin	DaBot	55	40223	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	22315012944
+1797540220	coin	DaBot	55	40223	dungeon.are	+108	loot	(violence)	corpse of A Night Gaunt	22315013052
+1797540220	cmd	DaBot	55	40223	dungeon.are	standing	98	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 55 (2/27 cleared), 109 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797540221	cmd	DaBot	55	40224	dungeon.are	standing	98	0	-	south		A corridor that goes on too long //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797540232	refused	DaBot	55	40224	dungeon.are	fighting	89	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797540236	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=34 mobs_fought=33 secs=900
+1797540238	coin	DaBot	55	40224	dungeon.are	+14870000	loot	autoloot	corpse of The Guardian	22329883052
+1797540238	coin	DaBot	55	40224	dungeon.are	+2	loot	autoloot	corpse of The Guardian	22329883054
+1797540238	coin	DaBot	55	40224	dungeon.are	+106	loot	(violence)	corpse of The Guardian	22329883160
+1797540238	cmd	DaBot	55	40224	dungeon.are	standing	91	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 55 (3/27 cleared), 109 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797540239	cmd	DaBot	55	40224	dungeon.are	standing	91	0	-	kill	foe	Your stab === OBLITERATES === A Night Gaunt! [-132] // A Night Gaunt parries your attack. // A Night Gaunt dodges your attack.	-	+
