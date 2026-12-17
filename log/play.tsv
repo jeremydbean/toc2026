@@ -37262,3 +37262,13 @@
 1797545170	cmd	DaBot	55	40036	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 55 (9/20 cleared), 110 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1797545171	cmd	DaBot	55	40044	dungeon.are	standing	100	0	-	east		A slime-slick passage //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.  A faint draught	-	+
 1797545172	cmd	DaBot	55	40044	dungeon.are	standing	100	1	-	kill	foe	A Dwarven Miner parries your attack. // Your stab === OBLITERATES === A Dwarven Miner! [-136] // A Dwarven Miner parries your attack.	-	-
+1797545194	coin	DaBot	55	40044	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623365150
+1797545194	coin	DaBot	55	40044	dungeon.are	+110	loot	(violence)	corpse of A Dwarven Miner	24623365260
+1797545194	cmd	DaBot	55	40044	dungeon.are	standing	95	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 55 (10/20 cleared), 110 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797545195	cmd	DaBot	55	40049	dungeon.are	standing	95	0	-	east		A cavern of ripe puffballs //   The air is warm and wet, thick with a sweet, rotten smell.  Old mining // timbers have rotted to sponge, bearded with grey mould.  The puffballs	-	+
+1797545196	cmd	DaBot	55	40049	dungeon.are	standing	95	0	-	kill	foe	Your stab <<< ERADICATES >>> A Dwarven Miner! [-175] // A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack.	-	+
+1797545221	coin	DaBot	55	40049	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623365262
+1797545221	coin	DaBot	55	40049	dungeon.are	+110	loot	(violence)	corpse of A Dwarven Miner	24623365372
+1797545221	cmd	DaBot	55	40049	dungeon.are	standing	98	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 55 (11/20 cleared), 109 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797545222	cmd	DaBot	55	40053	dungeon.are	standing	98	0	-	south		You choke and gag on noxious fumes that fill the air. // A spore-choked shaft going down //   The air is warm and wet, thick with a sweet, rotten smell.  Something has	-	+
+1797545223	cmd	DaBot	55	40053	dungeon.are	standing	98	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Sythra the Sleepless! [-109] // Your backstab >>> ANNIHILATES <<< Sythra the Sleepless! [-222] // Your backstab >>> ANNIHILATES <<< Sythra the Sleepless! [-207]	-	-
