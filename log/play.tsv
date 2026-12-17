@@ -31356,3 +31356,19 @@
 1797526912	cmd	DaBot	54	40001	dungeon.are	standing	96	0	-	east		A flooded passage //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Somewhere the tide booms against stone, far off and deep.	-	+
 1797526913	cmd	DaBot	54	40002	dungeon.are	standing	96	0	-	east		A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  Cold water // swirls about your knees, smelling of salt and rot.	-	+
 1797526914	cmd	DaBot	54	40002	dungeon.are	standing	96	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a koalinth! [-219] // Your backstab does UNSPEAKABLE things to a koalinth! [-270] // Your backstab <<< ERADICATES >>> a koalinth! [-154]	-	-
+1797526928	got	DaBot	54	40002	dungeon.are	39828	Fine armguards	armor	54	14601708	autoloot	corpse of a koalinth
+1797526928	coin	DaBot	54	40002	dungeon.are	+2	loot	autoloot	corpse of a koalinth	18227451155
+1797526928	coin	DaBot	54	40002	dungeon.are	+102	loot	(violence)	corpse of a koalinth	18227451257
+1797526928	cmd	DaBot	54	40002	dungeon.are	standing	97	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797526929	cmd	DaBot	54	40003	dungeon.are	standing	97	0	-	east		A pool-filled chamber //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1797526930	coin	DaBot	54	40003	dungeon.are	+2	loot	autoloot	corpse of a morkoth	18227451259
+1797526930	coin	DaBot	54	40003	dungeon.are	+104	loot	backstab	corpse of a morkoth	18227451363
+1797526930	cmd	DaBot	54	40003	dungeon.are	standing	97	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a morkoth instantly!  *FATALITY* // You receive 105 experience points. // A morkoth hits the ground ... DEAD.	-	+
+1797526933	cmd	DaBot	54	40004	dungeon.are	standing	97	0	-	east		A barnacled stair landing //   Cold water swirls about your knees, smelling of salt and rot.  The air is // damp and heavy, and every sound echoes.	-	+
+1797526934	cmd	DaBot	54	40004	dungeon.are	standing	97	0	-	backstab	foe	Your backstab === OBLITERATES === the sirene! [-136] // Your backstab >>> ANNIHILATES <<< the sirene! [-212] // Your backstab <<< ERADICATES >>> the sirene! [-169]	-	-
+1797526940	got	DaBot	54	40004	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of the sirene
+1797526940	coin	DaBot	54	40004	dungeon.are	+2	loot	autoloot	corpse of the sirene	18227451365
+1797526940	coin	DaBot	54	40004	dungeon.are	+100	loot	(violence)	corpse of the sirene	18227451465
+1797526940	cmd	DaBot	54	40004	dungeon.are	standing	98	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (3/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 305 experience, 0 quest points.	-	+
+1797526941	cmd	DaBot	54	40005	dungeon.are	standing	98	0	-	east		A narrow water tunnel //   The water here is very still and very black.  A broken statue lies on its // side, half sunk in silt.	-	+
+1797526942	cmd	DaBot	54	40005	dungeon.are	standing	98	2	-	backstab	foe	Your backstab <<< ERADICATES >>> a giant crab! [-151] // Your backstab does UNSPEAKABLE things to a giant crab! [-267] // Your backstab <<< ERADICATES >>> a giant crab! [-169]	-	-
