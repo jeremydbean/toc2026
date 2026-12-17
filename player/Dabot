@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797467154
+LogO 1797467181
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 24
+Levl 25
 Tru  70
-Plyd 89697
+Plyd 89724
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 123 274 24
-MeleeRatio 1549 274
+SkillDamage 189 276 24
+MeleeRatio 1455 276
 Scro 22
 Room 39800
 Dungeon 81 1797467707 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  454 521 691 766 347 347
+HMV  443 534 691 794 345 354
 NewGold 75
 NewPlat 12671
-NewCopp 1409
+NewCopp 1453
 NewSilv 78
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2626
+AchKills 2627
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797467154
+LastOut  1797467181
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2675
-Exp  57340
+Exp  57595
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -239,8 +239,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 325
-Trai 39
+Prac 329
+Trai 40
 Tutorial 1 2025279
 TutSchool 1
 Save  -1
@@ -256,7 +256,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 506 764 347
+HMVP 519 792 354
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'earthquake'

@@ -59010,3 +59010,14 @@
 1797467157	coin	DaBot	24	40225	dungeon.are	+42	loot	(violence)	corpse of the gangster	12671759253
 1797467159	cmd	DaBot	24	40225	dungeon.are	standing	86	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 24 (4/20 cleared), 110 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
 1797467159	cmd	DaBot	24	40226	dungeon.are	standing	86	0	-	north		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797467159	cmd	DaBot	24	40227	dungeon.are	standing	86	0	-	north		A watch post //   A crude map of the trade roads is pinned up, the ambush spots circled. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797467161	cmd	DaBot	24	40227	dungeon.are	standing	86	0	-	backstab	foe	Your backstab wounds the thief. [-20] // Your backstab *** DEMOLISHES *** the thief! [-58] // Your backstab DISEMBOWELS the thief! [-43]	-	-
+1797467181	level	DaBot	25	40227	dungeon.are	24	25	T	1	57595	300	(violence)
+1797467181	got	DaBot	25	40227	dungeon.are	39833	a Keen band	armor	25	510400	autoloot	corpse of the thief
+1797467181	coin	DaBot	25	40227	dungeon.are	+2	loot	autoloot	corpse of the thief	12671759255
+1797467181	coin	DaBot	25	40227	dungeon.are	+48	loot	(violence)	corpse of the thief	12671759303
+1797467181	cmd	DaBot	25	40227	dungeon.are	standing	82	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 24 (5/20 cleared), 109 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797467182	cmd	DaBot	25	40227	dungeon.are	standing	82	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797467183	cmd	DaBot	25	40226	dungeon.are	standing	82	0	-	south		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797467184	cmd	DaBot	25	40226	dungeon.are	standing	82	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797467186	cmd	DaBot	25	40227	dungeon.are	standing	82	0	-	north		A watch post //   A crude map of the trade roads is pinned up, the ambush spots circled. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
