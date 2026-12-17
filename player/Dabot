@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797515368
+LogO 1797515418
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 137762
+Plyd 137812
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 464 773 52
-MeleeRatio 1722 773
+SkillDamage 418 774 52
+MeleeRatio 1678 774
 Scro 22
 Room 39800
-Dungeon 91 1797515717 20804 135 817
+Dungeon 91 1797515717 20804 162 817
 DRenown 1024 1024 0 20804 199 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1650 1776 1367 1530 543 543
+HMV  1655 1776 1370 1530 543 543
 NewGold 4969
 NewPlat 14688
-NewCopp 3541
+NewCopp 3746
 NewSilv 811
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3159
+AchKills 3161
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797515368
+LastOut  1797515418
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,8 +212,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1360
-Exp  128082
+QuestPnts 1387
+Exp  128499
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -251,7 +251,7 @@ Save  -2
 Alig  -1000
 Hit   48
 Dam   54
-ACs 62 62 62 62
+ACs 0 0 0 0
 Attr 13 13 13 13 13 9
 AMod 4 10 10 14 13 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -317,11 +317,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  51   6   4  19          0          0
-AffD 'bless'  50   6   7  18          0          0
-AffD 'haste'  50  58   4   2    2097152          0
-AffD 'luck'  46   5   9  26          0          0
-AffD 'sanctuary'  45  58   0   0        128          0
+AffD 'stone skin'  52   9 -62  17          0          0
+AffD 'bless'  51   5   4  19          0          0
+AffD 'bless'  49   5   7  18          0          0
+AffD 'haste'  50  59   4   2    2097152          0
+AffD 'luck'  46   4   9  26          0          0
+AffD 'sanctuary'  45  59   0   0        128          0
 End
 
 #O
@@ -5142,6 +5143,52 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name cracked shield junk~
+ShD  a Cracked shield~
+Desc A Cracked shield lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe cracked shield junk provenance~ a Cracked shield, item level 52.
+Quality: junk; made for a mage.
+Found by DaBot on floor 3 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515380000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sturdy sash common~
+ShD  a Sturdy sash~
+Desc A Sturdy sash lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe sturdy sash common provenance~ a Sturdy sash, item level 52.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515384000.
+~
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #STASH
