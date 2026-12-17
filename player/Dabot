@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797512116
+LogO 1797512170
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 134510
+Plyd 134564
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 449 700 51
-MeleeRatio 1748 700
+SkillDamage 459 702 51
+MeleeRatio 1718 702
 Scro 22
 Room 39800
-Dungeon 90 1797513142 20803 1600 817
+Dungeon 90 1797513142 20804 16 817
 DRenown 1002 1002 0 20804 177 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1656 1720 1499 1504 384 536
+HMV  1658 1720 1502 1504 406 536
 NewGold 90
 NewPlat 13870
-NewCopp 583
+NewCopp 782
 NewSilv 264
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3084
+AchKills 3086
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797512116
+LastOut  1797512170
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,8 +212,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1225
-Exp  117800
+QuestPnts 1241
+Exp  118217
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,8 +317,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  50  57   0   0        128          0
-AffD 'haste'  51  57   4   2    2097152          0
+AffD 'sanctuary'  50  59   0   0        128          0
+AffD 'haste'  51  59   4   2    2097152          0
 End
 
 #O
@@ -4696,6 +4696,60 @@ ExDe cracked bracer junk provenance~ a Cracked bracer, item level 51.
 Quality: junk; made for a thief.
 Found by DaBot on floor 1 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797511992000.
 ~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name keen boots magic~
+ShD  Keen boots~
+Desc Keen boots lie here.~
+ExtF 64
+Wear -1
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+Affect -1 51 -1 2 18 0 0
+ExDe keen boots magic provenance~ Keen boots, item level 51.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 1 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797512136000.
+~
+End
+
+#O
+Vnum 39965
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
