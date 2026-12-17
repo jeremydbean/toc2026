@@ -33945,3 +33945,16 @@
 1797480026	cmd	DaBot	50	40046	dungeon.are	standing	94	0	-	east		A stair of floating stones //   Sound comes a moment late, as if the air must think about carrying it. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
 1797480028	cmd	DaBot	50	40046	dungeon.are	standing	94	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Roderick the Pitiless! [-111] // Your backstab *** DEVASTATES *** Roderick the Pitiless! [-73] // Your backstab <<< ERADICATES >>> Roderick the Pitiless! [-192]	-	-
 1797480063	laid	-	0	0	-	1397	component	57	a trolls fingernail	10124	glitter.are	scatter
+1797480145	got	DaBot	50	40046	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Roderick the Pitiless
+1797480145	got	DaBot	50	40046	dungeon.are	39828	Cracked sleeves	armor	50	13520100	autoloot	corpse of Roderick the Pitiless
+1797480145	got	DaBot	50	40046	dungeon.are	39943	a clear sapphire	treasure	18	367488	autoloot	corpse of Roderick the Pitiless
+1797480145	coin	DaBot	50	40046	dungeon.are	+1	loot	autoloot	corpse of Roderick the Pitiless	13314470175
+1797480145	coin	DaBot	50	40046	dungeon.are	+100	loot	(violence)	corpse of Roderick the Pitiless	13314470275
+1797480146	cmd	DaBot	50	40046	dungeon.are	standing	94	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (18/18 cleared), 108 min left. // The stair down is right here: go DOWN. // This run: +0.3 levels (cap 0), 770 experience, 76 quest points.	-	+
+1797480147	cmd	DaBot	50	40060	dungeon.are	standing	94	0	-	down		Found for you: Cracked leggings. // Not an upgrade: -1% damage per round over Nightmarch greaves. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797480148	cmd	DaBot	50	40060	dungeon.are	standing	94	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797480149	cmd	DaBot	50	40061	dungeon.are	standing	94	0	-	east		A forgotten shrine //   Something vast moves in the black beyond the edge, and is gone.  Sound // comes a moment late, as if the air must think about carrying it.  A	-	+
+1797480151	cmd	DaBot	50	40061	dungeon.are	standing	94	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797480152	cmd	DaBot	50	40061	dungeon.are	standing	94	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Guardian! [-271] // Your backstab >>> ANNIHILATES <<< The Guardian! [-201] // Your backstab ^^^ DESTROYS ^^^ The Guardian! [-92]	-	-
+1797480156	laid	-	0	0	-	1408	herb	36	a belladonna plant	1362	htower.are	scatter
+1797480156	laid	-	0	0	-	1409	herb	38	a foxglove flower	1419	htower.are	scatter

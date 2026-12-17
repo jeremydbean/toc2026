@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797480114
+LogO 1797480156
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 102508
+Plyd 102550
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,12 +77,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 428 664 50
-MeleeRatio 1631 664
+SkillDamage 395 665 50
+MeleeRatio 1600 665
 Scro 22
 Room 39800
 Dungeon 89 1797480617 20803 1600 817
-DRenown 980 980 0 20804 155 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+DRenown 984 984 0 20804 159 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1661 1723 428 1475 529 529
+HMV  1634 1723 431 1475 529 529
 NewGold 11443
 NewPlat 13200
-NewCopp 3074
+NewCopp 3175
 NewSilv 371
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3044
+AchKills 3045
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -190,7 +190,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 45
-AchCount dungeon-floors 102
+AchCount dungeon-floors 103
 AchCount dungeon-bosses 45
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797480114
+LastOut  1797480156
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,7 +212,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6063
+QuestPnts 6107
 Exp  115082
 Act  66812
 AfBy 2622080
@@ -250,10 +250,10 @@ TutSchool 1
 Save  -5
 Alig  -1000
 Hit   31
-Dam   47
+Dam   52
 ACs 63 63 63 63
 Attr 13 13 13 13 13 9
-AMod 4 10 10 11 15 9
+AMod 7 10 10 11 15 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -317,9 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  48  18   9  26          0          0
-AffD 'haste'  33  53   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'giant strength'  50   9   5  19          0          0
+AffD 'giant strength'  50   9   3   1          0          0
+AffD 'luck'  47  17   9  26          0          0
+AffD 'haste'  32  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -1773,7 +1775,7 @@ ExtF 64
 Wear 7
 Lev  13
 Cost 265408
-Cond 100
+Cond 99
 Repd 0
 Val  1 1 1 1 0
 Affect -1 13 -1 1 18 0 0
@@ -4993,6 +4995,34 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name cracked sleeves junk~
+ShD  Cracked sleeves~
+Desc Cracked sleeves lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe cracked sleeves junk provenance~ Cracked sleeves, item level 50.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of The Rift Below (run 89), 2026-12-17; serial 1797480145000.
+~
+End
+
+#O
+Vnum 39943
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #STASH
