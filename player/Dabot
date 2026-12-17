@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797540144
+LogO 1797540202
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 162320
+Plyd 162378
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 894 1000 55
-MeleeRatio 1911 1000
+SkillDamage 839 1000 55
+MeleeRatio 1920 1000
 Scro 22
 Room 39800
-Dungeon 106 1797540752 20804 1509 817
+Dungeon 106 1797540752 20804 1531 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 18
@@ -97,7 +97,7 @@ DMastery jungle 1
 HMV  1900 1900 1612 1612 564 564
 NewGold 4526
 NewPlat 22240
-NewCopp 3021
+NewCopp 3132
 NewSilv 97
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4028
+AchKills 4029
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797540144
+LastOut  1797540202
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -217,7 +217,7 @@ SesKill  1063
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2531
+QuestPnts 2542
 Exp  187576
 Act  66812
 AfBy 2622080
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  54   6   5  19          0          0
-AffD 'giant strength'  54   6   3   1          0          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'haste'  15  56   3   2    2097152          0
+AffD 'giant strength'  54   5   5  19          0          0
+AffD 'giant strength'  54   5   3   1          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  15  59   3   2    2097152          0
 End
 
 #O
@@ -9114,6 +9114,24 @@ Cond 100
 Repd 0
 Val  55 80 -1 -1 0
 Spell 1 'identify'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name rusted mantle junk~
+ShD  a Rusted mantle~
+Desc A Rusted mantle lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe rusted mantle junk provenance~ a Rusted mantle, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of The Starless Reach (run 106), 2026-12-17; serial 1797540193000.
+~
 End
 
 #STASH
