@@ -58348,3 +58348,9 @@
 1797515596	cmd	DaBot	52	40262	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 52 (9/24 cleared), 103 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Szelgaroth the Mind in the Mould: Summoner.	-	+
 1797515597	cmd	DaBot	52	40263	dungeon.are	standing	100	0	-	north		A cavern of ripe puffballs //   Something has been dragged through here, leaving a trail of crushed caps. // The air is warm and wet, thick with a sweet, rotten smell.  The puffballs	-	+
 1797515599	cmd	DaBot	52	40263	dungeon.are	standing	100	0	-	kill	foe	A Dwarven Miner parries your attack. // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! [-100] // A Dwarven Miner parries your attack.	-	+
+1797515629	got	DaBot	52	40263	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of A Dwarven Miner
+1797515629	coin	DaBot	52	40263	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	14827865660
+1797515629	coin	DaBot	52	40263	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	14827865764
+1797515629	cmd	DaBot	52	40263	dungeon.are	standing	98	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 52 (10/24 cleared), 102 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Szelgaroth the Mind in the Mould: Summoner.	-	+
+1797515631	cmd	DaBot	52	40264	dungeon.are	standing	98	0	-	north		You choke and gag on noxious fumes that fill the air. // A cavern of ripe puffballs //   Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797515632	cmd	DaBot	52	40264	dungeon.are	standing	98	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a giant spider! [-210] // Your backstab does UNSPEAKABLE things to a giant spider! [-312] // Your backstab DISEMBOWELS a giant spider! [-44]	-	-
