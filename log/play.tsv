@@ -33283,3 +33283,10 @@
 1797533368	cmd	DaBot	55	40008	dungeon.are	standing	99	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 26 quest points!	-	-
 1797533369	cmd	DaBot	55	40011	dungeon.are	standing	99	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-8] // A sulphur-choked passage	-	+
 1797533371	cmd	DaBot	55	40011	dungeon.are	standing	99	1	-	kill	foe	The Great Red Dragon parries your attack. // The Great Red Dragon dodges your attack. // Your stab <<< ERADICATES >>> the Great Red Dragon! [-196]	-	+
+1797533382	got	DaBot	55	40011	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the Great Red Dragon
+1797533382	got	DaBot	55	40011	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of the Great Red Dragon
+1797533382	coin	DaBot	55	40011	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	20356945562
+1797533382	coin	DaBot	55	40011	dungeon.are	+108	loot	(violence)	corpse of the Great Red Dragon	20356945670
+1797533382	cmd	DaBot	55	40011	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 55 (7/16 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797533383	cmd	DaBot	55	40012	dungeon.are	standing	100	0	-	south		A stair going down //   Embers drift past on a hot wind from somewhere deeper.  Old chains hang // from the walls, their links fused together by heat.  Steps of black glass	-	+
+1797533384	cmd	DaBot	55	40012	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Uther the Hungry! [-190] // Your backstab does UNSPEAKABLE things to Uther the Hungry! [-349] // Your backstab does UNSPEAKABLE things to Uther the Hungry! [-257]	-	-
