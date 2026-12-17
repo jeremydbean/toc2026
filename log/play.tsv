@@ -33361,3 +33361,16 @@
 1797533634	cmd	DaBot	55	40042	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 55 (11/20 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797533635	cmd	DaBot	55	40043	dungeon.are	standing	100	0	-	south		A cinder-strewn gallery //   The walls are streaked with soot in the shape of reaching hands.  Every // so often the floor trembles, and dust sifts down.	-	+
 1797533636	cmd	DaBot	55	40043	dungeon.are	standing	100	0	-	kill	foe	A Scorched Giant parries your attack. // Your stab *** DEVASTATES *** A Scorched Giant! [-73] // Your stab <<< ERADICATES >>> A Scorched Giant! [-179]	-	+
+1797533661	got	DaBot	55	40043	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Scorched Giant
+1797533661	coin	DaBot	55	40043	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	20356946975
+1797533661	coin	DaBot	55	40043	dungeon.are	+110	loot	(violence)	corpse of A Scorched Giant	20356947085
+1797533661	cmd	DaBot	55	40043	dungeon.are	standing	98	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 55 (12/20 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797533662	cmd	DaBot	55	40044	dungeon.are	standing	98	0	-	south		A sulphur-choked passage //   The walls are streaked with soot in the shape of reaching hands.  Red // light pulses dimly through cracks in the rock.	-	+
+1797533664	cmd	DaBot	55	40043	dungeon.are	standing	98	0	-	north		A cinder-strewn gallery //   The walls are streaked with soot in the shape of reaching hands.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797533665	cmd	DaBot	55	40043	dungeon.are	standing	98	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797533667	cmd	DaBot	55	40044	dungeon.are	standing	98	0	-	south		A sulphur-choked passage //   The walls are streaked with soot in the shape of reaching hands.  Red // light pulses dimly through cracks in the rock.	-	+
+1797533668	cmd	DaBot	55	40044	dungeon.are	standing	98	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797533670	coin	DaBot	55	40044	dungeon.are	+2	loot	autoloot	corpse of a hellhound	20356947087
+1797533670	coin	DaBot	55	40044	dungeon.are	+108	loot	backstab	corpse of a hellhound	20356947195
+1797533670	cmd	DaBot	55	40044	dungeon.are	standing	98	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a hellhound instantly!  *FATALITY* // A hellhound spills its guts all over the floor. // You get 2 copper coins from corpse of a hellhound.	-	+
+1797533672	cmd	DaBot	55	40044	dungeon.are	fighting	98	0	fight	kill	foe	You do the best you can!	-	-
