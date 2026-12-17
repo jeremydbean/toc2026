@@ -30490,3 +30490,17 @@
 1797524111	cmd	DaBot	54	40037	dungeon.are	standing	98	0	-	north		A flooded passage //   Cold water swirls about your knees, smelling of salt and rot.  The water // here is very still and very black.	-	+
 1797524112	cmd	DaBot	54	40036	dungeon.are	standing	98	1	-	west		A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  Strands of // black weed hang from the ceiling, dripping.	-	+
 1797524114	cmd	DaBot	54	40036	dungeon.are	standing	98	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a koalinth! [-213] // Your backstab misses a koalinth. [-0] // Your backstab <<< ERADICATES >>> a koalinth! [-162]	-	-
+1797524132	coin	DaBot	54	40036	dungeon.are	+14600000	loot	autoloot	corpse of a koalinth	16958234164
+1797524132	coin	DaBot	54	40036	dungeon.are	+2	loot	autoloot	corpse of a koalinth	16958234166
+1797524132	coin	DaBot	54	40036	dungeon.are	+102	loot	(violence)	corpse of a koalinth	16958234268
+1797524132	cmd	DaBot	54	40036	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 54 (4/19 cleared), 113 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1797524133	cmd	DaBot	54	40035	dungeon.are	standing	100	0	-	south		A flooded passage //   The water here is very still and very black.  Small things dart away // through the water at your feet.	-	+
+1797524134	cmd	DaBot	54	40040	dungeon.are	standing	100	0	-	south		A tidal cistern //   The air is damp and heavy, and every sound echoes.  The walls are crusted // with barnacles and pale coral.	-	+
+1797524135	cmd	DaBot	54	40040	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the carnivorous whale! [-212] // Your backstab ^^^ DESTROYS ^^^ the carnivorous whale! [-98] // Your backstab misses the carnivorous whale. [-0]	-	-
+1797524153	got	DaBot	54	40040	dungeon.are	39834	a Sturdy pendant	armor	54	14601708	autoloot	corpse of the carnivorous whale
+1797524153	coin	DaBot	54	40040	dungeon.are	+14600000	loot	autoloot	corpse of the carnivorous whale	16972834268
+1797524153	coin	DaBot	54	40040	dungeon.are	+2	loot	autoloot	corpse of the carnivorous whale	16972834270
+1797524153	coin	DaBot	54	40040	dungeon.are	+102	loot	(violence)	corpse of the carnivorous whale	16972834372
+1797524153	cmd	DaBot	54	40040	dungeon.are	standing	99	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 54 (5/19 cleared), 112 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1797524154	cmd	DaBot	54	40039	dungeon.are	standing	99	0	-	east		A flooded corridor //   Small things dart away through the water at your feet.  The air is damp // and heavy, and every sound echoes.  The water here hides sudden drops and	-	+
+1797524155	cmd	DaBot	54	40039	dungeon.are	standing	99	0	-	kill	foe	Your slash === OBLITERATES === the kraken! [-132] // Your slash === OBLITERATES === the kraken! [-150] // Your slash misses the kraken. [-0]	-	-
