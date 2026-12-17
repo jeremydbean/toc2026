@@ -37910,3 +37910,14 @@
 1797547883	cmd	DaBot	55	40226	dungeon.are	standing	99	0	-	get	key	You get a tarnished vault key.	-	-
 1797547884	cmd	DaBot	55	40231	dungeon.are	standing	99	0	-	south		A hall of broken moulds //   Runes of oath and warning are cut deep into the stone above the doors. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
 1797547885	cmd	DaBot	55	40231	dungeon.are	standing	99	1	-	north		A Skeletal Warrior lunges into your path before you can get away! // A Skeletal Warrior's punch devastates you! [-29]	-	-
+1797547899	coin	DaBot	55	40231	dungeon.are	+2	loot	autoloot	corpse of A Skeletal Warrior	25285708058
+1797547899	coin	DaBot	55	40231	dungeon.are	+102	loot	(violence)	corpse of A Skeletal Warrior	25285708160
+1797547900	cmd	DaBot	55	40231	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 55 (20/24 cleared), 97 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797547901	cmd	DaBot	55	40231	dungeon.are	standing	100	0	-	kill	foe	Your stab >>> ANNIHILATES <<< A Dwarven Miner! [-224] // A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack.	-	+
+1797547915	got	DaBot	55	40231	dungeon.are	39834	a Moth-eaten pendant	armor	55	14872110	autoloot	corpse of A Dwarven Miner
+1797547915	got	DaBot	55	40231	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Dwarven Miner
+1797547915	coin	DaBot	55	40231	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	25285708162
+1797547915	coin	DaBot	55	40231	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	25285708270
+1797547915	cmd	DaBot	55	40231	dungeon.are	standing	98	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 55 (21/24 cleared), 97 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797547916	cmd	DaBot	55	40237	dungeon.are	standing	98	0	-	west		A cart ramp going down //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Coal // dust lies thick on every ledge, printed with heavy boots.  A steep cart	-	+
+1797547918	cmd	DaBot	55	40237	dungeon.are	standing	98	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to Morvane the Bitter! [-306] // Your backstab does UNSPEAKABLE things to Morvane the Bitter! [-387] // Your backstab does UNSPEAKABLE things to Morvane the Bitter! [-317]	-	-
