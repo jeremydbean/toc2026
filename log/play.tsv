@@ -57745,3 +57745,12 @@
 1797513683	cmd	DaBot	51	40085	dungeon.are	standing	94	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 51 (7/20 cleared), 91 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 3836 experience, 38 quest points.	-	+
 1797513684	cmd	DaBot	51	40086	dungeon.are	standing	94	0	-	south		A stair going down //   Embers drift past on a hot wind from somewhere deeper.  Every so often // the floor trembles, and dust sifts down.  Steps of black glass lead down	-	+
 1797513686	cmd	DaBot	51	40086	dungeon.are	standing	94	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Stavros the Stair-Bound! [-178] // Your backstab does UNSPEAKABLE things to Stavros the Stair-Bound! [-303] // Your backstab <<< ERADICATES >>> Stavros the Stair-Bound! [-152]	-	-
+1797513833	got	DaBot	51	40086	dungeon.are	39820	a Superior whip of Branani	weapon	51	27581004	autoloot	corpse of Stavros the Stair-Bound
+1797513833	coin	DaBot	51	40086	dungeon.are	+1	loot	autoloot	corpse of Stavros the Stair-Bound	13870929694
+1797513833	coin	DaBot	51	40086	dungeon.are	+102	loot	(violence)	corpse of Stavros the Stair-Bound	13870929796
+1797513834	cmd	DaBot	51	40086	dungeon.are	standing	100	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 51 (8/20 cleared), 89 min left. // The stair down is right here: go DOWN. // This run: +0.4 levels (cap 0), 4153 experience, 65 quest points.	-	+
+1797513835	cmd	DaBot	51	40090	dungeon.are	standing	100	0	-	down		Found for you: a Sturdy coif. // Not an upgrade: -3% damage per round over the Starless helm. // Found for you: Emberguard leggings.	-	+
+1797513836	cmd	DaBot	51	40090	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797513838	cmd	DaBot	51	40091	dungeon.are	standing	100	0	-	west		A forgotten fire shrine //   The air shimmers with heat, and every breath burns.  Embers drift past on // a hot wind from somewhere deeper.  A shrine of pale stone glows here,	-	+
+1797513839	cmd	DaBot	51	40091	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797513840	cmd	DaBot	51	40091	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to An Ash Wraith! [-253] // Your backstab does UNSPEAKABLE things to An Ash Wraith! [-265] // Your backstab misses An Ash Wraith. [-0]	-	-
