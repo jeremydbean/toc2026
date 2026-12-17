@@ -59577,3 +59577,8 @@
 1797521092	cmd	DaBot	53	40051	dungeon.are	standing	99	0	-	dungeon		The Burning Below, floor 2 of 4 at level 53 (9/21 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3521 experience, 16 quest points.	-	+
 1797521093	cmd	DaBot	53	40052	dungeon.are	standing	99	0	-	south		A sulphur-choked passage //   Every so often the floor trembles, and dust sifts down.  The walls are // streaked with soot in the shape of reaching hands.	-	+
 1797521095	cmd	DaBot	53	40052	dungeon.are	standing	99	1	-	kill	foe	An Ember Drake dodges your attack. // An Ember Drake dodges your attack. // An Ember Drake parries your attack.	-	+
+1797521107	coin	DaBot	53	40052	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	16088351942
+1797521107	coin	DaBot	53	40052	dungeon.are	+98	loot	(violence)	corpse of An Ember Drake	16088352040
+1797521107	cmd	DaBot	53	40052	dungeon.are	standing	100	0	-	dungeon		The Burning Below, floor 2 of 4 at level 53 (10/21 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3621 experience, 16 quest points.	-	+
+1797521108	cmd	DaBot	53	40053	dungeon.are	standing	100	0	-	west		A stair going down //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.  Steps of black glass lead down toward a deeper,	-	+
+1797521110	cmd	DaBot	53	40053	dungeon.are	standing	100	0	-	backstab	foe	Your backstab === OBLITERATES === Gorrim the Last Door! [-142] // Your backstab <<< ERADICATES >>> Gorrim the Last Door! [-166] // Your backstab >>> ANNIHILATES <<< Gorrim the Last Door! [-242]	-	-
