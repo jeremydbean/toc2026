@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797475776
+LogO 1797475856
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 42
 Tru  70
-Plyd 98170
+Plyd 98250
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 162 525 42
-MeleeRatio 1755 525
+SkillDamage 241 528 42
+MeleeRatio 1636 528
 Scro 22
 Room 39800
 Dungeon 87 1797476805 20803 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1621 1621 195 1258 473 473
+HMV  1582 1621 198 1258 473 473
 NewGold 94
 NewPlat 12909
-NewCopp 551
+NewCopp 799
 NewSilv 2600
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2897
+AchKills 2900
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -200,7 +200,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797475776
+LastOut  1797475856
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,7 +212,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5098
-Exp  97335
+Exp  97709
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -316,11 +316,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  42  45  -5  24          0          0
-AffD 'bless'  42  45   5  18          0          0
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'haste'  33  57   2   2    2097152          0
-AffD 'luck'  40  19   9  26          0          0
+AffD 'bless'  41  44  -5  24          0          0
+AffD 'bless'  41  44   5  18          0          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  33  56   2   2    2097152          0
+AffD 'luck'  39  18   9  26          0          0
 End
 
 #O
@@ -4250,6 +4250,57 @@ ExDe sturdy torc common provenance~ a Sturdy torc, item level 42.
 Quality: common; made for a thief.
 Found by DaBot on floor 1 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475761000.
 ~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name rusted leggings junk~
+ShD  Rusted leggings~
+Desc Rusted leggings lie here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe rusted leggings junk provenance~ Rusted leggings, item level 42.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475782000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine sandals common~
+ShD  Fine sandals~
+Desc Fine sandals lie here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe fine sandals common provenance~ Fine sandals, item level 42.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475797000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  42
+Cost 321426
+Cond 100
+Repd 0
+Val  42 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #STASH

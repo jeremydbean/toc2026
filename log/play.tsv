@@ -32497,3 +32497,9 @@
 1797475797	cmd	DaBot	42	40007	dungeon.are	standing	99	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 42 (7/21 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 897 experience, 0 quest points.	-	+
 1797475798	cmd	DaBot	42	40008	dungeon.are	standing	99	0	-	east		A cramped holding cell //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
 1797475800	cmd	DaBot	42	40008	dungeon.are	standing	99	0	-	backstab	foe	Your backstab === OBLITERATES === The First Mate! [-146] // Your backstab ^^^ DESTROYS ^^^ The First Mate! [-109] // Your backstab ^^^ DESTROYS ^^^ The First Mate! [-89]	-	-
+1797475812	got	DaBot	42	40008	dungeon.are	39837	a strong healing draught	potion	42	321426	autoloot	corpse of The First Mate
+1797475812	coin	DaBot	42	40008	dungeon.are	+2	loot	autoloot	corpse of The First Mate	12910200717
+1797475812	coin	DaBot	42	40008	dungeon.are	+82	loot	(violence)	corpse of The First Mate	12910200799
+1797475812	cmd	DaBot	42	40008	dungeon.are	standing	98	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 42 (8/21 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 1023 experience, 0 quest points.	-	+
+1797475813	cmd	DaBot	42	40009	dungeon.are	standing	98	0	-	east		A kennel of iron cages //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797475814	cmd	DaBot	42	40009	dungeon.are	standing	98	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The sailor! [-96] // Your backstab *** DEVASTATES *** The sailor! [-62] // Your backstab *** DEVASTATES *** The sailor! [-64]	-	-
