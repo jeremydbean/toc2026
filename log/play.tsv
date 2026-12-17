@@ -33754,3 +33754,45 @@
 1797479624	laid	-	0	0	-	1342	herb	43	a sprig of hyssop	794	camelot.are	scatter
 1797479628	cmd	DaBot	50	40009	dungeon.are	fighting	91	0	fight	wear	'Grim greaves'	You stop using Nightmarch greaves. // You wear Grim greaves of Draga on your legs.	-	-
 1797479630	cmd	DaBot	50	40009	dungeon.are	fighting	91	1	fight	inventory		You are carrying: // ( 7) a draught of deep mana // (11) a draught of second wind	-	+
+1797479645	cmd	DaBot	50	40009	dungeon.are	fighting	92	0	fight	wear	bra	You stop using Grim greaves of Draga. // You wear Ravenmarch of Branani on your legs.	-	-
+1797479652	cmd	DaBot	50	40009	dungeon.are	fighting	92	0	fight	wear	'grim greaves'	You stop using Ravenmarch of Branani. // You wear Grim greaves of Draga on your legs.	-	-
+1797479653	cmd	DaBot	50	40009	dungeon.are	fighting	92	1	fight	inventory		You are carrying: // ( 7) a draught of deep mana // (11) a draught of second wind	-	+
+1797479656	cmd	DaBot	50	40009	dungeon.are	fighting	92	0	fight	wear	bra	You stop using Grim greaves of Draga. // You wear Ravenmarch of Branani on your legs.	-	-
+1797479662	cmd	DaBot	50	40009	dungeon.are	fighting	92	0	fight	wear	'grim greaves'	You stop using Ravenmarch of Branani. // You wear Grim greaves of Draga on your legs.	-	-
+1797479662	got	DaBot	50	40009	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Kragg the Last Door
+1797479662	got	DaBot	50	40009	dungeon.are	39831	a Sound girdle	armor	50	13520100	autoloot	corpse of Kragg the Last Door
+1797479662	coin	DaBot	50	40009	dungeon.are	+1	loot	autoloot	corpse of Kragg the Last Door	13052571842
+1797479662	coin	DaBot	50	40009	dungeon.are	+98	loot	(violence)	corpse of Kragg the Last Door	13052571940
+1797479662	cmd	DaBot	50	40009	dungeon.are	standing	92	1	-	dungeon		The Rift Below, floor 1 of 4 at level 49 (9/18 cleared), 116 min left. // The stair down is right here: go DOWN. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479663	cmd	DaBot	50	40030	dungeon.are	standing	92	1	-	down		Found for you: a mantle of Breas. // Not an upgrade: -3% damage per round over a cape of Draga. // Found for you: Sturdy boots.	-	+
+1797479664	cmd	DaBot	50	40030	dungeon.are	standing	92	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797479666	cmd	DaBot	50	40031	dungeon.are	standing	92	0	-	south		A chamber of silent bells //   Beyond the edge of the floor there is nothing at all, not even darkness. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797479667	cmd	DaBot	50	40031	dungeon.are	standing	92	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< The Guardian! [-237] // Your backstab >>> ANNIHILATES <<< The Guardian! [-239] // Your backstab <<< ERADICATES >>> The Guardian! [-159]	-	-
+1797479673	cmd	DaBot	50	40031	dungeon.are	fighting	93	0	fight	wear	branani	You stop using Grim greaves of Draga. // You wear Ravenmarch of Branani on your legs.	-	-
+1797479674	coin	DaBot	50	40031	dungeon.are	+2	loot	autoloot	corpse of The Guardian	13052571942
+1797479674	coin	DaBot	50	40031	dungeon.are	+100	loot	(violence)	corpse of The Guardian	13052572042
+1797479674	cmd	DaBot	50	40031	dungeon.are	standing	93	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (1/18 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479675	cmd	DaBot	50	40032	dungeon.are	standing	93	0	-	east		A chamber with no walls //   Beyond the edge of the floor there is nothing at all, not even darkness. // Shards of rock hang in the air, turning slowly, never falling.	-	+
+1797479676	cmd	DaBot	50	40032	dungeon.are	standing	93	1	-	inventory		You are carrying: //      a Sound girdle //      a tarnished vault key	-	+
+1797479677	cmd	DaBot	50	40032	dungeon.are	standing	93	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ A towering, black scaled demon! [-108] // Your backstab === OBLITERATES === A towering, black scaled demon! [-133] // Your backstab <<< ERADICATES >>> A towering, black scaled demon! [-158]	-	-
+1797479686	coin	DaBot	50	40032	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	13052572044
+1797479686	coin	DaBot	50	40032	dungeon.are	+94	loot	(violence)	corpse of A towering, black scaled demon	13052572138
+1797479686	cmd	DaBot	50	40032	dungeon.are	standing	94	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (2/18 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479687	cmd	DaBot	50	40033	dungeon.are	standing	94	0	-	north		A spiral of hanging stones //   Faint, dying stars drift past far below, too slow to watch.  Sound comes // a moment late, as if the air must think about carrying it.	-	+
+1797479688	cmd	DaBot	50	40033	dungeon.are	standing	94	0	-	wear	'Branani's long watch'	You stop using Gravetread of the Abyss. // You wear Bloodstride of Branani on your feet.	-	-
+1797479689	cmd	DaBot	50	40033	dungeon.are	standing	94	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ A Night Gaunt! [-86] // Your backstab <<< ERADICATES >>> A Night Gaunt! [-189] // Your backstab <<< ERADICATES >>> A Night Gaunt! [-172]	-	-
+1797479694	cmd	DaBot	50	40033	dungeon.are	fighting	95	1	fight	inventory		You are carrying: //      a Sound girdle //      a tarnished vault key	-	+
+1797479695	cmd	DaBot	50	40033	dungeon.are	fighting	95	1	fight	inventory		You are carrying: //      a Sound girdle //      a tarnished vault key	-	+
+1797479695	got	DaBot	50	40033	dungeon.are	39825	greaves of the Boar	armor	50	27040200	autoloot	corpse of A Night Gaunt
+1797479695	got	DaBot	50	40033	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of A Night Gaunt
+1797479695	coin	DaBot	50	40033	dungeon.are	+3000000	loot	autoloot	corpse of A Night Gaunt	13055572138
+1797479695	coin	DaBot	50	40033	dungeon.are	+300	loot	autoloot	corpse of A Night Gaunt	13055572438
+1797479695	coin	DaBot	50	40033	dungeon.are	+82	loot	autoloot	corpse of A Night Gaunt	13055572520
+1797479695	coin	DaBot	50	40033	dungeon.are	+520000	loot	autoloot	corpse of A Night Gaunt	13056092520
+1797479695	coin	DaBot	50	40033	dungeon.are	+92	loot	(violence)	corpse of A Night Gaunt	13056092612
+1797479695	cmd	DaBot	50	40033	dungeon.are	standing	96	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (3/18 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479696	cmd	DaBot	50	40034	dungeon.are	standing	96	0	-	north		A gallery of frozen light //   A whisper repeats your last words back to you, slightly wrong.  Shards of // rock hang in the air, turning slowly, never falling.	-	+
+1797479697	cmd	DaBot	50	40034	dungeon.are	standing	96	0	-	kill	foe	A towering, black scaled demon parries your attack. // Your stab DISMEMBERS A towering, black scaled demon! [-45] // Your stab === OBLITERATES === A towering, black scaled demon! [-122]	-	-
+1797479699	laid	-	0	0	-	1359	herb	42	a marjoram plant	28117	azeroth.are	scatter
+1797479699	laid	-	0	0	-	1360	herb	39	a chervil leaf	28137	azeroth.are	scatter
+1797479702	cmd	DaBot	50	40034	dungeon.are	fighting	97	0	fight	wear	'Branani's Long Watch'	You stop using a torc of Valhalla. // You wear Branani's Long Watch around your neck.	-	-

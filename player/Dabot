@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797479624
+LogO 1797479699
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 102018
+Plyd 102093
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 337 646 50
-MeleeRatio 1803 646
+SkillDamage 637 650 50
+MeleeRatio 1767 650
 Scro 22
 Room 39800
 Dungeon 89 1797480617 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1586 1737 405 1471 529 529
-NewGold 255
-NewPlat 13050
-NewCopp 941
-NewSilv 209
+HMV  1679 1722 408 1469 529 529
+NewGold 307
+NewPlat 13053
+NewCopp 1412
+NewSilv 212
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3026
+AchKills 3030
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797479624
+LastOut  1797479699
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,7 +212,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6031
+QuestPnts 6063
 Exp  115082
 Act  66812
 AfBy 2097792
@@ -249,11 +249,11 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -4
 Alig  -1000
-Hit   30
-Dam   37
-ACs 65 65 65 65
+Hit   38
+Dam   36
+ACs 66 66 66 66
 Attr 13 13 13 13 13 9
-AMod 1 10 11 9 12 9
+AMod 1 10 10 9 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  49  25   9  26          0          0
-AffD 'haste'  33  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'luck'  49  24   9  26          0          0
+AffD 'haste'  33  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -1770,7 +1770,7 @@ Name nightmarch greaves rare~
 ShD  Nightmarch greaves~
 Desc Nightmarch greaves lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  13
 Cost 265408
 Cond 100
@@ -2120,7 +2120,7 @@ Name gravetread abyss boots epic~
 ShD  Gravetread of the Abyss~
 Desc Gravetread of the Abyss lie here.~
 ExtF 192
-Wear 8
+Wear -1
 Lev  19
 Cost 581856
 Cond 100
@@ -4067,7 +4067,7 @@ Name bloodstride branani sabatons epic~
 ShD  Bloodstride of Branani~
 Desc Bloodstride of Branani lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  42
 Cost 3857112
 Cond 100
@@ -4100,7 +4100,7 @@ Name ravenmarch branani greaves epic~
 ShD  Ravenmarch of Branani~
 Desc Ravenmarch of Branani lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  42
 Cost 3857112
 Cond 100
@@ -4693,6 +4693,62 @@ Cond 100
 Repd 0
 Val  50 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sound girdle common~
+ShD  a Sound girdle~
+Desc A Sound girdle lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound girdle common provenance~ a Sound girdle, item level 50.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Rift Below (run 89), 2026-12-17; serial 1797479662000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name greaves boar magic~
+ShD  greaves of the Boar~
+Desc Greaves of the Boar lie here.~
+ExtF 64
+Wear -1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 1 5 0 0
+Affect -1 50 -1 1 1 0 0
+ExDe greaves boar magic provenance~ greaves of the Boar, item level 50.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Rift Below (run 89), 2026-12-17; serial 1797479695000.
+~
 End
 
 #O
