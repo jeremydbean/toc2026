@@ -34289,3 +34289,27 @@
 1797536673	item	DaBot	55	40043	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797536674	cmd	DaBot	55	40044	dungeon.are	standing	100	0	-	north		A tidal cistern //   Shells crunch underfoot among the bones of drowned things.  The floor is // slick with green slime.	-	+
 1797536676	cmd	DaBot	55	40044	dungeon.are	standing	100	0	-	south		The undead captain lunges into your path before you can get away! // You parry the undead captain's attack.	-	-
+1797536691	got	DaBot	55	40044	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of the undead captain
+1797536691	coin	DaBot	55	40044	dungeon.are	+2	loot	autoloot	corpse of the undead captain	21260244149
+1797536691	coin	DaBot	55	40044	dungeon.are	+108	loot	(violence)	corpse of the undead captain	21260244257
+1797536692	cmd	DaBot	55	40044	dungeon.are	standing	97	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (9/21 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797536693	cmd	DaBot	55	40044	dungeon.are	standing	97	0	-	kill	foe	The kraken parries your attack. // The kraken parries your attack. // Your stab === OBLITERATES === the kraken! [-131]	-	-
+1797536715	got	DaBot	55	40044	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the kraken
+1797536715	coin	DaBot	55	40044	dungeon.are	+2	loot	autoloot	corpse of the kraken	21260244259
+1797536715	coin	DaBot	55	40044	dungeon.are	+106	loot	(violence)	corpse of the kraken	21260244365
+1797536716	cmd	DaBot	55	40044	dungeon.are	standing	98	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (10/21 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797536717	cmd	DaBot	55	40045	dungeon.are	standing	98	0	-	north		A flooded corridor //   Small things dart away through the water at your feet.  The water here is // very still and very black.  The water here hides sudden drops and sharp	-	+
+1797536718	cmd	DaBot	55	40044	dungeon.are	standing	98	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-4] // A tidal cistern	-	+
+1797536719	cmd	DaBot	55	40045	dungeon.are	standing	97	0	-	north		A flooded corridor //   Small things dart away through the water at your feet.  The water here is // very still and very black.  The water here hides sudden drops and sharp	-	+
+1797536720	cmd	DaBot	55	40046	dungeon.are	standing	97	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-7] // A narrow water tunnel	-	+
+1797536722	cmd	DaBot	55	40046	dungeon.are	standing	97	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a hopoacinth! [-83] // Your backstab does UNSPEAKABLE things to a hopoacinth! [-376] // Your backstab does UNSPEAKABLE things to a hopoacinth! [-402]	-	-
+1797536730	coin	DaBot	55	40046	dungeon.are	+2	loot	autoloot	corpse of a hopoacinth	21260244367
+1797536730	coin	DaBot	55	40046	dungeon.are	+108	loot	(violence)	corpse of a hopoacinth	21260244475
+1797536731	cmd	DaBot	55	40046	dungeon.are	standing	96	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (11/21 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797536732	cmd	DaBot	55	40047	dungeon.are	standing	96	0	-	north		A weed-choked corridor //   The air is damp and heavy, and every sound echoes.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1797536733	cmd	DaBot	55	40047	dungeon.are	standing	96	0	-	kill	foe	The undead captain dodges your attack. // The undead captain parries your attack. // The undead captain parries your attack.	-	-
+1797536739	coin	DaBot	55	40047	dungeon.are	+2	loot	autoloot	corpse of the undead captain	21260244477
+1797536739	coin	DaBot	55	40047	dungeon.are	+108	loot	(violence)	corpse of the undead captain	21260244585
+1797536740	cmd	DaBot	55	40047	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (12/21 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797536741	cmd	DaBot	55	40048	dungeon.are	standing	99	0	-	east		A flooded passage //   Strands of black weed hang from the ceiling, dripping.  A tide line runs // along the wall well above your head.	-	+
+1797536742	cmd	DaBot	55	40048	dungeon.are	standing	99	0	-	kill	foe	The kraken parries your attack. // Your stab ^^^ DESTROYS ^^^ the kraken! [-119] // The kraken parries your attack.	-	+
