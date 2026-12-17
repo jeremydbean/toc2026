@@ -32681,3 +32681,10 @@
 1797476495	cmd	DaBot	43	40044	dungeon.are	standing	98	0	-	north		A smugglers' stair going down //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Somewhere a dog barks, and somebody curses it into silence.  A narrow	-	+
 1797476496	cmd	DaBot	43	40044	dungeon.are	standing	98	0	-	backstab	foe	Your backstab MUTILATES Galdur the Watchful! [-40] // Your backstab *** DEVASTATES *** Galdur the Watchful! [-80] // Your backstab *** DEVASTATES *** Galdur the Watchful! [-78]	-	-
 1797476533	laid	-	0	0	-	959	component	79	a glass container of cobwebs	6131	haon.are	scatter
+1797476583	got	DaBot	43	40044	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of Galdur the Watchful
+1797476583	got	DaBot	43	40044	dungeon.are	39833	a Fine ring	armor	43	658158	autoloot	corpse of Galdur the Watchful
+1797476583	coin	DaBot	43	40044	dungeon.are	+1	loot	autoloot	corpse of Galdur the Watchful	12933052417
+1797476583	coin	DaBot	43	40044	dungeon.are	+84	loot	(violence)	corpse of Galdur the Watchful	12933052501
+1797476584	cmd	DaBot	43	40044	dungeon.are	standing	95	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 42 (18/20 cleared), 104 min left. // The stair down is right here: go DOWN. // This run: +1.6 levels (cap 0), 3703 experience, 212 quest points.	-	+
+1797476585	item	DaBot	43	40044	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797476585	cmd	DaBot	43	40044	dungeon.are	standing	95	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 18 quest points!	-	-
