@@ -33910,3 +33910,13 @@
 1797479919	cmd	DaBot	50	40048	dungeon.are	standing	95	0	-	west		A room that folds in on itself //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
 1797479920	cmd	DaBot	50	40047	dungeon.are	standing	95	0	-	west		A floating causeway of black stone //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
 1797479922	cmd	DaBot	50	40047	dungeon.are	standing	95	0	-	kill	foe	Your stab *** DEVASTATES *** The Demi-Lich! [-80] // Your stab ^^^ DESTROYS ^^^ The Demi-Lich! [-105] // Your stab *** DEVASTATES *** The Demi-Lich! [-71]	-	+
+1797479932	coin	DaBot	50	40047	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	13219829276
+1797479932	coin	DaBot	50	40047	dungeon.are	+96	loot	(violence)	corpse of The Demi-Lich	13219829372
+1797479932	cmd	DaBot	50	40047	dungeon.are	standing	92	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (14/18 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479933	cmd	DaBot	50	40044	dungeon.are	standing	92	0	-	south		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  The air // tastes of metal and of nothing, both at once.	-	+
+1797479935	cmd	DaBot	50	40044	dungeon.are	standing	92	0	-	kill	foe	Your stab injures The Guardian. [-14] // The Guardian dodges your attack. // The Guardian dodges your attack.	-	+
+1797479936	census	-	0	0	-	herbs=61/150 components=30/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=17 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=34 mobs_fought=34 secs=900
+1797479944	got	DaBot	50	40044	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of The Guardian
+1797479944	coin	DaBot	50	40044	dungeon.are	+2	loot	autoloot	corpse of The Guardian	13219829374
+1797479944	coin	DaBot	50	40044	dungeon.are	+96	loot	(violence)	corpse of The Guardian	13219829470
+1797479944	cmd	DaBot	50	40044	dungeon.are	standing	94	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (15/18 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
