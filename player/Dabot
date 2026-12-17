@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797477902
+LogO 1797477957
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 46
 Tru  70
-Plyd 100296
+Plyd 100351
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 189 587 45
 MeleeRatio 1402 587
 Scro 22
 Room 39800
-Dungeon 0 1797476805 20803 1600 817
+Dungeon 88 1797479157 20803 1600 817
 DRenown 962 962 0 20804 137 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1015 1650 313 1364 501 501
-NewGold 1858
-NewPlat 12967
-NewCopp 7147
-NewSilv 3708
+HMV  1024 1664 318 1361 501 501
+NewGold 92
+NewPlat 13007
+NewCopp 25
+NewSilv 25
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -194,14 +194,14 @@ AchCount dungeon-floors 100
 AchCount dungeon-bosses 44
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
-AchCount gems-combined 37
+AchCount gems-combined 38
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797477902
+LastOut  1797477957
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -247,13 +247,13 @@ Prac 53
 Trai 13
 Tutorial 1 2025279
 TutSchool 1
-Save  -10
+Save  -9
 Alig  -1000
-Hit   40
+Hit   37
 Dam   37
-ACs 69 69 69 69
+ACs 70 70 70 70
 Attr 13 13 13 13 13 9
-AMod 2 10 10 11 12 9
+AMod 1 10 11 10 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -317,11 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  45  21   9  26          0          0
-AffD 'haste'  36  48   3   2    2097152          0
-AffD 'bless'  35  10  -5  24          0          0
-AffD 'bless'  36  10   5  18          0          0
-AffD 'sanctuary'   0  48   0   0        128          0
+AffD 'luck'  45  20   9  26          0          0
+AffD 'haste'  36  47   3   2    2097152          0
+AffD 'bless'  35   9  -5  24          0          0
+AffD 'bless'  36   9   5  18          0          0
+AffD 'sanctuary'   0  47   0   0        128          0
 End
 
 #O
@@ -444,11 +444,11 @@ Cost 2755080
 Cond 100
 Repd 1
 Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
 Affect -1 30 -1 2 18 0 0
 Affect -1 30 -1 3 19 0 0
 Affect -1 30 -1 2 19 0 0
 AffD 'set bonus' 19 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 ExDe starless gauntlets set epic provenance~ the Starless gauntlets, item level 30.
 Quality: epic; made for a warrior.
 Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380755001.
@@ -468,11 +468,11 @@ Lev  32
 Cost 2938752
 Cond 100
 Repd 0
+AffD 'socket' 0 -1 0 0 0 0
 Affect -1 32 -1 1 19 0 0
 Affect -1 32 -1 0 0 512 0
 Affect -1 32 -1 4 18 0 0
 AffD 'set bonus' 3 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 ExDe deepdelvers girdle set legendary provenance~ the Deepdelver's girdle, item level 32.
   "it binds as the roots bind the square's stones."
 Quality: legendary; made for a warrior.
@@ -1273,25 +1273,6 @@ Cond 100
 Repd 0
 Val  7 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name signet hawk magic~
-ShD  a signet of the Hawk~
-Desc A signet of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 97
-Repd 0
-Affect -1 7 -1 1 18 0 0
-ExDe signet hawk magic provenance~ a signet of the Hawk, item level 7.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459838000.
-~
 End
 
 #O
@@ -2141,7 +2122,7 @@ Name gravetread abyss boots epic~
 ShD  Gravetread of the Abyss~
 Desc Gravetread of the Abyss lie here.~
 ExtF 192
-Wear -1
+Wear 8
 Lev  19
 Cost 581856
 Cond 100
@@ -3393,9 +3374,9 @@ Cost 2081616
 Cond 100
 Repd 0
 Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
 Affect -1 34 -1 1 18 0 0
 Affect -1 34 -1 2 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
 ExDe wrathcoil signet rare provenance~ Wrathcoil, a signet, item level 34.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of Fort Ransom (run 84), 2026-12-17; serial 1797471785000.
@@ -3491,16 +3472,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3522,7 +3493,7 @@ Name bonestride sandals rare~
 ShD  Bonestride sandals~
 Desc Bonestride sandals lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  35
 Cost 2142840
 Cond 100
@@ -4101,42 +4072,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name sound sash common~
-ShD  a Sound sash~
-Desc A Sound sash lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound sash common provenance~ a Sound sash, item level 42.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475631000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name cracked jerkin junk~
-ShD  a Cracked jerkin~
-Desc A Cracked jerkin lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe cracked jerkin junk provenance~ a Cracked jerkin, item level 42.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475646000.
-~
-End
-
-#O
 Vnum 29929
 Nest 0
 Wear -1
@@ -4209,60 +4144,6 @@ ExDe ravenmarch branani greaves epic provenance~ Ravenmarch of Branani, item lev
 End
 
 #O
-Vnum 39834
-Nest 0
-Name sturdy torc common~
-ShD  a Sturdy torc~
-Desc A Sturdy torc lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy torc common provenance~ a Sturdy torc, item level 42.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475761000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name rusted leggings junk~
-ShD  Rusted leggings~
-Desc Rusted leggings lie here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted leggings junk provenance~ Rusted leggings, item level 42.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475782000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine sandals common~
-ShD  Fine sandals~
-Desc Fine sandals lie here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe fine sandals common provenance~ Fine sandals, item level 42.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475797000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4278,44 +4159,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name superior leggings oak magic~
-ShD  Superior leggings of the Oak~
-Desc Superior leggings of the Oak lie here.~
-ExtF 64
-Wear -1
-Lev  42
-Cost 1285704
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 42 -1 26 13 0 0
-ExDe superior leggings oak magic provenance~ Superior leggings of the Oak, item level 42.
-Quality: magic; made for a mage.
-Found by DaBot on floor 1 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475863000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name rusted signet junk~
-ShD  a Rusted signet~
-Desc A Rusted signet lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe rusted signet junk provenance~ a Rusted signet, item level 42.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475977000.
-~
-End
-
-#O
 Vnum 39933
 Nest 0
 Wear -1
@@ -4323,45 +4166,6 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name moth-eaten torc junk~
-ShD  a Moth-eaten torc~
-Desc A Moth-eaten torc lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe moth-eaten torc junk provenance~ a Moth-eaten torc, item level 42.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475978001.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name gloves hawk magic~
-ShD  gloves of the Hawk~
-Desc Gloves of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  42
-Cost 1285704
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 42 -1 1 18 0 0
-ExDe gloves hawk magic provenance~ gloves of the Hawk, item level 42.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476004000.
-~
 End
 
 #O
@@ -4390,24 +4194,6 @@ Repd 0
 End
 
 #O
-Vnum 39831
-Nest 0
-Name moth-eaten belt junk~
-ShD  a Moth-eaten belt~
-Desc A Moth-eaten belt lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 42.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797475978000.
-~
-End
-
-#O
 Vnum 39924
 Nest 0
 Wear -1
@@ -4428,24 +4214,6 @@ Repd 0
 End
 
 #O
-Vnum 39824
-Nest 0
-Name sound hood common~
-ShD  a Sound hood~
-Desc A Sound hood lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound hood common provenance~ a Sound hood, item level 43.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476070000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4506,78 +4274,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name sturdy belt common~
-ShD  a Sturdy belt~
-Desc A Sturdy belt lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy belt common provenance~ a Sturdy belt, item level 43.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476388000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sound belt common~
-ShD  a Sound belt~
-Desc A Sound belt lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound belt common provenance~ a Sound belt, item level 43.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476424000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine legguards common~
-ShD  Fine legguards~
-Desc Fine legguards lie here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine legguards common provenance~ Fine legguards, item level 43.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476469000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name fine ring common~
-ShD  a Fine ring~
-Desc A Fine ring lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine ring common provenance~ a Fine ring, item level 43.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476583000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4590,24 +4286,6 @@ Cond 100
 Repd 0
 Val  43 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sound dirk common~
-ShD  a Sound dirk~
-Desc A Sound dirk lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  2 4 9 2 0
-ExDe sound dirk common provenance~ a Sound dirk, item level 43.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476659000.
-~
 End
 
 #O
@@ -4626,45 +4304,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name frayed dirk junk~
-ShD  a Frayed dirk~
-Desc A Frayed dirk lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  2 4 5 2 0
-ExDe frayed dirk junk provenance~ a Frayed dirk, item level 43.
-Quality: junk; made for a mage.
-Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476677000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name superior gauntlets hawk magic~
-ShD  Superior gauntlets of the Hawk~
-Desc Superior gauntlets of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  43
-Cost 1316316
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-Affect -1 43 -1 2 18 0 0
-Affect -1 43 -1 1 2 0 0
-ExDe superior gauntlets hawk magic provenance~ Superior gauntlets of the Hawk, item level 43.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476737000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -4677,24 +4316,6 @@ Cond 100
 Repd 0
 Val  43 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name battleworn cuff junk~
-ShD  a Battleworn cuff~
-Desc A Battleworn cuff lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn cuff junk provenance~ a Battleworn cuff, item level 43.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476797000.
-~
 End
 
 #O
@@ -4721,45 +4342,6 @@ ExDe stormmantle cape rare provenance~ Stormmantle, a cape, item level 44.
 End
 
 #O
-Vnum 39831
-Nest 0
-Name rusted sash junk~
-ShD  a Rusted sash~
-Desc A Rusted sash lies here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe rusted sash junk provenance~ a Rusted sash, item level 44.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476885000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name grim leggings magic~
-ShD  Grim leggings~
-Desc Grim leggings lie here.~
-ExtF 64
-Wear -1
-Lev  44
-Cost 1346928
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 44 -1 3 19 0 0
-ExDe grim leggings magic provenance~ Grim leggings, item level 44.
-Quality: magic; made for a monk.
-Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476923000.
-~
-End
-
-#O
 Vnum 39924
 Nest 0
 Wear -1
@@ -4767,62 +4349,6 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name rusted cloak junk~
-ShD  a Rusted cloak~
-Desc A Rusted cloak lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe rusted cloak junk provenance~ a Rusted cloak, item level 43.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476586000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name grim gloves magic~
-ShD  Grim gloves~
-Desc Grim gloves lie here.~
-ExtF 64
-Wear -1
-Lev  44
-Cost 1346928
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-Affect -1 44 -1 3 19 0 0
-ExDe grim gloves magic provenance~ Grim gloves, item level 44.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477103000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine amulet common~
-ShD  a Fine amulet~
-Desc A Fine amulet lies here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe fine amulet common provenance~ a Fine amulet, item level 44.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477199000.
-~
 End
 
 #O
@@ -4848,93 +4374,6 @@ Cond 100
 Repd 0
 Val  44 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name battleworn mantle junk~
-ShD  a Battleworn mantle~
-Desc A Battleworn mantle lies here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn mantle junk provenance~ a Battleworn mantle, item level 44.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477292000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name lucky cuff magic~
-ShD  a Lucky cuff~
-Desc A Lucky cuff lies here.~
-ExtF 64
-Wear -1
-Lev  44
-Cost 1346928
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 44 -1 -3 24 0 0
-ExDe lucky cuff magic provenance~ a Lucky cuff, item level 44.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477331000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name champions sash fox magic~
-ShD  a Champion's sash of the Fox~
-Desc A Champion's sash of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  44
-Cost 1346928
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-Affect -1 44 -1 1 2 0 0
-ExDe champions sash fox magic provenance~ a Champion's sash of the Fox, item level 44.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477370000.
-~
-End
-
-#O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gauntlets common~
-ShD  Sturdy gauntlets~
-Desc Sturdy gauntlets lie here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 44.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477202000.
-~
 End
 
 #O
@@ -5025,24 +4464,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name sturdy torc common~
-ShD  a Sturdy torc~
-Desc A Sturdy torc lies here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe sturdy torc common provenance~ a Sturdy torc, item level 45.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477713000.
-~
-End
-
-#O
 Vnum 39945
 Nest 0
 Wear -1
@@ -5050,24 +4471,6 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound signet common~
-ShD  a Sound signet~
-Desc A Sound signet lies here.~
-Wear -1
-Lev  45
-Cost 688770
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sound signet common provenance~ a Sound signet, item level 45.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477797000.
-~
 End
 
 #O
@@ -5093,11 +4496,11 @@ ExDe keen shortsword hawk magic provenance~ a Keen shortsword of the Hawk, item 
 End
 
 #O
-Vnum 39913
+Vnum 39914
 Nest 0
 Wear -1
-Lev  18
-Cost 367488
+Lev  24
+Cost 1224960
 Cond 100
 Repd 0
 End
