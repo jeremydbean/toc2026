@@ -32376,3 +32376,33 @@
 1797475620	cmd	DaBot	42	40001	dungeon.are	standing	100	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 42 (1/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 148 experience, 0 quest points.	-	+
 1797475621	cmd	DaBot	42	40002	dungeon.are	standing	100	0	-	east		A storeroom of plunder //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
 1797475622	cmd	DaBot	42	40002	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ An Assassin! [-96] // Your backstab DISEMBOWELS An Assassin! [-42] // Your backstab MASSACRES An Assassin! [-52]	-	-
+1797475631	got	DaBot	42	40002	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of An Assassin
+1797475631	got	DaBot	42	40002	dungeon.are	39831	a Sound sash	armor	42	642852	autoloot	corpse of An Assassin
+1797475631	coin	DaBot	42	40002	dungeon.are	+2	loot	autoloot	corpse of An Assassin	12909944921
+1797475631	coin	DaBot	42	40002	dungeon.are	+84	loot	(violence)	corpse of An Assassin	12909945005
+1797475632	cmd	DaBot	42	40002	dungeon.are	standing	99	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 42 (2/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 296 experience, 0 quest points.	-	+
+1797475633	cmd	DaBot	42	40003	dungeon.are	standing	99	0	-	east		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797475634	cmd	DaBot	42	40003	dungeon.are	standing	99	0	-	backstab	foe	Your backstab mauls The sleepy pirate. [-21] // Your backstab ^^^ DESTROYS ^^^ The sleepy pirate! [-94] // Your backstab === OBLITERATES === The sleepy pirate! [-129]	-	-
+1797475646	got	DaBot	42	40003	dungeon.are	39823	a Cracked jerkin	armor	42	642852	autoloot	corpse of The sleepy pirate
+1797475646	coin	DaBot	42	40003	dungeon.are	+2	loot	autoloot	corpse of The sleepy pirate	12909945007
+1797475646	coin	DaBot	42	40003	dungeon.are	+84	loot	(violence)	corpse of The sleepy pirate	12909945091
+1797475647	cmd	DaBot	42	40003	dungeon.are	standing	99	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 42 (3/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 444 experience, 0 quest points.	-	+
+1797475648	cmd	DaBot	42	40004	dungeon.are	standing	99	0	-	east		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  A crude map of // the trade roads is pinned up, the ambush spots circled.	-	+
+1797475649	item	DaBot	42	40004	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797475649	cmd	DaBot	42	40004	dungeon.are	standing	99	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 33 quest points!	-	-
+1797475650	item	DaBot	42	40004	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797475650	cmd	DaBot	42	40004	dungeon.are	standing	99	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 16 quest points!	-	-
+1797475651	item	DaBot	42	40004	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797475651	got	DaBot	42	40004	dungeon.are	29929	a jaunty felt elf hat	armor	0	1000000	open	-
+1797475651	cmd	DaBot	42	40004	dungeon.are	standing	99	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a jaunty felt elf hat!	-	-
+1797475652	item	DaBot	42	40004	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797475652	cmd	DaBot	42	40004	dungeon.are	standing	99	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797475653	item	DaBot	42	40004	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797475653	got	DaBot	42	40004	dungeon.are	29933	a cup of hot spiced cider	food	0	250000	open	-
+1797475653	cmd	DaBot	42	40004	dungeon.are	standing	100	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a cup of hot spiced cider!	-	-
+1797475654	item	DaBot	42	40004	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797475654	got	DaBot	42	40004	dungeon.are	39826	Bloodstride of Branani	armor	42	3857112	open	-
+1797475654	cmd	DaBot	42	40004	dungeon.are	standing	100	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // A Winter Veil marvel!  Inside you find Bloodstride of Branani! // Not an upgrade: -2% toughness over Bonestride sandals (+1 hidden).	-	-
+1797475655	item	DaBot	42	40004	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797475655	cmd	DaBot	42	40004	dungeon.are	standing	100	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 98 silver coins!	-	-
+1797475670	laid	-	0	0	-	873	component	69	a basilisks tongue	2054	catacomb.are	scatter
