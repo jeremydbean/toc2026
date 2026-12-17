@@ -33697,3 +33697,20 @@
 1797479458	cmd	DaBot	49	40003	dungeon.are	standing	94	0	-	dungeon		The Rift Below, floor 1 of 4 at level 49 (2/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 224 experience, 0 quest points.	-	+
 1797479459	cmd	DaBot	49	40004	dungeon.are	standing	94	0	-	east		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.  A faint draught stirs	-	+
 1797479460	cmd	DaBot	49	40004	dungeon.are	standing	94	0	-	backstab	foe	Your backstab === OBLITERATES === the guardian demon! [-143] // Your backstab mauls the guardian demon. [-22] // Your backstab === OBLITERATES === the guardian demon! [-127]	-	-
+1797479473	got	DaBot	49	40004	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the guardian demon
+1797479473	got	DaBot	49	40004	dungeon.are	39827	Plain gauntlets	armor	49	749994	autoloot	corpse of the guardian demon
+1797479473	coin	DaBot	49	40004	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	13045300909
+1797479473	coin	DaBot	49	40004	dungeon.are	+94	loot	(violence)	corpse of the guardian demon	13045301003
+1797479473	cmd	DaBot	49	40004	dungeon.are	standing	92	0	-	dungeon		The Rift Below, floor 1 of 4 at level 49 (3/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 348 experience, 0 quest points.	-	+
+1797479474	cmd	DaBot	49	40005	dungeon.are	standing	92	0	-	east		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1797479476	cmd	DaBot	49	40005	dungeon.are	standing	92	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797479477	cmd	DaBot	49	40005	dungeon.are	standing	92	0	-	backstab	foe	Your backstab misses A Black Guardian. [-0] // Your backstab ^^^ DESTROYS ^^^ A Black Guardian! [-88] // Your backstab ^^^ DESTROYS ^^^ A Black Guardian! [-119]	-	-
+1797479491	coin	DaBot	49	40005	dungeon.are	+3000000	loot	autoloot	corpse of A Black Guardian	13048301003
+1797479491	coin	DaBot	49	40005	dungeon.are	+6900	loot	autoloot	corpse of A Black Guardian	13048307903
+1797479491	coin	DaBot	49	40005	dungeon.are	+12	loot	autoloot	corpse of A Black Guardian	13048307915
+1797479491	coin	DaBot	49	40005	dungeon.are	+590000	loot	autoloot	corpse of A Black Guardian	13048897915
+1797479491	coin	DaBot	49	40005	dungeon.are	+94	loot	(violence)	corpse of A Black Guardian	13048898009
+1797479491	cmd	DaBot	49	40005	dungeon.are	standing	92	0	-	dungeon		The Rift Below, floor 1 of 4 at level 49 (4/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 472 experience, 0 quest points.	-	+
+1797479492	cmd	DaBot	49	40005	dungeon.are	standing	92	0	-	backstab	foe	Your backstab === OBLITERATES === the lost soul! [-124] // Your backstab DISMEMBERS the lost soul! [-48] // Your backstab <<< ERADICATES >>> the lost soul! [-152]	-	-
+1797479506	laid	-	0	0	-	1330	herb	53	a huckleberry	24345	chess.are	scatter
+1797479506	laid	-	0	0	-	1331	component	80	a glass encased wing of a fairy	7624	ultima.are	scatter

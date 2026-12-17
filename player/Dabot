@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797479456
+LogO 1797479506
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 49
 Tru  70
-Plyd 101850
+Plyd 101900
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 230 639 49
-MeleeRatio 1916 639
+SkillDamage 335 642 49
+MeleeRatio 1829 642
 Scro 22
 Room 39800
 Dungeon 89 1797480617 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1663 1722 396 1443 522 522
-NewGold 129
-NewPlat 13044
-NewCopp 211
-NewSilv 106
+HMV  1562 1722 399 1443 522 522
+NewGold 188
+NewPlat 13047
+NewCopp 509
+NewSilv 175
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3019
+AchKills 3022
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797479456
+LastOut  1797479506
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6031
-Exp  114412
+Exp  114784
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  49  28   9  26          0          0
-AffD 'haste'  33  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'luck'  49  27   9  26          0          0
+AffD 'haste'  33  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -4638,6 +4638,24 @@ Affect -1 49 -1 1 18 0 0
 ExDe hollowbite stiletto rare provenance~ Hollowbite, a stiletto, item level 49.
 Quality: rare; made for a thief.
 Found by DaBot on floor 1 of The Rift Below (run 89), 2026-12-17; serial 1797479440000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name plain gauntlets common~
+ShD  Plain gauntlets~
+Desc Plain gauntlets lie here.~
+Wear -1
+Lev  49
+Cost 749994
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe plain gauntlets common provenance~ Plain gauntlets, item level 49.
+Quality: common; made for a mage.
+Found by DaBot on floor 1 of The Rift Below (run 89), 2026-12-17; serial 1797479473000.
 ~
 End
 
