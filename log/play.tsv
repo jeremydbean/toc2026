@@ -33185,3 +33185,34 @@
 1797477955	cmd	DaBot	46	39800	dungeon.are	standing	61	0	-	wear	'starless helm'	You wear the Starless helm on your head. // The Starless Plate awakens: 2 of its 6 pieces worn.	-	-
 1797477956	cmd	DaBot	46	39800	dungeon.are	standing	61	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 5608/5000 quest points (100%). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
 1797477957	cmd	DaBot	46	40160	dungeon.are	standing	61	30	-	dungeon	start	Found for you: a Superior mantle of Draga. // About the same as a cape of Draga. // Hollis Vane unlocks the grille.  "The Cinder Halls," he says.	-	+
+1797477960	cmd	DaBot	46	40160	dungeon.are	standing	61	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797477962	cmd	DaBot	46	40161	dungeon.are	standing	61	0	-	north		A forgotten fire shrine //   A channel of molten rock glows sullen red along one wall.  Black glass // crunches underfoot where the rock once ran like water.  A shrine of pale	-	+
+1797477963	cmd	DaBot	46	40161	dungeon.are	standing	61	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797477965	cmd	DaBot	46	40161	dungeon.are	standing	61	0	-	backstab	foe	Your backstab *** DEVASTATES *** the hellhound! [-61] // Your backstab === OBLITERATES === the hellhound! [-146] // Your backstab === OBLITERATES === the hellhound! [-136]	-	-
+1797477971	got	DaBot	46	40161	dungeon.are	39834	a Frayed torc	armor	46	704076	autoloot	corpse of the hellhound
+1797477971	coin	DaBot	46	40161	dungeon.are	+2	loot	autoloot	corpse of the hellhound	13007922527
+1797477971	coin	DaBot	46	40161	dungeon.are	+86	loot	(violence)	corpse of the hellhound	13007922613
+1797477971	cmd	DaBot	46	40161	dungeon.are	standing	61	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 46 (1/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797477972	cmd	DaBot	46	40162	dungeon.are	standing	61	0	-	west		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797477974	cmd	DaBot	46	40163	dungeon.are	standing	61	0	-	south		A Healing Room //   Embers drift past on a hot wind from somewhere deeper.  Old chains hang // from the walls, their links fused together by heat.  This is a healing	-	+
+1797477975	cmd	DaBot	46	40166	dungeon.are	standing	61	0	-	south		A hall of fused stone pillars //   Every so often the floor trembles, and dust sifts down.  The air shimmers // with heat, and every breath burns.	-	+
+1797477976	cmd	DaBot	46	40166	dungeon.are	standing	61	0	-	backstab	foe	Your backstab === OBLITERATES === a hellhound! [-129] // Your backstab misses a hellhound. [-0] // Your backstab <<< ERADICATES >>> a hellhound! [-193]	-	-
+1797477986	coin	DaBot	46	40166	dungeon.are	+3000000	loot	autoloot	corpse of a hellhound	13010922613
+1797477986	coin	DaBot	46	40166	dungeon.are	+7300	loot	autoloot	corpse of a hellhound	13010929913
+1797477986	coin	DaBot	46	40166	dungeon.are	+22	loot	autoloot	corpse of a hellhound	13010929935
+1797477986	coin	DaBot	46	40166	dungeon.are	+360000	loot	autoloot	corpse of a hellhound	13011289935
+1797477986	coin	DaBot	46	40166	dungeon.are	+88	loot	(violence)	corpse of a hellhound	13011290023
+1797477986	cmd	DaBot	46	40166	dungeon.are	standing	61	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 46 (2/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 224 experience, 0 quest points.	-	+
+1797477987	cmd	DaBot	46	40167	dungeon.are	standing	61	0	-	south		A smoking corridor //   Every so often the floor trembles, and dust sifts down.  A broken anvil // lies half sunk in hardened slag.  Vents in the floor hiss with scalding	-	+
+1797477989	cmd	DaBot	46	40167	dungeon.are	standing	61	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The flaming beast from hell! [-108] // Your backstab ^^^ DESTROYS ^^^ The flaming beast from hell! [-103] // Your backstab ^^^ DESTROYS ^^^ The flaming beast from hell! [-102]	-	-
+1797477998	coin	DaBot	46	40167	dungeon.are	+2	loot	autoloot	corpse of The flaming beast from hell	13011290025
+1797477998	coin	DaBot	46	40167	dungeon.are	+90	loot	(violence)	corpse of The flaming beast from hell	13011290115
+1797477998	cmd	DaBot	46	40167	dungeon.are	standing	62	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 46 (3/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 373 experience, 0 quest points.	-	+
+1797477999	cmd	DaBot	46	40168	dungeon.are	standing	62	0	-	west		You choke and gag on noxious fumes that fill the air. // A chamber of cracked basalt //   Red light pulses dimly through cracks in the rock.  Every so often the	-	+
+1797478001	cmd	DaBot	46	40168	dungeon.are	standing	62	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The flaming beast from hell! [-96] // Your slash *** DEVASTATES *** The flaming beast from hell! [-64] // The flaming beast from hell parries your attack.	-	-
+1797478014	cmd	DaBot	46	40168	dungeon.are	fighting	62	1	fight	inventory		You are carrying: //      a Frayed torc //      a flawless emerald	-	+
+1797478019	got	DaBot	46	40168	dungeon.are	39838	a scroll of plain sight	scroll	46	352038	autoloot	corpse of The flaming beast from hell
+1797478019	coin	DaBot	46	40168	dungeon.are	+2	loot	autoloot	corpse of The flaming beast from hell	13011290117
+1797478019	coin	DaBot	46	40168	dungeon.are	+90	loot	(violence)	corpse of The flaming beast from hell	13011290207
+1797478019	cmd	DaBot	46	40168	dungeon.are	standing	63	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 46 (4/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 522 experience, 0 quest points.	-	+
+1797478021	cmd	DaBot	46	40168	dungeon.are	standing	63	0	-	recite	sight 'doomband bracer'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +19 hp. // Doomband, a bracer	-	+
