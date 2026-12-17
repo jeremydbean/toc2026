@@ -59692,3 +59692,12 @@
 1797521571	cmd	DaBot	53	40099	dungeon.are	standing	90	0	-	east		A Healing Room //   The stink of sulphur hangs heavy here.  The stone underfoot is warm, and // in places hot to the touch.  This is a healing room.  Nothing is placed	-	+
 1797521572	cmd	DaBot	53	40098	dungeon.are	standing	90	0	-	east		A cavern of ash //   Ash drifts down from cracks in the ceiling like grey snow.  Black glass // crunches underfoot where the rock once ran like water.	-	+
 1797521574	cmd	DaBot	53	40098	dungeon.are	standing	90	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the Great Red Dragon! [-102] // Your slash *** DEVASTATES *** the Great Red Dragon! [-63] // The Great Red Dragon parries your attack.	-	+
+1797521588	got	DaBot	53	40098	dungeon.are	39824	a Sturdy coif	armor	53	14331306	autoloot	corpse of the Great Red Dragon
+1797521588	coin	DaBot	53	40098	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	16088353902
+1797521588	coin	DaBot	53	40098	dungeon.are	+102	loot	(violence)	corpse of the Great Red Dragon	16088354004
+1797521588	cmd	DaBot	53	40098	dungeon.are	standing	94	0	-	dungeon		The Burning Below, floor 4 of 4 at level 53 (5/22 cleared), 101 min left. // Below waits Pyrrha the Undying Flame: Frenzied. // This run: +0.3 levels (cap 0), 6196 experience, 65 quest points.	-	+
+1797521589	coin	DaBot	53	40098	dungeon.are	+2	loot	autoloot	corpse of A Lava Horror	16088354006
+1797521589	coin	DaBot	53	40098	dungeon.are	+102	loot	backstab	corpse of A Lava Horror	16088354108
+1797521589	cmd	DaBot	53	40098	dungeon.are	standing	94	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing A Lava Horror instantly!  *FATALITY* // You receive 100 experience points. // You hear A Lava Horror's death cry.	-	+
+1797521591	cmd	DaBot	53	40097	dungeon.are	standing	94	0	-	south		A hall of fused stone pillars //   Black glass crunches underfoot where the rock once ran like water.  A // channel of molten rock glows sullen red along one wall.	-	+
+1797521592	cmd	DaBot	53	40097	dungeon.are	standing	94	0	-	kill	foe	An Ash Wraith dodges your attack. // Your slash <<< ERADICATES >>> An Ash Wraith! [-159] // An Ash Wraith dodges your attack.	-	+
