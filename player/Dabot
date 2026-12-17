@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797525442
+LogO 1797525514
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 147836
+Plyd 147908
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 450 1000 54
-MeleeRatio 1325 1000
+SkillDamage 430 1000 54
+MeleeRatio 1397 1000
 Scro 22
 Room 39800
 Dungeon 96 1797524863 20804 647 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1704 1905 1584 1584 557 557
+HMV  1778 1905 1584 1584 557 557
 NewGold 51183
 NewPlat 16899
-NewCopp 9362
+NewCopp 9471
 NewSilv 139
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3511
+AchKills 3512
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 52
-AchCount dungeon-floors 122
+AchCount dungeon-floors 123
 AchCount dungeon-bosses 52
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797525442
+LastOut  1797525514
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1900
-Exp  176461
+Exp  176778
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  51  51   3   2    2097152          0
-AffD 'bless'  43  16  -6  24          0          0
-AffD 'bless'  47  16   6  18          0          0
-AffD 'sanctuary'   9  51   0   0        128          0
+AffD 'haste'  50  50   3   2    2097152          0
+AffD 'bless'  43  15  -6  24          0          0
+AffD 'bless'  47  15   6  18          0          0
+AffD 'sanctuary'   9  50   0   0        128          0
 End
 
 #O
@@ -7154,6 +7154,27 @@ Affect -1 54 -1 1 2 0 0
 ExDe cuff hawk magic provenance~ a cuff of the Hawk, item level 54.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797525402000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name pendant valhalla magic~
+ShD  a pendant of Valhalla~
+Desc A pendant of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 54 -1 3 19 0 0
+Affect -1 54 -1 3 18 0 0
+ExDe pendant valhalla magic provenance~ a pendant of Valhalla, item level 54.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Flooded Deep (run 96), 2026-12-17; serial 1797525510000.
 ~
 End
 
