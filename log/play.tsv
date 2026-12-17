@@ -59720,3 +59720,15 @@
 1797521634	cmd	DaBot	53	40099	dungeon.are	standing	100	0	-	north		A Healing Room //   The stink of sulphur hangs heavy here.  The stone underfoot is warm, and // in places hot to the touch.  This is a healing room.  Nothing is placed	-	+
 1797521635	cmd	DaBot	53	40100	dungeon.are	standing	100	0	-	north		A furnace-hot vault //   A broken anvil lies half sunk in hardened slag.  The stone underfoot is // warm, and in places hot to the touch.	-	+
 1797521637	cmd	DaBot	53	40100	dungeon.are	standing	100	1	-	kill	foe	The Great Red Dragon dodges your attack. // The Great Red Dragon parries your attack. // Your slash ^^^ DESTROYS ^^^ the Great Red Dragon! [-88]	-	-
+1797521648	got	DaBot	53	40100	dungeon.are	39828	Grim vambraces of the Oak	armor	53	28662612	autoloot	corpse of the Great Red Dragon
+1797521648	coin	DaBot	53	40100	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	16088354320
+1797521648	coin	DaBot	53	40100	dungeon.are	+98	loot	(violence)	corpse of the Great Red Dragon	16088354418
+1797521648	cmd	DaBot	53	40100	dungeon.are	standing	100	0	-	dungeon		The Burning Below, floor 4 of 4 at level 53 (9/22 cleared), 100 min left. // Below waits Pyrrha the Undying Flame: Frenzied. // This run: +0.3 levels (cap 0), 6622 experience, 65 quest points.	-	+
+1797521648	cmd	DaBot	53	40100	dungeon.are	standing	100	0	-	wear	'grim vambraces oak'	You stop using sleeves of Draga. // You wear Grim vambraces of the Oak on your arms.	-	-
+1797521649	cmd	DaBot	53	40101	dungeon.are	standing	98	0	-	west		A cinder-strewn gallery //   A channel of molten rock glows sullen red along one wall.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797521650	cmd	DaBot	53	40101	dungeon.are	standing	98	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the hellhound! [-116] // Your slash === OBLITERATES === the hellhound! [-144] // Your slash <<< ERADICATES >>> the hellhound! [-187]	-	-
+1797521654	coin	DaBot	53	40101	dungeon.are	+2	loot	autoloot	corpse of the hellhound	16088354420
+1797521654	coin	DaBot	53	40101	dungeon.are	+100	loot	(violence)	corpse of the hellhound	16088354520
+1797521654	cmd	DaBot	53	40101	dungeon.are	standing	100	0	-	dungeon		The Burning Below, floor 4 of 4 at level 53 (10/22 cleared), 99 min left. // Below waits Pyrrha the Undying Flame: Frenzied. // This run: +0.3 levels (cap 0), 6722 experience, 65 quest points.	-	+
+1797521655	cmd	DaBot	53	40102	dungeon.are	standing	100	0	-	west		A chamber of cracked basalt //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797521656	cmd	DaBot	53	40102	dungeon.are	standing	100	0	-	kill	foe	Your slash MASSACRES a hellhound! [-52] // Your slash === OBLITERATES === a hellhound! [-144] // A hellhound parries your attack.	-	+

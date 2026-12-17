@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797521595
+LogO 1797521655
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 143989
+Plyd 144049
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 490 956 53
-MeleeRatio 1855 956
+SkillDamage 406 960 53
+MeleeRatio 2081 960
 Scro 22
 Room 39800
 Dungeon 94 1797521589 20804 453 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1707 1773 1552 1558 550 550
+HMV  1806 1806 1543 1558 550 550
 NewGold 4333
 NewPlat 16045
-NewCopp 5308
+NewCopp 5720
 NewSilv 188
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3348
+AchKills 3352
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797521595
+LastOut  1797521655
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1678
-Exp  155251
+Exp  155677
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -252,10 +252,10 @@ TutSchool 1
 Save  -6
 Alig  -1000
 Hit   33
-Dam   66
-ACs 21 21 21 21
+Dam   68
+ACs 19 19 19 19
 Attr 13 13 13 13 13 9
-AMod 3 10 10 13 13 0
+AMod 3 10 10 12 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52   8   4  19          0          0
-AffD 'bless'  53   8   7  18          0          0
-AffD 'haste'  27  58   4   2    2097152          0
-AffD 'sanctuary'  22  58   0   0        128          0
+AffD 'bless'  52   7   4  19          0          0
+AffD 'bless'  53   7   7  18          0          0
+AffD 'haste'  27  57   4   2    2097152          0
+AffD 'sanctuary'  22  57   0   0        128          0
 End
 
 #O
@@ -3235,7 +3235,7 @@ Name sleeves draga magic~
 ShD  sleeves of Draga~
 Desc Sleeves of Draga lie here.~
 ExtF 64
-Wear 10
+Wear -1
 Lev  38
 Cost 1163256
 Cond 100
@@ -6105,6 +6105,100 @@ Val  16 16 16 16 0
 ExDe sturdy coif common provenance~ a Sturdy coif, item level 53.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of The Burning Below (run 94), 2026-12-17; serial 1797521588000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name breastplate fox magic~
+ShD  a breastplate of the Fox~
+Desc A breastplate of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  16 16 16 16 0
+Affect -1 53 -1 2 2 0 0
+ExDe breastplate fox magic provenance~ a breastplate of the Fox, item level 53.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Burning Below (run 94), 2026-12-17; serial 1797521603000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name thornbinding sash rare~
+ShD  Thornbinding, a sash~
+Desc Thornbinding, a sash lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 57325224
+Cond 100
+Repd 0
+Affect -1 53 -1 2 19 0 0
+Affect -1 53 -1 3 13 0 0
+Affect -1 53 -1 3 18 0 0
+Affect -1 53 -1 2 2 0 0
+Affect -1 53 -1 4 18 0 0
+ExDe thornbinding sash rare provenance~ Thornbinding, a sash, item level 53.
+Quality: rare; made for a thief.
+Found by DaBot on floor 4 of The Burning Below (run 94), 2026-12-17; serial 1797521624000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name grim vambraces oak magic~
+ShD  Grim vambraces of the Oak~
+Desc Grim vambraces of the Oak lie here.~
+ExtF 64
+Wear 10
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+Affect -1 53 -1 33 13 0 0
+Affect -1 53 -1 3 19 0 0
+ExDe grim vambraces oak magic provenance~ Grim vambraces of the Oak, item level 53.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Burning Below (run 94), 2026-12-17; serial 1797521648000.
 ~
 End
 
