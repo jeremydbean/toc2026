@@ -55925,3 +55925,41 @@
 1797509929	passed	Alaric	57	6018	haon.are	1610	herb	46	a juniper berry	25403	0	1	scatter	6019	left
 1797509929	cmd	Alaric	57	6018	haon.are	standing	100	0	-	east		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
 1797509929	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509930	area	Alaric	57	51	connect.are	haon.are	connect.are	3	south
+1797509930	cmd	Alaric	57	51	connect.are	standing	100	0	-	south		The top of the cliff. //   You are standing on the ledge of a huge cliff on the side of a valley // with a beautiful lake and tiny village nestled in it.  It looks so	-	+
+1797509930	area	Alaric	57	13001	lakes.are	connect.are	lakes.are	0	down
+1797509930	spotted	Alaric	57	13001	lakes.are	1546	herb	36	a belladonna plant	28082	1	scatter	arrive
+1797509930	cmd	Alaric	57	13001	lakes.are	standing	100	0	-	down		Rock Outcropping //   >From this rock outcropping the valley below seems peaceful, untouched. // Dense forests of pine carpet the mountainsides, broken only by thick aspen	-	+
+1797509930	passed	Alaric	57	13002	lakes.are	1546	herb	36	a belladonna plant	28082	0	1	scatter	13001	left
+1797509930	cmd	Alaric	57	13002	lakes.are	standing	100	0	-	down		Small Grove //   Suddenly, soft music begins. Its source is slim, beautiful girl. Lyre in // hand, she sits gracefully as she plays; nearby, a large plainsman raises	-	+
+1797509930	cmd	Alaric	57	13003	lakes.are	standing	100	0	-	west		Entrance to the Town of Solace //   A warm autumn breeze rustles the great vallenwood trees of Solace. The // road that wanders through the trees blazes in the bright colors of autumn.	-	+
+1797509931	area	Alaric	57	13201	solace.are	lakes.are	solace.are	1	north
+1797509931	cmd	Alaric	57	13201	solace.are	standing	100	0	-	north		Gateway to Solace //   This is the gateway to the town of Solace. It keeps the monsters out and // the people in. This is a quiet farming town on the shores of Crystalmir	-	+
+1797509931	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509932	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509933	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509934	cmd	Alaric	57	13202	solace.are	standing	100	0	-	north		Main Road //   This is the main road in Solace. Down the street you can see various // shops and houses.	-	+
+1797509934	cmd	Alaric	57	13203	solace.are	standing	100	0	-	north		Main Road //   This is the main road in Solace. Down the street you can see various // shops and houses.	-	+
+1797509934	cmd	Alaric	57	13204	solace.are	standing	100	0	-	north		Main Road //   This is the main road in Solace. Down the street you can see various // shops and houses.	-	+
+1797509935	cmd	Alaric	57	13205	solace.are	standing	100	0	-	north		Intersection at Main Road. //   Here there is an intersection at the main road. // You see to the east and west, smaller houses and some more shops.	-	+
+1797509935	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509935	cmd	Alaric	57	13228	solace.are	standing	100	0	-	north		Main Road //   This is the main road in Solace. Down the street you can see various // shops and houses.	-	+
+1797509935	cmd	Alaric	57	13229	solace.are	standing	100	0	-	north		End of the Main Road //   The main road of Solace stops here. Other smaller roadways lead off // in various directions.	-	+
+1797509935	cmd	Alaric	57	13272	solace.are	standing	100	0	-	north		Cobblestone Path //   You are walking on a cobblestone path. It leads to a large building to the // north.	-	+
+1797509936	cmd	Alaric	57	13282	solace.are	standing	100	0	-	north		Outside the Inn of the Last Home. //   The Inn of the Last Home rests within the trunk of a huge vallenwood tree. // Warm laughter tumbles from the inn. The worn steps wind around the heavy	-	+
+1797509936	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509936	cmd	Alaric	57	13282	solace.are	standing	100	0	-	north		The tree is closed.	-	-
+1797509937	cmd	Alaric	57	13282	solace.are	standing	100	0	-	north		The tree is closed.	-	-
+1797509937	cmd	Alaric	57	13282	solace.are	standing	100	0	-	north		The tree is closed.	-	-
+1797509937	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509938	cmd	Alaric	57	13282	solace.are	standing	100	0	-	open		Ok.	-	-
+1797509939	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509939	cmd	Alaric	57	13292	solace.are	standing	100	0	-	north		Captain's Office. //   This is the office of the Captain of the Guard. Leather couches // and a solid marble desk sit against the far wall. A weapons	-	+
+1797509940	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509941	cmd	Alaric	57	13292	solace.are	standing	100	0	-	open		Ok.	-	-
+1797509942	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509943	cmd	Alaric	57	13292	solace.are	standing	100	0	-	open		It's already open.	-	-
+1797509943	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509944	cmd	Alaric	57	13282	solace.are	standing	100	0	-	south		Outside the Inn of the Last Home. //   The Inn of the Last Home rests within the trunk of a huge vallenwood tree. // Warm laughter tumbles from the inn. The worn steps wind around the heavy	-	+
+1797509945	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509945	cmd	Alaric	57	13282	solace.are	standing	100	0	-	west		The door is closed.	-	-
