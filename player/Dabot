@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797546660
+LogO 1797546738
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 168836
+Plyd 168914
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 675 1000 55
-MeleeRatio 2185 1000
+SkillDamage 559 1000 55
+MeleeRatio 2093 1000
 Scro 22
 Room 39800
 Dungeon 110 1797547694 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 4
 DMastery drowned 4
 DMastery jungle 2
-HMV  1793 1876 1601 1612 564 564
+HMV  1876 1876 1606 1612 564 564
 NewGold 96
 NewPlat 25255
-NewCopp 1276
+NewCopp 1814
 NewSilv 31
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4264
+AchKills 4269
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797546660
+LastOut  1797546738
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -251,13 +251,13 @@ Pos  8
 Prac 89
 Tutorial 1 2025279
 TutSchool 1
-Save  -8
+Save  -12
 Alig  -1000
-Hit   47
+Hit   40
 Dam   67
-ACs 34 34 34 34
+ACs 26 26 26 26
 Attr 20 13 13 18 19 9
-AMod 17 0 0 13 3 0
+AMod 17 0 0 12 3 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  42  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  42  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -9418,7 +9418,7 @@ Name emberband armband rare~
 ShD  Emberband, an armband~
 Desc Emberband, an armband lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  55
 Cost 59488440
 Cond 100
@@ -10120,6 +10120,60 @@ Affect -1 55 -1 45 13 0 0
 ExDe duskgrip gauntlets rare provenance~ Duskgrip gauntlets, item level 55.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 1 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797546611000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name lucky armband branani magic~
+ShD  a Lucky armband of Branani~
+Desc A Lucky armband of Branani lies here.~
+ExtF 64
+Wear 14
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+Affect -1 55 -1 -3 24 0 0
+Affect -1 55 -1 -3 24 0 0
+ExDe lucky armband branani magic provenance~ a Lucky armband of Branani, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797546665000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sturdy torc common~
+ShD  a Sturdy torc~
+Desc A Sturdy torc lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe sturdy torc common provenance~ a Sturdy torc, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797546689000.
 ~
 End
 
