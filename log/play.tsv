@@ -58535,3 +58535,9 @@
 1797516459	cmd	DaBot	52	40019	dungeon.are	standing	99	0	-	west		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  Water // drips from the ceiling and pools between the flagstones.  Old pressure	-	+
 1797516461	cmd	DaBot	52	40018	dungeon.are	standing	99	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-2] // A low vaulted crypt	-	+
 1797516462	cmd	DaBot	52	40018	dungeon.are	standing	99	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ the lost soul! [-96] // Your stab misses the lost soul. [-0] // The lost soul parries your attack.	-	+
+1797516479	got	DaBot	52	40018	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of the lost soul
+1797516479	coin	DaBot	52	40018	dungeon.are	+2	loot	autoloot	corpse of the lost soul	15134774085
+1797516479	coin	DaBot	52	40018	dungeon.are	+100	loot	(violence)	corpse of the lost soul	15134774185
+1797516479	cmd	DaBot	52	40018	dungeon.are	standing	100	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (9/22 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 934 experience, 0 quest points.	-	+
+1797516481	cmd	DaBot	52	40017	dungeon.are	standing	100	0	-	west		A stair going down //   Names were carved over the niches once; the damp has taken most of them. // A draught moves along the floor, though there is no door to let it in.  A	-	+
+1797516482	cmd	DaBot	52	40017	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Grimald the Bloodsworn! [-115] // Your backstab <<< ERADICATES >>> Grimald the Bloodsworn! [-186] // Your backstab <<< ERADICATES >>> Grimald the Bloodsworn! [-155]	-	-

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797516467
+LogO 1797516542
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 138861
+Plyd 138936
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 619 804 52
-MeleeRatio 1553 804
+SkillDamage 558 805 52
+MeleeRatio 1587 805
 Scro 22
 Room 39800
 Dungeon 92 1797517496 20804 194 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1734 1734 1431 1532 543 543
+HMV  1734 1734 1434 1532 543 543
 NewGold 77
 NewPlat 15134
-NewCopp 883
+NewCopp 985
 NewSilv 32
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3191
+AchKills 3192
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797516467
+LastOut  1797516542
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1419
-Exp  132569
+Exp  132669
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  52   6 -62  17          0          0
-AffD 'haste'  46  56   4   2    2097152          0
-AffD 'sanctuary'  39  56   0   0        128          0
+AffD 'stone skin'  52   5 -62  17          0          0
+AffD 'haste'  45  55   4   2    2097152          0
+AffD 'sanctuary'  38  55   0   0        128          0
 End
 
 #O
@@ -5173,6 +5173,21 @@ ExDe hood hawk magic provenance~ a hood of the Hawk, item level 52.
 Quality: magic; made for a thief.
 Found by DaBot on floor 1 of Sunken Crypt (run 92), 2026-12-17; serial 1797516458000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
