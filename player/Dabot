@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797526558
+LogO 1797526607
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 148952
+Plyd 149001
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 705 1000 54
-MeleeRatio 1852 1000
+SkillDamage 649 1000 54
+MeleeRatio 1836 1000
 Scro 22
 Room 39800
 Dungeon 97 1797526850 20804 744 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1845 1904 1584 1584 557 557
+HMV  1785 1904 1584 1584 557 557
 NewGold 29
 NewPlat 17969
-NewCopp 4342
+NewCopp 4451
 NewSilv 97
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3553
+AchKills 3554
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797526558
+LastOut  1797526607
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1997
-Exp  183029
+Exp  183346
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,8 +319,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  50  56   3   2    2097152          0
-AffD 'sanctuary'   7  56   0   0        128          0
+AffD 'haste'  50  55   3   2    2097152          0
+AffD 'sanctuary'   6  55   0   0        128          0
 End
 
 #O
@@ -6689,21 +6689,6 @@ Repd 0
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39827
 Nest 0
 Name keen gloves fox magic~
@@ -7068,6 +7053,28 @@ Affect -1 54 -1 -7 17 0 0
 ExDe warding armguards bear magic provenance~ Warding armguards of the Bear, item level 54.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of The Molten Holds (run 97), 2026-12-17; serial 1797526438000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name gloomstride sabatons rare~
+ShD  Gloomstride sabatons~
+Desc Gloomstride sabatons lie here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 58406832
+Cond 100
+Repd 0
+Affect -1 54 -1 1 2 0 0
+Affect -1 54 -1 1 2 0 0
+Affect -1 54 -1 3 18 0 0
+Affect -1 54 -1 4 18 0 0
+ExDe gloomstride sabatons rare provenance~ Gloomstride sabatons, item level 54.
+Quality: rare; made for a thief.
+Found by DaBot on floor 4 of The Molten Holds (run 97), 2026-12-17; serial 1797526567000.
 ~
 End
 
