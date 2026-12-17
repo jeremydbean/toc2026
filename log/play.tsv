@@ -31759,3 +31759,12 @@
 1797528415	cmd	DaBot	55	40109	dungeon.are	standing	91	0	-	west		The drowned sanctum //   The air is damp and heavy, and every sound echoes.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  A throne	-	+
 1797528417	cmd	DaBot	55	40109	dungeon.are	standing	91	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Corlagh the Pale Leviathan! [-225] // Your backstab === OBLITERATES === Corlagh the Pale Leviathan! [-150] // Your backstab <<< ERADICATES >>> Corlagh the Pale Leviathan! [-159]	-	-
 1797528536	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=30 mobs_fought=28 secs=900
+1797528555	got	DaBot	55	40109	dungeon.are	39831	a Lucky sash	armor	55	29744220	autoloot	corpse of Corlagh the Pale Leviathan
+1797528555	got	DaBot	55	40109	dungeon.are	39914	a flawless emerald	treasure	24	1224960	autoloot	corpse of Corlagh the Pale Leviathan
+1797528555	coin	DaBot	55	40109	dungeon.are	+2	loot	autoloot	corpse of Corlagh the Pale Leviathan	18389677486
+1797528555	coin	DaBot	55	40109	dungeon.are	+110	loot	(violence)	corpse of Corlagh the Pale Leviathan	18389677596
+1797528556	cmd	DaBot	55	40109	dungeon.are	standing	86	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 55 (16/16 cleared), 93 min left. // This run: +0.1 levels (cap 0), 3386 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797528556	item	DaBot	55	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=59 cond=100 inside=0	dungeon
+1797528556	item	DaBot	55	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797528556	cmd	DaBot	55	39800	dungeon.are	standing	86	13	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797528556	cmd	DaBot	55	39800	dungeon.are	standing	86	0	-	dungeon	leave	You are not in a dungeon.	-	-
