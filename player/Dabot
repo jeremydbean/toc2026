@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797471023
+LogO 1797471066
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 93566
+Plyd 93609
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 369 393 32
-MeleeRatio 1446 393
+SkillDamage 337 394 32
+MeleeRatio 1420 394
 Scro 22
 Room 39800
 Dungeon 83 1797471351 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  698 698 21 985 403 403
+HMV  675 698 25 985 403 403
 NewGold 437
 NewPlat 12717
-NewCopp 2713
+NewCopp 2779
 NewSilv 627
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2755
+AchKills 2756
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797471023
+LastOut  1797471066
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3651
-Exp  74738
+Exp  75091
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -249,7 +249,7 @@ Hit   15
 Dam   18
 ACs 59 59 59 59
 Attr 13 13 13 13 13 9
-AMod 1 10 11 9 11 0
+AMod 1 10 11 9 11 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -318,8 +318,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'haste'   0  57   3   2    2097152          0
+AffD 'luck'  32  29   9  26          0          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'   0  56   3   2    2097152          0
 End
 
 #O
@@ -3311,42 +3312,6 @@ Repd 0
 End
 
 #O
-Vnum 29822
-Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 29822
-Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 29822
-Nest 0
-Name clover four-leaf four leaf shamrock~
-ShD  a four-leaf clover~
-Desc A four-leaf clover lies here, green and lucky.~
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4184,6 +4149,33 @@ Cond 100
 Repd 0
 Val  32 80 -1 -1 0
 Spell 1 'identify'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name battleworn coif junk~
+ShD  a Battleworn coif~
+Desc A Battleworn coif lies here.~
+Wear -1
+Lev  32
+Cost 489792
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe battleworn coif junk provenance~ a Battleworn coif, item level 32.
+Quality: junk; made for a thief.
+Found by DaBot on floor 4 of The Hollow Deeps (run 83), 2026-12-17; serial 1797471061000.
+~
 End
 
 #STASH
