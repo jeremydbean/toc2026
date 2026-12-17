@@ -58521,3 +58521,17 @@
 1797516410	cmd	DaBot	52	40023	dungeon.are	standing	97	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (6/22 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 608 experience, 0 quest points.	-	+
 1797516412	cmd	DaBot	52	40022	dungeon.are	standing	97	0	-	north		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.	-	+
 1797516413	cmd	DaBot	52	40022	dungeon.are	standing	97	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ An Ash Wraith! [-90] // Your stab *** DEMOLISHES *** An Ash Wraith! [-59] // Your stab hits An Ash Wraith. [-9]	-	-
+1797516440	got	DaBot	52	40022	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of An Ash Wraith
+1797516440	coin	DaBot	52	40022	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	15134773877
+1797516440	coin	DaBot	52	40022	dungeon.are	+104	loot	(violence)	corpse of An Ash Wraith	15134773981
+1797516440	cmd	DaBot	52	40022	dungeon.are	standing	100	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (7/22 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 734 experience, 0 quest points.	-	+
+1797516441	cmd	DaBot	52	40021	dungeon.are	standing	100	0	-	north		A row of empty niches //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1797516443	cmd	DaBot	52	40020	dungeon.are	standing	100	0	-	north		A low vaulted crypt //   Something has gnawed the edges of the burial shelves.  Candle stubs line // a ledge, every one burned to the stone.	-	+
+1797516444	cmd	DaBot	52	40020	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Death Knight! [-181] // Your backstab === OBLITERATES === A Death Knight! [-146] // Your backstab >>> ANNIHILATES <<< A Death Knight! [-218]	-	-
+1797516458	got	DaBot	52	40020	dungeon.are	39824	a hood of the Hawk	armor	52	28121808	autoloot	corpse of A Death Knight
+1797516458	coin	DaBot	52	40020	dungeon.are	+2	loot	autoloot	corpse of A Death Knight	15134773983
+1797516458	coin	DaBot	52	40020	dungeon.are	+100	loot	(violence)	corpse of A Death Knight	15134774083
+1797516458	cmd	DaBot	52	40020	dungeon.are	standing	99	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 52 (8/22 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 834 experience, 0 quest points.	-	+
+1797516459	cmd	DaBot	52	40019	dungeon.are	standing	99	0	-	west		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  Water // drips from the ceiling and pools between the flagstones.  Old pressure	-	+
+1797516461	cmd	DaBot	52	40018	dungeon.are	standing	99	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-2] // A low vaulted crypt	-	+
+1797516462	cmd	DaBot	52	40018	dungeon.are	standing	99	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ the lost soul! [-96] // Your stab misses the lost soul. [-0] // The lost soul parries your attack.	-	+

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797516418
+LogO 1797516467
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 138812
+Plyd 138861
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 629 802 52
-MeleeRatio 1597 802
+SkillDamage 619 804 52
+MeleeRatio 1553 804
 Scro 22
 Room 39800
 Dungeon 92 1797517496 20804 194 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1725 1734 1428 1532 543 543
+HMV  1734 1734 1431 1532 543 543
 NewGold 77
 NewPlat 15134
-NewCopp 675
+NewCopp 883
 NewSilv 32
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3189
+AchKills 3191
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797516418
+LastOut  1797516467
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1419
-Exp  132343
+Exp  132569
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  52   7 -62  17          0          0
-AffD 'haste'  46  57   4   2    2097152          0
-AffD 'sanctuary'  40  57   0   0        128          0
+AffD 'stone skin'  52   6 -62  17          0          0
+AffD 'haste'  46  56   4   2    2097152          0
+AffD 'sanctuary'  39  56   0   0        128          0
 End
 
 #O
@@ -5151,6 +5151,28 @@ Cond 100
 Repd 0
 Val  52 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name hood hawk magic~
+ShD  a hood of the Hawk~
+Desc A hood of the Hawk lies here.~
+ExtF 64
+Wear -1
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 52 -1 2 18 0 0
+Affect -1 52 -1 1 2 0 0
+ExDe hood hawk magic provenance~ a hood of the Hawk, item level 52.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of Sunken Crypt (run 92), 2026-12-17; serial 1797516458000.
+~
 End
 
 #STASH
