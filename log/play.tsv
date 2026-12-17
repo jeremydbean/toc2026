@@ -36638,3 +36638,11 @@
 1797543061	cmd	DaBot	55	40161	dungeon.are	standing	96	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (1/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797543063	cmd	DaBot	55	40164	dungeon.are	standing	96	0	-	east		A treacherous passage //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.  The ledge here is undercut and the	-	+
 1797543064	cmd	DaBot	55	40167	dungeon.are	standing	96	0	-	east		You choke and gag on noxious fumes that fill the air. // A sloping shaft of loose scree //   A crude fire pit holds ashes that are not quite cold.  A cold wind	-	+
+1797543066	cmd	DaBot	55	40171	dungeon.are	standing	96	0	-	north		A chamber of fallen rock //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes // out of a crack too narrow to follow.	-	+
+1797543067	cmd	DaBot	55	40171	dungeon.are	standing	96	0	-	kill	foe	Your stab <<< ERADICATES >>> An iron golem! [-165] // An iron golem parries your attack. // An iron golem parries your attack.	-	+
+1797543085	got	DaBot	55	40171	dungeon.are	39820	a Sturdy whip	weapon	55	14872110	autoloot	corpse of An iron golem
+1797543085	coin	DaBot	55	40171	dungeon.are	+2	loot	autoloot	corpse of An iron golem	23793618275
+1797543085	coin	DaBot	55	40171	dungeon.are	+106	loot	(violence)	corpse of An iron golem	23793618381
+1797543085	cmd	DaBot	55	40171	dungeon.are	standing	97	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (2/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797543087	cmd	DaBot	55	40174	dungeon.are	standing	97	0	-	north		A muddy stream bank //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.	-	+
+1797543088	cmd	DaBot	55	40174	dungeon.are	standing	98	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a Giant! [-217] // Your backstab >>> ANNIHILATES <<< a Giant! [-211] // Your backstab >>> ANNIHILATES <<< a Giant! [-231]	-	-
