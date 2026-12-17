@@ -30266,3 +30266,9 @@
 1797523430	cmd	DaBot	54	40269	dungeon.are	standing	100	0	-	north		A cavern lit by dead stars //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.	-	+
 1797523431	cmd	DaBot	54	40270	dungeon.are	standing	100	0	-	north		A hall of upside-down pillars //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
 1797523433	cmd	DaBot	54	40270	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === A towering, black scaled demon! [-148] // Your slash ^^^ DESTROYS ^^^ A towering, black scaled demon! [-108] // A towering, black scaled demon parries your attack.	-	-
+1797523459	coin	DaBot	54	40270	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	16519519846
+1797523459	coin	DaBot	54	40270	dungeon.are	+104	loot	(violence)	corpse of A towering, black scaled demon	16519519950
+1797523459	cmd	DaBot	54	40270	dungeon.are	standing	99	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 54 (20/21 cleared), 98 min left. // Below waits Vael the Eye Between Worlds: Vampiric. // This run: +0.3 levels (cap 0), 7336 experience, 65 quest points.	-	+
+1797523460	cmd	DaBot	54	40271	dungeon.are	standing	99	0	-	north		A hall of upside-down pillars //   Shards of rock hang in the air, turning slowly, never falling.  The air // tastes of metal and of nothing, both at once.	-	+
+1797523461	cmd	DaBot	54	40272	dungeon.are	standing	99	0	-	east		A threshold of broken light //   Faint, dying stars drift past far below, too slow to watch.  Shards of // rock hang in the air, turning slowly, never falling.  Beyond a ring of	-	+
+1797523463	cmd	DaBot	54	40272	dungeon.are	standing	99	0	-	backstab	foe	Your backstab misses Yngvar the Cruel. [-0] // Your backstab does UNSPEAKABLE things to Yngvar the Cruel! [-280] // Your backstab >>> ANNIHILATES <<< Yngvar the Cruel! [-208]	-	-
