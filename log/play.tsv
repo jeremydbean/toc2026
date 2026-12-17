@@ -33638,3 +33638,44 @@
 1797479401	cmd	DaBot	49	39800	dungeon.are	standing	95	0	-	compare	'sound circlet'	A) a Sound circlet -- Common, item level 46 // B) the Starless helm -- Legendary, item level 26 (worn) //                        A            B	-	+
 1797479403	cmd	DaBot	49	39800	dungeon.are	standing	95	0	-	compare	'moth-eaten armband'	A) a Moth-eaten armband -- Junk, item level 46 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
 1797479405	cmd	DaBot	49	39800	dungeon.are	standing	95	0	-	compare	'sound greaves'	A) Sound greaves -- Common, item level 46 // B) Grim greaves of Draga -- Magic, item level 22 (worn) //                        A            B	-	+
+1797479406	cmd	DaBot	49	39800	dungeon.are	standing	95	0	-	compare	'frayed torc'	A) a Frayed torc -- Junk, item level 46 // B) Doomcharm, a torc -- Rare, item level 12 (worn) //                        A            B	-	+
+1797479406	laid	-	0	0	-	1309	component	79	a glass container of cobwebs	10126	glitter.are	scatter
+1797479408	cmd	DaBot	49	39800	dungeon.are	standing	96	0	-	compare	'keen shortsword hawk'	A) a Keen shortsword of the Hawk -- Magic, item level 46 // B) a Champion's broadsword of Mahn-Tor -- Magic, item level 48 (worn) //                        A            B	-	+
+1797479409	cmd	DaBot	49	39800	dungeon.are	standing	96	2	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797479410	item	DaBot	49	39800	dungeon.are	39828	Sound sleeves	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39823	a Sound breastplate	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39820	a Superior knife of Valhalla	type=weapon level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39828	Frayed sleeves	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39832	a Battleworn armband	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39832	a Plain bracer	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39824	a Plain helm	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39823	a Stout jerkin	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39825	Fine greaves	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39827	gauntlets of Draga	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39825	Superior legguards	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39824	a Sound circlet	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39832	a Moth-eaten armband	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39825	Sound greaves	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39834	a Frayed torc	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	item	DaBot	49	39800	dungeon.are	39820	a Keen shortsword of the Hawk	type=weapon level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797479410	coin	DaBot	49	39800	dungeon.are	+15933546	other	salvage	-	13079050449
+1797479410	cmd	DaBot	49	39800	dungeon.are	standing	96	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 17 pieces: 15p 93g 35s 46c.	-	-
+1797479410	coin	DaBot	49	39800	dungeon.are	-37193580	spent	combine	-	13041856869
+1797479410	item	DaBot	49	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797479410	item	DaBot	49	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797479410	item	DaBot	49	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797479410	item	DaBot	49	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797479410	item	DaBot	49	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797479410	item	DaBot	49	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797479410	item	DaBot	49	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797479410	got	DaBot	49	39800	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	combine	-
+1797479410	cmd	DaBot	49	39800	dungeon.are	standing	96	0	-	combine	all emerald	You pay Mirabel 37p 19g 35s 80c, and she works down the tray: //   3 flawless emeralds into a perfect emerald //   3 perfect emeralds into a radiant emerald	-	+
+1797479411	cmd	DaBot	49	39800	dungeon.are	standing	96	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797479412	cmd	DaBot	49	39800	dungeon.are	standing	96	0	-	socket	'brilliant emerald' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'A brilliant emerald is too fine a stone for Wrathcoil, a signet: it wants a piece of level 42 or more.'	-	-
+1797479412	cmd	DaBot	49	39800	dungeon.are	standing	96	0	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797479414	cmd	DaBot	49	39800	dungeon.are	standing	96	0	-	remove	'deepdelvers girdle'	You stop using the Deepdelver's girdle.	-	-
+1797479414	cmd	DaBot	49	39800	dungeon.are	standing	96	0	-	socket	'brilliant emerald' 'deepdelvers girdle'	Mirabel Ashgrove, jewel-wright tells you 'A brilliant emerald is too fine a stone for the Deepdelver's girdle: it wants a piece of level 42 or more.'	-	-
+1797479414	cmd	DaBot	49	39800	dungeon.are	standing	96	0	-	wear	'deepdelvers girdle'	You wear the Deepdelver's girdle about your waist.	-	-
+1797479416	cmd	DaBot	49	39800	dungeon.are	standing	96	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6031/5000 quest points (100%). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797479417	cmd	DaBot	49	40000	dungeon.are	standing	96	12	-	dungeon	start	Found for you: a Fine helm. // Not an upgrade: -3% damage per round over the Starless helm. // Found for you: Oakloop of Devota.	-	+
