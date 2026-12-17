@@ -31734,3 +31734,20 @@
 1797528235	cmd	DaBot	55	40105	dungeon.are	standing	98	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a lacedon instantly!  *FATALITY* // A lacedon spills its guts all over the floor. // You get 2 copper coins from corpse of a lacedon.	-	+
 1797528237	cmd	DaBot	55	40094	dungeon.are	standing	98	0	-	north		A pool-filled chamber //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.	-	+
 1797528239	cmd	DaBot	55	40094	dungeon.are	standing	98	0	-	kill	foe	Your slash misses a giant squid. [-0] // A giant squid parries your attack. // A giant squid dodges your attack.	-	+
+1797528258	got	DaBot	55	40094	dungeon.are	39828	Frayed armguards	armor	55	14872110	autoloot	corpse of a giant squid
+1797528258	coin	DaBot	55	40094	dungeon.are	+2	loot	autoloot	corpse of a giant squid	18345067265
+1797528258	coin	DaBot	55	40094	dungeon.are	+108	loot	(violence)	corpse of a giant squid	18345067373
+1797528258	cmd	DaBot	55	40094	dungeon.are	standing	98	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 55 (15/16 cleared), 98 min left. // Below waits Corlagh the Pale Leviathan: Extra Strong. // This run: +0.1 levels (cap 0), 3386 experience, 65 quest points.	-	+
+1797528259	cmd	DaBot	55	40094	dungeon.are	standing	98	0	-	unlock	west	*Click*	-	-
+1797528260	cmd	DaBot	55	40094	dungeon.are	standing	98	0	-	open	west	Ok.	-	-
+1797528260	cmd	DaBot	55	40104	dungeon.are	standing	98	0	-	west		A sealed tide vault //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.  An iron-bound chest sits on a dry	-	+
+1797528261	cmd	DaBot	55	40104	dungeon.are	standing	98	0	-	unlock	chest	*Click*	-	-
+1797528261	cmd	DaBot	55	40104	dungeon.are	standing	98	0	-	open	chest	Ok.	-	-
+1797528262	got	DaBot	55	40104	dungeon.are	39834	a Rusted pendant	armor	55	14872110	get	an iron-bound chest
+1797528262	coin	DaBot	55	40104	dungeon.are	+44610000	loot	get	an iron-bound chest	18389677373
+1797528262	cmd	DaBot	55	40104	dungeon.are	standing	98	0	-	get	all chest	You get a Rusted pendant from an iron-bound chest. // Not an upgrade: -10% damage per round over Branani's Long Watch. // You get 4461 gold coins from an iron-bound chest.	-	-
+1797528263	cmd	DaBot	55	40094	dungeon.are	standing	98	0	-	east		A pool-filled chamber //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.	-	+
+1797528264	cmd	DaBot	55	40105	dungeon.are	standing	98	0	-	south		A dripping grotto //   The air is damp and heavy, and every sound echoes.  The floor is slick // with green slime.	-	+
+1797528265	cmd	DaBot	55	40107	dungeon.are	standing	98	0	-	west		A flooded corridor //   Strands of black weed hang from the ceiling, dripping.  The floor is // slick with green slime.  The water here hides sudden drops and sharp	-	+
+1797528266	cmd	DaBot	55	40108	dungeon.are	standing	98	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-5] // A flooded antechamber	-	+
+1797528268	cmd	DaBot	55	40108	dungeon.are	standing	98	0	-	backstab	foe	Your backstab === OBLITERATES === Fengar the Gatekeeper! [-124] // Your backstab >>> ANNIHILATES <<< Fengar the Gatekeeper! [-250] // Your backstab misses Fengar the Gatekeeper. [-0]	-	-
