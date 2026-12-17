@@ -34195,3 +34195,15 @@
 1797536391	cmd	DaBot	55	40008	dungeon.are	standing	96	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (17/23 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797536392	cmd	DaBot	55	40012	dungeon.are	standing	97	0	-	west		A barnacled stair landing //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The water here is very still and very black.	-	+
 1797536394	cmd	DaBot	55	40012	dungeon.are	standing	97	1	-	backstab	foe	Your backstab <<< ERADICATES >>> a morkoth! [-158] // Your backstab ^^^ DESTROYS ^^^ a morkoth! [-119] // Your backstab does UNSPEAKABLE things to a morkoth! [-409]	-	-
+1797536403	got	DaBot	55	40012	dungeon.are	39828	Grim vambraces of Breas	armor	55	29744220	autoloot	corpse of a morkoth
+1797536403	coin	DaBot	55	40012	dungeon.are	+2	loot	autoloot	corpse of a morkoth	21215632728
+1797536403	coin	DaBot	55	40012	dungeon.are	+104	loot	(violence)	corpse of a morkoth	21215632832
+1797536403	cmd	DaBot	55	40012	dungeon.are	standing	98	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (18/23 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797536404	got	DaBot	55	40012	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797536404	cmd	DaBot	55	40012	dungeon.are	standing	98	0	-	get	key	You get a tarnished vault key.	-	-
+1797536405	cmd	DaBot	55	40016	dungeon.are	standing	98	0	-	west		A temple hall knee-deep in water //   Shells crunch underfoot among the bones of drowned things.  Small things // dart away through the water at your feet.	-	+
+1797536407	cmd	DaBot	55	40012	dungeon.are	standing	98	0	-	east		A barnacled stair landing //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The water here is very still and very black.	-	+
+1797536408	cmd	DaBot	55	40012	dungeon.are	standing	98	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797536410	cmd	DaBot	55	40016	dungeon.are	standing	98	0	-	west		A temple hall knee-deep in water //   Shells crunch underfoot among the bones of drowned things.  Small things // dart away through the water at your feet.	-	+
+1797536411	cmd	DaBot	55	40016	dungeon.are	standing	98	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797536413	cmd	DaBot	55	40016	dungeon.are	standing	98	0	-	backstab	foe	Your backstab DISEMBOWELS a champion giant squid! [-41] // Your backstab ^^^ DESTROYS ^^^ a champion giant squid! [-116] // Your backstab >>> ANNIHILATES <<< a champion giant squid! [-232]	-	-
