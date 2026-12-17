@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797471604
+LogO 1797471650
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 94147
+Plyd 94193
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 505 409 33
-MeleeRatio 1558 409
+SkillDamage 410 411 33
+MeleeRatio 1541 411
 Scro 22
 Room 39800
 Dungeon 84 1797472562 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1550 1550 4 1011 410 410
+HMV  1539 1550 6 1011 410 410
 NewGold 453
 NewPlat 12752
-NewCopp 1506
+NewCopp 1638
 NewSilv 583
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2771
+AchKills 2773
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797471604
+LastOut  1797471650
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3765
-Exp  77614
+Exp  77854
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -318,11 +318,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  32   6   3  19          0          0
-AffD 'giant strength'  32   6   2   1          0          0
-AffD 'luck'  31  21   9  26          0          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'haste'   0  56   3   2    2097152          0
+AffD 'giant strength'  32   5   3  19          0          0
+AffD 'giant strength'  32   5   2   1          0          0
+AffD 'luck'  31  20   9  26          0          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'   0  55   3   2    2097152          0
 End
 
 #O
@@ -1471,7 +1471,7 @@ ExtF 64
 Wear 11
 Lev  10
 Cost 102080
-Cond 100
+Cond 99
 Repd 0
 Val  1 1 1 1 0
 Affect -1 10 -1 1 18 0 0

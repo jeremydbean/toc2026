@@ -31108,3 +31108,13 @@
 1797471596	cmd	DaBot	33	40019	dungeon.are	standing	100	0	-	wear	'lucky bracer'	You stop using a Grim armband. // You wear a Lucky bracer around your left wrist.	-	-
 1797471597	cmd	DaBot	33	40020	dungeon.are	standing	100	0	-	east		A watch post //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A crude map of the trade roads is pinned up, the ambush spots	-	+
 1797471598	cmd	DaBot	33	40020	dungeon.are	standing	100	0	-	kill	foe	Your pound misses The midshipman. [-0] // The midshipman dodges your attack. // Your pound wounds The midshipman. [-18]	-	+
+1797471620	coin	DaBot	33	40020	dungeon.are	+2	loot	autoloot	corpse of The midshipman	12756589808
+1797471620	coin	DaBot	33	40020	dungeon.are	+64	loot	(violence)	corpse of The midshipman	12756589872
+1797471620	cmd	DaBot	33	40020	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (15/22 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1703 experience, 0 quest points.	-	+
+1797471621	cmd	DaBot	33	40021	dungeon.are	standing	98	0	-	east		A barracks of filthy cots //   The smell of stale ale and old sweat hangs heavy in the air.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797471622	cmd	DaBot	33	40021	dungeon.are	standing	98	0	-	kill	foe	Your pound *** DEMOLISHES *** The angry pirate! [-57] // Your pound DISEMBOWELS The angry pirate! [-41] // The angry pirate parries your attack.	-	+
+1797471647	coin	DaBot	33	40021	dungeon.are	+2	loot	autoloot	corpse of The angry pirate	12756589874
+1797471647	coin	DaBot	33	40021	dungeon.are	+64	loot	(violence)	corpse of The angry pirate	12756589938
+1797471647	cmd	DaBot	33	40021	dungeon.are	standing	99	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (16/22 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1823 experience, 0 quest points.	-	+
+1797471648	cmd	DaBot	33	40022	dungeon.are	standing	99	0	-	east		A smugglers' stair going down //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Bedrolls and dirty blankets lie in heaps along the walls.  A	-	+
+1797471650	cmd	DaBot	33	40022	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Tarnwick the Merciless! [-95] // Your backstab *** DEVASTATES *** Tarnwick the Merciless! [-78] // Your backstab misses Tarnwick the Merciless. [-0]	-	-
