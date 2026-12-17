@@ -30960,3 +30960,57 @@
 1797471416	coin	DaBot	33	40006	dungeon.are	+64	loot	(violence)	corpse of a champion captain	12740655550
 1797471422	cmd	DaBot	33	40006	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell MASSACRES The angry pirate! [-49]	-	-
 1797471424	cmd	DaBot	33	40006	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ The angry pirate! [-94]	-	-
+1797471427	cmd	DaBot	33	40006	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches The angry pirate. [-3]	-	-
+1797471428	got	DaBot	33	40006	dungeon.are	39825	Battleworn legguards	armor	33	505098	autoloot	corpse of The angry pirate
+1797471428	got	DaBot	33	40006	dungeon.are	39837	a strong healing draught	potion	33	252549	autoloot	corpse of The angry pirate
+1797471428	coin	DaBot	33	40006	dungeon.are	+2000000	loot	autoloot	corpse of The angry pirate	12742655550
+1797471428	coin	DaBot	33	40006	dungeon.are	+5400	loot	autoloot	corpse of The angry pirate	12742660950
+1797471428	coin	DaBot	33	40006	dungeon.are	+92	loot	autoloot	corpse of The angry pirate	12742661042
+1797471428	coin	DaBot	33	40006	dungeon.are	+520000	loot	autoloot	corpse of The angry pirate	12743181042
+1797471428	coin	DaBot	33	40006	dungeon.are	+66	loot	(violence)	corpse of The angry pirate	12743181108
+1797471430	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471430	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	21	at
+1797471430	area	DaBot	33	40006	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471430	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	at	2505 gain convert 16	Vesper the illusionist helps you convert 160 practices into 16 training sessions.	-	-
+1797471430	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797471431	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797471431	state	DaBot	33	40006	dungeon.are	lvl=33 hp=1191/1191 mana=700/1011 mv=410/410 align=-1000 exp=76512 coin=12743181108 bank=0 qp=3765 prac=1 train=36 stash=1/50 remorts=1
+1797471431	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	score		| Name:        DaBot | Level:           33 | Class:     Thief | // | Played:   26 hours | Sex:           Male | Guild:     Thief | // | Age:      18 years | Race:         Dwarf | Castle:     None |	-	+
+1797471431	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (4/22 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 481 experience, 0 quest points.	-	+
+1797471431	cmd	DaBot	33	40007	dungeon.are	standing	100	0	-	east		A barracks of filthy cots //   Stolen crates are stacked to the ceiling, their markings scraped off. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797471432	cmd	DaBot	33	40008	dungeon.are	standing	100	0	-	east		A rough-cut stair landing //   The smell of stale ale and old sweat hangs heavy in the air.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797471433	cmd	DaBot	33	40008	dungeon.are	standing	100	0	-	backstab	foe	Your backstab DISEMBOWELS the thief! [-43] // Your backstab *** DEVASTATES *** the thief! [-75] // Your backstab *** DEVASTATES *** the thief! [-79]	-	-
+1797471438	cmd	DaBot	33	40008	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell MANGLES the thief! [-54]	-	-
+1797471441	cmd	DaBot	33	40008	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell devastates the thief! [-31]	-	-
+1797471444	cmd	DaBot	33	40008	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell scratches the thief. [-4]	-	-
+1797471447	cmd	DaBot	33	40008	dungeon.are	fighting	98	0	fight	wake		You are already fighting!	-	-
+1797471447	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	17	at
+1797471447	area	DaBot	33	40008	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471447	cmd	DaBot	33	40008	dungeon.are	fighting	98	0	fight	at	2505 train hp 36	Your durability increases! // Your durability increases! // Your durability increases!	-	+
+1797471447	cmd	DaBot	33	40008	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell scratches the thief. [-4]	-	-
+1797471450	cmd	DaBot	33	40008	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell hits the thief. [-11]	-	-
+1797471452	got	DaBot	33	40008	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the thief
+1797471452	coin	DaBot	33	40008	dungeon.are	+2000000	loot	autoloot	corpse of the thief	12745181108
+1797471452	coin	DaBot	33	40008	dungeon.are	+5900	loot	autoloot	corpse of the thief	12745187008
+1797471452	coin	DaBot	33	40008	dungeon.are	+2	loot	autoloot	corpse of the thief	12745187010
+1797471452	coin	DaBot	33	40008	dungeon.are	+290000	loot	autoloot	corpse of the thief	12745477010
+1797471452	coin	DaBot	33	40008	dungeon.are	+60	loot	(violence)	corpse of the thief	12745477070
+1797471453	cmd	DaBot	33	40008	dungeon.are	standing	98	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797471453	cmd	DaBot	33	40008	dungeon.are	standing	98	0	-	restore	self	DaBot restored.	-	-
+1797471453	cmd	DaBot	33	40008	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (5/22 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 581 experience, 0 quest points.	-	+
+1797471453	cmd	DaBot	33	40009	dungeon.are	standing	100	0	-	north		A hall of dice tables //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1797471454	cmd	DaBot	33	40010	dungeon.are	standing	100	0	-	north		Luck is with you: you slip past the thief before it can lunge. // A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797471455	cmd	DaBot	33	40010	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The angry pirate! [-92] // Your backstab ^^^ DESTROYS ^^^ The angry pirate! [-114] // Your backstab MASSACRES The angry pirate! [-51]	-	-
+1797471460	cmd	DaBot	33	40010	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The angry pirate! [-80]	-	-
+1797471461	got	DaBot	33	40010	dungeon.are	39825	Fine greaves	armor	33	505098	autoloot	corpse of The angry pirate
+1797471461	coin	DaBot	33	40010	dungeon.are	+3000000	loot	autoloot	corpse of The angry pirate	12748477070
+1797471461	coin	DaBot	33	40010	dungeon.are	+500	loot	autoloot	corpse of The angry pirate	12748477570
+1797471461	coin	DaBot	33	40010	dungeon.are	+90	loot	autoloot	corpse of The angry pirate	12748477660
+1797471461	coin	DaBot	33	40010	dungeon.are	+30000	loot	autoloot	corpse of The angry pirate	12748507660
+1797471461	coin	DaBot	33	40010	dungeon.are	+66	loot	(violence)	corpse of The angry pirate	12748507726
+1797471463	cmd	DaBot	33	40010	dungeon.are	standing	99	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797471463	cmd	DaBot	33	40010	dungeon.are	standing	99	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (6/22 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 722 experience, 0 quest points.	-	+
+1797471464	cmd	DaBot	33	40011	dungeon.are	standing	99	0	-	north		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  Stolen crates // are stacked to the ceiling, their markings scraped off.	-	+
+1797471464	cmd	DaBot	33	40012	dungeon.are	standing	99	0	-	north		A narrow smugglers' passage //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797471465	cmd	DaBot	33	40012	dungeon.are	standing	99	0	-	kill	foe	Your pound grazes The midshipman. [-6] // The midshipman parries your attack. // The midshipman parries your attack.	-	-
+1797471468	cmd	DaBot	33	40012	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell *** DEVASTATES *** The midshipman! [-76]	-	-
