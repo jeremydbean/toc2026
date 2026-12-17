@@ -33198,3 +33198,48 @@
 1797533268	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	compare	'fine helm'	A) a Fine helm -- Common, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
 1797533269	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	compare	'sturdy breastplate'	A) a Sturdy breastplate -- Common, item level 55 // B) Doomshroud of Valhalla -- Epic, item level 44 (worn) //                        A            B	-	+
 1797533271	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	compare	'sound leggings'	A) Sound leggings -- Common, item level 55 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797533273	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	compare	'duskedge hatchet'	A) Duskedge, a hatchet -- Rare, item level 53 // B) Runereaver, a stiletto -- Rare, item level 55 (worn) //                        A            B	-	+
+1797533274	cmd	DaBot	55	39800	dungeon.are	standing	95	50	-	wear	upgrade	You stop using a cuff of Breas. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797533275	item	DaBot	55	39800	dungeon.are	39827	Lucky gauntlets of the Hawk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39833	a Plain signet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39829	a Battleworn kite shield	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39826	Frayed sandals	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39827	Fine gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39830	a cloak of the Hawk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39834	a Plain torc	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39820	a Superior dirk of Valhalla	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39823	a hauberk of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39823	a breastplate of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39823	a Keen hauberk of Breas	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39827	Plain gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39828	Plain sleeves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39830	a Plain mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39824	a Keen circlet of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39820	a Battleworn knife	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39827	Plain gauntlets	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39823	a Keen robe	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39828	Sound sleeves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39824	a Moth-eaten coif	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39828	Sound armguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39832	a Frayed cuff	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39833	a Sound band	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39826	Plain boots	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39833	a Fine ring	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39824	a Moth-eaten helm	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39824	a Fine helm	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39825	Sturdy leggings	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39823	a Sturdy breastplate	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	item	DaBot	55	39800	dungeon.are	39825	Sound leggings	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	got	DaBot	55	39800	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	salvage	-
+1797533275	item	DaBot	55	39800	dungeon.are	39833	a Keen signet of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797533275	coin	DaBot	55	39800	dungeon.are	+594884400	other	salvage	-	20356944910
+1797533275	cmd	DaBot	55	39800	dungeon.are	standing	95	3	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a brilliant emerald. // 31 pieces: 594p 88g 44s.	-	-
+1797533275	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	remove	'runereaver stiletto'	You stop using Runereaver, a stiletto.	-	-
+1797533275	item	DaBot	55	39800	dungeon.are	39917	a brilliant emerald	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797533275	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	socket	'brilliant emerald' 'runereaver stiletto'	Mirabel sets a brilliant emerald with a few quick turns of her pliers. // Runereaver, a stiletto has 1 socket: //   1) a brilliant emerald	-	-
+1797533275	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	wear	'runereaver stiletto'	You wield Runereaver, a stiletto. // Runereaver, a stiletto feels like a part of you!	-	-
+1797533277	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (300 of the 300 a day allows earned today).  Bou	-	+
+1797533278	cmd	DaBot	55	40000	dungeon.are	standing	95	13	-	dungeon	start	Found for you: Battleworn gloves. // Not an upgrade: -6% damage per round over Ravengrip gloves. // Hollis Vane unlocks the grille.  "The Cinder Halls," he says.	-	+
+1797533281	cmd	DaBot	55	40000	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797533283	cmd	DaBot	55	40001	dungeon.are	standing	95	0	-	east		A ledge above glowing rock //   Black glass crunches underfoot where the rock once ran like water.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1797533284	cmd	DaBot	55	40001	dungeon.are	standing	95	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An Ember Drake! [-242] // Your backstab >>> ANNIHILATES <<< An Ember Drake! [-212] // Your backstab >>> ANNIHILATES <<< An Ember Drake! [-201]	-	-

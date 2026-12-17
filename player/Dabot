@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797533266
+LogO 1797533278
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 155660
+Plyd 155672
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 767 1000 55
 MeleeRatio 2003 1000
 Scro 22
 Room 39800
-Dungeon 0 1797532739 20804 1164 817
+Dungeon 102 1797534478 20804 1164 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 18
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1809 1904 1610 1610 564 564
-NewGold 3005
-NewPlat 19732
-NewCopp 7810
-NewSilv 27
+HMV  1809 1893 1610 1612 564 564
+NewGold 94
+NewPlat 20356
+NewCopp 10
+NewSilv 49
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797533266
+LastOut  1797533278
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -251,13 +251,13 @@ Prac 89
 Trai 22
 Tutorial 1 2025279
 TutSchool 1
-Save  -2
+Save  -6
 Alig  -1000
-Hit   33
+Hit   31
 Dam   59
-ACs 32 32 32 32
+ACs 26 26 26 26
 Attr 13 13 13 13 13 9
-AMod 17 10 10 8 13 0
+AMod 17 10 10 11 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -552,7 +552,7 @@ Name doomshroud valhalla robe epic~
 ShD  Doomshroud of Valhalla~
 Desc Doomshroud of Valhalla lies here.~
 ExtF 192
-Wear 5
+Wear -1
 Lev  44
 Cost 4040784
 Cond 100
@@ -3236,7 +3236,7 @@ Name nighthide robe rare~
 ShD  Nighthide, a robe~
 Desc Nighthide, a robe lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  38
 Cost 2326512
 Cond 100
@@ -6998,29 +6998,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name keen signet valhalla magic~
-ShD  a Keen signet of Valhalla~
-Desc A Keen signet of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 27 -1 2 2 0 0
-Affect -1 55 -1 3 19 0 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe keen signet valhalla magic provenance~ a Keen signet of Valhalla, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797528871000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -7529,25 +7506,6 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name sound leggings common~
-ShD  Sound leggings~
-Desc Sound leggings lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound leggings common provenance~ Sound leggings, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797531559000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7560,25 +7518,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy breastplate common~
-ShD  a Sturdy breastplate~
-Desc A Sturdy breastplate lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy breastplate common provenance~ a Sturdy breastplate, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797531631000.
-~
 End
 
 #O
@@ -7597,42 +7536,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name sturdy leggings common~
-ShD  Sturdy leggings~
-Desc Sturdy leggings lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sturdy leggings common provenance~ Sturdy leggings, item level 55.
-Quality: common; made for a necromancer.
-Found by DaBot on floor 1 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797531661000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine helm common~
-ShD  a Fine helm~
-Desc A Fine helm lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-ExDe fine helm common provenance~ a Fine helm, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797531676000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7645,24 +7548,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name moth-eaten helm junk~
-ShD  a Moth-eaten helm~
-Desc A Moth-eaten helm lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe moth-eaten helm junk provenance~ a Moth-eaten helm, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797531697000.
-~
 End
 
 #O
@@ -7693,8 +7578,8 @@ Cost 59488440
 Cond 100
 Repd 0
 Val  2 5 13 2 1
+AffD 'socket' 27 -1 2 18 0 0
 Affect -1 55 -1 3 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 55 -1 2 1 0 0
 Affect -1 55 -1 5 19 0 0
 Affect -1 55 -1 5 18 0 0
@@ -7705,42 +7590,6 @@ ExDe runereaver stiletto rare provenance~ Runereaver, a stiletto, item level 55.
 End
 
 #O
-Vnum 39833
-Nest 0
-Name fine ring common~
-ShD  a Fine ring~
-Desc A Fine ring lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe fine ring common provenance~ a Fine ring, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532012000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain boots common~
-ShD  Plain boots~
-Desc Plain boots lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain boots common provenance~ Plain boots, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532072000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7756,24 +7605,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name sound band common~
-ShD  a Sound band~
-Desc A Sound band lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sound band common provenance~ a Sound band, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532078000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7786,24 +7617,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name frayed cuff junk~
-ShD  a Frayed cuff~
-Desc A Frayed cuff lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe frayed cuff junk provenance~ a Frayed cuff, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532105000.
-~
 End
 
 #O
@@ -7832,24 +7645,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sound armguards common~
-ShD  Sound armguards~
-Desc Sound armguards lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound armguards common provenance~ Sound armguards, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532144000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7892,24 +7687,6 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name moth-eaten coif junk~
-ShD  a Moth-eaten coif~
-Desc A Moth-eaten coif lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe moth-eaten coif junk provenance~ a Moth-eaten coif, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532225000.
-~
 End
 
 #O
@@ -7934,62 +7711,33 @@ ExDe signet valhalla magic provenance~ a signet of Valhalla, item level 55.
 End
 
 #O
-Vnum 39828
+Vnum 39837
 Nest 0
-Name sound sleeves common~
-ShD  Sound sleeves~
-Desc Sound sleeves lie here.~
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
 Wear -1
 Lev  55
-Cost 14872110
+Cost 7436055
 Cond 100
 Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound sleeves common provenance~ Sound sleeves, item level 55.
-Quality: common; made for a monk.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532270001.
-~
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
+Vnum 39837
 Nest 0
-Name keen robe magic~
-ShD  a Keen robe~
-Desc A Keen robe lies here.~
-ExtF 64
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
 Wear -1
 Lev  55
-Cost 29744220
+Cost 7436055
 Cond 100
 Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe keen robe magic provenance~ a Keen robe, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532288000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532309000.
-~
+Val  55 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
@@ -8023,99 +7771,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name battleworn knife junk~
-ShD  a Battleworn knife~
-Desc A Battleworn knife lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  2 5 8 2 0
-ExDe battleworn knife junk provenance~ a Battleworn knife, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532403000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name keen circlet valhalla magic~
-ShD  a Keen circlet of Valhalla~
-Desc A Keen circlet of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 3 19 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe keen circlet valhalla magic provenance~ a Keen circlet of Valhalla, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532493000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name plain mantle common~
-ShD  a Plain mantle~
-Desc A Plain mantle lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain mantle common provenance~ a Plain mantle, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532493001.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain sleeves common~
-ShD  Plain sleeves~
-Desc Plain sleeves lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain sleeves common provenance~ Plain sleeves, item level 55.
-Quality: common; made for a warrior.
-Found by DaBot on floor 3 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532526000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -8128,84 +7783,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gloves common~
-ShD  Plain gloves~
-Desc Plain gloves lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe plain gloves common provenance~ Plain gloves, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532547000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name keen hauberk breas magic~
-ShD  a Keen hauberk of Breas~
-Desc A Keen hauberk of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 -8 17 0 0
-Affect -1 55 -1 25 13 0 0
-ExDe keen hauberk breas magic provenance~ a Keen hauberk of Breas, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532664000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name breastplate valhalla magic~
-ShD  a breastplate of Valhalla~
-Desc A breastplate of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 19 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe breastplate valhalla magic provenance~ a breastplate of Valhalla, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532682000.
-~
 End
 
 #O
@@ -8224,28 +7801,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name hauberk valhalla magic~
-ShD  a hauberk of Valhalla~
-Desc A hauberk of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 19 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe hauberk valhalla magic provenance~ a hauberk of Valhalla, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532718000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -8276,81 +7831,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name superior dirk valhalla magic~
-ShD  a Superior dirk of Valhalla~
-Desc A Superior dirk of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  2 5 12 2 0
-Affect -1 55 -1 3 19 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe superior dirk valhalla magic provenance~ a Superior dirk of Valhalla, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532817000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name plain torc common~
-ShD  a Plain torc~
-Desc A Plain torc lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain torc common provenance~ a Plain torc, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532853000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name cloak hawk magic~
-ShD  a cloak of the Hawk~
-Desc A cloak of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 1 2 0 0
-ExDe cloak hawk magic provenance~ a cloak of the Hawk, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532898000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -8381,76 +7861,18 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
+Vnum 39837
 Nest 0
-Name fine gloves common~
-ShD  Fine gloves~
-Desc Fine gloves lie here.~
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
 Wear -1
 Lev  55
-Cost 14872110
+Cost 7436055
 Cond 100
 Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine gloves common provenance~ Fine gloves, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532931000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name frayed sandals junk~
-ShD  Frayed sandals~
-Desc Frayed sandals lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe frayed sandals junk provenance~ Frayed sandals, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797532985000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name battleworn kite shield junk~
-ShD  a Battleworn kite shield~
-Desc A Battleworn kite shield lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe battleworn kite shield junk provenance~ a Battleworn kite shield, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797533003000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain signet common~
-ShD  a Plain signet~
-Desc A Plain signet lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe plain signet common provenance~ a Plain signet, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797533114000.
-~
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
@@ -8461,28 +7883,6 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name lucky gauntlets hawk magic~
-ShD  Lucky gauntlets of the Hawk~
-Desc Lucky gauntlets of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 55 -1 -3 24 0 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 1 2 0 0
-ExDe lucky gauntlets hawk magic provenance~ Lucky gauntlets of the Hawk, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Where the Stars Went Out (run 101), 2026-12-17; serial 1797533225000.
-~
 End
 
 #O
