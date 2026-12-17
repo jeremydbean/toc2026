@@ -31610,3 +31610,10 @@
 1797473231	cmd	DaBot	37	40169	dungeon.are	standing	99	0	-	south		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1797473232	cmd	DaBot	37	40175	dungeon.are	standing	99	0	-	east		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
 1797473233	cmd	DaBot	37	40175	dungeon.are	standing	99	0	-	kill	foe	The captain parries your attack. // The captain dodges your attack. // The captain dodges your attack.	-	+
+1797473275	got	DaBot	37	40175	dungeon.are	39837	a strong healing draught	potion	37	283161	autoloot	corpse of the captain
+1797473275	coin	DaBot	37	40175	dungeon.are	+2	loot	autoloot	corpse of the captain	12819758811
+1797473275	coin	DaBot	37	40175	dungeon.are	+72	loot	(violence)	corpse of the captain	12819758883
+1797473275	cmd	DaBot	37	40175	dungeon.are	standing	99	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 36 (15/16 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2189 experience, 0 quest points.	-	+
+1797473276	cmd	DaBot	37	40169	dungeon.are	standing	99	0	-	west		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797473277	cmd	DaBot	37	40171	dungeon.are	standing	99	0	-	south		A smugglers' stair going down //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
+1797473278	cmd	DaBot	37	40171	dungeon.are	standing	99	0	-	backstab	foe	Your backstab maims Cinder the Bone Warden! [-33] // Your backstab ^^^ DESTROYS ^^^ Cinder the Bone Warden! [-113] // Your backstab ^^^ DESTROYS ^^^ Cinder the Bone Warden! [-104]	-	-
