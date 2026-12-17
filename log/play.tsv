@@ -36797,3 +36797,13 @@
 1797543527	coin	DaBot	55	40204	dungeon.are	+14870000	loot	autoloot	corpse of a goblin captain	24076150240
 1797543527	coin	DaBot	55	40204	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	24076150242
 1797543527	coin	DaBot	55	40204	dungeon.are	+108	loot	(violence)	corpse of a goblin captain	24076150350
+1797543527	cmd	DaBot	55	40204	dungeon.are	standing	87	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (7/17 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797543528	cmd	DaBot	55	40204	dungeon.are	standing	87	0	-	cast	'identify' 'bloodcharm amulet'	Identifying it awakens a hidden power: +3 damage roll. // Bloodcharm, an amulet // Rare Armor                              Neck	-	+
+1797543535	cmd	DaBot	55	40204	dungeon.are	standing	87	0	-	compare	'bloodcharm amulet'	A) Bloodcharm, an amulet -- Rare, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797543536	cmd	DaBot	55	40207	dungeon.are	standing	87	0	-	east		A low winding tunnel //   The walls are scored with claw marks, some of them fresh.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1797543537	cmd	DaBot	55	40207	dungeon.are	standing	87	0	-	kill	foe	An iron golem parries your attack. // Your stab === OBLITERATES === An iron golem! [-122] // Your stab DISMEMBERS An iron golem! [-48]	-	-
+1797543545	got	DaBot	55	40207	dungeon.are	39837	a draught of second wind	potion	55	7436055	autoloot	corpse of An iron golem
+1797543545	coin	DaBot	55	40207	dungeon.are	+14870000	loot	autoloot	corpse of An iron golem	24091020350
+1797543545	coin	DaBot	55	40207	dungeon.are	+2	loot	autoloot	corpse of An iron golem	24091020352
+1797543545	coin	DaBot	55	40207	dungeon.are	+108	loot	(violence)	corpse of An iron golem	24091020460
+1797543545	cmd	DaBot	55	40207	dungeon.are	standing	87	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (8/17 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
