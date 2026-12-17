@@ -34342,3 +34342,23 @@
 1797536827	cmd	DaBot	55	40053	dungeon.are	standing	97	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (17/21 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797536828	cmd	DaBot	55	40054	dungeon.are	standing	97	0	-	west		A stair going down //   The water here is very still and very black.  Carvings of fish-headed // figures line the walls, worn smooth by the water.  Worn steps lead down	-	+
 1797536829	cmd	DaBot	55	40054	dungeon.are	standing	97	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Ossian the Forsaken! [-262] // Your backstab does UNSPEAKABLE things to Ossian the Forsaken! [-288] // Your backstab does UNSPEAKABLE things to Ossian the Forsaken! [-264]	-	-
+1797536947	got	DaBot	55	40054	dungeon.are	39826	Rimestride of Elestair	armor	55	89232660	autoloot	corpse of Ossian the Forsaken
+1797536947	coin	DaBot	55	40054	dungeon.are	+1	loot	autoloot	corpse of Ossian the Forsaken	21260245132
+1797536947	coin	DaBot	55	40054	dungeon.are	+110	loot	(violence)	corpse of Ossian the Forsaken	21260245242
+1797536947	cmd	DaBot	55	40054	dungeon.are	standing	96	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (18/21 cleared), 106 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797536948	cmd	DaBot	55	40054	dungeon.are	standing	96	0	-	cast	'identify' 'rimestride elestair'	Identifying it awakens a hidden power: +4 hit roll. // Rimestride of Elestair // Epic Armor                              Feet	-	+
+1797536955	cmd	DaBot	55	40054	dungeon.are	standing	96	0	-	compare	'rimestride elestair'	A) Rimestride of Elestair -- Epic, item level 55 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797536956	cmd	DaBot	55	40060	dungeon.are	standing	96	0	-	down		Found for you: a Fine dirk. // Not an upgrade: -21% damage per round over Runereaver, a stiletto. // Found for you: a Plain jerkin.	-	+
+1797536957	cmd	DaBot	55	40060	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797536959	cmd	DaBot	55	40061	dungeon.are	standing	96	0	-	south		A coral-crusted gallery //   Cold water swirls about your knees, smelling of salt and rot.  Small // things dart away through the water at your feet.	-	+
+1797536960	cmd	DaBot	55	40061	dungeon.are	standing	96	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the kraken! [-258] // Your backstab >>> ANNIHILATES <<< the kraken! [-245] // Your backstab does UNSPEAKABLE things to the kraken! [-362]	-	-
+1797536965	got	DaBot	55	40061	dungeon.are	39827	Battleworn gauntlets	armor	55	14872110	autoloot	corpse of the kraken
+1797536965	got	DaBot	55	40061	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of the kraken
+1797536965	coin	DaBot	55	40061	dungeon.are	+2	loot	autoloot	corpse of the kraken	21260245244
+1797536965	coin	DaBot	55	40061	dungeon.are	+104	loot	(violence)	corpse of the kraken	21260245348
+1797536966	cmd	DaBot	55	40061	dungeon.are	standing	98	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (1/20 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797536966	cmd	DaBot	55	40062	dungeon.are	standing	98	0	-	south		A weed-choked corridor //   Cold water swirls about your knees, smelling of salt and rot.  A tide // line runs along the wall well above your head.	-	+
+1797536967	cmd	DaBot	55	40062	dungeon.are	standing	98	0	-	south		Alas, you cannot go that way.	-	-
+1797536968	cmd	DaBot	55	40061	dungeon.are	standing	99	0	-	north		A coral-crusted gallery //   Cold water swirls about your knees, smelling of salt and rot.  Small // things dart away through the water at your feet.	-	+
+1797536969	cmd	DaBot	55	40061	dungeon.are	standing	99	0	-	cast	'lure' south	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
+1797536971	cmd	DaBot	55	40061	dungeon.are	standing	99	0	-	cast	'lure' south	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
