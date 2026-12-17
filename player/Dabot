@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797547421
+LogO 1797547470
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 169597
+Plyd 169646
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797547421
+LastOut  1797547470
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -220,7 +220,7 @@ SesQuest 0
 QuestPnts 2621
 Exp  187576
 Act  66812
-AfBy 2622080
+AfBy 524928
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -257,7 +257,7 @@ Hit   40
 Dam   67
 ACs 26 26 26 26
 Attr 20 13 13 18 19 9
-AMod 17 0 0 12 3 0
+AMod 17 0 0 9 3 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,8 +321,7 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  52   0   3   2    2097152          0
-AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'sanctuary'   0  49   0   0        128          0
 End
 
 #O
