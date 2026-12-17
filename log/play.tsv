@@ -31478,3 +31478,14 @@
 1797527294	cmd	DaBot	54	40047	dungeon.are	standing	100	0	-	west		A half-sunken colonnade //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Small things dart away through the water at your feet.	-	+
 1797527295	cmd	DaBot	54	40050	dungeon.are	standing	100	0	-	west		A drowned chapel //   A tide line runs along the wall well above your head.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
 1797527297	cmd	DaBot	54	40050	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a hopoacinth! [-208] // Your backstab >>> ANNIHILATES <<< a hopoacinth! [-231] // Your backstab ^^^ DESTROYS ^^^ a hopoacinth! [-114]	-	-
+1797527309	got	DaBot	54	40050	dungeon.are	39833	a Sound signet	armor	54	14601708	autoloot	corpse of a hopoacinth
+1797527309	coin	DaBot	54	40050	dungeon.are	+2	loot	autoloot	corpse of a hopoacinth	18300452962
+1797527309	coin	DaBot	54	40050	dungeon.are	+102	loot	(violence)	corpse of a hopoacinth	18300453064
+1797527309	cmd	DaBot	54	40050	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (9/22 cleared), 114 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527310	cmd	DaBot	54	40051	dungeon.are	standing	99	0	-	south		A narrow water tunnel //   Cold water swirls about your knees, smelling of salt and rot.  The water // here is very still and very black.	-	+
+1797527311	cmd	DaBot	54	40051	dungeon.are	standing	99	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the carnivorous whale! [-174] // Your backstab <<< ERADICATES >>> the carnivorous whale! [-172] // Your backstab === OBLITERATES === the carnivorous whale! [-123]	-	-
+1797527321	coin	DaBot	54	40051	dungeon.are	+2	loot	autoloot	corpse of the carnivorous whale	18300453066
+1797527321	coin	DaBot	54	40051	dungeon.are	+106	loot	(violence)	corpse of the carnivorous whale	18300453172
+1797527321	cmd	DaBot	54	40051	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (10/22 cleared), 114 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527322	cmd	DaBot	54	40052	dungeon.are	standing	100	0	-	west		A coral-crusted gallery //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Somewhere the tide booms against stone, far off and deep.	-	+
+1797527324	cmd	DaBot	54	40052	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** the kraken! [-64] // Your slash ^^^ DESTROYS ^^^ the kraken! [-99] // The kraken parries your attack.	-	+
