@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797529787
+LogO 1797529817
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 152181
+Plyd 152211
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 545 1000 55
 MeleeRatio 1770 1000
 Scro 22
 Room 39800
-Dungeon 0 1797529795 20804 970 817
+Dungeon 100 1797531017 20804 970 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 17
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1378 1917 1614 1614 564 564
-NewGold 3053
-NewPlat 18696
-NewCopp 4322
-NewSilv 27
+HMV  1388 1917 1612 1612 564 564
+NewGold 35
+NewPlat 19025
+NewCopp 62
+NewSilv 67
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797529787
+LastOut  1797529817
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -251,13 +251,13 @@ Prac 89
 Trai 22
 Tutorial 1 2025279
 TutSchool 1
-Save  -7
+Save  -6
 Alig  -1000
-Hit   31
-Dam   61
-ACs 28 28 28 28
+Hit   30
+Dam   63
+ACs 31 31 31 31
 Attr 13 13 13 13 13 9
-AMod 17 10 10 10 13 0
+AMod 15 10 10 13 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  41  52   3   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'haste'  41  51   3   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -925,7 +925,7 @@ Name bonetread abyss sabatons epic~
 ShD  Bonetread of the Abyss~
 Desc Bonetread of the Abyss lie here.~
 ExtF 192
-Wear 8
+Wear -1
 Lev  53
 Cost 85987836
 Cond 100
@@ -3898,27 +3898,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name grim band hawk magic~
-ShD  a Grim band of the Hawk~
-Desc A Grim band of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  45
-Cost 1377540
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 45 -1 2 18 0 0
-Affect -1 45 -1 3 19 0 0
-ExDe grim band hawk magic provenance~ a Grim band of the Hawk, item level 45.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477445000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5519,7 +5498,7 @@ Name miretread boots rare~
 ShD  Miretread boots~
 Desc Miretread boots lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  53
 Cost 57325224
 Cond 100
@@ -6843,16 +6822,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39917
-Nest 0
-Wear -1
-Lev  42
-Cost 5142816
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7029,62 +6998,6 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name plain armband common~
-ShD  a Plain armband~
-Desc A Plain armband lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe plain armband common provenance~ a Plain armband, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797528645000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name keen sandals magic~
-ShD  Keen sandals~
-Desc Keen sandals lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 55 -1 3 18 0 0
-ExDe keen sandals magic provenance~ Keen sandals, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797528672000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sound torc common~
-ShD  a Sound torc~
-Desc A Sound torc lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound torc common provenance~ a Sound torc, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797528709000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7097,26 +7010,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name warding greaves magic~
-ShD  Warding greaves~
-Desc Warding greaves lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 55 -1 -11 17 0 0
-ExDe warding greaves magic provenance~ Warding greaves, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797528754000.
-~
 End
 
 #O
@@ -7132,7 +7025,7 @@ Cost 29744220
 Cond 100
 Repd 0
 Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 27 -1 2 2 0 0
 Affect -1 55 -1 3 19 0 0
 Affect -1 55 -1 3 18 0 0
 Affect -1 55 -1 3 18 0 0
@@ -7143,24 +7036,6 @@ ExDe keen signet valhalla magic provenance~ a Keen signet of Valhalla, item leve
 End
 
 #O
-Vnum 39831
-Nest 0
-Name plain belt common~
-ShD  a Plain belt~
-Desc A Plain belt lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe plain belt common provenance~ a Plain belt, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797528931000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -7176,24 +7051,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name plain torc common~
-ShD  a Plain torc~
-Desc A Plain torc lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain torc common provenance~ a Plain torc, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797528958000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -7206,42 +7063,6 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name battleworn armguards junk~
-ShD  Battleworn armguards~
-Desc Battleworn armguards lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe battleworn armguards junk provenance~ Battleworn armguards, item level 55.
-Quality: junk; made for a necromancer.
-Found by DaBot on floor 2 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797529129000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name rusted helm junk~
-ShD  a Rusted helm~
-Desc A Rusted helm lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe rusted helm junk provenance~ a Rusted helm, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797529156000.
-~
 End
 
 #O
@@ -7257,141 +7078,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name moth-eaten pendant junk~
-ShD  a Moth-eaten pendant~
-Desc A Moth-eaten pendant lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797529309000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy jerkin common~
-ShD  a Sturdy jerkin~
-Desc A Sturdy jerkin lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797529363000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sound sash common~
-ShD  a Sound sash~
-Desc A Sound sash lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound sash common provenance~ a Sound sash, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797529384000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name lucky knife valhalla magic~
-ShD  a Lucky knife of Valhalla~
-Desc A Lucky knife of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  2 5 12 2 0
-Affect -1 55 -1 -3 24 0 0
-Affect -1 55 -1 3 19 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe lucky knife valhalla magic provenance~ a Lucky knife of Valhalla, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797529456000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name champions armguards magic~
-ShD  Champion's armguards~
-Desc Champion's armguards lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe champions armguards magic provenance~ Champion's armguards, item level 55.
-Quality: magic; made for a necromancer.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797529549000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine pendant common~
-ShD  a Fine pendant~
-Desc A Fine pendant lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine pendant common provenance~ a Fine pendant, item level 55.
-Quality: common; made for a warrior.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797529649000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name keen circlet magic~
-ShD  a Keen circlet~
-Desc A Keen circlet lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  18 18 18 18 0
-Affect -1 55 -1 3 18 0 0
-ExDe keen circlet magic provenance~ a Keen circlet, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797529787000.
-~
 End
 
 #O

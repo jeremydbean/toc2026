@@ -32072,3 +32072,41 @@
 1797529787	item	DaBot	55	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=52 cond=100 inside=0	dungeon
 1797529787	item	DaBot	55	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797529787	cmd	DaBot	55	39800	dungeon.are	standing	71	12	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797529792	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'keen circlet'	A) a Keen circlet -- Magic, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797529794	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'fine pendant'	A) a Fine pendant -- Common, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797529796	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'champions armguards'	A) Champion's armguards -- Magic, item level 55 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797529798	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'lucky knife valhalla'	A) a Lucky knife of Valhalla -- Magic, item level 55 // B) Duskedge, a hatchet -- Rare, item level 53 (worn) //                        A            B	-	+
+1797529799	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'sturdy jerkin'	A) a Sturdy jerkin -- Common, item level 55 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797529801	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'rusted helm'	A) a Rusted helm -- Junk, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797529802	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'battleworn armguards'	A) Battleworn armguards -- Junk, item level 55 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797529804	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'plain torc'	A) a Plain torc -- Common, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797529805	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'plain belt'	A) a Plain belt -- Common, item level 55 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797529807	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'warding greaves'	A) Warding greaves -- Magic, item level 55 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797529809	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'sound torc'	A) a Sound torc -- Common, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797529810	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'keen sandals'	A) Keen sandals -- Magic, item level 55 // B) Bonetread of the Abyss -- Epic, item level 53 (worn) //                        A            B	-	+
+1797529812	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'plain armband'	A) a Plain armband -- Common, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797529814	cmd	DaBot	55	39800	dungeon.are	standing	72	29	-	wear	upgrade	You stop using a cuff of Breas. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797529814	item	DaBot	55	39800	dungeon.are	39824	a Keen circlet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39834	a Fine pendant	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39828	Champion's armguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39820	a Lucky knife of Valhalla	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39831	a Sound sash	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39823	a Sturdy jerkin	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39834	a Moth-eaten pendant	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39824	a Rusted helm	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39828	Battleworn armguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39834	a Plain torc	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39831	a Plain belt	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39825	Warding greaves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39834	a Sound torc	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39826	Keen sandals	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39832	a Plain armband	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	item	DaBot	55	39800	dungeon.are	39833	a Grim band of the Hawk	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797529814	coin	DaBot	55	39800	dungeon.are	+298819740	other	salvage	-	19025356762
+1797529814	cmd	DaBot	55	39800	dungeon.are	standing	72	2	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 16 pieces: 298p 81g 97s 40c.	-	-
+1797529814	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	remove	'keen signet valhalla'	You stop using a Keen signet of Valhalla.	-	-
+1797529814	item	DaBot	55	39800	dungeon.are	39917	a brilliant emerald	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797529814	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	socket	'brilliant emerald' 'keen signet valhalla'	Mirabel sets a brilliant emerald with a few quick turns of her pliers. // A Keen signet of Valhalla has 1 socket: //   1) a brilliant emerald	-	-
+1797529815	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	wear	'keen signet valhalla'	You wear a Keen signet of Valhalla on your left finger.	-	-
+1797529816	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (300 of the 300 a day allows earned today).  Bou	-	+
+1797529817	cmd	DaBot	55	40000	dungeon.are	standing	72	12	-	dungeon	start	Found for you: a Plain cloak. // Not an upgrade: -2% damage per round over a cape of Draga. // Found for you: Sound sleeves.	-	+
