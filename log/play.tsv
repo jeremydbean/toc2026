@@ -30697,3 +30697,77 @@
 1797471240	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	dungeon		You are not in a dungeon.  You may start another in 2 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 896 (71 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, the	-	+
 1797471241	cmd	DaBot	33	39800	dungeon.are	standing	80	0	-	sleep		You go to sleep.	-	-
 1797471250	cmd	DaBot	33	39800	dungeon.are	sleeping	80	0	-	restore	self		-	-
+1797471267	cmd	DaBot	33	39800	dungeon.are	sleeping	100	2	-	mwhere	trainer	[ 2410] Vesper the illusionist       [ 2505] Dark Alley. // [19108] the Coach                    [19109] The Practice and Warm-up Area	-	-
+1797471281	cmd	DaBot	33	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797471281	area	DaBot	33	19109	rome.are	dungeon.are	rome.are	3004	at
+1797471281	area	DaBot	33	39800	dungeon.are	rome.are	dungeon.are	0	at
+1797471281	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	19109 train hp	You can't do that here.	-	-
+1797471282	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797471291	cmd	DaBot	33	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797471291	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	10	at
+1797471291	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471291	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
+1797471291	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797471292	cmd	DaBot	33	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797471292	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471292	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471292	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
+1797471294	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471294	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	at
+1797471294	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471294	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
+1797471295	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471295	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471295	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471295	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1797471295	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471296	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471296	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471296	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
+1797471296	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797471296	cmd	DaBot	33	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797471297	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471297	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471297	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
+1797471298	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471298	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471298	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471298	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
+1797471298	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471299	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471299	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471299	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1797471299	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471299	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	0	at
+1797471299	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471299	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
+1797471299	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471300	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471300	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471300	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
+1797471300	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471300	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	0	at
+1797471300	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471300	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
+1797471300	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471301	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471301	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471301	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
+1797471301	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797471301	refused	DaBot	33	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797471303	cmd	DaBot	33	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797471304	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	at
+1797471304	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471304	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
+1797471304	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471304	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	0	at
+1797471304	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471304	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
+1797471304	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471305	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471305	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471305	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1797471305	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471305	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	0	at
+1797471305	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471305	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	Your durability increases!	-	-
