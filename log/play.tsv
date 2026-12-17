@@ -32244,3 +32244,31 @@
 1797530159	cmd	DaBot	55	40032	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (2/20 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
 1797530160	cmd	DaBot	55	40035	dungeon.are	standing	98	0	-	east		A low winding tunnel //   Loose stones shift underfoot, and the sound echoes away.  The walls are // scored with claw marks, some of them fresh.	-	+
 1797530162	cmd	DaBot	55	40035	dungeon.are	standing	98	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a goblin captain! [-179] // Your backstab <<< ERADICATES >>> a goblin captain! [-169] // Your backstab <<< ERADICATES >>> a goblin captain! [-180]	-	-
+1797530168	got	DaBot	55	40035	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a goblin captain
+1797530168	coin	DaBot	55	40035	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	19069968917
+1797530168	coin	DaBot	55	40035	dungeon.are	+102	loot	(violence)	corpse of a goblin captain	19069969019
+1797530168	cmd	DaBot	55	40035	dungeon.are	standing	99	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (3/20 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797530170	cmd	DaBot	55	40038	dungeon.are	standing	99	0	-	east		A cramped side passage //   A cold wind breathes out of a crack too narrow to follow.  The floor is // slick with mud and the droppings of bats.	-	+
+1797530171	cmd	DaBot	55	40038	dungeon.are	standing	99	0	-	backstab	foe	Your backstab misses a Giant. [-0] // Your backstab <<< ERADICATES >>> a Giant! [-185] // Your backstab >>> ANNIHILATES <<< a Giant! [-209]	-	-
+1797530180	coin	DaBot	55	40038	dungeon.are	+2	loot	autoloot	corpse of a Giant	19069969021
+1797530180	coin	DaBot	55	40038	dungeon.are	+110	loot	(violence)	corpse of a Giant	19069969131
+1797530180	cmd	DaBot	55	40038	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (4/20 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797530181	cmd	DaBot	55	40038	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
+1797530182	cmd	DaBot	55	40038	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
+1797530182	cmd	DaBot	55	40042	dungeon.are	standing	100	0	-	north		A sealed hoard-hole //   The rock sweats, and the air tastes of iron and earth.  Loose stones // shift underfoot, and the sound echoes away.  A chest sits on a ledge,	-	+
+1797530183	cmd	DaBot	55	40042	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797530183	cmd	DaBot	55	40042	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797530184	got	DaBot	55	40042	dungeon.are	39824	a helm of Valhalla	armor	55	29744220	get	an iron-bound chest
+1797530184	coin	DaBot	55	40042	dungeon.are	+44610000	loot	get	an iron-bound chest	19114579131
+1797530184	cmd	DaBot	55	40042	dungeon.are	standing	100	0	-	get	all chest	You get a helm of Valhalla from an iron-bound chest. // Not an upgrade: -6% damage per round over the Oathbound helm. // You get 4461 gold coins from an iron-bound chest.	-	-
+1797530185	cmd	DaBot	55	40038	dungeon.are	standing	100	0	-	south		A cramped side passage //   A cold wind breathes out of a crack too narrow to follow.  The floor is // slick with mud and the droppings of bats.	-	+
+1797530186	cmd	DaBot	55	40035	dungeon.are	standing	100	0	-	west		A low winding tunnel //   Loose stones shift underfoot, and the sound echoes away.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797530187	cmd	DaBot	55	40032	dungeon.are	standing	100	0	-	west		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797530189	cmd	DaBot	55	40030	dungeon.are	standing	100	0	-	west		The foot of the scree //   Veins of pale quartz catch what little light there is.  A cold wind // breathes out of a crack too narrow to follow.  The way you came in is a	-	+
+1797530190	cmd	DaBot	55	40031	dungeon.are	standing	100	0	-	south		A Healing Room //   A crude fire pit holds ashes that are not quite cold.  The floor is slick // with mud and the droppings of bats.  This is a healing room.  Nothing is	-	+
+1797530192	cmd	DaBot	55	40034	dungeon.are	standing	100	0	-	south		A sloping shaft of loose scree //   A cold wind breathes out of a crack too narrow to follow.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797530193	cmd	DaBot	55	40031	dungeon.are	standing	100	0	-	north		A Healing Room //   A crude fire pit holds ashes that are not quite cold.  The floor is slick // with mud and the droppings of bats.  This is a healing room.  Nothing is	-	+
+1797530195	cmd	DaBot	55	40031	dungeon.are	standing	100	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797530197	cmd	DaBot	55	40034	dungeon.are	standing	100	0	-	south		A sloping shaft of loose scree //   A cold wind breathes out of a crack too narrow to follow.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797530198	cmd	DaBot	55	40034	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797530200	cmd	DaBot	55	40034	dungeon.are	standing	100	0	-	backstab	foe	Your backstab === OBLITERATES === a goblin captain! [-129] // Your backstab does UNSPEAKABLE things to a goblin captain! [-301] // Your backstab misses a goblin captain. [-0]	-	-
