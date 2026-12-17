@@ -34252,3 +34252,19 @@
 1797536616	cmd	DaBot	55	40039	dungeon.are	standing	98	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (4/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797536617	cmd	DaBot	55	40040	dungeon.are	standing	98	0	-	east		A collapsed sea cave //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.	-	+
 1797536619	cmd	DaBot	55	40040	dungeon.are	standing	98	0	-	kill	foe	A giant crab parries your attack. // A giant crab parries your attack. // A giant crab dodges your attack.	-	+
+1797536634	got	DaBot	55	40040	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of a giant crab
+1797536634	coin	DaBot	55	40040	dungeon.are	+2	loot	autoloot	corpse of a giant crab	21215633711
+1797536634	coin	DaBot	55	40040	dungeon.are	+110	loot	(violence)	corpse of a giant crab	21215633821
+1797536634	cmd	DaBot	55	40040	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (5/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797536635	cmd	DaBot	55	40040	dungeon.are	standing	99	0	-	unlock	north	*Click*	-	-
+1797536636	cmd	DaBot	55	40040	dungeon.are	standing	99	0	-	open	north	Ok.	-	-
+1797536636	cmd	DaBot	55	40055	dungeon.are	standing	99	0	-	north		A sealed tide vault //   The walls are crusted with barnacles and pale coral.  The air is damp and // heavy, and every sound echoes.  An iron-bound chest sits on a dry ledge	-	+
+1797536636	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=34 mobs_fought=32 secs=900
+1797536637	cmd	DaBot	55	40055	dungeon.are	standing	99	0	-	unlock	chest	*Click*	-	-
+1797536637	cmd	DaBot	55	40055	dungeon.are	standing	99	0	-	open	chest	Ok.	-	-
+1797536638	got	DaBot	55	40055	dungeon.are	39830	a Battleworn cloak	armor	55	14872110	get	an iron-bound chest
+1797536638	coin	DaBot	55	40055	dungeon.are	+44610000	loot	get	an iron-bound chest	21260243821
+1797536638	cmd	DaBot	55	40055	dungeon.are	standing	99	0	-	get	all chest	You get a Battleworn cloak from an iron-bound chest. // Not an upgrade: -2% damage per round over a cape of Draga. // You get 4461 gold coins from an iron-bound chest.	-	-
+1797536639	cmd	DaBot	55	40040	dungeon.are	standing	99	0	-	south		A collapsed sea cave //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1797536640	cmd	DaBot	55	40041	dungeon.are	standing	99	0	-	south		A drowned chapel //   A broken statue lies on its side, half sunk in silt.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797536641	cmd	DaBot	55	40041	dungeon.are	standing	99	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the kraken! [-196] // Your backstab does UNSPEAKABLE things to the kraken! [-254] // Your backstab does UNSPEAKABLE things to the kraken! [-301]	-	-
