@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797470873
+LogO 1797470946
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 93416
+Plyd 93489
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 351 389 32
-MeleeRatio 1578 389
+SkillDamage 369 393 32
+MeleeRatio 1446 393
 Scro 22
 Room 39800
 Dungeon 83 1797471351 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  698 698 15 985 403 403
-NewGold 395
-NewPlat 12716
-NewCopp 2395
-NewSilv 536
+HMV  698 698 19 985 403 403
+NewGold 437
+NewPlat 12717
+NewCopp 2713
+NewSilv 627
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2750
+AchKills 2755
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797470873
+LastOut  1797470946
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3651
-Exp  74238
+Exp  74738
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -318,9 +318,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  25   1   9  26          0          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'haste'   0  59   3   2    2097152          0
+AffD 'luck'  25   0   9  26          0          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'   0  58   3   2    2097152          0
 End
 
 #O
@@ -4110,6 +4110,81 @@ ExDe belt magic provenance~ a belt, item level 32.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470872001.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sound sleeves common~
+ShD  Sound sleeves~
+Desc Sound sleeves lie here.~
+Wear -1
+Lev  32
+Cost 489792
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe sound sleeves common provenance~ Sound sleeves, item level 32.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470891000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  32
+Cost 244896
+Cond 100
+Repd 0
+Val  32 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy armguards common~
+ShD  Sturdy armguards~
+Desc Sturdy armguards lie here.~
+Wear -1
+Lev  32
+Cost 489792
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe sturdy armguards common provenance~ Sturdy armguards, item level 32.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470926000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  32
+Cost 244896
+Cond 100
+Repd 0
+Val  32 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #STASH
