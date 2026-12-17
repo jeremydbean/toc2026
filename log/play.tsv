@@ -33832,3 +33832,14 @@
 1797535325	coin	DaBot	55	40231	dungeon.are	+2	loot	autoloot	corpse of a giant squid	20680244844
 1797535325	coin	DaBot	55	40231	dungeon.are	+108	loot	(violence)	corpse of a giant squid	20680244952
 1797535325	cmd	DaBot	55	40231	dungeon.are	standing	84	0	-	dungeon		The Drowned Temple, floor 3 of 4 at level 55 (7/18 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797535326	cmd	DaBot	55	40231	dungeon.are	standing	84	0	-	unlock	south	*Click*	-	-
+1797535327	cmd	DaBot	55	40231	dungeon.are	standing	84	0	-	open	south	Ok.	-	-
+1797535327	cmd	DaBot	55	40234	dungeon.are	standing	84	0	-	south		A sealed tide vault //   Small things dart away through the water at your feet.  Cold water swirls // about your knees, smelling of salt and rot.  An iron-bound chest sits on	-	+
+1797535328	cmd	DaBot	55	40234	dungeon.are	standing	84	0	-	unlock	chest	*Click*	-	-
+1797535328	cmd	DaBot	55	40234	dungeon.are	standing	84	0	-	open	chest	Ok.	-	-
+1797535329	got	DaBot	55	40234	dungeon.are	39830	a Rusted mantle	armor	55	14872110	get	an iron-bound chest
+1797535329	coin	DaBot	55	40234	dungeon.are	+44610000	loot	get	an iron-bound chest	20724854952
+1797535329	cmd	DaBot	55	40234	dungeon.are	standing	84	0	-	get	all chest	You get a Rusted mantle from an iron-bound chest. // Not an upgrade: -2% damage per round over a cape of Draga. // You get 4461 gold coins from an iron-bound chest.	-	-
+1797535330	cmd	DaBot	55	40231	dungeon.are	standing	84	0	-	north		A half-sunken colonnade //   The air is damp and heavy, and every sound echoes.  Small things dart // away through the water at your feet.	-	+
+1797535331	cmd	DaBot	55	40230	dungeon.are	standing	84	0	-	west		A drowned chapel //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.	-	+
+1797535332	cmd	DaBot	55	40230	dungeon.are	standing	84	0	-	kill	foe	A giant squid parries your attack. // A giant squid dodges your attack. // Your stab ^^^ DESTROYS ^^^ a giant squid! [-120]	-	-

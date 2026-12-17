@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797535289
+LogO 1797535335
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 157683
+Plyd 157729
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1378 1000 55
-MeleeRatio 1435 1000
+SkillDamage 1117 1000 55
+MeleeRatio 1550 1000
 Scro 22
 Room 39800
 Dungeon 103 1797535817 20804 1299 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1643 1893 1612 1612 564 564
-NewGold 4524
+HMV  1605 1893 1612 1612 564 564
+NewGold 8985
 NewPlat 20635
-NewCopp 3232
+NewCopp 3452
 NewSilv 15
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3877
+AchKills 3879
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797535289
+LastOut  1797535335
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  55   4   4  19          0          0
-AffD 'bless'  51   4   7  18          0          0
-AffD 'haste'  40  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'bless'  55   3   4  19          0          0
+AffD 'bless'  51   3   7  18          0          0
+AffD 'haste'  40  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -8434,6 +8434,24 @@ Affect -1 55 -1 3 18 0 0
 ExDe keen gauntlets hawk magic provenance~ Keen gauntlets of the Hawk, item level 55.
 Quality: magic; made for a thief.
 Found by DaBot on floor 3 of The Drowned Temple (run 103), 2026-12-17; serial 1797535289000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name rusted mantle junk~
+ShD  a Rusted mantle~
+Desc A Rusted mantle lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe rusted mantle junk provenance~ a Rusted mantle, item level 55.
+Quality: junk; made for a necromancer.
+Found by DaBot on floor 3 of The Drowned Temple (run 103), 2026-12-17; serial 1797535218000.
 ~
 End
 
