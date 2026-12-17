@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797527389
+LogO 1797527441
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 149783
+Plyd 149835
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 736 1000 54
-MeleeRatio 1696 1000
+SkillDamage 686 1000 54
+MeleeRatio 1694 1000
 Scro 22
 Room 39800
 Dungeon 98 1797528107 20804 792 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1904 1904 1584 1584 557 557
+HMV  1894 1904 1584 1584 557 557
 NewGold 7345
 NewPlat 18227
-NewCopp 2180
+NewCopp 2289
 NewSilv 11
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3575
+AchKills 3576
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797527389
+LastOut  1797527441
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,9 +215,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2045
-Exp  186590
+Exp  186907
 Act  66812
-AfBy 2622080
+AfBy 19399296
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -255,7 +255,7 @@ Hit   33
 Dam   67
 ACs 35 35 35 35
 Attr 13 13 13 13 13 9
-AMod 15 10 10 11 13 0
+AMod 5 10 10 11 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -319,10 +319,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  51   5   4  19          0          0
-AffD 'bless'  52   5   7  18          0          0
-AffD 'haste'  47  55   3   2    2097152          0
-AffD 'sanctuary'   5  55   0   0        128          0
+AffD 'weaken'  53  26 -10   1   16777216          0
+AffD 'bless'  51   4   4  19          0          0
+AffD 'bless'  52   4   7  18          0          0
+AffD 'haste'  47  54   3   2    2097152          0
+AffD 'sanctuary'   5  54   0   0        128          0
 End
 
 #O
@@ -7032,6 +7033,24 @@ Val  11 11 11 11 0
 ExDe sound signet common provenance~ a Sound signet, item level 54.
 Quality: common; made for a thief.
 Found by DaBot on floor 2 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527309000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sound legguards common~
+ShD  Sound legguards~
+Desc Sound legguards lie here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe sound legguards common provenance~ Sound legguards, item level 54.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527429000.
 ~
 End
 

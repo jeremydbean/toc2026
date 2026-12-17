@@ -31494,3 +31494,12 @@
 1797527345	cmd	DaBot	54	40052	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (11/22 cleared), 113 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797527346	cmd	DaBot	54	40053	dungeon.are	standing	100	0	-	west		A tidal cistern //   A broken statue lies on its side, half sunk in silt.  Shells crunch // underfoot among the bones of drowned things.	-	+
 1797527348	cmd	DaBot	54	40053	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the Drowned Choirmaster! [-264] // Your backstab >>> ANNIHILATES <<< the Drowned Choirmaster! [-202] // Your backstab <<< ERADICATES >>> the Drowned Choirmaster! [-197]	-	-
+1797527429	got	DaBot	54	40053	dungeon.are	39825	Sound legguards	armor	54	14601708	autoloot	corpse of the Drowned Choirmaster
+1797527429	coin	DaBot	54	40053	dungeon.are	+1	loot	autoloot	corpse of the Drowned Choirmaster	18300453281
+1797527429	coin	DaBot	54	40053	dungeon.are	+108	loot	(violence)	corpse of the Drowned Choirmaster	18300453389
+1797527429	cmd	DaBot	54	40053	dungeon.are	standing	98	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (11/22 cleared), 112 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527431	cmd	DaBot	54	40053	dungeon.are	standing	98	0	-	unlock	chest	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1797527431	cmd	DaBot	54	40053	dungeon.are	standing	98	0	-	open	chest	It's locked.	-	-
+1797527431	cmd	DaBot	54	40053	dungeon.are	standing	98	0	-	get	all chest	The chest is closed.	-	-
+1797527432	cmd	DaBot	54	40054	dungeon.are	standing	98	0	-	south		A tidal cistern //   The water here is very still and very black.  The walls are crusted with // barnacles and pale coral.	-	+
+1797527434	cmd	DaBot	54	40054	dungeon.are	standing	98	0	-	kill	foe	The undead captain dodges your attack. // The undead captain parries your attack. // Your slash MUTILATES the undead captain! [-39]	-	+
