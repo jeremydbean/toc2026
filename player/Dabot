@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797526676
+LogO 1797526736
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 149070
+Plyd 149130
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1715 1904 1584 1584 557 557
-NewGold 29
-NewPlat 17969
-NewCopp 4561
-NewSilv 97
+HMV  1746 1904 1584 1584 557 557
+NewGold 45
+NewPlat 18227
+NewCopp 53
+NewSilv 11
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -196,14 +196,14 @@ AchCount dungeon-floors 124
 AchCount dungeon-bosses 54
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
-AchCount gems-combined 47
+AchCount gems-combined 48
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797526676
+LastOut  1797526736
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -244,7 +244,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 85
 Trai 21
 Tutorial 1 2025279
@@ -319,8 +319,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  50  54   3   2    2097152          0
-AffD 'sanctuary'   6  54   0   0        128          0
+AffD 'haste'  49  53   3   2    2097152          0
+AffD 'sanctuary'   6  53   0   0        128          0
 End
 
 #O
@@ -6230,16 +6230,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39916
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6633,16 +6623,6 @@ Repd 0
 End
 
 #O
-Vnum 39916
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6655,27 +6635,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name leggings oak magic~
-ShD  leggings of the Oak~
-Desc Leggings of the Oak lie here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 33 13 0 0
-ExDe leggings oak magic provenance~ leggings of the Oak, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Molten Holds (run 97), 2026-12-17; serial 1797525678000.
-~
 End
 
 #O
@@ -6689,48 +6648,6 @@ Repd 0
 End
 
 #O
-Vnum 39827
-Nest 0
-Name keen gloves fox magic~
-ShD  Keen gloves of the Fox~
-Desc Keen gloves of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 2 2 0 0
-ExDe keen gloves fox magic provenance~ Keen gloves of the Fox, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Molten Holds (run 97), 2026-12-17; serial 1797525789000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name mantle fox magic~
-ShD  a mantle of the Fox~
-Desc A mantle of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 2 2 0 0
-ExDe mantle fox magic provenance~ a mantle of the Fox, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Molten Holds (run 97), 2026-12-17; serial 1797525819000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6761,24 +6678,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name frayed belt junk~
-ShD  a Frayed belt~
-Desc A Frayed belt lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe frayed belt junk provenance~ a Frayed belt, item level 54.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Molten Holds (run 97), 2026-12-17; serial 1797525879000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6794,25 +6693,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name sturdy belt common~
-ShD  a Sturdy belt~
-Desc A Sturdy belt lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy belt common provenance~ a Sturdy belt, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Molten Holds (run 97), 2026-12-17; serial 1797525952000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6825,24 +6705,6 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound hauberk common~
-ShD  a Sound hauberk~
-Desc A Sound hauberk lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe sound hauberk common provenance~ a Sound hauberk, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Molten Holds (run 97), 2026-12-17; serial 1797525970000.
-~
 End
 
 #O
@@ -6856,26 +6718,6 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name grim sandals magic~
-ShD  Grim sandals~
-Desc Grim sandals lie here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 54 -1 3 19 0 0
-ExDe grim sandals magic provenance~ Grim sandals, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Molten Holds (run 97), 2026-12-17; serial 1797526063000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6888,26 +6730,6 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name keen hood magic~
-ShD  a Keen hood~
-Desc A Keen hood lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-Affect -1 54 -1 3 18 0 0
-ExDe keen hood magic provenance~ a Keen hood, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Molten Holds (run 97), 2026-12-17; serial 1797526162000.
-~
 End
 
 #O
@@ -6941,34 +6763,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39916
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name rusted boots junk~
-ShD  Rusted boots~
-Desc Rusted boots lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe rusted boots junk provenance~ Rusted boots, item level 54.
-Quality: junk; made for a necromancer.
-Found by DaBot on floor 3 of The Molten Holds (run 97), 2026-12-17; serial 1797526270000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -6984,43 +6778,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name sturdy sabatons common~
-ShD  Sturdy sabatons~
-Desc Sturdy sabatons lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 54.
-Quality: common; made for a monk.
-Found by DaBot on floor 3 of The Molten Holds (run 97), 2026-12-17; serial 1797526360000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine armband common~
-ShD  a Fine armband~
-Desc A Fine armband lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe fine armband common provenance~ a Fine armband, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Molten Holds (run 97), 2026-12-17; serial 1797526396000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7033,27 +6790,6 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name warding armguards bear magic~
-ShD  Warding armguards of the Bear~
-Desc Warding armguards of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 2 1 0 0
-Affect -1 54 -1 -7 17 0 0
-ExDe warding armguards bear magic provenance~ Warding armguards of the Bear, item level 54.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Molten Holds (run 97), 2026-12-17; serial 1797526438000.
-~
 End
 
 #O
@@ -7079,30 +6815,21 @@ ExDe gloomstride sabatons rare provenance~ Gloomstride sabatons, item level 54.
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sound mantle common~
-ShD  a Sound mantle~
-Desc A Sound mantle lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound mantle common provenance~ a Sound mantle, item level 54.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Molten Holds (run 97), 2026-12-17; serial 1797526675000.
-~
-End
-
-#O
 Vnum 39914
 Nest 0
 Wear -1
 Lev  24
 Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39917
+Nest 0
+Wear -1
+Lev  42
+Cost 5142816
 Cond 100
 Repd 0
 End

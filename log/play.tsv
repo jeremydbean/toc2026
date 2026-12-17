@@ -31307,3 +31307,44 @@
 1797526676	item	DaBot	54	40262	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797526676	item	DaBot	54	40262	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=63 cond=100 inside=0	dungeon
 1797526676	cmd	DaBot	54	39800	dungeon.are	standing	90	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797526681	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'sound mantle'	A) a Sound mantle -- Common, item level 54 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797526683	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'warding armguards bear'	A) Warding armguards of the Bear -- Magic, item level 54 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797526684	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'fine armband'	A) a Fine armband -- Common, item level 54 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797526686	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'sturdy sabatons'	A) Sturdy sabatons -- Common, item level 54 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797526688	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'rusted boots'	A) Rusted boots -- Junk, item level 54 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797526689	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'keen hood'	A) a Keen hood -- Magic, item level 54 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797526691	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'grim sandals'	A) Grim sandals -- Magic, item level 54 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797526693	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'sound hauberk'	A) a Sound hauberk -- Common, item level 54 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797526694	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'sturdy belt'	A) a Sturdy belt -- Common, item level 54 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797526696	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'frayed belt'	A) a Frayed belt -- Junk, item level 54 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797526698	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'mantle fox'	A) a mantle of the Fox -- Magic, item level 54 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797526699	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'keen gloves fox'	A) Keen gloves of the Fox -- Magic, item level 54 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797526701	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	compare	'leggings oak'	A) leggings of the Oak -- Magic, item level 54 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797526702	cmd	DaBot	54	39800	dungeon.are	standing	90	16	-	wear	upgrade	You stop using a cuff of Breas. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797526703	item	DaBot	54	39800	dungeon.are	39830	a Sound mantle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	item	DaBot	54	39800	dungeon.are	39828	Warding armguards of the Bear	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	item	DaBot	54	39800	dungeon.are	39832	a Fine armband	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	item	DaBot	54	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	item	DaBot	54	39800	dungeon.are	39826	Rusted boots	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	item	DaBot	54	39800	dungeon.are	39824	a Keen hood	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	item	DaBot	54	39800	dungeon.are	39826	Grim sandals	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	item	DaBot	54	39800	dungeon.are	39823	a Sound hauberk	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	item	DaBot	54	39800	dungeon.are	39831	a Sturdy belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	item	DaBot	54	39800	dungeon.are	39831	a Frayed belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	item	DaBot	54	39800	dungeon.are	39830	a mantle of the Fox	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	item	DaBot	54	39800	dungeon.are	39827	Keen gloves of the Fox	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	item	DaBot	54	39800	dungeon.are	39825	leggings of the Oak	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797526703	coin	DaBot	54	39800	dungeon.are	+277432452	other	salvage	-	18246736713
+1797526703	cmd	DaBot	54	39800	dungeon.are	standing	90	2	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 13 pieces: 277p 43g 24s 52c.	-	-
+1797526703	coin	DaBot	54	39800	dungeon.are	-19285560	spent	combine	-	18227451153
+1797526703	item	DaBot	54	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797526703	item	DaBot	54	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797526703	item	DaBot	54	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797526703	got	DaBot	54	39800	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	combine	-
+1797526703	cmd	DaBot	54	39800	dungeon.are	standing	90	1	-	combine	all emerald	You pay Mirabel 19p 28g 55s 60c, and she works down the tray: //   3 radiant emeralds into a brilliant emerald	-	-
+1797526704	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797526704	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	socket	'brilliant emerald' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (122% of the best of its kind; a epic piece holds 96%).'	-	-
+1797526705	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797526706	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	dungeon		You are not in a dungeon.  You may start another in 3 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, t	-	+
+1797526707	cmd	DaBot	54	39800	dungeon.are	standing	90	0	-	sleep		You go to sleep.	-	-
+1797526736	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=34 mobs_fought=33 secs=900
