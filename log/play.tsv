@@ -32367,3 +32367,24 @@
 1797530569	cmd	DaBot	55	40075	dungeon.are	standing	101	1	-	recite	sight 'gloomband bracer'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 strength. // Gloomband, a bracer	-	+
 1797530576	cmd	DaBot	55	40084	dungeon.are	standing	101	0	-	east		A den strewn with gnawed bones //   Old bones lie in a heap, cracked open for the marrow.  Somewhere water // runs, loud in the dark and never seen.	-	+
 1797530578	cmd	DaBot	55	40084	dungeon.are	standing	101	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An iron golem! [-83] // An iron golem parries your attack. // Your slash === OBLITERATES === An iron golem! [-130]	-	+
+1797530592	coin	DaBot	55	40084	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19114580646
+1797530592	coin	DaBot	55	40084	dungeon.are	+102	loot	(violence)	corpse of An iron golem	19114580748
+1797530592	cmd	DaBot	55	40084	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (8/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 34 quest points.	-	+
+1797530593	cmd	DaBot	55	40075	dungeon.are	standing	100	0	-	west		A glittering crystal pocket //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797530594	cmd	DaBot	55	40071	dungeon.are	standing	100	0	-	north		A narrow crawlway //   Pale fungus glows faintly in the seams of the rock.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1797530596	cmd	DaBot	55	40065	dungeon.are	standing	100	0	-	north		A cavern of broken columns //   Stalactites hang from the ceiling like teeth, dripping slowly.  Loose // stones shift underfoot, and the sound echoes away.  A faint draught stirs	-	+
+1797530597	cmd	DaBot	55	40061	dungeon.are	standing	100	0	-	west		A sloping shaft of loose scree //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
+1797530598	cmd	DaBot	55	40060	dungeon.are	standing	100	0	-	west		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.  The way you came in is a slope of loose	-	+
+1797530600	cmd	DaBot	55	40062	dungeon.are	standing	100	0	-	north		A wide grotto //   Somewhere water runs, loud in the dark and never seen.  Veins of pale // quartz catch what little light there is.	-	+
+1797530601	cmd	DaBot	55	40062	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a goblin captain! [-84] // Your slash <<< ERADICATES >>> a goblin captain! [-171] // A goblin captain dodges your attack.	-	+
+1797530610	got	DaBot	55	40062	dungeon.are	39831	a Frayed sash	armor	55	14872110	autoloot	corpse of a goblin captain
+1797530610	coin	DaBot	55	40062	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	19114580750
+1797530610	coin	DaBot	55	40062	dungeon.are	+102	loot	(violence)	corpse of a goblin captain	19114580852
+1797530610	cmd	DaBot	55	40062	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (9/22 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 34 quest points.	-	+
+1797530611	cmd	DaBot	55	40066	dungeon.are	standing	100	0	-	north		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  Old bones lie // in a heap, cracked open for the marrow.  The ledge here is undercut and	-	+
+1797530612	cmd	DaBot	55	40066	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a Giant! [-193] // Your backstab misses a Giant. [-0] // Your backstab >>> ANNIHILATES <<< a Giant! [-231]	-	-
+1797530622	coin	DaBot	55	40066	dungeon.are	+2	loot	autoloot	corpse of a Giant	19114580854
+1797530622	coin	DaBot	55	40066	dungeon.are	+102	loot	(violence)	corpse of a Giant	19114580956
+1797530622	cmd	DaBot	55	40066	dungeon.are	standing	98	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 55 (10/22 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 34 quest points.	-	+
+1797530623	cmd	DaBot	55	40069	dungeon.are	standing	98	0	-	north		You choke and gag on noxious fumes that fill the air. // A cramped side passage //   The walls are scored with claw marks, some of them fresh.  Loose stones	-	+
+1797530625	cmd	DaBot	55	40069	dungeon.are	standing	98	0	-	kill	foe	Your slash === OBLITERATES === An iron golem! [-121] // An iron golem parries your attack. // Your slash ^^^ DESTROYS ^^^ An iron golem! [-82]	-	+
