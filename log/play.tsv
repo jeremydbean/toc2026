@@ -33777,3 +33777,15 @@
 1797535087	cmd	DaBot	55	40208	dungeon.are	standing	100	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 55 (16/17 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797535087	cmd	DaBot	55	40209	dungeon.are	standing	100	0	-	east		A stair going down //   The water here is very still and very black.  Shells crunch underfoot // among the bones of drowned things.  Worn steps lead down into deeper,	-	+
 1797535087	cmd	DaBot	55	40209	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Tybalt the Barred Way! [-288] // Your backstab does UNSPEAKABLE things to Tybalt the Barred Way! [-283] // Your backstab >>> ANNIHILATES <<< Tybalt the Barred Way! [-235]	-	-
+1797535217	got	DaBot	55	40209	dungeon.are	39824	a hood of the Fox	armor	55	29744220	autoloot	corpse of Tybalt the Barred Way
+1797535217	coin	DaBot	55	40209	dungeon.are	+1	loot	autoloot	corpse of Tybalt the Barred Way	20680244074
+1797535217	coin	DaBot	55	40209	dungeon.are	+110	loot	(violence)	corpse of Tybalt the Barred Way	20680244184
+1797535217	cmd	DaBot	55	40209	dungeon.are	standing	91	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 55 (17/17 cleared), 110 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797535218	cmd	DaBot	55	40220	dungeon.are	standing	91	0	-	down		Found for you: a Rusted mantle. // Not an upgrade: -2% damage per round over a cape of Draga. // Found for you: a Moth-eaten signet.	-	+
+1797535219	item	DaBot	55	40220	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797535219	item	DaBot	55	40220	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=36 cond=100 inside=0	obj_update
+1797535219	item	DaBot	55	40220	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797535219	cmd	DaBot	55	40220	dungeon.are	standing	92	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797535221	cmd	DaBot	55	40233	dungeon.are	standing	92	0	-	north		A Healing Room //   The water here is very still and very black.  The floor is slick with // green slime.  This is a healing room.  Nothing is placed to hunt here,	-	+
+1797535222	cmd	DaBot	55	40232	dungeon.are	standing	92	0	-	north		A temple hall knee-deep in water //   The floor is slick with green slime.  Small things dart away through the // water at your feet.	-	+
+1797535223	cmd	DaBot	55	40232	dungeon.are	standing	92	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a giant squid! [-343] // Your backstab does UNSPEAKABLE things to a giant squid! [-308] // Your backstab does UNSPEAKABLE things to a giant squid! [-471]	-	-
