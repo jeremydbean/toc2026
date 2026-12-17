@@ -33920,3 +33920,9 @@
 1797479944	coin	DaBot	50	40044	dungeon.are	+2	loot	autoloot	corpse of The Guardian	13219829374
 1797479944	coin	DaBot	50	40044	dungeon.are	+96	loot	(violence)	corpse of The Guardian	13219829470
 1797479944	cmd	DaBot	50	40044	dungeon.are	standing	94	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (15/18 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479945	cmd	DaBot	50	40045	dungeon.are	standing	94	0	-	south		A room that folds in on itself //   Your shadow stretches the wrong way, toward nothing.  The air tastes of // metal and of nothing, both at once.	-	+
+1797479947	cmd	DaBot	50	40045	dungeon.are	standing	94	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797479948	cmd	DaBot	50	40045	dungeon.are	standing	94	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Brannoch the Grim! [-222] // Your backstab <<< ERADICATES >>> Brannoch the Grim! [-189] // Your backstab DISMEMBERS Brannoch the Grim! [-46]	-	-
+1797479987	item	DaBot	50	40045	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=50 cond=100 inside=0	obj_update
+1797479987	item	DaBot	50	40045	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797479987	laid	-	0	0	-	1393	component	84	a vial of froghemoth saliva	24310	chess.are	scatter
