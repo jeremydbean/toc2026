@@ -59109,3 +59109,16 @@
 1797519296	cmd	DaBot	53	40205	dungeon.are	standing	92	0	-	east		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
 1797519297	cmd	DaBot	53	40205	dungeon.are	standing	92	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
 1797519299	cmd	DaBot	53	40205	dungeon.are	standing	92	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Ishkar the Lantern-Eater! [-210] // Your backstab misses Ishkar the Lantern-Eater. [-0] // Your backstab <<< ERADICATES >>> Ishkar the Lantern-Eater! [-192]	-	-
+1797519392	got	DaBot	53	40205	dungeon.are	39832	a cuff of Breas	armor	53	28662612	autoloot	corpse of Ishkar the Lantern-Eater
+1797519392	coin	DaBot	53	40205	dungeon.are	+28660000	loot	autoloot	corpse of Ishkar the Lantern-Eater	15604048644
+1797519392	coin	DaBot	53	40205	dungeon.are	+2	loot	autoloot	corpse of Ishkar the Lantern-Eater	15604048646
+1797519392	coin	DaBot	53	40205	dungeon.are	+106	loot	(violence)	corpse of Ishkar the Lantern-Eater	15604048752
+1797519393	cmd	DaBot	53	40205	dungeon.are	standing	67	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 53 (9/20 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3523 experience, 16 quest points.	-	+
+1797519393	cmd	DaBot	53	40205	dungeon.are	standing	67	0	-	wear	'cuff breas'	You stop using a Grim armband. // You wear a cuff of Breas around your left wrist.	-	-
+1797519393	cmd	DaBot	53	40205	dungeon.are	standing	67	0	-	wear	'cuff breas'	You do not have that item.	-	-
+1797519394	cmd	DaBot	53	40205	dungeon.are	standing	67	0	-	kill	foe	The First Mate parries your attack. // Your stab ^^^ DESTROYS ^^^ The First Mate! [-83] // The First Mate parries your attack.	-	-
+1797519407	coin	DaBot	53	40205	dungeon.are	+2	loot	autoloot	corpse of The First Mate	15604048754
+1797519407	coin	DaBot	53	40205	dungeon.are	+98	loot	(violence)	corpse of The First Mate	15604048852
+1797519408	cmd	DaBot	53	40205	dungeon.are	standing	68	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 53 (10/20 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3623 experience, 16 quest points.	-	+
+1797519409	cmd	DaBot	53	40204	dungeon.are	standing	68	0	-	south		A rough-cut stair landing //   Rusty manacles hang from a ring in the wall above a pile of straw. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797519410	cmd	DaBot	53	40204	dungeon.are	standing	68	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< The Hired Assassin Guard! [-225] // Your backstab === OBLITERATES === The Hired Assassin Guard! [-138] // Your backstab <<< ERADICATES >>> The Hired Assassin Guard! [-180]	-	-

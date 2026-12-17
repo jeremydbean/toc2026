@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797519341
+LogO 1797519408
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 141735
+Plyd 141802
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 818 879 53
-MeleeRatio 1522 879
+SkillDamage 675 881 53
+MeleeRatio 1401 881
 Scro 22
 Room 39800
 Dungeon 93 1797519758 20804 307 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1442 1749 1547 1560 550 550
-NewGold 38
+HMV  1223 1773 1552 1560 550 550
+NewGold 2904
 NewPlat 15575
-NewCopp 2644
+NewCopp 2852
 NewSilv 60
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3267
+AchKills 3269
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -202,7 +202,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797519341
+LastOut  1797519408
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,7 +214,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1532
-Exp  143348
+Exp  143587
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -251,10 +251,10 @@ TutSchool 1
 Save  -6
 Alig  -1000
 Hit   28
-Dam   49
-ACs 30 30 30 30
+Dam   46
+ACs 12 12 12 12
 Attr 13 13 13 13 13 9
-AMod 3 10 10 15 13 0
+AMod 3 10 10 13 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -318,8 +318,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  37  55   4   2    2097152          0
-AffD 'sanctuary'  30  55   0   0        128          0
+AffD 'haste'  36  54   4   2    2097152          0
+AffD 'sanctuary'  30  54   0   0        128          0
 End
 
 #O
@@ -327,7 +327,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 62
+Cond 61
 Repd 5
 End
 
@@ -4586,7 +4586,7 @@ Name grim armband magic~
 ShD  a Grim armband~
 Desc A Grim armband lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  50
 Cost 27040200
 Cond 100
@@ -5610,6 +5610,27 @@ Cond 100
 Repd 0
 Val  53 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name cuff breas magic~
+ShD  a cuff of Breas~
+Desc A cuff of Breas lies here.~
+ExtF 64
+Wear 14
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+Affect -1 53 -1 -8 17 0 0
+Affect -1 53 -1 24 13 0 0
+ExDe cuff breas magic provenance~ a cuff of Breas, item level 53.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519392000.
+~
 End
 
 #STASH
