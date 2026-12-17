@@ -33519,3 +33519,12 @@
 1797534177	coin	DaBot	55	40108	dungeon.are	+44610000	loot	get	an iron-bound chest	20401559577
 1797534177	cmd	DaBot	55	40108	dungeon.are	standing	100	0	-	get	all chest	You get Nightbite, a dirk from an iron-bound chest. // Not an upgrade: -8% damage per round over Runereaver, a stiletto (+1 hidden). // You get 4461 gold coins from an iron-bound chest.	-	-
 1797534178	cmd	DaBot	55	40108	dungeon.are	standing	100	0	-	cast	'identify' 'nightbite dirk'	Identifying it awakens a hidden power: +3 damage roll. // Nightbite, a dirk // Rare Dagger                        Main hand	-	+
+1797534185	cmd	DaBot	55	40108	dungeon.are	standing	100	0	-	compare	'nightbite dirk'	A) Nightbite, a dirk -- Rare, item level 55 // B) Runereaver, a stiletto -- Rare, item level 55 (worn) //                        A            B	-	+
+1797534186	cmd	DaBot	55	40101	dungeon.are	standing	100	0	-	west		A cinder-strewn gallery //   Ash drifts down from cracks in the ceiling like grey snow.  Every so // often the floor trembles, and dust sifts down.	-	+
+1797534187	cmd	DaBot	55	40107	dungeon.are	standing	100	0	-	west		A ruined forge //   The stink of sulphur hangs heavy here.  Black glass crunches underfoot // where the rock once ran like water.	-	+
+1797534188	cmd	DaBot	55	40114	dungeon.are	standing	100	0	-	south		A hall of fused stone pillars //   Embers drift past on a hot wind from somewhere deeper.  The stone // underfoot is warm, and in places hot to the touch.	-	+
+1797534190	cmd	DaBot	55	40107	dungeon.are	standing	100	0	-	north		A ruined forge //   The stink of sulphur hangs heavy here.  Black glass crunches underfoot // where the rock once ran like water.	-	+
+1797534191	cmd	DaBot	55	40107	dungeon.are	standing	100	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797534193	cmd	DaBot	55	40114	dungeon.are	standing	100	0	-	south		A hall of fused stone pillars //   Embers drift past on a hot wind from somewhere deeper.  The stone // underfoot is warm, and in places hot to the touch.	-	+
+1797534195	cmd	DaBot	55	40114	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797534197	cmd	DaBot	55	40114	dungeon.are	standing	100	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Vargath the Venomous! [-226] // Your backstab *** DEVASTATES *** Vargath the Venomous! [-66] // Your backstab === OBLITERATES === Vargath the Venomous! [-123]	-	-
