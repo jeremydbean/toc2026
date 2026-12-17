@@ -33423,3 +33423,14 @@
 1797533883	coin	DaBot	55	40053	dungeon.are	+110	loot	(violence)	corpse of Bryndis the Unyielding	20356948058
 1797533883	cmd	DaBot	55	40053	dungeon.are	standing	99	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 55 (21/21 cleared), 110 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
 1797533884	cmd	DaBot	55	40060	dungeon.are	standing	99	0	-	down		Found for you: Superior gauntlets. // Not an upgrade: -6% damage per round over Ravengrip gloves. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797533886	cmd	DaBot	55	40060	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797533887	item	DaBot	55	40060	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=58 cond=100 inside=0	obj_update
+1797533887	item	DaBot	55	40060	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=44 cond=100 inside=0	obj_update
+1797533887	item	DaBot	55	40060	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797533887	cmd	DaBot	55	40070	dungeon.are	standing	99	0	-	east		A ruined forge //   Black glass crunches underfoot where the rock once ran like water.  The // stink of sulphur hangs heavy here.	-	+
+1797533888	cmd	DaBot	55	40070	dungeon.are	standing	99	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to the Great Red Dragon! [-284] // Your backstab >>> ANNIHILATES <<< the Great Red Dragon! [-221] // Your backstab does UNSPEAKABLE things to the Great Red Dragon! [-262]	-	-
+1797533898	coin	DaBot	55	40070	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	20356948060
+1797533898	coin	DaBot	55	40070	dungeon.are	+106	loot	(violence)	corpse of the Great Red Dragon	20356948166
+1797533898	cmd	DaBot	55	40070	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 55 (1/19 cleared), 110 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797533899	cmd	DaBot	55	40068	dungeon.are	standing	100	0	-	north		A cavern of ash //   A channel of molten rock glows sullen red along one wall.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797533901	cmd	DaBot	55	40068	dungeon.are	standing	100	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An Ash Wraith! [-225] // Your backstab does UNSPEAKABLE things to An Ash Wraith! [-302] // Your backstab does UNSPEAKABLE things to An Ash Wraith! [-255]	-	-
