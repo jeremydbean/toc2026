@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797530382
+LogO 1797530454
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 152776
+Plyd 152848
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 261 1000 55
-MeleeRatio 1971 1000
+SkillDamage 247 1000 55
+MeleeRatio 1987 1000
 Scro 22
 Room 39800
-Dungeon 100 1797531017 20804 986 817
+Dungeon 100 1797531017 20804 1008 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 17
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1892 1917 1612 1612 564 564
+HMV  1850 1917 1612 1612 564 564
 NewGold 8957
 NewPlat 19025
-NewCopp 3075
+NewCopp 3294
 NewSilv 67
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3682
+AchKills 3684
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797530382
+LastOut  1797530454
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -216,7 +216,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2239
+QuestPnts 2257
 Exp  187576
 Act  66812
 AfBy 2622080
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  41  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'  41  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -7440,6 +7440,57 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name plain band common~
+ShD  a Plain band~
+Desc A Plain band lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe plain band common provenance~ a Plain band, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Echoing Deep (run 100), 2026-12-17; serial 1797530435000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name fine circlet common~
+ShD  a Fine circlet~
+Desc A Fine circlet lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  19 19 19 19 0
+ExDe fine circlet common provenance~ a Fine circlet, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530447000.
+~
 End
 
 #STASH

@@ -32305,3 +32305,24 @@
 1797530337	cmd	DaBot	55	40049	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (10/21 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
 1797530338	cmd	DaBot	55	40052	dungeon.are	standing	100	0	-	east		A shaft going down //   The walls are scored with claw marks, some of them fresh.  The rock // sweats, and the air tastes of iron and earth.  A black shaft drops away	-	+
 1797530339	cmd	DaBot	55	40052	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Durnak Shield of the Deep! [-159] // Your backstab >>> ANNIHILATES <<< Durnak Shield of the Deep! [-212] // Your backstab misses Durnak Shield of the Deep. [-0]	-	-
+1797530435	got	DaBot	55	40052	dungeon.are	39833	a Plain band	armor	55	14872110	autoloot	corpse of Durnak Shield of the Deep
+1797530435	coin	DaBot	55	40052	dungeon.are	+1	loot	autoloot	corpse of Durnak Shield of the Deep	19114579776
+1797530435	coin	DaBot	55	40052	dungeon.are	+110	loot	(violence)	corpse of Durnak Shield of the Deep	19114579886
+1797530436	cmd	DaBot	55	40052	dungeon.are	standing	95	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 55 (11/21 cleared), 110 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 34 quest points.	-	+
+1797530437	cmd	DaBot	55	40060	dungeon.are	standing	95	0	-	down		Found for you: Grim gauntlets of the Hawk. // Not an upgrade: -4% damage per round over Ravengrip gloves. // Found for you: Frayed armguards.	-	+
+1797530438	cmd	DaBot	55	40060	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797530440	cmd	DaBot	55	40061	dungeon.are	standing	95	0	-	east		A sloping shaft of loose scree //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
+1797530441	cmd	DaBot	55	40060	dungeon.are	standing	95	0	-	west		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.  The way you came in is a slope of loose	-	+
+1797530442	cmd	DaBot	55	40060	dungeon.are	standing	95	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797530445	cmd	DaBot	55	40061	dungeon.are	standing	95	0	-	east		A sloping shaft of loose scree //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
+1797530446	cmd	DaBot	55	40061	dungeon.are	standing	95	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797530447	got	DaBot	55	40061	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a champion goblin captain
+1797530447	got	DaBot	55	40061	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a champion goblin captain
+1797530447	got	DaBot	55	40061	dungeon.are	39824	a Fine circlet	armor	55	14872110	autoloot	corpse of a champion goblin captain
+1797530447	coin	DaBot	55	40061	dungeon.are	+2	loot	autoloot	corpse of a champion goblin captain	19114579888
+1797530447	coin	DaBot	55	40061	dungeon.are	+106	loot	backstab	corpse of a champion goblin captain	19114579994
+1797530447	cmd	DaBot	55	40061	dungeon.are	standing	95	2	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a champion goblin captain instantly!  *FATALITY* // Found for you: a Fine circlet. // Not an upgrade: -9% damage per round over the Oathbound helm.	-	+
+1797530450	item	DaBot	55	40061	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797530450	cmd	DaBot	55	40061	dungeon.are	fighting	96	0	fight	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797530454	item	DaBot	55	40061	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797530454	item	DaBot	55	40061	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
