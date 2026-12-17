@@ -37616,3 +37616,10 @@
 1797546494	cmd	DaBot	55	40160	dungeon.are	standing	85	12	-	dungeon	start	Found for you: a Battleworn bracer. // About the same as a Keen bracer. // Hollis Vane unlocks the grille.  "Halls of the Iron Oath," he says.	-	+
 1797546497	cmd	DaBot	55	40160	dungeon.are	standing	85	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797546499	cmd	DaBot	55	40161	dungeon.are	standing	85	0	-	north		A Healing Room //   Coal dust lies thick on every ledge, printed with heavy boots.  Statues // of bearded smiths stand guard in alcoves, hammers raised.  This is a	-	+
+1797546500	cmd	DaBot	55	40162	dungeon.are	standing	85	0	-	west		A narrow ore chute //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1797546502	cmd	DaBot	55	40162	dungeon.are	standing	85	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-341] // Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-416] // Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-283]	-	-
+1797546512	coin	DaBot	55	40162	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	25255963172
+1797546512	coin	DaBot	55	40162	dungeon.are	+110	loot	(violence)	corpse of A Dwarven Miner	25255963282
+1797546512	cmd	DaBot	55	40162	dungeon.are	standing	87	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 55 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797546513	cmd	DaBot	55	40163	dungeon.are	standing	87	0	-	south		A cart-track tunnel //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797546514	cmd	DaBot	55	40163	dungeon.are	standing	87	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Soot Gargoyle! [-212] // Your backstab does UNSPEAKABLE things to A Soot Gargoyle! [-251] // Your backstab <<< ERADICATES >>> A Soot Gargoyle! [-161]	-	-
