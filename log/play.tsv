@@ -35010,3 +35010,39 @@
 1797538016	cmd	DaBot	55	4507	dresden_xmas.are	standing	95	0	-	walkto	stout	You set off for Stout the Fence (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797538018	cmd	DaBot	55	4521	dresden_xmas.are	standing	95	0	-	practice		parry              100%  lore               100%   // You have 89 practice sessions left.	-	-
 1797538020	cmd	DaBot	55	4521	dresden_xmas.are	standing	95	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797538027	cmd	DaBot	55	4532	dresden_xmas.are	standing	95	0	-	practice		fatality           100%  stealth            100%  dual wield         100%   // track              100%   // You have 89 practice sessions left.	-	-
+1797538029	cmd	DaBot	55	4532	dresden_xmas.are	standing	95	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797538032	cmd	DaBot	55	4519	dresden_xmas.are	standing	95	0	-	practice		hide               100%  sneak              100%  listen at door     100%   // You have 89 practice sessions left.	-	-
+1797538034	cmd	DaBot	55	4519	dresden_xmas.are	standing	95	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797538047	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice		identify           100%  infravision        100%  ventriloquate      100%   // psionic armor        1%  enervate             1%  telekinesis          1%   // torment              1%  axe                100%  dagger             100%  	-	+
+1797538048	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538049	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538050	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538051	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538052	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538053	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538054	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538055	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538056	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538057	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538058	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538059	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538060	cmd	DaBot	55	2405	dresden_xmas.are	standing	95	0	-	practice	'telekinesis'	But there is no one here to teach you!	-	-
+1797538061	area	DaBot	55	7599	astral.are	dresden_xmas.are	astral.are	62	goto
+1797538061	cmd	DaBot	55	7599	astral.are	standing	95	16	-	goto	salir	Study of the Sage //   This chamber is devoid of all things material.  Floating above you is the // master of the temple, Salir.  He looks down on you as you enter and says,	-	+
+1797538061	cmd	DaBot	55	7599	astral.are	standing	95	0	-	practice	'telekinesis'	You can't practice that.	-	-
+1797538063	area	DaBot	55	4207	dresden_xmas.are	astral.are	dresden_xmas.are	2	recall
+1797538063	cmd	DaBot	55	4207	dresden_xmas.are	standing	95	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797538067	cmd	DaBot	55	4202	dresden_xmas.are	standing	95	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797538069	cmd	DaBot	55	4201	dresden_xmas.are	standing	95	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797538070	cmd	DaBot	55	2427	dresden_xmas.are	standing	95	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797538072	cmd	DaBot	55	2404	dresden_xmas.are	standing	95	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797538073	cmd	DaBot	55	2401	dresden_xmas.are	standing	95	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797538074	cmd	DaBot	55	4649	dresden_xmas.are	standing	95	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797538076	area	DaBot	55	39800	dungeon.are	dresden_xmas.are	dungeon.are	13	east
+1797538076	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797538078	area	DaBot	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	west
+1797538078	cmd	DaBot	55	4649	dresden_xmas.are	standing	96	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797538079	cmd	DaBot	55	2401	dresden_xmas.are	standing	96	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797538080	cmd	DaBot	55	2402	dresden_xmas.are	standing	96	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797538082	cmd	DaBot	55	2415	dresden_xmas.are	standing	96	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
