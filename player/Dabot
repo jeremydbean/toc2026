@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797465786
+LogO 1797465827
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 22
 Tru  70
-Plyd 88329
+Plyd 88370
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 228 246 22
-MeleeRatio 1150 246
+SkillDamage 225 247 22
+MeleeRatio 1103 247
 Scro 22
 Room 39800
 Dungeon 80 1797466195 20803 1600 817
-DRenown 735 735 0 20804 0 20803 7 0 0 20804 2972 8 7 5 0 1 4 0 2 35 12 11 4 4 -
+DRenown 735 735 0 20804 0 20803 7 0 0 20804 2972 8 7 5 0 1 4 0 2 35 15 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  399 489 553 712 333 333
+HMV  382 489 555 712 333 333
 NewGold 56
 NewPlat 12669
-NewCopp 1686
+NewCopp 1816
 NewSilv 84
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2592
+AchKills 2595
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797465786
+LastOut  1797465827
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -206,7 +206,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2314
-Exp  51600
+Exp  52179
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -313,12 +313,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  22   1   0   0          0          0
-AffD 'poison'  22   1   0   0          0          0
-AffD 'curse'  17  26   2  24       1024          0
-AffD 'curse'  15  26  -2  18       1024          0
-AffD 'sanctuary'  13  59   0   0        128          0
-AffD 'haste'   9  59   3   2    2097152          0
+AffD 'poison'  22   0   0   0          0          0
+AffD 'poison'  22   0   0   0          0          0
+AffD 'curse'  17  25   2  24       1024          0
+AffD 'curse'  15  25  -2  18       1024          0
+AffD 'sanctuary'  13  58   0   0        128          0
+AffD 'haste'   9  58   3   2    2097152          0
 End
 
 #O
@@ -3821,7 +3821,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 67 0 0
+Val  0 0 66 0 0
 End
 
 #O
@@ -5934,6 +5934,43 @@ Cond 100
 Repd 0
 Val  22 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sound armguards common~
+ShD  Sound armguards~
+Desc Sound armguards lie here.~
+Wear -1
+Lev  22
+Cost 224576
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe sound armguards common provenance~ Sound armguards, item level 22.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of The Overgrown Ziggurat (run 80), 2026-12-17; serial 1797465822000.
+~
+End
+
+#O
+Vnum 39911
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
 End
 
 #STASH
