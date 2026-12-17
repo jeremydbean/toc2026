@@ -57515,3 +57515,19 @@
 1797512011	cmd	DaBot	51	40020	dungeon.are	standing	97	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 51 (5/20 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 500 experience, 0 quest points.	-	+
 1797512012	cmd	DaBot	51	40022	dungeon.are	standing	97	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. [-4] // A stair going down	-	+
 1797512013	cmd	DaBot	51	40022	dungeon.are	standing	97	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Garrick the Wrathful! [-220] // Your backstab does UNSPEAKABLE things to Garrick the Wrathful! [-254] // Your backstab <<< ERADICATES >>> Garrick the Wrathful! [-169]	-	-
+1797512136	got	DaBot	51	40022	dungeon.are	39826	Keen boots	armor	51	27581004	autoloot	corpse of Garrick the Wrathful
+1797512136	got	DaBot	51	40022	dungeon.are	39965	a perfect diamond	treasure	30	2755080	autoloot	corpse of Garrick the Wrathful
+1797512136	coin	DaBot	51	40022	dungeon.are	+1	loot	autoloot	corpse of Garrick the Wrathful	13870926984
+1797512136	coin	DaBot	51	40022	dungeon.are	+102	loot	(violence)	corpse of Garrick the Wrathful	13870927086
+1797512137	cmd	DaBot	51	40022	dungeon.are	standing	96	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 51 (6/20 cleared), 117 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 817 experience, 16 quest points.	-	+
+1797512138	cmd	DaBot	51	40030	dungeon.are	standing	96	0	-	down		Found for you: a Sound dagger. // Not an upgrade: -9% damage per round over Hollowbite, a stiletto. // Found for you: Vambraces of the Ashen Wall.	-	+
+1797512139	cmd	DaBot	51	40030	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797512140	cmd	DaBot	51	40032	dungeon.are	standing	96	0	-	east		A cooling lava tube //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.	-	+
+1797512142	cmd	DaBot	51	40032	dungeon.are	standing	96	0	-	backstab	foe	Your backstab *** DEVASTATES *** An Ember Drake! [-78] // Your backstab ^^^ DESTROYS ^^^ An Ember Drake! [-112] // Your backstab === OBLITERATES === An Ember Drake! [-134]	-	-
+1797512151	got	DaBot	51	40032	dungeon.are	39913	a clear emerald	treasure	18	367488	autoloot	corpse of An Ember Drake
+1797512151	got	DaBot	51	40032	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of An Ember Drake
+1797512151	coin	DaBot	51	40032	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	13870927088
+1797512151	coin	DaBot	51	40032	dungeon.are	+94	loot	(violence)	corpse of An Ember Drake	13870927182
+1797512152	cmd	DaBot	51	40032	dungeon.are	standing	96	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 51 (1/22 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 917 experience, 16 quest points.	-	+
+1797512153	cmd	DaBot	51	40036	dungeon.are	standing	96	0	-	east		A sulphur-choked passage //   Ash drifts down from cracks in the ceiling like grey snow.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797512154	cmd	DaBot	51	40036	dungeon.are	standing	96	0	-	backstab	foe	Your backstab misses the hellhound. [-0] // Your backstab ^^^ DESTROYS ^^^ the hellhound! [-83] // Your backstab MANGLES the hellhound! [-56]	-	-
