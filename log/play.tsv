@@ -58081,3 +58081,30 @@
 1797514857	coin	DaBot	51	40194	dungeon.are	+94	loot	(violence)	corpse of A Dwarven Miner	14512590098
 1797514858	cmd	DaBot	51	40194	dungeon.are	standing	72	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 51 (4/21 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1137 experience, 16 quest points.	-	+
 1797514859	cmd	DaBot	51	40194	dungeon.are	standing	72	0	-	cast	'identify' 'mireguard vambraces'	Identifying it awakens a hidden power: +1 dexterity. // Mireguard vambraces // Rare Armor                              Arms	-	+
+1797514866	cmd	DaBot	51	40194	dungeon.are	standing	72	0	-	compare	'mireguard vambraces'	A) Mireguard vambraces -- Rare, item level 51 // B) sleeves of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797514866	cmd	DaBot	51	40215	dungeon.are	standing	72	0	-	north		A sunken mushroom grove //   Old mining timbers have rotted to sponge, bearded with grey mould.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797514867	cmd	DaBot	51	40215	dungeon.are	standing	72	0	-	kill	foe	A Dwarven Miner dodges your attack. // Your stab grazes A Dwarven Miner. [-8] // Your stab DISMEMBERS A Dwarven Miner! [-48]	-	+
+1797514890	got	DaBot	51	40215	dungeon.are	39834	a Plain pendant	armor	51	13790502	autoloot	corpse of A Dwarven Miner
+1797514890	coin	DaBot	51	40215	dungeon.are	+68000000	loot	autoloot	corpse of A Dwarven Miner	14580590098
+1797514890	coin	DaBot	51	40215	dungeon.are	+2500	loot	autoloot	corpse of A Dwarven Miner	14580592598
+1797514890	coin	DaBot	51	40215	dungeon.are	+12	loot	autoloot	corpse of A Dwarven Miner	14580592610
+1797514890	coin	DaBot	51	40215	dungeon.are	+950000	loot	autoloot	corpse of A Dwarven Miner	14581542610
+1797514890	coin	DaBot	51	40215	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	14581542712
+1797514891	cmd	DaBot	51	40215	dungeon.are	standing	68	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 51 (5/21 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1269 experience, 16 quest points.	-	+
+1797514892	cmd	DaBot	51	40215	dungeon.are	standing	68	0	-	unlock	east	*Click*	-	-
+1797514892	cmd	DaBot	51	40215	dungeon.are	standing	68	0	-	open	east	Ok.	-	-
+1797514892	cmd	DaBot	51	40216	dungeon.are	standing	68	0	-	east		A sealed spore cellar //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Pale threads of fungus web the walls and creak softly when touched.  An	-	+
+1797514894	cmd	DaBot	51	40216	dungeon.are	standing	68	0	-	unlock	chest	*Click*	-	-
+1797514894	cmd	DaBot	51	40216	dungeon.are	standing	68	0	-	open	chest	Ok.	-	-
+1797514894	got	DaBot	51	40216	dungeon.are	39823	a Keen hauberk of the Fox	armor	51	27581004	get	an iron-bound chest
+1797514894	coin	DaBot	51	40216	dungeon.are	+41370000	loot	get	an iron-bound chest	14622912712
+1797514894	cmd	DaBot	51	40216	dungeon.are	standing	68	0	-	get	all chest	You get a Keen hauberk of the Fox from an iron-bound chest. // Not an upgrade: -6% damage per round over Doomshroud of Valhalla. // You get 4137 gold coins from an iron-bound chest.	-	-
+1797514895	cmd	DaBot	51	40215	dungeon.are	standing	68	0	-	west		A sunken mushroom grove //   Old mining timbers have rotted to sponge, bearded with grey mould.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797514897	cmd	DaBot	51	40214	dungeon.are	standing	68	0	-	west		A forest of pale stalks //   A bone pokes out of a mound of fungus, half eaten away by the growth.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797514898	cmd	DaBot	51	40214	dungeon.are	standing	68	0	-	backstab	foe	Your backstab === OBLITERATES === a giant spider! [-136] // Your backstab >>> ANNIHILATES <<< a giant spider! [-217] // Your backstab does UNSPEAKABLE things to a giant spider! [-256]	-	-
+1797514911	coin	DaBot	51	40214	dungeon.are	+2	loot	autoloot	corpse of a giant spider	14622912714
+1797514911	coin	DaBot	51	40214	dungeon.are	+100	loot	(violence)	corpse of a giant spider	14622912814
+1797514912	cmd	DaBot	51	40214	dungeon.are	standing	66	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 51 (6/21 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1383 experience, 16 quest points.	-	+
+1797514913	cmd	DaBot	51	40213	dungeon.are	standing	66	0	-	south		A grotto of giant toadstools //   Puffballs the size of barrels lean against each other, ready to burst. // The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797514914	cmd	DaBot	51	40212	dungeon.are	standing	66	0	-	west		A sunken mushroom grove //   Puffballs the size of barrels lean against each other, ready to burst. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797514916	cmd	DaBot	51	40212	dungeon.are	standing	66	0	-	kill	foe	Your stab mauls A Dwarven Miner. [-21] // Your stab *** DEVASTATES *** A Dwarven Miner! [-64] // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! [-98]	-	-
