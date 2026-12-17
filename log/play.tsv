@@ -33434,3 +33434,16 @@
 1797533898	cmd	DaBot	55	40070	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 55 (1/19 cleared), 110 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1797533899	cmd	DaBot	55	40068	dungeon.are	standing	100	0	-	north		A cavern of ash //   A channel of molten rock glows sullen red along one wall.  The walls are // streaked with soot in the shape of reaching hands.	-	+
 1797533901	cmd	DaBot	55	40068	dungeon.are	standing	100	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An Ash Wraith! [-225] // Your backstab does UNSPEAKABLE things to An Ash Wraith! [-302] // Your backstab does UNSPEAKABLE things to An Ash Wraith! [-255]	-	-
+1797533910	got	DaBot	55	40068	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of An Ash Wraith
+1797533910	coin	DaBot	55	40068	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	20356948168
+1797533910	coin	DaBot	55	40068	dungeon.are	+102	loot	(violence)	corpse of An Ash Wraith	20356948270
+1797533910	cmd	DaBot	55	40068	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 55 (2/19 cleared), 110 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797533911	cmd	DaBot	55	40061	dungeon.are	standing	100	0	-	west		A Healing Room //   The walls are streaked with soot in the shape of reaching hands.  The // stink of sulphur hangs heavy here.  This is a healing room.  Nothing is	-	+
+1797533913	cmd	DaBot	55	40074	dungeon.are	standing	100	0	-	north		A cooling lava tube //   Ash drifts down from cracks in the ceiling like grey snow.  Red light // pulses dimly through cracks in the rock.	-	+
+1797533914	cmd	DaBot	55	40074	dungeon.are	standing	100	1	-	kill	foe	The Great Red Dragon dodges your attack. // The Great Red Dragon parries your attack. // The Great Red Dragon parries your attack.	-	+
+1797533934	coin	DaBot	55	40074	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	20356948272
+1797533934	coin	DaBot	55	40074	dungeon.are	+108	loot	(violence)	corpse of the Great Red Dragon	20356948380
+1797533934	cmd	DaBot	55	40074	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 55 (3/19 cleared), 110 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797533935	cmd	DaBot	55	40076	dungeon.are	standing	100	0	-	north		A chamber of cracked basalt //   A channel of molten rock glows sullen red along one wall.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797533936	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=36 mobs_fought=31 secs=900
+1797533937	cmd	DaBot	55	40076	dungeon.are	standing	100	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Lava Horror! [-260] // Your backstab === OBLITERATES === A Lava Horror! [-129] // Your backstab does UNSPEAKABLE things to A Lava Horror! [-273]	-	-
