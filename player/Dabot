@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797478322
+LogO 1797478334
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 100716
+Plyd 100728
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -82,7 +82,7 @@ MeleeRatio 1595 602
 Scro 22
 Room 39800
 Dungeon 88 1797479157 20803 1600 817
-DRenown 962 962 0 20804 137 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+DRenown 966 966 0 20804 141 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1014 1696 335 1389 501 508
+HMV  1033 1696 338 1389 508 508
 NewGold 244
 NewPlat 13019
-NewCopp 1409
+NewCopp 1502
 NewSilv 282
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2978
+AchKills 2979
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -190,7 +190,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 44
-AchCount dungeon-floors 100
+AchCount dungeon-floors 101
 AchCount dungeon-bosses 44
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797478322
+LastOut  1797478334
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,7 +212,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5608
+QuestPnts 5735
 Exp  108320
 Act  66812
 AfBy 2097792
@@ -317,13 +317,13 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  44   5   4  19          0          0
-AffD 'giant strength'  45   5   3   1          0          0
-AffD 'luck'  45  15   9  26          0          0
-AffD 'haste'  35  55   3   2    2097152          0
-AffD 'bless'  35   4  -5  24          0          0
-AffD 'bless'  36   4   5  18          0          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'giant strength'  44   4   4  19          0          0
+AffD 'giant strength'  44   4   3   1          0          0
+AffD 'luck'  45  14   9  26          0          0
+AffD 'haste'  35  59   3   2    2097152          0
+AffD 'bless'  35   3  -5  24          0          0
+AffD 'bless'  36   3   5  18          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -4637,6 +4637,36 @@ Nest 0
 Wear -1
 Lev  36
 Cost 3857112
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39825
+Nest 0
+Name superior legguards magic~
+ShD  Superior legguards~
+Desc Superior legguards lie here.~
+ExtF 64
+Wear -1
+Lev  47
+Cost 1438764
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe superior legguards magic provenance~ Superior legguards, item level 47.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Cinder Halls (run 88), 2026-12-17; serial 1797478322000.
+~
+End
+
+#O
+Vnum 39914
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
 Cond 100
 Repd 0
 End
