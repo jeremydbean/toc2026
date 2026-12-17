@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797478140
+LogO 1797478218
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 46
 Tru  70
-Plyd 100534
+Plyd 100612
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 461 597 46
-MeleeRatio 1583 597
+SkillDamage 304 601 46
+MeleeRatio 1611 601
 Scro 22
 Room 39800
 Dungeon 88 1797479157 20803 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1040 1683 329 1361 501 501
+HMV  1004 1683 332 1361 501 501
 NewGold 244
 NewPlat 13019
-NewCopp 1045
+NewCopp 1409
 NewSilv 282
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2974
+AchKills 2978
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797478140
+LastOut  1797478218
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5608
-Exp  107421
+Exp  107967
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -249,9 +249,9 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -9
 Alig  -1000
-Hit   37
-Dam   41
-ACs 70 70 70 70
+Hit   35
+Dam   44
+ACs 63 63 63 63
 Attr 13 13 13 13 13 9
 AMod 4 10 11 10 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -317,13 +317,13 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  45   7   4  19          0          0
-AffD 'giant strength'  46   7   3   1          0          0
-AffD 'luck'  45  17   9  26          0          0
-AffD 'haste'  35  57   3   2    2097152          0
-AffD 'bless'  35   6  -5  24          0          0
-AffD 'bless'  36   6   5  18          0          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'giant strength'  44   6   4  19          0          0
+AffD 'giant strength'  45   6   3   1          0          0
+AffD 'luck'  45  16   9  26          0          0
+AffD 'haste'  35  56   3   2    2097152          0
+AffD 'bless'  35   5  -5  24          0          0
+AffD 'bless'  36   5   5  18          0          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -440,7 +440,7 @@ Name starless gauntlets set epic~
 ShD  the Starless gauntlets~
 Desc The Starless gauntlets lie here.~
 ExtF 192
-Wear 9
+Wear -1
 Lev  30
 Cost 2755080
 Cond 100
@@ -4541,6 +4541,104 @@ ExDe sound greaves common provenance~ Sound greaves, item level 46.
 Quality: common; made for a thief.
 Found by DaBot on floor 1 of The Cinder Halls (run 88), 2026-12-17; serial 1797478055000.
 ~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name moth-eaten armband junk~
+ShD  a Moth-eaten armband~
+Desc A Moth-eaten armband lies here.~
+Wear -1
+Lev  46
+Cost 704076
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe moth-eaten armband junk provenance~ a Moth-eaten armband, item level 46.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of The Cinder Halls (run 88), 2026-12-17; serial 1797478154000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  46
+Cost 352038
+Cond 100
+Repd 0
+Val  46 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name ravengrip gloves rare~
+ShD  Ravengrip gloves~
+Desc Ravengrip gloves lie here.~
+ExtF 64
+Wear 9
+Lev  46
+Cost 2816304
+Cond 100
+Repd 0
+AffD 'socket' 302 -1 1 0 0 0
+Affect -1 46 -1 -9 17 0 0
+Affect -1 46 -1 4 19 0 0
+Affect -1 46 -1 4 19 0 0
+ExDe ravengrip gloves rare provenance~ Ravengrip gloves, item level 46.
+Quality: rare; made for a thief.
+Found by DaBot on floor 1 of The Cinder Halls (run 88), 2026-12-17; serial 1797478181000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sound circlet common~
+ShD  a Sound circlet~
+Desc A Sound circlet lies here.~
+Wear -1
+Lev  46
+Cost 704076
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe sound circlet common provenance~ a Sound circlet, item level 46.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Cinder Halls (run 88), 2026-12-17; serial 1797478196000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  46
+Cost 352038
+Cond 100
+Repd 0
+Val  46 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39916
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
+Cond 100
+Repd 0
 End
 
 #STASH
