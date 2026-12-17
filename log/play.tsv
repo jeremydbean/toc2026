@@ -33382,3 +33382,19 @@
 1797533692	cmd	DaBot	55	40045	dungeon.are	standing	100	0	-	west		A cinder-strewn gallery //   Embers drift past on a hot wind from somewhere deeper.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
 1797533693	cmd	DaBot	55	40046	dungeon.are	standing	100	0	-	west		A cinder-strewn gallery //   Red light pulses dimly through cracks in the rock.  Old chains hang from // the walls, their links fused together by heat.	-	+
 1797533695	cmd	DaBot	55	40046	dungeon.are	standing	100	1	-	kill	foe	Your stab misses An Ember Drake. [-0] // An Ember Drake dodges your attack. // An Ember Drake dodges your attack.	-	+
+1797533715	coin	DaBot	55	40046	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	20356947309
+1797533715	coin	DaBot	55	40046	dungeon.are	+106	loot	(violence)	corpse of An Ember Drake	20356947415
+1797533715	cmd	DaBot	55	40046	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 55 (15/21 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797533716	cmd	DaBot	55	40047	dungeon.are	standing	100	0	-	west		A scorched tunnel //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797533717	cmd	DaBot	55	40047	dungeon.are	standing	100	1	-	kill	foe	Your stab <<< ERADICATES >>> A Lava Horror! [-172] // A Lava Horror dodges your attack. // A Lava Horror dodges your attack.	-	-
+1797533730	got	DaBot	55	40047	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of A Lava Horror
+1797533730	coin	DaBot	55	40047	dungeon.are	+2	loot	autoloot	corpse of A Lava Horror	20356947417
+1797533730	coin	DaBot	55	40047	dungeon.are	+108	loot	(violence)	corpse of A Lava Horror	20356947525
+1797533730	cmd	DaBot	55	40047	dungeon.are	standing	99	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 55 (16/21 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797533731	cmd	DaBot	55	40048	dungeon.are	standing	99	0	-	west		A hall of black glass //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797533733	cmd	DaBot	55	40048	dungeon.are	standing	99	0	-	kill	foe	A Scorched Giant parries your attack. // A Scorched Giant dodges your attack. // Your stab <<< ERADICATES >>> A Scorched Giant! [-182]	-	-
+1797533745	coin	DaBot	55	40048	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	20356947527
+1797533745	coin	DaBot	55	40048	dungeon.are	+102	loot	(violence)	corpse of A Scorched Giant	20356947629
+1797533745	cmd	DaBot	55	40048	dungeon.are	standing	99	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 55 (17/21 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797533746	cmd	DaBot	55	40049	dungeon.are	standing	99	0	-	west		A hall of black glass //   A channel of molten rock glows sullen red along one wall.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797533748	cmd	DaBot	55	40049	dungeon.are	standing	99	1	-	kill	foe	Your stab <<< ERADICATES >>> the Great Red Dragon! [-154] // Your stab ^^^ DESTROYS ^^^ the Great Red Dragon! [-115] // The Great Red Dragon dodges your attack.	-	+
