@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797539090
+LogO 1797539156
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 161266
+Plyd 161332
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 798 1000 55
-MeleeRatio 1870 1000
+SkillDamage 526 1000 55
+MeleeRatio 1447 1000
 Scro 22
 Room 39800
 Dungeon 105 1797539348 20804 1461 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1181 1933 1612 1612 564 564
-NewGold 14962
+HMV  1702 1933 1612 1612 564 564
+NewGold 28345
 NewPlat 21527
-NewCopp 3995
+NewCopp 4429
 NewSilv 57
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3991
+AchKills 3995
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797539090
+LastOut  1797539156
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,9 +321,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  53   1 -65  17          0          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'haste'  20  56   3   2    2097152          0
+AffD 'stone skin'  53   0 -65  17          0          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'  19  55   3   2    2097152          0
 End
 
 #O
@@ -8593,19 +8593,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -8997,21 +8984,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39833
 Nest 0
 Name rusted signet junk~
@@ -9026,6 +8998,66 @@ Val  11 11 11 11 0
 ExDe rusted signet junk provenance~ a Rusted signet, item level 55.
 Quality: junk; made for a cleric.
 Found by DaBot on floor 4 of The Hollow Deeps (run 105), 2026-12-17; serial 1797539019000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name duskbrace armguards rare~
+ShD  Duskbrace armguards~
+Desc Duskbrace armguards lie here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 59488440
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 55 -1 3 19 0 0
+Affect -1 55 -1 2 18 0 0
+Affect -1 55 -1 3 18 0 0
+ExDe duskbrace armguards rare provenance~ Duskbrace armguards, item level 55.
+Quality: rare; made for a thief.
+Found by DaBot on floor 4 of The Hollow Deeps (run 105), 2026-12-17; serial 1797539091000.
+~
+End
+
+#O
+Vnum 39906
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39927
+Nest 0
+Wear -1
+Lev  42
+Cost 5142816
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39833
+Nest 0
+Name moth-eaten band junk~
+ShD  a Moth-eaten band~
+Desc A Moth-eaten band lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe moth-eaten band junk provenance~ a Moth-eaten band, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 4 of The Hollow Deeps (run 105), 2026-12-17; serial 1797538858000.
 ~
 End
 
