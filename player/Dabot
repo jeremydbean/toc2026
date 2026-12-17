@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797522132
+LogO 1797522186
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 144526
+Plyd 144580
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 179 972 53
-MeleeRatio 2052 972
+SkillDamage 448 974 53
+MeleeRatio 2052 974
 Scro 22
 Room 39800
 Dungeon 95 1797523332 20804 485 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1402 1830 1549 1558 550 550
+HMV  1505 1830 1552 1558 550 550
 NewGold 49
 NewPlat 16390
-NewCopp 57
+NewCopp 365
 NewSilv 58
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3364
+AchKills 3367
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797522132
+LastOut  1797522186
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1738
-Exp  157984
+Exp  158336
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -251,8 +251,8 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -6
 Alig  -1000
-Hit   33
-Dam   65
+Hit   26
+Dam   61
 ACs 11 11 11 11
 Attr 13 13 13 13 13 9
 AMod 3 10 10 12 13 0
@@ -319,10 +319,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52   0   4  19          0          0
-AffD 'bless'  53   0   7  18          0          0
-AffD 'haste'  26  50   4   2    2097152          0
-AffD 'sanctuary'  21  50   0   0        128          0
+AffD 'haste'  26  59   4   2    2097152          0
+AffD 'sanctuary'  21  59   0   0        128          0
 End
 
 #O
@@ -6022,6 +6020,36 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
