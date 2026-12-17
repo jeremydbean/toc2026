@@ -30145,3 +30145,12 @@
 1797469896	cmd	DaBot	29	40099	dungeon.are	standing	53	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797469898	cmd	DaBot	29	40106	dungeon.are	standing	86	0	-	north		A glittering crystal pocket //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.	-	+
 1797469899	cmd	DaBot	29	40106	dungeon.are	standing	86	0	-	south		A swamp troll lunges into your path before you can get away! // You parry A swamp troll's attack.	-	-
+1797469923	level	DaBot	30	40106	dungeon.are	29	30	T	1	69081	517	(violence)
+1797469923	coin	DaBot	30	40106	dungeon.are	+1000000	loot	autoloot	corpse of A swamp troll	12695317850
+1797469923	coin	DaBot	30	40106	dungeon.are	+8000	loot	autoloot	corpse of A swamp troll	12695325850
+1797469923	coin	DaBot	30	40106	dungeon.are	+82	loot	autoloot	corpse of A swamp troll	12695325932
+1797469923	coin	DaBot	30	40106	dungeon.are	+370000	loot	autoloot	corpse of A swamp troll	12695695932
+1797469923	coin	DaBot	30	40106	dungeon.are	+54	loot	(violence)	corpse of A swamp troll	12695695986
+1797469923	cmd	DaBot	30	40106	dungeon.are	standing	83	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 29 (8/20 cleared), 88 min left. // Below waits Old Mother Skarr the Blind Matriarch: Fire Enchanted. // This run: +3.2 levels (cap 0), 7369 experience, 352 quest points.	-	+
+1797469924	cmd	DaBot	30	40106	dungeon.are	standing	83	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797469924	cmd	DaBot	30	40106	dungeon.are	standing	83	0	-	backstab	foe	Your backstab *** DEVASTATES *** The cave fisher! [-75] // Your backstab grazes The cave fisher. [-8] // Your backstab maims The cave fisher! [-36]	-	-
