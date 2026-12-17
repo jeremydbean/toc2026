@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797471211
+LogO 1797471262
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 93754
+Plyd 93805
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  572 710 31 1011 410 410
-NewGold 437
-NewPlat 12717
-NewCopp 2844
-NewSilv 627
+HMV  710 710 1011 1011 410 410
+NewGold 72
+NewPlat 12736
+NewCopp 38
+NewSilv 62
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797471211
+LastOut  1797471262
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -238,16 +238,16 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 361
 Trai 48
 Tutorial 1 2025279
 TutSchool 1
 Save  -3
 Alig  -1000
-Hit   15
-Dam   18
-ACs 59 59 59 59
+Hit   18
+Dam   19
+ACs 61 61 61 61
 Attr 13 13 13 13 13 9
 AMod 1 10 11 9 11 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -318,9 +318,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  31  27   9  26          0          0
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'haste'   0  54   3   2    2097152          0
+AffD 'luck'  31  26   9  26          0          0
+AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'haste'   0  53   3   2    2097152          0
 End
 
 #O
@@ -462,14 +462,14 @@ Name deepdelvers girdle set legendary~
 ShD  the Deepdelver's girdle~
 Desc The Deepdelver's girdle lies here.~
 ExtF 192
-Wear -1
+Wear 13
 Lev  32
 Cost 2938752
 Cond 100
 Repd 0
+AffD 'socket' 0 -1 0 0 0 0
 AffD 'set bonus' 3 -1 0 0 0 0
 Affect -1 32 -1 4 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 32 -1 0 0 512 0
 Affect -1 32 -1 1 19 0 0
 ExDe deepdelvers girdle set legendary provenance~ the Deepdelver's girdle, item level 32.
@@ -1138,7 +1138,7 @@ Name wrathcinch girdle rare~
 ShD  Wrathcinch, a girdle~
 Desc Wrathcinch, a girdle lies here.~
 ExtF 64
-Wear 13
+Wear -1
 Lev  6
 Cost 2448
 Cond 97
@@ -3458,25 +3458,6 @@ ExDe sleeves hawk magic provenance~ sleeves of the Hawk, item level 29.
 End
 
 #O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine sash common provenance~ a Fine sash, item level 30.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470160000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -3492,42 +3473,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name cracked hauberk junk~
-ShD  a Cracked hauberk~
-Desc A Cracked hauberk lies here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe cracked hauberk junk provenance~ a Cracked hauberk, item level 30.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470172000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name battleworn girdle junk~
-ShD  a Battleworn girdle~
-Desc A Battleworn girdle lies here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn girdle junk provenance~ a Battleworn girdle, item level 30.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470211000.
-~
 End
 
 #O
@@ -3543,43 +3488,6 @@ Cond 100
 Repd 0
 Val  30 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 30.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470268000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name armband valhalla magic~
-ShD  an armband of Valhalla~
-Desc An armband of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  30
-Cost 918360
-Cond 100
-Repd 0
-Affect -1 30 -1 1 18 0 0
-ExDe armband valhalla magic provenance~ an armband of Valhalla, item level 30.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470392000.
-~
 End
 
 #O
@@ -3632,102 +3540,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name champions cape magic~
-ShD  a Champion's cape~
-Desc A Champion's cape lies here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe champions cape magic provenance~ a Champion's cape, item level 31.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470479000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy band common~
-ShD  a Sturdy band~
-Desc A Sturdy band lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy band common provenance~ a Sturdy band, item level 31.
-Quality: common; made for a warrior.
-Found by DaBot on floor 2 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470479001.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name keen sleeves magic~
-ShD  Keen sleeves~
-Desc Keen sleeves lie here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 31 -1 1 18 0 0
-ExDe keen sleeves magic provenance~ Keen sleeves, item level 31.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470551000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine sash common provenance~ a Fine sash, item level 31.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470650000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name cracked sash junk~
-ShD  a Cracked sash~
-Desc A Cracked sash lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe cracked sash junk provenance~ a Cracked sash, item level 31.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470650001.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
@@ -3752,54 +3564,12 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name greaves boar magic~
-ShD  greaves of the Boar~
-Desc Greaves of the Boar lie here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 31 -1 1 5 0 0
-Affect -1 31 -1 1 1 0 0
-ExDe greaves boar magic provenance~ greaves of the Boar, item level 31.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470674000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name hauberk fox magic~
-ShD  a hauberk of the Fox~
-Desc A hauberk of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 31 -1 1 2 0 0
-ExDe hauberk fox magic provenance~ a hauberk of the Fox, item level 31.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470686000.
-~
 End
 
 #O
@@ -3857,24 +3627,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name moth-eaten gauntlets junk~
-ShD  Moth-eaten gauntlets~
-Desc Moth-eaten gauntlets lie here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe moth-eaten gauntlets junk provenance~ Moth-eaten gauntlets, item level 31.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470719000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3887,43 +3639,6 @@ Cond 100
 Repd 0
 Val  31 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name fine knife common~
-ShD  a Fine knife~
-Desc A Fine knife lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  2 3 10 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine knife common provenance~ a Fine knife, item level 31.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470737000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine hood common~
-ShD  a Fine hood~
-Desc A Fine hood lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe fine hood common provenance~ a Fine hood, item level 31.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470740000.
-~
 End
 
 #O
@@ -3951,24 +3666,6 @@ Repd 0
 End
 
 #O
-Vnum 39824
-Nest 0
-Name battleworn helm junk~
-ShD  a Battleworn helm~
-Desc A Battleworn helm lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe battleworn helm junk provenance~ a Battleworn helm, item level 31.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470755000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3981,45 +3678,6 @@ Cond 100
 Repd 0
 Val  31 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name ring bear magic~
-ShD  a ring of the Bear~
-Desc A ring of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  32
-Cost 979584
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-Affect -1 32 -1 1 1 0 0
-ExDe ring bear magic provenance~ a ring of the Bear, item level 32.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470833000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy hood common~
-ShD  a Sturdy hood~
-Desc A Sturdy hood lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy hood common provenance~ a Sturdy hood, item level 32.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470848000.
-~
 End
 
 #O
@@ -4035,63 +3693,6 @@ Cond 100
 Repd 0
 Val  32 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy sleeves common~
-ShD  Sturdy sleeves~
-Desc Sturdy sleeves lie here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 32.
-Quality: common; made for a cleric.
-Found by DaBot on floor 4 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470872000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name belt magic~
-ShD  a belt~
-Desc A belt lies here.~
-ExtF 64
-Wear -1
-Lev  32
-Cost 979584
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe belt magic provenance~ a belt, item level 32.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470872001.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sound sleeves common~
-ShD  Sound sleeves~
-Desc Sound sleeves lie here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sound sleeves common provenance~ Sound sleeves, item level 32.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470891000.
-~
 End
 
 #O
@@ -4116,24 +3717,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy armguards common~
-ShD  Sturdy armguards~
-Desc Sturdy armguards lie here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sturdy armguards common provenance~ Sturdy armguards, item level 32.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470926000.
-~
 End
 
 #O
@@ -4158,44 +3741,6 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name battleworn coif junk~
-ShD  a Battleworn coif~
-Desc A Battleworn coif lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn coif junk provenance~ a Battleworn coif, item level 32.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Hollow Deeps (run 83), 2026-12-17; serial 1797471061000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name band breas magic~
-ShD  a band of Breas~
-Desc A band of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  33
-Cost 1010196
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 33 -1 -4 17 0 0
-ExDe band breas magic provenance~ a band of Breas, item level 33.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Hollow Deeps (run 83), 2026-12-17; serial 1797471187000.
-~
 End
 
 #O
