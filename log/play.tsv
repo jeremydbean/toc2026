@@ -30865,3 +30865,79 @@
 1797471361	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	help	train	TRAIN // Syntax: train <str|int|wis|dex|con|lck|hp|mana> [count] // At a trainer, spends training sessions: each raises an attribute by one,	-	+
 1797471362	cmd	DaBot	33	40000	dungeon.are	standing	100	12	-	dungeon	start	Found for you: Plain leggings. // Not an upgrade: -7% damage per round over Grim greaves of Draga. // Found for you: a Plain jerkin.	-	+
 1797471365	cmd	DaBot	33	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797471366	cmd	DaBot	33	40001	dungeon.are	standing	100	0	-	east		A forgotten shrine //   A crude map of the trade roads is pinned up, the ambush spots circled. // Bedrolls and dirty blankets lie in heaps along the walls.  A shrine of	-	+
+1797471367	cmd	DaBot	33	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797471369	cmd	DaBot	33	40001	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The sailor! [-153] // Your backstab DISEMBOWELS The sailor! [-44] // Your backstab *** DEVASTATES *** The sailor! [-66]	-	-
+1797471374	coin	DaBot	33	40001	dungeon.are	+1000000	loot	autoloot	corpse of The sailor	12737726238
+1797471374	coin	DaBot	33	40001	dungeon.are	+100	loot	autoloot	corpse of The sailor	12737726338
+1797471374	coin	DaBot	33	40001	dungeon.are	+62	loot	autoloot	corpse of The sailor	12737726400
+1797471374	coin	DaBot	33	40001	dungeon.are	+480000	loot	autoloot	corpse of The sailor	12738206400
+1797471374	coin	DaBot	33	40001	dungeon.are	+58	loot	(violence)	corpse of The sailor	12738206458
+1797471375	cmd	DaBot	33	40001	dungeon.are	standing	100	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797471375	cmd	DaBot	33	40001	dungeon.are	standing	100	0	-	gain	convert	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1797471375	cmd	DaBot	33	40001	dungeon.are	standing	100	0	-	gain	convert	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1797471375	cmd	DaBot	33	40001	dungeon.are	standing	100	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797471376	cmd	DaBot	33	40001	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (1/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797471376	cmd	DaBot	33	40002	dungeon.are	standing	100	0	-	east		A guardroom //   Rusty manacles hang from a ring in the wall above a pile of straw.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.  A	-	+
+1797471376	cmd	DaBot	33	40003	dungeon.are	standing	100	0	-	east		A storeroom of plunder //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797471377	cmd	DaBot	33	40003	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The midshipman! [-86] // Your backstab devastates The midshipman! [-30] // Your backstab <<< ERADICATES >>> The midshipman! [-180]	-	-
+1797471383	cmd	DaBot	33	40003	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ The midshipman! [-101]	-	-
+1797471386	cmd	DaBot	33	40003	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell scratches The midshipman. [-3]	-	-
+1797471386	got	DaBot	33	40003	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The midshipman
+1797471386	got	DaBot	33	40003	dungeon.are	39824	a Frayed helm	armor	33	505098	autoloot	corpse of The midshipman
+1797471386	coin	DaBot	33	40003	dungeon.are	+2	loot	autoloot	corpse of The midshipman	12738206460
+1797471386	coin	DaBot	33	40003	dungeon.are	+64	loot	(violence)	corpse of The midshipman	12738206524
+1797471389	cmd	DaBot	33	40003	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471389	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	50	at
+1797471389	area	DaBot	33	40003	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471389	cmd	DaBot	33	40003	dungeon.are	standing	100	0	-	at	2505 gain convert	(Tip: GAINLIST shows all skills your class and guild can learn; GAINLIST TRAINERS shows who teaches them.  [HINTS OFF to silence tips]) // Vesper the illusionist helps you apply your practice to training	-	-
+1797471389	cmd	DaBot	33	40003	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471389	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	0	at
+1797471389	area	DaBot	33	40003	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471389	cmd	DaBot	33	40003	dungeon.are	standing	100	0	-	at	2505 gain convert	Vesper the illusionist helps you apply your practice to training	-	-
+1797471390	cmd	DaBot	33	40003	dungeon.are	standing	100	0	-	cast	'harm'	Cast the spell on whom?	-	-
+1797471390	cmd	DaBot	33	40003	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471390	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471390	area	DaBot	33	40003	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471390	cmd	DaBot	33	40003	dungeon.are	standing	100	0	-	at	2505 gain convert	Vesper the illusionist helps you apply your practice to training	-	-
+1797471390	cmd	DaBot	33	40003	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (2/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 220 experience, 0 quest points.	-	+
+1797471391	cmd	DaBot	33	40003	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471391	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471391	area	DaBot	33	40003	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471391	cmd	DaBot	33	40003	dungeon.are	standing	100	0	-	at	2505 gain convert	Vesper the illusionist helps you apply your practice to training	-	-
+1797471391	cmd	DaBot	33	40004	dungeon.are	standing	100	0	-	east		A Healing Room //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.  This is a	-	+
+1797471391	cmd	DaBot	33	40004	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471392	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471392	area	DaBot	33	40004	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471392	cmd	DaBot	33	40004	dungeon.are	standing	100	0	-	at	2505 gain convert	Vesper the illusionist helps you apply your practice to training	-	-
+1797471392	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	east		A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797471392	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	east		A kennel of iron cages //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Dice, bones and empty bottles litter a table scarred with knife	-	+
+1797471394	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	west		A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797471394	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471394	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	at
+1797471394	area	DaBot	33	40005	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471394	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	at	2505 gain convert	Vesper the illusionist helps you apply your practice to training	-	-
+1797471394	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471395	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471395	area	DaBot	33	40005	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471395	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	at	2505 gain convert	Vesper the illusionist helps you apply your practice to training	-	-
+1797471395	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471395	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	0	at
+1797471395	area	DaBot	33	40005	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471395	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	at	2505 gain convert	Vesper the illusionist helps you apply your practice to training	-	-
+1797471395	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797471396	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471396	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471396	area	DaBot	33	40005	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471396	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	at	2505 gain convert	Vesper the illusionist helps you apply your practice to training	-	-
+1797471397	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471397	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	at
+1797471397	area	DaBot	33	40005	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471397	cmd	DaBot	33	40005	dungeon.are	standing	100	0	-	at	2505 gain convert	Vesper the illusionist helps you apply your practice to training	-	-
+1797471397	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	east		A kennel of iron cages //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Dice, bones and empty bottles litter a table scarred with knife	-	+
+1797471399	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797471399	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797471399	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	at
+1797471399	area	DaBot	33	40006	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471399	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	at	2505 gain convert 10	Vesper the illusionist helps you convert 100 practices into 10 training sessions.	-	-
+1797471400	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	backstab	foe	Your backstab *** DEVASTATES *** a champion captain! [-73] // Your backstab ^^^ DESTROYS ^^^ a champion captain! [-84] // Your backstab <<< ERADICATES >>> a champion captain! [-159]	-	-
