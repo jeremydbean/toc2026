@@ -37332,3 +37332,21 @@
 1797545443	cmd	DaBot	55	40070	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 55 (8/18 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797545444	cmd	DaBot	55	40071	dungeon.are	standing	100	0	-	north		A grotto of giant toadstools //   Puffballs the size of barrels lean against each other, ready to burst. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
 1797545445	cmd	DaBot	55	40071	dungeon.are	standing	100	0	-	kill	foe	A Dwarven Miner parries your attack. // Your stab <<< ERADICATES >>> A Dwarven Miner! [-167] // A Dwarven Miner parries your attack.	-	+
+1797545461	coin	DaBot	55	40071	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623366359
+1797545461	coin	DaBot	55	40071	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	24623366463
+1797545461	cmd	DaBot	55	40071	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 55 (9/18 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797545462	cmd	DaBot	55	40072	dungeon.are	standing	100	0	-	north		A forest of pale stalks //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797545463	cmd	DaBot	55	40072	dungeon.are	standing	100	0	-	kill	foe	A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack.	-	+
+1797545482	coin	DaBot	55	40072	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623366465
+1797545482	coin	DaBot	55	40072	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	24623366573
+1797545482	cmd	DaBot	55	40072	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 55 (10/18 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797545483	cmd	DaBot	55	40073	dungeon.are	standing	100	0	-	north		A slime-slick passage //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797545485	cmd	DaBot	55	40073	dungeon.are	standing	100	0	-	kill	foe	Your stab === OBLITERATES === A Dwarven Miner! [-145] // Your stab <<< ERADICATES >>> A Dwarven Miner! [-164] // Your stab devastates A Dwarven Miner! [-32]	-	-
+1797545497	got	DaBot	55	40073	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Dwarven Miner
+1797545497	coin	DaBot	55	40073	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623366575
+1797545497	coin	DaBot	55	40073	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	24623366683
+1797545497	cmd	DaBot	55	40073	dungeon.are	standing	98	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 55 (11/18 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797545498	item	DaBot	55	40073	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797545498	cmd	DaBot	55	40073	dungeon.are	standing	98	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 185 silver coins!	-	-
+1797545499	cmd	DaBot	55	40074	dungeon.are	standing	98	0	-	east		A cave of glowing caps //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797545501	cmd	DaBot	55	40074	dungeon.are	standing	98	0	-	kill	foe	Your stab >>> ANNIHILATES <<< A Dwarven Miner! [-232] // A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack.	-	+
