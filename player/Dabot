@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797512320
+LogO 1797512363
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 134714
+Plyd 134757
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 694 710 51
-MeleeRatio 1566 710
+SkillDamage 563 712 51
+MeleeRatio 1516 712
 Scro 22
 Room 39800
 Dungeon 90 1797513142 20804 16 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1699 1720 1504 1504 466 536
+HMV  1707 1720 1504 1504 487 536
 NewGold 90
 NewPlat 13870
-NewCopp 1688
+NewCopp 1890
 NewSilv 264
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3095
+AchKills 3097
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797512320
+LastOut  1797512363
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1241
-Exp  119193
+Exp  119401
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,8 +317,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  50  56   0   0        128          0
-AffD 'haste'  51  56   4   2    2097152          0
+AffD 'sanctuary'  50  55   0   0        128          0
+AffD 'haste'  51  55   4   2    2097152          0
 End
 
 #O
@@ -4901,6 +4901,25 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sound gauntlets common~
+ShD  Sound gauntlets~
+Desc Sound gauntlets lie here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound gauntlets common provenance~ Sound gauntlets, item level 51.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797512359000.
+~
 End
 
 #STASH
