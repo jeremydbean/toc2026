@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797468975
+LogO 1797469047
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 91518
+Plyd 91590
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -92,7 +92,7 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  333 598 775 874 375 375
+HMV  339 598 779 874 375 375
 NewGold 117
 NewPlat 12684
 NewCopp 2116
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797468975
+LastOut  1797469047
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -246,10 +246,10 @@ TutSchool 1
 Save  -1
 Alig  -1000
 Hit   18
-Dam   15
+Dam   14
 ACs 59 59 59 59
 Attr 13 13 13 13 13 9
-AMod 0 10 11 7 10 9
+AMod 1 10 11 6 11 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -318,11 +318,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  28   8   2  19          0          0
-AffD 'bless'  28   8   4  18          0          0
+AffD 'bless'  28   7   2  19          0          0
+AffD 'bless'  28   7   4  18          0          0
 AffD 'luck'  28  29   9  26          0          0
-AffD 'sanctuary'   1  52   0   0        128          0
-AffD 'haste'   0  52   3   2    2097152          0
+AffD 'sanctuary'   1  51   0   0        128          0
+AffD 'haste'   0  51   3   2    2097152          0
 End
 
 #O
@@ -1008,7 +1008,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 12 0 0
+Val  0 0 11 0 0
 End
 
 #O
@@ -2271,7 +2271,7 @@ Name grim armband magic~
 ShD  a Grim armband~
 Desc A Grim armband lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  20
 Cost 408320
 Cond 100
@@ -2949,7 +2949,7 @@ Name armband boar magic~
 ShD  an armband of the Boar~
 Desc An armband of the Boar lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  27
 Cost 551232
 Cond 100
@@ -3407,6 +3407,318 @@ ExDe sturdy tower shield common provenance~ a Sturdy tower shield, item level 28
 Quality: common; made for a thief.
 Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468896000.
 ~
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29822
+Nest 0
+Name clover four-leaf four leaf shamrock~
+ShD  a four-leaf clover~
+Desc A four-leaf clover lies here, green and lucky.~
+Wear -1
+Cost 0
+Cond 100
+Repd 0
 End
 
 #STASH
