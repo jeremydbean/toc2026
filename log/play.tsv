@@ -37971,3 +37971,12 @@
 1797548200	cmd	DaBot	55	40259	dungeon.are	standing	81	0	-	compare	'belt seven knots'	A) The Belt of Seven Knots -- Legendary, item level 55 // B) Runecinch of Devota -- Epic, item level 55 (worn) //                        A            B	-	+
 1797548200	cmd	DaBot	55	40266	dungeon.are	standing	81	0	-	south		A collapsed smelting room //   Coal dust lies thick on every ledge, printed with heavy boots.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
 1797548201	cmd	DaBot	55	40266	dungeon.are	standing	81	1	-	kill	foe	Your stab *** DEVASTATES *** A Magma Troll! [-70] // A Magma Troll dodges your attack. // Your stab ^^^ DESTROYS ^^^ A Magma Troll! [-96]	-	-
+1797548233	got	DaBot	55	40266	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Magma Troll
+1797548233	coin	DaBot	55	40266	dungeon.are	+2	loot	autoloot	corpse of A Magma Troll	25315449027
+1797548233	coin	DaBot	55	40266	dungeon.are	+110	loot	(violence)	corpse of A Magma Troll	25315449137
+1797548233	cmd	DaBot	55	40266	dungeon.are	standing	84	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 55 (7/24 cleared), 92 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Brannoc Ironbeard the Last Deep Smith: Vampiric.	-	+
+1797548234	cmd	DaBot	55	40259	dungeon.are	standing	84	0	-	north		A furnace-warm passage //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Slag has run and set in black glassy puddles across the floor.	-	+
+1797548235	cmd	DaBot	55	40255	dungeon.are	standing	84	0	-	west		A soot-blackened gallery //   Bellows the size of a house sag against the wall, their leather cracked. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797548237	cmd	DaBot	55	40260	dungeon.are	standing	84	0	-	west		A forge-lit corridor //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Slag // has run and set in black glassy puddles across the floor.	-	+
+1797548238	cmd	DaBot	55	40263	dungeon.are	standing	84	0	-	west		A slag-run corridor //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797548240	cmd	DaBot	55	40263	dungeon.are	standing	84	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to An iron golem! [-257] // Your backstab <<< ERADICATES >>> An iron golem! [-185] // Your backstab does UNSPEAKABLE things to An iron golem! [-421]	-	-

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797548148
+LogO 1797548227
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 170324
+Plyd 170403
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 661 1000 55
-MeleeRatio 1459 1000
+SkillDamage 536 1000 55
+MeleeRatio 1320 1000
 Scro 22
 Room 39800
 Dungeon 110 1797547694 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 4
 DMastery drowned 4
 DMastery jungle 2
-HMV  1723 1876 1612 1612 564 564
-NewGold 3070
+HMV  1580 1876 1601 1612 564 564
+NewGold 6044
 NewPlat 25255
-NewCopp 5709
+NewCopp 5925
 NewSilv 31
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4305
+AchKills 4307
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-runs 65
 AchCount dungeon-floors 150
 AchCount dungeon-bosses 65
 AchCount dungeon-epics 15
-AchCount dungeon-legendaries 6
+AchCount dungeon-legendaries 7
 AchCount gems-combined 60
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797548148
+LastOut  1797548227
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -251,9 +251,9 @@ Pos  8
 Prac 89
 Tutorial 1 2025279
 TutSchool 1
-Save  -12
+Save  -18
 Alig  -1000
-Hit   40
+Hit   46
 Dam   67
 ACs 26 26 26 26
 Attr 20 13 13 18 19 9
@@ -321,8 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  51  57   4   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'bless'  55  60  -6  24          0          0
+AffD 'bless'  54  60   6  18          0          0
+AffD 'haste'  51  56   4   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -10583,6 +10585,46 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name belt seven knots girdle legendary~
+ShD  The Belt of Seven Knots~
+Desc The Belt of Seven Knots lies here.~
+ExtF 192
+Wear -1
+Lev  55
+Cost 89232660
+Cond 100
+Repd 0
+Affect -1 55 -1 6 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 0 0 512 0
+Affect -1 55 -1 4 18 0 0
+Affect -1 55 -1 4 18 0 0
+Affect -1 55 -1 5 19 0 0
+ExDe belt seven knots girdle legendary provenance~ The Belt of Seven Knots, item level 55.
+  "each knot an oath kept."
+Quality: legendary; made for a thief.
+Found by DaBot on floor 4 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797548182000.
+~
 End
 
 #STASH
