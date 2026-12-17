@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797513663
+LogO 1797513706
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 136057
+Plyd 136100
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 312 724 51
-MeleeRatio 1484 724
+SkillDamage 486 726 51
+MeleeRatio 1462 726
 Scro 22
 Room 39800
 Dungeon 90 1797513142 20804 38 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1676 1751 1288 1504 536 536
+HMV  1674 1751 1291 1504 536 536
 NewGold 90
 NewPlat 13870
-NewCopp 3091
+NewCopp 3293
 NewSilv 264
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3109
+AchKills 3111
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797513663
+LastOut  1797513706
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1263
-Exp  120916
+Exp  121136
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,8 +317,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  48  44   0   0        128          0
-AffD 'haste'  46  44   4   2    2097152          0
+AffD 'sanctuary'  48  43   0   0        128          0
+AffD 'haste'  46  43   4   2    2097152          0
 End
 
 #O
@@ -5033,6 +5033,16 @@ ExDe fine girdle common provenance~ a Fine girdle, item level 51.
 Quality: common; made for a thief.
 Found by DaBot on floor 3 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797513653000.
 ~
+End
+
+#O
+Vnum 39923
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #STASH
