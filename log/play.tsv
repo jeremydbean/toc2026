@@ -31802,3 +31802,15 @@
 1797473975	cmd	DaBot	39	40233	dungeon.are	standing	97	0	-	north		A locked strongroom //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // crude map of the trade roads is pinned up, the ambush spots circled.  An	-	+
 1797473976	cmd	DaBot	39	40233	dungeon.are	standing	97	0	-	unlock	chest	*Click*	-	-
 1797473977	cmd	DaBot	39	40233	dungeon.are	standing	97	0	-	open	chest	Ok.	-	-
+1797473977	got	DaBot	39	40233	dungeon.are	39820	a Stout dagger	weapon	38	1163256	get	an iron-bound chest
+1797473977	coin	DaBot	39	40233	dungeon.are	+1740000	loot	get	an iron-bound chest	12841284570
+1797473977	cmd	DaBot	39	40233	dungeon.are	standing	97	0	-	get	all chest	You get a Stout dagger from an iron-bound chest. // Not an upgrade: -9% damage per round over Ravenedge of Branani. // You get 174 gold coins from an iron-bound chest.	-	-
+1797473978	cmd	DaBot	39	40232	dungeon.are	standing	97	0	-	south		A watch post //   Bedrolls and dirty blankets lie in heaps along the walls.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1797473979	cmd	DaBot	39	40234	dungeon.are	standing	97	0	-	south		A rigged corridor //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.  Tripwires are	-	+
+1797473980	cmd	DaBot	39	40234	dungeon.are	standing	97	0	-	kill	foe	The angry pirate parries your attack. // Your pound ^^^ DESTROYS ^^^ The angry pirate! [-114] // Your pound devastates The angry pirate! [-32]	-	+
+1797473999	got	DaBot	39	40234	dungeon.are	39837	a strong mana draught	potion	39	298467	autoloot	corpse of The angry pirate
+1797473999	coin	DaBot	39	40234	dungeon.are	+2	loot	autoloot	corpse of The angry pirate	12841284572
+1797473999	coin	DaBot	39	40234	dungeon.are	+76	loot	(violence)	corpse of The angry pirate	12841284648
+1797473999	cmd	DaBot	39	40234	dungeon.are	standing	95	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 38 (13/17 cleared), 101 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797474000	cmd	DaBot	39	40235	dungeon.are	standing	95	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-5] // A storeroom of plunder	-	+
+1797474001	cmd	DaBot	39	40235	dungeon.are	standing	95	0	-	kill	foe	The captain parries your attack. // The captain dodges your attack. // Your pound grazes the captain. [-5]	-	+
