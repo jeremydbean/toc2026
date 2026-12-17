@@ -59638,3 +59638,36 @@
 1797468658	cmd	DaBot	28	40037	dungeon.are	standing	76	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing A swamp troll instantly!  *FATALITY* // You receive 100 experience points. // A swamp troll spills its guts all over the floor.	-	+
 1797468661	cmd	DaBot	28	40034	dungeon.are	standing	76	0	-	south		A den strewn with gnawed bones //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.	-	+
 1797468662	cmd	DaBot	28	40034	dungeon.are	standing	76	0	-	kill	foe	Your stab injures the monstrous snake. [-15] // Your stab scratches the monstrous snake. [-3] // The monstrous snake dodges your attack.	-	-
+1797468689	got	DaBot	28	40034	dungeon.are	39837	a mana draught	potion	28	142912	autoloot	corpse of the monstrous snake
+1797468689	coin	DaBot	28	40034	dungeon.are	+2	loot	autoloot	corpse of the monstrous snake	12683281618
+1797468689	coin	DaBot	28	40034	dungeon.are	+48	loot	(violence)	corpse of the monstrous snake	12683281666
+1797468689	cmd	DaBot	28	40034	dungeon.are	standing	79	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (9/20 cleared), 109 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468690	cmd	DaBot	28	40033	dungeon.are	standing	79	0	-	south		A wide grotto //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1797468691	cmd	DaBot	28	40033	dungeon.are	standing	79	0	-	north		The giant lunges into your path before you can get away! // The giant's crush wounds you. [-17]	-	-
+1797468710	cmd	DaBot	28	40033	dungeon.are	fighting	69	0	fight	affect		You are affected by: // Spell: 'infravision' from the Starless helm, for as long as it is worn. // Spell: 'sanctuary' for 57 hours.	-	+
+1797468711	cmd	DaBot	28	40033	dungeon.are	fighting	69	0	fight	eat	clo	That's not edible.	-	-
+1797468714	cmd	DaBot	28	40033	dungeon.are	fighting	67	2	fight	vnum	clover	No mobiles by that name. // [ 9943] lucky clover // [ 9944] lucky clover	-	+
+1797468721	got	DaBot	28	40033	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797468721	cmd	DaBot	28	40033	dungeon.are	fighting	67	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797468722	got	DaBot	28	40033	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797468722	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797468723	got	DaBot	28	40033	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797468723	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797468723	got	DaBot	28	40033	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797468723	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797468723	got	DaBot	28	40033	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797468723	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797468724	got	DaBot	28	40033	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797468724	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797468724	got	DaBot	28	40033	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797468724	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797468724	got	DaBot	28	40033	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797468724	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797468724	got	DaBot	28	40033	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797468724	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797468725	got	DaBot	28	40033	dungeon.are	29822	a four-leaf clover	food	0	0	load	-
+1797468725	cmd	DaBot	28	40033	dungeon.are	fighting	65	0	fight	load	obj 29822	You create a four-leaf clover.	-	-
+1797468725	coin	DaBot	28	40033	dungeon.are	+2	loot	autoloot	corpse of the giant	12683281668
+1797468725	coin	DaBot	28	40033	dungeon.are	+54	loot	(violence)	corpse of the giant	12683281722
+1797468725	got	DaBot	28	40033	dungeon.are	29822	a four-leaf clover	food	0	0	load	corpse of the giant
+1797468725	cmd	DaBot	28	40033	dungeon.are	standing	65	0	-	load	obj 29822	You create a four-leaf clover.	-	-
