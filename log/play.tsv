@@ -33703,3 +33703,26 @@
 1797534906	cmd	DaBot	55	40195	dungeon.are	standing	100	0	-	south		A pool-filled chamber //   The walls are crusted with barnacles and pale coral.  The floor is slick // with green slime.	-	+
 1797534907	cmd	DaBot	55	40196	dungeon.are	standing	100	0	-	east		A dripping grotto //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
 1797534909	cmd	DaBot	55	40196	dungeon.are	standing	100	0	-	kill	foe	A hopoacinth parries your attack. // Your stab misses a hopoacinth. [-0] // Your stab === OBLITERATES === a hopoacinth! [-130]	-	-
+1797534925	got	DaBot	55	40196	dungeon.are	39825	Champion's legguards of the Hawk	armor	55	29744220	autoloot	corpse of a hopoacinth
+1797534925	coin	DaBot	55	40196	dungeon.are	+2	loot	autoloot	corpse of a hopoacinth	20635632897
+1797534925	coin	DaBot	55	40196	dungeon.are	+104	loot	(violence)	corpse of a hopoacinth	20635633001
+1797534926	cmd	DaBot	55	40196	dungeon.are	standing	100	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 55 (6/17 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797534927	cmd	DaBot	55	40197	dungeon.are	standing	100	0	-	east		A forgotten shrine //   Shells crunch underfoot among the bones of drowned things.  Cold water // swirls about your knees, smelling of salt and rot.  A shrine of pale	-	+
+1797534928	cmd	DaBot	55	40197	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797534930	cmd	DaBot	55	40197	dungeon.are	standing	100	0	-	kill	foe	Your stab === OBLITERATES === the undead captain! [-124] // Your stab <<< ERADICATES >>> the undead captain! [-166] // Your stab ^^^ DESTROYS ^^^ the undead captain! [-98]	-	-
+1797534946	coin	DaBot	55	40197	dungeon.are	+2	loot	autoloot	corpse of the undead captain	20635633003
+1797534946	coin	DaBot	55	40197	dungeon.are	+104	loot	(violence)	corpse of the undead captain	20635633107
+1797534947	cmd	DaBot	55	40197	dungeon.are	standing	98	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 55 (7/17 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797534948	cmd	DaBot	55	40196	dungeon.are	standing	98	0	-	west		A dripping grotto //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1797534949	cmd	DaBot	55	40196	dungeon.are	standing	98	0	-	unlock	north	*Click*	-	-
+1797534949	cmd	DaBot	55	40196	dungeon.are	standing	98	0	-	open	north	Ok.	-	-
+1797534949	cmd	DaBot	55	40198	dungeon.are	standing	98	0	-	north		A sealed tide vault //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Strands of black weed hang from the ceiling, dripping.  An iron-bound	-	+
+1797534951	cmd	DaBot	55	40198	dungeon.are	standing	98	0	-	unlock	chest	*Click*	-	-
+1797534951	cmd	DaBot	55	40198	dungeon.are	standing	98	0	-	open	chest	Ok.	-	-
+1797534951	got	DaBot	55	40198	dungeon.are	39832	a Champion's armband of the Fox	armor	55	29744220	get	an iron-bound chest
+1797534951	coin	DaBot	55	40198	dungeon.are	+44610000	loot	get	an iron-bound chest	20680243107
+1797534951	cmd	DaBot	55	40198	dungeon.are	standing	98	0	-	get	all chest	You get a Champion's armband of the Fox from an iron-bound chest. // About the same as a Keen bracer. // You get 4461 gold coins from an iron-bound chest.	-	-
+1797534952	cmd	DaBot	55	40196	dungeon.are	standing	98	0	-	south		A dripping grotto //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1797534954	cmd	DaBot	55	40195	dungeon.are	standing	98	0	-	west		A pool-filled chamber //   The walls are crusted with barnacles and pale coral.  The floor is slick // with green slime.	-	+
+1797534955	cmd	DaBot	55	40199	dungeon.are	standing	98	0	-	west		A dripping grotto //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1797534956	cmd	DaBot	55	40199	dungeon.are	standing	98	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a lacedon! [-93] // Your backstab does UNSPEAKABLE things to a lacedon! [-293] // Your backstab >>> ANNIHILATES <<< a lacedon! [-244]	-	-
