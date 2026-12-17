@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797465649
+LogO 1797465717
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 22
 Tru  70
-Plyd 88192
+Plyd 88260
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 151 241 21
-MeleeRatio 1087 241
+SkillDamage 207 242 22
+MeleeRatio 1046 242
 Scro 22
 Room 39800
 Dungeon 80 1797466195 20803 1600 817
-DRenown 735 735 0 20804 0 20803 7 0 0 20804 2972 8 7 5 0 1 4 0 2 35 4 11 4 4 -
+DRenown 735 735 0 20804 0 20803 7 0 0 20804 2972 8 7 5 0 1 4 0 2 35 6 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  256 474 547 712 326 333
+HMV  409 474 549 712 330 333
 NewGold 56
 NewPlat 12669
-NewCopp 1360
+NewCopp 1436
 NewSilv 84
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2584
+AchKills 2586
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797465649
+LastOut  1797465717
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -206,7 +206,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2246
-Exp  50662
+Exp  50762
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -313,10 +313,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'curse'  18  28   2  24       1024          0
-AffD 'curse'  15  28  -2  18       1024          0
-AffD 'sanctuary'  13  58   0   0        128          0
-AffD 'haste'   9  58   3   2    2097152          0
+AffD 'curse'  17  27   2  24       1024          0
+AffD 'curse'  15  27  -2  18       1024          0
+AffD 'sanctuary'  13  57   0   0        128          0
+AffD 'haste'   9  57   3   2    2097152          0
 End
 
 #O
@@ -3819,7 +3819,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 69 0 0
+Val  0 0 68 0 0
 End
 
 #O
@@ -5807,21 +5807,6 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  21
-Cost 107184
-Cond 100
-Repd 0
-Val  21 38 -1 -1 1
-Spell 1 'cure serious'
 End
 
 #O
