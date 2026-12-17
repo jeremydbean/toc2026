@@ -33874,3 +33874,14 @@
 1797479844	cmd	DaBot	50	40042	dungeon.are	standing	96	0	-	north		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
 1797479844	cmd	DaBot	50	40042	dungeon.are	standing	96	0	-	north		Alas, you cannot go that way.	-	-
 1797479845	cmd	DaBot	50	40042	dungeon.are	standing	96	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797479847	cmd	DaBot	50	40042	dungeon.are	standing	96	0	-	backstab	foe	Your backstab misses a champion guardian demon. [-0] // Your backstab >>> ANNIHILATES <<< a champion guardian demon! [-224] // Your backstab >>> ANNIHILATES <<< a champion guardian demon! [-212]	-	-
+1797479853	cmd	DaBot	50	40042	dungeon.are	fighting	96	1	fight	inventory		You are carrying: // ( 9) a draught of deep mana //      Sturdy boots	-	+
+1797479870	cmd	DaBot	50	40042	dungeon.are	fighting	92	0	fight	look		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
+1797479881	got	DaBot	50	40042	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a champion guardian demon
+1797479881	coin	DaBot	50	40042	dungeon.are	+3000000	loot	autoloot	corpse of a champion guardian demon	13174998636
+1797479881	coin	DaBot	50	40042	dungeon.are	+9900	loot	autoloot	corpse of a champion guardian demon	13175008536
+1797479881	coin	DaBot	50	40042	dungeon.are	+72	loot	autoloot	corpse of a champion guardian demon	13175008608
+1797479881	coin	DaBot	50	40042	dungeon.are	+740000	loot	autoloot	corpse of a champion guardian demon	13175748608
+1797479881	coin	DaBot	50	40042	dungeon.are	+98	loot	(violence)	corpse of a champion guardian demon	13175748706
+1797479881	cmd	DaBot	50	40042	dungeon.are	standing	90	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (11/18 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479882	cmd	DaBot	50	40042	dungeon.are	standing	90	0	-	kill	foe	Your stab *** DEVASTATES *** The Guardian! [-63] // Your stab ^^^ DESTROYS ^^^ The Guardian! [-93] // The Guardian parries your attack.	-	+
