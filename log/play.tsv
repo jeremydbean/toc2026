@@ -37553,3 +37553,52 @@
 1797546446	cmd	DaBot	55	39800	dungeon.are	standing	85	12	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797546447	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1797546452	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'sound legguards'	A) Sound legguards -- Common, item level 55 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797546453	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'sound jerkin'	A) a Sound jerkin -- Common, item level 55 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797546455	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'cracked cape'	A) a Cracked cape -- Junk, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797546457	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'champions bracer'	A) a Champion's bracer -- Magic, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797546458	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'sturdy belt'	A) a Sturdy belt -- Common, item level 55 // B) Runecinch of Devota -- Epic, item level 55 (worn) //                        A            B	-	+
+1797546460	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'lucky signet hawk'	A) a Lucky signet of the Hawk -- Magic, item level 55 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797546461	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'rusted armband'	A) a Rusted armband -- Junk, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797546463	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'sturdy tower shield'	A) a Sturdy tower shield -- Common, item level 55 // B) a Warding buckler of Valhalla -- Magic, item level 55 (worn) //                        A            B	-	+
+1797546464	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'sound kite shield'	A) a Sound kite shield -- Common, item level 55 // B) a Warding buckler of Valhalla -- Magic, item level 55 (worn) //                        A            B	-	+
+1797546466	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'sturdy buckler'	A) a Sturdy buckler -- Common, item level 55 // B) a Warding buckler of Valhalla -- Magic, item level 55 (worn) //                        A            B	-	+
+1797546468	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'cracked stiletto'	A) a Cracked stiletto -- Junk, item level 55 // B) Runereaver, a stiletto -- Rare, item level 55 (worn) //                        A            B	-	+
+1797546469	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'tower shield hawk'	A) a tower shield of the Hawk -- Magic, item level 55 // B) a Warding buckler of Valhalla -- Magic, item level 55 (worn) //                        A            B	-	+
+1797546471	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'cracked hood'	A) a Cracked hood -- Junk, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797546473	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'fine bracer'	A) a Fine bracer -- Common, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797546474	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'sash fox'	A) a sash of the Fox -- Magic, item level 55 // B) Runecinch of Devota -- Epic, item level 55 (worn) //                        A            B	-	+
+1797546476	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'sound gloves'	A) Sound gloves -- Common, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797546477	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'fine circlet'	A) a Fine circlet -- Common, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797546479	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'battleworn band'	A) a Battleworn band -- Junk, item level 55 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797546481	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'moth-eaten hauberk'	A) a Moth-eaten hauberk -- Junk, item level 55 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797546482	cmd	DaBot	55	39800	dungeon.are	standing	85	0	-	compare	'grimbinding belt'	A) Grimbinding, a belt -- Rare, item level 55 // B) Runecinch of Devota -- Epic, item level 55 (worn) //                        A            B	-	+
+1797546484	cmd	DaBot	55	39800	dungeon.are	standing	85	45	-	wear	upgrade	You stop using Emberband, an armband. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797546484	item	DaBot	55	39800	dungeon.are	39825	Sound legguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39823	a Sound jerkin	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39825	Sturdy greaves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39830	a Cracked cape	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39832	a Champion's bracer	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39831	a Sturdy belt	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39833	a Lucky signet of the Hawk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39832	a Rusted armband	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39829	a Sturdy tower shield	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39829	a Sound kite shield	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39825	Battleworn leggings	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39829	a Sturdy buckler	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39820	a Cracked stiletto	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39829	a tower shield of the Hawk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39824	a Cracked hood	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39832	a Fine bracer	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39831	a sash of the Fox	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39827	Sound gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39824	a Fine circlet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39833	a Battleworn band	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	item	DaBot	55	39800	dungeon.are	39823	a Moth-eaten hauberk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797546484	coin	DaBot	55	39800	dungeon.are	+371802750	other	salvage	-	25262850870
+1797546484	cmd	DaBot	55	39800	dungeon.are	standing	85	4	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 21 pieces: 371p 80g 27s 50c.	-	-
+1797546484	coin	DaBot	55	39800	dungeon.are	-6887700	spent	combine	-	25255963170
+1797546484	item	DaBot	55	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797546484	item	DaBot	55	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797546484	item	DaBot	55	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797546484	got	DaBot	55	39800	dungeon.are	39915	a perfect emerald	treasure	30	2755080	combine	-
+1797546484	cmd	DaBot	55	39800	dungeon.are	standing	85	2	-	combine	all emerald	You pay Mirabel 6p 88g 77s, and she works down the tray: //   3 flawless emeralds into a perfect emerald	-	-
