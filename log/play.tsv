@@ -32365,3 +32365,14 @@
 1797475604	cmd	DaBot	42	39800	dungeon.are	standing	97	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 4891/5000 quest points (97%). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
 1797475604	cmd	DaBot	42	39800	dungeon.are	standing	97	1	-	inventory		You are carrying: // ( 9) a draught of second wind // (26) a strong healing draught	-	+
 1797475605	cmd	DaBot	42	40000	dungeon.are	standing	97	13	-	dungeon	start	Found for you: a tower shield of the Owl. // Not an upgrade: -6% damage per round over Ashward, a shield. // Hollis Vane unlocks the grille.  "The Cutthroat Keep," he says.	-	+
+1797475608	cmd	DaBot	42	40000	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797475609	cmd	DaBot	42	40001	dungeon.are	standing	97	0	-	east		A cellar of stolen crates //   Somewhere a dog barks, and somebody curses it into silence.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1797475610	cmd	DaBot	42	40001	dungeon.are	standing	97	1	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ A Journeyman Assassin! [-98] // Your backstab ^^^ DESTROYS ^^^ A Journeyman Assassin! [-98] // Your backstab injures A Journeyman Assassin. [-13]	-	-
+1797475619	coin	DaBot	42	40001	dungeon.are	+3000000	loot	autoloot	corpse of A Journeyman Assassin	12909730573
+1797475619	coin	DaBot	42	40001	dungeon.are	+4200	loot	autoloot	corpse of A Journeyman Assassin	12909734773
+1797475619	coin	DaBot	42	40001	dungeon.are	+62	loot	autoloot	corpse of A Journeyman Assassin	12909734835
+1797475619	coin	DaBot	42	40001	dungeon.are	+210000	loot	autoloot	corpse of A Journeyman Assassin	12909944835
+1797475619	coin	DaBot	42	40001	dungeon.are	+84	loot	(violence)	corpse of A Journeyman Assassin	12909944919
+1797475620	cmd	DaBot	42	40001	dungeon.are	standing	100	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 42 (1/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 148 experience, 0 quest points.	-	+
+1797475621	cmd	DaBot	42	40002	dungeon.are	standing	100	0	-	east		A storeroom of plunder //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1797475622	cmd	DaBot	42	40002	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ An Assassin! [-96] // Your backstab DISEMBOWELS An Assassin! [-42] // Your backstab MASSACRES An Assassin! [-52]	-	-
