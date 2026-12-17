@@ -58215,3 +58215,14 @@
 1797515279	cmd	DaBot	52	40220	dungeon.are	standing	82	0	-	wear	'superior bracer bear'	You do not have that item.	-	-
 1797515280	cmd	DaBot	52	40220	dungeon.are	standing	82	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797515282	cmd	DaBot	52	40240	dungeon.are	standing	82	0	-	east		A cave of glowing caps //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797515283	cmd	DaBot	52	40240	dungeon.are	standing	82	2	-	backstab	foe	Your backstab <<< ERADICATES >>> a giant spider! [-161] // Your backstab >>> ANNIHILATES <<< a giant spider! [-233] // Your backstab misses a giant spider. [-0]	-	-
+1797515290	got	DaBot	52	40240	dungeon.are	39820	a Battleworn dagger	weapon	52	14060904	autoloot	corpse of a giant spider
+1797515290	got	DaBot	52	40240	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of a giant spider
+1797515290	coin	DaBot	52	40240	dungeon.are	+3000000	loot	autoloot	corpse of a giant spider	14719754091
+1797515290	coin	DaBot	52	40240	dungeon.are	+9900	loot	autoloot	corpse of a giant spider	14719763991
+1797515290	coin	DaBot	52	40240	dungeon.are	+72	loot	autoloot	corpse of a giant spider	14719764063
+1797515290	coin	DaBot	52	40240	dungeon.are	+740000	loot	autoloot	corpse of a giant spider	14720504063
+1797515290	coin	DaBot	52	40240	dungeon.are	+98	loot	(violence)	corpse of a giant spider	14720504161
+1797515290	cmd	DaBot	52	40240	dungeon.are	standing	84	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 52 (1/20 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3238 experience, 38 quest points.	-	+
+1797515291	cmd	DaBot	52	40243	dungeon.are	standing	84	0	-	north		A damp, spore-filled cavern //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797515293	cmd	DaBot	52	40243	dungeon.are	standing	84	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ A Dwarven Miner! [-87] // Your backstab === OBLITERATES === A Dwarven Miner! [-123] // Your backstab >>> ANNIHILATES <<< A Dwarven Miner! [-201]	-	-

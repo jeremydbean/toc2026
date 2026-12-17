@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797515277
+LogO 1797515289
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 137671
+Plyd 137683
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,8 +81,8 @@ SkillDamage 146 768 51
 MeleeRatio 1427 768
 Scro 22
 Room 39800
-Dungeon 91 1797515717 20804 113 817
-DRenown 1020 1020 0 20804 195 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+Dungeon 91 1797515717 20804 135 817
+DRenown 1024 1024 0 20804 199 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
 DMastery crypt 5
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1476 1776 1361 1530 535 543
-NewGold 4674
-NewPlat 14601
-NewCopp 2778
-NewSilv 587
+HMV  1500 1776 1364 1530 543 543
+NewGold 4769
+NewPlat 14669
+NewCopp 2891
+NewSilv 612
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3153
+AchKills 3154
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -190,7 +190,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 47
-AchCount dungeon-floors 107
+AchCount dungeon-floors 108
 AchCount dungeon-bosses 47
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 6
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797515277
+LastOut  1797515289
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,7 +212,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1338
+QuestPnts 1360
 Exp  127543
 Act  66812
 AfBy 2622080
@@ -317,11 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  51   8   4  19          0          0
-AffD 'bless'  50   8   7  18          0          0
-AffD 'haste'  51  52   4   2    2097152          0
-AffD 'luck'  46   7   9  26          0          0
-AffD 'sanctuary'  45  52   0   0        128          0
+AffD 'bless'  51   7   4  19          0          0
+AffD 'bless'  50   7   7  18          0          0
+AffD 'haste'  51  59   4   2    2097152          0
+AffD 'luck'  46   6   9  26          0          0
+AffD 'sanctuary'  45  59   0   0        128          0
 End
 
 #O
@@ -5058,6 +5058,24 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name moth-eaten sleeves junk~
+ShD  Moth-eaten sleeves~
+Desc Moth-eaten sleeves lie here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe moth-eaten sleeves junk provenance~ Moth-eaten sleeves, item level 52.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515277000.
+~
 End
 
 #STASH
