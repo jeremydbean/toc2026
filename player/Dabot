@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797472593
+LogO 1797472671
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 95136
+Plyd 95214
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 314 442 36
-MeleeRatio 1554 442
+SkillDamage 289 443 36
+MeleeRatio 1552 443
 Scro 22
 Room 39800
 Dungeon 84 1797472562 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1591 1591 38 1092 431 431
+HMV  1581 1591 40 1092 431 431
 NewGold 1453
 NewPlat 12780
-NewCopp 4836
+NewCopp 4908
 NewSilv 1310
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2810
+AchKills 2811
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797472593
+LastOut  1797472671
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4080
-Exp  83187
+Exp  83489
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -319,11 +319,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  35   5   3  19          0          0
-AffD 'bless'  33   5   5  18          0          0
-AffD 'luck'  31   6   9  26          0          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'haste'   0  55   3   2    2097152          0
+AffD 'bless'  35   4   3  19          0          0
+AffD 'bless'  33   4   5  18          0          0
+AffD 'luck'  31   5   9  26          0          0
+AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'   0  54   3   2    2097152          0
 End
 
 #O
@@ -4432,6 +4432,28 @@ Lev  12
 Cost 183744
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39823
+Nest 0
+Name jerkin valhalla magic~
+ShD  a jerkin of Valhalla~
+Desc A jerkin of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  36
+Cost 1102032
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 36 -1 2 19 0 0
+Affect -1 36 -1 2 18 0 0
+ExDe jerkin valhalla magic provenance~ a jerkin of Valhalla, item level 36.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of Fort Ransom (run 84), 2026-12-17; serial 1797472656000.
+~
 End
 
 #STASH
