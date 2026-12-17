@@ -31489,3 +31489,8 @@
 1797527321	cmd	DaBot	54	40051	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (10/22 cleared), 114 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797527322	cmd	DaBot	54	40052	dungeon.are	standing	100	0	-	west		A coral-crusted gallery //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Somewhere the tide booms against stone, far off and deep.	-	+
 1797527324	cmd	DaBot	54	40052	dungeon.are	standing	100	0	-	kill	foe	Your slash *** DEVASTATES *** the kraken! [-64] // Your slash ^^^ DESTROYS ^^^ the kraken! [-99] // The kraken parries your attack.	-	+
+1797527345	coin	DaBot	54	40052	dungeon.are	+2	loot	autoloot	corpse of the kraken	18300453174
+1797527345	coin	DaBot	54	40052	dungeon.are	+106	loot	(violence)	corpse of the kraken	18300453280
+1797527345	cmd	DaBot	54	40052	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 54 (11/22 cleared), 113 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797527346	cmd	DaBot	54	40053	dungeon.are	standing	100	0	-	west		A tidal cistern //   A broken statue lies on its side, half sunk in silt.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797527348	cmd	DaBot	54	40053	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the Drowned Choirmaster! [-264] // Your backstab >>> ANNIHILATES <<< the Drowned Choirmaster! [-202] // Your backstab <<< ERADICATES >>> the Drowned Choirmaster! [-197]	-	-
