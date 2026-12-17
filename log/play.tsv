@@ -31639,3 +31639,8 @@
 1797527832	cmd	DaBot	55	40086	dungeon.are	standing	100	0	-	west		A coral-crusted gallery //   The walls are crusted with barnacles and pale coral.  Strands of black // weed hang from the ceiling, dripping.	-	+
 1797527833	cmd	DaBot	55	40085	dungeon.are	standing	100	0	-	west		A drowned chapel //   A tide line runs along the wall well above your head.  Strands of black // weed hang from the ceiling, dripping.	-	+
 1797527834	cmd	DaBot	55	40085	dungeon.are	standing	100	0	-	kill	foe	A giant crab parries your attack. // Your slash === OBLITERATES === a giant crab! [-142] // A giant crab parries your attack.	-	+
+1797527850	coin	DaBot	55	40085	dungeon.are	+2	loot	autoloot	corpse of a giant crab	18345065536
+1797527850	coin	DaBot	55	40085	dungeon.are	+110	loot	(violence)	corpse of a giant crab	18345065646
+1797527850	cmd	DaBot	55	40085	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (17/22 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3386 experience, 38 quest points.	-	+
+1797527851	cmd	DaBot	55	40084	dungeon.are	standing	100	0	-	north		A stair going down //   Shells crunch underfoot among the bones of drowned things.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  Worn steps	-	+
+1797527852	cmd	DaBot	55	40084	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Zephra the Chained! [-232] // Your backstab >>> ANNIHILATES <<< Zephra the Chained! [-233] // Your backstab >>> ANNIHILATES <<< Zephra the Chained! [-205]	-	-
