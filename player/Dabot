@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797469255
+LogO 1797469310
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 91798
+Plyd 91853
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -92,7 +92,7 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  346 613 723 874 364 375
+HMV  510 613 725 874 375 375
 NewGold 117
 NewPlat 12684
 NewCopp 2116
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 9
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797469255
+LastOut  1797469310
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -318,11 +318,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  28   3   2  19          0          0
-AffD 'bless'  27   3   4  18          0          0
-AffD 'luck'  28  28   9  26          0          0
-AffD 'sanctuary'   0  47   0   0        128          0
-AffD 'haste'   0  47   3   2    2097152          0
+AffD 'bless'  28   2   2  19          0          0
+AffD 'bless'  27   2   4  18          0          0
+AffD 'luck'  28  27   9  26          0          0
+AffD 'sanctuary'   0  46   0   0        128          0
+AffD 'haste'   0  46   3   2    2097152          0
 End
 
 #O
@@ -1008,7 +1008,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 7 0 0
+Val  0 0 6 0 0
 End
 
 #O
@@ -2787,21 +2787,6 @@ ExDe moth-eaten jerkin junk provenance~ a Moth-eaten jerkin, item level 26.
 Quality: junk; made for a thief.
 Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468034000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  27
-Cost 137808
-Cond 100
-Repd 0
-Val  27 38 -1 -1 1
-Spell 1 'cure serious'
 End
 
 #O
