@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797515289
+LogO 1797515368
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 137683
+Plyd 137762
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 146 768 51
-MeleeRatio 1427 768
+SkillDamage 464 773 52
+MeleeRatio 1722 773
 Scro 22
 Room 39800
 Dungeon 91 1797515717 20804 135 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1500 1776 1364 1530 543 543
-NewGold 4769
-NewPlat 14669
-NewCopp 2891
-NewSilv 612
+HMV  1650 1776 1367 1530 543 543
+NewGold 4969
+NewPlat 14688
+NewCopp 3541
+NewSilv 811
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3154
+AchKills 3159
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797515289
+LastOut  1797515368
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1360
-Exp  127543
+Exp  128082
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,11 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  51   7   4  19          0          0
-AffD 'bless'  50   7   7  18          0          0
-AffD 'haste'  51  59   4   2    2097152          0
-AffD 'luck'  46   6   9  26          0          0
-AffD 'sanctuary'  45  59   0   0        128          0
+AffD 'bless'  51   6   4  19          0          0
+AffD 'bless'  50   6   7  18          0          0
+AffD 'haste'  50  58   4   2    2097152          0
+AffD 'luck'  46   5   9  26          0          0
+AffD 'sanctuary'  45  58   0   0        128          0
 End
 
 #O
@@ -5076,6 +5076,72 @@ ExDe moth-eaten sleeves junk provenance~ Moth-eaten sleeves, item level 52.
 Quality: junk; made for a thief.
 Found by DaBot on floor 2 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515277000.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name battleworn dagger junk~
+ShD  a Battleworn dagger~
+Desc A Battleworn dagger lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  2 5 7 2 0
+ExDe battleworn dagger junk provenance~ a Battleworn dagger, item level 52.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515290000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name plain scourge common~
+ShD  a Plain scourge~
+Desc A Plain scourge lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  7 5 9 4 0
+ExDe plain scourge common provenance~ a Plain scourge, item level 52.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515311000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
