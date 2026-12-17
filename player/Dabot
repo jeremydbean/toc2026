@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797527998
+LogO 1797528045
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 150392
+Plyd 150439
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 553 1000 55
-MeleeRatio 1976 1000
+SkillDamage 449 1000 55
+MeleeRatio 1981 1000
 Scro 22
 Room 39800
 Dungeon 98 1797528107 20804 841 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1886 1893 1612 1612 564 564
+HMV  1766 1893 1612 1612 564 564
 NewGold 11806
 NewPlat 18227
-NewCopp 4871
+NewCopp 5089
 NewSilv 11
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3600
+AchKills 3602
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -204,7 +204,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797527998
+LastOut  1797528045
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -320,11 +320,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  54   5   5  19          0          0
-AffD 'giant strength'  53   5   3   1          0          0
-AffD 'weaken'  52  16 -10   1   16777216          0
-AffD 'haste'  46  59   3   2    2097152          0
-AffD 'sanctuary'   3  59   0   0        128          0
+AffD 'giant strength'  54   4   5  19          0          0
+AffD 'giant strength'  52   4   3   1          0          0
+AffD 'weaken'  51  15 -10   1   16777216          0
+AffD 'haste'  46  58   3   2    2097152          0
+AffD 'sanctuary'   3  58   0   0        128          0
 End
 
 #O
@@ -7280,6 +7280,36 @@ Cond 100
 Repd 0
 Val  55 80 -1 -1 0
 Spell 1 'identify'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
