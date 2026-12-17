@@ -34688,3 +34688,44 @@
 1797537423	cmd	DaBot	55	40062	dungeon.are	standing	91	0	-	east		A weed-choked corridor //   Cold water swirls about your knees, smelling of salt and rot.  A tide // line runs along the wall well above your head.	-	+
 1797537423	cmd	DaBot	55	40063	dungeon.are	standing	92	0	-	west		A half-sunken colonnade //   Strands of black weed hang from the ceiling, dripping.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
 1797537424	cmd	DaBot	55	40082	dungeon.are	standing	92	0	-	west		A narrow water tunnel //   A broken statue lies on its side, half sunk in silt.  Small things dart // away through the water at your feet.	-	+
+1797537426	cmd	DaBot	55	40082	dungeon.are	standing	92	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797537426	cmd	DaBot	55	40082	dungeon.are	standing	92	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797537427	state	DaBot	55	40082	dungeon.are	lvl=55 hp=1743/1893 mana=1612/1612 mv=526/564 align=-1000 exp=187576 coin=21260246544 bank=0 qp=2475 prac=89 train=22 stash=1/50 remorts=1
+1797537427	cmd	DaBot	55	40082	dungeon.are	standing	92	0	-	score		| Name:        DaBot | Level:           55 | Class:     Thief | // | Played:   44 hours | Sex:           Male | Guild:     Thief | // | Age:      19 years | Race:         Dwarf | Castle:     None |	-	+
+1797537427	cmd	DaBot	55	40082	dungeon.are	standing	92	0	-	practice		identify           100%  infravision        100%  ventriloquate      100%   // psionic armor        1%  enervate             1%  telekinesis          1%   // torment              1%  axe                100%  dagger             100%  	-	+
+1797537427	cmd	DaBot	55	40082	dungeon.are	standing	92	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (9/20 cleared), 98 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797537428	cmd	DaBot	55	40082	dungeon.are	standing	92	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797537430	cmd	DaBot	55	40063	dungeon.are	standing	92	0	-	east		A half-sunken colonnade //   Strands of black weed hang from the ceiling, dripping.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797537431	cmd	DaBot	55	40062	dungeon.are	standing	92	2	-	east		A weed-choked corridor //   Cold water swirls about your knees, smelling of salt and rot.  A tide // line runs along the wall well above your head.	-	+
+1797537433	cmd	DaBot	55	40061	dungeon.are	standing	92	0	-	north		A coral-crusted gallery //   Cold water swirls about your knees, smelling of salt and rot.  Small // things dart away through the water at your feet.	-	+
+1797537434	cmd	DaBot	55	40060	dungeon.are	standing	92	0	-	north		The foot of the flooded stair //   The water here is very still and very black.  Carvings of fish-headed // figures line the walls, worn smooth by the water.  The stair you came	-	+
+1797537435	cmd	DaBot	55	40061	dungeon.are	standing	92	0	-	south		A coral-crusted gallery //   Cold water swirls about your knees, smelling of salt and rot.  Small // things dart away through the water at your feet.	-	+
+1797537437	cmd	DaBot	55	40064	dungeon.are	standing	92	0	-	west		A Healing Room //   A broken statue lies on its side, half sunk in silt.  Strands of black // weed hang from the ceiling, dripping.  This is a healing room.  Nothing	-	+
+1797537438	cmd	DaBot	55	40065	dungeon.are	standing	92	0	-	north		A flooded passage //   The floor is slick with green slime.  A tide line runs along the wall // well above your head.	-	+
+1797537439	cmd	DaBot	55	40066	dungeon.are	standing	92	0	-	north		A collapsed sea cave //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.  A faint	-	+
+1797537440	cmd	DaBot	55	40067	dungeon.are	standing	92	0	-	west		A flooded corridor //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.  The water here hides sudden drops and sharp stones;	-	+
+1797537442	cmd	DaBot	55	40068	dungeon.are	standing	92	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison scratches you. [-3] // A flooded passage	-	+
+1797537443	cmd	DaBot	55	40069	dungeon.are	standing	91	0	-	north		A barnacled stair landing //   A broken statue lies on its side, half sunk in silt.  Small things dart // away through the water at your feet.	-	+
+1797537444	cmd	DaBot	55	40070	dungeon.are	standing	91	0	-	north		A drowned chapel //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The floor is slick with green slime.  A narrow crawlway leads north into	-	+
+1797537445	cmd	DaBot	55	40150	dungeon.are	standing	91	0	-	north		The end of a crawlway //   The walls are crusted with barnacles and pale coral.  A tide line runs // along the wall well above your head.  A narrow crawlway leads back south	-	+
+1797537447	cmd	DaBot	55	40150	dungeon.are	standing	91	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797537448	cmd	DaBot	55	40151	dungeon.are	standing	91	0	-	east		A dripping grotto //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.	-	+
+1797537449	cmd	DaBot	55	40152	dungeon.are	standing	91	0	-	north		A collapsed sea cave //   A tide line runs along the wall well above your head.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797537451	cmd	DaBot	55	40154	dungeon.are	standing	91	0	-	east		A temple hall knee-deep in water //   The floor is slick with green slime.  Small things dart away through the // water at your feet.	-	+
+1797537452	cmd	DaBot	55	40152	dungeon.are	standing	91	0	-	west		A collapsed sea cave //   A tide line runs along the wall well above your head.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797537453	cmd	DaBot	55	40153	dungeon.are	standing	91	0	-	west		A sealed tide vault //   Strands of black weed hang from the ceiling, dripping.  A tide line runs // along the wall well above your head.  An iron-bound chest sits on a dry	-	+
+1797537454	cmd	DaBot	55	40153	dungeon.are	standing	91	0	-	unlock	chest	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1797537455	cmd	DaBot	55	40153	dungeon.are	standing	91	0	-	open	chest	It's locked.	-	-
+1797537455	cmd	DaBot	55	40153	dungeon.are	standing	91	0	-	get	all chest	The chest is closed.	-	-
+1797537456	cmd	DaBot	55	40152	dungeon.are	standing	91	0	-	east		A collapsed sea cave //   A tide line runs along the wall well above your head.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797537457	cmd	DaBot	55	40151	dungeon.are	standing	91	0	-	south		A dripping grotto //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.	-	+
+1797537458	cmd	DaBot	55	40150	dungeon.are	standing	91	0	-	west		The end of a crawlway //   The walls are crusted with barnacles and pale coral.  A tide line runs // along the wall well above your head.  A narrow crawlway leads back south	-	+
+1797537460	cmd	DaBot	55	40070	dungeon.are	standing	91	0	-	south		A drowned chapel //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The floor is slick with green slime.  A narrow crawlway leads north into	-	+
+1797537461	cmd	DaBot	55	40070	dungeon.are	standing	91	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797537462	cmd	DaBot	55	40150	dungeon.are	standing	91	0	-	north		The end of a crawlway //   The walls are crusted with barnacles and pale coral.  A tide line runs // along the wall well above your head.  A narrow crawlway leads back south	-	+
+1797537464	cmd	DaBot	55	40150	dungeon.are	standing	91	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797537465	cmd	DaBot	55	40151	dungeon.are	standing	91	0	-	east		A dripping grotto //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.	-	+
+1797537465	cmd	DaBot	55	39800	dungeon.are	standing	91	12	-	dungeon	leave	You find your way back up to the warden's hall. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797537466	cmd	DaBot	55	39800	dungeon.are	standing	91	0	-	compare	'fine coif'	A) a Fine coif -- Common, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797537468	cmd	DaBot	55	39800	dungeon.are	standing	91	0	-	compare	'boots hawk'	A) boots of the Hawk -- Magic, item level 55 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797537469	cmd	DaBot	55	39800	dungeon.are	standing	91	0	-	compare	'sturdy vambraces'	A) Sturdy vambraces -- Common, item level 55 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+

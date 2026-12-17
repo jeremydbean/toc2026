@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797537423
+LogO 1797537465
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 159817
+Plyd 159859
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 1893 1000 55
 MeleeRatio 1797 1000
 Scro 22
 Room 39800
-Dungeon 104 1797537272 20804 1396 817
+Dungeon 0 1797537272 20804 1396 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 18
@@ -94,7 +94,7 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1743 1893 1612 1612 528 564
+HMV  1740 1893 1612 1612 502 564
 NewGold 4524
 NewPlat 21215
 NewCopp 5744
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797537423
+LastOut  1797537465
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,6 +321,7 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
+AffD 'poison'  55   2   0   0          0          0
 AffD 'poison'  55   1   0   0          0          0
 AffD 'haste'  25  51   3   2    2097152          0
 AffD 'sanctuary'   0  51   0   0        128          0
