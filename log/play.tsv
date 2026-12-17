@@ -32608,3 +32608,5 @@
 1797476154	cmd	DaBot	43	40033	dungeon.are	standing	100	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 42 (8/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2424 experience, 85 quest points.	-	+
 1797476155	cmd	DaBot	43	40034	dungeon.are	standing	100	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-1] // A narrow smugglers' passage	-	+
 1797476157	cmd	DaBot	43	40035	dungeon.are	standing	99	0	-	west		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797476158	cmd	DaBot	43	40035	dungeon.are	standing	99	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797476159	cmd	DaBot	43	40035	dungeon.are	standing	99	0	-	backstab	foe	Your backstab *** DEVASTATES *** a champion captain! [-65] // Your backstab ^^^ DESTROYS ^^^ a champion captain! [-93] // Your backstab hits a champion captain. [-12]	-	-
