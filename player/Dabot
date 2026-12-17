@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797514806
+LogO 1797514861
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 137200
+Plyd 137255
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 577 750 51
-MeleeRatio 1456 750
+SkillDamage 540 753 51
+MeleeRatio 1419 753
 Scro 22
 Room 39800
 Dungeon 91 1797515717 20804 113 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1169 1762 1352 1502 536 536
-NewGold 82
-NewPlat 14508
-NewCopp 734
-NewSilv 191
+HMV  1282 1762 1343 1502 536 536
+NewGold 156
+NewPlat 14511
+NewCopp 1098
+NewSilv 290
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3135
+AchKills 3138
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797514806
+LastOut  1797514861
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1338
-Exp  125242
+Exp  125542
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,11 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  51  59   4   2    2097152          0
-AffD 'bless'  50  44  -6  24          0          0
-AffD 'bless'  48  44   6  18          0          0
-AffD 'luck'  47  14   9  26          0          0
-AffD 'sanctuary'  46  59   0   0        128          0
+AffD 'haste'  51  58   4   2    2097152          0
+AffD 'bless'  50  43  -6  24          0          0
+AffD 'bless'  48  43   6  18          0          0
+AffD 'luck'  47  13   9  26          0          0
+AffD 'sanctuary'  46  58   0   0        128          0
 End
 
 #O
@@ -4928,6 +4928,27 @@ Affect -1 51 -1 1 1 0 0
 ExDe sabatons boar magic provenance~ sabatons of the Boar, item level 51.
 Quality: magic; made for a thief.
 Found by DaBot on floor 2 of The Mycelial Deep (run 91), 2026-12-17; serial 1797514800000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name mireguard vambraces rare~
+ShD  Mireguard vambraces~
+Desc Mireguard vambraces lie here.~
+ExtF 64
+Wear -1
+Lev  51
+Cost 55162008
+Cond 100
+Repd 0
+Affect -1 51 -1 1 2 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 51 -1 4 18 0 0
+ExDe mireguard vambraces rare provenance~ Mireguard vambraces, item level 51.
+Quality: rare; made for a thief.
+Found by DaBot on floor 2 of The Mycelial Deep (run 91), 2026-12-17; serial 1797514857000.
 ~
 End
 

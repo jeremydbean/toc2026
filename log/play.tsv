@@ -58066,3 +58066,18 @@
 1797514816	cmd	DaBot	51	40192	dungeon.are	standing	67	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 51 (2/21 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 937 experience, 16 quest points.	-	+
 1797514817	cmd	DaBot	51	40193	dungeon.are	standing	67	0	-	north		A chamber of puffball heaps //   Every step raises a puff of drifting spores that glitter in the dark.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
 1797514818	cmd	DaBot	51	40193	dungeon.are	standing	67	0	-	backstab	foe	Your backstab misses a Black Troll. [-0] // Your backstab ^^^ DESTROYS ^^^ a Black Troll! [-118] // Your backstab ^^^ DESTROYS ^^^ a Black Troll! [-107]	-	-
+1797514830	coin	DaBot	51	40193	dungeon.are	+3000000	loot	autoloot	corpse of a Black Troll	14511839932
+1797514830	coin	DaBot	51	40193	dungeon.are	+9900	loot	autoloot	corpse of a Black Troll	14511849832
+1797514830	coin	DaBot	51	40193	dungeon.are	+72	loot	autoloot	corpse of a Black Troll	14511849904
+1797514830	coin	DaBot	51	40193	dungeon.are	+740000	loot	autoloot	corpse of a Black Troll	14512589904
+1797514830	coin	DaBot	51	40193	dungeon.are	+98	loot	(violence)	corpse of a Black Troll	14512590002
+1797514831	cmd	DaBot	51	40193	dungeon.are	standing	69	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 51 (3/21 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1037 experience, 16 quest points.	-	+
+1797514832	got	DaBot	51	40193	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797514832	cmd	DaBot	51	40193	dungeon.are	standing	69	0	-	get	key	You get a tarnished vault key.	-	-
+1797514833	cmd	DaBot	51	40194	dungeon.are	standing	69	0	-	west		A slime-slick passage //   Every step raises a puff of drifting spores that glitter in the dark.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797514834	cmd	DaBot	51	40194	dungeon.are	standing	69	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! [-112] // Your stab *** DEVASTATES *** A Dwarven Miner! [-63] // A Dwarven Miner dodges your attack.	-	-
+1797514857	got	DaBot	51	40194	dungeon.are	39828	Mireguard vambraces	armor	51	55162008	autoloot	corpse of A Dwarven Miner
+1797514857	coin	DaBot	51	40194	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	14512590004
+1797514857	coin	DaBot	51	40194	dungeon.are	+94	loot	(violence)	corpse of A Dwarven Miner	14512590098
+1797514858	cmd	DaBot	51	40194	dungeon.are	standing	72	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 51 (4/21 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1137 experience, 16 quest points.	-	+
+1797514859	cmd	DaBot	51	40194	dungeon.are	standing	72	0	-	cast	'identify' 'mireguard vambraces'	Identifying it awakens a hidden power: +1 dexterity. // Mireguard vambraces // Rare Armor                              Arms	-	+
