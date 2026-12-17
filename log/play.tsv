@@ -32110,3 +32110,23 @@
 1797529815	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	wear	'keen signet valhalla'	You wear a Keen signet of Valhalla on your left finger.	-	-
 1797529816	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (300 of the 300 a day allows earned today).  Bou	-	+
 1797529817	cmd	DaBot	55	40000	dungeon.are	standing	72	12	-	dungeon	start	Found for you: a Plain cloak. // Not an upgrade: -2% damage per round over a cape of Draga. // Found for you: Sound sleeves.	-	+
+1797529820	cmd	DaBot	55	40000	dungeon.are	standing	72	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797529821	cmd	DaBot	55	40001	dungeon.are	standing	72	0	-	north		A Healing Room //   Veins of pale quartz catch what little light there is.  The floor is // slick with mud and the droppings of bats.  This is a healing room.	-	+
+1797529823	cmd	DaBot	55	40002	dungeon.are	standing	72	0	-	north		A sloping shaft of loose scree //   Veins of pale quartz catch what little light there is.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797529824	cmd	DaBot	55	40002	dungeon.are	standing	72	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a goblin captain! [-172] // Your backstab <<< ERADICATES >>> a goblin captain! [-191] // Your backstab >>> ANNIHILATES <<< a goblin captain! [-217]	-	-
+1797529835	got	DaBot	55	40002	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a goblin captain
+1797529835	coin	DaBot	55	40002	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	19025356764
+1797529835	coin	DaBot	55	40002	dungeon.are	+102	loot	(violence)	corpse of a goblin captain	19025356866
+1797529835	cmd	DaBot	55	40002	dungeon.are	standing	72	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (1/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797529836	cmd	DaBot	55	40003	dungeon.are	standing	72	0	-	north		A treacherous passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.  The ledge here is undercut	-	+
+1797529838	cmd	DaBot	55	40003	dungeon.are	standing	72	0	-	backstab	foe	Your backstab <<< ERADICATES >>> An iron golem! [-184] // Your backstab >>> ANNIHILATES <<< An iron golem! [-227] // Your backstab does UNSPEAKABLE things to An iron golem! [-252]	-	-
+1797529844	coin	DaBot	55	40003	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19025356868
+1797529844	coin	DaBot	55	40003	dungeon.are	+102	loot	(violence)	corpse of An iron golem	19025356970
+1797529844	cmd	DaBot	55	40003	dungeon.are	standing	74	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (2/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797529845	cmd	DaBot	55	40004	dungeon.are	standing	74	0	-	west		You choke and gag on noxious fumes that fill the air. // A den strewn with gnawed bones //   Loose stones shift underfoot, and the sound echoes away.  The ceiling	-	+
+1797529846	cmd	DaBot	55	40004	dungeon.are	standing	74	0	-	kill	foe	An iron golem parries your attack. // Your slash === OBLITERATES === An iron golem! [-149] // Your slash ^^^ DESTROYS ^^^ An iron golem! [-86]	-	+
+1797529862	coin	DaBot	55	40004	dungeon.are	+2	loot	autoloot	corpse of An iron golem	19025356972
+1797529862	coin	DaBot	55	40004	dungeon.are	+108	loot	(violence)	corpse of An iron golem	19025357080
+1797529862	cmd	DaBot	55	40004	dungeon.are	standing	75	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (3/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797529863	cmd	DaBot	55	40005	dungeon.are	standing	76	0	-	north		A narrow crawlway //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.	-	+
+1797529864	cmd	DaBot	55	40005	dungeon.are	standing	76	0	-	kill	foe	Your slash <<< ERADICATES >>> An iron golem! [-159] // An iron golem parries your attack. // Your slash <<< ERADICATES >>> An iron golem! [-154]	-	-
