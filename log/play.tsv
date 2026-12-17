@@ -32025,3 +32025,18 @@
 1797529439	cmd	DaBot	55	40264	dungeon.are	standing	98	0	-	dungeon		The Forgotten Foundry, floor 4 of 4 at level 55 (8/18 cleared), 106 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Mother Slag the Unfinished Golem: Summoner.	-	+
 1797529440	cmd	DaBot	55	40265	dungeon.are	standing	98	0	-	east		A collapsed smelting room //   Bellows the size of a house sag against the wall, their leather cracked. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
 1797529441	cmd	DaBot	55	40265	dungeon.are	standing	98	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Cinder Stalker! [-208] // Your backstab *** DEMOLISHES *** A Cinder Stalker! [-58] // Your backstab === OBLITERATES === A Cinder Stalker! [-146]	-	-
+1797529456	got	DaBot	55	40265	dungeon.are	39820	a Lucky knife of Valhalla	weapon	55	29744220	autoloot	corpse of A Cinder Stalker
+1797529456	coin	DaBot	55	40265	dungeon.are	+2	loot	autoloot	corpse of A Cinder Stalker	18696796263
+1797529456	coin	DaBot	55	40265	dungeon.are	+106	loot	(violence)	corpse of A Cinder Stalker	18696796369
+1797529457	cmd	DaBot	55	40265	dungeon.are	standing	97	0	-	dungeon		The Forgotten Foundry, floor 4 of 4 at level 55 (9/18 cleared), 106 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Mother Slag the Unfinished Golem: Summoner.	-	+
+1797529458	cmd	DaBot	55	40266	dungeon.are	standing	97	0	-	north		A hall of cold anvils //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Runes of oath and warning are cut deep into the stone above the	-	+
+1797529459	cmd	DaBot	55	40266	dungeon.are	standing	97	0	-	backstab	foe	Your backstab misses A Magma Troll. [-0] // Your backstab <<< ERADICATES >>> A Magma Troll! [-175] // Your backstab DISMEMBERS A Magma Troll! [-48]	-	-
+1797529477	coin	DaBot	55	40266	dungeon.are	+2	loot	autoloot	corpse of A Magma Troll	18696796371
+1797529477	coin	DaBot	55	40266	dungeon.are	+102	loot	(violence)	corpse of A Magma Troll	18696796473
+1797529478	cmd	DaBot	55	40266	dungeon.are	standing	99	0	-	dungeon		The Forgotten Foundry, floor 4 of 4 at level 55 (10/18 cleared), 106 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Mother Slag the Unfinished Golem: Summoner.	-	+
+1797529479	cmd	DaBot	55	40266	dungeon.are	standing	99	0	-	unlock	chest	*Click*	-	-
+1797529479	cmd	DaBot	55	40266	dungeon.are	standing	99	0	-	open	chest	Ok.	-	-
+1797529479	coin	DaBot	55	40266	dungeon.are	+29740000	loot	get	an iron-bound chest	18726536473
+1797529479	cmd	DaBot	55	40266	dungeon.are	standing	99	0	-	get	all chest	You get 2974 gold coins from an iron-bound chest.	-	-
+1797529480	cmd	DaBot	55	40267	dungeon.are	standing	99	0	-	north		A slag-run corridor //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Somewhere far off a hammer rings, slow and steady, though no one	-	+
+1797529482	cmd	DaBot	55	40267	dungeon.are	standing	98	0	-	kill	foe	A Cinder Stalker parries your attack. // A Cinder Stalker dodges your attack. // Your slash === OBLITERATES === A Cinder Stalker! [-133]	-	+
