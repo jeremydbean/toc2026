@@ -59052,3 +59052,5 @@
 1797519100	cmd	DaBot	53	40190	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797519102	cmd	DaBot	53	40191	dungeon.are	standing	93	0	-	east		A narrow smugglers' passage //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
 1797519103	cmd	DaBot	53	40191	dungeon.are	standing	93	0	-	backstab	foe	Your backstab === OBLITERATES === a goblin captain! [-148] // Your backstab >>> ANNIHILATES <<< a goblin captain! [-223] // Your backstab ^^^ DESTROYS ^^^ a goblin captain! [-84]	-	-
+1797519124	item	DaBot	53	40191	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797519124	item	DaBot	53	40191	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update

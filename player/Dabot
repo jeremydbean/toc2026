@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797519098
+LogO 1797519124
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 141492
+Plyd 141518
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,8 +81,8 @@ SkillDamage 742 871 52
 MeleeRatio 1705 871
 Scro 22
 Room 39800
-Dungeon 93 1797519758 20804 291 817
-DRenown 1056 1056 0 20804 231 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+Dungeon 93 1797519758 20804 307 817
+DRenown 1060 1060 0 20804 235 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
 DMastery crypt 6
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1643 1749 1532 1560 543 550
+HMV  1627 1749 1535 1560 550 550
 NewGold 38
 NewPlat 15575
-NewCopp 1699
+NewCopp 1804
 NewSilv 60
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3258
+AchKills 3259
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -191,7 +191,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 49
-AchCount dungeon-floors 111
+AchCount dungeon-floors 112
 AchCount dungeon-bosses 49
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 6
@@ -202,7 +202,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797519098
+LastOut  1797519124
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1516
+QuestPnts 1532
 Exp  142410
 Act  66812
 AfBy 2622080
@@ -318,8 +318,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  39  52   4   2    2097152          0
-AffD 'sanctuary'  30  52   0   0        128          0
+AffD 'haste'  39  59   4   2    2097152          0
+AffD 'sanctuary'  30  59   0   0        128          0
 End
 
 #O
@@ -5517,6 +5517,36 @@ ExDe signet valhalla magic provenance~ a signet of Valhalla, item level 52.
 Quality: magic; made for a thief.
 Found by DaBot on floor 1 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797518930000.
 ~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name girdle draga magic~
+ShD  a girdle of Draga~
+Desc A girdle of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+Affect -1 53 -1 3 19 0 0
+ExDe girdle draga magic provenance~ a girdle of Draga, item level 53.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Cutthroat Keep (run 93), 2026-12-17; serial 1797519098000.
+~
+End
+
+#O
+Vnum 39904
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #STASH
