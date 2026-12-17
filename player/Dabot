@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797477841
+LogO 1797477897
 Vers 4
 Prom ~
 Race dwarf~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 45
+Levl 46
 Tru  70
-Plyd 100235
+Plyd 100291
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,27 +77,27 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 198 586 45
-MeleeRatio 1368 586
+SkillDamage 189 587 45
+MeleeRatio 1402 587
 Scro 22
 Room 39800
-Dungeon 87 1797476805 20803 1600 817
-DRenown 952 952 0 20804 127 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+Dungeon 0 1797476805 20803 1600 817
+DRenown 962 962 0 20804 137 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
 DMastery cave 11
-DMastery bandit 5
+DMastery bandit 6
 DMastery forge 5
 DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1101 1636 308 1336 494 494
+HMV  1006 1650 308 1364 494 501
 NewGold 1858
 NewPlat 12967
-NewCopp 7057
+NewCopp 7147
 NewSilv 3708
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2963
+AchKills 2964
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -189,9 +189,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 43
+AchCount dungeon-runs 44
 AchCount dungeon-floors 100
-AchCount dungeon-bosses 43
+AchCount dungeon-bosses 44
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
 AchCount gems-combined 37
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797477841
+LastOut  1797477897
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5608
-Exp  105296
+Exp  106102
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -243,24 +243,24 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 49
-Trai 12
+Prac 53
+Trai 13
 Tutorial 1 2025279
 TutSchool 1
 Save  -10
 Alig  -1000
-Hit   42
-Dam   45
+Hit   40
+Dam   41
 ACs 69 69 69 69
 Attr 13 13 13 13 13 9
-AMod 5 10 10 10 12 9
+AMod 5 10 10 11 12 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 1635 1329 494
+HMVP 1649 1357 501
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'identify'
@@ -500,7 +500,7 @@ Name gravefang elestair war axe epic~
 ShD  Gravefang of Elestair~
 Desc Gravefang of Elestair lies here.~
 ExtF 192
-Wear 16
+Wear -1
 Lev  37
 Cost 3397932
 Cond 100
@@ -5070,6 +5070,38 @@ ExDe sound signet common provenance~ a Sound signet, item level 45.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477797000.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name keen shortsword hawk magic~
+ShD  a Keen shortsword of the Hawk~
+Desc A Keen shortsword of the Hawk lies here.~
+ExtF 64
+Wear 16
+Lev  46
+Cost 1408152
+Cond 100
+Repd 0
+Val  1 4 12 3 0
+Affect -1 46 -1 2 18 0 0
+Affect -1 46 -1 1 2 0 0
+Affect -1 46 -1 3 18 0 0
+ExDe keen shortsword hawk magic provenance~ a Keen shortsword of the Hawk, item level 46.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797477896000.
+~
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #STASH
