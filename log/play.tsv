@@ -36533,3 +36533,13 @@
 1797542735	cmd	DaBot	55	40105	dungeon.are	standing	100	0	-	get	all chest	You get a Frayed sash from an iron-bound chest. // Not an upgrade: -4% damage per round over Grimbinding, a belt. // You get 4461 gold coins from an iron-bound chest.	-	-
 1797542736	cmd	DaBot	55	40098	dungeon.are	standing	100	0	-	east		A hall of painted pillars //   Faded paintings show priests feeding something in a pit.  Carved serpents // coil along the walls, their eyes set with dull green stone.	-	+
 1797542737	cmd	DaBot	55	40094	dungeon.are	standing	100	0	-	north		A gallery of jade masks //   Flowers the size of shields open slowly, breathing out a heavy perfume. // The air is hot, wet and loud with the drone of insects.	-	+
+1797542739	cmd	DaBot	55	40095	dungeon.are	standing	100	0	-	west		A chamber of fallen idols //   Bright birds scatter from the shadows, shrieking, and settle again. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797542740	cmd	DaBot	55	40095	dungeon.are	standing	100	1	-	kill	foe	Your stab *** DEMOLISHES *** the High Priest! [-58] // The High Priest dodges your attack. // The High Priest parries your attack.	-	+
+1797542755	got	DaBot	55	40095	dungeon.are	39828	armguards of Breas	armor	55	29744220	autoloot	corpse of the High Priest
+1797542755	got	DaBot	55	40095	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the High Priest
+1797542755	coin	DaBot	55	40095	dungeon.are	+2	loot	autoloot	corpse of the High Priest	23349097696
+1797542755	coin	DaBot	55	40095	dungeon.are	+102	loot	(violence)	corpse of the High Priest	23349097798
+1797542755	cmd	DaBot	55	40095	dungeon.are	standing	100	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 55 (17/20 cleared), 93 min left. // Below waits Kaaxtun the Jaguar King: Extra Strong. // This run: +0.0 levels (cap 0), 0 experience, 5 quest points.	-	+
+1797542756	cmd	DaBot	55	40102	dungeon.are	standing	100	0	-	north		A moss-slick tunnel //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797542757	cmd	DaBot	55	40110	dungeon.are	standing	100	0	-	north		A sunken offering pool //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797542759	cmd	DaBot	55	40110	dungeon.are	standing	100	0	-	kill	foe	The guardian demon parries your attack. // Your stab === OBLITERATES === the guardian demon! [-131] // Your stab devastates the guardian demon! [-30]	-	-
