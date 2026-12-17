@@ -30021,3 +30021,8 @@
 1797522585	cmd	DaBot	53	40197	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 53 (7/18 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2894 experience, 16 quest points.	-	+
 1797522586	cmd	DaBot	53	40198	dungeon.are	standing	100	0	-	west		A room that folds in on itself //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.	-	+
 1797522588	cmd	DaBot	53	40198	dungeon.are	standing	100	0	-	kill	foe	The guardian demon parries your attack. // Your slash ^^^ DESTROYS ^^^ the guardian demon! [-118] // The guardian demon parries your attack.	-	-
+1797522612	coin	DaBot	53	40198	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	16433511350
+1797522612	coin	DaBot	53	40198	dungeon.are	+106	loot	(violence)	corpse of the guardian demon	16433511456
+1797522612	cmd	DaBot	53	40198	dungeon.are	standing	99	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 53 (8/18 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3050 experience, 16 quest points.	-	+
+1797522613	cmd	DaBot	53	40199	dungeon.are	standing	99	0	-	west		A shard of drifting rock //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797522615	cmd	DaBot	53	40199	dungeon.are	standing	99	0	-	kill	foe	A towering, black scaled demon parries your attack. // Your slash *** DEVASTATES *** A towering, black scaled demon! [-73] // Your slash === OBLITERATES === A towering, black scaled demon! [-124]	-	-
