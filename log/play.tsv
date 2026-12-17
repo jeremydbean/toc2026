@@ -34170,3 +34170,10 @@
 1797480656	cmd	DaBot	50	40103	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 4 of 4 at level 50 (13/21 cleared), 100 min left. // Below waits Nyzhal the Unborn Star: Stoneskin. // This run: +0.3 levels (cap 0), 770 experience, 130 quest points.	-	+
 1797480657	cmd	DaBot	50	40104	dungeon.are	standing	98	0	-	east		A hall of upside-down pillars //   Light bends around the corners of the room and pools on the ceiling.  A // whisper repeats your last words back to you, slightly wrong.	-	+
 1797480658	cmd	DaBot	50	40104	dungeon.are	standing	98	0	-	backstab	foe	Your backstab misses the lost soul. [-0] // Your backstab <<< ERADICATES >>> the lost soul! [-198] // Your backstab >>> ANNIHILATES <<< the lost soul! [-227]	-	-
+1797480668	coin	DaBot	50	40104	dungeon.are	+2	loot	autoloot	corpse of the lost soul	13509886846
+1797480668	coin	DaBot	50	40104	dungeon.are	+98	loot	(violence)	corpse of the lost soul	13509886944
+1797480668	cmd	DaBot	50	40104	dungeon.are	standing	99	0	-	dungeon		The Rift Below, floor 4 of 4 at level 50 (14/21 cleared), 100 min left. // Below waits Nyzhal the Unborn Star: Stoneskin. // This run: +0.3 levels (cap 0), 770 experience, 130 quest points.	-	+
+1797480669	cmd	DaBot	50	40105	dungeon.are	standing	99	0	-	south		A chamber with no walls //   Shards of rock hang in the air, turning slowly, never falling.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1797480670	laid	-	0	0	-	1503	herb	35	a sprig of angelica	912	olympus.are	scatter
+1797480670	laid	-	0	0	-	1504	herb	49	a pomegranate	915	olympus.are	scatter
+1797480671	cmd	DaBot	50	40105	dungeon.are	standing	100	0	-	kill	foe	Your stab grazes The Demi-Lich. [-6] // The Demi-Lich parries your attack. // The Demi-Lich dodges your attack.	-	+
