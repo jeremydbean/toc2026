@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797548427
+LogO 1797548454
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 170603
+Plyd 170630
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,27 +77,27 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 806 1000 55
-MeleeRatio 1436 1000
+SkillDamage 748 1000 55
+MeleeRatio 1476 1000
 Scro 22
 Room 39800
-Dungeon 110 1797547694 20804 1600 817
+Dungeon 0 1797547694 20804 1600 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 19
 DMastery crypt 6
 DMastery cave 14
 DMastery bandit 7
-DMastery forge 7
+DMastery forge 8
 DMastery ember 6
 DMastery frost 3
 DMastery fungal 4
 DMastery drowned 4
 DMastery jungle 2
-HMV  1710 1876 1612 1612 564 564
+HMV  1685 1876 1612 1612 564 564
 NewGold 6044
 NewPlat 25255
-NewCopp 6252
+NewCopp 6364
 NewSilv 31
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4310
+AchKills 4311
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -193,9 +193,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 65
+AchCount dungeon-runs 66
 AchCount dungeon-floors 150
-AchCount dungeon-bosses 65
+AchCount dungeon-bosses 66
 AchCount dungeon-epics 15
 AchCount dungeon-legendaries 7
 AchCount gems-combined 60
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797548427
+LastOut  1797548454
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -257,7 +257,7 @@ Hit   46
 Dam   67
 ACs 26 26 26 26
 Attr 20 13 13 18 19 9
-AMod 17 0 0 13 3 0
+AMod 17 0 0 13 3 2
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,6 +321,7 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
+AffD 'luck'  55   6   2  26          0          0
 AffD 'bless'  54  56  -6  24          0          0
 AffD 'bless'  52  56   6  18          0          0
 AffD 'haste'  51  52   4   2    2097152          0
@@ -10658,6 +10659,35 @@ ExDe plain belt common provenance~ a Plain belt, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 4 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797548332000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy armguards common~
+ShD  Sturdy armguards~
+Desc Sturdy armguards lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy armguards common provenance~ Sturdy armguards, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797548452000.
+~
+End
+
+#O
+Vnum 39917
+Nest 0
+Wear -1
+Lev  42
+Cost 5142816
+Cond 100
+Repd 0
 End
 
 #STASH

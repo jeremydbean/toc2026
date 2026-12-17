@@ -37993,3 +37993,15 @@
 1797548333	cmd	DaBot	55	40271	dungeon.are	standing	91	0	-	north		The great forge //   Bellows the size of a house sag against the wall, their leather cracked. // Coal dust lies thick on every ledge, printed with heavy boots.  A furnace	-	+
 1797548335	cmd	DaBot	55	40271	dungeon.are	standing	91	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to Brannoc Ironbeard the Last Deep Smith! [-329] // Your backstab does UNSPEAKABLE things to Brannoc Ironbeard the Last Deep Smith! [-262] // Your backstab does UNSPEAKABLE things to Brannoc Ironbeard 	-	+
 1797548336	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=34 mobs_fought=34 secs=900
+1797548452	got	DaBot	55	40271	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of Brannoc Ironbeard the Last Deep Smith
+1797548452	got	DaBot	55	40271	dungeon.are	39828	Sturdy armguards	armor	55	14872110	autoloot	corpse of Brannoc Ironbeard the Last Deep Smith
+1797548452	got	DaBot	55	40271	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	autoloot	corpse of Brannoc Ironbeard the Last Deep Smith
+1797548452	coin	DaBot	55	40271	dungeon.are	+2	loot	autoloot	corpse of Brannoc Ironbeard the Last Deep Smith	25315449354
+1797548452	coin	DaBot	55	40271	dungeon.are	+110	loot	(violence)	corpse of Brannoc Ironbeard the Last Deep Smith	25315449464
+1797548452	cmd	DaBot	55	40271	dungeon.are	standing	89	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 55 (9/24 cleared), 88 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797548453	item	DaBot	55	40271	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797548453	cmd	DaBot	55	40271	dungeon.are	standing	89	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
+1797548453	cmd	DaBot	55	40271	dungeon.are	standing	89	2	-	open	1.gift	I see no 1.gift here.	-	-
+1797548454	item	DaBot	55	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=70 cond=100 inside=0	dungeon
+1797548454	item	DaBot	55	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797548454	cmd	DaBot	55	39800	dungeon.are	standing	89	12	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
