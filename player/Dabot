@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797518519
+LogO 1797518558
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 140913
+Plyd 140952
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 414 854 52
 MeleeRatio 1392 854
 Scro 22
 Room 39800
-Dungeon 0 1797517496 20804 291 817
+Dungeon 93 1797519758 20804 291 817
 DRenown 1056 1056 0 20804 231 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1146 1734 1532 1532 543 543
-NewGold 7107
-NewPlat 15134
-NewCopp 6092
-NewSilv 32
+HMV  1156 1734 1532 1532 543 543
+NewGold 38
+NewPlat 15575
+NewCopp 80
+NewSilv 60
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -194,14 +194,14 @@ AchCount dungeon-floors 111
 AchCount dungeon-bosses 49
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 6
-AchCount gems-combined 42
+AchCount gems-combined 44
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797518519
+LastOut  1797518558
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesQuest 0
 QuestPnts 1516
 Exp  139964
 Act  66812
-AfBy 19399296
+AfBy 2622080
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -253,7 +253,7 @@ Hit   28
 Dam   49
 ACs 30 30 30 30
 Attr 13 13 13 13 13 9
-AMod -7 10 10 15 13 0
+AMod 3 10 10 15 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -317,9 +317,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'weaken'  46   0 -10   1   16777216          0
-AffD 'haste'  40  48   4   2    2097152          0
-AffD 'sanctuary'  32  48   0   0        128          0
+AffD 'haste'  40  47   4   2    2097152          0
+AffD 'sanctuary'  32  47   0   0        128          0
 End
 
 #O
@@ -4865,16 +4864,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5073,16 +5062,6 @@ ExDe ravenstride sandals rare provenance~ Ravenstride sandals, item level 52.
 End
 
 #O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5095,47 +5074,6 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name keen jerkin fox magic~
-ShD  a Keen jerkin of the Fox~
-Desc A Keen jerkin of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 2 2 0 0
-Affect -1 52 -1 3 18 0 0
-ExDe keen jerkin fox magic provenance~ a Keen jerkin of the Fox, item level 52.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of Sunken Crypt (run 92), 2026-12-17; serial 1797516389000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name fine shield common~
-ShD  a Fine shield~
-Desc A Fine shield lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine shield common provenance~ a Fine shield, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Sunken Crypt (run 92), 2026-12-17; serial 1797516395000.
-~
 End
 
 #O
@@ -5154,25 +5092,18 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39824
+Vnum 39837
 Nest 0
-Name hood hawk magic~
-ShD  a hood of the Hawk~
-Desc A hood of the Hawk lies here.~
-ExtF 64
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
 Wear -1
 Lev  52
-Cost 28121808
+Cost 7030452
 Cond 100
 Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 2 18 0 0
-Affect -1 52 -1 1 2 0 0
-ExDe hood hawk magic provenance~ a hood of the Hawk, item level 52.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of Sunken Crypt (run 92), 2026-12-17; serial 1797516458000.
-~
+Val  52 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
@@ -5191,45 +5122,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name shield fox magic~
-ShD  a shield of the Fox~
-Desc A shield of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 2 2 0 0
-ExDe shield fox magic provenance~ a shield of the Fox, item level 52.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of Sunken Crypt (run 92), 2026-12-17; serial 1797516638000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy amulet common~
-ShD  a Sturdy amulet~
-Desc A Sturdy amulet lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy amulet common provenance~ a Sturdy amulet, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Sunken Crypt (run 92), 2026-12-17; serial 1797516686000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5245,43 +5137,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name fine girdle common~
-ShD  a Fine girdle~
-Desc A Fine girdle lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine girdle common provenance~ a Fine girdle, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Sunken Crypt (run 92), 2026-12-17; serial 1797516797000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name frayed sabre junk~
-ShD  a Frayed sabre~
-Desc A Frayed sabre lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  1 5 7 3 0
-ExDe frayed sabre junk provenance~ a Frayed sabre, item level 52.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of Sunken Crypt (run 92), 2026-12-17; serial 1797516809000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5294,117 +5149,6 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name warding boots fox magic~
-ShD  Warding boots of the Fox~
-Desc Warding boots of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 -11 17 0 0
-Affect -1 52 -1 2 2 0 0
-ExDe warding boots fox magic provenance~ Warding boots of the Fox, item level 52.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of Sunken Crypt (run 92), 2026-12-17; serial 1797516816000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name moth-eaten pendant junk~
-ShD  a Moth-eaten pendant~
-Desc A Moth-eaten pendant lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 52.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of Sunken Crypt (run 92), 2026-12-17; serial 1797516924000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name moth-eaten belt junk~
-ShD  a Moth-eaten belt~
-Desc A Moth-eaten belt lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 52.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of Sunken Crypt (run 92), 2026-12-17; serial 1797517176000.
-~
-End
-
-#O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name plain dirk common~
-ShD  a Plain dirk~
-Desc A Plain dirk lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  2 5 8 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain dirk common provenance~ a Plain dirk, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Sunken Crypt (run 92), 2026-12-17; serial 1797517419000.
-~
-End
-
-#O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
 End
 
 #O
@@ -5438,24 +5182,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name rusted sleeves junk~
-ShD  Rusted sleeves~
-Desc Rusted sleeves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe rusted sleeves junk provenance~ Rusted sleeves, item level 52.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of Sunken Crypt (run 92), 2026-12-17; serial 1797517485000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5468,24 +5194,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name plain circlet common~
-ShD  a Plain circlet~
-Desc A Plain circlet lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain circlet common provenance~ a Plain circlet, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Sunken Crypt (run 92), 2026-12-17; serial 1797517518000.
-~
 End
 
 #O
@@ -5504,24 +5212,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name fine hood common~
-ShD  a Fine hood~
-Desc A Fine hood lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe fine hood common provenance~ a Fine hood, item level 52.
-Quality: common; made for a monk.
-Found by DaBot on floor 3 of Sunken Crypt (run 92), 2026-12-17; serial 1797517768000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5552,25 +5242,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name fine leggings common~
-ShD  Fine leggings~
-Desc Fine leggings lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine leggings common provenance~ Fine leggings, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Sunken Crypt (run 92), 2026-12-17; serial 1797517900000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5583,24 +5254,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gloves common~
-ShD  Plain gloves~
-Desc Plain gloves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe plain gloves common provenance~ Plain gloves, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Sunken Crypt (run 92), 2026-12-17; serial 1797517912000.
-~
 End
 
 #O
@@ -5616,27 +5269,6 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name armguards boar magic~
-ShD  armguards of the Boar~
-Desc Armguards of the Boar lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 52 -1 1 5 0 0
-Affect -1 52 -1 1 1 0 0
-ExDe armguards boar magic provenance~ armguards of the Boar, item level 52.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 4 of Sunken Crypt (run 92), 2026-12-17; serial 1797517963000.
-~
 End
 
 #O
@@ -5665,28 +5297,6 @@ Repd 0
 End
 
 #O
-Vnum 39827
-Nest 0
-Name grim gauntlets bear magic~
-ShD  Grim gauntlets of the Bear~
-Desc Grim gauntlets of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 2 1 0 0
-Affect -1 52 -1 3 19 0 0
-ExDe grim gauntlets bear magic provenance~ Grim gauntlets of the Bear, item level 52.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Sunken Crypt (run 92), 2026-12-17; serial 1797518083000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5699,24 +5309,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name moth-eaten sleeves junk~
-ShD  Moth-eaten sleeves~
-Desc Moth-eaten sleeves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe moth-eaten sleeves junk provenance~ Moth-eaten sleeves, item level 52.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of Sunken Crypt (run 92), 2026-12-17; serial 1797517769000.
-~
 End
 
 #O
@@ -5740,31 +5332,11 @@ ExDe grim circlet magic provenance~ a Grim circlet, item level 52.
 End
 
 #O
-Vnum 39825
-Nest 0
-Name leggings fox magic~
-ShD  leggings of the Fox~
-Desc Leggings of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 52 -1 2 2 0 0
-ExDe leggings fox magic provenance~ leggings of the Fox, item level 52.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Sunken Crypt (run 92), 2026-12-17; serial 1797518518000.
-~
-End
-
-#O
-Vnum 39913
+Vnum 39915
 Nest 0
 Wear -1
-Lev  18
-Cost 367488
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
 End
