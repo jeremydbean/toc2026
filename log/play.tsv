@@ -34070,3 +34070,16 @@
 1797536102	cmd	DaBot	55	40011	dungeon.are	standing	80	0	-	north		A half-sunken colonnade //   A tide line runs along the wall well above your head.  Shells crunch // underfoot among the bones of drowned things.	-	+
 1797536103	cmd	DaBot	55	40015	dungeon.are	standing	80	0	-	north		A forgotten shrine //   Small things dart away through the water at your feet.  The floor is // slick with green slime.  A shrine of pale stone glows faintly above the	-	+
 1797536104	cmd	DaBot	55	40015	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797536105	cmd	DaBot	55	40011	dungeon.are	standing	80	0	-	south		A half-sunken colonnade //   A tide line runs along the wall well above your head.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797536107	cmd	DaBot	55	40007	dungeon.are	standing	80	0	-	south		A drowned chapel //   The floor is slick with green slime.  Strands of black weed hang from the // ceiling, dripping.	-	+
+1797536109	cmd	DaBot	55	40004	dungeon.are	standing	80	0	-	south		A flooded corridor //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.  The water here hides sudden drops	-	+
+1797536110	cmd	DaBot	55	40001	dungeon.are	standing	80	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-10] // A tidal cistern	-	+
+1797536112	cmd	DaBot	55	40000	dungeon.are	standing	80	0	-	west		The foot of the flooded stair //   Strands of black weed hang from the ceiling, dripping.  The walls are // crusted with barnacles and pale coral.  The stair you came down has	-	+
+1797536113	cmd	DaBot	55	40002	dungeon.are	standing	80	0	-	north		A coral-crusted gallery //   Somewhere the tide booms against stone, far off and deep.  The walls are // crusted with barnacles and pale coral.	-	+
+1797536114	cmd	DaBot	55	40002	dungeon.are	standing	80	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the undead captain! [-322] // Your backstab === OBLITERATES === the undead captain! [-139] // Your backstab does UNSPEAKABLE things to the undead captain! [-311]	-	-
+1797536124	got	DaBot	55	40002	dungeon.are	39827	Moth-eaten gloves	armor	55	14872110	autoloot	corpse of the undead captain
+1797536124	coin	DaBot	55	40002	dungeon.are	+2	loot	autoloot	corpse of the undead captain	21215631196
+1797536124	coin	DaBot	55	40002	dungeon.are	+104	loot	(violence)	corpse of the undead captain	21215631300
+1797536124	cmd	DaBot	55	40002	dungeon.are	standing	81	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (4/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797536125	cmd	DaBot	55	40005	dungeon.are	standing	81	0	-	north		A collapsed sea cave //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1797536126	cmd	DaBot	55	40005	dungeon.are	standing	81	0	-	south		A hopoacinth lunges into your path before you can get away! // A hopoacinth's blast mauls you. [-22]	-	-
