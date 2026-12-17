@@ -34324,3 +34324,16 @@
 1797536776	cmd	DaBot	55	40049	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (14/21 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797536777	cmd	DaBot	55	40050	dungeon.are	standing	100	0	-	west		A tidal cistern //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.	-	+
 1797536778	cmd	DaBot	55	40050	dungeon.are	standing	100	0	-	kill	foe	The kraken parries your attack. // Your stab ^^^ DESTROYS ^^^ the kraken! [-103] // The kraken dodges your attack.	-	-
+1797536793	got	DaBot	55	40050	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the kraken
+1797536793	coin	DaBot	55	40050	dungeon.are	+2	loot	autoloot	corpse of the kraken	21260244809
+1797536793	coin	DaBot	55	40050	dungeon.are	+108	loot	(violence)	corpse of the kraken	21260244917
+1797536794	cmd	DaBot	55	40050	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (15/21 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797536795	cmd	DaBot	55	40051	dungeon.are	standing	100	0	-	north		A narrow water tunnel //   A tide line runs along the wall well above your head.  Small things dart // away through the water at your feet.	-	+
+1797536796	cmd	DaBot	55	40051	dungeon.are	standing	100	0	-	kill	foe	Your stab MASSACRES the kraken! [-52] // Your stab <<< ERADICATES >>> the kraken! [-167] // Your stab ^^^ DESTROYS ^^^ the kraken! [-110]	-	-
+1797536811	got	DaBot	55	40051	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the kraken
+1797536811	coin	DaBot	55	40051	dungeon.are	+2	loot	autoloot	corpse of the kraken	21260244919
+1797536811	coin	DaBot	55	40051	dungeon.are	+108	loot	(violence)	corpse of the kraken	21260245027
+1797536813	cmd	DaBot	55	40051	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (16/21 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797536813	cmd	DaBot	55	40052	dungeon.are	standing	100	0	-	west		A tidal cistern //   The water here is very still and very black.  Small things dart away // through the water at your feet.	-	+
+1797536813	cmd	DaBot	55	40053	dungeon.are	standing	100	0	-	west		A collapsed sea cave //   Small things dart away through the water at your feet.  The floor is // slick with green slime.	-	+
+1797536814	cmd	DaBot	55	40053	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a koalinth! [-304] // Your backstab ^^^ DESTROYS ^^^ a koalinth! [-101] // Your backstab === OBLITERATES === a koalinth! [-135]	-	-
