@@ -35575,3 +35575,21 @@
 1797539629	cmd	DaBot	55	40166	dungeon.are	standing	87	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 55 (5/17 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797539630	cmd	DaBot	55	40167	dungeon.are	standing	87	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. [-5] // A cavern lit by dead stars	-	+
 1797539631	cmd	DaBot	55	40167	dungeon.are	standing	87	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Guardian! [-319] // Your backstab >>> ANNIHILATES <<< The Guardian! [-244] // Your backstab <<< ERADICATES >>> The Guardian! [-197]	-	-
+1797539649	got	DaBot	55	40167	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of The Guardian
+1797539649	got	DaBot	55	40167	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of The Guardian
+1797539649	coin	DaBot	55	40167	dungeon.are	+2	loot	autoloot	corpse of The Guardian	22240660244
+1797539649	coin	DaBot	55	40167	dungeon.are	+104	loot	(violence)	corpse of The Guardian	22240660348
+1797539650	cmd	DaBot	55	40167	dungeon.are	standing	89	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 55 (6/17 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797539651	cmd	DaBot	55	40168	dungeon.are	standing	89	0	-	south		A hall of upside-down pillars //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797539652	cmd	DaBot	55	40168	dungeon.are	standing	89	0	-	kill	foe	The guardian demon parries your attack. // The guardian demon parries your attack. // Your stab === OBLITERATES === the guardian demon! [-122]	-	+
+1797539667	got	DaBot	55	40168	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the guardian demon
+1797539667	coin	DaBot	55	40168	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	22240660350
+1797539667	coin	DaBot	55	40168	dungeon.are	+102	loot	(violence)	corpse of the guardian demon	22240660452
+1797539668	cmd	DaBot	55	40168	dungeon.are	standing	92	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 55 (7/17 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797539669	cmd	DaBot	55	40169	dungeon.are	standing	92	0	-	south		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  The stone // underfoot is cold and smooth, and holds no reflection.  The stones here	-	+
+1797539670	cmd	DaBot	55	40169	dungeon.are	standing	92	0	-	kill	foe	A Black Guardian parries your attack. // Your stab <<< ERADICATES >>> A Black Guardian! [-166] // Your stab === OBLITERATES === A Black Guardian! [-139]	-	+
+1797539686	coin	DaBot	55	40169	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	22240660454
+1797539686	coin	DaBot	55	40169	dungeon.are	+106	loot	(violence)	corpse of A Black Guardian	22240660560
+1797539686	cmd	DaBot	55	40169	dungeon.are	standing	94	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 55 (8/17 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797539687	cmd	DaBot	55	40170	dungeon.are	standing	94	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. [-6] // A spiral of hanging stones	-	+
+1797539688	cmd	DaBot	55	40170	dungeon.are	standing	94	1	-	kill	foe	The lost soul parries your attack. // The lost soul parries your attack. // The lost soul dodges your attack.	-	-
