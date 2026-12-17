@@ -57854,3 +57854,26 @@
 1797514066	cmd	DaBot	51	40096	dungeon.are	standing	96	0	-	east		A cooling lava tube //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.	-	+
 1797514067	cmd	DaBot	51	40096	dungeon.are	standing	96	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
 1797514068	cmd	DaBot	51	40096	dungeon.are	standing	96	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the hellhound! [-252] // Your backstab ^^^ DESTROYS ^^^ the hellhound! [-105] // Your backstab >>> ANNIHILATES <<< the hellhound! [-236]	-	-
+1797514080	got	DaBot	51	40096	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the hellhound
+1797514080	coin	DaBot	51	40096	dungeon.are	+67000000	loot	autoloot	corpse of the hellhound	14200648060
+1797514080	coin	DaBot	51	40096	dungeon.are	+500	loot	autoloot	corpse of the hellhound	14200648560
+1797514080	coin	DaBot	51	40096	dungeon.are	+2	loot	autoloot	corpse of the hellhound	14200648562
+1797514080	coin	DaBot	51	40096	dungeon.are	+600000	loot	autoloot	corpse of the hellhound	14201248562
+1797514080	coin	DaBot	51	40096	dungeon.are	+100	loot	(violence)	corpse of the hellhound	14201248662
+1797514080	cmd	DaBot	51	40096	dungeon.are	standing	95	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 51 (13/19 cleared), 85 min left. // Below waits Smeltgrim Lord of the Slag: Frenzied. // This run: +0.6 levels (cap 0), 5718 experience, 65 quest points.	-	+
+1797514081	item	DaBot	51	40096	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797514081	cmd	DaBot	51	40096	dungeon.are	standing	95	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // You feel righteous. // You can't move any faster!	-	+
+1797514082	cmd	DaBot	51	40096	dungeon.are	standing	95	0	-	backstab	foe	Your backstab === OBLITERATES === A Scorched Giant! [-130] // Your backstab >>> ANNIHILATES <<< A Scorched Giant! [-214] // Your backstab does UNSPEAKABLE things to A Scorched Giant! [-252]	-	-
+1797514086	coin	DaBot	51	40096	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	14201248664
+1797514086	coin	DaBot	51	40096	dungeon.are	+94	loot	(violence)	corpse of A Scorched Giant	14201248758
+1797514088	cmd	DaBot	51	40096	dungeon.are	standing	96	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 51 (14/19 cleared), 85 min left. // Below waits Smeltgrim Lord of the Slag: Frenzied. // This run: +0.6 levels (cap 0), 5818 experience, 65 quest points.	-	+
+1797514088	cmd	DaBot	51	40097	dungeon.are	standing	96	0	-	east		A furnace-hot vault //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.  A faint draught stirs along one wall.	-	+
+1797514089	cmd	DaBot	51	40097	dungeon.are	standing	96	0	-	kill	foe	Your stab maims An Ash Wraith! [-35] // Your stab misses An Ash Wraith. [-0] // An Ash Wraith parries your attack.	-	+
+1797514110	got	DaBot	51	40097	dungeon.are	39831	a Fine sash	armor	51	13790502	autoloot	corpse of An Ash Wraith
+1797514110	got	DaBot	51	40097	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of An Ash Wraith
+1797514110	coin	DaBot	51	40097	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	14201248760
+1797514110	coin	DaBot	51	40097	dungeon.are	+100	loot	(violence)	corpse of An Ash Wraith	14201248860
+1797514110	cmd	DaBot	51	40097	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 51 (15/19 cleared), 84 min left. // Below waits Smeltgrim Lord of the Slag: Frenzied. // This run: +0.6 levels (cap 0), 5944 experience, 65 quest points.	-	+
+1797514111	cmd	DaBot	51	40098	dungeon.are	standing	99	0	-	south		An antechamber of black basalt //   A broken anvil lies half sunk in hardened slag.  Black glass crunches // underfoot where the rock once ran like water.  A great doorway glows on a	-	+
+1797514112	cmd	DaBot	51	40098	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Zoltan the Unbroken! [-260] // Your backstab >>> ANNIHILATES <<< Zoltan the Unbroken! [-232] // Your backstab <<< ERADICATES >>> Zoltan the Unbroken! [-190]	-	-
+1797514136	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=21 mobs_fought=21 secs=900

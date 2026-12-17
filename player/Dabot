@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797514072
+LogO 1797514136
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 136466
+Plyd 136530
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 561 739 51
-MeleeRatio 1606 739
+SkillDamage 663 742 51
+MeleeRatio 1520 742
 Scro 22
 Room 39800
 Dungeon 90 1797513142 20804 65 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1713 1751 1309 1504 536 536
-NewGold 4461
-NewPlat 14089
-NewCopp 4660
-NewSilv 334
+HMV  1746 1751 1312 1504 536 536
+NewGold 4521
+NewPlat 14156
+NewCopp 4960
+NewSilv 339
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3124
+AchKills 3127
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797514072
+LastOut  1797514136
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1290
-Exp  122892
+Exp  123244
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -247,9 +247,9 @@ Prac 73
 Trai 18
 Tutorial 1 2025279
 TutSchool 1
-Save  -6
+Save  -12
 Alig  -1000
-Hit   30
+Hit   36
 Dam   50
 ACs 55 55 55 55
 Attr 13 13 13 13 13 9
@@ -317,10 +317,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  51   1   0   0          0          0
-AffD 'luck'  51  27   9  26          0          0
-AffD 'haste'  49   6   3   2    2097152          0
-AffD 'sanctuary'  46  56   0   0        128          0
+AffD 'bless'  51  56  -6  24          0          0
+AffD 'bless'  51  56   6  18          0          0
+AffD 'poison'  51   0   0   0          0          0
+AffD 'luck'  51  26   9  26          0          0
+AffD 'haste'  49   5   3   2    2097152          0
+AffD 'sanctuary'  46  55   0   0        128          0
 End
 
 #O
@@ -5137,6 +5139,40 @@ Cond 100
 Repd 0
 Val  51 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine sash common~
+ShD  a Fine sash~
+Desc A Fine sash lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine sash common provenance~ a Fine sash, item level 51.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797514110000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
