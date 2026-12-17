@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797472157
+LogO 1797472197
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 35
 Tru  70
-Plyd 94700
+Plyd 94740
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 232 427 34
-MeleeRatio 1361 427
+SkillDamage 424 429 35
+MeleeRatio 1541 429
 Scro 22
 Room 39800
 Dungeon 84 1797472562 20803 1600 817
-DRenown 900 900 0 20804 75 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+DRenown 904 904 0 20804 79 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1536 1578 20 1065 417 424
-NewGold 735
-NewPlat 12760
-NewCopp 2910
-NewSilv 740
+HMV  1578 1578 22 1065 424 424
+NewGold 787
+NewPlat 12762
+NewCopp 3340
+NewSilv 794
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2790
+AchKills 2795
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -187,7 +187,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 41
-AchCount dungeon-floors 92
+AchCount dungeon-floors 93
 AchCount dungeon-bosses 41
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797472157
+LastOut  1797472197
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,8 +209,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3889
-Exp  80545
+QuestPnts 4023
+Exp  81043
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -319,9 +319,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  31  13   9  26          0          0
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'haste'   0  54   3   2    2097152          0
+AffD 'luck'  31  12   9  26          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'   0  59   3   2    2097152          0
 End
 
 #O
@@ -4209,6 +4209,90 @@ Cond 100
 Repd 0
 Val  34 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name warding sash fox magic~
+ShD  a Warding sash of the Fox~
+Desc A Warding sash of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  35
+Cost 1071420
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 35 -1 -1 17 0 0
+Affect -1 35 -1 1 2 0 0
+ExDe warding sash fox magic provenance~ a Warding sash of the Fox, item level 35.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of Fort Ransom (run 84), 2026-12-17; serial 1797472157000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  35
+Cost 267855
+Cond 100
+Repd 0
+Val  35 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sound gauntlets common~
+ShD  Sound gauntlets~
+Desc Sound gauntlets lie here.~
+Wear -1
+Lev  35
+Cost 535710
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound gauntlets common provenance~ Sound gauntlets, item level 35.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Fort Ransom (run 84), 2026-12-17; serial 1797472172000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name warding vambraces magic~
+ShD  Warding vambraces~
+Desc Warding vambraces lie here.~
+ExtF 64
+Wear -1
+Lev  35
+Cost 1071420
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 35 -1 -8 17 0 0
+ExDe warding vambraces magic provenance~ Warding vambraces, item level 35.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of Fort Ransom (run 84), 2026-12-17; serial 1797472176000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #STASH
