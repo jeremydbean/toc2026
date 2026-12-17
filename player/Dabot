@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797511971
+LogO 1797512038
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 134365
+Plyd 134432
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 471 698 51
-MeleeRatio 1852 698
+SkillDamage 449 700 51
+MeleeRatio 1748 700
 Scro 22
 Room 39800
 Dungeon 90 1797513142 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1720 1720 1493 1504 337 536
+HMV  1719 1720 1496 1504 359 536
 NewGold 90
 NewPlat 13870
-NewCopp 385
-NewSilv 56
+NewCopp 583
+NewSilv 264
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3082
+AchKills 3084
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797511971
+LastOut  1797512038
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1225
-Exp  117600
+Exp  117800
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,8 +317,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  51  59   0   0        128          0
-AffD 'haste'  51  59   4   2    2097152          0
+AffD 'sanctuary'  51  58   0   0        128          0
+AffD 'haste'  51  58   4   2    2097152          0
 End
 
 #O
@@ -4648,15 +4648,6 @@ ExDe grim armband magic provenance~ a Grim armband, item level 50.
 End
 
 #O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
 Vnum 39829
 Nest 0
 Name moth-eaten tower shield junk~
@@ -4687,6 +4678,24 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name cracked bracer junk~
+ShD  a Cracked bracer~
+Desc A Cracked bracer lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe cracked bracer junk provenance~ a Cracked bracer, item level 51.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797511992000.
+~
 End
 
 #STASH
