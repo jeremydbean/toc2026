@@ -30573,3 +30573,18 @@
 1797524293	cmd	DaBot	54	40049	dungeon.are	standing	97	0	-	east		A flooded corridor //   Cold water swirls about your knees, smelling of salt and rot.  A broken // statue lies on its side, half sunk in silt.  The water here hides sudden	-	+
 1797524295	cmd	DaBot	54	40049	dungeon.are	standing	97	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
 1797524296	cmd	DaBot	54	40049	dungeon.are	standing	97	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Old Barnacle! [-229] // Your backstab ^^^ DESTROYS ^^^ Old Barnacle! [-110] // Your backstab misses Old Barnacle. [-0]	-	-
+1797524384	got	DaBot	54	40049	dungeon.are	39825	Moth-eaten legguards	armor	54	14601708	autoloot	corpse of Old Barnacle
+1797524384	got	DaBot	54	40049	dungeon.are	39905	a perfect ruby	treasure	30	2755080	autoloot	corpse of Old Barnacle
+1797524384	coin	DaBot	54	40049	dungeon.are	+14600000	loot	autoloot	corpse of Old Barnacle	17118835310
+1797524384	coin	DaBot	54	40049	dungeon.are	+1	loot	autoloot	corpse of Old Barnacle	17118835311
+1797524384	coin	DaBot	54	40049	dungeon.are	+108	loot	(violence)	corpse of Old Barnacle	17118835419
+1797524384	cmd	DaBot	54	40049	dungeon.are	standing	91	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 54 (14/19 cleared), 108 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds 	-	+
+1797524385	cmd	DaBot	54	40049	dungeon.are	standing	91	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the carnivorous whale! [-84] // The carnivorous whale parries your attack. // Your slash decimates the carnivorous whale! [-27]	-	+
+1797524393	got	DaBot	54	40049	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of the carnivorous whale
+1797524393	got	DaBot	54	40049	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of the carnivorous whale
+1797524393	coin	DaBot	54	40049	dungeon.are	+14600000	loot	autoloot	corpse of the carnivorous whale	17133435419
+1797524393	coin	DaBot	54	40049	dungeon.are	+2	loot	autoloot	corpse of the carnivorous whale	17133435421
+1797524393	coin	DaBot	54	40049	dungeon.are	+108	loot	(violence)	corpse of the carnivorous whale	17133435529
+1797524393	cmd	DaBot	54	40049	dungeon.are	standing	94	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 54 (15/19 cleared), 108 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds 	-	+
+1797524394	cmd	DaBot	54	40050	dungeon.are	standing	94	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-1] // A dripping grotto	-	+
+1797524395	cmd	DaBot	54	40050	dungeon.are	standing	94	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the carnivorous whale! [-94] // The carnivorous whale dodges your attack. // Your slash ^^^ DESTROYS ^^^ the carnivorous whale! [-119]	-	-
