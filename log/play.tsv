@@ -34223,3 +34223,17 @@
 1797536472	cmd	DaBot	55	40020	dungeon.are	standing	98	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a giant eel instantly!  *FATALITY* // You hear a giant eel's death cry. // You get a Sturdy cape from corpse of a giant eel.	-	+
 1797536474	cmd	DaBot	55	40024	dungeon.are	standing	98	0	-	north		A stair going down //   The water here is very still and very black.  Somewhere the tide booms // against stone, far off and deep.  Worn steps lead down into deeper,	-	+
 1797536475	cmd	DaBot	55	40024	dungeon.are	standing	98	1	-	backstab	foe	Your backstab <<< ERADICATES >>> Isolt the Undying! [-197] // Your backstab does UNSPEAKABLE things to Isolt the Undying! [-294] // Your backstab >>> ANNIHILATES <<< Isolt the Undying! [-242]	-	-
+1797536571	got	DaBot	55	40024	dungeon.are	39826	Sturdy sabatons	armor	55	14872110	autoloot	corpse of Isolt the Undying
+1797536571	coin	DaBot	55	40024	dungeon.are	+1	loot	autoloot	corpse of Isolt the Undying	21215633157
+1797536571	coin	DaBot	55	40024	dungeon.are	+110	loot	(violence)	corpse of Isolt the Undying	21215633267
+1797536571	cmd	DaBot	55	40024	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (22/23 cleared), 112 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797536572	cmd	DaBot	55	40030	dungeon.are	standing	99	0	-	down		Found for you: a Battleworn cloak. // Not an upgrade: -2% damage per round over a cape of Draga. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797536574	cmd	DaBot	55	40030	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797536575	cmd	DaBot	55	40031	dungeon.are	standing	99	0	-	south		A weed-choked corridor //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
+1797536577	cmd	DaBot	55	40031	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a lacedon! [-415] // Your backstab does UNSPEAKABLE things to a lacedon! [-334] // Your backstab does UNSPEAKABLE things to a lacedon! [-283]	-	-
+1797536577	coin	DaBot	55	40031	dungeon.are	+2	loot	autoloot	corpse of a lacedon	21215633269
+1797536577	coin	DaBot	55	40031	dungeon.are	+108	loot	(violence)	corpse of a lacedon	21215633377
+1797536583	cmd	DaBot	55	40031	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (1/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797536583	cmd	DaBot	55	40034	dungeon.are	standing	99	0	-	east		A Healing Room //   Cold water swirls about your knees, smelling of salt and rot.  The floor // is slick with green slime.  This is a healing room.  Nothing is placed to	-	+
+1797536583	cmd	DaBot	55	40035	dungeon.are	standing	99	0	-	east		A tidal cistern //   The water here is very still and very black.  A broken statue lies on its // side, half sunk in silt.	-	+
+1797536584	cmd	DaBot	55	40035	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a giant crab! [-322] // Your backstab does UNSPEAKABLE things to a giant crab! [-281] // Your backstab does UNSPEAKABLE things to a giant crab! [-338]	-	-
