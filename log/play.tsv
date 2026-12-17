@@ -32688,3 +32688,16 @@
 1797476584	cmd	DaBot	43	40044	dungeon.are	standing	95	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 42 (18/20 cleared), 104 min left. // The stair down is right here: go DOWN. // This run: +1.6 levels (cap 0), 3703 experience, 212 quest points.	-	+
 1797476585	item	DaBot	43	40044	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
 1797476585	cmd	DaBot	43	40044	dungeon.are	standing	95	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 18 quest points!	-	-
+1797476586	cmd	DaBot	43	40060	dungeon.are	standing	95	1	-	down		Found for you: a Rusted cloak. // Not an upgrade: -4% damage per round over a cape of Draga. // Found for you: a Sound helm.	-	+
+1797476587	cmd	DaBot	43	40060	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797476590	cmd	DaBot	43	40061	dungeon.are	standing	95	0	-	east		A barracks of filthy cots //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Stolen crates are stacked to the ceiling, their markings scraped	-	+
+1797476591	cmd	DaBot	43	40061	dungeon.are	standing	95	0	-	backstab	foe	Your backstab misses The drunk pirate. [-0] // Your backstab ^^^ DESTROYS ^^^ The drunk pirate! [-90] // Your backstab maims The drunk pirate! [-33]	-	-
+1797476609	laid	-	0	0	-	971	component	57	a trolls fingernail	793	camelot.are	scatter
+1797476611	got	DaBot	43	40061	dungeon.are	39837	a strong healing draught	potion	43	329079	autoloot	corpse of The drunk pirate
+1797476611	coin	DaBot	43	40061	dungeon.are	+7500	loot	autoloot	corpse of The drunk pirate	12933060001
+1797476611	coin	DaBot	43	40061	dungeon.are	+48	loot	autoloot	corpse of The drunk pirate	12933060049
+1797476611	coin	DaBot	43	40061	dungeon.are	+620000	loot	autoloot	corpse of The drunk pirate	12933680049
+1797476611	coin	DaBot	43	40061	dungeon.are	+82	loot	(violence)	corpse of The drunk pirate	12933680131
+1797476611	cmd	DaBot	43	40061	dungeon.are	standing	96	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 43 (1/22 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3803 experience, 212 quest points.	-	+
+1797476612	cmd	DaBot	43	40066	dungeon.are	standing	96	0	-	north		A torchlit tunnel //   A crude map of the trade roads is pinned up, the ambush spots circled. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797476614	cmd	DaBot	43	40066	dungeon.are	standing	96	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The pirate! [-118] // Your backstab *** DEVASTATES *** The pirate! [-79] // Your backstab === OBLITERATES === The pirate! [-150]	-	-

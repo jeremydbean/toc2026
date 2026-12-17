@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797476533
+LogO 1797476609
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 98927
+Plyd 99003
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,12 +77,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 122 544 43
-MeleeRatio 1446 544
+SkillDamage 117 545 43
+MeleeRatio 1457 545
 Scro 22
 Room 39800
 Dungeon 87 1797476805 20803 1600 817
-DRenown 940 940 0 20804 115 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+DRenown 944 944 0 20804 119 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1637 1637 236 1284 480 480
+HMV  1607 1637 239 1284 480 480
 NewGold 776
 NewPlat 12925
-NewCopp 2616
+NewCopp 2701
 NewSilv 2898
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2919
+AchKills 2920
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -189,7 +189,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 43
-AchCount dungeon-floors 97
+AchCount dungeon-floors 98
 AchCount dungeon-bosses 43
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
@@ -200,7 +200,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797476533
+LastOut  1797476609
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -211,8 +211,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5183
-Exp  100087
+QuestPnts 5328
+Exp  100389
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -316,11 +316,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  40   0   3   2    2097152          0
-AffD 'bless'  39  32  -5  24          0          0
-AffD 'bless'  38  32   5  18          0          0
-AffD 'sanctuary'   0  50   0   0        128          0
-AffD 'luck'  36   6   9  26          0          0
+AffD 'haste'  39  59   3   2    2097152          0
+AffD 'bless'  39  31  -5  24          0          0
+AffD 'bless'  38  31   5  18          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'luck'  36   5   9  26          0          0
 End
 
 #O
@@ -1574,7 +1574,7 @@ ExtF 64
 Wear 15
 Lev  11
 Cost 112288
-Cond 99
+Cond 97
 Repd 0
 Affect -1 11 -1 1 18 0 0
 ExDe keen bracer magic provenance~ a Keen bracer, item level 11.
@@ -4582,6 +4582,24 @@ Val  8 8 8 8 0
 ExDe fine legguards common provenance~ Fine legguards, item level 43.
 Quality: common; made for a thief.
 Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476469000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name fine ring common~
+ShD  a Fine ring~
+Desc A Fine ring lies here.~
+Wear -1
+Lev  43
+Cost 658158
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe fine ring common provenance~ a Fine ring, item level 43.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476583000.
 ~
 End
 
