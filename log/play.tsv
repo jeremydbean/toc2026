@@ -57651,3 +57651,10 @@
 1797512506	cmd	DaBot	51	40054	dungeon.are	standing	99	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 51 (18/22 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 2779 experience, 16 quest points.	-	+
 1797512507	cmd	DaBot	51	40056	dungeon.are	standing	99	0	-	east		A stair going down //   A broken anvil lies half sunk in hardened slag.  Black glass crunches // underfoot where the rock once ran like water.  Steps of black glass lead	-	+
 1797512509	cmd	DaBot	51	40056	dungeon.are	standing	99	0	-	backstab	foe	Your backstab === OBLITERATES === Malgorn the Iron Warden! [-131] // Your backstab ^^^ DESTROYS ^^^ Malgorn the Iron Warden! [-89] // Your backstab does UNSPEAKABLE things to Malgorn the Iron Warden! [-278]	-	-
+1797512647	got	DaBot	51	40056	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Malgorn the Iron Warden
+1797512647	got	DaBot	51	40056	dungeon.are	39831	Ashbinding, a girdle	armor	51	55162008	autoloot	corpse of Malgorn the Iron Warden
+1797512647	coin	DaBot	51	40056	dungeon.are	+1	loot	autoloot	corpse of Malgorn the Iron Warden	13870928895
+1797512647	coin	DaBot	51	40056	dungeon.are	+102	loot	(violence)	corpse of Malgorn the Iron Warden	13870928997
+1797512647	cmd	DaBot	51	40056	dungeon.are	standing	98	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 51 (19/22 cleared), 109 min left. // The stair down is right here: go DOWN. // This run: +0.3 levels (cap 0), 3096 experience, 38 quest points.	-	+
+1797512648	cmd	DaBot	51	40060	dungeon.are	standing	98	0	-	down		Found for you: Plain greaves. // Not an upgrade: -4% damage per round over Grim greaves of Draga. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797512649	cmd	DaBot	51	40060	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
