@@ -59262,3 +59262,8 @@
 1797519945	cmd	DaBot	53	40263	dungeon.are	standing	73	0	-	dungeon		The Cutthroat Keep, floor 4 of 4 at level 53 (13/21 cleared), 97 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Corvin Blackrook the Bandit Lord: Summoner.	-	+
 1797519946	cmd	DaBot	53	40264	dungeon.are	standing	73	0	-	east		A watch post //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
 1797519948	cmd	DaBot	53	40265	dungeon.are	standing	73	0	-	east		A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797519949	cmd	DaBot	53	40265	dungeon.are	standing	73	0	-	backstab	foe	Your backstab === OBLITERATES === The First Mate! [-146] // Your backstab === OBLITERATES === The First Mate! [-130] // Your backstab >>> ANNIHILATES <<< The First Mate! [-249]	-	-
+1797519957	coin	DaBot	53	40265	dungeon.are	+2	loot	autoloot	corpse of The First Mate	15690030924
+1797519957	coin	DaBot	53	40265	dungeon.are	+100	loot	(violence)	corpse of The First Mate	15690031024
+1797519957	cmd	DaBot	53	40265	dungeon.are	standing	73	0	-	dungeon		The Cutthroat Keep, floor 4 of 4 at level 53 (14/21 cleared), 97 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Corvin Blackrook the Bandit Lord: Summoner.	-	+
+1797519958	cmd	DaBot	53	40265	dungeon.are	standing	73	0	-	kill	foe	The bucaneer dodges your attack. // Your whip === OBLITERATES === The bucaneer! [-130] // Your whip === OBLITERATES === The bucaneer! [-121]	-	+
