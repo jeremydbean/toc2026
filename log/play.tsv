@@ -32268,3 +32268,15 @@
 1797475138	cmd	DaBot	41	40030	dungeon.are	standing	92	0	-	west		The foot of the forge stair //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Statues of bearded smiths stand guard in alcoves, hammers raised.  The	-	+
 1797475139	cmd	DaBot	41	40031	dungeon.are	standing	92	0	-	south		A cart-track tunnel //   Heat breathes up through grates in the floor from fires far below.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
 1797475141	cmd	DaBot	41	40031	dungeon.are	standing	92	0	-	kill	foe	A blacksmith parries your attack. // A blacksmith dodges your attack. // A blacksmith dodges your attack.	-	-
+1797475179	coin	DaBot	41	40031	dungeon.are	+627500	loot	autoloot	corpse of a blacksmith	12884919227
+1797475179	coin	DaBot	41	40031	dungeon.are	+2	loot	autoloot	corpse of a blacksmith	12884919229
+1797475179	coin	DaBot	41	40031	dungeon.are	+80	loot	(violence)	corpse of a blacksmith	12884919309
+1797475179	cmd	DaBot	41	40031	dungeon.are	standing	92	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 41 (6/22 cleared), 109 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797475180	cmd	DaBot	41	40034	dungeon.are	standing	92	0	-	south		A forge-lit corridor //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  A great chain hangs from the ceiling, its hook big enough to lift	-	+
+1797475181	cmd	DaBot	41	40034	dungeon.are	standing	92	0	-	kill	foe	Your pound *** DEVASTATES *** a blacksmith! [-62] // A blacksmith dodges your attack. // A blacksmith parries your attack.	-	-
+1797475197	coin	DaBot	41	40034	dungeon.are	+627500	loot	autoloot	corpse of a blacksmith	12885546809
+1797475197	coin	DaBot	41	40034	dungeon.are	+2	loot	autoloot	corpse of a blacksmith	12885546811
+1797475197	coin	DaBot	41	40034	dungeon.are	+78	loot	(violence)	corpse of a blacksmith	12885546889
+1797475197	cmd	DaBot	41	40034	dungeon.are	standing	96	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 41 (7/22 cleared), 109 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797475198	cmd	DaBot	41	40039	dungeon.are	standing	96	0	-	east		A narrow ore chute //   Coal dust lies thick on every ledge, printed with heavy boots.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797475199	cmd	DaBot	41	40039	dungeon.are	standing	96	0	-	backstab	foe	Your backstab misses a metalurgist. [-0]	-	-
