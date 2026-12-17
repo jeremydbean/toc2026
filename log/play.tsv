@@ -32033,3 +32033,16 @@
 1797474501	cmd	DaBot	40	40019	dungeon.are	standing	80	0	-	east		A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked. // Slag has run and set in black glassy puddles across the floor.	-	+
 1797474503	cmd	DaBot	40	40020	dungeon.are	standing	80	0	-	north		A storeroom of rusted ingots //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Bellows the size of a house sag against the wall, their leather	-	+
 1797474504	cmd	DaBot	40	40020	dungeon.are	standing	80	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The Tidy Dwarf! [-87] // Your backstab ^^^ DESTROYS ^^^ The Tidy Dwarf! [-115] // Your backstab misses The Tidy Dwarf. [-0]	-	-
+1797474545	got	DaBot	40	40020	dungeon.are	39825	Cracked leggings	armor	40	612240	autoloot	corpse of The Tidy Dwarf
+1797474545	coin	DaBot	40	40020	dungeon.are	+2	loot	autoloot	corpse of The Tidy Dwarf	12868509789
+1797474545	coin	DaBot	40	40020	dungeon.are	+80	loot	(violence)	corpse of The Tidy Dwarf	12868509869
+1797474545	cmd	DaBot	40	40020	dungeon.are	standing	86	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 40 (1/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 174 experience, 0 quest points.	-	+
+1797474546	cmd	DaBot	40	40016	dungeon.are	standing	86	0	-	west		A storeroom of rusted ingots //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797474548	cmd	DaBot	40	40016	dungeon.are	standing	86	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a blacksmith! [-158] // Your backstab ^^^ DESTROYS ^^^ a blacksmith! [-88] // Your backstab ^^^ DESTROYS ^^^ a blacksmith! [-88]	-	-
+1797474566	got	DaBot	40	40016	dungeon.are	39837	a strong healing draught	potion	40	306120	autoloot	corpse of a blacksmith
+1797474566	coin	DaBot	40	40016	dungeon.are	+2	loot	autoloot	corpse of a blacksmith	12868509871
+1797474566	coin	DaBot	40	40016	dungeon.are	+76	loot	(violence)	corpse of a blacksmith	12868509947
+1797474566	cmd	DaBot	40	40016	dungeon.are	standing	87	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 40 (2/18 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 298 experience, 0 quest points.	-	+
+1797474568	cmd	DaBot	40	40010	dungeon.are	standing	87	0	-	west		A furnace-warm passage //   Rails for ore carts run along the floor and vanish into the dark.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797474569	cmd	DaBot	40	40010	dungeon.are	standing	88	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797474571	cmd	DaBot	40	40010	dungeon.are	standing	88	0	-	backstab	foe	Your backstab === OBLITERATES === a champion blacksmith! [-131] // Your backstab === OBLITERATES === a champion blacksmith! [-148] // Your backstab DISMEMBERS a champion blacksmith! [-45]	-	-
