@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797542177
+LogO 1797542239
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 164353
+Plyd 164415
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1064 1000 55
-MeleeRatio 1885 1000
+SkillDamage 777 1000 55
+MeleeRatio 1950 1000
 Scro 22
 Room 39800
 Dungeon 107 1797542329 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1876 1876 1612 1612 564 564
+HMV  1868 1876 1601 1612 564 564
 NewGold 3048
 NewPlat 23274
-NewCopp 4593
+NewCopp 4915
 NewSilv 4
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4109
+AchKills 4112
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797542177
+LastOut  1797542239
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -251,13 +251,13 @@ Pos  8
 Prac 89
 Tutorial 1 2025279
 TutSchool 1
-Save  -12
+Save  -11
 Alig  -1000
-Hit   45
-Dam   62
-ACs 15 15 15 15
+Hit   50
+Dam   63
+ACs 10 10 10 10
 Attr 20 13 13 18 19 9
-AMod 19 10 10 13 13 0
+AMod 19 10 10 10 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  55  57  -6  24          0          0
-AffD 'bless'  53  57   6  18          0          0
-AffD 'haste'  54   5   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'bless'  55  56  -6  24          0          0
+AffD 'bless'  53  56   6  18          0          0
+AffD 'haste'  54   4   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -4220,7 +4220,7 @@ Name thorncinch belt rare~
 ShD  Thorncinch, a belt~
 Desc Thorncinch, a belt lies here.~
 ExtF 64
-Wear 13
+Wear -1
 Lev  50
 Cost 54080400
 Cond 100
@@ -9680,6 +9680,76 @@ ExDe plain sabatons common provenance~ Plain sabatons, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 3 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542151000.
 ~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name grimbinding belt rare~
+ShD  Grimbinding, a belt~
+Desc Grimbinding, a belt lies here.~
+ExtF 64
+Wear 13
+Lev  55
+Cost 59488440
+Cond 100
+Repd 0
+Affect -1 55 -1 3 18 0 0
+Affect -1 55 -1 5 19 0 0
+Affect -1 55 -1 5 18 0 0
+Affect -1 55 -1 -10 17 0 0
+ExDe grimbinding belt rare provenance~ Grimbinding, a belt, item level 55.
+Quality: rare; made for a thief.
+Found by DaBot on floor 3 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542184000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sound sabre common~
+ShD  a Sound sabre~
+Desc A Sound sabre lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  1 5 8 3 0
+ExDe sound sabre common provenance~ a Sound sabre, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797542202000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
