@@ -34014,3 +34014,43 @@
 1797536053	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'keen gauntlets hawk'	A) Keen gauntlets of the Hawk -- Magic, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
 1797536055	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'keen torc draga'	A) a Keen torc of Draga -- Magic, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
 1797536056	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'cracked mantle'	A) a Cracked mantle -- Junk, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797536058	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'champions gauntlets bear'	A) Champion's gauntlets of the Bear -- Magic, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797536060	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'hood fox'	A) a hood of the Fox -- Magic, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797536061	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'champions armband fox'	A) a Champion's armband of the Fox -- Magic, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797536063	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'champions legguards hawk'	A) Champion's legguards of the Hawk -- Magic, item level 55 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797536065	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'frayed greaves'	A) Frayed greaves -- Junk, item level 55 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797536067	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	compare	'battleworn band'	A) a Battleworn band -- Junk, item level 55 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797536068	cmd	DaBot	55	39800	dungeon.are	standing	76	28	-	wear	upgrade	You stop using a cuff of Breas. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797536069	item	DaBot	55	39800	dungeon.are	39823	a hauberk of the Hawk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39828	Battleworn armguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39825	Fine leggings	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39830	a Sturdy mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39828	armguards of Breas	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39820	a Frayed dirk	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39824	a Sturdy hood	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39828	Battleworn armguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39834	a Fine pendant	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39830	a Rusted mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39827	Keen gauntlets of the Hawk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39834	a Keen torc of Draga	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39830	a Cracked mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39827	Champion's gauntlets of the Bear	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39824	a hood of the Fox	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39830	a Rusted mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39832	a Champion's armband of the Fox	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39825	Champion's legguards of the Hawk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39825	Frayed greaves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39827	Fine gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39833	a Battleworn band	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	item	DaBot	55	39800	dungeon.are	39834	a Cracked pendant	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797536069	coin	DaBot	55	39800	dungeon.are	+446163300	other	salvage	-	21215630880
+1797536069	cmd	DaBot	55	39800	dungeon.are	standing	76	3	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 22 pieces: 446p 16g 33s.	-	-
+1797536069	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	remove	'warding buckler valhalla'	You stop using a Warding buckler of Valhalla.	-	-
+1797536069	item	DaBot	55	39800	dungeon.are	39918	an exalted emerald	type=treasure level=48 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797536069	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	socket	'exalted emerald' 'warding buckler valhalla'	Mirabel sets an exalted emerald with a few quick turns of her pliers. // A Warding buckler of Valhalla has 1 socket: //   1) an exalted emerald	-	-
+1797536069	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	wear	'warding buckler valhalla'	You wear a Warding buckler of Valhalla as a shield.	-	-
+1797536070	cmd	DaBot	55	39800	dungeon.are	standing	76	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (300 of the 300 a day allows earned today).  Bou	-	+
+1797536072	cmd	DaBot	55	40000	dungeon.are	standing	76	13	-	dungeon	start	Found for you: a Superior longsword of the Wastes. // Not an upgrade: -16% damage per round over Runereaver, a stiletto. // Hollis Vane unlocks the grille.  "Halls beneath the Tide," he says.	-	+
+1797536075	cmd	DaBot	55	40000	dungeon.are	standing	76	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797536076	cmd	DaBot	55	40001	dungeon.are	standing	76	0	-	east		A tidal cistern //   A broken statue lies on its side, half sunk in silt.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1797536078	cmd	DaBot	55	40001	dungeon.are	standing	76	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a giant eel! [-203] // Your backstab does UNSPEAKABLE things to a giant eel! [-296] // Your backstab does UNSPEAKABLE things to a giant eel! [-365]	-	-
