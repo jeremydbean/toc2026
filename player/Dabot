@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797540445
+LogO 1797540519
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 162621
+Plyd 162695
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 928 1000 55
-MeleeRatio 2002 1000
+SkillDamage 753 1000 55
+MeleeRatio 1913 1000
 Scro 22
 Room 39800
 Dungeon 106 1797540752 20804 1531 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1900 1900 1612 1612 564 564
-NewGold 29805
+HMV  1848 1900 1612 1612 564 564
+NewGold 37240
 NewPlat 22240
-NewCopp 4972
+NewCopp 5196
 NewSilv 97
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4046
+AchKills 4048
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -196,7 +196,7 @@ AchCount repairs 276
 AchCount dungeon-runs 61
 AchCount dungeon-floors 139
 AchCount dungeon-bosses 61
-AchCount dungeon-epics 12
+AchCount dungeon-epics 13
 AchCount dungeon-legendaries 6
 AchCount gems-combined 54
 AchCount dungeon-hard 6
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797540445
+LastOut  1797540519
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  54   1   5  19          0          0
-AffD 'giant strength'  53   1   3   1          0          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'haste'  15  55   3   2    2097152          0
+AffD 'giant strength'  53   0   5  19          0          0
+AffD 'giant strength'  53   0   3   1          0          0
+AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'  15  54   3   2    2097152          0
 End
 
 #O
@@ -9102,21 +9102,6 @@ ExDe moth-eaten helm junk provenance~ a Moth-eaten helm, item level 55.
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39830
 Nest 0
 Name rusted mantle junk~
@@ -9364,6 +9349,44 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name starless cloak set epic~
+ShD  the Starless cloak~
+Desc The Starless cloak lies here.~
+ExtF 192
+Wear -1
+Lev  55
+Cost 89232660
+Cond 100
+Repd 0
+AffD 'set bonus' 19 -1 0 0 0 0
+Affect -1 55 -1 2 2 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 4 18 0 0
+ExDe starless cloak set epic provenance~ the Starless cloak, item level 55.
+Quality: epic; made for a thief.
+Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540194000.
+One of The Starless Plate.
+~
 End
 
 #STASH
