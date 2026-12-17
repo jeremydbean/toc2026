@@ -31814,3 +31814,10 @@
 1797473999	cmd	DaBot	39	40234	dungeon.are	standing	95	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 38 (13/17 cleared), 101 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797474000	cmd	DaBot	39	40235	dungeon.are	standing	95	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. [-5] // A storeroom of plunder	-	+
 1797474001	cmd	DaBot	39	40235	dungeon.are	standing	95	0	-	kill	foe	The captain parries your attack. // The captain dodges your attack. // Your pound grazes the captain. [-5]	-	+
+1797474014	got	DaBot	39	40235	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of the captain
+1797474014	coin	DaBot	39	40235	dungeon.are	+2	loot	autoloot	corpse of the captain	12841284650
+1797474014	coin	DaBot	39	40235	dungeon.are	+68	loot	(violence)	corpse of the captain	12841284718
+1797474014	cmd	DaBot	39	40235	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 38 (14/17 cleared), 101 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797474015	cmd	DaBot	39	40235	dungeon.are	standing	99	0	-	open	1.gift	That's not a container.	-	-
+1797474016	cmd	DaBot	39	40238	dungeon.are	standing	99	0	-	east		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Rusty manacles hang from a ring in the wall above a pile of	-	+
+1797474017	cmd	DaBot	39	40238	dungeon.are	standing	99	0	-	backstab	foe	Your backstab === OBLITERATES === The midshipman! [-129] // Your backstab MUTILATES The midshipman! [-39] // Your backstab ^^^ DESTROYS ^^^ The midshipman! [-87]	-	-
