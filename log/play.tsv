@@ -31244,3 +31244,15 @@
 1797526270	cmd	DaBot	54	40237	dungeon.are	standing	97	0	-	dungeon		The Molten Holds, floor 3 of 4 at level 54 (7/18 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4232 experience, 38 quest points.	-	+
 1797526271	cmd	DaBot	54	40240	dungeon.are	standing	97	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. [-3] // A cart ramp going down	-	+
 1797526273	cmd	DaBot	54	40240	dungeon.are	standing	97	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Drogo the Last Guard! [-152] // Your backstab >>> ANNIHILATES <<< Drogo the Last Guard! [-242] // Your backstab <<< ERADICATES >>> Drogo the Last Guard! [-175]	-	-
+1797526360	got	DaBot	54	40240	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Drogo the Last Guard
+1797526360	got	DaBot	54	40240	dungeon.are	39826	Sturdy sabatons	armor	54	14601708	autoloot	corpse of Drogo the Last Guard
+1797526360	coin	DaBot	54	40240	dungeon.are	+1	loot	autoloot	corpse of Drogo the Last Guard	17969303286
+1797526360	coin	DaBot	54	40240	dungeon.are	+108	loot	(violence)	corpse of Drogo the Last Guard	17969303394
+1797526360	cmd	DaBot	54	40240	dungeon.are	standing	99	0	-	dungeon		The Molten Holds, floor 3 of 4 at level 54 (8/18 cleared), 109 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 4549 experience, 65 quest points.	-	+
+1797526361	cmd	DaBot	54	40250	dungeon.are	standing	99	0	-	down		Found for you: Sound vambraces. // Not an upgrade: -2% damage per round over Grim vambraces of the Oak. // Mother Slag the Unfinished Golem waits on this floor: Fire Enchanted.	-	+
+1797526362	cmd	DaBot	54	40250	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797526364	cmd	DaBot	54	40251	dungeon.are	standing	99	0	-	west		A hall of broken moulds //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797526365	cmd	DaBot	54	40251	dungeon.are	standing	99	0	-	backstab	foe	Your backstab misses A Dwarven Miner. [-0] // Your backstab <<< ERADICATES >>> A Dwarven Miner! [-152] // Your backstab ^^^ DESTROYS ^^^ A Dwarven Miner! [-98]	-	-
+1797526384	coin	DaBot	54	40251	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	17969303396
+1797526384	coin	DaBot	54	40251	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	17969303500
+1797526384	cmd	DaBot	54	40251	dungeon.are	standing	98	0	-	dungeon		The Molten Holds, floor 4 of 4 at level 54 (1/17 cleared), 108 min left. // Below waits Mother Slag the Unfinished Golem: Fire Enchanted. // This run: +0.2 levels (cap 0), 4667 experience, 65 quest points.	-	+
