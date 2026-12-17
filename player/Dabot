@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797521724
+LogO 1797521804
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 144118
+Plyd 144198
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 297 963 53
-MeleeRatio 2137 963
+SkillDamage 266 967 53
+MeleeRatio 2023 967
 Scro 22
 Room 39800
 Dungeon 94 1797521589 20804 453 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1806 1806 1546 1558 550 550
-NewGold 4333
+HMV  1682 1806 1549 1558 550 550
+NewGold 8632
 NewPlat 16045
-NewCopp 6032
+NewCopp 6456
 NewSilv 188
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3355
+AchKills 3359
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797521724
+LastOut  1797521804
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1678
-Exp  156003
+Exp  156463
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52   6   4  19          0          0
-AffD 'bless'  53   6   7  18          0          0
-AffD 'haste'  27  56   4   2    2097152          0
-AffD 'sanctuary'  22  56   0   0        128          0
+AffD 'bless'  52   5   4  19          0          0
+AffD 'bless'  53   5   7  18          0          0
+AffD 'haste'  27  55   4   2    2097152          0
+AffD 'sanctuary'  21  55   0   0        128          0
 End
 
 #O
@@ -6215,6 +6215,25 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name plain cloak common~
+ShD  a Plain cloak~
+Desc A Plain cloak lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain cloak common provenance~ a Plain cloak, item level 53.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of The Burning Below (run 94), 2026-12-17; serial 1797521497000.
+~
 End
 
 #STASH
