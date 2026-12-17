@@ -32766,3 +32766,17 @@
 1797531715	cmd	DaBot	55	40171	dungeon.are	standing	89	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 55 (10/22 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797531716	cmd	DaBot	55	40172	dungeon.are	standing	89	0	-	west		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Something vast // moves in the black beyond the edge, and is gone.	-	+
 1797531718	cmd	DaBot	55	40172	dungeon.are	standing	89	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The Demi-Lich! [-92] // The Demi-Lich dodges your attack. // The Demi-Lich dodges your attack.	-	-
+1797531736	coin	DaBot	55	40172	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	19732313870
+1797531736	coin	DaBot	55	40172	dungeon.are	+110	loot	(violence)	corpse of The Demi-Lich	19732313980
+1797531736	cmd	DaBot	55	40172	dungeon.are	standing	92	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 55 (11/22 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797531737	cmd	DaBot	55	40173	dungeon.are	standing	92	0	-	west		A hall of upside-down pillars //   Light bends around the corners of the room and pools on the ceiling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797531739	cmd	DaBot	55	40173	dungeon.are	standing	92	0	-	kill	foe	Your slash === OBLITERATES === The Demi-Lich! [-122] // The Demi-Lich parries your attack. // Your slash <<< ERADICATES >>> The Demi-Lich! [-155]	-	-
+1797531748	got	DaBot	55	40173	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of The Demi-Lich
+1797531748	coin	DaBot	55	40173	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	19732313982
+1797531748	coin	DaBot	55	40173	dungeon.are	+102	loot	(violence)	corpse of The Demi-Lich	19732314084
+1797531748	cmd	DaBot	55	40173	dungeon.are	standing	94	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 55 (12/22 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797531749	item	DaBot	55	40173	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797531749	cmd	DaBot	55	40173	dungeon.are	standing	94	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797531750	cmd	DaBot	55	40174	dungeon.are	standing	96	0	-	north		A chamber of silent bells //   The air tastes of metal and of nothing, both at once.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1797531752	cmd	DaBot	55	40175	dungeon.are	standing	96	0	-	north		A room that folds in on itself //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797531753	cmd	DaBot	55	40175	dungeon.are	standing	96	0	-	kill	foe	Your slash <<< ERADICATES >>> A Night Gaunt! [-176] // Your slash ^^^ DESTROYS ^^^ A Night Gaunt! [-93] // A Night Gaunt parries your attack.	-	-
