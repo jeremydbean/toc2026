@@ -33311,3 +33311,18 @@
 1797533507	cmd	DaBot	55	40032	dungeon.are	standing	98	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 55 (2/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797533507	cmd	DaBot	55	40033	dungeon.are	standing	98	0	-	east		A smoking fissure //   Red light pulses dimly through cracks in the rock.  A broken anvil lies // half sunk in hardened slag.	-	+
 1797533507	cmd	DaBot	55	40033	dungeon.are	standing	98	0	-	east		A hellhound lunges into your path before you can get away! // You dodge a hellhound's attack.	-	-
+1797533526	got	DaBot	55	40033	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of a hellhound
+1797533526	coin	DaBot	55	40033	dungeon.are	+2	loot	autoloot	corpse of a hellhound	20356945999
+1797533526	coin	DaBot	55	40033	dungeon.are	+106	loot	(violence)	corpse of a hellhound	20356946105
+1797533526	cmd	DaBot	55	40033	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 55 (3/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797533527	cmd	DaBot	55	40034	dungeon.are	standing	100	0	-	east		A Healing Room //   Embers drift past on a hot wind from somewhere deeper.  Ash drifts down // from cracks in the ceiling like grey snow.  This is a healing room.	-	+
+1797533528	cmd	DaBot	55	40035	dungeon.are	standing	100	0	-	east		A cinder-strewn gallery //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797533530	coin	DaBot	55	40035	dungeon.are	+2	loot	autoloot	corpse of An Ash Wraith	20356946107
+1797533530	coin	DaBot	55	40035	dungeon.are	+102	loot	backstab	corpse of An Ash Wraith	20356946209
+1797533530	cmd	DaBot	55	40035	dungeon.are	standing	100	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing An Ash Wraith instantly!  *FATALITY* // An Ash Wraith's arm is sliced from its dead body. // You get 2 copper coins from corpse of An Ash Wraith.	-	+
+1797533532	cmd	DaBot	55	40036	dungeon.are	standing	100	0	-	east		A sulphur-choked passage //   The stink of sulphur hangs heavy here.  A broken anvil lies half sunk in // hardened slag.	-	+
+1797533534	cmd	DaBot	55	40036	dungeon.are	standing	100	1	-	west		The Great Red Dragon lunges into your path before you can get away! // The Great Red Dragon's flaming bite wounds you. [-17]	-	-
+1797533559	coin	DaBot	55	40036	dungeon.are	+2	loot	autoloot	corpse of the Great Red Dragon	20356946211
+1797533559	coin	DaBot	55	40036	dungeon.are	+110	loot	(violence)	corpse of the Great Red Dragon	20356946321
+1797533559	cmd	DaBot	55	40036	dungeon.are	standing	100	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 55 (5/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797533560	cmd	DaBot	55	40036	dungeon.are	standing	100	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ the Great Red Dragon! [-85] // Your stab <<< ERADICATES >>> the Great Red Dragon! [-154] // The Great Red Dragon dodges your attack.	-	-
