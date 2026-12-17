@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797535219
+LogO 1797535289
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 157613
+Plyd 157683
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1100 1000 55
-MeleeRatio 1637 1000
+SkillDamage 1378 1000 55
+MeleeRatio 1435 1000
 Scro 22
 Room 39800
 Dungeon 103 1797535817 20804 1299 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1751 1893 1612 1612 564 564
+HMV  1643 1893 1612 1612 564 564
 NewGold 4524
 NewPlat 20635
-NewCopp 2684
+NewCopp 3232
 NewSilv 15
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3872
+AchKills 3877
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797535219
+LastOut  1797535289
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  55   5   4  19          0          0
-AffD 'bless'  51   5   7  18          0          0
-AffD 'haste'  41  53   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'bless'  55   4   4  19          0          0
+AffD 'bless'  51   4   7  18          0          0
+AffD 'haste'  40  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -8337,6 +8337,103 @@ Affect -1 55 -1 2 2 0 0
 ExDe hood fox magic provenance~ a hood of the Fox, item level 55.
 Quality: magic; made for a thief.
 Found by DaBot on floor 2 of The Drowned Temple (run 103), 2026-12-17; serial 1797535217000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name champions gauntlets bear magic~
+ShD  Champion's gauntlets of the Bear~
+Desc Champion's gauntlets of the Bear lie here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 2 1 0 0
+ExDe champions gauntlets bear magic provenance~ Champion's gauntlets of the Bear, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of The Drowned Temple (run 103), 2026-12-17; serial 1797535235000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name cracked mantle junk~
+ShD  a Cracked mantle~
+Desc A Cracked mantle lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe cracked mantle junk provenance~ a Cracked mantle, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of The Drowned Temple (run 103), 2026-12-17; serial 1797535247000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name keen torc draga magic~
+ShD  a Keen torc of Draga~
+Desc A Keen torc of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 55 -1 3 18 0 0
+Affect -1 55 -1 3 19 0 0
+ExDe keen torc draga magic provenance~ a Keen torc of Draga, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of The Drowned Temple (run 103), 2026-12-17; serial 1797535259000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name keen gauntlets hawk magic~
+ShD  Keen gauntlets of the Hawk~
+Desc Keen gauntlets of the Hawk lie here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 3 18 0 0
+Affect -1 55 -1 3 18 0 0
+ExDe keen gauntlets hawk magic provenance~ Keen gauntlets of the Hawk, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 3 of The Drowned Temple (run 103), 2026-12-17; serial 1797535289000.
 ~
 End
 
