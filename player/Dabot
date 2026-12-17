@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797516249
+LogO 1797516296
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 138643
+Plyd 138690
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 213 796 52
 MeleeRatio 1515 796
 Scro 22
 Room 39800
-Dungeon 0 1797515717 20804 194 817
+Dungeon 92 1797517496 20804 194 817
 DRenown 1038 1038 0 20804 213 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  936 1745 1419 1530 543 543
-NewGold 5277
-NewPlat 14775
-NewCopp 6099
-NewSilv 909
+HMV  936 1734 1419 1532 543 543
+NewGold 77
+NewPlat 15134
+NewCopp 69
+NewSilv 32
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797516249
+LastOut  1797516296
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -247,13 +247,13 @@ Prac 77
 Trai 19
 Tutorial 1 2025279
 TutSchool 1
-Save  -2
+Save  -6
 Alig  -1000
-Hit   39
+Hit   37
 Dam   52
-ACs 62 62 62 62
+ACs 56 56 56 56
 Attr 13 13 13 13 13 9
-AMod 4 10 10 13 13 0
+AMod 4 10 10 16 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -548,7 +548,7 @@ Name doomshroud valhalla robe epic~
 ShD  Doomshroud of Valhalla~
 Desc Doomshroud of Valhalla lies here.~
 ExtF 192
-Wear 5
+Wear -1
 Lev  44
 Cost 4040784
 Cond 100
@@ -3252,7 +3252,7 @@ Name nighthide robe rare~
 ShD  Nighthide, a robe~
 Desc Nighthide, a robe lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  38
 Cost 2326512
 Cond 100
@@ -4889,46 +4889,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name sturdy leggings common~
-ShD  Sturdy leggings~
-Desc Sturdy leggings lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy leggings common provenance~ Sturdy leggings, item level 51.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Mycelial Deep (run 91), 2026-12-17; serial 1797514788000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sabatons boar magic~
-ShD  sabatons of the Boar~
-Desc Sabatons of the Boar lie here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 51 -1 1 5 0 0
-Affect -1 51 -1 1 1 0 0
-ExDe sabatons boar magic provenance~ sabatons of the Boar, item level 51.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Mycelial Deep (run 91), 2026-12-17; serial 1797514800000.
-~
-End
-
-#O
 Vnum 39828
 Nest 0
 Name mireguard vambraces rare~
@@ -4950,66 +4910,6 @@ ExDe mireguard vambraces rare provenance~ Mireguard vambraces, item level 51.
 End
 
 #O
-Vnum 39834
-Nest 0
-Name plain pendant common~
-ShD  a Plain pendant~
-Desc A Plain pendant lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe plain pendant common provenance~ a Plain pendant, item level 51.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Mycelial Deep (run 91), 2026-12-17; serial 1797514890000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name keen hauberk fox magic~
-ShD  a Keen hauberk of the Fox~
-Desc A Keen hauberk of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 2 2 0 0
-Affect -1 51 -1 3 18 0 0
-ExDe keen hauberk fox magic provenance~ a Keen hauberk of the Fox, item level 51.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Mycelial Deep (run 91), 2026-12-17; serial 1797514790000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name keen armband magic~
-ShD  a Keen armband~
-Desc A Keen armband lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-Affect -1 51 -1 3 18 0 0
-ExDe keen armband magic provenance~ a Keen armband, item level 51.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515020000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5022,24 +4922,6 @@ Cond 100
 Repd 0
 Val  51 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy pendant common~
-ShD  a Sturdy pendant~
-Desc A Sturdy pendant lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe sturdy pendant common provenance~ a Sturdy pendant, item level 51.
-Quality: common; made for a cleric.
-Found by DaBot on floor 2 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515203000.
-~
 End
 
 #O
@@ -5058,42 +4940,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name moth-eaten sleeves junk~
-ShD  Moth-eaten sleeves~
-Desc Moth-eaten sleeves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe moth-eaten sleeves junk provenance~ Moth-eaten sleeves, item level 52.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515277000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name battleworn dagger junk~
-ShD  a Battleworn dagger~
-Desc A Battleworn dagger lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  2 5 7 2 0
-ExDe battleworn dagger junk provenance~ a Battleworn dagger, item level 52.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515290000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5109,24 +4955,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name plain scourge common~
-ShD  a Plain scourge~
-Desc A Plain scourge lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  7 5 9 4 0
-ExDe plain scourge common provenance~ a Plain scourge, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515311000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5139,42 +4967,6 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name cracked shield junk~
-ShD  a Cracked shield~
-Desc A Cracked shield lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe cracked shield junk provenance~ a Cracked shield, item level 52.
-Quality: junk; made for a mage.
-Found by DaBot on floor 3 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515380000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy sash common~
-ShD  a Sturdy sash~
-Desc A Sturdy sash lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe sturdy sash common provenance~ a Sturdy sash, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515384000.
-~
 End
 
 #O
@@ -5203,24 +4995,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name sound sandals common~
-ShD  Sound sandals~
-Desc Sound sandals lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound sandals common provenance~ Sound sandals, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515449000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -5236,42 +5010,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name frayed hauberk junk~
-ShD  a Frayed hauberk~
-Desc A Frayed hauberk lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 52.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515503000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name frayed ring junk~
-ShD  a Frayed ring~
-Desc A Frayed ring lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe frayed ring junk provenance~ a Frayed ring, item level 52.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515521000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5287,42 +5025,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name frayed gauntlets junk~
-ShD  Frayed gauntlets~
-Desc Frayed gauntlets lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe frayed gauntlets junk provenance~ Frayed gauntlets, item level 52.
-Quality: junk; made for a cleric.
-Found by DaBot on floor 4 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515575000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name frayed sabatons junk~
-ShD  Frayed sabatons~
-Desc Frayed sabatons lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe frayed sabatons junk provenance~ Frayed sabatons, item level 52.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515596000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -5335,39 +5037,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name plain bracer common~
-ShD  a Plain bracer~
-Desc A Plain bracer lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe plain bracer common provenance~ a Plain bracer, item level 52.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515707000.
-~
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 80 -1 -1 0
-Spell 1 'identify'
 End
 
 #O
@@ -5396,28 +5065,6 @@ Repd 0
 End
 
 #O
-Vnum 39827
-Nest 0
-Name warding gloves bear magic~
-ShD  Warding gloves of the Bear~
-Desc Warding gloves of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 -11 17 0 0
-Affect -1 52 -1 2 1 0 0
-ExDe warding gloves bear magic provenance~ Warding gloves of the Bear, item level 52.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Mycelial Deep (run 91), 2026-12-17; serial 1797516056000.
-~
-End
-
-#O
 Vnum 39826
 Nest 0
 Name ravenstride sandals rare~
@@ -5430,7 +5077,7 @@ Cost 56243616
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 318 -1 2 0 0 0
+Affect -1 52 -1 2 18 0 0
 Affect -1 52 -1 2 19 0 0
 Affect -1 52 -1 4 18 0 0
 ExDe ravenstride sandals rare provenance~ Ravenstride sandals, item level 52.

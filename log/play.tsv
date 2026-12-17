@@ -58431,3 +58431,53 @@
 1797516249	item	DaBot	52	40273	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=37 cond=100 inside=0	dungeon
 1797516249	cmd	DaBot	52	39800	dungeon.are	standing	53	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797516253	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	recite	sight 'ravenstride sandals'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 hit roll. // Ravenstride sandals	-	+
+1797516264	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'warding gloves bear'	A) Warding gloves of the Bear -- Magic, item level 52 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797516264	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'plain bracer'	A) a Plain bracer -- Common, item level 52 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797516265	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'frayed sabatons'	A) Frayed sabatons -- Junk, item level 52 // B) Ravenstride sandals -- Rare, item level 52 (worn) //                        A            B	-	+
+1797516265	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'frayed gauntlets'	A) Frayed gauntlets -- Junk, item level 52 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797516265	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'frayed ring'	A) a Frayed ring -- Junk, item level 52 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797516266	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'frayed hauberk'	A) a Frayed hauberk -- Junk, item level 52 // B) Doomshroud of Valhalla -- Epic, item level 44 (worn) //                        A            B	-	+
+1797516268	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'sound sandals'	A) Sound sandals -- Common, item level 52 // B) Ravenstride sandals -- Rare, item level 52 (worn) //                        A            B	-	+
+1797516270	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'sturdy sash'	A) a Sturdy sash -- Common, item level 52 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797516272	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'cracked shield'	A) a Cracked shield -- Junk, item level 52 // B) Ashward, a shield -- Rare, item level 37 (worn) //                        A            B	-	+
+1797516273	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'plain scourge'	A) a Plain scourge -- Common, item level 52 // B) Hollowbite, a stiletto -- Rare, item level 49 (worn) //                        A            B	-	+
+1797516275	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'battleworn dagger'	A) a Battleworn dagger -- Junk, item level 52 // B) Hollowbite, a stiletto -- Rare, item level 49 (worn) //                        A            B	-	+
+1797516277	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'moth-eaten sleeves'	A) Moth-eaten sleeves -- Junk, item level 52 // B) sleeves of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797516279	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'sturdy pendant'	A) a Sturdy pendant -- Common, item level 51 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797516280	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'keen armband'	A) a Keen armband -- Magic, item level 51 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797516282	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'keen hauberk fox'	A) a Keen hauberk of the Fox -- Magic, item level 51 // B) Doomshroud of Valhalla -- Epic, item level 44 (worn) //                        A            B	-	+
+1797516283	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'plain pendant'	A) a Plain pendant -- Common, item level 51 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797516285	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'sabatons boar'	A) sabatons of the Boar -- Magic, item level 51 // B) Ravenstride sandals -- Rare, item level 52 (worn) //                        A            B	-	+
+1797516287	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'sturdy leggings'	A) Sturdy leggings -- Common, item level 51 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797516288	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	compare	'bloodstride branani'	A) Bloodstride of Branani -- Epic, item level 42 // B) Ravenstride sandals -- Rare, item level 52 (worn) //                        A            B	-	+
+1797516290	cmd	DaBot	52	39800	dungeon.are	standing	53	8	-	wear	upgrade	You stop using a Grim armband. // You wear Doomband, a bracer around your left wrist. // You stop using Doomband, a bracer.	-	+
+1797516290	item	DaBot	52	39800	dungeon.are	39827	Warding gloves of the Bear	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39832	a Plain bracer	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39826	Frayed sabatons	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39827	Frayed gauntlets	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39833	a Frayed ring	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39823	a Frayed hauberk	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39826	Sound sandals	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39831	a Sturdy sash	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39829	a Cracked shield	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39820	a Plain scourge	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39820	a Battleworn dagger	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39828	Moth-eaten sleeves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39834	a Sturdy pendant	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39832	a Keen armband	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39823	a Keen hauberk of the Fox	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39834	a Plain pendant	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39826	sabatons of the Boar	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	item	DaBot	52	39800	dungeon.are	39825	Sturdy leggings	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797516290	coin	DaBot	52	39800	dungeon.are	+306906270	other	salvage	-	15134773269
+1797516290	cmd	DaBot	52	39800	dungeon.are	standing	53	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 18 pieces: 306p 90g 62s 70c.	-	-
+1797516291	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	remove	'starless greaves'	The Starless Plate weakens: 1 of its 6 pieces worn. // You stop using the Starless greaves.	-	-
+1797516291	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	socket	'radiant ruby' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (117% of the best of its kind; a epic piece holds 96%).'	-	-
+1797516291	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs. // The Starless Plate awakens: 2 of its 6 pieces worn.	-	-
+1797516292	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797516293	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	socket	'radiant ruby' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'A radiant ruby is too fine a stone for Wrathcoil, a signet: it wants a piece of level 36 or more.'	-	-
+1797516293	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797516295	cmd	DaBot	52	39800	dungeon.are	standing	53	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1038 (213 of the 300 a day allows earned today).  Bou	-	+
+1797516296	cmd	DaBot	52	40000	dungeon.are	standing	53	35	-	dungeon	start	Found for you: a Sound signet. // Not an upgrade: -2% damage per round over Wrathcoil, a signet. // Found for you: a Plain signet.	-	+
+1797516299	cmd	DaBot	52	40000	dungeon.are	standing	53	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797516301	cmd	DaBot	52	40000	dungeon.are	standing	53	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
