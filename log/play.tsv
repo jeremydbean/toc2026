@@ -32833,3 +32833,18 @@
 1797476942	cmd	DaBot	44	40067	dungeon.are	standing	58	0	-	west		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Arrow slits look out onto nothing but rock and darkness.	-	+
 1797476944	cmd	DaBot	44	40065	dungeon.are	standing	58	0	-	west		A watch post //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Torches gutter in iron brackets, filling the passage with greasy	-	+
 1797476945	cmd	DaBot	44	40063	dungeon.are	standing	58	0	-	north		A hall of dice tables //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797476946	cmd	DaBot	44	40064	dungeon.are	standing	58	0	-	west		A torchlit tunnel //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797476947	cmd	DaBot	44	40064	dungeon.are	standing	58	0	-	kill	foe	Your slash injures The drunk pirate. [-14] // The drunk pirate dodges your attack. // The drunk pirate dodges your attack.	-	-
+1797476989	got	DaBot	44	40064	dungeon.are	39837	a strong healing draught	potion	44	336732	autoloot	corpse of The drunk pirate
+1797476989	coin	DaBot	44	40064	dungeon.are	+3000000	loot	autoloot	corpse of The drunk pirate	12957027595
+1797476989	coin	DaBot	44	40064	dungeon.are	+1200	loot	autoloot	corpse of The drunk pirate	12957028795
+1797476989	coin	DaBot	44	40064	dungeon.are	+2	loot	autoloot	corpse of The drunk pirate	12957028797
+1797476989	coin	DaBot	44	40064	dungeon.are	+60000	loot	autoloot	corpse of The drunk pirate	12957088797
+1797476989	coin	DaBot	44	40064	dungeon.are	+80	loot	(violence)	corpse of The drunk pirate	12957088877
+1797476989	cmd	DaBot	44	40064	dungeon.are	standing	57	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 43 (15/22 cleared), 97 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 5344 experience, 212 quest points.	-	+
+1797476990	cmd	DaBot	44	40073	dungeon.are	standing	57	0	-	north		A storeroom of plunder //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797476991	got	DaBot	44	40073	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797476991	cmd	DaBot	44	40073	dungeon.are	standing	57	0	-	get	key	You get a tarnished vault key.	-	-
+1797476992	cmd	DaBot	44	40080	dungeon.are	standing	57	0	-	west		A rough-cut stair landing //   Arrow slits look out onto nothing but rock and darkness.  A wanted poster // is nailed to the wall, a dozen knives stuck in its face.  A narrow	-	+
+1797476994	cmd	DaBot	44	40080	dungeon.are	standing	57	0	-	kill	foe	The pirate dodges your attack. // The pirate dodges your attack. // Your slash MUTILATES The pirate! [-38]	-	-
+1797476999	laid	-	0	0	-	1018	herb	43	a sprig of hyssop	4168	moria.are	scatter
