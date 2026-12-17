@@ -35205,3 +35205,20 @@
 1797538481	cmd	DaBot	55	40039	dungeon.are	standing	98	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 55 (8/17 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
 1797538483	cmd	DaBot	55	40050	dungeon.are	standing	98	0	-	east		A shaft going down //   A crude fire pit holds ashes that are not quite cold.  A cold wind // breathes out of a crack too narrow to follow.  A black shaft drops away	-	+
 1797538484	cmd	DaBot	55	40050	dungeon.are	standing	98	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Fengar Stair-Holder! [-160] // Your backstab does UNSPEAKABLE things to Fengar Stair-Holder! [-329] // Your backstab does UNSPEAKABLE things to Fengar Stair-Holder! [-316]	-	-
+1797538598	got	DaBot	55	40050	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Fengar Stair-Holder
+1797538598	got	DaBot	55	40050	dungeon.are	39823	a Sturdy hauberk	armor	55	14872110	autoloot	corpse of Fengar Stair-Holder
+1797538598	coin	DaBot	55	40050	dungeon.are	+1	loot	autoloot	corpse of Fengar Stair-Holder	21527927314
+1797538598	coin	DaBot	55	40050	dungeon.are	+110	loot	(violence)	corpse of Fengar Stair-Holder	21527927424
+1797538599	cmd	DaBot	55	40050	dungeon.are	standing	98	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 55 (9/17 cleared), 113 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797538600	cmd	DaBot	55	40060	dungeon.are	standing	98	0	-	down		Found for you: a Sound helm. // Not an upgrade: -4% damage per round over the Oathbound helm. // Found for you: a Sound ring.	-	+
+1797538601	cmd	DaBot	55	40060	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797538603	cmd	DaBot	55	40073	dungeon.are	standing	98	0	-	north		A muddy stream bank //   Stalactites hang from the ceiling like teeth, dripping slowly.  Veins of // pale quartz catch what little light there is.	-	+
+1797538604	cmd	DaBot	55	40073	dungeon.are	standing	98	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to An iron golem! [-354] // Your backstab does UNSPEAKABLE things to An iron golem! [-361] // Your backstab does UNSPEAKABLE things to An iron golem! [-424]	-	-
+1797538610	coin	DaBot	55	40073	dungeon.are	+2	loot	autoloot	corpse of An iron golem	21527927426
+1797538610	coin	DaBot	55	40073	dungeon.are	+106	loot	(violence)	corpse of An iron golem	21527927532
+1797538611	cmd	DaBot	55	40073	dungeon.are	standing	98	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 55 (1/20 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797538612	got	DaBot	55	40073	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797538612	cmd	DaBot	55	40073	dungeon.are	standing	98	0	-	get	key	You get a tarnished vault key.	-	-
+1797538613	cmd	DaBot	55	40081	dungeon.are	standing	98	0	-	east		A miners' shrine //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.  A cairn of pale stone left	-	+
+1797538614	cmd	DaBot	55	40081	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797538616	cmd	DaBot	55	40081	dungeon.are	standing	98	1	-	kill	foe	An iron golem dodges your attack. // Your stab <<< ERADICATES >>> An iron golem! [-177] // Your stab <<< ERADICATES >>> An iron golem! [-160]	-	-
