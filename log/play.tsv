@@ -30549,3 +30549,17 @@
 1797524242	cmd	DaBot	54	40046	dungeon.are	standing	98	0	-	west		A coral-crusted gallery //   Shells crunch underfoot among the bones of drowned things.  The air is // damp and heavy, and every sound echoes.	-	+
 1797524243	cmd	DaBot	54	40046	dungeon.are	standing	98	0	-	kill	foe	Your slash === OBLITERATES === a lacedon! [-137] // Your slash ^^^ DESTROYS ^^^ a lacedon! [-82] // A lacedon parries your attack.	-	+
 1797524257	item	DaBot	54	40046	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797524267	coin	DaBot	54	40046	dungeon.are	+14600000	loot	autoloot	corpse of a lacedon	17075034994
+1797524267	coin	DaBot	54	40046	dungeon.are	+2	loot	autoloot	corpse of a lacedon	17075034996
+1797524267	coin	DaBot	54	40046	dungeon.are	+108	loot	(violence)	corpse of a lacedon	17075035104
+1797524267	cmd	DaBot	54	40046	dungeon.are	standing	98	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 54 (12/19 cleared), 110 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds 	-	+
+1797524268	cmd	DaBot	54	40047	dungeon.are	standing	98	0	-	south		A dripping grotto //   The floor is slick with green slime.  A tide line runs along the wall // well above your head.	-	+
+1797524269	cmd	DaBot	54	40047	dungeon.are	standing	98	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a giant crab! [-87] // Your slash >>> ANNIHILATES <<< a giant crab! [-223] // Your slash ^^^ DESTROYS ^^^ a giant crab! [-87]	-	+
+1797524273	got	DaBot	54	40047	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a giant crab
+1797524273	got	DaBot	54	40047	dungeon.are	39826	Plain boots	armor	54	14601708	autoloot	corpse of a giant crab
+1797524273	coin	DaBot	54	40047	dungeon.are	+14600000	loot	autoloot	corpse of a giant crab	17089635104
+1797524273	coin	DaBot	54	40047	dungeon.are	+2	loot	autoloot	corpse of a giant crab	17089635106
+1797524273	coin	DaBot	54	40047	dungeon.are	+100	loot	(violence)	corpse of a giant crab	17089635206
+1797524273	cmd	DaBot	54	40047	dungeon.are	standing	100	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 54 (13/19 cleared), 110 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds 	-	+
+1797524274	cmd	DaBot	54	40048	dungeon.are	standing	100	0	-	east		A coral-crusted gallery //   The water here is very still and very black.  The floor is slick with // green slime.	-	+
+1797524275	cmd	DaBot	54	40048	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a hopoacinth! [-227] // Your backstab >>> ANNIHILATES <<< a hopoacinth! [-203] // Your backstab does UNSPEAKABLE things to a hopoacinth! [-286]	-	-
