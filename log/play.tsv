@@ -59169,3 +59169,25 @@
 1797467618	cmd	DaBot	25	40255	dungeon.are	standing	72	0	-	east		A Healing Room //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.  This is a	-	+
 1797467619	cmd	DaBot	25	40256	dungeon.are	standing	72	0	-	south		A storeroom of plunder //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Arrow slits look out onto nothing but rock and darkness.	-	+
 1797467621	cmd	DaBot	25	40256	dungeon.are	standing	72	0	-	kill	foe	Your stab grazes a scout. [-5] // Your stab hits a scout. [-12] // A scout parries your attack.	-	-
+1797467641	got	DaBot	25	40256	dungeon.are	39824	a Fine helm	armor	25	255200	autoloot	corpse of a scout
+1797467641	coin	DaBot	25	40256	dungeon.are	+2	loot	autoloot	corpse of a scout	12673229885
+1797467641	coin	DaBot	25	40256	dungeon.are	+48	loot	(violence)	corpse of a scout	12673229933
+1797467641	cmd	DaBot	25	40256	dungeon.are	standing	70	0	-	dungeon		Blackrook Hold, floor 4 of 4 at level 25 (4/18 cleared), 102 min left. // Below waits Mag Redhand Queen of Thieves: Summoner. // This run: +2.9 levels (cap 0), 6639 experience, 347 quest points.	-	+
+1797467642	cmd	DaBot	25	40269	dungeon.are	standing	70	0	-	east		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797467643	cmd	DaBot	25	40269	dungeon.are	standing	70	0	-	backstab	foe	Your backstab *** DEVASTATES *** the captain! [-77] // Your backstab maims the captain! [-35] // Your backstab hits the captain. [-10]	-	-
+1797467653	level	DaBot	26	40269	dungeon.are	25	26	T	1	59858	472	(violence)
+1797467653	got	DaBot	26	40269	dungeon.are	39837	a healing draught	potion	26	132704	autoloot	corpse of the captain
+1797467653	coin	DaBot	26	40269	dungeon.are	+2	loot	autoloot	corpse of the captain	12673229935
+1797467653	coin	DaBot	26	40269	dungeon.are	+44	loot	(violence)	corpse of the captain	12673229979
+1797467653	cmd	DaBot	26	40269	dungeon.are	standing	68	0	-	dungeon		Blackrook Hold, floor 4 of 4 at level 25 (5/18 cleared), 101 min left. // Below waits Mag Redhand Queen of Thieves: Summoner. // This run: +2.9 levels (cap 0), 6739 experience, 347 quest points.	-	+
+1797467653	cmd	DaBot	26	40269	dungeon.are	standing	68	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797467654	cmd	DaBot	26	40269	dungeon.are	standing	68	0	-	unlock	north	*Click*	-	-
+1797467654	cmd	DaBot	26	40269	dungeon.are	standing	68	0	-	open	north	Ok.	-	-
+1797467654	cmd	DaBot	26	40270	dungeon.are	standing	68	0	-	north		A locked strongroom //   Arrow slits look out onto nothing but rock and darkness.  A wanted poster // is nailed to the wall, a dozen knives stuck in its face.  An iron-bound	-	+
+1797467656	cmd	DaBot	26	40270	dungeon.are	standing	68	0	-	unlock	chest	*Click*	-	-
+1797467656	cmd	DaBot	26	40270	dungeon.are	standing	68	0	-	open	chest	Ok.	-	-
+1797467656	got	DaBot	26	40270	dungeon.are	39961	a flawed diamond	treasure	6	1224	get	an iron-bound chest
+1797467656	got	DaBot	26	40270	dungeon.are	39823	a Plain jerkin	armor	25	255200	get	an iron-bound chest
+1797467656	coin	DaBot	26	40270	dungeon.are	+765600	loot	get	an iron-bound chest	12673995579
+1797467656	cmd	DaBot	26	40270	dungeon.are	standing	68	0	-	get	all chest	You get a flawed diamond from an iron-bound chest. // You get a Plain jerkin from an iron-bound chest. // Not an upgrade: -14% damage per round over Boneshroud, a robe.	-	+
+1797467657	cmd	DaBot	26	40269	dungeon.are	standing	68	0	-	south		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Somewhere a dog barks, and somebody curses it into silence.	-	+
