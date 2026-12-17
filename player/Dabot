@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797543776
+LogO 1797543856
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 165952
+Plyd 166032
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 263 1000 55
-MeleeRatio 2049 1000
+SkillDamage 523 1000 55
+MeleeRatio 2061 1000
 Scro 22
 Room 39800
 Dungeon 108 1797544245 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 2
-HMV  1866 1876 1602 1612 564 564
+HMV  1876 1876 1605 1612 564 564
 NewGold 41697
 NewPlat 23793
-NewCopp 3117
+NewCopp 3545
 NewSilv 81
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4166
+AchKills 4170
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797543776
+LastOut  1797543856
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52  32  -6  24          0          0
-AffD 'bless'  47  32   6  18          0          0
-AffD 'haste'  52  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'bless'  52  31  -6  24          0          0
+AffD 'bless'  47  31   6  18          0          0
+AffD 'haste'  52  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -9929,6 +9929,75 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name rusted sash junk~
+ShD  a Rusted sash~
+Desc A Rusted sash lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe rusted sash junk provenance~ a Rusted sash, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of The Echoing Deep (run 108), 2026-12-17; serial 1797543797000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sturdy boots common~
+ShD  Sturdy boots~
+Desc Sturdy boots lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe sturdy boots common provenance~ Sturdy boots, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Echoing Deep (run 108), 2026-12-17; serial 1797543815000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name frayed sleeves junk~
+ShD  Frayed sleeves~
+Desc Frayed sleeves lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe frayed sleeves junk provenance~ Frayed sleeves, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of The Echoing Deep (run 108), 2026-12-17; serial 1797543842000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
