@@ -30840,3 +30840,27 @@
 1797525111	cmd	DaBot	54	40106	dungeon.are	standing	82	0	-	dungeon		The Flooded Deep, floor 4 of 4 at level 54 (8/29 cleared), 96 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Mother Brine the Sunken Queen: Vampiric.	-	+
 1797525112	cmd	DaBot	54	40114	dungeon.are	standing	82	0	-	east		A tidal cistern //   Small things dart away through the water at your feet.  Strands of black // weed hang from the ceiling, dripping.	-	+
 1797525113	cmd	DaBot	54	40114	dungeon.are	standing	82	0	-	kill	foe	A koalinth parries your attack. // Your slash >>> ANNIHILATES <<< a koalinth! [-220] // A koalinth dodges your attack.	-	+
+1797525126	coin	DaBot	54	40114	dungeon.are	+2	loot	autoloot	corpse of a koalinth	17337851240
+1797525126	coin	DaBot	54	40114	dungeon.are	+102	loot	(violence)	corpse of a koalinth	17337851342
+1797525126	cmd	DaBot	54	40114	dungeon.are	standing	86	0	-	dungeon		The Flooded Deep, floor 4 of 4 at level 54 (9/29 cleared), 96 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Mother Brine the Sunken Queen: Vampiric.	-	+
+1797525127	cmd	DaBot	54	40106	dungeon.are	standing	86	0	-	west		A weed-choked corridor //   A broken statue lies on its side, half sunk in silt.  A tide line runs // along the wall well above your head.	-	+
+1797525128	cmd	DaBot	54	40106	dungeon.are	standing	86	0	-	unlock	north	*Click*	-	-
+1797525129	cmd	DaBot	54	40106	dungeon.are	standing	86	0	-	open	north	Ok.	-	-
+1797525129	cmd	DaBot	54	40111	dungeon.are	standing	86	0	-	north		A sealed tide vault //   The walls are crusted with barnacles and pale coral.  A tide line runs // along the wall well above your head.  An iron-bound chest sits on a dry	-	+
+1797525130	cmd	DaBot	54	40111	dungeon.are	standing	86	0	-	unlock	chest	*Click*	-	-
+1797525130	cmd	DaBot	54	40111	dungeon.are	standing	86	0	-	open	chest	Ok.	-	-
+1797525131	got	DaBot	54	40111	dungeon.are	39820	a Keen dirk of the Abyss	weapon	54	29203416	get	an iron-bound chest
+1797525131	coin	DaBot	54	40111	dungeon.are	+43800000	loot	get	an iron-bound chest	17381651342
+1797525131	cmd	DaBot	54	40111	dungeon.are	standing	86	0	-	get	all chest	You get a Keen dirk of the Abyss from an iron-bound chest. // Not an upgrade: -3% damage per round over Duskedge, a hatchet. // You get 4380 gold coins from an iron-bound chest.	-	-
+1797525132	cmd	DaBot	54	40106	dungeon.are	standing	86	0	-	south		A weed-choked corridor //   A broken statue lies on its side, half sunk in silt.  A tide line runs // along the wall well above your head.	-	+
+1797525133	cmd	DaBot	54	40101	dungeon.are	standing	86	0	-	south		A drowned chapel //   The air is damp and heavy, and every sound echoes.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1797525134	cmd	DaBot	54	40097	dungeon.are	standing	86	0	-	south		A coral-crusted gallery //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Cold water swirls about your knees, smelling of salt and rot.	-	+
+1797525136	cmd	DaBot	54	40097	dungeon.are	standing	86	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a giant eel! [-84] // Your slash <<< ERADICATES >>> a giant eel! [-166] // A giant eel dodges your attack.	-	+
+1797525150	coin	DaBot	54	40097	dungeon.are	+2	loot	autoloot	corpse of a giant eel	17381651344
+1797525150	coin	DaBot	54	40097	dungeon.are	+104	loot	(violence)	corpse of a giant eel	17381651448
+1797525150	cmd	DaBot	54	40097	dungeon.are	standing	90	0	-	dungeon		The Flooded Deep, floor 4 of 4 at level 54 (10/29 cleared), 96 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Mother Brine the Sunken Queen: Vampiric.	-	+
+1797525151	cmd	DaBot	54	40100	dungeon.are	standing	90	0	-	west		A collapsed sea cave //   A broken statue lies on its side, half sunk in silt.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797525152	cmd	DaBot	54	40100	dungeon.are	standing	90	0	-	kill	foe	Your slash >>> ANNIHILATES <<< a lacedon! [-229] // A lacedon parries your attack. // A lacedon parries your attack.	-	-
+1797525171	coin	DaBot	54	40100	dungeon.are	+2	loot	autoloot	corpse of a lacedon	17381651450
+1797525171	coin	DaBot	54	40100	dungeon.are	+108	loot	(violence)	corpse of a lacedon	17381651558
+1797525171	cmd	DaBot	54	40100	dungeon.are	standing	94	0	-	dungeon		The Flooded Deep, floor 4 of 4 at level 54 (11/29 cleared), 95 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Mother Brine the Sunken Queen: Vampiric.	-	+
