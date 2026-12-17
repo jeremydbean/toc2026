@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797528865
+LogO 1797528906
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 151259
+Plyd 151300
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 318 1000 55
-MeleeRatio 1788 1000
+SkillDamage 365 1000 55
+MeleeRatio 1750 1000
 Scro 22
 Room 39800
-Dungeon 99 1797529795 20804 873 817
+Dungeon 99 1797529795 20804 889 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 17
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1781 1917 1614 1614 564 564
+HMV  1837 1917 1614 1614 564 564
 NewGold 79
 NewPlat 18696
-NewCopp 946
+NewCopp 1165
 NewSilv 27
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3623
+AchKills 3625
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797528865
+LastOut  1797528906
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -216,7 +216,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2126
+QuestPnts 2142
 Exp  187576
 Act  66812
 AfBy 19399296
@@ -253,9 +253,9 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -7
 Alig  -1000
-Hit   34
+Hit   38
 Dam   65
-ACs 32 32 32 32
+ACs 28 28 28 28
 Attr 13 13 13 13 13 9
 AMod 7 10 10 10 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
@@ -321,11 +321,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  55   7   4  19          0          0
-AffD 'bless'  55   7   7  18          0          0
-AffD 'weaken'  48   1 -10   1   16777216          0
-AffD 'haste'  43  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'bless'  55   6   4  19          0          0
+AffD 'bless'  55   6   7  18          0          0
+AffD 'weaken'  48   0 -10   1   16777216          0
+AffD 'haste'  43  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -3907,7 +3907,7 @@ Name grim band hawk magic~
 ShD  a Grim band of the Hawk~
 Desc A Grim band of the Hawk lies here.~
 ExtF 64
-Wear 1
+Wear -1
 Lev  45
 Cost 1377540
 Cond 100
@@ -7119,6 +7119,29 @@ Affect -1 55 -1 -11 17 0 0
 ExDe warding greaves magic provenance~ Warding greaves, item level 55.
 Quality: magic; made for a thief.
 Found by DaBot on floor 1 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797528754000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name keen signet valhalla magic~
+ShD  a Keen signet of Valhalla~
+Desc A Keen signet of Valhalla lies here.~
+ExtF 64
+Wear 1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 3 19 0 0
+Affect -1 55 -1 3 18 0 0
+Affect -1 55 -1 3 18 0 0
+ExDe keen signet valhalla magic provenance~ a Keen signet of Valhalla, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Forgotten Foundry (run 99), 2026-12-17; serial 1797528871000.
 ~
 End
 
