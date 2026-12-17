@@ -31118,3 +31118,15 @@
 1797471647	cmd	DaBot	33	40021	dungeon.are	standing	99	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (16/22 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1823 experience, 0 quest points.	-	+
 1797471648	cmd	DaBot	33	40022	dungeon.are	standing	99	0	-	east		A smugglers' stair going down //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Bedrolls and dirty blankets lie in heaps along the walls.  A	-	+
 1797471650	cmd	DaBot	33	40022	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Tarnwick the Merciless! [-95] // Your backstab *** DEVASTATES *** Tarnwick the Merciless! [-78] // Your backstab misses Tarnwick the Merciless. [-0]	-	-
+1797471749	level	DaBot	34	40022	dungeon.are	33	34	T	1	78207	562	(violence)
+1797471749	got	DaBot	34	40022	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of Tarnwick the Merciless
+1797471749	got	DaBot	34	40022	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Tarnwick the Merciless
+1797471749	got	DaBot	34	40022	dungeon.are	39826	Warding sabatons	armor	34	1040808	autoloot	corpse of Tarnwick the Merciless
+1797471749	coin	DaBot	34	40022	dungeon.are	+2	loot	autoloot	corpse of Tarnwick the Merciless	12756589940
+1797471749	coin	DaBot	34	40022	dungeon.are	+66	loot	(violence)	corpse of Tarnwick the Merciless	12756590006
+1797471749	cmd	DaBot	34	40022	dungeon.are	standing	93	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (17/22 cleared), 114 min left. // The stair down is right here: go DOWN. // This run: +0.9 levels (cap 0), 2176 experience, 124 quest points.	-	+
+1797471750	cmd	DaBot	34	40022	dungeon.are	standing	93	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797471750	cmd	DaBot	34	40030	dungeon.are	standing	93	1	-	down		Found for you: a Keen mantle. // Not an upgrade: -2% toughness over a Warding mantle. // Found for you: a Keen sash.	-	+
+1797471752	cmd	DaBot	34	40030	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797471753	cmd	DaBot	34	40031	dungeon.are	standing	93	0	-	west		A cramped holding cell //   Bedrolls and dirty blankets lie in heaps along the walls.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1797471754	cmd	DaBot	34	40031	dungeon.are	standing	93	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the captain! [-115] // Your backstab ^^^ DESTROYS ^^^ the captain! [-85] // Your backstab MASSACRES the captain! [-51]	-	-
