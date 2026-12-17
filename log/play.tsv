@@ -35619,3 +35619,25 @@
 1797539761	cmd	DaBot	55	40174	dungeon.are	standing	99	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 55 (12/17 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797539762	cmd	DaBot	55	40175	dungeon.are	standing	99	0	-	north		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
 1797539763	cmd	DaBot	55	40175	dungeon.are	standing	99	0	-	kill	foe	Your stab === OBLITERATES === A Night Gaunt! [-127] // A Night Gaunt parries your attack. // Your stab === OBLITERATES === A Night Gaunt! [-130]	-	-
+1797539779	coin	DaBot	55	40175	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	22240660986
+1797539779	coin	DaBot	55	40175	dungeon.are	+106	loot	(violence)	corpse of A Night Gaunt	22240661092
+1797539779	cmd	DaBot	55	40175	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 55 (13/17 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797539780	cmd	DaBot	55	40176	dungeon.are	standing	100	0	-	north		A chamber of silent bells //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1797539782	cmd	DaBot	55	40176	dungeon.are	standing	100	1	-	kill	foe	The Guardian dodges your attack. // Your stab <<< ERADICATES >>> The Guardian! [-173] // Your stab MUTILATES The Guardian! [-38]	-	+
+1797539788	coin	DaBot	55	40176	dungeon.are	+2	loot	autoloot	corpse of The Guardian	22240661094
+1797539788	coin	DaBot	55	40176	dungeon.are	+102	loot	(violence)	corpse of The Guardian	22240661196
+1797539788	cmd	DaBot	55	40176	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 55 (14/17 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797539789	cmd	DaBot	55	40177	dungeon.are	standing	100	0	-	north		A corridor that goes on too long //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797539790	cmd	DaBot	55	40177	dungeon.are	standing	90	0	-	kill	foe	A Black Guardian parries your attack. // Your stab >>> ANNIHILATES <<< A Black Guardian! [-208] // Your stab === OBLITERATES === A Black Guardian! [-132]	-	+
+1797539797	got	DaBot	55	40177	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Black Guardian
+1797539797	coin	DaBot	55	40177	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	22240661198
+1797539797	coin	DaBot	55	40177	dungeon.are	+110	loot	(violence)	corpse of A Black Guardian	22240661308
+1797539797	cmd	DaBot	55	40177	dungeon.are	standing	91	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 55 (15/17 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797539798	got	DaBot	55	40177	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797539798	cmd	DaBot	55	40177	dungeon.are	standing	91	0	-	get	key	You get a tarnished vault key.	-	-
+1797539799	cmd	DaBot	55	40178	dungeon.are	standing	91	0	-	east		A corridor that goes on too long //   Pale lines of frost trace patterns no hand made on every surface.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797539801	cmd	DaBot	55	40178	dungeon.are	standing	91	1	-	kill	foe	A Black Guardian parries your attack. // A Black Guardian parries your attack. // Your stab injures A Black Guardian. [-15]	-	-
+1797539824	coin	DaBot	55	40178	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	22240661310
+1797539824	coin	DaBot	55	40178	dungeon.are	+110	loot	(violence)	corpse of A Black Guardian	22240661420
+1797539824	cmd	DaBot	55	40178	dungeon.are	standing	92	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 55 (16/17 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797539825	cmd	DaBot	55	40179	dungeon.are	standing	92	0	-	east		A stair of floating stones //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.  Stepping	-	+
