@@ -35757,3 +35757,15 @@
 1797540238	coin	DaBot	55	40224	dungeon.are	+106	loot	(violence)	corpse of The Guardian	22329883160
 1797540238	cmd	DaBot	55	40224	dungeon.are	standing	91	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 55 (3/27 cleared), 109 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797540239	cmd	DaBot	55	40224	dungeon.are	standing	91	0	-	kill	foe	Your stab === OBLITERATES === A Night Gaunt! [-132] // A Night Gaunt parries your attack. // A Night Gaunt dodges your attack.	-	+
+1797540250	got	DaBot	55	40224	dungeon.are	39834	a Cracked amulet	armor	55	14872110	autoloot	corpse of A Night Gaunt
+1797540250	coin	DaBot	55	40224	dungeon.are	+14870000	loot	autoloot	corpse of A Night Gaunt	22344753160
+1797540250	coin	DaBot	55	40224	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	22344753162
+1797540250	coin	DaBot	55	40224	dungeon.are	+102	loot	(violence)	corpse of A Night Gaunt	22344753264
+1797540250	cmd	DaBot	55	40224	dungeon.are	standing	93	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 55 (4/27 cleared), 109 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797540251	cmd	DaBot	55	40225	dungeon.are	standing	93	0	-	south		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.	-	+
+1797540253	cmd	DaBot	55	40226	dungeon.are	standing	94	0	-	east		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1797540254	cmd	DaBot	55	40225	dungeon.are	standing	94	0	-	west		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.	-	+
+1797540255	cmd	DaBot	55	40225	dungeon.are	standing	94	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797540257	cmd	DaBot	55	40226	dungeon.are	standing	94	0	-	east		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1797540259	cmd	DaBot	55	40226	dungeon.are	standing	94	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797540261	cmd	DaBot	55	40226	dungeon.are	standing	94	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Demi-Lich! [-297] // Your backstab >>> ANNIHILATES <<< The Demi-Lich! [-215] // Your backstab does UNSPEAKABLE things to The Demi-Lich! [-295]	-	-
