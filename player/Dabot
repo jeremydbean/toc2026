@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797534589
+LogO 1797534621
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 156983
+Plyd 157015
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 958 1000 55
 MeleeRatio 1585 1000
 Scro 22
 Room 39800
-Dungeon 0 1797534478 20804 1261 817
+Dungeon 103 1797535817 20804 1261 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 18
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1768 1893 1612 1612 564 564
-NewGold 7529
-NewPlat 20356
-NewCopp 5558
-NewSilv 49
+HMV  1778 1893 1604 1612 564 564
+NewGold 63
+NewPlat 20635
+NewCopp 98
+NewSilv 15
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -198,14 +198,14 @@ AchCount dungeon-floors 134
 AchCount dungeon-bosses 59
 AchCount dungeon-epics 11
 AchCount dungeon-legendaries 6
-AchCount gems-combined 51
+AchCount gems-combined 54
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797534589
+LastOut  1797534621
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  42  52   3   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'haste'  42  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -5194,16 +5194,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -6767,16 +6757,6 @@ ExDe gloomstride sabatons rare provenance~ Gloomstride sabatons, item level 54.
 End
 
 #O
-Vnum 39917
-Nest 0
-Wear -1
-Lev  42
-Cost 5142816
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7486,26 +7466,6 @@ Repd 0
 End
 
 #O
-Vnum 39916
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7886,16 +7846,6 @@ Repd 0
 End
 
 #O
-Vnum 39917
-Nest 0
-Wear -1
-Lev  42
-Cost 5142816
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7911,29 +7861,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name lucky jerkin breas magic~
-ShD  a Lucky jerkin of Breas~
-Desc A Lucky jerkin of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 -8 17 0 0
-Affect -1 55 -1 25 13 0 0
-Affect -1 55 -1 -3 24 0 0
-ExDe lucky jerkin breas magic provenance~ a Lucky jerkin of Breas, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Cinder Halls (run 102), 2026-12-17; serial 1797533346000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7946,28 +7873,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name pendant boar magic~
-ShD  a pendant of the Boar~
-Desc A pendant of the Boar lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 1 5 0 0
-Affect -1 55 -1 1 1 0 0
-ExDe pendant boar magic provenance~ a pendant of the Boar, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Cinder Halls (run 102), 2026-12-17; serial 1797533367000.
-~
 End
 
 #O
@@ -7998,46 +7903,6 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name grim knife hawk magic~
-ShD  a Grim knife of the Hawk~
-Desc A Grim knife of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  2 5 12 2 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 1 2 0 0
-Affect -1 55 -1 3 19 0 0
-ExDe grim knife hawk magic provenance~ a Grim knife of the Hawk, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of The Cinder Halls (run 102), 2026-12-17; serial 1797533487000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name cracked ring junk~
-ShD  a Cracked ring~
-Desc A Cracked ring lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe cracked ring junk provenance~ a Cracked ring, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 2 of The Cinder Halls (run 102), 2026-12-17; serial 1797533505000.
-~
 End
 
 #O
@@ -8086,46 +7951,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name plain longsword common~
-ShD  a Plain longsword~
-Desc A Plain longsword lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  1 5 7 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain longsword common provenance~ a Plain longsword, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Cinder Halls (run 102), 2026-12-17; serial 1797533616000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name champions knife valhalla magic~
-ShD  a Champion's knife of Valhalla~
-Desc A Champion's knife of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  2 5 12 2 0
-Affect -1 55 -1 3 19 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe champions knife valhalla magic provenance~ a Champion's knife of Valhalla, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Cinder Halls (run 102), 2026-12-17; serial 1797533634000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -8141,24 +7966,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name rusted hood junk~
-ShD  a Rusted hood~
-Desc A Rusted hood lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe rusted hood junk provenance~ a Rusted hood, item level 55.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 2 of The Cinder Halls (run 102), 2026-12-17; serial 1797533691000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -8186,27 +7993,6 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name cloak valhalla magic~
-ShD  a cloak of Valhalla~
-Desc A cloak of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 1 19 0 0
-ExDe cloak valhalla magic provenance~ a cloak of Valhalla, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Cinder Halls (run 102), 2026-12-17; serial 1797533784000.
-~
 End
 
 #O
@@ -8240,27 +8026,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name keen leggings magic~
-ShD  Keen leggings~
-Desc Keen leggings lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe keen leggings magic provenance~ Keen leggings, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Cinder Halls (run 102), 2026-12-17; serial 1797533883000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -8276,25 +8041,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name plain cape common~
-ShD  a Plain cape~
-Desc A Plain cape lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain cape common provenance~ a Plain cape, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Cinder Halls (run 102), 2026-12-17; serial 1797534132000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -8307,16 +8053,6 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
 End
 
 #O
@@ -8359,24 +8095,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name battleworn cape junk~
-ShD  a Battleworn cape~
-Desc A Battleworn cape lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn cape junk provenance~ a Battleworn cape, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Cinder Halls (run 102), 2026-12-17; serial 1797534274000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -8394,24 +8112,6 @@ End
 #O
 Vnum 39830
 Nest 0
-Name sturdy mantle common~
-ShD  a Sturdy mantle~
-Desc A Sturdy mantle lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Cinder Halls (run 102), 2026-12-17; serial 1797534430000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
 Name grimmantle mahn-tor cape epic~
 ShD  Grimmantle of Mahn-Tor~
 Desc Grimmantle of Mahn-Tor lies here.~
@@ -8421,7 +8121,7 @@ Lev  55
 Cost 89232660
 Cond 100
 Repd 0
-AffD 'socket' 317 -1 -13 0 0 0
+Affect -1 55 -1 -13 17 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 55 -1 1 2 0 0
 Affect -1 55 -1 4 18 0 0
@@ -8432,11 +8132,11 @@ ExDe grimmantle mahn-tor cape epic provenance~ Grimmantle of Mahn-Tor, item leve
 End
 
 #O
-Vnum 39916
+Vnum 39918
 Nest 0
 Wear -1
-Lev  36
-Cost 3857112
+Lev  48
+Cost 6612192
 Cond 100
 Repd 0
 End
