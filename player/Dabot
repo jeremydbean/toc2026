@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797536319
+LogO 1797536392
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 158713
+Plyd 158786
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 902 1000 55
-MeleeRatio 1744 1000
+SkillDamage 755 1000 55
+MeleeRatio 1799 1000
 Scro 22
 Room 39800
 Dungeon 104 1797537272 20804 1358 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1704 1893 1612 1612 564 564
+HMV  1838 1893 1612 1612 564 564
 NewGold 63
 NewPlat 21215
-NewCopp 1486
+NewCopp 1926
 NewSilv 8
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3916
+AchKills 3920
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797536319
+LastOut  1797536392
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  54   6   4  19          0          0
-AffD 'bless'  54   6   7  18          0          0
-AffD 'haste'  33  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'bless'  54   5   4  19          0          0
+AffD 'bless'  54   5   7  18          0          0
+AffD 'haste'  32  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -8386,6 +8386,59 @@ Val  11 11 11 11 0
 ExDe sound ring common provenance~ a Sound ring, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536301000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name superior gloves magic~
+ShD  Superior gloves~
+Desc Superior gloves lie here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe superior gloves magic provenance~ Superior gloves, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536349000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sound tower shield common~
+ShD  a Sound tower shield~
+Desc A Sound tower shield lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound tower shield common provenance~ a Sound tower shield, item level 55.
+Quality: common; made for a monk.
+Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536367000.
 ~
 End
 
