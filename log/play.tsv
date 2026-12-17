@@ -32221,3 +32221,15 @@
 1797530096	cmd	DaBot	55	40018	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (16/18 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797530098	cmd	DaBot	55	40019	dungeon.are	standing	100	0	-	north		A muddy stream bank //   The rock sweats, and the air tastes of iron and earth.  Somewhere water // runs, loud in the dark and never seen.	-	+
 1797530099	cmd	DaBot	55	40019	dungeon.are	standing	100	0	-	kill	foe	Your slash <<< ERADICATES >>> a goblin captain! [-197] // Your slash ^^^ DESTROYS ^^^ a goblin captain! [-104] // A goblin captain parries your attack.	-	-
+1797530114	coin	DaBot	55	40019	dungeon.are	+2	loot	autoloot	corpse of a goblin captain	19069968482
+1797530114	coin	DaBot	55	40019	dungeon.are	+108	loot	(violence)	corpse of a goblin captain	19069968590
+1797530114	cmd	DaBot	55	40019	dungeon.are	standing	100	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 55 (17/18 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797530115	cmd	DaBot	55	40020	dungeon.are	standing	100	0	-	west		A shaft going down //   Loose stones shift underfoot, and the sound echoes away.  The walls are // scored with claw marks, some of them fresh.  A black shaft drops away	-	+
+1797530117	got	DaBot	55	40020	dungeon.are	39820	a Fine scourge	weapon	55	14872110	autoloot	corpse of Wystan Bane of Delvers
+1797530117	coin	DaBot	55	40020	dungeon.are	+1	loot	autoloot	corpse of Wystan Bane of Delvers	19069968591
+1797530117	coin	DaBot	55	40020	dungeon.are	+110	loot	backstab	corpse of Wystan Bane of Delvers	19069968701
+1797530117	cmd	DaBot	55	40020	dungeon.are	standing	100	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing Wystan Bane of Delvers instantly!  *FATALITY* // Found for you: a Fine scourge. // Not an upgrade: -23% damage per round over Duskedge, a hatchet.	-	+
+1797530119	cmd	DaBot	55	40030	dungeon.are	standing	100	0	-	down		Found for you: a helm of Valhalla. // Not an upgrade: -6% damage per round over the Oathbound helm. // Found for you: Cracked boots.	-	+
+1797530120	cmd	DaBot	55	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797530122	cmd	DaBot	55	40032	dungeon.are	standing	100	0	-	east		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797530123	cmd	DaBot	55	40032	dungeon.are	standing	100	0	-	west		An iron golem lunges into your path before you can get away! // An iron golem's smash decimates you! [-26]	-	-
