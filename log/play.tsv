@@ -38018,3 +38018,60 @@
 1797548476	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	compare	'vambraces valhalla'	A) vambraces of Valhalla -- Magic, item level 55 // B) Duskbrace armguards -- Rare, item level 55 (worn) //                        A            B	-	+
 1797548477	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	compare	'sound signet'	A) a Sound signet -- Common, item level 55 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
 1797548479	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	compare	'rusted legguards'	A) Rusted legguards -- Junk, item level 55 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797548481	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	compare	'warding belt bear'	A) a Warding belt of the Bear -- Magic, item level 55 // B) Runecinch of Devota -- Epic, item level 55 (worn) //                        A            B	-	+
+1797548483	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	compare	'sturdy torc'	A) a Sturdy torc -- Common, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797548484	cmd	DaBot	55	39800	dungeon.are	standing	90	63	-	wear	upgrade	You stop using a Lucky armband of Branani. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797548485	item	DaBot	55	39800	dungeon.are	39828	Sturdy armguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39831	a Plain belt	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39825	Sound leggings	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39834	a Moth-eaten pendant	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39834	a torc of the Oak	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39830	a Sturdy mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39820	a Fine stiletto	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39831	a Sound girdle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39827	Moth-eaten gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39825	Frayed leggings	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39828	vambraces of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39833	a Sound signet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39825	Rusted legguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39831	a Warding belt of the Bear	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39834	a Sturdy torc	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39832	a Lucky armband of Branani	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	item	DaBot	55	39800	dungeon.are	39830	a Rusted mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797548485	coin	DaBot	55	39800	dungeon.are	+312314310	other	salvage	-	25627763774
+1797548485	cmd	DaBot	55	39800	dungeon.are	standing	90	4	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 17 pieces: 312p 31g 43s 10c.	-	-
+1797548485	coin	DaBot	55	39800	dungeon.are	-33060960	spent	combine	-	25594702814
+1797548485	item	DaBot	55	39800	dungeon.are	39917	a brilliant emerald	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797548485	item	DaBot	55	39800	dungeon.are	39917	a brilliant emerald	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797548485	item	DaBot	55	39800	dungeon.are	39917	a brilliant emerald	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797548485	got	DaBot	55	39800	dungeon.are	39918	an exalted emerald	treasure	48	6612192	combine	-
+1797548485	cmd	DaBot	55	39800	dungeon.are	standing	90	2	-	combine	all emerald	You pay Mirabel 33p 6g 9s 60c, and she works down the tray: //   3 brilliant emeralds into an exalted emerald	-	-
+1797548486	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	remove	'belt seven knots'	You stop using The Belt of Seven Knots.	-	-
+1797548486	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	socket	'exalted emerald' 'belt seven knots'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm The Belt of Seven Knots (122% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797548487	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	wear	'belt seven knots'	You wear The Belt of Seven Knots about your waist.	-	-
+1797548488	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	remove	'belt seven knots'	You stop using The Belt of Seven Knots.	-	-
+1797548489	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	socket	'brilliant ruby' 'belt seven knots'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm The Belt of Seven Knots (119% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797548489	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	wear	'belt seven knots'	You wear The Belt of Seven Knots about your waist.	-	-
+1797548490	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	remove	'belt seven knots'	You stop using The Belt of Seven Knots.	-	-
+1797548491	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	socket	'radiant ruby' 'belt seven knots'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm The Belt of Seven Knots (119% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797548491	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	wear	'belt seven knots'	You wear The Belt of Seven Knots about your waist.	-	-
+1797548492	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	remove	'belt seven knots'	You stop using The Belt of Seven Knots.	-	-
+1797548493	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	socket	'perfect emerald' 'belt seven knots'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm The Belt of Seven Knots (117% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797548493	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	wear	'belt seven knots'	You wear The Belt of Seven Knots about your waist.	-	-
+1797548495	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	remove	'belt seven knots'	You stop using The Belt of Seven Knots.	-	-
+1797548495	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	socket	'flawless ruby' 'belt seven knots'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm The Belt of Seven Knots (116% of the best of its kind; a legendary piece holds 104%).'	-	-
+1797548495	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	wear	'belt seven knots'	You wear The Belt of Seven Knots about your waist.	-	-
+1797548497	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	remove	'deepdelvers harness'	You stop using the Deepdelver's harness.	-	-
+1797548497	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	socket	'exalted emerald' 'deepdelvers harness'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Deepdelver's harness (98% of the best of its kind; a epic piece holds 96%).'	-	-
+1797548498	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	wear	'deepdelvers harness'	You wear the Deepdelver's harness on your body.	-	-
+1797548499	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	remove	'deepdelvers harness'	You stop using the Deepdelver's harness.	-	-
+1797548499	item	DaBot	55	39800	dungeon.are	39907	a brilliant ruby	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797548499	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	socket	'brilliant ruby' 'deepdelvers harness'	Mirabel sets a brilliant ruby with a few quick turns of her pliers. // The Deepdelver's harness has 1 socket: //   1) a brilliant ruby	-	-
+1797548500	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	wear	'deepdelvers harness'	You wear the Deepdelver's harness on your body.	-	-
+1797548501	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797548502	cmd	DaBot	55	39800	dungeon.are	standing	90	1	-	socket	'exalted emerald' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (122% of the best of its kind; a epic piece holds 96%).'	-	-
+1797548502	cmd	DaBot	55	39800	dungeon.are	standing	90	1	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797548504	cmd	DaBot	55	39800	dungeon.are	standing	90	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (300 of the 300 a day allows earned today).  Bou	-	+
+1797548505	cmd	DaBot	55	40000	dungeon.are	standing	90	41	-	dungeon	start	Found for you: Warding boots. // Not an upgrade: -4% damage per round over Miretread boots. // Hollis Vane unlocks the grille.  "Halls beneath the Tide," he says.	-	+
+1797548508	cmd	DaBot	55	40000	dungeon.are	standing	90	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797548509	cmd	DaBot	55	40001	dungeon.are	standing	90	0	-	east		A dripping grotto //   A tide line runs along the wall well above your head.  The water here is // very still and very black.	-	+
