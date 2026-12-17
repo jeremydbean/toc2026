@@ -34219,3 +34219,14 @@
 1797480836	cmd	DaBot	50	40115	dungeon.are	standing	98	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Nyzhal the Unborn Star! [-119] // Your backstab >>> ANNIHILATES <<< Nyzhal the Unborn Star! [-208] // Your backstab >>> ANNIHILATES <<< Nyzhal the Unborn Star! [-216]	-	-
 1797480836	census	-	0	0	-	herbs=76/150 components=36/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=37 mobs_fought=37 secs=900
 1797480845	laid	-	0	0	-	1519	component	80	a glass encased wing of a fairy	5944	mid_ruin.are	scatter
+1797480932	got	DaBot	50	40115	dungeon.are	39832	a Grim armband	armor	50	27040200	autoloot	corpse of Nyzhal the Unborn Star
+1797480932	got	DaBot	50	40115	dungeon.are	39915	a perfect emerald	treasure	30	2755080	autoloot	corpse of Nyzhal the Unborn Star
+1797480932	coin	DaBot	50	40115	dungeon.are	+2	loot	autoloot	corpse of Nyzhal the Unborn Star	13516950297
+1797480932	coin	DaBot	50	40115	dungeon.are	+100	loot	(violence)	corpse of Nyzhal the Unborn Star	13516950397
+1797480932	cmd	DaBot	50	40115	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 4 of 4 at level 50 (19/21 cleared), 95 min left. // This run: +0.3 levels (cap 0), 770 experience, 194 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797480933	cmd	DaBot	50	40115	dungeon.are	standing	98	0	-	wear	'grim armband'	You stop using Doomband, a bracer. // You wear a Grim armband around your left wrist.	-	-
+1797480933	cmd	DaBot	50	40115	dungeon.are	standing	99	0	-	wear	'grim armband'	You do not have that item.	-	-
+1797480933	item	DaBot	50	40115	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=59 cond=100 inside=0	dungeon
+1797480933	item	DaBot	50	40115	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=47 cond=100 inside=0	dungeon
+1797480933	cmd	DaBot	50	39800	dungeon.are	standing	99	12	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797480933	cmd	DaBot	50	39800	dungeon.are	standing	99	0	-	dungeon	leave	You are not in a dungeon.	-	-
