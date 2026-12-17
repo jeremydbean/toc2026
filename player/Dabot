@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797545740
+LogO 1797545820
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 167916
+Plyd 167996
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 119 1000 55
-MeleeRatio 1765 1000
+SkillDamage 132 1000 55
+MeleeRatio 1782 1000
 Scro 22
 Room 39800
 Dungeon 109 1797545753 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 2
-HMV  1732 1876 1612 1612 564 564
+HMV  1678 1876 1612 1612 564 564
 NewGold 36
 NewPlat 24623
-NewCopp 5144
+NewCopp 5255
 NewSilv 208
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4233
+AchKills 4234
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 64
-AchCount dungeon-floors 146
+AchCount dungeon-floors 147
 AchCount dungeon-bosses 64
 AchCount dungeon-epics 15
 AchCount dungeon-legendaries 6
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797545740
+LastOut  1797545820
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  44  52   3   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'haste'  44  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -10252,6 +10252,25 @@ Affect -1 55 -1 -3 24 0 0
 ExDe lucky signet hawk magic provenance~ a Lucky signet of the Hawk, item level 55.
 Quality: magic; made for a thief.
 Found by DaBot on floor 3 of The Mycelial Deep (run 109), 2026-12-17; serial 1797545701000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sturdy belt common~
+ShD  a Sturdy belt~
+Desc A Sturdy belt lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy belt common provenance~ a Sturdy belt, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Mycelial Deep (run 109), 2026-12-17; serial 1797545809000.
 ~
 End
 
