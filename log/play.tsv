@@ -37222,3 +37222,12 @@
 1797545028	cmd	DaBot	55	40031	dungeon.are	standing	99	0	-	north		A chamber of puffball heaps //   Pale threads of fungus web the walls and creak softly when touched.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
 1797545029	cmd	DaBot	55	40031	dungeon.are	standing	99	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
 1797545031	cmd	DaBot	55	40031	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-293] // Your backstab <<< ERADICATES >>> A Dwarven Miner! [-170] // Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-282]	-	-
+1797545043	coin	DaBot	55	40031	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623364398
+1797545043	coin	DaBot	55	40031	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	24623364502
+1797545044	cmd	DaBot	55	40031	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 55 (3/20 cleared), 112 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797545045	cmd	DaBot	55	40031	dungeon.are	standing	100	0	-	backstab	foe	They aren't here.	-	-
+1797545046	cmd	DaBot	55	40032	dungeon.are	standing	100	0	-	north		A hall of shelf fungus //   A bone pokes out of a mound of fungus, half eaten away by the growth.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797545048	cmd	DaBot	55	40032	dungeon.are	standing	100	1	-	kill	foe	A Dwarven Miner dodges your attack. // Your stab === OBLITERATES === A Dwarven Miner! [-131] // Your stab === OBLITERATES === A Dwarven Miner! [-129]	-	+
+1797545055	coin	DaBot	55	40032	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623364504
+1797545055	coin	DaBot	55	40032	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	24623364606
+1797545056	cmd	DaBot	55	40032	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 55 (4/20 cleared), 112 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
