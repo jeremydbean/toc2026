@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797541289
+LogO 1797541339
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 163465
+Plyd 163515
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 1243 1000 55
-MeleeRatio 2225 1000
+SkillDamage 1119 1000 55
+MeleeRatio 2127 1000
 Scro 22
 Room 39800
 Dungeon 107 1797542329 20804 1590 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1734 1900 1612 1612 564 564
+HMV  1804 1900 1612 1612 564 564
 NewGold 74
 NewPlat 23274
-NewCopp 1356
+NewCopp 1468
 NewSilv 4
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4079
+AchKills 4080
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797541289
+LastOut  1797541339
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'haste'  15  57   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  15  56   3   2    2097152          0
 End
 
 #O
@@ -9323,6 +9323,24 @@ Lev  36
 Cost 3857112
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name plain stiletto common~
+ShD  a Plain stiletto~
+Desc A Plain stiletto lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  2 5 10 2 0
+ExDe plain stiletto common provenance~ a Plain stiletto, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541337000.
+~
 End
 
 #STASH
