@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797536551
+LogO 1797536616
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 158945
+Plyd 159010
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 720 1000 55
-MeleeRatio 1650 1000
+SkillDamage 1094 1000 55
+MeleeRatio 1562 1000
 Scro 22
 Room 39800
-Dungeon 104 1797537272 20804 1358 817
+Dungeon 104 1797537272 20804 1374 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 18
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1893 1893 1612 1612 564 564
+HMV  1873 1893 1612 1612 564 564
 NewGold 63
 NewPlat 21215
-NewCopp 2356
+NewCopp 2909
 NewSilv 8
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3924
+AchKills 3929
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 60
-AchCount dungeon-floors 136
+AchCount dungeon-floors 137
 AchCount dungeon-bosses 60
 AchCount dungeon-epics 11
 AchCount dungeon-legendaries 6
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797536551
+LastOut  1797536616
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -216,7 +216,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2456
+QuestPnts 2464
 Exp  187576
 Act  66812
 AfBy 2622080
@@ -321,10 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52   2   4  19          0          0
-AffD 'bless'  52   2   7  18          0          0
-AffD 'haste'  31  52   3   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'bless'  52   1   4  19          0          0
+AffD 'bless'  51   1   7  18          0          0
+AffD 'haste'  31  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -8524,6 +8524,24 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sturdy sabatons common~
+ShD  Sturdy sabatons~
+Desc Sturdy sabatons lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of Halls beneath the Tide (run 104), 2026-12-17; serial 1797536571000.
+~
 End
 
 #STASH
