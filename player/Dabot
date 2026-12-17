@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797465717
+LogO 1797465786
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 22
 Tru  70
-Plyd 88260
+Plyd 88329
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 207 242 22
-MeleeRatio 1046 242
+SkillDamage 228 246 22
+MeleeRatio 1150 246
 Scro 22
 Room 39800
 Dungeon 80 1797466195 20803 1600 817
-DRenown 735 735 0 20804 0 20803 7 0 0 20804 2972 8 7 5 0 1 4 0 2 35 6 11 4 4 -
+DRenown 735 735 0 20804 0 20803 7 0 0 20804 2972 8 7 5 0 1 4 0 2 35 12 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -91,10 +91,10 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  409 474 549 712 330 333
+HMV  399 489 553 712 333 333
 NewGold 56
 NewPlat 12669
-NewCopp 1436
+NewCopp 1686
 NewSilv 84
 BankCP 0
 IntTime 1797429962
@@ -103,7 +103,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2586
+AchKills 2592
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797465717
+LastOut  1797465786
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -205,8 +205,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2246
-Exp  50762
+QuestPnts 2314
+Exp  51600
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -240,13 +240,13 @@ Prac 317
 Trai 37
 Tutorial 1 2025279
 TutSchool 1
-Save  1
+Save  -1
 Alig  -1000
-Hit   7
-Dam   4
-ACs 43 43 43 43
+Hit   4
+Dam   7
+ACs 36 36 36 36
 Attr 13 13 13 13 13 9
-AMod 0 10 11 6 10 0
+AMod 1 10 11 5 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -313,10 +313,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'curse'  17  27   2  24       1024          0
-AffD 'curse'  15  27  -2  18       1024          0
-AffD 'sanctuary'  13  57   0   0        128          0
-AffD 'haste'   9  57   3   2    2097152          0
+AffD 'poison'  22   1   0   0          0          0
+AffD 'poison'  22   1   0   0          0          0
+AffD 'curse'  17  26   2  24       1024          0
+AffD 'curse'  15  26  -2  18       1024          0
+AffD 'sanctuary'  13  59   0   0        128          0
+AffD 'haste'   9  59   3   2    2097152          0
 End
 
 #O
@@ -355,7 +357,7 @@ Name gravewardens greaves set legendary~
 ShD  the Gravewarden's greaves~
 Desc The Gravewarden's greaves lie here.~
 ExtF 192
-Wear 7
+Wear -1
 Lev  18
 Cost 551232
 Cond 100
@@ -3819,7 +3821,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 68 0 0
+Val  0 0 67 0 0
 End
 
 #O
@@ -4393,7 +4395,7 @@ Name oakcrown hood rare~
 ShD  Oakcrown, a hood~
 Desc Oakcrown, a hood lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  8
 Cost 3264
 Cond 100
@@ -5551,7 +5553,7 @@ Nest 0
 Name plain torc common~
 ShD  a Plain torc~
 Desc A Plain torc lies here.~
-Wear 3
+Wear -1
 Lev  20
 Cost 204160
 Cond 100
@@ -5837,6 +5839,101 @@ Cond 100
 Repd 0
 Val  21 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name bonecrown helm rare~
+ShD  Bonecrown, a helm~
+Desc Bonecrown, a helm lies here.~
+ExtF 64
+Wear 6
+Lev  22
+Cost 898304
+Cond 100
+Repd 0
+AffD 'socket' 324 -1 -1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 22 -1 -2 24 0 0
+Affect -1 22 -1 -7 17 0 0
+Affect -1 22 -1 1 1 0 0
+ExDe bonecrown helm rare provenance~ Bonecrown, a helm, item level 22.
+Quality: rare; made for a thief.
+Found by DaBot on floor 3 of The Overgrown Ziggurat (run 80), 2026-12-17; serial 1797465736000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name grim greaves draga magic~
+ShD  Grim greaves of Draga~
+Desc Grim greaves of Draga lie here.~
+ExtF 64
+Wear 7
+Lev  22
+Cost 449152
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 22 -1 2 19 0 0
+Affect -1 22 -1 2 19 0 0
+ExDe grim greaves draga magic provenance~ Grim greaves of Draga, item level 22.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Overgrown Ziggurat (run 80), 2026-12-17; serial 1797465751000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name torc oak magic~
+ShD  a torc of the Oak~
+Desc A torc of the Oak lies here.~
+ExtF 64
+Wear 3
+Lev  22
+Cost 449152
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+Affect -1 22 -1 15 13 0 0
+ExDe torc oak magic provenance~ a torc of the Oak, item level 22.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Overgrown Ziggurat (run 80), 2026-12-17; serial 1797465769000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  22
+Cost 112288
+Cond 100
+Repd 0
+Val  22 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  22
+Cost 112288
+Cond 100
+Repd 0
+Val  22 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #STASH
