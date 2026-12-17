@@ -37369,3 +37369,13 @@
 1797545581	cmd	DaBot	55	40076	dungeon.are	standing	95	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 55 (15/18 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797545582	cmd	DaBot	55	40077	dungeon.are	standing	95	0	-	east		A cavern of ripe puffballs //   Pale threads of fungus web the walls and creak softly when touched. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
 1797545583	cmd	DaBot	55	40077	dungeon.are	standing	95	0	-	kill	foe	A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack.	-	+
+1797545605	coin	DaBot	55	40077	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	24623385619
+1797545605	coin	DaBot	55	40077	dungeon.are	+110	loot	(violence)	corpse of A Dwarven Miner	24623385729
+1797545605	cmd	DaBot	55	40077	dungeon.are	standing	100	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 55 (16/18 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797545606	cmd	DaBot	55	40078	dungeon.are	standing	100	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A damp, spore-filled cavern	-	+
+1797545607	cmd	DaBot	55	40077	dungeon.are	standing	99	0	-	west		A cavern of ripe puffballs //   Pale threads of fungus web the walls and creak softly when touched. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797545609	cmd	DaBot	55	40077	dungeon.are	standing	99	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797545611	cmd	DaBot	55	40078	dungeon.are	standing	99	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-2] // A damp, spore-filled cavern	-	+
+1797545612	cmd	DaBot	55	40078	dungeon.are	standing	99	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797545614	cmd	DaBot	55	40078	dungeon.are	standing	99	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the Gloomcap Shrieker! [-237] // Your backstab does UNSPEAKABLE things to the Gloomcap Shrieker! [-355] // Your backstab misses the Gloomcap Shrieker. [-0]	-	-
+1797545636	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=39 mobs_fought=38 secs=900
