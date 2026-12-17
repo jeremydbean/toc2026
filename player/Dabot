@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797516105
+LogO 1797516173
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 138499
+Plyd 138567
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -94,7 +94,7 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1147 1776 1413 1530 543 543
+HMV  978 1776 1416 1530 543 543
 NewGold 5277
 NewPlat 14775
 NewCopp 5993
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797516105
+LastOut  1797516173
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -317,8 +317,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  47  46   4   2    2097152          0
-AffD 'sanctuary'  40  46   0   0        128          0
+AffD 'haste'  47  45   4   2    2097152          0
+AffD 'sanctuary'  40  45   0   0        128          0
 End
 
 #O
@@ -5320,21 +5320,6 @@ ExDe frayed sabatons junk provenance~ Frayed sabatons, item level 52.
 Quality: junk; made for a thief.
 Found by DaBot on floor 4 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515596000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #O
