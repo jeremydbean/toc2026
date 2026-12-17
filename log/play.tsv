@@ -37855,3 +37855,17 @@
 1797547714	cmd	DaBot	55	40238	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 55 (13/24 cleared), 100 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
 1797547715	cmd	DaBot	55	40242	dungeon.are	standing	100	0	-	north		A furnace-warm passage //   Slag has run and set in black glassy puddles across the floor.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
 1797547716	cmd	DaBot	55	40242	dungeon.are	standing	100	1	-	kill	foe	A Soot Gargoyle dodges your attack. // A Soot Gargoyle parries your attack. // A Soot Gargoyle parries your attack.	-	-
+1797547728	got	DaBot	55	40242	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Soot Gargoyle
+1797547728	coin	DaBot	55	40242	dungeon.are	+2	loot	autoloot	corpse of A Soot Gargoyle	25255967196
+1797547728	coin	DaBot	55	40242	dungeon.are	+108	loot	(violence)	corpse of A Soot Gargoyle	25255967304
+1797547729	cmd	DaBot	55	40242	dungeon.are	standing	100	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 55 (14/24 cleared), 100 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797547730	cmd	DaBot	55	40238	dungeon.are	standing	100	0	-	south		A furnace-warm passage //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Coal // dust lies thick on every ledge, printed with heavy boots.	-	+
+1797547731	cmd	DaBot	55	40232	dungeon.are	standing	100	0	-	south		A cart-track tunnel //   Statues of bearded smiths stand guard in alcoves, hammers raised. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797547732	cmd	DaBot	55	40230	dungeon.are	standing	100	0	-	south		A Healing Room //   Rails for ore carts run along the floor and vanish into the dark.  Bellows // the size of a house sag against the wall, their leather cracked.  This is	-	+
+1797547734	cmd	DaBot	55	40220	dungeon.are	standing	100	0	-	east		The foot of the forge stair //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Runes // of oath and warning are cut deep into the stone above the doors.  The	-	+
+1797547735	cmd	DaBot	55	40221	dungeon.are	standing	100	0	-	south		A narrow ore chute //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Slag has run and set in black glassy puddles across the floor.	-	+
+1797547737	cmd	DaBot	55	40220	dungeon.are	standing	100	0	-	north		The foot of the forge stair //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Runes // of oath and warning are cut deep into the stone above the doors.  The	-	+
+1797547738	cmd	DaBot	55	40220	dungeon.are	standing	100	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797547741	cmd	DaBot	55	40221	dungeon.are	standing	100	0	-	south		A narrow ore chute //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Slag has run and set in black glassy puddles across the floor.	-	+
+1797547742	cmd	DaBot	55	40221	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797547744	cmd	DaBot	55	40221	dungeon.are	standing	100	1	-	backstab	foe	Your backstab misses Ombrel the Unbowed. [-0] // Your backstab <<< ERADICATES >>> Ombrel the Unbowed! [-198] // Your backstab does UNSPEAKABLE things to Ombrel the Unbowed! [-372]	-	-
