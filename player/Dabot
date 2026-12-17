@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797515116
+LogO 1797515192
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 137510
+Plyd 137586
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 270 762 51
-MeleeRatio 1534 762
+SkillDamage 198 765 51
+MeleeRatio 1466 765
 Scro 22
 Room 39800
 Dungeon 91 1797515717 20804 113 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1359 1762 1355 1502 536 536
-NewGold 4600
-NewPlat 14598
-NewCopp 2100
-NewSilv 488
+HMV  1420 1762 1358 1502 536 536
+NewGold 4674
+NewPlat 14601
+NewCopp 2472
+NewSilv 587
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3147
+AchKills 3150
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797515116
+LastOut  1797515192
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1338
-Exp  126566
+Exp  126880
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -247,10 +247,10 @@ Prac 73
 Trai 18
 Tutorial 1 2025279
 TutSchool 1
-Save  -8
+Save  -2
 Alig  -1000
-Hit   47
-Dam   50
+Hit   48
+Dam   54
 ACs 62 62 62 62
 Attr 13 13 13 13 13 9
 AMod 4 10 10 14 13 9
@@ -317,11 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  51  54   4   2    2097152          0
-AffD 'bless'  49  39  -6  24          0          0
-AffD 'bless'  47  39   6  18          0          0
-AffD 'luck'  46   9   9  26          0          0
-AffD 'sanctuary'  45  54   0   0        128          0
+AffD 'bless'  51   9   4  19          0          0
+AffD 'bless'  50   9   7  18          0          0
+AffD 'haste'  51  53   4   2    2097152          0
+AffD 'luck'  46   8   9  26          0          0
+AffD 'sanctuary'  45  53   0   0        128          0
 End
 
 #O
@@ -5010,6 +5010,21 @@ ExDe keen armband magic provenance~ a Keen armband, item level 51.
 Quality: magic; made for a thief.
 Found by DaBot on floor 2 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515020000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
