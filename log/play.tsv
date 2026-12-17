@@ -31626,3 +31626,16 @@
 1797527823	coin	DaBot	55	40078	dungeon.are	+102	loot	(violence)	corpse of a lacedon	18300455534
 1797527823	cmd	DaBot	55	40078	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (16/22 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3386 experience, 38 quest points.	-	+
 1797527824	cmd	DaBot	55	40077	dungeon.are	standing	100	0	-	east		A half-sunken colonnade //   Shells crunch underfoot among the bones of drowned things.  A tide line // runs along the wall well above your head.	-	+
+1797527825	cmd	DaBot	55	40078	dungeon.are	standing	100	0	-	west		A pool-filled chamber //   The water here is very still and very black.  A broken statue lies on its // side, half sunk in silt.	-	+
+1797527827	cmd	DaBot	55	40086	dungeon.are	standing	100	0	-	south		A coral-crusted gallery //   The walls are crusted with barnacles and pale coral.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1797527828	cmd	DaBot	55	40086	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797527829	cmd	DaBot	55	40086	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797527829	cmd	DaBot	55	40087	dungeon.are	standing	100	0	-	east		A sealed tide vault //   A tide line runs along the wall well above your head.  The water here is // very still and very black.  An iron-bound chest sits on a dry ledge above	-	+
+1797527830	cmd	DaBot	55	40087	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797527830	cmd	DaBot	55	40087	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797527831	got	DaBot	55	40087	dungeon.are	39822	Sturdy fist wraps	armor	55	14872110	get	an iron-bound chest
+1797527831	coin	DaBot	55	40087	dungeon.are	+44610000	loot	get	an iron-bound chest	18345065534
+1797527831	cmd	DaBot	55	40087	dungeon.are	standing	100	0	-	get	all chest	You get Sturdy fist wraps from an iron-bound chest. // Not an upgrade: -6% damage per round over Ravengrip gloves. // You get 4461 gold coins from an iron-bound chest.	-	-
+1797527832	cmd	DaBot	55	40086	dungeon.are	standing	100	0	-	west		A coral-crusted gallery //   The walls are crusted with barnacles and pale coral.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1797527833	cmd	DaBot	55	40085	dungeon.are	standing	100	0	-	west		A drowned chapel //   A tide line runs along the wall well above your head.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1797527834	cmd	DaBot	55	40085	dungeon.are	standing	100	0	-	kill	foe	A giant crab parries your attack. // Your slash === OBLITERATES === a giant crab! [-142] // A giant crab parries your attack.	-	+
