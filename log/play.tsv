@@ -31781,3 +31781,24 @@
 1797473936	cmd	DaBot	38	40231	dungeon.are	standing	99	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 38 (10/17 cleared), 102 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797473937	cmd	DaBot	38	40232	dungeon.are	standing	99	0	-	east		A watch post //   Bedrolls and dirty blankets lie in heaps along the walls.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
 1797473938	cmd	DaBot	38	40232	dungeon.are	standing	99	0	-	kill	foe	Your pound injures The bucaneer. [-15] // Your pound maims The bucaneer! [-35] // Your pound *** DEVASTATES *** The bucaneer! [-63]	-	-
+1797473962	got	DaBot	38	40232	dungeon.are	39824	a Frayed coif	armor	38	581628	autoloot	corpse of The bucaneer
+1797473962	got	DaBot	38	40232	dungeon.are	39837	a strong mana draught	potion	38	290814	autoloot	corpse of The bucaneer
+1797473962	coin	DaBot	38	40232	dungeon.are	+2	loot	autoloot	corpse of The bucaneer	12838384420
+1797473962	coin	DaBot	38	40232	dungeon.are	+74	loot	(violence)	corpse of The bucaneer	12838384494
+1797473963	cmd	DaBot	38	40232	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 38 (11/17 cleared), 102 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797473964	cmd	DaBot	38	40232	dungeon.are	standing	98	0	-	backstab	foe	Your backstab === OBLITERATES === The angry pirate! [-122] // Your backstab === OBLITERATES === The angry pirate! [-135] // Your backstab ^^^ DESTROYS ^^^ The angry pirate! [-86]	-	-
+1797473971	level	DaBot	39	40232	dungeon.are	38	39	T	1	89716	417	(violence)
+1797473971	got	DaBot	39	40232	dungeon.are	39837	a strong mana draught	potion	39	298467	autoloot	corpse of The angry pirate
+1797473971	coin	DaBot	39	40232	dungeon.are	+2	loot	autoloot	corpse of The angry pirate	12838384496
+1797473971	coin	DaBot	39	40232	dungeon.are	+74	loot	(violence)	corpse of The angry pirate	12838384570
+1797473972	cmd	DaBot	39	40232	dungeon.are	standing	97	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 38 (12/17 cleared), 102 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797473972	cmd	DaBot	39	40232	dungeon.are	standing	97	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797473973	cmd	DaBot	39	40232	dungeon.are	standing	97	0	-	unlock	chest	*Click*	-	-
+1797473973	cmd	DaBot	39	40232	dungeon.are	standing	97	0	-	open	chest	Ok.	-	-
+1797473973	coin	DaBot	39	40232	dungeon.are	+1160000	loot	get	an iron-bound chest	12839544570
+1797473973	cmd	DaBot	39	40232	dungeon.are	standing	97	0	-	get	all chest	You get 116 gold coins from an iron-bound chest.	-	-
+1797473974	cmd	DaBot	39	40232	dungeon.are	standing	97	0	-	unlock	north	*Click*	-	-
+1797473975	cmd	DaBot	39	40232	dungeon.are	standing	97	0	-	open	north	Ok.	-	-
+1797473975	cmd	DaBot	39	40233	dungeon.are	standing	97	0	-	north		A locked strongroom //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // crude map of the trade roads is pinned up, the ambush spots circled.  An	-	+
+1797473976	cmd	DaBot	39	40233	dungeon.are	standing	97	0	-	unlock	chest	*Click*	-	-
+1797473977	cmd	DaBot	39	40233	dungeon.are	standing	97	0	-	open	chest	Ok.	-	-

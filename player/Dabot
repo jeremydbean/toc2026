@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797473950
+LogO 1797473971
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 38
+Levl 39
 Tru  70
-Plyd 96493
+Plyd 96514
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 276 477 38
-MeleeRatio 1516 477
+SkillDamage 262 479 38
+MeleeRatio 1421 479
 Scro 22
 Room 39800
 Dungeon 85 1797474041 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1582 1582 96 1147 445 445
+HMV  1563 1595 96 1174 445 452
 NewGold 933
 NewPlat 12829
-NewCopp 3118
+NewCopp 3194
 NewSilv 513
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2846
+AchKills 2847
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797473950
+LastOut  1797473971
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4459
-Exp  89400
+Exp  89716
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -240,8 +240,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 21
-Trai 5
+Prac 25
+Trai 6
 Tutorial 1 2025279
 TutSchool 1
 Save  -8
@@ -257,7 +257,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 1537 1145 445
+HMVP 1550 1172 452
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'earthquake'
@@ -4542,6 +4542,39 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name frayed coif junk~
+ShD  a Frayed coif~
+Desc A Frayed coif lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe frayed coif junk provenance~ a Frayed coif, item level 38.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of Fort Ransom (run 85), 2026-12-17; serial 1797473962000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  38
+Cost 290814
+Cond 100
+Repd 0
+Val  38 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
