@@ -34362,3 +34362,17 @@
 1797536968	cmd	DaBot	55	40061	dungeon.are	standing	99	0	-	north		A coral-crusted gallery //   Cold water swirls about your knees, smelling of salt and rot.  Small // things dart away through the water at your feet.	-	+
 1797536969	cmd	DaBot	55	40061	dungeon.are	standing	99	0	-	cast	'lure' south	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
 1797536971	cmd	DaBot	55	40061	dungeon.are	standing	99	0	-	cast	'lure' south	A hoard-runner answers to Hyrule and pays your noise no heed.	-	-
+1797536973	cmd	DaBot	55	40062	dungeon.are	standing	99	0	-	south		A weed-choked corridor //   Cold water swirls about your knees, smelling of salt and rot.  A tide // line runs along the wall well above your head.	-	+
+1797536975	cmd	DaBot	55	40062	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a hopoacinth! [-378] // Your backstab >>> ANNIHILATES <<< a hopoacinth! [-214] // Your backstab >>> ANNIHILATES <<< a hopoacinth! [-222]	-	-
+1797536977	got	DaBot	55	40062	dungeon.are	39828	Sturdy vambraces	armor	55	14872110	autoloot	corpse of a hopoacinth
+1797536977	coin	DaBot	55	40062	dungeon.are	+2	loot	autoloot	corpse of a hopoacinth	21260245350
+1797536977	coin	DaBot	55	40062	dungeon.are	+108	loot	(violence)	corpse of a hopoacinth	21260245458
+1797536981	cmd	DaBot	55	40062	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (2/20 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797536981	cmd	DaBot	55	40063	dungeon.are	standing	100	0	-	west		A half-sunken colonnade //   Strands of black weed hang from the ceiling, dripping.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797536981	cmd	DaBot	55	40063	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses a giant squid. [-0] // Your backstab >>> ANNIHILATES <<< a giant squid! [-222] // Your backstab does UNSPEAKABLE things to a giant squid! [-311]	-	-
+1797536992	coin	DaBot	55	40063	dungeon.are	+2	loot	autoloot	corpse of a giant squid	21260245460
+1797536992	coin	DaBot	55	40063	dungeon.are	+104	loot	(violence)	corpse of a giant squid	21260245564
+1797536992	cmd	DaBot	55	40063	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (3/20 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797536993	cmd	DaBot	55	40064	dungeon.are	standing	100	0	-	north		A Healing Room //   A broken statue lies on its side, half sunk in silt.  Strands of black // weed hang from the ceiling, dripping.  This is a healing room.  Nothing	-	+
+1797536994	cmd	DaBot	55	40065	dungeon.are	standing	100	0	-	north		A flooded passage //   The floor is slick with green slime.  A tide line runs along the wall // well above your head.	-	+
+1797536996	cmd	DaBot	55	40065	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a giant crab! [-329] // Your backstab >>> ANNIHILATES <<< a giant crab! [-250] // Your backstab >>> ANNIHILATES <<< a giant crab! [-237]	-	-
