@@ -37660,3 +37660,32 @@
 1797546594	cmd	DaBot	55	40171	dungeon.are	standing	85	0	-	east		A furnace-warm passage //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Heat breathes up through grates in the floor from fires far below.	-	+
 1797546596	cmd	DaBot	55	40172	dungeon.are	standing	85	0	-	east		A hall of cold anvils //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
 1797546597	cmd	DaBot	55	40172	dungeon.are	standing	85	0	-	kill	foe	An iron golem parries your attack. // An iron golem parries your attack. // Your stab <<< ERADICATES >>> An iron golem! [-159]	-	-
+1797546611	got	DaBot	55	40172	dungeon.are	39827	Duskgrip gauntlets	armor	55	59488440	autoloot	corpse of An iron golem
+1797546611	coin	DaBot	55	40172	dungeon.are	+2	loot	autoloot	corpse of An iron golem	25255963942
+1797546611	coin	DaBot	55	40172	dungeon.are	+108	loot	(violence)	corpse of An iron golem	25255964050
+1797546611	cmd	DaBot	55	40172	dungeon.are	standing	87	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 55 (8/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797546612	cmd	DaBot	55	40172	dungeon.are	standing	87	0	-	cast	'identify' 'duskgrip gauntlets'	Identifying it awakens a hidden power: +1 strength. // Duskgrip gauntlets // Rare Armor                             Hands	-	+
+1797546620	cmd	DaBot	55	40172	dungeon.are	standing	87	0	-	compare	'duskgrip gauntlets'	A) Duskgrip gauntlets -- Rare, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797546620	cmd	DaBot	55	40175	dungeon.are	standing	87	0	-	east		A quenching hall //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797546621	cmd	DaBot	55	40176	dungeon.are	standing	87	0	-	east		A forge-lit corridor //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797546623	cmd	DaBot	55	40176	dungeon.are	standing	87	0	-	kill	foe	A Cinder Stalker dodges your attack. // Your stab === OBLITERATES === A Cinder Stalker! [-129] // Your stab <<< ERADICATES >>> A Cinder Stalker! [-177]	-	+
+1797546632	got	DaBot	55	40176	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of A Cinder Stalker
+1797546632	got	DaBot	55	40176	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of A Cinder Stalker
+1797546632	coin	DaBot	55	40176	dungeon.are	+2	loot	autoloot	corpse of A Cinder Stalker	25255964052
+1797546632	coin	DaBot	55	40176	dungeon.are	+108	loot	(violence)	corpse of A Cinder Stalker	25255964160
+1797546632	cmd	DaBot	55	40176	dungeon.are	standing	89	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 55 (9/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797546633	cmd	DaBot	55	40177	dungeon.are	standing	89	0	-	east		A forge-lit corridor //   Slag has run and set in black glassy puddles across the floor.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797546635	cmd	DaBot	55	40177	dungeon.are	standing	89	0	-	kill	foe	Your stab <<< ERADICATES >>> An iron golem! [-161] // An iron golem parries your attack. // Your stab === OBLITERATES === An iron golem! [-139]	-	+
+1797546641	coin	DaBot	55	40177	dungeon.are	+2	loot	autoloot	corpse of An iron golem	25255964162
+1797546641	coin	DaBot	55	40177	dungeon.are	+102	loot	(violence)	corpse of An iron golem	25255964264
+1797546641	cmd	DaBot	55	40177	dungeon.are	standing	91	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 55 (10/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797546642	cmd	DaBot	55	40178	dungeon.are	standing	91	0	-	north		A slag-run corridor //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797546644	cmd	DaBot	55	40178	dungeon.are	standing	91	0	-	kill	foe	A Soot Gargoyle parries your attack. // A Soot Gargoyle dodges your attack. // Your stab === OBLITERATES === A Soot Gargoyle! [-124]	-	-
+1797546656	coin	DaBot	55	40178	dungeon.are	+2	loot	autoloot	corpse of A Soot Gargoyle	25255964266
+1797546656	coin	DaBot	55	40178	dungeon.are	+110	loot	(violence)	corpse of A Soot Gargoyle	25255964376
+1797546656	cmd	DaBot	55	40178	dungeon.are	standing	94	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 55 (11/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797546657	cmd	DaBot	55	40179	dungeon.are	standing	94	0	-	west		You choke and gag on noxious fumes that fill the air. // A quenching hall //   Rows of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797546659	cmd	DaBot	55	40179	dungeon.are	standing	94	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Guard! [-263] // Your backstab >>> ANNIHILATES <<< A Dwarven Guard! [-207] // Your backstab does UNSPEAKABLE things to A Dwarven Guard! [-262]	-	-
+1797546665	got	DaBot	55	40179	dungeon.are	39832	a Lucky armband of Branani	armor	55	29744220	autoloot	corpse of A Dwarven Guard
+1797546665	coin	DaBot	55	40179	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Guard	25255964378
+1797546665	coin	DaBot	55	40179	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Guard	25255964486

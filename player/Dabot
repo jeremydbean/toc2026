@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797546584
+LogO 1797546660
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 168760
+Plyd 168836
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 811 1000 55
-MeleeRatio 1874 1000
+SkillDamage 675 1000 55
+MeleeRatio 2185 1000
 Scro 22
 Room 39800
 Dungeon 110 1797547694 20804 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 4
 DMastery drowned 4
 DMastery jungle 2
-HMV  1555 1876 1612 1612 564 564
+HMV  1793 1876 1601 1612 564 564
 NewGold 96
 NewPlat 25255
-NewCopp 616
+NewCopp 1276
 NewSilv 31
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4258
+AchKills 4264
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797546584
+LastOut  1797546660
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  43  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  42  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -10067,6 +10067,59 @@ Val  13 13 13 13 0
 ExDe rusted mantle junk provenance~ a Rusted mantle, item level 55.
 Quality: junk; made for a necromancer.
 Found by DaBot on floor 1 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797546527000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name duskgrip gauntlets rare~
+ShD  Duskgrip gauntlets~
+Desc Duskgrip gauntlets lie here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 59488440
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+Affect -1 55 -1 1 1 0 0
+Affect -1 55 -1 3 19 0 0
+Affect -1 55 -1 3 18 0 0
+Affect -1 55 -1 45 13 0 0
+ExDe duskgrip gauntlets rare provenance~ Duskgrip gauntlets, item level 55.
+Quality: rare; made for a warrior.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 110), 2026-12-17; serial 1797546611000.
 ~
 End
 
