@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797516234
+LogO 1797516249
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 138628
+Plyd 138643
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,12 +77,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 227 795 52
-MeleeRatio 1519 795
+SkillDamage 213 796 52
+MeleeRatio 1515 796
 Scro 22
 Room 39800
-Dungeon 91 1797515717 20804 162 817
-DRenown 1028 1028 0 20804 203 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+Dungeon 0 1797515717 20804 194 817
+DRenown 1038 1038 0 20804 213 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
 DMastery crypt 5
@@ -91,13 +91,13 @@ DMastery bandit 6
 DMastery forge 5
 DMastery ember 4
 DMastery frost 3
-DMastery fungal 2
+DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1245 1776 1419 1530 543 543
+HMV  936 1745 1419 1530 543 543
 NewGold 5277
 NewPlat 14775
-NewCopp 5993
+NewCopp 6099
 NewSilv 909
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3182
+AchKills 3183
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -189,9 +189,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 47
+AchCount dungeon-runs 48
 AchCount dungeon-floors 109
-AchCount dungeon-bosses 47
+AchCount dungeon-bosses 48
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 6
 AchCount gems-combined 42
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797516234
+LastOut  1797516249
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,8 +212,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1387
-Exp  130891
+QuestPnts 1419
+Exp  131735
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -249,11 +249,11 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -2
 Alig  -1000
-Hit   41
-Dam   50
+Hit   39
+Dam   52
 ACs 62 62 62 62
 Attr 13 13 13 13 13 9
-AMod 4 10 10 14 13 0
+AMod 4 10 10 13 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -3663,7 +3663,7 @@ Name bloodstride branani sabatons epic~
 ShD  Bloodstride of Branani~
 Desc Bloodstride of Branani lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  42
 Cost 3857112
 Cond 100
@@ -5415,6 +5415,38 @@ ExDe warding gloves bear magic provenance~ Warding gloves of the Bear, item leve
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of The Mycelial Deep (run 91), 2026-12-17; serial 1797516056000.
 ~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name ravenstride sandals rare~
+ShD  Ravenstride sandals~
+Desc Ravenstride sandals lie here.~
+ExtF 64
+Wear 8
+Lev  52
+Cost 56243616
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 318 -1 2 0 0 0
+Affect -1 52 -1 2 19 0 0
+Affect -1 52 -1 4 18 0 0
+ExDe ravenstride sandals rare provenance~ Ravenstride sandals, item level 52.
+Quality: rare; made for a thief.
+Found by DaBot on floor 4 of The Mycelial Deep (run 91), 2026-12-17; serial 1797516248000.
+~
+End
+
+#O
+Vnum 39914
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #STASH
