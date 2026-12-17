@@ -33417,3 +33417,9 @@
 1797533797	cmd	DaBot	55	40052	dungeon.are	standing	100	0	-	north		A furnace-hot vault //   Black glass crunches underfoot where the rock once ran like water.  The // air shimmers with heat, and every breath burns.	-	+
 1797533799	cmd	DaBot	55	40053	dungeon.are	standing	100	0	-	north		A stair going down //   Ash drifts down from cracks in the ceiling like grey snow.  Old chains // hang from the walls, their links fused together by heat.  Steps of black	-	+
 1797533800	cmd	DaBot	55	40053	dungeon.are	standing	100	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Bryndis the Unyielding! [-228] // Your backstab does UNSPEAKABLE things to Bryndis the Unyielding! [-263] // Your backstab does UNSPEAKABLE things to Bryndis the Unyielding! [-369]	-	-
+1797533883	got	DaBot	55	40053	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Bryndis the Unyielding
+1797533883	got	DaBot	55	40053	dungeon.are	39825	Keen leggings	armor	55	29744220	autoloot	corpse of Bryndis the Unyielding
+1797533883	coin	DaBot	55	40053	dungeon.are	+1	loot	autoloot	corpse of Bryndis the Unyielding	20356947948
+1797533883	coin	DaBot	55	40053	dungeon.are	+110	loot	(violence)	corpse of Bryndis the Unyielding	20356948058
+1797533883	cmd	DaBot	55	40053	dungeon.are	standing	99	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 55 (21/21 cleared), 110 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 19 quest points.	-	+
+1797533884	cmd	DaBot	55	40060	dungeon.are	standing	99	0	-	down		Found for you: Superior gauntlets. // Not an upgrade: -6% damage per round over Ravengrip gloves. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
