@@ -30193,3 +30193,14 @@
 1797523199	item	DaBot	54	40256	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
 1797523199	cmd	DaBot	54	40256	dungeon.are	standing	85	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 248 silver coins!	-	-
 1797523200	cmd	DaBot	54	40256	dungeon.are	standing	85	0	-	backstab	foe	Your backstab *** DEMOLISHES *** A Black Guardian! [-60] // Your backstab ^^^ DESTROYS ^^^ A Black Guardian! [-120] // Your backstab DISMEMBERS A Black Guardian! [-48]	-	-
+1797523210	coin	DaBot	54	40256	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	16519518462
+1797523210	coin	DaBot	54	40256	dungeon.are	+102	loot	(violence)	corpse of A Black Guardian	16519518564
+1797523210	cmd	DaBot	54	40256	dungeon.are	standing	88	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 54 (7/21 cleared), 103 min left. // Below waits Vael the Eye Between Worlds: Vampiric. // This run: +0.3 levels (cap 0), 5894 experience, 65 quest points.	-	+
+1797523211	cmd	DaBot	54	40257	dungeon.are	standing	88	0	-	south		A shard of drifting rock //   Light bends around the corners of the room and pools on the ceiling.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797523212	cmd	DaBot	54	40257	dungeon.are	standing	88	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the guardian demon! [-97] // Your backstab ^^^ DESTROYS ^^^ the guardian demon! [-119] // Your backstab === OBLITERATES === the guardian demon! [-131]	-	-
+1797523222	got	DaBot	54	40257	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of the guardian demon
+1797523222	coin	DaBot	54	40257	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	16519518566
+1797523222	coin	DaBot	54	40257	dungeon.are	+108	loot	(violence)	corpse of the guardian demon	16519518674
+1797523222	cmd	DaBot	54	40257	dungeon.are	standing	89	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 54 (8/21 cleared), 102 min left. // Below waits Vael the Eye Between Worlds: Vampiric. // This run: +0.3 levels (cap 0), 6026 experience, 65 quest points.	-	+
+1797523223	cmd	DaBot	54	40258	dungeon.are	standing	89	0	-	south		A corridor that goes on too long //   Faint, dying stars drift past far below, too slow to watch.  Sound comes // a moment late, as if the air must think about carrying it.	-	+
+1797523224	cmd	DaBot	54	40258	dungeon.are	standing	79	0	-	kill	foe	A Night Gaunt parries your attack. // Your slash *** DEVASTATES *** A Night Gaunt! [-76] // A Night Gaunt dodges your attack.	-	+
