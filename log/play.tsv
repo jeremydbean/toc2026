@@ -36100,3 +36100,24 @@
 1797541129	cmd	DaBot	55	40000	dungeon.are	standing	100	38	-	dungeon	start	Found for you: Sound sleeves. // Not an upgrade: -2% damage per round over Duskbrace armguards. // Hollis Vane unlocks the grille.  "The Overgrown Ziggurat," he says.	-	+
 1797541133	cmd	DaBot	55	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797541134	cmd	DaBot	55	40001	dungeon.are	standing	100	0	-	east		A hall of carved serpents //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1797541136	cmd	DaBot	55	40002	dungeon.are	standing	100	0	-	east		A steaming, overgrown passage //   Bright birds scatter from the shadows, shrieking, and settle again.  Faded // paintings show priests feeding something in a pit.	-	+
+1797541136	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=37 mobs_fought=34 secs=900
+1797541143	coin	DaBot	55	40002	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	23274740462
+1797541143	coin	DaBot	55	40002	dungeon.are	+108	loot	backstab	corpse of the guardian demon	23274740570
+1797541143	cmd	DaBot	55	40002	dungeon.are	standing	90	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing the guardian demon instantly!  *FATALITY* // You hear the guardian demon's death cry. // You get 2 copper coins from corpse of the guardian demon.	-	+
+1797541144	cmd	DaBot	55	40002	dungeon.are	standing	90	0	-	kill	foe	They aren't here.	-	-
+1797541144	cmd	DaBot	55	40003	dungeon.are	standing	90	0	-	south		A Healing Room //   Roots as thick as a man have split the floor stones apart.  Light falls // in green shafts through holes in the broken roof.  This is a healing	-	+
+1797541145	cmd	DaBot	55	40004	dungeon.are	standing	90	0	-	south		A chamber of fallen idols //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797541147	cmd	DaBot	55	40004	dungeon.are	standing	90	1	-	kill	foe	The guardian demon parries your attack. // Your stab >>> ANNIHILATES <<< the guardian demon! [-215] // Your stab <<< ERADICATES >>> the guardian demon! [-157]	-	-
+1797541157	got	DaBot	55	40004	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the guardian demon
+1797541157	coin	DaBot	55	40004	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	23274740572
+1797541157	coin	DaBot	55	40004	dungeon.are	+102	loot	(violence)	corpse of the guardian demon	23274740674
+1797541157	cmd	DaBot	55	40004	dungeon.are	standing	92	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 55 (2/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797541158	cmd	DaBot	55	40005	dungeon.are	standing	92	0	-	west		A vine-choked corridor //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
+1797541160	cmd	DaBot	55	40005	dungeon.are	standing	92	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the Treant! [-287] // Your backstab does UNSPEAKABLE things to the Treant! [-274] // Your backstab does UNSPEAKABLE things to the Treant! [-287]	-	-
+1797541163	coin	DaBot	55	40005	dungeon.are	+2	loot	autoloot	corpse of the Treant	23274740676
+1797541163	coin	DaBot	55	40005	dungeon.are	+108	loot	(violence)	corpse of the Treant	23274740784
+1797541166	cmd	DaBot	55	40005	dungeon.are	standing	92	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 55 (3/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797541166	cmd	DaBot	55	40006	dungeon.are	standing	92	0	-	north		A collapsed step-court //   Roots as thick as a man have split the floor stones apart.  Flowers the // size of shields open slowly, breathing out a heavy perfume.	-	+
+1797541166	cmd	DaBot	55	40006	dungeon.are	standing	92	0	-	north		Alas, you cannot go that way.	-	-
+1797541167	cmd	DaBot	55	40006	dungeon.are	standing	92	0	-	backstab	foe	Your backstab === OBLITERATES === the High Priest! [-143] // Your backstab >>> ANNIHILATES <<< the High Priest! [-208] // Your backstab does UNSPEAKABLE things to the High Priest! [-394]	-	-
