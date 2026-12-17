@@ -31740,3 +31740,27 @@
 1797473816	cmd	DaBot	38	40226	dungeon.are	standing	99	0	-	wear	'cape draga'	You stop using a Warding mantle. // You wear a cape of Draga about your body.	-	-
 1797473816	cmd	DaBot	38	40226	dungeon.are	standing	99	0	-	wear	'cape draga'	You do not have that item.	-	-
 1797473817	cmd	DaBot	38	40226	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The bucaneer! [-105] // Your backstab ^^^ DESTROYS ^^^ The bucaneer! [-100] // Your backstab misses The bucaneer. [-0]	-	-
+1797473830	got	DaBot	38	40226	dungeon.are	39825	Frayed legguards	armor	38	581628	autoloot	corpse of The bucaneer
+1797473830	got	DaBot	38	40226	dungeon.are	39837	a strong healing draught	potion	38	290814	autoloot	corpse of The bucaneer
+1797473830	coin	DaBot	38	40226	dungeon.are	+2	loot	autoloot	corpse of The bucaneer	12837223986
+1797473830	coin	DaBot	38	40226	dungeon.are	+72	loot	(violence)	corpse of The bucaneer	12837224058
+1797473831	cmd	DaBot	38	40226	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 38 (5/17 cleared), 104 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797473832	cmd	DaBot	38	40227	dungeon.are	standing	98	0	-	north		A guardroom //   The smell of stale ale and old sweat hangs heavy in the air.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1797473833	cmd	DaBot	38	40227	dungeon.are	standing	98	0	-	backstab	foe	Your backstab MANGLES The pirate! [-54] // Your backstab ^^^ DESTROYS ^^^ The pirate! [-108] // Your backstab ^^^ DESTROYS ^^^ The pirate! [-114]	-	-
+1797473854	coin	DaBot	38	40227	dungeon.are	+2	loot	autoloot	corpse of The pirate	12837224060
+1797473854	coin	DaBot	38	40227	dungeon.are	+70	loot	(violence)	corpse of The pirate	12837224130
+1797473855	cmd	DaBot	38	40227	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 38 (6/17 cleared), 104 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797473856	cmd	DaBot	38	40227	dungeon.are	standing	98	0	-	unlock	chest	*Click*	-	-
+1797473856	cmd	DaBot	38	40227	dungeon.are	standing	98	0	-	open	chest	Ok.	-	-
+1797473856	coin	DaBot	38	40227	dungeon.are	+1160000	loot	get	an iron-bound chest	12838384130
+1797473856	cmd	DaBot	38	40227	dungeon.are	standing	98	0	-	get	all chest	You get 116 gold coins from an iron-bound chest.	-	-
+1797473857	cmd	DaBot	38	40228	dungeon.are	standing	98	0	-	west		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797473858	cmd	DaBot	38	40228	dungeon.are	standing	98	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a rogue noble! [-100] // Your backstab === OBLITERATES === a rogue noble! [-121] // Your backstab ^^^ DESTROYS ^^^ a rogue noble! [-83]	-	-
+1797473866	got	DaBot	38	40228	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a rogue noble
+1797473866	got	DaBot	38	40228	dungeon.are	39837	a draught of second wind	potion	38	290814	autoloot	corpse of a rogue noble
+1797473866	coin	DaBot	38	40228	dungeon.are	+2	loot	autoloot	corpse of a rogue noble	12838384132
+1797473866	coin	DaBot	38	40228	dungeon.are	+70	loot	(violence)	corpse of a rogue noble	12838384202
+1797473867	cmd	DaBot	38	40228	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 38 (7/17 cleared), 103 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797473867	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=25 mobs_fought=24 secs=900
+1797473868	cmd	DaBot	38	40229	dungeon.are	standing	98	0	-	west		A drinking den //   The smell of stale ale and old sweat hangs heavy in the air.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797473869	cmd	DaBot	38	40229	dungeon.are	standing	98	0	-	kill	foe	Your pound maims The drunk pirate! [-36] // The drunk pirate parries your attack. // Your pound MANGLES The drunk pirate! [-53]	-	+
