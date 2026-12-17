@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797515671
+LogO 1797515733
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 138065
+Plyd 138127
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 527 786 52
-MeleeRatio 1584 786
+SkillDamage 408 789 52
+MeleeRatio 1577 789
 Scro 22
 Room 39800
 Dungeon 91 1797515717 20804 162 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1766 1776 1387 1530 543 543
+HMV  1776 1776 1390 1530 543 543
 NewGold 5277
 NewPlat 14775
-NewCopp 5064
+NewCopp 5368
 NewSilv 909
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3173
+AchKills 3176
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797515671
+LastOut  1797515733
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1387
-Exp  129744
+Exp  130059
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -249,8 +249,8 @@ Tutorial 1 2025279
 TutSchool 1
 Save  -2
 Alig  -1000
-Hit   48
-Dam   54
+Hit   41
+Dam   50
 ACs 0 0 0 0
 Attr 13 13 13 13 13 9
 AMod 4 10 10 14 13 0
@@ -317,14 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  52   1   0   0          0          0
-AffD 'poison'  51   1   0   0          0          0
 AffD 'poison'  52   0   0   0          0          0
-AffD 'stone skin'  52   4 -62  17          0          0
-AffD 'bless'  50   0   4  19          0          0
-AffD 'bless'  48   0   7  18          0          0
-AffD 'haste'  49  54   4   2    2097152          0
-AffD 'sanctuary'  43  54   0   0        128          0
+AffD 'poison'  51   0   0   0          0          0
+AffD 'stone skin'  52   3 -62  17          0          0
+AffD 'haste'  49  53   4   2    2097152          0
+AffD 'sanctuary'  42  53   0   0        128          0
 End
 
 #O
@@ -5371,6 +5368,24 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name plain bracer common~
+ShD  a Plain bracer~
+Desc A Plain bracer lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe plain bracer common provenance~ a Plain bracer, item level 52.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515707000.
+~
 End
 
 #STASH
