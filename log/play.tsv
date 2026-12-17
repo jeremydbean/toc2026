@@ -30085,3 +30085,8 @@
 1797469623	cmd	DaBot	29	40083	dungeon.are	standing	69	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 28 (10/19 cleared), 93 min left. // The stair down is right here: go DOWN. // This run: +2.7 levels (cap 0), 6151 experience, 352 quest points.	-	+
 1797469624	cmd	DaBot	29	40090	dungeon.are	standing	69	1	-	down		Found for you: a Warding girdle. // About the same as Wrathcinch, a girdle. // Old Mother Skarr the Blind Matriarch waits on this floor: Fire Enchanted.	-	+
 1797469624	cmd	DaBot	29	40090	dungeon.are	standing	69	0	-	wear	'plain stiletto'	You do not have that item.	-	-
+1797469625	cmd	DaBot	29	40090	dungeon.are	standing	69	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797469627	cmd	DaBot	29	40105	dungeon.are	standing	69	0	-	east		A Healing Room //   Pale fungus glows faintly in the seams of the rock.  The ceiling drops so // low here that you must stoop.  This is a healing room.  Nothing is placed	-	+
+1797469628	item	DaBot	29	40105	dungeon.are	3716	a war banner	type=light level=0 worn=1 nested=0 timer=0 cond=99 inside=0	char_update
+1797469628	cmd	DaBot	29	40104	dungeon.are	standing	71	0	-	east		A narrow crawlway //   Somewhere water runs, loud in the dark and never seen.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797469629	cmd	DaBot	29	40104	dungeon.are	standing	71	0	-	backstab	foe	Your backstab *** DEVASTATES *** An orc grunt! [-76] // Your backstab DISEMBOWELS An orc grunt! [-41] // Your backstab scratches An orc grunt. [-3]	-	-
