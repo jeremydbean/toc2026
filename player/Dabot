@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797472001
+LogO 1797472070
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 34
 Tru  70
-Plyd 94544
+Plyd 94613
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 308 424 34
-MeleeRatio 1320 424
+SkillDamage 251 426 34
+MeleeRatio 1359 426
 Scro 22
 Room 39800
 Dungeon 84 1797472562 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1564 1564 16 1037 417 417
-NewGold 706
-NewPlat 12758
-NewCopp 2778
-NewSilv 681
+HMV  1564 1564 18 1037 417 417
+NewGold 735
+NewPlat 12760
+NewCopp 2910
+NewSilv 740
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2788
+AchKills 2790
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797472001
+LastOut  1797472070
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3889
-Exp  79937
+Exp  80192
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -247,10 +247,10 @@ TutSchool 1
 Save  -5
 Alig  -1000
 Hit   19
-Dam   23
+Dam   20
 ACs 59 59 59 59
 Attr 13 13 13 13 13 9
-AMod 3 10 11 8 11 9
+AMod 1 10 11 8 11 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -319,11 +319,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  32   0   3  19          0          0
-AffD 'giant strength'  31   0   2   1          0          0
-AffD 'luck'  31  15   9  26          0          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'haste'   0  56   3   2    2097152          0
+AffD 'luck'  31  14   9  26          0          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'   0  55   3   2    2097152          0
 End
 
 #O
@@ -4181,6 +4179,36 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  34
+Cost 260202
+Cond 100
+Repd 0
+Val  34 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  34
+Cost 260202
+Cond 100
+Repd 0
+Val  34 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH

@@ -31234,3 +31234,11 @@
 1797472022	coin	DaBot	34	40050	dungeon.are	+60	loot	(violence)	corpse of The drunk pirate	12767426840
 1797472023	cmd	DaBot	34	40050	dungeon.are	standing	99	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 34 (15/20 cleared), 109 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
 1797472024	cmd	DaBot	34	40050	dungeon.are	standing	99	0	-	kill	foe	The captain dodges your attack. // The captain dodges your attack. // Your pound grazes the captain. [-8]	-	+
+1797472049	got	DaBot	34	40050	dungeon.are	39837	a strong mana draught	potion	34	260202	autoloot	corpse of the captain
+1797472049	coin	DaBot	34	40050	dungeon.are	+2	loot	autoloot	corpse of the captain	12767426842
+1797472049	coin	DaBot	34	40050	dungeon.are	+68	loot	(violence)	corpse of the captain	12767426910
+1797472050	cmd	DaBot	34	40050	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 34 (16/20 cleared), 109 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797472051	cmd	DaBot	34	40049	dungeon.are	standing	100	0	-	south		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797472052	cmd	DaBot	34	40052	dungeon.are	standing	100	0	-	south		A smugglers' stair going down //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.  A narrow	-	+
+1797472054	cmd	DaBot	34	40052	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Aldric the Cruel! [-99] // Your backstab maims Aldric the Cruel! [-34] // Your backstab *** DEVASTATES *** Aldric the Cruel! [-61]	-	-
+1797472067	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=38 mobs_fought=34 secs=900
