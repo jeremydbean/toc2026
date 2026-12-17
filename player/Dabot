@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797470616
+LogO 1797470663
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 93159
+Plyd 93206
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 394 378 31
-MeleeRatio 1286 378
+SkillDamage 359 379 31
+MeleeRatio 1311 379
 Scro 22
 Room 39800
 Dungeon 83 1797471351 20803 1600 817
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  677 684 755 957 396 396
+HMV  611 684 757 957 396 396
 NewGold 250
 NewPlat 12710
-NewCopp 1375
+NewCopp 1437
 NewSilv 282
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2735
+AchKills 2736
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797470616
+LastOut  1797470663
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -208,8 +208,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3489
-Exp  72202
+QuestPnts 3563
+Exp  72504
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -318,9 +318,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  25   5   9  26          0          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'haste'   0  56   3   2    2097152          0
+AffD 'luck'  25   4   9  26          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'   0  59   3   2    2097152          0
 End
 
 #O
@@ -3723,6 +3723,43 @@ Affect -1 31 -1 1 18 0 0
 ExDe keen sleeves magic provenance~ Keen sleeves, item level 31.
 Quality: magic; made for a thief.
 Found by DaBot on floor 2 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470551000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine sash common~
+ShD  a Fine sash~
+Desc A Fine sash lies here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine sash common provenance~ a Fine sash, item level 31.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470650000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name cracked sash junk~
+ShD  a Cracked sash~
+Desc A Cracked sash lies here.~
+Wear -1
+Lev  31
+Cost 474486
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe cracked sash junk provenance~ a Cracked sash, item level 31.
+Quality: junk; made for a thief.
+Found by DaBot on floor 2 of The Hollow Deeps (run 83), 2026-12-17; serial 1797470650001.
 ~
 End
 
