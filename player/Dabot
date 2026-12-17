@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797523231
+LogO 1797523275
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 145625
+Plyd 145669
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 691 1000 54
-MeleeRatio 1712 1000
+SkillDamage 504 1000 54
+MeleeRatio 1949 1000
 Scro 22
 Room 39800
 Dungeon 95 1797523332 20804 550 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1431 1845 1568 1584 557 557
+HMV  1607 1845 1571 1584 557 557
 NewGold 12946
 NewPlat 16390
-NewCopp 4774
+NewCopp 5092
 NewSilv 539
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3409
+AchKills 3412
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797523231
+LastOut  1797523275
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1803
-Exp  164010
+Exp  164342
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  53  54  -6  24          0          0
-AffD 'bless'  54  54   6  18          0          0
-AffD 'haste'  50  56   3   2    2097152          0
-AffD 'sanctuary'  15  56   0   0        128          0
+AffD 'bless'  52  53  -6  24          0          0
+AffD 'bless'  53  53   6  18          0          0
+AffD 'haste'  50  55   3   2    2097152          0
+AffD 'sanctuary'  15  55   0   0        128          0
 End
 
 #O
@@ -6549,6 +6549,57 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name frayed robe junk~
+ShD  a Frayed robe~
+Desc A Frayed robe lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe frayed robe junk provenance~ a Frayed robe, item level 54.
+Quality: junk; made for a thief.
+Found by DaBot on floor 4 of The Hollow Between (run 95), 2026-12-17; serial 1797523240000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name moth-eaten torc junk~
+ShD  a Moth-eaten torc~
+Desc A Moth-eaten torc lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe moth-eaten torc junk provenance~ a Moth-eaten torc, item level 54.
+Quality: junk; made for a thief.
+Found by DaBot on floor 4 of The Hollow Between (run 95), 2026-12-17; serial 1797523267000.
+~
+End
+
+#O
+Vnum 39838
+Nest 0
+Name scroll plain sight~
+ShD  a scroll of plain sight~
+Desc A scroll of plain sight lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 80 -1 -1 0
+Spell 1 'identify'
 End
 
 #STASH
