@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797473554
+LogO 1797473608
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 96097
+Plyd 96151
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 178 463 37
-MeleeRatio 1532 463
+SkillDamage 306 467 38
+MeleeRatio 1610 467
 Scro 22
 Room 39800
 Dungeon 85 1797474041 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1597 1618 78 1147 438 445
-NewGold 448
-NewPlat 12818
-NewCopp 1783
-NewSilv 324
+HMV  1597 1597 81 1147 445 445
+NewGold 695
+NewPlat 12827
+NewCopp 2246
+NewSilv 418
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2830
+AchKills 2835
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797473554
+LastOut  1797473608
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4379
-Exp  87429
+Exp  87892
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -244,13 +244,13 @@ Prac 21
 Trai 5
 Tutorial 1 2025279
 TutSchool 1
-Save  -5
+Save  -8
 Alig  -1000
-Hit   21
-Dam   23
-ACs 59 59 59 59
+Hit   23
+Dam   26
+ACs 60 60 60 60
 Attr 13 13 13 13 13 9
-AMod 2 10 11 8 11 9
+AMod 2 10 11 6 11 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -319,9 +319,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  34  21   9  26          0          0
-AffD 'haste'  35  57   2   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'luck'  34  20   9  26          0          0
+AffD 'haste'  35  56   2   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -2592,7 +2592,7 @@ Name boneshroud robe rare~
 ShD  Boneshroud, a robe~
 Desc Boneshroud, a robe lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  24
 Cost 979968
 Cond 100
@@ -3357,7 +3357,7 @@ Name sleeves hawk magic~
 ShD  sleeves of the Hawk~
 Desc Sleeves of the Hawk lie here.~
 ExtF 64
-Wear 10
+Wear -1
 Lev  29
 Cost 592064
 Cond 100
@@ -4271,6 +4271,125 @@ Cost 283161
 Cond 100
 Repd 0
 Val  37 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sleeves draga magic~
+ShD  sleeves of Draga~
+Desc Sleeves of Draga lie here.~
+ExtF 64
+Wear 10
+Lev  38
+Cost 1163256
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 38 -1 1 19 0 0
+ExDe sleeves draga magic provenance~ sleeves of Draga, item level 38.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473554000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sound legguards common~
+ShD  Sound legguards~
+Desc Sound legguards lie here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound legguards common provenance~ Sound legguards, item level 38.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473569000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name nighthide robe rare~
+ShD  Nighthide, a robe~
+Desc Nighthide, a robe lies here.~
+ExtF 64
+Wear 5
+Lev  38
+Cost 2326512
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 302 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 38 -1 3 19 0 0
+Affect -1 38 -1 3 18 0 0
+Affect -1 38 -1 2 2 0 0
+Affect -1 38 -1 3 19 0 0
+Affect -1 38 -1 -3 24 0 0
+ExDe nighthide robe rare provenance~ Nighthide, a robe, item level 38.
+Quality: rare; made for a thief.
+Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473581000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  38
+Cost 290814
+Cond 100
+Repd 0
+Val  38 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name rimebrow coif rare~
+ShD  Rimebrow, a coif~
+Desc Rimebrow, a coif lies here.~
+ExtF 64
+Wear -1
+Lev  38
+Cost 2326512
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 313 -1 18 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 38 -1 3 18 0 0
+Affect -1 38 -1 1 19 0 0
+ExDe rimebrow coif rare provenance~ Rimebrow, a coif, item level 38.
+Quality: rare; made for a thief.
+Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473590000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  38
+Cost 290814
+Cond 100
+Repd 0
+Val  38 33 -1 -1 1
 Spell 1 'cure critical'
 End
 
