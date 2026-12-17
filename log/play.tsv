@@ -30847,3 +30847,21 @@
 1797471324	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
 1797471325	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	restore	self	DaBot restored.	-	-
 1797471326	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797471333	state	DaBot	33	39800	dungeon.are	lvl=33 hp=1041/1041 mana=1011/1011 mv=410/410 align=-1000 exp=76031 coin=12736726238 bank=0 qp=3765 prac=361 train=15 stash=1/50 remorts=1
+1797471333	cmd	DaBot	33	39800	dungeon.are	sleeping	100	0	-	score		| Name:        DaBot | Level:           33 | Class:     Thief | // | Played:   26 hours | Sex:           Male | Guild:     Thief | // | Age:      18 years | Race:         Dwarf | Castle:     None |	-	+
+1797471339	cmd	DaBot	33	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797471339	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	15	at
+1797471339	area	DaBot	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471339	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	at	2505 train hp 15	Your durability increases! // Your durability increases! // Your durability increases!	-	+
+1797471339	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797471342	cmd	DaBot	33	39800	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1797471345	state	DaBot	33	39800	dungeon.are	lvl=33 hp=1191/1191 mana=1011/1011 mv=410/410 align=-1000 exp=76031 coin=12736726238 bank=0 qp=3765 prac=361 train=0 stash=1/50 remorts=1
+1797471345	cmd	DaBot	33	39800	dungeon.are	sleeping	100	0	-	score		| Name:        DaBot | Level:           33 | Class:     Thief | // | Played:   26 hours | Sex:           Male | Guild:     Thief | // | Age:      18 years | Race:         Dwarf | Castle:     None |	-	+
+1797471353	cmd	DaBot	33	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797471353	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	convert	prac	You're not in the bank!	-	-
+1797471355	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797471360	cmd	DaBot	33	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797471361	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 896 (71 of the 300 a day allows earned today).  Bount	-	+
+1797471361	cmd	DaBot	33	39800	dungeon.are	standing	100	0	-	help	train	TRAIN // Syntax: train <str|int|wis|dex|con|lck|hp|mana> [count] // At a trainer, spends training sessions: each raises an attribute by one,	-	+
+1797471362	cmd	DaBot	33	40000	dungeon.are	standing	100	12	-	dungeon	start	Found for you: Plain leggings. // Not an upgrade: -7% damage per round over Grim greaves of Draga. // Found for you: a Plain jerkin.	-	+
+1797471365	cmd	DaBot	33	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
