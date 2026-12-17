@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797469688
+LogO 1797469756
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 92231
+Plyd 92299
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 171 354 29
-MeleeRatio 1339 354
+SkillDamage 154 357 29
+MeleeRatio 1347 357
 Scro 22
 Room 39800
 Dungeon 82 1797469199 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  438 626 719 902 382 382
+HMV  411 626 721 902 382 382
 NewGold 265
 NewPlat 12688
-NewCopp 2966
-NewSilv 27766
+NewCopp 3136
+NewSilv 36646
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2709
+AchKills 2712
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797469688
+LastOut  1797469756
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3299
-Exp  68151
+Exp  68517
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -317,9 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  27  20   9  26          0          0
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'haste'   0  58   3   2    2097152          0
+AffD 'luck'  27  19   9  26          0          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'   0  57   3   2    2097152          0
 End
 
 #O
@@ -3966,6 +3966,45 @@ Val  4 4 4 4 0
 ExDe rusted sleeves junk provenance~ Rusted sleeves, item level 29.
 Quality: junk; made for a thief.
 Found by DaBot on floor 4 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469674000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name warding girdle magic~
+ShD  a Warding girdle~
+Desc A Warding girdle lies here.~
+ExtF 64
+Wear -1
+Lev  29
+Cost 592064
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 29 -1 -6 17 0 0
+ExDe warding girdle magic provenance~ a Warding girdle, item level 29.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469624000.
 ~
 End
 
