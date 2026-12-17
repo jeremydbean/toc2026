@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797515192
+LogO 1797515244
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 137586
+Plyd 137638
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 198 765 51
-MeleeRatio 1466 765
+SkillDamage 162 767 51
+MeleeRatio 1476 767
 Scro 22
 Room 39800
 Dungeon 91 1797515717 20804 113 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1420 1762 1358 1502 536 536
+HMV  1476 1762 1361 1502 536 536
 NewGold 4674
 NewPlat 14601
-NewCopp 2472
+NewCopp 2678
 NewSilv 587
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3150
+AchKills 3152
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797515192
+LastOut  1797515244
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1338
-Exp  126880
+Exp  127126
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,11 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  51   9   4  19          0          0
-AffD 'bless'  50   9   7  18          0          0
-AffD 'haste'  51  53   4   2    2097152          0
-AffD 'luck'  46   8   9  26          0          0
-AffD 'sanctuary'  45  53   0   0        128          0
+AffD 'bless'  51   8   4  19          0          0
+AffD 'bless'  50   8   7  18          0          0
+AffD 'haste'  51  52   4   2    2097152          0
+AffD 'luck'  46   7   9  26          0          0
+AffD 'sanctuary'  45  52   0   0        128          0
 End
 
 #O
@@ -5025,6 +5025,39 @@ Cond 100
 Repd 0
 Val  51 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sturdy pendant common~
+ShD  a Sturdy pendant~
+Desc A Sturdy pendant lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+ExDe sturdy pendant common provenance~ a Sturdy pendant, item level 51.
+Quality: common; made for a cleric.
+Found by DaBot on floor 2 of The Mycelial Deep (run 91), 2026-12-17; serial 1797515203000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
