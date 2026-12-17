@@ -33831,3 +33831,20 @@
 1797479761	cmd	DaBot	50	40036	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (6/18 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
 1797479762	cmd	DaBot	50	40037	dungeon.are	standing	98	0	-	south		A floating causeway of black stone //   Shards of rock hang in the air, turning slowly, never falling.  A whisper // repeats your last words back to you, slightly wrong.	-	+
 1797479763	cmd	DaBot	50	40037	dungeon.are	standing	98	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the lost soul! [-158] // Your backstab ^^^ DESTROYS ^^^ the lost soul! [-114] // Your backstab <<< ERADICATES >>> the lost soul! [-194]	-	-
+1797479769	cmd	DaBot	50	40037	dungeon.are	fighting	98	0	fight	equipment		You are using: // <worn on finger>    a Grim band of the Hawk // <worn on finger>    Wrathcoil, a signet	-	+
+1797479773	state	DaBot	50	40037	dungeon.are	lvl=50 hp=1698/1723 mana=411/1475 mv=528/529 align=-1000 exp=115082 coin=13063837738 bank=0 qp=6063 prac=69 train=17 stash=1/50 remorts=1
+1797479773	cmd	DaBot	50	40037	dungeon.are	fighting	98	0	fight	score		| Name:        DaBot | Level:           50 | Class:     Thief | // | Played:   28 hours | Sex:           Male | Guild:     Thief | // | Age:      18 years | Race:         Dwarf | Castle:     None |	-	+
+1797479780	cmd	DaBot	50	40037	dungeon.are	fighting	98	0	fight	who		[50 Dwarf   T/T   ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
+1797479785	coin	DaBot	50	40037	dungeon.are	+2	loot	autoloot	corpse of the lost soul	13063837740
+1797479785	coin	DaBot	50	40037	dungeon.are	+100	loot	(violence)	corpse of the lost soul	13063837840
+1797479785	cmd	DaBot	50	40037	dungeon.are	standing	98	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (7/18 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479786	cmd	DaBot	50	40038	dungeon.are	standing	98	0	-	south		A Healing Room //   Something vast moves in the black beyond the edge, and is gone.  A // whisper repeats your last words back to you, slightly wrong.  This is a	-	+
+1797479788	cmd	DaBot	50	40039	dungeon.are	standing	98	0	-	west		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1797479789	cmd	DaBot	50	40039	dungeon.are	standing	98	0	-	backstab	foe	Your backstab devastates the guardian demon! [-29] // Your backstab *** DEMOLISHES *** the guardian demon! [-59] // Your backstab >>> ANNIHILATES <<< the guardian demon! [-209]	-	-
+1797479796	cmd	DaBot	50	40039	dungeon.are	fighting	100	0	fight	equipment		You are using: // <worn on finger>    a Grim band of the Hawk // <worn on finger>    Wrathcoil, a signet	-	+
+1797479800	got	DaBot	50	40039	dungeon.are	39829	a Plain tower shield	armor	50	13520100	autoloot	corpse of the guardian demon
+1797479800	coin	DaBot	50	40039	dungeon.are	+2	loot	autoloot	corpse of the guardian demon	13063837842
+1797479800	coin	DaBot	50	40039	dungeon.are	+96	loot	(violence)	corpse of the guardian demon	13063837938
+1797479800	cmd	DaBot	50	40039	dungeon.are	standing	100	0	-	dungeon		The Rift Below, floor 2 of 4 at level 50 (8/18 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 32 quest points.	-	+
+1797479801	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	south		A floating causeway of black stone //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.	-	+
+1797479802	cmd	DaBot	50	40040	dungeon.are	standing	100	0	-	kill	foe	Your stab DISMEMBERS A towering, black scaled demon! [-47] // Your stab === OBLITERATES === A towering, black scaled demon! [-126] // A towering, black scaled demon parries your attack.	-	-
