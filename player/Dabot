@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797471535
+LogO 1797471604
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 94078
+Plyd 94147
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 576 405 33
-MeleeRatio 1445 405
+SkillDamage 505 409 33
+MeleeRatio 1558 409
 Scro 22
 Room 39800
 Dungeon 84 1797472562 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1550 1550 387 1011 410 410
-NewGold 343
-NewPlat 12746
-NewCopp 1160
-NewSilv 411
+HMV  1550 1550 4 1011 410 410
+NewGold 453
+NewPlat 12752
+NewCopp 1506
+NewSilv 583
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2767
+AchKills 2771
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797471535
+LastOut  1797471604
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3765
-Exp  77173
+Exp  77614
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -243,13 +243,13 @@ Pos  8
 Prac 1
 Tutorial 1 2025279
 TutSchool 1
-Save  -3
+Save  -5
 Alig  -1000
 Hit   18
-Dam   22
+Dam   21
 ACs 61 61 61 61
 Attr 13 13 13 13 13 9
-AMod 3 10 11 9 11 9
+AMod 3 10 11 8 11 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -318,11 +318,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  32   7   3  19          0          0
-AffD 'giant strength'  32   7   2   1          0          0
-AffD 'luck'  31  22   9  26          0          0
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'haste'   0  57   3   2    2097152          0
+AffD 'giant strength'  32   6   3  19          0          0
+AffD 'giant strength'  32   6   2   1          0          0
+AffD 'luck'  31  21   9  26          0          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'   0  56   3   2    2097152          0
 End
 
 #O
@@ -2225,7 +2225,7 @@ Name grim armband magic~
 ShD  a Grim armband~
 Desc A Grim armband lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  20
 Cost 408320
 Cond 100
@@ -3915,6 +3915,42 @@ Affect -1 33 -1 1 2 0 0
 ExDe keen buckler fox magic provenance~ a Keen buckler of the Fox, item level 33.
 Quality: magic; made for a thief.
 Found by DaBot on floor 1 of Fort Ransom (run 84), 2026-12-17; serial 1797471518000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  33
+Cost 252549
+Cond 100
+Repd 0
+Val  33 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name lucky bracer magic~
+ShD  a Lucky bracer~
+Desc A Lucky bracer lies here.~
+ExtF 64
+Wear 14
+Lev  33
+Cost 1010196
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 33 -1 -2 24 0 0
+ExDe lucky bracer magic provenance~ a Lucky bracer, item level 33.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of Fort Ransom (run 84), 2026-12-17; serial 1797471596000.
 ~
 End
 
