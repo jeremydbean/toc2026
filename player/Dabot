@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797474749
+LogO 1797474787
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 97292
+Plyd 97330
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 220 505 40
-MeleeRatio 1753 505
+SkillDamage 198 506 41
+MeleeRatio 1774 506
 Scro 22
 Room 39800
 Dungeon 86 1797475695 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1596 1608 146 1232 459 466
-NewGold 313
-NewPlat 12874
-NewCopp 985
-NewSilv 274
+HMV  1608 1608 149 1232 466 466
+NewGold 411
+NewPlat 12876
+NewCopp 1211
+NewSilv 320
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2875
+AchKills 2877
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797474749
+LastOut  1797474787
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4691
-Exp  94448
+Exp  94548
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -319,11 +319,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  39   7   4  19          0          0
-AffD 'giant strength'  39   7   3   1          0          0
-AffD 'haste'  35  55   2   2    2097152          0
-AffD 'luck'  30   1   9  26          0          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'giant strength'  38   6   4  19          0          0
+AffD 'giant strength'  39   6   3   1          0          0
+AffD 'haste'  34  54   2   2    2097152          0
+AffD 'luck'  30   0   9  26          0          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -4590,6 +4590,59 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name rusted circlet junk~
+ShD  a Rusted circlet~
+Desc A Rusted circlet lies here.~
+Wear -1
+Lev  41
+Cost 627546
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe rusted circlet junk provenance~ a Rusted circlet, item level 41.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474749000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name girdle fox magic~
+ShD  a girdle of the Fox~
+Desc A girdle of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  41
+Cost 1255092
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+Affect -1 41 -1 1 2 0 0
+ExDe girdle fox magic provenance~ a girdle of the Fox, item level 41.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474764000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  41
+Cost 313773
+Cond 100
+Repd 0
+Val  41 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #STASH
