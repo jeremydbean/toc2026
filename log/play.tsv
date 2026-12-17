@@ -34975,3 +34975,38 @@
 1797537976	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	compare	'hollowmantle cloak'	A) Hollowmantle, a cloak -- Rare, item level 53 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
 1797537977	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	compare	'thornbinding sash'	A) Thornbinding, a sash -- Rare, item level 53 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
 1797537979	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	compare	'duskedge hatchet'	A) Duskedge, a hatchet -- Rare, item level 53 // B) Runereaver, a stiletto -- Rare, item level 55 (worn) //                        A            B	-	+
+1797537980	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	compare	'gravebrow draga'	A) Gravebrow of Draga -- Epic, item level 53 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797537982	cmd	DaBot	55	39800	dungeon.are	standing	95	25	-	wear	upgrade	You stop using a cuff of Breas. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797537982	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797537982	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797537983	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	socket	'radiant emerald' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (122% of the best of its kind; a epic piece holds 96%).'	-	-
+1797537983	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797537984	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797537984	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	socket	'perfect amethyst' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (113% of the best of its kind; a epic piece holds 96%).'	-	-
+1797537984	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797537986	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797537986	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	socket	'flawless topaz' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (108% of the best of its kind; a epic piece holds 96%).'	-	-
+1797537986	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797537988	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797537988	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	socket	'clear topaz' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (108% of the best of its kind; a epic piece holds 96%).'	-	-
+1797537988	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
+1797537990	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797537990	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	socket	'radiant emerald' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'A radiant emerald is too fine a stone for Wrathcoil, a signet: it wants a piece of level 36 or more.'	-	-
+1797537990	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797537992	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797537992	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	socket	'perfect amethyst' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Wrathcoil, a signet (133% of the best of its kind; a rare piece holds 90%).'	-	-
+1797537992	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797537994	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797537994	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	socket	'flawless topaz' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Wrathcoil, a signet (112% of the best of its kind; a rare piece holds 90%).'	-	-
+1797537994	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797537996	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	remove	'wrathcoil signet'	You stop using Wrathcoil, a signet.	-	-
+1797537996	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	socket	'clear topaz' 'wrathcoil signet'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Wrathcoil, a signet (112% of the best of its kind; a rare piece holds 90%).'	-	-
+1797537996	cmd	DaBot	55	39800	dungeon.are	standing	95	1	-	wear	'wrathcoil signet'	You wear Wrathcoil, a signet on your right finger.	-	-
+1797537999	cmd	DaBot	55	39800	dungeon.are	standing	95	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797537999	area	DaBot	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	44	walkto
+1797538010	cmd	DaBot	55	4504	dresden_xmas.are	standing	95	0	-	practice		steal              100%  peek               100%  search             100%   // aggrostab          100%   // You have 89 practice sessions left.	-	-
+1797538012	cmd	DaBot	55	4504	dresden_xmas.are	standing	95	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797538014	cmd	DaBot	55	4507	dresden_xmas.are	standing	95	0	-	practice		dirt kicking       100%  second attack      100%  trip               100%   // backstab           100%   // You have 89 practice sessions left.	-	-
+1797538016	cmd	DaBot	55	4507	dresden_xmas.are	standing	95	0	-	walkto	stout	You set off for Stout the Fence (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797538018	cmd	DaBot	55	4521	dresden_xmas.are	standing	95	0	-	practice		parry              100%  lore               100%   // You have 89 practice sessions left.	-	-
+1797538020	cmd	DaBot	55	4521	dresden_xmas.are	standing	95	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
