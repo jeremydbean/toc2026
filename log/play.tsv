@@ -32877,3 +32877,17 @@
 1797532108	cmd	DaBot	55	40198	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Demi-Lich! [-260] // Your backstab does UNSPEAKABLE things to The Demi-Lich! [-258] // Your backstab >>> ANNIHILATES <<< The Demi-Lich! [-210]	-	-
 1797532115	item	DaBot	55	40198	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=42 cond=100 inside=0	obj_update
 1797532115	item	DaBot	55	40198	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797532123	got	DaBot	55	40198	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of The Demi-Lich
+1797532123	coin	DaBot	55	40198	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	19732315623
+1797532123	coin	DaBot	55	40198	dungeon.are	+104	loot	(violence)	corpse of The Demi-Lich	19732315727
+1797532124	cmd	DaBot	55	40198	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 55 (7/19 cleared), 111 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still	-	+
+1797532125	cmd	DaBot	55	40199	dungeon.are	standing	98	0	-	west		A chamber with no walls //   Your shadow stretches the wrong way, toward nothing.  A whisper repeats // your last words back to you, slightly wrong.	-	+
+1797532126	cmd	DaBot	55	40199	dungeon.are	standing	98	0	-	kill	foe	A towering, black scaled demon parries your attack. // A towering, black scaled demon dodges your attack. // Your stab ^^^ DESTROYS ^^^ A towering, black scaled demon! [-108]	-	+
+1797532136	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=31 mobs_fought=31 secs=900
+1797532144	got	DaBot	55	40199	dungeon.are	39935	a perfect topaz	treasure	30	2755080	autoloot	corpse of A towering, black scaled demon
+1797532144	got	DaBot	55	40199	dungeon.are	39828	Sound armguards	armor	55	14872110	autoloot	corpse of A towering, black scaled demon
+1797532144	got	DaBot	55	40199	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A towering, black scaled demon
+1797532144	coin	DaBot	55	40199	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	19732315729
+1797532144	coin	DaBot	55	40199	dungeon.are	+108	loot	(violence)	corpse of A towering, black scaled demon	19732315837
+1797532145	cmd	DaBot	55	40199	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 55 (8/19 cleared), 110 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still	-	+
+1797532146	cmd	DaBot	55	40200	dungeon.are	standing	98	0	-	west		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.  Light // bends around the corners of the room and pools on the ceiling.	-	+
