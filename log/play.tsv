@@ -59558,3 +59558,15 @@
 1797468376	cmd	DaBot	27	40005	dungeon.are	standing	87	0	-	west		A Healing Room //   Somewhere water runs, loud in the dark and never seen.  A cold wind // breathes out of a crack too narrow to follow.  This is a healing room.	-	+
 1797468377	cmd	DaBot	27	40006	dungeon.are	standing	87	0	-	south		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.	-	+
 1797468378	cmd	DaBot	27	40006	dungeon.are	standing	87	0	-	backstab	foe	Your backstab maims a green troll! [-36] // Your backstab injures a green troll. [-15] // Your backstab DISEMBOWELS a green troll! [-41]	-	-
+1797468394	got	DaBot	27	40006	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a green troll
+1797468394	got	DaBot	27	40006	dungeon.are	39832	an armband of the Boar	armor	27	551232	autoloot	corpse of a green troll
+1797468394	coin	DaBot	27	40006	dungeon.are	+2	loot	autoloot	corpse of a green troll	12683281068
+1797468394	coin	DaBot	27	40006	dungeon.are	+46	loot	(violence)	corpse of a green troll	12683281114
+1797468395	cmd	DaBot	27	40006	dungeon.are	standing	85	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 26 (17/20 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1887 experience, 0 quest points.	-	+
+1797468395	cmd	DaBot	27	40006	dungeon.are	standing	85	0	-	wear	'armband boar'	You stop using a Grim armband. // You wear an armband of the Boar around your left wrist.	-	-
+1797468396	cmd	DaBot	27	40007	dungeon.are	standing	85	0	-	south		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797468397	cmd	DaBot	27	40007	dungeon.are	standing	85	0	-	backstab	foe	Your backstab MUTILATES A Goblin Alchemist! [-40] // Your backstab *** DEMOLISHES *** A Goblin Alchemist! [-59] // Your backstab *** DEVASTATES *** A Goblin Alchemist! [-69]	-	-
+1797468409	got	DaBot	27	40007	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of A Goblin Alchemist
+1797468409	coin	DaBot	27	40007	dungeon.are	+2	loot	autoloot	corpse of A Goblin Alchemist	12683281116
+1797468409	coin	DaBot	27	40007	dungeon.are	+46	loot	(violence)	corpse of A Goblin Alchemist	12683281162
+1797468410	cmd	DaBot	27	40007	dungeon.are	standing	86	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 26 (18/20 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1987 experience, 0 quest points.	-	+
