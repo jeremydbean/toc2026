@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797513586
+LogO 1797513663
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 135980
+Plyd 136057
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 346 723 51
-MeleeRatio 1548 723
+SkillDamage 312 724 51
+MeleeRatio 1484 724
 Scro 22
 Room 39800
 Dungeon 90 1797513142 20804 38 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1724 1751 1355 1504 536 536
+HMV  1676 1751 1288 1504 536 536
 NewGold 90
 NewPlat 13870
-NewCopp 2995
+NewCopp 3091
 NewSilv 264
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3108
+AchKills 3109
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797513586
+LastOut  1797513663
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1263
-Exp  120816
+Exp  120916
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -317,8 +317,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  48  45   0   0        128          0
-AffD 'haste'  46  45   4   2    2097152          0
+AffD 'sanctuary'  48  44   0   0        128          0
+AffD 'haste'  46  44   4   2    2097152          0
 End
 
 #O
@@ -1553,7 +1553,7 @@ ExtF 64
 Wear 15
 Lev  11
 Cost 112288
-Cond 97
+Cond 94
 Repd 0
 Affect -1 11 -1 1 18 0 0
 ExDe keen bracer magic provenance~ a Keen bracer, item level 11.
@@ -3040,7 +3040,7 @@ Affect -1 34 -1 1 2 0 0
 Affect -1 34 -1 2 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 318 -1 2 0 0 0
+Affect -1 34 -1 2 18 0 0
 ExDe nightmail jerkin rare provenance~ Nightmail, a jerkin, item level 34.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of Fort Ransom (run 84), 2026-12-17; serial 1797471836000.
@@ -3351,7 +3351,7 @@ Val  1 1 1 1 0
 Affect -1 38 -1 1 19 0 0
 Affect -1 38 -1 3 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 313 -1 18 0 0 0
+Affect -1 38 -1 18 13 0 0
 ExDe rimebrow coif rare provenance~ Rimebrow, a coif, item level 38.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of Fort Ransom (run 85), 2026-12-17; serial 1797473590000.
@@ -3739,7 +3739,7 @@ Lev  42
 Cost 3857112
 Cond 100
 Repd 0
-AffD 'socket' 318 -1 3 0 0 0
+Affect -1 42 -1 3 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 42 -1 4 18 0 0
 ExDe ravenmarch branani greaves epic provenance~ Ravenmarch of Branani, item level 42.
@@ -3915,7 +3915,7 @@ Lev  44
 Cost 2693856
 Cond 100
 Repd 0
-AffD 'socket' 302 -1 1 0 0 0
+Affect -1 44 -1 1 2 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 44 -1 2 2 0 0
 Affect -1 44 -1 2 19 0 0
@@ -4010,7 +4010,7 @@ Cost 2755080
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 324 -1 -2 0 0 0
+Affect -1 45 -1 -2 24 0 0
 Affect -1 45 -1 2 18 0 0
 ExDe bonebinding belt rare provenance~ Bonebinding, a belt, item level 45.
 Quality: rare; made for a thief.
@@ -5013,6 +5013,25 @@ Affect -1 51 -1 1 19 0 0
 ExDe ashbinding girdle rare provenance~ Ashbinding, a girdle, item level 51.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797512647000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine girdle common~
+ShD  a Fine girdle~
+Desc A Fine girdle lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine girdle common provenance~ a Fine girdle, item level 51.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of Forge of the Ashen King (run 90), 2026-12-17; serial 1797513653000.
 ~
 End
 
