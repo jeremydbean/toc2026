@@ -58914,3 +58914,15 @@
 1797466863	cmd	DaBot	23	40169	dungeon.are	standing	95	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 23 (16/21 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2003 experience, 0 quest points.	-	+
 1797466864	cmd	DaBot	23	40173	dungeon.are	standing	95	0	-	north		A narrow smugglers' passage //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1797466865	cmd	DaBot	23	40173	dungeon.are	standing	95	0	-	kill	foe	Your stab misses a rogue noble. [-0] // Your stab injures a rogue noble. [-14] // A rogue noble dodges your attack.	-	+
+1797466881	level	DaBot	24	40173	dungeon.are	23	24	T	1	55227	937	(violence)
+1797466881	got	DaBot	24	40173	dungeon.are	39837	a healing draught	potion	24	122496	autoloot	corpse of a rogue noble
+1797466881	coin	DaBot	24	40173	dungeon.are	+2	loot	autoloot	corpse of a rogue noble	12671758563
+1797466881	coin	DaBot	24	40173	dungeon.are	+42	loot	(violence)	corpse of a rogue noble	12671758605
+1797466881	cmd	DaBot	24	40173	dungeon.are	standing	94	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 23 (17/21 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2108 experience, 0 quest points.	-	+
+1797466881	cmd	DaBot	24	40173	dungeon.are	standing	94	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797466882	cmd	DaBot	24	40178	dungeon.are	standing	94	0	-	north		A smugglers' stair going down //   Arrow slits look out onto nothing but rock and darkness.  Somewhere a dog // barks, and somebody curses it into silence.  A narrow stair winds down to	-	+
+1797466883	got	DaBot	24	40178	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Arnulf the Stair-Sworn
+1797466883	got	DaBot	24	40178	dungeon.are	39830	a mantle of Branani	armor	24	489984	autoloot	corpse of Arnulf the Stair-Sworn
+1797466883	coin	DaBot	24	40178	dungeon.are	+2	loot	autoloot	corpse of Arnulf the Stair-Sworn	12671758607
+1797466883	coin	DaBot	24	40178	dungeon.are	+46	loot	backstab	corpse of Arnulf the Stair-Sworn	12671758653
+1797466883	cmd	DaBot	24	40178	dungeon.are	standing	94	2	-	backstab	foe	Your vicious attack has pieced a vital organ, killing Arnulf the Stair-Sworn instantly!  *FATALITY* // You receive 302 experience points. // Found for you: a mantle of Branani.	-	+

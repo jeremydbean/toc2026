@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797466809
+LogO 1797466881
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 23
+Levl 24
 Tru  70
-Plyd 89352
+Plyd 89424
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 159 261 23
-MeleeRatio 1313 261
+SkillDamage 117 264 23
+MeleeRatio 1337 264
 Scro 22
 Room 39800
 Dungeon 81 1797467707 20803 1600 817
-DRenown 790 790 0 20804 25 20804 8 0 0 20804 2972 9 7 5 5 1 4 0 2 35 30 11 4 4 -
+DRenown 790 790 0 20804 25 20804 8 0 0 20804 2972 9 7 5 5 1 4 0 2 35 32 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  472 505 677 742 340 340
+HMV  493 521 679 768 340 347
 NewGold 75
 NewPlat 12671
-NewCopp 665
+NewCopp 761
 NewSilv 78
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2610
+AchKills 2612
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 8
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797466809
+LastOut  1797466881
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2441
-Exp  54826
+Exp  55227
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -239,8 +239,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 321
-Trai 38
+Prac 325
+Trai 39
 Tutorial 1 2025279
 TutSchool 1
 Save  -1
@@ -256,7 +256,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 490 738 340
+HMVP 506 764 347
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'earthquake'
@@ -316,12 +316,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  23   7   2  19          0          0
-AffD 'bless'  21   7   4  18          0          0
-AffD 'curse'  16   9   2  24       1024          0
-AffD 'curse'  13   9  -2  18       1024          0
-AffD 'sanctuary'   9  55   0   0        128          0
-AffD 'haste'   8  55   3   2    2097152          0
+AffD 'bless'  23   6   2  19          0          0
+AffD 'bless'  21   6   4  18          0          0
+AffD 'curse'  16   8   2  24       1024          0
+AffD 'curse'  13   8  -2  18       1024          0
+AffD 'sanctuary'   9  54   0   0        128          0
+AffD 'haste'   7  54   3   2    2097152          0
 End
 
 #O
@@ -3824,7 +3824,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 50 0 0
+Val  0 0 49 0 0
 End
 
 #O
@@ -5842,6 +5842,30 @@ ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 23.
 Quality: junk; made for a thief.
 Found by DaBot on floor 1 of Blackrook Hold (run 81), 2026-12-17; serial 1797466794000.
 ~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  23
+Cost 117392
+Cond 100
+Repd 0
+Val  23 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #STASH
