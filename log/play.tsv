@@ -33513,3 +33513,11 @@
 1797478964	cmd	DaBot	48	40278	dungeon.are	standing	61	0	-	get	all chest	You get Sturdy gauntlets from an iron-bound chest. // Not an upgrade: -10% damage per round over Ravengrip gloves. // You get 220 gold coins from an iron-bound chest.	-	-
 1797478965	cmd	DaBot	48	40261	dungeon.are	standing	61	0	-	south		A cooling lava tube //   The air shimmers with heat, and every breath burns.  Embers drift past on // a hot wind from somewhere deeper.	-	+
 1797478967	cmd	DaBot	48	40262	dungeon.are	standing	61	0	-	west		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  The stone // underfoot is warm, and in places hot to the touch.	-	+
+1797478968	cmd	DaBot	48	40263	dungeon.are	standing	61	0	-	north		A furnace-hot vault //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797478970	cmd	DaBot	48	40263	dungeon.are	standing	61	0	-	kill	foe	Your slash DISMEMBERS A Scorched Giant! [-48] // Your slash DISMEMBERS A Scorched Giant! [-47] // Your slash devastates A Scorched Giant! [-32]	-	+
+1797478980	got	DaBot	48	40263	dungeon.are	39837	a draught of deep mana	potion	48	367344	autoloot	corpse of A Scorched Giant
+1797478980	coin	DaBot	48	40263	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	13052110588
+1797478980	coin	DaBot	48	40263	dungeon.are	+92	loot	(violence)	corpse of A Scorched Giant	13052110680
+1797478980	cmd	DaBot	48	40263	dungeon.are	standing	61	0	-	dungeon		The Cinder Halls, floor 4 of 4 at level 48 (9/21 cleared), 103 min left. // Below waits Vulcar the Ashen King: Stoneskin. // This run: +2.6 levels (cap 0), 5949 experience, 281 quest points.	-	+
+1797478981	cmd	DaBot	48	40264	dungeon.are	standing	61	0	-	north		A chamber of cracked basalt //   A broken anvil lies half sunk in hardened slag.  The walls are streaked // with soot in the shape of reaching hands.	-	+
+1797478983	cmd	DaBot	48	40264	dungeon.are	standing	61	0	-	kill	foe	The hellhound dodges your attack. // Your slash wounds the hellhound. [-20] // Your slash ^^^ DESTROYS ^^^ the hellhound! [-89]	-	+
