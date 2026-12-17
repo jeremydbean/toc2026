@@ -30175,3 +30175,13 @@
 1797470074	item	DaBot	30	40098	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797470074	cmd	DaBot	30	39800	dungeon.are	standing	59	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797470074	cmd	DaBot	30	39800	dungeon.are	standing	59	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797470079	cmd	DaBot	30	39800	dungeon.are	standing	59	0	-	compare	'sturdy gauntlets'	A) Sturdy gauntlets -- Common, item level 30 // B) Ashgrasp gauntlets -- Rare, item level 28 (worn) //                        A            B	-	+
+1797470080	cmd	DaBot	30	39800	dungeon.are	standing	59	0	-	compare	'warding girdle'	A) a Warding girdle -- Magic, item level 29 // B) Wrathcinch, a girdle -- Rare, item level 6 (worn) //                        A            B	-	+
+1797470082	cmd	DaBot	30	39800	dungeon.are	standing	59	0	-	compare	'rusted sleeves'	A) Rusted sleeves -- Junk, item level 29 // B) sleeves of the Hawk -- Magic, item level 29 (worn) //                        A            B	-	+
+1797470083	cmd	DaBot	30	39800	dungeon.are	standing	59	0	-	compare	'sturdy shield'	A) a Sturdy shield -- Common, item level 29 // B) a Champion's buckler of the Hawk -- Magic, item level 10 (worn) //                        A            B	-	+
+1797470085	cmd	DaBot	30	39800	dungeon.are	standing	59	0	-	compare	'rusted pendant'	A) a Rusted pendant -- Junk, item level 29 // B) a torc of the Oak -- Magic, item level 22 (worn) //                        A            B	-	+
+1797470086	cmd	DaBot	30	39800	dungeon.are	standing	59	0	-	compare	'battleworn sleeves'	A) Battleworn sleeves -- Junk, item level 29 // B) sleeves of the Hawk -- Magic, item level 29 (worn) //                        A            B	-	+
+1797470088	cmd	DaBot	30	39800	dungeon.are	standing	60	0	-	compare	bracer	A) a bracer -- Magic, item level 29 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797470089	cmd	DaBot	30	39800	dungeon.are	standing	60	0	-	compare	'frayed buckler'	A) a Frayed buckler -- Junk, item level 28 // B) a Champion's buckler of the Hawk -- Magic, item level 10 (worn) //                        A            B	-	+
+1797470091	cmd	DaBot	30	39800	dungeon.are	standing	60	0	-	compare	'sound sash'	A) a Sound sash -- Common, item level 28 // B) Wrathcinch, a girdle -- Rare, item level 6 (worn) //                        A            B	-	+
+1797470092	cmd	DaBot	30	39800	dungeon.are	standing	60	0	-	compare	'fine breastplate'	A) a Fine breastplate -- Common, item level 27 // B) Boneshroud, a robe -- Rare, item level 24 (worn) //                        A            B	-	+
