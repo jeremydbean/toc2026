@@ -32632,3 +32632,70 @@
 1797531493	cmd	DaBot	55	39800	dungeon.are	standing	72	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797531493	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1797531498	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797531500	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'keen cape oak'	A) a Keen cape of the Oak -- Magic, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797531502	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'keen sleeves'	A) Keen sleeves -- Magic, item level 55 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797531503	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'champions gloves bear'	A) Champion's gloves of the Bear -- Magic, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797531505	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'torc valhalla'	A) a torc of Valhalla -- Magic, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797531506	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'grim gauntlets hawk'	A) Grim gauntlets of the Hawk -- Magic, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797531508	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'champions sleeves fox'	A) Champion's sleeves of the Fox -- Magic, item level 55 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797531510	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'frayed sash'	A) a Frayed sash -- Junk, item level 55 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797531511	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'sturdy circlet'	A) a Sturdy circlet -- Common, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797531513	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'rusted greaves'	A) Rusted greaves -- Junk, item level 55 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797531515	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'fine circlet'	A) a Fine circlet -- Common, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797531517	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'plain band'	A) a Plain band -- Common, item level 55 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797531518	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'fine breastplate'	A) a Fine breastplate -- Common, item level 55 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797531520	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'fine scourge'	A) a Fine scourge -- Common, item level 55 // B) Duskedge, a hatchet -- Rare, item level 53 (worn) //                        A            B	-	+
+1797531522	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'battleworn helm'	A) a Battleworn helm -- Junk, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797531523	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'sturdy mantle'	A) a Sturdy mantle -- Common, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797531525	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'frayed helm'	A) a Frayed helm -- Junk, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797531527	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'fine belt'	A) a Fine belt -- Common, item level 55 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797531528	cmd	DaBot	55	39800	dungeon.are	standing	72	0	-	compare	'sound greaves'	A) Sound greaves -- Common, item level 55 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797531530	cmd	DaBot	55	39800	dungeon.are	standing	72	33	-	wear	upgrade	You stop using Gloomband, a bracer. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797531530	item	DaBot	55	39800	dungeon.are	39827	Plain gauntlets	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39830	a Keen cape of the Oak	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39834	a Plain amulet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39827	Frayed gauntlets	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39824	a Fine hood	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39828	Keen sleeves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39827	Champion's gloves of the Bear	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39834	a torc of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39827	Grim gauntlets of the Hawk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39828	Champion's sleeves of the Fox	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39820	a Plain dirk	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39831	a Frayed sash	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39824	a Sturdy circlet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39826	Fine boots	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39825	Rusted greaves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39820	a Plain dirk	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39824	a Fine circlet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39833	a Plain band	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39834	a Fine torc	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39824	a helm of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39823	a Fine breastplate	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39820	a Fine scourge	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39824	a Battleworn helm	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39830	a Sturdy mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39823	a Sturdy hauberk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39830	a Plain cloak	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39824	a Frayed helm	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39831	a Fine belt	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	item	DaBot	55	39800	dungeon.are	39825	Sound greaves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797531530	coin	DaBot	55	39800	dungeon.are	+535395960	other	salvage	-	19739200486
+1797531530	cmd	DaBot	55	39800	dungeon.are	standing	71	2	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 29 pieces: 535p 39g 59s 60c.	-	-
+1797531530	coin	DaBot	55	39800	dungeon.are	-6887700	spent	combine	-	19732312786
+1797531530	item	DaBot	55	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797531530	item	DaBot	55	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797531530	item	DaBot	55	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797531530	got	DaBot	55	39800	dungeon.are	39915	a perfect emerald	treasure	30	2755080	combine	-
+1797531530	cmd	DaBot	55	39800	dungeon.are	standing	71	1	-	combine	all emerald	You pay Mirabel 6p 88g 77s, and she works down the tray: //   3 flawless emeralds into a perfect emerald	-	-
+1797531532	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	compare	'gloomband bracer'	A) Gloomband, a bracer -- Rare, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797531533	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	remove	'doomshroud valhalla'	You stop using Doomshroud of Valhalla.	-	-
+1797531534	cmd	DaBot	55	39800	dungeon.are	standing	71	1	-	socket	'brilliant emerald' 'doomshroud valhalla'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Doomshroud of Valhalla (101% of the best of its kind; a epic piece holds 96%).'	-	-
+1797531534	cmd	DaBot	55	39800	dungeon.are	standing	71	1	-	wear	'doomshroud valhalla'	You wear Doomshroud of Valhalla on your body.	-	-
+1797531536	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	remove	'doomshroud valhalla'	You stop using Doomshroud of Valhalla.	-	-
+1797531536	cmd	DaBot	55	39800	dungeon.are	standing	71	1	-	socket	'radiant emerald' 'doomshroud valhalla'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm Doomshroud of Valhalla (101% of the best of its kind; a epic piece holds 96%).'	-	-
+1797531536	cmd	DaBot	55	39800	dungeon.are	standing	71	1	-	wear	'doomshroud valhalla'	You wear Doomshroud of Valhalla on your body.	-	-
+1797531538	cmd	DaBot	55	39800	dungeon.are	standing	71	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (300 of the 300 a day allows earned today).  Bou	-	+
+1797531539	cmd	DaBot	55	40160	dungeon.are	standing	71	12	-	dungeon	start	Found for you: a Sound mantle. // Not an upgrade: -2% damage per round over a cape of Draga. // Found for you: a Fine ring.	-	+
+1797531542	cmd	DaBot	55	40160	dungeon.are	standing	71	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797531544	cmd	DaBot	55	40161	dungeon.are	standing	71	0	-	south		A forgotten shrine //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.  A shrine of pale	-	+

@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797531493
+LogO 1797531539
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 153887
+Plyd 153933
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -81,7 +81,7 @@ SkillDamage 129 1000 55
 MeleeRatio 2288 1000
 Scro 22
 Room 39800
-Dungeon 0 1797531017 20804 1067 817
+Dungeon 101 1797532739 20804 1067 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 17
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1370 1893 1612 1612 564 564
-NewGold 17879
-NewPlat 19025
-NewCopp 7826
-NewSilv 67
+HMV  1370 1928 1610 1610 564 564
+NewGold 31
+NewPlat 19732
+NewCopp 86
+NewSilv 27
 BankCP 0
 IntTime 1797516362
 IntTotal 0
@@ -198,14 +198,14 @@ AchCount dungeon-floors 130
 AchCount dungeon-bosses 57
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
-AchCount gems-combined 50
+AchCount gems-combined 51
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797531493
+LastOut  1797531539
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -251,13 +251,13 @@ Prac 89
 Trai 22
 Tutorial 1 2025279
 TutSchool 1
-Save  -12
+Save  -8
 Alig  -1000
-Hit   39
-Dam   69
-ACs 52 52 52 52
+Hit   40
+Dam   63
+ACs 37 37 37 37
 Attr 13 13 13 13 13 9
-AMod 16 10 10 15 13 0
+AMod 15 10 10 10 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -554,7 +554,7 @@ Name doomshroud valhalla robe epic~
 ShD  Doomshroud of Valhalla~
 Desc Doomshroud of Valhalla lies here.~
 ExtF 192
-Wear -1
+Wear 5
 Lev  44
 Cost 4040784
 Cond 100
@@ -3238,7 +3238,7 @@ Name nighthide robe rare~
 ShD  Nighthide, a robe~
 Desc Nighthide, a robe lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  38
 Cost 2326512
 Cond 100
@@ -5382,7 +5382,7 @@ Name cuff breas magic~
 ShD  a cuff of Breas~
 Desc A cuff of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  53
 Cost 28662612
 Cond 100
@@ -7068,16 +7068,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -7090,61 +7080,6 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sound greaves common~
-ShD  Sound greaves~
-Desc Sound greaves lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sound greaves common provenance~ Sound greaves, item level 55.
-Quality: common; made for a monk.
-Found by DaBot on floor 1 of The Echoing Deep (run 100), 2026-12-17; serial 1797529880000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine belt common~
-ShD  a Fine belt~
-Desc A Fine belt lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine belt common provenance~ a Fine belt, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Echoing Deep (run 100), 2026-12-17; serial 1797529910000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name frayed helm junk~
-ShD  a Frayed helm~
-Desc A Frayed helm lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe frayed helm junk provenance~ a Frayed helm, item level 55.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 100), 2026-12-17; serial 1797529928000.
-~
 End
 
 #O
@@ -7173,59 +7108,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name plain cloak common~
-ShD  a Plain cloak~
-Desc A Plain cloak lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain cloak common provenance~ a Plain cloak, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Echoing Deep (run 100), 2026-12-17; serial 1797529817000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy hauberk common~
-ShD  a Sturdy hauberk~
-Desc A Sturdy hauberk lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy hauberk common provenance~ a Sturdy hauberk, item level 55.
-Quality: common; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 100), 2026-12-17; serial 1797529994000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -7256,77 +7138,18 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39830
+Vnum 39837
 Nest 0
-Name sturdy mantle common~
-ShD  a Sturdy mantle~
-Desc A Sturdy mantle lies here.~
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
 Wear -1
 Lev  55
-Cost 14872110
+Cost 7436055
 Cond 100
 Repd 0
-Val  13 13 13 13 0
-ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 55.
-Quality: common; made for a mage.
-Found by DaBot on floor 1 of The Echoing Deep (run 100), 2026-12-17; serial 1797530081000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name battleworn helm junk~
-ShD  a Battleworn helm~
-Desc A Battleworn helm lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-ExDe battleworn helm junk provenance~ a Battleworn helm, item level 55.
-Quality: junk; made for a warrior.
-Found by DaBot on floor 1 of The Echoing Deep (run 100), 2026-12-17; serial 1797530096000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name fine scourge common~
-ShD  a Fine scourge~
-Desc A Fine scourge lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  7 5 8 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine scourge common provenance~ a Fine scourge, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Echoing Deep (run 100), 2026-12-17; serial 1797530117000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name fine breastplate common~
-ShD  a Fine breastplate~
-Desc A Fine breastplate lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine breastplate common provenance~ a Fine breastplate, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Echoing Deep (run 100), 2026-12-17; serial 1797530150000.
-~
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
@@ -7360,46 +7183,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name helm valhalla magic~
-ShD  a helm of Valhalla~
-Desc A helm of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 3 19 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe helm valhalla magic provenance~ a helm of Valhalla, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 2 of The Echoing Deep (run 100), 2026-12-17; serial 1797530119000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine torc common~
-ShD  a Fine torc~
-Desc A Fine torc lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine torc common provenance~ a Fine torc, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Echoing Deep (run 100), 2026-12-17; serial 1797530246000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -7430,24 +7213,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name plain band common~
-ShD  a Plain band~
-Desc A Plain band lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe plain band common provenance~ a Plain band, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of The Echoing Deep (run 100), 2026-12-17; serial 1797530435000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -7460,24 +7225,6 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine circlet common~
-ShD  a Fine circlet~
-Desc A Fine circlet lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-ExDe fine circlet common provenance~ a Fine circlet, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530447000.
-~
 End
 
 #O
@@ -7496,25 +7243,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name plain dirk common~
-ShD  a Plain dirk~
-Desc A Plain dirk lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  2 5 10 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain dirk common provenance~ a Plain dirk, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530489000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7527,61 +7255,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name rusted greaves junk~
-ShD  Rusted greaves~
-Desc Rusted greaves lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe rusted greaves junk provenance~ Rusted greaves, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530495000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine boots common~
-ShD  Fine boots~
-Desc Fine boots lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine boots common provenance~ Fine boots, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530520000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy circlet common~
-ShD  a Sturdy circlet~
-Desc A Sturdy circlet lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy circlet common provenance~ a Sturdy circlet, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530547000.
-~
 End
 
 #O
@@ -7591,7 +7264,7 @@ Name gloomband bracer rare~
 ShD  Gloomband, a bracer~
 Desc Gloomband, a bracer lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  55
 Cost 59488440
 Cond 100
@@ -7609,63 +7282,6 @@ ExDe gloomband bracer rare provenance~ Gloomband, a bracer, item level 55.
 End
 
 #O
-Vnum 39831
-Nest 0
-Name frayed sash junk~
-ShD  a Frayed sash~
-Desc A Frayed sash lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe frayed sash junk provenance~ a Frayed sash, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530610000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name plain dirk common~
-ShD  a Plain dirk~
-Desc A Plain dirk lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  2 5 9 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain dirk common provenance~ a Plain dirk, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530661000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name champions sleeves fox magic~
-ShD  Champion's sleeves of the Fox~
-Desc Champion's sleeves of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 55 -1 2 2 0 0
-ExDe champions sleeves fox magic provenance~ Champion's sleeves of the Fox, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530679000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7678,28 +7294,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name grim gauntlets hawk magic~
-ShD  Grim gauntlets of the Hawk~
-Desc Grim gauntlets of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 1 2 0 0
-Affect -1 55 -1 3 19 0 0
-ExDe grim gauntlets hawk magic provenance~ Grim gauntlets of the Hawk, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530437000.
-~
 End
 
 #O
@@ -7733,27 +7327,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name torc valhalla magic~
-ShD  a torc of Valhalla~
-Desc A torc of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 55 -1 3 19 0 0
-Affect -1 55 -1 3 18 0 0
-ExDe torc valhalla magic provenance~ a torc of Valhalla, item level 55.
-Quality: magic; made for a warrior.
-Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530817000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7766,37 +7339,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name champions gloves bear magic~
-ShD  Champion's gloves of the Bear~
-Desc Champion's gloves of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 2 1 0 0
-ExDe champions gloves bear magic provenance~ Champion's gloves of the Bear, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of The Echoing Deep (run 100), 2026-12-17; serial 1797530937000.
-~
-End
-
-#O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
 End
 
 #O
@@ -7815,26 +7357,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name keen sleeves magic~
-ShD  Keen sleeves~
-Desc Keen sleeves lie here.~
-ExtF 64
-Wear -1
-Lev  55
-Cost 29744220
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 55 -1 3 18 0 0
-ExDe keen sleeves magic provenance~ Keen sleeves, item level 55.
-Quality: magic; made for a cleric.
-Found by DaBot on floor 4 of The Echoing Deep (run 100), 2026-12-17; serial 1797531036000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -7850,25 +7372,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name fine hood common~
-ShD  a Fine hood~
-Desc A Fine hood lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine hood common provenance~ a Fine hood, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Echoing Deep (run 100), 2026-12-17; serial 1797531063000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -7896,24 +7399,6 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name frayed gauntlets junk~
-ShD  Frayed gauntlets~
-Desc Frayed gauntlets lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe frayed gauntlets junk provenance~ Frayed gauntlets, item level 55.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of The Echoing Deep (run 100), 2026-12-17; serial 1797531114000.
-~
 End
 
 #O
@@ -7971,49 +7456,6 @@ ExDe ironcinch girdle rare provenance~ Ironcinch, a girdle, item level 55.
 End
 
 #O
-Vnum 39834
-Nest 0
-Name plain amulet common~
-ShD  a Plain amulet~
-Desc A Plain amulet lies here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain amulet common provenance~ a Plain amulet, item level 55.
-Quality: common; made for a necromancer.
-Found by DaBot on floor 4 of The Echoing Deep (run 100), 2026-12-17; serial 1797531168000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -8044,24 +7486,18 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39830
+Vnum 39837
 Nest 0
-Name keen cape oak magic~
-ShD  a Keen cape of the Oak~
-Desc A Keen cape of the Oak lies here.~
-ExtF 64
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
 Wear -1
 Lev  55
-Cost 29744220
+Cost 7436055
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 34 13 0 0
-ExDe keen cape oak magic provenance~ a Keen cape of the Oak, item level 55.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of The Echoing Deep (run 100), 2026-12-17; serial 1797531360000.
-~
+Val  55 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
@@ -8075,30 +7511,21 @@ Repd 0
 End
 
 #O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  55
-Cost 14872110
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 55.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of The Echoing Deep (run 100), 2026-12-17; serial 1797531493000.
-~
-End
-
-#O
 Vnum 39916
 Nest 0
 Wear -1
 Lev  36
 Cost 3857112
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39915
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
 End
