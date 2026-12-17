@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797526148
+LogO 1797526207
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 148542
+Plyd 148601
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 446 1000 54
-MeleeRatio 2105 1000
+SkillDamage 647 1000 54
+MeleeRatio 1991 1000
 Scro 22
 Room 39800
-Dungeon 97 1797526850 20804 695 817
+Dungeon 97 1797526850 20804 717 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 17
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1838 1904 1584 1584 557 557
+HMV  1831 1904 1584 1584 557 557
 NewGold 29
 NewPlat 17969
-NewCopp 2730
+NewCopp 3161
 NewSilv 97
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3538
+AchKills 3542
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 53
-AchCount dungeon-floors 123
+AchCount dungeon-floors 124
 AchCount dungeon-bosses 53
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797526148
+LastOut  1797526207
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,8 +214,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1948
-Exp  180691
+QuestPnts 1970
+Exp  181398
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  54   4   4  19          0          0
-AffD 'bless'  53   4   7  18          0          0
-AffD 'haste'  50  54   3   2    2097152          0
-AffD 'sanctuary'   8  54   0   0        128          0
+AffD 'poison'  54   1   0   0          0          0
+AffD 'bless'  54   3   4  19          0          0
+AffD 'bless'  53   3   7  18          0          0
+AffD 'haste'  50  59   3   2    2097152          0
+AffD 'sanctuary'   7  59   0   0        128          0
 End
 
 #O
@@ -6890,6 +6891,56 @@ ExDe grim sandals magic provenance~ Grim sandals, item level 54.
 Quality: magic; made for a thief.
 Found by DaBot on floor 2 of The Molten Holds (run 97), 2026-12-17; serial 1797526063000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name keen hood magic~
+ShD  a Keen hood~
+Desc A Keen hood lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  19 19 19 19 0
+Affect -1 54 -1 3 18 0 0
+ExDe keen hood magic provenance~ a Keen hood, item level 54.
+Quality: magic; made for a thief.
+Found by DaBot on floor 2 of The Molten Holds (run 97), 2026-12-17; serial 1797526162000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
