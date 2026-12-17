@@ -33528,3 +33528,21 @@
 1797534193	cmd	DaBot	55	40114	dungeon.are	standing	100	0	-	south		A hall of fused stone pillars //   Embers drift past on a hot wind from somewhere deeper.  The stone // underfoot is warm, and in places hot to the touch.	-	+
 1797534195	cmd	DaBot	55	40114	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
 1797534197	cmd	DaBot	55	40114	dungeon.are	standing	100	1	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Vargath the Venomous! [-226] // Your backstab *** DEVASTATES *** Vargath the Venomous! [-66] // Your backstab === OBLITERATES === Vargath the Venomous! [-123]	-	-
+1797534274	got	DaBot	55	40114	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of Vargath the Venomous
+1797534274	got	DaBot	55	40114	dungeon.are	39830	a Battleworn cape	armor	55	14872110	autoloot	corpse of Vargath the Venomous
+1797534274	coin	DaBot	55	40114	dungeon.are	+29740000	loot	autoloot	corpse of Vargath the Venomous	20431299577
+1797534274	coin	DaBot	55	40114	dungeon.are	+2	loot	autoloot	corpse of Vargath the Venomous	20431299579
+1797534274	coin	DaBot	55	40114	dungeon.are	+110	loot	(violence)	corpse of Vargath the Venomous	20431299689
+1797534274	cmd	DaBot	55	40114	dungeon.are	standing	72	0	-	dungeon		The Cinder Halls, floor 4 of 4 at level 55 (4/20 cleared), 104 min left. // Below waits Vulcar the Ashen King: Stoneskin. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797534275	cmd	DaBot	55	40114	dungeon.are	standing	72	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the hellhound! [-246] // Your backstab does UNSPEAKABLE things to the hellhound! [-292] // Your backstab *** DEVASTATES *** the hellhound! [-78]	-	-
+1797534280	coin	DaBot	55	40114	dungeon.are	+2	loot	autoloot	corpse of the hellhound	20431299691
+1797534280	coin	DaBot	55	40114	dungeon.are	+106	loot	(violence)	corpse of the hellhound	20431299797
+1797534281	cmd	DaBot	55	40114	dungeon.are	standing	69	0	-	dungeon		The Cinder Halls, floor 4 of 4 at level 55 (4/20 cleared), 104 min left. // Below waits Vulcar the Ashen King: Stoneskin. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797534281	coin	DaBot	55	40114	dungeon.are	+2	loot	autoloot	corpse of A Lava Horror	20431299799
+1797534281	coin	DaBot	55	40114	dungeon.are	+106	loot	backstab	corpse of A Lava Horror	20431299905
+1797534281	cmd	DaBot	55	40114	dungeon.are	standing	69	1	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Lava Horror! [-306] // Your backstab does UNSPEAKABLE things to A Lava Horror! [-321] // Your backstab does UNSPEAKABLE things to A Lava Horror! [-426]	-	+
+1797534283	refused	DaBot	55	40114	dungeon.are	fighting	69	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797534304	coin	DaBot	55	40114	dungeon.are	+2	loot	autoloot	corpse of a hellhound	20431299907
+1797534304	coin	DaBot	55	40114	dungeon.are	+110	loot	(violence)	corpse of a hellhound	20431300017
+1797534304	cmd	DaBot	55	40114	dungeon.are	standing	70	0	-	dungeon		The Cinder Halls, floor 4 of 4 at level 55 (5/20 cleared), 103 min left. // Below waits Vulcar the Ashen King: Stoneskin. // This run: +0.0 levels (cap 0), 0 experience, 32 quest points.	-	+
+1797534305	cmd	DaBot	55	40107	dungeon.are	standing	70	0	-	north		A ruined forge //   The stink of sulphur hangs heavy here.  Black glass crunches underfoot // where the rock once ran like water.	-	+
