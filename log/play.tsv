@@ -31588,3 +31588,10 @@
 1797473135	cmd	DaBot	37	40161	dungeon.are	standing	98	0	-	east		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
 1797473136	cmd	DaBot	37	40172	dungeon.are	standing	98	0	-	east		A guardroom //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1797473137	cmd	DaBot	37	40172	dungeon.are	standing	98	0	-	kill	foe	The drunk pirate dodges your attack. // Your pound hits The drunk pirate. [-12] // The drunk pirate dodges your attack.	-	-
+1797473179	coin	DaBot	37	40172	dungeon.are	+2	loot	autoloot	corpse of The drunk pirate	12819758601
+1797473179	coin	DaBot	37	40172	dungeon.are	+72	loot	(violence)	corpse of The drunk pirate	12819758673
+1797473179	cmd	DaBot	37	40172	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 36 (12/16 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1820 experience, 0 quest points.	-	+
+1797473180	got	DaBot	37	40172	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797473180	cmd	DaBot	37	40172	dungeon.are	standing	98	0	-	get	key	You get a tarnished vault key.	-	-
+1797473181	cmd	DaBot	37	40170	dungeon.are	standing	98	0	-	south		A rigged corridor //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  Tripwires	-	+
+1797473182	cmd	DaBot	37	40170	dungeon.are	standing	98	0	-	kill	foe	The captain dodges your attack. // Your pound ^^^ DESTROYS ^^^ the captain! [-86] // The captain parries your attack.	-	-
