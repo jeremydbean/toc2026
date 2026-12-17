@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797470087
+LogO 1797470140
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 92630
+Plyd 92683
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  386 640 735 929 389 389
-NewGold 350
-NewPlat 12690
-NewCopp 3557
-NewSilv 36727
+HMV  394 670 739 929 389 389
+NewGold 46
+NewPlat 12704
+NewCopp 99
+NewSilv 50
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -191,13 +191,13 @@ AchCount dungeon-floors 91
 AchCount dungeon-bosses 40
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
-AchCount gems-combined 33
+AchCount gems-combined 35
 AchCount dungeon-hard 6
 AchCount dungeon-bounties 10
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797470087
+LastOut  1797470140
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -243,12 +243,13 @@ Prac 349
 Trai 45
 Tutorial 1 2025279
 TutSchool 1
+Save  -3
 Alig  -1000
-Hit   11
-Dam   13
-ACs 55 55 55 55
+Hit   15
+Dam   18
+ACs 59 59 59 59
 Attr 13 13 13 13 13 9
-AMod 2 10 11 9 12 9
+AMod 1 10 11 9 11 9
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
@@ -317,9 +318,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  25  14   9  26          0          0
-AffD 'sanctuary'   0  52   0   0        128          0
-AffD 'haste'   0  52   3   2    2097152          0
+AffD 'luck'  25  13   9  26          0          0
+AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'haste'   0  51   3   2    2097152          0
 End
 
 #O
@@ -411,7 +412,7 @@ Name ravenedge branani morning star epic~
 ShD  Ravenedge of Branani~
 Desc Ravenedge of Branani lies here.~
 ExtF 192
-Wear -1
+Wear 16
 Lev  29
 Cost 1776192
 Cond 100
@@ -436,17 +437,17 @@ Name starless gauntlets set epic~
 ShD  the Starless gauntlets~
 Desc The Starless gauntlets lie here.~
 ExtF 192
-Wear -1
+Wear 9
 Lev  30
 Cost 2755080
 Cond 100
 Repd 1
 Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
 AffD 'set bonus' 19 -1 0 0 0 0
 Affect -1 30 -1 2 19 0 0
 Affect -1 30 -1 3 19 0 0
 Affect -1 30 -1 2 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 ExDe starless gauntlets set epic provenance~ the Starless gauntlets, item level 30.
 Quality: epic; made for a warrior.
 Found by DaBot on floor 4 of The Unlit Expanse (run 42), 2026-12-16; serial 1797380755001.
@@ -1128,24 +1129,6 @@ Cond 100
 Repd 0
 Val  5 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy armguards common~
-ShD  Sturdy armguards~
-Desc Sturdy armguards lie here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe sturdy armguards common provenance~ Sturdy armguards, item level 5.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of The Unlit Expanse (run 76), 2026-12-16; serial 1797459150000.
-~
 End
 
 #O
@@ -2167,24 +2150,6 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name plain dagger common~
-ShD  a Plain dagger~
-Desc A Plain dagger lies here.~
-Wear -1
-Lev  18
-Cost 91872
-Cond 100
-Repd 0
-Val  2 2 12 2 0
-ExDe plain dagger common provenance~ a Plain dagger, item level 18.
-Quality: common; made for a thief.
-Found by DaBot on floor 3 of Halls of the Iron Oath (run 79), 2026-12-16; serial 1797464109000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2258,7 +2223,7 @@ Name grim armband magic~
 ShD  a Grim armband~
 Desc A Grim armband lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  20
 Cost 408320
 Cond 100
@@ -2554,16 +2519,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2721,16 +2676,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39931
 Nest 0
 Wear -1
@@ -2738,42 +2683,6 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39831
-Nest 0
-Name battleworn girdle junk~
-ShD  a Battleworn girdle~
-Desc A Battleworn girdle lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe battleworn girdle junk provenance~ a Battleworn girdle, item level 26.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468022000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name moth-eaten jerkin junk~
-ShD  a Moth-eaten jerkin~
-Desc A Moth-eaten jerkin lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe moth-eaten jerkin junk provenance~ a Moth-eaten jerkin, item level 26.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468034000.
-~
 End
 
 #O
@@ -2787,77 +2696,12 @@ Repd 0
 End
 
 #O
-Vnum 39824
+Vnum 29901
 Nest 0
-Name fine hood common~
-ShD  a Fine hood~
-Desc A Fine hood lies here.~
 Wear -1
-Lev  27
-Cost 275616
-Cond 100
+Cost 10000
+Cond 75
 Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine hood common provenance~ a Fine hood, item level 27.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468166000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain sandals common~
-ShD  Plain sandals~
-Desc Plain sandals lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain sandals common provenance~ Plain sandals, item level 27.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468268000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name moth-eaten dirk junk~
-ShD  a Moth-eaten dirk~
-Desc A Moth-eaten dirk lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  2 3 5 2 0
-ExDe moth-eaten dirk junk provenance~ a Moth-eaten dirk, item level 27.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468313000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sturdy cloak common~
-ShD  a Sturdy cloak~
-Desc A Sturdy cloak lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy cloak common provenance~ a Sturdy cloak, item level 27.
-Quality: common; made for a mage.
-Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468322000.
-~
 End
 
 #O
@@ -2870,116 +2714,12 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name sound knife common~
-ShD  a Sound knife~
-Desc A Sound knife lies here.~
-Wear 16
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  2 3 8 2 0
-ExDe sound knife common provenance~ a Sound knife, item level 27.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468343000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name frayed sash junk~
-ShD  a Frayed sash~
-Desc A Frayed sash lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed sash junk provenance~ a Frayed sash, item level 26.
-Quality: junk; made for a thief.
-Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797467999000.
-~
-End
-
-#O
 Vnum 29901
 Nest 0
 Wear -1
 Cost 10000
 Cond 75
 Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name armband boar magic~
-ShD  an armband of the Boar~
-Desc An armband of the Boar lies here.~
-ExtF 64
-Wear 14
-Lev  27
-Cost 551232
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 27 -1 1 5 0 0
-Affect -1 27 -1 1 1 0 0
-ExDe armband boar magic provenance~ an armband of the Boar, item level 27.
-Quality: magic; made for a thief.
-Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468394000.
-~
-End
-
-#O
-Vnum 29901
-Nest 0
-Wear -1
-Cost 10000
-Cond 75
-Repd 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sound legguards common~
-ShD  Sound legguards~
-Desc Sound legguards lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound legguards common provenance~ Sound legguards, item level 27.
-Quality: common; made for a thief.
-Found by DaBot on floor 1 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468523000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sturdy bracer common~
-ShD  a Sturdy bracer~
-Desc A Sturdy bracer lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy bracer common provenance~ a Sturdy bracer, item level 27.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468539000.
-~
 End
 
 #O
@@ -3256,43 +2996,6 @@ Wear -1
 Cost 0
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sound knife common~
-ShD  a Sound knife~
-Desc A Sound knife lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  2 3 8 2 0
-ExDe sound knife common provenance~ a Sound knife, item level 28.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468749000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name fine robe common~
-ShD  a Fine robe~
-Desc A Fine robe lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine robe common provenance~ a Fine robe, item level 28.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468776000.
-~
 End
 
 #O
@@ -3342,43 +3045,6 @@ Lev  12
 Cost 183744
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy hauberk common~
-ShD  a Sturdy hauberk~
-Desc A Sturdy hauberk lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy hauberk common provenance~ a Sturdy hauberk, item level 27.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468525000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sturdy tower shield common~
-ShD  a Sturdy tower shield~
-Desc A Sturdy tower shield lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sturdy tower shield common provenance~ a Sturdy tower shield, item level 28.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468896000.
-~
 End
 
 #O
@@ -3697,41 +3363,13 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name fine breastplate common~
-ShD  a Fine breastplate~
-Desc A Fine breastplate lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine breastplate common provenance~ a Fine breastplate, item level 27.
-Quality: common; made for a thief.
-Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797468525003.
-~
-End
-
-#O
-Vnum 39912
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39827
 Nest 0
 Name ashgrasp gauntlets rare~
 ShD  Ashgrasp gauntlets~
 Desc Ashgrasp gauntlets lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  28
 Cost 1143296
 Cond 100
@@ -3745,43 +3383,6 @@ Affect -1 28 -1 2 2 0 0
 ExDe ashgrasp gauntlets rare provenance~ Ashgrasp gauntlets, item level 28.
 Quality: rare; made for a thief.
 Found by DaBot on floor 2 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469337000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sound sash common~
-ShD  a Sound sash~
-Desc A Sound sash lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound sash common provenance~ a Sound sash, item level 28.
-Quality: common; made for a necromancer.
-Found by DaBot on floor 3 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469376000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name frayed buckler junk~
-ShD  a Frayed buckler~
-Desc A Frayed buckler lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe frayed buckler junk provenance~ a Frayed buckler, item level 28.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469382000.
 ~
 End
 
@@ -3816,26 +3417,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name bracer magic~
-ShD  a bracer~
-Desc A bracer lies here.~
-ExtF 64
-Wear -1
-Lev  29
-Cost 592064
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe bracer magic provenance~ a bracer, item level 29.
-Quality: magic; made for a thief.
-Found by DaBot on floor 3 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469415000.
-~
-End
-
-#O
 Vnum 39824
 Nest 0
 Name wrathcrown helm rare~
@@ -3858,24 +3439,6 @@ ExDe wrathcrown helm rare provenance~ Wrathcrown, a helm, item level 29.
 End
 
 #O
-Vnum 39828
-Nest 0
-Name battleworn sleeves junk~
-ShD  Battleworn sleeves~
-Desc Battleworn sleeves lie here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn sleeves junk provenance~ Battleworn sleeves, item level 29.
-Quality: junk; made for a mage.
-Found by DaBot on floor 3 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469497000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3888,70 +3451,6 @@ Cond 100
 Repd 0
 Val  29 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rusted pendant junk~
-ShD  a Rusted pendant~
-Desc A Rusted pendant lies here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted pendant junk provenance~ a Rusted pendant, item level 29.
-Quality: junk; made for a thief.
-Found by DaBot on floor 3 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469623000.
-~
-End
-
-#O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sturdy shield common~
-ShD  a Sturdy shield~
-Desc A Sturdy shield lies here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy shield common provenance~ a Sturdy shield, item level 29.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469656000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name rusted sleeves junk~
-ShD  Rusted sleeves~
-Desc Rusted sleeves lie here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe rusted sleeves junk provenance~ Rusted sleeves, item level 29.
-Quality: junk; made for a thief.
-Found by DaBot on floor 4 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469674000.
-~
 End
 
 #O
@@ -3974,26 +3473,6 @@ Repd 0
 End
 
 #O
-Vnum 39831
-Nest 0
-Name warding girdle magic~
-ShD  a Warding girdle~
-Desc A Warding girdle lies here.~
-ExtF 64
-Wear -1
-Lev  29
-Cost 592064
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 29 -1 -6 17 0 0
-ExDe warding girdle magic provenance~ a Warding girdle, item level 29.
-Quality: magic; made for a thief.
-Found by DaBot on floor 4 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469624000.
-~
-End
-
-#O
 Vnum 39828
 Nest 0
 Name sleeves hawk magic~
@@ -4006,41 +3485,12 @@ Cost 592064
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 23 -1 1 2 0 0
 Affect -1 29 -1 1 18 0 0
 ExDe sleeves hawk magic provenance~ sleeves of the Hawk, item level 29.
 Quality: magic; made for a thief.
 Found by DaBot on floor 4 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797469893000.
 ~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gauntlets common~
-ShD  Sturdy gauntlets~
-Desc Sturdy gauntlets lie here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 30.
-Quality: common; made for a thief.
-Found by DaBot on floor 4 of Rootdeep Caverns (run 82), 2026-12-17; serial 1797470073000.
-~
-End
-
-#O
-Vnum 39912
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
 End
 
 #STASH
