@@ -31731,3 +31731,12 @@
 1797473766	cmd	DaBot	38	40226	dungeon.are	standing	100	0	-	west		A cramped holding cell //   Rusty manacles hang from a ring in the wall above a pile of straw. // Somewhere a dog barks, and somebody curses it into silence.	-	+
 1797473767	cmd	DaBot	38	40226	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
 1797473769	cmd	DaBot	38	40226	dungeon.are	standing	100	0	-	backstab	foe	Your backstab hits a champion sleepy pirate. [-10] // Your backstab *** DEVASTATES *** a champion sleepy pirate! [-68] // Your backstab ^^^ DESTROYS ^^^ a champion sleepy pirate! [-118]	-	-
+1797473815	got	DaBot	38	40226	dungeon.are	39902	a cut ruby	treasure	12	183744	autoloot	corpse of a champion sleepy pirate
+1797473815	got	DaBot	38	40226	dungeon.are	39830	a cape of Draga	armor	38	1163256	autoloot	corpse of a champion sleepy pirate
+1797473815	got	DaBot	38	40226	dungeon.are	39965	a perfect diamond	treasure	30	2755080	autoloot	corpse of a champion sleepy pirate
+1797473815	coin	DaBot	38	40226	dungeon.are	+2	loot	autoloot	corpse of a champion sleepy pirate	12837223912
+1797473815	coin	DaBot	38	40226	dungeon.are	+72	loot	(violence)	corpse of a champion sleepy pirate	12837223984
+1797473816	cmd	DaBot	38	40226	dungeon.are	standing	99	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 38 (4/17 cleared), 104 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797473816	cmd	DaBot	38	40226	dungeon.are	standing	99	0	-	wear	'cape draga'	You stop using a Warding mantle. // You wear a cape of Draga about your body.	-	-
+1797473816	cmd	DaBot	38	40226	dungeon.are	standing	99	0	-	wear	'cape draga'	You do not have that item.	-	-
+1797473817	cmd	DaBot	38	40226	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The bucaneer! [-105] // Your backstab ^^^ DESTROYS ^^^ The bucaneer! [-100] // Your backstab misses The bucaneer. [-0]	-	-
