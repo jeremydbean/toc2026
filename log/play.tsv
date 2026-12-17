@@ -35916,3 +35916,11 @@
 1797540568	cmd	DaBot	55	40245	dungeon.are	standing	100	0	-	north		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
 1797540570	cmd	DaBot	55	40244	dungeon.are	standing	100	0	-	south		A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
 1797540571	cmd	DaBot	55	40244	dungeon.are	standing	100	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
+1797540573	cmd	DaBot	55	40245	dungeon.are	standing	100	0	-	north		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1797540574	cmd	DaBot	55	40245	dungeon.are	standing	100	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
+1797540576	cmd	DaBot	55	40245	dungeon.are	standing	100	1	-	backstab	foe	Your backstab misses the lost soul. [-0] // Your backstab does UNSPEAKABLE things to the lost soul! [-291] // Your backstab <<< ERADICATES >>> the lost soul! [-164]	-	-
+1797540592	coin	DaBot	55	40245	dungeon.are	+14870000	loot	autoloot	corpse of the lost soul	22671895226
+1797540592	coin	DaBot	55	40245	dungeon.are	+2	loot	autoloot	corpse of the lost soul	22671895228
+1797540592	coin	DaBot	55	40245	dungeon.are	+104	loot	(violence)	corpse of the lost soul	22671895332
+1797540593	cmd	DaBot	55	40245	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 55 (23/27 cleared), 103 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797540594	cmd	DaBot	55	40245	dungeon.are	standing	100	0	-	kill	foe	Your stab <<< ERADICATES >>> The Guardian! [-154] // Your stab <<< ERADICATES >>> The Guardian! [-190] // Your stab === OBLITERATES === The Guardian! [-131]	-	+
