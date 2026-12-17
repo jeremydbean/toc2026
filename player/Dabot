@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797524728
+LogO 1797524790
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 147122
+Plyd 147184
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 847 1000 54
-MeleeRatio 2006 1000
+SkillDamage 679 1000 54
+MeleeRatio 2147 1000
 Scro 22
 Room 39800
 Dungeon 96 1797524863 20804 620 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1905 1905 1584 1584 557 557
+HMV  1895 1905 1584 1584 557 557
 NewGold 43883
 NewPlat 16899
-NewCopp 5312
+NewCopp 5734
 NewSilv 18
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3473
+AchKills 3477
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797524728
+LastOut  1797524790
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1873
-Exp  172503
+Exp  172931
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  47  29  -6  24          0          0
-AffD 'bless'  47  29   6  18          0          0
-AffD 'haste'  47  57   3   2    2097152          0
-AffD 'sanctuary'  11  57   0   0        128          0
+AffD 'bless'  47  28  -6  24          0          0
+AffD 'bless'  47  28   6  18          0          0
+AffD 'haste'  47  56   3   2    2097152          0
+AffD 'sanctuary'  11  56   0   0        128          0
 End
 
 #O
@@ -6857,6 +6857,25 @@ Affect -1 54 -1 3 18 0 0
 ExDe keen circlet hawk magic provenance~ a Keen circlet of the Hawk, item level 54.
 Quality: magic; made for a thief.
 Found by DaBot on floor 3 of The Flooded Deep (run 96), 2026-12-17; serial 1797524553000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name plain helm common~
+ShD  a Plain helm~
+Desc A Plain helm lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  19 19 19 19 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain helm common provenance~ a Plain helm, item level 54.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Flooded Deep (run 96), 2026-12-17; serial 1797524753000.
 ~
 End
 
