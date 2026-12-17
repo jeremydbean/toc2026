@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797474627
+LogO 1797474684
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 97170
+Plyd 97227
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,8 +75,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 205 499 40
-MeleeRatio 1455 499
+SkillDamage 278 501 40
+MeleeRatio 1603 501
 Scro 22
 Room 39800
 Dungeon 86 1797475695 20803 1600 817
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1495 1595 140 1206 459 459
-NewGold 148
-NewPlat 12870
-NewCopp 477
-NewSilv 143
+HMV  1583 1595 143 1206 459 459
+NewGold 238
+NewPlat 12872
+NewCopp 675
+NewSilv 224
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2870
+AchKills 2872
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797474627
+LastOut  1797474684
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -210,7 +210,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4691
-Exp  93652
+Exp  93925
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -319,11 +319,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  40   9   4  19          0          0
-AffD 'giant strength'  40   9   3   1          0          0
-AffD 'haste'  35  57   2   2    2097152          0
-AffD 'luck'  31   3   9  26          0          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'giant strength'  39   8   4  19          0          0
+AffD 'giant strength'  39   8   3   1          0          0
+AffD 'haste'  35  56   2   2    2097152          0
+AffD 'luck'  31   2   9  26          0          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -4502,6 +4502,34 @@ Lev  12
 Cost 183744
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name plain bracer common~
+ShD  a Plain bracer~
+Desc A Plain bracer lies here.~
+Wear -1
+Lev  40
+Cost 612240
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain bracer common provenance~ a Plain bracer, item level 40.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of Halls of the Iron Oath (run 86), 2026-12-17; serial 1797474647000.
+~
 End
 
 #STASH
