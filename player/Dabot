@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797540630
+LogO 1797540682
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 162806
+Plyd 162858
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 462 1000 55
-MeleeRatio 1975 1000
+SkillDamage 416 1000 55
+MeleeRatio 1907 1000
 Scro 22
 Room 39800
 Dungeon 106 1797540752 20804 1531 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1900 1900 1607 1612 564 564
-NewGold 46162
+HMV  1761 1900 1610 1612 564 564
+NewGold 47649
 NewPlat 22240
-NewCopp 5844
+NewCopp 5952
 NewSilv 97
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4054
+AchKills 4055
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797540630
+LastOut  1797540682
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   0  52   0   0        128          0
-AffD 'haste'  15  52   3   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'haste'  15  51   3   2    2097152          0
 End
 
 #O
@@ -9475,6 +9475,24 @@ Val  13 13 13 13 0
 ExDe fine amulet common provenance~ a Fine amulet, item level 55.
 Quality: common; made for a thief.
 Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540626000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name plain armband common~
+ShD  a Plain armband~
+Desc A Plain armband lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe plain armband common provenance~ a Plain armband, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540641000.
 ~
 End
 
