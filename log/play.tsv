@@ -34035,3 +34035,27 @@
 1797480312	cmd	DaBot	50	40071	dungeon.are	standing	92	0	-	east		A corridor that goes on too long //   Light bends around the corners of the room and pools on the ceiling.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
 1797480313	cmd	DaBot	50	40072	dungeon.are	standing	92	0	-	south		A hall of upside-down pillars //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.	-	+
 1797480315	cmd	DaBot	50	40072	dungeon.are	standing	92	0	-	kill	foe	Your stab hits A Night Gaunt. [-12] // Your stab *** DEVASTATES *** A Night Gaunt! [-78] // A Night Gaunt dodges your attack.	-	+
+1797480347	got	DaBot	50	40072	dungeon.are	39823	a Rusted breastplate	armor	50	13520100	autoloot	corpse of A Night Gaunt
+1797480347	coin	DaBot	50	40072	dungeon.are	+67000000	loot	autoloot	corpse of A Night Gaunt	13456342125
+1797480347	coin	DaBot	50	40072	dungeon.are	+500	loot	autoloot	corpse of A Night Gaunt	13456342625
+1797480347	coin	DaBot	50	40072	dungeon.are	+2	loot	autoloot	corpse of A Night Gaunt	13456342627
+1797480347	coin	DaBot	50	40072	dungeon.are	+600000	loot	autoloot	corpse of A Night Gaunt	13456942627
+1797480347	coin	DaBot	50	40072	dungeon.are	+100	loot	(violence)	corpse of A Night Gaunt	13456942727
+1797480347	cmd	DaBot	50	40072	dungeon.are	standing	94	0	-	dungeon		The Rift Below, floor 3 of 4 at level 50 (11/17 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 76 quest points.	-	+
+1797480348	cmd	DaBot	50	40079	dungeon.are	standing	94	0	-	south		A hall of upside-down pillars //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797480349	cmd	DaBot	50	40079	dungeon.are	standing	94	0	-	kill	foe	Your stab MUTILATES A Night Gaunt! [-38] // Your stab *** DEVASTATES *** A Night Gaunt! [-72] // A Night Gaunt dodges your attack.	-	-
+1797480362	got	DaBot	50	40079	dungeon.are	39834	a Battleworn pendant	armor	50	13520100	autoloot	corpse of A Night Gaunt
+1797480362	got	DaBot	50	40079	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Night Gaunt
+1797480362	coin	DaBot	50	40079	dungeon.are	+9300	loot	autoloot	corpse of A Night Gaunt	13456952027
+1797480362	coin	DaBot	50	40079	dungeon.are	+84	loot	autoloot	corpse of A Night Gaunt	13456952111
+1797480362	coin	DaBot	50	40079	dungeon.are	+710000	loot	autoloot	corpse of A Night Gaunt	13457662111
+1797480362	coin	DaBot	50	40079	dungeon.are	+94	loot	(violence)	corpse of A Night Gaunt	13457662205
+1797480362	cmd	DaBot	50	40079	dungeon.are	standing	97	0	-	dungeon		The Rift Below, floor 3 of 4 at level 50 (12/17 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 76 quest points.	-	+
+1797480363	cmd	DaBot	50	40079	dungeon.are	standing	97	0	-	unlock	east	*Click*	-	-
+1797480363	cmd	DaBot	50	40079	dungeon.are	standing	97	0	-	open	east	Ok.	-	-
+1797480363	cmd	DaBot	50	40080	dungeon.are	standing	97	0	-	east		A sealed starvault //   The stone underfoot is cold and smooth, and holds no reflection.  The air // tastes of metal and of nothing, both at once.  An iron-bound chest hangs	-	+
+1797480365	cmd	DaBot	50	40080	dungeon.are	standing	97	0	-	unlock	chest	*Click*	-	-
+1797480365	cmd	DaBot	50	40080	dungeon.are	standing	97	0	-	open	chest	Ok.	-	-
+1797480365	got	DaBot	50	40080	dungeon.are	39825	Cracked leggings	armor	50	13520100	get	an iron-bound chest
+1797480365	coin	DaBot	50	40080	dungeon.are	+40560000	loot	get	an iron-bound chest	13498222205
+1797480365	cmd	DaBot	50	40080	dungeon.are	standing	97	0	-	get	all chest	You get Cracked leggings from an iron-bound chest. // Not an upgrade: -1% damage per round over Nightmarch greaves. // You get 4056 gold coins from an iron-bound chest.	-	-
