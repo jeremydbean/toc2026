@@ -30748,3 +30748,27 @@
 1797524802	cmd	DaBot	54	40087	dungeon.are	standing	97	0	-	south		A forgotten shrine //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.  A shrine of pale stone glows	-	+
 1797524804	cmd	DaBot	54	40087	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
 1797524805	cmd	DaBot	54	40087	dungeon.are	standing	97	0	-	kill	foe	A giant crab parries your attack. // A giant crab parries your attack. // Your slash >>> ANNIHILATES <<< a giant crab! [-214]	-	+
+1797524825	got	DaBot	54	40087	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a giant crab
+1797524825	coin	DaBot	54	40087	dungeon.are	+2	loot	autoloot	corpse of a giant crab	17337837642
+1797524825	coin	DaBot	54	40087	dungeon.are	+108	loot	(violence)	corpse of a giant crab	17337837750
+1797524826	cmd	DaBot	54	40087	dungeon.are	standing	96	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 54 (17/21 cleared), 101 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 6682 experience, 38 quest points.	-	+
+1797524827	item	DaBot	54	40087	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797524827	cmd	DaBot	54	40087	dungeon.are	standing	96	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 121 silver coins!	-	-
+1797524828	cmd	DaBot	54	40081	dungeon.are	standing	96	0	-	north		A barnacled stair landing //   The walls are crusted with barnacles and pale coral.  The floor is slick // with green slime.	-	+
+1797524829	cmd	DaBot	54	40075	dungeon.are	standing	96	0	-	east		A flooded passage //   The air is damp and heavy, and every sound echoes.  The walls are crusted // with barnacles and pale coral.	-	+
+1797524830	cmd	DaBot	54	40070	dungeon.are	standing	96	0	-	south		A temple hall knee-deep in water //   Cold water swirls about your knees, smelling of salt and rot.  Somewhere // the tide booms against stone, far off and deep.	-	+
+1797524832	cmd	DaBot	54	40067	dungeon.are	standing	96	0	-	south		A narrow water tunnel //   The air is damp and heavy, and every sound echoes.  A tide line runs // along the wall well above your head.	-	+
+1797524833	cmd	DaBot	54	40071	dungeon.are	standing	96	0	-	south		A tidal cistern //   A broken statue lies on its side, half sunk in silt.  The water here is // very still and very black.	-	+
+1797524834	cmd	DaBot	54	40067	dungeon.are	standing	96	0	-	north		A narrow water tunnel //   The air is damp and heavy, and every sound echoes.  A tide line runs // along the wall well above your head.	-	+
+1797524835	cmd	DaBot	54	40067	dungeon.are	standing	96	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797524837	cmd	DaBot	54	40071	dungeon.are	standing	96	0	-	south		A tidal cistern //   A broken statue lies on its side, half sunk in silt.  The water here is // very still and very black.	-	+
+1797524839	cmd	DaBot	54	40071	dungeon.are	standing	96	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797524840	got	DaBot	54	40071	dungeon.are	39834	an amulet of Valhalla	armor	54	29203416	autoloot	corpse of the Drowned Choirmaster
+1797524840	coin	DaBot	54	40071	dungeon.are	+1	loot	autoloot	corpse of the Drowned Choirmaster	17337849851
+1797524840	coin	DaBot	54	40071	dungeon.are	+108	loot	backstab	corpse of the Drowned Choirmaster	17337849959
+1797524840	cmd	DaBot	54	40071	dungeon.are	standing	96	2	-	backstab	foe	Your vicious attack has pieced a vital organ, killing the Drowned Choirmaster instantly!  *FATALITY* // You receive 317 experience points. // Found for you: an amulet of Valhalla.	-	+
+1797524852	coin	DaBot	54	40071	dungeon.are	+2	loot	autoloot	corpse of a giant crab	17337849961
+1797524852	coin	DaBot	54	40071	dungeon.are	+108	loot	(violence)	corpse of a giant crab	17337850069
+1797524853	cmd	DaBot	54	40071	dungeon.are	standing	98	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 54 (18/21 cleared), 101 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 7131 experience, 38 quest points.	-	+
+1797524854	cmd	DaBot	54	40076	dungeon.are	standing	98	0	-	south		A coral-crusted gallery //   A broken statue lies on its side, half sunk in silt.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797524855	cmd	DaBot	54	40076	dungeon.are	standing	98	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the undead captain! [-294] // Your backstab >>> ANNIHILATES <<< the undead captain! [-250] // Your backstab does UNSPEAKABLE things to the undead captain! [-315]	-	-
