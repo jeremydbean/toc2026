@@ -35866,3 +35866,23 @@
 1797540439	cmd	DaBot	55	40239	dungeon.are	standing	99	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 55 (17/27 cleared), 106 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797540439	cmd	DaBot	55	40240	dungeon.are	standing	99	0	-	south		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
 1797540441	cmd	DaBot	55	40240	dungeon.are	standing	99	1	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A towering, black scaled demon! [-90] // A towering, black scaled demon parries your attack. // Your stab <<< ERADICATES >>> A towering, black scaled demon! [-169]	-	-
+1797540466	got	DaBot	55	40240	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of A towering, black scaled demon
+1797540466	coin	DaBot	55	40240	dungeon.are	+14870000	loot	autoloot	corpse of A towering, black scaled demon	22552934672
+1797540466	coin	DaBot	55	40240	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	22552934674
+1797540466	coin	DaBot	55	40240	dungeon.are	+110	loot	(violence)	corpse of A towering, black scaled demon	22552934784
+1797540467	cmd	DaBot	55	40240	dungeon.are	standing	99	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 55 (18/27 cleared), 105 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797540468	cmd	DaBot	55	40240	dungeon.are	standing	99	0	-	unlock	west	*Click*	-	-
+1797540468	cmd	DaBot	55	40240	dungeon.are	standing	99	0	-	open	west	Ok.	-	-
+1797540468	cmd	DaBot	55	40241	dungeon.are	standing	99	0	-	west		A sealed starvault //   The stone underfoot is cold and smooth, and holds no reflection.  Beyond // the edge of the floor there is nothing at all, not even darkness.  An	-	+
+1797540469	cmd	DaBot	55	40241	dungeon.are	standing	99	0	-	unlock	chest	*Click*	-	-
+1797540470	cmd	DaBot	55	40241	dungeon.are	standing	99	0	-	open	chest	Ok.	-	-
+1797540470	got	DaBot	55	40241	dungeon.are	39830	the Starless cloak	armor	55	89232660	get	an iron-bound chest
+1797540470	coin	DaBot	55	40241	dungeon.are	+44610000	loot	get	an iron-bound chest	22597544784
+1797540470	cmd	DaBot	55	40241	dungeon.are	standing	99	0	-	get	all chest	You get the Starless cloak from an iron-bound chest. // The Starless cloak binds itself to you. // Not an upgrade: -2% damage per round over a cape of Draga (+1 hidden).	-	+
+1797540471	cmd	DaBot	55	40241	dungeon.are	standing	99	0	-	recite	sight 'starless cloak'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 dexterity. // the Starless cloak	-	+
+1797540479	cmd	DaBot	55	40241	dungeon.are	standing	99	0	-	compare	'starless cloak'	A) the Starless cloak -- Epic, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797540479	cmd	DaBot	55	40240	dungeon.are	standing	99	0	-	east		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1797540480	cmd	DaBot	55	40239	dungeon.are	standing	99	0	-	north		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Shards of rock // hang in the air, turning slowly, never falling.	-	+
+1797540481	cmd	DaBot	55	40238	dungeon.are	standing	99	0	-	west		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Gravity leans a little to one side, then rights itself.	-	+
+1797540483	cmd	DaBot	55	40237	dungeon.are	standing	99	0	-	north		A spiral of hanging stones //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797540484	cmd	DaBot	55	40237	dungeon.are	standing	99	0	-	kill	foe	Your stab DISMEMBERS The Demi-Lich! [-46] // Your stab <<< ERADICATES >>> The Demi-Lich! [-155] // Your stab ^^^ DESTROYS ^^^ The Demi-Lich! [-86]	-	-
