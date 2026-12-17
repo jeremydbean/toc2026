@@ -58816,3 +58816,12 @@
 1797518063	cmd	DaBot	52	40103	dungeon.are	standing	65	0	-	north		A cramped burial cell //   Candle stubs line a ledge, every one burned to the stone.  Names were // carved over the niches once; the damp has taken most of them.	-	+
 1797518065	cmd	DaBot	52	40103	dungeon.are	standing	65	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
 1797518067	cmd	DaBot	52	40104	dungeon.are	standing	65	0	-	south		A row of empty niches //   A lid lies broken beside an open coffin, and the coffin is empty.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797518083	got	DaBot	52	40104	dungeon.are	39827	Grim gauntlets of the Bear	armor	52	28121808	autoloot	corpse of A Death Knight
+1797518083	coin	DaBot	52	40104	dungeon.are	+2	loot	autoloot	corpse of A Death Knight	15162898577
+1797518083	coin	DaBot	52	40104	dungeon.are	+100	loot	(violence)	corpse of A Death Knight	15162898677
+1797518083	cmd	DaBot	52	40104	dungeon.are	standing	66	0	-	dungeon		Sunken Crypt, floor 4 of 4 at level 52 (15/20 cleared), 91 min left. // Below waits Vessiane the Last Mourner: Vampiric. // This run: +0.4 levels (cap 0), 6648 experience, 65 quest points.	-	+
+1797518084	cmd	DaBot	52	40104	dungeon.are	standing	66	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a champion Death Knight! [-169] // Your backstab >>> ANNIHILATES <<< a champion Death Knight! [-219] // Your backstab does UNSPEAKABLE things to a champion Death Knight! [-254]	-	-
+1797518104	coin	DaBot	52	40104	dungeon.are	+2	loot	autoloot	corpse of a champion Death Knight	15162898679
+1797518104	coin	DaBot	52	40104	dungeon.are	+100	loot	(violence)	corpse of a champion Death Knight	15162898779
+1797518104	cmd	DaBot	52	40104	dungeon.are	standing	67	0	-	dungeon		Sunken Crypt, floor 4 of 4 at level 52 (16/20 cleared), 90 min left. // Below waits Vessiane the Last Mourner: Vampiric. // This run: +0.4 levels (cap 0), 6748 experience, 65 quest points.	-	+
+1797518105	cmd	DaBot	52	40105	dungeon.are	standing	67	0	-	south		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty. // Something has gnawed the edges of the burial shelves.	-	+
