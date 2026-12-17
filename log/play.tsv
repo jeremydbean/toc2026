@@ -59615,3 +59615,26 @@
 1797468590	cmd	DaBot	28	40038	dungeon.are	standing	76	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
 1797468591	cmd	DaBot	28	40040	dungeon.are	standing	76	0	-	north		A cave of dripping stone //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
 1797468592	cmd	DaBot	28	40040	dungeon.are	standing	76	0	-	backstab	foe	Your backstab scratches The cave fisher. [-2] // Your backstab wounds The cave fisher. [-18] // Your backstab misses The cave fisher. [-0]	-	-
+1797468620	coin	DaBot	28	40040	dungeon.are	+2	loot	autoloot	corpse of The cave fisher	12683281426
+1797468620	coin	DaBot	28	40040	dungeon.are	+46	loot	(violence)	corpse of The cave fisher	12683281472
+1797468620	cmd	DaBot	28	40040	dungeon.are	standing	76	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (5/20 cleared), 110 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468621	cmd	DaBot	28	40041	dungeon.are	standing	76	0	-	east		A den strewn with gnawed bones //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797468622	cmd	DaBot	28	40041	dungeon.are	standing	76	0	-	backstab	foe	Your backstab scratches a green troll. [-4] // Your backstab *** DEVASTATES *** a green troll! [-62] // Your backstab *** DEMOLISHES *** a green troll! [-59]	-	-
+1797468638	got	DaBot	28	40041	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of a green troll
+1797468638	coin	DaBot	28	40041	dungeon.are	+2	loot	autoloot	corpse of a green troll	12683281474
+1797468638	coin	DaBot	28	40041	dungeon.are	+46	loot	(violence)	corpse of a green troll	12683281520
+1797468638	cmd	DaBot	28	40041	dungeon.are	standing	77	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (6/20 cleared), 110 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468639	cmd	DaBot	28	40040	dungeon.are	standing	77	0	-	west		A cave of dripping stone //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797468640	cmd	DaBot	28	40053	dungeon.are	standing	77	0	-	north		A muddy stream bank //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1797468641	cmd	DaBot	28	40044	dungeon.are	standing	77	0	-	west		A den strewn with gnawed bones //   Somewhere water runs, loud in the dark and never seen.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797468643	cmd	DaBot	28	40044	dungeon.are	standing	77	0	-	backstab	foe	Your backstab maims The giant rock snake! [-34] // Your backstab *** DEVASTATES *** The giant rock snake! [-64] // Your backstab devastates The giant rock snake! [-31]	-	-
+1797468656	got	DaBot	28	40044	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The giant rock snake
+1797468656	coin	DaBot	28	40044	dungeon.are	+2	loot	autoloot	corpse of The giant rock snake	12683281522
+1797468656	coin	DaBot	28	40044	dungeon.are	+46	loot	(violence)	corpse of The giant rock snake	12683281568
+1797468656	cmd	DaBot	28	40044	dungeon.are	standing	76	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 27 (7/20 cleared), 110 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797468657	cmd	DaBot	28	40037	dungeon.are	standing	76	0	-	south		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1797468658	coin	DaBot	28	40037	dungeon.are	+2	loot	autoloot	corpse of A swamp troll	12683281570
+1797468658	coin	DaBot	28	40037	dungeon.are	+46	loot	backstab	corpse of A swamp troll	12683281616
+1797468658	cmd	DaBot	28	40037	dungeon.are	standing	76	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing A swamp troll instantly!  *FATALITY* // You receive 100 experience points. // A swamp troll spills its guts all over the floor.	-	+
+1797468661	cmd	DaBot	28	40034	dungeon.are	standing	76	0	-	south		A den strewn with gnawed bones //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797468662	cmd	DaBot	28	40034	dungeon.are	standing	76	0	-	kill	foe	Your stab injures the monstrous snake. [-15] // Your stab scratches the monstrous snake. [-3] // The monstrous snake dodges your attack.	-	-
