@@ -35694,3 +35694,19 @@
 1797540020	item	DaBot	55	40199	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797540020	item	DaBot	55	40199	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797540020	item	DaBot	55	40199	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797540028	coin	DaBot	55	40199	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	22285272075
+1797540028	coin	DaBot	55	40199	dungeon.are	+110	loot	(violence)	corpse of A Black Guardian	22285272185
+1797540028	cmd	DaBot	55	40199	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 55 (6/17 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797540029	cmd	DaBot	55	40200	dungeon.are	standing	100	0	-	north		A floating causeway of black stone //   Faint, dying stars drift past far below, too slow to watch.  Sound comes // a moment late, as if the air must think about carrying it.	-	+
+1797540030	cmd	DaBot	55	40200	dungeon.are	standing	100	1	-	backstab	foe	Your backstab <<< ERADICATES >>> A towering, black scaled demon! [-172] // Your backstab does UNSPEAKABLE things to A towering, black scaled demon! [-292] // Your backstab does UNSPEAKABLE things to A towering, black scaled demon! [-330]	-	-
+1797540046	got	DaBot	55	40200	dungeon.are	39824	a Moth-eaten helm	armor	55	14872110	autoloot	corpse of A towering, black scaled demon
+1797540046	coin	DaBot	55	40200	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	22285272187
+1797540046	coin	DaBot	55	40200	dungeon.are	+104	loot	(violence)	corpse of A towering, black scaled demon	22285272291
+1797540046	cmd	DaBot	55	40200	dungeon.are	standing	99	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 55 (7/17 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797540047	cmd	DaBot	55	40205	dungeon.are	standing	99	0	-	north		A chamber of silent bells //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797540048	cmd	DaBot	55	40205	dungeon.are	standing	99	0	-	kill	foe	Your stab === OBLITERATES === The Demi-Lich! [-147] // The Demi-Lich parries your attack. // Your stab <<< ERADICATES >>> The Demi-Lich! [-192]	-	+
+1797540061	coin	DaBot	55	40205	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	22285272293
+1797540061	coin	DaBot	55	40205	dungeon.are	+104	loot	(violence)	corpse of The Demi-Lich	22285272397
+1797540061	cmd	DaBot	55	40205	dungeon.are	standing	99	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 55 (8/17 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797540062	cmd	DaBot	55	40206	dungeon.are	standing	99	0	-	east		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it. // Pale lines of frost trace patterns no hand made on every surface.	-	+
+1797540064	cmd	DaBot	55	40206	dungeon.are	standing	99	0	-	kill	foe	A Black Guardian dodges your attack. // Your stab <<< ERADICATES >>> A Black Guardian! [-185] // A Black Guardian dodges your attack.	-	+
