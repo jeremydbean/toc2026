@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797540519
+LogO 1797540567
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 162695
+Plyd 162743
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 753 1000 55
-MeleeRatio 1913 1000
+SkillDamage 550 1000 55
+MeleeRatio 2094 1000
 Scro 22
 Room 39800
 Dungeon 106 1797540752 20804 1531 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1848 1900 1612 1612 564 564
-NewGold 37240
+HMV  1900 1900 1604 1612 564 564
+NewGold 41701
 NewPlat 22240
-NewCopp 5196
+NewCopp 5526
 NewSilv 97
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4048
+AchKills 4051
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797540519
+LastOut  1797540567
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -254,10 +254,10 @@ TutSchool 1
 Save  -6
 Alig  -1000
 Hit   39
-Dam   67
+Dam   62
 ACs 18 18 18 18
 Attr 20 13 13 18 19 9
-AMod 20 10 10 13 13 0
+AMod 17 10 10 13 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,10 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  53   0   5  19          0          0
-AffD 'giant strength'  53   0   3   1          0          0
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'haste'  15  54   3   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'haste'  15  53   3   2    2097152          0
 End
 
 #O
@@ -9387,6 +9385,64 @@ ExDe starless cloak set epic provenance~ the Starless cloak, item level 55.
 Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540194000.
 One of The Starless Plate.
 ~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name rusted gloves junk~
+ShD  Rusted gloves~
+Desc Rusted gloves lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe rusted gloves junk provenance~ Rusted gloves, item level 55.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540529000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name nightcinch belt rare~
+ShD  Nightcinch, a belt~
+Desc Nightcinch, a belt lies here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 59488440
+Cond 100
+Repd 0
+Affect -1 55 -1 1 1 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 2 2 0 0
+Affect -1 55 -1 -11 17 0 0
+Affect -1 55 -1 34 13 0 0
+Affect -1 55 -1 3 18 0 0
+Affect -1 55 -1 2 2 0 0
+ExDe nightcinch belt rare provenance~ Nightcinch, a belt, item level 55.
+Quality: rare; made for a thief.
+Found by DaBot on floor 3 of The Starless Reach (run 106), 2026-12-17; serial 1797540559000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH

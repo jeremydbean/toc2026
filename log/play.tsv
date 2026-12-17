@@ -35903,3 +35903,16 @@
 1797540544	coin	DaBot	55	40243	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	22642155010
 1797540544	coin	DaBot	55	40243	dungeon.are	+104	loot	(violence)	corpse of The Demi-Lich	22642155114
 1797540545	cmd	DaBot	55	40243	dungeon.are	standing	99	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 55 (21/27 cleared), 104 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797540546	cmd	DaBot	55	40244	dungeon.are	standing	99	0	-	east		A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797540547	cmd	DaBot	55	40244	dungeon.are	standing	99	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Black Guardian! [-91] // A Black Guardian dodges your attack. // A Black Guardian parries your attack.	-	-
+1797540559	got	DaBot	55	40244	dungeon.are	39831	Nightcinch, a belt	armor	55	59488440	autoloot	corpse of A Black Guardian
+1797540559	got	DaBot	55	40244	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Black Guardian
+1797540559	coin	DaBot	55	40244	dungeon.are	+14870000	loot	autoloot	corpse of A Black Guardian	22657025114
+1797540559	coin	DaBot	55	40244	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	22657025116
+1797540559	coin	DaBot	55	40244	dungeon.are	+110	loot	(violence)	corpse of A Black Guardian	22657025226
+1797540560	cmd	DaBot	55	40244	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 55 (22/27 cleared), 104 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797540561	cmd	DaBot	55	40244	dungeon.are	standing	100	0	-	cast	'identify' 'nightcinch belt'	Identifying it awakens a hidden power: +1 strength. // Nightcinch, a belt // Rare Armor                             Waist	-	+
+1797540568	cmd	DaBot	55	40244	dungeon.are	standing	100	0	-	compare	'nightcinch belt'	A) Nightcinch, a belt -- Rare, item level 55 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797540568	cmd	DaBot	55	40245	dungeon.are	standing	100	0	-	north		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1797540570	cmd	DaBot	55	40244	dungeon.are	standing	100	0	-	south		A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797540571	cmd	DaBot	55	40244	dungeon.are	standing	100	0	-	cast	'lure' north	Nothing to the north would come at a noise.	-	-
