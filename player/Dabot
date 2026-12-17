@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797522464
+LogO 1797522527
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 144858
+Plyd 144921
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,12 +77,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 304 983 53
-MeleeRatio 2008 983
+SkillDamage 725 987 53
+MeleeRatio 1999 987
 Scro 22
 Room 39800
-Dungeon 95 1797523332 20804 485 817
-DRenown 1096 1096 0 20804 271 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+Dungeon 95 1797523332 20804 501 817
+DRenown 1100 1100 0 20804 275 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 16
 DMastery crypt 6
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1713 1830 1550 1558 550 550
+HMV  1769 1830 1553 1558 550 550
 NewGold 4348
 NewPlat 16390
-NewCopp 1413
+NewCopp 1828
 NewSilv 291
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3377
+AchKills 3381
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -192,7 +192,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 51
-AchCount dungeon-floors 116
+AchCount dungeon-floors 117
 AchCount dungeon-bosses 51
 AchCount dungeon-epics 10
 AchCount dungeon-legendaries 6
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797522464
+LastOut  1797522527
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -214,8 +214,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1738
-Exp  159746
+QuestPnts 1754
+Exp  160381
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -255,7 +255,7 @@ Hit   33
 Dam   65
 ACs 11 11 11 11
 Attr 13 13 13 13 13 9
-AMod 3 10 10 12 13 0
+AMod 3 10 10 11 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -319,12 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  53   0   0   0          0          0
-AffD 'poison'  53   0   0   0          0          0
-AffD 'bless'  53   6   4  19          0          0
-AffD 'bless'  52   6   7  18          0          0
-AffD 'haste'  26  55   4   2    2097152          0
-AffD 'sanctuary'  19  55   0   0        128          0
+AffD 'haste'  53   9   3   2    2097152          0
+AffD 'bless'  53   5   4  19          0          0
+AffD 'bless'  52   5   7  18          0          0
+AffD 'sanctuary'  19  59   0   0        128          0
 End
 
 #O
@@ -6209,6 +6207,42 @@ Val  11 11 11 11 0
 ExDe frayed sleeves junk provenance~ Frayed sleeves, item level 53.
 Quality: junk; made for a thief.
 Found by DaBot on floor 1 of The Hollow Between (run 95), 2026-12-17; serial 1797522375000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name sturdy ring common~
+ShD  a Sturdy ring~
+Desc A Sturdy ring lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe sturdy ring common provenance~ a Sturdy ring, item level 53.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Hollow Between (run 95), 2026-12-17; serial 1797522483000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine boots common~
+ShD  Fine boots~
+Desc Fine boots lie here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe fine boots common provenance~ Fine boots, item level 53.
+Quality: common; made for a mage.
+Found by DaBot on floor 2 of The Hollow Between (run 95), 2026-12-17; serial 1797522522000.
 ~
 End
 
