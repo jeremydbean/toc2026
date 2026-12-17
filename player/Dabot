@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797474064
+LogO 1797474141
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 39
 Tru  70
-Plyd 96607
+Plyd 96684
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 242 482 39
-MeleeRatio 1580 482
+SkillDamage 271 484 39
+MeleeRatio 1549 484
 Scro 22
 Room 39800
 Dungeon 85 1797474041 20803 1600 817
-DRenown 918 918 0 20804 93 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
+DRenown 922 922 0 20804 97 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -92,11 +92,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1587 1595 104 1174 452 452
-NewGold 1452
-NewPlat 12829
-NewCopp 3508
-NewSilv 523
+HMV  1572 1595 107 1174 452 452
+NewGold 1542
+NewPlat 12831
+NewCopp 3704
+NewSilv 604
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2851
+AchKills 2853
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -187,7 +187,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 42
-AchCount dungeon-floors 94
+AchCount dungeon-floors 95
 AchCount dungeon-bosses 42
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
@@ -198,7 +198,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797474064
+LastOut  1797474141
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,8 +209,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4459
-Exp  90079
+QuestPnts 4584
+Exp  90539
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -319,9 +319,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  37   4   2   2    2097152          0
-AffD 'luck'  32  13   9  26          0          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'  37  59   2   2    2097152          0
+AffD 'luck'  32  12   9  26          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -4677,6 +4677,24 @@ Val  4 4 4 4 0
 ExDe cracked band junk provenance~ a Cracked band, item level 38.
 Quality: junk; made for a thief.
 Found by DaBot on floor 3 of Fort Ransom (run 85), 2026-12-17; serial 1797473702001.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name moth-eaten bracer junk~
+ShD  a Moth-eaten bracer~
+Desc A Moth-eaten bracer lies here.~
+Wear -1
+Lev  39
+Cost 596934
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe moth-eaten bracer junk provenance~ a Moth-eaten bracer, item level 39.
+Quality: junk; made for a thief.
+Found by DaBot on floor 3 of Fort Ransom (run 85), 2026-12-17; serial 1797474110000.
 ~
 End
 
