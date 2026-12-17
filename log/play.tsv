@@ -31191,3 +31191,14 @@
 1797471891	cmd	DaBot	34	40038	dungeon.are	standing	98	0	-	south		A cellar of stolen crates //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.	-	+
 1797471893	cmd	DaBot	34	40039	dungeon.are	standing	98	0	-	south		A guardroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
 1797471894	cmd	DaBot	34	40039	dungeon.are	standing	98	0	-	backstab	foe	Your backstab *** DEVASTATES *** The angry pirate! [-70] // Your backstab ^^^ DESTROYS ^^^ The angry pirate! [-94] // Your backstab *** DEVASTATES *** The angry pirate! [-79]	-	-
+1797471908	coin	DaBot	34	40039	dungeon.are	+2	loot	autoloot	corpse of The angry pirate	12762604988
+1797471908	coin	DaBot	34	40039	dungeon.are	+66	loot	(violence)	corpse of The angry pirate	12762605054
+1797471908	cmd	DaBot	34	40039	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 34 (9/20 cleared), 111 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797471909	cmd	DaBot	34	40039	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The midshipman! [-95] // Your backstab MASSACRES The midshipman! [-52] // Your backstab ^^^ DESTROYS ^^^ The midshipman! [-102]	-	-
+1797471923	coin	DaBot	34	40039	dungeon.are	+2	loot	autoloot	corpse of The midshipman	12762605056
+1797471923	coin	DaBot	34	40039	dungeon.are	+62	loot	(violence)	corpse of The midshipman	12762605118
+1797471923	cmd	DaBot	34	40039	dungeon.are	standing	99	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 34 (10/20 cleared), 111 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797471924	cmd	DaBot	34	40040	dungeon.are	standing	99	0	-	west		A storeroom of plunder //   The smell of stale ale and old sweat hangs heavy in the air.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797471926	cmd	DaBot	34	40046	dungeon.are	standing	99	0	-	south		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1797471927	cmd	DaBot	34	40046	dungeon.are	standing	99	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797471928	cmd	DaBot	34	40046	dungeon.are	standing	99	0	-	backstab	foe	Your backstab misses a champion drunk pirate. [-0] // Your backstab MANGLES a champion drunk pirate! [-53] // Your backstab devastates a champion drunk pirate! [-31]	-	-
