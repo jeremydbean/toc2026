@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797480241
+LogO 1797480293
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 102635
+Plyd 102687
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 609 670 50
-MeleeRatio 1644 670
+SkillDamage 495 672 50
+MeleeRatio 1606 672
 Scro 22
 Room 39800
 Dungeon 89 1797480617 20803 1600 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1416 1723 437 1475 529 529
+HMV  1542 1723 440 1475 529 529
 NewGold 11555
 NewPlat 13270
-NewCopp 3855
+NewCopp 4055
 NewSilv 379
 BankCP 0
 IntTime 1797429962
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3051
+AchKills 3053
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797480241
+LastOut  1797480293
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -317,11 +317,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  50   7   5  19          0          0
-AffD 'giant strength'  50   7   3   1          0          0
-AffD 'luck'  47  15   9  26          0          0
-AffD 'haste'  32  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'giant strength'  50   6   5  19          0          0
+AffD 'giant strength'  49   6   3   1          0          0
+AffD 'luck'  46  14   9  26          0          0
+AffD 'haste'  32  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -5076,6 +5076,40 @@ ExDe rusted gloves junk provenance~ Rusted gloves, item level 50.
 Quality: junk; made for a thief.
 Found by DaBot on floor 3 of The Rift Below (run 89), 2026-12-17; serial 1797480232000.
 ~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name plain buckler common~
+ShD  a Plain buckler~
+Desc A Plain buckler lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain buckler common provenance~ a Plain buckler, item level 50.
+Quality: common; made for a thief.
+Found by DaBot on floor 3 of The Rift Below (run 89), 2026-12-17; serial 1797480256000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
