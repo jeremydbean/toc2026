@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797476609
+LogO 1797476654
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 99003
+Plyd 99048
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 117 545 43
-MeleeRatio 1457 545
+SkillDamage 122 546 43
+MeleeRatio 1446 546
 Scro 22
 Room 39800
 Dungeon 87 1797476805 20803 1600 817
@@ -94,11 +94,11 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  1607 1637 239 1284 480 480
-NewGold 776
+HMV  1614 1637 242 1284 480 480
+NewGold 838
 NewPlat 12925
-NewCopp 2701
-NewSilv 2898
+NewCopp 2831
+NewSilv 2973
 BankCP 0
 IntTime 1797429962
 IntTotal 0
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2920
+AchKills 2921
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -200,7 +200,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797476609
+LastOut  1797476654
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -212,7 +212,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5328
-Exp  100389
+Exp  100489
 Act  66812
 AfBy 2097792
 Comm 24576
@@ -316,11 +316,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  39  59   3   2    2097152          0
-AffD 'bless'  39  31  -5  24          0          0
-AffD 'bless'  38  31   5  18          0          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'luck'  36   5   9  26          0          0
+AffD 'haste'  39  58   3   2    2097152          0
+AffD 'bless'  39  30  -5  24          0          0
+AffD 'bless'  37  30   5  18          0          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'luck'  36   4   9  26          0          0
 End
 
 #O
@@ -4601,6 +4601,21 @@ ExDe fine ring common provenance~ a Fine ring, item level 43.
 Quality: common; made for a thief.
 Found by DaBot on floor 2 of The Cutthroat Keep (run 87), 2026-12-17; serial 1797476583000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  43
+Cost 329079
+Cond 100
+Repd 0
+Val  43 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #STASH
