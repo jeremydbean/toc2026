@@ -31134,3 +31134,16 @@
 1797525922	cmd	DaBot	54	40203	dungeon.are	standing	100	0	-	dungeon		The Molten Holds, floor 2 of 4 at level 54 (10/21 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1863 experience, 16 quest points.	-	+
 1797525923	cmd	DaBot	54	40204	dungeon.are	standing	100	0	-	south		A forge-lit corridor //   Coal dust lies thick on every ledge, printed with heavy boots.  Rails for // ore carts run along the floor and vanish into the dark.	-	+
 1797525924	cmd	DaBot	54	40204	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-258] // Your backstab ^^^ DESTROYS ^^^ A Dwarven Miner! [-94] // Your backstab does UNSPEAKABLE things to A Dwarven Miner! [-270]	-	-
+1797525931	coin	DaBot	54	40204	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	17969301354
+1797525931	coin	DaBot	54	40204	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	17969301462
+1797525931	cmd	DaBot	54	40204	dungeon.are	standing	99	0	-	dungeon		The Molten Holds, floor 2 of 4 at level 54 (11/21 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1995 experience, 16 quest points.	-	+
+1797525932	cmd	DaBot	54	40205	dungeon.are	standing	99	0	-	south		A forge-lit corridor //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797525933	cmd	DaBot	54	40205	dungeon.are	standing	99	0	-	kill	foe	A Scorched Giant parries your attack. // A Scorched Giant parries your attack. // A Scorched Giant parries your attack.	-	-
+1797525952	got	DaBot	54	40205	dungeon.are	39831	a Sturdy belt	armor	54	14601708	autoloot	corpse of A Scorched Giant
+1797525952	got	DaBot	54	40205	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A Scorched Giant
+1797525952	coin	DaBot	54	40205	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	17969301464
+1797525952	coin	DaBot	54	40205	dungeon.are	+102	loot	(violence)	corpse of A Scorched Giant	17969301566
+1797525952	cmd	DaBot	54	40205	dungeon.are	standing	100	0	-	dungeon		The Molten Holds, floor 2 of 4 at level 54 (12/21 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2095 experience, 16 quest points.	-	+
+1797525953	cmd	DaBot	54	40206	dungeon.are	standing	100	0	-	east		A collapsed smelting room //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797525954	cmd	DaBot	54	40207	dungeon.are	standing	100	0	-	south		A gallery of iron statues //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797525956	cmd	DaBot	54	40207	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses A Cinder Stalker. [-0] // Your backstab <<< ERADICATES >>> A Cinder Stalker! [-152] // Your backstab <<< ERADICATES >>> A Cinder Stalker! [-178]	-	-
