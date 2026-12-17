@@ -58785,3 +58785,12 @@
 1797517922	cmd	DaBot	52	40101	dungeon.are	standing	69	0	-	south		A trapped corridor //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.  Old	-	+
 1797517924	cmd	DaBot	52	40100	dungeon.are	standing	68	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. [-3] // A cramped burial cell	-	+
 1797517925	cmd	DaBot	52	40100	dungeon.are	standing	68	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797517927	cmd	DaBot	52	40101	dungeon.are	standing	68	0	-	south		A trapped corridor //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.  Old	-	+
+1797517928	cmd	DaBot	52	40101	dungeon.are	standing	68	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797517930	cmd	DaBot	52	40101	dungeon.are	standing	68	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to an animated vampire! [-285] // Your backstab <<< ERADICATES >>> an animated vampire! [-192] // Your backstab <<< ERADICATES >>> an animated vampire! [-166]	-	-
+1797517963	got	DaBot	52	40101	dungeon.are	39828	armguards of the Boar	armor	52	28121808	autoloot	corpse of an animated vampire
+1797517963	got	DaBot	52	40101	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of an animated vampire
+1797517963	coin	DaBot	52	40101	dungeon.are	+2	loot	autoloot	corpse of an animated vampire	15162898067
+1797517963	coin	DaBot	52	40101	dungeon.are	+104	loot	(violence)	corpse of an animated vampire	15162898171
+1797517963	cmd	DaBot	52	40101	dungeon.are	standing	67	0	-	dungeon		Sunken Crypt, floor 4 of 4 at level 52 (10/20 cleared), 93 min left. // Below waits Vessiane the Last Mourner: Vampiric. // This run: +0.4 levels (cap 0), 6148 experience, 65 quest points.	-	+
+1797517964	cmd	DaBot	52	40101	dungeon.are	standing	67	0	-	kill	foe	Your stab MANGLES An Ash Wraith! [-53] // Your stab MUTILATES An Ash Wraith! [-38] // Your stab DISEMBOWELS An Ash Wraith! [-41]	-	-

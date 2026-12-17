@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797517898
+LogO 1797517963
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 140292
+Plyd 140357
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 721 839 52
-MeleeRatio 1394 839
+SkillDamage 718 843 52
+MeleeRatio 1453 843
 Scro 22
 Room 39800
 Dungeon 92 1797517496 20804 259 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 1
 DMastery jungle 1
-HMV  1209 1734 1502 1532 543 543
+HMV  1177 1734 1507 1532 543 543
 NewGold 2889
 NewPlat 15134
-NewCopp 4567
+NewCopp 4971
 NewSilv 32
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3227
+AchKills 3231
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -201,7 +201,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797517898
+LastOut  1797517963
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -213,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1484
-Exp  137444
+Exp  137883
 Act  66812
 AfBy 19399296
 Comm 24576
@@ -317,11 +317,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  52   0   0   0          0          0
-AffD 'poison'  51   0   0   0          0          0
-AffD 'weaken'  50  10 -10   1   16777216          0
-AffD 'haste'  43  58   4   2    2097152          0
-AffD 'sanctuary'  32  58   0   0        128          0
+AffD 'weaken'  49   9 -10   1   16777216          0
+AffD 'haste'  42  57   4   2    2097152          0
+AffD 'sanctuary'  32  57   0   0        128          0
 End
 
 #O
@@ -5536,6 +5534,109 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name fine leggings common~
+ShD  Fine leggings~
+Desc Fine leggings lie here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine leggings common provenance~ Fine leggings, item level 52.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of Sunken Crypt (run 92), 2026-12-17; serial 1797517900000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name plain gloves common~
+ShD  Plain gloves~
+Desc Plain gloves lie here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe plain gloves common provenance~ Plain gloves, item level 52.
+Quality: common; made for a thief.
+Found by DaBot on floor 4 of Sunken Crypt (run 92), 2026-12-17; serial 1797517912000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name armguards boar magic~
+ShD  armguards of the Boar~
+Desc Armguards of the Boar lie here.~
+ExtF 64
+Wear -1
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 52 -1 1 5 0 0
+Affect -1 52 -1 1 1 0 0
+ExDe armguards boar magic provenance~ armguards of the Boar, item level 52.
+Quality: magic; made for a warrior.
+Found by DaBot on floor 4 of Sunken Crypt (run 92), 2026-12-17; serial 1797517963000.
+~
 End
 
 #O
