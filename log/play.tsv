@@ -31970,3 +31970,48 @@
 1797474471	cmd	DaBot	40	39800	dungeon.are	standing	79	0	-	compare	'sound bracer'	A) a Sound bracer -- Common, item level 37 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
 1797474473	cmd	DaBot	40	39800	dungeon.are	standing	79	0	-	compare	'fine amulet'	A) a Fine amulet -- Common, item level 37 // B) Doomcharm, a torc -- Rare, item level 12 (worn) //                        A            B	-	+
 1797474474	cmd	DaBot	40	39800	dungeon.are	standing	79	0	-	compare	'plain band'	A) a Plain band -- Common, item level 37 // B) a signet of the Hawk -- Magic, item level 7 (worn) //                        A            B	-	+
+1797474476	cmd	DaBot	40	39800	dungeon.are	standing	79	0	-	compare	'champions greaves'	A) Champion's greaves -- Magic, item level 36 // B) Grim greaves of Draga -- Magic, item level 22 (worn) //                        A            B	-	+
+1797474477	cmd	DaBot	40	39800	dungeon.are	standing	79	0	-	compare	'fine shield'	A) a Fine shield -- Common, item level 36 // B) Ashward, a shield -- Rare, item level 37 (worn) (+1 hidden) //                        A            B	-	+
+1797474479	cmd	DaBot	40	39800	dungeon.are	standing	79	0	-	compare	'boneshroud robe'	A) Boneshroud, a robe -- Rare, item level 24 // B) Nighthide, a robe -- Rare, item level 38 (worn) (+1 hidden) //                        A            B	-	+
+1797474480	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	compare	'torc oak'	A) a torc of the Oak -- Magic, item level 22 // B) Doomcharm, a torc -- Rare, item level 12 (worn) //                        A            B	-	+
+1797474482	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	compare	'warding mantle'	A) a Warding mantle -- Magic, item level 21 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797474483	cmd	DaBot	40	39800	dungeon.are	standing	80	9	-	wear	upgrade	You stop using Gravetread of the Abyss. // You wear Bonestride sandals on your feet. // You stop using Doomband, a bracer.	-	+
+1797474484	item	DaBot	40	39800	dungeon.are	39827	Keen gauntlets	type=armor level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39824	a Rusted hood	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39832	a Moth-eaten bracer	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39833	a Cracked band	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39820	a Stout dagger	type=weapon level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39824	a Frayed coif	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39825	Frayed legguards	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39825	Sound legguards	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39832	a Plain cuff	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39832	a Sound bracer	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39834	a Fine amulet	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39833	a Plain band	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39825	Champion's greaves	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39829	a Fine shield	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	got	DaBot	40	39800	dungeon.are	39914	a flawless emerald	treasure	24	1224960	salvage	-
+1797474484	item	DaBot	40	39800	dungeon.are	39832	a Lucky bracer	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	got	DaBot	40	39800	dungeon.are	39953	a clear gloomstone	treasure	18	367488	salvage	-
+1797474484	item	DaBot	40	39800	dungeon.are	39829	a Keen buckler of the Fox	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	got	DaBot	40	39800	dungeon.are	39913	a clear emerald	treasure	18	367488	salvage	-
+1797474484	item	DaBot	40	39800	dungeon.are	39828	sleeves of the Hawk	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	item	DaBot	40	39800	dungeon.are	39834	a torc of the Oak	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	got	DaBot	40	39800	dungeon.are	39912	a cut emerald	treasure	12	183744	salvage	-
+1797474484	item	DaBot	40	39800	dungeon.are	39830	a Warding mantle	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797474484	coin	DaBot	40	39800	dungeon.are	+13316796	other	salvage	-	12871602811
+1797474484	cmd	DaBot	40	39800	dungeon.are	standing	80	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawless emerald, a clear gloomstone, a clear emerald, a cut emerald. // 19 pieces: 13p 31g 67s 96c.	-	-
+1797474484	coin	DaBot	40	39800	dungeon.are	-3093024	spent	combine	-	12868509787
+1797474484	item	DaBot	40	39800	dungeon.are	39912	a cut emerald	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797474484	item	DaBot	40	39800	dungeon.are	39912	a cut emerald	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797474484	item	DaBot	40	39800	dungeon.are	39912	a cut emerald	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797474484	item	DaBot	40	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797474484	item	DaBot	40	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797474484	got	DaBot	40	39800	dungeon.are	39914	a flawless emerald	treasure	24	1224960	combine	-
+1797474484	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	combine	all emerald	You pay Mirabel 3p 9g 30s 24c, and she works down the tray: //   3 cut emeralds into a clear emerald //   3 clear emeralds into a flawless emerald	-	-
+1797474485	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	compare	'gravetread abyss'	A) Gravetread of the Abyss -- Epic, item level 19 // B) Bonestride sandals -- Rare, item level 35 (worn) //                        A            B	-	+
+1797474486	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	remove	'nighthide robe'	You stop using Nighthide, a robe.	-	-
+1797474487	item	DaBot	40	39800	dungeon.are	39965	a perfect diamond	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797474487	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	socket	'perfect diamond' 'nighthide robe'	Mirabel sets a perfect diamond with a few quick turns of her pliers. // Nighthide, a robe has 1 socket: //   1) a perfect diamond	-	-
+1797474487	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	wear	'nighthide robe'	You wear Nighthide, a robe on your body.	-	-
+1797474488	cmd	DaBot	40	39800	dungeon.are	standing	80	0	-	remove	'sleeves draga'	You stop using sleeves of Draga.	-	-
