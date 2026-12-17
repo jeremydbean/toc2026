@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797539893
+LogO 1797539954
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 162069
+Plyd 162130
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 362 1000 55
-MeleeRatio 2122 1000
+SkillDamage 1189 1000 55
+MeleeRatio 1939 1000
 Scro 22
 Room 39800
-Dungeon 106 1797540752 20804 1493 817
+Dungeon 106 1797540752 20804 1509 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 18
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1878 1900 1612 1612 564 564
-NewGold 65
+HMV  1900 1900 1612 1612 564 564
+NewGold 4526
 NewPlat 22240
-NewCopp 1720
+NewCopp 2045
 NewSilv 97
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4016
+AchKills 4019
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 61
-AchCount dungeon-floors 138
+AchCount dungeon-floors 139
 AchCount dungeon-bosses 61
 AchCount dungeon-epics 12
 AchCount dungeon-legendaries 6
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797539893
+LastOut  1797539954
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -217,7 +217,7 @@ SesKill  1063
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2523
+QuestPnts 2531
 Exp  187576
 Act  66812
 AfBy 2622080
@@ -254,10 +254,10 @@ TutSchool 1
 Save  -6
 Alig  -1000
 Hit   39
-Dam   62
+Dam   67
 ACs 18 18 18 18
 Attr 20 13 13 18 19 9
-AMod 17 10 10 13 13 0
+AMod 20 10 10 13 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,8 +321,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'haste'  16  54   3   2    2097152          0
+AffD 'giant strength'  55   9   5  19          0          0
+AffD 'giant strength'  55   9   3   1          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  16  59   3   2    2097152          0
 End
 
 #O
@@ -9016,6 +9018,69 @@ Cond 100
 Repd 0
 Val  55 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sturdy greaves common~
+ShD  Sturdy greaves~
+Desc Sturdy greaves lie here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy greaves common provenance~ Sturdy greaves, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 1 of The Starless Reach (run 106), 2026-12-17; serial 1797539923000.
+~
+End
+
+#O
+Vnum 39954
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sound dirk common~
+ShD  a Sound dirk~
+Desc A Sound dirk lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  2 5 9 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound dirk common provenance~ a Sound dirk, item level 55.
+Quality: common; made for a thief.
+Found by DaBot on floor 2 of The Starless Reach (run 106), 2026-12-17; serial 1797539928000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH

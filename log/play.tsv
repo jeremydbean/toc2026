@@ -35666,3 +35666,14 @@
 1797539943	cmd	DaBot	55	40210	dungeon.are	standing	99	0	-	get	all chest	You get a Sound dirk from an iron-bound chest. // Not an upgrade: -20% damage per round over Runereaver, a stiletto. // You get 4461 gold coins from an iron-bound chest.	-	-
 1797539944	cmd	DaBot	55	40191	dungeon.are	standing	99	0	-	west		A forgotten shrine //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.  A shrine of pale	-	+
 1797539945	cmd	DaBot	55	40192	dungeon.are	standing	99	0	-	south		A narrow bridge over nothing //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
+1797539946	cmd	DaBot	55	40192	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Black Guardian! [-467] // Your backstab does UNSPEAKABLE things to A Black Guardian! [-400] // Your backstab <<< ERADICATES >>> A Black Guardian! [-176]	-	-
+1797539950	got	DaBot	55	40192	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of A Black Guardian
+1797539950	coin	DaBot	55	40192	dungeon.are	+2	loot	autoloot	corpse of A Black Guardian	22285271637
+1797539950	coin	DaBot	55	40192	dungeon.are	+108	loot	(violence)	corpse of A Black Guardian	22285271745
+1797539952	cmd	DaBot	55	40192	dungeon.are	standing	100	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 55 (2/17 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 8 quest points.	-	+
+1797539953	got	DaBot	55	40192	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797539953	cmd	DaBot	55	40192	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797539953	cmd	DaBot	55	40193	dungeon.are	standing	100	0	-	south		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Gravity // leans a little to one side, then rights itself.  This is a healing room.	-	+
+1797539954	cmd	DaBot	55	40194	dungeon.are	standing	100	0	-	west		A chamber of silent bells //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797539956	cmd	DaBot	55	40195	dungeon.are	standing	100	0	-	west		A chamber of silent bells //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.	-	+
+1797539957	cmd	DaBot	55	40195	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses the guardian demon. [-0] // Your backstab >>> ANNIHILATES <<< the guardian demon! [-244] // Your backstab does UNSPEAKABLE things to the guardian demon! [-363]	-	-
