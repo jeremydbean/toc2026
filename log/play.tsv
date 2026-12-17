@@ -58604,3 +58604,14 @@
 1797516898	cmd	DaBot	52	40044	dungeon.are	standing	87	0	-	east		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  Candle // stubs line a ledge, every one burned to the stone.	-	+
 1797516899	cmd	DaBot	52	40044	dungeon.are	standing	87	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< an animated vampire! [-236] // Your backstab <<< ERADICATES >>> an animated vampire! [-199] // Your backstab >>> ANNIHILATES <<< an animated vampire! [-228]	-	-
 1797516913	item	DaBot	52	40044	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797516924	got	DaBot	52	40044	dungeon.are	39834	a Moth-eaten pendant	armor	52	14060904	autoloot	corpse of an animated vampire
+1797516924	coin	DaBot	52	40044	dungeon.are	+2	loot	autoloot	corpse of an animated vampire	15162895220
+1797516924	coin	DaBot	52	40044	dungeon.are	+102	loot	(violence)	corpse of an animated vampire	15162895322
+1797516924	cmd	DaBot	52	40044	dungeon.are	standing	87	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (10/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2429 experience, 16 quest points.	-	+
+1797516925	cmd	DaBot	52	40046	dungeon.are	standing	87	0	-	south		A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.  Old pressure	-	+
+1797516926	cmd	DaBot	52	40046	dungeon.are	standing	87	0	-	kill	foe	The lost soul dodges your attack. // The lost soul parries your attack. // Your stab <<< ERADICATES >>> the lost soul! [-157]	-	-
+1797516951	coin	DaBot	52	40046	dungeon.are	+2	loot	autoloot	corpse of the lost soul	15162895324
+1797516951	coin	DaBot	52	40046	dungeon.are	+102	loot	(violence)	corpse of the lost soul	15162895426
+1797516951	cmd	DaBot	52	40046	dungeon.are	standing	88	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 52 (11/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2549 experience, 16 quest points.	-	+
+1797516952	cmd	DaBot	52	40047	dungeon.are	standing	88	0	-	south		You choke and gag on noxious fumes that fill the air. // A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797516953	cmd	DaBot	52	40047	dungeon.are	standing	88	0	-	kill	foe	The lost soul parries your attack. // Your stab ^^^ DESTROYS ^^^ the lost soul! [-104] // The lost soul parries your attack.	-	-
