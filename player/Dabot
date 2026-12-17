@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797465928
+LogO 1797465945
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 22
+Levl 23
 Tru  70
-Plyd 88471
+Plyd 88488
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 225 247 22
-MeleeRatio 1103 247
+SkillDamage 207 248 22
+MeleeRatio 1094 248
 Scro 22
 Room 39800
-Dungeon 80 1797466195 20803 1600 817
-DRenown 735 735 0 20804 0 20803 7 0 0 20804 2972 8 7 5 0 1 4 0 2 35 15 11 4 4 -
+Dungeon 0 1797466195 20803 1600 817
+DRenown 760 760 0 20804 25 20804 7 0 0 20804 2972 8 7 5 0 1 4 0 2 35 16 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -91,10 +91,11 @@ DMastery ember 2
 DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
-HMV  307 489 559 712 333 333
+DMastery jungle 1
+HMV  289 505 559 740 333 340
 NewGold 56
 NewPlat 12669
-NewCopp 1816
+NewCopp 1861
 NewSilv 84
 BankCP 0
 IntTime 1797429962
@@ -103,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2595
+AchKills 2596
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -170,11 +171,13 @@ Achv theme-cave 1797385439
 Achv theme-frost 1797438187
 Achv theme-ember 1797436851
 Achv theme-drowned 1797452276
+Achv theme-all 1797465944
 Achv hard-first 1797374802
 Achv solo-hard 1797374802
 Achv fast-hard 1797385439
 Achv theme-fungal 1797444080
 Achv theme-forge 1797429659
+Achv theme-jungle 1797465944
 Achv theme-bandit 1797402459
 Achv theme-void 1797345222
 Achv bounty-first 1797344210
@@ -183,9 +186,9 @@ Achv top-of-the-board 1797345222
 Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
-AchCount dungeon-runs 37
+AchCount dungeon-runs 38
 AchCount dungeon-floors 87
-AchCount dungeon-bosses 37
+AchCount dungeon-bosses 38
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 6
 AchCount gems-combined 32
@@ -194,7 +197,7 @@ AchCount dungeon-bounties 7
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797465928
+LastOut  1797465945
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -205,8 +208,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2314
-Exp  52179
+QuestPnts 2431
+Exp  53119
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -236,24 +239,24 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 317
-Trai 37
+Prac 321
+Trai 38
 Tutorial 1 2025279
 TutSchool 1
 Save  -1
 Alig  -1000
-Hit   4
+Hit   5
 Dam   7
-ACs 36 36 36 36
+ACs 35 35 35 35
 Attr 13 13 13 13 13 9
-AMod 1 10 11 5 10 0
+AMod 1 10 11 4 10 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' testing bot. [*AFK*]~
 TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 474 710 333
+HMVP 490 738 340
 Cond 0 -1 -1
 Alias / who~
 Sk 100 'earthquake'
@@ -4224,7 +4227,7 @@ Name champions sandals fox magic~
 ShD  Champion's sandals of the Fox~
 Desc Champion's sandals of the Fox lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  7
 Cost 1428
 Cond 100
@@ -5967,6 +5970,37 @@ Nest 0
 Wear -1
 Lev  6
 Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39826
+Nest 0
+Name champions boots valhalla magic~
+ShD  Champion's boots of Valhalla~
+Desc Champion's boots of Valhalla lie here.~
+ExtF 64
+Wear 8
+Lev  23
+Cost 469568
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 23 -1 1 18 0 0
+ExDe champions boots valhalla magic provenance~ Champion's boots of Valhalla, item level 23.
+Quality: magic; made for a thief.
+Found by DaBot on floor 4 of The Overgrown Ziggurat (run 80), 2026-12-17; serial 1797465944000.
+~
+End
+
+#O
+Vnum 39912
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
 Cond 100
 Repd 0
 End
