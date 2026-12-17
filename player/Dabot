@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797541448
+LogO 1797541519
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 163624
+Plyd 163695
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,11 +77,11 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 908 1000 55
-MeleeRatio 1937 1000
+SkillDamage 761 1000 55
+MeleeRatio 1859 1000
 Scro 22
 Room 39800
-Dungeon 107 1797542329 20804 1590 817
+Dungeon 107 1797542329 20804 1600 817
 DRenown 1125 1125 0 20804 300 20804 10 0 0 20804 2972 15 7 5 5 1 4 4 2 35 35 11 4 4 -
 DungeonTier 1
 DMastery void 19
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 4
 DMastery jungle 1
-HMV  1857 1900 1612 1612 564 564
+HMV  1871 1876 1612 1612 564 564
 NewGold 74
 NewPlat 23274
-NewCopp 1686
+NewCopp 1901
 NewSilv 4
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4082
+AchKills 4084
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -194,7 +194,7 @@ Achv champion-pack 1797344883
 Achv rare-elite 1797400243
 AchCount repairs 276
 AchCount dungeon-runs 62
-AchCount dungeon-floors 140
+AchCount dungeon-floors 141
 AchCount dungeon-bosses 62
 AchCount dungeon-epics 13
 AchCount dungeon-legendaries 6
@@ -206,7 +206,7 @@ AchSet rooms 2401-2405 2410 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 24
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 2430-2435 4444 4451 4458-4459 19106-19108 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204451 204458-204459 ~
-LastOut  1797541448
+LastOut  1797541519
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797475585
@@ -217,7 +217,7 @@ SesKill  1063
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2571
+QuestPnts 2576
 Exp  187576
 Act  66812
 AfBy 2622080
@@ -255,9 +255,9 @@ Save  -6
 Alig  -1000
 Hit   39
 Dam   62
-ACs 18 18 18 18
+ACs 15 15 15 15
 Attr 20 13 13 18 19 9
-AMod 17 10 10 13 13 0
+AMod 19 10 10 13 13 0
 Pass $6$mvbGq6gMXTEOqRfb$jYkl1Q.QLxQH.MlEbHBfxRm41b430RAlfv2YZSzd0.XkLLVRJpP46.yfNRucizLSBeqSy4QaNLFRJuLtX/4Lg.~
 Titl  is da' dungeon test bot. [*AFK*]~
 TitleSet 1
@@ -321,8 +321,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'haste'  15  54   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  15  59   3   2    2097152          0
 End
 
 #O
@@ -5370,7 +5370,7 @@ Name cuff breas magic~
 ShD  a cuff of Breas~
 Desc A cuff of Breas lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  53
 Cost 28662612
 Cond 100
@@ -9366,6 +9366,28 @@ Cond 100
 Repd 0
 Val  55 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name warding bracer bear magic~
+ShD  a Warding bracer of the Bear~
+Desc A Warding bracer of the Bear lies here.~
+ExtF 64
+Wear 14
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 -11 17 0 0
+Affect -1 55 -1 2 1 0 0
+ExDe warding bracer bear magic provenance~ a Warding bracer of the Bear, item level 55.
+Quality: magic; made for a thief.
+Found by DaBot on floor 1 of The Overgrown Ziggurat (run 107), 2026-12-17; serial 1797541490000.
+~
 End
 
 #STASH

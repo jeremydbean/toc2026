@@ -36202,3 +36202,11 @@
 1797541493	cmd	DaBot	55	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797541495	cmd	DaBot	55	40031	dungeon.are	standing	100	0	-	north		A vine-choked corridor //   Bright birds scatter from the shadows, shrieking, and settle again.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
 1797541496	cmd	DaBot	55	40031	dungeon.are	standing	100	0	-	south		The High Priest lunges into your path before you can get away! // The High Priest's claw misses you. [-0]	-	-
+1797541518	coin	DaBot	55	40031	dungeon.are	+2	loot	autoloot	corpse of the High Priest	23274742199
+1797541518	coin	DaBot	55	40031	dungeon.are	+102	loot	(violence)	corpse of the High Priest	23274742301
+1797541518	cmd	DaBot	55	40031	dungeon.are	standing	99	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 55 (1/17 cleared), 114 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797541519	cmd	DaBot	55	40031	dungeon.are	standing	99	0	-	backstab	foe	They aren't here.	-	-
+1797541520	cmd	DaBot	55	40037	dungeon.are	standing	99	0	-	north		A Healing Room //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Thick vines hang from the ceiling, and some of them are moving.  This is	-	+
+1797541522	cmd	DaBot	55	40044	dungeon.are	standing	99	0	-	east		A collapsed step-court //   Flowers the size of shields open slowly, breathing out a heavy perfume. // The air is hot, wet and loud with the drone of insects.	-	+
+1797541523	cmd	DaBot	55	40049	dungeon.are	standing	99	0	-	east		A sunken offering pool //   The air is hot, wet and loud with the drone of insects.  Faded paintings // show priests feeding something in a pit.	-	+
+1797541524	cmd	DaBot	55	40049	dungeon.are	standing	99	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Prism Cat! [-323] // Your backstab does UNSPEAKABLE things to A Prism Cat! [-329] // Your backstab === OBLITERATES === A Prism Cat! [-129]	-	-
