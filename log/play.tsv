@@ -55881,3 +55881,47 @@
 1797509913	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
 1797509914	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
 1797509914	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509915	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=530/1083 align=950 exp=252749 coin=236820952 bank=33691348472 qp=3942 prac=29 train=76 stash=93/350 remorts=3
+1797509915	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   327 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797509915	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509916	coin	Alaric	57	2497	dresden_xmas.are	+252685113	bank	interest	bank	34180854537
+1797509917	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509917	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797509918	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509919	quest	Alaric	57	2497	dresden_xmas.are	ordinary	recover	25039	The Amulet of Soulcrusher	59	solace.are	26
+1797509919	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	16	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Thank you for answering the call, brave Alaric!' // Questor Thews tells you 'Raiders stole The Amulet of Soulcrusher from the realm!'	-	+
+1797509919	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509920	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509922	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509923	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509924	spotted	Alaric	57	2401	dresden_xmas.are	1650	component	66	a strand of hair	23146	1	scatter	arrive
+1797509924	cmd	Alaric	57	2401	dresden_xmas.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1797509924	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509925	passed	Alaric	57	2405	dresden_xmas.are	1650	component	66	a strand of hair	23147	1	1	scatter	2401	left
+1797509925	cmd	Alaric	57	2405	dresden_xmas.are	standing	100	0	-	west		Western Christmas Tree Square. //   This is the western side of Christmas Tree Square.  To the west you see // Temple Blvd which leads to the western gates of the city.	-	+
+1797509925	cmd	Alaric	57	2433	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1797509925	cmd	Alaric	57	2434	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797509925	cmd	Alaric	57	2435	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797509926	cmd	Alaric	57	2436	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797509926	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509926	cmd	Alaric	57	2437	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797509926	cmd	Alaric	57	2438	dresden_xmas.are	standing	100	0	-	west		Inside the Western Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1797509926	cmd	Alaric	57	2438	dresden_xmas.are	standing	100	0	-	open	west	Ok.	-	-
+1797509927	cmd	Alaric	57	2439	dresden_xmas.are	standing	100	0	-	west		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1797509927	area	Alaric	57	6000	haon.are	dresden_xmas.are	haon.are	18	west
+1797509927	cmd	Alaric	57	6000	haon.are	standing	100	0	-	west		The edge of the forest //   You are standing at the eastern edge of a big forest.  To the east is the // West Gate of Dresden and to the west is a narrow trail, leading in through	-	+
+1797509927	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509927	cmd	Alaric	57	6001	haon.are	standing	100	0	-	west		A trail through the light forest //   You are on a trail leading through the forest.  To the east is the forest // edge and to the west, the trail leads further into the forest.	-	+
+1797509927	cmd	Alaric	57	6002	haon.are	standing	100	0	-	west		A trail through the light forest //   You are on a narrow trail leading east and west through the forest.  To the // west, the forest gradually becomes more dense.  A small forest path leads	-	+
+1797509928	cmd	Alaric	57	6011	haon.are	standing	100	0	-	south		A small path through the light forest //   You are on a small path leading through the forest.  The trees are tall and // slender.  Paths lead north and south.	-	+
+1797509928	cmd	Alaric	57	6008	haon.are	standing	100	0	-	south		The forest clearing //   You are in a clearing in the forest.  Lots of fresh stumps of varying sizes // protrude from the ground and heavy logs are stacked neatly in a big pile	-	+
+1797509928	cmd	Alaric	57	6007	haon.are	standing	100	0	-	west		An intersection in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  The forest	-	+
+1797509928	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797509928	cmd	Alaric	57	6012	haon.are	standing	100	0	-	south		An intersection in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest floor in an unreal twilight illumination.  Paths	-	+
+1797509929	cmd	Alaric	57	6021	haon.are	standing	100	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  To the // west there is a cave entrance.  The path continues north and east.	-	+
+1797509929	cmd	Alaric	57	6020	haon.are	standing	100	0	-	east		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  The path	-	+
+1797509929	spotted	Alaric	57	6019	haon.are	1610	herb	46	a juniper berry	25403	1	scatter	arrive
+1797509929	cmd	Alaric	57	6019	haon.are	standing	100	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  The forest seems // to become lighter to the east.  The path continues north and east.	-	+
+1797509929	passed	Alaric	57	6018	haon.are	1610	herb	46	a juniper berry	25403	0	1	scatter	6019	left
+1797509929	cmd	Alaric	57	6018	haon.are	standing	100	0	-	east		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
+1797509929	cmd	DaBot	50	2410	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
