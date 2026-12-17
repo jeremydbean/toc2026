@@ -36380,3 +36380,19 @@
 1797542153	cmd	DaBot	55	40072	dungeon.are	standing	100	0	-	east		A steaming, overgrown passage //   Light falls in green shafts through holes in the broken roof.  Carved // serpents coil along the walls, their eyes set with dull green stone.	-	+
 1797542154	cmd	DaBot	55	40073	dungeon.are	standing	100	0	-	east		A steaming, overgrown passage //   Light falls in green shafts through holes in the broken roof.  Water // drips everywhere and runs down the steps in little green streams.	-	+
 1797542155	cmd	DaBot	55	40073	dungeon.are	standing	100	1	-	kill	foe	Your stab === OBLITERATES === A towering, black scaled demon! [-138] // Your stab misses A towering, black scaled demon. [-0] // A towering, black scaled demon dodges your attack.	-	-
+1797542184	got	DaBot	55	40073	dungeon.are	39831	Grimbinding, a belt	armor	55	59488440	autoloot	corpse of A towering, black scaled demon
+1797542184	coin	DaBot	55	40073	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	23304484995
+1797542184	coin	DaBot	55	40073	dungeon.are	+106	loot	(violence)	corpse of A towering, black scaled demon	23304485101
+1797542184	cmd	DaBot	55	40073	dungeon.are	standing	99	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 55 (10/19 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 5 quest points.	-	+
+1797542185	cmd	DaBot	55	40073	dungeon.are	standing	99	0	-	wear	'grimbinding belt'	You stop using Thorncinch, a belt. // You wear Grimbinding, a belt about your waist.	-	-
+1797542186	cmd	DaBot	55	40073	dungeon.are	standing	99	2	-	cast	'identify' 'grimbinding belt'	Identifying it awakens a hidden power: +3 hit roll. // Grimbinding, a belt // Rare Armor                             Waist	-	+
+1797542193	cmd	DaBot	55	40074	dungeon.are	standing	99	0	-	east		A steaming, overgrown passage //   Water drips everywhere and runs down the steps in little green streams. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797542194	cmd	DaBot	55	40074	dungeon.are	standing	99	0	-	kill	foe	A Prism Cat dodges your attack. // Your stab ^^^ DESTROYS ^^^ A Prism Cat! [-96] // A Prism Cat dodges your attack.	-	-
+1797542202	got	DaBot	55	40074	dungeon.are	39820	a Sound sabre	weapon	55	14872110	autoloot	corpse of A Prism Cat
+1797542202	got	DaBot	55	40074	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Prism Cat
+1797542202	coin	DaBot	55	40074	dungeon.are	+2	loot	autoloot	corpse of A Prism Cat	23304485103
+1797542202	coin	DaBot	55	40074	dungeon.are	+108	loot	(violence)	corpse of A Prism Cat	23304485211
+1797542203	cmd	DaBot	55	40074	dungeon.are	standing	99	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 55 (11/19 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 5 quest points.	-	+
+1797542204	cmd	DaBot	55	40075	dungeon.are	standing	99	0	-	east		A vine-choked corridor //   Roots as thick as a man have split the floor stones apart.  Bright birds // scatter from the shadows, shrieking, and settle again.	-	+
+1797542205	cmd	DaBot	55	40076	dungeon.are	standing	99	0	-	east		A hall of carved serpents //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797542206	cmd	DaBot	55	40076	dungeon.are	standing	99	0	-	kill	foe	Your stab <<< ERADICATES >>> the High Priest! [-192] // The High Priest parries your attack. // The High Priest dodges your attack.	-	-
