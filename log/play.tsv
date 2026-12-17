@@ -35437,3 +35437,56 @@
 1797539410	item	DaBot	55	40106	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=59 cond=100 inside=0	dungeon
 1797539410	cmd	DaBot	55	39800	dungeon.are	standing	79	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797539410	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797539415	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'superior gloves'	A) Superior gloves -- Magic, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797539417	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'sturdy cuff'	A) a Sturdy cuff -- Common, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797539419	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'frayed hood'	A) a Frayed hood -- Junk, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797539420	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'moth-eaten band'	A) a Moth-eaten band -- Junk, item level 55 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797539422	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'rusted signet'	A) a Rusted signet -- Junk, item level 55 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797539424	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'sturdy pendant'	A) a Sturdy pendant -- Common, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797539425	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'battleworn leggings'	A) Battleworn leggings -- Junk, item level 55 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797539427	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'frayed gauntlets'	A) Frayed gauntlets -- Junk, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797539429	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'champions signet'	A) a Champion's signet -- Magic, item level 55 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797539431	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'battleworn hauberk'	A) a Battleworn hauberk -- Junk, item level 55 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797539432	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'sturdy cloak'	A) a Sturdy cloak -- Common, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797539434	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'sturdy hauberk'	A) a Sturdy hauberk -- Common, item level 55 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797539435	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'plain mantle'	A) a Plain mantle -- Common, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797539437	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'keen mantle'	A) a Keen mantle -- Magic, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797539439	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'warding vambraces'	A) Warding vambraces -- Magic, item level 55 // B) Grim vambraces of the Oak -- Magic, item level 53 (worn) //                        A            B	-	+
+1797539440	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'sturdy bracer'	A) a Sturdy bracer -- Common, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797539442	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'amulet valhalla'	A) an amulet of Valhalla -- Magic, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797539444	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'rimestride elestair'	A) Rimestride of Elestair -- Epic, item level 55 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797539445	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'stormbrow coif'	A) Stormbrow, a coif -- Rare, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797539447	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'grimmantle mahn-tor'	A) Grimmantle of Mahn-Tor -- Epic, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797539449	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'nightbite dirk'	A) Nightbite, a dirk -- Rare, item level 55 // B) Runereaver, a stiletto -- Rare, item level 55 (worn) //                        A            B	-	+
+1797539450	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'ironcinch girdle'	A) Ironcinch, a girdle -- Rare, item level 55 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797539452	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'gloomband bracer'	A) Gloomband, a bracer -- Rare, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797539453	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'hollowgrasp gauntlets'	A) Hollowgrasp gauntlets -- Rare, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797539455	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'grimmail hauberk'	A) Grimmail, a hauberk -- Rare, item level 54 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797539457	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'gloomstride sabatons'	A) Gloomstride sabatons -- Rare, item level 54 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797539458	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'hollowcuff bracer'	A) Hollowcuff, a bracer -- Rare, item level 54 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797539460	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'wrathcharm torc'	A) Wrathcharm, a torc -- Rare, item level 54 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797539462	cmd	DaBot	55	39800	dungeon.are	standing	79	0	-	compare	'oakcinch sash'	A) Oakcinch, a sash -- Rare, item level 53 // B) Thorncinch, a belt -- Rare, item level 50 (worn) //                        A            B	-	+
+1797539463	cmd	DaBot	55	39800	dungeon.are	standing	79	40	-	wear	upgrade	You stop using a cuff of Breas. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797539464	item	DaBot	55	39800	dungeon.are	39827	Superior gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39832	a Sturdy cuff	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39824	a Frayed hood	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39833	a Moth-eaten band	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39833	a Rusted signet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39834	a Sturdy pendant	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39825	Battleworn leggings	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39827	Frayed gauntlets	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39833	a Champion's signet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39823	a Battleworn hauberk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39830	a Sturdy cloak	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39823	a Sturdy hauberk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39830	a Plain mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39830	a Keen mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39828	Warding vambraces	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39832	a Sturdy bracer	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39834	an amulet of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	item	DaBot	55	39800	dungeon.are	39828	Grim vambraces of the Oak	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797539464	coin	DaBot	55	39800	dungeon.are	+355849032	other	salvage	-	22240659704
+1797539464	cmd	DaBot	55	39800	dungeon.are	standing	81	3	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 18 pieces: 355p 84g 90s 32c.	-	-
+1797539464	cmd	DaBot	55	39800	dungeon.are	standing	81	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797539464	cmd	DaBot	55	39800	dungeon.are	standing	81	0	-	socket	'brilliant amethyst' 'starless greaves'	Mirabel Ashgrove, jewel-wright tells you 'This stone would overwhelm the Starless greaves (119% of the best of its kind; a epic piece holds 96%).'	-	-
+1797539464	cmd	DaBot	55	39800	dungeon.are	standing	81	1	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
