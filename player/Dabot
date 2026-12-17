@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797520622
+LogO 1797520668
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 143016
+Plyd 143062
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 553 919 53
-MeleeRatio 1846 919
+SkillDamage 405 922 53
+MeleeRatio 1819 922
 Scro 22
 Room 39800
 Dungeon 94 1797521589 20804 388 817
@@ -97,7 +97,7 @@ DMastery jungle 1
 HMV  1820 1820 1558 1558 550 550
 NewGold 34
 NewPlat 16045
-NewCopp 1243
+NewCopp 1553
 NewSilv 0
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3309
+AchKills 3312
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -203,7 +203,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797520622
+LastOut  1797520668
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -215,7 +215,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1613
-Exp  150211
+Exp  150511
 Act  66812
 AfBy 2622080
 Comm 24576
@@ -319,10 +319,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  51   6   4  19          0          0
-AffD 'bless'  52   6   7  18          0          0
-AffD 'haste'  32  56   4   2    2097152          0
-AffD 'sanctuary'  24  56   0   0        128          0
+AffD 'bless'  51   5   4  19          0          0
+AffD 'bless'  51   5   7  18          0          0
+AffD 'haste'  32  55   4   2    2097152          0
+AffD 'sanctuary'  24  55   0   0        128          0
 End
 
 #O
@@ -5683,6 +5683,39 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine torc common~
+ShD  a Fine torc~
+Desc A Fine torc lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe fine torc common provenance~ a Fine torc, item level 53.
+Quality: common; made for a monk.
+Found by DaBot on floor 1 of The Burning Below (run 94), 2026-12-17; serial 1797520627000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
