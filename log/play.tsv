@@ -59342,3 +59342,20 @@
 1797468002	cmd	DaBot	26	40000	dungeon.are	standing	82	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797468003	cmd	DaBot	26	40001	dungeon.are	standing	82	0	-	north		A treacherous passage //   The walls are scored with claw marks, some of them fresh.  Veins of pale // quartz catch what little light there is.  The ledge here is undercut and	-	+
 1797468005	cmd	DaBot	26	40001	dungeon.are	standing	82	0	-	backstab	foe	Your backstab grazes The cave fisher. [-6] // Your backstab DISEMBOWELS The cave fisher! [-41] // Your backstab scratches The cave fisher. [-2]	-	-
+1797468022	got	DaBot	26	40001	dungeon.are	29901	a small wrapped gift	food	0	10000	autoloot	corpse of The cave fisher
+1797468022	got	DaBot	26	40001	dungeon.are	39831	a Battleworn girdle	armor	26	265408	autoloot	corpse of The cave fisher
+1797468022	coin	DaBot	26	40001	dungeon.are	+2	loot	autoloot	corpse of The cave fisher	12682484060
+1797468022	coin	DaBot	26	40001	dungeon.are	+50	loot	(violence)	corpse of The cave fisher	12682484110
+1797468022	cmd	DaBot	26	40001	dungeon.are	standing	77	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 26 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 133 experience, 0 quest points.	-	+
+1797468023	cmd	DaBot	26	40002	dungeon.are	standing	77	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. [-3] // A glittering crystal pocket	-	+
+1797468025	cmd	DaBot	26	40002	dungeon.are	standing	76	0	-	backstab	foe	Your backstab maims the orc! [-35] // Your backstab ^^^ DESTROYS ^^^ the orc! [-84] // Your backstab *** DEVASTATES *** the orc! [-68]	-	-
+1797468034	got	DaBot	26	40002	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the orc
+1797468034	got	DaBot	26	40002	dungeon.are	39823	a Moth-eaten jerkin	armor	26	265408	autoloot	corpse of the orc
+1797468034	coin	DaBot	26	40002	dungeon.are	+2	loot	autoloot	corpse of the orc	12682484112
+1797468034	coin	DaBot	26	40002	dungeon.are	+48	loot	(violence)	corpse of the orc	12682484160
+1797468034	cmd	DaBot	26	40002	dungeon.are	standing	73	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 26 (2/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 244 experience, 0 quest points.	-	+
+1797468035	cmd	DaBot	26	40003	dungeon.are	standing	73	0	-	north		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.  The ledge here is undercut and the	-	+
+1797468037	cmd	DaBot	26	40003	dungeon.are	standing	73	0	-	backstab	foe	Your backstab hits the hill giant. [-10] // Your backstab grazes the hill giant. [-5] // Your backstab *** DEVASTATES *** the hill giant! [-64]	-	-
+1797468042	cmd	DaBot	26	40003	dungeon.are	fighting	70	0	fight	who		[26 Dwarf   T/T   ] DaBot is da' testing bot. [*AFK*] // Players found: 1	-	-
+1797468049	state	DaBot	26	40003	dungeon.are	lvl=26 hp=393/569 mana=733/822 mv=361/361 align=-1000 exp=61956 coin=12682484160 bank=0 qp=2937 prac=333 train=41 stash=1/50 remorts=1
+1797468049	cmd	DaBot	26	40003	dungeon.are	fighting	69	0	fight	score		| Name:        DaBot | Level:         26 | Class:      Thief | // | Played:   25 hours | Sex:         Male | Guild:      Thief | // | Age:      18 years | Race:       Dwarf | Castle:      None |	-	+
