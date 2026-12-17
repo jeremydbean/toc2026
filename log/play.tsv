@@ -37033,3 +37033,55 @@
 1797544525	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'sturdy boots'	A) Sturdy boots -- Common, item level 55 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
 1797544527	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'rusted sash'	A) a Rusted sash -- Junk, item level 55 // B) Grimbinding, a belt -- Rare, item level 55 (worn) //                        A            B	-	+
 1797544528	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'plain legguards'	A) Plain legguards -- Common, item level 55 // B) the Starless greaves -- Epic, item level 50 (worn) //                        A            B	-	+
+1797544530	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'armguards hawk'	A) armguards of the Hawk -- Magic, item level 55 // B) Duskbrace armguards -- Rare, item level 55 (worn) //                        A            B	-	+
+1797544532	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'keen cape'	A) a Keen cape -- Magic, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797544533	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'moth-eaten hood'	A) a Moth-eaten hood -- Junk, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797544535	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'sturdy band'	A) a Sturdy band -- Common, item level 55 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797544537	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'rusted ring'	A) a Rusted ring -- Junk, item level 55 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797544539	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'emberband armband'	A) Emberband, an armband -- Rare, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797544540	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'keen armband valhalla'	A) a Keen armband of Valhalla -- Magic, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797544542	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'cracked robe'	A) a Cracked robe -- Junk, item level 55 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797544544	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'plain signet'	A) a Plain signet -- Common, item level 55 // B) Wrathcoil, a signet -- Rare, item level 34 (worn) //                        A            B	-	+
+1797544546	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	compare	'sturdy whip'	A) a Sturdy whip -- Common, item level 55 // B) Runereaver, a stiletto -- Rare, item level 55 (worn) //                        A            B	-	+
+1797544547	cmd	DaBot	55	39800	dungeon.are	standing	75	68	-	wear	upgrade	You stop using an armband of Valhalla. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797544548	item	DaBot	55	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39820	a Plain shortsword	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39827	Rusted gauntlets	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39828	Cracked armguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39832	a Plain bracer	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39820	a Cracked knife	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39833	a Sturdy signet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39828	Frayed sleeves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39826	Sturdy boots	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39831	a Rusted sash	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39825	Plain legguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39828	armguards of the Hawk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39830	a Keen cape	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39824	a Moth-eaten hood	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39833	a Sturdy band	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39832	an armband of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39833	a Rusted ring	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39832	a Keen armband of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39823	a Cracked robe	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39833	a Plain signet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	item	DaBot	55	39800	dungeon.are	39820	a Sturdy whip	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	got	DaBot	55	39800	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	salvage	-
+1797544548	item	DaBot	55	39800	dungeon.are	39832	a Warding bracer of the Bear	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797544548	coin	DaBot	55	39800	dungeon.are	+401546970	other	salvage	-	24641270361
+1797544548	cmd	DaBot	55	39800	dungeon.are	standing	75	4	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a brilliant emerald. // 22 pieces: 401p 54g 69s 70c.	-	-
+1797544548	coin	DaBot	55	39800	dungeon.are	-17908020	spent	combine	-	24623362341
+1797544548	item	DaBot	55	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797544548	item	DaBot	55	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797544548	item	DaBot	55	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797544548	item	DaBot	55	39800	dungeon.are	39925	a perfect amethyst	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797544548	item	DaBot	55	39800	dungeon.are	39925	a perfect amethyst	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797544548	got	DaBot	55	39800	dungeon.are	39926	a radiant amethyst	treasure	36	3857112	combine	-
+1797544548	cmd	DaBot	55	39800	dungeon.are	standing	75	3	-	combine	all amethyst	You pay Mirabel 17p 90g 80s 20c, and she works down the tray: //   3 flawless amethysts into a perfect amethyst //   3 perfect amethysts into a radiant amethyst	-	-
+1797544549	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	remove	'emberband armband'	You stop using Emberband, an armband.	-	-
+1797544549	item	DaBot	55	39800	dungeon.are	39927	a brilliant amethyst	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797544549	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	socket	'brilliant amethyst' 'emberband armband'	Mirabel sets a brilliant amethyst with a few quick turns of her pliers. // Emberband, an armband has 1 socket: //   1) a brilliant amethyst	-	-
+1797544550	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	wear	'emberband armband'	You wear Emberband, an armband around your left wrist.	-	-
+1797544552	cmd	DaBot	55	39800	dungeon.are	standing	75	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (300 of the 300 a day allows earned today).  Bou	-	+
+1797544553	cmd	DaBot	55	40000	dungeon.are	standing	75	37	-	dungeon	start	Found for you: a pendant of the Fox. // Not an upgrade: -7% damage per round over Branani's Long Watch. // Found for you: a Sturdy mantle.	-	+
+1797544556	cmd	DaBot	55	40000	dungeon.are	standing	75	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797544558	cmd	DaBot	55	40017	dungeon.are	standing	75	0	-	east		A cave of glowing caps //   The floor is soft and gives underfoot, like walking on a wet sponge. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
