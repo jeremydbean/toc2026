@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797466688
+LogO 1797466758
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 89231
+Plyd 89301
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -75,12 +75,12 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 180 255 23
-MeleeRatio 1122 255
+SkillDamage 209 258 23
+MeleeRatio 1124 258
 Scro 22
 Room 39800
 Dungeon 81 1797467707 20803 1600 817
-DRenown 790 790 0 20804 25 20804 8 0 0 20804 2972 9 7 5 5 1 4 0 2 35 23 11 4 4 -
+DRenown 790 790 0 20804 25 20804 8 0 0 20804 2972 9 7 5 5 1 4 0 2 35 26 11 4 4 -
 DungeonTier 1
 DMastery void 15
 DMastery crypt 5
@@ -92,10 +92,10 @@ DMastery frost 3
 DMastery fungal 2
 DMastery drowned 1
 DMastery jungle 1
-HMV  468 505 673 742 340 340
+HMV  460 505 675 742 340 340
 NewGold 75
 NewPlat 12671
-NewCopp 347
+NewCopp 487
 NewSilv 78
 BankCP 0
 IntTime 1797429962
@@ -104,7 +104,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2603
+AchKills 2606
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -197,7 +197,7 @@ AchCount dungeon-bounties 8
 AchSet areas 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2427 2494 2497 2505 3700 4201-4202 4207 4649 20113 ~
 AchSet psi-disciplines 0 ~
-LastOut  1797466688
+LastOut  1797466758
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -209,7 +209,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2441
-Exp  53951
+Exp  54352
 Act  66812
 AfBy 2098816
 Comm 24576
@@ -316,12 +316,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  23   9   2  19          0          0
-AffD 'bless'  22   9   4  18          0          0
-AffD 'curse'  16  11   2  24       1024          0
-AffD 'curse'  13  11  -2  18       1024          0
-AffD 'sanctuary'  10  57   0   0        128          0
-AffD 'haste'   8  57   3   2    2097152          0
+AffD 'bless'  23   8   2  19          0          0
+AffD 'bless'  22   8   4  18          0          0
+AffD 'curse'  16  10   2  24       1024          0
+AffD 'curse'  13  10  -2  18       1024          0
+AffD 'sanctuary'   9  56   0   0        128          0
+AffD 'haste'   8  56   3   2    2097152          0
 End
 
 #O
@@ -3824,7 +3824,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 52 0 0
+Val  0 0 51 0 0
 End
 
 #O
@@ -5773,6 +5773,24 @@ Wear -1
 Cost 10000
 Cond 75
 Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name moth-eaten vambraces junk~
+ShD  Moth-eaten vambraces~
+Desc Moth-eaten vambraces lie here.~
+Wear -1
+Lev  23
+Cost 234784
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe moth-eaten vambraces junk provenance~ Moth-eaten vambraces, item level 23.
+Quality: junk; made for a thief.
+Found by DaBot on floor 1 of Blackrook Hold (run 81), 2026-12-17; serial 1797466728000.
+~
 End
 
 #STASH
