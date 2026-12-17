@@ -59601,3 +59601,9 @@
 1797521242	cmd	DaBot	53	40063	dungeon.are	standing	96	0	-	south		A Healing Room //   A channel of molten rock glows sullen red along one wall.  A broken anvil // lies half sunk in hardened slag.  This is a healing room.  Nothing is	-	+
 1797521243	cmd	DaBot	53	40066	dungeon.are	standing	96	0	-	south		A cooling lava tube //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
 1797521245	cmd	DaBot	53	40066	dungeon.are	standing	96	0	-	north		A Scorched Giant lunges into your path before you can get away! // You dodge A Scorched Giant's attack.	-	-
+1797521269	coin	DaBot	53	40066	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	16088352355
+1797521269	coin	DaBot	53	40066	dungeon.are	+106	loot	(violence)	corpse of A Scorched Giant	16088352461
+1797521270	cmd	DaBot	53	40066	dungeon.are	standing	97	0	-	dungeon		The Burning Below, floor 3 of 4 at level 53 (3/16 cleared), 106 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797521271	cmd	DaBot	53	40063	dungeon.are	standing	97	0	-	north		A Healing Room //   A channel of molten rock glows sullen red along one wall.  A broken anvil // lies half sunk in hardened slag.  This is a healing room.  Nothing is	-	+
+1797521272	cmd	DaBot	53	40063	dungeon.are	standing	97	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797521274	cmd	DaBot	53	40066	dungeon.are	standing	97	0	-	south		A cooling lava tube //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
