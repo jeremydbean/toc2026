@@ -58714,3 +58714,8 @@
 1797517601	cmd	DaBot	52	40071	dungeon.are	standing	85	0	-	west		A row of empty niches //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
 1797517602	cmd	DaBot	52	40070	dungeon.are	standing	85	0	-	south		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  Something // has gnawed the edges of the burial shelves.	-	+
 1797517603	cmd	DaBot	52	40070	dungeon.are	standing	85	0	-	kill	foe	The lost soul parries your attack. // The lost soul parries your attack. // Your stab MUTILATES the lost soul! [-40]	-	-
+1797517620	coin	DaBot	52	40070	dungeon.are	+2	loot	autoloot	corpse of the lost soul	15162896954
+1797517620	coin	DaBot	52	40070	dungeon.are	+96	loot	(violence)	corpse of the lost soul	15162897050
+1797517621	cmd	DaBot	52	40070	dungeon.are	standing	87	0	-	dungeon		Sunken Crypt, floor 3 of 4 at level 52 (10/19 cleared), 98 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4713 experience, 38 quest points.	-	+
+1797517622	cmd	DaBot	52	40083	dungeon.are	standing	87	0	-	east		A stair going down //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.  A	-	+
+1797517623	cmd	DaBot	52	40083	dungeon.are	standing	87	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Tarnwick the Merciless! [-254] // Your backstab >>> ANNIHILATES <<< Tarnwick the Merciless! [-246] // Your backstab >>> ANNIHILATES <<< Tarnwick the Merciless! [-246]	-	-
