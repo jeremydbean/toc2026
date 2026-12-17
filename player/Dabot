@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797530948
+LogO 1797531015
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 153342
+Plyd 153409
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 140 1000 55
-MeleeRatio 2346 1000
+SkillDamage 279 1000 55
+MeleeRatio 2314 1000
 Scro 22
 Room 39800
 Dungeon 100 1797531017 20804 1035 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 3
 DMastery jungle 1
-HMV  1793 1893 1612 1612 564 564
+HMV  1893 1893 1612 1612 564 564
 NewGold 13418
 NewPlat 19025
-NewCopp 5549
+NewCopp 5979
 NewSilv 67
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3705
+AchKills 3709
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -205,7 +205,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797530948
+LastOut  1797531015
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -321,11 +321,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  55   9   3   2    2097152          0
-AffD 'bless'  54  56  -6  24          0          0
-AffD 'bless'  54  56   6  18          0          0
-AffD 'luck'  55   1   2  26          0          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  55   8   3   2    2097152          0
+AffD 'bless'  54  55  -6  24          0          0
+AffD 'bless'  54  55   6  18          0          0
+AffD 'luck'  54   0   2  26          0          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -7798,6 +7798,21 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
