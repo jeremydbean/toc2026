@@ -30142,3 +30142,19 @@
 1797522937	cmd	DaBot	54	40229	dungeon.are	standing	100	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
 1797522939	cmd	DaBot	54	40228	dungeon.are	standing	100	0	-	west		A stair of floating stones //   A whisper repeats your last words back to you, slightly wrong.  Gravity // leans a little to one side, then rights itself.  Stepping stones hang in	-	+
 1797522940	cmd	DaBot	54	40228	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Rusk the Merciless! [-157] // Your backstab <<< ERADICATES >>> Rusk the Merciless! [-156] // Your backstab === OBLITERATES === Rusk the Merciless! [-142]	-	-
+1797523050	got	DaBot	54	40228	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Rusk the Merciless
+1797523050	got	DaBot	54	40228	dungeon.are	39820	a stiletto of the Fox	weapon	54	29203416	autoloot	corpse of Rusk the Merciless
+1797523050	coin	DaBot	54	40228	dungeon.are	+1	loot	autoloot	corpse of Rusk the Merciless	16519492910
+1797523050	coin	DaBot	54	40228	dungeon.are	+106	loot	(violence)	corpse of Rusk the Merciless	16519493016
+1797523051	cmd	DaBot	54	40228	dungeon.are	standing	98	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 53 (8/20 cleared), 105 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 5138 experience, 65 quest points.	-	+
+1797523052	cmd	DaBot	54	40250	dungeon.are	standing	98	1	-	down		Found for you: a Sound shortsword. // Not an upgrade: -24% damage per round over Duskedge, a hatchet. // Vael the Eye Between Worlds waits on this floor: Vampiric.	-	+
+1797523053	cmd	DaBot	54	40250	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797523054	cmd	DaBot	54	40251	dungeon.are	standing	98	0	-	north		A Healing Room //   Light bends around the corners of the room and pools on the ceiling.  The // stone underfoot is cold and smooth, and holds no reflection.  This is a	-	+
+1797523056	cmd	DaBot	54	40252	dungeon.are	standing	98	0	-	north		A narrow bridge over nothing //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.	-	+
+1797523057	cmd	DaBot	54	40252	dungeon.are	standing	98	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A towering, black scaled demon! [-264] // Your backstab <<< ERADICATES >>> A towering, black scaled demon! [-166] // Your backstab ^^^ DESTROYS ^^^ A towering, black scaled demon! [-99]	-	-
+1797523077	got	DaBot	54	40252	dungeon.are	39832	a Rusted bracer	armor	54	14601708	autoloot	corpse of A towering, black scaled demon
+1797523077	coin	DaBot	54	40252	dungeon.are	+2	loot	autoloot	corpse of A towering, black scaled demon	16519493018
+1797523077	coin	DaBot	54	40252	dungeon.are	+104	loot	(violence)	corpse of A towering, black scaled demon	16519493122
+1797523078	cmd	DaBot	54	40252	dungeon.are	standing	98	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 54 (1/21 cleared), 105 min left. // Below waits Vael the Eye Between Worlds: Vampiric. // This run: +0.3 levels (cap 0), 5238 experience, 65 quest points.	-	+
+1797523079	cmd	DaBot	54	40253	dungeon.are	standing	98	0	-	east		A shard of drifting rock //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797523080	cmd	DaBot	54	40253	dungeon.are	standing	98	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Night Gaunt! [-169] // Your backstab === OBLITERATES === A Night Gaunt! [-126] // Your backstab <<< ERADICATES >>> A Night Gaunt! [-180]	-	-
