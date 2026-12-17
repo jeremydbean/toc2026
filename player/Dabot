@@ -2,7 +2,7 @@
 Name DaBot~
 Id   30874
 Serial 6694001
-LogO 1797527618
+LogO 1797527661
 Vers 4
 Prom ~
 Race dwarf~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 150012
+Plyd 150055
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -77,8 +77,8 @@ Note 1544841593
 NoteSeq 70
 CarryN 1500
 CarryW 1500
-SkillDamage 642 1000 55
-MeleeRatio 1656 1000
+SkillDamage 578 1000 55
+MeleeRatio 1627 1000
 Scro 22
 Room 39800
 Dungeon 98 1797528107 20804 814 817
@@ -94,10 +94,10 @@ DMastery frost 3
 DMastery fungal 3
 DMastery drowned 2
 DMastery jungle 1
-HMV  1855 1893 1587 1612 564 564
+HMV  1821 1893 1590 1612 564 564
 NewGold 7345
 NewPlat 18227
-NewCopp 3146
+NewCopp 3252
 NewSilv 11
 BankCP 0
 IntTime 1797516362
@@ -106,7 +106,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3584
+AchKills 3585
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -204,7 +204,7 @@ AchSet areas 731920456 1103516333 1674073230 2101590810 ~
 AchSet rooms 2401 2404 2410 2427 2494 2497 2505 3700 4201-4202 4207 4328 4460 4511 4639 4649 4721 4804 19109 20113 ~
 AchSet psi-disciplines 0 ~
 AchSet bestiary-seen 19106-19108 ~
-LastOut  1797527618
+LastOut  1797527661
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797428061
@@ -320,11 +320,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'weaken'  53  23 -10   1   16777216          0
-AffD 'bless'  51   1   4  19          0          0
-AffD 'bless'  51   1   7  18          0          0
-AffD 'haste'  47  59   3   2    2097152          0
-AffD 'sanctuary'   5  59   0   0        128          0
+AffD 'weaken'  53  22 -10   1   16777216          0
+AffD 'bless'  51   0   4  19          0          0
+AffD 'bless'  50   0   7  18          0          0
+AffD 'haste'  47  58   3   2    2097152          0
+AffD 'sanctuary'   4  58   0   0        128          0
 End
 
 #O
@@ -7105,6 +7105,24 @@ Affect -1 55 -1 5 18 0 0
 ExDe hollowgrasp gauntlets rare provenance~ Hollowgrasp gauntlets, item level 55.
 Quality: rare; made for a warrior.
 Found by DaBot on floor 2 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527561000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name moth-eaten mantle junk~
+ShD  a Moth-eaten mantle~
+Desc A Moth-eaten mantle lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe moth-eaten mantle junk provenance~ a Moth-eaten mantle, item level 55.
+Quality: junk; made for a cleric.
+Found by DaBot on floor 3 of Halls beneath the Tide (run 98), 2026-12-17; serial 1797527642000.
 ~
 End
 

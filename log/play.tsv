@@ -31556,3 +31556,18 @@
 1797527614	cmd	DaBot	55	40069	dungeon.are	standing	100	0	-	north		A flooded corridor //   The floor is slick with green slime.  The walls are crusted with // barnacles and pale coral.  The water here hides sudden drops and sharp	-	+
 1797527615	cmd	DaBot	55	40069	dungeon.are	standing	99	0	-	kill	foe	The undead captain parries your attack. // Your slash misses the undead captain. [-0] // Your slash *** DEVASTATES *** the undead captain! [-73]	-	-
 1797527636	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=30 mobs_fought=27 secs=900
+1797527642	got	DaBot	55	40069	dungeon.are	39830	a Moth-eaten mantle	armor	55	14872110	autoloot	corpse of the undead captain
+1797527642	coin	DaBot	55	40069	dungeon.are	+2	loot	autoloot	corpse of the undead captain	18300454248
+1797527642	coin	DaBot	55	40069	dungeon.are	+104	loot	(violence)	corpse of the undead captain	18300454352
+1797527643	cmd	DaBot	55	40069	dungeon.are	standing	98	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (5/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3386 experience, 38 quest points.	-	+
+1797527644	got	DaBot	55	40069	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797527644	cmd	DaBot	55	40069	dungeon.are	standing	98	0	-	get	key	You get a tarnished vault key.	-	-
+1797527645	cmd	DaBot	55	40070	dungeon.are	standing	98	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-8] // A coral-crusted gallery	-	+
+1797527646	cmd	DaBot	55	40070	dungeon.are	standing	97	0	-	backstab	foe	Your backstab === OBLITERATES === the kraken! [-137] // Your backstab >>> ANNIHILATES <<< the kraken! [-226] // Your backstab misses the kraken. [-0]	-	-
+1797527663	got	DaBot	55	40070	dungeon.are	39831	a Moth-eaten belt	armor	55	14872110	autoloot	corpse of the kraken
+1797527663	got	DaBot	55	40070	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of the kraken
+1797527663	coin	DaBot	55	40070	dungeon.are	+2	loot	autoloot	corpse of the kraken	18300454354
+1797527663	coin	DaBot	55	40070	dungeon.are	+102	loot	(violence)	corpse of the kraken	18300454456
+1797527664	cmd	DaBot	55	40070	dungeon.are	standing	95	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (6/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3386 experience, 38 quest points.	-	+
+1797527665	cmd	DaBot	55	40071	dungeon.are	standing	95	0	-	north		A collapsed sea cave //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The walls are crusted with barnacles and pale coral.	-	+
+1797527666	cmd	DaBot	55	40071	dungeon.are	standing	85	0	-	kill	foe	Your slash <<< ERADICATES >>> a koalinth! [-192] // Your slash ^^^ DESTROYS ^^^ a koalinth! [-111] // A koalinth parries your attack.	-	-
