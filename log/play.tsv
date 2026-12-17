@@ -30941,3 +30941,22 @@
 1797471399	area	DaBot	33	40006	dungeon.are	dresden_xmas.are	dungeon.are	0	at
 1797471399	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	at	2505 gain convert 10	Vesper the illusionist helps you convert 100 practices into 10 training sessions.	-	-
 1797471400	cmd	DaBot	33	40006	dungeon.are	standing	100	0	-	backstab	foe	Your backstab *** DEVASTATES *** a champion captain! [-73] // Your backstab ^^^ DESTROYS ^^^ a champion captain! [-84] // Your backstab <<< ERADICATES >>> a champion captain! [-159]	-	-
+1797471406	cmd	DaBot	33	40006	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell MUTILATES a champion captain! [-39]	-	-
+1797471409	cmd	DaBot	33	40006	dungeon.are	fighting	98	0	fight	wake		You are already fighting!	-	-
+1797471409	area	DaBot	33	2505	dresden_xmas.are	dungeon.are	dresden_xmas.are	10	at
+1797471409	area	DaBot	33	40006	dungeon.are	dresden_xmas.are	dungeon.are	0	at
+1797471409	refused	DaBot	33	40006	dungeon.are	fighting	98	0	fight	at	2505 gain convert 10	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797471409	cmd	DaBot	33	40006	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell DISMEMBERS a champion captain! [-45]	-	-
+1797471412	cmd	DaBot	33	40006	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell mauls a champion captain. [-23]	-	-
+1797471415	state	DaBot	33	40006	dungeon.are	lvl=33 hp=1171/1191 mana=840/1011 mv=410/410 align=-1000 exp=76251 coin=12738206524 bank=0 qp=3765 prac=161 train=20 stash=1/50 remorts=1
+1797471415	cmd	DaBot	33	40006	dungeon.are	fighting	98	0	fight	score		| Name:        DaBot | Level:           33 | Class:     Thief | // | Played:   26 hours | Sex:           Male | Guild:     Thief | // | Age:      18 years | Race:         Dwarf | Castle:     None |	-	+
+1797471415	cmd	DaBot	33	40006	dungeon.are	fighting	98	0	fight	cast	'harm'	Your harm spell scratches a champion captain. [-3]	-	-
+1797471416	got	DaBot	33	40006	dungeon.are	39830	a Fine cape	armor	33	505098	autoloot	corpse of a champion captain
+1797471416	got	DaBot	33	40006	dungeon.are	39952	a cut gloomstone	treasure	12	183744	autoloot	corpse of a champion captain
+1797471416	coin	DaBot	33	40006	dungeon.are	+2000000	loot	autoloot	corpse of a champion captain	12740206524
+1797471416	coin	DaBot	33	40006	dungeon.are	+8900	loot	autoloot	corpse of a champion captain	12740215424
+1797471416	coin	DaBot	33	40006	dungeon.are	+62	loot	autoloot	corpse of a champion captain	12740215486
+1797471416	coin	DaBot	33	40006	dungeon.are	+440000	loot	autoloot	corpse of a champion captain	12740655486
+1797471416	coin	DaBot	33	40006	dungeon.are	+64	loot	(violence)	corpse of a champion captain	12740655550
+1797471422	cmd	DaBot	33	40006	dungeon.are	fighting	99	0	fight	cast	'harm'	Your harm spell MASSACRES The angry pirate! [-49]	-	-
+1797471424	cmd	DaBot	33	40006	dungeon.are	fighting	100	0	fight	cast	'harm'	Your harm spell ^^^ DESTROYS ^^^ The angry pirate! [-94]	-	-
