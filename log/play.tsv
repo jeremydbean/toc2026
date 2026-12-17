@@ -33471,3 +33471,8 @@
 1797533991	cmd	DaBot	55	40062	dungeon.are	standing	100	0	-	south		A ruined forge //   The stone underfoot is warm, and in places hot to the touch.  A channel // of molten rock glows sullen red along one wall.	-	+
 1797533993	cmd	DaBot	55	40064	dungeon.are	standing	100	0	-	west		A hall of black glass //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.	-	+
 1797533994	cmd	DaBot	55	40064	dungeon.are	standing	100	1	-	kill	foe	Your stab ^^^ DESTROYS ^^^ An Ember Drake! [-120] // Your stab === OBLITERATES === An Ember Drake! [-136] // An Ember Drake dodges your attack.	-	+
+1797534006	coin	DaBot	55	40064	dungeon.are	+2	loot	autoloot	corpse of An Ember Drake	20356948816
+1797534006	coin	DaBot	55	40064	dungeon.are	+106	loot	(violence)	corpse of An Ember Drake	20356948922
+1797534007	cmd	DaBot	55	40064	dungeon.are	standing	99	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 55 (8/19 cleared), 108 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797534008	cmd	DaBot	55	40066	dungeon.are	standing	99	0	-	north		A ruined forge //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
+1797534009	cmd	DaBot	55	40066	dungeon.are	standing	99	1	-	kill	foe	A Lava Horror parries your attack. // Your stab <<< ERADICATES >>> A Lava Horror! [-169] // Your stab ^^^ DESTROYS ^^^ A Lava Horror! [-88]	-	+
