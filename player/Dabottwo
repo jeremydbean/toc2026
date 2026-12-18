@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797629485
+LogO 1797629565
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 53569
+Plyd 53649
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 153 761 51
-MeleeRatio 1878 761
+SkillDamage 270 764 51
+MeleeRatio 1736 764
 Scro 22
 Room 39800
 Dungeon 129 1797629326 20805 38 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 1
 DMastery forge 1
 DMastery jungle 1
-HMV  865 1068 1150 1150 400 400
+HMV  723 1068 1150 1150 400 400
 NewGold 6910
 NewPlat 267
-NewCopp 3184
+NewCopp 3578
 NewSilv 44
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 830
+AchKills 834
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -127,7 +127,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797629485
+LastOut  1797629565
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -139,7 +139,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1250
-Exp  121309
+Exp  121813
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -211,8 +211,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  47  59   4   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  47  58   4   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2962,6 +2962,42 @@ Affect -1 51 -1 1 2 0 0
 ExDe champions ring fox magic provenance~ a Champion's ring of the Fox, item level 51.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797629480000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name superior gloves valhalla magic~
+ShD  Superior gloves of Valhalla~
+Desc Superior gloves of Valhalla lie here.~
+ExtF 64
+Wear -1
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+Affect -1 51 -1 2 19 0 0
+Affect -1 51 -1 2 18 0 0
+ExDe superior gloves valhalla magic provenance~ Superior gloves of Valhalla, item level 51.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797629552000.
 ~
 End
 
