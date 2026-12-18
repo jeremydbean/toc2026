@@ -2,7 +2,7 @@
 Name Rockcrusher~
 Id   3259
 Serial 3202346
-LogO 1797604864
+LogO 1797604920
 Vers 4
 Desc You hear a dripping noise.  It gets louder and louder and louder...
 It won't go away!!!  You frantically slap yourself and smash your fists
@@ -44,10 +44,11 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 52
-Plyd 1041914
+Plyd 1041970
 ListRemorts ~
 NumRemorts 0
 Note 1544841593
+StashMax 75
 Scro 22
 Room 4203
 HMV  762 861 882 923 367 431
@@ -97,7 +98,8 @@ AchSet rooms 2430-2432 2562 3505 3507 3510 3516 3519 3521-3523 3551-3556 4203-42
 AchSet psi-disciplines 3 ~
 AchSet bestiary-slain 3500-3501 3506-3507 ~
 AchSet bestiary-seen 3500-3501 3506-3507 28122 ~
-LastOut  1797604864
+AchSpent 40 0
+LastOut  1797604920
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1793360930

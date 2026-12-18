@@ -45769,3 +45769,25 @@
 1797604864	laid	-	0	0	-	1096	herb	48	an alfalfa sprout	20164	prison.are	scatter
 1797604864	laid	-	0	0	-	1097	herb	40	a clove	20131	prison.are	scatter
 1797604864	laid	-	0	0	-	1098	component	58	some pixie dust	20578	emerald.are	scatter
+1797604867	cmd	DaBotTwo	36	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797604868	cmd	DaBotTwo	36	40063	dungeon.are	standing	100	0	-	south		A narrow priests' stair //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797604869	cmd	DaBotTwo	36	40066	dungeon.are	standing	100	0	-	west		A chamber of fallen idols //   Old offering bowls are stacked by the wall, stained dark at the bottom.  A // snake's shed skin, longer than a rope, lies coiled in the corner.	-	+
+1797604870	cmd	DaBotTwo	36	40067	dungeon.are	standing	100	0	-	west		A narrow priests' stair //   Faded paintings show priests feeding something in a pit.  A snake's shed // skin, longer than a rope, lies coiled in the corner.	-	+
+1797604872	cmd	DaBotTwo	36	40068	dungeon.are	standing	100	0	-	west		A gallery of jade masks //   The air is hot, wet and loud with the drone of insects.  Roots as thick // as a man have split the floor stones apart.	-	+
+1797604873	cmd	DaBotTwo	36	40069	dungeon.are	standing	100	0	-	south		A moss-slick tunnel //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1797604874	cmd	DaBotTwo	36	40070	dungeon.are	standing	100	0	-	west		A narrow priests' stair //   Thick vines hang from the ceiling, and some of them are moving.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
+1797604876	cmd	DaBotTwo	36	40073	dungeon.are	standing	100	0	-	west		A hall of carved serpents //   Bright birds scatter from the shadows, shrieking, and settle again.  A // snake's shed skin, longer than a rope, lies coiled in the corner.	-	+
+1797604877	cmd	DaBotTwo	36	40074	dungeon.are	standing	100	0	-	south		A chamber of fallen idols //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Bright birds scatter from the shadows, shrieking, and settle	-	+
+1797604879	cmd	Rockcrusher	52	4203	dresden_xmas.are	standing	88	0	-	achievements		========================= ACHIEVEMENTS ========================= // Points: 270 / 15606     Earned: 23 / 562 // Marks to spend: 270 (see REDEEM)	-	+
+1797604879	cmd	DaBotTwo	36	40075	dungeon.are	standing	100	0	-	east		A hall of carved serpents //   Thick vines hang from the ceiling, and some of them are moving.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1797604880	cmd	DaBotTwo	36	40078	dungeon.are	standing	100	0	-	south		A sunken offering pool //   Roots as thick as a man have split the floor stones apart.  The air is // hot, wet and loud with the drone of insects.	-	+
+1797604882	cmd	DaBotTwo	36	40078	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a roc! // Your backstab MASSACRES a roc! // Your backstab wounds a roc.	-	-
+1797604893	cmd	Rockcrusher	52	4203	dresden_xmas.are	standing	88	0	-	redeem		======================= ACHIEVEMENT MARKS ======================= // Every achievement point you earn is also a mark to spend here. // Spending marks never lowers your points.  You hold 270 marks.	-	+
+1797604907	got	DaBotTwo	36	40078	dungeon.are	39833	a Moth-eaten signet	armor	36	551016	autoloot	corpse of a roc
+1797604907	coin	DaBotTwo	36	40078	dungeon.are	+1	loot	autoloot	corpse of a roc	56208484
+1797604907	coin	DaBotTwo	36	40078	dungeon.are	+66	loot	(violence)	corpse of a roc	56208550
+1797604907	cmd	DaBotTwo	36	40078	dungeon.are	standing	79	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 35 (16/17 cleared), 58 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4868 experience, 244 quest points.	-	+
+1797604908	cmd	DaBotTwo	36	40077	dungeon.are	standing	79	0	-	east		A priests' stair going down //   Bright birds scatter from the shadows, shrieking, and settle again.  The // air is hot, wet and loud with the drone of insects.  Steep, worn steps	-	+
+1797604910	cmd	DaBotTwo	36	40077	dungeon.are	standing	79	0	-	kill	foe	Your stab injures Warrick the Bone Warden. // Warrick the Bone Warden parries your attack. // Warrick the Bone Warden dodges your attack.	-	-
+1797604920	achieved	Rockcrusher	52	4203	dresden_xmas.are	stash-expand	10	280	redeem
+1797604920	cmd	Rockcrusher	52	4203	dresden_xmas.are	standing	88	8	-	redeem	stash	Your stash now holds 75.  You spend 40 marks; 230 remain. //                     ACHIEVEMENT EARNED // More Shelf Space  +10 points	-	+
