@@ -48165,3 +48165,9 @@
 1797623978	cmd	Trentlin	4	2401	dresden_xmas.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
 1797623980	cmd	Trentlin	4	2401	dresden_xmas.are	standing	100	2	-	walkto	ultima	You set off for Ultima (Casret), about 34 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797623986	area	Trentlin	4	6000	haon.are	dresden_xmas.are	haon.are	100	walkto
+1797624015	skill	Trentlin	4	6104	haon.are	trip	75	76	success	trip
+1797624015	cmd	Trentlin	4	6104	haon.are	fighting	97	0	fight	trip		You trip the large, grey wolf and the large, grey wolf goes down! // You have become better at trip! // Your trip scratches the large, grey wolf.	-	-
+1797624021	cmd	Trentlin	4	6104	haon.are	fighting	97	0	fight	trip		You trip the large, grey wolf and the large, grey wolf goes down! // Your trip scratches the large, grey wolf.	-	-
+1797624026	cmd	Trentlin	4	6104	haon.are	fighting	96	0	fight	trip		You trip the large, grey wolf and the large, grey wolf goes down! // Your trip scratches the large, grey wolf.	-	-
+1797624032	cmd	Trentlin	4	6104	haon.are	fighting	96	0	fight	trip		You trip the large, grey wolf and the large, grey wolf goes down! // Your trip scratches the large, grey wolf.	-	-
+1797624038	cmd	Trentlin	4	6104	haon.are	fighting	97	0	fight	trip		Your trip misses the large, grey wolf.	-	-
