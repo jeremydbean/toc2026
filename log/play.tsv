@@ -38324,3 +38324,7 @@
 1797556197	got	Trentlin	54	40007	dungeon.are	39804	a tattered dungeon map	map	1	0	get	corpse of A Dwarven Miner
 1797556197	cmd	Trentlin	54	40007	dungeon.are	standing	92	0	-	get	map co	You get a tattered dungeon map from corpse of A Dwarven Miner.	-	-
 1797556199	cmd	Trentlin	54	40007	dungeon.are	standing	92	0	-	read	map	A tattered map of floor 1 of 4 of Gardens of Rot: //                   [v] //               [V]+[ ]	-	+
+1797556203	cmd	Trentlin	54	40008	dungeon.are	standing	92	0	-	north		A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797556206	cmd	Trentlin	54	40008	dungeon.are	standing	92	0	-	kill	d	Your punch <<< ERADICATES >>> A Dwarven Miner! // A Dwarven Miner parries your attack. // Your punch <<< ERADICATES >>> A Dwarven Miner!	-	-
+1797556222	coin	Trentlin	54	40008	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830113047
+1797556222	cmd	Trentlin	54	40008	dungeon.are	fighting	93	0	fight	look	in co	Corpse of A Dwarven Miner contains: //      Rusted vambraces	-	-
