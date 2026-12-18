@@ -40209,3 +40209,37 @@
 1797565228	cmd	DaBotTwo	12	40053	dungeon.are	standing	60	0	-	get	all chest	You get a Superior stiletto of the Hawk from an iron-bound chest. // Upgrade: +51% damage per round over a stiletto of Valhalla. // You get 1684 silver coins from an iron-bound chest.	-	-
 1797565228	cmd	DaBotTwo	12	40053	dungeon.are	standing	60	0	-	wear	'superior stiletto hawk'	You stop using a stiletto of Valhalla. // You wield a Superior stiletto of the Hawk. // You are skilled with a Superior stiletto of the Hawk.	-	-
 1797565229	cmd	DaBotTwo	12	40036	dungeon.are	standing	60	0	-	south		A wind-scoured passage //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1797565230	cmd	DaBotTwo	12	40049	dungeon.are	standing	60	0	-	west		A chamber of frozen pillars //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.	-	+
+1797565232	cmd	DaBotTwo	12	40049	dungeon.are	standing	60	0	-	backstab	foe	Your backstab misses the giant.	-	-
+1797565236	got	DaBotTwo	12	40049	dungeon.are	39837	a pale healing draught	potion	12	30624	autoloot	corpse of the giant
+1797565236	coin	DaBotTwo	12	40049	dungeon.are	+2	loot	autoloot	corpse of the giant	387601
+1797565236	coin	DaBotTwo	12	40049	dungeon.are	+14	loot	(violence)	corpse of the giant	387615
+1797565238	cmd	DaBotTwo	12	40049	dungeon.are	standing	58	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 11 (9/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3729 experience, 214 quest points.	-	+
+1797565238	cmd	DaBotTwo	12	40036	dungeon.are	standing	58	0	-	east		A wind-scoured passage //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1797565238	cmd	DaBotTwo	12	40030	dungeon.are	standing	58	0	-	south		The foot of the ice stair //   Frost feathers every surface in delicate white ferns.  Your breath smokes // in the air and freezes on your collar.  The ice stair you came down has	-	+
+1797565240	cmd	DaBotTwo	12	40032	dungeon.are	standing	58	0	-	west		A cold vaulted hall //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797565241	cmd	DaBotTwo	12	40032	dungeon.are	standing	58	0	-	kill	foe	Your stab wounds the wolf. // Your stab wounds the wolf. // Your stab scratches the wolf.	-	-
+1797565242	coin	DaBotTwo	12	40032	dungeon.are	+2	loot	autoloot	corpse of the wolf	387617
+1797565242	coin	DaBotTwo	12	40032	dungeon.are	+14	loot	(violence)	corpse of the wolf	387631
+1797565244	cmd	DaBotTwo	12	40032	dungeon.are	standing	58	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 11 (10/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3829 experience, 214 quest points.	-	+
+1797565244	cmd	DaBotTwo	12	40035	dungeon.are	standing	58	0	-	south		The shore of a frozen lake //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797565244	got	DaBotTwo	12	40035	dungeon.are	39834	a torc of the Fox	armor	12	122496	autoloot	corpse of a wolf
+1797565244	coin	DaBotTwo	12	40035	dungeon.are	+2	loot	autoloot	corpse of a wolf	387633
+1797565244	coin	DaBotTwo	12	40035	dungeon.are	+16	loot	backstab	corpse of a wolf	387649
+1797565244	cmd	DaBotTwo	12	40035	dungeon.are	standing	58	2	-	backstab	foe	Your backstab wounds a wolf. // Your backstab MASSACRES a wolf! // A wolf is DEAD!!	-	+
+1797565247	cmd	DaBotTwo	12	40039	dungeon.are	standing	58	0	-	south		A frost-rimed landing //   Frozen footprints, far too large, lead off into the dark.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1797565248	cmd	DaBotTwo	12	40039	dungeon.are	standing	58	0	-	backstab	foe	Your backstab misses the large, grey wolf.	-	-
+1797565251	got	DaBotTwo	12	40039	dungeon.are	39837	a pale healing draught	potion	12	30624	autoloot	corpse of the large, grey wolf
+1797565251	coin	DaBotTwo	12	40039	dungeon.are	+2	loot	autoloot	corpse of the large, grey wolf	387651
+1797565251	coin	DaBotTwo	12	40039	dungeon.are	+16	loot	(violence)	corpse of the large, grey wolf	387667
+1797565254	cmd	DaBotTwo	12	40039	dungeon.are	standing	58	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 11 (12/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 4029 experience, 214 quest points.	-	+
+1797565254	cmd	DaBotTwo	12	40040	dungeon.are	standing	58	0	-	south		A tunnel of blue ice //   Somewhere ice cracks with a sound like a breaking bone.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797565254	cmd	DaBotTwo	12	40040	dungeon.are	standing	58	0	-	south		Alas, you cannot go that way.	-	-
+1797565255	cmd	DaBotTwo	12	40040	dungeon.are	standing	58	0	-	kill	foe	Your stab grazes the giant. // Your stab hits the giant. // Your stab grazes the giant.	-	-
+1797565260	got	DaBotTwo	12	40040	dungeon.are	39828	Stout vambraces	armor	12	122496	autoloot	corpse of the giant
+1797565260	coin	DaBotTwo	12	40040	dungeon.are	+2	loot	autoloot	corpse of the giant	387669
+1797565260	coin	DaBotTwo	12	40040	dungeon.are	+14	loot	(violence)	corpse of the giant	387683
+1797565261	cmd	DaBotTwo	12	40040	dungeon.are	standing	58	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 11 (13/20 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 4129 experience, 214 quest points.	-	+
+1797565261	cmd	DaBotTwo	12	40040	dungeon.are	standing	58	0	-	wear	'stout vambraces'	You stop using Rusted armguards. // You wear Stout vambraces on your arms.	-	-
+1797565262	cmd	DaBotTwo	12	40044	dungeon.are	standing	55	0	-	west		A frozen stair going down //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.  Steps cut into the ice spiral down	-	+
+1797565263	cmd	DaBotTwo	12	40044	dungeon.are	standing	55	0	-	backstab	foe	Your backstab misses Stavros the Bitter.	-	-
