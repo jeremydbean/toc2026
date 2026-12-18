@@ -46470,3 +46470,9 @@
 1797609431	cmd	DaBotTwo	38	40000	dungeon.are	standing	71	0	-	north		The foot of the scree //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.  The way you came in is a slope of	-	+
 1797609432	cmd	DaBotTwo	38	40002	dungeon.are	standing	71	0	-	west		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  A crude fire // pit holds ashes that are not quite cold.  The ledge here is undercut and	-	+
 1797609434	cmd	DaBotTwo	38	40002	dungeon.are	standing	71	0	-	kill	foe	Your stab grazes the giant. // The giant parries your attack. // Your stab maims the giant!	-	-
+1797609454	coin	DaBotTwo	38	40002	dungeon.are	+1	loot	autoloot	corpse of the giant	68477109
+1797609454	coin	DaBotTwo	38	40002	dungeon.are	+68	loot	(violence)	corpse of the giant	68477177
+1797609454	cmd	DaBotTwo	38	40002	dungeon.are	standing	69	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 37 (14/19 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1614 experience, 0 quest points.	-	+
+1797609455	cmd	DaBotTwo	38	40014	dungeon.are	standing	69	0	-	west		You choke and gag on noxious fumes that fill the air. // A cave of dripping stone //   A crude fire pit holds ashes that are not quite cold.  Somewhere water	-	+
+1797609457	cmd	DaBotTwo	38	40014	dungeon.are	standing	69	0	-	kill	foe	The giant parries your attack. // Your stab DISEMBOWELS the giant! // The giant parries your attack.	-	-
+1797609474	laid	-	0	0	-	1286	component	83	a vial of thessalhydra venom	9906	valhalla.are	scatter
