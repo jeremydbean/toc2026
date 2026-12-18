@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797569020
+LogO 1797569036
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 7399
+Plyd 7415
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -42,10 +42,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
-HMV  393 441 635 673 217 232
+HMV  364 441 637 673 228 232
 NewGold 94
 NewPlat 9
-NewCopp 1118
+NewCopp 1160
 NewSilv 6782
 BankCP 0
 IntTime 1797561658
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 295
+AchKills 296
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -104,7 +104,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797569020
+LastOut  1797569036
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -116,7 +116,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3439
-Exp  52929
+Exp  52933
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -152,7 +152,7 @@ Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
 Save  -3
-Alig  -628
+Alig  -639
 Hit   4
 Dam   7
 ACs 30 30 30 30
@@ -165,10 +165,10 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 383 671 232
-Cond 0 31 31
+Cond 0 30 30
 Alias / who~
 Sk 7 'axe'
-Sk 93 'dagger'
+Sk 94 'dagger'
 Sk 5 'flail'
 Sk 10 'mace'
 Sk 3 'polearm'
@@ -187,12 +187,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'  22  10   2   2    2097152          0
-AffD 'poison'  22   0   0   0          0          0
-AffD 'poison'  21   0   0   0          0          0
-AffD 'bless'  16   6  -2  24          0          0
-AffD 'bless'  14   6   2  18          0          0
-AffD 'sanctuary'   7  60   0   0        128          0
+AffD 'haste'  22   9   2   2    2097152          0
+AffD 'bless'  16   5  -2  24          0          0
+AffD 'bless'  14   5   2  18          0          0
+AffD 'sanctuary'   6  59   0   0        128          0
 End
 
 #O
@@ -202,7 +200,7 @@ Wear 0
 Cost 0
 Cond 95
 Repd 0
-Val  0 0 80 0 0
+Val  0 0 79 0 0
 End
 
 #O
@@ -1544,6 +1542,21 @@ Cost 112288
 Cond 100
 Repd 0
 Val  22 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  23
+Cost 117392
+Cond 100
+Repd 0
+Val  23 38 -1 -1 1
 Spell 1 'cure serious'
 End
 
