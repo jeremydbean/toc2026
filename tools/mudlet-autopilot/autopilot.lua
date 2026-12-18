@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-17.5"
+AP.VERSION = "2026-12-17.6"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1024,6 +1024,8 @@ function AP:gmcp(name, data)
     self.maxhp = tonumber(data.maxhp) or self.maxhp
     self.mana = tonumber(data.mana) or self.mana
     self.maxmana = tonumber(data.maxmana) or self.maxmana
+    self.mv = tonumber(data.mv) or self.mv
+    self.maxmv = tonumber(data.maxmv) or self.maxmv
   elseif name == "Char.Target" then
     local was = self.fighting
     self.fighting = data.fighting == true
@@ -2375,8 +2377,12 @@ function AP:decide(now)
   -- 3. Asleep: until mended.
   if self.sleeping then
     local want = self.cfg.rest_until
+    local mv_ok = not self.tired
+        or (self.maxmv and self.maxmv > 0 and (100 * (self.mv or 0) / self.maxmv) >= 60)
+        or (not self.maxmv and self.slept_at and now - self.slept_at >= 6)
     local mended = self:hp_pct() >= want
         and (not self:uses_mana() or self:mana_pct() >= want)
+        and mv_ok
     local waiting_out_cooldown = not self:in_dungeon() and self.cooldown_until
         and now < self.cooldown_until - 5
     if mended and not waiting_out_cooldown then
@@ -2749,15 +2755,30 @@ function AP:decide_outside(now)
   local cfg = self.cfg
   if self.room == nil then
     -- Room.Info is sent on a change of room; a client that missed it
-    -- (GMCP off, or started mid-room) is asked to move instead of LOOK,
-    -- which sends nothing new and would only spam.
+    -- recalls once to get its bearings before giving up.
     self.unknown_tries = (self.unknown_tries or 0) + 1
-    if self.unknown_tries > 2 then
+    if self.unknown_tries == 2 then
+      self:say("no Room.Info yet: recalling to get our bearings.")
+      self:send("recall")
+      self:wait(4)
+      return
+    elseif self.unknown_tries > 3 then
       self:stop("no Room.Info from the game: is GMCP enabled in Mudlet's settings?")
       return
     end
     self:say("waiting to hear where we are (GMCP Room.Info).")
     self:wait(3)
+    return
+  end
+  -- Exhausted in town (e.g., low-level mv = 0 while walking errands): sleep to recover mv.
+  if (self.tired or (self.maxmv and self.maxmv > 0 and (100 * (self.mv or 0) / self.maxmv) < 10))
+      and not self.sleeping and now >= (self.sleep_blocked_until or 0) then
+    self.tired = true
+    self.slept_at = now
+    self:say("exhausted in town: resting to recover movement.")
+    self:send("sleep")
+    self.sleeping = true
+    self:wait(2)
     return
   end
   if self.run_over then
