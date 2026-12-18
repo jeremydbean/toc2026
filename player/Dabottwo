@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797562793
+LogO 1797562865
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,21 +26,21 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 1172
+Plyd 1244
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 9 23 6
-MeleeRatio 701 23
+SkillDamage 12 26 6
+MeleeRatio 682 26
 Scro 22
 Room 39800
 Dungeon 113 1797563380 0 0 0
 DRenown 0 0 0 20805 0 0 0 0 0 20805 2972 0 1 5 0 4 1 0 3 4 2 1 15 0 -
-HMV  64 85 206 229 130 130
+HMV  60 85 207 229 130 130
 NewGold 0
 NewPlat 0
-NewCopp 256
+NewCopp 288
 NewSilv 0
 BankCP 0
 IntTime 1797561658
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 31
+AchKills 35
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -68,7 +68,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4503 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797562793
+LastOut  1797562865
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -80,7 +80,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 218
-Exp  14874
+Exp  15294
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -118,7 +118,7 @@ HeraldPamphlet 1
 Save  -2
 Alig  0
 Dam   1
-ACs 89 89 89 90
+ACs 87 87 87 88
 Attr 14 13 12 17 15 8
 AMod 2 10 10 3 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -127,7 +127,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 85 229 130
-Cond 0 34 34
+Cond 0 33 33
 Alias / who~
 Sk 7 'axe'
 Sk 81 'dagger'
@@ -149,8 +149,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'sanctuary'  28  56   0   0        128          0
-AffD 'haste'  27  56   3   2    2097152          0
+AffD 'sanctuary'  28  55   0   0        128          0
+AffD 'haste'  27  55   3   2    2097152          0
 End
 
 #O
@@ -160,7 +160,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 180 0 0
+Val  0 0 179 0 0
 End
 
 #O
@@ -420,6 +420,54 @@ ExDe lucky helm bear magic provenance~ a Lucky helm of the Bear, item level 6.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 3 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562780000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name plain belt common~
+ShD  a Plain belt~
+Desc A Plain belt lies here.~
+Wear 13
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe plain belt common provenance~ a Plain belt, item level 6.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 3 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562802000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #O
