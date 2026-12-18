@@ -46230,3 +46230,11 @@
 1797608357	item	DaBotTwo	37	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=57 cond=100 inside=0	obj_update
 1797608357	item	DaBotTwo	37	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797608424	laid	-	0	0	-	1221	component	81	a vial of squid ink	17796	landoz.are	scatter
+1797608517	cmd	DaBotTwo	37	39800	dungeon.are	sleeping	65	0	-	wake		You wake and stand up.	-	-
+1797608517	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'frayed dagger'	A) a Frayed dagger -- Junk, item level 37 // B) a Sturdy dirk -- Common, item level 23 (worn) //                        A            B	-	+
+1797608517	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797608519	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'rusted amulet'	A) a Rusted amulet -- Junk, item level 36 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797608520	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'battleworn armguards'	A) Battleworn armguards -- Junk, item level 37 // B) Stout vambraces -- Magic, item level 12 (worn) //                        A            B	-	+
+1797608522	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'cracked band'	A) a Cracked band -- Junk, item level 36 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797608523	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'moth-eaten signet'	A) a Moth-eaten signet -- Junk, item level 36 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797608525	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 (+1 hidden) // B) Grim legguards of the Fox -- Magic, item level 27 (worn) //                        A            B	-	+
