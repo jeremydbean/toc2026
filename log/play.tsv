@@ -50283,3 +50283,13 @@
 1797636838	cmd	DaBotTwo	52	40065	dungeon.are	standing	100	0	-	west		A sunken mourning chapel //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
 1797636839	cmd	DaBotTwo	52	40065	dungeon.are	standing	100	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Death Knight! // A Death Knight dodges your attack. // Your stab *** DEVASTATES *** A Death Knight!	-	-
 1797636841	skill	DaBotTwo	52	40065	dungeon.are	dodge	90	91	success	(violence)
+1797636856	coin	DaBotTwo	52	40065	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	1067519276
+1797636856	coin	DaBotTwo	52	40065	dungeon.are	+98	loot	(violence)	corpse of A Death Knight	1067519374
+1797636856	cmd	DaBotTwo	52	40065	dungeon.are	standing	99	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (4/17 cleared), 59 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4224 experience, 38 quest points.	-	+
+1797636857	cmd	DaBotTwo	52	40066	dungeon.are	standing	99	0	-	north		A collapsed ossuary //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797636859	cmd	DaBotTwo	52	40066	dungeon.are	standing	99	0	-	backstab	foe	Your backstab misses An Ash Wraith.	-	-
+1797636883	coin	DaBotTwo	52	40066	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	1067519375
+1797636883	coin	DaBotTwo	52	40066	dungeon.are	+98	loot	(violence)	corpse of An Ash Wraith	1067519473
+1797636883	cmd	DaBotTwo	52	40066	dungeon.are	standing	99	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (5/17 cleared), 58 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4324 experience, 38 quest points.	-	+
+1797636884	cmd	DaBotTwo	52	40069	dungeon.are	standing	99	0	-	north		A cramped burial cell //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797636886	cmd	DaBotTwo	52	40069	dungeon.are	standing	99	0	-	kill	foe	Your stab === OBLITERATES === An Ash Wraith! // Your stab ^^^ DESTROYS ^^^ An Ash Wraith! // An Ash Wraith dodges your attack.	-	-
