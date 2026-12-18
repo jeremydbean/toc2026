@@ -38343,3 +38343,16 @@
 1797556253	cmd	Trentlin	54	40009	dungeon.are	fighting	93	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury MANGLES A Dwarven Miner! // Your blazing fists of fury scratches A Dwarven Miner.	-	+
 1797556259	cmd	Trentlin	54	40009	dungeon.are	fighting	93	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch wounds A Dwarven Miner.	-	-
 1797556262	cmd	Trentlin	54	40009	dungeon.are	fighting	93	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury decimates A Dwarven Miner! // Your knife-edged fists of fury wounds A Dwarven Miner.	-	+
+1797556268	coin	Trentlin	54	40009	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830113263
+1797556268	cmd	Trentlin	54	40009	dungeon.are	fighting	93	1	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury mauls A Dwarven Miner. // Your crackling fists of fury MUTILATES A Dwarven Miner!	-	+
+1797556275	cmd	Trentlin	54	40009	dungeon.are	standing	93	0	-	look	in co	Corpse of A Dwarven Miner contains: //      Battleworn greaves //      a draught of deep mana	-	-
+1797556279	got	Trentlin	54	40009	dungeon.are	39837	a draught of deep mana	potion	54	7300854	get	corpse of A Dwarven Miner
+1797556279	cmd	Trentlin	54	40009	dungeon.are	standing	93	0	-	get	dra cor	You get a draught of deep mana from corpse of A Dwarven Miner.	-	-
+1797556280	cmd	Trentlin	54	40009	dungeon.are	standing	93	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797556281	cmd	Trentlin	54	40009	dungeon.are	standing	93	0	-	sacrifice	co	Corpse of A Dwarven Miner still holds 1 thing, which would go with it.  GET ALL from it first, or SACRIFICE co ALL to give the Gods the lot.	-	-
+1797556286	coin	Trentlin	54	40009	dungeon.are	+106	loot	sacrifice	-	23830113369
+1797556286	cmd	Trentlin	54	40009	dungeon.are	standing	93	0	-	sacrifice	co all	The Gods give you 106 copper coins for your sacrifice.	-	-
+1797556289	cmd	Trentlin	54	40009	dungeon.are	standing	93	0	-	scan		You don't see anything near you.	-	-
+1797556290	cmd	Trentlin	54	40010	dungeon.are	standing	93	0	-	north		A narrow root-choked crawl //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797556293	cmd	Trentlin	54	40010	dungeon.are	standing	93	0	-	look	map	A tattered map of floor 1 of 4 of Gardens of Rot: //                   [v] //               [V]+[ ]	-	+
+1797556298	cmd	Trentlin	54	40010	dungeon.are	fighting	93	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury wounds A Dwarven Miner. // Your blazing fists of fury *** DEMOLISHES *** A Dwarven Miner!	-	+
