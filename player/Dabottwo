@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797569913
+LogO 1797569958
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 8292
+Plyd 8337
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 72 271 25
-MeleeRatio 1486 271
+SkillDamage 65 272 25
+MeleeRatio 1425 272
 Scro 22
 Room 39800
 Dungeon 119 1797571027 0 0 925
@@ -43,10 +43,10 @@ DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
-HMV  376 509 675 724 184 244
+HMV  277 509 677 724 193 244
 NewGold 70
 NewPlat 16
-NewCopp 279
+NewCopp 329
 NewSilv 83
 BankCP 0
 IntTime 1797561658
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 332
+AchKills 333
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -107,7 +107,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797569913
+LastOut  1797569958
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -119,7 +119,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3841
-Exp  58332
+Exp  58473
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -167,7 +167,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 451 724 244
-Cond 0 15 15
+Cond 0 14 14
 Alias / who~
 Sk 7 'axe'
 Sk 94 'dagger'
@@ -189,10 +189,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'bless'  24   2   2  19          0          0
-AffD 'bless'  22   2   4  18          0          0
-AffD 'haste'  19  58   2   2    2097152          0
-AffD 'sanctuary'   3  58   0   0        128          0
+AffD 'haste'  25   9   2   2    2097152          0
+AffD 'bless'  24   1   2  19          0          0
+AffD 'bless'  22   1   4  18          0          0
+AffD 'sanctuary'   3  57   0   0        128          0
 End
 
 #O
@@ -202,7 +202,7 @@ Wear 0
 Cost 0
 Cond 95
 Repd 0
-Val  0 0 64 0 0
+Val  0 0 63 0 0
 End
 
 #O
@@ -310,7 +310,7 @@ ExtF 64
 Wear 1
 Lev  5
 Cost 2040
-Cond 100
+Cond 99
 Repd 0
 Affect -1 5 -1 -1 17 0 0
 Affect -1 5 -1 -2 17 0 0
