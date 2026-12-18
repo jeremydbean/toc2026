@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797637037
+LogO 1797637091
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 61121
+Plyd 61175
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 549 832 52
-MeleeRatio 1689 832
+SkillDamage 590 833 52
+MeleeRatio 1719 833
 Scro 22
 Room 39800
 Dungeon 130 1797634360 20805 135 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  637 1070 1162 1162 406 406
-NewGold 12669
+HMV  577 1061 1162 1162 406 406
+NewGold 16887
 NewPlat 983
-NewCopp 3979
+NewCopp 4183
 NewSilv 61
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 904
+AchKills 906
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -128,7 +128,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797637037
+LastOut  1797637091
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -140,7 +140,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1347
-Exp  131658
+Exp  131930
 Act  65788
 AfBy 18875008
 Comm 24576
@@ -177,8 +177,8 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -4
 Alig  -796
-Hit   28
-Dam   43
+Hit   30
+Dam   45
 ACs 11 11 11 11
 Attr 20 13 12 18 19 8
 AMod -2 1 0 15 2 0
@@ -201,7 +201,7 @@ Sk 75 'sword'
 Sk 75 'whip'
 Sk 86 'backstab'
 Sk 1 'bash'
-Sk 91 'dodge'
+Sk 92 'dodge'
 Sk 75 'trip'
 Sk 75 'hide'
 Sk 75 'pick lock'
@@ -213,11 +213,13 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  50   3   5  19          0          0
-AffD 'giant strength'  51   3   3   1          0          0
-AffD 'weaken'  46   7 -10   1   16777216          0
-AffD 'haste'  21  53   4   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'poison'  52   1   0   0          0          0
+AffD 'poison'  52   1   0   0          0          0
+AffD 'giant strength'  49   2   5  19          0          0
+AffD 'giant strength'  51   2   3   1          0          0
+AffD 'weaken'  46   6 -10   1   16777216          0
+AffD 'haste'  21  52   4   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -626,7 +628,7 @@ Name stout vambraces magic~
 ShD  Stout vambraces~
 Desc Stout vambraces lie here.~
 ExtF 64
-Wear 10
+Wear -1
 Lev  12
 Cost 122496
 Cond 81
@@ -3231,6 +3233,82 @@ Affect -1 52 -1 1 19 0 0
 ExDe nightbinding belt rare provenance~ Nightbinding, a belt, item level 52.
 Quality: rare; made for a thief.
 Found by DaBotTwo on floor 3 of Barrow of the Nameless (run 130), 2026-12-18; serial 1797636617001.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name grim vambraces hawk magic~
+ShD  Grim vambraces of the Hawk~
+Desc Grim vambraces of the Hawk lie here.~
+ExtF 64
+Wear 10
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 52 -1 2 18 0 0
+Affect -1 52 -1 2 19 0 0
+ExDe grim vambraces hawk magic provenance~ Grim vambraces of the Hawk, item level 52.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 3 of Barrow of the Nameless (run 130), 2026-12-18; serial 1797636617000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name armguards valhalla magic~
+ShD  armguards of Valhalla~
+Desc Armguards of Valhalla lie here.~
+ExtF 64
+Wear -1
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 52 -1 1 18 0 0
+Affect -1 52 -1 2 19 0 0
+ExDe armguards valhalla magic provenance~ armguards of Valhalla, item level 52.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 3 of Barrow of the Nameless (run 130), 2026-12-18; serial 1797637060000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name frayed gloves junk~
+ShD  Frayed gloves~
+Desc Frayed gloves lie here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe frayed gloves junk provenance~ Frayed gloves, item level 52.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 3 of Barrow of the Nameless (run 130), 2026-12-18; serial 1797637063000.
 ~
 End
 

@@ -50364,3 +50364,8 @@
 1797637069	cmd	DaBotTwo	52	40077	dungeon.are	standing	60	0	-	west		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.  Old pressure	-	+
 1797637069	cmd	DaBotTwo	52	40077	dungeon.are	standing	60	0	-	kill	foe	Your stab MANGLES The Demi-Lich! // The Demi-Lich dodges your attack. // Your stab === OBLITERATES === The Demi-Lich!	-	-
 1797637075	skill	DaBotTwo	52	40077	dungeon.are	dodge	91	92	success	(violence)
+1797637097	cmd	DaBotTwo	52	40077	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797637099	coin	DaBotTwo	52	40077	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	1151880284
+1797637099	coin	DaBotTwo	52	40077	dungeon.are	+102	loot	(violence)	corpse of The Demi-Lich	1151880386
+1797637100	cmd	DaBotTwo	52	40077	dungeon.are	standing	86	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (14/17 cleared), 55 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 5506 experience, 38 quest points.	-	+
+1797637101	cmd	DaBotTwo	52	40078	dungeon.are	standing	86	0	-	south		You choke and gag on noxious fumes that fill the air. // A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them.	-	+
