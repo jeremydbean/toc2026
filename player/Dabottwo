@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797565174
+LogO 1797565225
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,25 +24,25 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 11
+Levl 12
 Tru  70
-Plyd 3553
+Plyd 3604
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 17 97 11
-MeleeRatio 1010 97
+SkillDamage 32 101 11
+MeleeRatio 978 101
 Scro 22
 Room 39800
 Dungeon 115 1797565845 0 0 925
 DRenown 107 107 0 20805 47 20805 2 0 0 20805 2972 6 1 5 3 4 1 1 3 4 4 1 15 3 -
 DMastery drowned 1
 DMastery bandit 1
-HMV  107 156 314 359 155 160
+HMV  102 170 317 386 159 166
 NewGold 11
 NewPlat 0
-NewCopp 623
+NewCopp 699
 NewSilv 1085
 BankCP 0
 IntTime 1797561658
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 114
+AchKills 118
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -91,7 +91,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797565174
+LastOut  1797565225
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -103,7 +103,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1336
-Exp  27145
+Exp  27611
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -133,8 +133,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 22
-Trai 1
+Prac 26
+Trai 2
 Tutorial 1 2002751
 TutSchool 1
 HeraldPamphlet 1
@@ -151,8 +151,8 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 147 357 160
-Cond 0 44 44
+HMVP 161 384 166
+Cond 0 43 43
 Alias / who~
 Sk 7 'axe'
 Sk 85 'dagger'
@@ -174,10 +174,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'giant strength'  11   9   1  19          0          0
-AffD 'giant strength'  11   9   1   1          0          0
-AffD 'haste'   5  59   1   2    2097152          0
-AffD 'sanctuary'  18  59   0   0        128          0
+AffD 'giant strength'  10   8   1  19          0          0
+AffD 'giant strength'  11   8   1   1          0          0
+AffD 'haste'   5  58   1   2    2097152          0
+AffD 'sanctuary'  18  58   0   0        128          0
 End
 
 #O
@@ -187,7 +187,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 141 0 0
+Val  0 0 140 0 0
 End
 
 #O
@@ -999,6 +999,87 @@ Cost 28072
 Cond 100
 Repd 0
 Val  11 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name moth-eaten boots junk~
+ShD  Moth-eaten boots~
+Desc Moth-eaten boots lie here.~
+Wear -1
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe moth-eaten boots junk provenance~ Moth-eaten boots, item level 11.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 2 of The Frozen Deep (run 115), 2026-12-18; serial 1797565185000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name fine shield common~
+ShD  a Fine shield~
+Desc A Fine shield lies here.~
+Wear -1
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe fine shield common provenance~ a Fine shield, item level 11.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 2 of The Frozen Deep (run 115), 2026-12-18; serial 1797565194000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 107 -1 -1 2
 Spell 1 'restore mana'
 End
 

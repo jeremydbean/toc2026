@@ -40188,3 +40188,24 @@
 1797565203	cmd	DaBotTwo	11	40033	dungeon.are	standing	63	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A frost-rimed landing	-	+
 1797565204	cmd	DaBotTwo	11	40031	dungeon.are	standing	62	0	-	west		A Healing Room //   Every sound is muffled, as if the cold swallows it.  The floor is a sheet // of black ice, treacherous underfoot.  This is a healing room.  Nothing is	-	+
 1797565205	cmd	DaBotTwo	11	40030	dungeon.are	standing	62	0	-	north		The foot of the ice stair //   Frost feathers every surface in delicate white ferns.  Your breath smokes // in the air and freezes on your collar.  The ice stair you came down has	-	+
+1797565207	cmd	DaBotTwo	11	40036	dungeon.are	standing	62	0	-	north		A wind-scoured passage //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1797565208	cmd	DaBotTwo	11	40036	dungeon.are	standing	62	0	-	kill	foe	Your stab hits the bear. // The bear parries your attack. // Your stab misses the bear.	-	-
+1797565224	level	DaBotTwo	12	40036	dungeon.are	11	12	T	0	27611	420	(violence)
+1797565224	got	DaBotTwo	12	40036	dungeon.are	39837	a pale mana draught	potion	12	30624	autoloot	corpse of the bear
+1797565224	coin	DaBotTwo	12	40036	dungeon.are	+2	loot	autoloot	corpse of the bear	219177
+1797565224	coin	DaBotTwo	12	40036	dungeon.are	+22	loot	(violence)	corpse of the bear	219199
+1797565224	cmd	DaBotTwo	12	40036	dungeon.are	standing	55	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 11 (8/20 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3629 experience, 214 quest points.	-	+
+1797565225	cmd	DaBotTwo	12	40036	dungeon.are	standing	55	0	-	spells		You know no spells.	-	-
+1797565225	laid	-	0	0	-	1339	herb	39	a chervil leaf	5826	mid_ruin.are	scatter
+1797565225	laid	-	0	0	-	1340	herb	45	a sarsaparilla vine	5940	mid_ruin.are	scatter
+1797565225	laid	-	0	0	-	1341	component	71	a goblin's finger	20550	emerald.are	scatter
+1797565226	cmd	DaBotTwo	12	40036	dungeon.are	standing	60	0	-	unlock	north	*Click*	-	-
+1797565226	cmd	DaBotTwo	12	40036	dungeon.are	standing	60	0	-	open	north	Ok.	-	-
+1797565226	cmd	DaBotTwo	12	40053	dungeon.are	standing	60	0	-	north		A sealed ice vault //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // The floor is a sheet of black ice, treacherous underfoot.  An iron-bound	-	+
+1797565227	cmd	DaBotTwo	12	40053	dungeon.are	standing	60	0	-	unlock	chest	*Click*	-	-
+1797565228	cmd	DaBotTwo	12	40053	dungeon.are	standing	60	0	-	open	chest	Ok.	-	-
+1797565228	got	DaBotTwo	12	40053	dungeon.are	39820	a Superior stiletto of the Hawk	weapon	11	112288	get	an iron-bound chest
+1797565228	coin	DaBotTwo	12	40053	dungeon.are	+168400	loot	get	an iron-bound chest	387599
+1797565228	cmd	DaBotTwo	12	40053	dungeon.are	standing	60	0	-	get	all chest	You get a Superior stiletto of the Hawk from an iron-bound chest. // Upgrade: +51% damage per round over a stiletto of Valhalla. // You get 1684 silver coins from an iron-bound chest.	-	-
+1797565228	cmd	DaBotTwo	12	40053	dungeon.are	standing	60	0	-	wear	'superior stiletto hawk'	You stop using a stiletto of Valhalla. // You wield a Superior stiletto of the Hawk. // You are skilled with a Superior stiletto of the Hawk.	-	-
+1797565229	cmd	DaBotTwo	12	40036	dungeon.are	standing	60	0	-	south		A wind-scoured passage //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
