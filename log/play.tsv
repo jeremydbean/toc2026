@@ -47379,3 +47379,13 @@
 1797616487	cmd	DaBotTwo	42	40009	dungeon.are	standing	79	0	-	north		A collapsed step-court //   Water drips everywhere and runs down the steps in little green streams. // Light falls in green shafts through holes in the broken roof.	-	+
 1797616489	cmd	DaBotTwo	42	40015	dungeon.are	standing	79	0	-	west		A vine-choked corridor //   Thick vines hang from the ceiling, and some of them are moving.  Bright // birds scatter from the shadows, shrieking, and settle again.  A faint	-	+
 1797616490	cmd	DaBotTwo	42	40015	dungeon.are	standing	79	0	-	backstab	foe	Your backstab misses The ravening beast. // Your backstab hits The ravening beast. // Your backstab <<< ERADICATES >>> The ravening beast!	-	-
+1797616512	got	DaBotTwo	42	40015	dungeon.are	39830	Gravemantle of the Wastes	armor	42	3857112	autoloot	corpse of The ravening beast
+1797616512	coin	DaBotTwo	42	40015	dungeon.are	+1	loot	autoloot	corpse of The ravening beast	91878860
+1797616512	coin	DaBotTwo	42	40015	dungeon.are	+78	loot	(violence)	corpse of The ravening beast	91878938
+1797616512	cmd	DaBotTwo	42	40015	dungeon.are	standing	70	0	-	dungeon		The Temple of the Coiled God, floor 1 of 4 at level 42 (7/18 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 970 experience, 0 quest points.	-	+
+1797616513	cmd	DaBotTwo	42	40009	dungeon.are	standing	70	0	-	east		A collapsed step-court //   Water drips everywhere and runs down the steps in little green streams. // Light falls in green shafts through holes in the broken roof.	-	+
+1797616514	cmd	DaBotTwo	42	40005	dungeon.are	standing	70	0	-	south		A moss-slick tunnel //   The air is hot, wet and loud with the drone of insects.  The stones here // are carved with a calendar that ends in a picture of fangs.	-	+
+1797616516	cmd	DaBotTwo	42	40002	dungeon.are	standing	70	0	-	west		A Healing Room //   Thick vines hang from the ceiling, and some of them are moving.  A // snake's shed skin, longer than a rope, lies coiled in the corner.  This	-	+
+1797616517	cmd	DaBotTwo	42	40000	dungeon.are	standing	72	0	-	west		The foot of the vine stair //   Bright birds scatter from the shadows, shrieking, and settle again. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797616518	cmd	DaBotTwo	42	40001	dungeon.are	standing	72	0	-	south		A hall of carved serpents //   The air is hot, wet and loud with the drone of insects.  Bright birds // scatter from the shadows, shrieking, and settle again.	-	+
+1797616519	cmd	DaBotTwo	42	40001	dungeon.are	standing	72	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The giant rock snake! // Your backstab MASSACRES The giant rock snake! // Your backstab *** DEVASTATES *** The giant rock snake!	-	-
