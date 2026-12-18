@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797603597
+LogO 1797603646
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,19 +24,19 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 35
+Levl 36
 Tru  70
-Plyd 27681
+Plyd 27730
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 101 450 35
-MeleeRatio 1570 450
+SkillDamage 82 452 35
+MeleeRatio 1629 452
 Scro 22
 Room 39800
 Dungeon 125 1797602347 0 0 925
-DRenown 371 371 0 20805 161 20805 4 0 0 20805 2972 15 1 5 5 4 1 1 3 4 4 1 15 15 -
+DRenown 375 375 0 20805 165 20805 4 0 0 20805 2972 15 1 5 5 4 1 1 3 4 4 1 15 15 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  489 717 958 958 304 304
+HMV  361 728 958 970 302 310
 NewGold 244
 NewPlat 48
-NewCopp 1610
+NewCopp 1680
 NewSilv 41658
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 513
+AchKills 514
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -108,7 +108,7 @@ Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount dungeon-runs 7
-AchCount dungeon-floors 19
+AchCount dungeon-floors 20
 AchCount dungeon-bosses 7
 AchCount dungeon-epics 2
 AchCount gems-combined 3
@@ -117,7 +117,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797603597
+LastOut  1797603646
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -128,8 +128,8 @@ SesKill  26
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5560
-Exp  82478
+QuestPnts 5750
+Exp  82885
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -159,8 +159,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 16
-Trai 1
+Prac 17
+Trai 2
 Tutorial 1 2076607
 TutSchool 1
 HeraldPamphlet 1
@@ -177,7 +177,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 671 958 304
+HMVP 682 970 310
 Cond 0 30 30
 Alias / who~
 Sk 75 'axe'
@@ -202,8 +202,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   7  35   4   2    2097152          0
-AffD 'sanctuary'   3  35   0   0        128          0
+AffD 'haste'   7  60   4   2    2097152          0
+AffD 'sanctuary'   3  60   0   0        128          0
 End
 
 #O
@@ -1960,6 +1960,25 @@ Affect -1 34 -1 2 18 0 0
 ExDe keen signet draga magic provenance~ a Keen signet of Draga, item level 34.
 Quality: magic; made for a mage.
 Found by DaBotTwo on floor 2 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797602224001.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name plain gauntlets common~
+ShD  Plain gauntlets~
+Desc Plain gauntlets lie here.~
+Wear -1
+Lev  35
+Cost 535710
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain gauntlets common provenance~ Plain gauntlets, item level 35.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 2 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797603622000.
 ~
 End
 
