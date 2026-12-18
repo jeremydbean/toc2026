@@ -43515,3 +43515,11 @@
 1797575275	cmd	DaBotTwo	31	40192	dungeon.are	standing	37	0	-	south		A drinking den //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
 1797575276	cmd	DaBotTwo	31	40191	dungeon.are	standing	37	0	-	west		A Healing Room //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
 1797575278	cmd	DaBotTwo	31	40191	dungeon.are	standing	37	0	-	sleep		You go to sleep.	-	-
+1797575434	cmd	DaBotTwo	31	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797575435	cmd	DaBotTwo	31	40192	dungeon.are	standing	100	0	-	east		A drinking den //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797575437	cmd	DaBotTwo	31	40193	dungeon.are	standing	100	0	-	north		A hall of dice tables //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  A faint	-	+
+1797575438	cmd	DaBotTwo	31	40194	dungeon.are	standing	100	0	-	north		A rough-cut stair landing //   Bedrolls and dirty blankets lie in heaps along the walls.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797575439	cmd	DaBotTwo	31	40201	dungeon.are	standing	100	0	-	north		A storeroom of plunder //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797575441	cmd	DaBotTwo	31	40200	dungeon.are	standing	100	0	-	west		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  A crude map of // the trade roads is pinned up, the ambush spots circled.	-	+
+1797575442	cmd	DaBotTwo	31	40200	dungeon.are	standing	100	0	-	kill	foe	A rogue noble parries your attack. // A rogue noble dodges your attack. // Your stab MANGLES a rogue noble!	-	-
+1797575444	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=11 mobs_fought=11 secs=900
