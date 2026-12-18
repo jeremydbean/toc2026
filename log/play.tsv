@@ -42098,3 +42098,12 @@
 1797569440	cmd	DaBotTwo	24	40247	dungeon.are	standing	53	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797569441	cmd	DaBotTwo	24	40250	dungeon.are	standing	86	0	-	down		Found for you: a Frayed girdle. // About the same as Ironbinding of Draga. // Smeltgrim Lord of the Slag waits on this floor: Fire Enchanted.	-	+
 1797569443	cmd	DaBotTwo	24	40250	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797569444	cmd	DaBotTwo	24	40252	dungeon.are	standing	86	0	-	east		A chamber of cracked basalt //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.	-	+
+1797569446	coin	DaBotTwo	24	40252	dungeon.are	+2	loot	autoloot	corpse of The enslaved red dragon	11294001
+1797569446	coin	DaBotTwo	24	40252	dungeon.are	+40	loot	backstab	corpse of The enslaved red dragon	11294041
+1797569446	cmd	DaBotTwo	24	40252	dungeon.are	standing	86	1	-	backstab	foe	Your backstab *** DEMOLISHES *** The enslaved red dragon! // Your backstab ^^^ DESTROYS ^^^ The enslaved red dragon! // Your backstab ^^^ DESTROYS ^^^ The enslaved red dragon!	-	+
+1797569448	laid	-	0	0	-	2055	herb	45	a sarsaparilla vine	18037	icekeep.are	scatter
+1797569448	laid	-	0	0	-	2056	herb	51	a piece of kelp	18085	icekeep.are	scatter
+1797569448	laid	-	0	0	-	2057	component	87	a vial of grey ooze	20577	emerald.are	scatter
+1797569448	cmd	DaBotTwo	24	40266	dungeon.are	standing	88	0	-	east		A smoking corridor //   A broken anvil lies half sunk in hardened slag.  The walls are streaked // with soot in the shape of reaching hands.  Vents in the floor hiss with	-	+
+1797569450	cmd	DaBotTwo	24	40266	dungeon.are	standing	88	0	-	backstab	foe	Your backstab misses the pyrohydra. // Your backstab MASSACRES the pyrohydra! // Your backstab wounds the pyrohydra.	-	-
