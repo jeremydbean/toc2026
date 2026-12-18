@@ -38423,3 +38423,22 @@
 1797556456	cmd	Trentlin	54	40015	dungeon.are	standing	72	0	-	look		A bend of rotting timbers //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
 1797556457	cmd	Trentlin	54	40016	dungeon.are	standing	72	0	-	east		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
 1797556458	cmd	Trentlin	54	40016	dungeon.are	standing	72	0	-	kill	d	A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack.	-	+
+1797556460	cmd	Trentlin	54	40016	dungeon.are	fighting	72	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch wounds A Dwarven Miner.	-	-
+1797556463	cmd	Trentlin	54	40016	dungeon.are	fighting	72	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1797556468	cmd	Trentlin	54	40016	dungeon.are	fighting	72	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1797556468	coin	Trentlin	54	40016	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830113903
+1797556473	cmd	Trentlin	54	40016	dungeon.are	standing	72	0	-	look	in co	Corpse of A Dwarven Miner contains: //      a draught of deep mana	-	-
+1797556476	got	Trentlin	54	40016	dungeon.are	39837	a draught of deep mana	potion	54	7300854	get	corpse of A Dwarven Miner
+1797556476	cmd	Trentlin	54	40016	dungeon.are	standing	72	0	-	get	all co	You get a draught of deep mana from corpse of A Dwarven Miner.	-	-
+1797556477	coin	Trentlin	54	40016	dungeon.are	+100	loot	sacrifice	-	23830114003
+1797556477	cmd	Trentlin	54	40016	dungeon.are	standing	72	0	-	sacrifice	co	The Gods give you 100 copper coins for your sacrifice.	-	-
+1797556479	cmd	Trentlin	54	40016	dungeon.are	standing	72	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797556480	cmd	Trentlin	54	40016	dungeon.are	standing	72	0	-	look		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797556481	cmd	Trentlin	54	40017	dungeon.are	standing	72	0	-	east		A slime-slick passage //   Puffballs the size of barrels lean against each other, ready to burst. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797556484	cmd	Trentlin	54	40017	dungeon.are	standing	72	0	-	look	bookj	You do not see that here.	-	-
+1797556486	cmd	Trentlin	54	40017	dungeon.are	standing	72	0	-	kill	mim	They aren't here.	-	-
+1797556488	cmd	Trentlin	54	40017	dungeon.are	standing	72	0	-	look	book	The Magic Book crackles with fire around its ancient pages. // The the Magic Book is in perfect condition.	-	-
+1797556493	cmd	Trentlin	54	40017	dungeon.are	standing	72	0	-	read	book	The Magic Book crackles with fire around its ancient pages. // The the Magic Book is in perfect condition.	-	-
+1797556494	cmd	Trentlin	54	40017	dungeon.are	standing	72	0	-	look	in book	That is not a container.	-	-
+1797556495	cmd	Trentlin	54	40017	dungeon.are	standing	72	0	-	get	book	You can't take that.	-	-
+1797556499	cmd	Trentlin	54	40017	dungeon.are	standing	73	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
