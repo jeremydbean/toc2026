@@ -47574,3 +47574,18 @@
 1797617603	cmd	DaBotTwo	43	40030	dungeon.are	standing	82	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // The foot of the vine stair	-	+
 1797617604	cmd	DaBotTwo	43	40032	dungeon.are	standing	82	0	-	west		A hall of carved serpents //   Roots as thick as a man have split the floor stones apart.  Thick vines // hang from the ceiling, and some of them are moving.	-	+
 1797617606	cmd	DaBotTwo	43	40032	dungeon.are	standing	82	0	-	kill	foe	The Treant parries your attack. // The Treant parries your attack. // Your stab DISEMBOWELS the Treant!	-	-
+1797617668	coin	DaBotTwo	43	40032	dungeon.are	+1	loot	autoloot	corpse of the Treant	91880916
+1797617668	coin	DaBotTwo	43	40032	dungeon.are	+80	loot	(violence)	corpse of the Treant	91880996
+1797617668	cmd	DaBotTwo	43	40032	dungeon.are	standing	55	0	-	dungeon		The Temple of the Coiled God, floor 2 of 4 at level 43 (14/20 cleared), 93 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 4186 experience, 206 quest points.	-	+
+1797617669	cmd	DaBotTwo	43	40032	dungeon.are	standing	55	0	-	unlock	south	*Click*	-	-
+1797617670	cmd	DaBotTwo	43	40032	dungeon.are	standing	55	0	-	open	south	Ok.	-	-
+1797617670	cmd	DaBotTwo	43	40051	dungeon.are	standing	55	0	-	south		A sealed offering vault //   The air is hot, wet and loud with the drone of insects.  Flowers the size // of shields open slowly, breathing out a heavy perfume.  An iron-bound	-	+
+1797617671	cmd	DaBotTwo	43	40051	dungeon.are	standing	55	0	-	unlock	chest	*Click*	-	-
+1797617671	cmd	DaBotTwo	43	40051	dungeon.are	standing	55	0	-	open	chest	Ok.	-	-
+1797617672	got	DaBotTwo	43	40051	dungeon.are	39914	a flawless emerald	treasure	24	1224960	get	an iron-bound chest
+1797617672	got	DaBotTwo	43	40051	dungeon.are	39824	a circlet of Valhalla	armor	43	1316316	get	an iron-bound chest
+1797617672	coin	DaBotTwo	43	40051	dungeon.are	+1970000	loot	get	an iron-bound chest	93850996
+1797617672	cmd	DaBotTwo	43	40051	dungeon.are	standing	55	0	-	get	all chest	You get a flawless emerald from an iron-bound chest. // You get a circlet of Valhalla from an iron-bound chest. // Not an upgrade: -3% damage per round over a Grim hood of the Hawk.	-	+
+1797617673	cmd	DaBotTwo	43	40032	dungeon.are	standing	55	0	-	north		A hall of carved serpents //   Roots as thick as a man have split the floor stones apart.  Thick vines // hang from the ceiling, and some of them are moving.	-	+
+1797617674	cmd	DaBotTwo	43	40035	dungeon.are	standing	55	0	-	west		A hall of painted pillars //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797617675	cmd	DaBotTwo	43	40035	dungeon.are	standing	55	0	-	kill	foe	Your stab *** DEVASTATES *** A Prism Cat! // A Prism Cat dodges your attack. // Your stab misses A Prism Cat.	-	-
