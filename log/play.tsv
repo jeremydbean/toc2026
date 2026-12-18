@@ -43300,3 +43300,15 @@
 1797573887	cmd	DaBotTwo	30	40167	dungeon.are	standing	80	0	-	east		A torchlit tunnel //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1797573888	cmd	DaBotTwo	30	40167	dungeon.are	standing	80	0	-	kill	foe	Your stab maims The midshipman! // Your stab scratches The midshipman. // Your stab wounds The midshipman.	-	-
 1797573905	laid	-	0	0	-	2381	component	57	a trolls fingernail	5945	mid_ruin.are	scatter
+1797573910	coin	DaBotTwo	30	40167	dungeon.are	+2	loot	autoloot	corpse of The midshipman	29861316
+1797573910	coin	DaBotTwo	30	40167	dungeon.are	+50	loot	(violence)	corpse of The midshipman	29861366
+1797573910	cmd	DaBotTwo	30	40167	dungeon.are	standing	69	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 29 (7/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 864 experience, 0 quest points.	-	+
+1797573911	cmd	DaBotTwo	30	40174	dungeon.are	standing	69	0	-	south		A narrow smugglers' passage //   Bedrolls and dirty blankets lie in heaps along the walls.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1797573913	cmd	DaBotTwo	30	40174	dungeon.are	standing	69	0	-	backstab	foe	Your backstab misses the thief.	-	-
+1797573928	got	DaBotTwo	30	40174	dungeon.are	39837	a strong healing draught	potion	30	229590	autoloot	corpse of the thief
+1797573928	coin	DaBotTwo	30	40174	dungeon.are	+2	loot	autoloot	corpse of the thief	29861368
+1797573928	coin	DaBotTwo	30	40174	dungeon.are	+50	loot	(violence)	corpse of the thief	29861418
+1797573928	cmd	DaBotTwo	30	40174	dungeon.are	standing	63	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 29 (8/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 964 experience, 0 quest points.	-	+
+1797573929	cmd	DaBotTwo	30	40173	dungeon.are	standing	63	0	-	south		A rigged corridor //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
+1797573931	cmd	DaBotTwo	30	40173	dungeon.are	standing	63	0	-	kill	foe	The captain parries your attack. // Your stab scratches the captain. // Your stab injures the captain.	-	-
+1797573949	cmd	DaBotTwo	30	40173	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
