@@ -43658,3 +43658,10 @@
 1797576263	cmd	DaBotTwo	31	40222	dungeon.are	standing	96	0	-	east		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
 1797576264	cmd	DaBotTwo	31	40223	dungeon.are	standing	96	0	-	east		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
 1797576266	cmd	DaBotTwo	31	40223	dungeon.are	standing	96	0	-	kill	foe	The captain dodges your attack. // The captain parries your attack. // The captain parries your attack.	-	-
+1797576312	level	DaBotTwo	32	40223	dungeon.are	31	32	T	0	73736	1417	(violence)
+1797576312	coin	DaBotTwo	32	40223	dungeon.are	+2	loot	autoloot	corpse of the captain	29863338
+1797576312	coin	DaBotTwo	32	40223	dungeon.are	+62	loot	(violence)	corpse of the captain	29863400
+1797576313	cmd	DaBotTwo	32	40223	dungeon.are	standing	56	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 31 (4/20 cleared), 75 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797576313	cmd	DaBotTwo	32	40223	dungeon.are	standing	56	0	-	spells		You know no spells.	-	-
+1797576314	cmd	DaBotTwo	32	40224	dungeon.are	standing	56	0	-	east		A cramped holding cell //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797576315	cmd	DaBotTwo	32	40224	dungeon.are	standing	56	0	-	kill	foe	Your stab maims the captain! // Your stab hits the captain. // Your stab scratches the captain.	-	-
