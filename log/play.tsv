@@ -46754,3 +46754,18 @@
 1797611745	cmd	DaBotTwo	39	40054	dungeon.are	standing	49	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797611747	cmd	DaBotTwo	39	40052	dungeon.are	standing	83	0	-	east		A cavern of broken columns //   The walls are scored with claw marks, some of them fresh.  The ceiling // drops so low here that you must stoop.	-	+
 1797611748	cmd	DaBotTwo	39	40052	dungeon.are	standing	83	0	-	backstab	foe	Your backstab maims The giant rock snake! // Your backstab *** DEMOLISHES *** The giant rock snake! // Your backstab *** DEVASTATES *** The giant rock snake!	-	-
+1797611773	coin	DaBotTwo	39	40052	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	68479100
+1797611773	coin	DaBotTwo	39	40052	dungeon.are	+74	loot	(violence)	corpse of The giant rock snake	68479174
+1797611773	cmd	DaBotTwo	39	40052	dungeon.are	standing	74	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 39 (21/27 cleared), 68 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797611774	cmd	DaBotTwo	39	40051	dungeon.are	standing	74	0	-	east		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797611776	cmd	DaBotTwo	39	40051	dungeon.are	standing	74	0	-	shove	foe east	You must learn this skill to use it.	-	-
+1797611777	cmd	DaBotTwo	39	40051	dungeon.are	standing	74	0	-	backstab	foe	Your backstab misses A Goblin Alchemist.	-	-
+1797611818	achieved	DaBotTwo	40	40051	dungeon.are	level-40	15	515	(violence)
+1797611818	level	DaBotTwo	40	40051	dungeon.are	39	40	T	0	92019	1427	(violence)
+1797611818	got	DaBotTwo	40	40051	dungeon.are	39837	a strong healing draught	potion	40	306120	autoloot	corpse of A Goblin Alchemist
+1797611818	got	DaBotTwo	40	40051	dungeon.are	39837	a strong healing draught	potion	40	306120	autoloot	corpse of A Goblin Alchemist
+1797611818	coin	DaBotTwo	40	40051	dungeon.are	+1	loot	autoloot	corpse of A Goblin Alchemist	68479175
+1797611818	coin	DaBotTwo	40	40051	dungeon.are	+72	loot	(violence)	corpse of A Goblin Alchemist	68479247
+1797611818	cmd	DaBotTwo	40	40051	dungeon.are	standing	56	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 39 (22/27 cleared), 67 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797611818	cmd	DaBotTwo	40	40051	dungeon.are	standing	56	0	-	spells		You know no spells.	-	-
+1797611819	cmd	DaBotTwo	40	40051	dungeon.are	standing	56	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a giant spider! // Your backstab misses a giant spider. // Your backstab maims a giant spider!	-	-
