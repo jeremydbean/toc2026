@@ -43415,3 +43415,21 @@
 1797574621	cmd	DaBotTwo	30	40160	dungeon.are	standing	54	0	-	west		The foot of the hidden stair //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1797574622	cmd	DaBotTwo	30	40162	dungeon.are	standing	54	0	-	west		A Healing Room //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.  This is a	-	+
 1797574623	cmd	DaBotTwo	30	40162	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
+1797574739	cmd	DaBotTwo	30	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797574740	cmd	DaBotTwo	30	40160	dungeon.are	standing	100	0	-	east		The foot of the hidden stair //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797574741	cmd	DaBotTwo	30	40170	dungeon.are	standing	100	0	-	east		A rough-cut stair landing //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797574743	cmd	DaBotTwo	30	40168	dungeon.are	standing	100	0	-	north		A cellar of stolen crates //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1797574744	cmd	DaBotTwo	30	40165	dungeon.are	standing	100	0	-	north		A barracks of filthy cots //   Arrow slits look out onto nothing but rock and darkness.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1797574746	cmd	DaBotTwo	30	40175	dungeon.are	standing	100	0	-	north		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797574747	cmd	DaBotTwo	30	40177	dungeon.are	standing	100	0	-	west		A narrow smugglers' passage //   Arrow slits look out onto nothing but rock and darkness.  Somewhere a dog // barks, and somebody curses it into silence.	-	+
+1797574748	cmd	DaBotTwo	30	40185	dungeon.are	standing	100	0	-	west		A smugglers' stair going down //   The smell of stale ale and old sweat hangs heavy in the air.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.  A	-	+
+1797574750	cmd	DaBotTwo	30	40190	dungeon.are	standing	100	0	-	down		Found for you: Rusted greaves. // Not an upgrade: -4% damage per round over Grim legguards of the Fox. // Found for you: a Plain jerkin.	-	+
+1797574751	cmd	DaBotTwo	30	40190	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797574753	cmd	DaBotTwo	30	40191	dungeon.are	standing	100	0	-	east		A Healing Room //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797574754	cmd	DaBotTwo	30	40192	dungeon.are	standing	100	0	-	east		A drinking den //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797574756	cmd	DaBotTwo	30	40192	dungeon.are	standing	100	0	-	backstab	foe	Your backstab wounds The midshipman. // Your backstab DISMEMBERS The midshipman! // Your backstab ^^^ DESTROYS ^^^ The midshipman!	-	-
+1797574769	coin	DaBotTwo	30	40192	dungeon.are	+2	loot	autoloot	corpse of The midshipman	29862043
+1797574769	coin	DaBotTwo	30	40192	dungeon.are	+58	loot	(violence)	corpse of The midshipman	29862101
+1797574769	cmd	DaBotTwo	30	40192	dungeon.are	standing	94	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 30 (1/19 cleared), 101 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797574770	cmd	DaBotTwo	30	40193	dungeon.are	standing	94	0	-	north		A hall of dice tables //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  A faint	-	+
+1797574772	cmd	DaBotTwo	30	40193	dungeon.are	standing	94	0	-	backstab	foe	Your backstab hits the gangster. // Your backstab injures the gangster. // Your backstab MASSACRES the gangster!	-	-
