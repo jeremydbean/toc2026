@@ -48984,3 +48984,9 @@
 1797627336	coin	DaBotTwo	49	40097	dungeon.are	+94	loot	(violence)	corpse of the guardian demon	133103076
 1797627336	cmd	DaBotTwo	49	40097	dungeon.are	standing	64	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 49 (6/28 cleared), 73 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Old Xochi Keeper of the Jade Idol: Extra Strong.	-	+
 1797627337	cmd	DaBotTwo	49	40098	dungeon.are	standing	64	0	-	east		A hall of painted pillars //   Bright birds scatter from the shadows, shrieking, and settle again.  Light // falls in green shafts through holes in the broken roof.	-	+
+1797627338	cmd	DaBotTwo	49	40098	dungeon.are	standing	64	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The Demi-Lich! // Your backstab <<< ERADICATES >>> The Demi-Lich! // Your backstab does UNSPEAKABLE things to The Demi-Lich!	-	-
+1797627339	got	DaBotTwo	49	40098	dungeon.are	39837	a draught of deep mana	potion	49	374997	autoloot	corpse of The Demi-Lich
+1797627339	coin	DaBotTwo	49	40098	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	133103077
+1797627339	coin	DaBotTwo	49	40098	dungeon.are	+90	loot	(violence)	corpse of The Demi-Lich	133103167
+1797627344	cmd	DaBotTwo	49	40098	dungeon.are	fighting	62	0	fight	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 49 (7/28 cleared), 73 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Old Xochi Keeper of the Jade Idol: Extra Strong.	-	+
+1797627345	refused	DaBotTwo	49	40098	dungeon.are	fighting	62	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
