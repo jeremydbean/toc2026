@@ -42302,3 +42302,16 @@
 1797569871	cmd	DaBotTwo	25	40014	dungeon.are	standing	65	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (3/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 428 experience, 0 quest points.	-	+
 1797569872	cmd	DaBotTwo	25	40013	dungeon.are	standing	65	0	-	north		A hall of broken moulds //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Half-finished armour hangs on racks, waiting for hands that never	-	+
 1797569879	refused	DaBotTwo	25	40013	dungeon.are	fighting	54	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797569889	cmd	DaBotTwo	25	40013	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797569891	coin	DaBotTwo	25	40013	dungeon.are	+2	loot	autoloot	corpse of a HUGE elemental	16708489
+1797569891	coin	DaBotTwo	25	40013	dungeon.are	+44	loot	(violence)	corpse of a HUGE elemental	16708533
+1797569892	cmd	DaBotTwo	25	40013	dungeon.are	standing	80	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (4/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 528 experience, 0 quest points.	-	+
+1797569893	cmd	DaBotTwo	25	40012	dungeon.are	standing	80	0	-	north		A slag-run corridor //   The air is hot and dry and tastes of iron and old coal smoke.  Statues of // bearded smiths stand guard in alcoves, hammers raised.  Molten slag still	-	+
+1797569894	cmd	DaBotTwo	25	40012	dungeon.are	standing	80	0	-	backstab	foe	Your backstab misses the stone golem.	-	-
+1797569912	got	DaBotTwo	25	40012	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the stone golem
+1797569912	coin	DaBotTwo	25	40012	dungeon.are	+2	loot	autoloot	corpse of the stone golem	16708535
+1797569912	coin	DaBotTwo	25	40012	dungeon.are	+44	loot	(violence)	corpse of the stone golem	16708579
+1797569913	cmd	DaBotTwo	25	40012	dungeon.are	standing	72	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (5/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 628 experience, 0 quest points.	-	+
+1797569913	laid	-	0	0	-	2110	component	59	a patch of lycanthrope fur	9417	mobfact.are	scatter
+1797569914	cmd	DaBotTwo	25	40011	dungeon.are	standing	73	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A forge-lit corridor	-	+
+1797569915	cmd	DaBotTwo	25	40011	dungeon.are	standing	73	0	-	kill	foe	The dark dwarf parries your attack. // The dark dwarf parries your attack. // The dark dwarf dodges your attack.	-	-
