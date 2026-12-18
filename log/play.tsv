@@ -39455,3 +39455,29 @@
 1797563164	state	DaBotTwo	7	39800	dungeon.are	lvl=7 hp=77/97 mana=213/257 mv=136/136 align=0 exp=17480 coin=3033 bank=0 qp=560 prac=14 train=2 stash=0/50 remorts=0
 1797563164	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	score		| Name:     DaBotTwo | Level:          7 | Class:      Thief | // | Played:    0 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
 1797563164	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	practice		dagger              81%  flail                5%  whip                20%   // backstab            75%  dodge                1%  hide                75%   // pick lock            1%  sneak               75%  search               1%  	-	+
+1797563166	area	DaBotTwo	7	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	989	west
+1797563166	cmd	DaBotTwo	7	4649	dresden_xmas.are	standing	79	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797563167	cmd	DaBotTwo	7	2401	dresden_xmas.are	standing	79	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797563169	cmd	DaBotTwo	7	2402	dresden_xmas.are	standing	79	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797563170	cmd	DaBotTwo	7	2415	dresden_xmas.are	standing	79	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797563171	cmd	DaBotTwo	7	2470	dresden_xmas.are	standing	79	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797563172	cmd	DaBotTwo	7	2471	dresden_xmas.are	standing	79	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797563174	cmd	DaBotTwo	7	4319	dresden_xmas.are	standing	79	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797563175	cmd	DaBotTwo	7	4319	dresden_xmas.are	standing	79	0	-	train	dex	Your dexterity increases!	-	-
+1797563176	cmd	DaBotTwo	7	4319	dresden_xmas.are	standing	79	0	-	train	dex	Your dexterity is already at maximum.	-	-
+1797563177	cmd	DaBotTwo	7	4319	dresden_xmas.are	standing	79	0	-	train	str	Your strength increases!	-	-
+1797563178	cmd	DaBotTwo	7	2471	dresden_xmas.are	standing	79	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797563179	cmd	DaBotTwo	7	2470	dresden_xmas.are	standing	79	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797563180	cmd	DaBotTwo	7	2415	dresden_xmas.are	standing	79	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797563182	cmd	DaBotTwo	7	2402	dresden_xmas.are	standing	79	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797563183	cmd	DaBotTwo	7	2401	dresden_xmas.are	standing	79	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797563184	cmd	DaBotTwo	7	4649	dresden_xmas.are	standing	79	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797563186	area	DaBotTwo	7	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1797563186	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797563188	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797563188	area	DaBotTwo	7	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
+1797563199	cmd	DaBotTwo	7	4504	dresden_xmas.are	standing	79	0	-	practice		search               1%   // You have 14 practice sessions left.	-	-
+1797563199	laid	-	0	0	-	1064	component	73	a roper's tentacle	9671	newthalo.are	scatter
+1797563200	cmd	DaBotTwo	7	4504	dresden_xmas.are	standing	85	0	-	practice	search max	You are now learned at search.	-	-
+1797563202	cmd	DaBotTwo	7	4504	dresden_xmas.are	standing	85	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797563204	cmd	DaBotTwo	7	4507	dresden_xmas.are	standing	85	0	-	practice		backstab            75%   // You have 12 practice sessions left.	-	-
