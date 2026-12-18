@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797613386
+LogO 1797613433
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,15 +24,15 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 40
+Levl 41
 Tru  70
-Plyd 37470
+Plyd 37517
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 114 546 40
-MeleeRatio 1499 546
+SkillDamage 103 547 40
+MeleeRatio 1487 547
 Scro 22
 Room 39800
 Dungeon 126 1797609834 0 0 925
@@ -44,7 +44,7 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  839 839 1018 1018 334 334
+HMV  665 850 1018 1030 330 340
 NewGold 430
 NewPlat 66
 NewCopp 4534
@@ -121,7 +121,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797613386
+LastOut  1797613433
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -133,7 +133,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6534
-Exp  94266
+Exp  94386
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -162,9 +162,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
-Prac 3
-Trai 3
+Pos  8
+Prac 4
+Trai 4
 Tutorial 1 2076607
 TutSchool 1
 HeraldPamphlet 1
@@ -181,7 +181,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 756 1018 334
+HMVP 767 1030 340
 Cond 0 6 6
 Alias / who~
 Sk 75 'axe'

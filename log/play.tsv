@@ -46949,3 +46949,12 @@
 1797613391	cmd	DaBotTwo	40	40061	dungeon.are	standing	100	0	-	south		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.	-	+
 1797613392	cmd	DaBotTwo	40	40062	dungeon.are	standing	100	0	-	west		A cave of dripping stone //   Loose stones shift underfoot, and the sound echoes away.  The floor is // slick with mud and the droppings of bats.	-	+
 1797613394	cmd	DaBotTwo	40	40068	dungeon.are	standing	100	0	-	west		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  Loose // stones shift underfoot, and the sound echoes away.	-	+
+1797613395	cmd	DaBotTwo	40	40068	dungeon.are	standing	100	0	-	kill	foe	The giant rock snake parries your attack. // Your stab maims The giant rock snake! // The giant rock snake parries your attack.	-	-
+1797613433	level	DaBotTwo	41	40068	dungeon.are	40	41	T	0	94386	1615	(violence)
+1797613433	got	DaBotTwo	41	40068	dungeon.are	39828	Sturdy armguards	armor	41	627546	autoloot	corpse of The giant rock snake
+1797613433	coin	DaBotTwo	41	40068	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	70310635
+1797613433	coin	DaBotTwo	41	40068	dungeon.are	+78	loot	(violence)	corpse of The giant rock snake	70310713
+1797613434	cmd	DaBotTwo	41	40068	dungeon.are	standing	78	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 40 (17/22 cleared), 40 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.2 levels (cap 0), 7251 experience, 427 quest points.	-	+
+1797613434	cmd	DaBotTwo	41	40068	dungeon.are	standing	78	0	-	spells		You know no spells.	-	-
+1797613435	cmd	DaBotTwo	41	40071	dungeon.are	standing	78	0	-	north		A muddy stream bank //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1797613436	cmd	DaBotTwo	41	40071	dungeon.are	standing	78	0	-	kill	foe	The giant parries your attack. // The giant parries your attack. // The giant parries your attack.	-	-
