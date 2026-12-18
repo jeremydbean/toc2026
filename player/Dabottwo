@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797604502
+LogO 1797604545
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 28586
+Plyd 28629
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -44,8 +44,8 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  728 728 970 970 310 310
-NewGold 244
+HMV  622 728 970 970 310 310
+NewGold 404
 NewPlat 48
 NewCopp 2683
 NewSilv 41658
@@ -93,6 +93,7 @@ Achv fast-normal 1797563143
 Achv loot-magic 1797562293
 Achv loot-rare 1797562602
 Achv loot-epic 1797563629
+Achv loot-legendary 1797604522
 Achv gem-first 1797562456
 Achv gem-perfect 1797574958
 Achv full-sockets 1797568269
@@ -111,13 +112,14 @@ AchCount dungeon-runs 7
 AchCount dungeon-floors 20
 AchCount dungeon-bosses 7
 AchCount dungeon-epics 2
+AchCount dungeon-legendaries 1
 AchCount gems-combined 3
 AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797604502
+LastOut  1797604545
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -158,7 +160,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 17
 Trai 2
 Tutorial 1 2076607
@@ -178,7 +180,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 682 970 310
-Cond 0 14 14
+Cond 0 13 13
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -202,8 +204,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   3  44   4   2    2097152          0
-AffD 'sanctuary'   2  44   0   0        128          0
+AffD 'haste'   3  43   4   2    2097152          0
+AffD 'sanctuary'   2  43   0   0        128          0
 End
 
 #O
@@ -2069,6 +2071,31 @@ Val  8 8 8 8 0
 ExDe cracked sandals junk provenance~ Cracked sandals, item level 36.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 3 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797604349000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name greaves sunken stair legguards legendary~
+ShD  Greaves of the Sunken Stair~
+Desc Greaves of the Sunken Stair lie here.~
+ExtF 192
+Wear -1
+Lev  35
+Cost 3214260
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 318 -1 4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 35 -1 0 0 32 0
+Affect -1 35 -1 4 18 0 0
+ExDe greaves sunken stair legguards legendary provenance~ Greaves of the Sunken Stair, item level 35.
+  "found where the stair met black water."
+Quality: legendary; made for a thief.
+Found by DaBotTwo on floor 3 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797603623001.
 ~
 End
 

@@ -45712,3 +45712,29 @@
 1797604405	laid	-	0	0	-	1088	component	68	a gorgon's horn	3626	dkforest.are	scatter
 1797604448	laid	-	0	0	-	1089	herb	43	a sprig of hyssop	2435	dresden_xmas.are	scatter
 1797604448	laid	-	0	0	-	1090	herb	49	a pomegranate	4489	dresden_xmas.are	scatter
+1797604505	cmd	DaBotTwo	36	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797604507	cmd	DaBotTwo	36	40063	dungeon.are	standing	100	0	-	south		A narrow priests' stair //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797604508	cmd	DaBotTwo	36	40066	dungeon.are	standing	100	0	-	west		A chamber of fallen idols //   Old offering bowls are stacked by the wall, stained dark at the bottom.  A // snake's shed skin, longer than a rope, lies coiled in the corner.	-	+
+1797604509	cmd	DaBotTwo	36	40067	dungeon.are	standing	100	0	-	west		A narrow priests' stair //   Faded paintings show priests feeding something in a pit.  A snake's shed // skin, longer than a rope, lies coiled in the corner.	-	+
+1797604511	cmd	DaBotTwo	36	40068	dungeon.are	standing	100	0	-	west		A gallery of jade masks //   The air is hot, wet and loud with the drone of insects.  Roots as thick // as a man have split the floor stones apart.	-	+
+1797604512	cmd	DaBotTwo	36	40069	dungeon.are	standing	100	0	-	south		A moss-slick tunnel //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1797604513	cmd	DaBotTwo	36	40070	dungeon.are	standing	100	0	-	west		A narrow priests' stair //   Thick vines hang from the ceiling, and some of them are moving.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
+1797604514	cmd	DaBotTwo	36	40073	dungeon.are	standing	100	0	-	west		A hall of carved serpents //   Bright birds scatter from the shadows, shrieking, and settle again.  A // snake's shed skin, longer than a rope, lies coiled in the corner.	-	+
+1797604516	cmd	DaBotTwo	36	40074	dungeon.are	standing	100	0	-	south		A chamber of fallen idols //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Bright birds scatter from the shadows, shrieking, and settle	-	+
+1797604517	cmd	DaBotTwo	36	40075	dungeon.are	standing	100	0	-	east		A hall of carved serpents //   Thick vines hang from the ceiling, and some of them are moving.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1797604518	cmd	DaBotTwo	36	40076	dungeon.are	standing	100	0	-	east		A gallery of jade masks //   Water drips everywhere and runs down the steps in little green streams. // The air is hot, wet and loud with the drone of insects.	-	+
+1797604519	cmd	DaBotTwo	36	40076	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797604520	cmd	DaBotTwo	36	40076	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797604520	cmd	DaBotTwo	36	40080	dungeon.are	standing	100	0	-	east		A sealed offering vault //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797604521	cmd	DaBotTwo	36	40080	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797604521	cmd	DaBotTwo	36	40080	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797604522	got	DaBotTwo	36	40080	dungeon.are	39825	Greaves of the Sunken Stair	armor	35	3214260	get	an iron-bound chest
+1797604522	achieved	DaBotTwo	36	40080	dungeon.are	loot-legendary	40	495	get
+1797604522	coin	DaBotTwo	36	40080	dungeon.are	+1600000	loot	get	an iron-bound chest	56208483
+1797604522	cmd	DaBotTwo	36	40080	dungeon.are	standing	100	0	-	get	all chest	You get Greaves of the Sunken Stair from an iron-bound chest. // Greaves of the Sunken Stair binds itself to you. //                     ACHIEVEMENT EARNED	-	+
+1797604523	cmd	DaBotTwo	36	40076	dungeon.are	standing	100	0	-	west		A gallery of jade masks //   Water drips everywhere and runs down the steps in little green streams. // The air is hot, wet and loud with the drone of insects.	-	+
+1797604524	cmd	DaBotTwo	36	40077	dungeon.are	standing	100	0	-	south		A priests' stair going down //   Bright birds scatter from the shadows, shrieking, and settle again.  The // air is hot, wet and loud with the drone of insects.  Steep, worn steps	-	+
+1797604525	cmd	DaBotTwo	36	40077	dungeon.are	standing	100	0	-	backstab	foe	Your backstab *** DEVASTATES *** Warrick the Bone Warden! // Your backstab ^^^ DESTROYS ^^^ Warrick the Bone Warden! // Your backstab ^^^ DESTROYS ^^^ Warrick the Bone Warden!	-	-
+1797604545	laid	-	0	0	-	1092	herb	47	a sprig of saffron	7860	valley.are	scatter
+1797604545	laid	-	0	0	-	1093	herb	34	an amaranth plant	7838	valley.are	scatter
+1797604545	laid	-	0	0	-	1094	component	85	a vial of crushed tarrasque scale	5255	oldthalo.are	scatter
