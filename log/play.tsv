@@ -39994,3 +39994,15 @@
 1797564774	cmd	DaBotTwo	10	40013	dungeon.are	standing	80	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (10/23 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1132 experience, 0 quest points.	-	+
 1797564775	cmd	DaBotTwo	10	40014	dungeon.are	standing	80	0	-	east		A frozen gallery //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.	-	+
 1797564776	cmd	DaBotTwo	10	40014	dungeon.are	standing	80	0	-	kill	foe	Your stab scratches the vicious warg. // Your stab hits the vicious warg. // Your stab grazes the vicious warg.	-	-
+1797564789	got	DaBotTwo	10	40014	dungeon.are	39837	a draught of second wind	potion	10	25520	autoloot	corpse of the vicious warg
+1797564789	coin	DaBotTwo	10	40014	dungeon.are	+2	loot	autoloot	corpse of the vicious warg	116768
+1797564789	coin	DaBotTwo	10	40014	dungeon.are	+16	loot	(violence)	corpse of the vicious warg	116784
+1797564789	cmd	DaBotTwo	10	40014	dungeon.are	standing	80	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (11/23 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1232 experience, 0 quest points.	-	+
+1797564790	cmd	DaBotTwo	10	40015	dungeon.are	standing	80	0	-	east		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797564791	cmd	DaBotTwo	10	40015	dungeon.are	standing	80	0	-	kill	foe	Your stab injures the ferocious warg. // Your stab grazes the ferocious warg. // Your stab scratches the ferocious warg.	-	-
+1797564799	laid	-	0	0	-	1271	herb	36	a belladonna plant	6401	sea.are	scatter
+1797564799	laid	-	0	0	-	1272	component	56	a dragons claw	24374	chess.are	scatter
+1797564804	level	DaBotTwo	11	40015	dungeon.are	10	11	T	0	25310	580	(violence)
+1797564804	coin	DaBotTwo	11	40015	dungeon.are	+2	loot	autoloot	corpse of the ferocious warg	116786
+1797564804	coin	DaBotTwo	11	40015	dungeon.are	+16	loot	(violence)	corpse of the ferocious warg	116802
+1797564804	cmd	DaBotTwo	11	40015	dungeon.are	standing	71	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (12/23 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1332 experience, 0 quest points.	-	+

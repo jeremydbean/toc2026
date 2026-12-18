@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797564753
+LogO 1797564804
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,25 +24,25 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 10
+Levl 11
 Tru  70
-Plyd 3132
+Plyd 3183
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 28 78 10
-MeleeRatio 910 78
+SkillDamage 23 82 10
+MeleeRatio 952 82
 Scro 22
 Room 39800
 Dungeon 115 1797565845 0 0 925
 DRenown 103 103 0 20805 43 20805 2 0 0 20805 2972 6 1 5 2 4 1 1 3 4 4 1 15 2 -
 DMastery drowned 1
 DMastery bandit 1
-HMV  112 133 304 334 153 154
+HMV  105 147 305 359 154 160
 NewGold 11
 NewPlat 0
-NewCopp 224
+NewCopp 284
 NewSilv 65
 BankCP 0
 IntTime 1797561658
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 93
+AchKills 96
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -90,7 +90,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797564753
+LastOut  1797564804
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -102,7 +102,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1122
-Exp  24861
+Exp  25310
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -132,7 +132,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 18
+Prac 22
+Trai 1
 Tutorial 1 2002751
 TutSchool 1
 HeraldPamphlet 1
@@ -140,7 +141,7 @@ Save  -2
 Alig  0
 Hit   4
 Dam   3
-ACs 54 54 54 55
+ACs 73 73 73 74
 Attr 18 13 12 18 15 8
 AMod 4 10 11 4 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -149,8 +150,8 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 133 332 154
-Cond 0 2 2
+HMVP 147 357 160
+Cond 0 1 1
 Alias / who~
 Sk 7 'axe'
 Sk 84 'dagger'
@@ -172,11 +173,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'giant strength'  10   8   1  19          0          0
-AffD 'giant strength'   9   8   1   1          0          0
-AffD 'stone skin'   6   0 -19  17          0          0
-AffD 'haste'   7  58   1   2    2097152          0
-AffD 'sanctuary'  19  58   0   0        128          0
+AffD 'giant strength'  10   7   1  19          0          0
+AffD 'giant strength'   8   7   1   1          0          0
+AffD 'haste'   7  57   1   2    2097152          0
+AffD 'sanctuary'  19  57   0   0        128          0
 End
 
 #O
@@ -186,7 +186,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 148 0 0
+Val  0 0 147 0 0
 End
 
 #O
@@ -848,6 +848,54 @@ ExDe rimemail jerkin rare provenance~ Rimemail, a jerkin, item level 10.
 Quality: rare; made for a monk.
 Found by DaBotTwo on floor 1 of The Frozen Deep (run 115), 2026-12-18; serial 1797564702000.
 ~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name moth-eaten bracer junk~
+ShD  a Moth-eaten bracer~
+Desc A Moth-eaten bracer lies here.~
+Wear -1
+Lev  10
+Cost 51040
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe moth-eaten bracer junk provenance~ a Moth-eaten bracer, item level 10.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 1 of The Frozen Deep (run 115), 2026-12-18; serial 1797564765000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
