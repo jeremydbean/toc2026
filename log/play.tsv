@@ -43665,3 +43665,11 @@
 1797576313	cmd	DaBotTwo	32	40223	dungeon.are	standing	56	0	-	spells		You know no spells.	-	-
 1797576314	cmd	DaBotTwo	32	40224	dungeon.are	standing	56	0	-	east		A cramped holding cell //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
 1797576315	cmd	DaBotTwo	32	40224	dungeon.are	standing	56	0	-	kill	foe	Your stab maims the captain! // Your stab hits the captain. // Your stab scratches the captain.	-	-
+1797576333	got	DaBotTwo	32	40224	dungeon.are	39837	a strong healing draught	potion	32	244896	autoloot	corpse of the captain
+1797576333	coin	DaBotTwo	32	40224	dungeon.are	+2	loot	autoloot	corpse of the captain	29863402
+1797576333	coin	DaBotTwo	32	40224	dungeon.are	+54	loot	(violence)	corpse of the captain	29863456
+1797576334	cmd	DaBotTwo	32	40224	dungeon.are	standing	49	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 31 (5/20 cleared), 75 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797576335	cmd	DaBotTwo	32	40224	dungeon.are	standing	49	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797576336	cmd	DaBotTwo	32	40225	dungeon.are	standing	84	0	-	east		A watch post //   Rusty manacles hang from a ring in the wall above a pile of straw. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797576338	cmd	DaBotTwo	32	40225	dungeon.are	standing	84	0	-	kill	foe	Your stab wounds the captain. // Your stab mauls the captain. // Your stab injures the captain.	-	-
+1797576344	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=14 mobs_fought=14 secs=900
