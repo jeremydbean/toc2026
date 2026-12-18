@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797627275
+LogO 1797627332
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 49
 Tru  70
-Plyd 51359
+Plyd 51416
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 930 708 49
-MeleeRatio 1684 708
+SkillDamage 754 710 49
+MeleeRatio 1637 710
 Scro 22
 Room 39800
 Dungeon 128 1797625676 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  620 964 1126 1126 388 388
+HMV  654 964 1126 1126 388 388
 NewGold 709
 NewPlat 126
-NewCopp 5887
+NewCopp 6081
 NewSilv 69
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 772
+AchKills 774
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -124,7 +124,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797627275
+LastOut  1797627332
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -136,7 +136,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 8148
-Exp  114290
+Exp  114499
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -185,7 +185,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 955 1126 388
-Cond 0 13 13
+Cond 0 12 12
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -209,8 +209,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  48   9   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  48   8   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -318,7 +318,7 @@ ExtF 64
 Wear 1
 Lev  5
 Cost 2040
-Cond 78
+Cond 73
 Repd 0
 Affect -1 5 -1 1 19 0 0
 Affect -1 5 -1 -2 17 0 0
@@ -896,7 +896,7 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 50
+Cond 44
 Repd 0
 Spell 1 'word of recall'
 End
@@ -1012,7 +1012,7 @@ ExtF 64
 Wear 12
 Lev  20
 Cost 408320
-Cond 99
+Cond 98
 Repd 0
 Val  5 5 5 5 0
 Affect -1 20 -1 1 3 0 0
@@ -2820,18 +2820,21 @@ ExDe stout morning star magic provenance~ a Stout morning star, item level 49.
 End
 
 #O
-Vnum 39837
+Vnum 39820
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
+Name sound dirk common~
+ShD  a Sound dirk~
+Desc A Sound dirk lies here.~
 Wear -1
 Lev  49
-Cost 374997
+Cost 749994
 Cond 100
 Repd 0
-Val  49 77 -1 -1 1
-Spell 1 'heal'
+Val  2 5 8 2 0
+ExDe sound dirk common provenance~ a Sound dirk, item level 49.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 4 of The Overgrown Ziggurat (run 128), 2026-12-18; serial 1797627291000.
+~
 End
 
 #END
