@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797563001
+LogO 1797563080
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,21 +26,21 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 1380
+Plyd 1459
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 9 31 7
-MeleeRatio 807 31
+SkillDamage 9 32 7
+MeleeRatio 820 32
 Scro 22
 Room 39800
 Dungeon 113 1797563380 0 0 0
-DRenown 4 4 0 20805 4 0 0 0 0 20805 2972 0 1 5 1 4 1 0 3 4 3 1 15 1 -
-HMV  88 97 209 255 136 136
+DRenown 34 34 0 20805 4 0 1 0 0 20805 2972 4 1 5 1 4 1 0 3 4 4 1 15 1 -
+HMV  81 97 210 255 136 136
 NewGold 0
 NewPlat 0
-NewCopp 355
+NewCopp 368
 NewSilv 0
 BankCP 0
 IntTime 1797561658
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 41
+AchKills 42
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -63,13 +63,15 @@ Achv funny-already-home 1797561651
 Achv loot-magic 1797562293
 Achv loot-rare 1797562602
 Achv gem-first 1797562456
+Achv bounty-first 1797563050
 Achv champion-pack 1797562293
 AchCount dungeon-floors 1
+AchCount dungeon-bounties 1
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4503 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797563001
+LastOut  1797563080
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -80,8 +82,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 389
-Exp  16372
+QuestPnts 399
+Exp  16674
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -124,12 +126,13 @@ ACs 87 87 87 88
 Attr 14 13 12 17 15 8
 AMod 2 10 10 3 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
-Titl  the Cut-Purse~
+Titl  is da' dungeon testing bot. [*AFK*]~
+TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
 HMVP 97 255 136
-Cond 0 31 31
+Cond 0 30 30
 Alias / who~
 Sk 7 'axe'
 Sk 81 'dagger'
@@ -151,9 +154,9 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'poison'   6   1   0   0          0          0
-AffD 'sanctuary'  27  58   0   0        128          0
-AffD 'haste'  27  58   3   2    2097152          0
+AffD 'poison'   5   0   0   0          0          0
+AffD 'sanctuary'  26  57   0   0        128          0
+AffD 'haste'  27  57   3   2    2097152          0
 End
 
 #O
@@ -163,7 +166,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 177 0 0
+Val  0 0 176 0 0
 End
 
 #O
@@ -574,6 +577,34 @@ Cond 100
 Repd 0
 Val  6 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39910
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine sash common~
+ShD  a Fine sash~
+Desc A Fine sash lies here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe fine sash common provenance~ a Fine sash, item level 7.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 4 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797563050000.
+~
 End
 
 #END
