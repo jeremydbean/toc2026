@@ -43776,3 +43776,21 @@
 1797577131	cmd	DaBotTwo	32	40232	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797577132	cmd	DaBotTwo	32	40221	dungeon.are	standing	100	0	-	north		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
 1797577133	cmd	DaBotTwo	32	40222	dungeon.are	standing	100	0	-	east		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797577134	cmd	DaBotTwo	32	40235	dungeon.are	standing	100	0	-	north		A narrow smugglers' passage //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797577136	cmd	DaBotTwo	32	40236	dungeon.are	standing	100	0	-	north		A rough-cut stair landing //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797577137	cmd	DaBotTwo	32	40237	dungeon.are	standing	100	0	-	east		A storeroom of plunder //   The smell of stale ale and old sweat hangs heavy in the air.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1797577138	cmd	DaBotTwo	32	40237	dungeon.are	standing	100	0	-	backstab	foe	Your backstab MASSACRES The drunk pirate! // Your backstab DISMEMBERS The drunk pirate! // Your backstab <<< ERADICATES >>> The drunk pirate!	-	-
+1797577141	coin	DaBotTwo	32	40237	dungeon.are	+2	loot	autoloot	corpse of The drunk pirate	31283956
+1797577141	coin	DaBotTwo	32	40237	dungeon.are	+54	loot	(violence)	corpse of The drunk pirate	31284010
+1797577144	cmd	DaBotTwo	32	40237	dungeon.are	standing	96	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 31 (14/20 cleared), 62 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797577144	cmd	DaBotTwo	32	40236	dungeon.are	standing	96	0	-	west		A rough-cut stair landing //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797577145	cmd	DaBotTwo	32	40236	dungeon.are	standing	96	0	-	west		Alas, you cannot go that way.	-	-
+1797577146	cmd	DaBotTwo	32	40235	dungeon.are	standing	96	0	-	south		A narrow smugglers' passage //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797577147	cmd	DaBotTwo	32	40222	dungeon.are	standing	96	0	-	south		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797577148	cmd	DaBotTwo	32	40223	dungeon.are	standing	96	0	-	east		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797577150	cmd	DaBotTwo	32	40224	dungeon.are	standing	96	0	-	east		A cramped holding cell //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797577151	cmd	DaBotTwo	32	40225	dungeon.are	standing	96	0	-	east		A watch post //   Rusty manacles hang from a ring in the wall above a pile of straw. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797577152	cmd	DaBotTwo	32	40226	dungeon.are	standing	96	0	-	east		A narrow smugglers' passage //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797577153	cmd	DaBotTwo	32	40227	dungeon.are	standing	96	0	-	east		A torchlit tunnel //   Arrow slits look out onto nothing but rock and darkness.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1797577155	cmd	DaBotTwo	32	40227	dungeon.are	standing	96	0	-	kill	foe	Your stab scratches a rogue noble. // Your stab MUTILATES a rogue noble! // A rogue noble parries your attack.	-	-
+1797577183	skill	DaBotTwo	32	40227	dungeon.are	dagger	98	99	success	(violence)
