@@ -47656,3 +47656,24 @@
 1797618562	cmd	DaBotTwo	44	40036	dungeon.are	standing	19	0	-	north		A Healing Room //   The air is hot, wet and loud with the drone of insects.  Roots as thick // as a man have split the floor stones apart.  This is a healing room.	-	+
 1797618563	cmd	DaBotTwo	44	40036	dungeon.are	standing	19	0	-	sleep		You go to sleep.	-	-
 1797618686	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=5 secs=900
+1797618843	cmd	DaBotTwo	44	40036	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797618844	cmd	DaBotTwo	44	40033	dungeon.are	standing	100	0	-	south		A moss-slick tunnel //   Light falls in green shafts through holes in the broken roof.  The air is // hot, wet and loud with the drone of insects.	-	+
+1797618846	cmd	DaBotTwo	44	40030	dungeon.are	standing	100	0	-	south		The foot of the vine stair //   Thick vines hang from the ceiling, and some of them are moving.  Bright // birds scatter from the shadows, shrieking, and settle again.  The vines	-	+
+1797618847	cmd	DaBotTwo	44	40032	dungeon.are	standing	100	0	-	west		A hall of carved serpents //   Roots as thick as a man have split the floor stones apart.  Thick vines // hang from the ceiling, and some of them are moving.	-	+
+1797618848	cmd	DaBotTwo	44	40035	dungeon.are	standing	100	0	-	west		A hall of painted pillars //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797618849	cmd	DaBotTwo	44	40038	dungeon.are	standing	100	0	-	west		A vine-choked corridor //   The stones here are carved with a calendar that ends in a picture of // fangs.  Bright birds scatter from the shadows, shrieking, and settle	-	+
+1797618851	cmd	DaBotTwo	44	40041	dungeon.are	standing	100	0	-	north		A hall of carved serpents //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1797618852	cmd	DaBotTwo	44	40045	dungeon.are	standing	100	0	-	north		A vine-choked corridor //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Faded paintings show priests feeding something in a pit.	-	+
+1797618853	cmd	DaBotTwo	44	40049	dungeon.are	standing	100	0	-	east		A root-split chamber //   Flowers the size of shields open slowly, breathing out a heavy perfume. // The stones here are carved with a calendar that ends in a picture of	-	+
+1797618854	cmd	DaBotTwo	44	40050	dungeon.are	standing	100	0	-	south		A priests' stair going down //   Water drips everywhere and runs down the steps in little green streams. // The air is hot, wet and loud with the drone of insects.  Steep, worn	-	+
+1797618884	got	DaBotTwo	44	40050	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Yngvar the Unyielding
+1797618884	got	DaBotTwo	44	40050	dungeon.are	39820	a Frayed stiletto	weapon	44	673464	autoloot	corpse of Yngvar the Unyielding
+1797618884	coin	DaBotTwo	44	40050	dungeon.are	+2	loot	autoloot	corpse of Yngvar the Unyielding	93851411
+1797618884	coin	DaBotTwo	44	40050	dungeon.are	+86	loot	(violence)	corpse of Yngvar the Unyielding	93851497
+1797618885	cmd	DaBotTwo	44	40050	dungeon.are	standing	84	0	-	dungeon		The Temple of the Coiled God, floor 2 of 4 at level 43 (20/20 cleared), 73 min left. // The stair down is right here: go DOWN. // This run: +2.2 levels (cap 0), 5032 experience, 404 quest points.	-	+
+1797618886	cmd	DaBotTwo	44	40060	dungeon.are	standing	84	1	-	down		Found for you: Plain vambraces. // About the same as Stout vambraces. // Found for you: a Sound armband.	-	+
+1797618887	cmd	DaBotTwo	44	40060	dungeon.are	standing	84	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797618889	cmd	DaBotTwo	44	40062	dungeon.are	standing	84	0	-	east		A Healing Room //   Faded paintings show priests feeding something in a pit.  Light falls in // green shafts through holes in the broken roof.  This is a healing room.	-	+
+1797618890	cmd	DaBotTwo	44	40062	dungeon.are	standing	84	0	-	fill	skin spring	Your container is full.	-	-
+1797618891	cmd	DaBotTwo	44	40065	dungeon.are	standing	86	0	-	east		A collapsed step-court //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Light // falls in green shafts through holes in the broken roof.	-	+
+1797618893	cmd	DaBotTwo	44	40065	dungeon.are	standing	86	0	-	backstab	foe	Your backstab === OBLITERATES === An ominous mummy! // Your backstab *** DEVASTATES *** An ominous mummy! // Your backstab devastates An ominous mummy!	-	-
