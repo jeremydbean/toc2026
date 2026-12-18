@@ -44210,3 +44210,11 @@
 1797595299	laid	-	0	0	-	927	component	65	a dragon's scale	10202	tritia.are	scatter
 1797595313	cmd	Trentlin	55	39800	dungeon.are	standing	76	0	-	help	race	The races a player can choose: //   Human    no special talents; may be any class //   Dwarf    sturdy; good warriors and clerics	-	+
 1797595323	cmd	Trentlin	55	39800	dungeon.are	standing	76	0	-	help	elf	Elves are taller and lighter than humans: less strong and hardy, quicker // in body and mind.  They make superb mages and thieves and fair warriors // and clerics.	-	+
+1797595341	cmd	Trentlin	55	39800	dungeon.are	standing	76	0	-	help	remort	REMORT // Syntax: remort <password> <class> <guild> <race> // Starts your character over at level 3 in a new class, keeping the name.	-	+
+1797595359	got	Trentlin	3	39800	dungeon.are	3716	a war banner	light	0	0	remort	-
+1797595359	got	Trentlin	3	39800	dungeon.are	3703	a sub issue vest	armor	0	0	remort	-
+1797595359	got	Trentlin	3	39800	dungeon.are	3704	a sub issue shield	armor	0	0	remort	-
+1797595359	got	Trentlin	3	39800	dungeon.are	3701	a sub issue dagger	weapon	0	0	remort	-
+1797595359	area	Trentlin	3	4207	dresden_xmas.are	dungeon.are	dresden_xmas.are	420	remort
+1797595359	achieved	Trentlin	3	4207	dresden_xmas.are	two-remorts	25	2719	remort
+1797595359	cmd	Trentlin	3	4207	dresden_xmas.are	standing	76	50	-	remort		(withheld)	-	-

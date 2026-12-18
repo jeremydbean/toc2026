@@ -2,17 +2,17 @@
 Name Trentlin~
 Id   18408
 Serial 16564030
-LogO 1797595299
+LogO 1797595359
 Vers 4
 Prom < %h/%H hp %m/%M mana %v/%V mv>%c~
-Race dwarf~
+Race elf~
 Sex  1
-Cla  4
-Gui  4
-Psionic  0
+Cla  2
+Gui  2
+Psionic  1
 PsiGrant 0
 PsiSpec ~
-PsiKnown ~
+PsiKnown nightmare,astral walk,mindbar,mind leech~
 FeatUsed 630
 FeatHint 2314
 ChangesSeen ~
@@ -24,10 +24,10 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 55
-Plyd 171210
-ListRemorts 3  3 ~
-NumRemorts 1
+Levl 3
+Plyd 171270
+ListRemorts 3  3  4 ~
+NumRemorts 2
 LegacyLife 1 2 0
 LegacyPct 1 100 'axe'
 LegacyPct 1 89 'dagger'
@@ -56,17 +56,49 @@ LegacyPct 1 78 'shove'
 LegacyPct 1 74 'recall'
 LegacyPct 1 100 'smite'
 Legacy 1 'third attack'
-LegacyFlags 0 1
+LegacyLife 2 1 30
+LegacyPct 2 8 'axe'
+LegacyPct 2 75 'dagger'
+LegacyPct 2 6 'flail'
+LegacyPct 2 80 'mace'
+LegacyPct 2 75 'polearm'
+LegacyPct 2 75 'spear'
+LegacyPct 2 75 'sword'
+LegacyPct 2 15 'whip'
+LegacyPct 2 75 'archery'
+LegacyPct 2 1 'bash'
+LegacyPct 2 91 'dodge'
+LegacyPct 2 100 'enhanced damage'
+LegacyPct 2 100 'hand to hand'
+LegacyPct 2 86 'kick'
+LegacyPct 2 94 'parry'
+LegacyPct 2 78 'trip'
+LegacyPct 2 90 'second attack'
+LegacyPct 2 100 'fists of fury'
+LegacyPct 2 75 'herbal brewing'
+LegacyPct 2 83 'iron skin'
+LegacyPct 2 75 'levitate'
+LegacyPct 2 88 'nerve damage'
+LegacyPct 2 75 'steel fist'
+LegacyPct 2 75 'despair'
+LegacyPct 2 80 'fast healing'
+LegacyPct 2 79 'meditation'
+LegacyPct 2 75 'shove'
+LegacyPct 2 20 'provoke'
+LegacyPct 2 44 'still mind'
+LegacyPct 2 20 'feign death'
+LegacyPct 2 20 'touch of karma'
+LegacyPct 2 20 'heroism'
 Note 1795363297
 StashMax 150
 SkillDamage 841 256 54
 MeleeRatio 880 247
 HyruleSecrets 67108864
 Scro 22
-Room 39800
+Room 4207
 Dungeon 0 1797596145 20805 48 0
 DRenown 38 38 0 20805 4 0 1 0 0 20805 2972 2 4 1 0 7 5 5 5 1 0 10 1 0 cave
-HMV  753 985 1832 2581 333 524
+HMV  400 400 400 400 400 400
 NewGold 32
 NewPlat 7897
 NewCopp 93
@@ -160,6 +192,7 @@ Achv hyrule-demon 1793663683
 Achv hyrule-lion 1796782507
 Achv level-35 1792461361
 Achv level-45 1792547281
+Achv two-remorts 1797595359
 Achv bank-thousand-platinum 1792669804
 Achv carry-ten-platinum 1792115503
 Achv carry-thousand-platinum 1792755130
@@ -267,7 +300,7 @@ AchSet bestiary-slain 600 616 618 704 706-707 709 712 721 726 730 749 917-918 10
 AchSet bestiary-seen 600 616 618 704 706-707 709 712 721 726 730 749 911 917-919 1014-1020 1110-1112 1121 1126 1303-1304 1326 1503 1710 2005 2008 2101-2102 2107 2201 2223 2226 2242 2319 2324-2325 2431 2434-2435 2442 2806 2910 3501 3505 3706 3709-3710 3712-3713 3720 3738 4102 4151 4444 4451 4456-4459 4468 4470-4471 4801 5009 5106-5109 5201 5303 5321 5324 5602 5606-5607 5609-5610 5619-5621 5623-5628 5701-5702 5711 5720-5721 5726 6100-6103 6112 6116 6301-6302 6305 6308 6310 6517 6601-6605 7002 7200 7505 7507 7518 8301 8700 8906 9101 9103-9104 9201 9302 9401 9405 9533 9542 9545 9548 9592 10000-10001 10005-10006 10012 10017 10028 10035 10038 11000-11005 11008-11015 12009 13011 13204 13206 13212 13215 13238 13241 14012 14016 14018 15005-15007 15014 15022 16000 16003 16006-16011 16013 17000-17001 17003 17005 17008 17100 17105 17109 17112 17702 17705 17713 18008 18011 18210 19106 20100 20115 20501 20503 20508-20509 20511 20519 20537 20540 20543 20554 20558-20560 20563 20568-20569 20573-20576 20578-20579 20581 20584 20590-20591 24101 24103 24112 24114-24115 24300 24302 24309 24318 25008 25108 25200-25201 25208-25209 25213-25214 28004 28008 28015 28103 28112 28114 29012-29013 29015 29017 29019-29029 29031-29032 29201-29212 29214-29216 29218-29219 29232 29350 29355 29407 29502 29910 30218 30222-30223 30305 30309 30314 30316 31032 31035 31088 31110 31112 31114-31116 31118 31120 31126 31132 31134-31135 31140-31141 31146 31155 31158 31184 31194 31202 31215 31218 32000-32001 32008 32010 32016 32021 32026 32065 32068 32084 32096 32105 32108 32121 32126 32157 32178 32188 32212-32213 32222 32275 32353 32355 32364 32366 ~
 AchSet bestiary-holiday 102435 102442 104470-104471 129910 ~
 AchSet bestiary-holiday-seen 202434 204451 204456-204459 204468 ~
-LastOut  1797595299
+LastOut  1797595359
 Rested 36197 0
 Daily 18 20767 0 2 20754
 SesLogin 1797555851
@@ -281,10 +314,9 @@ SesQuest 1
 QuestPnts 1193
 QuestStrk 3
 CasinoLost 4
-Exp  187332
+Exp  6900
 Act  204
-AfBy 3678908
-AfBy2 4106
+AfBy 512
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -312,100 +344,50 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 4
-Trai 19
+Prac 23
+Trai 31
 Tutorial 0 1081868
 HeraldPamphlet 1
-Save  -12
+Save  -1
 Alig  542
-Hit   88
-Dam   100
-ACs -252 -247 -254 -188
-Attr 20 16 18 16 21 10
-AMod 23 18 21 26 15 0
+Hit   2
+Dam   2
+ACs 95 95 95 99
+Attr 13 13 13 13 13 10
+AMod 0 0 0 0 0 0
 Pass $6$.808cgji7QIUzoJ7$Zy2xilRdk0vvHU4rrd0CVHdxABbs7dL5bmyXqKn8n2aZ1C7aLW/Tl2aSSUESUXIbRJtcpaNg8bKIYD6zekaOC0~
-Titl  the Master of the Castle~
-Pnts 2540
+Titl  the Pilferer~
+Pnts 5080
 TSex 1
 LLev 0
-HMVP 933 2112 564
+HMVP 400 400 400
 Cond 0 -1 -1
-Sk 8 'axe'
-Sk 75 'dagger'
-Sk 6 'flail'
-Sk 80 'mace'
-Sk 75 'polearm'
-Sk 75 'spear'
-Sk 75 'sword'
-Sk 15 'whip'
-Sk 75 'archery'
-Sk 1 'bash'
-Sk 91 'dodge'
-Sk 100 'enhanced damage'
-Sk 100 'hand to hand'
-Sk 86 'kick'
-Sk 94 'parry'
-Sk 78 'trip'
-Sk 90 'second attack'
+Sk 1 'astral walk'
+Sk 1 'mindbar'
+Sk 1 'mind leech'
+Sk 1 'nightmare'
+Sk 7 'axe'
+Sk 80 'dagger'
+Sk 5 'flail'
+Sk 10 'mace'
+Sk 3 'polearm'
+Sk 5 'spear'
+Sk 15 'sword'
+Sk 20 'whip'
+Sk 1 'backstab'
+Sk 1 'dodge'
+Sk 1 'trip'
 Sk 82 'third attack'
-Sk 100 'fists of fury'
-Sk 75 'herbal brewing'
-Sk 83 'iron skin'
-Sk 75 'levitate'
-Sk 88 'nerve damage'
-Sk 75 'steel fist'
-Sk 75 'despair'
-Sk 80 'fast healing'
-Sk 79 'meditation'
-Sk 75 'shove'
+Sk 1 'hide'
+Sk 1 'pick lock'
+Sk 1 'sneak'
+Sk 1 'search'
+Sk 1 'steal'
 Sk 100 'recall'
-Sk 20 'provoke'
-Sk 44 'still mind'
-Sk 20 'feign death'
-Sk 20 'touch of karma'
-Sk 20 'heroism'
 Gr 'rom basics'
-Gr 'monk basics'
-Gr 'monk default'
-AffD 'empower'  53  23  50  16          0          0
-AffD 'empower'  52  23 -100  17          0          0
-AffD 'empower'  50  23  20  19          0          0
-AffD 'empower'  54  23  20  18          0          0
-AffD 'empower'  53  23  15   5          0          0
-AffD 'empower'  50  23  11   2          0          0
-AffD 'empower'  54  23  15   4          0          0
-AffD 'empower'  53  23  15   3          0          0
-AffD 'giant strength'  51  23  15   1          0          0
-AffD 'divine protection'  52  23   0   0          0       4096
-AffD 'fire shield'  52  23   0   0          0          8
-AffD 'protection evil'  52  23   0   0       8192          0
-AffD 'pass door'  51  23   0   0    1048576          0
-AffD 'fly'  51  23   0   0     524288          0
-AffD 'haste'  53  23   4   2    2097152          0
-AffD 'sanctuary'  50  23   0   0        128          0
-AffD 'empower'  53  23   0   0          0          0
-AffD 'shroud'  67  23 -35  17          0          0
-AffD 'power gloves'  68  23   7  19          0          0
-AffD 'detect evil'  69  23   0   0          4          0
-AffD 'detect good'  70  23   0   0          0          2
-AffD 'detect magic'  67  23   0   0         16          0
-AffD 'detect hidden'  69  23   0   0         32          0
-AffD 'frenzy'  67  23 110  17          0          0
-AffD 'frenzy'  67  23  11  19          0          0
-AffD 'frenzy'  68  23  11  18          0          0
-AffD 'divine protection'  69  23   0   0          0       4096
-AffD 'fire shield'  69  23   0   0          0          8
-AffD 'protection evil'  70  23   0   0       8192          0
-AffD 'pass door'  70  23   0   0    1048576          0
-AffD 'fly'  70  23   0   0     524288          0
-AffD 'shield'  68  23 -20  17          0          0
-AffD 'bless'  68  23  -8  24          0          0
-AffD 'bless'  69  23   8  18          0          0
-AffD 'armor'  69  23 -20  17          0          0
-AffD 'haste'  47  23   4   2    2097152          0
-AffD 'sanctuary'  41  23   0   0        128          0
-AffD 'detect invis'  50  23   0   0          8          0
-AffD 'giant strength'  43  23   4   1          0          0
+Gr 'thief basics'
+Gr 'thief default'
+Gr 'thief guild'
 End
 
 #O
@@ -440,39 +422,6 @@ Repd 0
 End
 
 #O
-Vnum 30552
-Nest 0
-ExtF 0
-Wear -1
-Lev  20
-Cost 600000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30552
-Nest 0
-ExtF 0
-Wear -1
-Lev  20
-Cost 600000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 29049
-Nest 0
-Wear 0
-Lev  45
-Cost 15000000
-Cond 98
-Repd 1
-Val  0 0 -1 0 0
-End
-
-#O
 Vnum 30414
 Nest 0
 Wear -1
@@ -481,17 +430,6 @@ Cost 0
 Cond 98
 Repd 0
 Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30543
-Nest 0
-ExtF 0
-Wear -1
-Lev  8
-Cost 800000
-Cond 100
-Repd 0
 End
 
 #O
@@ -516,183 +454,11 @@ Repd 0
 End
 
 #O
-Vnum 30385
-Nest 0
-Wear 4
-Lev  52
-Cost 135200000
-Cond 99
-Repd 0
-End
-
-#O
-Vnum 30687
-Nest 0
-Wear 13
-Lev  52
-Cost 135200000
-Cond 98
-Repd 0
-End
-
-#O
-Vnum 30737
-Nest 0
-Wear 9
-Lev  40
-Cost 80000000
-Cond 90
-Repd 0
-End
-
-#O
 Vnum 30410
 Nest 0
 Wear -1
 Lev  12
 Cost 36450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 4619
-Nest 0
-Wear 6
-Lev  25
-Cost 250000000
-Cond 95
-Repd 3
-End
-
-#O
-Vnum 29032
-Nest 0
-Wear -1
-Lev  29
-Cost 5000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 7216
-Nest 1
-Wear -1
-Lev  29
-Cost 18000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 7216
-Nest 1
-Wear -1
-Lev  29
-Cost 18000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 60
-Nest 1
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 65
-Nest 1
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 7216
-Nest 1
-Wear -1
-Lev  29
-Cost 18000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 7216
-Nest 1
-Wear -1
-Lev  29
-Cost 18000000
-Cond 100
-Repd 0
-Affect -1 29 -1 -4 5 0 0
-End
-
-#O
-Vnum 59
-Nest 1
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 73
-Nest 1
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 73
-Nest 1
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 77
-Nest 1
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 77
-Nest 1
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 78
-Nest 1
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 66
-Nest 1
-Wear -1
-Cost 0
 Cond 100
 Repd 0
 End
@@ -808,114 +574,6 @@ Repd 0
 End
 
 #O
-Vnum 30686
-Nest 0
-Wear 11
-Lev  52
-Cost 135200000
-Cond 100
-Repd 0
-Affect -1 52 -1 1 24 0 0
-End
-
-#O
-Vnum 30415
-Nest 0
-Wear -1
-Lev  48
-Cost 0
-Cond 100
-Repd 0
-Affect -1 48 -1 9 17 0 0
-Affect -1 48 -1 -4 1 0 0
-Affect -1 48 -1 -2 19 0 0
-Affect -1 48 -1 -4 3 0 0
-End
-
-#O
-Vnum 30385
-Nest 0
-Wear 3
-Lev  52
-Cost 135200000
-Cond 100
-Repd 0
-Affect -1 52 -1 4 22 0 0
-End
-
-#O
-Vnum 30679
-Nest 0
-Wear 8
-Lev  40
-Cost 80000000
-Cond 98
-Repd 0
-End
-
-#O
-Vnum 30675
-Nest 0
-Wear 15
-Lev  40
-Cost 80000000
-Cond 91
-Repd 0
-End
-
-#O
-Vnum 30739
-Nest 0
-Wear 12
-Lev  40
-Cost 80000000
-Cond 98
-Repd 0
-End
-
-#O
-Vnum 30736
-Nest 0
-Wear 7
-Lev  40
-Cost 80000000
-Cond 91
-Repd 0
-Affect -1 40 -1 5 24 0 0
-End
-
-#O
-Vnum 30738
-Nest 0
-Wear 10
-Lev  40
-Cost 80000000
-Cond 93
-Repd 0
-End
-
-#O
-Vnum 30386
-Nest 0
-Wear -1
-Lev  58
-Cost 168200000
-Cond 100
-Repd 0
-Affect -1 58 -1 4 20 0 0
-End
-
-#O
-Vnum 30680
-Nest 0
-Wear 5
-Lev  46
-Cost 105800000
-Cond 95
-Repd 0
-End
-
-#O
 Vnum 30695
 Nest 0
 ShD  a bomb~
@@ -929,18 +587,6 @@ Val  1 0 0 0 0
 End
 
 #O
-Vnum 10000
-Nest 0
-ExtF 2100289
-Wear 17
-Lev  50
-Cost 60000000
-Cond 97
-Repd 0
-Affect -1 50 -1 -2 3 0 0
-End
-
-#O
 Vnum 3092
 Nest 0
 Wear -1
@@ -950,81 +596,6 @@ Repd 0
 Spell 1 'detect invis'
 Spell 2 'detect magic'
 Spell 3 'detect hidden'
-End
-
-#O
-Vnum 3092
-Nest 0
-Wear -1
-Cost 31000
-Cond 100
-Repd 0
-Spell 1 'detect invis'
-Spell 2 'detect magic'
-Spell 3 'detect hidden'
-End
-
-#O
-Vnum 16047
-Nest 0
-Wear -1
-Lev  9
-Cost 9800
-Cond 100
-Repd 0
-Spell 1 'stone skin'
-Spell 2 'cause critical'
-Spell 3 'shield'
-End
-
-#O
-Vnum 16047
-Nest 0
-Wear -1
-Lev  9
-Cost 9800
-Cond 100
-Repd 0
-Spell 1 'stone skin'
-Spell 2 'cause critical'
-Spell 3 'shield'
-End
-
-#O
-Vnum 16047
-Nest 0
-Wear -1
-Lev  9
-Cost 9800
-Cond 100
-Repd 0
-Spell 1 'stone skin'
-Spell 2 'cause critical'
-Spell 3 'shield'
-End
-
-#O
-Vnum 16047
-Nest 0
-Wear -1
-Lev  9
-Cost 9800
-Cond 100
-Repd 0
-Spell 1 'stone skin'
-Spell 2 'cause critical'
-Spell 3 'shield'
-End
-
-#O
-Vnum 3081
-Nest 0
-Wear -1
-Lev  10
-Cost 100000000
-Cond 100
-Repd 0
-Spell 1 'sanctuary'
 End
 
 #O
@@ -1052,34 +623,15 @@ Spell 3 'detect hidden'
 End
 
 #O
-Vnum 911
-Nest 0
-Wear 2
-Lev  34
-Cost 26000000
-Cond 93
-Repd 0
-Affect -1 34 -1 -10 13 0 0
-End
-
-#O
-Vnum 911
-Nest 0
-Wear 1
-Lev  34
-Cost 26000000
-Cond 91
-Repd 0
-End
-
-#O
-Vnum 907
+Vnum 3092
 Nest 0
 Wear -1
-Lev  52
-Cost 207500000
+Cost 31000
 Cond 100
 Repd 0
+Spell 1 'detect invis'
+Spell 2 'detect magic'
+Spell 3 'detect hidden'
 End
 
 #O
@@ -1087,71 +639,6 @@ Vnum 39805
 Nest 0
 Wear -1
 Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name wrathband armband rare~
-ShD  Wrathband, an armband~
-Desc Wrathband, an armband lies here.~
-ExtF 64
-Wear 14
-Lev  54
-Cost 58406832
-Cond 100
-Repd 0
-Affect -1 54 -1 17 13 0 0
-Affect -1 54 -1 -11 17 0 0
-Affect -1 54 -1 2 2 0 0
-Affect -1 54 -1 2 1 0 0
-Affect -1 54 -1 -15 17 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 319 -1 3 0 0 0
-ExDe wrathband armband rare provenance~ Wrathband, an armband, item level 54.
-Quality: rare; made for a monk.
-Found by Trentlin on floor 1 of The Temple of the Coiled God (run 35), 2026-12-14; serial 1797292787000.
-~
-End
-
-#O
-Vnum 39906
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39925
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
 Cond 100
 Repd 0
 End
@@ -1166,86 +653,37 @@ Repd 0
 End
 
 #O
-Vnum 39954
+Vnum 3716
 Nest 0
-Wear -1
-Lev  24
-Cost 1224960
+Wear 0
+Cost 0
 Cond 100
 Repd 0
 End
 
 #O
-Vnum 39924
+Vnum 3703
 Nest 0
-Wear -1
-Lev  24
-Cost 1224960
+Wear 5
+Cost 0
 Cond 100
 Repd 0
 End
 
 #O
-Vnum 39904
+Vnum 3704
 Nest 0
-Wear -1
-Lev  24
-Cost 1224960
+Wear 11
+Cost 0
 Cond 100
 Repd 0
 End
 
 #O
-Vnum 39837
+Vnum 3701
 Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39924
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
+Wear 16
+Cost 0
 Cond 100
 Repd 0
 End
@@ -2003,6 +1441,598 @@ Cost 4500000
 Cond 100
 Repd 0
 Affect -1 40 -1 3 20 0 0
+End
+
+#O
+Vnum 3032
+Nest 0
+Name pack gear Trentlin level55~
+ShD  Trentlin's level 55 gear~
+Desc Trentlin's level 55 gear has been set here.~
+Wear -1
+Cost 3100
+Cond 90
+Repd 0
+End
+
+#O
+Vnum 39924
+Nest 1
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 1
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39904
+Nest 1
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39924
+Nest 1
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39954
+Nest 1
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39914
+Nest 1
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39925
+Nest 1
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39906
+Nest 1
+Wear -1
+Lev  36
+Cost 3857112
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39832
+Nest 1
+Name wrathband armband rare~
+ShD  Wrathband, an armband~
+Desc Wrathband, an armband lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 58406832
+Cond 100
+Repd 0
+Affect -1 54 -1 17 13 0 0
+Affect -1 54 -1 -11 17 0 0
+Affect -1 54 -1 2 2 0 0
+Affect -1 54 -1 2 1 0 0
+Affect -1 54 -1 -15 17 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 319 -1 3 0 0 0
+ExDe wrathband armband rare provenance~ Wrathband, an armband, item level 54.
+Quality: rare; made for a monk.
+Found by Trentlin on floor 1 of The Temple of the Coiled God (run 35), 2026-12-14; serial 1797292787000.
+~
+End
+
+#O
+Vnum 39903
+Nest 1
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 907
+Nest 1
+Wear -1
+Lev  52
+Cost 207500000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 911
+Nest 1
+Wear -1
+Lev  34
+Cost 26000000
+Cond 91
+Repd 0
+End
+
+#O
+Vnum 911
+Nest 1
+Wear -1
+Lev  34
+Cost 26000000
+Cond 93
+Repd 0
+Affect -1 34 -1 -10 13 0 0
+End
+
+#O
+Vnum 3081
+Nest 1
+Wear -1
+Lev  10
+Cost 100000000
+Cond 100
+Repd 0
+Spell 1 'sanctuary'
+End
+
+#O
+Vnum 16047
+Nest 1
+Wear -1
+Lev  9
+Cost 9800
+Cond 100
+Repd 0
+Spell 1 'stone skin'
+Spell 2 'cause critical'
+Spell 3 'shield'
+End
+
+#O
+Vnum 16047
+Nest 1
+Wear -1
+Lev  9
+Cost 9800
+Cond 100
+Repd 0
+Spell 1 'stone skin'
+Spell 2 'cause critical'
+Spell 3 'shield'
+End
+
+#O
+Vnum 16047
+Nest 1
+Wear -1
+Lev  9
+Cost 9800
+Cond 100
+Repd 0
+Spell 1 'stone skin'
+Spell 2 'cause critical'
+Spell 3 'shield'
+End
+
+#O
+Vnum 16047
+Nest 1
+Wear -1
+Lev  9
+Cost 9800
+Cond 100
+Repd 0
+Spell 1 'stone skin'
+Spell 2 'cause critical'
+Spell 3 'shield'
+End
+
+#O
+Vnum 10000
+Nest 1
+ExtF 2100289
+Wear -1
+Lev  50
+Cost 60000000
+Cond 97
+Repd 0
+Affect -1 50 -1 -2 3 0 0
+End
+
+#O
+Vnum 30680
+Nest 1
+Wear -1
+Lev  46
+Cost 105800000
+Cond 95
+Repd 0
+End
+
+#O
+Vnum 30386
+Nest 1
+Wear -1
+Lev  58
+Cost 168200000
+Cond 100
+Repd 0
+Affect -1 58 -1 4 20 0 0
+End
+
+#O
+Vnum 30738
+Nest 1
+Wear -1
+Lev  40
+Cost 80000000
+Cond 93
+Repd 0
+End
+
+#O
+Vnum 30736
+Nest 1
+Wear -1
+Lev  40
+Cost 80000000
+Cond 91
+Repd 0
+Affect -1 40 -1 5 24 0 0
+End
+
+#O
+Vnum 30739
+Nest 1
+Wear -1
+Lev  40
+Cost 80000000
+Cond 98
+Repd 0
+End
+
+#O
+Vnum 30675
+Nest 1
+Wear -1
+Lev  40
+Cost 80000000
+Cond 91
+Repd 0
+End
+
+#O
+Vnum 30679
+Nest 1
+Wear -1
+Lev  40
+Cost 80000000
+Cond 98
+Repd 0
+End
+
+#O
+Vnum 30385
+Nest 1
+Wear -1
+Lev  52
+Cost 135200000
+Cond 100
+Repd 0
+Affect -1 52 -1 4 22 0 0
+End
+
+#O
+Vnum 30415
+Nest 1
+Wear -1
+Lev  48
+Cost 0
+Cond 100
+Repd 0
+Affect -1 48 -1 9 17 0 0
+Affect -1 48 -1 -4 1 0 0
+Affect -1 48 -1 -2 19 0 0
+Affect -1 48 -1 -4 3 0 0
+End
+
+#O
+Vnum 30686
+Nest 1
+Wear -1
+Lev  52
+Cost 135200000
+Cond 100
+Repd 0
+Affect -1 52 -1 1 24 0 0
+End
+
+#O
+Vnum 29032
+Nest 1
+Wear -1
+Lev  29
+Cost 5000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 7216
+Nest 2
+Wear -1
+Lev  29
+Cost 18000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 7216
+Nest 2
+Wear -1
+Lev  29
+Cost 18000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 60
+Nest 2
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 65
+Nest 2
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 7216
+Nest 2
+Wear -1
+Lev  29
+Cost 18000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 7216
+Nest 2
+Wear -1
+Lev  29
+Cost 18000000
+Cond 100
+Repd 0
+Affect -1 29 -1 -4 5 0 0
+End
+
+#O
+Vnum 59
+Nest 2
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 73
+Nest 2
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 73
+Nest 2
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 77
+Nest 2
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 77
+Nest 2
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 78
+Nest 2
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 66
+Nest 2
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 4619
+Nest 1
+Wear -1
+Lev  25
+Cost 250000000
+Cond 95
+Repd 3
+End
+
+#O
+Vnum 30737
+Nest 1
+Wear -1
+Lev  40
+Cost 80000000
+Cond 90
+Repd 0
+End
+
+#O
+Vnum 30687
+Nest 1
+Wear -1
+Lev  52
+Cost 135200000
+Cond 98
+Repd 0
+End
+
+#O
+Vnum 30385
+Nest 1
+Wear -1
+Lev  52
+Cost 135200000
+Cond 99
+Repd 0
+End
+
+#O
+Vnum 30543
+Nest 1
+ExtF 0
+Wear -1
+Lev  8
+Cost 800000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 29049
+Nest 1
+Wear -1
+Lev  45
+Cost 15000000
+Cond 98
+Repd 1
+Val  0 0 -1 0 0
+End
+
+#O
+Vnum 30552
+Nest 1
+ExtF 0
+Wear -1
+Lev  20
+Cost 600000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30552
+Nest 1
+ExtF 0
+Wear -1
+Lev  20
+Cost 600000
+Cond 100
+Repd 0
 End
 
 #END
