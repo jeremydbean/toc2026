@@ -41894,3 +41894,9 @@
 1797568779	cmd	DaBotTwo	22	40209	dungeon.are	standing	73	0	-	west		A stair going down //   The walls are streaked with soot in the shape of reaching hands.  The // stone underfoot is warm, and in places hot to the touch.  Steps of black	-	+
 1797568780	cmd	DaBotTwo	22	40209	dungeon.are	standing	73	0	-	backstab	foe	Your backstab misses Caedmon the Iron Warden.	-	-
 1797568786	laid	-	0	0	-	1960	component	55	a unicorn horn	8010	mega1.are	scatter
+1797568819	cmd	DaBotTwo	22	40209	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797568849	item	DaBotTwo	22	40209	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=42 cond=100 inside=0	obj_update
+1797568849	item	DaBotTwo	22	40209	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797568849	laid	-	0	0	-	1961	herb	43	a sprig of hyssop	3790	school.are	scatter
+1797568849	laid	-	0	0	-	1962	herb	46	a juniper berry	3201	school.are	scatter
+1797568849	laid	-	0	0	-	1963	component	87	a vial of grey ooze	15064	campus.are	scatter
