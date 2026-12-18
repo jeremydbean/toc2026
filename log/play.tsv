@@ -45490,3 +45490,11 @@
 1797603054	cmd	DaBotTwo	35	40043	dungeon.are	standing	58	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 34 (12/21 cleared), 89 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1994 experience, 54 quest points.	-	+
 1797603055	cmd	DaBotTwo	35	40049	dungeon.are	standing	58	0	-	south		A sunken offering pool //   Old offering bowls are stacked by the wall, stained dark at the bottom. // The stones here are carved with a calendar that ends in a picture of	-	+
 1797603057	cmd	DaBotTwo	35	40049	dungeon.are	standing	58	0	-	kill	foe	The giant rock snake parries your attack. // The giant rock snake parries your attack. // Your stab DISMEMBERS The giant rock snake!	-	-
+1797603076	cmd	DaBotTwo	35	40049	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797603078	got	DaBotTwo	35	40049	dungeon.are	39837	a strong healing draught	potion	35	267855	autoloot	corpse of The giant rock snake
+1797603078	coin	DaBotTwo	35	40049	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	53046958
+1797603078	coin	DaBotTwo	35	40049	dungeon.are	+60	loot	(violence)	corpse of The giant rock snake	53047018
+1797603078	cmd	DaBotTwo	35	40049	dungeon.are	standing	82	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 34 (13/21 cleared), 88 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2094 experience, 54 quest points.	-	+
+1797603079	cmd	DaBotTwo	35	40052	dungeon.are	standing	82	0	-	south		A hall of painted pillars //   Roots as thick as a man have split the floor stones apart.  Water drips // everywhere and runs down the steps in little green streams.	-	+
+1797603081	cmd	DaBotTwo	35	40052	dungeon.are	standing	82	0	-	kill	foe	Your stab injures The giant rock snake. // The giant rock snake parries your attack. // Your stab grazes The giant rock snake.	-	-
+1797603081	laid	-	0	0	-	995	component	70	a dragon tooth	7442	sewer.are	scatter
