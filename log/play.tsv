@@ -43745,3 +43745,7 @@
 1797576873	cmd	DaBotTwo	32	40230	dungeon.are	standing	77	0	-	north		A storeroom of plunder //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
 1797576874	cmd	DaBotTwo	32	40231	dungeon.are	standing	77	0	-	north		A narrow smugglers' passage //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
 1797576875	cmd	DaBotTwo	32	40231	dungeon.are	standing	77	0	-	backstab	foe	Your backstab *** DEMOLISHES *** a champion rogue noble! // Your backstab MUTILATES a champion rogue noble! // Your backstab scratches a champion rogue noble.	-	-
+1797576949	coin	DaBotTwo	32	40231	dungeon.are	+2	loot	autoloot	corpse of a champion rogue noble	31283768
+1797576949	coin	DaBotTwo	32	40231	dungeon.are	+60	loot	(violence)	corpse of a champion rogue noble	31283828
+1797576949	cmd	DaBotTwo	32	40231	dungeon.are	standing	34	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 31 (11/20 cleared), 65 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797576951	cmd	DaBotTwo	32	40231	dungeon.are	standing	35	0	-	kill	foe	The gangster parries your attack. // Your stab grazes the gangster. // Your stab MASSACRES the gangster!	-	-
