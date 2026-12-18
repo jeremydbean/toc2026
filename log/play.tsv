@@ -40097,3 +40097,31 @@
 1797564980	cmd	DaBotTwo	11	40019	dungeon.are	standing	93	0	-	west		A tunnel of blue ice //   Your breath smokes in the air and freezes on your collar.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
 1797564981	cmd	DaBotTwo	11	40020	dungeon.are	standing	93	0	-	west		A cave of packed snow //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.	-	+
 1797564983	cmd	DaBotTwo	11	40021	dungeon.are	standing	93	0	-	west		A cave of packed snow //   Blue light seeps through the ice from somewhere far above.  Icicles as // long as spears hang from the ceiling.	-	+
+1797564984	cmd	DaBotTwo	11	40022	dungeon.are	standing	93	0	-	west		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797564985	cmd	DaBotTwo	11	40023	dungeon.are	standing	93	0	-	west		A drift-choked corridor //   The floor is a sheet of black ice, treacherous underfoot.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797564986	cmd	DaBotTwo	11	40023	dungeon.are	standing	93	0	-	kill	foe	Your stab scratches the giant troll. // Your stab grazes the giant troll. // Your stab grazes the giant troll.	-	-
+1797564996	coin	DaBotTwo	11	40023	dungeon.are	+2	loot	autoloot	corpse of the giant troll	218952
+1797564996	coin	DaBotTwo	11	40023	dungeon.are	+16	loot	(violence)	corpse of the giant troll	218968
+1797564996	cmd	DaBotTwo	11	40023	dungeon.are	standing	90	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (19/23 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2062 experience, 0 quest points.	-	+
+1797564997	cmd	DaBotTwo	11	40024	dungeon.are	standing	90	0	-	west		A chamber of frozen pillars //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.	-	+
+1797564998	cmd	DaBotTwo	11	40024	dungeon.are	standing	90	0	-	backstab	foe	Your backstab scratches the large, black wolf. // Your backstab injures the large, black wolf. // Your backstab scratches the large, black wolf.	-	-
+1797565008	got	DaBotTwo	11	40024	dungeon.are	39831	a Battleworn belt	armor	11	56144	autoloot	corpse of the large, black wolf
+1797565008	coin	DaBotTwo	11	40024	dungeon.are	+2	loot	autoloot	corpse of the large, black wolf	218970
+1797565008	coin	DaBotTwo	11	40024	dungeon.are	+16	loot	(violence)	corpse of the large, black wolf	218986
+1797565008	cmd	DaBotTwo	11	40024	dungeon.are	standing	89	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (20/23 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2162 experience, 0 quest points.	-	+
+1797565010	cmd	DaBotTwo	11	40025	dungeon.are	standing	89	0	-	south		A tunnel of blue ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797565011	cmd	DaBotTwo	11	40025	dungeon.are	standing	89	0	-	kill	foe	Your stab scratches the giant troll. // Your stab hits the giant troll. // Your stab hits the giant troll.	-	-
+1797565017	got	DaBotTwo	11	40025	dungeon.are	39837	a draught of second wind	potion	11	28072	autoloot	corpse of the giant troll
+1797565017	coin	DaBotTwo	11	40025	dungeon.are	+2	loot	autoloot	corpse of the giant troll	218988
+1797565017	coin	DaBotTwo	11	40025	dungeon.are	+18	loot	(violence)	corpse of the giant troll	219006
+1797565017	cmd	DaBotTwo	11	40025	dungeon.are	standing	89	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (21/23 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2262 experience, 0 quest points.	-	+
+1797565018	cmd	DaBotTwo	11	40026	dungeon.are	standing	89	0	-	south		A wind-scoured passage //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Your breath smokes in the air and freezes on your collar.	-	+
+1797565020	cmd	DaBotTwo	11	40026	dungeon.are	standing	89	0	-	kill	foe	Your stab grazes the large, black wolf. // Your stab grazes the large, black wolf. // Your stab grazes the large, black wolf.	-	-
+1797565020	got	DaBotTwo	11	40026	dungeon.are	39825	Champion's legguards	armor	11	112288	autoloot	corpse of the large, black wolf
+1797565020	got	DaBotTwo	11	40026	dungeon.are	39837	a pale mana draught	potion	11	28072	autoloot	corpse of the large, black wolf
+1797565020	coin	DaBotTwo	11	40026	dungeon.are	+2	loot	autoloot	corpse of the large, black wolf	219008
+1797565020	coin	DaBotTwo	11	40026	dungeon.are	+12	loot	(violence)	corpse of the large, black wolf	219020
+1797565023	cmd	DaBotTwo	11	40026	dungeon.are	standing	89	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (22/23 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2362 experience, 0 quest points.	-	+
+1797565023	cmd	DaBotTwo	11	40027	dungeon.are	standing	89	0	-	south		A frozen stair going down //   Frost feathers every surface in delicate white ferns.  A low wind moans // through the passages, bitterly cold.  Steps cut into the ice spiral down	-	+
+1797565023	cmd	DaBotTwo	11	40027	dungeon.are	standing	89	0	-	south		Alas, you cannot go that way.	-	-
+1797565024	cmd	DaBotTwo	11	40027	dungeon.are	standing	89	0	-	backstab	foe	Your backstab scratches Malgorn the Bone Warden. // Your backstab hits Malgorn the Bone Warden. // Your backstab grazes Malgorn the Bone Warden.	-	-
