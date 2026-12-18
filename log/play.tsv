@@ -41029,3 +41029,59 @@
 1797566883	item	DaBotTwo	17	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=77 cond=100 inside=0	dungeon
 1797566883	item	DaBotTwo	17	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797566883	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	7	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797566888	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	compare	'fine cuff'	A) a Fine cuff -- Common, item level 17 // B) a Sturdy cuff -- Common, item level 9 (worn) //                        A            B	-	+
+1797566889	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	compare	'battleworn legguards'	A) Battleworn legguards -- Junk, item level 16 // B) greaves of the Bear -- Magic, item level 5 (worn) //                        A            B	-	+
+1797566891	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	compare	'fine kite shield'	A) a Fine kite shield -- Common, item level 16 // B) a shield of the Oak -- Magic, item level 11 (worn) //                        A            B	-	+
+1797566892	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	compare	'frayed cuff'	A) a Frayed cuff -- Junk, item level 15 // B) a Sturdy cuff -- Common, item level 9 (worn) //                        A            B	-	+
+1797566894	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	compare	'rusted bracer'	A) a Rusted bracer -- Junk, item level 15 // B) a Sturdy cuff -- Common, item level 9 (worn) //                        A            B	-	+
+1797566895	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	compare	'cracked gauntlets'	A) Cracked gauntlets -- Junk, item level 14 // B) gauntlets of the Fox -- Magic, item level 13 (worn) //                        A            B	-	+
+1797566897	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	compare	'moth-eaten hood'	A) a Moth-eaten hood -- Junk, item level 15 // B) a Stout circlet -- Magic, item level 17 (worn) //                        A            B	-	+
+1797566898	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	compare	bracer	A) a Rusted bracer -- Junk, item level 15 // B) a Sturdy cuff -- Common, item level 9 (worn) //                        A            B	-	+
+1797566900	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	compare	'cracked coif'	A) a Cracked coif -- Junk, item level 14 // B) a Stout circlet -- Magic, item level 17 (worn) //                        A            B	-	+
+1797566901	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	compare	'plain shield'	A) a Plain shield -- Common, item level 14 // B) a shield of the Oak -- Magic, item level 11 (worn) //                        A            B	-	+
+1797566903	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	compare	'sturdy coif'	A) a Sturdy coif -- Common, item level 13 // B) a Stout circlet -- Magic, item level 17 (worn) //                        A            B	-	+
+1797566904	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	compare	'superior stiletto hawk'	A) a Superior stiletto of the Hawk -- Magic, item level 11 // B) a Keen stiletto of Draga -- Magic, item level 14 (worn) //                        A            B	-	+
+1797566906	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	wear	upgrade	You stop using a Fine breastplate. // You wear Rimemail, a jerkin on your body. // You stop using a Warding bracer.	-	+
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39823	a Fine breastplate	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39832	a Fine cuff	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39825	Battleworn legguards	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39829	a Fine kite shield	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39828	Rusted armguards	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39832	a Frayed cuff	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39832	a Rusted bracer	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39827	Cracked gauntlets	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39824	a Moth-eaten hood	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39832	a bracer	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39824	a Cracked coif	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39829	a Plain shield	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39824	a Sturdy coif	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	got	DaBotTwo	17	39800	dungeon.are	39910	a chipped emerald	treasure	1	1	salvage	-
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39823	a Superior breastplate of the Hawk	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	item	DaBotTwo	17	39800	dungeon.are	39820	a Superior stiletto of the Hawk	type=weapon level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797566906	coin	DaBotTwo	17	39800	dungeon.are	+1311728	other	salvage	-	7636604
+1797566906	cmd	DaBotTwo	17	39800	dungeon.are	standing	70	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a chipped emerald. // 15 pieces: 1p 31g 17s 28c.	-	-
+1797566906	cmd	DaBotTwo	17	39800	dungeon.are	standing	70	0	-	remove	'fine breastplate'	You do not have that item.	-	-
+1797566907	cmd	DaBotTwo	17	39800	dungeon.are	standing	70	0	-	socket	'flawed emerald' 'fine breastplate'	Mirabel Ashgrove, jewel-wright tells you 'You carry nothing by that name.'	-	-
+1797566907	cmd	DaBotTwo	17	39800	dungeon.are	standing	70	0	-	wear	'fine breastplate'	You do not have that item.	-	-
+1797566908	coin	DaBotTwo	17	39800	dungeon.are	-1224	spent	combine	-	7635380
+1797566908	item	DaBotTwo	17	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797566908	item	DaBotTwo	17	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797566908	item	DaBotTwo	17	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797566908	got	DaBotTwo	17	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	combine	-
+1797566908	cmd	DaBotTwo	17	39800	dungeon.are	standing	70	0	-	combine	all emerald	You pay Mirabel 12s 24c, and she works down the tray: //   3 chipped emeralds into a flawed emerald	-	-
+1797566910	cmd	DaBotTwo	17	39800	dungeon.are	standing	70	0	-	remove	'rimemail jerkin'	You stop using Rimemail, a jerkin.	-	-
+1797566910	item	DaBotTwo	17	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797566910	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	socket	'flawed emerald' 'rimemail jerkin'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // Rimemail, a jerkin has 1 socket: //   1) a flawed emerald	-	-
+1797566910	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	0	-	wear	'rimemail jerkin'	You wear Rimemail, a jerkin on your body.	-	-
+1797566912	state	DaBotTwo	17	39800	dungeon.are	lvl=17 hp=190/270 mana=393/528 mv=196/196 align=0 exp=41020 coin=7635380 bank=0 qp=2460 prac=47 train=4 stash=0/50 remorts=0
+1797566912	cmd	DaBotTwo	17	39800	dungeon.are	standing	70	0	-	score		| Name:     DaBotTwo | Level:         17 | Class:      Thief | // | Played:    1 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797566912	cmd	DaBotTwo	17	39800	dungeon.are	standing	70	0	-	practice		axe                  7%  dagger              89%  flail                5%   // mace                10%  spear                5%  sword               15%   // whip                20%  backstab            75%  bash                 1%  	-	+
+1797566914	area	DaBotTwo	17	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1148	west
+1797566914	cmd	DaBotTwo	17	4649	dresden_xmas.are	standing	70	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797566915	laid	-	0	0	-	1654	herb	47	a sprig of saffron	9166	dylan.are	scatter
+1797566915	laid	-	0	0	-	1655	herb	53	a huckleberry	9183	dylan.are	scatter
+1797566915	laid	-	0	0	-	1656	component	65	a dragon's scale	3761	school.are	scatter
+1797566915	cmd	DaBotTwo	17	2401	dresden_xmas.are	standing	72	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797566917	cmd	DaBotTwo	17	2402	dresden_xmas.are	standing	72	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797566918	cmd	DaBotTwo	17	2415	dresden_xmas.are	standing	72	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797566919	cmd	DaBotTwo	17	2470	dresden_xmas.are	standing	72	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
