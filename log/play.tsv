@@ -38645,3 +38645,18 @@
 1797557042	cmd	Trentlin	54	40033	dungeon.are	standing	64	0	-	east		A damp, spore-filled cavern //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
 1797557042	cmd	Trentlin	54	40032	dungeon.are	standing	64	0	-	east		A grotto of giant toadstools //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
 1797557045	cmd	Trentlin	54	40031	dungeon.are	standing	64	0	-	south		A forgotten shrine //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.  A shrine of pale	-	+
+1797557045	cmd	Trentlin	54	40040	dungeon.are	standing	64	0	-	south		A Healing Room //   A slow drip feeds a pool skinned over with a scum of yellow slime.  The // floor is soft and gives underfoot, like walking on a wet sponge.  This is	-	+
+1797557050	cmd	Trentlin	54	40040	dungeon.are	standing	64	0	-	get	bread	You can't take that.	-	-
+1797557052	got	Trentlin	54	40040	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1797557052	cmd	Trentlin	54	40040	dungeon.are	standing	64	0	-	get	bread bas	You get a loaf of hearth bread from a wicker basket.	-	-
+1797557053	cmd	Trentlin	54	40040	dungeon.are	standing	64	0	-	eat	brea	You eat a loaf of hearth bread.	-	-
+1797557056	cmd	Trentlin	54	40040	dungeon.are	standing	64	0	-	scan		A Dwarven Miner                    -to the East. // A Dwarven Miner                    -to the far East. // A Dwarven Miner                    -to the West.	-	+
+1797557059	cmd	Trentlin	54	40040	dungeon.are	standing	67	0	-	read	map	A tattered map of floor 2 of 4 of Gardens of Rot: //               [v] //   [ ]-[ ]-[ ]+[V] [ ]	-	+
+1797557061	cmd	Trentlin	54	40040	dungeon.are	standing	67	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
+1797557068	cmd	Trentlin	54	40041	dungeon.are	standing	67	0	-	east		A bend of rotting timbers //   Something has been dragged through here, leaving a trail of crushed caps. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797557070	cmd	Trentlin	54	40041	dungeon.are	standing	67	0	-	kill	d	Your punch === OBLITERATES === A Dwarven Miner! // Your punch <<< ERADICATES >>> A Dwarven Miner! // A Dwarven Miner parries your attack.	-	-
+1797557072	skill	Trentlin	54	40041	dungeon.are	nerve damage	87	88	success	nerve
+1797557072	cmd	Trentlin	54	40041	dungeon.are	fighting	67	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch ^^^ DESTROYS ^^^ A Dwarven Miner! // You have become better at nerve damage!	-	-
+1797557075	cmd	Trentlin	54	40041	dungeon.are	fighting	67	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1797557078	cmd	Trentlin	54	40041	dungeon.are	fighting	67	0	fight	kick		Your kick injures A Dwarven Miner.	-	-
+1797557080	coin	Trentlin	54	40041	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23917715290
