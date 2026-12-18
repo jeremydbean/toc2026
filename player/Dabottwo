@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797595809
+LogO 1797595865
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 20870
+Plyd 20926
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,7 +34,7 @@ NoteSeq 79
 SkillDamage 122 401 32
 MeleeRatio 1458 401
 Scro 22
-Room 39800
+Room 2405
 Dungeon 123 1797596920 0 0 925
 DRenown 367 367 0 20805 157 20805 4 0 0 20805 2972 15 1 5 5 4 1 1 3 4 4 1 15 15 -
 DMastery drowned 1
@@ -44,11 +44,11 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  642 681 934 934 292 292
-NewGold 26
-NewPlat 31
-NewCopp 163
-NewSilv 34
+HMV  650 697 934 934 240 292
+NewGold 21
+NewPlat 41
+NewCopp 81
+NewSilv 33
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -115,7 +115,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207-4208 4216 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797595809
+LastOut  1797595865
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797561644
@@ -157,16 +157,17 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 111
+Prac 100
 Tutorial 1 2076607
 TutSchool 1
 HeraldPamphlet 1
+Save  -2
 Alig  -796
-Hit   11
-Dam   1
-ACs 7 7 7 7
+Hit   6
+Dam   10
+ACs 28 28 28 28
 Attr 20 13 12 18 19 8
-AMod 1 0 0 6 0 0
+AMod 3 1 0 10 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -174,7 +175,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 639 934 292
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 7 'axe'
 Sk 100 'dagger'
@@ -187,7 +188,7 @@ Sk 20 'whip'
 Sk 83 'backstab'
 Sk 1 'bash'
 Sk 1 'dodge'
-Sk 1 'trip'
+Sk 75 'trip'
 Sk 75 'hide'
 Sk 1 'pick lock'
 Sk 75 'sneak'
@@ -198,8 +199,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  32  58   4   2    2097152          0
-AffD 'sanctuary'  29  58   0   0        128          0
+AffD 'haste'  32  57   4   2    2097152          0
+AffD 'sanctuary'  29  57   0   0        128          0
 End
 
 #O
@@ -444,7 +445,7 @@ Name runecharm torc rare~
 ShD  Runecharm, a torc~
 Desc Runecharm, a torc lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  8
 Cost 3264
 Cond 98
@@ -486,24 +487,6 @@ Cond 100
 Repd 0
 Val  9 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sturdy cuff common~
-ShD  a Sturdy cuff~
-Desc A Sturdy cuff lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sturdy cuff common provenance~ a Sturdy cuff, item level 9.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 114), 2026-12-18; serial 1797564071000.
-~
 End
 
 #O
@@ -646,7 +629,7 @@ Name stout vambraces magic~
 ShD  Stout vambraces~
 Desc Stout vambraces lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  12
 Cost 122496
 Cond 99
@@ -1019,7 +1002,7 @@ Name stout robe oak magic~
 ShD  a Stout robe of the Oak~
 Desc A Stout robe of the Oak lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  20
 Cost 408320
 Cond 100
@@ -1056,7 +1039,7 @@ Name grim cape sage magic~
 ShD  a Grim cape of the Sage~
 Desc A Grim cape of the Sage lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  20
 Cost 408320
 Cond 100
@@ -1092,7 +1075,7 @@ Name ironbinding draga sash epic~
 ShD  Ironbinding of Draga~
 Desc Ironbinding of Draga lies here.~
 ExtF 192
-Wear -1
+Wear 13
 Lev  21
 Cost 1286208
 Cond 100
@@ -1128,7 +1111,7 @@ Name bonegrasp gauntlets rare~
 ShD  Bonegrasp gauntlets~
 Desc Bonegrasp gauntlets lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  21
 Cost 857472
 Cond 100
@@ -1315,7 +1298,7 @@ Nest 0
 Name sturdy dirk common~
 ShD  a Sturdy dirk~
 Desc A Sturdy dirk lies here.~
-Wear -1
+Wear 16
 Lev  23
 Cost 234784
 Cond 100
@@ -1430,7 +1413,7 @@ Name grim sandals branani magic~
 ShD  Grim sandals of Branani~
 Desc Grim sandals of Branani lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  26
 Cost 530816
 Cond 100
@@ -1481,7 +1464,7 @@ Name grim legguards fox magic~
 ShD  Grim legguards of the Fox~
 Desc Grim legguards of the Fox lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  27
 Cost 551232
 Cond 100
@@ -1583,7 +1566,7 @@ Name bloodbite dagger rare~
 ShD  Bloodbite, a dagger~
 Desc Bloodbite, a dagger lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  28
 Cost 1143296
 Cond 100
@@ -1665,134 +1648,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name fine leggings common~
-ShD  Fine leggings~
-Desc Fine leggings lie here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe fine leggings common provenance~ Fine leggings, item level 30.
-Quality: common; made for a cleric.
-Found by DaBotTwo on floor 1 of Blackrook Hold (run 120), 2026-12-18; serial 1797573841000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine armband common~
-ShD  a Fine armband~
-Desc A Fine armband lies here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe fine armband common provenance~ a Fine armband, item level 30.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of Blackrook Hold (run 120), 2026-12-18; serial 1797573967000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sturdy cloak common~
-ShD  a Sturdy cloak~
-Desc A Sturdy cloak lies here.~
-Wear 12
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sturdy cloak common provenance~ a Sturdy cloak, item level 30.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of Blackrook Hold (run 120), 2026-12-18; serial 1797574324000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name plain leggings common~
-ShD  Plain leggings~
-Desc Plain leggings lie here.~
-Wear 7
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain leggings common provenance~ Plain leggings, item level 30.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of Blackrook Hold (run 120), 2026-12-18; serial 1797574552000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name moth-eaten amulet junk~
-ShD  a Moth-eaten amulet~
-Desc A Moth-eaten amulet lies here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe moth-eaten amulet junk provenance~ a Moth-eaten amulet, item level 30.
-Quality: junk; made for a mage.
-Found by DaBotTwo on floor 1 of Blackrook Hold (run 120), 2026-12-18; serial 1797574613000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy armguards common~
-ShD  Sturdy armguards~
-Desc Sturdy armguards lie here.~
-Wear 10
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sturdy armguards common provenance~ Sturdy armguards, item level 31.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Blackrook Hold (run 120), 2026-12-18; serial 1797574895000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sturdy cuff common~
-ShD  a Sturdy cuff~
-Desc A Sturdy cuff lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy cuff common provenance~ a Sturdy cuff, item level 31.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Blackrook Hold (run 120), 2026-12-18; serial 1797574958000.
-~
-End
-
-#O
 Vnum 39925
 Nest 0
 Wear -1
@@ -1818,61 +1673,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name superior torc magic~
-ShD  a Superior torc~
-Desc A Superior torc lies here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe superior torc magic provenance~ a Superior torc, item level 31.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 2 of Blackrook Hold (run 120), 2026-12-18; serial 1797575129000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name rusted gloves junk~
-ShD  Rusted gloves~
-Desc Rusted gloves lie here.~
-Wear 9
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted gloves junk provenance~ Rusted gloves, item level 31.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of Blackrook Hold (run 120), 2026-12-18; serial 1797575210000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name rusted robe junk~
-ShD  a Rusted robe~
-Desc A Rusted robe lies here.~
-Wear 5
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe rusted robe junk provenance~ a Rusted robe, item level 31.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of Blackrook Hold (run 120), 2026-12-18; serial 1797575505000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1888,24 +1688,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name moth-eaten belt junk~
-ShD  a Moth-eaten belt~
-Desc A Moth-eaten belt lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 31.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of Blackrook Hold (run 120), 2026-12-18; serial 1797575538000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1918,110 +1700,6 @@ Cond 100
 Repd 0
 Val  31 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sabatons draga magic~
-ShD  sabatons of Draga~
-Desc Sabatons of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 31 -1 2 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sabatons draga magic provenance~ sabatons of Draga, item level 31.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 2 of Blackrook Hold (run 120), 2026-12-18; serial 1797576147000.
-~
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sound girdle common~
-ShD  a Sound girdle~
-Desc A Sound girdle lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound girdle common provenance~ a Sound girdle, item level 31.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Blackrook Hold (run 120), 2026-12-18; serial 1797576186000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sound belt common~
-ShD  a Sound belt~
-Desc A Sound belt lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sound belt common provenance~ a Sound belt, item level 32.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Blackrook Hold (run 120), 2026-12-18; serial 1797576375000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name cracked boots junk~
-ShD  Cracked boots~
-Desc Cracked boots lie here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe cracked boots junk provenance~ Cracked boots, item level 32.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of Blackrook Hold (run 120), 2026-12-18; serial 1797576409000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound sandals common~
-ShD  Sound sandals~
-Desc Sound sandals lie here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sound sandals common provenance~ Sound sandals, item level 32.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Blackrook Hold (run 120), 2026-12-18; serial 1797576607000.
-~
 End
 
 #O
@@ -2032,45 +1710,6 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name amulet valhalla magic~
-ShD  an amulet of Valhalla~
-Desc An amulet of Valhalla lies here.~
-ExtF 64
-Wear 3
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 31 -1 2 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe amulet valhalla magic provenance~ an amulet of Valhalla, item level 31.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Blackrook Hold (run 120), 2026-12-18; serial 1797576149000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name rusted girdle junk~
-ShD  a Rusted girdle~
-Desc A Rusted girdle lies here.~
-Wear 13
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe rusted girdle junk provenance~ a Rusted girdle, item level 32.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of Blackrook Hold (run 120), 2026-12-18; serial 1797576997000.
-~
 End
 
 #O
@@ -2095,7 +1734,7 @@ Name rimestride sandals rare~
 ShD  Rimestride sandals~
 Desc Rimestride sandals lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  32
 Cost 1959168
 Cond 100
@@ -2133,7 +1772,7 @@ Cost 489792
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 25 -1 1 2 0 0
 ExDe plain cuff common provenance~ a Plain cuff, item level 32.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 4 of Blackrook Hold (run 120), 2026-12-18; serial 1797577811000.
