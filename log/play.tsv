@@ -40243,3 +40243,24 @@
 1797565261	cmd	DaBotTwo	12	40040	dungeon.are	standing	58	0	-	wear	'stout vambraces'	You stop using Rusted armguards. // You wear Stout vambraces on your arms.	-	-
 1797565262	cmd	DaBotTwo	12	40044	dungeon.are	standing	55	0	-	west		A frozen stair going down //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.  Steps cut into the ice spiral down	-	+
 1797565263	cmd	DaBotTwo	12	40044	dungeon.are	standing	55	0	-	backstab	foe	Your backstab misses Stavros the Bitter.	-	-
+1797565288	cmd	DaBotTwo	12	40044	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797565302	got	DaBotTwo	12	40044	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Stavros the Bitter
+1797565302	got	DaBotTwo	12	40044	dungeon.are	39833	a Grim ring	armor	12	122496	autoloot	corpse of Stavros the Bitter
+1797565302	coin	DaBotTwo	12	40044	dungeon.are	+1	loot	autoloot	corpse of Stavros the Bitter	387684
+1797565302	coin	DaBotTwo	12	40044	dungeon.are	+22	loot	(violence)	corpse of Stavros the Bitter	387706
+1797565303	cmd	DaBotTwo	12	40044	dungeon.are	standing	77	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 11 (14/20 cleared), 110 min left. // The stair down is right here: go DOWN. // This run: +1.9 levels (cap 0), 4431 experience, 356 quest points.	-	+
+1797565304	cmd	DaBotTwo	12	40060	dungeon.are	standing	77	0	-	down		Found for you: Runewall of the Wastes. // Not an upgrade: -4% toughness over a shield of the Oak (+1 hidden). // Found for you: an armband.	-	+
+1797565305	cmd	DaBotTwo	12	40060	dungeon.are	standing	77	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797565307	cmd	DaBotTwo	12	40061	dungeon.are	standing	77	0	-	west		A frost-touched shrine //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.  A shrine of pale stone	-	+
+1797565308	cmd	DaBotTwo	12	40061	dungeon.are	standing	77	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797565310	cmd	DaBotTwo	12	40062	dungeon.are	standing	77	0	-	west		A frost-rimed landing //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797565311	cmd	DaBotTwo	12	40062	dungeon.are	standing	77	0	-	backstab	foe	Your backstab misses the wolf.	-	-
+1797565317	got	DaBotTwo	12	40062	dungeon.are	39823	a Battleworn jerkin	armor	12	61248	autoloot	corpse of the wolf
+1797565317	coin	DaBotTwo	12	40062	dungeon.are	+2	loot	autoloot	corpse of the wolf	387708
+1797565317	coin	DaBotTwo	12	40062	dungeon.are	+18	loot	(violence)	corpse of the wolf	387726
+1797565318	cmd	DaBotTwo	12	40062	dungeon.are	standing	76	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 12 (1/19 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4531 experience, 356 quest points.	-	+
+1797565319	cmd	DaBotTwo	12	40063	dungeon.are	standing	76	0	-	north		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  A low wind // moans through the passages, bitterly cold.  This is a healing room.	-	+
+1797565320	cmd	DaBotTwo	12	40064	dungeon.are	standing	76	0	-	north		The shore of a frozen lake //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.  A faint draught stirs along	-	+
+1797565322	cmd	DaBotTwo	12	40064	dungeon.are	standing	76	0	-	backstab	foe	Your backstab misses an undead giant.	-	-
+1797565324	laid	-	0	0	-	1369	herb	49	a pomegranate	15477	forsaken.are	scatter
+1797565324	laid	-	0	0	-	1370	herb	37	a sprig of catnip	15480	forsaken.are	scatter
