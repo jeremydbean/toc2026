@@ -38534,3 +38534,10 @@
 1797556796	cmd	Trentlin	54	40021	dungeon.are	fighting	74	0	fight	kick		Your kick misses Hadrik the Old Sentinel.	-	-
 1797556800	cmd	Trentlin	54	40021	dungeon.are	fighting	74	0	fight	kick		Your kick DISEMBOWELS Hadrik the Old Sentinel!	-	-
 1797556801	coin	Trentlin	54	40021	dungeon.are	+1	loot	autogold	corpse of Hadrik the Old Sentinel	23830114642
+1797556810	cmd	Trentlin	54	40021	dungeon.are	standing	75	0	-	look	in cor	Corpse of Hadrik the Old Sentinel contains: //      a tarnished vault key //      vambraces of Breas	-	-
+1797556813	got	Trentlin	54	40021	dungeon.are	39800	a tarnished vault key	key	1	0	get	corpse of Hadrik the Old Sentinel
+1797556813	got	Trentlin	54	40021	dungeon.are	39828	vambraces of Breas	armor	54	29203416	get	corpse of Hadrik the Old Sentinel
+1797556813	cmd	Trentlin	54	40021	dungeon.are	standing	75	0	-	get	all cor	You get a tarnished vault key from corpse of Hadrik the Old Sentinel. // You get vambraces of Breas from corpse of Hadrik the Old Sentinel. // Not an upgrade: +3% toughness over a pair of shell vambraces.	-	-
+1797556815	cmd	Trentlin	54	40021	dungeon.are	standing	75	0	-	compare	vam	A) vambraces of Breas -- Magic, item level 54 // B) a pair of shell vambraces, item level 40 (worn) //                        A            B	-	+
+1797556817	cmd	Trentlin	54	40021	dungeon.are	standing	75	0	-	look		A spore-choked shaft going down //   Pale threads of fungus web the walls and creak softly when touched. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797556819	cmd	Trentlin	54	40020	dungeon.are	standing	75	0	-	south		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
