@@ -39933,3 +39933,35 @@
 1797564649	cmd	DaBotTwo	10	40001	dungeon.are	standing	100	0	-	west		A frost-touched shrine //   Every sound is muffled, as if the cold swallows it.  Your breath smokes // in the air and freezes on your collar.  A shrine of pale stone glows	-	+
 1797564650	cmd	DaBotTwo	10	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
 1797564652	cmd	DaBotTwo	10	40001	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses the giant troll.	-	-
+1797564669	got	DaBotTwo	10	40001	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of the giant troll
+1797564669	coin	DaBotTwo	10	40001	dungeon.are	+2	loot	autoloot	corpse of the giant troll	116584
+1797564669	coin	DaBotTwo	10	40001	dungeon.are	+20	loot	(violence)	corpse of the giant troll	116604
+1797564669	cmd	DaBotTwo	10	40001	dungeon.are	standing	97	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (1/23 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 134 experience, 0 quest points.	-	+
+1797564670	cmd	DaBotTwo	10	40002	dungeon.are	standing	97	0	-	north		A Healing Room //   Blue light seeps through the ice from somewhere far above.  Snow has // drifted in through cracks above and lies knee deep.  This is a healing	-	+
+1797564671	cmd	DaBotTwo	10	40003	dungeon.are	standing	97	0	-	north		A drift-choked corridor //   Frozen footprints, far too large, lead off into the dark.  Frost feathers // every surface in delicate white ferns.	-	+
+1797564672	coin	DaBotTwo	10	40003	dungeon.are	+2	loot	autoloot	corpse of the vicious warg	116606
+1797564672	coin	DaBotTwo	10	40003	dungeon.are	+12	loot	backstab	corpse of the vicious warg	116618
+1797564672	cmd	DaBotTwo	10	40003	dungeon.are	standing	97	1	-	backstab	foe	Your backstab mauls the vicious warg. // Your backstab hits the vicious warg. // Your backstab mauls the vicious warg.	-	+
+1797564675	cmd	DaBotTwo	10	40004	dungeon.are	standing	97	0	-	north		A chamber of frozen pillars //   The floor is a sheet of black ice, treacherous underfoot.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797564678	cmd	DaBotTwo	10	40004	dungeon.are	standing	97	0	-	kill	foe	Your stab grazes the vicious warg. // Your stab scratches the vicious warg. // Your stab scratches the vicious warg.	-	-
+1797564684	coin	DaBotTwo	10	40004	dungeon.are	+2	loot	autoloot	corpse of the vicious warg	116620
+1797564684	coin	DaBotTwo	10	40004	dungeon.are	+14	loot	(violence)	corpse of the vicious warg	116634
+1797564684	cmd	DaBotTwo	10	40004	dungeon.are	standing	97	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (3/23 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 334 experience, 0 quest points.	-	+
+1797564685	cmd	DaBotTwo	10	40005	dungeon.are	standing	97	0	-	north		A wind-scoured passage //   Icicles as long as spears hang from the ceiling.  Your breath smokes in // the air and freezes on your collar.	-	+
+1797564686	cmd	DaBotTwo	10	40005	dungeon.are	standing	97	0	-	backstab	foe	Your backstab grazes the ferocious warg. // Your backstab decimates the ferocious warg! // Your backstab grazes the ferocious warg.	-	-
+1797564693	coin	DaBotTwo	10	40005	dungeon.are	+2	loot	autoloot	corpse of the ferocious warg	116636
+1797564693	coin	DaBotTwo	10	40005	dungeon.are	+18	loot	(violence)	corpse of the ferocious warg	116654
+1797564693	cmd	DaBotTwo	10	40005	dungeon.are	standing	97	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (4/23 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 449 experience, 0 quest points.	-	+
+1797564694	cmd	DaBotTwo	10	40006	dungeon.are	standing	97	0	-	north		A cold vaulted hall //   Your breath smokes in the air and freezes on your collar.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797564695	cmd	DaBotTwo	10	40006	dungeon.are	standing	97	0	-	backstab	foe	Your backstab grazes the bear. // Your backstab scratches the bear. // Your backstab wounds the bear.	-	-
+1797564700	laid	-	0	0	-	1251	herb	47	a sprig of saffron	25167	underdrk.are	scatter
+1797564700	laid	-	0	0	-	1252	component	66	a strand of hair	20134	prison.are	scatter
+1797564702	got	DaBotTwo	10	40006	dungeon.are	39823	Rimemail, a jerkin	armor	10	204160	autoloot	corpse of the bear
+1797564702	coin	DaBotTwo	10	40006	dungeon.are	+2	loot	autoloot	corpse of the bear	116656
+1797564702	coin	DaBotTwo	10	40006	dungeon.are	+14	loot	(violence)	corpse of the bear	116670
+1797564702	cmd	DaBotTwo	10	40006	dungeon.are	standing	100	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (5/23 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 549 experience, 0 quest points.	-	+
+1797564703	cmd	DaBotTwo	10	40007	dungeon.are	standing	100	0	-	north		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797564704	cmd	DaBotTwo	10	40007	dungeon.are	standing	100	0	-	backstab	foe	Your backstab scratches a bear. // Your backstab wounds a bear. // Your backstab hits a bear.	-	-
+1797564705	skill	DaBotTwo	10	40007	dungeon.are	dagger	83	84	success	(violence)
+1797564705	coin	DaBotTwo	10	40007	dungeon.are	+2	loot	autoloot	corpse of a bear	116672
+1797564705	coin	DaBotTwo	10	40007	dungeon.are	+12	loot	(violence)	corpse of a bear	116684
