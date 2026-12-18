@@ -43350,3 +43350,12 @@
 1797574125	cmd	DaBotTwo	30	40160	dungeon.are	standing	19	0	-	west		The foot of the hidden stair //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1797574126	cmd	DaBotTwo	30	40162	dungeon.are	standing	19	0	-	west		A Healing Room //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.  This is a	-	+
 1797574127	cmd	DaBotTwo	30	40162	dungeon.are	standing	19	0	-	sleep		You go to sleep.	-	-
+1797574304	cmd	DaBotTwo	30	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797574305	cmd	DaBotTwo	30	40166	dungeon.are	standing	100	0	-	south		A guardroom //   Bedrolls and dirty blankets lie in heaps along the walls.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797574306	cmd	DaBotTwo	30	40172	dungeon.are	standing	100	0	-	west		A forgotten shrine //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.  A shrine of	-	+
+1797574308	cmd	DaBotTwo	30	40172	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797574309	cmd	DaBotTwo	30	40172	dungeon.are	standing	100	0	-	backstab	foe	Your backstab === OBLITERATES === the gangster! // Your backstab *** DEVASTATES *** the gangster! // Your backstab MUTILATES the gangster!	-	-
+1797574324	got	DaBotTwo	30	40172	dungeon.are	39830	a Sturdy cloak	armor	30	459180	autoloot	corpse of the gangster
+1797574324	coin	DaBotTwo	30	40172	dungeon.are	+2	loot	autoloot	corpse of the gangster	29861644
+1797574324	coin	DaBotTwo	30	40172	dungeon.are	+58	loot	(violence)	corpse of the gangster	29861702
+1797574324	cmd	DaBotTwo	30	40172	dungeon.are	standing	89	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 29 (13/19 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1539 experience, 0 quest points.	-	+
