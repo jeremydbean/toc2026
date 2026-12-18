@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-17.4"
+AP.VERSION = "2026-12-17.5"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -69,9 +69,10 @@ AP.defaults = {
 -- Verified paths from Hollis Vane's Hall (39800) to Dresden errands (identical in
 -- dresden.are, dresden_xmas.are, and dresden_halloween.are).
 local ERRAND_PATHS = {
-  freddy = {
-    room = 4652,
-    steps = { [39800] = "w", [4649] = "n", [4650] = "e" },
+  dawn = {
+    room = 4319,
+    steps = { [39800] = "w", [4649] = "u", [2401] = "n", [2402] = "n",
+              [2415] = "w",  [2470] = "w", [2471] = "n" },
   },
   grocer = {
     room = 2493,
@@ -407,6 +408,7 @@ function AP:reset_all()
   self.pracs_visited_lv = nil
   self.town_checked_lv = nil
   self.broke_until = 0
+  self.train_blocked_until = 0
   self.food_count = 0
   self.recall_scrolls = 0
   self.vendor_junk = {}
@@ -1914,6 +1916,9 @@ function AP:move_failed(bad_exit)
     if self.errand and not self.errand.walkto then
       self.errand.step_fails = (self.errand.step_fails or 0) + 1
       if self.errand.step_fails >= 3 then
+        if self.errand.kind == "train" then
+          self.train_blocked_until = self:now() + 600
+        end
         self:say("blocked on errand (" .. tostring(self.errand.kind) .. ") from room " .. tostring(w.from) .. ": returning to the hall.")
         self.errand = nil
         self:send("recall")
@@ -2469,6 +2474,7 @@ function AP:run_errand(now)
 
   -- Safety timeout so no errand can ever hang the autopilot.
   if now - (e.started_at or now) > 90 then
+    if e.kind == "train" then self.train_blocked_until = now + 600 end
     self:say("errand (" .. tostring(e.kind) .. ") timed out: heading back to the hall.")
     self.errand = nil
     return false
@@ -2665,10 +2671,10 @@ function AP:tend_errands(now)
     return true
   end
 
-  -- 4. Train stats at Freddy Krugar (4652) when holding training sessions.
-  if (self.trains or 0) > 0 then
-    local p = ERRAND_PATHS.freddy
-    self:say("have " .. self.trains .. " train(s): walking to Freddy Krugar.")
+  -- 4. Train stats at Dawn the Wand Maker (4319, public mortal-accessible trainer).
+  if (self.trains or 0) > 0 and now >= (self.train_blocked_until or 0) then
+    local p = ERRAND_PATHS.dawn
+    self:say("have " .. self.trains .. " train(s): walking to Dawn the Wand Maker.")
     self:start_errand("train", { room = p.room, steps = p.steps })
     self:wait(1)
     return true

@@ -1522,7 +1522,7 @@ test("the package script loads in a stubbed Mudlet and answers AP", function()
   chunk()            -- a reload must not break
 end)
 
-test("town errands: trains stats at Freddy Krugar when holding trains", function()
+test("town errands: trains stats at Dawn the Wand Maker when holding trains", function()
   local b = bot()
   b.ap:start()
   b.ap:gmcp("Char.Status", { level = 5, class = "warrior" })
@@ -1531,13 +1531,16 @@ test("town errands: trains stats at Freddy Krugar when holding trains", function
   b.take()
   b.tick(2)
   b.take()
-  local steps = { { 39800, "w" }, { 4649, "n" }, { 4650, "e" } }
+  local steps = {
+    { 39800, "w" }, { 4649, "u" }, { 2401, "n" }, { 2402, "n" },
+    { 2415, "w" },  { 2470, "w" }, { 2471, "n" },
+  }
   for _, s in ipairs(steps) do
     b.ap:gmcp("Room.Info", { num = s[1], exits = {} })
     b.tick(2)
     yes(has(b.take(), s[2]), "walks " .. s[2] .. " from " .. s[1])
   end
-  b.ap:gmcp("Room.Info", { num = 4652, exits = {} })
+  b.ap:gmcp("Room.Info", { num = 4319, exits = {} })
   b.tick(2)
   yes(has(b.take(), "train str"), "trains primary stat (str) for warrior")
   b.ap:line("Your strength is already at maximum.")
