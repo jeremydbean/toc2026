@@ -45989,3 +45989,18 @@
 1797606117	laid	-	0	0	-	1157	component	77	a vial of medusa eye fluid	9628	newthalo.are	scatter
 1797606194	laid	-	0	0	-	1158	component	66	a strand of hair	15168	campus.are	scatter
 1797606241	laid	-	0	0	-	1159	herb	34	an amaranth plant	24	connect.are	scatter
+1797606247	cmd	DaBotTwo	37	40093	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797606248	cmd	DaBotTwo	37	40094	dungeon.are	standing	100	0	-	north		A sunken offering pool //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1797606250	cmd	DaBotTwo	37	40095	dungeon.are	standing	100	0	-	north		A hall of painted pillars //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797606251	cmd	DaBotTwo	37	40096	dungeon.are	standing	100	0	-	west		A hall of carved serpents //   Water drips everywhere and runs down the steps in little green streams. // Faded paintings show priests feeding something in a pit.	-	+
+1797606252	cmd	DaBotTwo	37	40097	dungeon.are	standing	100	0	-	west		A collapsed step-court //   The stones here are carved with a calendar that ends in a picture of // fangs.  Water drips everywhere and runs down the steps in little green	-	+
+1797606253	cmd	DaBotTwo	37	40098	dungeon.are	standing	100	0	-	north		A steaming, overgrown passage //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Flowers the size of shields open slowly, breathing out a heavy	-	+
+1797606255	cmd	DaBotTwo	37	40099	dungeon.are	standing	100	0	-	north		A collapsed step-court //   Roots as thick as a man have split the floor stones apart.  Flowers the // size of shields open slowly, breathing out a heavy perfume.	-	+
+1797606256	cmd	DaBotTwo	37	40100	dungeon.are	standing	100	0	-	east		A sunken offering pool //   Water drips everywhere and runs down the steps in little green streams. // Faded paintings show priests feeding something in a pit.	-	+
+1797606257	cmd	DaBotTwo	37	40101	dungeon.are	standing	100	0	-	east		A corridor of loose flagstones //   Roots as thick as a man have split the floor stones apart.  Carved // serpents coil along the walls, their eyes set with dull green stone.  Some	-	+
+1797606258	cmd	DaBotTwo	37	40101	dungeon.are	standing	99	0	-	kill	foe	Your stab MUTILATES The acolyte! // Your stab wounds The acolyte. // The acolyte dodges your attack.	-	-
+1797606286	coin	DaBotTwo	37	40101	dungeon.are	+1	loot	autoloot	corpse of The acolyte	56237480
+1797606286	coin	DaBotTwo	37	40101	dungeon.are	+64	loot	(violence)	corpse of The acolyte	56237544
+1797606286	cmd	DaBotTwo	37	40101	dungeon.are	standing	83	0	-	dungeon		Vault of the Jade Serpent, floor 4 of 4 at level 36 (12/18 cleared), 35 min left. // Below waits Kaaxtun the Jaguar King: Summoner. // This run: +2.8 levels (cap 0), 6492 experience, 416 quest points.	-	+
+1797606287	cmd	DaBotTwo	37	40102	dungeon.are	standing	83	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A vine-choked corridor	-	+
+1797606288	cmd	DaBotTwo	37	40102	dungeon.are	standing	83	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ A Prism Cat! // Your backstab MANGLES A Prism Cat! // Your backstab ^^^ DESTROYS ^^^ A Prism Cat!	-	-
