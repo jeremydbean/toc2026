@@ -43154,3 +43154,68 @@
 1797573507	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	compare	'superior longsword'	A) a Superior longsword -- Magic, item level 27 // B) a Sturdy dirk -- Common, item level 23 (worn) //                        A            B	-	+
 1797573509	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	compare	'sound circlet'	A) a Sound circlet -- Common, item level 26 // B) a Stout circlet -- Magic, item level 17 (worn) //                        A            B	-	+
 1797573511	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	compare	'gauntlets valhalla'	A) gauntlets of Valhalla -- Magic, item level 26 // B) Bonegrasp gauntlets -- Rare, item level 21 (worn) //                        A            B	-	+
+1797573512	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	compare	'moth-eaten armband'	A) a Moth-eaten armband -- Junk, item level 26 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797573514	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	compare	'sound cloak'	A) a Sound cloak -- Common, item level 26 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797573516	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	compare	'sturdy circlet'	A) a Sturdy circlet -- Common, item level 26 // B) a Stout circlet -- Magic, item level 17 (worn) //                        A            B	-	+
+1797573517	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	compare	'moth-eaten sash'	A) a Moth-eaten sash -- Junk, item level 25 // B) Ironbinding of Draga -- Epic, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1797573519	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	compare	'bracer valhalla'	A) a bracer of Valhalla -- Magic, item level 21 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797573521	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	1	-	wear	upgrade	You stop using a Keen cuff. // You wear a bracer of Valhalla around your left wrist. // You stop using a bracer of Valhalla.	-	+
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39820	a Fine stiletto	type=weapon level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39820	a Moth-eaten dagger	type=weapon level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39823	a Sturdy jerkin	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39833	a Sound band	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39820	a Sound whip	type=weapon level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39820	a Moth-eaten dagger	type=weapon level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39828	Fine armguards	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39824	a Plain coif	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39830	a Frayed cape	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39820	a Grim dirk	type=weapon level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39823	a Sound breastplate	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39826	Arcane sandals	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39824	a Sound helm	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39830	a Battleworn cloak	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39828	Plain sleeves	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39823	a Fine jerkin	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39830	a Rusted cloak	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39831	a Frayed sash	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39820	a Superior longsword	type=weapon level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39824	a Sound circlet	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39827	gauntlets of Valhalla	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39832	a Moth-eaten armband	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39832	a Frayed bracer	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39830	a Sound cloak	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39824	a Sturdy circlet	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39832	a Moth-eaten armband	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39831	a Moth-eaten sash	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39830	a Sound cloak	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	got	DaBotTwo	29	39800	dungeon.are	39912	a cut emerald	treasure	12	183744	salvage	-
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39826	Grim sabatons	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39832	a bracer of Valhalla	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797573521	got	DaBotTwo	29	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	salvage	-
+1797573521	item	DaBotTwo	29	39800	dungeon.are	39825	greaves of the Bear	type=armor level=5 worn=0 nested=0 timer=0 cond=99 inside=0	salvage
+1797573521	coin	DaBotTwo	29	39800	dungeon.are	+9780284	other	salvage	-	29860982
+1797573521	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a cut emerald, a flawed emerald. // 31 pieces: 9p 78g 2s 84c.	-	-
+1797573522	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	remove	'grim legguards fox'	You stop using Grim legguards of the Fox.	-	-
+1797573522	item	DaBotTwo	29	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797573522	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	socket	'clear emerald' 'grim legguards fox'	Mirabel sets a clear emerald with a few quick turns of her pliers. // Grim legguards of the Fox has 1 socket: //   1) a clear emerald	-	-
+1797573522	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	wear	'grim legguards fox'	You wear Grim legguards of the Fox on your legs.	-	-
+1797573523	state	DaBotTwo	29	39800	dungeon.are	lvl=29 hp=304/562 mana=830/830 mv=268/268 align=-796 exp=68433 coin=29860982 bank=0 qp=4673 prac=95 train=4 stash=0/50 remorts=0
+1797573523	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	score		| Name:     DaBotTwo | Level:         29 | Class:      Thief | // | Played:    3 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797573523	cmd	DaBotTwo	29	39800	dungeon.are	standing	54	0	-	practice		axe                  7%  dagger              95%  flail                5%   // mace                10%  polearm              3%  spear                5%   // sword               15%  whip                20%  backstab            83%  	-	+
+1797573526	area	DaBotTwo	29	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3701	west
+1797573526	cmd	DaBotTwo	29	4649	dresden_xmas.are	standing	54	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797573528	cmd	DaBotTwo	29	2401	dresden_xmas.are	standing	54	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797573529	cmd	DaBotTwo	29	2402	dresden_xmas.are	standing	54	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797573530	cmd	DaBotTwo	29	2415	dresden_xmas.are	standing	54	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797573532	cmd	DaBotTwo	29	2470	dresden_xmas.are	standing	54	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797573533	cmd	DaBotTwo	29	2471	dresden_xmas.are	standing	54	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797573534	cmd	DaBotTwo	29	4319	dresden_xmas.are	standing	54	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797573535	cmd	DaBotTwo	29	4319	dresden_xmas.are	standing	54	0	-	train	hp	Your durability increases!	-	-
+1797573537	cmd	DaBotTwo	29	4319	dresden_xmas.are	standing	54	0	-	train	hp	Your durability increases!	-	-
+1797573538	cmd	DaBotTwo	29	4319	dresden_xmas.are	standing	55	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1797573539	cmd	DaBotTwo	29	4319	dresden_xmas.are	standing	56	0	-	train	hp	Your durability increases!	-	-
+1797573540	cmd	DaBotTwo	29	2471	dresden_xmas.are	standing	57	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797573541	cmd	DaBotTwo	29	2470	dresden_xmas.are	standing	57	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797573543	cmd	DaBotTwo	29	2415	dresden_xmas.are	standing	57	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797573544	cmd	DaBotTwo	29	2402	dresden_xmas.are	standing	57	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797573544	coin	DaBotTwo	29	2402	dresden_xmas.are	-8	spent	stolen	Santa's elf	29860974
