@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797574598
+LogO 1797574661
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 12977
+Plyd 13040
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 141 359 30
-MeleeRatio 1392 359
+SkillDamage 127 360 30
+MeleeRatio 1319 360
 Scro 22
 Room 39800
 Dungeon 120 1797574811 0 0 925
-DRenown 355 355 0 20805 145 20805 4 0 0 20805 2972 15 1 5 5 4 1 1 3 4 4 1 15 15 -
+DRenown 359 359 0 20805 149 20805 4 0 0 20805 2972 15 1 5 5 4 1 1 3 4 4 1 15 15 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  401 615 856 856 274 274
+HMV  484 615 856 856 274 274
 NewGold 86
 NewPlat 29
-NewCopp 1082
+NewCopp 1141
 NewSilv 9
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 422
+AchKills 423
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -102,7 +102,7 @@ Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount dungeon-runs 7
-AchCount dungeon-floors 15
+AchCount dungeon-floors 16
 AchCount dungeon-bosses 7
 AchCount dungeon-epics 2
 AchCount gems-combined 3
@@ -111,7 +111,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797574598
+LastOut  1797574661
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -122,8 +122,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4673
-Exp  70496
+QuestPnts 4864
+Exp  70798
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -152,7 +152,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 99
 Trai 1
 Tutorial 1 2010943
@@ -172,7 +172,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 557 856 274
-Cond 0 32 32
+Cond 0 31 31
 Alias / who~
 Sk 7 'axe'
 Sk 95 'dagger'
@@ -194,8 +194,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'  27   6   2   2    2097152          0
-AffD 'sanctuary'   0  44   0   0        128          0
+AffD 'haste'  27   5   2   2    2097152          0
+AffD 'sanctuary'   0  43   0   0        128          0
 End
 
 #O
@@ -1710,6 +1710,24 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe plain leggings common provenance~ Plain leggings, item level 30.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 1 of Blackrook Hold (run 120), 2026-12-18; serial 1797574552000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name moth-eaten amulet junk~
+ShD  a Moth-eaten amulet~
+Desc A Moth-eaten amulet lies here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe moth-eaten amulet junk provenance~ a Moth-eaten amulet, item level 30.
+Quality: junk; made for a mage.
+Found by DaBotTwo on floor 1 of Blackrook Hold (run 120), 2026-12-18; serial 1797574613000.
 ~
 End
 
