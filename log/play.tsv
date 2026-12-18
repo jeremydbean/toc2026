@@ -41489,3 +41489,34 @@
 1797567902	cmd	DaBotTwo	20	40078	dungeon.are	standing	62	0	-	south		A den strewn with gnawed bones //   Somewhere water runs, loud in the dark and never seen.  A cold wind // breathes out of a crack too narrow to follow.	-	+
 1797567903	cmd	DaBotTwo	20	40079	dungeon.are	standing	62	0	-	south		A bat-haunted gallery //   Somewhere water runs, loud in the dark and never seen.  The walls are // scored with claw marks, some of them fresh.	-	+
 1797567904	cmd	DaBotTwo	20	40079	dungeon.are	standing	62	0	-	backstab	foe	Your backstab decimates A swamp troll! // Your backstab MANGLES A swamp troll! // Your backstab misses A swamp troll.	-	-
+1797567912	got	DaBotTwo	20	40079	dungeon.are	39828	Fine armguards	armor	20	204160	autoloot	corpse of A swamp troll
+1797567912	coin	DaBotTwo	20	40079	dungeon.are	+2	loot	autoloot	corpse of A swamp troll	7615868
+1797567912	coin	DaBotTwo	20	40079	dungeon.are	+38	loot	(violence)	corpse of A swamp troll	7615906
+1797567912	cmd	DaBotTwo	20	40079	dungeon.are	standing	58	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 19 (17/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 5332 experience, 279 quest points.	-	+
+1797567914	cmd	DaBotTwo	20	40080	dungeon.are	standing	58	0	-	south		A treacherous passage //   The rock sweats, and the air tastes of iron and earth.  The floor is // slick with mud and the droppings of bats.  The ledge here is undercut and	-	+
+1797567915	cmd	DaBotTwo	20	40081	dungeon.are	standing	58	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A low winding tunnel	-	+
+1797567916	skill	DaBotTwo	20	40081	dungeon.are	backstab	75	76	success	backstab
+1797567916	got	DaBotTwo	20	40081	dungeon.are	39834	a Sound torc	armor	20	204160	autoloot	corpse of a bat
+1797567916	coin	DaBotTwo	20	40081	dungeon.are	+2	loot	autoloot	corpse of a bat	7615908
+1797567916	coin	DaBotTwo	20	40081	dungeon.are	+30	loot	backstab	corpse of a bat	7615938
+1797567916	cmd	DaBotTwo	20	40081	dungeon.are	standing	58	2	-	backstab	foe	You have become better at backstab! // Your backstab MASSACRES a bat! // Your backstab MASSACRES a bat!	-	+
+1797567918	cmd	DaBotTwo	20	40082	dungeon.are	standing	59	0	-	east		A sloping shaft of loose scree //   Stalactites hang from the ceiling like teeth, dripping slowly.  Pale // fungus glows faintly in the seams of the rock.	-	+
+1797567920	cmd	DaBotTwo	20	40082	dungeon.are	standing	59	0	-	backstab	foe	Your backstab misses the deadly asp.	-	-
+1797567930	got	DaBotTwo	20	40082	dungeon.are	39837	a healing draught	potion	20	102080	autoloot	corpse of the deadly asp
+1797567930	coin	DaBotTwo	20	40082	dungeon.are	+2	loot	autoloot	corpse of the deadly asp	7615940
+1797567930	coin	DaBotTwo	20	40082	dungeon.are	+32	loot	(violence)	corpse of the deadly asp	7615972
+1797567930	cmd	DaBotTwo	20	40082	dungeon.are	standing	57	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 19 (19/22 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 5532 experience, 279 quest points.	-	+
+1797567932	cmd	DaBotTwo	20	40083	dungeon.are	standing	57	0	-	east		A cavern of broken columns //   Pale fungus glows faintly in the seams of the rock.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1797567933	cmd	DaBotTwo	20	40084	dungeon.are	standing	57	0	-	north		A low winding tunnel //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797567934	cmd	DaBotTwo	20	40084	dungeon.are	standing	57	0	-	kill	foe	Your stab devastates a swamp troll! // A swamp troll parries your attack. // Your stab MUTILATES a swamp troll!	-	-
+1797567948	got	DaBotTwo	20	40084	dungeon.are	39824	a Battleworn helm	armor	20	204160	autoloot	corpse of a swamp troll
+1797567948	got	DaBotTwo	20	40084	dungeon.are	39911	a flawed emerald	treasure	6	1224	autoloot	corpse of a swamp troll
+1797567948	coin	DaBotTwo	20	40084	dungeon.are	+2	loot	autoloot	corpse of a swamp troll	7615974
+1797567948	coin	DaBotTwo	20	40084	dungeon.are	+38	loot	(violence)	corpse of a swamp troll	7616012
+1797567948	cmd	DaBotTwo	20	40084	dungeon.are	standing	53	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 19 (20/22 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5652 experience, 279 quest points.	-	+
+1797567949	cmd	DaBotTwo	20	40084	dungeon.are	standing	53	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797567949	laid	-	0	0	-	1823	herb	53	a huckleberry	16014	pirate.are	scatter
+1797567949	laid	-	0	0	-	1824	herb	46	a juniper berry	16006	pirate.are	scatter
+1797567949	laid	-	0	0	-	1825	component	73	a roper's tentacle	17029	ag.are	scatter
+1797567951	cmd	DaBotTwo	20	40085	dungeon.are	standing	89	0	-	north		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Old bones lie in // a heap, cracked open for the marrow.  A faint draught stirs along one	-	+
+1797567952	cmd	DaBotTwo	20	40085	dungeon.are	standing	89	0	-	backstab	foe	Your backstab *** DEVASTATES *** the hill giant! // Your backstab devastates the hill giant! // Your backstab DISEMBOWELS the hill giant!	-	-

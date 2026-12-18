@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797567878
+LogO 1797567949
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 20
 Tru  70
-Plyd 6257
+Plyd 6328
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 180 195 20
-MeleeRatio 1206 195
+SkillDamage 154 199 20
+MeleeRatio 1169 199
 Scro 22
 Room 39800
 Dungeon 117 1797568345 0 0 925
@@ -41,10 +41,10 @@ DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
-HMV  225 343 453 606 209 214
+HMV  308 343 456 606 207 214
 NewGold 61
 NewPlat 7
-NewCopp 1526
+NewCopp 1712
 NewSilv 43
 BankCP 0
 IntTime 1797561658
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 251
+AchKills 256
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -99,7 +99,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797567878
+LastOut  1797567949
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -111,7 +111,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2781
-Exp  46120
+Exp  46684
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -147,7 +147,7 @@ Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
 Save  -3
-Alig  -50
+Alig  -86
 Hit   4
 Dam   7
 ACs 60 60 60 60
@@ -160,7 +160,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 302 593 214
-Cond 0 0 0
+Cond 0 47 47
 Alias / who~
 Sk 7 'axe'
 Sk 91 'dagger'
@@ -170,7 +170,7 @@ Sk 3 'polearm'
 Sk 5 'spear'
 Sk 15 'sword'
 Sk 20 'whip'
-Sk 75 'backstab'
+Sk 76 'backstab'
 Sk 1 'bash'
 Sk 1 'dodge'
 Sk 75 'hide'
@@ -182,12 +182,12 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'bless'  19  23  -2  24          0          0
-AffD 'bless'  18  23   2  18          0          0
-AffD 'giant strength'  17   6   2  19          0          0
-AffD 'giant strength'  19   6   1   1          0          0
-AffD 'haste'   1  56   1   2    2097152          0
-AffD 'sanctuary'  12  56   0   0        128          0
+AffD 'bless'  18  22  -2  24          0          0
+AffD 'bless'  18  22   2  18          0          0
+AffD 'giant strength'  16   5   2  19          0          0
+AffD 'giant strength'  19   5   1   1          0          0
+AffD 'haste'   1  55   1   2    2097152          0
+AffD 'sanctuary'  11  55   0   0        128          0
 End
 
 #O
@@ -195,9 +195,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 97
+Cond 96
 Repd 0
-Val  0 0 97 0 0
+Val  0 0 96 0 0
 End
 
 #O
@@ -1350,6 +1350,70 @@ ExDe moth-eaten belt junk provenance~ a Moth-eaten belt, item level 20.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 3 of The Hollow Deeps (run 117), 2026-12-18; serial 1797567870000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name fine armguards common~
+ShD  Fine armguards~
+Desc Fine armguards lie here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe fine armguards common provenance~ Fine armguards, item level 20.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 3 of The Hollow Deeps (run 117), 2026-12-18; serial 1797567912000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sound torc common~
+ShD  a Sound torc~
+Desc A Sound torc lies here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe sound torc common provenance~ a Sound torc, item level 20.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 3 of The Hollow Deeps (run 117), 2026-12-18; serial 1797567916000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name battleworn helm junk~
+ShD  a Battleworn helm~
+Desc A Battleworn helm lies here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe battleworn helm junk provenance~ a Battleworn helm, item level 20.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 3 of The Hollow Deeps (run 117), 2026-12-18; serial 1797567948000.
+~
+End
+
+#O
+Vnum 39911
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
 End
 
 #END
