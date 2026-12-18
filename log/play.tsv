@@ -44222,3 +44222,6 @@
 1797595370	laid	-	0	0	-	929	herb	43	a sprig of hyssop	5725	mid_ruin.are	scatter
 1797595370	laid	-	0	0	-	930	herb	43	a sprig of hyssop	5727	mid_ruin.are	scatter
 1797595370	laid	-	0	0	-	931	component	62	a nightmare's hoof clipping	5140	drow1.are	scatter
+1797595387	cmd	Trentlin	3	4207	dresden_xmas.are	standing	100	0	-	legacy	list	Your past lives: //   1. Your first life, a warrior of the warriors' guild: kept Third Attack (level 15, 82%). //   2. Your second life, a monk: pick open (LEGACY OPTIONS 2).	-	+
+1797595409	cmd	Trentlin	3	4207	dresden_xmas.are	standing	100	0	-	legacy	choose second 'iron skin'	Syntax: LEGACY CHOOSE <life> <ability>  (LEGACY LIST numbers your lives)	-	-
+1797595420	cmd	Trentlin	3	4207	dresden_xmas.are	standing	100	0	-	legacy	choose 2 'iron skin'	That life offers no such ability.  LEGACY OPTIONS shows what it does.	-	-
