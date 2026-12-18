@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797603895
+LogO 1797603965
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 27979
+Plyd 28049
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 176 455 36
-MeleeRatio 1611 455
+SkillDamage 204 458 36
+MeleeRatio 1503 458
 Scro 22
 Room 39800
 Dungeon 125 1797602347 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  477 728 970 970 310 310
+HMV  320 728 970 970 310 310
 NewGold 244
 NewPlat 48
-NewCopp 1940
+NewCopp 2141
 NewSilv 41658
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 518
+AchKills 521
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -117,7 +117,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797603895
+LastOut  1797603965
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -129,7 +129,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5750
-Exp  83185
+Exp  83522
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -178,7 +178,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 682 970 310
-Cond 0 25 25
+Cond 0 24 24
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -202,8 +202,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   5  55   4   2    2097152          0
-AffD 'sanctuary'   2  55   0   0        128          0
+AffD 'haste'   5  54   4   2    2097152          0
+AffD 'sanctuary'   2  54   0   0        128          0
 End
 
 #O
@@ -1746,7 +1746,7 @@ Affect -1 32 -1 21 13 0 0
 Affect -1 32 -1 -7 17 0 0
 Affect -1 32 -1 3 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 319 -1 2 0 0 0
+Affect -1 32 -1 2 19 0 0
 ExDe rimestride sandals rare provenance~ Rimestride sandals, item level 32.
 Quality: rare; made for a warrior.
 Found by DaBotTwo on floor 3 of Blackrook Hold (run 120), 2026-12-18; serial 1797577766000.
@@ -1999,6 +1999,24 @@ Lev  1
 Cost 0
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name fine buckler common~
+ShD  a Fine buckler~
+Desc A Fine buckler lies here.~
+Wear -1
+Lev  36
+Cost 551016
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe fine buckler common provenance~ a Fine buckler, item level 36.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 3 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797603922000.
+~
 End
 
 #END
