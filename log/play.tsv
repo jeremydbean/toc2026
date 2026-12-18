@@ -44847,3 +44847,8 @@
 1797596278	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1797596279	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	sleep		You go to sleep.	-	-
 1797596279	refused	DaBotTwo	33	39800	dungeon.are	sleeping	96	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797596286	laid	-	0	0	-	994	herb	36	a belladonna plant	17785	landoz.are	scatter
+1797596286	laid	-	0	0	-	995	herb	44	a sprig of aconite	17734	landoz.are	scatter
+1797596286	laid	-	0	0	-	996	component	59	a patch of lycanthrope fur	4073	moria.are	scatter
+1797596290	refused	DaBotTwo	33	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797596297	cmd	DaBotTwo	33	39800	dungeon.are	sleeping	100	0	-	who		[33 Dwarf   T/T   ] DaBotTwo is da' dungeon testing bot. [*AFK*] // Players found: 1	-	-
