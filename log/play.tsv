@@ -42350,3 +42350,9 @@
 1797570099	cmd	DaBotTwo	25	40002	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797570100	cmd	DaBotTwo	25	40003	dungeon.are	standing	100	0	-	west		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
 1797570101	cmd	DaBotTwo	25	40003	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses the dwarven guard.	-	-
+1797570123	got	DaBotTwo	25	40003	dungeon.are	39832	a Keen cuff	armor	25	510400	autoloot	corpse of the dwarven guard
+1797570123	coin	DaBotTwo	25	40003	dungeon.are	+2	loot	autoloot	corpse of the dwarven guard	16708729
+1797570123	coin	DaBotTwo	25	40003	dungeon.are	+50	loot	(violence)	corpse of the dwarven guard	16708779
+1797570123	cmd	DaBotTwo	25	40003	dungeon.are	standing	89	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (9/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1197 experience, 0 quest points.	-	+
+1797570123	cmd	DaBotTwo	25	40003	dungeon.are	standing	89	0	-	wear	'keen cuff'	You stop using a bracer of Valhalla. // You wear a Keen cuff around your left wrist.	-	-
+1797570124	cmd	DaBotTwo	25	40004	dungeon.are	standing	89	0	-	north		A hall of cold anvils //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
