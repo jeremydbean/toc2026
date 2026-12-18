@@ -50453,3 +50453,12 @@
 1797637698	cmd	DaBotTwo	52	40093	dungeon.are	standing	68	0	-	south		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.	-	+
 1797637700	cmd	DaBotTwo	52	40094	dungeon.are	standing	68	0	-	south		A bone-lined gallery //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
 1797637701	cmd	DaBotTwo	52	40094	dungeon.are	standing	68	0	-	kill	foe	Your stab maims the lost soul! // The lost soul dodges your attack. // The lost soul parries your attack.	-	-
+1797637727	coin	DaBotTwo	52	40094	dungeon.are	+1	loot	autoloot	corpse of the lost soul	1151881194
+1797637727	coin	DaBotTwo	52	40094	dungeon.are	+104	loot	(violence)	corpse of the lost soul	1151881298
+1797637727	cmd	DaBotTwo	52	40094	dungeon.are	standing	68	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 52 (6/22 cleared), 44 min left. // Below waits Dunmarrow the Unburied: Frenzied. // This run: +0.5 levels (cap 0), 6781 experience, 65 quest points.	-	+
+1797637729	cmd	DaBotTwo	52	40106	dungeon.are	standing	68	0	-	east		A dripping catacomb //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797637730	cmd	DaBotTwo	52	40106	dungeon.are	standing	68	0	-	backstab	foe	Your backstab misses A Skeletal Warrior.	-	-
+1797637745	got	DaBotTwo	52	40106	dungeon.are	39830	a Keen cloak of Branani	armor	52	28121808	autoloot	corpse of A Skeletal Warrior
+1797637745	coin	DaBotTwo	52	40106	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	1151881299
+1797637745	coin	DaBotTwo	52	40106	dungeon.are	+96	loot	(violence)	corpse of A Skeletal Warrior	1151881395
+1797637745	cmd	DaBotTwo	52	40106	dungeon.are	standing	67	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 52 (7/22 cleared), 44 min left. // Below waits Dunmarrow the Unburied: Frenzied. // This run: +0.5 levels (cap 0), 6881 experience, 65 quest points.	-	+
