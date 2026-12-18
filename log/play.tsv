@@ -49623,3 +49623,17 @@
 1797629796	cmd	DaBotTwo	51	40229	dungeon.are	standing	96	0	-	west		A cavern of ash //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
 1797629798	cmd	DaBotTwo	51	40233	dungeon.are	standing	96	0	-	north		A chamber of cracked basalt //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
 1797629799	cmd	DaBotTwo	51	40233	dungeon.are	standing	96	0	-	kill	foe	Your stab misses A Scorched Giant. // A Scorched Giant dodges your attack. // Your stab ^^^ DESTROYS ^^^ A Scorched Giant!	-	-
+1797629840	coin	DaBotTwo	51	40233	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	336108383
+1797629840	coin	DaBotTwo	51	40233	dungeon.are	+102	loot	(violence)	corpse of A Scorched Giant	336108485
+1797629841	cmd	DaBotTwo	51	40233	dungeon.are	standing	84	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 51 (11/16 cleared), 92 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 5300 experience, 38 quest points.	-	+
+1797629842	cmd	DaBotTwo	51	40229	dungeon.are	standing	84	0	-	south		A cavern of ash //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797629843	cmd	DaBotTwo	51	40228	dungeon.are	standing	84	0	-	west		A smoking corridor //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.  Vents in the floor hiss with scalding steam;	-	+
+1797629844	cmd	DaBotTwo	51	40227	dungeon.are	standing	83	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A hall of fused stone pillars	-	+
+1797629846	cmd	DaBotTwo	51	40238	dungeon.are	standing	83	0	-	west		A smoking fissure //   The air shimmers with heat, and every breath burns.  Every so often the // floor trembles, and dust sifts down.	-	+
+1797629847	cmd	DaBotTwo	51	40238	dungeon.are	standing	83	0	-	kill	foe	An Ash Wraith dodges your attack. // An Ash Wraith dodges your attack. // Your stab MUTILATES An Ash Wraith!	-	-
+1797629861	skill	DaBotTwo	51	40238	dungeon.are	dodge	88	89	success	(violence)
+1797629870	coin	DaBotTwo	51	40238	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	336108486
+1797629870	coin	DaBotTwo	51	40238	dungeon.are	+96	loot	(violence)	corpse of An Ash Wraith	336108582
+1797629871	cmd	DaBotTwo	51	40238	dungeon.are	standing	78	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 51 (12/16 cleared), 91 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 5401 experience, 38 quest points.	-	+
+1797629872	got	DaBotTwo	51	40238	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797629872	cmd	DaBotTwo	51	40238	dungeon.are	standing	78	0	-	get	key	You get a tarnished vault key.	-	-
