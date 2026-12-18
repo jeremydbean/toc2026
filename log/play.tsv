@@ -43496,3 +43496,11 @@
 1797575130	cmd	DaBotTwo	31	40196	dungeon.are	standing	52	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797575132	cmd	DaBotTwo	31	40197	dungeon.are	standing	85	0	-	west		A rough-cut stair landing //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
 1797575134	cmd	DaBotTwo	31	40197	dungeon.are	standing	85	0	-	kill	foe	Your stab grazes the captain. // Your stab devastates the captain! // The captain dodges your attack.	-	-
+1797575210	got	DaBotTwo	31	40197	dungeon.are	39827	Rusted gloves	armor	31	474486	autoloot	corpse of the captain
+1797575210	got	DaBotTwo	31	40197	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of the captain
+1797575210	coin	DaBotTwo	31	40197	dungeon.are	+2	loot	autoloot	corpse of the captain	29862519
+1797575210	coin	DaBotTwo	31	40197	dungeon.are	+60	loot	(violence)	corpse of the captain	29862579
+1797575210	cmd	DaBotTwo	31	40197	dungeon.are	standing	36	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 30 (9/19 cleared), 94 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797575211	cmd	DaBotTwo	31	40197	dungeon.are	standing	36	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797575213	cmd	DaBotTwo	31	40198	dungeon.are	standing	70	0	-	north		A narrow smugglers' passage //   Arrow slits look out onto nothing but rock and darkness.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1797575214	cmd	DaBotTwo	31	40198	dungeon.are	standing	70	0	-	kill	foe	A rogue noble dodges your attack. // Your stab injures a rogue noble. // Your stab mauls a rogue noble.	-	-
