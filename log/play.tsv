@@ -39422,3 +39422,36 @@
 1797563144	cmd	DaBotTwo	7	39800	dungeon.are	standing	73	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1797563147	laid	-	0	0	-	1059	herb	41	a sprig of mistletoe	10163	glitter.are	scatter
 1797563148	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	compare	'keen ring'	A) a Keen ring -- Magic, item level 7 // B) Hollowcoil, a band -- Rare, item level 5 (worn) (+1 hidden) //                        A            B	-	+
+1797563150	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	compare	'fine sash'	A) a Fine sash -- Common, item level 7 // B) a Plain belt -- Common, item level 6 (worn) //                        A            B	-	+
+1797563151	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	compare	'fine leggings'	A) Fine leggings -- Common, item level 6 // B) greaves of the Bear -- Magic, item level 5 (worn) //                        A            B	-	+
+1797563153	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	compare	'sturdy pendant'	A) a Sturdy pendant -- Common, item level 6 // B) a Superior torc -- Magic, item level 5 (worn) //                        A            B	-	+
+1797563155	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	compare	'sturdy knife'	A) a Sturdy knife -- Common, item level 5 // B) a stiletto of Valhalla -- Magic, item level 6 (worn) //                        A            B	-	+
+1797563156	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797563156	item	DaBotTwo	7	39800	dungeon.are	39833	a Keen ring	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797563156	item	DaBotTwo	7	39800	dungeon.are	39831	a Fine sash	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797563156	item	DaBotTwo	7	39800	dungeon.are	39825	Fine leggings	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797563156	item	DaBotTwo	7	39800	dungeon.are	39834	a Sturdy pendant	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797563156	item	DaBotTwo	7	39800	dungeon.are	39820	a Sturdy knife	type=weapon level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797563156	coin	DaBotTwo	7	39800	dungeon.are	+3876	other	salvage	-	4257
+1797563156	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 5 pieces: 38s 76c.	-	-
+1797563157	coin	DaBotTwo	7	39800	dungeon.are	-1224	spent	combine	-	3033
+1797563157	item	DaBotTwo	7	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797563157	item	DaBotTwo	7	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797563157	item	DaBotTwo	7	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797563157	got	DaBotTwo	7	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	combine	-
+1797563157	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	combine	all emerald	You pay Mirabel 12s 24c, and she works down the tray: //   3 chipped emeralds into a flawed emerald	-	-
+1797563158	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	remove	'stiletto valhalla'	You stop using a stiletto of Valhalla.	-	-
+1797563158	item	DaBotTwo	7	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797563158	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	socket	'flawed emerald' 'stiletto valhalla'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // A stiletto of Valhalla has 1 socket: //   1) a flawed emerald	-	-
+1797563158	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	wear	'stiletto valhalla'	You wield a stiletto of Valhalla. // You are skilled with a stiletto of Valhalla.	-	-
+1797563160	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	remove	'greaves bear'	You stop using greaves of the Bear.	-	-
+1797563160	item	DaBotTwo	7	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797563160	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	socket	'flawed emerald' 'greaves bear'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // Greaves of the Bear has 1 socket: //   1) a flawed emerald	-	-
+1797563160	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	wear	'greaves bear'	You wear greaves of the Bear on your legs.	-	-
+1797563162	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	remove	'superior torc'	You stop using a Superior torc.	-	-
+1797563162	item	DaBotTwo	7	39800	dungeon.are	39930	a chipped topaz	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797563162	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	socket	'chipped topaz' 'superior torc'	Mirabel sets a chipped topaz with a few quick turns of her pliers. // A Superior torc has 1 socket: //   1) a chipped topaz	-	-
+1797563162	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	wear	'superior torc'	You wear a Superior torc around your neck.	-	-
+1797563164	state	DaBotTwo	7	39800	dungeon.are	lvl=7 hp=77/97 mana=213/257 mv=136/136 align=0 exp=17480 coin=3033 bank=0 qp=560 prac=14 train=2 stash=0/50 remorts=0
+1797563164	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	score		| Name:     DaBotTwo | Level:          7 | Class:      Thief | // | Played:    0 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797563164	cmd	DaBotTwo	7	39800	dungeon.are	standing	79	0	-	practice		dagger              81%  flail                5%  whip                20%   // backstab            75%  dodge                1%  hide                75%   // pick lock            1%  sneak               75%  search               1%  	-	+
