@@ -38808,3 +38808,11 @@
 1797557458	item	Trentlin	54	40049	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797557458	cmd	Trentlin	54	39800	dungeon.are	standing	35	7	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
 1797557459	cmd	Trentlin	54	39800	dungeon.are	standing	35	0	-	inventory		You are carrying: //      a flawless ruby //      a Warding band of the Fox	-	+
+1797557465	item	Trentlin	54	39800	dungeon.are	39833	a Warding band of the Fox	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797557465	coin	Trentlin	54	39800	dungeon.are	+29203416	other	salvage	-	24034519239
+1797557465	cmd	Trentlin	54	39800	dungeon.are	standing	35	0	-	salvage	band	Mirabel breaks a Warding band of the Fox down at her bench. // 1 piece: 29p 20g 34s 16c.	-	-
+1797557471	cmd	Trentlin	54	39800	dungeon.are	standing	35	0	-	inventory		You are carrying: //      a flawless ruby //      vambraces of Breas	-	+
+1797557477	item	Trentlin	54	39800	dungeon.are	39828	vambraces of Breas	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797557477	coin	Trentlin	54	39800	dungeon.are	+29203416	other	salvage	-	24063722655
+1797557477	cmd	Trentlin	54	39800	dungeon.are	standing	35	0	-	salvage	vamb	Mirabel breaks vambraces of Breas down at her bench. // 1 piece: 29p 20g 34s 16c.	-	-
+1797557481	cmd	Trentlin	54	39800	dungeon.are	standing	37	0	-	inventory		You are carrying: //      a flawless ruby //      a Stout bracer	-	+
