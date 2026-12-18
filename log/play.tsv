@@ -43266,3 +43266,6 @@
 1797573654	cmd	DaBotTwo	29	40162	dungeon.are	standing	37	0	-	sleep		You go to sleep.	-	-
 1797573660	item	DaBotTwo	29	40162	dungeon.are	3716	a war banner	type=light level=0 worn=1 nested=0 timer=0 cond=80 inside=0	char_update
 1797573660	laid	-	0	0	-	2368	component	65	a dragon's scale	5906	mid_ruin.are	scatter
+1797573776	cmd	DaBotTwo	29	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797573777	cmd	DaBotTwo	29	40164	dungeon.are	standing	100	0	-	north		A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797573778	cmd	DaBotTwo	29	40164	dungeon.are	standing	100	0	-	backstab	foe	Your backstab *** DEVASTATES *** The sailor! // Your backstab *** DEVASTATES *** The sailor! // Your backstab *** DEVASTATES *** The sailor!	-	-
