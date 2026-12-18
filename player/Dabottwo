@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797573835
+LogO 1797573841
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,15 +24,15 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 29
+Levl 30
 Tru  70
-Plyd 12214
+Plyd 12220
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 199 345 29
-MeleeRatio 1491 345
+SkillDamage 197 346 29
+MeleeRatio 1422 346
 Scro 22
 Room 39800
 Dungeon 120 1797574811 0 0 925
@@ -44,7 +44,7 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  475 602 830 830 267 268
+HMV  452 615 830 856 267 274
 NewGold 86
 NewPlat 29
 NewCopp 296
@@ -68,6 +68,7 @@ Achv level-10 1797564224
 Achv level-15 1797566104
 Achv level-20 1797567852
 Achv level-25 1797569693
+Achv level-30 1797573841
 Achv first-kill 1797562221
 Achv hundred-kills 1797564828
 Achv visit-mud-school 1797561644
@@ -110,7 +111,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797573835
+LastOut  1797573841
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -122,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4673
-Exp  68915
+Exp  69056
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -152,7 +153,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 95
+Prac 99
+Trai 1
 Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
@@ -169,7 +171,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 544 830 268
+HMVP 557 856 274
 Cond 0 44 44
 Alias / who~
 Sk 7 'axe'
