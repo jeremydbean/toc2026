@@ -48791,3 +48791,38 @@
 1797626693	coin	DaBotTwo	48	40053	dungeon.are	+1	loot	autoloot	corpse of a chimera	130950267
 1797626693	coin	DaBotTwo	48	40053	dungeon.are	+90	loot	(violence)	corpse of a chimera	130950357
 1797626693	cmd	DaBotTwo	48	40053	dungeon.are	standing	95	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 47 (19/21 cleared), 84 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797626694	cmd	DaBotTwo	48	40053	dungeon.are	standing	95	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A towering, black scaled demon! // Your backstab === OBLITERATES === A towering, black scaled demon! // Your backstab <<< ERADICATES >>> A towering, black scaled demon!	-	-
+1797626702	coin	DaBotTwo	48	40053	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	130950358
+1797626702	coin	DaBotTwo	48	40053	dungeon.are	+90	loot	(violence)	corpse of A towering, black scaled demon	130950448
+1797626702	cmd	DaBotTwo	48	40053	dungeon.are	standing	92	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 47 (20/21 cleared), 83 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797626703	cmd	DaBotTwo	48	40054	dungeon.are	standing	92	0	-	north		A corridor of loose flagstones //   Roots as thick as a man have split the floor stones apart.  Flowers the // size of shields open slowly, breathing out a heavy perfume.  Some of the	-	+
+1797626704	cmd	DaBotTwo	48	40054	dungeon.are	standing	92	0	-	unlock	north	*Click*	-	-
+1797626705	cmd	DaBotTwo	48	40054	dungeon.are	standing	92	0	-	open	north	Ok.	-	-
+1797626705	cmd	DaBotTwo	48	40055	dungeon.are	standing	92	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A sealed offering vault	-	+
+1797626706	cmd	DaBotTwo	48	40055	dungeon.are	standing	92	0	-	unlock	chest	*Click*	-	-
+1797626707	cmd	DaBotTwo	48	40055	dungeon.are	standing	92	0	-	open	chest	Ok.	-	-
+1797626707	got	DaBotTwo	48	40055	dungeon.are	39824	an Arcane coif of the Sage	armor	47	1438764	get	an iron-bound chest
+1797626707	coin	DaBotTwo	48	40055	dungeon.are	+2150000	loot	get	an iron-bound chest	133100448
+1797626707	cmd	DaBotTwo	48	40055	dungeon.are	standing	92	0	-	get	all chest	You get an Arcane coif of the Sage from an iron-bound chest. // Not an upgrade: -3% damage per round over a Grim hood of the Hawk. // You get 215 gold coins from an iron-bound chest.	-	-
+1797626708	cmd	DaBotTwo	48	40054	dungeon.are	standing	92	0	-	south		A corridor of loose flagstones //   Roots as thick as a man have split the floor stones apart.  Flowers the // size of shields open slowly, breathing out a heavy perfume.  Some of the	-	+
+1797626709	cmd	DaBotTwo	48	40053	dungeon.are	standing	92	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A courtyard swallowed by trees	-	+
+1797626711	cmd	DaBotTwo	48	40052	dungeon.are	standing	92	0	-	south		A root-split chamber //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797626712	cmd	DaBotTwo	48	40051	dungeon.are	standing	92	0	-	south		A priests' stair going down //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Roots as thick as a man have split the floor stones apart.  Steep, worn	-	+
+1797626713	cmd	DaBotTwo	48	40051	dungeon.are	standing	92	0	-	kill	foe	Fyrsta Watcher Below dodges your attack. // Your stab ^^^ DESTROYS ^^^ Fyrsta Watcher Below! // Fyrsta Watcher Below dodges your attack.	-	-
+1797626723	got	DaBotTwo	48	40051	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Fyrsta Watcher Below
+1797626723	got	DaBotTwo	48	40051	dungeon.are	39834	a torc of Valhalla	armor	48	1469376	autoloot	corpse of Fyrsta Watcher Below
+1797626723	coin	DaBotTwo	48	40051	dungeon.are	+2	loot	autoloot	corpse of Fyrsta Watcher Below	133100450
+1797626723	coin	DaBotTwo	48	40051	dungeon.are	+94	loot	(violence)	corpse of Fyrsta Watcher Below	133100544
+1797626723	cmd	DaBotTwo	48	40051	dungeon.are	standing	85	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 47 (21/21 cleared), 83 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // The stair down is right here: go DOWN.	-	+
+1797626724	cmd	DaBotTwo	48	40060	dungeon.are	standing	85	0	-	down		Found for you: Sound gloves. // Not an upgrade: -3% damage per round over Irongrip gloves. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797626725	cmd	DaBotTwo	48	40060	dungeon.are	standing	85	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797626727	cmd	DaBotTwo	48	40061	dungeon.are	standing	85	0	-	north		A narrow priests' stair //   Water drips everywhere and runs down the steps in little green streams. // Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797626729	cmd	DaBotTwo	48	40061	dungeon.are	standing	85	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a giant spider! // Your backstab <<< ERADICATES >>> a giant spider! // Your backstab <<< ERADICATES >>> a giant spider!	-	-
+1797626735	coin	DaBotTwo	48	40061	dungeon.are	+1	loot	autoloot	corpse of a giant spider	133100545
+1797626735	coin	DaBotTwo	48	40061	dungeon.are	+90	loot	(violence)	corpse of a giant spider	133100635
+1797626735	cmd	DaBotTwo	48	40061	dungeon.are	standing	85	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 48 (1/21 cleared), 83 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 5059 experience, 399 quest points.	-	+
+1797626736	cmd	DaBotTwo	48	40062	dungeon.are	standing	85	0	-	north		A collapsed step-court //   Old offering bowls are stacked by the wall, stained dark at the bottom. // The air is hot, wet and loud with the drone of insects.	-	+
+1797626738	cmd	DaBotTwo	48	40063	dungeon.are	standing	85	0	-	north		A Healing Room //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Light // falls in green shafts through holes in the broken roof.  This is a	-	+
+1797626739	cmd	DaBotTwo	48	40063	dungeon.are	standing	85	0	-	fill	skin spring	Your container is full.	-	-
+1797626740	cmd	DaBotTwo	48	40064	dungeon.are	standing	85	0	-	east		A corridor of loose flagstones //   The air is hot, wet and loud with the drone of insects.  Roots as thick // as a man have split the floor stones apart.  Some of the flagstones here	-	+
+1797626741	cmd	DaBotTwo	48	40064	dungeon.are	standing	85	0	-	backstab	foe	Your backstab misses the Treant.	-	-
