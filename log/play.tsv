@@ -38999,3 +38999,21 @@
 1797561944	census	-	0	0	-	herbs=5/150 components=5/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=10 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=0 secs=900
 1797561944	tutorial	-	0	0	-	shown move=1 sign=0 consider=1 item=0 wear=1 fight=0 kill=0 death=0 level=1 walkto=1 guild=1 guild-remind=1 guild-auto=0 pkill=0 door=0 hunger=0 stash=0 quest=1 help=1 oracle=1 diploma=1	next=0 on=0 off=0 completed=0 school=1
 1797561995	laid	-	0	0	-	868	herb	52	an asparagus shoot	29552	lud.are	scatter
+1797562049	cmd	DaBotTwo	5	2404	dresden_xmas.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797562049	cmd	DaBotTwo	5	2404	dresden_xmas.are	standing	100	0	-	spells		You know no spells.	-	-
+1797562049	state	DaBotTwo	5	2404	dresden_xmas.are	lvl=5 hp=71/71 mana=204/204 mv=124/124 align=0 exp=10750 coin=0 bank=0 qp=0 prac=19 train=5 stash=0/50 remorts=0
+1797562049	cmd	DaBotTwo	5	2404	dresden_xmas.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:          5 | Class:      Thief | // | Played:    0 hours | Sex:         Male | Guild:       None | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797562049	cmd	DaBotTwo	5	2404	dresden_xmas.are	standing	100	0	-	practice		dagger              80%  whip                20%  backstab             1%   // dodge                1%  hide                 1%  sneak                1%   // recall              50%  	-	+
+1797562050	cmd	DaBotTwo	5	2404	dresden_xmas.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hard mode opens to you after your first Normal clear. // Dungeon Marks: 0 (0 of the 300 a day allows earned today).  Bounties: 0 of 3 done today, 	-	+
+1797562051	cmd	DaBotTwo	5	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797562052	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797562053	area	DaBotTwo	5	39800	dungeon.are	dresden_xmas.are	dungeon.are	162	east
+1797562053	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797562055	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797562055	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797562055	laid	-	0	0	-	869	herb	39	a chervil leaf	2317	mahntor.are	scatter
+1797562056	area	DaBotTwo	5	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	west
+1797562056	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797562057	cmd	DaBotTwo	5	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797562058	cmd	DaBotTwo	5	2402	dresden_xmas.are	standing	100	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797562059	cmd	DaBotTwo	5	2415	dresden_xmas.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
