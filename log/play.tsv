@@ -41368,3 +41368,26 @@
 1797567661	laid	-	0	0	-	1771	herb	36	a belladonna plant	5730	mid_ruin.are	scatter
 1797567661	laid	-	0	0	-	1772	herb	36	a belladonna plant	5931	mid_ruin.are	scatter
 1797567663	cmd	DaBotTwo	19	40062	dungeon.are	standing	60	0	-	backstab	foe	Your backstab MUTILATES the troll! // Your backstab DISMEMBERS the troll! // Your backstab DISEMBOWELS the troll!	-	-
+1797567669	coin	DaBotTwo	19	40062	dungeon.are	+2	loot	autoloot	corpse of the troll	7615326
+1797567669	coin	DaBotTwo	19	40062	dungeon.are	+34	loot	(violence)	corpse of the troll	7615360
+1797567669	cmd	DaBotTwo	19	40062	dungeon.are	standing	57	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 19 (2/22 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3670 experience, 279 quest points.	-	+
+1797567670	cmd	DaBotTwo	19	40063	dungeon.are	standing	57	0	-	north		A narrow crawlway //   Pale fungus glows faintly in the seams of the rock.  The floor is slick // with mud and the droppings of bats.	-	+
+1797567672	cmd	DaBotTwo	19	40063	dungeon.are	standing	57	0	-	backstab	foe	Your backstab misses a swamp troll.	-	-
+1797567687	cmd	DaBotTwo	19	40063	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797567690	got	DaBotTwo	19	40063	dungeon.are	39825	Cracked legguards	armor	19	96976	autoloot	corpse of a swamp troll
+1797567690	coin	DaBotTwo	19	40063	dungeon.are	+2	loot	autoloot	corpse of a swamp troll	7615362
+1797567690	coin	DaBotTwo	19	40063	dungeon.are	+38	loot	(violence)	corpse of a swamp troll	7615400
+1797567690	cmd	DaBotTwo	19	40063	dungeon.are	standing	80	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 19 (3/22 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3811 experience, 279 quest points.	-	+
+1797567691	cmd	DaBotTwo	19	40064	dungeon.are	standing	80	0	-	north		A Healing Room //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.  This is a healing room.	-	+
+1797567693	cmd	DaBotTwo	19	40065	dungeon.are	standing	80	0	-	east		A cavern of broken columns //   Somewhere water runs, loud in the dark and never seen.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797567694	cmd	DaBotTwo	19	40065	dungeon.are	standing	80	0	-	backstab	foe	Your backstab misses the large female troll.	-	-
+1797567702	got	DaBotTwo	19	40065	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the large female troll
+1797567702	got	DaBotTwo	19	40065	dungeon.are	39837	a mana draught	potion	19	48488	autoloot	corpse of the large female troll
+1797567702	coin	DaBotTwo	19	40065	dungeon.are	+2	loot	autoloot	corpse of the large female troll	7615402
+1797567702	coin	DaBotTwo	19	40065	dungeon.are	+30	loot	(violence)	corpse of the large female troll	7615432
+1797567702	cmd	DaBotTwo	19	40065	dungeon.are	standing	78	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 19 (4/22 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3911 experience, 279 quest points.	-	+
+1797567703	item	DaBotTwo	19	40065	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797567703	cmd	DaBotTwo	19	40065	dungeon.are	standing	78	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 42 quest points!	-	-
+1797567704	cmd	DaBotTwo	19	40066	dungeon.are	standing	78	0	-	east		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797567706	cmd	DaBotTwo	19	40077	dungeon.are	standing	78	0	-	east		A wide grotto //   Veins of pale quartz catch what little light there is.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797567707	cmd	DaBotTwo	19	40077	dungeon.are	standing	78	0	-	backstab	foe	Your backstab misses the goblin.	-	-
