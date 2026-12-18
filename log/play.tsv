@@ -47751,3 +47751,12 @@
 1797619269	cmd	DaBotTwo	44	40065	dungeon.are	standing	17	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // You sure are BLEEDING!	-	+
 1797619270	cmd	DaBotTwo	44	40062	dungeon.are	standing	16	0	-	west		A Healing Room //   Faded paintings show priests feeding something in a pit.  Light falls in // green shafts through holes in the broken roof.  This is a healing room.	-	+
 1797619271	cmd	DaBotTwo	44	40062	dungeon.are	standing	16	0	-	sleep		You go to sleep.	-	-
+1797619526	cmd	DaBotTwo	44	40062	dungeon.are	resting	95	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1797619526	cmd	DaBotTwo	44	40062	dungeon.are	resting	95	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1797619526	cmd	DaBotTwo	44	40062	dungeon.are	resting	95	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1797619527	got	DaBotTwo	44	40062	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1797619527	cmd	DaBotTwo	44	40062	dungeon.are	resting	95	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1797619527	got	DaBotTwo	44	40062	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1797619527	cmd	DaBotTwo	44	40062	dungeon.are	resting	95	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1797619528	cmd	DaBotTwo	44	40062	dungeon.are	resting	95	0	-	sleep		You go to sleep.	-	-
+1797619530	cmd	DaBotTwo	44	40062	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
