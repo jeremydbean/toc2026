@@ -49511,3 +49511,9 @@
 1797629107	cmd	DaBotTwo	51	40211	dungeon.are	standing	65	0	-	north		A ruined forge //   The walls are streaked with soot in the shape of reaching hands.  The air // shimmers with heat, and every breath burns.	-	+
 1797629108	cmd	DaBotTwo	51	40212	dungeon.are	standing	65	0	-	west		A cooling lava tube //   The walls are streaked with soot in the shape of reaching hands.  Every // so often the floor trembles, and dust sifts down.	-	+
 1797629110	cmd	DaBotTwo	51	40212	dungeon.are	standing	66	0	-	kill	foe	Your stab DISEMBOWELS the hellhound! // The hellhound parries your attack. // The hellhound dodges your attack.	-	-
+1797629132	coin	DaBotTwo	51	40212	dungeon.are	+1	loot	autoloot	corpse of the hellhound	336107178
+1797629132	coin	DaBotTwo	51	40212	dungeon.are	+98	loot	(violence)	corpse of the hellhound	336107276
+1797629132	cmd	DaBotTwo	51	40212	dungeon.are	standing	62	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 51 (9/19 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3368 experience, 16 quest points.	-	+
+1797629133	cmd	DaBotTwo	51	40213	dungeon.are	standing	62	0	-	west		A hall of fused stone pillars //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797629134	cmd	DaBotTwo	51	40214	dungeon.are	standing	62	0	-	south		A stair going down //   A channel of molten rock glows sullen red along one wall.  Every so often // the floor trembles, and dust sifts down.  Steps of black glass lead down	-	+
+1797629136	cmd	DaBotTwo	51	40214	dungeon.are	standing	62	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Halvard Keeper of the Deep Stair! // Your backstab mauls Halvard Keeper of the Deep Stair. // Your backstab *** DEVASTATES *** Halvard Keeper of the Deep Stair!	-	-
