@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797567949
+LogO 1797568027
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 20
 Tru  70
-Plyd 6328
+Plyd 6406
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 154 199 20
-MeleeRatio 1169 199
+SkillDamage 222 202 20
+MeleeRatio 1141 202
 Scro 22
 Room 39800
 Dungeon 117 1797568345 0 0 925
-DRenown 177 177 0 20805 87 20805 3 0 0 20805 2972 7 1 5 5 4 1 1 3 4 4 1 15 8 -
+DRenown 181 181 0 20805 91 20805 3 0 0 20805 2972 7 1 5 5 4 1 1 3 4 4 1 15 9 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
-HMV  308 343 456 606 207 214
+HMV  247 343 458 606 214 214
 NewGold 61
 NewPlat 7
-NewCopp 1712
+NewCopp 1823
 NewSilv 43
 BankCP 0
 IntTime 1797561658
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 256
+AchKills 259
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -90,7 +90,7 @@ Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount dungeon-runs 4
-AchCount dungeon-floors 8
+AchCount dungeon-floors 9
 AchCount dungeon-bosses 4
 AchCount dungeon-epics 1
 AchCount gems-combined 2
@@ -99,7 +99,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797567949
+LastOut  1797568027
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -110,8 +110,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2781
-Exp  46684
+QuestPnts 2989
+Exp  47190
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -147,10 +147,10 @@ Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
 Save  -3
-Alig  -86
+Alig  -142
 Hit   4
 Dam   7
-ACs 60 60 60 60
+ACs 30 30 30 30
 Attr 20 13 12 18 19 8
 AMod 3 10 11 5 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -160,7 +160,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 302 593 214
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 7 'axe'
 Sk 91 'dagger'
@@ -170,7 +170,7 @@ Sk 3 'polearm'
 Sk 5 'spear'
 Sk 15 'sword'
 Sk 20 'whip'
-Sk 76 'backstab'
+Sk 77 'backstab'
 Sk 1 'bash'
 Sk 1 'dodge'
 Sk 75 'hide'
@@ -182,12 +182,13 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'bless'  18  22  -2  24          0          0
-AffD 'bless'  18  22   2  18          0          0
-AffD 'giant strength'  16   5   2  19          0          0
-AffD 'giant strength'  19   5   1   1          0          0
-AffD 'haste'   1  55   1   2    2097152          0
-AffD 'sanctuary'  11  55   0   0        128          0
+AffD 'stone skin'  20   9 -30  17          0          0
+AffD 'bless'  18  21  -2  24          0          0
+AffD 'bless'  18  21   2  18          0          0
+AffD 'giant strength'  16   4   2  19          0          0
+AffD 'giant strength'  19   4   1   1          0          0
+AffD 'haste'   1  59   1   2    2097152          0
+AffD 'sanctuary'  11  59   0   0        128          0
 End
 
 #O
@@ -195,9 +196,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 96
+Cond 95
 Repd 0
-Val  0 0 96 0 0
+Val  0 0 95 0 0
 End
 
 #O
@@ -1414,6 +1415,53 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy armguards common~
+ShD  Sturdy armguards~
+Desc Sturdy armguards lie here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy armguards common provenance~ Sturdy armguards, item level 20.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 3 of The Hollow Deeps (run 117), 2026-12-18; serial 1797568011000.
+~
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine sash common~
+ShD  a Fine sash~
+Desc A Fine sash lies here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe fine sash common provenance~ a Fine sash, item level 20.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 4 of The Hollow Deeps (run 117), 2026-12-18; serial 1797568023000.
+~
 End
 
 #END
