@@ -43700,3 +43700,10 @@
 1797576520	cmd	DaBotTwo	32	40235	dungeon.are	standing	87	0	-	north		A narrow smugglers' passage //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
 1797576522	cmd	DaBotTwo	32	40235	dungeon.are	standing	87	0	-	backstab	foe	Your backstab *** DEMOLISHES *** The midshipman! // Your backstab <<< ERADICATES >>> The midshipman! // Your backstab injures The midshipman.	-	-
 1797576532	skill	DaBotTwo	32	40235	dungeon.are	dagger	97	98	success	(violence)
+1797576550	coin	DaBotTwo	32	40235	dungeon.are	+2	loot	autoloot	corpse of The midshipman	29863580
+1797576550	coin	DaBotTwo	32	40235	dungeon.are	+62	loot	(violence)	corpse of The midshipman	29863642
+1797576550	cmd	DaBotTwo	32	40235	dungeon.are	standing	67	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 31 (8/20 cleared), 72 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797576551	got	DaBotTwo	32	40235	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797576551	cmd	DaBotTwo	32	40235	dungeon.are	standing	67	0	-	get	key	You get a tarnished vault key.	-	-
+1797576552	cmd	DaBotTwo	32	40236	dungeon.are	standing	67	0	-	north		A rough-cut stair landing //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797576554	cmd	DaBotTwo	32	40236	dungeon.are	standing	67	0	-	backstab	foe	Your backstab MUTILATES the thief! // Your backstab devastates the thief! // Your backstab *** DEVASTATES *** the thief!	-	-
