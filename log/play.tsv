@@ -44230,3 +44230,16 @@
 1797595447	cmd	Trentlin	3	4207	dresden_xmas.are	standing	100	0	-	legacy	choose 2 13	Keep Iron Skin from your monk life? CONFIRM (or YES) / CHANGE (or NO)	-	-
 1797595455	cmd	Trentlin	3	4207	dresden_xmas.are	standing	100	0	-	look		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
 1797595457	cmd	Trentlin	3	4207	dresden_xmas.are	standing	100	0	-	inventory		You are carrying: //      (Glowing) a small wrapped gift //      a pamphlet about the dungeons	-	+
+1797595464	cmd	Trentlin	3	4207	dresden_xmas.are	standing	100	0	-	wear	dip	You hold a mud school diploma in your hands.	-	-
+1797595470	area	Trentlin	3	3700	school.are	dresden_xmas.are	school.are	111	up
+1797595470	cmd	Trentlin	3	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797595471	cmd	Trentlin	3	3757	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1797595472	cmd	Trentlin	3	3701	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+
+1797595473	cmd	Trentlin	3	3702	school.are	standing	100	0	-	west		The Center Room //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+
+1797595473	laid	-	0	0	-	934	component	65	a dragon's scale	7775	ultima.are	scatter
+1797595474	cmd	Trentlin	3	3707	school.are	standing	100	0	-	down		A Room in Mud School //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+
+1797595475	cmd	Trentlin	3	3702	school.are	standing	100	0	-	up		The Center Room //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+
+1797595476	cmd	Trentlin	3	3703	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+
+1797595476	cmd	Trentlin	3	3703	school.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797595477	cmd	Trentlin	3	3709	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+
+1797595478	cmd	Trentlin	3	3710	school.are	standing	100	0	-	down		The Amorphous Shapes Cage //   You are in a smelly cage.  Strangely, the walls are still clean! // You see a sign here.  The only exit is up.	-	+
