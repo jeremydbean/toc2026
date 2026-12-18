@@ -41230,3 +41230,19 @@
 1797567301	cmd	DaBotTwo	18	40007	dungeon.are	standing	83	0	-	backstab	foe	Your backstab decimates the snake! // Your backstab MASSACRES the snake! // Your backstab DISMEMBERS the snake!	-	-
 1797567303	coin	DaBotTwo	18	40007	dungeon.are	+2	loot	autoloot	corpse of the snake	7614668
 1797567303	coin	DaBotTwo	18	40007	dungeon.are	+30	loot	(violence)	corpse of the snake	7614698
+1797567307	cmd	DaBotTwo	18	40007	dungeon.are	standing	83	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 17 (10/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1139 experience, 0 quest points.	-	+
+1797567307	cmd	DaBotTwo	18	40010	dungeon.are	standing	83	0	-	south		A wide grotto //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797567308	cmd	DaBotTwo	18	40010	dungeon.are	standing	83	0	-	south		Alas, you cannot go that way.	-	-
+1797567309	cmd	DaBotTwo	18	40010	dungeon.are	standing	83	0	-	kill	foe	Your stab hits the troll. // Your stab wounds the troll. // Your stab mauls the troll.	-	-
+1797567312	got	DaBotTwo	18	40010	dungeon.are	39837	a mana draught	potion	18	45936	autoloot	corpse of the troll
+1797567312	coin	DaBotTwo	18	40010	dungeon.are	+2	loot	autoloot	corpse of the troll	7614700
+1797567312	coin	DaBotTwo	18	40010	dungeon.are	+30	loot	(violence)	corpse of the troll	7614730
+1797567312	cmd	DaBotTwo	18	40010	dungeon.are	standing	81	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 17 (11/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1239 experience, 0 quest points.	-	+
+1797567313	cmd	DaBotTwo	18	40007	dungeon.are	standing	81	0	-	north		A bat-haunted gallery //   A crude fire pit holds ashes that are not quite cold.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797567314	laid	-	0	0	-	1701	herb	44	a sprig of aconite	4647	dresden_xmas.are	scatter
+1797567314	laid	-	0	0	-	1702	herb	40	a clove	4301	dresden_xmas.are	scatter
+1797567314	laid	-	0	0	-	1703	component	79	a glass container of cobwebs	11033	ancala.are	scatter
+1797567314	cmd	DaBotTwo	18	40003	dungeon.are	standing	83	0	-	north		A sloping shaft of loose scree //   Loose stones shift underfoot, and the sound echoes away.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1797567316	cmd	DaBotTwo	18	40000	dungeon.are	standing	83	0	-	north		The foot of the scree //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.  The way you came in is a slope of	-	+
+1797567317	cmd	DaBotTwo	18	40002	dungeon.are	standing	83	0	-	west		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  Stalactites hang // from the ceiling like teeth, dripping slowly.  The ledge here is undercut	-	+
+1797567318	cmd	DaBotTwo	18	40002	dungeon.are	standing	83	0	-	backstab	foe	Your backstab DISEMBOWELS the giant snake! // Your backstab mauls the giant snake. // Your backstab DISEMBOWELS the giant snake!	-	-
