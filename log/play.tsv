@@ -46895,3 +46895,17 @@
 1797612884	cmd	DaBotTwo	40	40062	dungeon.are	standing	66	0	-	north		A cave of dripping stone //   Loose stones shift underfoot, and the sound echoes away.  The floor is // slick with mud and the droppings of bats.	-	+
 1797612885	cmd	DaBotTwo	40	40062	dungeon.are	standing	66	0	-	backstab	foe	Your backstab MANGLES The giant rock snake! // Your backstab MANGLES The giant rock snake! // Your backstab === OBLITERATES === The giant rock snake!	-	-
 1797612888	laid	-	0	0	-	1461	component	81	a vial of squid ink	10280	tritia.are	scatter
+1797612905	skill	DaBotTwo	40	40062	dungeon.are	dodge	77	78	success	(violence)
+1797612923	coin	DaBotTwo	40	40062	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	70310248
+1797612923	coin	DaBotTwo	40	40062	dungeon.are	+72	loot	(violence)	corpse of The giant rock snake	70310320
+1797612923	cmd	DaBotTwo	40	40062	dungeon.are	standing	56	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 40 (12/21 cleared), 49 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.9 levels (cap 0), 6660 experience, 427 quest points.	-	+
+1797612924	cmd	DaBotTwo	40	40066	dungeon.are	standing	56	0	-	north		A low winding tunnel //   The rock sweats, and the air tastes of iron and earth.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797612925	cmd	DaBotTwo	40	40066	dungeon.are	standing	56	0	-	kill	foe	Your stab *** DEMOLISHES *** a goblin captain! // Your stab scratches a goblin captain. // A goblin captain dodges your attack.	-	-
+1797612944	got	DaBotTwo	40	40066	dungeon.are	39837	a strong mana draught	potion	40	306120	autoloot	corpse of a goblin captain
+1797612944	coin	DaBotTwo	40	40066	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	70310321
+1797612944	coin	DaBotTwo	40	40066	dungeon.are	+78	loot	(violence)	corpse of a goblin captain	70310399
+1797612944	cmd	DaBotTwo	40	40066	dungeon.are	standing	45	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 40 (13/21 cleared), 49 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.0 levels (cap 0), 6786 experience, 427 quest points.	-	+
+1797612945	cmd	DaBotTwo	40	40060	dungeon.are	standing	45	0	-	east		The foot of the scree //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.  The way you came in is a slope	-	+
+1797612947	cmd	DaBotTwo	40	40065	dungeon.are	standing	45	0	-	north		A Healing Room //   The walls are scored with claw marks, some of them fresh.  A crude fire // pit holds ashes that are not quite cold.  This is a healing room.  Nothing	-	+
+1797612948	cmd	DaBotTwo	40	40065	dungeon.are	standing	45	0	-	sleep		You go to sleep.	-	-
+1797612958	laid	-	0	0	-	1466	component	77	a vial of medusa eye fluid	9140	dylan.are	scatter
