@@ -46456,3 +46456,17 @@
 1797609421	cmd	DaBotTwo	38	40007	dungeon.are	standing	70	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 37 (13/19 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1514 experience, 0 quest points.	-	+
 1797609422	cmd	DaBotTwo	38	40006	dungeon.are	standing	70	0	-	east		A muddy stream bank //   Veins of pale quartz catch what little light there is.  A cold wind // breathes out of a crack too narrow to follow.	-	+
 1797609424	cmd	DaBotTwo	38	40009	dungeon.are	standing	70	0	-	east		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797609425	cmd	DaBotTwo	38	40001	dungeon.are	standing	70	0	-	south		A Healing Room //   A crude fire pit holds ashes that are not quite cold.  A cold wind // breathes out of a crack too narrow to follow.  This is a healing room.	-	+
+1797609427	cmd	DaBotTwo	38	40000	dungeon.are	standing	70	0	-	south		The foot of the scree //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.  The way you came in is a slope of	-	+
+1797609428	cmd	DaBotTwo	38	40000	dungeon.are	standing	70	0	-	unlock	south	*Click*	-	-
+1797609428	cmd	DaBotTwo	38	40000	dungeon.are	standing	70	0	-	open	south	Ok.	-	-
+1797609428	cmd	DaBotTwo	38	40016	dungeon.are	standing	70	0	-	south		A sealed hoard-hole //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.  A chest sits on a ledge,	-	+
+1797609429	laid	-	0	0	-	1282	component	77	a vial of medusa eye fluid	15106	campus.are	scatter
+1797609430	cmd	DaBotTwo	38	40016	dungeon.are	standing	71	0	-	unlock	chest	*Click*	-	-
+1797609430	cmd	DaBotTwo	38	40016	dungeon.are	standing	71	0	-	open	chest	Ok.	-	-
+1797609430	got	DaBotTwo	38	40016	dungeon.are	39827	Sturdy gauntlets	armor	37	566322	get	an iron-bound chest
+1797609430	coin	DaBotTwo	38	40016	dungeon.are	+1690000	loot	get	an iron-bound chest	68477108
+1797609430	cmd	DaBotTwo	38	40016	dungeon.are	standing	71	0	-	get	all chest	You get Sturdy gauntlets from an iron-bound chest. // Not an upgrade: -4% damage per round over Bonegrasp gauntlets. // You get 169 gold coins from an iron-bound chest.	-	-
+1797609431	cmd	DaBotTwo	38	40000	dungeon.are	standing	71	0	-	north		The foot of the scree //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.  The way you came in is a slope of	-	+
+1797609432	cmd	DaBotTwo	38	40002	dungeon.are	standing	71	0	-	west		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  A crude fire // pit holds ashes that are not quite cold.  The ledge here is undercut and	-	+
+1797609434	cmd	DaBotTwo	38	40002	dungeon.are	standing	71	0	-	kill	foe	Your stab grazes the giant. // The giant parries your attack. // Your stab maims the giant!	-	-
