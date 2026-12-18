@@ -38101,3 +38101,20 @@
 1797549526	sightings	DaBot	55	40005	dungeon.are	item	39800:12/12 17:6/0 13:8/0 16:5/0 12:11/0 15:7/0 14:4/0
 1797549526	session	DaBot	55	40005	dungeon.are	linkdead	11578s	+0 levels	+0 exp	+4066758722 copper	360 kills	0 deaths	0 quests	1803 commands	2 refused	coin: loot 1814p 17g 90s 52c, other 2347p 63g 1s 64c, spent 95p 6g 89s 94c	spent on: buy 1g 87s 34c, combine 95p 5g 2s 60c	exp: none
 1797552600	session	DaBot	55	40005	dungeon.are	quit	14652s	+0 levels	+0 exp	+4066758722 copper	360 kills	0 deaths	0 quests	1803 commands	2 refused	coin: loot 1814p 17g 90s 52c, other 2347p 63g 1s 64c, spent 95p 6g 89s 94c	spent on: buy 1g 87s 34c, combine 95p 5g 2s 60c	exp: none
+1797553267	area	DaBot	55	39800	dungeon.are	-	dungeon.are	-1	login
+1797553268	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	who		[55 Dwarf   Mastr ] DaBot is da' dungeon test bot. [*AFK*] // Players found: 1	-	-
+1797553268	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'cracked breastplate'	A) a Cracked breastplate -- Junk, item level 55 // B) the Deepdelver's harness -- Epic, item level 55 (worn) //                        A            B	-	+
+1797553270	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'superior belt valhalla'	A) a Superior belt of Valhalla -- Magic, item level 55 // B) The Belt of Seven Knots -- Legendary, item level 55 (worn) //                        A            B	-	+
+1797553271	cmd	DaBot	55	39800	dungeon.are	standing	100	44	-	wear	upgrade	You stop using Emberband, an armband. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797553272	item	DaBot	55	39800	dungeon.are	39823	a Cracked breastplate	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797553272	item	DaBot	55	39800	dungeon.are	39831	a Superior belt of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797553272	item	DaBot	55	39800	dungeon.are	39830	a Plain mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797553272	coin	DaBot	55	39800	dungeon.are	+59488440	other	salvage	-	25654191686
+1797553272	cmd	DaBot	55	39800	dungeon.are	standing	100	4	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 3 pieces: 59p 48g 84s 40c.	-	-
+1797553272	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (0 of the 300 a day allows earned today).  Bount	-	+
+1797553273	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	dungeon	start	The dungeons close briefly for an update -- try again in a few minutes.	-	-
+1797553276	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (0 of the 300 a day allows earned today).  Bount	-	+
+1797553281	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	dungeon	start	The dungeons close briefly for an update -- try again in a few minutes.	-	-
+1797553284	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (0 of the 300 a day allows earned today).  Bount	-	+
+1797553289	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	dungeon	start	The dungeons close briefly for an update -- try again in a few minutes.	-	-
+1797553292	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (0 of the 300 a day allows earned today).  Bount	-	+
