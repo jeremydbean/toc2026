@@ -45192,3 +45192,10 @@
 1797600450	laid	-	0	0	-	854	herb	46	a juniper berry	2105	hood.are	scatter
 1797600450	laid	-	0	0	-	855	herb	53	a huckleberry	2133	hood.are	scatter
 1797600450	laid	-	0	0	-	856	component	76	a vial of dragons blood	2409	dresden_xmas.are	scatter
+1797600524	cmd	DaBotTwo	34	39800	dungeon.are	sleeping	63	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797600524	cmd	DaBotTwo	34	39800	dungeon.are	sleeping	63	0	-	spells		You know no spells.	-	-
+1797600525	state	DaBotTwo	34	39800	dungeon.are	lvl=34 hp=450/708 mana=946/946 mv=298/298 align=-796 exp=79758 coin=44245052 bank=0 qp=5506 prac=15 train=1 stash=0/50 remorts=0
+1797600525	cmd	DaBotTwo	34	39800	dungeon.are	sleeping	63	0	-	score		| Name:     DaBotTwo | Level:         34 | Class:      Thief | // | Played:    6 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797600525	cmd	DaBotTwo	34	39800	dungeon.are	sleeping	63	0	-	practice		axe                 75%  dagger             100%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               75%  whip                75%  backstab            83%  	-	+
+1797600525	refused	DaBotTwo	34	39800	dungeon.are	sleeping	63	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797600527	laid	-	0	0	-	857	component	66	a strand of hair	25045	mountain.are	scatter
