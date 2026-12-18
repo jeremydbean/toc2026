@@ -48480,3 +48480,9 @@
 1797624920	cmd	DaBotTwo	46	40007	dungeon.are	standing	84	0	-	south		A moss-slick tunnel //   The air is hot, wet and loud with the drone of insects.  Roots as thick // as a man have split the floor stones apart.  A faint draught stirs along	-	+
 1797624921	cmd	DaBotTwo	46	40008	dungeon.are	standing	84	0	-	west		A narrow priests' stair //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Water drips everywhere and runs down the steps in little green	-	+
 1797624922	cmd	DaBotTwo	46	40008	dungeon.are	standing	84	0	-	kill	foe	Your stab DISMEMBERS the Treant! // Your stab maims the Treant! // The Treant parries your attack.	-	-
+1797624948	got	DaBotTwo	46	40008	dungeon.are	39837	a draught of deep mana	potion	46	352038	autoloot	corpse of the Treant
+1797624948	coin	DaBotTwo	46	40008	dungeon.are	+1	loot	autoloot	corpse of the Treant	126687653
+1797624948	coin	DaBotTwo	46	40008	dungeon.are	+90	loot	(violence)	corpse of the Treant	126687743
+1797624948	cmd	DaBotTwo	46	40008	dungeon.are	standing	77	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (9/19 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1073 experience, 0 quest points.	-	+
+1797624950	cmd	DaBotTwo	46	40009	dungeon.are	standing	77	0	-	west		A sunken offering pool //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797624951	cmd	DaBotTwo	46	40009	dungeon.are	standing	77	0	-	kill	foe	Your stab MUTILATES the guardian demon! // Your stab DISMEMBERS the guardian demon! // The guardian demon parries your attack.	-	-
