@@ -39659,3 +39659,39 @@
 1797563823	item	DaBotTwo	8	40233	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
 1797563823	got	DaBotTwo	8	40233	dungeon.are	39900	a chipped ruby	treasure	1	1	open	-
 1797563823	cmd	DaBotTwo	8	40233	dungeon.are	standing	84	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a chipped ruby!	-	-
+1797563824	cmd	DaBotTwo	8	40234	dungeon.are	standing	84	0	-	east		A watch post //   Bedrolls and dirty blankets lie in heaps along the walls.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1797563825	cmd	DaBotTwo	8	40235	dungeon.are	standing	84	0	-	north		A guardroom //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797563827	cmd	DaBotTwo	8	40235	dungeon.are	standing	84	0	-	kill	foe	Your stab scratches the warrior. // Your stab grazes the warrior. // The warrior dodges your attack.	-	-
+1797563840	got	DaBotTwo	8	40235	dungeon.are	39837	a pale mana draught	potion	8	408	autoloot	corpse of the warrior
+1797563840	coin	DaBotTwo	8	40235	dungeon.are	+2	loot	autoloot	corpse of the warrior	4683
+1797563840	coin	DaBotTwo	8	40235	dungeon.are	+16	loot	(violence)	corpse of the warrior	4699
+1797563840	cmd	DaBotTwo	8	40235	dungeon.are	standing	84	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 8 (4/19 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2828 experience, 180 quest points.	-	+
+1797563841	cmd	DaBotTwo	8	40234	dungeon.are	standing	84	0	-	south		A watch post //   Bedrolls and dirty blankets lie in heaps along the walls.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1797563842	cmd	DaBotTwo	8	40233	dungeon.are	standing	84	0	-	west		A cramped holding cell //   Somewhere a dog barks, and somebody curses it into silence.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1797563844	cmd	DaBotTwo	8	40233	dungeon.are	standing	84	0	-	backstab	foe	Your backstab hits a bruiser. // Your backstab scratches a bruiser. // Your backstab hits a bruiser.	-	-
+1797563852	got	DaBotTwo	8	40233	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a bruiser
+1797563852	got	DaBotTwo	8	40233	dungeon.are	39834	Runecharm, a torc	armor	8	3264	autoloot	corpse of a bruiser
+1797563852	coin	DaBotTwo	8	40233	dungeon.are	+2	loot	autoloot	corpse of a bruiser	4701
+1797563852	coin	DaBotTwo	8	40233	dungeon.are	+14	loot	(violence)	corpse of a bruiser	4715
+1797563852	cmd	DaBotTwo	8	40233	dungeon.are	standing	82	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 8 (5/19 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2969 experience, 180 quest points.	-	+
+1797563852	cmd	DaBotTwo	8	40233	dungeon.are	standing	82	0	-	wear	'runecharm torc'	You wear Runecharm, a torc around your neck.	-	-
+1797563853	item	DaBotTwo	8	40233	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797563853	cmd	DaBotTwo	8	40233	dungeon.are	standing	82	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 40 quest points!	-	-
+1797563854	cmd	DaBotTwo	8	40232	dungeon.are	standing	82	0	-	west		A hall of dice tables //   A crude map of the trade roads is pinned up, the ambush spots circled. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797563856	cmd	DaBotTwo	8	40232	dungeon.are	standing	82	0	-	backstab	foe	Your backstab grazes the goblin lieutenant. // Your backstab hits the goblin lieutenant. // Your backstab scratches the goblin lieutenant.	-	-
+1797563870	got	DaBotTwo	8	40232	dungeon.are	39837	a pale healing draught	potion	8	408	autoloot	corpse of the goblin lieutenant
+1797563870	coin	DaBotTwo	8	40232	dungeon.are	+2	loot	autoloot	corpse of the goblin lieutenant	4717
+1797563870	coin	DaBotTwo	8	40232	dungeon.are	+16	loot	(violence)	corpse of the goblin lieutenant	4733
+1797563870	cmd	DaBotTwo	8	40232	dungeon.are	standing	80	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 8 (6/19 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3133 experience, 180 quest points.	-	+
+1797563871	cmd	DaBotTwo	8	40231	dungeon.are	standing	80	0	-	north		A torchlit tunnel //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797563872	cmd	DaBotTwo	8	40231	dungeon.are	standing	80	0	-	kill	foe	Your stab scratches the warrior. // Your stab grazes the warrior. // Your stab scratches the warrior.	-	-
+1797563879	level	DaBotTwo	9	40231	dungeon.are	8	9	T	0	20721	307	(violence)
+1797563879	got	DaBotTwo	9	40231	dungeon.are	39834	a Battleworn pendant	armor	9	918	autoloot	corpse of the warrior
+1797563879	got	DaBotTwo	9	40231	dungeon.are	39837	a pale healing draught	potion	9	459	autoloot	corpse of the warrior
+1797563879	coin	DaBotTwo	9	40231	dungeon.are	+2	loot	autoloot	corpse of the warrior	4735
+1797563879	coin	DaBotTwo	9	40231	dungeon.are	+10	loot	(violence)	corpse of the warrior	4745
+1797563879	cmd	DaBotTwo	9	40231	dungeon.are	standing	72	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 8 (7/19 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3233 experience, 180 quest points.	-	+
+1797563879	cmd	DaBotTwo	9	40231	dungeon.are	standing	72	0	-	spells		You know no spells.	-	-
+1797563880	laid	-	0	0	-	1161	herb	36	a belladonna plant	20591	emerald.are	scatter
+1797563880	cmd	DaBotTwo	9	40230	dungeon.are	standing	77	0	-	west		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Dice, bones and empty bottles litter a table scarred with knife	-	+
+1797563882	cmd	DaBotTwo	9	40230	dungeon.are	standing	77	0	-	kill	foe	Your stab misses the ferocious warg. // Your stab scratches the ferocious warg. // Your stab grazes the ferocious warg.	-	-
