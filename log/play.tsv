@@ -42492,3 +42492,33 @@
 1797570760	cmd	DaBotTwo	26	40036	dungeon.are	standing	92	0	-	dungeon		The Molten Holds, floor 2 of 4 at level 26 (3/19 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2977 experience, 211 quest points.	-	+
 1797570761	cmd	DaBotTwo	26	40037	dungeon.are	standing	92	0	-	east		A soot-blackened gallery //   The air is hot and dry and tastes of iron and old coal smoke.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
 1797570762	cmd	DaBotTwo	26	40037	dungeon.are	standing	92	0	-	kill	foe	Your stab DISEMBOWELS The dark dwarf! // Your stab grazes The dark dwarf. // The dark dwarf dodges your attack.	-	-
+1797570780	coin	DaBotTwo	26	40037	dungeon.are	+2	loot	autoloot	corpse of The dark dwarf	16709416
+1797570780	coin	DaBotTwo	26	40037	dungeon.are	+46	loot	(violence)	corpse of The dark dwarf	16709462
+1797570781	cmd	DaBotTwo	26	40037	dungeon.are	standing	81	0	-	dungeon		The Molten Holds, floor 2 of 4 at level 26 (4/19 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 3077 experience, 211 quest points.	-	+
+1797570782	cmd	DaBotTwo	26	40036	dungeon.are	standing	81	0	-	west		A quenching hall //   Rails for ore carts run along the floor and vanish into the dark.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797570783	cmd	DaBotTwo	26	40035	dungeon.are	standing	81	0	-	west		A hall of cold anvils //   The air is hot and dry and tastes of iron and old coal smoke.  Runes of // oath and warning are cut deep into the stone above the doors.	-	+
+1797570785	cmd	DaBotTwo	26	40034	dungeon.are	standing	81	0	-	west		A Healing Room //   Coal dust lies thick on every ledge, printed with heavy boots.  Runes of // oath and warning are cut deep into the stone above the doors.  This is a	-	+
+1797570786	cmd	DaBotTwo	26	40034	dungeon.are	standing	81	0	-	drink	spring	You drink your fill from a clear spring.  You are no longer thirsty.	-	-
+1797570786	cmd	DaBotTwo	26	40034	dungeon.are	standing	81	0	-	drink	spring	You take a sip from a clear spring, but your thirst is already quenched.	-	-
+1797570786	got	DaBotTwo	26	40034	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1797570786	cmd	DaBotTwo	26	40034	dungeon.are	standing	81	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1797570787	cmd	DaBotTwo	26	40034	dungeon.are	standing	81	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1797570788	cmd	DaBotTwo	26	40033	dungeon.are	standing	81	0	-	west		A soot-blackened gallery //   The air is hot and dry and tastes of iron and old coal smoke.  Rows of // anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797570790	cmd	DaBotTwo	26	40033	dungeon.are	standing	81	0	-	backstab	foe	Your backstab misses the gnome guard.	-	-
+1797570804	coin	DaBotTwo	26	40033	dungeon.are	+2	loot	autoloot	corpse of the gnome guard	16709464
+1797570804	coin	DaBotTwo	26	40033	dungeon.are	+48	loot	(violence)	corpse of the gnome guard	16709512
+1797570805	cmd	DaBotTwo	26	40033	dungeon.are	standing	75	0	-	dungeon		The Molten Holds, floor 2 of 4 at level 26 (5/19 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3194 experience, 211 quest points.	-	+
+1797570806	cmd	DaBotTwo	26	40032	dungeon.are	standing	75	0	-	south		A narrow ore chute //   Heat breathes up through grates in the floor from fires far below. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797570807	skill	DaBotTwo	26	40032	dungeon.are	dagger	94	95	success	kill
+1797570807	cmd	DaBotTwo	26	40032	dungeon.are	standing	75	0	-	kill	foe	The gnome guard parries your attack. // Your stab scratches the gnome guard. // You have become better at dagger!	-	+
+1797570822	got	DaBotTwo	26	40032	dungeon.are	39832	a Moth-eaten armband	armor	26	265408	autoloot	corpse of the gnome guard
+1797570822	coin	DaBotTwo	26	40032	dungeon.are	+2	loot	autoloot	corpse of the gnome guard	16709514
+1797570822	coin	DaBotTwo	26	40032	dungeon.are	+48	loot	(violence)	corpse of the gnome guard	16709562
+1797570823	cmd	DaBotTwo	26	40032	dungeon.are	standing	69	0	-	dungeon		The Molten Holds, floor 2 of 4 at level 26 (6/19 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3311 experience, 211 quest points.	-	+
+1797570824	cmd	DaBotTwo	26	40031	dungeon.are	standing	69	0	-	east		A quenching hall //   Runes of oath and warning are cut deep into the stone above the doors. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797570825	cmd	DaBotTwo	26	40034	dungeon.are	standing	69	0	-	north		A Healing Room //   Coal dust lies thick on every ledge, printed with heavy boots.  Runes of // oath and warning are cut deep into the stone above the doors.  This is a	-	+
+1797570826	cmd	DaBotTwo	26	40035	dungeon.are	standing	69	0	-	east		A hall of cold anvils //   The air is hot and dry and tastes of iron and old coal smoke.  Runes of // oath and warning are cut deep into the stone above the doors.	-	+
+1797570828	cmd	DaBotTwo	26	40036	dungeon.are	standing	69	0	-	east		A quenching hall //   Rails for ore carts run along the floor and vanish into the dark.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797570829	cmd	DaBotTwo	26	40037	dungeon.are	standing	69	0	-	east		A soot-blackened gallery //   The air is hot and dry and tastes of iron and old coal smoke.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797570830	cmd	DaBotTwo	26	40038	dungeon.are	standing	69	0	-	east		A narrow ore chute //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Heat breathes up through grates in the floor from fires far below.	-	+
+1797570832	cmd	DaBotTwo	26	40038	dungeon.are	standing	69	0	-	backstab	foe	Your backstab misses the stone golem. // Your backstab decimates the stone golem! // Your backstab misses the stone golem.	-	-
