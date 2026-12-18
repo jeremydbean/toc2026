@@ -38191,3 +38191,20 @@
 1797555934	cmd	Trentlin	54	1100	shire.are	standing	80	0	-	south		A well kept path //   You travel up a neat well kept path.  Up ahead you can hear the faint  // sounds of a village and the noise from the well travelled Eastern Road to 	-	+
 1797555935	area	Trentlin	54	38	connect.are	shire.are	connect.are	39	south
 1797555935	cmd	Trentlin	54	38	connect.are	standing	80	0	-	south		Well Kept Path //   You leave the busy Eastern Road and find yourself on a quiet but well // kept path. You can hear occasional faint sounds of a village to the north.	-	+
+1797555936	area	Trentlin	54	3526	midennir_xmas.are	connect.are	midennir_xmas.are	1	south
+1797555936	cmd	Trentlin	54	3526	midennir_xmas.are	standing	80	0	-	south		Along the Eastern Road //   You are travelling down the road toward the east. The road to Dresden // is west of you, and a heavily guarded checkpoint is east.  A very dim path	-	+
+1797555936	cmd	Trentlin	54	3525	midennir_xmas.are	standing	80	0	-	west		Along the Eastern Road //   You are walking along a snow-dusted road between Dresden and the eastern // lands. A northern road crosses to the west, towards Dresden.  	-	+
+1797555937	cmd	Trentlin	54	3502	midennir_xmas.are	standing	80	0	-	west		The Cross Roads //   Here, the great eastern road intersects with an older road. A light snowfall // has blanketed the intersection; you can still make out the wheel ruts of	-	+
+1797555939	picked	Trentlin	54	3502	midennir_xmas.are	1577	herb	40	a clove	72924	46	1	scatter	get
+1797555939	got	Trentlin	54	3502	midennir_xmas.are	40	a clove	herb	0	0	get	the floor
+1797555939	cmd	Trentlin	54	3502	midennir_xmas.are	standing	80	0	-	get	all	You get a clove.	-	-
+1797555942	got	Trentlin	54	3502	midennir_xmas.are	74	an off-white container of tea	potion	54	1080	brew	-
+1797555942	craft	Trentlin	54	3502	midennir_xmas.are	1797555942-2	brew	detect invis	off-white	40	74	cure light,detect invis	54	75	75	made	0	saved
+1797555942	cmd	Trentlin	54	3502	midennir_xmas.are	standing	80	10	-	brew	clo	You set about making your herbal brew. // The herbs have brewed, and you pour the liquid into a container.	success:made	-
+1797555946	cmd	Trentlin	54	3503	midennir_xmas.are	standing	80	0	-	west		City Entrance //   You stand on the outskirts of Dresden, the capital. The road leads east // into the frosted forest, and to the west it becomes the main street of the	-	+
+1797555947	area	Trentlin	54	2440	dresden_xmas.are	midennir_xmas.are	dresden_xmas.are	11	west
+1797555947	cmd	Trentlin	54	2440	dresden_xmas.are	standing	80	0	-	west		Outside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1797555947	cmd	Trentlin	54	2426	dresden_xmas.are	standing	80	0	-	west		Inside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1797555947	cmd	Trentlin	54	2425	dresden_xmas.are	standing	80	0	-	west		Gate to Citadel of War on Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north is the Citadel of War.	-	+
+1797555948	cmd	Trentlin	54	2424	dresden_xmas.are	standing	80	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north you see the wall of a large citadel.	-	+
+1797555948	cmd	Trentlin	54	2423	dresden_xmas.are	standing	80	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north is a door with a sign hanging over	-	+
