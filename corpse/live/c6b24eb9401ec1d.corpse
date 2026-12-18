@@ -5,9 +5,9 @@ Uid P6b249d2c030bb547
 Owned 1
 Room 39800
 Level 33
-Timer 10059
+Timer 10049
 Died 1797581716
-Saved 1797582971
+Saved 1797583571
 Snapshot -
 State live
 Why -
@@ -56,11 +56,11 @@ Lev  32
 Cost 1959168
 Cond 100
 Repd 0
-AffD 'socket' 319 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 32 -1 3 18 0 0
-Affect -1 32 -1 -7 17 0 0
 Affect -1 32 -1 21 13 0 0
+Affect -1 32 -1 -7 17 0 0
+Affect -1 32 -1 3 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 319 -1 2 0 0 0
 ExDe rimestride sandals rare provenance~ Rimestride sandals, item level 32.
 Quality: rare; made for a warrior.
 Found by DaBotTwo on floor 3 of Blackrook Hold (run 120), 2026-12-18; serial 1797577766000.
@@ -113,8 +113,8 @@ Cost 948972
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 31 -1 2 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe amulet valhalla magic provenance~ an amulet of Valhalla, item level 31.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 3 of Blackrook Hold (run 120), 2026-12-18; serial 1797576149000.
@@ -227,8 +227,8 @@ Cost 948972
 Cond 100
 Repd 0
 Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 31 -1 2 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe sabatons draga magic provenance~ sabatons of Draga, item level 31.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 2 of Blackrook Hold (run 120), 2026-12-18; serial 1797576147000.
@@ -569,10 +569,10 @@ Cost 1143296
 Cond 100
 Repd 0
 Val  2 3 10 2 0
-AffD 'socket' 302 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 28 -1 2 2 0 0
 Affect -1 28 -1 3 18 0 0
+Affect -1 28 -1 2 2 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 302 -1 1 0 0 0
 ExDe bloodbite dagger rare provenance~ Bloodbite, a dagger, item level 28.
 Quality: rare; made for a thief.
 Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572576000.
@@ -672,9 +672,9 @@ Cost 551232
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 23 -1 1 2 0 0
-Affect -1 27 -1 1 2 0 0
 Affect -1 27 -1 2 19 0 0
+Affect -1 27 -1 1 2 0 0
+AffD 'socket' 23 -1 1 2 0 0
 ExDe grim legguards fox magic provenance~ Grim legguards of the Fox, item level 27.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 2 of The Molten Holds (run 119), 2026-12-18; serial 1797571141000.
@@ -724,8 +724,8 @@ Cost 530816
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-Affect -1 26 -1 2 19 0 0
 Affect -1 26 -1 -2 24 0 0
+Affect -1 26 -1 2 19 0 0
 ExDe grim sandals branani magic provenance~ Grim sandals of Branani, item level 26.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 1 of The Molten Holds (run 119), 2026-12-18; serial 1797570609000.
@@ -805,8 +805,8 @@ Cost 489984
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 24 -1 2 18 0 0
 Affect -1 24 -1 1 1 0 0
+Affect -1 24 -1 2 18 0 0
 ExDe keen pendant bear magic provenance~ a Keen pendant of the Bear, item level 24.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 4 of The Burning Below (run 118), 2026-12-18; serial 1797569624000.
@@ -1024,10 +1024,10 @@ Cost 857472
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 22 -1 1 2 0 0
-Affect -1 21 -1 -4 17 0 0
-Affect -1 21 -1 2 18 0 0
 Affect -1 21 -1 2 19 0 0
+Affect -1 21 -1 2 18 0 0
+Affect -1 21 -1 -4 17 0 0
+AffD 'socket' 22 -1 1 2 0 0
 ExDe bonegrasp gauntlets rare provenance~ Bonegrasp gauntlets, item level 21.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-18; serial 1797568396000.
@@ -1062,8 +1062,8 @@ Cost 1286208
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 23 -1 1 2 0 0
 Affect -1 21 -1 1 2 0 0
+AffD 'socket' 23 -1 1 2 0 0
 ExDe ironbinding draga sash epic provenance~ Ironbinding of Draga, item level 21.
 Quality: epic; made for a thief.
 Found by DaBotTwo on floor 4 of The Hollow Deeps (run 117), 2026-12-18; serial 1797568234000.
@@ -1098,8 +1098,8 @@ Cost 408320
 Cond 100
 Repd 0
 Val  5 5 5 5 0
-Affect -1 20 -1 2 19 0 0
 Affect -1 20 -1 1 3 0 0
+Affect -1 20 -1 2 19 0 0
 ExDe grim cape sage magic provenance~ a Grim cape of the Sage, item level 20.
 Quality: magic; made for a mage.
 Found by DaBotTwo on floor 4 of The Hollow Deeps (run 117), 2026-12-18; serial 1797568152000.
@@ -1134,9 +1134,9 @@ Cost 408320
 Cond 100
 Repd 0
 Val  7 7 7 7 0
+Affect -1 20 -1 14 13 0 0
+Affect -1 20 -1 14 13 0 0
 AffD 'socket' 11 -1 1 1 0 0
-Affect -1 20 -1 14 13 0 0
-Affect -1 20 -1 14 13 0 0
 ExDe stout robe oak magic provenance~ a Stout robe of the Oak, item level 20.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 4 of The Hollow Deeps (run 117), 2026-12-18; serial 1797568097000.
@@ -1623,11 +1623,11 @@ Lev  10
 Cost 204160
 Cond 100
 Repd 0
-AffD 'socket' 21 -1 1 2 0 0
-AffD 'socket' 318 -1 1 0 0 0
-Affect -1 10 -1 11 12 0 0
-Affect -1 10 -1 11 13 0 0
 Affect -1 10 -1 1 19 0 0
+Affect -1 10 -1 11 13 0 0
+Affect -1 10 -1 11 12 0 0
+AffD 'socket' 318 -1 1 0 0 0
+AffD 'socket' 21 -1 1 2 0 0
 ExDe rimemail jerkin rare provenance~ Rimemail, a jerkin, item level 10.
 Quality: rare; made for a monk.
 Found by DaBotTwo on floor 1 of The Frozen Deep (run 115), 2026-12-18; serial 1797564702000.
@@ -1709,9 +1709,9 @@ Lev  8
 Cost 3264
 Cond 98
 Repd 0
-AffD 'socket' 10 -1 1 1 0 0
-Affect -1 8 -1 1 19 0 0
 Affect -1 8 -1 1 18 0 0
+Affect -1 8 -1 1 19 0 0
+AffD 'socket' 10 -1 1 1 0 0
 ExDe runecharm torc rare provenance~ Runecharm, a torc, item level 8.
 Quality: rare; made for a thief.
 Found by DaBotTwo on floor 3 of Fort Ransom (run 114), 2026-12-18; serial 1797563852000.
@@ -1761,8 +1761,8 @@ Cost 4896
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'set bonus' 17 -1 0 0 0 0
 Affect -1 8 -1 1 18 0 0
+AffD 'set bonus' 17 -1 0 0 0 0
 ExDe blackrook cloak set epic provenance~ the Blackrook cloak, item level 8.
 Quality: epic; made for a thief.
 Found by DaBotTwo on floor 1 of Fort Ransom (run 114), 2026-12-18; serial 1797563629000.
@@ -1783,9 +1783,9 @@ Cost 2856
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 302 -1 1 0 0 0
-Affect -1 7 -1 1 2 0 0
 Affect -1 7 -1 1 19 0 0
+Affect -1 7 -1 1 2 0 0
+AffD 'socket' 302 -1 1 0 0 0
 ExDe wrathmail robe rare provenance~ Wrathmail, a robe, item level 7.
 Quality: rare; made for a thief.
 Found by DaBotTwo on floor 1 of Fort Ransom (run 114), 2026-12-18; serial 1797563542000.
@@ -1849,9 +1849,9 @@ Lev  5
 Cost 2040
 Cond 91
 Repd 0
-Affect -1 5 -1 -1 17 0 0
-Affect -1 5 -1 -2 17 0 0
 Affect -1 5 -1 1 19 0 0
+Affect -1 5 -1 -2 17 0 0
+Affect -1 5 -1 -1 17 0 0
 ExDe hollowcoil band rare provenance~ Hollowcoil, a band, item level 5.
 Quality: rare; made for a thief.
 Found by DaBotTwo on floor 2 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562602000.
