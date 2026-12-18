@@ -50204,3 +50204,43 @@
 1797636176	cmd	DaBotTwo	52	40033	dungeon.are	standing	18	0	-	north		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
 1797636177	cmd	DaBotTwo	52	40033	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1797636498	cmd	DaBotTwo	52	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797636500	cmd	DaBotTwo	52	40034	dungeon.are	standing	100	0	-	south		A cold embalming room //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797636502	cmd	DaBotTwo	52	40035	dungeon.are	standing	100	0	-	west		A bone-lined gallery //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797636503	cmd	DaBotTwo	52	40038	dungeon.are	standing	100	0	-	south		A low vaulted crypt //   A lid lies broken beside an open coffin, and the coffin is empty. // Something has gnawed the edges of the burial shelves.	-	+
+1797636504	cmd	DaBotTwo	52	40038	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797636505	cmd	DaBotTwo	52	40038	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797636505	cmd	DaBotTwo	52	40039	dungeon.are	standing	100	0	-	east		A sealed burial vault //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.  An	-	+
+1797636507	cmd	DaBotTwo	52	40039	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797636507	cmd	DaBotTwo	52	40039	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797636507	got	DaBotTwo	52	40039	dungeon.are	39935	a perfect topaz	treasure	30	2755080	get	an iron-bound chest
+1797636507	got	DaBotTwo	52	40039	dungeon.are	39826	Keen sabatons of the Hawk	armor	52	28121808	get	an iron-bound chest
+1797636507	coin	DaBotTwo	52	40039	dungeon.are	+42180000	loot	get	an iron-bound chest	1025338866
+1797636507	achieved	DaBotTwo	52	40039	dungeon.are	carry-thousand-platinum	35	625	get
+1797636507	cmd	DaBotTwo	52	40039	dungeon.are	standing	100	0	-	get	all chest	You get a perfect topaz from an iron-bound chest. // You get Keen sabatons of the Hawk from an iron-bound chest. // Not an upgrade: -6% damage per round over Grim sandals of Draga.	-	+
+1797636512	cmd	DaBotTwo	52	40038	dungeon.are	standing	100	0	-	west		A low vaulted crypt //   A lid lies broken beside an open coffin, and the coffin is empty. // Something has gnawed the edges of the burial shelves.	-	+
+1797636514	cmd	DaBotTwo	52	40035	dungeon.are	standing	100	0	-	north		A bone-lined gallery //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797636516	cmd	DaBotTwo	52	40036	dungeon.are	standing	100	0	-	west		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797636517	cmd	DaBotTwo	52	40041	dungeon.are	standing	100	0	-	west		A row of empty niches //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797636519	cmd	DaBotTwo	52	40042	dungeon.are	standing	100	0	-	north		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797636520	cmd	DaBotTwo	52	40043	dungeon.are	standing	100	0	-	north		A low vaulted crypt //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797636521	cmd	DaBotTwo	52	40044	dungeon.are	standing	100	0	-	west		A choked tomb corridor //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.	-	+
+1797636523	cmd	DaBotTwo	52	40044	dungeon.are	standing	100	0	-	unlock	west	*Click*	-	-
+1797636523	cmd	DaBotTwo	52	40044	dungeon.are	standing	100	0	-	open	west	Ok.	-	-
+1797636523	cmd	DaBotTwo	52	40055	dungeon.are	standing	100	0	-	west		A sealed burial vault //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.  An iron-bound chest	-	+
+1797636525	cmd	DaBotTwo	52	40055	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797636525	cmd	DaBotTwo	52	40055	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797636525	got	DaBotTwo	52	40055	dungeon.are	39914	a flawless emerald	treasure	24	1224960	get	an iron-bound chest
+1797636525	got	DaBotTwo	52	40055	dungeon.are	39823	a Moth-eaten hauberk	armor	52	14060904	get	an iron-bound chest
+1797636525	coin	DaBotTwo	52	40055	dungeon.are	+42180000	loot	get	an iron-bound chest	1067518866
+1797636525	cmd	DaBotTwo	52	40055	dungeon.are	standing	100	0	-	get	all chest	You get a flawless emerald from an iron-bound chest. // You get a Moth-eaten hauberk from an iron-bound chest. // Not an upgrade: -8% damage per round over Runehide, a hauberk.	-	+
+1797636526	cmd	DaBotTwo	52	40044	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.	-	+
+1797636529	cmd	DaBotTwo	52	40045	dungeon.are	standing	100	0	-	north		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty. // Something has gnawed the edges of the burial shelves.  Old pressure	-	+
+1797636530	cmd	DaBotTwo	52	40046	dungeon.are	standing	99	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A crooked stair landing	-	+
+1797636532	cmd	DaBotTwo	52	40047	dungeon.are	standing	99	0	-	east		A crooked stair landing //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797636533	cmd	DaBotTwo	52	40048	dungeon.are	standing	99	0	-	north		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.	-	+
+1797636534	cmd	DaBotTwo	52	40049	dungeon.are	standing	99	0	-	east		A sunken mourning chapel //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797636535	cmd	DaBotTwo	52	40050	dungeon.are	standing	99	0	-	south		A narrow burial passage //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797636537	cmd	DaBotTwo	52	40051	dungeon.are	standing	99	0	-	south		A collapsed ossuary //   Roots have pushed through the ceiling and hang down like grey hair.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797636538	cmd	DaBotTwo	52	40052	dungeon.are	standing	99	0	-	east		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797636539	cmd	DaBotTwo	52	40053	dungeon.are	standing	99	0	-	south		A sunken mourning chapel //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797636540	cmd	DaBotTwo	52	40054	dungeon.are	standing	99	0	-	west		A stair going down //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.  A narrow	-	+
