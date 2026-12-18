@@ -41153,3 +41153,10 @@
 1797567127	laid	-	0	0	-	1665	herb	47	a sprig of saffron	4508	dresden_xmas.are	scatter
 1797567137	cmd	DaBotTwo	17	39800	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
 1797567138	cmd	DaBotTwo	17	39800	dungeon.are	standing	95	0	-	sleep		You go to sleep.	-	-
+1797567139	refused	DaBotTwo	17	39800	dungeon.are	sleeping	95	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797567143	cmd	DaBotTwo	17	39800	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1797567144	cmd	DaBotTwo	17	39800	dungeon.are	standing	95	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 173 (83 of the 300 a day allows earned today).  Bount	-	+
+1797567145	cmd	DaBotTwo	17	40000	dungeon.are	standing	95	13	-	dungeon	start	Found for you: a Frayed pendant. // About the same as a Superior torc. // Hollis Vane unlocks the grille.  "The Hollow Deeps," he says.	-	+
+1797567148	cmd	DaBotTwo	17	40000	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797567150	cmd	DaBotTwo	17	40004	dungeon.are	standing	95	0	-	east		A sloping shaft of loose scree //   Somewhere water runs, loud in the dark and never seen.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797567151	cmd	DaBotTwo	17	40004	dungeon.are	standing	95	0	-	backstab	foe	Your backstab misses a kobold slave.	-	-
