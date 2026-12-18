@@ -48073,3 +48073,34 @@
 1797622778	cmd	DaBotTwo	46	40093	dungeon.are	fighting	29	0	fight	flee		A Healing Room //   The stones here are carved with a calendar that ends in a picture of // fangs.  Water drips everywhere and runs down the steps in little green	-	+
 1797622778	cmd	DaBotTwo	46	40093	dungeon.are	standing	29	0	-	dungeon		The Temple of the Coiled God, floor 4 of 4 at level 45 (12/18 cleared), 8 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Mother Venom H	-	+
 1797622779	cmd	DaBotTwo	46	40093	dungeon.are	standing	29	0	-	sleep		You go to sleep.	-	-
+1797622996	cmd	DaBotTwo	46	40093	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797622997	cmd	DaBotTwo	46	40092	dungeon.are	standing	100	0	-	west		A chamber of fallen idols //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Faded // paintings show priests feeding something in a pit.	-	+
+1797622998	cmd	DaBotTwo	46	40092	dungeon.are	standing	100	0	-	kill	foe	A champion guardian demon parries your attack. // A champion guardian demon parries your attack. // Your stab *** DEVASTATES *** a champion guardian demon!	-	-
+1797623005	got	DaBotTwo	46	40092	dungeon.are	39820	a Plain dirk	weapon	46	704076	autoloot	corpse of a champion guardian demon
+1797623005	got	DaBotTwo	46	40092	dungeon.are	39827	Irongrip gloves	armor	46	2816304	autoloot	corpse of a champion guardian demon
+1797623005	coin	DaBotTwo	46	40092	dungeon.are	+1	loot	autoloot	corpse of a champion guardian demon	99274497
+1797623005	coin	DaBotTwo	46	40092	dungeon.are	+86	loot	(violence)	corpse of a champion guardian demon	99274583
+1797623005	cmd	DaBotTwo	46	40092	dungeon.are	standing	87	0	-	dungeon		The Temple of the Coiled God, floor 4 of 4 at level 45 (13/18 cleared), 4 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Mother Venom H	-	+
+1797623005	cmd	DaBotTwo	46	40092	dungeon.are	standing	87	0	-	wear	'irongrip gloves'	You stop using Bonegrasp gauntlets. // You wear Irongrip gloves on your hands.	-	-
+1797623006	cmd	DaBotTwo	46	40092	dungeon.are	standing	87	0	-	wear	'plain dirk'	You stop using a Sturdy dirk. // You wield a Plain dirk. // A Plain dirk feels like a part of you!	-	-
+1797623006	cmd	DaBotTwo	46	40092	dungeon.are	standing	87	0	-	wear	'irongrip gloves'	You do not have that item.	-	-
+1797623006	cmd	DaBotTwo	46	40092	dungeon.are	standing	87	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the Hydra! // Your backstab ^^^ DESTROYS ^^^ the Hydra! // Your backstab <<< ERADICATES >>> the Hydra!	-	-
+1797623023	got	DaBotTwo	46	40092	dungeon.are	39827	Fine gloves	armor	46	704076	autoloot	corpse of the Hydra
+1797623023	coin	DaBotTwo	46	40092	dungeon.are	+1	loot	autoloot	corpse of the Hydra	99274584
+1797623023	coin	DaBotTwo	46	40092	dungeon.are	+82	loot	(violence)	corpse of the Hydra	99274666
+1797623023	cmd	DaBotTwo	46	40092	dungeon.are	standing	82	0	-	dungeon		The Temple of the Coiled God, floor 4 of 4 at level 45 (14/18 cleared), 4 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Mother Venom H	-	+
+1797623024	cmd	DaBotTwo	46	40092	dungeon.are	standing	82	0	-	unlock	south	*Click*	-	-
+1797623024	cmd	DaBotTwo	46	40092	dungeon.are	standing	82	0	-	open	south	Ok.	-	-
+1797623025	cmd	DaBotTwo	46	40106	dungeon.are	standing	82	0	-	south		A sealed offering vault //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // air is hot, wet and loud with the drone of insects.  An iron-bound chest	-	+
+1797623026	cmd	DaBotTwo	46	40106	dungeon.are	standing	82	0	-	unlock	chest	*Click*	-	-
+1797623026	cmd	DaBotTwo	46	40106	dungeon.are	standing	82	0	-	open	chest	Ok.	-	-
+1797623026	got	DaBotTwo	46	40106	dungeon.are	39831	Ravencinch, a girdle	armor	45	2755080	get	an iron-bound chest
+1797623026	coin	DaBotTwo	46	40106	dungeon.are	+2060000	loot	get	an iron-bound chest	101334666
+1797623026	achieved	DaBotTwo	46	40106	dungeon.are	carry-hundred-platinum	20	560	get
+1797623026	cmd	DaBotTwo	46	40106	dungeon.are	standing	82	0	-	get	all chest	You get Ravencinch, a girdle from an iron-bound chest. // About the same as Ironbinding of Draga (+1 hidden). // You get 206 gold coins from an iron-bound chest.	-	+
+1797623027	cmd	DaBotTwo	46	40092	dungeon.are	standing	82	0	-	north		A chamber of fallen idols //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Faded // paintings show priests feeding something in a pit.	-	+
+1797623029	cmd	DaBotTwo	46	40093	dungeon.are	standing	82	0	-	east		A Healing Room //   The stones here are carved with a calendar that ends in a picture of // fangs.  Water drips everywhere and runs down the steps in little green	-	+
+1797623030	cmd	DaBotTwo	46	40094	dungeon.are	standing	82	0	-	east		A root-split chamber //   Faded paintings show priests feeding something in a pit.  Flowers the // size of shields open slowly, breathing out a heavy perfume.	-	+
+1797623031	cmd	DaBotTwo	46	40095	dungeon.are	standing	82	0	-	east		A root-split chamber //   The stones here are carved with a calendar that ends in a picture of // fangs.  Water drips everywhere and runs down the steps in little green	-	+
+1797623032	cmd	DaBotTwo	46	40103	dungeon.are	standing	82	0	-	south		A corridor of loose flagstones //   Roots as thick as a man have split the floor stones apart.  Bright birds // scatter from the shadows, shrieking, and settle again.  Some of the	-	+
+1797623034	cmd	DaBotTwo	46	40103	dungeon.are	standing	82	0	-	kill	foe	The guardian demon parries your attack. // The guardian demon parries your attack. // The guardian demon parries your attack.	-	-
