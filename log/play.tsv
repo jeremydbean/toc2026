@@ -44269,3 +44269,32 @@
 1797595540	level	Trentlin	4	3715	school.are	3	4	T	2	9708	314	(violence)
 1797595542	cmd	Trentlin	4	3712	school.are	standing	94	0	-	north		The Cage Room //   You are in the cage room.  All around are 4 cages.  Light fluoresces off the // ceiling in soft white tones.  Of course, there is a big sign on the wall.	-	+
 1797595545	cmd	Trentlin	4	3712	school.are	standing	94	0	-	up		Alas, you cannot go that way.	-	-
+1797595546	area	Trentlin	4	4207	dresden_xmas.are	school.are	dresden_xmas.are	76	recall
+1797595546	cmd	Trentlin	4	4207	dresden_xmas.are	standing	94	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797595546	area	Trentlin	4	3700	school.are	dresden_xmas.are	school.are	0	up
+1797595546	cmd	Trentlin	4	3700	school.are	standing	94	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797595548	cmd	Trentlin	4	3757	school.are	standing	94	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1797595548	cmd	Trentlin	4	3758	school.are	standing	94	0	-	west		Eclipse's Training Room //   You are in Eclipse's Training Room.  Around you are all sorts of physical // and mental training tools.  The whole room is filled with magic, holiness, 	-	+
+1797595549	laid	-	0	0	-	944	herb	36	a belladonna plant	4156	moria.are	scatter
+1797595549	laid	-	0	0	-	945	component	56	a dragons claw	24583	abyss.are	scatter
+1797595549	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train		You have 32 training sessions. // You can train: str int wis dex con lck hp mana.	-	-
+1797595551	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	con	Your constitution increases!	-	-
+1797595551	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	con	Your constitution increases!	-	-
+1797595552	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	con	(Tip: TRAIN <stat> <number> trains several at once.) // Your constitution increases!	-	-
+1797595552	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	con	Your constitution increases!	-	-
+1797595552	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	con	Your constitution increases!	-	-
+1797595553	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	con	Your constitution is already at maximum.	-	-
+1797595553	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	con	Your constitution is already at maximum.	-	-
+1797595553	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	con	Your constitution is already at maximum.	-	-
+1797595555	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	wis	Your wisdom increases!	-	-
+1797595555	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	wis	Your wisdom increases!	-	-
+1797595555	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	wis	(Tip: TRAIN <stat> <number> trains several at once.) // Your wisdom increases!	-	-
+1797595556	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	wis	Your wisdom increases!	-	-
+1797595556	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	wis	Your wisdom increases!	-	-
+1797595556	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	wis	Your wisdom is already at maximum.	-	-
+1797595556	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	wis	Your wisdom is already at maximum.	-	-
+1797595557	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	wis	Your wisdom is already at maximum.	-	-
+1797595558	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train		You have 22 training sessions. // You can train: str int dex lck hp mana.	-	-
+1797595560	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	dex	Your dexterity increases!	-	-
+1797595560	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	dex	Your dexterity increases!	-	-
+1797595560	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	dex	(Tip: TRAIN <stat> <number> trains several at once.) // Your dexterity increases!	-	-
