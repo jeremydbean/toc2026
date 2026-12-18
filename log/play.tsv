@@ -41447,3 +41447,18 @@
 1797567845	cmd	DaBotTwo	19	40069	dungeon.are	standing	79	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 19 (13/22 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4892 experience, 279 quest points.	-	+
 1797567845	cmd	DaBotTwo	19	40070	dungeon.are	standing	79	0	-	north		A cave of dripping stone //   Somewhere water runs, loud in the dark and never seen.  The walls are // scored with claw marks, some of them fresh.	-	+
 1797567845	cmd	DaBotTwo	19	40070	dungeon.are	standing	79	0	-	north		Alas, you cannot go that way.	-	-
+1797567846	cmd	DaBotTwo	19	40070	dungeon.are	standing	79	0	-	backstab	foe	Your backstab injures a marsh wolf. // Your backstab decimates a marsh wolf! // Your backstab wounds a marsh wolf.	-	-
+1797567852	achieved	DaBotTwo	20	40070	dungeon.are	level-20	5	280	(violence)
+1797567852	level	DaBotTwo	20	40070	dungeon.are	19	20	T	0	46020	348	(violence)
+1797567852	got	DaBotTwo	20	40070	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a marsh wolf
+1797567852	coin	DaBotTwo	20	40070	dungeon.are	+2	loot	autoloot	corpse of a marsh wolf	7615758
+1797567852	coin	DaBotTwo	20	40070	dungeon.are	+32	loot	(violence)	corpse of a marsh wolf	7615790
+1797567852	cmd	DaBotTwo	20	40070	dungeon.are	standing	72	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 19 (14/22 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4992 experience, 279 quest points.	-	+
+1797567853	cmd	DaBotTwo	20	40070	dungeon.are	standing	72	0	-	spells		You know no spells.	-	-
+1797567853	item	DaBotTwo	20	40070	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797567853	got	DaBotTwo	20	40070	dungeon.are	29933	a cup of hot spiced cider	food	0	250000	open	-
+1797567853	cmd	DaBotTwo	20	40070	dungeon.are	standing	72	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a cup of hot spiced cider!	-	-
+1797567855	cmd	DaBotTwo	20	40071	dungeon.are	standing	72	0	-	east		A sloping shaft of loose scree //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1797567856	cmd	DaBotTwo	20	40068	dungeon.are	standing	72	0	-	south		A sloping shaft of loose scree //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1797567858	cmd	DaBotTwo	20	40067	dungeon.are	standing	72	0	-	east		A glittering crystal pocket //   A crude fire pit holds ashes that are not quite cold.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797567859	cmd	DaBotTwo	20	40066	dungeon.are	standing	72	0	-	south		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
