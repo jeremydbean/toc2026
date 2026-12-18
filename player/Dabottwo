@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797612036
+LogO 1797612080
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 36120
+Plyd 36164
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 124 531 40
-MeleeRatio 1484 531
+SkillDamage 112 532 40
+MeleeRatio 1506 532
 Scro 22
 Room 39800
 Dungeon 126 1797609834 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  388 839 1018 1018 334 334
+HMV  509 839 1018 1018 334 334
 NewGold 247
 NewPlat 66
-NewCopp 3379
+NewCopp 3458
 NewSilv 61
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 594
+AchKills 595
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -121,7 +121,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797612036
+LastOut  1797612080
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -133,7 +133,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6534
-Exp  92526
+Exp  92652
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -162,7 +162,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 3
 Trai 3
 Tutorial 1 2076607
@@ -182,7 +182,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 756 1018 334
-Cond 0 29 29
+Cond 0 28 28
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -206,8 +206,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  58   4   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'   0  57   4   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -1718,7 +1718,6 @@ Wear -1
 Cost 48
 Cond 90
 Repd 0
-Val  20 6 0 0 0
 End
 
 #O
@@ -2242,6 +2241,39 @@ ExDe stout cuff bear magic provenance~ a Stout cuff of the Bear, item level 40.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 2 of Gloomwater Caverns (run 126), 2026-12-18; serial 1797611971000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name cracked pendant junk~
+ShD  a Cracked pendant~
+Desc A Cracked pendant lies here.~
+Wear -1
+Lev  40
+Cost 612240
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe cracked pendant junk provenance~ a Cracked pendant, item level 40.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 3 of Gloomwater Caverns (run 126), 2026-12-18; serial 1797612040000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  40
+Cost 306120
+Cond 100
+Repd 0
+Val  40 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
