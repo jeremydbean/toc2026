@@ -46971,3 +46971,10 @@
 1797613482	cmd	DaBotTwo	41	40072	dungeon.are	standing	62	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A chamber of fallen rock	-	+
 1797613483	cmd	DaBotTwo	41	40081	dungeon.are	standing	61	0	-	east		A den strewn with gnawed bones //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
 1797613485	cmd	DaBotTwo	41	40081	dungeon.are	standing	61	0	-	kill	foe	A goblin captain dodges your attack. // Your stab maims a goblin captain! // A goblin captain parries your attack.	-	-
+1797613563	got	DaBotTwo	41	40081	dungeon.are	39832	Ravencuff, a cuff	armor	41	2510184	autoloot	corpse of a goblin captain
+1797613563	coin	DaBotTwo	41	40081	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	70310791
+1797613563	coin	DaBotTwo	41	40081	dungeon.are	+80	loot	(violence)	corpse of a goblin captain	70310871
+1797613563	cmd	DaBotTwo	41	40081	dungeon.are	standing	29	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 40 (19/22 cleared), 38 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.3 levels (cap 0), 7471 experience, 427 quest points.	-	+
+1797613563	cmd	DaBotTwo	41	40081	dungeon.are	standing	29	0	-	wear	'ravencuff cuff'	You stop using a Stout cuff of the Bear. // You wear Ravencuff, a cuff around your left wrist.	-	-
+1797613564	cmd	DaBotTwo	41	40072	dungeon.are	standing	30	0	-	west		A chamber of fallen rock //   Somewhere water runs, loud in the dark and never seen.  The floor is // slick with mud and the droppings of bats.	-	+
+1797613565	cmd	DaBotTwo	41	40067	dungeon.are	standing	30	0	-	north		A treacherous passage //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.  The ledge here is undercut and the	-	+
