@@ -38305,3 +38305,7 @@
 1797556134	cmd	Trentlin	54	40004	dungeon.are	standing	97	0	-	east		A tunnel furred with mould //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
 1797556138	cmd	Trentlin	54	40005	dungeon.are	standing	97	0	-	east		A hall of shelf fungus //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
 1797556139	cmd	Trentlin	54	40005	dungeon.are	standing	97	0	-	kill	d	Your punch === OBLITERATES === A Dwarven Miner! // A Dwarven Miner parries your attack. // Your punch <<< ERADICATES >>> A Dwarven Miner!	-	+
+1797556152	cmd	Trentlin	54	40005	dungeon.are	fighting	92	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch injures A Dwarven Miner.	-	-
+1797556152	coin	Trentlin	54	40005	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830113041
+1797556157	cmd	Trentlin	54	40005	dungeon.are	standing	94	0	-	look	in co	A stinking corpse contains: //      a Frayed kite shield	-	-
+1797556159	cmd	Trentlin	54	40005	dungeon.are	standing	94	0	-	sacrifice	co	A stinking corpse still holds 1 thing, which would go with it.  GET ALL from it first, or SACRIFICE co ALL to give the Gods the lot.	-	-
