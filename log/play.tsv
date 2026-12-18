@@ -38365,3 +38365,13 @@
 1797556322	cmd	Trentlin	54	40010	dungeon.are	fighting	84	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
 1797556325	coin	Trentlin	54	40010	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830113371
 1797556325	cmd	Trentlin	54	40010	dungeon.are	fighting	84	1	fight	kick		Your kick hits A Dwarven Miner. // A Dwarven Miner is DEAD!! // You receive 240 experience points (120 of them rested).	-	+
+1797556330	cmd	Trentlin	54	40010	dungeon.are	standing	84	0	-	look	in co	Corpse of A Dwarven Miner contains: //      Nothing.	-	-
+1797556330	cmd	Trentlin	54	40010	dungeon.are	standing	84	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1797556337	cmd	Trentlin	54	40010	dungeon.are	standing	84	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1797556340	coin	Trentlin	54	40010	dungeon.are	+106	loot	sacrifice	-	23830113477
+1797556340	cmd	Trentlin	54	40010	dungeon.are	standing	84	0	-	sacrifice	co	The Gods give you 106 copper coins for your sacrifice.	-	-
+1797556341	cmd	Trentlin	54	40010	dungeon.are	standing	86	0	-	scan		A Dwarven Miner                    -to the West. // A Dwarven Miner                    -to the far West.	-	-
+1797556343	cmd	Trentlin	54	40011	dungeon.are	standing	86	0	-	west		A dripping fungal gallery //   Pale threads of fungus web the walls and creak softly when touched.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797556343	cmd	Trentlin	54	40012	dungeon.are	standing	86	0	-	west		A narrow root-choked crawl //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1797556344	cmd	Trentlin	54	40012	dungeon.are	standing	86	0	-	scan		A Dwarven Miner                    -to the far North. // A Dwarven Miner                    -to the East. // A Dwarven Miner                    -to the West.	-	+
+1797556345	cmd	Trentlin	54	40012	dungeon.are	standing	86	0	-	west		A Dwarven Miner lunges into your path before you can get away! // A Dwarven Miner's punch maims you!	-	-
