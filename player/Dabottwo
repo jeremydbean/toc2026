@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797562671
+LogO 1797562726
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,21 +26,21 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 1050
+Plyd 1105
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 9 17 5
-MeleeRatio 782 17
+SkillDamage 9 20 6
+MeleeRatio 741 20
 Scro 22
 Room 39800
 Dungeon 113 1797563380 0 0 0
 DRenown 0 0 0 20805 0 0 0 0 0 20805 2972 0 1 5 0 4 1 0 3 4 2 1 15 0 -
-HMV  44 85 204 229 124 130
+HMV  67 85 205 229 129 130
 NewGold 0
 NewPlat 0
-NewCopp 168
+NewCopp 218
 NewSilv 0
 BankCP 0
 IntTime 1797561658
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 20
+AchKills 27
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -68,7 +68,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4503 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797562671
+LastOut  1797562726
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -80,7 +80,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 218
-Exp  13834
+Exp  14454
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -127,7 +127,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 85 229 130
-Cond 0 36 36
+Cond 0 35 35
 Alias / who~
 Sk 7 'axe'
 Sk 81 'dagger'
@@ -149,8 +149,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'sanctuary'  28  58   0   0        128          0
-AffD 'haste'  28  58   3   2    2097152          0
+AffD 'sanctuary'  28  57   0   0        128          0
+AffD 'haste'  28  57   3   2    2097152          0
 End
 
 #O
@@ -160,7 +160,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 182 0 0
+Val  0 0 181 0 0
 End
 
 #O
@@ -394,11 +394,11 @@ Name draught potion healing~
 ShD  a pale healing draught~
 Desc A pale healing draught lies here.~
 Wear -1
-Lev  5
-Cost 255
+Lev  6
+Cost 306
 Cond 100
 Repd 0
-Val  5 35 -1 -1 1
+Val  6 35 -1 -1 1
 Spell 1 'cure light'
 End
 
