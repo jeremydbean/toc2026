@@ -43697,3 +43697,6 @@
 1797576516	cmd	DaBotTwo	32	40232	dungeon.are	resting	87	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
 1797576517	cmd	DaBotTwo	32	40221	dungeon.are	resting	87	0	-	north		You stand up. // A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter	-	+
 1797576519	cmd	DaBotTwo	32	40222	dungeon.are	standing	87	0	-	east		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797576520	cmd	DaBotTwo	32	40235	dungeon.are	standing	87	0	-	north		A narrow smugglers' passage //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797576522	cmd	DaBotTwo	32	40235	dungeon.are	standing	87	0	-	backstab	foe	Your backstab *** DEMOLISHES *** The midshipman! // Your backstab <<< ERADICATES >>> The midshipman! // Your backstab injures The midshipman.	-	-
+1797576532	skill	DaBotTwo	32	40235	dungeon.are	dagger	97	98	success	(violence)
