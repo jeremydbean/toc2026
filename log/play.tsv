@@ -49354,3 +49354,19 @@
 1797628516	cmd	DaBotTwo	51	40161	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797628517	cmd	DaBotTwo	51	40162	dungeon.are	standing	100	0	-	south		A cavern of ash //   Red light pulses dimly through cracks in the rock.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
 1797628519	cmd	DaBotTwo	51	40163	dungeon.are	standing	100	0	-	south		A ruined forge //   The stone underfoot is warm, and in places hot to the touch.  A channel // of molten rock glows sullen red along one wall.	-	+
+1797628520	cmd	DaBotTwo	51	40164	dungeon.are	standing	100	0	-	south		A scorched tunnel //   The walls are streaked with soot in the shape of reaching hands.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797628521	cmd	DaBotTwo	51	40165	dungeon.are	standing	100	0	-	south		A chamber of cracked basalt //   The stink of sulphur hangs heavy here.  Red light pulses dimly through // cracks in the rock.	-	+
+1797628522	cmd	DaBotTwo	51	40166	dungeon.are	standing	100	0	-	south		A furnace-hot vault //   The air shimmers with heat, and every breath burns.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797628524	cmd	DaBotTwo	51	40166	dungeon.are	standing	100	0	-	kill	foe	Your stab MASSACRES the Great Red Dragon! // Your stab *** DEVASTATES *** the Great Red Dragon! // Your stab ^^^ DESTROYS ^^^ the Great Red Dragon!	-	-
+1797628537	got	DaBotTwo	51	40166	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of the Great Red Dragon
+1797628537	coin	DaBotTwo	51	40166	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	267155015
+1797628537	coin	DaBotTwo	51	40166	dungeon.are	+96	loot	(violence)	corpse of the Great Red Dragon	267155111
+1797628537	cmd	DaBotTwo	51	40166	dungeon.are	standing	96	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 51 (7/20 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 740 experience, 0 quest points.	-	+
+1797628538	cmd	DaBotTwo	51	40167	dungeon.are	standing	96	0	-	south		A ruined forge //   The air shimmers with heat, and every breath burns.  Black glass crunches // underfoot where the rock once ran like water.	-	+
+1797628539	cmd	DaBotTwo	51	40167	dungeon.are	standing	96	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ An Ember Drake! // Your stab DISEMBOWELS An Ember Drake! // An Ember Drake dodges your attack.	-	-
+1797628555	got	DaBotTwo	51	40167	dungeon.are	39837	a draught of second wind	potion	51	6895251	autoloot	corpse of An Ember Drake
+1797628555	coin	DaBotTwo	51	40167	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	267155112
+1797628555	coin	DaBotTwo	51	40167	dungeon.are	+96	loot	(violence)	corpse of An Ember Drake	267155208
+1797628555	cmd	DaBotTwo	51	40167	dungeon.are	standing	91	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 51 (8/20 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 840 experience, 0 quest points.	-	+
+1797628556	cmd	DaBotTwo	51	40168	dungeon.are	standing	91	0	-	east		A smoking corridor //   Every so often the floor trembles, and dust sifts down.  The stone // underfoot is warm, and in places hot to the touch.  Vents in the floor	-	+
+1797628558	cmd	DaBotTwo	51	40168	dungeon.are	standing	91	0	-	backstab	foe	Your backstab === OBLITERATES === An Ash Wraith! // Your backstab MUTILATES An Ash Wraith! // Your backstab does UNSPEAKABLE things to An Ash Wraith!	-	-
