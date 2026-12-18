@@ -15,10 +15,51 @@ if M.ids then
 end
 M.ids = { events = {} }
 
+local function relogin_path()
+  if type(getMudletHomeDir) ~= "function" then return nil end
+  return getMudletHomeDir() .. "/toc_autopilot_relogin.txt"
+end
+
+local function load_relogin_pw()
+  local p = relogin_path()
+  if not p then return nil end
+  local f = io.open(p, "r")
+  if not f then return nil end
+  local pw = f:read("*l")
+  f:close()
+  if type(pw) == "string" and pw ~= "" then return pw end
+  return nil
+end
+
+local function save_relogin_pw(pw)
+  local p = relogin_path()
+  if not p then return end
+  if not pw or pw == "" then
+    pcall(os.remove, p)
+    return
+  end
+  local f = io.open(p, "w")
+  if f then
+    f:write(pw .. "\n")
+    f:close()
+  end
+end
+
+local function subscribe_dungeon()
+  if type(sendGMCP) == "function" then
+    pcall(sendGMCP, 'Core.Supports.Add ["Dungeon 1"]')
+  end
+end
+
 M.brain = AP.new({
   send = function(cmd) send(cmd, true) end,
+  send_secret = function(cmd) send(cmd, false) end,
   log = function(msg) cecho("\n<orange>[autopilot]<reset> " .. msg .. "\n") end,
   now = function() return getEpoch() end,
+  reconnect = function() if type(reconnect) == "function" then reconnect() end end,
+  on_login = function() subscribe_dungeon() end,
+  load_relogin = load_relogin_pw,
+  save_relogin = save_relogin_pw,
 })
 
 local PACKAGES = { "Char.Status", "Char.Affects", "Char.Vitals", "Char.Target", "Char.Items",
@@ -33,12 +74,6 @@ local function lookup(name)
   return node
 end
 
-local function subscribe_dungeon()
-  if type(sendGMCP) == "function" then
-    pcall(sendGMCP, 'Core.Supports.Add ["Dungeon 1"]')
-  end
-end
-
 for _, name in ipairs(PACKAGES) do
   M.ids.events[#M.ids.events + 1] = registerAnonymousEventHandler("gmcp." .. name, function()
     local ok, err = pcall(M.brain.gmcp, M.brain, name, lookup(name))
@@ -48,7 +83,19 @@ end
 M.ids.events[#M.ids.events + 1] = registerAnonymousEventHandler("sysProtocolEnabled", function(_, proto)
   if proto == "GMCP" then subscribe_dungeon() end
 end)
+M.ids.events[#M.ids.events + 1] = registerAnonymousEventHandler("sysDisconnectionEvent", function()
+  local ok, err = pcall(M.brain.on_disconnect, M.brain)
+  if not ok then cecho("\n<red>[autopilot] " .. tostring(err) .. "<reset>\n") end
+end)
+M.ids.events[#M.ids.events + 1] = registerAnonymousEventHandler("sysConnectionEvent", function()
+  local ok, err = pcall(M.brain.on_connect, M.brain)
+  if not ok then cecho("\n<red>[autopilot] " .. tostring(err) .. "<reset>\n") end
+end)
 subscribe_dungeon()
+local initial_status = lookup("Char.Status")
+if type(initial_status) == "table" then
+  pcall(M.brain.gmcp, M.brain, "Char.Status", initial_status)
+end
 
 M.ids.trigger = tempRegexTrigger("^(.*)$", function()
   local ok, err = pcall(M.brain.line, M.brain, line)

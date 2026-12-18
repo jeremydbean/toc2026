@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-18.4"
+AP.VERSION = "2026-12-18.5"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -322,6 +322,12 @@ function AP.new(io)
   self.io = io or {}
   self.cfg = {}
   for k, v in pairs(AP.defaults) do self.cfg[k] = v end
+  self.char_name = nil
+  self.relogin_pw = (self.io.load_relogin and self.io.load_relogin()) or nil
+  self.relogin_state = nil
+  self.relogin_at = nil
+  self.relogin_should_resume = false
+  self.relogin_resume_mode = ""
   self:reset_all()
   return self
 end
@@ -700,6 +706,7 @@ end
 
 function AP:start(mode)
   mode = type(mode) == "string" and mode:gsub("^%s+", ""):gsub("%s+$", "") or ""
+  self.relogin_resume_mode = mode
   local nm = tonumber(string.match(mode, "^nightmare%s+(%d+)$"))
 
   -- Already running: continue seamlessly instead of wiping run state.
@@ -770,9 +777,50 @@ function AP:start(mode)
 end
 
 function AP:stop(why)
+  self.relogin_should_resume = false
+  if self.relogin_state == "await_resume" then
+    self.relogin_state = nil
+    self.relogin_at = nil
+  end
   if self.running then
     self.running = false
     self:say("off" .. (why and (": " .. why) or "."))
+  end
+end
+
+function AP:on_disconnect()
+  if not self.relogin_pw or not self.char_name or self.char_name == "" then return end
+  if self.running then
+    self.relogin_should_resume = true
+    self.running = false
+  end
+  self.relogin_state = "disconnected"
+  self.relogin_at = self:now() + 10
+  self.last_said = nil
+  self:say("disconnected: will reconnect and relogin as " .. self.char_name .. " in 10s.")
+end
+
+function AP:on_connect()
+  if self.relogin_state == "disconnected" and self.relogin_pw and self.char_name and self.char_name ~= "" then
+    self.relogin_state = "await_name"
+    self.relogin_at = self:now() + 5
+    self.last_said = nil
+    self:say("connected: logging back in as " .. self.char_name .. ".")
+  end
+end
+
+function AP:finish_relogin()
+  if self.io.on_login then self.io.on_login() end
+  if self.relogin_should_resume then
+    self.relogin_state = "await_resume"
+    self.relogin_at = self:now() + 2
+    self.last_said = nil
+    self:say("logged back in as " .. (self.char_name or "?") .. ": resuming autopilot in 2s.")
+  else
+    self.relogin_state = nil
+    self.relogin_at = nil
+    self.last_said = nil
+    self:say("logged back in as " .. (self.char_name or "?") .. ".")
   end
 end
 
@@ -814,6 +862,12 @@ end
 function AP:gmcp(name, data)
   if type(data) ~= "table" then return end
   if name == "Char.Status" then
+    if type(data.name) == "string" and data.name ~= "" then
+      self.char_name = data.name
+      if self.relogin_state == "await_motd" or self.relogin_state == "await_password" then
+        self:finish_relogin()
+      end
+    end
     if type(data.class) == "string" then self.class = data.class:lower() end
     if tonumber(data.level) then
       local prev_lv = self.level
@@ -1393,6 +1447,45 @@ local function has(text, s) return string.find(text, s, 1, true) ~= nil end
 
 function AP:line(text)
   if type(text) ~= "string" or text == "" then return end
+  if self.relogin_state and self.relogin_pw and self.char_name then
+    local send_raw = self.io.send
+    local send_sec = self.io.send_secret or send_raw
+    if has(text, "Wrong password") then
+      self.relogin_state = nil
+      self.relogin_at = nil
+      self.relogin_should_resume = false
+      self.last_said = nil
+      self:say("auto-relogin aborted: wrong password.")
+      return
+    elseif has(text, "Welcome to the Times of Chaos") or has(text, "Reconnecting.") then
+      self:finish_relogin()
+      return
+    elseif self.relogin_state == "await_name"
+        and (has(text, "By what name art thou known") or has(text, "Ungrim, & Killuminati.")) then
+      if send_raw then send_raw(self.char_name) end
+      self.relogin_state = "await_password"
+      self.relogin_at = self:now() + 2
+      return
+    elseif self.relogin_state == "await_password" and has(text, "Password:") then
+      if send_sec then send_sec(self.relogin_pw) end
+      self.relogin_state = "await_motd"
+      self.relogin_at = self:now() + 3
+      return
+    elseif (self.relogin_state == "await_motd" or self.relogin_state == "await_password")
+        and (has(text, "Connect anyway") or has(text, "already playing")) then
+      if send_raw then send_raw("Y") end
+      self.relogin_at = self:now() + 3
+      return
+    elseif self.relogin_state == "await_motd"
+        and (has(text, "See also: NEWS, CHANGES, RULES")
+             or has(text, "[Hit Return to continue]")
+             or has(text, "Type MOTD to read this again")
+             or has(text, "immtalk <message>")) then
+      if send_raw then send_raw("") end
+      self.relogin_at = self:now() + 3
+      return
+    end
+  end
   if self:now() <= self.spells_until then
     if self:spell_row(text) then return end
     if has(text, "[Hit Return to continue]") then self:send("") return end
@@ -2143,8 +2236,33 @@ end
 -- ---------------------------------------------------------------- decisions
 
 function AP:tick()
-  if not self.running then return end
   local now = self:now()
+  if self.relogin_state and self.relogin_at and now >= self.relogin_at then
+    if self.relogin_state == "disconnected" then
+      if self.io.reconnect then self.io.reconnect() end
+      self.relogin_at = now + 15
+    elseif self.relogin_state == "await_name" and self.char_name then
+      if self.io.send then self.io.send(self.char_name) end
+      self.relogin_state = "await_password"
+      self.relogin_at = now + 2
+    elseif self.relogin_state == "await_password" and self.relogin_pw then
+      local send_sec = self.io.send_secret or self.io.send
+      if send_sec then send_sec(self.relogin_pw) end
+      self.relogin_state = "await_motd"
+      self.relogin_at = now + 3
+    elseif self.relogin_state == "await_motd" then
+      if self.io.send then self.io.send("") end
+      self.relogin_at = now + 4
+    elseif self.relogin_state == "await_resume" then
+      local mode = self.relogin_resume_mode or ""
+      self.relogin_state = nil
+      self.relogin_at = nil
+      self.relogin_should_resume = false
+      self:start(mode)
+    end
+    return
+  end
+  if not self.running then return end
   if self.waiting then
     if now < self.waiting.deadline then return end
     if self.waiting.kind == "move" then
@@ -3645,6 +3763,33 @@ function AP:command(arg)
     self.cfg.flee_below_hp = tonumber(rest)
     self.last_said = nil
     self:say("flees below " .. self.cfg.flee_below_hp .. "% hp")
+  elseif verb == "relogin" then
+    local w = rest:lower()
+    if w == "off" or w == "none" then
+      self.relogin_pw = nil
+      self.relogin_state = nil
+      self.relogin_at = nil
+      self.relogin_should_resume = false
+      if self.io.save_relogin then self.io.save_relogin(nil) end
+      self.last_said = nil
+      self:say("auto-relogin: off.")
+    elseif w == "" then
+      self.last_said = nil
+      self:say("auto-relogin: " .. (self.relogin_pw
+        and ("on (character: " .. (self.char_name or "pending Char.Status") .. ", password saved locally)")
+        or "off (use AP RELOGIN <password>)"))
+    else
+      local pw = rest:match("^(%S+)$")
+      if not pw then
+        self.last_said = nil
+        self:say("usage: AP RELOGIN <password>  (or AP RELOGIN OFF)")
+      else
+        self.relogin_pw = pw
+        if self.io.save_relogin then self.io.save_relogin(pw) end
+        self.last_said = nil
+        self:say("auto-relogin: on (character: " .. (self.char_name or "pending Char.Status") .. ", password saved locally).")
+      end
+    end
   elseif verb == "errands" then
     local w = rest:lower()
     if w == "off" or w == "none" then

@@ -1744,5 +1744,65 @@ test("town errands: repairs damaged gear at the Weapons Shop (2494)", function()
   yes(not b.ap.needs_repair and b.ap.errand == nil, "clears repair flag and errand")
 end)
 
+test("auto-relogin: reconnects after disconnect, logs back in, and resumes autopilot", function()
+  local clock = 100
+  local sent, secrets, reconnects, logins = {}, {}, 0, 0
+  local saved_pw = nil
+  local ap = AP.new({
+    send = function(cmd) sent[#sent + 1] = cmd end,
+    send_secret = function(cmd) secrets[#secrets + 1] = cmd end,
+    reconnect = function() reconnects = reconnects + 1 end,
+    on_login = function() logins = logins + 1 end,
+    save_relogin = function(pw) saved_pw = pw end,
+    log = function() end,
+    now = function() return clock end,
+  })
+  ap:gmcp("Char.Status", { name = "TestHero", level = 20, class = "thief" })
+  ap:command("relogin examplepass")
+  yes(saved_pw == "examplepass", "persists relogin password locally")
+  ap:start("normal")
+  sent = {}
+  ap:on_disconnect()
+  yes(not ap.running and ap.relogin_state == "disconnected" and ap.relogin_should_resume,
+      "pauses autopilot and arms reconnect on disconnect")
+  clock = clock + 10
+  ap:tick()
+  yes(reconnects == 1, "calls reconnect() after 10s wait")
+  ap:on_connect()
+  yes(ap.relogin_state == "await_name", "awaits login name prompt after reconnect")
+  ap:line("By what name art thou known? ")
+  yes(has(sent, "TestHero") and ap.relogin_state == "await_password", "sends remembered character name")
+  ap:line("Password: ")
+  yes(has(secrets, "examplepass") and ap.relogin_state == "await_motd", "sends password via send_secret")
+  ap:line("See also: NEWS, CHANGES, RULES")
+  yes(has(sent, ""), "presses return past MOTD")
+  ap:line("Welcome to the Times of Chaos.  May your stay be ... interesting.")
+  yes(logins == 1 and ap.relogin_state == "await_resume", "fires on_login and schedules resume")
+  sent = {}
+  clock = clock + 2
+  ap:tick()
+  yes(ap.running and ap.relogin_state == nil and has(sent, "dungeon"),
+      "resumes autopilot and checks dungeon after 2s")
+end)
+
+test("auto-relogin: aborts cleanly on wrong password", function()
+  local clock = 100
+  local ap = AP.new({
+    send = function() end,
+    send_secret = function() end,
+    log = function() end,
+    now = function() return clock end,
+  })
+  ap:gmcp("Char.Status", { name = "TestHero", level = 20, class = "thief" })
+  ap:command("relogin wrongpass")
+  ap:start()
+  ap:on_disconnect()
+  ap:on_connect()
+  ap:line("By what name art thou known? ")
+  ap:line("Password: ")
+  ap:line("Wrong password.")
+  yes(ap.relogin_state == nil and not ap.relogin_should_resume, "aborts auto-relogin on wrong password")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)
