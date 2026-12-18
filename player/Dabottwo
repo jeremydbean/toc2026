@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797637799
+LogO 1797637873
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 61883
+Plyd 61957
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 486 846 52
-MeleeRatio 1743 846
+SkillDamage 737 849 52
+MeleeRatio 1709 849
 Scro 22
 Room 39800
 Dungeon 130 1797634360 20805 162 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  691 1061 1162 1162 406 406
-NewGold 16887
+HMV  1027 1061 1162 1162 406 406
+NewGold 21105
 NewPlat 983
-NewCopp 5493
+NewCopp 5897
 NewSilv 61
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 919
+AchKills 923
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -128,7 +128,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797637799
+LastOut  1797637873
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -140,7 +140,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1374
-Exp  133637
+Exp  134063
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -213,8 +213,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  19  56   4   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  19  55   4   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -3330,36 +3330,6 @@ ExDe plain helm common provenance~ a Plain helm, item level 52.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39825
 Nest 0
 Name fine greaves common~
@@ -3433,18 +3403,59 @@ ExDe moth-eaten hauberk junk provenance~ a Moth-eaten hauberk, item level 52.
 End
 
 #O
+Vnum 39827
+Nest 0
+Name keen gloves hawk magic~
+ShD  Keen gloves of the Hawk~
+Desc Keen gloves of the Hawk lie here.~
+ExtF 64
+Wear -1
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 52 -1 2 18 0 0
+Affect -1 52 -1 1 2 0 0
+Affect -1 52 -1 3 18 0 0
+ExDe keen gloves hawk magic provenance~ Keen gloves of the Hawk, item level 52.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 130), 2026-12-18; serial 1797637826000.
+~
+End
+
+#O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
 Wear -1
 Lev  52
 Cost 7030452
 Cond 100
 Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name cracked bracer junk~
+ShD  a Cracked bracer~
+Desc A Cracked bracer lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe cracked bracer junk provenance~ a Cracked bracer, item level 52.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 130), 2026-12-18; serial 1797637626001.
+~
 End
 
 #END
