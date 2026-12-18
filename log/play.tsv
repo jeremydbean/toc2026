@@ -41729,3 +41729,18 @@
 1797568381	cmd	DaBotTwo	21	40162	dungeon.are	standing	69	0	-	backstab	foe	Your backstab MUTILATES the pyrohydra! // Your backstab *** DEVASTATES *** the pyrohydra! // Your backstab devastates the pyrohydra!	-	-
 1797568381	coin	DaBotTwo	21	40162	dungeon.are	+2	loot	autoloot	corpse of the pyrohydra	9944590
 1797568381	coin	DaBotTwo	21	40162	dungeon.are	+38	loot	(violence)	corpse of the pyrohydra	9944628
+1797568386	laid	-	0	0	-	1892	herb	49	a pomegranate	5717	mid_ruin.are	scatter
+1797568388	cmd	DaBotTwo	21	40163	dungeon.are	standing	72	0	-	east		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  The stink of // sulphur hangs heavy here.	-	+
+1797568389	cmd	DaBotTwo	21	40163	dungeon.are	standing	72	0	-	backstab	foe	Your backstab MUTILATES a fire newt priest! // Your backstab *** DEMOLISHES *** a fire newt priest! // Your backstab wounds a fire newt priest.	-	-
+1797568393	got	DaBotTwo	21	40163	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a fire newt priest
+1797568393	got	DaBotTwo	21	40163	dungeon.are	39832	a bracer of Valhalla	armor	21	428736	autoloot	corpse of a fire newt priest
+1797568393	coin	DaBotTwo	21	40163	dungeon.are	+2	loot	autoloot	corpse of a fire newt priest	9944630
+1797568393	coin	DaBotTwo	21	40163	dungeon.are	+36	loot	(violence)	corpse of a fire newt priest	9944666
+1797568395	cmd	DaBotTwo	21	40163	dungeon.are	standing	72	0	-	dungeon		The Burning Below, floor 1 of 4 at level 21 (3/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 353 experience, 0 quest points.	-	+
+1797568396	cmd	DaBotTwo	21	40163	dungeon.are	standing	72	0	-	wear	'bracer valhalla'	You stop using a Warding bracer. // You wear a bracer of Valhalla around your left wrist.	-	-
+1797568396	item	DaBotTwo	21	40163	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797568396	got	DaBotTwo	21	40163	dungeon.are	39827	Bonegrasp gauntlets	armor	21	857472	open	-
+1797568396	cmd	DaBotTwo	21	40163	dungeon.are	standing	72	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // A Winter Veil marvel!  Inside you find Bonegrasp gauntlets! // Upgrade: -10% toughness over gauntlets of the Fox (+1 hidden).	-	-
+1797568396	cmd	DaBotTwo	21	40163	dungeon.are	standing	72	0	-	open	gift	I see no gift here.	-	-
+1797568396	cmd	DaBotTwo	21	40164	dungeon.are	standing	72	0	-	east		A cavern of ash //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1797568398	cmd	DaBotTwo	21	40164	dungeon.are	standing	72	0	-	kill	foe	Your stab maims a fire lizard! // Your stab injures a fire lizard. // Your stab wounds a fire lizard.	-	-
