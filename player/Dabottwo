@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797637748
+LogO 1797637799
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 61832
+Plyd 61883
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 600 844 52
-MeleeRatio 1681 844
+SkillDamage 486 846 52
+MeleeRatio 1743 846
 Scro 22
 Room 39800
 Dungeon 130 1797634360 20805 162 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  750 1061 1162 1162 406 406
+HMV  691 1061 1162 1162 406 406
 NewGold 16887
 NewPlat 983
-NewCopp 5295
+NewCopp 5493
 NewSilv 61
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 917
+AchKills 919
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -128,7 +128,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797637748
+LastOut  1797637799
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -140,7 +140,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1374
-Exp  133437
+Exp  133637
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -213,8 +213,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  19  57   4   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  19  56   4   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -3412,6 +3412,39 @@ ExDe keen cloak branani magic provenance~ a Keen cloak of Branani, item level 52
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 130), 2026-12-18; serial 1797637745000.
 ~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name moth-eaten hauberk junk~
+ShD  a Moth-eaten hauberk~
+Desc A Moth-eaten hauberk lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe moth-eaten hauberk junk provenance~ a Moth-eaten hauberk, item level 52.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 130), 2026-12-18; serial 1797637757000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
