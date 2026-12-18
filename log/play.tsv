@@ -45424,3 +45424,10 @@
 1797602581	cmd	DaBotTwo	35	40033	dungeon.are	resting	62	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
 1797602581	cmd	DaBotTwo	35	40034	dungeon.are	resting	62	0	-	north		You stand up. // A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Flowers	-	+
 1797602582	cmd	DaBotTwo	35	40034	dungeon.are	standing	62	0	-	kill	foe	An ominous mummy parries your attack. // An ominous mummy parries your attack. // Your stab grazes An ominous mummy.	-	-
+1797602610	coin	DaBotTwo	35	40034	dungeon.are	+520400	loot	autoloot	corpse of An ominous mummy	51485223
+1797602610	coin	DaBotTwo	35	40034	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	51485224
+1797602610	coin	DaBotTwo	35	40034	dungeon.are	+64	loot	(violence)	corpse of An ominous mummy	51485288
+1797602610	cmd	DaBotTwo	35	40034	dungeon.are	standing	44	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 34 (5/21 cleared), 96 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1206 experience, 54 quest points.	-	+
+1797602611	cmd	DaBotTwo	35	40033	dungeon.are	standing	44	0	-	south		A Healing Room //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Roots as thick as a man have split the floor stones apart.  This is a	-	+
+1797602612	cmd	DaBotTwo	35	40033	dungeon.are	standing	44	0	-	sleep		You go to sleep.	-	-
+1797602620	laid	-	0	0	-	970	component	88	a vial of green slime	727	camelot.are	scatter
