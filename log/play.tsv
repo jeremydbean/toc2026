@@ -46362,3 +46362,12 @@
 1797608672	cmd	DaBotTwo	37	40001	dungeon.are	standing	60	0	-	sleep		You go to sleep.	-	-
 1797608704	laid	-	0	0	-	1239	herb	37	a sprig of catnip	4813	casino.are	scatter
 1797608778	laid	-	0	0	-	1240	component	63	a phoenix feather	1410	htower.are	scatter
+1797608785	cmd	DaBotTwo	37	40001	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1797608786	cmd	DaBotTwo	37	40003	dungeon.are	standing	98	0	-	east		A wide grotto //   A cold wind breathes out of a crack too narrow to follow.  The floor is // slick with mud and the droppings of bats.	-	+
+1797608786	census	-	0	0	-	herbs=109/150 components=67/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=16 spotted=1 picked=0 passed=1 cleared=1 rare=0 mobs_seen=9 mobs_fought=2 secs=900
+1797608787	cmd	DaBotTwo	37	40003	dungeon.are	standing	98	0	-	backstab	foe	Your backstab DISMEMBERS A Goblin Alchemist! // Your backstab *** DEMOLISHES *** A Goblin Alchemist! // Your backstab === OBLITERATES === A Goblin Alchemist!	-	-
+1797608820	coin	DaBotTwo	37	40003	dungeon.are	+1	loot	autoloot	corpse of A Goblin Alchemist	66786255
+1797608820	coin	DaBotTwo	37	40003	dungeon.are	+70	loot	(violence)	corpse of A Goblin Alchemist	66786325
+1797608821	cmd	DaBotTwo	37	40003	dungeon.are	standing	81	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 37 (2/19 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 234 experience, 0 quest points.	-	+
+1797608822	cmd	DaBotTwo	37	40004	dungeon.are	standing	81	0	-	east		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797608823	cmd	DaBotTwo	37	40004	dungeon.are	standing	81	0	-	backstab	foe	Your backstab devastates The nasty, old troll! // Your backstab MANGLES The nasty, old troll! // Your backstab ^^^ DESTROYS ^^^ The nasty, old troll!	-	-
