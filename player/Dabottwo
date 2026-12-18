@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797630334
+LogO 1797630405
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 54418
+Plyd 54489
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 222 773 51
-MeleeRatio 1815 773
+SkillDamage 200 774 51
+MeleeRatio 1808 774
 Scro 22
 Room 39800
-Dungeon 129 1797629326 20805 38 925
-DRenown 441 441 0 20805 231 20805 4 0 0 20805 2972 15 1 5 5 4 1 1 3 4 4 1 15 15 -
+Dungeon 129 1797629326 20805 65 925
+DRenown 445 445 0 20805 235 20805 4 0 0 20805 2972 15 1 5 5 4 1 1 3 4 4 1 15 15 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 1
 DMastery forge 1
 DMastery jungle 1
-HMV  1068 1068 1150 1150 400 400
+HMV  839 1068 1150 1150 400 400
 NewGold 11047
 NewPlat 267
-NewCopp 4479
+NewCopp 4583
 NewSilv 44
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 843
+AchKills 844
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -117,7 +117,7 @@ Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount dungeon-runs 8
-AchCount dungeon-floors 34
+AchCount dungeon-floors 35
 AchCount dungeon-bosses 8
 AchCount dungeon-epics 3
 AchCount dungeon-legendaries 1
@@ -127,7 +127,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797630334
+LastOut  1797630405
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -138,8 +138,8 @@ SesKill  26
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1250
-Exp  123071
+QuestPnts 1277
+Exp  123388
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -168,7 +168,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 14
 Tutorial 1 2076607
 TutSchool 1
@@ -211,8 +211,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  47  45   4   2    2097152          0
-AffD 'sanctuary'   0  45   0   0        128          0
+AffD 'haste'  46  59   4   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -898,7 +898,7 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 44
+Cond 38
 Repd 0
 Spell 1 'word of recall'
 End
@@ -3038,6 +3038,34 @@ ExDe keen boots magic provenance~ Keen boots, item level 51.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797629924000.
 ~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name rusted kite shield junk~
+ShD  a Rusted kite shield~
+Desc A Rusted kite shield lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe rusted kite shield junk provenance~ a Rusted kite shield, item level 51.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797630396000.
+~
+End
+
+#O
+Vnum 39905
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
 End
 
 #END
