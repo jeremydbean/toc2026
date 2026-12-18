@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797624929
+LogO 1797625000
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 46
 Tru  70
-Plyd 49013
+Plyd 49084
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 277 653 46
-MeleeRatio 1488 653
+SkillDamage 276 656 46
+MeleeRatio 1556 656
 Scro 22
 Room 39800
 Dungeon 128 1797625676 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  793 926 1090 1090 370 370
+HMV  524 926 1090 1090 370 370
 NewGold 68
 NewPlat 126
-NewCopp 752
+NewCopp 1025
 NewSilv 69
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 716
+AchKills 719
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -124,7 +124,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797624929
+LastOut  1797625000
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -136,7 +136,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7545
-Exp  107420
+Exp  107842
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 917 1090 370
-Cond 0 3 3
+Cond 0 2 2
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -208,10 +208,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  43   2   4  19          0          0
-AffD 'bless'  45   2   6  18          0          0
-AffD 'haste'   0  52   4   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'bless'  42   1   4  19          0          0
+AffD 'bless'  45   1   6  18          0          0
+AffD 'haste'   0  51   4   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -897,7 +897,7 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 55
+Cond 50
 Repd 0
 Spell 1 'word of recall'
 End
@@ -2417,6 +2417,21 @@ ExDe champions jerkin draga magic provenance~ a Champion's jerkin of Draga, item
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 1 of The Overgrown Ziggurat (run 128), 2026-12-18; serial 1797624618000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  46
+Cost 352038
+Cond 100
+Repd 0
+Val  46 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
