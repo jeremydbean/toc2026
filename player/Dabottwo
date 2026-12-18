@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797633620
+LogO 1797633670
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 57704
+Plyd 57754
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 617 801 52
-MeleeRatio 1585 801
+SkillDamage 451 804 52
+MeleeRatio 1813 804
 Scro 22
 Room 39800
 Dungeon 130 1797634360 20805 113 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  557 1070 1156 1162 406 406
+HMV  947 1070 1160 1162 406 406
 NewGold 15
 NewPlat 983
-NewCopp 755
+NewCopp 1056
 NewSilv 61
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 872
+AchKills 875
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -127,7 +127,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797633620
+LastOut  1797633670
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -139,7 +139,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1325
-Exp  127607
+Exp  127946
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -212,8 +212,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  31  59   4   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  31  58   4   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2789,21 +2789,6 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #O
