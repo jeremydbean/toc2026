@@ -44944,3 +44944,20 @@
 1797597419	cmd	DaBotTwo	33	40004	dungeon.are	standing	98	0	-	east		A ruined forge //   A broken anvil lies half sunk in hardened slag.  A channel of molten rock // glows sullen red along one wall.	-	+
 1797597420	cmd	DaBotTwo	33	40018	dungeon.are	standing	98	0	-	north		A scorched tunnel //   A channel of molten rock glows sullen red along one wall.  The stink of // sulphur hangs heavy here.	-	+
 1797597421	cmd	DaBotTwo	33	40018	dungeon.are	standing	98	0	-	kill	foe	The red dragon parries your attack. // The red dragon parries your attack. // The red dragon parries your attack.	-	-
+1797597468	coin	DaBotTwo	33	40018	dungeon.are	+1	loot	autoloot	corpse of the red dragon	41213888
+1797597468	coin	DaBotTwo	33	40018	dungeon.are	+66	loot	(violence)	corpse of the red dragon	41213954
+1797597468	cmd	DaBotTwo	33	40018	dungeon.are	standing	81	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 33 (9/17 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1284 experience, 0 quest points.	-	+
+1797597470	cmd	DaBotTwo	33	40004	dungeon.are	standing	81	0	-	south		A ruined forge //   A broken anvil lies half sunk in hardened slag.  A channel of molten rock // glows sullen red along one wall.	-	+
+1797597471	cmd	DaBotTwo	33	40005	dungeon.are	standing	81	0	-	east		A smoking fissure //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797597472	cmd	DaBotTwo	33	40006	dungeon.are	standing	81	0	-	east		A chamber of cracked basalt //   A broken anvil lies half sunk in hardened slag.  The walls are streaked // with soot in the shape of reaching hands.  A faint draught stirs along	-	+
+1797597474	cmd	DaBotTwo	33	40010	dungeon.are	standing	81	0	-	south		A chamber of cracked basalt //   The stone underfoot is warm, and in places hot to the touch.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1797597475	cmd	DaBotTwo	33	40010	dungeon.are	standing	81	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ an Efreet! // Your backstab === OBLITERATES === an Efreet! // Your backstab <<< ERADICATES >>> an Efreet!	-	-
+1797597480	coin	DaBotTwo	33	40010	dungeon.are	+1	loot	autoloot	corpse of an Efreet	41213955
+1797597480	coin	DaBotTwo	33	40010	dungeon.are	+62	loot	(violence)	corpse of an Efreet	41214017
+1797597481	cmd	DaBotTwo	33	40010	dungeon.are	standing	79	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 33 (10/17 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1416 experience, 0 quest points.	-	+
+1797597481	laid	-	0	0	-	1057	herb	50	a head of cabbage	7598	astral.are	scatter
+1797597481	laid	-	0	0	-	1058	herb	45	a sarsaparilla vine	7566	astral.are	scatter
+1797597481	laid	-	0	0	-	1059	component	73	a roper's tentacle	7528	astral.are	scatter
+1797597482	cmd	DaBotTwo	33	40011	dungeon.are	standing	80	0	-	south		A forgotten fire shrine //   The walls are streaked with soot in the shape of reaching hands.  Red // light pulses dimly through cracks in the rock.  A shrine of pale stone	-	+
+1797597483	cmd	DaBotTwo	33	40011	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1797597485	cmd	DaBotTwo	33	40011	dungeon.are	standing	80	0	-	kill	foe	Your stab decimates The flaming beast from hell! // The flaming beast from hell parries your attack. // Your stab MUTILATES The flaming beast from hell!	-	-
