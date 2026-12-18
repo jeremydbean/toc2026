@@ -44770,3 +44770,22 @@
 1797596144	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'bloodcharm amulet'	A) Bloodcharm, an amulet -- Rare, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
 1797596146	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'grimbinding belt'	A) Grimbinding, a belt -- Rare, item level 55 // B) The Belt of Seven Knots -- Legendary, item level 55 (worn) //                        A            B	-	+
 1797596147	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'bloodtread sabatons'	A) Bloodtread sabatons -- Rare, item level 55 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797596149	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'nightcinch belt'	A) Nightcinch, a belt -- Rare, item level 55 // B) The Belt of Seven Knots -- Legendary, item level 55 (worn) //                        A            B	-	+
+1797596150	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'starless cloak'	A) the Starless cloak -- Epic, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797596152	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'ravencrown hood'	A) Ravencrown, a hood -- Rare, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797596153	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'rimestride elestair'	A) Rimestride of Elestair -- Epic, item level 55 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
+1797596155	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'stormbrow coif'	A) Stormbrow, a coif -- Rare, item level 55 // B) the Oathbound helm -- Legendary, item level 54 (worn) //                        A            B	-	+
+1797596156	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'grimmantle mahn-tor'	A) Grimmantle of Mahn-Tor -- Epic, item level 55 // B) a cape of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1797596158	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'nightbite dirk'	A) Nightbite, a dirk -- Rare, item level 55 // B) Runereaver, a stiletto -- Rare, item level 55 (worn) //                        A            B	-	+
+1797596159	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'ironcinch girdle'	A) Ironcinch, a girdle -- Rare, item level 55 // B) The Belt of Seven Knots -- Legendary, item level 55 (worn) //                        A            B	-	+
+1797596161	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'gloomband bracer'	A) Gloomband, a bracer -- Rare, item level 55 // B) a Keen bracer -- Magic, item level 11 (worn) //                        A            B	-	+
+1797596162	cmd	DaBot	55	39800	dungeon.are	standing	100	30	-	wear	upgrade	You stop using Emberband, an armband. // You wear Hollowcuff, a bracer around your left wrist. // You stop using Hollowcuff, a bracer.	-	+
+1797596163	cmd	DaBot	55	39800	dungeon.are	standing	100	1	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797596163	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	remove	'belt seven knots'	You stop using The Belt of Seven Knots.	-	-
+1797596163	item	DaBot	55	39800	dungeon.are	39918	an exalted emerald	type=treasure level=48 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797596163	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	socket	'exalted emerald' 'belt seven knots'	Mirabel sets an exalted emerald with a few quick turns of her pliers. // The Belt of Seven Knots has 1 socket: //   1) an exalted emerald	-	-
+1797596163	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	wear	'belt seven knots'	You wear The Belt of Seven Knots about your waist.	-	-
+1797596164	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	remove	'starless greaves'	You stop using the Starless greaves.	-	-
+1797596165	item	DaBot	55	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797596165	cmd	DaBot	55	39800	dungeon.are	standing	100	1	-	socket	'radiant ruby' 'starless greaves'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // The Starless greaves has 1 socket: //   1) a radiant ruby	-	-
+1797596165	cmd	DaBot	55	39800	dungeon.are	standing	100	1	-	wear	'starless greaves'	You wear the Starless greaves on your legs.	-	-
