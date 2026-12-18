@@ -46647,3 +46647,14 @@
 1797610989	cmd	DaBotTwo	39	40043	dungeon.are	standing	67	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 39 (7/27 cleared), 81 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797610990	cmd	DaBotTwo	39	40042	dungeon.are	standing	68	0	-	north		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  Somewhere // water runs, loud in the dark and never seen.	-	+
 1797610992	cmd	DaBotTwo	39	40042	dungeon.are	standing	68	0	-	backstab	foe	Your backstab misses A Goblin Alchemist. // Your backstab MUTILATES A Goblin Alchemist! // Your backstab MANGLES A Goblin Alchemist!	-	-
+1797611028	got	DaBotTwo	39	40042	dungeon.are	39837	a strong mana draught	potion	39	298467	autoloot	corpse of A Goblin Alchemist
+1797611028	coin	DaBotTwo	39	40042	dungeon.are	+1	loot	autoloot	corpse of A Goblin Alchemist	68478119
+1797611028	coin	DaBotTwo	39	40042	dungeon.are	+78	loot	(violence)	corpse of A Goblin Alchemist	68478197
+1797611028	cmd	DaBotTwo	39	40042	dungeon.are	standing	52	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 39 (8/27 cleared), 81 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797611029	cmd	DaBotTwo	39	40043	dungeon.are	standing	52	0	-	south		A narrow crawlway //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797611031	cmd	DaBotTwo	39	40044	dungeon.are	standing	52	0	-	east		A treacherous passage //   Veins of pale quartz catch what little light there is.  The rock sweats, // and the air tastes of iron and earth.  The ledge here is undercut and the	-	+
+1797611032	cmd	DaBotTwo	39	40045	dungeon.are	standing	52	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A Healing Room	-	+
+1797611033	cmd	DaBotTwo	39	40045	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
+1797611033	laid	-	0	0	-	1365	herb	37	a sprig of catnip	4655	dresden_xmas.are	scatter
+1797611033	laid	-	0	0	-	1366	herb	34	an amaranth plant	4456	dresden_xmas.are	scatter
+1797611033	laid	-	0	0	-	1367	component	84	a vial of froghemoth saliva	19136	rome.are	scatter
