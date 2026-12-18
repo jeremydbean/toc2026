@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797614026
+LogO 1797614099
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 38110
+Plyd 38183
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -44,7 +44,7 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  822 825 1030 1030 340 340
+HMV  558 825 1030 1030 340 340
 NewGold 430
 NewPlat 66
 NewCopp 4931
@@ -121,7 +121,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797614026
+LastOut  1797614099
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -162,7 +162,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 4
 Trai 4
 Tutorial 1 2076607
@@ -182,7 +182,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 767 1030 340
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -206,8 +206,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  24   4   2    2097152          0
-AffD 'sanctuary'   0  24   0   0        128          0
+AffD 'haste'   0  23   4   2    2097152          0
+AffD 'sanctuary'   0  23   0   0        128          0
 End
 
 #O
@@ -619,7 +619,7 @@ ExtF 64
 Wear 10
 Lev  12
 Cost 122496
-Cond 97
+Cond 96
 Repd 0
 Affect -1 12 -1 9 13 0 0
 ExDe stout vambraces magic provenance~ Stout vambraces, item level 12.
