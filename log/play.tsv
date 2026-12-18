@@ -41303,3 +41303,25 @@
 1797567485	item	DaBotTwo	18	40036	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797567485	laid	-	0	0	-	1736	herb	42	a marjoram plant	9321	galaxy.are	scatter
 1797567485	laid	-	0	0	-	1737	component	71	a goblin's finger	13025	lakes.are	scatter
+1797567489	got	DaBotTwo	18	40036	dungeon.are	39824	a Sound hood	armor	18	91872	autoloot	corpse of the bear
+1797567489	coin	DaBotTwo	18	40036	dungeon.are	+2	loot	autoloot	corpse of the bear	7615023
+1797567489	coin	DaBotTwo	18	40036	dungeon.are	+28	loot	(violence)	corpse of the bear	7615051
+1797567489	cmd	DaBotTwo	18	40036	dungeon.are	standing	58	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 18 (4/23 cleared), 115 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797567490	cmd	DaBotTwo	18	40037	dungeon.are	standing	58	0	-	west		You choke and gag on noxious fumes that fill the air. // A cave of dripping stone //   Pale fungus glows faintly in the seams of the rock.  Somewhere water	-	+
+1797567491	cmd	DaBotTwo	18	40037	dungeon.are	standing	58	0	-	backstab	foe	Your backstab devastates the troll! // Your backstab hits the troll. // Your backstab maims the troll!	-	-
+1797567495	coin	DaBotTwo	18	40037	dungeon.are	+2	loot	autoloot	corpse of the troll	7615053
+1797567495	coin	DaBotTwo	18	40037	dungeon.are	+30	loot	(violence)	corpse of the troll	7615083
+1797567497	cmd	DaBotTwo	18	40037	dungeon.are	standing	53	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 18 (5/23 cleared), 115 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797567497	got	DaBotTwo	18	40037	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797567497	cmd	DaBotTwo	18	40037	dungeon.are	standing	53	1	-	get	key	You get a tarnished vault key.	-	-
+1797567498	cmd	DaBotTwo	18	40037	dungeon.are	standing	53	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797567499	cmd	DaBotTwo	18	40038	dungeon.are	standing	84	0	-	north		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  The floor is slick // with mud and the droppings of bats.	-	+
+1797567500	cmd	DaBotTwo	18	40038	dungeon.are	standing	84	0	-	backstab	foe	Your backstab injures an Orc guard. // Your backstab DISEMBOWELS an Orc guard! // Your backstab decimates an Orc guard!	-	-
+1797567504	level	DaBotTwo	19	40038	dungeon.are	18	19	T	0	43762	310	(violence)
+1797567504	got	DaBotTwo	19	40038	dungeon.are	39830	a Frayed cloak	armor	19	96976	autoloot	corpse of an Orc guard
+1797567504	coin	DaBotTwo	19	40038	dungeon.are	+2	loot	autoloot	corpse of an Orc guard	7615085
+1797567504	coin	DaBotTwo	19	40038	dungeon.are	+30	loot	(violence)	corpse of an Orc guard	7615115
+1797567506	cmd	DaBotTwo	19	40038	dungeon.are	standing	80	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 18 (6/23 cleared), 114 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797567506	cmd	DaBotTwo	19	40038	dungeon.are	standing	80	0	-	spells		You know no spells.	-	-
+1797567506	cmd	DaBotTwo	19	40039	dungeon.are	standing	80	0	-	west		A wide grotto //   A cold wind breathes out of a crack too narrow to follow.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1797567507	cmd	DaBotTwo	19	40039	dungeon.are	standing	80	0	-	west		A shadow lunges into your path before you can get away! // A shadow's wrath scratches you.	-	-
