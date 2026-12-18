@@ -44375,3 +44375,25 @@
 1797595678	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 0 training sessions and 15 practices (GAIN CONVERT: 10 practices for one s	-	+
 1797595683	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	1	-	gainlist		Abilities for a level 4 thief of the thief guild: 17 learned, 29 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X haggle (3 trains):	-	+
 1797595684	laid	-	0	0	-	959	herb	35	a sprig of angelica	14019	whouse.are	scatter
+1797595695	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	help	lore	LORE // Syntax: lore <object> // Researches something you carry: type, weight, worth, armour or weapon	-	+
+1797595706	area	DaBotTwo	33	39800	dungeon.are	-	dungeon.are	-1	login
+1797595708	cmd	DaBotTwo	33	39800	dungeon.are	standing	0	0	-	who		[33 Dwarf   T/T   ] DaBotTwo is da' dungeon testing bot. [*AFK*] // [ 4 Elf     T/T   ] Trentlin the Pick-Pocket // Players found: 2	-	-
+1797595709	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	look		Lockpicking Classroom. //   As you enter this room you think you are stepping outside on the street. // Directly opposite the doorway is a wall that looks identical to one of the	-	+
+1797595711	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	open	eat	I see no eat here.	-	-
+1797595711	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	east		The door is closed.	-	-
+1797595715	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	open	east	Ok. // The door opens.	-	-
+1797595715	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	east		Lockpicking Classroom. //   As you enter this room you think you are stepping outside on the street. // Directly opposite the doorway is a wall that looks identical to one of the	-	+
+1797595717	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	practice		You have 15 practice sessions left.	-	-
+1797595718	cmd	DaBotTwo	33	39800	dungeon.are	standing	0	0	-	restore	self	DaBotTwo restored.	-	-
+1797595718	cmd	DaBotTwo	33	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 2) a scroll of recall	-	-
+1797595718	cmd	DaBotTwo	33	39800	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1797595719	cmd	DaBotTwo	33	39800	dungeon.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797595720	cmd	DaBotTwo	33	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797595720	cmd	DaBotTwo	33	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 367 (157 of the 300 a day allows earned today).  Boun	-	+
+1797595720	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	exits		Obvious exits: // North - Closed door // East  - Lockpicking Classroom.	-	+
+1797595720	cmd	DaBotTwo	33	39800	dungeon.are	standing	100	0	-	equipment		You are using: // Nothing.	-	-
+1797595720	cmd	DaBotTwo	33	40000	dungeon.are	standing	100	17	-	dungeon	start	Found for you: a Keen torc of Valhalla. // About the same as an empty slot. // Found for you: Plain gloves.	-	+
+1797595722	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	open	north	Ok.	-	-
+1797595722	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	north		Lockpicking Classroom. //   As you enter this room you think you are stepping outside on the street. // Directly opposite the doorway is a wall that looks identical to one of the	-	+
+1797595723	cmd	DaBotTwo	33	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797595725	cmd	DaBotTwo	33	40001	dungeon.are	standing	100	0	-	north		A forgotten shrine //   Rusted iron rings are set into the walls at shoulder height.  Names were // carved over the niches once; the damp has taken most of them.  A shrine	-	+
