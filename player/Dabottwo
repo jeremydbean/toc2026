@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797571980
+LogO 1797572035
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,27 +26,27 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 10359
+Plyd 10414
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 162 320 28
-MeleeRatio 1347 320
+SkillDamage 151 321 28
+MeleeRatio 1347 321
 Scro 22
 Room 39800
 Dungeon 119 1797571027 0 0 925
-DRenown 217 217 0 20805 127 20805 3 0 0 20805 2972 7 1 5 5 4 1 1 3 4 4 1 15 13 -
+DRenown 221 221 0 20805 131 20805 3 0 0 20805 2972 7 1 5 5 4 1 1 3 4 4 1 15 14 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
-HMV  418 548 803 803 262 262
+HMV  266 548 803 803 262 262
 NewGold 70
 NewPlat 16
-NewCopp 2855
+NewCopp 2910
 NewSilv 16619
 BankCP 0
 IntTime 1797561658
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 383
+AchKills 384
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -98,7 +98,7 @@ Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount dungeon-runs 6
-AchCount dungeon-floors 13
+AchCount dungeon-floors 14
 AchCount dungeon-bosses 6
 AchCount dungeon-epics 2
 AchCount gems-combined 3
@@ -107,7 +107,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797571980
+LastOut  1797572035
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -118,8 +118,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4249
-Exp  64948
+QuestPnts 4449
+Exp  65250
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 490 803 262
-Cond 0 27 27
+Cond 0 26 26
 Alias / who~
 Sk 7 'axe'
 Sk 95 'dagger'
@@ -190,8 +190,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'  21  47   3   2    2097152          0
-AffD 'sanctuary'   0  47   0   0        128          0
+AffD 'haste'  20  46   3   2    2097152          0
+AffD 'sanctuary'   0  46   0   0        128          0
 End
 
 #O
@@ -201,7 +201,7 @@ Wear 0
 Cost 0
 Cond 94
 Repd 0
-Val  0 0 28 0 0
+Val  0 0 27 0 0
 End
 
 #O
@@ -309,7 +309,7 @@ ExtF 64
 Wear 1
 Lev  5
 Cost 2040
-Cond 96
+Cond 95
 Repd 0
 Affect -1 5 -1 -1 17 0 0
 Affect -1 5 -1 -2 17 0 0
@@ -449,7 +449,7 @@ ExtF 64
 Wear 4
 Lev  8
 Cost 3264
-Cond 100
+Cond 99
 Repd 0
 AffD 'socket' 10 -1 1 1 0 0
 Affect -1 8 -1 1 19 0 0
@@ -1901,6 +1901,26 @@ Cond 100
 Repd 0
 Val  27 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name arcane sandals magic~
+ShD  Arcane sandals~
+Desc Arcane sandals lie here.~
+ExtF 64
+Wear -1
+Lev  28
+Cost 571648
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 28 -1 4 12 0 0
+ExDe arcane sandals magic provenance~ Arcane sandals, item level 28.
+Quality: magic; made for a necromancer.
+Found by DaBotTwo on floor 3 of The Molten Holds (run 119), 2026-12-18; serial 1797572015000.
+~
 End
 
 #END
