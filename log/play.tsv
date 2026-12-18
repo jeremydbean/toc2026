@@ -44164,3 +44164,24 @@
 1797595198	laid	-	0	0	-	918	herb	36	a belladonna plant	1527	gnome.are	scatter
 1797595198	laid	-	0	0	-	919	component	84	a vial of froghemoth saliva	7581	astral.are	scatter
 1797595201	cmd	Trentlin	54	40012	dungeon.are	standing	78	0	-	look	in co	A stinking corpse contains: //      a tattered dungeon map	-	-
+1797595204	got	Trentlin	54	40012	dungeon.are	39804	a tattered dungeon map	map	1	0	get	a stinking corpse
+1797595204	cmd	Trentlin	54	40012	dungeon.are	standing	78	0	-	get	map co	You get a tattered dungeon map from a stinking corpse.	-	-
+1797595205	coin	Trentlin	54	40012	dungeon.are	+104	loot	sacrifice	-	24136727024
+1797595205	cmd	Trentlin	54	40012	dungeon.are	standing	78	0	-	sacrifice	co	The Gods give you 104 copper coins for your sacrifice.	-	-
+1797595205	cmd	Trentlin	54	40012	dungeon.are	standing	78	0	-	look		A smoking corridor //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.  Vents in the floor hiss with	-	+
+1797595206	cmd	Trentlin	54	40013	dungeon.are	standing	78	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. // A smoking fissure	-	+
+1797595207	cmd	Trentlin	54	40013	dungeon.are	standing	77	0	-	kill	dra	Your punch <<< ERADICATES >>> the Great Red Dragon! // Your punch <<< ERADICATES >>> the Great Red Dragon! // Your punch ^^^ DESTROYS ^^^ the Great Red Dragon!	-	+
+1797595210	coin	Trentlin	54	40013	dungeon.are	+1	loot	autogold	corpse of the Great Red Dragon	24136727025
+1797595210	cmd	Trentlin	54	40013	dungeon.are	standing	75	0	-	fists		Who do you want to attack?	-	-
+1797595212	coin	Trentlin	54	40013	dungeon.are	+100	loot	sacrifice	-	24136727125
+1797595212	cmd	Trentlin	54	40013	dungeon.are	standing	75	0	-	sacrifice	co	The Gods give you 100 copper coins for your sacrifice.	-	-
+1797595213	cmd	Trentlin	54	40013	dungeon.are	standing	75	0	-	look		A smoking fissure //   Red light pulses dimly through cracks in the rock.  The stink of sulphur // hangs heavy here.	-	+
+1797595215	cmd	Trentlin	54	40014	dungeon.are	standing	75	0	-	north		A chamber of cracked basalt //   A broken anvil lies half sunk in hardened slag.  The stink of sulphur // hangs heavy here.	-	+
+1797595216	cmd	Trentlin	54	40015	dungeon.are	standing	75	0	-	north		A furnace-hot vault //   Red light pulses dimly through cracks in the rock.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1797595217	cmd	Trentlin	54	40016	dungeon.are	standing	75	0	-	east		A cavern of ash //   Black glass crunches underfoot where the rock once ran like water.  Red // light pulses dimly through cracks in the rock.	-	+
+1797595218	cmd	Trentlin	54	40016	dungeon.are	standing	75	0	-	south		An Ember Drake lunges into your path before you can get away! // You parry An Ember Drake's attack.	-	-
+1797595220	cmd	Trentlin	54	40016	dungeon.are	fighting	75	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury grazes An Ember Drake. // Your blazing fists of fury devastates An Ember Drake!	-	+
+1797595226	achieved	Trentlin	55	40016	dungeon.are	level-55	25	2684	fists
+1797595226	level	Trentlin	55	40016	dungeon.are	54	55	Monk 	1	187332	-1	fists
+1797595226	coin	Trentlin	55	40016	dungeon.are	+1	loot	autogold	corpse of An Ember Drake	24136727126
+1797595226	cmd	Trentlin	55	40016	dungeon.are	fighting	75	37	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury injures An Ember Drake. // Your crackling fists of fury grazes An Ember Drake.	-	+
