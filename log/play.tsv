@@ -47394,3 +47394,13 @@
 1797616545	cmd	DaBotTwo	42	40001	dungeon.are	standing	60	0	-	dungeon		The Temple of the Coiled God, floor 1 of 4 at level 42 (8/18 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1144 experience, 0 quest points.	-	+
 1797616546	cmd	DaBotTwo	42	40004	dungeon.are	standing	60	0	-	south		A courtyard swallowed by trees //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Faded paintings show priests feeding something in a pit.	-	+
 1797616547	cmd	DaBotTwo	42	40004	dungeon.are	standing	60	0	-	kill	foe	Your stab MUTILATES the Priest! // The Priest parries your attack. // Your stab maims the Priest!	-	-
+1797616572	got	DaBotTwo	42	40004	dungeon.are	39837	a strong healing draught	potion	42	321426	autoloot	corpse of the Priest
+1797616572	coin	DaBotTwo	42	40004	dungeon.are	+1	loot	autoloot	corpse of the Priest	91879024
+1797616572	coin	DaBotTwo	42	40004	dungeon.are	+82	loot	(violence)	corpse of the Priest	91879106
+1797616572	cmd	DaBotTwo	42	40004	dungeon.are	standing	55	0	-	dungeon		The Temple of the Coiled God, floor 1 of 4 at level 42 (9/18 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1293 experience, 0 quest points.	-	+
+1797616573	cmd	DaBotTwo	42	40007	dungeon.are	standing	55	0	-	south		A sunken offering pool //   Faded paintings show priests feeding something in a pit.  Old offering // bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797616574	cmd	DaBotTwo	42	40004	dungeon.are	standing	55	0	-	north		A courtyard swallowed by trees //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Faded paintings show priests feeding something in a pit.	-	+
+1797616576	cmd	DaBotTwo	42	40001	dungeon.are	standing	55	0	-	north		A hall of carved serpents //   The air is hot, wet and loud with the drone of insects.  Bright birds // scatter from the shadows, shrieking, and settle again.	-	+
+1797616577	cmd	DaBotTwo	42	40000	dungeon.are	standing	55	0	-	north		The foot of the vine stair //   Bright birds scatter from the shadows, shrieking, and settle again. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797616579	cmd	DaBotTwo	42	40003	dungeon.are	standing	55	0	-	west		A root-split chamber //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Roots as thick as a man have split the floor stones apart.	-	+
+1797616580	cmd	DaBotTwo	42	40003	dungeon.are	standing	55	0	-	backstab	foe	Your backstab misses a giant spider.	-	-
