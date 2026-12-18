@@ -43584,3 +43584,15 @@
 1797575706	cmd	DaBotTwo	31	40209	dungeon.are	standing	83	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 30 (16/19 cleared), 86 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1797575707	cmd	DaBotTwo	31	40210	dungeon.are	standing	83	0	-	north		A drinking den //   Arrow slits look out onto nothing but rock and darkness.  A crude map of // the trade roads is pinned up, the ambush spots circled.	-	+
 1797575708	cmd	DaBotTwo	31	40210	dungeon.are	standing	83	0	-	kill	foe	Your stab grazes the gangster. // The gangster dodges your attack. // Your stab wounds the gangster.	-	-
+1797575727	got	DaBotTwo	31	40210	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of the gangster
+1797575727	coin	DaBotTwo	31	40210	dungeon.are	+2	loot	autoloot	corpse of the gangster	29862985
+1797575727	coin	DaBotTwo	31	40210	dungeon.are	+54	loot	(violence)	corpse of the gangster	29863039
+1797575727	cmd	DaBotTwo	31	40210	dungeon.are	standing	74	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 30 (17/19 cleared), 85 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797575728	cmd	DaBotTwo	31	40211	dungeon.are	standing	74	0	-	north		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1797575730	cmd	DaBotTwo	31	40211	dungeon.are	standing	74	0	-	backstab	foe	Your backstab misses The drunk pirate.	-	-
+1797575745	coin	DaBotTwo	31	40211	dungeon.are	+2	loot	autoloot	corpse of The drunk pirate	29863041
+1797575745	coin	DaBotTwo	31	40211	dungeon.are	+58	loot	(violence)	corpse of The drunk pirate	29863099
+1797575745	cmd	DaBotTwo	31	40211	dungeon.are	standing	64	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 30 (18/19 cleared), 85 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797575746	cmd	DaBotTwo	31	40212	dungeon.are	standing	64	0	-	east		A smugglers' stair going down //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Rusty manacles hang from a ring in the wall above a pile of	-	+
+1797575747	cmd	DaBotTwo	31	40212	dungeon.are	standing	64	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Fenwick the Watchful! // Your backstab *** DEVASTATES *** Fenwick the Watchful! // Your backstab ^^^ DESTROYS ^^^ Fenwick the Watchful!	-	-
+1797575764	cmd	DaBotTwo	31	40212	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
