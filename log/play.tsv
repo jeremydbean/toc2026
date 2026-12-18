@@ -45869,3 +45869,7 @@
 1797605207	cmd	DaBotTwo	37	40093	dungeon.are	standing	60	0	-	fill	skin spring	Your container is full.	-	-
 1797605208	cmd	DaBotTwo	37	40094	dungeon.are	standing	60	0	-	north		A sunken offering pool //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Water // drips everywhere and runs down the steps in little green streams.	-	+
 1797605209	cmd	DaBotTwo	37	40094	dungeon.are	standing	51	0	-	backstab	foe	Your backstab *** DEMOLISHES *** the Priest! // Your backstab MANGLES the Priest! // Your backstab wounds the Priest.	-	-
+1797605215	cmd	DaBotTwo	37	40094	dungeon.are	fighting	47	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797605234	coin	DaBotTwo	37	40094	dungeon.are	+1	loot	autoloot	corpse of the Priest	56223861
+1797605234	coin	DaBotTwo	37	40094	dungeon.are	+64	loot	(violence)	corpse of the Priest	56223925
+1797605235	cmd	DaBotTwo	37	40094	dungeon.are	standing	69	0	-	dungeon		Vault of the Jade Serpent, floor 4 of 4 at level 36 (3/18 cleared), 52 min left. // Below waits Kaaxtun the Jaguar King: Summoner. // This run: +2.4 levels (cap 0), 5519 experience, 416 quest points.	-	+
