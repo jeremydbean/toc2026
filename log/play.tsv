@@ -39626,3 +39626,15 @@
 1797563744	census	-	0	0	-	herbs=37/150 components=20/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=25 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=28 mobs_fought=23 secs=900
 1797563753	skill	DaBotTwo	8	40200	dungeon.are	dagger	82	83	success	(violence)
 1797563765	cmd	DaBotTwo	8	40200	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797563771	got	DaBotTwo	8	40200	dungeon.are	39824	a Sound helm	armor	8	816	autoloot	corpse of Eldrith the Grim
+1797563771	coin	DaBotTwo	8	40200	dungeon.are	+1	loot	autoloot	corpse of Eldrith the Grim	4617
+1797563771	coin	DaBotTwo	8	40200	dungeon.are	+16	loot	(violence)	corpse of Eldrith the Grim	4633
+1797563771	cmd	DaBotTwo	8	40200	dungeon.are	standing	85	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 8 (7/25 cleared), 115 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
+1797563772	cmd	DaBotTwo	8	40220	dungeon.are	standing	85	0	-	down		Found for you: a Champion's cuff of Valhalla. // About the same as an empty slot. // Found for you: Thorncuff, an armband.	-	+
+1797563772	cmd	DaBotTwo	8	40220	dungeon.are	standing	85	0	-	wear	'thorncuff armband'	You do not have that item.	-	-
+1797563773	cmd	DaBotTwo	8	40220	dungeon.are	standing	85	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797563775	cmd	DaBotTwo	8	40221	dungeon.are	standing	85	0	-	west		A forgotten shrine //   Bedrolls and dirty blankets lie in heaps along the walls.  Stolen crates // are stacked to the ceiling, their markings scraped off.  A shrine of pale	-	+
+1797563776	cmd	DaBotTwo	8	40221	dungeon.are	standing	85	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797563777	item	DaBotTwo	8	40221	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=62 cond=100 inside=0	obj_update
+1797563777	item	DaBotTwo	8	40221	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797563778	cmd	DaBotTwo	8	40221	dungeon.are	standing	90	0	-	backstab	foe	Your backstab hits the warrior. // Your backstab scratches the warrior. // Your backstab injures the warrior.	-	-
