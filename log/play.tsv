@@ -48990,3 +48990,24 @@
 1797627339	coin	DaBotTwo	49	40098	dungeon.are	+90	loot	(violence)	corpse of The Demi-Lich	133103167
 1797627344	cmd	DaBotTwo	49	40098	dungeon.are	fighting	62	0	fight	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 49 (7/28 cleared), 73 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Old Xochi Keeper of the Jade Idol: Extra Strong.	-	+
 1797627345	refused	DaBotTwo	49	40098	dungeon.are	fighting	62	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797627366	got	DaBotTwo	49	40098	dungeon.are	39832	a Champion's cuff of Branani	armor	49	1499988	autoloot	corpse of The Master Cat
+1797627366	coin	DaBotTwo	49	40098	dungeon.are	+1	loot	autoloot	corpse of The Master Cat	133103168
+1797627366	coin	DaBotTwo	49	40098	dungeon.are	+98	loot	(violence)	corpse of The Master Cat	133103266
+1797627366	cmd	DaBotTwo	49	40098	dungeon.are	standing	58	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 49 (8/28 cleared), 72 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Old Xochi Keeper of the Jade Idol: Extra Strong.	-	+
+1797627366	cmd	DaBotTwo	49	40098	dungeon.are	standing	58	0	-	wear	'champions cuff branani'	You stop using a Superior cuff of the Boar. // You wear a Champion's cuff of Branani around your left wrist.	-	-
+1797627367	cmd	DaBotTwo	49	40098	dungeon.are	standing	58	0	-	unlock	north	*Click*	-	-
+1797627367	cmd	DaBotTwo	49	40098	dungeon.are	standing	58	0	-	open	north	Ok.	-	-
+1797627368	cmd	DaBotTwo	49	40119	dungeon.are	standing	58	0	-	north		A sealed offering vault //   Light falls in green shafts through holes in the broken roof.  Roots as // thick as a man have split the floor stones apart.  An iron-bound chest	-	+
+1797627369	cmd	DaBotTwo	49	40119	dungeon.are	standing	58	0	-	unlock	chest	*Click*	-	-
+1797627369	cmd	DaBotTwo	49	40119	dungeon.are	standing	58	0	-	open	chest	Ok.	-	-
+1797627369	got	DaBotTwo	49	40119	dungeon.are	39826	Stout boots of the Hawk	armor	49	1499988	get	an iron-bound chest
+1797627369	coin	DaBotTwo	49	40119	dungeon.are	+2240000	loot	get	an iron-bound chest	135343266
+1797627369	cmd	DaBotTwo	49	40119	dungeon.are	standing	58	0	-	get	all chest	You get Stout boots of the Hawk from an iron-bound chest. // Not an upgrade: -7% damage per round over Grim sandals of Draga. // You get 224 gold coins from an iron-bound chest.	-	-
+1797627370	cmd	DaBotTwo	49	40098	dungeon.are	standing	58	0	-	south		A hall of painted pillars //   Bright birds scatter from the shadows, shrieking, and settle again.  Light // falls in green shafts through holes in the broken roof.	-	+
+1797627372	cmd	DaBotTwo	49	40099	dungeon.are	standing	58	0	-	south		A chamber of fallen idols //   Faded paintings show priests feeding something in a pit.  Flowers the // size of shields open slowly, breathing out a heavy perfume.	-	+
+1797627373	cmd	DaBotTwo	49	40099	dungeon.are	standing	58	0	-	backstab	foe	Your backstab === OBLITERATES === An ominous mummy! // Your backstab <<< ERADICATES >>> An ominous mummy! // Your backstab >>> ANNIHILATES <<< An ominous mummy!	-	-
+1797627387	got	DaBotTwo	49	40099	dungeon.are	39837	a draught of deep healing	potion	49	374997	autoloot	corpse of An ominous mummy
+1797627387	coin	DaBotTwo	49	40099	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	135343267
+1797627387	coin	DaBotTwo	49	40099	dungeon.are	+94	loot	(violence)	corpse of An ominous mummy	135343361
+1797627387	cmd	DaBotTwo	49	40099	dungeon.are	standing	52	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 49 (9/28 cleared), 72 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Old Xochi Keeper of the Jade Idol: Extra Strong.	-	+
+1797627388	cmd	DaBotTwo	49	40099	dungeon.are	standing	52	0	-	kill	foe	A towering, black scaled demon parries your attack. // A towering, black scaled demon parries your attack. // Your stab MUTILATES A towering, black scaled demon!	-	-
