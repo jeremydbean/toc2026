@@ -39134,3 +39134,18 @@
 1797562317	cmd	DaBotTwo	5	40007	dungeon.are	standing	81	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (6/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 844 experience, 0 quest points.	-	+
 1797562318	cmd	DaBotTwo	5	40008	dungeon.are	standing	81	0	-	east		A narrow water tunnel //   Strands of black weed hang from the ceiling, dripping.  The walls are // crusted with barnacles and pale coral.	-	+
 1797562320	cmd	DaBotTwo	5	40008	dungeon.are	standing	81	0	-	backstab	foe	Your backstab scratches the triton soldier. // Your backstab scratches the triton soldier. // Your backstab scratches the triton soldier.	-	-
+1797562338	got	DaBotTwo	5	40008	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the triton soldier
+1797562338	got	DaBotTwo	5	40008	dungeon.are	39830	a Fine mantle	armor	5	510	autoloot	corpse of the triton soldier
+1797562338	coin	DaBotTwo	5	40008	dungeon.are	+2	loot	autoloot	corpse of the triton soldier	62
+1797562338	coin	DaBotTwo	5	40008	dungeon.are	+10	loot	(violence)	corpse of the triton soldier	72
+1797562338	cmd	DaBotTwo	5	40008	dungeon.are	standing	74	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (7/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 1008 experience, 0 quest points.	-	+
+1797562339	cmd	DaBotTwo	5	40008	dungeon.are	standing	74	0	-	wear	'fine mantle'	You wear a Fine mantle about your body.	-	-
+1797562339	cmd	DaBotTwo	5	40013	dungeon.are	standing	74	0	-	north		A flooded passage //   Cold water swirls about your knees, smelling of salt and rot.  The walls // are crusted with barnacles and pale coral.	-	+
+1797562341	cmd	DaBotTwo	5	40013	dungeon.are	standing	74	0	-	backstab	foe	Your backstab misses a killer frog.	-	-
+1797562343	laid	-	0	0	-	924	herb	38	a foxglove flower	2573	limbo_xmas.are	scatter
+1797562347	got	DaBotTwo	5	40013	dungeon.are	39825	greaves of the Bear	armor	5	1020	autoloot	corpse of a killer frog
+1797562347	coin	DaBotTwo	5	40013	dungeon.are	+2	loot	autoloot	corpse of a killer frog	74
+1797562347	coin	DaBotTwo	5	40013	dungeon.are	+2	loot	(violence)	corpse of a killer frog	76
+1797562347	cmd	DaBotTwo	5	40013	dungeon.are	standing	78	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (8/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1108 experience, 0 quest points.	-	+
+1797562348	cmd	DaBotTwo	5	40013	dungeon.are	standing	78	0	-	wear	'greaves bear'	You wear greaves of the Bear on your legs.	-	-
+1797562348	cmd	DaBotTwo	5	40014	dungeon.are	standing	78	0	-	north		A stair going down //   Somewhere the tide booms against stone, far off and deep.  The water here // is very still and very black.  Worn steps lead down into deeper, colder	-	+
