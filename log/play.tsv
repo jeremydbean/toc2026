@@ -41017,3 +41017,15 @@
 1797566816	cmd	DaBotTwo	17	40271	dungeon.are	standing	72	0	-	north		The heart of the bloom //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Puffballs the size of barrels lean against each other, ready to burst.  A	-	+
 1797566817	cmd	DaBotTwo	17	40271	dungeon.are	standing	72	0	-	backstab	foe	Your backstab DISMEMBERS Old Puffcap Grandfather of the Bloom! // Your backstab devastates Old Puffcap Grandfather of the Bloom! // Your backstab mauls Old Puffcap Grandfather of the Bloom.	-	-
 1797566855	laid	-	0	0	-	1651	herb	51	a piece of kelp	5603	tarin.are	scatter
+1797566880	cmd	DaBotTwo	17	40271	dungeon.are	fighting	47	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797566882	achieved	DaBotTwo	17	40271	dungeon.are	theme-fungal	10	275	(violence)
+1797566882	got	DaBotTwo	17	40271	dungeon.are	39824	a Stout circlet	armor	17	173536	autoloot	corpse of Old Puffcap Grandfather of the Bloom
+1797566882	got	DaBotTwo	17	40271	dungeon.are	39910	a chipped emerald	treasure	1	1	autoloot	corpse of Old Puffcap Grandfather of the Bloom
+1797566882	coin	DaBotTwo	17	40271	dungeon.are	+1	loot	autoloot	corpse of Old Puffcap Grandfather of the Bloom	6324844
+1797566882	coin	DaBotTwo	17	40271	dungeon.are	+32	loot	(violence)	corpse of Old Puffcap Grandfather of the Bloom	6324876
+1797566882	cmd	DaBotTwo	17	40271	dungeon.are	standing	76	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 16 (18/20 cleared), 104 min left. // This run: +3.8 levels (cap 0), 8768 experience, 640 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797566883	cmd	DaBotTwo	17	40271	dungeon.are	standing	76	0	-	wear	'stout circlet'	You stop using a Sturdy coif. // You wear a Stout circlet on your head.	-	-
+1797566883	cmd	DaBotTwo	17	40271	dungeon.are	standing	73	0	-	wear	'stout circlet'	You do not have that item.	-	-
+1797566883	item	DaBotTwo	17	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=77 cond=100 inside=0	dungeon
+1797566883	item	DaBotTwo	17	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797566883	cmd	DaBotTwo	17	39800	dungeon.are	standing	73	7	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
