@@ -44397,3 +44397,21 @@
 1797595722	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	north		Lockpicking Classroom. //   As you enter this room you think you are stepping outside on the street. // Directly opposite the doorway is a wall that looks identical to one of the	-	+
 1797595723	cmd	DaBotTwo	33	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797595725	cmd	DaBotTwo	33	40001	dungeon.are	standing	100	0	-	north		A forgotten shrine //   Rusted iron rings are set into the walls at shoulder height.  Names were // carved over the niches once; the damp has taken most of them.  A shrine	-	+
+1797595726	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	open	up	Ok. // The trapdoor opens.	-	-
+1797595726	cmd	DaBotTwo	33	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1797595727	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	open	down	It's already open.	-	-
+1797595727	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	exits		Obvious exits: // North - Lockpicking Classroom. // East  - Lockpicking Classroom.	-	+
+1797595728	cmd	DaBotTwo	33	40001	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 2) a scroll of recall	-	-
+1797595729	cmd	Trentlin	4	4503	dresden_xmas.are	standing	100	0	-	south		Hallway. //   You are walking down a barren, unlit hallway. // [Exits: north east south (west) up]	-	-
+1797595730	cmd	DaBotTwo	33	40001	dungeon.are	fighting	97	0	fight	look		A forgotten shrine //   Rusted iron rings are set into the walls at shoulder height.  Names were // carved over the niches once; the damp has taken most of them.  A shrine	-	+
+1797595731	cmd	Trentlin	4	4503	dresden_xmas.are	standing	100	0	-	exits		Obvious exits: // North - Lockpicking Classroom. // East  - Hallway.	-	+
+1797595731	cmd	DaBotTwo	33	40001	dungeon.are	fighting	97	0	fight	peace		All is peaceful.	-	-
+1797595732	cmd	DaBotTwo	33	40001	dungeon.are	standing	97	0	-	dungeon		Charnel Deep, floor 1 of 4 at level 33 (0/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797595733	cmd	Trentlin	4	4503	dresden_xmas.are	standing	100	0	-	open	west	Ok.	-	-
+1797595733	cmd	DaBotTwo	33	40001	dungeon.are	standing	97	0	-	look		A forgotten shrine //   Rusted iron rings are set into the walls at shoulder height.  Names were // carved over the niches once; the damp has taken most of them.  A shrine	-	+
+1797595733	cmd	Trentlin	4	4503	dresden_xmas.are	standing	100	0	-	exits		Obvious exits: // North - Lockpicking Classroom. // East  - Hallway.	-	+
+1797595736	cmd	Trentlin	4	4504	dresden_xmas.are	standing	100	0	-	west		Pick-Pocket Classroom. //   This open room has a number of apprentices working on stealing coins and // objects off of wooden dummies trapped with bells to give warning of failure.	-	+
+1797595737	cmd	Trentlin	4	4504	dresden_xmas.are	standing	100	0	-	practice		You have 15 practice sessions left.	-	-
+1797595737	cmd	DaBotTwo	33	40001	dungeon.are	standing	97	2	-	owhere	corpse	[  1]                a very rotted corpse [   10] in room [ 3715]. // [  2]                    a rotting corpse [   10] in room [ 3714]. // [  3]                   a stinking corpse [   10] in room [ 3716].	-	+
+1797595739	cmd	Trentlin	4	4504	dresden_xmas.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // peek               3     aggrostab          4     	-	+
+1797595745	cmd	Trentlin	4	4504	dresden_xmas.are	standing	100	0	-	help	aggrostab	Passive.  When an aggressive monster is about to attack you, a chance // (about half your skill) that you strike first instead.  A thief by class // or by guild who knows BACKSTAB may open with a backstab, a full thief	-	+
