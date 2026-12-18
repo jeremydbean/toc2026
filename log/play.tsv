@@ -42724,3 +42724,36 @@
 1797571527	cmd	DaBotTwo	27	40063	dungeon.are	standing	51	0	-	east		A Healing Room //   Coal dust lies thick on every ledge, printed with heavy boots.  The air // is hot and dry and tastes of iron and old coal smoke.  This is a healing	-	+
 1797571528	cmd	DaBotTwo	27	40063	dungeon.are	standing	51	0	-	sleep		You go to sleep.	-	-
 1797571586	cmd	DaBotTwo	27	40063	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797571587	cmd	DaBotTwo	27	40064	dungeon.are	standing	100	0	-	west		A chamber of silent bellows //   Coal dust lies thick on every ledge, printed with heavy boots.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797571588	cmd	DaBotTwo	27	40065	dungeon.are	standing	100	0	-	north		A slag-run corridor //   The air is hot and dry and tastes of iron and old coal smoke.  Runes of // oath and warning are cut deep into the stone above the doors.  Molten	-	+
+1797571590	cmd	DaBotTwo	27	40066	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A forge-lit corridor //   Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797571591	cmd	DaBotTwo	27	40067	dungeon.are	standing	100	0	-	north		A chamber of silent bellows //   Heat breathes up through grates in the floor from fires far below.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797571592	cmd	DaBotTwo	27	40068	dungeon.are	standing	100	0	-	north		A forge-lit corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797571593	cmd	DaBotTwo	27	40069	dungeon.are	standing	100	0	-	north		A cart-track tunnel //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797571595	cmd	DaBotTwo	27	40070	dungeon.are	standing	100	0	-	east		A cart-track tunnel //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1797571596	cmd	DaBotTwo	27	40071	dungeon.are	standing	100	0	-	east		A furnace-warm passage //   Slag has run and set in black glassy puddles across the floor.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797571597	cmd	DaBotTwo	27	40072	dungeon.are	standing	100	0	-	east		A forge-lit corridor //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Slag has run and set in black glassy puddles across the floor.	-	+
+1797571598	cmd	DaBotTwo	27	40072	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1797571599	cmd	DaBotTwo	27	40072	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
+1797571599	cmd	DaBotTwo	27	40084	dungeon.are	standing	100	0	-	south		A sealed strongroom //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Bellows the size of a house sag against the wall, their leather	-	+
+1797571600	cmd	DaBotTwo	27	40084	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797571600	cmd	DaBotTwo	27	40084	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797571601	got	DaBotTwo	27	40084	dungeon.are	39901	a flawed ruby	treasure	6	1224	get	an iron-bound chest
+1797571601	got	DaBotTwo	27	40084	dungeon.are	39828	Plain sleeves	armor	27	275616	get	an iron-bound chest
+1797571601	coin	DaBotTwo	27	40084	dungeon.are	+826800	loot	get	an iron-bound chest	17537635
+1797571601	cmd	DaBotTwo	27	40084	dungeon.are	standing	100	0	-	get	all chest	You get a flawed ruby from an iron-bound chest. // You get Plain sleeves from an iron-bound chest. // About the same as Stout vambraces.	-	+
+1797571602	cmd	DaBotTwo	27	40072	dungeon.are	standing	100	0	-	north		A forge-lit corridor //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Slag has run and set in black glassy puddles across the floor.	-	+
+1797571603	cmd	DaBotTwo	27	40073	dungeon.are	standing	100	0	-	east		A forge-lit corridor //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Heat breathes up through grates in the floor from fires far	-	+
+1797571604	cmd	DaBotTwo	27	40073	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1797571605	cmd	DaBotTwo	27	40073	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
+1797571605	cmd	DaBotTwo	27	40083	dungeon.are	standing	100	0	-	south		A sealed strongroom //   The air is hot and dry and tastes of iron and old coal smoke.  Bellows // the size of a house sag against the wall, their leather cracked.  An	-	+
+1797571606	cmd	DaBotTwo	27	40083	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797571607	cmd	DaBotTwo	27	40083	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797571607	got	DaBotTwo	27	40083	dungeon.are	39830	a Battleworn cloak	armor	27	275616	get	an iron-bound chest
+1797571607	coin	DaBotTwo	27	40083	dungeon.are	+826800	loot	get	an iron-bound chest	18364435
+1797571607	cmd	DaBotTwo	27	40083	dungeon.are	standing	100	0	-	get	all chest	You get a Battleworn cloak from an iron-bound chest. // Not an upgrade: -5% damage per round over a Grim cape of the Sage. // You get 8268 silver coins from an iron-bound chest.	-	-
+1797571608	cmd	DaBotTwo	27	40073	dungeon.are	standing	100	0	-	north		A forge-lit corridor //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Heat breathes up through grates in the floor from fires far	-	+
+1797571610	cmd	DaBotTwo	27	40074	dungeon.are	standing	100	0	-	east		A furnace-warm passage //   Slag has run and set in black glassy puddles across the floor.  Rails for // ore carts run along the floor and vanish into the dark.	-	+
+1797571611	cmd	DaBotTwo	27	40075	dungeon.are	standing	100	0	-	east		A forge-lit corridor //   Bellows the size of a house sag against the wall, their leather cracked. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797571613	cmd	DaBotTwo	27	40076	dungeon.are	standing	100	0	-	east		A quenching hall //   The air is hot and dry and tastes of iron and old coal smoke.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797571614	cmd	DaBotTwo	27	40076	dungeon.are	standing	90	0	-	backstab	foe	Your backstab misses the dwarven guard.	-	-
