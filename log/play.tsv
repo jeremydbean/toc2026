@@ -44087,3 +44087,24 @@
 1797595003	cmd	Trentlin	54	40006	dungeon.are	standing	95	0	-	east		A furnace-hot vault //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
 1797595007	cmd	Trentlin	54	40006	dungeon.are	standing	95	0	-	kill	dra	Your punch >>> ANNIHILATES <<< the Great Red Dragon! // The Great Red Dragon dodges your attack. // Your punch <<< ERADICATES >>> the Great Red Dragon!	-	-
 1797595009	laid	-	0	0	-	888	component	54	eye of newt	4053	moria.are	scatter
+1797595016	cmd	Trentlin	54	40006	dungeon.are	fighting	96	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury grazes the Great Red Dragon. // Your knife-edged fists of fury DISEMBOWELS the Great Red Dragon!	-	+
+1797595022	cmd	Trentlin	54	40006	dungeon.are	fighting	96	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury ^^^ DESTROYS ^^^ the Great Red Dragon! // Your knife-edged fists of fury mauls the Great Red Dragon.	-	+
+1797595026	coin	Trentlin	54	40006	dungeon.are	+1	loot	autogold	corpse of the Great Red Dragon	24092926174
+1797595027	cmd	Trentlin	54	40006	dungeon.are	standing	94	0	-	kick		You aren't fighting anyone.	-	-
+1797595030	cmd	Trentlin	54	40006	dungeon.are	standing	94	0	-	look	in coi	You do not see that here.	-	-
+1797595032	cmd	Trentlin	54	40006	dungeon.are	standing	94	0	-	look	in c	Corpse of the Great Red Dragon contains: //      Nothing.	-	-
+1797595033	coin	Trentlin	54	40006	dungeon.are	+106	loot	sacrifice	-	24092926280
+1797595033	cmd	Trentlin	54	40006	dungeon.are	standing	94	0	-	sacrifice	co	The Gods give you 106 copper coins for your sacrifice.	-	-
+1797595034	cmd	Trentlin	54	40006	dungeon.are	standing	94	0	-	look	rune	Runes cut deep into the stone make a ring wide enough to stand in.  They // hum when you come near.  DUNGEON CHALLENGE wakes them: slay all they call // before the light dies, and they give up a prize.	-	-
+1797595038	cmd	Trentlin	54	40006	dungeon.are	standing	94	0	-	dungeon	challenge	The runes flare.  5 challengers rise from the stone: slay them all within 30 rounds!	-	-
+1797595040	cmd	Trentlin	54	40006	dungeon.are	fighting	94	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury MUTILATES A Scorched Giant! // Your frost-wreathed fists of fury DISMEMBERS A Scorched Giant!	-	+
+1797595046	coin	Trentlin	54	40006	dungeon.are	+1	loot	autogold	corpse of A Scorched Giant	24092926281
+1797595046	cmd	Trentlin	54	40006	dungeon.are	fighting	94	1	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury *** DEMOLISHES *** A Scorched Giant! // A Scorched Giant is DEAD!!	-	+
+1797595052	cmd	Trentlin	54	40006	dungeon.are	fighting	93	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury scratches the Great Red Dragon. // Your blazing fists of fury MANGLES the Great Red Dragon!	-	+
+1797595056	coin	Trentlin	54	40006	dungeon.are	+1	loot	autogold	corpse of the Great Red Dragon	24092926282
+1797595058	cmd	Trentlin	54	40006	dungeon.are	fighting	92	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury DISMEMBERS An Ash Wraith! // Your frost-wreathed fists of fury *** DEVASTATES *** An Ash Wraith!	-	+
+1797595064	coin	Trentlin	54	40006	dungeon.are	+1	loot	autogold	corpse of An Ash Wraith	24092926283
+1797595064	cmd	Trentlin	54	40006	dungeon.are	fighting	92	1	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury *** DEVASTATES *** An Ash Wraith! // An Ash Wraith is DEAD!!	-	+
+1797595070	cmd	Trentlin	54	40006	dungeon.are	fighting	92	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury scratches a hellhound. // Your frost-wreathed fists of fury MANGLES a hellhound!	-	+
+1797595071	coin	Trentlin	54	40006	dungeon.are	+1	loot	autogold	corpse of a hellhound	24092926284
+1797595076	cmd	Trentlin	54	40006	dungeon.are	fighting	92	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury MASSACRES A Lava Horror! // Your knife-edged fists of fury ^^^ DESTROYS ^^^ A Lava Horror!	-	+
