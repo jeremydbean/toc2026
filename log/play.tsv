@@ -48255,3 +48255,19 @@
 1797624278	area	Trentlin	6	4207	dresden_xmas.are	highland.are	dresden_xmas.are	9	recall
 1797624278	cmd	Trentlin	6	4207	dresden_xmas.are	standing	62	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
 1797624279	cmd	Trentlin	6	4208	dresden_xmas.are	standing	62	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1797624282	cmd	Trentlin	6	4208	dresden_xmas.are	standing	62	0	-	inventory		You are carrying: //      a pair of pebble-hide mitts //      (Glowing) a *twinkling* ball of light	-	+
+1797624284	cmd	Trentlin	6	4208	dresden_xmas.are	standing	62	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on body>      a silvery skin	-	+
+1797624289	state	Trentlin	6	4208	dresden_xmas.are	lvl=6 hp=277/445 mana=455/512 mv=199/424 align=548 exp=14306 coin=7896826440 bank=16339095745 qp=1193 prac=19 train=3 stash=64/150 remorts=2
+1797624289	cmd	Trentlin	6	4208	dresden_xmas.are	standing	62	0	-	score		| Name:     Trentlin | Level:          6 | Class:      Thief | // | Played:   47 hours | Sex:         Male | Guild:      Thief | // | Age:      19 years | Race:         Elf | Castle:      None |	-	+
+1797624293	cmd	Trentlin	6	4208	dresden_xmas.are	standing	62	0	-	skills		Level  1: dagger              80%      whip                20%       //           trip                76%      recall             100%       // Level  2: hide                75%      	-	+
+1797624296	cmd	Trentlin	6	4207	dresden_xmas.are	standing	62	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797624296	area	Trentlin	6	3700	school.are	dresden_xmas.are	school.are	18	up
+1797624296	cmd	Trentlin	6	3700	school.are	standing	62	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797624297	cmd	Trentlin	6	3757	school.are	standing	62	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1797624298	cmd	Trentlin	6	3758	school.are	standing	62	0	-	west		Eclipse's Training Room //   You are in Eclipse's Training Room.  Around you are all sorts of physical // and mental training tools.  The whole room is filled with magic, holiness, 	-	+
+1797624298	cmd	Trentlin	6	3758	school.are	standing	62	0	-	practice		dagger              80%  whip                20%  backstab            75%   // dodge                1%  trip                76%  hide                75%   // sneak               75%  recall             100%  	-	+
+1797624301	cmd	Trentlin	6	3758	school.are	standing	62	0	-	practice	dod	But there is no one here to teach you!	-	-
+1797624301	cmd	Trentlin	6	3758	school.are	standing	62	0	-	practice	dod	But there is no one here to teach you!	-	-
+1797624304	cmd	Trentlin	6	3757	school.are	standing	62	0	-	east		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1797624304	cmd	Trentlin	6	3759	school.are	standing	62	0	-	east		Soulcrusher's Guild Room //   You are in a room filled with weapons, books, and many combat dummies, some // cut and stabbed many times, others burnt to a crisp.  The room is filled with	-	+
+1797624305	cmd	Trentlin	6	3759	school.are	standing	62	0	-	practice	diod	You can't practice that.	-	-
