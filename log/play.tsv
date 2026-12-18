@@ -47332,3 +47332,13 @@
 1797616047	cmd	DaBotTwo	42	40002	dungeon.are	standing	83	0	-	fill	skin spring	Your container is full.	-	-
 1797616048	cmd	DaBotTwo	42	40005	dungeon.are	standing	83	0	-	east		A moss-slick tunnel //   The air is hot, wet and loud with the drone of insects.  The stones here // are carved with a calendar that ends in a picture of fangs.	-	+
 1797616049	cmd	DaBotTwo	42	40005	dungeon.are	standing	83	0	-	backstab	foe	Your backstab misses the Treant.	-	-
+1797616085	got	DaBotTwo	42	40005	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the Treant
+1797616085	got	DaBotTwo	42	40005	dungeon.are	39838	a scroll of plain sight	scroll	42	321426	autoloot	corpse of the Treant
+1797616085	coin	DaBotTwo	42	40005	dungeon.are	+1	loot	autoloot	corpse of the Treant	91878366
+1797616085	coin	DaBotTwo	42	40005	dungeon.are	+84	loot	(violence)	corpse of the Treant	91878450
+1797616086	cmd	DaBotTwo	42	40005	dungeon.are	standing	73	0	-	dungeon		The Temple of the Coiled God, floor 1 of 4 at level 42 (1/18 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 174 experience, 0 quest points.	-	+
+1797616087	item	DaBotTwo	42	40005	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797616087	cmd	DaBotTwo	42	40005	dungeon.are	standing	73	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 33 quest points!	-	-
+1797616088	cmd	DaBotTwo	42	40005	dungeon.are	standing	73	0	-	recite	sight 'ravencuff cuff'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +19 hp. // Ravencuff, a cuff	-	+
+1797616095	cmd	DaBotTwo	42	40009	dungeon.are	standing	71	0	-	north		A collapsed step-court //   Water drips everywhere and runs down the steps in little green streams. // Light falls in green shafts through holes in the broken roof.	-	+
+1797616096	cmd	DaBotTwo	42	40009	dungeon.are	standing	71	0	-	backstab	foe	Your backstab misses a champion giant rock snake. // Your backstab ^^^ DESTROYS ^^^ a champion giant rock snake! // Your backstab ^^^ DESTROYS ^^^ a champion giant rock snake!	-	-
