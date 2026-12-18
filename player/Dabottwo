@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797561658
+LogO 1797561703
 Vers 4
 Prom ~
 Race dwarf~
@@ -23,14 +23,14 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 1
-Plyd 37
+Plyd 82
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
 Scro 22
 Room 4207
-HMV  20 20 100 100 75 100
+HMV  20 20 100 100 100 100
 NewGold 0
 NewPlat 0
 NewCopp 0
@@ -53,7 +53,7 @@ Achv visit-mud-school 1797561644
 Achv funny-already-home 1797561651
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 3700 4207 ~
-LastOut  1797561658
+LastOut  1797561703
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -96,9 +96,8 @@ Color 18 12
 Pos  8
 Prac 5
 Trai 3
-Tutorial 1 7
+Tutorial 1 262663
 TutSchool 1
-TutPending 512
 Save  -1
 Alig  0
 Hit   2
@@ -112,7 +111,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 20 100 100
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 7 'axe'
 Sk 80 'dagger'
@@ -143,7 +142,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 199 0 0
+Val  0 0 198 0 0
 End
 
 #O
