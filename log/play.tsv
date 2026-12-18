@@ -48728,3 +48728,9 @@
 1797626271	cmd	DaBotTwo	48	40048	dungeon.are	standing	61	2	-	south		A hall of carved serpents //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Roots as thick as a man have split the floor stones apart.	-	+
 1797626272	cmd	DaBotTwo	48	40049	dungeon.are	standing	61	0	-	south		A collapsed step-court //   Faded paintings show priests feeding something in a pit.  The air is hot, // wet and loud with the drone of insects.	-	+
 1797626273	cmd	DaBotTwo	48	40049	dungeon.are	standing	61	0	-	kill	foe	Your stab devastates An ominous mummy! // An ominous mummy dodges your attack. // An ominous mummy parries your attack.	-	-
+1797626287	coin	DaBotTwo	48	40049	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	128800085
+1797626287	coin	DaBotTwo	48	40049	dungeon.are	+92	loot	(violence)	corpse of An ominous mummy	128800177
+1797626288	cmd	DaBotTwo	48	40049	dungeon.are	standing	57	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 47 (17/21 cleared), 90 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797626289	cmd	DaBotTwo	48	40050	dungeon.are	standing	57	0	-	south		A moss-slick tunnel //   Carved serpents coil along the walls, their eyes set with dull green // stone.  The air is hot, wet and loud with the drone of insects.	-	+
+1797626290	cmd	DaBotTwo	48	40051	dungeon.are	standing	58	0	-	west		A priests' stair going down //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Roots as thick as a man have split the floor stones apart.  Steep, worn	-	+
+1797626292	cmd	DaBotTwo	48	40051	dungeon.are	standing	58	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Fyrsta Watcher Below! // Your backstab >>> ANNIHILATES <<< Fyrsta Watcher Below! // Your backstab <<< ERADICATES >>> Fyrsta Watcher Below!	-	-
