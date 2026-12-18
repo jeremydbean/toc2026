@@ -44985,3 +44985,14 @@
 1797597587	cmd	DaBotTwo	33	40003	dungeon.are	standing	52	0	-	west		A Healing Room //   A broken anvil lies half sunk in hardened slag.  Embers drift past on a // hot wind from somewhere deeper.  This is a healing room.  Nothing is	-	+
 1797597589	cmd	DaBotTwo	33	40003	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
 1797597711	laid	-	0	0	-	1067	herb	36	a belladonna plant	6018	haon.are	scatter
+1797597719	cmd	DaBotTwo	33	40003	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797597720	cmd	DaBotTwo	33	40002	dungeon.are	standing	100	0	-	west		A ledge above glowing rock //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1797597722	cmd	DaBotTwo	33	40001	dungeon.are	standing	100	0	-	west		A ledge above glowing rock //   Old chains hang from the walls, their links fused together by heat.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797597723	cmd	DaBotTwo	33	40016	dungeon.are	standing	100	0	-	south		A cavern of ash //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797597724	cmd	DaBotTwo	33	40016	dungeon.are	standing	100	0	-	kill	foe	Your stab misses The flaming beast from hell. // The flaming beast from hell parries your attack. // Your stab mauls The flaming beast from hell.	-	-
+1797597751	laid	-	0	0	-	1069	herb	34	an amaranth plant	5954	mid_ruin.are	scatter
+1797597756	got	DaBotTwo	33	40016	dungeon.are	39832	a Rusted cuff	armor	33	505098	autoloot	corpse of The flaming beast from hell
+1797597756	coin	DaBotTwo	33	40016	dungeon.are	+505000	loot	autoloot	corpse of The flaming beast from hell	42729149
+1797597756	coin	DaBotTwo	33	40016	dungeon.are	+1	loot	autoloot	corpse of The flaming beast from hell	42729150
+1797597756	coin	DaBotTwo	33	40016	dungeon.are	+62	loot	(violence)	corpse of The flaming beast from hell	42729212
+1797597757	cmd	DaBotTwo	33	40016	dungeon.are	standing	89	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 33 (13/17 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1890 experience, 0 quest points.	-	+
