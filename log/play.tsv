@@ -50335,3 +50335,17 @@
 1797637015	cmd	DaBotTwo	52	40073	dungeon.are	standing	68	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (10/17 cleared), 56 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 4998 experience, 38 quest points.	-	+
 1797637016	cmd	DaBotTwo	52	40074	dungeon.are	standing	68	0	-	south		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
 1797637018	cmd	DaBotTwo	52	40074	dungeon.are	standing	68	0	-	kill	foe	Your stab *** DEVASTATES *** An ominous mummy! // An ominous mummy parries your attack. // Your stab <<< ERADICATES >>> An ominous mummy!	-	-
+1797637036	coin	DaBotTwo	52	40074	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	1109699983
+1797637036	coin	DaBotTwo	52	40074	dungeon.are	+96	loot	(violence)	corpse of An ominous mummy	1109700079
+1797637037	cmd	DaBotTwo	52	40074	dungeon.are	standing	58	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (11/17 cleared), 56 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 5098 experience, 38 quest points.	-	+
+1797637038	cmd	DaBotTwo	52	40074	dungeon.are	standing	59	0	-	unlock	south	*Click*	-	-
+1797637038	cmd	DaBotTwo	52	40074	dungeon.are	standing	59	0	-	open	south	Ok.	-	-
+1797637038	cmd	DaBotTwo	52	40081	dungeon.are	standing	59	0	-	south		A sealed burial vault //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.  An iron-bound	-	+
+1797637039	cmd	DaBotTwo	52	40081	dungeon.are	standing	59	0	-	unlock	chest	*Click*	-	-
+1797637040	cmd	DaBotTwo	52	40081	dungeon.are	standing	59	0	-	open	chest	Ok.	-	-
+1797637040	got	DaBotTwo	52	40081	dungeon.are	39828	Grim vambraces of the Hawk	armor	52	28121808	get	an iron-bound chest
+1797637040	coin	DaBotTwo	52	40081	dungeon.are	+42180000	loot	get	an iron-bound chest	1151880079
+1797637040	cmd	DaBotTwo	52	40081	dungeon.are	standing	59	0	-	get	all chest	You get Grim vambraces of the Hawk from an iron-bound chest. // Upgrade: +2% damage per round over Stout vambraces. // You get 4218 gold coins from an iron-bound chest.	-	-
+1797637040	cmd	DaBotTwo	52	40081	dungeon.are	standing	59	0	-	wear	'grim vambraces hawk'	You stop using Stout vambraces. // You wear Grim vambraces of the Hawk on your arms.	-	-
+1797637041	cmd	DaBotTwo	52	40074	dungeon.are	standing	60	0	-	north		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797637042	cmd	DaBotTwo	52	40075	dungeon.are	standing	60	0	-	west		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  Candle // stubs line a ledge, every one burned to the stone.	-	+
