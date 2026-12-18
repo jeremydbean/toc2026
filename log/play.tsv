@@ -43634,3 +43634,15 @@
 1797576150	cmd	DaBotTwo	31	40220	dungeon.are	standing	68	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797576152	cmd	DaBotTwo	31	40221	dungeon.are	standing	68	0	-	east		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
 1797576153	cmd	DaBotTwo	31	40221	dungeon.are	standing	68	0	-	backstab	foe	Your backstab *** DEVASTATES *** the captain! // Your backstab injures the captain. // Your backstab DISEMBOWELS the captain!	-	-
+1797576168	coin	DaBotTwo	31	40221	dungeon.are	+2	loot	autoloot	corpse of the captain	29863162
+1797576168	coin	DaBotTwo	31	40221	dungeon.are	+58	loot	(violence)	corpse of the captain	29863220
+1797576168	cmd	DaBotTwo	31	40221	dungeon.are	standing	58	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 31 (1/20 cleared), 78 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797576170	cmd	DaBotTwo	31	40222	dungeon.are	standing	58	0	-	east		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797576171	cmd	DaBotTwo	31	40222	dungeon.are	standing	58	0	-	backstab	foe	Your backstab === OBLITERATES === The sleepy pirate! // Your backstab *** DEVASTATES *** The sleepy pirate! // Your backstab maims The sleepy pirate!	-	-
+1797576174	skill	DaBotTwo	31	40222	dungeon.are	dagger	96	97	success	(violence)
+1797576177	coin	DaBotTwo	31	40222	dungeon.are	+2	loot	autoloot	corpse of The sleepy pirate	29863222
+1797576177	coin	DaBotTwo	31	40222	dungeon.are	+58	loot	(violence)	corpse of The sleepy pirate	29863280
+1797576178	cmd	DaBotTwo	31	40222	dungeon.are	standing	51	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 31 (2/20 cleared), 78 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797576179	cmd	DaBotTwo	31	40221	dungeon.are	standing	51	0	-	west		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1797576180	cmd	DaBotTwo	31	40241	dungeon.are	standing	51	0	-	north		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  A crude map of // the trade roads is pinned up, the ambush spots circled.	-	+
+1797576181	cmd	DaBotTwo	31	40241	dungeon.are	standing	51	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the gangster! // Your backstab <<< ERADICATES >>> the gangster! // Your backstab MUTILATES the gangster!	-	-
