@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797566961
+LogO 1797567015
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 5340
+Plyd 5394
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,18 +34,18 @@ NoteSeq 79
 SkillDamage 82 159 17
 MeleeRatio 1028 159
 Scro 22
-Room 4510
+Room 2401
 Dungeon 0 1797567094 0 0 925
 DRenown 173 173 0 20805 83 20805 3 0 0 20805 2972 7 1 5 5 4 1 1 3 4 4 1 15 7 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
-HMV  234 300 399 528 154 196
-NewGold 63
+HMV  241 300 402 528 97 196
+NewGold 61
 NewPlat 7
 NewCopp 80
-NewSilv 53
+NewSilv 43
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -95,10 +95,10 @@ AchCount dungeon-epics 1
 AchCount gems-combined 2
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
-AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
+AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797566961
+LastOut  1797567015
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -158,7 +158,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 259 515 196
-Cond 0 15 15
+Cond 0 14 14
 Alias / who~
 Sk 7 'axe'
 Sk 89 'dagger'
@@ -180,8 +180,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'   6  52   1   2    2097152          0
-AffD 'sanctuary'  13  52   0   0        128          0
+AffD 'haste'   6  51   1   2    2097152          0
+AffD 'sanctuary'  13  51   0   0        128          0
 End
 
 #O
@@ -191,7 +191,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 112 0 0
+Val  0 0 111 0 0
 End
 
 #O
@@ -1121,6 +1121,26 @@ ExDe stout circlet magic provenance~ a Stout circlet, item level 17.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 4 of The Mycelial Deep (run 116), 2026-12-18; serial 1797566882000.
 ~
+End
+
+#O
+Vnum 3042
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 0
+Spell 1 'word of recall'
+End
+
+#O
+Vnum 3042
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 0
+Spell 1 'word of recall'
 End
 
 #END
