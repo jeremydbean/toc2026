@@ -46779,3 +46779,15 @@
 1797611844	cmd	DaBotTwo	40	40053	dungeon.are	standing	82	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Caedmon the Barred Way! // Your backstab misses Caedmon the Barred Way. // Your backstab <<< ERADICATES >>> Caedmon the Barred Way!	-	-
 1797611888	cmd	DaBotTwo	40	40053	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797611929	laid	-	0	0	-	1416	component	62	a nightmare's hoof clipping	5654	tarin.are	scatter
+1797611951	cmd	DaBotTwo	40	40053	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797611971	got	DaBotTwo	40	40053	dungeon.are	39832	a Stout cuff of the Bear	armor	40	1224480	autoloot	corpse of Caedmon the Barred Way
+1797611971	coin	DaBotTwo	40	40053	dungeon.are	+2	loot	autoloot	corpse of Caedmon the Barred Way	68479324
+1797611971	coin	DaBotTwo	40	40053	dungeon.are	+78	loot	(violence)	corpse of Caedmon the Barred Way	68479402
+1797611971	cmd	DaBotTwo	40	40053	dungeon.are	standing	69	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 39 (24/27 cleared), 65 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
+1797611971	cmd	DaBotTwo	40	40053	dungeon.are	standing	69	0	-	wear	'stout cuff bear'	You stop using a Keen cuff. // You wear a Stout cuff of the Bear around your left wrist.	-	-
+1797611972	cmd	DaBotTwo	40	40053	dungeon.are	standing	67	0	-	wear	'stout cuff bear'	You do not have that item.	-	-
+1797611972	cmd	DaBotTwo	40	40060	dungeon.are	standing	67	0	-	down		Found for you: a Sound cloak. // Not an upgrade: -4% damage per round over a Grim cape of the Sage. // Found for you: Sound sandals.	-	+
+1797611974	cmd	DaBotTwo	40	40060	dungeon.are	standing	67	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797611975	cmd	DaBotTwo	40	40074	dungeon.are	standing	68	0	-	east		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797611977	cmd	DaBotTwo	40	40077	dungeon.are	standing	68	0	-	east		A low winding tunnel //   Old bones lie in a heap, cracked open for the marrow.  Veins of pale // quartz catch what little light there is.	-	+
+1797611978	cmd	DaBotTwo	40	40077	dungeon.are	standing	68	0	-	backstab	foe	Your backstab scratches the giant. // Your backstab === OBLITERATES === the giant! // Your backstab ^^^ DESTROYS ^^^ the giant!	-	-
