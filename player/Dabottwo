@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797569694
+LogO 1797569757
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 8073
+Plyd 8136
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,7 +34,7 @@ NoteSeq 79
 SkillDamage 41 267 24
 MeleeRatio 1585 267
 Scro 22
-Room 39800
+Room 2470
 Dungeon 0 1797569563 0 0 925
 DRenown 209 209 0 20805 119 20805 3 0 0 20805 2972 7 1 5 5 4 1 1 3 4 4 1 15 11 -
 DMastery drowned 1
@@ -43,11 +43,11 @@ DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
-HMV  342 469 661 724 238 244
-NewGold 94
-NewPlat 9
-NewCopp 2525
-NewSilv 13519
+HMV  390 509 665 724 234 244
+NewGold 70
+NewPlat 16
+NewCopp 37
+NewSilv 83
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -101,13 +101,13 @@ AchCount dungeon-runs 6
 AchCount dungeon-floors 11
 AchCount dungeon-bosses 6
 AchCount dungeon-epics 2
-AchCount gems-combined 2
+AchCount gems-combined 3
 AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797569694
+LastOut  1797569757
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -150,25 +150,24 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 79
-Trai 4
 Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
-Save  -3
+Save  -1
 Alig  -796
-Hit   7
-Dam   8
-ACs 30 30 30 30
+Hit   9
+Dam   10
+ACs 38 38 38 38
 Attr 20 13 12 18 19 8
-AMod 4 11 10 4 10 0
+AMod 4 11 10 6 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 411 724 244
-Cond 0 19 19
+HMVP 451 724 244
+Cond 0 18 18
 Alias / who~
 Sk 7 'axe'
 Sk 94 'dagger'
@@ -190,10 +189,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'bless'  24   6   2  19          0          0
-AffD 'bless'  24   6   4  18          0          0
-AffD 'haste'  19  55   2   2    2097152          0
-AffD 'sanctuary'   4  55   0   0        128          0
+AffD 'bless'  24   5   2  19          0          0
+AffD 'bless'  23   5   4  18          0          0
+AffD 'haste'  19  54   2   2    2097152          0
+AffD 'sanctuary'   4  54   0   0        128          0
 End
 
 #O
@@ -203,7 +202,7 @@ Wear 0
 Cost 0
 Cond 95
 Repd 0
-Val  0 0 68 0 0
+Val  0 0 67 0 0
 End
 
 #O
@@ -249,27 +248,6 @@ Wear -1
 Cost 0
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name superior torc magic~
-ShD  a Superior torc~
-Desc A Superior torc lies here.~
-ExtF 64
-Wear -1
-Lev  5
-Cost 1020
-Cond 99
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 140 -1 2 12 0 0
-AffD 'socket' 40 -1 1 4 0 0
-ExDe superior torc magic provenance~ a Superior torc, item level 5.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562293000.
-~
 End
 
 #O
@@ -448,24 +426,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name plain sandals common~
-ShD  Plain sandals~
-Desc Plain sandals lie here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe plain sandals common provenance~ Plain sandals, item level 8.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Fort Ransom (run 114), 2026-12-18; serial 1797563684000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -546,26 +506,6 @@ Val  3 3 3 3 0
 ExDe sturdy cuff common provenance~ a Sturdy cuff, item level 9.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 3 of Fort Ransom (run 114), 2026-12-18; serial 1797564071000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name warding bracer magic~
-ShD  a Warding bracer~
-Desc A Warding bracer lies here.~
-ExtF 64
-Wear -1
-Lev  9
-Cost 1836
-Cond 100
-Repd 0
-AffD 'socket' 21 -1 1 2 0 0
-Affect -1 9 -1 -2 17 0 0
-ExDe warding bracer magic provenance~ a Warding bracer, item level 9.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 4 of Fort Ransom (run 114), 2026-12-18; serial 1797564149000.
 ~
 End
 
@@ -749,36 +689,6 @@ Cond 100
 Repd 0
 Val  12 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name gauntlets fox magic~
-ShD  gauntlets of the Fox~
-Desc Gauntlets of the Fox lie here.~
-ExtF 64
-Wear 9
-Lev  13
-Cost 132704
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 13 -1 1 2 0 0
-ExDe gauntlets fox magic provenance~ gauntlets of the Fox, item level 13.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of The Frozen Deep (run 115), 2026-12-18; serial 1797565449000.
-~
-End
-
-#O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
 End
 
 #O
@@ -1097,27 +1007,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name grim dagger abyss magic~
-ShD  a Grim dagger of the Abyss~
-Desc A Grim dagger of the Abyss lies here.~
-ExtF 64
-Wear -1
-Lev  19
-Cost 193952
-Cond 100
-Repd 0
-Val  2 2 12 2 4
-AffD 'socket' 21 -1 1 18 0 0
-Affect -1 19 -1 2 19 0 0
-ExDe grim dagger abyss magic provenance~ a Grim dagger of the Abyss, item level 19.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of The Hollow Deeps (run 117), 2026-12-18; serial 1797567810000.
-~
-End
-
-#O
 Vnum 29933
 Nest 0
 Wear -1
@@ -1206,7 +1095,7 @@ Name ironbinding draga sash epic~
 ShD  Ironbinding of Draga~
 Desc Ironbinding of Draga lies here.~
 ExtF 192
-Wear -1
+Wear 13
 Lev  21
 Cost 1286208
 Cond 100
@@ -1262,14 +1151,14 @@ Name bonegrasp gauntlets rare~
 ShD  Bonegrasp gauntlets~
 Desc Bonegrasp gauntlets lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  21
 Cost 857472
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 22 -1 1 2 0 0
 AffD 'socket' 317 -1 -4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 21 -1 2 18 0 0
 Affect -1 21 -1 2 19 0 0
 ExDe bonegrasp gauntlets rare provenance~ Bonegrasp gauntlets, item level 21.
@@ -1294,27 +1183,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name keen mantle valhalla magic~
-ShD  a Keen mantle of Valhalla~
-Desc A Keen mantle of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  21
-Cost 428736
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 21 -1 1 18 0 0
-Affect -1 21 -1 2 18 0 0
-ExDe keen mantle valhalla magic provenance~ a Keen mantle of Valhalla, item level 21.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of The Burning Below (run 118), 2026-12-18; serial 1797568474000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1342,63 +1210,6 @@ Cond 100
 Repd 0
 Val  21 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name rusted circlet junk~
-ShD  a Rusted circlet~
-Desc A Rusted circlet lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe rusted circlet junk provenance~ a Rusted circlet, item level 22.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 1 of The Burning Below (run 118), 2026-12-18; serial 1797568573000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name champions vambraces magic~
-ShD  Champion's vambraces~
-Desc Champion's vambraces lie here.~
-ExtF 64
-Wear -1
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe champions vambraces magic provenance~ Champion's vambraces, item level 22.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 2 of The Burning Below (run 118), 2026-12-18; serial 1797568574000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sound cape common~
-ShD  a Sound cape~
-Desc A Sound cape lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound cape common provenance~ a Sound cape, item level 22.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of The Burning Below (run 118), 2026-12-18; serial 1797568675000.
-~
 End
 
 #O
@@ -1462,24 +1273,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name moth-eaten legguards junk~
-ShD  Moth-eaten legguards~
-Desc Moth-eaten legguards lie here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe moth-eaten legguards junk provenance~ Moth-eaten legguards, item level 22.
-Quality: junk; made for a necromancer.
-Found by DaBotTwo on floor 2 of The Burning Below (run 118), 2026-12-18; serial 1797568756000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -1495,67 +1288,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sturdy mantle common~
-ShD  a Sturdy mantle~
-Desc A Sturdy mantle lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 22.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of The Burning Below (run 118), 2026-12-18; serial 1797568777000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name keen torc magic~
-ShD  a Keen torc~
-Desc A Keen torc lies here.~
-ExtF 64
-Wear -1
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 22 -1 2 18 0 0
-ExDe keen torc magic provenance~ a Keen torc, item level 22.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 2 of The Burning Below (run 118), 2026-12-18; serial 1797568885000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name keen greaves breas magic~
-ShD  Keen greaves of Breas~
-Desc Keen greaves of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  23
-Cost 469568
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 23 -1 -4 17 0 0
-Affect -1 23 -1 12 13 0 0
-Affect -1 23 -1 2 18 0 0
-ExDe keen greaves breas magic provenance~ Keen greaves of Breas, item level 23.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569041000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1571,44 +1303,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name grim signet magic~
-ShD  a Grim signet~
-Desc A Grim signet lies here.~
-ExtF 64
-Wear -1
-Lev  23
-Cost 469568
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 23 -1 1 19 0 0
-ExDe grim signet magic provenance~ a Grim signet, item level 23.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569080000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name cracked leggings junk~
-ShD  Cracked leggings~
-Desc Cracked leggings lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe cracked leggings junk provenance~ Cracked leggings, item level 23.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569086000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1621,24 +1315,6 @@ Cond 100
 Repd 0
 Val  23 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name moth-eaten pendant junk~
-ShD  a Moth-eaten pendant~
-Desc A Moth-eaten pendant lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 23.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569189000.
-~
 End
 
 #O
@@ -1669,7 +1345,7 @@ Cost 469568
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 22 -1 1 2 0 0
 Affect -1 23 -1 1 19 0 0
 ExDe grim sabatons magic provenance~ Grim sabatons, item level 23.
 Quality: magic; made for a thief.
@@ -1692,80 +1368,6 @@ Val  2 2 17 2 0
 ExDe sturdy dirk common provenance~ a Sturdy dirk, item level 23.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569267000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound ring common~
-ShD  a Sound ring~
-Desc A Sound ring lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sound ring common provenance~ a Sound ring, item level 23.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569300000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name rusted legguards junk~
-ShD  Rusted legguards~
-Desc Rusted legguards lie here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe rusted legguards junk provenance~ Rusted legguards, item level 22.
-Quality: junk; made for a mage.
-Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797568975001.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name frayed mantle junk~
-ShD  a Frayed mantle~
-Desc A Frayed mantle lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed mantle junk provenance~ a Frayed mantle, item level 23.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569360000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name superior band fox magic~
-ShD  a Superior band of the Fox~
-Desc A Superior band of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  24
-Cost 489984
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 24 -1 1 2 0 0
-ExDe superior band fox magic provenance~ a Superior band of the Fox, item level 24.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569438000.
 ~
 End
 
@@ -1806,32 +1408,11 @@ ExDe keen pendant bear magic provenance~ a Keen pendant of the Bear, item level 
 End
 
 #O
-Vnum 39831
-Nest 0
-Name sash branani magic~
-ShD  a sash of Branani~
-Desc A sash of Branani lies here.~
-ExtF 64
-Wear 13
-Lev  25
-Cost 510400
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 25 -1 -2 24 0 0
-ExDe sash branani magic provenance~ a sash of Branani, item level 25.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 4 of The Burning Below (run 118), 2026-12-18; serial 1797569693000.
-~
-End
-
-#O
-Vnum 39912
+Vnum 39930
 Nest 0
 Wear -1
-Lev  12
-Cost 183744
+Lev  1
+Cost 1
 Cond 100
 Repd 0
 End

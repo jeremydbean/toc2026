@@ -42178,3 +42178,83 @@
 1797569701	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'frayed mantle'	A) a Frayed mantle -- Junk, item level 23 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
 1797569703	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'rusted legguards'	A) Rusted legguards -- Junk, item level 22 // B) greaves of the Bear -- Magic, item level 5 (worn) //                        A            B	-	+
 1797569704	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'sound ring'	A) a Sound ring -- Common, item level 23 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797569706	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'moth-eaten pendant'	A) a Moth-eaten pendant -- Junk, item level 23 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797569708	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'cracked leggings'	A) Cracked leggings -- Junk, item level 23 // B) greaves of the Bear -- Magic, item level 5 (worn) //                        A            B	-	+
+1797569710	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'grim signet'	A) a Grim signet -- Magic, item level 23 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797569711	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'keen greaves breas'	A) Keen greaves of Breas -- Magic, item level 23 // B) greaves of the Bear -- Magic, item level 5 (worn) //                        A            B	-	+
+1797569713	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'keen torc'	A) a Keen torc -- Magic, item level 22 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797569715	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'sturdy mantle'	A) a Sturdy mantle -- Common, item level 22 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797569717	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'moth-eaten legguards'	A) Moth-eaten legguards -- Junk, item level 22 // B) greaves of the Bear -- Magic, item level 5 (worn) //                        A            B	-	+
+1797569718	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'sound cape'	A) a Sound cape -- Common, item level 22 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797569720	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'champions vambraces'	A) Champion's vambraces -- Magic, item level 22 // B) Stout vambraces -- Magic, item level 12 (worn) //                        A            B	-	+
+1797569722	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'rusted circlet'	A) a Rusted circlet -- Junk, item level 22 // B) a Stout circlet -- Magic, item level 17 (worn) //                        A            B	-	+
+1797569724	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'keen mantle valhalla'	A) a Keen mantle of Valhalla -- Magic, item level 21 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797569725	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'bonegrasp gauntlets'	A) Bonegrasp gauntlets -- Rare, item level 21 (+1 hidden) // B) gauntlets of the Fox -- Magic, item level 13 (worn) //                        A            B	-	+
+1797569727	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'plain sandals'	A) Plain sandals -- Common, item level 8 // B) Grim sabatons -- Magic, item level 23 (worn) //                        A            B	-	+
+1797569729	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	1	-	wear	upgrade	You stop using gauntlets of the Fox. // You wear Bonegrasp gauntlets on your hands. // You stop using a bracer of Valhalla.	-	+
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39831	a sash of Branani	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39833	a Superior band of the Fox	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39830	a Frayed mantle	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39825	Rusted legguards	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39833	a Sound ring	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39834	a Moth-eaten pendant	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39825	Cracked leggings	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39833	a Grim signet	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39825	Keen greaves of Breas	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39834	a Keen torc	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39830	a Sturdy mantle	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39825	Moth-eaten legguards	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39830	a Sound cape	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39828	Champion's vambraces	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39824	a Rusted circlet	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39830	a Keen mantle of Valhalla	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	got	DaBotTwo	25	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	salvage	-
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39820	a Grim dagger of the Abyss	type=weapon level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39827	gauntlets of the Fox	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	got	DaBotTwo	25	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	salvage	-
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39832	a Warding bracer	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39826	Plain sandals	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797569729	got	DaBotTwo	25	39800	dungeon.are	39930	a chipped topaz	treasure	1	1	salvage	-
+1797569729	item	DaBotTwo	25	39800	dungeon.are	39834	a Superior torc	type=armor level=5 worn=0 nested=0 timer=0 cond=99 inside=0	salvage
+1797569729	coin	DaBotTwo	25	39800	dungeon.are	+5658904	other	salvage	-	16953329
+1797569729	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: 2 flawed emeralds, a chipped topaz. // 21 pieces: 5p 65g 89s 4c.	-	-
+1797569729	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	remove	'sash branani'	You do not have that item.	-	-
+1797569730	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	socket	'cut emerald' 'sash branani'	Mirabel Ashgrove, jewel-wright tells you 'You carry nothing by that name.'	-	-
+1797569730	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	wear	'sash branani'	You do not have that item.	-	-
+1797569731	coin	DaBotTwo	25	39800	dungeon.are	-244992	spent	combine	-	16708337
+1797569731	item	DaBotTwo	25	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797569731	item	DaBotTwo	25	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797569731	item	DaBotTwo	25	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797569731	got	DaBotTwo	25	39800	dungeon.are	39912	a cut emerald	treasure	12	183744	combine	-
+1797569731	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	combine	all emerald	You pay Mirabel 24g 49s 92c, and she works down the tray: //   3 flawed emeralds into a cut emerald	-	-
+1797569733	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	remove	'grim sabatons'	You stop using Grim sabatons.	-	-
+1797569733	item	DaBotTwo	25	39800	dungeon.are	39912	a cut emerald	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797569733	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	socket	'cut emerald' 'grim sabatons'	Mirabel sets a cut emerald with a few quick turns of her pliers. // Grim sabatons has 1 socket: //   1) a cut emerald	-	-
+1797569733	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	wear	'grim sabatons'	You wear Grim sabatons on your feet.	-	-
+1797569735	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	remove	'bonegrasp gauntlets'	You stop using Bonegrasp gauntlets.	-	-
+1797569735	item	DaBotTwo	25	39800	dungeon.are	39912	a cut emerald	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797569735	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	socket	'cut emerald' 'bonegrasp gauntlets'	Mirabel sets a cut emerald with a few quick turns of her pliers. // Bonegrasp gauntlets has 1 socket: //   1) a cut emerald	-	-
+1797569735	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	wear	'bonegrasp gauntlets'	You wear Bonegrasp gauntlets on your hands.	-	-
+1797569737	state	DaBotTwo	25	39800	dungeon.are	lvl=25 hp=342/469 mana=661/724 mv=238/244 align=-796 exp=57704 coin=16708337 bank=0 qp=3841 prac=79 train=4 stash=0/50 remorts=0
+1797569737	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	score		| Name:     DaBotTwo | Level:         25 | Class:      Thief | // | Played:    2 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797569737	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	practice		axe                  7%  dagger              94%  flail                5%   // mace                10%  polearm              3%  spear                5%   // sword               15%  whip                20%  backstab            79%  	-	+
+1797569740	area	DaBotTwo	25	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1379	west
+1797569740	cmd	DaBotTwo	25	4649	dresden_xmas.are	standing	72	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797569741	cmd	DaBotTwo	25	2401	dresden_xmas.are	standing	72	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797569743	cmd	DaBotTwo	25	2402	dresden_xmas.are	standing	72	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797569744	cmd	DaBotTwo	25	2415	dresden_xmas.are	standing	72	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797569746	cmd	DaBotTwo	25	2470	dresden_xmas.are	standing	72	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797569747	cmd	DaBotTwo	25	2471	dresden_xmas.are	standing	72	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797569748	cmd	DaBotTwo	25	4319	dresden_xmas.are	standing	72	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797569750	cmd	DaBotTwo	25	4319	dresden_xmas.are	standing	72	0	-	train	hp	Your durability increases!	-	-
+1797569751	cmd	DaBotTwo	25	4319	dresden_xmas.are	standing	73	0	-	train	hp	Your durability increases!	-	-
+1797569752	cmd	DaBotTwo	25	4319	dresden_xmas.are	standing	74	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1797569753	cmd	DaBotTwo	25	4319	dresden_xmas.are	standing	74	0	-	train	hp	Your durability increases!	-	-
+1797569755	cmd	DaBotTwo	25	2471	dresden_xmas.are	standing	75	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797569756	cmd	DaBotTwo	25	2470	dresden_xmas.are	standing	75	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797569757	laid	-	0	0	-	2085	herb	47	a sprig of saffron	20565	emerald.are	scatter
+1797569757	laid	-	0	0	-	2086	herb	46	a juniper berry	20520	emerald.are	scatter
+1797569757	cmd	DaBotTwo	25	2415	dresden_xmas.are	standing	76	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797569759	cmd	DaBotTwo	25	2402	dresden_xmas.are	standing	76	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797569760	cmd	DaBotTwo	25	2401	dresden_xmas.are	standing	76	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797569761	cmd	DaBotTwo	25	4649	dresden_xmas.are	standing	76	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
