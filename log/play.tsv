@@ -40410,3 +40410,61 @@
 1797565639	item	DaBotTwo	14	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=54 cond=100 inside=0	dungeon
 1797565639	item	DaBotTwo	14	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=48 cond=100 inside=0	dungeon
 1797565639	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797565645	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'fine sandals'	A) Fine sandals -- Common, item level 14 // B) Plain sandals -- Common, item level 8 (worn) //                        A            B	-	+
+1797565646	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'sound sleeves'	A) Sound sleeves -- Common, item level 13 // B) Stout vambraces -- Magic, item level 12 (worn) //                        A            B	-	+
+1797565648	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'fine sleeves'	A) Fine sleeves -- Common, item level 13 // B) Stout vambraces -- Magic, item level 12 (worn) //                        A            B	-	+
+1797565650	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'moth-eaten gauntlets'	A) Moth-eaten gauntlets -- Junk, item level 13 // B) gauntlets of the Fox -- Magic, item level 13 (worn) //                        A            B	-	+
+1797565651	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'sound tower shield'	A) a Sound tower shield -- Common, item level 12 // B) a shield of the Oak -- Magic, item level 11 (worn) //                        A            B	-	+
+1797565653	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'battleworn jerkin'	A) a Battleworn jerkin -- Junk, item level 12 // B) a Superior breastplate of the Hawk -- Magic, item level 13 (worn) //                        A            B	-	+
+1797565655	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'grim ring'	A) a Grim ring -- Magic, item level 12 // B) Hollowcoil, a band -- Rare, item level 5 (worn) (+1 hidden) //                        A            B	-	+
+1797565657	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'torc fox'	A) a torc of the Fox -- Magic, item level 12 // B) a Superior torc -- Magic, item level 5 (worn) //                        A            B	-	+
+1797565658	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'fine shield'	A) a Fine shield -- Common, item level 11 // B) a shield of the Oak -- Magic, item level 11 (worn) //                        A            B	-	+
+1797565660	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'moth-eaten boots'	A) Moth-eaten boots -- Junk, item level 11 // B) Plain sandals -- Common, item level 8 (worn) //                        A            B	-	+
+1797565661	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'rusted girdle'	A) a Rusted girdle -- Junk, item level 11 // B) a Plain belt -- Common, item level 6 (worn) //                        A            B	-	+
+1797565663	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'champions legguards'	A) Champion's legguards -- Magic, item level 11 // B) greaves of the Bear -- Magic, item level 5 (worn) //                        A            B	-	+
+1797565665	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'battleworn belt'	A) a Battleworn belt -- Junk, item level 11 // B) a Plain belt -- Common, item level 6 (worn) //                        A            B	-	+
+1797565666	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'moth-eaten bracer'	A) a Moth-eaten bracer -- Junk, item level 10 // B) a Warding bracer -- Magic, item level 9 (worn) //                        A            B	-	+
+1797565668	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'rimemail jerkin'	A) Rimemail, a jerkin -- Rare, item level 10 (+1 hidden) // B) a Superior breastplate of the Hawk -- Magic, item level 13 (worn) //                        A            B	-	+
+1797565670	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'rusted armguards'	A) Rusted armguards -- Junk, item level 9 // B) Stout vambraces -- Magic, item level 12 (worn) //                        A            B	-	+
+1797565671	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 8 // B) gauntlets of the Fox -- Magic, item level 13 (worn) //                        A            B	-	+
+1797565673	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'wrathmail robe'	A) Wrathmail, a robe -- Rare, item level 7 (+1 hidden) // B) a Superior breastplate of the Hawk -- Magic, item level 13 (worn) //                        A            B	-	+
+1797565674	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	compare	'lucky helm bear'	A) a Lucky helm of the Bear -- Magic, item level 6 // B) a Sturdy coif -- Common, item level 13 (worn) //                        A            B	-	+
+1797565676	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39826	Fine sandals	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39828	Sound sleeves	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39828	Fine sleeves	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39827	Moth-eaten gauntlets	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39833	a Plain signet	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39829	a Sound tower shield	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39823	a Battleworn jerkin	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39833	a Grim ring	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39834	a torc of the Fox	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39829	a Fine shield	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39826	Moth-eaten boots	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39831	a Rusted girdle	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39825	Champion's legguards	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39831	a Battleworn belt	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39832	a Moth-eaten bracer	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39828	Rusted armguards	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39827	Plain gauntlets	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	got	DaBotTwo	14	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	salvage	-
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39820	a stiletto of Valhalla	type=weapon level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	item	DaBotTwo	14	39800	dungeon.are	39824	a Lucky helm of the Bear	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797565676	coin	DaBotTwo	14	39800	dungeon.are	+1091334	other	salvage	-	1483133
+1797565676	achieved	DaBotTwo	14	39800	dungeon.are	carry-one-platinum	5	250	salvage
+1797565676	achieved	DaBotTwo	14	39800	dungeon.are	four-denominations	10	260	salvage
+1797565676	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. //                     ACHIEVEMENT EARNED // Walking Wallet  +5 points	-	+
+1797565677	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	remove	'superior breastplate hawk'	You stop using a Superior breastplate of the Hawk.	-	-
+1797565677	item	DaBotTwo	14	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797565677	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	socket	'chipped emerald' 'superior breastplate hawk'	Mirabel sets a chipped emerald with a few quick turns of her pliers. // A Superior breastplate of the Hawk has 1 socket: //   1) a chipped emerald	-	-
+1797565677	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	wear	'superior breastplate hawk'	You wear a Superior breastplate of the Hawk on your body.	-	-
+1797565678	state	DaBotTwo	14	39800	dungeon.are	lvl=14 hp=144/205 mana=333/438 mv=172/178 align=0 exp=32240 coin=1483133 bank=0 qp=1786 prac=35 train=5 stash=0/50 remorts=0
+1797565678	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	score		| Name:     DaBotTwo | Level:         14 | Class:      Thief | // | Played:    1 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797565678	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	0	-	practice		axe                  7%  dagger              86%  flail                5%   // mace                10%  spear                5%  sword               15%   // whip                20%  backstab            75%  dodge                1%  	-	+
+1797565680	laid	-	0	0	-	1436	herb	44	a sprig of aconite	25168	underdrk.are	scatter
+1797565680	laid	-	0	0	-	1437	herb	35	a sprig of angelica	25172	underdrk.are	scatter
+1797565680	laid	-	0	0	-	1438	component	68	a gorgon's horn	4706	dresden_xmas.are	scatter
+1797565681	area	DaBotTwo	14	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1219	west
+1797565681	cmd	DaBotTwo	14	4649	dresden_xmas.are	standing	73	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797565682	cmd	DaBotTwo	14	2401	dresden_xmas.are	standing	73	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797565684	cmd	DaBotTwo	14	2402	dresden_xmas.are	standing	73	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
