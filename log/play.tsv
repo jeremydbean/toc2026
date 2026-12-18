@@ -38795,3 +38795,16 @@
 1797557427	cmd	Trentlin	54	40049	dungeon.are	fighting	40	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury MASSACRES Nerys the Ever-Watching! // Your blazing fists of fury MANGLES Nerys the Ever-Watching!	-	+
 1797557433	cmd	Trentlin	54	40049	dungeon.are	fighting	35	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury MANGLES Nerys the Ever-Watching! // Your frost-wreathed fists of fury DISEMBOWELS Nerys the Ever-Watching!	-	+
 1797557435	coin	Trentlin	54	40049	dungeon.are	+1	loot	autogold	corpse of Nerys the Ever-Watching	24005315823
+1797557441	cmd	Trentlin	54	40049	dungeon.are	standing	35	0	-	look	in co	Corpse of Nerys the Ever-Watching contains: //      a tarnished vault key //      a Plain mantle	-	-
+1797557444	got	Trentlin	54	40049	dungeon.are	39800	a tarnished vault key	key	1	0	get	corpse of Nerys the Ever-Watching
+1797557444	got	Trentlin	54	40049	dungeon.are	39830	a Plain mantle	armor	54	14601708	get	corpse of Nerys the Ever-Watching
+1797557444	cmd	Trentlin	54	40049	dungeon.are	standing	35	0	-	get	all co	You get a tarnished vault key from corpse of Nerys the Ever-Watching. // You get a Plain mantle from corpse of Nerys the Ever-Watching. // Not an upgrade: -1% damage per round over a dragon-banner cloak.	-	-
+1797557445	cmd	Trentlin	54	40049	dungeon.are	standing	35	0	-	drop	key	You drop a tarnished vault key.	-	-
+1797557447	cmd	Trentlin	54	40049	dungeon.are	standing	35	0	-	compare	man	A) a Plain mantle -- Common, item level 54 // B) a dragon-banner cloak, item level 40 (worn) //                        A            B	-	+
+1797557451	cmd	Trentlin	54	40049	dungeon.are	standing	35	0	-	drop	ma	You drop a Plain mantle.	-	-
+1797557453	cmd	Trentlin	54	40049	dungeon.are	standing	35	0	-	look		A spore-choked shaft going down //   Puffballs the size of barrels lean against each other, ready to burst.  A // slow drip feeds a pool skinned over with a scum of yellow slime.  A shaft	-	+
+1797557456	refused	Trentlin	54	40049	dungeon.are	standing	35	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1797557458	item	Trentlin	54	40049	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=55 cond=100 inside=0	dungeon
+1797557458	item	Trentlin	54	40049	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797557458	cmd	Trentlin	54	39800	dungeon.are	standing	35	7	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
+1797557459	cmd	Trentlin	54	39800	dungeon.are	standing	35	0	-	inventory		You are carrying: //      a flawless ruby //      a Warding band of the Fox	-	+
