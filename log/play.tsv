@@ -44044,3 +44044,22 @@
 1797594852	laid	-	0	0	-	863	herb	52	an asparagus shoot	6121	haon.are	scatter
 1797594852	laid	-	0	0	-	864	component	81	a vial of squid ink	5145	drow1.are	scatter
 1797594893	laid	-	0	0	-	865	herb	44	a sprig of aconite	7768	ultima.are	scatter
+1797594925	cmd	Trentlin	54	4210	dresden_xmas.are	sleeping	100	0	-	group		Trentlin's group: // [54 Monk ] Trentlin          971/ 971 hp 2481/2544 mana  338/ 517 mv 183423 xp	-	-
+1797594926	cmd	Trentlin	54	4210	dresden_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797594926	cmd	Trentlin	54	4210	dresden_xmas.are	standing	100	0	-	look		Room of Peace and Healing. //   There are two cots in this room as well as a wash basin and a few towels. // This room is for those who need healing and rest without fear of being	-	+
+1797594927	cmd	Trentlin	54	4203	dresden_xmas.are	standing	100	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797594928	cmd	Trentlin	54	4202	dresden_xmas.are	standing	100	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797594929	cmd	Trentlin	54	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797594929	cmd	Trentlin	54	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797594930	cmd	Trentlin	54	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797594930	rare-seen	Trentlin	54	2401	dresden_xmas.are	hermie	98	866	arrive
+1797594930	cmd	Trentlin	54	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797594935	cmd	Trentlin	54	2401	dresden_xmas.are	standing	100	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You feel righteous.	-	+
+1797594938	rare-passed	Trentlin	54	4649	dresden_xmas.are	hermie	98	866	8	left
+1797594938	cmd	Trentlin	54	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797594939	area	Trentlin	54	39800	dungeon.are	dresden_xmas.are	dungeon.are	354	east
+1797594939	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797594941	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	enter	dungeon	You can not enter the dungeon.	-	-
+1797594942	laid	-	0	0	-	871	component	67	a beholder's eye	24340	chess.are	scatter
+1797594945	cmd	Trentlin	54	40000	dungeon.are	standing	100	17	-	dungeon	start	Found for you: a Sturdy cape. // Not an upgrade: -1% damage per round over a dragon-banner cloak. // Found for you: a Cracked armband.	-	+
+1797594947	cmd	Trentlin	54	40001	dungeon.are	standing	100	0	-	east		A scorched tunnel //   Every so often the floor trembles, and dust sifts down.  Red light pulses // dimly through cracks in the rock.	-	+
