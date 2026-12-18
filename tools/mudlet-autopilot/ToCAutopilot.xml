@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-17.7"
+AP.VERSION = "2026-12-17.8"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1636,6 +1636,11 @@ function AP:line(text)
     self:say("the dungeons are closed; checking every 5 minutes.")
   elseif has(text, "You are already in a dungeon") then
     self.in_run = true
+    self.start_tries = 0
+    self.start_sent_at = nil
+    if not self:in_dungeon() then
+      self.return_to_dungeon = true
+    end
   elseif has(text, "The boss is slain: DUNGEON LEAVE goes home")
       or has(text, "A shaft of pale light falls from far above: the way home is open")
       or has(text, "The boss is slain and the light home is open: DUNGEON LEAVE") then
@@ -3022,6 +3027,15 @@ function AP:decide_outside(now)
 
   -- Town errands: bag-full clearing/return, training stats, practicing skills, buying supplies.
   if cfg.town_errands and not self.sleeping and self:tend_errands(now) then
+    return
+  end
+
+  -- Returning to an already-active dungeon (e.g. after reconnect or bag-full trip).
+  if self.return_to_dungeon and not self.sleeping then
+    self.return_to_dungeon = false
+    self:say("re-entering active dungeon via DUNGEON RETURN.")
+    self:send("dungeon return")
+    self:wait(3)
     return
   end
 
