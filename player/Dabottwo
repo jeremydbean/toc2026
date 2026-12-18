@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797562564
+LogO 1797562617
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,21 +26,21 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 943
+Plyd 996
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 11 13 5
-MeleeRatio 781 13
+SkillDamage 11 14 5
+MeleeRatio 797 14
 Scro 22
 Room 39800
 Dungeon 113 1797563380 0 0 0
-DRenown 0 0 0 20805 0 0 0 0 0 20805 2972 0 1 5 0 4 1 0 3 4 1 1 15 0 -
-HMV  45 71 204 204 106 124
+DRenown 0 0 0 20805 0 0 0 0 0 20805 2972 0 1 5 0 4 1 0 3 4 2 1 15 0 -
+HMV  46 71 204 204 116 124
 NewGold 0
 NewPlat 0
-NewCopp 135
+NewCopp 146
 NewSilv 0
 BankCP 0
 IntTime 1797561658
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 17
+AchKills 18
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -61,13 +61,14 @@ Achv first-kill 1797562221
 Achv visit-mud-school 1797561644
 Achv funny-already-home 1797561651
 Achv loot-magic 1797562293
+Achv loot-rare 1797562602
 Achv gem-first 1797562456
 Achv champion-pack 1797562293
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4503 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797562564
+LastOut  1797562617
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -78,8 +79,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 117
-Exp  13116
+QuestPnts 218
+Exp  13469
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -115,7 +116,8 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-ACs 91 91 91 92
+Dam   1
+ACs 89 89 89 90
 Attr 14 13 12 17 15 8
 AMod 1 10 10 3 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -124,7 +126,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 71 204 124
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Sk 7 'axe'
 Sk 80 'dagger'
@@ -146,8 +148,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'sanctuary'  29  58   0   0        128          0
-AffD 'haste'  28  58   3   2    2097152          0
+AffD 'sanctuary'  29  59   0   0        128          0
+AffD 'haste'  28  59   3   2    2097152          0
 End
 
 #O
@@ -157,7 +159,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 184 0 0
+Val  0 0 183 0 0
 End
 
 #O
@@ -351,6 +353,37 @@ Cond 100
 Repd 0
 Val  5 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name hollowcoil band rare~
+ShD  Hollowcoil, a band~
+Desc Hollowcoil, a band lies here.~
+ExtF 64
+Wear 1
+Lev  5
+Cost 2040
+Cond 100
+Repd 0
+AffD 'socket' 317 -1 -1 0 0 0
+Affect -1 5 -1 -2 17 0 0
+Affect -1 5 -1 1 19 0 0
+ExDe hollowcoil band rare provenance~ Hollowcoil, a band, item level 5.
+Quality: rare; made for a thief.
+Found by DaBotTwo on floor 2 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562602000.
+~
+End
+
+#O
+Vnum 39930
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
 End
 
 #END

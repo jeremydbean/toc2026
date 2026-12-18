@@ -39213,3 +39213,17 @@
 1797562515	cmd	DaBotTwo	5	40048	dungeon.are	standing	63	0	-	backstab	foe	Your backstab grazes Draxil Lord of the Landing. // Your backstab scratches Draxil Lord of the Landing. // Your backstab hits Draxil Lord of the Landing.	-	-
 1797562520	cmd	DaBotTwo	5	40048	dungeon.are	fighting	60	0	fight	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn around neck>  a Superior torc	-	+
 1797562564	laid	-	0	0	-	963	component	54	eye of newt	4659	dresden_xmas.are	scatter
+1797562602	got	DaBotTwo	5	40048	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Draxil Lord of the Landing
+1797562602	got	DaBotTwo	5	40048	dungeon.are	39833	Hollowcoil, a band	armor	5	2040	autoloot	corpse of Draxil Lord of the Landing
+1797562602	achieved	DaBotTwo	5	40048	dungeon.are	loot-rare	10	50	autoloot
+1797562602	got	DaBotTwo	5	40048	dungeon.are	39930	a chipped topaz	treasure	1	1	autoloot	corpse of Draxil Lord of the Landing
+1797562602	coin	DaBotTwo	5	40048	dungeon.are	+1	loot	autoloot	corpse of Draxil Lord of the Landing	136
+1797562602	coin	DaBotTwo	5	40048	dungeon.are	+10	loot	(violence)	corpse of Draxil Lord of the Landing	146
+1797562603	cmd	DaBotTwo	5	40048	dungeon.are	standing	61	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 5 (9/17 cleared), 113 min left. // The stair down is right here: go DOWN. // This run: +1.2 levels (cap 0), 2719 experience, 218 quest points.	-	+
+1797562603	cmd	DaBotTwo	5	40048	dungeon.are	standing	61	0	-	wear	'hollowcoil band'	You wear Hollowcoil, a band on your left finger.	-	-
+1797562603	cmd	DaBotTwo	5	40048	dungeon.are	standing	61	0	-	wear	'hollowcoil band'	You do not have that item.	-	-
+1797562604	cmd	DaBotTwo	5	40060	dungeon.are	standing	61	0	-	down		Found for you: a cape. // About the same as a Fine mantle. // Found for you: Mirebrace of Elestair.	-	+
+1797562605	cmd	DaBotTwo	5	40060	dungeon.are	standing	61	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797562606	cmd	DaBotTwo	5	40061	dungeon.are	standing	61	0	-	north		A weed-choked corridor //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1797562608	cmd	DaBotTwo	5	40061	dungeon.are	standing	61	0	-	backstab	foe	Your backstab misses the triton archer.	-	-
+1797562617	laid	-	0	0	-	974	component	87	a vial of grey ooze	20526	emerald.are	scatter
