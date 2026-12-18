@@ -38259,3 +38259,7 @@
 1797556011	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	enter	dungeon	You can not enter the dungeon.	-	-
 1797556014	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	help	dungeon	DUNGEON DUNGEONS // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
 1797556018	cmd	Trentlin	54	40000	dungeon.are	standing	100	8	-	dungeon	start	Found for you: a Warding band of the Fox. // Not an upgrade: +2% toughness over a sapphire ring. // Found for you: a Plain breastplate.	-	+
+1797556025	cmd	Trentlin	54	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1797556028	laid	-	0	0	-	5420	herb	47	a sprig of saffron	17730	landoz.are	scatter
+1797556028	laid	-	0	0	-	5421	herb	53	a huckleberry	17778	landoz.are	scatter
+1797556036	cmd	Trentlin	54	40000	dungeon.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
