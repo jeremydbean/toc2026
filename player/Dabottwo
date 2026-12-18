@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797633139
+LogO 1797633160
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 57223
+Plyd 57244
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -35,7 +35,7 @@ SkillDamage 305 795 51
 MeleeRatio 1512 795
 Scro 22
 Room 39800
-Dungeon 0 1797629326 20805 97 925
+Dungeon 130 1797634360 20805 97 925
 DRenown 459 459 0 20805 249 20805 4 0 0 20805 2972 15 1 5 5 4 1 1 3 4 4 1 15 15 -
 DMastery drowned 1
 DMastery bandit 1
@@ -45,11 +45,11 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  390 1038 1150 1150 400 400
-NewGold 22079
-NewPlat 267
-NewCopp 6675
-NewSilv 44
+HMV  390 1057 1150 1150 400 400
+NewGold 15
+NewPlat 983
+NewCopp 55
+NewSilv 61
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -121,13 +121,13 @@ AchCount dungeon-floors 36
 AchCount dungeon-bosses 9
 AchCount dungeon-epics 3
 AchCount dungeon-legendaries 1
-AchCount gems-combined 3
+AchCount gems-combined 4
 AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797633139
+LastOut  1797633160
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -175,11 +175,11 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -4
 Alig  -796
-Hit   24
-Dam   33
-ACs 7 7 7 7
+Hit   28
+Dam   36
+ACs 11 11 11 11
 Attr 20 13 12 18 19 8
-AMod 6 1 0 16 3 0
+AMod 5 1 0 15 2 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -1582,16 +1582,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39923
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -1944,7 +1934,7 @@ Name ravencuff cuff rare~
 ShD  Ravencuff, a cuff~
 Desc Ravencuff, a cuff lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  41
 Cost 2510184
 Cond 100
@@ -2108,16 +2098,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39923
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2145,28 +2125,6 @@ Cond 100
 Repd 0
 Val  44 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name superior cuff boar magic~
-ShD  a Superior cuff of the Boar~
-Desc A Superior cuff of the Boar lies here.~
-ExtF 64
-Wear 14
-Lev  44
-Cost 1346928
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 25 -1 1 2 0 0
-Affect -1 44 -1 1 5 0 0
-Affect -1 44 -1 1 1 0 0
-ExDe superior cuff boar magic provenance~ a Superior cuff of the Boar, item level 44.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of The Temple of the Coiled God (run 127), 2026-12-18; serial 1797620467000.
-~
 End
 
 #O
@@ -2602,42 +2560,6 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sound cape common~
-ShD  a Sound cape~
-Desc A Sound cape lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sound cape common provenance~ a Sound cape, item level 51.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797628162000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name ring magic~
-ShD  a ring~
-Desc A ring lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-ExDe ring magic provenance~ a ring, item level 51.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797628216000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2668,141 +2590,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name fine gauntlets common~
-ShD  Fine gauntlets~
-Desc Fine gauntlets lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe fine gauntlets common provenance~ Fine gauntlets, item level 51.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797628582000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name amulet fox magic~
-ShD  an amulet of the Fox~
-Desc An amulet of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 2 2 0 0
-ExDe amulet fox magic provenance~ an amulet of the Fox, item level 51.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797628606000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name cracked robe junk~
-ShD  a Cracked robe~
-Desc A Cracked robe lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe cracked robe junk provenance~ a Cracked robe, item level 51.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797628636000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name moth-eaten boots junk~
-ShD  Moth-eaten boots~
-Desc Moth-eaten boots lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe moth-eaten boots junk provenance~ Moth-eaten boots, item level 51.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797628657000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name frayed leggings junk~
-ShD  Frayed leggings~
-Desc Frayed leggings lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe frayed leggings junk provenance~ Frayed leggings, item level 51.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797628675000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name robe draga magic~
-ShD  a robe of Draga~
-Desc A robe of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 51 -1 3 19 0 0
-ExDe robe draga magic provenance~ a robe of Draga, item level 51.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797628948000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name arcane jerkin devota magic~
-ShD  an Arcane jerkin of Devota~
-Desc An Arcane jerkin of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 51 -1 24 12 0 0
-Affect -1 51 -1 1 4 0 0
-Affect -1 51 -1 31 12 0 0
-ExDe arcane jerkin devota magic provenance~ an Arcane jerkin of Devota, item level 51.
-Quality: magic; made for a mage.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797628957000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -2818,120 +2605,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name plain whip common~
-ShD  a Plain whip~
-Desc A Plain whip lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  7 5 7 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain whip common provenance~ a Plain whip, item level 51.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797629014000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sleeves breas magic~
-ShD  sleeves of Breas~
-Desc Sleeves of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 -8 17 0 0
-Affect -1 51 -1 2 13 0 0
-ExDe sleeves breas magic provenance~ sleeves of Breas, item level 51.
-Quality: magic; made for a cleric.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797629036000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name rusted sash junk~
-ShD  a Rusted sash~
-Desc A Rusted sash lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe rusted sash junk provenance~ a Rusted sash, item level 51.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797629057000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine leggings common~
-ShD  Fine leggings~
-Desc Fine leggings lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine leggings common provenance~ Fine leggings, item level 51.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797629102000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name superior dirk magic~
-ShD  a Superior dirk~
-Desc A Superior dirk lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  2 5 10 2 0
-ExDe superior dirk magic provenance~ a Superior dirk, item level 51.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797628950001.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine amulet common~
-ShD  a Fine amulet~
-Desc A Fine amulet lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe fine amulet common provenance~ a Fine amulet, item level 51.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797629288000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -2944,25 +2617,6 @@ Cond 100
 Repd 0
 Val  51 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name champions ring fox magic~
-ShD  a Champion's ring of the Fox~
-Desc A Champion's ring of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Affect -1 51 -1 1 2 0 0
-ExDe champions ring fox magic provenance~ a Champion's ring of the Fox, item level 51.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797629480000.
-~
 End
 
 #O
@@ -2978,84 +2632,6 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name superior gloves valhalla magic~
-ShD  Superior gloves of Valhalla~
-Desc Superior gloves of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 51 -1 2 19 0 0
-Affect -1 51 -1 2 18 0 0
-ExDe superior gloves valhalla magic provenance~ Superior gloves of Valhalla, item level 51.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797629552000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name keen armband hawk magic~
-ShD  a Keen armband of the Hawk~
-Desc A Keen armband of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Affect -1 51 -1 2 18 0 0
-Affect -1 51 -1 2 18 0 0
-ExDe keen armband hawk magic provenance~ a Keen armband of the Hawk, item level 51.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797629438000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name keen boots magic~
-ShD  Keen boots~
-Desc Keen boots lie here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Affect -1 51 -1 2 18 0 0
-ExDe keen boots magic provenance~ Keen boots, item level 51.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797629924000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name rusted kite shield junk~
-ShD  a Rusted kite shield~
-Desc A Rusted kite shield lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe rusted kite shield junk provenance~ a Rusted kite shield, item level 51.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797630396000.
-~
 End
 
 #O
@@ -3069,25 +2645,6 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name plain legguards common~
-ShD  Plain legguards~
-Desc Plain legguards lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain legguards common provenance~ Plain legguards, item level 51.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797630411000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3100,24 +2657,6 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name cracked amulet junk~
-ShD  a Cracked amulet~
-Desc A Cracked amulet lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe cracked amulet junk provenance~ a Cracked amulet, item level 51.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797630397000.
-~
 End
 
 #O
@@ -3141,34 +2680,6 @@ Affect -1 51 -1 3 18 0 0
 ExDe bloodbinding sash rare provenance~ Bloodbinding, a sash, item level 51.
 Quality: rare; made for a thief.
 Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797631853000.
-~
-End
-
-#O
-Vnum 39923
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name battleworn robe junk~
-ShD  a Battleworn robe~
-Desc A Battleworn robe lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe battleworn robe junk provenance~ a Battleworn robe, item level 51.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797631895000.
 ~
 End
 
@@ -3197,24 +2708,6 @@ ExDe runehide hauberk rare provenance~ Runehide, a hauberk, item level 51.
 End
 
 #O
-Vnum 39826
-Nest 0
-Name fine sandals common~
-ShD  Fine sandals~
-Desc Fine sandals lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine sandals common provenance~ Fine sandals, item level 51.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797632459000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3230,25 +2723,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name fine girdle common~
-ShD  a Fine girdle~
-Desc A Fine girdle lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine girdle common provenance~ a Fine girdle, item level 51.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797630397001.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3261,25 +2735,6 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name fine breastplate common~
-ShD  a Fine breastplate~
-Desc A Fine breastplate lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine breastplate common provenance~ a Fine breastplate, item level 51.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797632937000.
-~
 End
 
 #O
@@ -3311,6 +2766,26 @@ Nest 0
 Wear -1
 Lev  30
 Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39915
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39924
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
 Cond 100
 Repd 0
 End

@@ -49937,3 +49937,51 @@
 1797633141	cmd	DaBotTwo	51	39800	dungeon.are	standing	37	0	-	compare	'sleeves breas'	A) sleeves of Breas -- Magic, item level 51 // B) Stout vambraces -- Magic, item level 12 (worn) //                        A            B	-	+
 1797633142	cmd	DaBotTwo	51	39800	dungeon.are	standing	37	0	-	compare	'plain whip'	A) a Plain whip -- Common, item level 51 // B) Gloomfang, a dagger -- Rare, item level 46 (worn) (+1 hidden) //                        A            B	-	+
 1797633144	cmd	DaBotTwo	51	39800	dungeon.are	standing	37	0	-	compare	'arcane jerkin devota'	A) an Arcane jerkin of Devota -- Magic, item level 51 // B) Runehide, a hauberk -- Rare, item level 51 (worn) (+1 hidden) //                        A            B	-	+
+1797633145	cmd	DaBotTwo	51	39800	dungeon.are	standing	37	0	-	compare	'robe draga'	A) a robe of Draga -- Magic, item level 51 // B) Runehide, a hauberk -- Rare, item level 51 (worn) (+1 hidden) //                        A            B	-	+
+1797633147	cmd	DaBotTwo	51	39800	dungeon.are	standing	37	0	-	compare	'frayed leggings'	A) Frayed leggings -- Junk, item level 51 // B) Grim legguards of Breas -- Magic, item level 47 (worn) //                        A            B	-	+
+1797633149	cmd	DaBotTwo	51	39800	dungeon.are	standing	37	0	-	compare	'moth-eaten boots'	A) Moth-eaten boots -- Junk, item level 51 // B) Grim sandals of Draga -- Magic, item level 41 (worn) //                        A            B	-	+
+1797633150	cmd	DaBotTwo	51	39800	dungeon.are	standing	37	0	-	compare	'cracked robe'	A) a Cracked robe -- Junk, item level 51 // B) Runehide, a hauberk -- Rare, item level 51 (worn) (+1 hidden) //                        A            B	-	+
+1797633152	cmd	DaBotTwo	51	39800	dungeon.are	standing	37	0	-	compare	'amulet fox'	A) an amulet of the Fox -- Magic, item level 51 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797633154	cmd	DaBotTwo	51	39800	dungeon.are	standing	37	0	-	compare	ring	A) a Champion's ring of the Fox -- Magic, item level 51 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797633155	cmd	DaBotTwo	51	39800	dungeon.are	standing	37	0	-	compare	'doommail hauberk'	A) Doommail, a hauberk -- Rare, item level 49 (+1 hidden) // B) Runehide, a hauberk -- Rare, item level 51 (worn) (+1 hidden) //                        A            B	-	+
+1797633157	cmd	DaBotTwo	51	39800	dungeon.are	standing	37	2	-	wear	upgrade	You stop using a Superior cuff of the Boar. // You wear Ravencuff, a cuff around your left wrist. // You stop using a Lucky pendant of Valhalla.	-	+
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39823	a Fine breastplate	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39831	a Fine girdle	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39826	Fine sandals	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39823	a Battleworn robe	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39834	a Cracked amulet	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39825	Plain legguards	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39829	a Rusted kite shield	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39826	Keen boots	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39832	a Keen armband of the Hawk	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39827	Superior gloves of Valhalla	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39833	a Champion's ring of the Fox	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39834	a Fine amulet	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39820	a Superior dirk	type=weapon level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39825	Fine leggings	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39831	a Rusted sash	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39828	sleeves of Breas	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39820	a Plain whip	type=weapon level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39823	an Arcane jerkin of Devota	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39823	a robe of Draga	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39825	Frayed leggings	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39826	Moth-eaten boots	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39823	a Cracked robe	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39834	an amulet of the Fox	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39827	Fine gauntlets	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39833	a ring	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39830	a Sound cape	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	got	DaBotTwo	51	39800	dungeon.are	39915	a perfect emerald	treasure	30	2755080	salvage	-
+1797633157	item	DaBotTwo	51	39800	dungeon.are	39832	a Superior cuff of the Boar	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797633157	coin	DaBotTwo	51	39800	dungeon.are	+497805000	other	salvage	-	985606075
+1797633157	cmd	DaBotTwo	51	39800	dungeon.are	standing	36	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect emerald. // 27 pieces: 497p 80g 50s.	-	-
+1797633158	coin	DaBotTwo	51	39800	dungeon.are	-2449920	spent	combine	-	983156155
+1797633158	item	DaBotTwo	51	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797633158	item	DaBotTwo	51	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797633158	item	DaBotTwo	51	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797633158	got	DaBotTwo	51	39800	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	combine	-
+1797633158	cmd	DaBotTwo	51	39800	dungeon.are	standing	36	0	-	combine	all amethyst	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear amethysts into a flawless amethyst	-	-
+1797633159	cmd	DaBotTwo	51	39800	dungeon.are	standing	36	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 459 (249 of the 300 a day allows earned today).  Boun	-	+
+1797633160	cmd	DaBotTwo	51	40000	dungeon.are	standing	36	20	-	dungeon	start	Found for you: Hollowcoil, a band. // Not an upgrade: -1% damage per round over Hollowcoil, a band (+1 hidden). // Hollis Vane unlocks the grille.  "Barrow of the Nameless," he says.	-	+
+1797633163	cmd	DaBotTwo	51	40000	dungeon.are	standing	36	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797633165	cmd	DaBotTwo	51	40002	dungeon.are	standing	36	0	-	east		A Healing Room //   A lid lies broken beside an open coffin, and the coffin is empty.  The // floor slopes gently downward, worn smooth by a thousand funerals.  This	-	+
