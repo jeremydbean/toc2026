@@ -42046,3 +42046,24 @@
 1797569282	coin	DaBotTwo	23	40239	dungeon.are	+40	loot	(violence)	corpse of a fire newt leader	10620040
 1797569282	cmd	DaBotTwo	23	40239	dungeon.are	standing	68	0	-	dungeon		The Burning Below, floor 3 of 4 at level 22 (18/24 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 5419 experience, 286 quest points.	-	+
 1797569283	cmd	DaBotTwo	23	40240	dungeon.are	standing	68	0	-	west		A chamber of cracked basalt //   The stone underfoot is warm, and in places hot to the touch.  The air // shimmers with heat, and every breath burns.	-	+
+1797569285	cmd	DaBotTwo	23	40241	dungeon.are	standing	68	0	-	west		A ruined forge //   Old chains hang from the walls, their links fused together by heat.  A // channel of molten rock glows sullen red along one wall.	-	+
+1797569286	cmd	DaBotTwo	23	40241	dungeon.are	standing	68	0	-	kill	foe	Your stab scratches a fire lizard. // A fire lizard parries your attack. // Your stab grazes a fire lizard.	-	-
+1797569300	got	DaBotTwo	23	40241	dungeon.are	39833	a Sound ring	armor	23	234784	autoloot	corpse of a fire lizard
+1797569300	coin	DaBotTwo	23	40241	dungeon.are	+2	loot	autoloot	corpse of a fire lizard	10620042
+1797569300	coin	DaBotTwo	23	40241	dungeon.are	+44	loot	(violence)	corpse of a fire lizard	10620086
+1797569300	cmd	DaBotTwo	23	40241	dungeon.are	standing	65	0	-	dungeon		The Burning Below, floor 3 of 4 at level 22 (19/24 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 5529 experience, 286 quest points.	-	+
+1797569301	cmd	DaBotTwo	23	40241	dungeon.are	standing	65	0	-	unlock	north	*Click*	-	-
+1797569301	cmd	DaBotTwo	23	40241	dungeon.are	standing	65	0	-	open	north	Ok.	-	-
+1797569301	cmd	DaBotTwo	23	40249	dungeon.are	standing	65	0	-	north		A sealed ember vault //   A channel of molten rock glows sullen red along one wall.  Black glass // crunches underfoot where the rock once ran like water.  An iron-bound	-	+
+1797569303	cmd	DaBotTwo	23	40249	dungeon.are	standing	65	0	-	unlock	chest	*Click*	-	-
+1797569303	cmd	DaBotTwo	23	40249	dungeon.are	standing	65	0	-	open	chest	Ok.	-	-
+1797569303	got	DaBotTwo	23	40249	dungeon.are	39825	Rusted legguards	armor	22	224576	get	an iron-bound chest
+1797569303	coin	DaBotTwo	23	40249	dungeon.are	+673700	loot	get	an iron-bound chest	11293786
+1797569303	cmd	DaBotTwo	23	40249	dungeon.are	standing	65	0	-	get	all chest	You get Rusted legguards from an iron-bound chest. // Not an upgrade: -3% damage per round over greaves of the Bear. // You get 6737 silver coins from an iron-bound chest.	-	-
+1797569304	cmd	DaBotTwo	23	40241	dungeon.are	standing	65	0	-	south		A ruined forge //   Old chains hang from the walls, their links fused together by heat.  A // channel of molten rock glows sullen red along one wall.	-	+
+1797569306	cmd	DaBotTwo	23	40242	dungeon.are	standing	65	0	-	west		A ledge above glowing rock //   Old chains hang from the walls, their links fused together by heat.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797569307	cmd	DaBotTwo	23	40242	dungeon.are	standing	65	0	-	kill	foe	Your stab wounds The enslaved red dragon. // Your stab injures The enslaved red dragon. // The enslaved red dragon dodges your attack.	-	-
+1797569324	coin	DaBotTwo	23	40242	dungeon.are	+2	loot	autoloot	corpse of The enslaved red dragon	11293788
+1797569324	coin	DaBotTwo	23	40242	dungeon.are	+38	loot	(violence)	corpse of The enslaved red dragon	11293826
+1797569324	cmd	DaBotTwo	23	40242	dungeon.are	standing	64	0	-	dungeon		The Burning Below, floor 3 of 4 at level 22 (20/24 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 5629 experience, 286 quest points.	-	+
+1797569325	cmd	DaBotTwo	23	40243	dungeon.are	standing	64	0	-	west		A cooling lava tube //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.	-	+
