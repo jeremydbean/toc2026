@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797635385
+LogO 1797635461
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 59469
+Plyd 59545
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 495 808 52
-MeleeRatio 1807 808
+SkillDamage 351 812 52
+MeleeRatio 1859 812
 Scro 22
 Room 39800
 Dungeon 130 1797634360 20805 113 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  780 1070 1162 1162 406 406
+HMV  638 1070 1162 1162 406 406
 NewGold 15
 NewPlat 983
-NewCopp 1458
+NewCopp 1860
 NewSilv 61
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 879
+AchKills 883
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -127,7 +127,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797635385
+LastOut  1797635461
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -139,7 +139,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1325
-Exp  128405
+Exp  128825
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -212,8 +212,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  26  27   4   2    2097152          0
-AffD 'sanctuary'   0  27   0   0        128          0
+AffD 'haste'  26  26   4   2    2097152          0
+AffD 'sanctuary'   0  26   0   0        128          0
 End
 
 #O
@@ -2862,6 +2862,81 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name plain coif common~
+ShD  a Plain coif~
+Desc A Plain coif lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe plain coif common provenance~ a Plain coif, item level 52.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 130), 2026-12-18; serial 1797635393000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name bloodstride sandals rare~
+ShD  Bloodstride sandals~
+Desc Bloodstride sandals lie here.~
+ExtF 64
+Wear -1
+Lev  52
+Cost 56243616
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 301 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 52 -1 1 18 0 0
+Affect -1 52 -1 3 18 0 0
+ExDe bloodstride sandals rare provenance~ Bloodstride sandals, item level 52.
+Quality: rare; made for a thief.
+Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 130), 2026-12-18; serial 1797635393001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name plain armguards common~
+ShD  Plain armguards~
+Desc Plain armguards lie here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain armguards common provenance~ Plain armguards, item level 52.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 130), 2026-12-18; serial 1797635454000.
+~
 End
 
 #END
