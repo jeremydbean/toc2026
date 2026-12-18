@@ -46400,3 +46400,10 @@
 1797608915	cmd	DaBotTwo	38	40023	dungeon.are	standing	61	0	-	get	key	You get a tarnished vault key.	-	-
 1797608916	cmd	DaBotTwo	38	40015	dungeon.are	standing	61	0	-	west		A cramped side passage //   Somewhere water runs, loud in the dark and never seen.  The rock sweats, // and the air tastes of iron and earth.	-	+
 1797608917	cmd	DaBotTwo	38	40015	dungeon.are	standing	61	0	-	kill	foe	The nasty, old troll parries your attack. // Your stab devastates The nasty, old troll! // Your stab scratches The nasty, old troll.	-	-
+1797608950	got	DaBotTwo	38	40015	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of The nasty, old troll
+1797608950	coin	DaBotTwo	38	40015	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	66786543
+1797608950	coin	DaBotTwo	38	40015	dungeon.are	+70	loot	(violence)	corpse of The nasty, old troll	66786613
+1797608950	cmd	DaBotTwo	38	40015	dungeon.are	standing	52	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 37 (6/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 715 experience, 0 quest points.	-	+
+1797608951	cmd	DaBotTwo	38	40015	dungeon.are	standing	52	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797608952	cmd	DaBotTwo	38	40021	dungeon.are	standing	86	0	-	west		A cavern of broken columns //   Old bones lie in a heap, cracked open for the marrow.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797608954	cmd	DaBotTwo	38	40021	dungeon.are	standing	86	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the giant! // Your backstab mauls the giant. // Your backstab ^^^ DESTROYS ^^^ the giant!	-	-
