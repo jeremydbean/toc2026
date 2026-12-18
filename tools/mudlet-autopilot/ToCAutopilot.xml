@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-18.2"
+AP.VERSION = "2026-12-18.3"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -242,16 +242,20 @@ local CLASS_TRAIN_STATS = {
 local CLASS_GUILDMASTERS = {
   warrior     = { { 4411, "geko" }, { 4412, "dolonar" }, { 4421, "breark" },
                   { 4468, "vladamir" }, { 2405, "rakar" } },
-  thief       = { { 4504, "quickfingers" }, { 4507, "nihi" }, { 4521, "stout" },
-                  { 4532, "mizry" }, { 4519, "warder" }, { 2405, "rakar" } },
-  mage        = { { 4301, "danko" }, { 4332, "creole" }, { 4355, "diemos" },
-                  { 4368, "flame" }, { 4343, "kilar" }, { 4366, "tranis" } },
-  cleric      = { { 4605, "grill" }, { 4642, "fredar" }, { 4635, "qualo" },
-                  { 4639, "tempora" }, { 4640, "dominic" } },
+  thief       = { { 4504, "quickfingers" }, { 4507, "nihi" }, { 4509, "suma" },
+                  { 4505, "picky" }, { 4521, "stout" }, { 4532, "mizry" },
+                  { 4519, "warder" }, { 2405, "rakar" } },
+  mage        = { { 4301, "danko" }, { 4332, "creole" }, { 4370, "chamis" },
+                  { 4355, "diemos" }, { 4368, "flame" }, { 4343, "kilar" },
+                  { 4366, "tranis" }, { 4346, "drixt" } },
+  cleric      = { { 4605, "grill" }, { 4642, "fredar" }, { 4648, "eriak" },
+                  { 4635, "qualo" }, { 4639, "tempora" }, { 4640, "dominic" },
+                  { 4629, "lunk" }, { 4630, "silius" } },
   monk        = { { 4805, "grand monk" }, { 4806, "silent master" },
                   { 4807, "master movement" } },
   necromancer = { { 4702, "necromantic warrior" }, { 4710, "soul trapper" },
-                  { 4721, "necro guild master" } },
+                  { 4721, "necro guild master" }, { 4720, "undead spirit" },
+                  { 4717, "marilith" } },
 }
 
 -- Shortest path from Hollis Vane's Hall (39800) to the Questmaster's Globe (2497).
