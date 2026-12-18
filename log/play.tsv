@@ -41275,3 +41275,31 @@
 1797567375	cmd	DaBotTwo	18	40022	dungeon.are	standing	76	0	-	backstab	foe	Your backstab mauls Calloway the Sleepless. // Your backstab MANGLES Calloway the Sleepless! // Your backstab wounds Calloway the Sleepless.	-	-
 1797567424	laid	-	0	0	-	1718	herb	37	a sprig of catnip	24544	abyss.are	scatter
 1797567424	laid	-	0	0	-	1719	component	69	a basilisks tongue	3201	school.are	scatter
+1797567429	got	DaBotTwo	18	40022	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Calloway the Sleepless
+1797567429	got	DaBotTwo	18	40022	dungeon.are	39826	Battleworn sabatons	armor	18	91872	autoloot	corpse of Calloway the Sleepless
+1797567429	coin	DaBotTwo	18	40022	dungeon.are	+1	loot	autoloot	corpse of Calloway the Sleepless	7614889
+1797567429	coin	DaBotTwo	18	40022	dungeon.are	+34	loot	(violence)	corpse of Calloway the Sleepless	7614923
+1797567429	cmd	DaBotTwo	18	40022	dungeon.are	standing	68	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 17 (17/19 cleared), 116 min left. // The stair down is right here: go DOWN. // This run: +0.9 levels (cap 0), 2123 experience, 171 quest points.	-	+
+1797567430	cmd	DaBotTwo	18	40030	dungeon.are	standing	68	0	-	down		Found for you: a Warding circlet. // Not an upgrade: -3% toughness over a Stout circlet. // Found for you: a Plain cape.	-	+
+1797567431	cmd	DaBotTwo	18	40030	dungeon.are	standing	68	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797567433	cmd	DaBotTwo	18	40031	dungeon.are	standing	68	0	-	west		A Healing Room //   The ceiling drops so low here that you must stoop.  A crude fire pit // holds ashes that are not quite cold.  This is a healing room.  Nothing is	-	+
+1797567434	cmd	DaBotTwo	18	40032	dungeon.are	standing	68	0	-	north		A glittering crystal pocket //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797567435	cmd	DaBotTwo	18	40032	dungeon.are	standing	68	0	-	backstab	foe	Your backstab MUTILATES the black bat! // Your backstab injures the black bat. // Your backstab decimates the black bat!	-	-
+1797567438	coin	DaBotTwo	18	40032	dungeon.are	+2	loot	autoloot	corpse of the black bat	7614925
+1797567438	coin	DaBotTwo	18	40032	dungeon.are	+28	loot	(violence)	corpse of the black bat	7614953
+1797567441	cmd	DaBotTwo	18	40032	dungeon.are	fighting	68	0	fight	dungeon		The Hollow Deeps, floor 2 of 4 at level 18 (1/23 cleared), 116 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797567441	refused	DaBotTwo	18	40032	dungeon.are	fighting	68	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797567453	coin	DaBotTwo	18	40032	dungeon.are	+2	loot	autoloot	corpse of the yellow crystal spider	7614955
+1797567453	coin	DaBotTwo	18	40032	dungeon.are	+30	loot	(violence)	corpse of the yellow crystal spider	7614985
+1797567453	cmd	DaBotTwo	18	40032	dungeon.are	standing	66	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 18 (2/23 cleared), 115 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797567454	cmd	DaBotTwo	18	40035	dungeon.are	standing	66	0	-	north		A wide grotto //   Loose stones shift underfoot, and the sound echoes away.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1797567455	cmd	DaBotTwo	18	40035	dungeon.are	standing	66	0	-	backstab	foe	Your backstab devastates the orc! // Your backstab scratches the orc. // Your backstab hits the orc.	-	-
+1797567477	coin	DaBotTwo	18	40035	dungeon.are	+2	loot	autoloot	corpse of the orc	7614987
+1797567477	coin	DaBotTwo	18	40035	dungeon.are	+34	loot	(violence)	corpse of the orc	7615021
+1797567477	cmd	DaBotTwo	18	40035	dungeon.are	standing	58	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 18 (3/23 cleared), 115 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797567478	cmd	DaBotTwo	18	40036	dungeon.are	standing	58	0	-	north		A treacherous passage //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.  The ledge here is undercut	-	+
+1797567479	cmd	DaBotTwo	18	40036	dungeon.are	standing	58	0	-	backstab	foe	Your backstab misses the bear.	-	-
+1797567485	item	DaBotTwo	18	40036	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=62 cond=100 inside=0	obj_update
+1797567485	item	DaBotTwo	18	40036	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797567485	laid	-	0	0	-	1736	herb	42	a marjoram plant	9321	galaxy.are	scatter
+1797567485	laid	-	0	0	-	1737	component	71	a goblin's finger	13025	lakes.are	scatter
