@@ -43433,3 +43433,15 @@
 1797574769	cmd	DaBotTwo	30	40192	dungeon.are	standing	94	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 30 (1/19 cleared), 101 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1797574770	cmd	DaBotTwo	30	40193	dungeon.are	standing	94	0	-	north		A hall of dice tables //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  A faint	-	+
 1797574772	cmd	DaBotTwo	30	40193	dungeon.are	standing	94	0	-	backstab	foe	Your backstab hits the gangster. // Your backstab injures the gangster. // Your backstab MASSACRES the gangster!	-	-
+1797574844	got	DaBotTwo	30	40193	dungeon.are	39837	a strong healing draught	potion	30	229590	autoloot	corpse of the gangster
+1797574844	coin	DaBotTwo	30	40193	dungeon.are	+2	loot	autoloot	corpse of the gangster	29862103
+1797574844	coin	DaBotTwo	30	40193	dungeon.are	+60	loot	(violence)	corpse of the gangster	29862163
+1797574844	cmd	DaBotTwo	30	40193	dungeon.are	standing	48	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 30 (2/19 cleared), 100 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797574845	cmd	DaBotTwo	30	40193	dungeon.are	standing	48	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797574847	cmd	DaBotTwo	30	40194	dungeon.are	standing	83	0	-	north		A rough-cut stair landing //   Bedrolls and dirty blankets lie in heaps along the walls.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797574848	cmd	DaBotTwo	30	40194	dungeon.are	standing	83	0	-	kill	foe	Your stab MASSACRES The midshipman! // Your stab MUTILATES The midshipman! // Your stab mauls The midshipman.	-	-
+1797574859	coin	DaBotTwo	30	40194	dungeon.are	+2	loot	autoloot	corpse of The midshipman	29862165
+1797574859	coin	DaBotTwo	30	40194	dungeon.are	+54	loot	(violence)	corpse of The midshipman	29862219
+1797574859	cmd	DaBotTwo	30	40194	dungeon.are	standing	81	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 30 (3/19 cleared), 100 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797574860	cmd	DaBotTwo	30	40201	dungeon.are	standing	81	0	-	north		A storeroom of plunder //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797574861	cmd	DaBotTwo	30	40201	dungeon.are	standing	81	0	-	backstab	foe	Your backstab misses the captain.	-	-
