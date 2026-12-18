@@ -38541,3 +38541,41 @@
 1797556815	cmd	Trentlin	54	40021	dungeon.are	standing	75	0	-	compare	vam	A) vambraces of Breas -- Magic, item level 54 // B) a pair of shell vambraces, item level 40 (worn) //                        A            B	-	+
 1797556817	cmd	Trentlin	54	40021	dungeon.are	standing	75	0	-	look		A spore-choked shaft going down //   Pale threads of fungus web the walls and creak softly when touched. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
 1797556819	cmd	Trentlin	54	40020	dungeon.are	standing	75	0	-	south		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797556823	cmd	Trentlin	54	40020	dungeon.are	standing	75	0	-	unlock	west	*Click*	-	-
+1797556824	cmd	Trentlin	54	40020	dungeon.are	standing	75	0	-	open	west	Ok.	-	-
+1797556824	cmd	Trentlin	54	40022	dungeon.are	standing	75	0	-	west		A sealed spore cellar //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Old // mining timbers have rotted to sponge, bearded with grey mould.  An	-	+
+1797556827	cmd	Trentlin	54	40022	dungeon.are	standing	75	0	-	open	ches	It's locked.	-	-
+1797556828	cmd	Trentlin	54	40022	dungeon.are	standing	75	0	-	look	in ches	It is closed.	-	-
+1797556830	cmd	Trentlin	54	40022	dungeon.are	standing	75	0	-	unlock	chest	*Click*	-	-
+1797556831	cmd	Trentlin	54	40022	dungeon.are	standing	75	0	-	open	chest	Ok.	-	-
+1797556832	cmd	Trentlin	54	40022	dungeon.are	standing	75	0	-	look	in ches	An iron-bound chest contains: //      a Warding band of the Fox //      4380 gold coins	-	-
+1797556834	got	Trentlin	54	40022	dungeon.are	39833	a Warding band of the Fox	armor	54	29203416	get	an iron-bound chest
+1797556834	coin	Trentlin	54	40022	dungeon.are	+43800000	loot	get	an iron-bound chest	23873914642
+1797556834	cmd	Trentlin	54	40022	dungeon.are	standing	75	0	-	get	all chest	You get a Warding band of the Fox from an iron-bound chest. // Not an upgrade: +2% toughness over a sapphire ring. // You get 4380 gold coins from an iron-bound chest.	-	-
+1797556836	cmd	Trentlin	54	40022	dungeon.are	standing	75	0	-	compare	band	A) a Warding band of the Fox -- Magic, item level 54 // B) a sapphire ring, item level 34 (worn) //                        A            B	-	+
+1797556843	cmd	Trentlin	54	40022	dungeon.are	standing	75	0	-	look		A sealed spore cellar //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Old // mining timbers have rotted to sponge, bearded with grey mould.  An	-	+
+1797556844	cmd	Trentlin	54	40020	dungeon.are	standing	75	0	-	east		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797556845	cmd	Trentlin	54	40019	dungeon.are	standing	75	0	-	south		A cavern of ripe puffballs //   Every step raises a puff of drifting spores that glitter in the dark. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797556845	cmd	Trentlin	54	40018	dungeon.are	standing	75	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A damp, spore-filled cavern	-	+
+1797556846	cmd	Trentlin	54	40017	dungeon.are	standing	74	0	-	south		A slime-slick passage //   Puffballs the size of barrels lean against each other, ready to burst. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797556847	cmd	Trentlin	54	40016	dungeon.are	standing	74	0	-	west		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797556847	cmd	Trentlin	54	40015	dungeon.are	standing	74	0	-	west		A bend of rotting timbers //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797556849	cmd	Trentlin	54	40015	dungeon.are	standing	74	0	-	unlock	west	*Click*	-	-
+1797556850	cmd	Trentlin	54	40015	dungeon.are	standing	74	0	-	open	west	Ok.	-	-
+1797556850	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	west		A sealed spore cellar //   Something has been dragged through here, leaving a trail of crushed caps. // Puffballs the size of barrels lean against each other, ready to burst.  An	-	+
+1797556852	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	unlock	ches	*Click*	-	-
+1797556853	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	open	ches	Ok.	-	-
+1797556855	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	look	in ches	An iron-bound chest contains: //      a Plain breastplate //      4380 gold coins	-	-
+1797556858	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	get	gold cghes	I see no cghes here.	-	-
+1797556860	coin	Trentlin	54	40023	dungeon.are	+43800000	loot	get	an iron-bound chest	23917714642
+1797556860	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	get	gold ches	You get 4380 gold coins from an iron-bound chest.	-	-
+1797556861	cmd	Trentlin	54	40023	dungeon.are	standing	74	0	-	quaff	heal	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797556862	cmd	Trentlin	54	40015	dungeon.are	standing	100	0	-	east		A bend of rotting timbers //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797556862	cmd	Trentlin	54	40016	dungeon.are	standing	100	0	-	east		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797556862	cmd	Trentlin	54	40017	dungeon.are	standing	100	0	-	east		A slime-slick passage //   Puffballs the size of barrels lean against each other, ready to burst. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797556862	cmd	Trentlin	54	40017	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797556863	cmd	Trentlin	54	40018	dungeon.are	standing	100	0	-	north		A damp, spore-filled cavern //   Something has been dragged through here, leaving a trail of crushed caps. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797556863	cmd	Trentlin	54	40018	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797556864	cmd	Trentlin	54	40019	dungeon.are	standing	100	0	-	east		A cavern of ripe puffballs //   Every step raises a puff of drifting spores that glitter in the dark. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797556865	cmd	Trentlin	54	40020	dungeon.are	standing	99	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A grotto of giant toadstools	-	+
+1797556865	cmd	Trentlin	54	40021	dungeon.are	standing	98	0	-	north		A spore-choked shaft going down //   Pale threads of fungus web the walls and creak softly when touched. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
