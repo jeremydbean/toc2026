@@ -39924,3 +39924,10 @@
 1797564623	laid	-	0	0	-	1230	herb	40	a clove	7224	sewer.are	scatter
 1797564623	laid	-	0	0	-	1231	herb	52	an asparagus shoot	7440	sewer.are	scatter
 1797564623	laid	-	0	0	-	1232	component	54	eye of newt	15213	campus.are	scatter
+1797564643	cmd	DaBotTwo	10	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797564644	cmd	DaBotTwo	10	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 103 (43 of the 300 a day allows earned today).  Bount	-	+
+1797564644	census	-	0	0	-	herbs=51/150 components=28/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=22 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=28 mobs_fought=26 secs=900
+1797564645	cmd	DaBotTwo	10	40000	dungeon.are	standing	100	8	-	dungeon	start	Found for you: Bonewall, a buckler. // Upgrade: +7% damage per round over a sub issue shield (+1 hidden). // Found for you: a Superior broadsword.	-	+
+1797564645	cmd	DaBotTwo	10	40000	dungeon.are	standing	100	0	-	wear	'bonewall buckler'	You do not have that item.	-	-
+1797564648	cmd	DaBotTwo	10	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797564649	cmd	DaBotTwo	10	40001	dungeon.are	standing	100	0	-	west		A frost-touched shrine //   Every sound is muffled, as if the cold swallows it.  Your breath smokes // in the air and freezes on your collar.  A shrine of pale stone glows	-	+
