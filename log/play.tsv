@@ -45503,3 +45503,10 @@
 1797603120	cmd	DaBotTwo	35	40052	dungeon.are	standing	64	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 34 (14/21 cleared), 88 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2194 experience, 54 quest points.	-	+
 1797603122	cmd	DaBotTwo	35	40051	dungeon.are	standing	64	0	-	west		A sunken offering pool //   Bright birds scatter from the shadows, shrieking, and settle again.  A // snake's shed skin, longer than a rope, lies coiled in the corner.	-	+
 1797603123	cmd	DaBotTwo	35	40051	dungeon.are	standing	64	0	-	backstab	foe	Your backstab devastates a baby Roc! // Your backstab mauls a baby Roc. // Your backstab === OBLITERATES === a baby Roc!	-	-
+1797603147	got	DaBotTwo	35	40051	dungeon.are	39830	a Battleworn cape	armor	35	535710	autoloot	corpse of a baby Roc
+1797603147	got	DaBotTwo	35	40051	dungeon.are	39837	a strong healing draught	potion	35	267855	autoloot	corpse of a baby Roc
+1797603147	coin	DaBotTwo	35	40051	dungeon.are	+1	loot	autoloot	corpse of a baby Roc	53047082
+1797603147	coin	DaBotTwo	35	40051	dungeon.are	+60	loot	(violence)	corpse of a baby Roc	53047142
+1797603151	cmd	DaBotTwo	35	40051	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797603151	laid	-	0	0	-	1001	herb	39	a chervil leaf	108	smurf.are	scatter
+1797603151	laid	-	0	0	-	1002	component	70	a dragon tooth	4314	dresden_xmas.are	scatter
