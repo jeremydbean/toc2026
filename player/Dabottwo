@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797632409
+LogO 1797632472
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 56493
+Plyd 56556
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 729 784 51
-MeleeRatio 1506 784
+SkillDamage 670 787 51
+MeleeRatio 1584 787
 Scro 22
 Room 39800
 Dungeon 129 1797629326 20805 65 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 1
 DMastery forge 1
 DMastery jungle 1
-HMV  1068 1068 1150 1150 400 400
+HMV  807 1038 1150 1150 400 400
 NewGold 17942
 NewPlat 267
-NewCopp 5567
+NewCopp 5868
 NewSilv 44
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 854
+AchKills 857
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -127,7 +127,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797632409
+LastOut  1797632472
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -139,7 +139,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1277
-Exp  124317
+Exp  124695
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -168,7 +168,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 14
 Tutorial 1 2076607
 TutSchool 1
@@ -176,10 +176,10 @@ HeraldPamphlet 1
 Save  -4
 Alig  -796
 Hit   24
-Dam   29
-ACs 24 24 24 24
+Dam   33
+ACs 7 7 7 7
 Attr 20 13 12 18 19 8
-AMod 4 1 0 18 3 0
+AMod 6 1 0 16 3 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -211,8 +211,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  36  23   4   2    2097152          0
-AffD 'sanctuary'   0  23   0   0        128          0
+AffD 'haste'  35  22   4   2    2097152          0
+AffD 'sanctuary'   0  22   0   0        128          0
 End
 
 #O
@@ -2563,7 +2563,7 @@ Name doommail hauberk rare~
 ShD  Doommail, a hauberk~
 Desc Doommail, a hauberk lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  49
 Cost 2999976
 Cond 100
@@ -3169,6 +3169,48 @@ Val  10 10 10 10 0
 ExDe battleworn robe junk provenance~ a Battleworn robe, item level 51.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797631895000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name runehide hauberk rare~
+ShD  Runehide, a hauberk~
+Desc Runehide, a hauberk lies here.~
+ExtF 64
+Wear 5
+Lev  51
+Cost 55162008
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+AffD 'socket' 319 -1 2 0 0 0
+Affect -1 51 -1 4 19 0 0
+Affect -1 51 -1 2 1 0 0
+Affect -1 51 -1 3 19 0 0
+Affect -1 51 -1 3 18 0 0
+ExDe runehide hauberk rare provenance~ Runehide, a hauberk, item level 51.
+Quality: rare; made for a thief.
+Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797632447000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine sandals common~
+ShD  Fine sandals~
+Desc Fine sandals lie here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe fine sandals common provenance~ Fine sandals, item level 51.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797632459000.
 ~
 End
 
