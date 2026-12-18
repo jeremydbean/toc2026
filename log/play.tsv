@@ -47918,3 +47918,15 @@
 1797621176	cmd	DaBotTwo	45	40078	dungeon.are	standing	99	0	-	west		A collapsed step-court //   The air is hot, wet and loud with the drone of insects.  A snake's shed // skin, longer than a rope, lies coiled in the corner.  A faint draught	-	+
 1797621178	cmd	DaBotTwo	45	40081	dungeon.are	standing	99	0	-	west		A priests' stair going down //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
 1797621262	item	DaBotTwo	45	40081	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797621269	got	DaBotTwo	45	40081	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Edda the Old Sentinel
+1797621269	got	DaBotTwo	45	40081	dungeon.are	39830	a Plain mantle	armor	45	688770	autoloot	corpse of Edda the Old Sentinel
+1797621269	coin	DaBotTwo	45	40081	dungeon.are	+2	loot	autoloot	corpse of Edda the Old Sentinel	97213363
+1797621269	coin	DaBotTwo	45	40081	dungeon.are	+88	loot	(violence)	corpse of Edda the Old Sentinel	97213451
+1797621269	cmd	DaBotTwo	45	40081	dungeon.are	standing	44	0	-	dungeon		The Temple of the Coiled God, floor 3 of 4 at level 44 (21/21 cleared), 33 min left. // The stair down is right here: go DOWN. // This run: +3.3 levels (cap 0), 7533 experience, 605 quest points.	-	+
+1797621270	cmd	DaBotTwo	45	40078	dungeon.are	standing	44	0	-	east		A collapsed step-court //   The air is hot, wet and loud with the drone of insects.  A snake's shed // skin, longer than a rope, lies coiled in the corner.  A faint draught	-	+
+1797621272	cmd	DaBotTwo	45	40074	dungeon.are	standing	44	0	-	east		A gallery of jade masks //   Thick vines hang from the ceiling, and some of them are moving.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
+1797621273	cmd	DaBotTwo	45	40071	dungeon.are	standing	44	0	-	north		A narrow priests' stair //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797621274	cmd	DaBotTwo	45	40067	dungeon.are	standing	44	0	-	north		A corridor of loose flagstones //   Thick vines hang from the ceiling, and some of them are moving.  Carved // serpents coil along the walls, their eyes set with dull green stone.  Some	-	+
+1797621275	cmd	DaBotTwo	45	40065	dungeon.are	standing	43	0	-	north		You sweat profusely, and your skin burns. // You graze yourself. // A collapsed step-court	-	+
+1797621277	cmd	DaBotTwo	45	40062	dungeon.are	standing	43	0	-	west		A Healing Room //   Faded paintings show priests feeding something in a pit.  Light falls in // green shafts through holes in the broken roof.  This is a healing room.	-	+
+1797621278	cmd	DaBotTwo	45	40062	dungeon.are	standing	43	0	-	sleep		You go to sleep.	-	-
