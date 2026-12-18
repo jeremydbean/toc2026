@@ -38263,3 +38263,15 @@
 1797556028	laid	-	0	0	-	5420	herb	47	a sprig of saffron	17730	landoz.are	scatter
 1797556028	laid	-	0	0	-	5421	herb	53	a huckleberry	17778	landoz.are	scatter
 1797556036	cmd	Trentlin	54	40000	dungeon.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1797556045	cmd	Trentlin	54	40001	dungeon.are	standing	100	0	-	east		A Healing Room //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.  This is a healing	-	+
+1797556047	cmd	Trentlin	54	40001	dungeon.are	standing	100	0	-	scan		A Dwarven Miner                    -to the North. // A Dwarven Miner                    -to the East. // A Dwarven Miner                    -to the far East.	-	-
+1797556048	cmd	Trentlin	54	40002	dungeon.are	standing	100	0	-	north		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1797556050	cmd	Trentlin	54	40002	dungeon.are	standing	100	0	-	kill	m	Your punch decimates A Dwarven Miner! // A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack.	-	-
+1797556055	cmd	Trentlin	54	40002	dungeon.are	fighting	100	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch hits A Dwarven Miner.	-	-
+1797556068	coin	Trentlin	54	40002	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830112727
+1797556072	cmd	Trentlin	54	40002	dungeon.are	standing	97	0	-	look	in co	Corpse of A Dwarven Miner contains: //      a draught of deep mana	-	-
+1797556075	got	Trentlin	54	40002	dungeon.are	39837	a draught of deep mana	potion	54	7300854	get	corpse of A Dwarven Miner
+1797556075	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	get	all co	You get a draught of deep mana from corpse of A Dwarven Miner.	-	-
+1797556076	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797556078	coin	Trentlin	54	40002	dungeon.are	+102	loot	sacrifice	-	23830112829
+1797556078	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	sacrifice	co	The Gods give you 102 copper coins for your sacrifice.	-	-
