@@ -49304,3 +49304,21 @@
 1797628132	cmd	DaBotTwo	51	40161	dungeon.are	standing	70	0	-	fill	skin spring	Your container is full.	-	-
 1797628133	cmd	DaBotTwo	51	40162	dungeon.are	standing	70	0	-	south		A cavern of ash //   Red light pulses dimly through cracks in the rock.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
 1797628134	cmd	DaBotTwo	51	40162	dungeon.are	standing	70	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the Great Red Dragon! // Your backstab DISMEMBERS the Great Red Dragon! // Your backstab *** DEVASTATES *** the Great Red Dragon!	-	-
+1797628147	got	DaBotTwo	51	40162	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of the Great Red Dragon
+1797628147	coin	DaBotTwo	51	40162	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	267154425
+1797628147	coin	DaBotTwo	51	40162	dungeon.are	+100	loot	(violence)	corpse of the Great Red Dragon	267154525
+1797628147	cmd	DaBotTwo	51	40162	dungeon.are	standing	71	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 51 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 120 experience, 0 quest points.	-	+
+1797628148	cmd	DaBotTwo	51	40163	dungeon.are	standing	71	0	-	south		A ruined forge //   The stone underfoot is warm, and in places hot to the touch.  A channel // of molten rock glows sullen red along one wall.	-	+
+1797628150	cmd	DaBotTwo	51	40163	dungeon.are	standing	71	0	-	kill	foe	Your stab <<< ERADICATES >>> the Great Red Dragon! // Your stab hits the Great Red Dragon. // Your stab === OBLITERATES === the Great Red Dragon!	-	-
+1797628162	got	DaBotTwo	51	40163	dungeon.are	39830	a Sound cape	armor	51	13790502	autoloot	corpse of the Great Red Dragon
+1797628162	coin	DaBotTwo	51	40163	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	267154526
+1797628162	coin	DaBotTwo	51	40163	dungeon.are	+98	loot	(violence)	corpse of the Great Red Dragon	267154624
+1797628162	cmd	DaBotTwo	51	40163	dungeon.are	standing	71	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 51 (2/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 220 experience, 0 quest points.	-	+
+1797628163	cmd	DaBotTwo	51	40164	dungeon.are	standing	71	0	-	south		A scorched tunnel //   The walls are streaked with soot in the shape of reaching hands.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797628164	cmd	DaBotTwo	51	40164	dungeon.are	standing	71	0	-	backstab	foe	Your backstab misses An Ember Drake.	-	-
+1797628170	cmd	DaBotTwo	51	40164	dungeon.are	fighting	71	0	fight	equipment		You are using: // <worn on finger>    Hollowcoil, a band // <worn on finger>    a Keen signet of Draga	-	+
+1797628186	coin	DaBotTwo	51	40164	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	267154625
+1797628186	coin	DaBotTwo	51	40164	dungeon.are	+96	loot	(violence)	corpse of An Ember Drake	267154721
+1797628186	cmd	DaBotTwo	51	40164	dungeon.are	standing	64	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 51 (3/20 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 320 experience, 0 quest points.	-	+
+1797628187	cmd	DaBotTwo	51	40165	dungeon.are	standing	64	0	-	south		A chamber of cracked basalt //   The stink of sulphur hangs heavy here.  Red light pulses dimly through // cracks in the rock.	-	+
+1797628189	cmd	DaBotTwo	51	40165	dungeon.are	standing	64	0	-	kill	foe	Your stab === OBLITERATES === An Ember Drake! // Your stab *** DEMOLISHES *** An Ember Drake! // Your stab maims An Ember Drake!	-	-

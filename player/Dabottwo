@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797628126
+LogO 1797628202
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 52210
+Plyd 52286
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 283 732 50
-MeleeRatio 1974 732
+SkillDamage 258 735 51
+MeleeRatio 1976 735
 Scro 22
 Room 39800
 Dungeon 129 1797629326 0 0 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 1
 DMastery forge 1
 DMastery jungle 1
-HMV  757 1068 1150 1150 180 400
+HMV  703 1068 1150 1150 200 400
 NewGold 15
 NewPlat 267
-NewCopp 24
+NewCopp 321
 NewSilv 44
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 798
+AchKills 801
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -127,7 +127,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797628126
+LastOut  1797628202
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -139,9 +139,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1212
-Exp  117300
+Exp  117620
 Act  65788
-AfBy 640
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -179,7 +179,7 @@ Hit   24
 Dam   29
 ACs 24 24 24 24
 Attr 20 13 12 18 19 8
-AMod 4 1 0 14 3 0
+AMod 4 1 0 18 3 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -211,7 +211,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'   0  45   0   0        128          0
+AffD 'haste'  51  59   4   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -2598,6 +2599,39 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sound cape common~
+ShD  a Sound cape~
+Desc A Sound cape lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sound cape common provenance~ a Sound cape, item level 51.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797628162000.
+~
 End
 
 #END
