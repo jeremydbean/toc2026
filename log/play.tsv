@@ -39227,3 +39227,23 @@
 1797562606	cmd	DaBotTwo	5	40061	dungeon.are	standing	61	0	-	north		A weed-choked corridor //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
 1797562608	cmd	DaBotTwo	5	40061	dungeon.are	standing	61	0	-	backstab	foe	Your backstab misses the triton archer.	-	-
 1797562617	laid	-	0	0	-	974	component	87	a vial of grey ooze	20526	emerald.are	scatter
+1797562632	got	DaBotTwo	5	40061	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of the triton archer
+1797562632	coin	DaBotTwo	5	40061	dungeon.are	+2	loot	autoloot	corpse of the triton archer	148
+1797562632	coin	DaBotTwo	5	40061	dungeon.are	+8	loot	(violence)	corpse of the triton archer	156
+1797562633	cmd	DaBotTwo	5	40061	dungeon.are	standing	63	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 5 (1/22 cleared), 113 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797562634	cmd	DaBotTwo	5	40062	dungeon.are	standing	63	0	-	east		A Healing Room //   Shells crunch underfoot among the bones of drowned things.  A tide line // runs along the wall well above your head.  This is a healing room.	-	+
+1797562635	cmd	DaBotTwo	5	40063	dungeon.are	standing	63	0	-	east		A dripping grotto //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.	-	+
+1797562637	cmd	DaBotTwo	5	40063	dungeon.are	standing	63	0	-	backstab	foe	Your backstab scratches A giant leech. // Your backstab scratches A giant leech. // Your backstab scratches A giant leech.	-	-
+1797562656	skill	DaBotTwo	5	40063	dungeon.are	dagger	80	81	success	(violence)
+1797562656	coin	DaBotTwo	5	40063	dungeon.are	+2	loot	autoloot	corpse of A giant leech	158
+1797562656	coin	DaBotTwo	5	40063	dungeon.are	+10	loot	(violence)	corpse of A giant leech	168
+1797562657	cmd	DaBotTwo	5	40063	dungeon.are	standing	59	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 5 (2/22 cleared), 113 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797562658	cmd	DaBotTwo	5	40063	dungeon.are	standing	59	0	-	backstab	foe	Your backstab misses the sea-horse.	-	-
+1797562659	laid	-	0	0	-	982	herb	53	a huckleberry	6606	daycare.are	scatter
+1797562659	laid	-	0	0	-	983	herb	37	a sprig of catnip	6602	daycare.are	scatter
+1797562663	cmd	DaBotTwo	5	40063	dungeon.are	fighting	61	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797562664	cmd	DaBotTwo	5	40063	dungeon.are	fighting	61	0	fight	spells		You know no spells.	-	-
+1797562664	state	DaBotTwo	5	40063	dungeon.are	lvl=5 hp=44/71 mana=204/204 mv=124/124 align=0 exp=13734 coin=168 bank=0 qp=218 prac=5 train=0 stash=0/50 remorts=0
+1797562664	cmd	DaBotTwo	5	40063	dungeon.are	fighting	61	0	fight	score		| Name:     DaBotTwo | Level:          5 | Class:      Thief | // | Played:    0 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797562664	cmd	DaBotTwo	5	40063	dungeon.are	fighting	61	0	fight	practice		dagger              81%  whip                20%  backstab            75%   // dodge                1%  hide                75%  sneak               75%   // recall              50%  	-	+
+1797562664	cmd	DaBotTwo	5	40063	dungeon.are	fighting	61	0	fight	dungeon		Halls beneath the Tide, floor 3 of 4 at level 5 (2/22 cleared), 112 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
