@@ -40644,3 +40644,18 @@
 1797566104	coin	DaBotTwo	15	40197	dungeon.are	+24	loot	(violence)	corpse of the centipede	2768794
 1797566104	cmd	DaBotTwo	15	40197	dungeon.are	standing	58	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 14 (2/22 cleared), 117 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1797566105	cmd	DaBotTwo	15	40197	dungeon.are	standing	58	0	-	spells		You know no spells.	-	-
+1797566106	cmd	DaBotTwo	15	40201	dungeon.are	standing	58	0	-	south		A hall of shelf fungus //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797566107	cmd	DaBotTwo	15	40201	dungeon.are	standing	48	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797566109	cmd	DaBotTwo	15	40203	dungeon.are	standing	81	0	-	south		A hall of shelf fungus //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797566116	cmd	DaBotTwo	15	40203	dungeon.are	standing	71	0	-	backstab	foe	Your backstab MUTILATES the giant troll! // Your backstab grazes the giant troll. // Your backstab mauls the giant troll.	-	-
+1797566116	got	DaBotTwo	15	40203	dungeon.are	39837	a mana draught	potion	15	38280	autoloot	corpse of the giant troll
+1797566116	coin	DaBotTwo	15	40203	dungeon.are	+71400	loot	autoloot	corpse of the giant troll	2840194
+1797566116	coin	DaBotTwo	15	40203	dungeon.are	+2	loot	autoloot	corpse of the giant troll	2840196
+1797566116	coin	DaBotTwo	15	40203	dungeon.are	+24	loot	(violence)	corpse of the giant troll	2840220
+1797566122	cmd	DaBotTwo	15	40203	dungeon.are	standing	69	0	-	kill	foe	They aren't here.	-	-
+1797566122	cmd	DaBotTwo	15	40207	dungeon.are	standing	69	0	-	south		A cavern of ripe puffballs //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  The	-	+
+1797566124	cmd	DaBotTwo	15	40207	dungeon.are	standing	68	0	-	backstab	foe	Your backstab misses the carrion crawler.	-	-
+1797566124	laid	-	0	0	-	1514	herb	42	a marjoram plant	5348	mirror.are	scatter
+1797566124	laid	-	0	0	-	1515	herb	52	an asparagus shoot	5380	mirror.are	scatter
+1797566124	laid	-	0	0	-	1516	component	69	a basilisks tongue	1385	htower.are	scatter
+1797566125	skill	DaBotTwo	15	40207	dungeon.are	dagger	87	88	success	(violence)
