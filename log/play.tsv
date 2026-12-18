@@ -42285,3 +42285,15 @@
 1797569830	cmd	DaBotTwo	25	40000	dungeon.are	standing	78	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797569832	cmd	DaBotTwo	25	40017	dungeon.are	standing	78	0	-	east		A soot-blackened gallery //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
 1797569833	cmd	DaBotTwo	25	40017	dungeon.are	standing	78	0	-	backstab	foe	Your backstab *** DEVASTATES *** a duergar mercenary! // Your backstab *** DEVASTATES *** a duergar mercenary! // Your backstab DISEMBOWELS a duergar mercenary!	-	-
+1797569834	coin	DaBotTwo	25	40017	dungeon.are	+2	loot	autoloot	corpse of a duergar mercenary	16708339
+1797569834	coin	DaBotTwo	25	40017	dungeon.are	+44	loot	(violence)	corpse of a duergar mercenary	16708383
+1797569839	cmd	DaBotTwo	25	40017	dungeon.are	standing	77	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797569839	cmd	DaBotTwo	25	40016	dungeon.are	standing	77	0	-	north		A forge-lit corridor //   Statues of bearded smiths stand guard in alcoves, hammers raised.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797569840	cmd	DaBotTwo	25	40015	dungeon.are	standing	77	0	-	north		A soot-blackened gallery //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797569841	cmd	DaBotTwo	25	40015	dungeon.are	standing	77	0	-	backstab	foe	Your backstab *** DEVASTATES *** The dark dwarf! // Your backstab *** DEVASTATES *** The dark dwarf! // Your backstab hits The dark dwarf.	-	-
+1797569849	got	DaBotTwo	25	40015	dungeon.are	39837	a healing draught	potion	25	127600	autoloot	corpse of The dark dwarf
+1797569849	coin	DaBotTwo	25	40015	dungeon.are	+2	loot	autoloot	corpse of The dark dwarf	16708385
+1797569849	coin	DaBotTwo	25	40015	dungeon.are	+50	loot	(violence)	corpse of The dark dwarf	16708435
+1797569850	cmd	DaBotTwo	25	40015	dungeon.are	standing	72	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 264 experience, 0 quest points.	-	+
+1797569851	cmd	DaBotTwo	25	40014	dungeon.are	standing	72	0	-	north		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  The air // is hot and dry and tastes of iron and old coal smoke.	-	+
+1797569852	cmd	DaBotTwo	25	40014	dungeon.are	standing	72	0	-	backstab	foe	Your backstab maims the gnome guard! // Your backstab hits the gnome guard. // Your backstab misses the gnome guard.	-	-
