@@ -46407,3 +46407,9 @@
 1797608951	cmd	DaBotTwo	38	40015	dungeon.are	standing	52	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797608952	cmd	DaBotTwo	38	40021	dungeon.are	standing	86	0	-	west		A cavern of broken columns //   Old bones lie in a heap, cracked open for the marrow.  The rock sweats, // and the air tastes of iron and earth.	-	+
 1797608954	cmd	DaBotTwo	38	40021	dungeon.are	standing	86	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the giant! // Your backstab mauls the giant. // Your backstab ^^^ DESTROYS ^^^ the giant!	-	-
+1797609001	got	DaBotTwo	38	40021	dungeon.are	39837	a strong healing draught	potion	38	290814	autoloot	corpse of the giant
+1797609001	coin	DaBotTwo	38	40021	dungeon.are	+1	loot	autoloot	corpse of the giant	66786614
+1797609001	coin	DaBotTwo	38	40021	dungeon.are	+74	loot	(violence)	corpse of the giant	66786688
+1797609001	cmd	DaBotTwo	38	40021	dungeon.are	standing	58	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 37 (7/19 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 856 experience, 0 quest points.	-	+
+1797609002	cmd	DaBotTwo	38	40009	dungeon.are	standing	58	0	-	west		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797609003	cmd	DaBotTwo	38	40009	dungeon.are	standing	58	0	-	backstab	foe	Your backstab misses a goblin.	-	-
