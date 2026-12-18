@@ -45354,3 +45354,11 @@
 1797602122	cmd	DaBotTwo	34	40013	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
 1797602123	cmd	DaBotTwo	34	40017	dungeon.are	standing	98	0	-	north		A priests' stair going down //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Faded // paintings show priests feeding something in a pit.  Steep, worn steps	-	+
 1797602183	laid	-	0	0	-	936	component	80	a glass encased wing of a fairy	5267	oldthalo.are	scatter
+1797602222	got	DaBotTwo	34	40017	dungeon.are	39825	legguards of the Oak	armor	34	1040808	autoloot	corpse of Kaelith the Grey Ward
+1797602222	got	DaBotTwo	34	40017	dungeon.are	39914	a flawless emerald	treasure	24	1224960	autoloot	corpse of Kaelith the Grey Ward
+1797602222	coin	DaBotTwo	34	40017	dungeon.are	+2	loot	autoloot	corpse of Kaelith the Grey Ward	48882893
+1797602222	coin	DaBotTwo	34	40017	dungeon.are	+68	loot	(violence)	corpse of Kaelith the Grey Ward	48882961
+1797602222	cmd	DaBotTwo	34	40017	dungeon.are	standing	57	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 34 (4/20 cleared), 103 min left. // The stair down is right here: go DOWN. // This run: +0.3 levels (cap 0), 675 experience, 54 quest points.	-	+
+1797602224	cmd	DaBotTwo	34	40030	dungeon.are	standing	57	0	-	down		Found for you: Superior sabatons of the Oak. // Not an upgrade: -4% damage per round over Grim sandals of Branani. // Found for you: a Keen signet of Draga.	-	+
+1797602224	cmd	DaBotTwo	34	40030	dungeon.are	standing	57	0	-	wear	'keen signet draga'	You do not have that item.	-	-
+1797602225	cmd	DaBotTwo	34	40030	dungeon.are	standing	57	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
