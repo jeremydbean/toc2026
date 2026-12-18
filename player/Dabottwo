@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797569228
+LogO 1797569278
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 7607
+Plyd 7657
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 107 249 23
-MeleeRatio 1393 249
+SkillDamage 90 252 23
+MeleeRatio 1423 252
 Scro 22
 Room 39800
 Dungeon 118 1797569563 0 0 925
@@ -42,10 +42,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
-HMV  331 441 643 673 232 232
+HMV  308 441 645 673 232 232
 NewGold 94
 NewPlat 9
-NewCopp 1666
+NewCopp 1798
 NewSilv 6782
 BankCP 0
 IntTime 1797561658
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 308
+AchKills 311
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -104,7 +104,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797569228
+LastOut  1797569278
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -116,7 +116,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3439
-Exp  54143
+Exp  54463
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -152,10 +152,10 @@ Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
 Save  -3
-Alig  -769
-Hit   4
-Dam   7
-ACs 30 30 30 30
+Alig  -796
+Hit   3
+Dam   6
+ACs 31 31 31 31
 Attr 20 13 12 18 19 8
 AMod 3 11 11 5 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -165,7 +165,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 383 671 232
-Cond 0 27 27
+Cond 0 26 26
 Alias / who~
 Sk 7 'axe'
 Sk 94 'dagger'
@@ -187,10 +187,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'  21   6   2   2    2097152          0
-AffD 'bless'  16   2  -2  24          0          0
-AffD 'bless'  14   2   2  18          0          0
-AffD 'sanctuary'   5  56   0   0        128          0
+AffD 'haste'  21   5   2   2    2097152          0
+AffD 'bless'  16   1  -2  24          0          0
+AffD 'bless'  13   1   2  18          0          0
+AffD 'sanctuary'   5  55   0   0        128          0
 End
 
 #O
@@ -200,7 +200,7 @@ Wear 0
 Cost 0
 Cond 95
 Repd 0
-Val  0 0 76 0 0
+Val  0 0 75 0 0
 End
 
 #O
@@ -450,7 +450,7 @@ Nest 0
 Name plain sandals common~
 ShD  Plain sandals~
 Desc Plain sandals lie here.~
-Wear 8
+Wear -1
 Lev  8
 Cost 816
 Cond 100
@@ -1100,7 +1100,7 @@ Name grim dagger abyss magic~
 ShD  a Grim dagger of the Abyss~
 Desc A Grim dagger of the Abyss lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  19
 Cost 193952
 Cond 100
@@ -1696,6 +1696,45 @@ Cond 100
 Repd 0
 Val  23 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name grim sabatons magic~
+ShD  Grim sabatons~
+Desc Grim sabatons lie here.~
+ExtF 64
+Wear 8
+Lev  23
+Cost 469568
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 23 -1 1 19 0 0
+ExDe grim sabatons magic provenance~ Grim sabatons, item level 23.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569237000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sturdy dirk common~
+ShD  a Sturdy dirk~
+Desc A Sturdy dirk lies here.~
+Wear 16
+Lev  23
+Cost 234784
+Cond 100
+Repd 0
+Val  2 2 17 2 0
+ExDe sturdy dirk common provenance~ a Sturdy dirk, item level 23.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569267000.
+~
 End
 
 #END
