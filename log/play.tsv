@@ -47368,3 +47368,14 @@
 1797616443	cmd	DaBotTwo	42	40012	dungeon.are	standing	68	0	-	dungeon		The Temple of the Coiled God, floor 1 of 4 at level 42 (5/18 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 696 experience, 0 quest points.	-	+
 1797616444	cmd	DaBotTwo	42	40014	dungeon.are	standing	68	0	-	south		A vine-choked corridor //   The stones here are carved with a calendar that ends in a picture of // fangs.  A snake's shed skin, longer than a rope, lies coiled in the	-	+
 1797616445	cmd	DaBotTwo	42	40014	dungeon.are	standing	68	0	-	kill	foe	The Treant parries your attack. // Your stab DISMEMBERS the Treant! // The Treant dodges your attack.	-	-
+1797616479	cmd	DaBotTwo	42	40014	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797616482	got	DaBotTwo	42	40014	dungeon.are	39837	a strong healing draught	potion	42	321426	autoloot	corpse of the Treant
+1797616482	coin	DaBotTwo	42	40014	dungeon.are	+1	loot	autoloot	corpse of the Treant	91878775
+1797616482	coin	DaBotTwo	42	40014	dungeon.are	+84	loot	(violence)	corpse of the Treant	91878859
+1797616482	cmd	DaBotTwo	42	40014	dungeon.are	standing	79	0	-	dungeon		The Temple of the Coiled God, floor 1 of 4 at level 42 (6/18 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 870 experience, 0 quest points.	-	+
+1797616483	cmd	DaBotTwo	42	40012	dungeon.are	standing	79	0	-	north		A hall of painted pillars //   Faded paintings show priests feeding something in a pit.  Thick vines // hang from the ceiling, and some of them are moving.	-	+
+1797616484	cmd	DaBotTwo	42	40008	dungeon.are	standing	79	0	-	north		A corridor of loose flagstones //   Water drips everywhere and runs down the steps in little green streams. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797616486	cmd	DaBotTwo	42	40005	dungeon.are	standing	79	0	-	north		You choke and gag on noxious fumes that fill the air. // A moss-slick tunnel //   The air is hot, wet and loud with the drone of insects.  The stones here	-	+
+1797616487	cmd	DaBotTwo	42	40009	dungeon.are	standing	79	0	-	north		A collapsed step-court //   Water drips everywhere and runs down the steps in little green streams. // Light falls in green shafts through holes in the broken roof.	-	+
+1797616489	cmd	DaBotTwo	42	40015	dungeon.are	standing	79	0	-	west		A vine-choked corridor //   Thick vines hang from the ceiling, and some of them are moving.  Bright // birds scatter from the shadows, shrieking, and settle again.  A faint	-	+
+1797616490	cmd	DaBotTwo	42	40015	dungeon.are	standing	79	0	-	backstab	foe	Your backstab misses The ravening beast. // Your backstab hits The ravening beast. // Your backstab <<< ERADICATES >>> The ravening beast!	-	-
