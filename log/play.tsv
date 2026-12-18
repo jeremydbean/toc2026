@@ -50485,3 +50485,31 @@
 1797637800	cmd	DaBotTwo	52	40096	dungeon.are	standing	65	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 52 (10/22 cleared), 43 min left. // Below waits Dunmarrow the Unburied: Frenzied. // This run: +0.5 levels (cap 0), 7181 experience, 65 quest points.	-	+
 1797637800	cmd	DaBotTwo	52	40104	dungeon.are	standing	65	0	-	south		A bone-lined gallery //   Rusted iron rings are set into the walls at shoulder height.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
 1797637802	cmd	DaBotTwo	52	40104	dungeon.are	standing	65	0	-	kill	foe	A Skeletal Warrior dodges your attack. // A Skeletal Warrior dodges your attack. // Your stab ^^^ DESTROYS ^^^ A Skeletal Warrior!	-	-
+1797637826	got	DaBotTwo	52	40104	dungeon.are	39827	Keen gloves of the Hawk	armor	52	28121808	autoloot	corpse of A Skeletal Warrior
+1797637826	coin	DaBotTwo	52	40104	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	1151881693
+1797637826	coin	DaBotTwo	52	40104	dungeon.are	+100	loot	(violence)	corpse of A Skeletal Warrior	1151881793
+1797637826	cmd	DaBotTwo	52	40104	dungeon.are	standing	55	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 52 (11/22 cleared), 43 min left. // Below waits Dunmarrow the Unburied: Frenzied. // This run: +0.5 levels (cap 0), 7281 experience, 65 quest points.	-	+
+1797637828	cmd	DaBotTwo	52	40105	dungeon.are	standing	55	0	-	east		A dripping catacomb //   The air is cold and smells of wet stone and old incense.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1797637829	cmd	DaBotTwo	52	40105	dungeon.are	standing	55	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to An ominous mummy! // Your backstab >>> ANNIHILATES <<< An ominous mummy! // Your backstab >>> ANNIHILATES <<< An ominous mummy!	-	-
+1797637829	coin	DaBotTwo	52	40105	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	1151881794
+1797637829	coin	DaBotTwo	52	40105	dungeon.are	+98	loot	(violence)	corpse of An ominous mummy	1151881892
+1797637837	cmd	DaBotTwo	52	40105	dungeon.are	standing	54	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797637837	cmd	DaBotTwo	52	40105	dungeon.are	standing	94	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797637837	cmd	DaBotTwo	52	40105	dungeon.are	standing	100	0	-	quaff	healing	You quaff a draught of deep healing. // A warm feeling fills your body.	-	-
+1797637837	cmd	DaBotTwo	52	40104	dungeon.are	standing	100	0	-	west		A bone-lined gallery //   Rusted iron rings are set into the walls at shoulder height.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797637839	cmd	DaBotTwo	52	40105	dungeon.are	standing	100	0	-	east		A dripping catacomb //   The air is cold and smells of wet stone and old incense.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1797637840	cmd	DaBotTwo	52	40108	dungeon.are	standing	100	0	-	south		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797637841	cmd	DaBotTwo	52	40108	dungeon.are	standing	100	0	-	backstab	foe	Your backstab devastates an animated vampire! // Your backstab >>> ANNIHILATES <<< an animated vampire! // Your backstab does UNSPEAKABLE things to an animated vampire!	-	-
+1797637859	got	DaBotTwo	52	40108	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of an animated vampire
+1797637859	coin	DaBotTwo	52	40108	dungeon.are	+1	loot	autoloot	corpse of an animated vampire	1151881893
+1797637859	coin	DaBotTwo	52	40108	dungeon.are	+104	loot	(violence)	corpse of an animated vampire	1151881997
+1797637859	cmd	DaBotTwo	52	40108	dungeon.are	standing	97	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 52 (13/22 cleared), 42 min left. // Below waits Dunmarrow the Unburied: Frenzied. // This run: +0.5 levels (cap 0), 7507 experience, 65 quest points.	-	+
+1797637861	cmd	DaBotTwo	52	40108	dungeon.are	standing	97	0	-	unlock	east	*Click*	-	-
+1797637861	cmd	DaBotTwo	52	40108	dungeon.are	standing	97	0	-	open	east	Ok.	-	-
+1797637861	cmd	DaBotTwo	52	40115	dungeon.are	standing	97	0	-	east		A sealed burial vault //   A draught moves along the floor, though there is no door to let it in. // The floor slopes gently downward, worn smooth by a thousand funerals.  An	-	+
+1797637862	cmd	DaBotTwo	52	40115	dungeon.are	standing	97	0	-	unlock	chest	*Click*	-	-
+1797637863	cmd	DaBotTwo	52	40115	dungeon.are	standing	97	0	-	open	chest	Ok.	-	-
+1797637863	got	DaBotTwo	52	40115	dungeon.are	39832	a Cracked bracer	armor	52	14060904	get	an iron-bound chest
+1797637863	coin	DaBotTwo	52	40115	dungeon.are	+42180000	loot	get	an iron-bound chest	1194061997
+1797637863	cmd	DaBotTwo	52	40115	dungeon.are	standing	97	0	-	get	all chest	You get a Cracked bracer from an iron-bound chest. // About the same as a Keen cuff. // You get 4218 gold coins from an iron-bound chest.	-	-
+1797637864	cmd	DaBotTwo	52	40108	dungeon.are	standing	97	0	-	west		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
