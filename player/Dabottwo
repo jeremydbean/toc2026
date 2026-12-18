@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797569159
+LogO 1797569228
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 7538
+Plyd 7607
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 146 244 23
-MeleeRatio 1295 244
+SkillDamage 107 249 23
+MeleeRatio 1393 249
 Scro 22
 Room 39800
 Dungeon 118 1797569563 0 0 925
@@ -42,10 +42,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
-HMV  224 441 641 673 232 232
+HMV  331 441 643 673 232 232
 NewGold 94
 NewPlat 9
-NewCopp 1456
+NewCopp 1666
 NewSilv 6782
 BankCP 0
 IntTime 1797561658
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 303
+AchKills 308
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -104,7 +104,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797569159
+LastOut  1797569228
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -116,7 +116,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3439
-Exp  53633
+Exp  54143
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -152,7 +152,7 @@ Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
 Save  -3
-Alig  -719
+Alig  -769
 Hit   4
 Dam   7
 ACs 30 30 30 30
@@ -165,7 +165,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 383 671 232
-Cond 0 28 28
+Cond 0 27 27
 Alias / who~
 Sk 7 'axe'
 Sk 94 'dagger'
@@ -187,10 +187,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'  21   7   2   2    2097152          0
-AffD 'bless'  16   3  -2  24          0          0
-AffD 'bless'  14   3   2  18          0          0
-AffD 'sanctuary'   6  57   0   0        128          0
+AffD 'haste'  21   6   2   2    2097152          0
+AffD 'bless'  16   2  -2  24          0          0
+AffD 'bless'  14   2   2  18          0          0
+AffD 'sanctuary'   5  56   0   0        128          0
 End
 
 #O
@@ -200,7 +200,7 @@ Wear 0
 Cost 0
 Cond 95
 Repd 0
-Val  0 0 77 0 0
+Val  0 0 76 0 0
 End
 
 #O
@@ -1633,6 +1633,54 @@ ExDe cracked leggings junk provenance~ Cracked leggings, item level 23.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569086000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  23
+Cost 117392
+Cond 100
+Repd 0
+Val  23 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name moth-eaten pendant junk~
+ShD  a Moth-eaten pendant~
+Desc A Moth-eaten pendant lies here.~
+Wear -1
+Lev  23
+Cost 234784
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 23.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569189000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  23
+Cost 117392
+Cond 100
+Repd 0
+Val  23 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
