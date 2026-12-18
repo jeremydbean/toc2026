@@ -1061,7 +1061,7 @@ bounty, drawn for you from the date. Each pays the moment it is done:
 - A daily bounty: 30 Dungeon Marks, a gem of your class and 10 quest points.
 - The weekly: 120 Dungeon Marks, three gems and 40 quest points.
 - Daily kinds: clear some floors, slay creatures or guardians, finish a run,
-  finish one in under 35 minutes, finish one without dying, salvage pieces
+  finish one in under 50 minutes, finish one without dying, salvage pieces
   at Mirabel's bench, or finish a Hard run once Hard mode is open to you.
 - Weekly kinds: finish several runs, clear many floors or guardians, slay
   many creatures, finish one kind of dungeon (a cave, a crypt, a frozen

@@ -436,7 +436,7 @@ AUTOTUNE_LIMITS = {
     # Hard pays 1.25x Normal's levels and 1.4x its hero XP (Dec 6, 2026).
     ("xp.run.levels", "normal"): (3.5, 4.95), ("xp.run.levels", "hard"): (4.4, 6.2),
     ("xp.run.hero", "normal"): (6500, 11000), ("xp.run.hero", "hard"): (9100, 15400),
-    ("role.hp", "trash"): (0.5, 1.2), ("role.hp", "boss"): (4, 8),
+    ("role.hp", "trash"): (0.35, 1.2), ("role.hp", "boss"): (4, 8),
     ("role.dmg", "trash"): (0.7, 1.3), ("role.dmg", "mini"): (0.9, 1.7),
     ("role.dmg", "boss"): (1.0, 2.0),
     ("loot.trash", "rare"): (2, 4.5), ("loot.trash", "epic"): (0.3, 0.8),

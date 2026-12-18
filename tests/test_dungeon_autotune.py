@@ -237,7 +237,7 @@ class ToolTests(unittest.TestCase):
         self.assertEqual(field(live["role.dmg"], "boss"), 3.0, "outside its limits: staff's")
         self.assertIn("left to staff", done.stdout)
         # Floor times from the run files: too long, so trash hit points
-        # come down 5% (0.55 -> 0.523).
+        # come down 5% (0.48 -> 0.456).
         self.w.runs(35, start=500, overrides="4")
         for run in range(500, 535):
             (self.w.root / "log" / "dungeons" / f"20261202-{run}.tsv").write_text(
@@ -245,7 +245,7 @@ class ToolTests(unittest.TestCase):
                         for f in range(1, 5)))
         done = self.w.tool()
         self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
-        self.assertEqual(field(self.w.live()["role.hp"], "trash"), 0.523)
+        self.assertEqual(field(self.w.live()["role.hp"], "trash"), 0.456)
         self.assertEqual(field(self.w.live()["role.hp"], "boss"), 6)
 
     def test_a_proposal_the_game_refuses_is_not_written(self) -> None:

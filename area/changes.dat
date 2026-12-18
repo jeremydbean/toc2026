@@ -5,6 +5,12 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261218dungeonbalance 2026-12-18
+Dungeon balance tuning: trimmed regular creature and guardian hit points by
+~13% to smooth out the level 25-45 midgame slog, capped Hero-level (46+)
+salvage coin payouts at the level 45 curve, and raised the fast-clear renown
+bounty target from 35 to 50 minutes.
+
 @ 20261218dungeontimers 2026-12-18
 Raised dungeon time limits for Normal (120 -> 240 minutes) and Hard (140 ->
 270 minutes) so solo players and slower clears don't time out right at the

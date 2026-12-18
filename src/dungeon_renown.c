@@ -89,7 +89,7 @@ static const DRN_FIELD drn_fields[] =
     { "renown.bounty",  "weekly_gems",  3,   0, 10,     true },
     { "renown.bounty",  "qp",           10,  0, 1000,   true },
     { "renown.bounty",  "weekly_qp",    40,  0, 1000,   true },
-    { "renown.bounty",  "fast_minutes", 35,  5, 600,    true },
+    { "renown.bounty",  "fast_minutes", 50,  5, 600,    true },
 };
 #define DRN_NFIELDS ( (int) ( sizeof(drn_fields) / sizeof(drn_fields[0]) ) )
 

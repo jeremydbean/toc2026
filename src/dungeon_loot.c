@@ -3094,8 +3094,10 @@ int dloot_salvage_roll( const OBJ_DATA *obj, const CHAR_DATA *ch, int ids[], int
     if ( quality < 0 || quality > DQUALITY_LEGENDARY )
         return 0;
     dl_load();
+    /* Cap salvage coin level at 45: black_market_kill_value() jumps ~25x in
+       Hero levels (46-60), which caused Hero salvages to pay ~19p per piece. */
     *coin = dl_kills_worth( dl_field( "salvage", dl_quality_name[quality], 1, def_coin[quality] ),
-                            obj->level );
+                            UMIN( obj->level, 45 ) );
     gems = URANGE( 0, (int) dl_field( "salvage", dl_quality_name[quality], 0,
                                       def_gems[quality] ), UMIN( max, DTUNE_SALVAGE_GEMS_MAX ) );
     up = quality == DQUALITY_LEGENDARY
