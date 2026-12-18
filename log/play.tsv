@@ -43749,3 +43749,27 @@
 1797576949	coin	DaBotTwo	32	40231	dungeon.are	+60	loot	(violence)	corpse of a champion rogue noble	31283828
 1797576949	cmd	DaBotTwo	32	40231	dungeon.are	standing	34	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 31 (11/20 cleared), 65 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1797576951	cmd	DaBotTwo	32	40231	dungeon.are	standing	35	0	-	kill	foe	The gangster parries your attack. // Your stab grazes the gangster. // Your stab MASSACRES the gangster!	-	-
+1797576970	got	DaBotTwo	32	40231	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the gangster
+1797576970	got	DaBotTwo	32	40231	dungeon.are	39837	a strong healing draught	potion	32	244896	autoloot	corpse of the gangster
+1797576970	coin	DaBotTwo	32	40231	dungeon.are	+2	loot	autoloot	corpse of the gangster	31283830
+1797576970	coin	DaBotTwo	32	40231	dungeon.are	+62	loot	(violence)	corpse of the gangster	31283892
+1797576970	cmd	DaBotTwo	32	40231	dungeon.are	standing	22	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 31 (12/20 cleared), 65 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797576972	item	DaBotTwo	32	40231	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797576972	cmd	DaBotTwo	32	40231	dungeon.are	standing	22	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 39 quest points!	-	-
+1797576973	cmd	DaBotTwo	32	40231	dungeon.are	standing	22	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797576974	cmd	DaBotTwo	32	40230	dungeon.are	standing	56	0	-	south		A storeroom of plunder //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797576976	cmd	DaBotTwo	32	40225	dungeon.are	standing	56	0	-	south		A watch post //   Rusty manacles hang from a ring in the wall above a pile of straw. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797576977	cmd	DaBotTwo	32	40238	dungeon.are	standing	56	0	-	south		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797576978	cmd	DaBotTwo	32	40238	dungeon.are	standing	56	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the captain! // Your backstab grazes the captain. // Your backstab === OBLITERATES === the captain!	-	-
+1797576997	got	DaBotTwo	32	40238	dungeon.are	39831	a Rusted girdle	armor	32	489792	autoloot	corpse of the captain
+1797576997	coin	DaBotTwo	32	40238	dungeon.are	+2	loot	autoloot	corpse of the captain	31283894
+1797576997	coin	DaBotTwo	32	40238	dungeon.are	+60	loot	(violence)	corpse of the captain	31283954
+1797576997	cmd	DaBotTwo	32	40238	dungeon.are	standing	45	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 31 (13/20 cleared), 64 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797576999	cmd	DaBotTwo	32	40225	dungeon.are	standing	45	0	-	north		A watch post //   Rusty manacles hang from a ring in the wall above a pile of straw. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797577000	cmd	DaBotTwo	32	40225	dungeon.are	standing	45	0	-	backstab	foe	They aren't here.	-	-
+1797577002	cmd	DaBotTwo	32	40224	dungeon.are	standing	45	0	-	west		A cramped holding cell //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797577003	cmd	DaBotTwo	32	40223	dungeon.are	standing	45	0	-	west		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797577004	cmd	DaBotTwo	32	40222	dungeon.are	standing	45	0	-	west		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797577006	cmd	DaBotTwo	32	40221	dungeon.are	standing	45	0	-	west		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1797577007	cmd	DaBotTwo	32	40232	dungeon.are	standing	45	0	-	south		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797577008	cmd	DaBotTwo	32	40232	dungeon.are	standing	45	0	-	sleep		You go to sleep.	-	-
