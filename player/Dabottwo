@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797617356
+LogO 1797617418
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 41440
+Plyd 41502
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 121 592 43
-MeleeRatio 1514 592
+SkillDamage 123 593 43
+MeleeRatio 1477 593
 Scro 22
 Room 39800
 Dungeon 127 1797617241 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  495 895 1054 1054 352 352
+HMV  678 895 1054 1054 352 352
 NewGold 87
 NewPlat 91
-NewCopp 2202
+NewCopp 2283
 NewSilv 83
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 655
+AchKills 656
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -122,7 +122,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797617356
+LastOut  1797617418
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -134,7 +134,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6990
-Exp  100209
+Exp  100315
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 839 1054 352
-Cond 0 36 36
+Cond 0 35 35
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -195,7 +195,7 @@ Sk 75 'sword'
 Sk 75 'whip'
 Sk 85 'backstab'
 Sk 1 'bash'
-Sk 79 'dodge'
+Sk 80 'dodge'
 Sk 75 'trip'
 Sk 75 'hide'
 Sk 75 'pick lock'
@@ -207,9 +207,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  43   1   0   0          0          0
-AffD 'haste'   0  53   4   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'poison'  43   0   0   0          0          0
+AffD 'haste'   0  52   4   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -2231,21 +2231,6 @@ Cond 100
 Repd 0
 Val  43 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  43
-Cost 329079
-Cond 100
-Repd 0
-Val  43 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
