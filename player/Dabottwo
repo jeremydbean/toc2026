@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797609474
+LogO 1797609519
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 33558
+Plyd 33603
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 76 500 38
-MeleeRatio 1502 500
+SkillDamage 69 501 38
+MeleeRatio 1510 501
 Scro 22
 Room 39800
 Dungeon 126 1797609834 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  525 792 994 994 322 322
+HMV  404 792 994 994 322 322
 NewGold 247
 NewPlat 66
-NewCopp 1077
+NewCopp 1146
 NewSilv 61
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 563
+AchKills 564
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -120,7 +120,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797609474
+LastOut  1797609519
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -132,7 +132,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6107
-Exp  88737
+Exp  88837
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -181,7 +181,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 734 994 322
-Cond 0 25 25
+Cond 0 24 24
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -205,8 +205,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  44   4   2    2097152          0
-AffD 'sanctuary'   0  44   0   0        128          0
+AffD 'poison'  37   1   0   0          0          0
+AffD 'poison'  37   1   0   0          0          0
+AffD 'haste'   0  43   4   2    2097152          0
+AffD 'sanctuary'   0  43   0   0        128          0
 End
 
 #O
@@ -1932,6 +1934,21 @@ ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 37.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 1 of Gloomwater Caverns (run 126), 2026-12-18; serial 1797608634000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  38
+Cost 290814
+Cond 100
+Repd 0
+Val  38 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
