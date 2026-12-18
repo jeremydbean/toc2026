@@ -40519,3 +40519,27 @@
 1797565894	cmd	DaBotTwo	14	40160	dungeon.are	standing	97	9	-	dungeon	start	Found for you: Fine gloves. // About the same as gauntlets of the Fox. // Found for you: a Fine stiletto.	-	+
 1797565897	cmd	DaBotTwo	14	40160	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797565898	cmd	DaBotTwo	14	40161	dungeon.are	standing	97	0	-	north		A forgotten shrine //   Something has been dragged through here, leaving a trail of crushed caps. // Shelf fungus juts from the rock in tiers like the steps of a stair.  A	-	+
+1797565900	cmd	DaBotTwo	14	40161	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1797565902	cmd	DaBotTwo	14	40162	dungeon.are	standing	97	0	-	east		A Healing Room //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797565903	cmd	DaBotTwo	14	40163	dungeon.are	standing	97	0	-	east		A chamber of puffball heaps //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797565904	coin	DaBotTwo	14	40163	dungeon.are	+71400	loot	autoloot	corpse of the green kobold	1554533
+1797565904	coin	DaBotTwo	14	40163	dungeon.are	+2	loot	autoloot	corpse of the green kobold	1554535
+1797565904	coin	DaBotTwo	14	40163	dungeon.are	+20	loot	backstab	corpse of the green kobold	1554555
+1797565904	cmd	DaBotTwo	14	40163	dungeon.are	standing	97	1	-	backstab	foe	Your backstab maims the green kobold! // Your backstab DISEMBOWELS the green kobold! // Your backstab decimates the green kobold!	-	+
+1797565907	cmd	DaBotTwo	14	40164	dungeon.are	standing	97	0	-	north		A sunken mushroom grove //   Old mining timbers have rotted to sponge, bearded with grey mould.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797565908	cmd	DaBotTwo	14	40164	dungeon.are	standing	97	0	-	backstab	foe	Your backstab MUTILATES the troll! // Your backstab maims the troll! // Your backstab grazes the troll.	-	-
+1797565909	got	DaBotTwo	14	40164	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the troll
+1797565909	coin	DaBotTwo	14	40164	dungeon.are	+71400	loot	autoloot	corpse of the troll	1625955
+1797565909	coin	DaBotTwo	14	40164	dungeon.are	+2	loot	autoloot	corpse of the troll	1625957
+1797565909	coin	DaBotTwo	14	40164	dungeon.are	+28	loot	(violence)	corpse of the troll	1625985
+1797565914	cmd	DaBotTwo	14	40164	dungeon.are	standing	97	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 14 (2/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 255 experience, 0 quest points.	-	+
+1797565914	cmd	DaBotTwo	14	40165	dungeon.are	standing	97	0	-	east		A bend of rotting timbers //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1797565915	cmd	DaBotTwo	14	40165	dungeon.are	standing	97	0	-	backstab	foe	Your backstab scratches the kobold. // Your backstab injures the kobold. // Your backstab decimates the kobold!	-	-
+1797565921	got	DaBotTwo	14	40165	dungeon.are	39829	a Plain shield	armor	14	71456	autoloot	corpse of the kobold
+1797565921	got	DaBotTwo	14	40165	dungeon.are	39837	a pale healing draught	potion	14	35728	autoloot	corpse of the kobold
+1797565921	coin	DaBotTwo	14	40165	dungeon.are	+71400	loot	autoloot	corpse of the kobold	1697385
+1797565921	coin	DaBotTwo	14	40165	dungeon.are	+2	loot	autoloot	corpse of the kobold	1697387
+1797565921	coin	DaBotTwo	14	40165	dungeon.are	+22	loot	(violence)	corpse of the kobold	1697409
+1797565921	cmd	DaBotTwo	14	40165	dungeon.are	standing	96	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 14 (3/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 355 experience, 0 quest points.	-	+
+1797565923	cmd	DaBotTwo	14	40166	dungeon.are	standing	96	0	-	east		A cave of glowing caps //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Clusters of tiny luminous mushrooms make a field of faint green stars.  A	-	+
+1797565924	cmd	DaBotTwo	14	40166	dungeon.are	standing	96	0	-	backstab	foe	Your backstab misses a champion troll.	-	-
