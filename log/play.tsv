@@ -46632,3 +46632,11 @@
 1797610924	cmd	DaBotTwo	39	40045	dungeon.are	resting	84	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
 1797610924	cmd	DaBotTwo	39	40045	dungeon.are	resting	84	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
 1797610925	cmd	DaBotTwo	39	40044	dungeon.are	resting	84	0	-	west		You stand up. // A treacherous passage //   Veins of pale quartz catch what little light there is.  The rock sweats,	-	+
+1797610926	cmd	DaBotTwo	39	40044	dungeon.are	standing	84	0	-	backstab	foe	Your backstab misses a Giant. // Your backstab *** DEVASTATES *** a Giant! // Your backstab ^^^ DESTROYS ^^^ a Giant!	-	-
+1797610962	coin	DaBotTwo	39	40044	dungeon.are	+1	loot	autoloot	corpse of a Giant	68477971
+1797610962	coin	DaBotTwo	39	40044	dungeon.are	+72	loot	(violence)	corpse of a Giant	68478043
+1797610962	cmd	DaBotTwo	39	40044	dungeon.are	standing	73	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 39 (6/27 cleared), 82 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797610963	got	DaBotTwo	39	40044	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797610963	cmd	DaBotTwo	39	40044	dungeon.are	standing	73	0	-	get	key	You get a tarnished vault key.	-	-
+1797610964	cmd	DaBotTwo	39	40043	dungeon.are	standing	73	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A narrow crawlway	-	+
+1797610965	cmd	DaBotTwo	39	40043	dungeon.are	standing	73	0	-	backstab	foe	Your backstab maims a Black Troll! // Your backstab *** DEVASTATES *** a Black Troll! // Your backstab ^^^ DESTROYS ^^^ a Black Troll!	-	-
