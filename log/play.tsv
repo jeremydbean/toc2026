@@ -45917,3 +45917,10 @@
 1797605498	cmd	DaBotTwo	37	40094	dungeon.are	standing	50	0	-	south		A sunken offering pool //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Water // drips everywhere and runs down the steps in little green streams.	-	+
 1797605499	cmd	DaBotTwo	37	40093	dungeon.are	standing	50	0	-	south		A Healing Room //   The stones here are carved with a calendar that ends in a picture of // fangs.  Old offering bowls are stacked by the wall, stained dark at the	-	+
 1797605501	cmd	DaBotTwo	37	40093	dungeon.are	standing	50	0	-	sleep		You go to sleep.	-	-
+1797605588	cmd	DaBotTwo	37	40093	dungeon.are	sleeping	70	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797605588	cmd	DaBotTwo	37	40093	dungeon.are	sleeping	70	0	-	spells		You know no spells.	-	-
+1797605588	state	DaBotTwo	37	40093	dungeon.are	lvl=37 hp=525/741 mana=982/982 mv=316/316 align=-796 exp=85730 coin=56237205 bank=0 qp=5922 prac=18 train=3 stash=0/50 remorts=0
+1797605588	cmd	DaBotTwo	37	40093	dungeon.are	sleeping	70	0	-	score		| Name:     DaBotTwo | Level:         37 | Class:      Thief | // | Played:    8 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797605589	cmd	DaBotTwo	37	40093	dungeon.are	sleeping	70	0	-	practice		axe                 75%  dagger             100%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               75%  whip                75%  backstab            83%  	-	+
+1797605589	refused	DaBotTwo	37	40093	dungeon.are	sleeping	70	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797605593	laid	-	0	0	-	1139	herb	45	a sarsaparilla vine	15079	campus.are	scatter
