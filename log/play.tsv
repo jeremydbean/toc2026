@@ -45542,3 +45542,10 @@
 1797603279	cmd	DaBotTwo	35	40033	dungeon.are	standing	53	0	-	sleep		You go to sleep.	-	-
 1797603386	census	-	0	0	-	herbs=46/150 components=27/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=19 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=15 mobs_fought=15 secs=900
 1797603395	laid	-	0	0	-	1013	component	67	a beholder's eye	5241	oldthalo.are	scatter
+1797603440	laid	-	0	0	-	1014	component	63	a phoenix feather	10164	glitter.are	scatter
+1797603440	cmd	DaBotTwo	35	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797603441	cmd	DaBotTwo	35	40034	dungeon.are	standing	100	0	-	north		A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797603443	cmd	DaBotTwo	35	40037	dungeon.are	standing	100	0	-	west		A sunken offering pool //   The stones here are carved with a calendar that ends in a picture of // fangs.  The air is hot, wet and loud with the drone of insects.  A faint	-	+
+1797603444	cmd	DaBotTwo	35	40037	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1797603444	cmd	DaBotTwo	35	40037	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
+1797603444	cmd	DaBotTwo	35	40053	dungeon.are	standing	100	0	-	south		A sealed offering vault //   Faded paintings show priests feeding something in a pit.  The air is hot, // wet and loud with the drone of insects.  An iron-bound chest sits here	-	+
