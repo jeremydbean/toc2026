@@ -49370,3 +49370,12 @@
 1797628555	cmd	DaBotTwo	51	40167	dungeon.are	standing	91	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 51 (8/20 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 840 experience, 0 quest points.	-	+
 1797628556	cmd	DaBotTwo	51	40168	dungeon.are	standing	91	0	-	east		A smoking corridor //   Every so often the floor trembles, and dust sifts down.  The stone // underfoot is warm, and in places hot to the touch.  Vents in the floor	-	+
 1797628558	cmd	DaBotTwo	51	40168	dungeon.are	standing	91	0	-	backstab	foe	Your backstab === OBLITERATES === An Ash Wraith! // Your backstab MUTILATES An Ash Wraith! // Your backstab does UNSPEAKABLE things to An Ash Wraith!	-	-
+1797628582	got	DaBotTwo	51	40168	dungeon.are	39827	Fine gauntlets	armor	51	13790502	autoloot	corpse of An Ash Wraith
+1797628582	got	DaBotTwo	51	40168	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of An Ash Wraith
+1797628582	coin	DaBotTwo	51	40168	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	267155209
+1797628582	coin	DaBotTwo	51	40168	dungeon.are	+102	loot	(violence)	corpse of An Ash Wraith	267155311
+1797628582	cmd	DaBotTwo	51	40168	dungeon.are	standing	88	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 51 (9/20 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 979 experience, 0 quest points.	-	+
+1797628583	cmd	DaBotTwo	51	40169	dungeon.are	standing	88	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A smoking corridor	-	+
+1797628585	cmd	DaBotTwo	51	40169	dungeon.are	standing	87	0	-	kill	foe	A Scorched Giant parries your attack. // A Scorched Giant parries your attack. // Your stab DISEMBOWELS A Scorched Giant!	-	-
+1797628586	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=1 mobs_seen=39 mobs_fought=13 secs=900
+1797628590	item	DaBotTwo	51	40169	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
