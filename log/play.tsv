@@ -46313,3 +46313,23 @@
 1797608582	cmd	DaBotTwo	37	39800	dungeon.are	standing	66	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797608582	area	DaBotTwo	37	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
 1797608584	spotted	DaBotTwo	37	2420	dresden_xmas.are	929	herb	37	a sprig of catnip	6767	1	scatter	arrive
+1797608585	passed	DaBotTwo	37	2421	dresden_xmas.are	929	herb	37	a sprig of catnip	6768	1	1	scatter	2420	left
+1797608593	cmd	DaBotTwo	37	4504	dresden_xmas.are	standing	66	0	-	practice		steal               75%  search              75%   // You have 18 practice sessions left.	-	-
+1797608595	cmd	DaBotTwo	37	4504	dresden_xmas.are	standing	66	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797608597	cmd	DaBotTwo	37	4507	dresden_xmas.are	standing	66	0	-	practice		trip                75%  backstab            83%   // You have 18 practice sessions left.	-	-
+1797608599	cmd	DaBotTwo	37	4507	dresden_xmas.are	standing	66	0	-	walkto	suma	You set off for Suma the chef (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797608601	cmd	DaBotTwo	37	4509	dresden_xmas.are	standing	66	0	-	practice		dodge                2%   // You have 18 practice sessions left.	-	-
+1797608603	cmd	DaBotTwo	37	4509	dresden_xmas.are	standing	66	0	-	practice	dodge max	You are now learned at dodge.	-	-
+1797608604	cmd	DaBotTwo	37	4509	dresden_xmas.are	standing	66	0	-	walkto	picky	You set off for Picky the locksmith (House of Thieves), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797608608	cmd	DaBotTwo	37	4505	dresden_xmas.are	standing	66	0	-	practice		pick lock            1%   // You have 9 practice sessions left.	-	-
+1797608609	cmd	DaBotTwo	37	4505	dresden_xmas.are	standing	66	0	-	practice	pick lock max	You are now learned at pick lock.	-	-
+1797608611	cmd	DaBotTwo	37	4505	dresden_xmas.are	standing	66	0	-	walkto	stout	You set off for Stout the Fence (House of Thieves), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797608613	cmd	DaBotTwo	37	4521	dresden_xmas.are	standing	66	0	-	practice		You have 0 practice sessions left.	-	-
+1797608615	cmd	DaBotTwo	37	4503	dresden_xmas.are	standing	66	0	-	down		Hallway. //   You are walking down a barren, unlit hallway. // [Exits: north east south west up]	-	-
+1797608616	cmd	DaBotTwo	37	4502	dresden_xmas.are	standing	66	0	-	south		Entry Hall. //   You have entered a small and barren room. // [Exits: north south]	-	-
+1797608617	laid	-	0	0	-	1228	herb	46	a juniper berry	8823	kerofk.are	scatter
+1797608617	laid	-	0	0	-	1229	herb	46	a juniper berry	8803	kerofk.are	scatter
+1797608617	cmd	DaBotTwo	37	4501	dresden_xmas.are	standing	67	0	-	south		Before an open doorway. //   You are standing before an open doorway which has a few steps that lead down // into the stone building.  You think you see something etched into the stone by	-	+
+1797608618	cmd	DaBotTwo	37	2445	dresden_xmas.are	standing	67	0	-	south		End of River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1797608620	cmd	DaBotTwo	37	2444	dresden_xmas.are	standing	67	0	-	west		River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+
+1797608621	cmd	DaBotTwo	37	2443	dresden_xmas.are	standing	67	0	-	west		River Road. //   River Road is a shabbily made cobblestone road with many missing stones // and is quite uneven.  It follows the course of the river to the docks.	-	+

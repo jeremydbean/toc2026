@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797608548
+LogO 1797608617
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 32632
+Plyd 32701
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,7 +34,7 @@ NoteSeq 79
 SkillDamage 97 486 37
 MeleeRatio 1396 486
 Scro 22
-Room 39800
+Room 4502
 Dungeon 0 1797602347 0 0 925
 DRenown 383 383 0 20805 173 20805 4 0 0 20805 2972 15 1 5 5 4 1 1 3 4 4 1 15 15 -
 DMastery drowned 1
@@ -44,11 +44,11 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  490 732 982 982 316 316
-NewGold 569
-NewPlat 48
-NewCopp 4075
-NewSilv 41939
+HMV  528 783 982 982 274 316
+NewGold 78
+NewPlat 66
+NewCopp 83
+NewSilv 61
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -117,10 +117,10 @@ AchCount dungeon-legendaries 1
 AchCount gems-combined 3
 AchCount dungeon-bounties 4
 AchSet areas 1103516333 1674073230 ~
-AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
+AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797608548
+LastOut  1797608617
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -162,26 +162,24 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 18
-Trai 3
 Tutorial 1 2076607
 TutSchool 1
 HeraldPamphlet 1
-Save  -2
+Save  -1
 Alig  -796
-Hit   10
+Hit   13
 Dam   14
-ACs 23 23 23 23
+ACs 18 18 18 18
 Attr 20 13 12 18 19 8
-AMod 3 1 0 9 0 0
+AMod 3 1 0 11 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 695 982 316
-Cond 0 42 42
+HMVP 725 982 316
+Cond 0 41 41
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -193,10 +191,10 @@ Sk 75 'sword'
 Sk 75 'whip'
 Sk 83 'backstab'
 Sk 1 'bash'
-Sk 2 'dodge'
+Sk 75 'dodge'
 Sk 75 'trip'
 Sk 75 'hide'
-Sk 1 'pick lock'
+Sk 75 'pick lock'
 Sk 75 'sneak'
 Sk 75 'search'
 Sk 75 'steal'
@@ -205,8 +203,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0   2   4   2    2097152          0
-AffD 'sanctuary'   0   2   0   0        128          0
+AffD 'haste'   0   1   4   2    2097152          0
+AffD 'sanctuary'   0   1   0   0        128          0
 End
 
 #O
@@ -549,26 +547,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name shield oak magic~
-ShD  a shield of the Oak~
-Desc A shield of the Oak lies here.~
-ExtF 67108928
-Wear -1
-Lev  11
-Cost 112288
-Cond 0
-Repd 0
-ArmorLost 1 1 1 1
-Affect -1 11 -1 9 13 0 0
-ExDe shield oak magic provenance~ a shield of the Oak, item level 11.
-Quality: magic; made for a cleric.
-Found by DaBotTwo on floor 1 of The Frozen Deep (run 115), 2026-12-18; serial 1797564897000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -895,26 +873,6 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name stout circlet magic~
-ShD  a Stout circlet~
-Desc A Stout circlet lies here.~
-ExtF 64
-Wear -1
-Lev  17
-Cost 173536
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-Affect -1 17 -1 12 13 0 0
-ExDe stout circlet magic provenance~ a Stout circlet, item level 17.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 4 of The Mycelial Deep (run 116), 2026-12-18; serial 1797566882000.
-~
 End
 
 #O
@@ -1413,27 +1371,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name grim sandals branani magic~
-ShD  Grim sandals of Branani~
-Desc Grim sandals of Branani lie here.~
-ExtF 64
-Wear 8
-Lev  26
-Cost 530816
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 26 -1 -2 24 0 0
-Affect -1 26 -1 2 19 0 0
-ExDe grim sandals branani magic provenance~ Grim sandals of Branani, item level 26.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of The Molten Holds (run 119), 2026-12-18; serial 1797570609000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1654,16 +1591,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39925
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1740,15 +1667,15 @@ Name rimestride sandals rare~
 ShD  Rimestride sandals~
 Desc Rimestride sandals lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  32
 Cost 1959168
 Cond 100
 Repd 0
+AffD 'socket' 24 -1 1 2 0 0
 Affect -1 32 -1 21 13 0 0
 Affect -1 32 -1 -7 17 0 0
 Affect -1 32 -1 3 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 32 -1 2 19 0 0
 ExDe rimestride sandals rare provenance~ Rimestride sandals, item level 32.
 Quality: rare; made for a warrior.
@@ -1764,25 +1691,6 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name plain cuff common~
-ShD  a Plain cuff~
-Desc A Plain cuff lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 25 -1 1 2 0 0
-ExDe plain cuff common provenance~ a Plain cuff, item level 32.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of Blackrook Hold (run 120), 2026-12-18; serial 1797577811000.
-~
 End
 
 #O
@@ -1811,54 +1719,6 @@ Val  20 5 0 0 0
 End
 
 #O
-Vnum 39834
-Nest 0
-Name fine torc common~
-ShD  a Fine torc~
-Desc A Fine torc lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe fine torc common provenance~ a Fine torc, item level 34.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797601201000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name legguards oak magic~
-ShD  legguards of the Oak~
-Desc Legguards of the Oak lie here.~
-ExtF 64
-Wear -1
-Lev  34
-Cost 1040808
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 34 -1 22 13 0 0
-ExDe legguards oak magic provenance~ legguards of the Oak, item level 34.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797602222000.
-~
-End
-
-#O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39808
 Nest 0
 Wear -1
@@ -1881,66 +1741,11 @@ Cost 1071420
 Cond 100
 Repd 0
 Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 25 -1 1 2 0 0
 Affect -1 35 -1 2 19 0 0
 ExDe coif draga magic provenance~ a coif of Draga, item level 35.
 Quality: magic; made for a warrior.
 Found by DaBotTwo on floor 2 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797602465000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name battleworn cape junk~
-ShD  a Battleworn cape~
-Desc A Battleworn cape lies here.~
-Wear -1
-Lev  35
-Cost 535710
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn cape junk provenance~ a Battleworn cape, item level 35.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797603147000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name fine jerkin common~
-ShD  a Fine jerkin~
-Desc A Fine jerkin lies here.~
-Wear -1
-Lev  35
-Cost 535710
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine jerkin common provenance~ a Fine jerkin, item level 35.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797603174000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name plain sash common~
-ShD  a Plain sash~
-Desc A Plain sash lies here.~
-Wear -1
-Lev  35
-Cost 535710
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain sash common provenance~ a Plain sash, item level 35.
-Quality: common; made for a necromancer.
-Found by DaBotTwo on floor 2 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797603267000.
 ~
 End
 
@@ -1957,49 +1762,13 @@ Cost 1040808
 Cond 100
 Repd 0
 Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 135 -1 -1 24 0 0
+AffD 'socket' 35 -1 -2 17 0 0
 Affect -1 34 -1 2 19 0 0
 Affect -1 34 -1 2 18 0 0
 ExDe keen signet draga magic provenance~ a Keen signet of Draga, item level 34.
 Quality: magic; made for a mage.
 Found by DaBotTwo on floor 2 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797602224001.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  35
-Cost 535710
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 35.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797603622000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name fine buckler common~
-ShD  a Fine buckler~
-Desc A Fine buckler lies here.~
-Wear -1
-Lev  36
-Cost 551016
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine buckler common provenance~ a Fine buckler, item level 36.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797603922000.
 ~
 End
 
@@ -2039,24 +1808,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name cracked sandals junk~
-ShD  Cracked sandals~
-Desc Cracked sandals lie here.~
-Wear -1
-Lev  36
-Cost 551016
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe cracked sandals junk provenance~ Cracked sandals, item level 36.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797604349000.
-~
-End
-
-#O
 Vnum 39825
 Nest 0
 Name greaves sunken stair legguards legendary~
@@ -2082,42 +1833,6 @@ ExDe greaves sunken stair legguards legendary provenance~ Greaves of the Sunken 
 End
 
 #O
-Vnum 39833
-Nest 0
-Name moth-eaten signet junk~
-ShD  a Moth-eaten signet~
-Desc A Moth-eaten signet lies here.~
-Wear -1
-Lev  36
-Cost 551016
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe moth-eaten signet junk provenance~ a Moth-eaten signet, item level 36.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797604907000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name cracked band junk~
-ShD  a Cracked band~
-Desc A Cracked band lies here.~
-Wear -1
-Lev  36
-Cost 551016
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe cracked band junk provenance~ a Cracked band, item level 36.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797604970000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2133,42 +1848,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name battleworn armguards junk~
-ShD  Battleworn armguards~
-Desc Battleworn armguards lie here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn armguards junk provenance~ Battleworn armguards, item level 37.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797605838000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rusted amulet junk~
-ShD  a Rusted amulet~
-Desc A Rusted amulet lies here.~
-Wear -1
-Lev  36
-Cost 551016
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe rusted amulet junk provenance~ a Rusted amulet, item level 36.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797605146000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2181,24 +1860,6 @@ Cond 100
 Repd 0
 Val  37 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name frayed dagger junk~
-ShD  a Frayed dagger~
-Desc A Frayed dagger lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  2 4 5 2 0
-ExDe frayed dagger junk provenance~ a Frayed dagger, item level 37.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797607520000.
-~
 End
 
 #END
