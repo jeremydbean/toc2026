@@ -48271,3 +48271,201 @@
 1797624304	cmd	Trentlin	6	3757	school.are	standing	62	0	-	east		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
 1797624304	cmd	Trentlin	6	3759	school.are	standing	62	0	-	east		Soulcrusher's Guild Room //   You are in a room filled with weapons, books, and many combat dummies, some // cut and stabbed many times, others burnt to a crisp.  The room is filled with	-	+
 1797624305	cmd	Trentlin	6	3759	school.are	standing	62	0	-	practice	diod	You can't practice that.	-	-
+1797624306	cmd	Trentlin	6	3759	school.are	standing	62	0	-	practice	dod	You practice dodge.	-	-
+1797624307	cmd	Trentlin	6	3759	school.are	standing	62	0	-	practice	dod	You practice dodge.	-	-
+1797624307	cmd	Trentlin	6	3759	school.are	standing	62	0	-	practice	dod	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You practice dodge.	-	-
+1797624309	cmd	Trentlin	6	3759	school.are	standing	62	0	-	practice	dod	You are now learned at dodge.	-	-
+1797624310	cmd	Trentlin	6	3757	school.are	standing	62	0	-	west		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1797624310	cmd	Trentlin	6	3758	school.are	standing	62	0	-	west		Eclipse's Training Room //   You are in Eclipse's Training Room.  Around you are all sorts of physical // and mental training tools.  The whole room is filled with magic, holiness, 	-	+
+1797624310	cmd	Trentlin	6	3758	school.are	standing	62	0	-	train		You have 3 training sessions. // You can train: str hp mana.	-	-
+1797624312	cmd	Trentlin	6	3758	school.are	standing	62	0	-	train	str	Your strength increases!	-	-
+1797624313	cmd	Trentlin	6	3758	school.are	standing	62	0	-	train	str	Your strength increases!	-	-
+1797624313	cmd	Trentlin	6	3758	school.are	standing	62	0	-	train	str	(Tip: TRAIN <stat> <number> trains several at once.) // Your strength increases!	-	-
+1797624317	cmd	Trentlin	6	3758	school.are	standing	62	0	-	train		You have 0 training sessions. // You can train: hp mana.	-	-
+1797624318	cmd	Trentlin	6	3757	school.are	standing	62	0	-	east		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1797624318	cmd	Trentlin	6	3700	school.are	standing	62	0	-	south		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797624319	cmd	Trentlin	6	3700	school.are	standing	62	0	-	south		The door is closed.	-	-
+1797624319	area	Trentlin	6	4207	dresden_xmas.are	school.are	dresden_xmas.are	23	down
+1797624319	cmd	Trentlin	6	4207	dresden_xmas.are	standing	62	0	-	down		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797624321	cmd	Trentlin	6	4202	dresden_xmas.are	standing	62	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797624321	cmd	Trentlin	6	4201	dresden_xmas.are	standing	62	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797624321	cmd	Trentlin	6	2427	dresden_xmas.are	standing	62	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797624322	cmd	Trentlin	6	2404	dresden_xmas.are	standing	62	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797624322	cmd	Trentlin	6	2401	dresden_xmas.are	standing	64	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797624324	cmd	DaBotTwo	46	39800	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1797624324	cmd	Trentlin	6	2401	dresden_xmas.are	standing	64	0	-	list		[Lv Price] Item // [ 0        30g] a cup of hot spiced cider. // [ 0     1p 20g] a jaunty felt elf hat.	-	+
+1797624325	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'fine robe'	A) a Fine robe -- Common, item level 46 // B) a Stout robe of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797624327	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'arcane robe branani'	A) an Arcane robe of Branani -- Magic, item level 46 // B) a Stout robe of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797624327	cmd	Trentlin	6	2401	dresden_xmas.are	standing	64	0	-	worth		You have 7896 platinum, 82 gold, 63 silver, 140 copper // and 14306 experience (1794 exp to level).	-	-
+1797624328	coin	Trentlin	6	2401	dresden_xmas.are	-300000	spent	buy	Tinsel the Winter Veil gift elf	24235622185
+1797624328	got	Trentlin	6	2401	dresden_xmas.are	29933	a cup of hot spiced cider	food	0	250000	buy	Tinsel the Winter Veil gift elf
+1797624328	cmd	Trentlin	6	2401	dresden_xmas.are	standing	64	0	-	buy	cid	You buy a cup of hot spiced cider.	-	-
+1797624328	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'ravencinch girdle'	A) Ravencinch, a girdle -- Rare, item level 45 (+1 hidden) // B) Ironbinding of Draga -- Epic, item level 21 (worn) //                        A            B	-	+
+1797624329	cmd	Trentlin	6	2401	dresden_xmas.are	standing	64	0	-	drink	cid	A cup of hot spiced cider is eaten, not drunk: EAT it.	-	-
+1797624330	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'fine gloves'	A) Fine gloves -- Common, item level 46 // B) Irongrip gloves -- Rare, item level 46 (worn) (+1 hidden) //                        A            B	-	+
+1797624332	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'vambraces sage'	A) vambraces of the Sage -- Magic, item level 46 // B) Stout vambraces -- Magic, item level 12 (worn) //                        A            B	-	+
+1797624333	cmd	Trentlin	6	2401	dresden_xmas.are	standing	64	0	-	eat	cid	You eat a cup of hot spiced cider.	-	-
+1797624333	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'keen pendant'	A) a Keen pendant -- Magic, item level 45 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797624335	cmd	Trentlin	6	2401	dresden_xmas.are	standing	64	0	-	affect		You are affected by: // Spell: 'bless'. // Spell: 'bless'.	-	-
+1797624335	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'fine legguards'	A) Fine legguards -- Common, item level 45 // B) Grim legguards of the Fox -- Magic, item level 27 (worn) //                        A            B	-	+
+1797624337	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'keen kite shield fox'	A) a Keen kite shield of the Fox -- Magic, item level 45 // B) nothing -- the slot is empty //                        A            B	-	+
+1797624339	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'sound sandals'	A) Sound sandals -- Common, item level 45 // B) Grim sandals of Draga -- Magic, item level 41 (worn) //                        A            B	-	+
+1797624340	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'warding signet fox'	A) a Warding signet of the Fox -- Magic, item level 45 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797624341	sightings	Trentlin	6	2401	dresden_xmas.are	mob	4202:1/0/0 29931:1/0/0 58:1/0/0 201:1/0/0 2434:1/0/0 2435:1/0/0 4468:1/0/0 53:1/0/0 4456:1/0/0 6102:2/2/2 6100:2/2/2 4201:1/0/0 3718:1/0/0 3719:1/0/0
+1797624341	sightings	Trentlin	6	2401	dresden_xmas.are	item	4446:1/0 4444:1/0 6106:2/0 6105:1/0
+1797624341	session	Trentlin	6	2401	dresden_xmas.are	quit	455s	+2 levels	+4598 exp	-298553 copper	4 kills	0 deaths	0 quests	128 commands	2 refused	coin: loot 14s 47c, spent 30g	spent on: buy 30g	exp: skilluse +8, kills +4590
+1797624342	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'sturdy leggings'	A) Sturdy leggings -- Common, item level 45 // B) Grim legguards of the Fox -- Magic, item level 27 (worn) //                        A            B	-	+
+1797624344	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'plain mantle'	A) a Plain mantle -- Common, item level 45 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797624346	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'girdle fox'	A) a girdle of the Fox -- Magic, item level 45 // B) Ironbinding of Draga -- Epic, item level 21 (worn) //                        A            B	-	+
+1797624347	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'fine hauberk'	A) a Fine hauberk -- Common, item level 44 // B) a Stout robe of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797624349	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'sound cape'	A) a Sound cape -- Common, item level 44 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797624351	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'plain pendant'	A) a Plain pendant -- Common, item level 44 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797624352	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'plain breastplate'	A) a Plain breastplate -- Common, item level 44 // B) a Stout robe of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797624354	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'cracked cuff'	A) a Cracked cuff -- Junk, item level 44 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797624356	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'frayed stiletto'	A) a Frayed stiletto -- Junk, item level 44 // B) a Plain dirk -- Common, item level 46 (worn) //                        A            B	-	+
+1797624358	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'circlet valhalla'	A) a circlet of Valhalla -- Magic, item level 43 // B) a Grim hood of the Hawk -- Magic, item level 40 (worn) //                        A            B	-	+
+1797624359	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'champions leggings'	A) Champion's leggings -- Magic, item level 43 // B) Grim legguards of the Fox -- Magic, item level 27 (worn) //                        A            B	-	+
+1797624361	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'sturdy gloves'	A) Sturdy gloves -- Common, item level 43 // B) Irongrip gloves -- Rare, item level 46 (worn) (+1 hidden) //                        A            B	-	+
+1797624363	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'plain ring'	A) a Plain ring -- Common, item level 42 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797624365	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'plain sleeves'	A) Plain sleeves -- Common, item level 42 // B) Stout vambraces -- Magic, item level 12 (worn) //                        A            B	-	+
+1797624366	cmd	DaBotTwo	46	39800	dungeon.are	standing	95	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 (+1 hidden) // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797624368	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	compare	'fine gauntlets'	A) Fine gauntlets -- Common, item level 42 // B) Irongrip gloves -- Rare, item level 46 (worn) (+1 hidden) //                        A            B	-	+
+1797624370	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	compare	'moth-eaten bracer'	A) a Moth-eaten bracer -- Junk, item level 42 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797624372	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	compare	'ravencuff cuff'	A) Ravencuff, a cuff -- Rare, item level 41 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797624373	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	compare	'sturdy dirk'	A) a Sturdy dirk -- Common, item level 23 // B) a Plain dirk -- Common, item level 46 (worn) //                        A            B	-	+
+1797624375	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	compare	'bonegrasp gauntlets'	A) Bonegrasp gauntlets -- Rare, item level 21 // B) Irongrip gloves -- Rare, item level 46 (worn) (+1 hidden) //                        A            B	-	+
+1797624377	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	1	-	wear	upgrade	You stop using a Superior cuff of the Boar. // You wear Ravencuff, a cuff around your left wrist. // You stop using Ravencuff, a cuff.	-	+
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39823	a Fine robe	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39823	an Arcane robe of Branani	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39827	Fine gloves	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39828	vambraces of the Sage	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39834	a Keen pendant	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39825	Fine legguards	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39829	a Keen kite shield of the Fox	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39834	a Keen pendant	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39826	Sound sandals	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39833	a Warding signet of the Fox	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39825	Sturdy leggings	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39830	a Plain mantle	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39831	a girdle of the Fox	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39823	a Fine hauberk	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39830	a Sound cape	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39834	a Plain pendant	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39823	a Plain breastplate	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39832	a Cracked cuff	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39828	Plain vambraces	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39830	a Sound cloak	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39820	a Frayed stiletto	type=weapon level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39824	a circlet of Valhalla	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39825	Champion's leggings	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39827	Sturdy gloves	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39833	a Plain ring	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39828	Plain sleeves	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39827	Fine gauntlets	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39832	a Moth-eaten bracer	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	item	DaBotTwo	46	39800	dungeon.are	39820	a Sturdy dirk	type=weapon level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797624377	coin	DaBotTwo	46	39800	dungeon.are	+25351930	other	salvage	-	126686946
+1797624377	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 29 pieces: 25p 35g 19s 30c.	-	-
+1797624377	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	remove	'superior cuff boar'	You stop using a Superior cuff of the Boar.	-	-
+1797624378	item	DaBotTwo	46	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797624378	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	socket	'perfect emerald' 'superior cuff boar'	Mirabel sets a perfect emerald with a few quick turns of her pliers. // A Superior cuff of the Boar has 1 socket: //   1) a perfect emerald	-	-
+1797624378	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	wear	'superior cuff boar'	You wear a Superior cuff of the Boar around your left wrist.	-	-
+1797624379	state	DaBotTwo	46	39800	dungeon.are	lvl=46 hp=883/914 mana=1090/1090 mv=370/370 align=-796 exp=106488 coin=126686946 bank=0 qp=7545 prac=9 train=4 stash=0/50 remorts=0
+1797624379	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	score		| Name:     DaBotTwo | Level:           46 | Class:     Thief | // | Played:   13 hours | Sex:           Male | Guild:     Thief | // | Age:      17 years | Race:         Dwarf | Castle:     None |	-	+
+1797624379	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	practice		axe                 75%  dagger             100%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               75%  whip                75%  backstab            85%  	-	+
+1797624382	area	DaBotTwo	46	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	8343	west
+1797624382	cmd	DaBotTwo	46	4649	dresden_xmas.are	standing	96	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797624383	cmd	DaBotTwo	46	2401	dresden_xmas.are	standing	96	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797624384	cmd	DaBotTwo	46	2402	dresden_xmas.are	standing	96	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797624385	cmd	DaBotTwo	46	2415	dresden_xmas.are	standing	96	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797624387	cmd	DaBotTwo	46	2470	dresden_xmas.are	standing	96	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797624388	cmd	DaBotTwo	46	2471	dresden_xmas.are	standing	96	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797624389	cmd	DaBotTwo	46	4319	dresden_xmas.are	standing	96	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797624390	cmd	DaBotTwo	46	4319	dresden_xmas.are	standing	96	0	-	train	hp	Your durability increases!	-	-
+1797624392	cmd	DaBotTwo	46	4319	dresden_xmas.are	standing	96	0	-	train	hp	Your durability increases!	-	-
+1797624393	cmd	DaBotTwo	46	4319	dresden_xmas.are	standing	96	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1797624394	cmd	DaBotTwo	46	4319	dresden_xmas.are	standing	96	0	-	train	hp	Your durability increases!	-	-
+1797624395	cmd	DaBotTwo	46	2471	dresden_xmas.are	standing	96	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797624396	cmd	DaBotTwo	46	2470	dresden_xmas.are	standing	96	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797624398	cmd	DaBotTwo	46	2415	dresden_xmas.are	standing	96	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797624399	cmd	DaBotTwo	46	2402	dresden_xmas.are	standing	96	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797624400	cmd	DaBotTwo	46	2401	dresden_xmas.are	standing	96	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797624401	cmd	DaBotTwo	46	4649	dresden_xmas.are	standing	96	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797624403	area	DaBotTwo	46	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
+1797624403	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797624405	cmd	DaBotTwo	46	39800	dungeon.are	standing	96	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797624405	area	DaBotTwo	46	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
+1797624407	spotted	DaBotTwo	46	2420	dresden_xmas.are	929	herb	37	a sprig of catnip	22590	2	scatter	arrive
+1797624408	passed	DaBotTwo	46	2421	dresden_xmas.are	929	herb	37	a sprig of catnip	22591	1	2	scatter	2420	left
+1797624417	cmd	DaBotTwo	46	4504	dresden_xmas.are	standing	97	0	-	practice		steal               75%  search              75%   // You have 9 practice sessions left.	-	-
+1797624419	cmd	DaBotTwo	46	4504	dresden_xmas.are	standing	97	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797624421	cmd	DaBotTwo	46	4507	dresden_xmas.are	standing	97	0	-	practice		trip                75%  backstab            85%   // You have 9 practice sessions left.	-	-
+1797624423	cmd	DaBotTwo	46	4507	dresden_xmas.are	standing	97	0	-	walkto	suma	You set off for Suma the chef (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797624426	cmd	DaBotTwo	46	4509	dresden_xmas.are	standing	97	0	-	practice		dodge               86%   // You have 9 practice sessions left.	-	-
+1797624428	cmd	DaBotTwo	46	4509	dresden_xmas.are	standing	97	0	-	walkto	picky	You set off for Picky the locksmith (House of Thieves), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797624431	cmd	DaBotTwo	46	4505	dresden_xmas.are	standing	97	0	-	practice		pick lock           75%   // You have 9 practice sessions left.	-	-
+1797624434	cmd	DaBotTwo	46	4505	dresden_xmas.are	standing	97	0	-	walkto	stout	You set off for Stout the Fence (House of Thieves), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797624436	cmd	DaBotTwo	46	4521	dresden_xmas.are	standing	97	0	-	practice		You have 9 practice sessions left.	-	-
+1797624438	cmd	DaBotTwo	46	4521	dresden_xmas.are	standing	97	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797624445	cmd	DaBotTwo	46	4532	dresden_xmas.are	standing	97	0	-	practice		You have 9 practice sessions left.	-	-
+1797624447	cmd	DaBotTwo	46	4532	dresden_xmas.are	standing	97	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797624451	cmd	DaBotTwo	46	4519	dresden_xmas.are	standing	97	0	-	practice		hide                75%  sneak               75%   // You have 9 practice sessions left.	-	-
+1797624453	cmd	DaBotTwo	46	4519	dresden_xmas.are	standing	97	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797624467	cmd	DaBotTwo	46	2405	dresden_xmas.are	standing	97	0	-	practice		axe                 75%  dagger             100%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               75%  whip                75%  backstab            85%  	-	+
+1797624469	cmd	DaBotTwo	46	2405	dresden_xmas.are	standing	97	0	-	practice	bash max	But there is no one here to teach you!	-	-
+1797624471	cmd	DaBotTwo	46	2401	dresden_xmas.are	standing	97	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797624472	cmd	DaBotTwo	46	4649	dresden_xmas.are	standing	97	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797624473	area	DaBotTwo	46	39800	dungeon.are	dresden_xmas.are	dungeon.are	68	east
+1797624473	cmd	DaBotTwo	46	39800	dungeon.are	standing	97	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797624474	cmd	DaBotTwo	46	39800	dungeon.are	standing	97	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 7545/7000 quest points (100%). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797624476	cmd	DaBotTwo	46	40000	dungeon.are	standing	97	19	-	dungeon	start	Found for you: Fine sandals. // Not an upgrade: -9% damage per round over Grim sandals of Draga. // Found for you: Gloomfang, a dagger.	-	+
+1797624476	cmd	DaBotTwo	46	40000	dungeon.are	standing	97	0	-	wear	'gloomfang dagger'	You do not have that item.	-	-
+1797624479	cmd	DaBotTwo	46	40000	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797624481	cmd	DaBotTwo	46	40001	dungeon.are	standing	97	0	-	north		A forgotten shrine //   The stones here are carved with a calendar that ends in a picture of // fangs.  Faded paintings show priests feeding something in a pit.  A	-	+
+1797624482	cmd	DaBotTwo	46	40001	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797624484	cmd	DaBotTwo	46	40001	dungeon.are	standing	98	0	-	backstab	foe	Your backstab misses the guardian demon. // Your backstab misses the guardian demon. // Your backstab <<< ERADICATES >>> the guardian demon!	-	-
+1797624504	got	DaBotTwo	46	40001	dungeon.are	39820	a Rusted knife	weapon	46	704076	autoloot	corpse of the guardian demon
+1797624504	coin	DaBotTwo	46	40001	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	126686947
+1797624504	coin	DaBotTwo	46	40001	dungeon.are	+86	loot	(violence)	corpse of the guardian demon	126687033
+1797624504	cmd	DaBotTwo	46	40001	dungeon.are	standing	95	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797624505	cmd	DaBotTwo	46	40002	dungeon.are	standing	95	0	-	east		A courtyard swallowed by trees //   Old offering bowls are stacked by the wall, stained dark at the bottom. // The air is hot, wet and loud with the drone of insects.	-	+
+1797624506	cmd	DaBotTwo	46	40002	dungeon.are	standing	95	0	-	kill	foe	Your stab *** DEVASTATES *** the guardian demon! // The guardian demon parries your attack. // The guardian demon parries your attack.	-	-
+1797624531	got	DaBotTwo	46	40002	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	autoloot	corpse of the guardian demon
+1797624531	coin	DaBotTwo	46	40002	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	126687034
+1797624531	coin	DaBotTwo	46	40002	dungeon.are	+88	loot	(violence)	corpse of the guardian demon	126687122
+1797624531	cmd	DaBotTwo	46	40002	dungeon.are	standing	87	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 217 experience, 0 quest points.	-	+
+1797624532	cmd	DaBotTwo	46	40003	dungeon.are	standing	87	0	-	east		A corridor of loose flagstones //   Faded paintings show priests feeding something in a pit.  Light falls in // green shafts through holes in the broken roof.  Some of the flagstones	-	+
+1797624533	cmd	DaBotTwo	46	40003	dungeon.are	standing	87	0	-	backstab	foe	Your backstab misses the High Priest.	-	-
+1797624555	got	DaBotTwo	46	40003	dungeon.are	39837	a draught of deep mana	potion	46	352038	autoloot	corpse of the High Priest
+1797624555	coin	DaBotTwo	46	40003	dungeon.are	+1	loot	autoloot	corpse of the High Priest	126687123
+1797624555	coin	DaBotTwo	46	40003	dungeon.are	+84	loot	(violence)	corpse of the High Priest	126687207
+1797624555	cmd	DaBotTwo	46	40003	dungeon.are	standing	82	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (3/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 317 experience, 0 quest points.	-	+
+1797624556	cmd	DaBotTwo	46	40004	dungeon.are	standing	82	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A Healing Room	-	+
+1797624557	cmd	DaBotTwo	46	40004	dungeon.are	standing	81	0	-	fill	skin spring	You fill a buffalo water skin.	-	-
+1797624558	cmd	DaBotTwo	46	40005	dungeon.are	standing	81	0	-	east		A narrow priests' stair //   Light falls in green shafts through holes in the broken roof.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1797624560	cmd	DaBotTwo	46	40005	dungeon.are	standing	81	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the Treant! // Your backstab <<< ERADICATES >>> the Treant! // Your backstab === OBLITERATES === the Treant!	-	-
+1797624567	coin	DaBotTwo	46	40005	dungeon.are	+1	loot	autoloot	corpse of the Treant	126687208
+1797624567	coin	DaBotTwo	46	40005	dungeon.are	+88	loot	(violence)	corpse of the Treant	126687296
+1797624567	cmd	DaBotTwo	46	40005	dungeon.are	standing	78	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (4/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 434 experience, 0 quest points.	-	+
+1797624568	got	DaBotTwo	46	40005	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797624568	cmd	DaBotTwo	46	40005	dungeon.are	standing	78	0	-	get	key	You get a tarnished vault key.	-	-
+1797624569	cmd	DaBotTwo	46	40006	dungeon.are	standing	78	0	-	south		A root-split chamber //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797624570	cmd	DaBotTwo	46	40006	dungeon.are	standing	78	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a giant spider! // Your backstab ^^^ DESTROYS ^^^ a giant spider! // Your backstab === OBLITERATES === a giant spider!	-	-
+1797624591	coin	DaBotTwo	46	40006	dungeon.are	+1	loot	autoloot	corpse of a giant spider	126687297
+1797624591	coin	DaBotTwo	46	40006	dungeon.are	+88	loot	(violence)	corpse of a giant spider	126687385
+1797624591	cmd	DaBotTwo	46	40006	dungeon.are	standing	62	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (5/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 551 experience, 0 quest points.	-	+
+1797624592	cmd	DaBotTwo	46	40007	dungeon.are	standing	62	0	-	south		A moss-slick tunnel //   The air is hot, wet and loud with the drone of insects.  Roots as thick // as a man have split the floor stones apart.  A faint draught stirs along	-	+
+1797624593	cmd	DaBotTwo	46	40007	dungeon.are	standing	62	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a champion guardian demon! // Your backstab >>> ANNIHILATES <<< a champion guardian demon! // Your backstab >>> ANNIHILATES <<< a champion guardian demon!	-	-
+1797624618	got	DaBotTwo	46	40007	dungeon.are	39823	a Champion's jerkin of Draga	armor	46	1408152	autoloot	corpse of a champion guardian demon
+1797624618	coin	DaBotTwo	46	40007	dungeon.are	+1	loot	autoloot	corpse of a champion guardian demon	126687386
+1797624618	coin	DaBotTwo	46	40007	dungeon.are	+88	loot	(violence)	corpse of a champion guardian demon	126687474
+1797624618	cmd	DaBotTwo	46	40007	dungeon.are	standing	48	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (6/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 668 experience, 0 quest points.	-	+
+1797624618	cmd	DaBotTwo	46	40007	dungeon.are	standing	48	0	-	wear	'champions jerkin draga'	You stop using a Stout robe of the Oak. // You wear a Champion's jerkin of Draga on your body.	-	-
+1797624618	cmd	DaBotTwo	46	40007	dungeon.are	standing	49	0	-	wear	'champions jerkin draga'	You do not have that item.	-	-
+1797624651	coin	DaBotTwo	46	40007	dungeon.are	+1	loot	autoloot	corpse of the High Priest	126687475
+1797624651	coin	DaBotTwo	46	40007	dungeon.are	+84	loot	(violence)	corpse of the High Priest	126687559
+1797624651	cmd	DaBotTwo	46	40007	dungeon.are	standing	34	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (7/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 768 experience, 0 quest points.	-	+
+1797624652	cmd	DaBotTwo	46	40006	dungeon.are	standing	34	0	-	north		A root-split chamber //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797624654	cmd	DaBotTwo	46	40005	dungeon.are	standing	34	0	-	north		A narrow priests' stair //   Light falls in green shafts through holes in the broken roof.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1797624655	cmd	DaBotTwo	46	40004	dungeon.are	standing	34	0	-	west		A Healing Room //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Thick vines hang from the ceiling, and some of them are moving.  This is	-	+
+1797624656	cmd	DaBotTwo	46	40004	dungeon.are	standing	34	0	-	sleep		You go to sleep.	-	-
