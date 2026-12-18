@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797568719
+LogO 1797568786
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 22
 Tru  70
-Plyd 7098
+Plyd 7165
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 191 229 22
-MeleeRatio 1123 229
+SkillDamage 161 234 22
+MeleeRatio 1299 234
 Scro 22
 Room 39800
 Dungeon 118 1797569563 0 0 925
@@ -42,10 +42,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
-HMV  350 427 487 647 190 226
+HMV  296 427 489 647 197 226
 NewGold 94
 NewPlat 9
-NewCopp 819
+NewCopp 1027
 NewSilv 6782
 BankCP 0
 IntTime 1797561658
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 288
+AchKills 293
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -104,7 +104,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797568719
+LastOut  1797568786
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -116,7 +116,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3274
-Exp  51715
+Exp  52342
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -152,7 +152,7 @@ Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
 Save  -3
-Alig  -506
+Alig  -560
 Hit   4
 Dam   7
 ACs 30 30 30 30
@@ -165,7 +165,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 369 645 226
-Cond 0 35 35
+Cond 0 34 34
 Alias / who~
 Sk 7 'axe'
 Sk 93 'dagger'
@@ -187,10 +187,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'bless'  16  10  -2  24          0          0
-AffD 'bless'  15  10   2  18          0          0
-AffD 'haste'   0  57   1   2    2097152          0
-AffD 'sanctuary'   9  57   0   0        128          0
+AffD 'bless'  16   9  -2  24          0          0
+AffD 'bless'  15   9   2  18          0          0
+AffD 'haste'   0  56   1   2    2097152          0
+AffD 'sanctuary'   8  56   0   0        128          0
 End
 
 #O
@@ -200,7 +200,7 @@ Wear 0
 Cost 0
 Cond 95
 Repd 0
-Val  0 0 84 0 0
+Val  0 0 83 0 0
 End
 
 #O
@@ -1441,6 +1441,88 @@ Cond 100
 Repd 0
 Val  22 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  22
+Cost 112288
+Cond 100
+Repd 0
+Val  22 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name moth-eaten legguards junk~
+ShD  Moth-eaten legguards~
+Desc Moth-eaten legguards lie here.~
+Wear -1
+Lev  22
+Cost 224576
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe moth-eaten legguards junk provenance~ Moth-eaten legguards, item level 22.
+Quality: junk; made for a necromancer.
+Found by DaBotTwo on floor 2 of The Burning Below (run 118), 2026-12-18; serial 1797568756000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  22
+Cost 112288
+Cond 100
+Repd 0
+Val  22 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sturdy mantle common~
+ShD  a Sturdy mantle~
+Desc A Sturdy mantle lies here.~
+Wear -1
+Lev  22
+Cost 224576
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy mantle common provenance~ a Sturdy mantle, item level 22.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 2 of The Burning Below (run 118), 2026-12-18; serial 1797568777000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  22
+Cost 112288
+Cond 100
+Repd 0
+Val  22 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #END
