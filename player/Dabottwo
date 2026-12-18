@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797626934
+LogO 1797626981
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,15 +24,15 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 48
+Levl 49
 Tru  70
-Plyd 51018
+Plyd 51065
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 491 692 48
-MeleeRatio 1725 692
+SkillDamage 359 695 48
+MeleeRatio 1704 695
 Scro 22
 Room 39800
 Dungeon 128 1797625676 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  643 952 1114 1114 382 382
+HMV  840 964 1114 1126 380 388
 NewGold 709
 NewPlat 126
-NewCopp 4398
+NewCopp 4582
 NewSilv 69
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 756
+AchKills 758
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -124,7 +124,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797626934
+LastOut  1797626981
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -136,7 +136,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7944
-Exp  112422
+Exp  112753
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -166,8 +166,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 11
-Trai 2
+Prac 12
+Trai 3
 Tutorial 1 2076607
 TutSchool 1
 HeraldPamphlet 1
@@ -184,7 +184,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 943 1114 382
+HMVP 955 1126 388
 Cond 0 18 18
 Alias / who~
 Sk 75 'axe'
@@ -2751,18 +2751,21 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39837
+Vnum 39828
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
+Name plain vambraces common~
+ShD  Plain vambraces~
+Desc Plain vambraces lie here.~
 Wear -1
 Lev  48
-Cost 367344
+Cost 734688
 Cond 100
 Repd 0
-Val  48 77 -1 -1 1
-Spell 1 'heal'
+Val  8 8 8 8 0
+ExDe plain vambraces common provenance~ Plain vambraces, item level 48.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 3 of The Overgrown Ziggurat (run 128), 2026-12-18; serial 1797626960000.
+~
 End
 
 #END
