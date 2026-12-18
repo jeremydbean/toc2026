@@ -48705,3 +48705,9 @@
 1797626201	cmd	DaBotTwo	47	40044	dungeon.are	standing	75	0	-	south		A sunken offering pool //   Bright birds scatter from the shadows, shrieking, and settle again.  The // air is hot, wet and loud with the drone of insects.	-	+
 1797626202	cmd	DaBotTwo	47	40045	dungeon.are	standing	75	0	-	west		A hall of carved serpents //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Water // drips everywhere and runs down the steps in little green streams.	-	+
 1797626203	cmd	DaBotTwo	47	40045	dungeon.are	standing	75	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the Priest! // Your backstab misses the Priest. // Your backstab <<< ERADICATES >>> the Priest!	-	-
+1797626209	level	DaBotTwo	48	40045	dungeon.are	47	48	T	0	110446	982	(violence)
+1797626209	coin	DaBotTwo	48	40045	dungeon.are	+1	loot	autoloot	corpse of the Priest	128799735
+1797626209	coin	DaBotTwo	48	40045	dungeon.are	+86	loot	(violence)	corpse of the Priest	128799821
+1797626210	cmd	DaBotTwo	48	40045	dungeon.are	standing	73	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 47 (13/21 cleared), 92 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797626210	cmd	DaBotTwo	48	40045	dungeon.are	standing	73	0	-	spells		You know no spells.	-	-
+1797626211	cmd	DaBotTwo	48	40045	dungeon.are	standing	73	0	-	kill	foe	Your stab misses a giant spider. // A giant spider dodges your attack. // A giant spider parries your attack.	-	-
