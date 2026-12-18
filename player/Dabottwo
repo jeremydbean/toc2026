@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797627055
+LogO 1797627132
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 49
 Tru  70
-Plyd 51139
+Plyd 51216
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 693 700 49
-MeleeRatio 1743 700
+SkillDamage 561 704 49
+MeleeRatio 1736 704
 Scro 22
 Room 39800
 Dungeon 128 1797625676 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  840 964 1120 1126 388 388
+HMV  750 964 1122 1126 388 388
 NewGold 709
 NewPlat 126
-NewCopp 5142
+NewCopp 5502
 NewSilv 69
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 764
+AchKills 768
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -124,7 +124,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797627055
+LastOut  1797627132
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -136,7 +136,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7944
-Exp  113279
+Exp  113679
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -185,7 +185,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 955 1126 388
-Cond 0 16 16
+Cond 0 15 15
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -209,8 +209,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  54   4   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'   0  53   4   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -2766,6 +2766,21 @@ ExDe plain vambraces common provenance~ Plain vambraces, item level 48.
 Quality: common; made for a warrior.
 Found by DaBotTwo on floor 3 of The Overgrown Ziggurat (run 128), 2026-12-18; serial 1797626960000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  49
+Cost 374997
+Cond 100
+Repd 0
+Val  49 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
