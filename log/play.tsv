@@ -41246,3 +41246,24 @@
 1797567316	cmd	DaBotTwo	18	40000	dungeon.are	standing	83	0	-	north		The foot of the scree //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.  The way you came in is a slope of	-	+
 1797567317	cmd	DaBotTwo	18	40002	dungeon.are	standing	83	0	-	west		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  Stalactites hang // from the ceiling like teeth, dripping slowly.  The ledge here is undercut	-	+
 1797567318	cmd	DaBotTwo	18	40002	dungeon.are	standing	83	0	-	backstab	foe	Your backstab DISEMBOWELS the giant snake! // Your backstab mauls the giant snake. // Your backstab DISEMBOWELS the giant snake!	-	-
+1797567324	coin	DaBotTwo	18	40002	dungeon.are	+2	loot	autoloot	corpse of the giant snake	7614732
+1797567324	coin	DaBotTwo	18	40002	dungeon.are	+28	loot	(violence)	corpse of the giant snake	7614760
+1797567324	cmd	DaBotTwo	18	40002	dungeon.are	standing	83	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 17 (12/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1339 experience, 0 quest points.	-	+
+1797567325	cmd	DaBotTwo	18	40006	dungeon.are	standing	83	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // A cavern of broken columns	-	+
+1797567326	got	DaBotTwo	18	40006	dungeon.are	39828	Sound armguards	armor	18	91872	autoloot	corpse of the green crystal spider
+1797567326	coin	DaBotTwo	18	40006	dungeon.are	+2	loot	autoloot	corpse of the green crystal spider	7614762
+1797567326	coin	DaBotTwo	18	40006	dungeon.are	+26	loot	backstab	corpse of the green crystal spider	7614788
+1797567326	cmd	DaBotTwo	18	40006	dungeon.are	standing	83	2	-	backstab	foe	Your backstab DISEMBOWELS the green crystal spider! // Your backstab MASSACRES the green crystal spider! // Your backstab MUTILATES the green crystal spider!	-	+
+1797567328	cmd	DaBotTwo	18	40009	dungeon.are	standing	83	0	-	west		A den strewn with gnawed bones //   The ceiling drops so low here that you must stoop.  Somewhere water runs, // loud in the dark and never seen.	-	+
+1797567330	cmd	DaBotTwo	18	40009	dungeon.are	standing	83	0	-	kill	foe	The troll dodges your attack. // Your stab hits the troll. // The troll dodges your attack.	-	-
+1797567342	coin	DaBotTwo	18	40009	dungeon.are	+2	loot	autoloot	corpse of the troll	7614790
+1797567342	coin	DaBotTwo	18	40009	dungeon.are	+34	loot	(violence)	corpse of the troll	7614824
+1797567342	cmd	DaBotTwo	18	40009	dungeon.are	standing	79	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 17 (14/19 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1580 experience, 0 quest points.	-	+
+1797567343	cmd	DaBotTwo	18	40016	dungeon.are	standing	79	0	-	north		A muddy stream bank //   The walls are scored with claw marks, some of them fresh.  Veins of pale // quartz catch what little light there is.	-	+
+1797567344	census	-	0	0	-	herbs=97/150 components=51/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=23 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=45 mobs_fought=35 secs=900
+1797567344	cmd	DaBotTwo	18	40016	dungeon.are	standing	79	0	-	backstab	foe	Your backstab wounds the red bat. // Your backstab grazes the red bat. // Your backstab MUTILATES the red bat!	-	-
+1797567345	coin	DaBotTwo	18	40016	dungeon.are	+2	loot	autoloot	corpse of the red bat	7614826
+1797567345	coin	DaBotTwo	18	40016	dungeon.are	+26	loot	(violence)	corpse of the red bat	7614852
+1797567350	cmd	DaBotTwo	18	40016	dungeon.are	standing	79	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 17 (15/19 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1680 experience, 0 quest points.	-	+
+1797567351	cmd	DaBotTwo	18	40019	dungeon.are	standing	79	0	-	north		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1797567351	cmd	DaBotTwo	18	40019	dungeon.are	standing	79	0	-	north		The green crystal spider lunges into your path before you can get away! // The green crystal spider's bite scratches you.	-	-
