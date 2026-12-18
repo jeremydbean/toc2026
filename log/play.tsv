@@ -50316,3 +50316,22 @@
 1797636964	cmd	DaBotTwo	52	40071	dungeon.are	standing	82	0	-	north		Alas, you cannot go that way.	-	-
 1797636965	cmd	DaBotTwo	52	40072	dungeon.are	standing	82	0	-	west		A choked tomb corridor //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
 1797636967	cmd	DaBotTwo	52	40072	dungeon.are	standing	82	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ a lacedon! // A lacedon parries your attack. // A lacedon parries your attack.	-	-
+1797636997	coin	DaBotTwo	52	40072	dungeon.are	+1	loot	autoloot	corpse of a lacedon	1067519781
+1797636997	coin	DaBotTwo	52	40072	dungeon.are	+104	loot	(violence)	corpse of a lacedon	1067519885
+1797636997	cmd	DaBotTwo	52	40072	dungeon.are	standing	68	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (9/17 cleared), 57 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 4898 experience, 38 quest points.	-	+
+1797636998	cmd	DaBotTwo	52	40072	dungeon.are	standing	68	0	-	unlock	south	*Click*	-	-
+1797636999	cmd	DaBotTwo	52	40072	dungeon.are	standing	68	0	-	open	south	Ok.	-	-
+1797636999	cmd	DaBotTwo	52	40082	dungeon.are	standing	68	0	-	south		A sealed burial vault //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.  An iron-bound chest	-	+
+1797637000	cmd	DaBotTwo	52	40082	dungeon.are	standing	68	0	-	unlock	chest	*Click*	-	-
+1797637000	cmd	DaBotTwo	52	40082	dungeon.are	standing	68	0	-	open	chest	Ok.	-	-
+1797637001	got	DaBotTwo	52	40082	dungeon.are	39831	Nightbinding, a belt	armor	52	56243616	get	an iron-bound chest
+1797637001	coin	DaBotTwo	52	40082	dungeon.are	+42180000	loot	get	an iron-bound chest	1109699885
+1797637001	cmd	DaBotTwo	52	40082	dungeon.are	standing	68	0	-	get	all chest	You get Nightbinding, a belt from an iron-bound chest. // About the same as Doomcinch, a girdle (+1 hidden). // You get 4218 gold coins from an iron-bound chest.	-	-
+1797637002	cmd	DaBotTwo	52	40072	dungeon.are	standing	68	0	-	north		A choked tomb corridor //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797637003	cmd	DaBotTwo	52	40073	dungeon.are	standing	68	0	-	west		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797637004	cmd	DaBotTwo	52	40073	dungeon.are	standing	68	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ a lacedon! // Your stab maims a lacedon! // A lacedon parries your attack.	-	-
+1797637015	coin	DaBotTwo	52	40073	dungeon.are	+1	loot	autoloot	corpse of a lacedon	1109699886
+1797637015	coin	DaBotTwo	52	40073	dungeon.are	+96	loot	(violence)	corpse of a lacedon	1109699982
+1797637015	cmd	DaBotTwo	52	40073	dungeon.are	standing	68	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (10/17 cleared), 56 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 4998 experience, 38 quest points.	-	+
+1797637016	cmd	DaBotTwo	52	40074	dungeon.are	standing	68	0	-	south		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797637018	cmd	DaBotTwo	52	40074	dungeon.are	standing	68	0	-	kill	foe	Your stab *** DEVASTATES *** An ominous mummy! // An ominous mummy parries your attack. // Your stab <<< ERADICATES >>> An ominous mummy!	-	-
