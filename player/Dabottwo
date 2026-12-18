@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797566082
+LogO 1797566104
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,27 +24,27 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 14
+Levl 15
 Tru  70
-Plyd 4461
+Plyd 4483
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 27 127 14
-MeleeRatio 1136 127
+SkillDamage 28 129 14
+MeleeRatio 1141 129
 Scro 22
 Room 39800
 Dungeon 116 1797567094 0 0 925
-DRenown 121 121 0 20805 61 20805 2 0 0 20805 2972 6 1 5 4 4 1 1 3 4 4 1 15 4 -
+DRenown 155 155 0 20805 65 20805 3 0 0 20805 2972 7 1 5 5 4 1 1 3 4 4 1 15 5 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
-HMV  138 205 365 438 159 178
+HMV  129 220 365 464 156 184
 NewGold 48
 NewPlat 1
-NewCopp 413
-NewSilv 10741
+NewCopp 468
+NewSilv 12169
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 161
+AchKills 163
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -61,6 +61,7 @@ AchCompass 0
 AchTriforce 0
 Achv level-5 1797561710
 Achv level-10 1797564224
+Achv level-15 1797566104
 Achv first-kill 1797562221
 Achv hundred-kills 1797564828
 Achv visit-mud-school 1797561644
@@ -86,16 +87,16 @@ Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount dungeon-runs 3
-AchCount dungeon-floors 4
+AchCount dungeon-floors 5
 AchCount dungeon-bosses 3
 AchCount dungeon-epics 1
 AchCount gems-combined 1
-AchCount dungeon-bounties 2
+AchCount dungeon-bounties 3
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797566082
+LastOut  1797566104
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -106,8 +107,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1786
-Exp  34019
+QuestPnts 1967
+Exp  34572
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -137,24 +138,26 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 35
+Prac 39
+Trai 1
 Tutorial 1 2002751
 TutSchool 1
+TutPending 8192
 HeraldPamphlet 1
 Save  -2
 Alig  0
 Hit   5
-Dam   1
+Dam   2
 ACs 63 63 63 63
 Attr 20 13 12 18 18 8
-AMod 2 10 11 7 10 0
+AMod 2 10 11 6 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 187 436 178
+HMVP 202 462 184
 Cond 0 29 29
 Alias / who~
 Sk 7 'axe'
@@ -179,8 +182,8 @@ Gr 'thief basics'
 Gr 'thief default'
 AffD 'bless'  15  11  -1  24          0          0
 AffD 'bless'  14  11   1  18          0          0
-AffD 'haste'  11  57   1   2    2097152          0
-AffD 'sanctuary'  17  57   0   0        128          0
+AffD 'haste'  11  60   1   2    2097152          0
+AffD 'sanctuary'  17  60   0   0        128          0
 End
 
 #O
@@ -909,7 +912,7 @@ Name superior stiletto hawk magic~
 ShD  a Superior stiletto of the Hawk~
 Desc A Superior stiletto of the Hawk lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -1200,6 +1203,37 @@ Cond 100
 Repd 0
 Val  14 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39910
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name keen stiletto draga magic~
+ShD  a Keen stiletto of Draga~
+Desc A Keen stiletto of Draga lies here.~
+ExtF 64
+Wear 16
+Lev  14
+Cost 142912
+Cond 100
+Repd 0
+Val  2 2 11 2 0
+Affect -1 14 -1 1 18 0 0
+Affect -1 14 -1 1 19 0 0
+ExDe keen stiletto draga magic provenance~ a Keen stiletto of Draga, item level 14.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 1 of The Mycelial Deep (run 116), 2026-12-18; serial 1797566086000.
+~
 End
 
 #END
