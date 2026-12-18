@@ -49766,3 +49766,22 @@
 1797631861	cmd	DaBotTwo	51	40253	dungeon.are	standing	84	0	-	west		A ruined forge //   A broken anvil lies half sunk in hardened slag.  The stink of sulphur // hangs heavy here.	-	+
 1797631863	cmd	DaBotTwo	51	40250	dungeon.are	standing	85	0	-	west		The foot of the cinder stair //   Black glass crunches underfoot where the rock once ran like water.  The // stone underfoot is warm, and in places hot to the touch.  The stair you	-	+
 1797631864	cmd	DaBotTwo	51	40252	dungeon.are	standing	85	0	-	north		A Healing Room //   A broken anvil lies half sunk in hardened slag.  The stone underfoot is // warm, and in places hot to the touch.  This is a healing room.  Nothing	-	+
+1797631865	cmd	DaBotTwo	51	40252	dungeon.are	standing	85	0	-	fill	skin spring	Your container is full.	-	-
+1797631866	cmd	DaBotTwo	51	40255	dungeon.are	standing	85	0	-	north		A smoking corridor //   The stone underfoot is warm, and in places hot to the touch.  The air // shimmers with heat, and every breath burns.  Vents in the floor hiss with	-	+
+1797631868	cmd	DaBotTwo	51	40255	dungeon.are	standing	85	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Scorched Giant! // Your backstab <<< ERADICATES >>> A Scorched Giant! // Your backstab >>> ANNIHILATES <<< A Scorched Giant!	-	-
+1797631874	coin	DaBotTwo	51	40255	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	446429675
+1797631874	coin	DaBotTwo	51	40255	dungeon.are	+98	loot	(violence)	corpse of A Scorched Giant	446429773
+1797631874	cmd	DaBotTwo	51	40255	dungeon.are	standing	82	0	-	dungeon		Slag-Pits of the Wastes, floor 4 of 4 at level 51 (8/20 cleared), 58 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Pyrrha the Undying Flame: Extra Strong.	-	+
+1797631875	cmd	DaBotTwo	51	40255	dungeon.are	standing	82	0	-	kill	foe	A hellhound parries your attack. // Your stab *** DEVASTATES *** a hellhound! // A hellhound dodges your attack.	-	-
+1797631895	got	DaBotTwo	51	40255	dungeon.are	39823	a Battleworn robe	armor	51	13790502	autoloot	corpse of a hellhound
+1797631895	coin	DaBotTwo	51	40255	dungeon.are	+1	loot	autoloot	corpse of a hellhound	446429774
+1797631895	coin	DaBotTwo	51	40255	dungeon.are	+98	loot	(violence)	corpse of a hellhound	446429872
+1797631895	cmd	DaBotTwo	51	40255	dungeon.are	standing	73	0	-	dungeon		Slag-Pits of the Wastes, floor 4 of 4 at level 51 (9/20 cleared), 58 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Pyrrha the Undying Flame: Extra Strong.	-	+
+1797631896	cmd	DaBotTwo	51	40257	dungeon.are	standing	73	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A chamber of cracked basalt	-	+
+1797631897	cmd	DaBotTwo	51	40262	dungeon.are	standing	73	0	-	east		A ledge above glowing rock //   Every so often the floor trembles, and dust sifts down.  The air shimmers // with heat, and every breath burns.	-	+
+1797631898	cmd	DaBotTwo	51	40262	dungeon.are	standing	73	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Scorched Giant! // A Scorched Giant parries your attack. // Your stab *** DEVASTATES *** A Scorched Giant!	-	-
+1797631913	coin	DaBotTwo	51	40262	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	446429873
+1797631913	coin	DaBotTwo	51	40262	dungeon.are	+94	loot	(violence)	corpse of A Scorched Giant	446429967
+1797631913	cmd	DaBotTwo	51	40262	dungeon.are	standing	67	0	-	dungeon		Slag-Pits of the Wastes, floor 4 of 4 at level 51 (10/20 cleared), 57 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Pyrrha the Undying Flame: Extra Strong.	-	+
+1797631914	cmd	DaBotTwo	51	40266	dungeon.are	standing	67	0	-	east		An antechamber of black basalt //   The stink of sulphur hangs heavy here.  Ash drifts down from cracks in // the ceiling like grey snow.  A great doorway glows on a hotter chamber	-	+
+1797631915	cmd	DaBotTwo	51	40266	dungeon.are	standing	67	0	-	backstab	foe	Your backstab misses Torvin the Doorbreaker.	-	-
