@@ -49449,3 +49449,18 @@
 1797628950	cmd	DaBotTwo	51	40190	dungeon.are	standing	55	0	-	down		Found for you: Champion's gauntlets of the Sage. // Not an upgrade: -3% damage per round over Irongrip gloves. // Found for you: a Superior dirk.	-	+
 1797628952	cmd	DaBotTwo	51	40190	dungeon.are	standing	55	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797628953	cmd	DaBotTwo	51	40191	dungeon.are	standing	55	0	-	east		A smoking corridor //   The air shimmers with heat, and every breath burns.  Old chains hang from // the walls, their links fused together by heat.  Vents in the floor hiss	-	+
+1797628956	cmd	DaBotTwo	51	40191	dungeon.are	standing	55	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Scorched Giant! // Your backstab does UNSPEAKABLE things to A Scorched Giant! // Your backstab >>> ANNIHILATES <<< A Scorched Giant!	-	-
+1797628957	got	DaBotTwo	51	40191	dungeon.are	39823	an Arcane jerkin of Devota	armor	51	27581004	autoloot	corpse of A Scorched Giant
+1797628957	coin	DaBotTwo	51	40191	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	294736390
+1797628957	coin	DaBotTwo	51	40191	dungeon.are	+94	loot	(violence)	corpse of A Scorched Giant	294736484
+1797628962	cmd	DaBotTwo	51	40191	dungeon.are	standing	56	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 51 (1/19 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2475 experience, 16 quest points.	-	+
+1797628962	cmd	DaBotTwo	51	40192	dungeon.are	standing	56	0	-	north		You choke and gag on noxious fumes that fill the air. // A Healing Room //   The air shimmers with heat, and every breath burns.  Black glass crunches	-	+
+1797628964	cmd	DaBotTwo	51	40192	dungeon.are	standing	56	0	-	fill	skin spring	Your container is full.	-	-
+1797628965	cmd	DaBotTwo	51	40195	dungeon.are	standing	56	0	-	north		A scorched tunnel //   Red light pulses dimly through cracks in the rock.  A broken anvil lies // half sunk in hardened slag.	-	+
+1797628966	cmd	DaBotTwo	51	40195	dungeon.are	standing	56	0	-	kill	foe	Your stab decimates A Scorched Giant! // Your stab ^^^ DESTROYS ^^^ A Scorched Giant! // Your stab misses A Scorched Giant.	-	-
+1797628978	coin	DaBotTwo	51	40195	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	294736485
+1797628978	coin	DaBotTwo	51	40195	dungeon.are	+96	loot	(violence)	corpse of A Scorched Giant	294736581
+1797628979	cmd	DaBotTwo	51	40195	dungeon.are	standing	51	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 51 (2/19 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 2575 experience, 16 quest points.	-	+
+1797628980	cmd	DaBotTwo	51	40195	dungeon.are	standing	51	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797628981	cmd	DaBotTwo	51	40204	dungeon.are	standing	90	0	-	east		A ruined forge //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797628983	cmd	DaBotTwo	51	40204	dungeon.are	standing	90	0	-	kill	foe	A Scorched Giant parries your attack. // Your stab MANGLES A Scorched Giant! // Your stab decimates A Scorched Giant!	-	-
