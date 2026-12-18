@@ -45602,3 +45602,9 @@
 1797603812	cmd	DaBotTwo	36	40063	dungeon.are	standing	81	0	-	backstab	foe	They aren't here.	-	-
 1797603814	cmd	DaBotTwo	36	40064	dungeon.are	standing	81	0	-	south		A moss-slick tunnel //   Light falls in green shafts through holes in the broken roof.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
 1797603821	refused	DaBotTwo	36	40064	dungeon.are	fighting	66	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797603856	got	DaBotTwo	36	40064	dungeon.are	39837	a strong healing draught	potion	36	275508	autoloot	corpse of the Priest
+1797603856	coin	DaBotTwo	36	40064	dungeon.are	+1	loot	autoloot	corpse of the Priest	54607611
+1797603856	coin	DaBotTwo	36	40064	dungeon.are	+64	loot	(violence)	corpse of the Priest	54607675
+1797603856	cmd	DaBotTwo	36	40064	dungeon.are	standing	50	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 35 (3/17 cleared), 75 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3337 experience, 244 quest points.	-	+
+1797603857	cmd	DaBotTwo	36	40064	dungeon.are	standing	50	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797603859	cmd	DaBotTwo	36	40065	dungeon.are	standing	85	0	-	west		A corridor of loose flagstones //   Roots as thick as a man have split the floor stones apart.  A snake's // shed skin, longer than a rope, lies coiled in the corner.  Some of the	-	+
