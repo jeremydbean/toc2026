@@ -50293,3 +50293,24 @@
 1797636883	cmd	DaBotTwo	52	40066	dungeon.are	standing	99	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (5/17 cleared), 58 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4324 experience, 38 quest points.	-	+
 1797636884	cmd	DaBotTwo	52	40069	dungeon.are	standing	99	0	-	north		A cramped burial cell //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
 1797636886	cmd	DaBotTwo	52	40069	dungeon.are	standing	99	0	-	kill	foe	Your stab === OBLITERATES === An Ash Wraith! // Your stab ^^^ DESTROYS ^^^ An Ash Wraith! // An Ash Wraith dodges your attack.	-	-
+1797636916	coin	DaBotTwo	52	40069	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	1067519474
+1797636916	coin	DaBotTwo	52	40069	dungeon.are	+104	loot	(violence)	corpse of An Ash Wraith	1067519578
+1797636916	cmd	DaBotTwo	52	40069	dungeon.are	standing	92	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (6/17 cleared), 58 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4490 experience, 38 quest points.	-	+
+1797636917	cmd	DaBotTwo	52	40068	dungeon.are	standing	92	0	-	east		A trapped corridor //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // lid lies broken beside an open coffin, and the coffin is empty.  Old	-	+
+1797636919	cmd	DaBotTwo	52	40068	dungeon.are	standing	92	0	-	backstab	foe	Your backstab misses an animated vampire.	-	-
+1797636946	got	DaBotTwo	52	40068	dungeon.are	39838	a scroll of plain sight	scroll	52	7030452	autoloot	corpse of an animated vampire
+1797636946	coin	DaBotTwo	52	40068	dungeon.are	+1	loot	autoloot	corpse of an animated vampire	1067519579
+1797636946	coin	DaBotTwo	52	40068	dungeon.are	+102	loot	(violence)	corpse of an animated vampire	1067519681
+1797636946	cmd	DaBotTwo	52	40068	dungeon.are	standing	85	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (7/17 cleared), 57 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4632 experience, 38 quest points.	-	+
+1797636947	cmd	DaBotTwo	52	40068	dungeon.are	standing	85	0	-	recite	sight 'runehide hauberk'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 damage roll. // Runehide, a hauberk	-	+
+1797636955	cmd	DaBotTwo	52	40069	dungeon.are	standing	85	0	-	west		You choke and gag on noxious fumes that fill the air. // A cramped burial cell //   Names were carved over the niches once; the damp has taken most of them.	-	+
+1797636956	cmd	DaBotTwo	52	40070	dungeon.are	standing	85	0	-	west		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797636958	skill	DaBotTwo	52	40070	dungeon.are	backstab	85	86	success	backstab
+1797636958	cmd	DaBotTwo	52	40070	dungeon.are	standing	85	0	-	backstab	foe	You have become better at backstab! // Your backstab does UNSPEAKABLE things to An ominous mummy! // Your backstab ^^^ DESTROYS ^^^ An ominous mummy!	-	+
+1797636961	got	DaBotTwo	52	40070	dungeon.are	39823	a Frayed hauberk	armor	52	14060904	autoloot	corpse of An ominous mummy
+1797636961	got	DaBotTwo	52	40070	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of An ominous mummy
+1797636961	coin	DaBotTwo	52	40070	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	1067519682
+1797636961	coin	DaBotTwo	52	40070	dungeon.are	+98	loot	(violence)	corpse of An ominous mummy	1067519780
+1797636964	cmd	DaBotTwo	52	40070	dungeon.are	standing	82	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (8/17 cleared), 57 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4732 experience, 38 quest points.	-	+
+1797636964	cmd	DaBotTwo	52	40071	dungeon.are	standing	82	0	-	north		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797636964	cmd	DaBotTwo	52	40071	dungeon.are	standing	82	0	-	north		Alas, you cannot go that way.	-	-
