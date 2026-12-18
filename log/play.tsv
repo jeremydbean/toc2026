@@ -41864,3 +41864,13 @@
 1797568719	cmd	DaBotTwo	22	40190	dungeon.are	standing	80	0	-	south		The foot of the cinder stair //   Red light pulses dimly through cracks in the rock.  Embers drift past on // a hot wind from somewhere deeper.  The stair you came down has fallen	-	+
 1797568721	cmd	DaBotTwo	22	40191	dungeon.are	standing	81	0	-	south		A smoking corridor //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.  Vents in the	-	+
 1797568722	cmd	DaBotTwo	22	40191	dungeon.are	standing	81	0	-	kill	foe	Your stab devastates a fire newt leader! // A fire newt leader parries your attack. // A fire newt leader dodges your attack.	-	-
+1797568732	coin	DaBotTwo	22	40191	dungeon.are	+2	loot	autoloot	corpse of a fire newt leader	10619021
+1797568732	coin	DaBotTwo	22	40191	dungeon.are	+38	loot	(violence)	corpse of a fire newt leader	10619059
+1797568732	cmd	DaBotTwo	22	40191	dungeon.are	standing	82	0	-	dungeon		The Burning Below, floor 2 of 4 at level 22 (9/17 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2680 experience, 121 quest points.	-	+
+1797568733	cmd	DaBotTwo	22	40195	dungeon.are	standing	82	0	-	south		You choke and gag on noxious fumes that fill the air. // A ledge above glowing rock //   The stone underfoot is warm, and in places hot to the touch.  Old chains	-	+
+1797568735	cmd	DaBotTwo	22	40195	dungeon.are	standing	82	0	-	backstab	foe	Your backstab MUTILATES a fire lizard! // Your backstab injures a fire lizard. // Your backstab *** DEMOLISHES *** a fire lizard!	-	-
+1797568741	got	DaBotTwo	22	40195	dungeon.are	39837	a mana draught	potion	22	112288	autoloot	corpse of a fire lizard
+1797568741	coin	DaBotTwo	22	40195	dungeon.are	+2	loot	autoloot	corpse of a fire lizard	10619061
+1797568741	coin	DaBotTwo	22	40195	dungeon.are	+40	loot	(violence)	corpse of a fire lizard	10619101
+1797568741	cmd	DaBotTwo	22	40195	dungeon.are	standing	81	0	-	dungeon		The Burning Below, floor 2 of 4 at level 22 (10/18 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2804 experience, 121 quest points.	-	+
+1797568742	cmd	DaBotTwo	22	40195	dungeon.are	standing	81	0	-	kill	foe	Your stab grazes a fire newt priest. // Your stab injures a fire newt priest. // Your stab hits a fire newt priest.	-	-
