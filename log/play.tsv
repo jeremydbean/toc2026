@@ -48564,3 +48564,30 @@
 1797625492	cmd	DaBotTwo	47	40014	dungeon.are	standing	92	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (15/19 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1829 experience, 0 quest points.	-	+
 1797625493	cmd	DaBotTwo	47	40015	dungeon.are	standing	92	0	-	south		A narrow priests' stair //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Roots as thick as a man have split the floor stones apart.	-	+
 1797625494	cmd	DaBotTwo	47	40015	dungeon.are	standing	92	0	-	kill	foe	The High Priest parries your attack. // The High Priest parries your attack. // The High Priest parries your attack.	-	-
+1797625522	coin	DaBotTwo	47	40015	dungeon.are	+1	loot	autoloot	corpse of the High Priest	126688284
+1797625522	coin	DaBotTwo	47	40015	dungeon.are	+92	loot	(violence)	corpse of the High Priest	126688376
+1797625522	cmd	DaBotTwo	47	40015	dungeon.are	standing	80	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (16/19 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1970 experience, 0 quest points.	-	+
+1797625523	cmd	DaBotTwo	47	40016	dungeon.are	standing	80	0	-	south		A steaming, overgrown passage //   Roots as thick as a man have split the floor stones apart.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
+1797625524	cmd	DaBotTwo	47	40016	dungeon.are	standing	80	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a chimera! // Your backstab ^^^ DESTROYS ^^^ a chimera! // Your backstab <<< ERADICATES >>> a chimera!	-	-
+1797625531	got	DaBotTwo	47	40016	dungeon.are	39823	a hauberk of the Hawk	armor	47	1438764	autoloot	corpse of a chimera
+1797625531	coin	DaBotTwo	47	40016	dungeon.are	+1	loot	autoloot	corpse of a chimera	126688377
+1797625531	coin	DaBotTwo	47	40016	dungeon.are	+84	loot	(violence)	corpse of a chimera	126688461
+1797625532	cmd	DaBotTwo	47	40016	dungeon.are	standing	77	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (17/19 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2070 experience, 0 quest points.	-	+
+1797625533	cmd	DaBotTwo	47	40016	dungeon.are	standing	77	0	-	unlock	east	*Click*	-	-
+1797625533	cmd	DaBotTwo	47	40016	dungeon.are	standing	77	0	-	open	east	Ok.	-	-
+1797625533	cmd	DaBotTwo	47	40021	dungeon.are	standing	77	0	-	east		A sealed offering vault //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Bright birds scatter from the shadows, shrieking, and settle	-	+
+1797625533	cmd	DaBotTwo	47	40021	dungeon.are	standing	77	0	-	east		Alas, you cannot go that way.	-	-
+1797625534	cmd	DaBotTwo	47	40021	dungeon.are	standing	77	0	-	unlock	chest	*Click*	-	-
+1797625535	cmd	DaBotTwo	47	40021	dungeon.are	standing	77	0	-	open	chest	Ok.	-	-
+1797625535	got	DaBotTwo	47	40021	dungeon.are	39820	Gloomfang, a dagger	weapon	46	2816304	get	an iron-bound chest
+1797625535	coin	DaBotTwo	47	40021	dungeon.are	+2110000	loot	get	an iron-bound chest	128798461
+1797625535	cmd	DaBotTwo	47	40021	dungeon.are	standing	77	0	-	get	all chest	You get Gloomfang, a dagger from an iron-bound chest. // Upgrade: +27% damage per round over a Plain dirk (+1 hidden). // You get 211 gold coins from an iron-bound chest.	-	-
+1797625535	cmd	DaBotTwo	47	40021	dungeon.are	standing	77	0	-	wear	'gloomfang dagger'	You stop using a Plain dirk. // You wield Gloomfang, a dagger. // Gloomfang, a dagger feels like a part of you!	-	-
+1797625536	cmd	DaBotTwo	47	40016	dungeon.are	standing	77	0	-	west		A steaming, overgrown passage //   Roots as thick as a man have split the floor stones apart.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
+1797625537	cmd	DaBotTwo	47	40017	dungeon.are	standing	77	0	-	south		A hall of painted pillars //   Thick vines hang from the ceiling, and some of them are moving.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
+1797625539	cmd	DaBotTwo	47	40018	dungeon.are	standing	77	0	-	west		A chamber of fallen idols //   Roots as thick as a man have split the floor stones apart.  Water drips // everywhere and runs down the steps in little green streams.	-	+
+1797625540	cmd	DaBotTwo	47	40018	dungeon.are	standing	77	0	-	kill	foe	Your stab *** DEVASTATES *** the Treant! // Your stab *** DEMOLISHES *** the Treant! // The Treant dodges your attack.	-	-
+1797625564	coin	DaBotTwo	47	40018	dungeon.are	+1	loot	autoloot	corpse of the Treant	128798462
+1797625564	coin	DaBotTwo	47	40018	dungeon.are	+88	loot	(violence)	corpse of the Treant	128798550
+1797625564	cmd	DaBotTwo	47	40018	dungeon.are	standing	71	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (18/19 cleared), 102 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2170 experience, 0 quest points.	-	+
+1797625565	cmd	DaBotTwo	47	40019	dungeon.are	standing	71	0	-	west		A priests' stair going down //   The stones here are carved with a calendar that ends in a picture of // fangs.  A snake's shed skin, longer than a rope, lies coiled in the	-	+
