@@ -1718,5 +1718,31 @@ test("town errands: buys water skin when missing one, drinks/refills at Market P
   yes(has(sent, "drink fountain") and has(sent, "fill skin fountain"), "drinks and refills water skin at Market Plaza fountain")
 end)
 
+test("town errands: repairs damaged gear at the Weapons Shop (2494)", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { level = 10, class = "warrior" })
+  b.ap:gmcp("Char.Items", { inventory = { { name = "a buffalo water skin" } }, equipment = {} })
+  b.ap:line("Your shield cracks and falls into your pack -- take it to a repair shop.")
+  b.room(39800)
+  b.take()
+  b.tick(2)
+  b.take()
+  local steps = {
+    { 39800, "w" }, { 4649, "u" }, { 2401, "n" },
+    { 2402, "n" },  { 2415, "e" }, { 2485, "s" },
+  }
+  for _, s in ipairs(steps) do
+    b.ap:gmcp("Room.Info", { num = s[1], exits = {} })
+    b.tick(2)
+    yes(has(b.take(), s[2]), "walks " .. s[2] .. " from " .. s[1] .. " to Weapons Shop")
+  end
+  b.ap:gmcp("Room.Info", { num = 2494, exits = {} })
+  b.tick(2)
+  local sent = b.take()
+  yes(has(sent, "repair all") and has(sent, "wear upgrade"), "runs repair all and re-equips repaired gear")
+  yes(not b.ap.needs_repair and b.ap.errand == nil, "clears repair flag and errand")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)
