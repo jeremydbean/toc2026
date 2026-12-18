@@ -39889,3 +39889,15 @@
 1797564395	cmd	DaBotTwo	10	4319	dresden_xmas.are	standing	63	0	-	train	str	(Tip: TRAIN <stat> <number> trains several at once.) // Your strength increases!	-	-
 1797564396	cmd	DaBotTwo	10	2471	dresden_xmas.are	standing	63	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
 1797564397	cmd	DaBotTwo	10	2470	dresden_xmas.are	standing	63	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797564399	cmd	DaBotTwo	10	2415	dresden_xmas.are	standing	63	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797564400	cmd	DaBotTwo	10	2402	dresden_xmas.are	standing	63	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797564401	cmd	DaBotTwo	10	2401	dresden_xmas.are	standing	63	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797564403	cmd	DaBotTwo	10	4649	dresden_xmas.are	standing	63	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797564404	area	DaBotTwo	10	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
+1797564404	cmd	DaBotTwo	10	39800	dungeon.are	standing	63	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797564407	cmd	DaBotTwo	10	39800	dungeon.are	standing	63	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797564407	area	DaBotTwo	10	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1797564418	cmd	DaBotTwo	10	4504	dresden_xmas.are	standing	63	0	-	practice		steal                1%  search              75%   // You have 25 practice sessions left.	-	-
+1797564419	cmd	DaBotTwo	10	4504	dresden_xmas.are	standing	63	0	-	practice	steal max	You are now learned at steal.	-	-
+1797564421	cmd	DaBotTwo	10	4504	dresden_xmas.are	standing	63	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797564424	cmd	DaBotTwo	10	4507	dresden_xmas.are	standing	63	0	-	practice		backstab            75%   // You have 18 practice sessions left.	-	-
