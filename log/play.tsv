@@ -48755,3 +48755,25 @@
 1797626387	cmd	DaBotTwo	48	40033	dungeon.are	standing	18	0	-	south		A hall of carved serpents //   Roots as thick as a man have split the floor stones apart.  The air is // hot, wet and loud with the drone of insects.	-	+
 1797626389	cmd	DaBotTwo	48	40032	dungeon.are	standing	18	0	-	south		A Healing Room //   Water drips everywhere and runs down the steps in little green streams. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
 1797626390	cmd	DaBotTwo	48	40032	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
+1797626623	cmd	DaBotTwo	48	40032	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797626625	cmd	DaBotTwo	48	40033	dungeon.are	standing	100	0	-	north		A hall of carved serpents //   Roots as thick as a man have split the floor stones apart.  The air is // hot, wet and loud with the drone of insects.	-	+
+1797626626	cmd	DaBotTwo	48	40034	dungeon.are	standing	100	0	-	north		A steaming, overgrown passage //   The stones here are carved with a calendar that ends in a picture of // fangs.  Bright birds scatter from the shadows, shrieking, and settle	-	+
+1797626627	cmd	DaBotTwo	48	40035	dungeon.are	standing	100	0	-	north		A corridor of loose flagstones //   The air is hot, wet and loud with the drone of insects.  Roots as thick // as a man have split the floor stones apart.  Some of the flagstones here	-	+
+1797626629	cmd	DaBotTwo	48	40036	dungeon.are	standing	100	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A moss-slick tunnel	-	+
+1797626630	cmd	DaBotTwo	48	40037	dungeon.are	standing	99	0	-	north		A steaming, overgrown passage //   Thick vines hang from the ceiling, and some of them are moving.  The // stones here are carved with a calendar that ends in a picture of fangs.  A	-	+
+1797626631	cmd	DaBotTwo	48	40038	dungeon.are	standing	99	0	-	north		A chamber of fallen idols //   Thick vines hang from the ceiling, and some of them are moving.  Faded // paintings show priests feeding something in a pit.	-	+
+1797626633	cmd	DaBotTwo	48	40039	dungeon.are	standing	99	0	-	east		A sunken offering pool //   Water drips everywhere and runs down the steps in little green streams. // Light falls in green shafts through holes in the broken roof.	-	+
+1797626634	cmd	DaBotTwo	48	40040	dungeon.are	standing	99	0	-	east		A steaming, overgrown passage //   A snake's shed skin, longer than a rope, lies coiled in the corner. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797626635	cmd	DaBotTwo	48	40040	dungeon.are	standing	99	0	-	unlock	south	*Click*	-	-
+1797626636	cmd	DaBotTwo	48	40040	dungeon.are	standing	99	0	-	open	south	Ok.	-	-
+1797626636	cmd	DaBotTwo	48	40056	dungeon.are	standing	99	0	-	south		A sealed offering vault //   Faded paintings show priests feeding something in a pit.  Water drips // everywhere and runs down the steps in little green streams.  An	-	+
+1797626637	cmd	DaBotTwo	48	40056	dungeon.are	standing	99	0	-	unlock	chest	*Click*	-	-
+1797626638	cmd	DaBotTwo	48	40056	dungeon.are	standing	99	0	-	open	chest	Ok.	-	-
+1797626638	got	DaBotTwo	48	40056	dungeon.are	39820	a Champion's stiletto of the Abyss	weapon	47	1438764	get	an iron-bound chest
+1797626638	coin	DaBotTwo	48	40056	dungeon.are	+2150000	loot	get	an iron-bound chest	130950177
+1797626638	cmd	DaBotTwo	48	40056	dungeon.are	standing	99	0	-	get	all chest	You get a Champion's stiletto of the Abyss from an iron-bound chest. // Not an upgrade: -17% damage per round over Gloomfang, a dagger. // You get 215 gold coins from an iron-bound chest.	-	-
+1797626639	cmd	DaBotTwo	48	40040	dungeon.are	standing	99	0	-	north		A steaming, overgrown passage //   A snake's shed skin, longer than a rope, lies coiled in the corner. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797626641	cmd	DaBotTwo	48	40041	dungeon.are	standing	99	0	-	east		A vine-choked corridor //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Roots // as thick as a man have split the floor stones apart.	-	+
+1797626642	cmd	DaBotTwo	48	40042	dungeon.are	standing	99	0	-	east		A hall of painted pillars //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Roots // as thick as a man have split the floor stones apart.	-	+
+1797626644	cmd	DaBotTwo	48	40043	dungeon.are	standing	99	0	-	south		A hall of carved serpents //   The air is hot, wet and loud with the drone of insects.  Bright birds // scatter from the shadows, shrieking, and settle again.	-	+
+1797626645	cmd	DaBotTwo	48	40044	dungeon.are	standing	99	0	-	south		A sunken offering pool //   Bright birds scatter from the shadows, shrieking, and settle again.  The // air is hot, wet and loud with the drone of insects.	-	+
