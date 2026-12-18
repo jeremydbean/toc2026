@@ -45459,3 +45459,12 @@
 1797602800	cmd	DaBotTwo	35	40038	dungeon.are	standing	61	0	-	get	key	You get a tarnished vault key.	-	-
 1797602802	cmd	DaBotTwo	35	40041	dungeon.are	standing	61	0	-	south		A courtyard swallowed by trees //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Thick // vines hang from the ceiling, and some of them are moving.	-	+
 1797602803	cmd	DaBotTwo	35	40041	dungeon.are	standing	61	0	-	kill	foe	Your stab *** DEVASTATES *** the Priest! // Your stab mauls the Priest. // Your stab *** DEMOLISHES *** the Priest!	-	-
+1797602835	coin	DaBotTwo	35	40041	dungeon.are	+1	loot	autoloot	corpse of the Priest	53046688
+1797602835	coin	DaBotTwo	35	40041	dungeon.are	+66	loot	(violence)	corpse of the Priest	53046754
+1797602835	cmd	DaBotTwo	35	40041	dungeon.are	standing	40	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 34 (9/21 cleared), 92 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1642 experience, 54 quest points.	-	+
+1797602836	cmd	DaBotTwo	35	40038	dungeon.are	standing	40	0	-	north		A hall of carved serpents //   Water drips everywhere and runs down the steps in little green streams. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797602837	cmd	DaBotTwo	35	40037	dungeon.are	standing	40	0	-	east		A sunken offering pool //   The stones here are carved with a calendar that ends in a picture of // fangs.  The air is hot, wet and loud with the drone of insects.  A faint	-	+
+1797602839	cmd	DaBotTwo	35	40034	dungeon.are	standing	40	0	-	east		A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797602840	cmd	DaBotTwo	35	40033	dungeon.are	standing	40	0	-	south		A Healing Room //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Roots as thick as a man have split the floor stones apart.  This is a	-	+
+1797602841	cmd	DaBotTwo	35	40033	dungeon.are	standing	40	0	-	sleep		You go to sleep.	-	-
+1797602859	laid	-	0	0	-	982	herb	46	a juniper berry	17261	highland.are	scatter
