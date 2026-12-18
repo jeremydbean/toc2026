@@ -45149,3 +45149,8 @@
 1797598905	cmd	DaBotTwo	34	40036	dungeon.are	standing	49	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
 1797598906	cmd	DaBotTwo	34	40036	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
 1797598981	laid	-	0	0	-	1136	herb	53	a huckleberry	10142	glitter.are	scatter
+1797599059	laid	-	0	0	-	1137	herb	38	a foxglove flower	625	ofcol.are	scatter
+1797599059	laid	-	0	0	-	1138	herb	39	a chervil leaf	651	ofcol.are	scatter
+1797599061	cmd	DaBotTwo	34	40036	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797599062	cmd	DaBotTwo	34	40041	dungeon.are	standing	100	0	-	north		A scorched tunnel //   The air shimmers with heat, and every breath burns.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1797599064	cmd	DaBotTwo	34	40041	dungeon.are	standing	100	0	-	kill	foe	Your stab decimates an Efreet! // An Efreet dodges your attack. // Your stab injures an Efreet.	-	-
