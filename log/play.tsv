@@ -44108,3 +44108,32 @@
 1797595070	cmd	Trentlin	54	40006	dungeon.are	fighting	92	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury scratches a hellhound. // Your frost-wreathed fists of fury MANGLES a hellhound!	-	+
 1797595071	coin	Trentlin	54	40006	dungeon.are	+1	loot	autogold	corpse of a hellhound	24092926284
 1797595076	cmd	Trentlin	54	40006	dungeon.are	fighting	92	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury MASSACRES A Lava Horror! // Your knife-edged fists of fury ^^^ DESTROYS ^^^ A Lava Horror!	-	+
+1797595082	cmd	Trentlin	54	40006	dungeon.are	fighting	93	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury MANGLES A Lava Horror! // Your knife-edged fists of fury wounds A Lava Horror.	-	+
+1797595083	coin	Trentlin	54	40006	dungeon.are	+1	loot	autogold	corpse of A Lava Horror	24092926285
+1797595090	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1797595097	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	look	in ches	A rune-carved chest contains: //      4380 gold coins //      (Magical) a Stout coif of the Bear	-	-
+1797595099	coin	Trentlin	54	40006	dungeon.are	+43800000	loot	get	a rune-carved chest	24136726285
+1797595099	got	Trentlin	54	40006	dungeon.are	39824	a Stout coif of the Bear	armor	54	29203416	get	a rune-carved chest
+1797595099	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	get	all ches	You get 4380 gold coins from a rune-carved chest. // You get a Stout coif of the Bear from a rune-carved chest. // About the same as a great war helmet.	-	-
+1797595103	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	compare	coif	A) a Stout coif of the Bear -- Magic, item level 54 // B) a great war helmet, item level 25 (worn) //                        A            B	-	+
+1797595114	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	look	in co	Corpse of A Lava Horror contains: //      Nothing.	-	-
+1797595116	coin	Trentlin	54	40006	dungeon.are	+104	loot	sacrifice	-	24136726389
+1797595116	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	sacrifice	co	The Gods give you 104 copper coins for your sacrifice.	-	-
+1797595118	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	look	in co	Corpse of a hellhound contains: //      a Fine armband	-	-
+1797595120	coin	Trentlin	54	40006	dungeon.are	+104	loot	sacrifice	-	24136726493
+1797595120	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	sacrifice	co all	The Gods give you 104 copper coins for your sacrifice.	-	-
+1797595122	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	look	in co	Corpse of An Ash Wraith contains: //      (Glowing) a small wrapped gift //      a draught of deep healing	-	-
+1797595125	got	Trentlin	54	40006	dungeon.are	39837	a draught of deep healing	potion	54	7300854	get	corpse of An Ash Wraith
+1797595125	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	get	heal co	You get a draught of deep healing from corpse of An Ash Wraith.	-	-
+1797595126	coin	Trentlin	54	40006	dungeon.are	+104	loot	sacrifice	-	24136726597
+1797595126	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	sacrifice	co all	The Gods give you 104 copper coins for your sacrifice.	-	-
+1797595127	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	look	in co	Corpse of the Great Red Dragon contains: //      Nothing.	-	-
+1797595128	coin	Trentlin	54	40006	dungeon.are	+104	loot	sacrifice	-	24136726701
+1797595128	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	sacrifice	co	The Gods give you 104 copper coins for your sacrifice.	-	-
+1797595129	cmd	Trentlin	54	40006	dungeon.are	standing	93	0	-	look		A furnace-hot vault //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
+1797595132	cmd	Trentlin	54	40007	dungeon.are	standing	93	0	-	south		A hall of black glass //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.	-	+
+1797595132	cmd	Trentlin	54	40008	dungeon.are	standing	93	0	-	south		A smoking fissure //   Old chains hang from the walls, their links fused together by heat. // Embers drift past on a hot wind from somewhere deeper.	-	+
+1797595133	cmd	Trentlin	54	40009	dungeon.are	standing	93	0	-	south		A cinder-strewn gallery //   The stink of sulphur hangs heavy here.  Old chains hang from the walls, // their links fused together by heat.	-	+
+1797595134	cmd	Trentlin	54	40009	dungeon.are	standing	93	0	-	south		A Scorched Giant lunges into your path before you can get away! // You dodge A Scorched Giant's attack.	-	-
+1797595136	cmd	Trentlin	54	40009	dungeon.are	fighting	93	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury *** DEVASTATES *** A Scorched Giant! // Your blazing fists of fury DISEMBOWELS A Scorched Giant!	-	+
+1797595142	cmd	Trentlin	54	40009	dungeon.are	fighting	93	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury ^^^ DESTROYS ^^^ A Scorched Giant! // Your blazing fists of fury *** DEVASTATES *** A Scorched Giant!	-	+
