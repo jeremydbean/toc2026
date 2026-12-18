@@ -38913,3 +38913,23 @@
 1797561825	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
 1797561826	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
 1797561828	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797561829	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797561830	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797561831	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797561834	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797561834	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	spells		You know no spells.	-	-
+1797561834	state	DaBotTwo	5	4652	dresden_xmas.are	lvl=5 hp=71/71 mana=204/204 mv=76/124 align=0 exp=10750 coin=0 bank=0 qp=0 prac=19 train=5 stash=0/50 remorts=0
+1797561834	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:          5 | Class:      Thief | // | Played:    0 hours | Sex:         Male | Guild:       None | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797561835	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	practice		dagger              80%  whip                20%  backstab             1%   // dodge                1%  hide                 1%  sneak                1%   // recall              50%  	-	+
+1797561835	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hard mode opens to you after your first Normal clear. // Dungeon Marks: 0 (0 of the 300 a day allows earned today).  Bounties: 0 of 3 done today, 	-	+
+1797561836	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797561837	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797561839	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797561840	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797561841	cmd	DaBotTwo	5	4652	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797561843	area	DaBotTwo	5	39800	dungeon.are	dresden_xmas.are	dungeon.are	38	goto
+1797561843	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	1	-	goto	dungeon	The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797561843	area	DaBotTwo	5	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	0	west
+1797561843	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797561844	area	DaBotTwo	5	39800	dungeon.are	dresden_xmas.are	dungeon.are	1	east
+1797561844	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
