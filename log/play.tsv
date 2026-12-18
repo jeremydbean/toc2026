@@ -44878,3 +44878,10 @@
 1797596939	cmd	DaBotTwo	33	40000	dungeon.are	standing	100	9	-	dungeon	start	Found for you: a Sturdy pendant. // Not an upgrade: -2% damage per round over a Keen pendant of the Bear. // Hollis Vane unlocks the grille.  "Slag-Pits of the Wastes," he says.	-	+
 1797596942	cmd	DaBotTwo	33	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797596944	cmd	DaBotTwo	33	40001	dungeon.are	standing	100	0	-	east		A ledge above glowing rock //   Old chains hang from the walls, their links fused together by heat.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797596945	cmd	DaBotTwo	33	40001	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses The flaming beast from hell.	-	-
+1797596974	laid	-	0	0	-	1021	herb	48	an alfalfa sprout	4404	dresden_xmas.are	scatter
+1797596974	laid	-	0	0	-	1022	herb	46	a juniper berry	4534	dresden_xmas.are	scatter
+1797596974	laid	-	0	0	-	1023	component	85	a vial of crushed tarrasque scale	10085	glitter.are	scatter
+1797596979	coin	DaBotTwo	33	40001	dungeon.are	+1	loot	autoloot	corpse of The flaming beast from hell	41213382
+1797596979	coin	DaBotTwo	33	40001	dungeon.are	+62	loot	(violence)	corpse of The flaming beast from hell	41213444
+1797596979	cmd	DaBotTwo	33	40001	dungeon.are	standing	91	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 33 (1/17 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 132 experience, 0 quest points.	-	+
