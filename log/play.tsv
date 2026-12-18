@@ -40496,3 +40496,15 @@
 1797565727	laid	-	0	0	-	1440	component	59	a patch of lycanthrope fur	5271	oldthalo.are	scatter
 1797565729	cmd	DaBotTwo	14	4521	dresden_xmas.are	standing	77	0	-	practice		You have 35 practice sessions left.	-	-
 1797565731	cmd	DaBotTwo	14	4521	dresden_xmas.are	standing	77	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797565739	cmd	DaBotTwo	14	4532	dresden_xmas.are	standing	77	0	-	practice		You have 35 practice sessions left.	-	-
+1797565741	cmd	DaBotTwo	14	4532	dresden_xmas.are	standing	77	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797565745	cmd	DaBotTwo	14	4519	dresden_xmas.are	standing	77	0	-	practice		hide                75%  sneak               75%   // You have 35 practice sessions left.	-	-
+1797565748	cmd	DaBotTwo	14	4519	dresden_xmas.are	standing	77	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797565760	cmd	DaBotTwo	14	2405	dresden_xmas.are	standing	77	0	-	practice		axe                  7%  dagger              86%  flail                5%   // mace                10%  spear                5%  sword               15%   // whip                20%  backstab            75%  dodge                1%  	-	+
+1797565762	cmd	DaBotTwo	14	2405	dresden_xmas.are	standing	77	0	-	practice	dodge max	But there is no one here to teach you!	-	-
+1797565763	cmd	DaBotTwo	14	2401	dresden_xmas.are	standing	77	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797565765	cmd	DaBotTwo	14	4649	dresden_xmas.are	standing	77	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797565766	area	DaBotTwo	14	39800	dungeon.are	dresden_xmas.are	dungeon.are	57	east
+1797565766	cmd	DaBotTwo	14	39800	dungeon.are	standing	77	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797565767	cmd	DaBotTwo	14	39800	dungeon.are	standing	77	0	-	dungeon		You are not in a dungeon.  You may start another in 2 minutes. // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 121 (61 of the 300 a day allows earned today).  Bounties: 2 of 3 done today, the	-	+
+1797565768	cmd	DaBotTwo	14	39800	dungeon.are	standing	77	0	-	sleep		You go to sleep.	-	-
