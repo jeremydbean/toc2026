@@ -48529,3 +48529,13 @@
 1797625192	cmd	DaBotTwo	46	40012	dungeon.are	standing	61	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (13/19 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1588 experience, 0 quest points.	-	+
 1797625193	cmd	DaBotTwo	46	40013	dungeon.are	standing	61	0	-	south		A vine-choked corridor //   The air is hot, wet and loud with the drone of insects.  Water drips // everywhere and runs down the steps in little green streams.	-	+
 1797625194	cmd	DaBotTwo	46	40013	dungeon.are	standing	61	0	-	kill	foe	Your stab *** DEVASTATES *** the Treant! // Your stab *** DEMOLISHES *** the Treant! // The Treant parries your attack.	-	-
+1797625227	level	DaBotTwo	47	40013	dungeon.are	46	47	T	0	108217	2754	(violence)
+1797625227	got	DaBotTwo	47	40013	dungeon.are	39825	Grim legguards of Breas	armor	47	1438764	autoloot	corpse of the Treant
+1797625227	coin	DaBotTwo	47	40013	dungeon.are	+1	loot	autoloot	corpse of the Treant	126688104
+1797625227	coin	DaBotTwo	47	40013	dungeon.are	+90	loot	(violence)	corpse of the Treant	126688194
+1797625228	cmd	DaBotTwo	47	40013	dungeon.are	standing	42	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 46 (14/19 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1729 experience, 0 quest points.	-	+
+1797625228	cmd	DaBotTwo	47	40013	dungeon.are	standing	42	0	-	spells		You know no spells.	-	-
+1797625228	cmd	DaBotTwo	47	40013	dungeon.are	standing	42	0	-	wear	'grim legguards breas'	You stop using Grim legguards of the Fox. // You wear Grim legguards of Breas on your legs.	-	-
+1797625229	cmd	DaBotTwo	47	40012	dungeon.are	standing	42	0	-	north		A chamber of fallen idols //   The stones here are carved with a calendar that ends in a picture of // fangs.  Old offering bowls are stacked by the wall, stained dark at the	-	+
+1797625230	cmd	DaBotTwo	47	40011	dungeon.are	standing	42	0	-	north		A hall of painted pillars //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Bright birds scatter from the shadows, shrieking, and settle	-	+
+1797625232	cmd	DaBotTwo	47	40010	dungeon.are	standing	42	0	-	east		A corridor of loose flagstones //   Bright birds scatter from the shadows, shrieking, and settle again.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
