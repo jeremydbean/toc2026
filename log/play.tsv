@@ -42464,3 +42464,31 @@
 1797570713	cmd	DaBotTwo	26	40002	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797570714	cmd	DaBotTwo	26	40003	dungeon.are	standing	100	0	-	west		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
 1797570715	cmd	DaBotTwo	26	40004	dungeon.are	standing	100	0	-	north		A hall of cold anvils //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797570716	cmd	DaBotTwo	26	40005	dungeon.are	standing	100	0	-	north		A cart-track tunnel //   Rails for ore carts run along the floor and vanish into the dark.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797570718	cmd	DaBotTwo	26	40006	dungeon.are	standing	100	0	-	north		A narrow ore chute //   Coal dust lies thick on every ledge, printed with heavy boots.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797570719	cmd	DaBotTwo	26	40007	dungeon.are	standing	100	0	-	north		A cart-track tunnel //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1797570720	cmd	DaBotTwo	26	40008	dungeon.are	standing	100	0	-	north		A hall of cold anvils //   Slag has run and set in black glassy puddles across the floor.  Statues // of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797570722	cmd	DaBotTwo	26	40009	dungeon.are	standing	100	0	-	east		A cart ramp going down //   Half-finished armour hangs on racks, waiting for hands that never came // back.  The air is hot and dry and tastes of iron and old coal smoke.  A	-	+
+1797570723	cmd	DaBotTwo	26	40030	dungeon.are	standing	100	0	-	down		Found for you: a Plain mantle. // Not an upgrade: -4% damage per round over a Grim cape of the Sage. // Found for you: a Battleworn circlet.	-	+
+1797570724	cmd	DaBotTwo	26	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // The ward will hold for an hour.  Go carefully.	-	-
+1797570726	cmd	DaBotTwo	26	40031	dungeon.are	standing	100	0	-	west		A quenching hall //   Runes of oath and warning are cut deep into the stone above the doors. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797570728	cmd	DaBotTwo	26	40031	dungeon.are	standing	100	0	-	backstab	foe	Your backstab MASSACRES The dark dwarf! // Your backstab scratches The dark dwarf. // Your backstab maims The dark dwarf!	-	-
+1797570738	got	DaBotTwo	26	40031	dungeon.are	39837	a healing draught	potion	26	132704	autoloot	corpse of The dark dwarf
+1797570738	coin	DaBotTwo	26	40031	dungeon.are	+2	loot	autoloot	corpse of The dark dwarf	16709268
+1797570738	coin	DaBotTwo	26	40031	dungeon.are	+50	loot	(violence)	corpse of The dark dwarf	16709318
+1797570739	cmd	DaBotTwo	26	40031	dungeon.are	standing	97	0	-	dungeon		The Molten Holds, floor 2 of 4 at level 26 (1/19 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2760 experience, 211 quest points.	-	+
+1797570740	cmd	DaBotTwo	26	40034	dungeon.are	standing	97	0	-	north		A Healing Room //   Coal dust lies thick on every ledge, printed with heavy boots.  Runes of // oath and warning are cut deep into the stone above the doors.  This is a	-	+
+1797570741	cmd	DaBotTwo	26	40035	dungeon.are	standing	97	0	-	east		A hall of cold anvils //   The air is hot and dry and tastes of iron and old coal smoke.  Runes of // oath and warning are cut deep into the stone above the doors.	-	+
+1797570742	cmd	DaBotTwo	26	40035	dungeon.are	standing	97	0	-	backstab	foe	Your backstab grazes a HUGE elemental. // Your backstab *** DEMOLISHES *** a HUGE elemental! // Your backstab *** DEVASTATES *** a HUGE elemental!	-	-
+1797570750	coin	DaBotTwo	26	40035	dungeon.are	+2	loot	autoloot	corpse of a HUGE elemental	16709320
+1797570750	coin	DaBotTwo	26	40035	dungeon.are	+48	loot	(violence)	corpse of a HUGE elemental	16709368
+1797570751	cmd	DaBotTwo	26	40035	dungeon.are	standing	95	0	-	dungeon		The Molten Holds, floor 2 of 4 at level 26 (2/19 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2877 experience, 211 quest points.	-	+
+1797570752	cmd	DaBotTwo	26	40036	dungeon.are	standing	95	0	-	east		A quenching hall //   Rails for ore carts run along the floor and vanish into the dark.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797570753	cmd	DaBotTwo	26	40036	dungeon.are	standing	95	0	-	kill	foe	Your stab wounds a HUGE elemental. // Your stab decimates a HUGE elemental! // A HUGE elemental parries your attack.	-	-
+1797570759	got	DaBotTwo	26	40036	dungeon.are	39832	a Frayed bracer	armor	26	265408	autoloot	corpse of a HUGE elemental
+1797570759	got	DaBotTwo	26	40036	dungeon.are	39837	a healing draught	potion	26	132704	autoloot	corpse of a HUGE elemental
+1797570759	coin	DaBotTwo	26	40036	dungeon.are	+2	loot	autoloot	corpse of a HUGE elemental	16709370
+1797570759	coin	DaBotTwo	26	40036	dungeon.are	+44	loot	(violence)	corpse of a HUGE elemental	16709414
+1797570760	cmd	DaBotTwo	26	40036	dungeon.are	standing	92	0	-	dungeon		The Molten Holds, floor 2 of 4 at level 26 (3/19 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2977 experience, 211 quest points.	-	+
+1797570761	cmd	DaBotTwo	26	40037	dungeon.are	standing	92	0	-	east		A soot-blackened gallery //   The air is hot and dry and tastes of iron and old coal smoke.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797570762	cmd	DaBotTwo	26	40037	dungeon.are	standing	92	0	-	kill	foe	Your stab DISEMBOWELS The dark dwarf! // Your stab grazes The dark dwarf. // The dark dwarf dodges your attack.	-	-
