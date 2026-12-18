@@ -40335,3 +40335,43 @@
 1797565406	cmd	DaBotTwo	13	40077	dungeon.are	standing	70	0	-	backstab	foe	Your backstab MUTILATES Zoltan the Sleepless! // Your backstab hits Zoltan the Sleepless. // Your backstab wounds Zoltan the Sleepless.	-	-
 1797565426	laid	-	0	0	-	1405	herb	35	a sprig of angelica	5020	eastern.are	scatter
 1797565426	laid	-	0	0	-	1406	herb	43	a sprig of hyssop	5031	eastern.are	scatter
+1797565449	got	DaBotTwo	13	40077	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Zoltan the Sleepless
+1797565449	got	DaBotTwo	13	40077	dungeon.are	39827	gauntlets of the Fox	armor	13	132704	autoloot	corpse of Zoltan the Sleepless
+1797565449	coin	DaBotTwo	13	40077	dungeon.are	+1	loot	autoloot	corpse of Zoltan the Sleepless	388003
+1797565449	coin	DaBotTwo	13	40077	dungeon.are	+24	loot	(violence)	corpse of Zoltan the Sleepless	388027
+1797565450	cmd	DaBotTwo	13	40077	dungeon.are	standing	53	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 12 (15/19 cleared), 107 min left. // The stair down is right here: go DOWN. // This run: +2.8 levels (cap 0), 6330 experience, 509 quest points.	-	+
+1797565450	cmd	DaBotTwo	13	40077	dungeon.are	standing	53	0	-	wear	'gauntlets fox'	You stop using Plain gauntlets. // You wear gauntlets of the Fox on your hands.	-	-
+1797565450	cmd	DaBotTwo	13	40077	dungeon.are	standing	53	0	-	wear	'gauntlets fox'	You do not have that item.	-	-
+1797565451	cmd	DaBotTwo	13	40077	dungeon.are	standing	53	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797565453	cmd	DaBotTwo	13	40090	dungeon.are	standing	87	0	-	down		Found for you: a Superior cloak of the Fox. // Upgrade: +3% toughness over the Blackrook cloak. // Found for you: Sturdy armguards.	-	+
+1797565453	cmd	DaBotTwo	13	40090	dungeon.are	standing	87	0	-	wear	'superior cloak fox'	You do not have that item.	-	-
+1797565454	cmd	DaBotTwo	13	40090	dungeon.are	standing	87	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797565456	cmd	DaBotTwo	13	40093	dungeon.are	standing	87	0	-	east		A narrow ice crevasse //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Old furs lie frozen stiff in a corner, their owner long gone.	-	+
+1797565457	cmd	DaBotTwo	13	40093	dungeon.are	standing	87	0	-	backstab	foe	Your backstab misses a champion cryohydra.	-	-
+1797565480	got	DaBotTwo	13	40093	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a champion cryohydra
+1797565480	got	DaBotTwo	13	40093	dungeon.are	39837	a pale healing draught	potion	13	33176	autoloot	corpse of a champion cryohydra
+1797565480	got	DaBotTwo	13	40093	dungeon.are	39828	Fine sleeves	armor	13	66352	autoloot	corpse of a champion cryohydra
+1797565480	coin	DaBotTwo	13	40093	dungeon.are	+2	loot	autoloot	corpse of a champion cryohydra	388029
+1797565480	coin	DaBotTwo	13	40093	dungeon.are	+24	loot	(violence)	corpse of a champion cryohydra	388053
+1797565480	cmd	DaBotTwo	13	40093	dungeon.are	standing	75	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 13 (1/17 cleared), 107 min left. // Below waits Hrimvald the Frozen Jarl. // This run: +2.8 levels (cap 0), 6488 experience, 509 quest points.	-	+
+1797565481	item	DaBotTwo	13	40093	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797565481	cmd	DaBotTwo	13	40093	dungeon.are	standing	75	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797565483	cmd	DaBotTwo	13	40093	dungeon.are	standing	80	0	-	backstab	foe	Your backstab mauls the bear. // Your backstab injures the bear. // Your backstab maims the bear!	-	-
+1797565483	got	DaBotTwo	13	40093	dungeon.are	39828	Sound sleeves	armor	13	66352	autoloot	corpse of the bear
+1797565483	got	DaBotTwo	13	40093	dungeon.are	39837	a pale healing draught	potion	13	33176	autoloot	corpse of the bear
+1797565483	coin	DaBotTwo	13	40093	dungeon.are	+2	loot	autoloot	corpse of the bear	388055
+1797565483	coin	DaBotTwo	13	40093	dungeon.are	+24	loot	(violence)	corpse of the bear	388079
+1797565490	cmd	DaBotTwo	13	40095	dungeon.are	standing	78	0	-	east		A tunnel of blue ice //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797565491	cmd	DaBotTwo	13	40095	dungeon.are	standing	78	0	-	backstab	foe	Your backstab DISEMBOWELS the cryohydra! // Your backstab misses the cryohydra. // Your backstab grazes the cryohydra.	-	-
+1797565492	coin	DaBotTwo	13	40095	dungeon.are	+2	loot	autoloot	corpse of the cryohydra	388081
+1797565492	coin	DaBotTwo	13	40095	dungeon.are	+20	loot	(violence)	corpse of the cryohydra	388101
+1797565495	laid	-	0	0	-	1423	herb	37	a sprig of catnip	5239	oldthalo.are	scatter
+1797565497	cmd	DaBotTwo	13	40095	dungeon.are	standing	81	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 13 (3/17 cleared), 106 min left. // Below waits Hrimvald the Frozen Jarl. // This run: +2.9 levels (cap 0), 6751 experience, 509 quest points.	-	+
+1797565497	cmd	DaBotTwo	13	40100	dungeon.are	standing	81	0	-	north		A frozen gallery //   A low wind moans through the passages, bitterly cold.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797565499	got	DaBotTwo	13	40100	dungeon.are	39823	a Superior breastplate of the Hawk	armor	13	132704	autoloot	corpse of a wolf
+1797565499	got	DaBotTwo	13	40100	dungeon.are	39837	a pale healing draught	potion	13	33176	autoloot	corpse of a wolf
+1797565499	coin	DaBotTwo	13	40100	dungeon.are	+2	loot	autoloot	corpse of a wolf	388103
+1797565499	coin	DaBotTwo	13	40100	dungeon.are	+20	loot	backstab	corpse of a wolf	388123
+1797565499	cmd	DaBotTwo	13	40100	dungeon.are	standing	81	2	-	backstab	foe	Your backstab *** DEVASTATES *** a wolf! // Your backstab decimates a wolf! // A wolf is DEAD!!	-	+
+1797565500	cmd	DaBotTwo	13	40100	dungeon.are	standing	81	0	-	wear	'superior breastplate hawk'	You stop using Wrathmail, a robe. // You wear a Superior breastplate of the Hawk on your body.	-	-
+1797565500	cmd	DaBotTwo	13	40101	dungeon.are	standing	81	0	-	north		A cracked ice corridor //   The floor is a sheet of black ice, treacherous underfoot.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.  The ice	-	+
