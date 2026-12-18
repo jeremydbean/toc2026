@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797562055
+LogO 1797562096
 Vers 4
 Prom ~
 Race dwarf~
@@ -25,7 +25,7 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 434
+Plyd 475
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -33,7 +33,7 @@ NoteSeq 79
 Scro 22
 Room 39800
 DRenown 0 0 0 20805 0 0 0 0 0 20805 2972 0 1 5 0 4 1 0 3 4 0 1 15 0 -
-HMV  71 71 204 204 124 124
+HMV  71 71 204 204 100 124
 NewGold 0
 NewPlat 0
 NewCopp 0
@@ -56,8 +56,10 @@ Achv level-5 1797561710
 Achv visit-mud-school 1797561644
 Achv funny-already-home 1797561651
 AchSet areas 1103516333 1674073230 ~
-AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 4652 ~
-LastOut  1797562055
+AchSet rooms 2401-2402 2404 2415 2427 2470-2471 3700 4201-4202 4207 4319 4649 4652 ~
+AchSet bestiary-seen 4449 4451 4458 ~
+AchSet bestiary-holiday-seen 204449 204451 204458 ~
+LastOut  1797562096
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -99,7 +101,6 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 19
-Trai 5
 Tutorial 1 2002719
 TutSchool 1
 HeraldPamphlet 1
@@ -108,7 +109,7 @@ Alig  0
 Hit   2
 Dam   2
 ACs 95 95 95 99
-Attr 14 13 12 12 15 8
+Attr 14 13 12 17 15 8
 AMod 0 10 10 0 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  the Sneak~

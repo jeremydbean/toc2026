@@ -39034,3 +39034,8 @@
 1797562077	area	DaBotTwo	5	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
 1797562077	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1797562079	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	walkto	quickfingers	You can find no way to Quickfingers the pickpocket (House of Thieves) from here.  Only members of the thief guild are let in.	-	-
+1797562089	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on body>      a sub issue vest	-	+
+1797562090	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	who		[ 5 Dwarf   T     ] DaBotTwo the Sneak // Players found: 1	-	-
+1797562096	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	16	-	set	char self guild thief	Your Guild is now thief.	-	-
+1797562101	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797562101	area	DaBotTwo	5	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	24	walkto
