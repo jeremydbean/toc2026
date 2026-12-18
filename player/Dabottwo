@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797565225
+LogO 1797565269
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 3604
+Plyd 3648
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 32 101 11
-MeleeRatio 978 101
+SkillDamage 25 104 12
+MeleeRatio 977 104
 Scro 22
 Room 39800
 Dungeon 115 1797565845 0 0 925
 DRenown 107 107 0 20805 47 20805 2 0 0 20805 2972 6 1 5 3 4 1 1 3 4 4 1 15 3 -
 DMastery drowned 1
 DMastery bandit 1
-HMV  102 170 317 386 159 166
+HMV  99 179 319 386 161 166
 NewGold 11
 NewPlat 0
-NewCopp 699
-NewSilv 1085
+NewCopp 783
+NewSilv 2769
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 118
+AchKills 123
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -91,7 +91,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797565225
+LastOut  1797565269
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -103,7 +103,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1336
-Exp  27611
+Exp  28111
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -140,11 +140,11 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   4
+Hit   3
 Dam   3
-ACs 73 73 73 73
+ACs 74 74 74 74
 Attr 18 13 12 18 15 8
-AMod 4 10 11 4 10 0
+AMod 4 10 11 5 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -152,7 +152,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 161 384 166
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 7 'axe'
 Sk 85 'dagger'
@@ -174,10 +174,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'giant strength'  10   8   1  19          0          0
-AffD 'giant strength'  11   8   1   1          0          0
-AffD 'haste'   5  58   1   2    2097152          0
-AffD 'sanctuary'  18  58   0   0        128          0
+AffD 'giant strength'  10   7   1  19          0          0
+AffD 'giant strength'  11   7   1   1          0          0
+AffD 'haste'   5  57   1   2    2097152          0
+AffD 'sanctuary'  18  57   0   0        128          0
 End
 
 #O
@@ -187,7 +187,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 140 0 0
+Val  0 0 139 0 0
 End
 
 #O
@@ -447,7 +447,7 @@ Name stiletto valhalla magic~
 ShD  a stiletto of Valhalla~
 Desc A stiletto of Valhalla lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  6
 Cost 1224
 Cond 100
@@ -703,7 +703,7 @@ Nest 0
 Name rusted armguards junk~
 ShD  Rusted armguards~
 Desc Rusted armguards lie here.~
-Wear 10
+Wear -1
 Lev  9
 Cost 918
 Cond 100
@@ -1081,6 +1081,95 @@ Cond 100
 Repd 0
 Val  12 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name superior stiletto hawk magic~
+ShD  a Superior stiletto of the Hawk~
+Desc A Superior stiletto of the Hawk lies here.~
+ExtF 64
+Wear 16
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  2 1 23 2 0
+Affect -1 11 -1 1 18 0 0
+Affect -1 11 -1 1 2 0 0
+ExDe superior stiletto hawk magic provenance~ a Superior stiletto of the Hawk, item level 11.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 2 of The Frozen Deep (run 115), 2026-12-18; serial 1797565103000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name torc fox magic~
+ShD  a torc of the Fox~
+Desc A torc of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  12
+Cost 122496
+Cond 100
+Repd 0
+Affect -1 12 -1 1 2 0 0
+ExDe torc fox magic provenance~ a torc of the Fox, item level 12.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 2 of The Frozen Deep (run 115), 2026-12-18; serial 1797565244000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name stout vambraces magic~
+ShD  Stout vambraces~
+Desc Stout vambraces lie here.~
+ExtF 64
+Wear 10
+Lev  12
+Cost 122496
+Cond 100
+Repd 0
+Affect -1 12 -1 9 13 0 0
+ExDe stout vambraces magic provenance~ Stout vambraces, item level 12.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 2 of The Frozen Deep (run 115), 2026-12-18; serial 1797565260000.
+~
 End
 
 #END
