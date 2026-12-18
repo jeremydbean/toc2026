@@ -618,9 +618,9 @@ class HeroAndTuningTests(unittest.TestCase):
                 # Tuning: an experiment first.
                 staff.must("dungeon tune set timers collapse_empty 0", "Tuning now 17+t1")
                 shown = staff.must("dungeon tune show", "default:")
-                self.assertIn("default: timers start_cooldown 20 limit_normal 120 limit_hard 140 "
+                self.assertIn("default: timers start_cooldown 20 limit_normal 240 limit_hard 270 "
                               "collapse_boss 10 collapse_empty 5", shown)
-                self.assertIn("live: timers start_cooldown 20 limit_normal 120 limit_hard 140 "
+                self.assertIn("live: timers start_cooldown 20 limit_normal 240 limit_hard 270 "
                               "collapse_boss 10 collapse_empty 0", shown)
                 self.assertFalse(overrides.exists())
                 staff.must("dungeon tune set features vaults 1", "Refused")
@@ -628,7 +628,7 @@ class HeroAndTuningTests(unittest.TestCase):
                 staff.must("dungeon tune save", "Saved to tuning.live.dat")
                 saved = overrides.read_text()
                 self.assertIn("version 1\n", saved)
-                self.assertIn("timers start_cooldown 20 limit_normal 120 limit_hard 140 "
+                self.assertIn("timers start_cooldown 20 limit_normal 240 limit_hard 270 "
                               "collapse_boss 10 collapse_empty 0\n", saved)
                 self.assertTrue(any("action=save" in row for row in log_rows(mud, "tune")))
                 # A run keeps the table it started with: the hero's run,
@@ -652,7 +652,7 @@ class HeroAndTuningTests(unittest.TestCase):
                 self.assertIn("collapse_empty 0", shown)
                 # A bad overrides file is refused whole; the table stays.
                 good = overrides.read_text()
-                overrides.write_text(good.replace("limit_normal 120", "limit_normal 9999"))
+                overrides.write_text(good.replace("limit_normal 240", "limit_normal 9999"))
                 staff.must("dungeon reload", "Refused, and the old table kept")
                 self.assertIn("collapse_empty 0", staff.must("dungeon tune show", "overrides"))
                 # A key the defaults lack is dropped, the rest kept.

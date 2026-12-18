@@ -369,7 +369,7 @@ herald walks Dresden telling newcomers the way (HELP DUNGEON HERALD).
   characters from the same connection cannot be in dungeons at once.
 - If you LEAVE and JOIN the same run again you take up your old place, with
   what you had already gained still counted.
-- A run lasts at most 120 minutes (Hard mode 140); DUNGEON STATUS shows the
+- A run lasts at most 240 minutes (Hard mode 270); DUNGEON STATUS shows the
   minutes left.
 - Every floor has one Healing Room a few steps from where you come in (the
   map marks it H). Nothing is placed to fight you there; resting or sleeping
@@ -480,7 +480,7 @@ creatures are. When you earn quest points depends on your level:
   ticks). A corpse on a floor that is cleared away is carried down to the
   current floor's entrance.
 - If everyone is out, the dungeon collapses after 5 minutes; 10 minutes after
-  the boss dies; or at the 90-minute limit (with a warning at 5 minutes left).
+  the boss dies; or at the run's time limit (with a warning at 5 minutes left).
   At a collapse everyone, their pets and player corpses go to the warden's
   hall. Experience and quest points already paid, and everything you carry,
   are kept.
@@ -669,7 +669,7 @@ refused.
 
 DUNGEON START HARD opens to each character after their own first Normal
 clear (every member, at START and at JOIN). A Hard run has five floors and a
-140-minute limit. Its creatures are three levels above the floor's level with
+270-minute limit. Its creatures are three levels above the floor's level with
 1.4 times the hit points in a group (1.1 times when running Hard alone, on top
 of party and gear scaling, with high-level creature hit points tapered from
 level 30); the floor's level, and so your loot, gems and level band, stay your

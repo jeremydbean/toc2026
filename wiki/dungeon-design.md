@@ -517,7 +517,7 @@ gem.shop          chipped 5 flawed 3
 cost.kills        junk 1 common 1 magic 2 rare 4 epic 6 legendary 6 gem 1
 qp.below50        per_level 185 remort 0.71
 qp.hero           quest 30 unit 0.3 normal 0.6 nightmare 1.25 tier 0.05 daily_full 1000 daily_half 600
-timers            start_cooldown 20 limit_normal 120 limit_hard 140 collapse_boss 10 collapse_empty 5
+timers            start_cooldown 20 limit_normal 240 limit_hard 270 collapse_boss 10 collapse_empty 5
 band              width 5 width_low 3 min_level 5
 gearscale         hp 0.15 dmg 0.10 floor 0 cap 1
 loot.level_offset junk 0 common 0 magic 0 rare 0
@@ -646,7 +646,7 @@ event.shrine      bless 2 speed 1 protection 1 power 1 fortune 1 fortune_kills 1
 1. **[RISK, hard to undo]** One currency with AQUEST (owner's call). The daily cap at 50+ starts at 1,000.
 2. Command DUNGEON with no alias. "dun" is unambiguous, and "del" already lands on DELETE.
 3. Levels 5-59, a 5-level entry band, re-checked per floor as a warning. Rewards are own-level fractions, so carrying gains nothing.
-4. Normal 4×20-30 rooms, Hard 5 floors, limits 120 and 140 minutes (90 and 110 until Dec 5, 2026), floors generated on arrival, one-way stairs. Large, keeps pace with the party, and keeps memory flat.
+4. Normal 4×20-30 rooms, Hard 5 floors, limits 240 and 270 minutes (120 and 140 until Dec 18, 2026; 90 and 110 until Dec 5, 2026), floors generated on arrival, one-way stairs. Large, keeps pace with the party, and keeps memory flat.
 5. XP weights 1 / 3 / 8 (0.2 / 6 / 10 until Dec 3, 2026, when ordinary kills paid ~30 XP), 4.6 levels a run below 50 with a smooth taper to the 5-level cap; heroes 9,500 a run (7,250 until Dec 3, about 75% of the best spots then, about the best spots' rate now). Every kill feels worth it, no overshoot.
 6. Below 50, 105 quest points per level gained; at 50+, guardian and boss payments total 97 in Normal, 225 in Hard and 293–394 in Nightmare before daily caps.
 7. Six qualities with epic at 90-96% and per-run rates of about 1.4 rare, 0.28 epic and 0.07 legendary. Excitement without flooding the top.

@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261218dungeontimers 2026-12-18
+Raised dungeon time limits for Normal (120 -> 240 minutes) and Hard (140 ->
+270 minutes) so solo players and slower clears don't time out right at the
+boss. Nightmare tier timers remain unchanged.
+
 @ 20261218dungeonmapcolors 2026-12-18
 Updated Mudlet dungeon map room colors (v1.5.39): entry rooms are now green,
 healing rooms are blue (marked H), vault/chest rooms are yellow, and boss

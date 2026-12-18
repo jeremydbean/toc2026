@@ -117,7 +117,7 @@ gem.shop          chipped 5 flawed 3
 cost.kills        junk 1 common 1 magic 2 rare 4 epic 6 legendary 6 gem 1
 qp.below50        per_level 185 remort 0.71
 qp.hero           quest 30 unit 0.3 normal 0.6 nightmare 1.25 tier 0.05 daily_full 1000 daily_half 600
-timers            start_cooldown 20 limit_normal 120 limit_hard 140 collapse_boss 10 collapse_empty 5
+timers            start_cooldown 20 limit_normal 240 limit_hard 270 collapse_boss 10 collapse_empty 5
 band              width 5 width_low 3 min_level 5
 gearscale         hp 0.15 dmg 0.10 floor 0 cap 1
 loot.level_offset junk 0 common 0 magic 0 rare 0
