@@ -42356,3 +42356,15 @@
 1797570123	cmd	DaBotTwo	25	40003	dungeon.are	standing	89	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (9/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1197 experience, 0 quest points.	-	+
 1797570123	cmd	DaBotTwo	25	40003	dungeon.are	standing	89	0	-	wear	'keen cuff'	You stop using a bracer of Valhalla. // You wear a Keen cuff around your left wrist.	-	-
 1797570124	cmd	DaBotTwo	25	40004	dungeon.are	standing	89	0	-	north		A hall of cold anvils //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797570126	cmd	DaBotTwo	25	40004	dungeon.are	standing	89	0	-	backstab	foe	Your backstab misses the busy gnome.	-	-
+1797570141	coin	DaBotTwo	25	40004	dungeon.are	+2	loot	autoloot	corpse of the busy gnome	16708781
+1797570141	coin	DaBotTwo	25	40004	dungeon.are	+44	loot	(violence)	corpse of the busy gnome	16708825
+1797570141	cmd	DaBotTwo	25	40004	dungeon.are	standing	83	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (10/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1297 experience, 0 quest points.	-	+
+1797570142	cmd	DaBotTwo	25	40020	dungeon.are	standing	83	0	-	east		A furnace-warm passage //   The air is hot and dry and tastes of iron and old coal smoke.  Rows of // anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797570144	cmd	DaBotTwo	25	40020	dungeon.are	standing	83	0	-	kill	foe	Your stab DISEMBOWELS The dark dwarf! // The dark dwarf parries your attack. // Your stab scratches The dark dwarf.	-	-
+1797570146	laid	-	0	0	-	2128	herb	35	a sprig of angelica	15107	campus.are	scatter
+1797570147	coin	DaBotTwo	25	40020	dungeon.are	+2	loot	autoloot	corpse of The dark dwarf	16708827
+1797570147	coin	DaBotTwo	25	40020	dungeon.are	+42	loot	(violence)	corpse of The dark dwarf	16708869
+1797570147	cmd	DaBotTwo	25	40020	dungeon.are	standing	85	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (11/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1397 experience, 0 quest points.	-	+
+1797570148	cmd	DaBotTwo	25	40004	dungeon.are	standing	85	0	-	west		A hall of cold anvils //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797570150	cmd	DaBotTwo	25	40005	dungeon.are	standing	85	0	-	north		A cart-track tunnel //   Rails for ore carts run along the floor and vanish into the dark.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
