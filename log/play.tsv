@@ -49823,3 +49823,23 @@
 1797632056	cmd	DaBotTwo	51	40255	dungeon.are	standing	5	0	-	south		A smoking corridor //   The stone underfoot is warm, and in places hot to the touch.  The air // shimmers with heat, and every breath burns.  Vents in the floor hiss with	-	+
 1797632057	cmd	DaBotTwo	51	40252	dungeon.are	standing	5	0	-	south		You choke and gag on noxious fumes that fill the air. // A Healing Room //   A broken anvil lies half sunk in hardened slag.  The stone underfoot is	-	+
 1797632058	cmd	DaBotTwo	51	40252	dungeon.are	standing	5	0	-	sleep		You go to sleep.	-	-
+1797632186	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=5 secs=900
+1797632416	cmd	DaBotTwo	51	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797632417	cmd	DaBotTwo	51	40250	dungeon.are	standing	100	0	-	south		The foot of the cinder stair //   Black glass crunches underfoot where the rock once ran like water.  The // stone underfoot is warm, and in places hot to the touch.  The stair you	-	+
+1797632419	cmd	DaBotTwo	51	40251	dungeon.are	standing	100	0	-	south		A smoking fissure //   The air shimmers with heat, and every breath burns.  Every so often the // floor trembles, and dust sifts down.	-	+
+1797632420	cmd	DaBotTwo	51	40251	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An Ember Drake! // Your backstab >>> ANNIHILATES <<< An Ember Drake! // Your backstab <<< ERADICATES >>> An Ember Drake!	-	-
+1797632435	coin	DaBotTwo	51	40251	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	446429968
+1797632435	coin	DaBotTwo	51	40251	dungeon.are	+102	loot	(violence)	corpse of An Ember Drake	446430070
+1797632435	cmd	DaBotTwo	51	40251	dungeon.are	standing	89	0	-	dungeon		Slag-Pits of the Wastes, floor 4 of 4 at level 51 (11/20 cleared), 49 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Pyrrha the Undying Flame: Extra Strong.	-	+
+1797632436	cmd	DaBotTwo	51	40251	dungeon.are	standing	89	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ An Ember Drake! // An Ember Drake dodges your attack. // An Ember Drake dodges your attack.	-	-
+1797632447	got	DaBotTwo	51	40251	dungeon.are	39823	Runehide, a hauberk	armor	51	55162008	autoloot	corpse of An Ember Drake
+1797632447	coin	DaBotTwo	51	40251	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	446430071
+1797632447	coin	DaBotTwo	51	40251	dungeon.are	+94	loot	(violence)	corpse of An Ember Drake	446430165
+1797632447	cmd	DaBotTwo	51	40251	dungeon.are	standing	85	0	-	dungeon		Slag-Pits of the Wastes, floor 4 of 4 at level 51 (12/20 cleared), 48 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Pyrrha the Undying Flame: Extra Strong.	-	+
+1797632448	cmd	DaBotTwo	51	40251	dungeon.are	standing	85	0	-	wear	'runehide hauberk'	You stop using Doommail, a hauberk. // You wear Runehide, a hauberk on your body.	-	-
+1797632448	cmd	DaBotTwo	51	40251	dungeon.are	standing	87	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to An Ember Drake! // Your backstab >>> ANNIHILATES <<< An Ember Drake! // Your backstab ^^^ DESTROYS ^^^ An Ember Drake!	-	-
+1797632459	got	DaBotTwo	51	40251	dungeon.are	39826	Fine sandals	armor	51	13790502	autoloot	corpse of An Ember Drake
+1797632459	coin	DaBotTwo	51	40251	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	446430166
+1797632459	coin	DaBotTwo	51	40251	dungeon.are	+102	loot	(violence)	corpse of An Ember Drake	446430268
+1797632459	cmd	DaBotTwo	51	40251	dungeon.are	standing	81	0	-	dungeon		Slag-Pits of the Wastes, floor 4 of 4 at level 51 (13/20 cleared), 48 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Pyrrha the Undying Flame: Extra Strong.	-	+
+1797632460	cmd	DaBotTwo	51	40251	dungeon.are	standing	81	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the Great Red Dragon! // Your backstab ^^^ DESTROYS ^^^ the Great Red Dragon! // Your backstab does UNSPEAKABLE things to the Great Red Dragon!	-	-
