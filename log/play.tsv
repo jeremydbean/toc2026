@@ -47299,3 +47299,13 @@
 1797615962	cmd	DaBotTwo	42	2415	dresden_xmas.are	standing	82	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1797615963	cmd	DaBotTwo	42	2402	dresden_xmas.are	standing	82	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
 1797615965	cmd	DaBotTwo	42	2401	dresden_xmas.are	standing	82	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797615966	cmd	DaBotTwo	42	4649	dresden_xmas.are	standing	82	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797615967	area	DaBotTwo	42	39800	dungeon.are	dresden_xmas.are	dungeon.are	27	east
+1797615967	cmd	DaBotTwo	42	39800	dungeon.are	standing	82	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797615970	cmd	DaBotTwo	42	39800	dungeon.are	standing	82	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797615970	area	DaBotTwo	42	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1797615981	cmd	DaBotTwo	42	4504	dresden_xmas.are	standing	82	0	-	practice		steal               75%  search              75%   // You have 5 practice sessions left.	-	-
+1797615983	cmd	DaBotTwo	42	4504	dresden_xmas.are	standing	82	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797615985	cmd	DaBotTwo	42	4507	dresden_xmas.are	standing	83	0	-	practice		trip                75%  backstab            84%   // You have 5 practice sessions left.	-	-
+1797615986	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=1 mobs_seen=28 mobs_fought=9 secs=900
+1797615987	cmd	DaBotTwo	42	4507	dresden_xmas.are	standing	83	0	-	walkto	suma	You set off for Suma the chef (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
