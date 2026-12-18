@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797566915
+LogO 1797566961
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 5294
+Plyd 5340
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,14 +34,14 @@ NoteSeq 79
 SkillDamage 82 159 17
 MeleeRatio 1028 159
 Scro 22
-Room 4649
+Room 4510
 Dungeon 0 1797567094 0 0 925
 DRenown 173 173 0 20805 83 20805 3 0 0 20805 2972 7 1 5 5 4 1 1 3 4 4 1 15 7 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
-HMV  197 270 396 528 196 196
+HMV  234 300 399 528 154 196
 NewGold 63
 NewPlat 7
 NewCopp 80
@@ -98,7 +98,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797566915
+LastOut  1797566961
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -141,7 +141,6 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 47
-Trai 4
 Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
@@ -150,7 +149,7 @@ Alig  0
 Hit   3
 Dam   4
 ACs 60 60 60 60
-Attr 20 13 12 18 18 8
+Attr 20 13 12 18 19 8
 AMod 2 10 11 5 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
@@ -158,8 +157,8 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 229 515 196
-Cond 0 16 16
+HMVP 259 515 196
+Cond 0 15 15
 Alias / who~
 Sk 7 'axe'
 Sk 89 'dagger'
@@ -181,8 +180,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'   6  53   1   2    2097152          0
-AffD 'sanctuary'  14  53   0   0        128          0
+AffD 'haste'   6  52   1   2    2097152          0
+AffD 'sanctuary'  13  52   0   0        128          0
 End
 
 #O
@@ -192,7 +191,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 113 0 0
+Val  0 0 112 0 0
 End
 
 #O
