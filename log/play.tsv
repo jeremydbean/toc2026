@@ -49749,3 +49749,20 @@
 1797631286	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=7 secs=900
 1797631813	cmd	DaBotTwo	51	40256	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
 1797631814	cmd	DaBotTwo	51	40259	dungeon.are	standing	95	0	-	south		A cinder-strewn gallery //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.	-	+
+1797631816	cmd	DaBotTwo	51	40259	dungeon.are	standing	95	0	-	kill	foe	Yzolde the Many-Scarred dodges your attack. // Your stab ^^^ DESTROYS ^^^ Yzolde the Many-Scarred! // Your stab grazes Yzolde the Many-Scarred.	-	-
+1797631853	got	DaBotTwo	51	40259	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of Yzolde the Many-Scarred
+1797631853	got	DaBotTwo	51	40259	dungeon.are	39831	Bloodbinding, a sash	armor	51	55162008	autoloot	corpse of Yzolde the Many-Scarred
+1797631853	got	DaBotTwo	51	40259	dungeon.are	39923	a clear amethyst	treasure	18	367488	autoloot	corpse of Yzolde the Many-Scarred
+1797631853	coin	DaBotTwo	51	40259	dungeon.are	+27580000	loot	autoloot	corpse of Yzolde the Many-Scarred	446429474
+1797631853	coin	DaBotTwo	51	40259	dungeon.are	+1	loot	autoloot	corpse of Yzolde the Many-Scarred	446429475
+1797631853	coin	DaBotTwo	51	40259	dungeon.are	+102	loot	(violence)	corpse of Yzolde the Many-Scarred	446429577
+1797631853	cmd	DaBotTwo	51	40259	dungeon.are	standing	47	0	-	dungeon		Slag-Pits of the Wastes, floor 4 of 4 at level 51 (6/20 cleared), 58 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Pyrrha the Undying Flame: Extra Strong.	-	+
+1797631854	cmd	DaBotTwo	51	40259	dungeon.are	standing	47	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a hellhound! // Your backstab >>> ANNIHILATES <<< a hellhound! // Your backstab does UNSPEAKABLE things to a hellhound!	-	-
+1797631856	coin	DaBotTwo	51	40259	dungeon.are	+1	loot	autoloot	corpse of a hellhound	446429578
+1797631856	coin	DaBotTwo	51	40259	dungeon.are	+96	loot	(violence)	corpse of a hellhound	446429674
+1797631860	cmd	DaBotTwo	51	40259	dungeon.are	standing	45	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797631860	cmd	DaBotTwo	51	40259	dungeon.are	standing	84	0	-	dungeon		Slag-Pits of the Wastes, floor 4 of 4 at level 51 (7/20 cleared), 58 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Pyrrha the Undying Flame: Extra Strong.	-	+
+1797631860	cmd	DaBotTwo	51	40256	dungeon.are	standing	84	0	-	north		A cavern of ash //   Ash drifts down from cracks in the ceiling like grey snow.  The stone // underfoot is warm, and in places hot to the touch.	-	+
+1797631861	cmd	DaBotTwo	51	40253	dungeon.are	standing	84	0	-	west		A ruined forge //   A broken anvil lies half sunk in hardened slag.  The stink of sulphur // hangs heavy here.	-	+
+1797631863	cmd	DaBotTwo	51	40250	dungeon.are	standing	85	0	-	west		The foot of the cinder stair //   Black glass crunches underfoot where the rock once ran like water.  The // stone underfoot is warm, and in places hot to the touch.  The stair you	-	+
+1797631864	cmd	DaBotTwo	51	40252	dungeon.are	standing	85	0	-	north		A Healing Room //   A broken anvil lies half sunk in hardened slag.  The stone underfoot is // warm, and in places hot to the touch.  This is a healing room.  Nothing	-	+
