@@ -38933,3 +38933,30 @@
 1797561843	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1797561844	area	DaBotTwo	5	39800	dungeon.are	dresden_xmas.are	dungeon.are	1	east
 1797561844	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797561846	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797561846	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797561847	area	DaBotTwo	5	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	west
+1797561847	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797561848	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797561849	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797561850	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797561851	cmd	DaBotTwo	5	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797561854	cmd	DaBotTwo	5	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797561855	cmd	DaBotTwo	5	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797561857	cmd	DaBotTwo	5	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797561858	cmd	DaBotTwo	5	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797561860	cmd	DaBotTwo	5	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797561861	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797561862	area	DaBotTwo	5	39800	dungeon.are	dresden_xmas.are	dungeon.are	15	east
+1797561862	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797561864	area	DaBotTwo	5	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	west
+1797561864	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797561866	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797561867	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797561868	laid	-	0	0	-	863	herb	42	a marjoram plant	3735	school.are	scatter
+1797561868	laid	-	0	0	-	864	herb	41	a sprig of mistletoe	3208	school.are	scatter
+1797561868	laid	-	0	0	-	865	component	77	a vial of medusa eye fluid	4641	dresden_xmas.are	scatter
+1797561868	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797561868	cmd	DaBotTwo	5	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797561871	cmd	DaBotTwo	5	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797561873	cmd	DaBotTwo	5	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
