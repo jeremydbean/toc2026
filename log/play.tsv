@@ -39488,3 +39488,14 @@
 1797563219	cmd	DaBotTwo	7	4532	dresden_xmas.are	standing	85	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797563223	cmd	DaBotTwo	7	4519	dresden_xmas.are	standing	85	0	-	practice		hide                75%  sneak               75%   // You have 12 practice sessions left.	-	-
 1797563224	cmd	DaBotTwo	7	4519	dresden_xmas.are	standing	85	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797563237	cmd	DaBotTwo	7	2405	dresden_xmas.are	standing	85	0	-	practice		dagger              81%  flail                5%  whip                20%   // backstab            75%  dodge                1%  hide                75%   // pick lock            1%  sneak               75%  search              75%  	-	+
+1797563238	cmd	DaBotTwo	7	2405	dresden_xmas.are	standing	85	0	-	practice	pick lock max	But there is no one here to teach you!	-	-
+1797563240	cmd	DaBotTwo	7	2401	dresden_xmas.are	standing	85	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797563241	cmd	DaBotTwo	7	4649	dresden_xmas.are	standing	85	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797563243	area	DaBotTwo	7	39800	dungeon.are	dresden_xmas.are	dungeon.are	55	east
+1797563243	cmd	DaBotTwo	7	39800	dungeon.are	standing	85	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797563244	cmd	DaBotTwo	7	39800	dungeon.are	standing	85	0	-	dungeon		You are not in a dungeon.  You may start another in 3 minutes. // Best Normal clear: 17 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 89 (29 of the 300 a day allows earned today).  Bounties: 2 of 3 done today, the 	-	+
+1797563245	cmd	DaBotTwo	7	39800	dungeon.are	standing	85	0	-	sleep		You go to sleep.	-	-
+1797563273	laid	-	0	0	-	1065	herb	49	a pomegranate	29056	korzath1.are	scatter
+1797563273	laid	-	0	0	-	1066	herb	45	a sarsaparilla vine	29124	korzath1.are	scatter
+1797563273	laid	-	0	0	-	1067	component	64	a manticore's spine	7711	ultima.are	scatter
