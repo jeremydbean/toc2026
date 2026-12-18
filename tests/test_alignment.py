@@ -176,8 +176,9 @@ class AlignmentSourceTests(unittest.TestCase):
         self.assertIn("if ( loud && IS_SET(ch->act, PLR_DAMAGE_NUMBERS) )", shift)
         self.assertIn("if ( loud && alignment_side( now ) != alignment_side( was ) )\n"
                       "        alignment_check_gear( ch );", shift)
-        self.assertIn("alignment_shift( ch, -1, false );", source("fight.c"),
-                      "a vampiric weapon moves its wielder quietly")
+        self.assertIn("if ( !IS_NPC(ch) && !IS_NPC(victim) )\n"
+                      "\t\talignment_shift( ch, -1, false );", source("fight.c"),
+                      "a vampiric weapon moves its wielder quietly on pkill hits only")
         self.assertNotIn("alignment_shift( ch, -1, true )", source("fight.c"))
         drain = body("alignment.c", "void alignment_drain(")
         self.assertIn("is_treasure_goblin( victim )", drain)

@@ -2248,15 +2248,16 @@ bool damage( CHAR_DATA *ch, CHAR_DATA *victim, int dam, int dt, int dam_type )
 	/* The dark's weapon blows drink a share of what they take. */
 	alignment_drain( ch, victim, dam, dt );
 	/* So does a vampiric weapon: a twentieth of what was taken, never
-	   the overkill, and a point toward the dark for the wielder. */
+	   the overkill, and a point toward the dark when used against another
+	   player (pkill). */
 	if ( vampiric && dam > 0 && ch != victim )
 	{
 	    int taken = victim->hit < 0 ? dam + victim->hit : dam;
 
 	    if ( taken > 0 && !is_treasure_goblin( victim ) )
 		ch->hit = UMIN( ch->max_hit, ch->hit + taken / 20 );
-	    if ( !IS_NPC(ch) )
-		alignment_shift( ch, -1, false );   /* quietly: every landed hit */
+	    if ( !IS_NPC(ch) && !IS_NPC(victim) )
+		alignment_shift( ch, -1, false );   /* quietly: pkill hits only */
 	}
 	/* A draining spell's share, from the same place and by the same
 	   rules: what came off, never past what the victim had. */
