@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797621751
+LogO 1797621804
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 45
 Tru  70
-Plyd 45835
+Plyd 45888
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 99 628 45
-MeleeRatio 1396 628
+SkillDamage 212 631 45
+MeleeRatio 1451 631
 Scro 22
 Room 39800
 Dungeon 127 1797617241 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  821 902 1078 1078 364 364
+HMV  740 902 1078 1078 364 364
 NewGold 620
 NewPlat 91
-NewCopp 5240
+NewCopp 5501
 NewSilv 83
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 691
+AchKills 694
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -123,7 +123,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797621751
+LastOut  1797621804
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -135,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7389
-Exp  104225
+Exp  104623
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 865 1078 364
-Cond 0 8 8
+Cond 0 7 7
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -208,8 +208,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  54   4   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'   0  53   4   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -2583,6 +2583,39 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe plain mantle common provenance~ a Plain mantle, item level 45.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 3 of The Temple of the Coiled God (run 127), 2026-12-18; serial 1797621269000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  45
+Cost 344385
+Cond 100
+Repd 0
+Val  45 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sturdy leggings common~
+ShD  Sturdy leggings~
+Desc Sturdy leggings lie here.~
+Wear -1
+Lev  45
+Cost 688770
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe sturdy leggings common provenance~ Sturdy leggings, item level 45.
+Quality: common; made for a necromancer.
+Found by DaBotTwo on floor 4 of The Temple of the Coiled God (run 127), 2026-12-18; serial 1797621792000.
 ~
 End
 
