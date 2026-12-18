@@ -43246,3 +43246,23 @@
 1797573615	cmd	DaBotTwo	29	40160	dungeon.are	standing	53	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797573616	cmd	DaBotTwo	29	40170	dungeon.are	standing	53	0	-	east		A rough-cut stair landing //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
 1797573618	cmd	DaBotTwo	29	40170	dungeon.are	standing	53	0	-	backstab	foe	Your backstab MUTILATES The midshipman! // Your backstab DISEMBOWELS The midshipman! // Your backstab *** DEVASTATES *** The midshipman!	-	-
+1797573630	coin	DaBotTwo	29	40170	dungeon.are	+2	loot	autoloot	corpse of The midshipman	29860976
+1797573630	coin	DaBotTwo	29	40170	dungeon.are	+50	loot	(violence)	corpse of The midshipman	29861026
+1797573631	cmd	DaBotTwo	29	40170	dungeon.are	standing	46	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 29 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797573632	cmd	DaBotTwo	29	40160	dungeon.are	standing	46	0	-	west		The foot of the hidden stair //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797573633	cmd	DaBotTwo	29	40161	dungeon.are	standing	46	0	-	north		A watch post //   A crude map of the trade roads is pinned up, the ambush spots circled. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797573635	cmd	DaBotTwo	29	40161	dungeon.are	standing	46	0	-	backstab	foe	Your backstab DISMEMBERS the captain! // Your backstab *** DEVASTATES *** the captain! // Your backstab injures the captain.	-	-
+1797573644	census	-	0	0	-	herbs=150/150 components=95/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=7 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=28 mobs_fought=8 secs=900
+1797573648	coin	DaBotTwo	29	40161	dungeon.are	+2	loot	autoloot	corpse of the captain	29861028
+1797573648	coin	DaBotTwo	29	40161	dungeon.are	+56	loot	(violence)	corpse of the captain	29861084
+1797573649	cmd	DaBotTwo	29	40161	dungeon.are	standing	37	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 29 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 241 experience, 0 quest points.	-	+
+1797573650	cmd	DaBotTwo	29	40160	dungeon.are	standing	37	0	-	south		The foot of the hidden stair //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797573651	cmd	DaBotTwo	29	40162	dungeon.are	standing	37	0	-	west		A Healing Room //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.  This is a	-	+
+1797573653	cmd	DaBotTwo	29	40162	dungeon.are	standing	37	0	-	drink	spring	You drink your fill from a clear spring.  You are no longer thirsty.	-	-
+1797573653	cmd	DaBotTwo	29	40162	dungeon.are	standing	37	0	-	drink	spring	You take a sip from a clear spring, but your thirst is already quenched.	-	-
+1797573653	got	DaBotTwo	29	40162	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1797573653	cmd	DaBotTwo	29	40162	dungeon.are	standing	37	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1797573654	cmd	DaBotTwo	29	40162	dungeon.are	standing	37	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1797573654	cmd	DaBotTwo	29	40162	dungeon.are	standing	37	0	-	sleep		You go to sleep.	-	-
+1797573660	item	DaBotTwo	29	40162	dungeon.are	3716	a war banner	type=light level=0 worn=1 nested=0 timer=0 cond=80 inside=0	char_update
+1797573660	laid	-	0	0	-	2368	component	65	a dragon's scale	5906	mid_ruin.are	scatter
