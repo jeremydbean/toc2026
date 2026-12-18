@@ -44415,3 +44415,158 @@
 1797595737	cmd	DaBotTwo	33	40001	dungeon.are	standing	97	2	-	owhere	corpse	[  1]                a very rotted corpse [   10] in room [ 3715]. // [  2]                    a rotting corpse [   10] in room [ 3714]. // [  3]                   a stinking corpse [   10] in room [ 3716].	-	+
 1797595739	cmd	Trentlin	4	4504	dresden_xmas.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // peek               3     aggrostab          4     	-	+
 1797595745	cmd	Trentlin	4	4504	dresden_xmas.are	standing	100	0	-	help	aggrostab	Passive.  When an aggressive monster is about to attack you, a chance // (about half your skill) that you strike first instead.  A thief by class // or by guild who knows BACKSTAB may open with a backstab, a full thief	-	+
+1797595749	cmd	DaBotTwo	33	39800	dungeon.are	standing	97	0	-	goto	39800	The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797595751	cmd	DaBotTwo	33	39800	dungeon.are	standing	97	0	-	get	alll cor	I see nothing like that in the cor.	-	-
+1797595753	cmd	Trentlin	4	4503	dresden_xmas.are	standing	100	0	-	east		Hallway. //   You are walking down a barren, unlit hallway. // [Exits: north east south west up]	-	-
+1797595754	cmd	Trentlin	4	4503	dresden_xmas.are	standing	100	0	-	exits		Obvious exits: // North - Lockpicking Classroom. // East  - Hallway.	-	+
+1797595754	got	DaBotTwo	33	39800	dungeon.are	3703	a sub issue vest	armor	0	0	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	3704	a sub issue shield	armor	0	0	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	3701	a sub issue dagger	weapon	0	0	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	3715	a mud school diploma	treasure	0	0	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39805	a pamphlet about the dungeons	trash	0	0	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	5	255	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	5	255	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39833	Hollowcoil, a band	armor	5	2040	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	6	306	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	6	306	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	6	306	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39823	Wrathmail, a robe	armor	7	2856	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39830	the Blackrook cloak	armor	8	4896	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	8	408	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	8	408	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39834	Runecharm, a torc	armor	8	3264	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	9	459	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	9	459	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39832	a Sturdy cuff	armor	9	918	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	10	25520	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39823	Rimemail, a jerkin	armor	10	204160	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a draught of second wind	potion	10	25520	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39829	a shield of the Oak	armor	11	112288	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a draught of second wind	potion	11	28072	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	11	28072	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	11	28072	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	12	30624	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39828	Stout vambraces	armor	12	122496	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	12	30624	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	12	30624	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a draught of second wind	potion	14	35728	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	14	35728	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	14	35728	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a pale mana draught	potion	14	35728	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	15	38280	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	15	38280	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	15	38280	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	15	38280	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	16	40832	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a draught of second wind	potion	16	40832	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	16	40832	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	16	40832	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	17	43384	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	17	43384	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39930	a chipped topaz	treasure	1	1	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39824	a Stout circlet	armor	17	173536	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	3042	a scroll of recall	scroll	0	10000	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	3042	a scroll of recall	scroll	0	10000	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	18	45936	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39921	a flawed amethyst	treasure	6	1224	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	19	48488	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	19	48488	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	29933	a cup of hot spiced cider	food	0	250000	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39823	a Stout robe of the Oak	armor	20	408320	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a draught of second wind	potion	20	102080	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39830	a Grim cape of the Sage	armor	20	408320	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	20	102080	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39831	Ironbinding of Draga	armor	21	1286208	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	21	107184	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39827	Bonegrasp gauntlets	armor	21	857472	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	21	107184	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	21	107184	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	21	107184	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	22	112288	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a draught of second wind	potion	22	112288	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	22	112288	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	22	112288	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a draught of second wind	potion	22	112288	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	23	117392	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	23	117392	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	23	117392	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39820	a Sturdy dirk	weapon	23	234784	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a draught of second wind	potion	24	122496	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39834	a Keen pendant of the Bear	armor	24	489984	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39930	a chipped topaz	treasure	1	1	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39832	a Keen cuff	armor	25	510400	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	25	127600	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a draught of second wind	potion	25	127600	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39826	Grim sandals of Branani	armor	26	530816	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	26	132704	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	27	137808	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39825	Grim legguards of the Fox	armor	27	551232	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	27	137808	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	27	137808	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	27	137808	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	27	137808	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39932	a cut topaz	treasure	12	183744	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39820	Bloodbite, a dagger	weapon	28	1143296	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39913	a clear emerald	treasure	18	367488	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39912	a cut emerald	treasure	12	183744	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39912	a cut emerald	treasure	12	183744	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a mana draught	potion	29	148016	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39825	Fine leggings	armor	30	459180	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39832	a Fine armband	armor	30	459180	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39830	a Sturdy cloak	armor	30	459180	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39825	Plain leggings	armor	30	459180	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39834	a Moth-eaten amulet	armor	30	459180	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39828	Sturdy armguards	armor	31	474486	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39832	a Sturdy cuff	armor	31	474486	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39925	a perfect amethyst	treasure	30	2755080	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a strong mana draught	potion	31	237243	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39834	a Superior torc	armor	31	948972	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39827	Rusted gloves	armor	31	474486	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39823	a Rusted robe	armor	31	474486	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a strong mana draught	potion	31	237243	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39831	a Moth-eaten belt	armor	31	474486	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a strong mana draught	potion	31	237243	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39826	sabatons of Draga	armor	31	948972	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39915	a perfect emerald	treasure	30	2755080	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39831	a Sound girdle	armor	31	474486	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39831	a Sound belt	armor	32	489792	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39826	Cracked boots	armor	32	489792	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39826	Sound sandals	armor	32	489792	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39923	a clear amethyst	treasure	18	367488	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39834	an amulet of Valhalla	armor	31	948972	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39831	a Rusted girdle	armor	32	489792	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39837	a draught of second wind	potion	32	244896	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39826	Rimestride sandals	armor	32	1959168	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39953	a clear gloomstone	treasure	18	367488	own-corpse	corpse of DaBotTwo
+1797595754	got	DaBotTwo	33	39800	dungeon.are	39832	a Plain cuff	armor	32	489792	own-corpse	corpse of DaBotTwo
+1797595754	cmd	DaBotTwo	33	39800	dungeon.are	standing	97	2	-	get	all cor	You get a sub issue vest from corpse of DaBotTwo. // You get a sub issue shield from corpse of DaBotTwo. // You get a sub issue dagger from corpse of DaBotTwo.	-	+
+1797595754	cmd	DaBotTwo	33	39800	dungeon.are	standing	97	0	-	wear	'hollowcoil band'	You wear Hollowcoil, a band on your left finger.	-	-
+1797595755	cmd	DaBotTwo	33	39800	dungeon.are	standing	97	0	-	wear	'wrathmail robe'	You wear Wrathmail, a robe on your body.	-	-
+1797595755	cmd	DaBotTwo	33	39800	dungeon.are	standing	97	0	-	wear	'blackrook cloak'	You wear the Blackrook cloak about your body.	-	-
+1797595755	cmd	DaBotTwo	33	39800	dungeon.are	standing	97	0	-	wear	'runecharm torc'	You wear Runecharm, a torc around your neck.	-	-
+1797595755	cmd	DaBotTwo	33	39800	dungeon.are	standing	97	0	-	wear	'sturdy cuff'	You wear a Sturdy cuff around your left wrist.	-	-
+1797595756	cmd	DaBotTwo	33	39800	dungeon.are	standing	97	0	-	wear	'rimemail jerkin'	You stop using Wrathmail, a robe. // You wear Rimemail, a jerkin on your body.	-	-
+1797595756	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	wear	'shield oak'	You wear a shield of the Oak as a shield.	-	-
+1797595756	cmd	DaBotTwo	33	39800	dungeon.are	standing	94	0	-	wear	'stout vambraces'	You wear Stout vambraces on your arms.	-	-
+1797595756	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	wear	'stout circlet'	You wear a Stout circlet on your head.	-	-
+1797595757	cmd	DaBotTwo	33	39800	dungeon.are	standing	92	0	-	wear	'stout robe oak'	You stop using Rimemail, a jerkin. // You wear a Stout robe of the Oak on your body.	-	-
+1797595757	cmd	Trentlin	4	4503	dresden_xmas.are	standing	100	0	-	walkto	ni hi	You set off for Ni Hi the ninja master (House of Thieves), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797595757	laid	-	0	0	-	970	herb	43	a sprig of hyssop	24152	coven.are	scatter
+1797595757	laid	-	0	0	-	971	component	63	a phoenix feather	9674	newthalo.are	scatter
+1797595757	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'grim cape sage'	You stop using the Blackrook cloak. // You wear a Grim cape of the Sage about your body.	-	-
+1797595757	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'ironbinding draga'	You wear Ironbinding of Draga about your waist.	-	-
+1797595757	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'bonegrasp gauntlets'	You wear Bonegrasp gauntlets on your hands.	-	-
+1797595758	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'sturdy dirk'	You wield a Sturdy dirk. // A Sturdy dirk feels like a part of you!	-	-
+1797595758	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'keen pendant bear'	You wear a Keen pendant of the Bear around your neck.	-	-
+1797595758	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'keen cuff'	You wear a Keen cuff around your right wrist.	-	-
+1797595758	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'grim sandals branani'	You wear Grim sandals of Branani on your feet.	-	-
+1797595759	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'grim legguards fox'	You wear Grim legguards of the Fox on your legs.	-	-
+1797595759	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'bloodbite dagger'	You stop using a Sturdy dirk. // You wield Bloodbite, a dagger. // Bloodbite, a dagger feels like a part of you!	-	-
+1797595759	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'fine leggings'	You stop using Grim legguards of the Fox. // You wear Fine leggings on your legs.	-	-
+1797595759	cmd	Trentlin	4	4507	dresden_xmas.are	standing	100	0	-	practice		trip                75%  backstab            75%   // You have 15 practice sessions left.	-	-
+1797595759	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'fine armband'	You stop using a Sturdy cuff. // You wear a Fine armband around your left wrist.	-	-
+1797595760	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'sturdy cloak'	You stop using a Grim cape of the Sage. // You wear a Sturdy cloak about your body.	-	-
+1797595760	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'plain leggings'	You stop using Fine leggings. // You wear Plain leggings on your legs.	-	-
