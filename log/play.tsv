@@ -44634,3 +44634,38 @@
 1797595802	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	compare	'stout vambraces'	A) Stout vambraces -- Magic, item level 12 // B) Sturdy armguards -- Common, item level 31 (worn) //                        A            B	-	+
 1797595804	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	compare	'rimemail jerkin'	A) Rimemail, a jerkin -- Rare, item level 10 (+1 hidden) // B) a Rusted robe -- Junk, item level 31 (worn) //                        A            B	-	+
 1797595805	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	compare	'runecharm torc'	A) Runecharm, a torc -- Rare, item level 8 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797595807	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) a Sturdy cloak -- Common, item level 30 (worn) //                        A            B	-	+
+1797595808	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	compare	'wrathmail robe'	A) Wrathmail, a robe -- Rare, item level 7 (+1 hidden) // B) a Rusted robe -- Junk, item level 31 (worn) //                        A            B	-	+
+1797595809	laid	-	0	0	-	975	component	60	a rakshasa's claw	7035	sewer.are	scatter
+1797595810	cmd	DaBotTwo	33	39800	dungeon.are	standing	94	2	-	wear	upgrade	You stop using Bloodbite, a dagger. // You wield a Sturdy dirk. // A Sturdy dirk feels like a part of you!	-	+
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39831	a Rusted girdle	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39834	an amulet of Valhalla	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39826	Sound sandals	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39826	Cracked boots	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39831	a Sound belt	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39831	a Sound girdle	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39826	sabatons of Draga	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39831	a Moth-eaten belt	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39823	a Rusted robe	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39827	Rusted gloves	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39834	a Superior torc	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39832	a Sturdy cuff	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39828	Sturdy armguards	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39834	a Moth-eaten amulet	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39825	Plain leggings	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39830	a Sturdy cloak	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39832	a Fine armband	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39825	Fine leggings	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39832	a Sturdy cuff	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595810	coin	DaBotTwo	33	39800	dungeon.are	+9949818	other	salvage	-	41213381
+1797595810	cmd	DaBotTwo	33	39800	dungeon.are	standing	92	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 9p 94g 98s 18c.	-	-
+1797595810	cmd	DaBotTwo	33	39800	dungeon.are	standing	92	0	-	remove	'plain cuff'	You stop using a Plain cuff.	-	-
+1797595810	item	DaBotTwo	33	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797595810	cmd	DaBotTwo	33	39800	dungeon.are	standing	92	0	-	socket	'perfect emerald' 'plain cuff'	Mirabel sets a perfect emerald with a few quick turns of her pliers. // A Plain cuff has 1 socket: //   1) a perfect emerald	-	-
+1797595811	cmd	DaBotTwo	33	39800	dungeon.are	standing	92	0	-	wear	'plain cuff'	You wear a Plain cuff around your left wrist.	-	-
+1797595812	cmd	DaBotTwo	33	39800	dungeon.are	standing	92	0	-	compare	'rimestride sandals'	A) Rimestride sandals -- Rare, item level 32 (+1 hidden) // B) Grim sandals of Branani -- Magic, item level 26 (worn) //                        A            B	-	+
+1797595813	cmd	DaBotTwo	33	39800	dungeon.are	standing	92	0	-	compare	'bloodbite dagger'	A) Bloodbite, a dagger -- Rare, item level 28 (+1 hidden) // B) a Sturdy dirk -- Common, item level 23 (worn) //                        A            B	-	+
+1797595816	cmd	DaBotTwo	33	39800	dungeon.are	standing	92	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797595816	area	DaBotTwo	33	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	110	walkto
+1797595817	rare-seen	DaBotTwo	33	2401	dresden_xmas.are	hermie	98	866	arrive
+1797595817	rare-passed	DaBotTwo	33	2403	dresden_xmas.are	hermie	98	866	0	left

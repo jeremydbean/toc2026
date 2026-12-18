@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797595757
+LogO 1797595809
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 20818
+Plyd 20870
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  634 697 934 934 292 292
+HMV  642 681 934 934 292 292
 NewGold 26
 NewPlat 31
-NewCopp 97
+NewCopp 163
 NewSilv 34
 BankCP 0
 IntTime 1797561658
@@ -115,7 +115,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207-4208 4216 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797595757
+LastOut  1797595809
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797561644
@@ -162,11 +162,11 @@ Tutorial 1 2076607
 TutSchool 1
 HeraldPamphlet 1
 Alig  -796
-Hit   2
-Dam   2
-ACs 58 58 58 58
+Hit   11
+Dam   1
+ACs 7 7 7 7
 Attr 20 13 12 18 19 8
-AMod 2 0 0 4 0 0
+AMod 1 0 0 6 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -174,7 +174,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 639 934 292
-Cond 0 48 48
+Cond 0 47 47
 Alias / who~
 Sk 7 'axe'
 Sk 100 'dagger'
@@ -198,8 +198,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  32  59   4   2    2097152          0
-AffD 'sanctuary'  29  59   0   0        128          0
+AffD 'haste'  32  58   4   2    2097152          0
+AffD 'sanctuary'  29  58   0   0        128          0
 End
 
 #O
@@ -392,7 +392,7 @@ Name blackrook cloak set epic~
 ShD  the Blackrook cloak~
 Desc The Blackrook cloak lies here.~
 ExtF 192
-Wear 12
+Wear -1
 Lev  8
 Cost 4896
 Cond 100
@@ -444,7 +444,7 @@ Name runecharm torc rare~
 ShD  Runecharm, a torc~
 Desc Runecharm, a torc lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  8
 Cost 3264
 Cond 98
@@ -646,7 +646,7 @@ Name stout vambraces magic~
 ShD  Stout vambraces~
 Desc Stout vambraces lie here.~
 ExtF 64
-Wear 10
+Wear -1
 Lev  12
 Cost 122496
 Cond 99
@@ -941,7 +941,7 @@ End
 #O
 Vnum 3042
 Nest 0
-Wear -1
+Wear 17
 Cost 10000
 Cond 100
 Repd 0
@@ -1019,7 +1019,7 @@ Name stout robe oak magic~
 ShD  a Stout robe of the Oak~
 Desc A Stout robe of the Oak lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  20
 Cost 408320
 Cond 100
@@ -1349,7 +1349,7 @@ Name keen pendant bear magic~
 ShD  a Keen pendant of the Bear~
 Desc A Keen pendant of the Bear lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  24
 Cost 489984
 Cond 100
@@ -1380,7 +1380,7 @@ Name keen cuff magic~
 ShD  a Keen cuff~
 Desc A Keen cuff lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  25
 Cost 510400
 Cond 100
@@ -1583,7 +1583,7 @@ Name bloodbite dagger rare~
 ShD  Bloodbite, a dagger~
 Desc Bloodbite, a dagger lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  28
 Cost 1143296
 Cond 100
@@ -1706,7 +1706,7 @@ Nest 0
 Name sturdy cloak common~
 ShD  a Sturdy cloak~
 Desc A Sturdy cloak lies here.~
-Wear -1
+Wear 12
 Lev  30
 Cost 459180
 Cond 100
@@ -1724,7 +1724,7 @@ Nest 0
 Name plain leggings common~
 ShD  Plain leggings~
 Desc Plain leggings lie here.~
-Wear -1
+Wear 7
 Lev  30
 Cost 459180
 Cond 100
@@ -1761,7 +1761,7 @@ Nest 0
 Name sturdy armguards common~
 ShD  Sturdy armguards~
 Desc Sturdy armguards lie here.~
-Wear -1
+Wear 10
 Lev  31
 Cost 474486
 Cond 100
@@ -1779,7 +1779,7 @@ Nest 0
 Name sturdy cuff common~
 ShD  a Sturdy cuff~
 Desc A Sturdy cuff lies here.~
-Wear 14
+Wear -1
 Lev  31
 Cost 474486
 Cond 100
@@ -1842,7 +1842,7 @@ Nest 0
 Name rusted gloves junk~
 ShD  Rusted gloves~
 Desc Rusted gloves lie here.~
-Wear -1
+Wear 9
 Lev  31
 Cost 474486
 Cond 100
@@ -1860,7 +1860,7 @@ Nest 0
 Name rusted robe junk~
 ShD  a Rusted robe~
 Desc A Rusted robe lies here.~
-Wear -1
+Wear 5
 Lev  31
 Cost 474486
 Cond 100
@@ -2041,7 +2041,7 @@ Name amulet valhalla magic~
 ShD  an amulet of Valhalla~
 Desc An amulet of Valhalla lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  31
 Cost 948972
 Cond 100
@@ -2061,7 +2061,7 @@ Nest 0
 Name rusted girdle junk~
 ShD  a Rusted girdle~
 Desc A Rusted girdle lies here.~
-Wear -1
+Wear 13
 Lev  32
 Cost 489792
 Cond 100
@@ -2095,7 +2095,7 @@ Name rimestride sandals rare~
 ShD  Rimestride sandals~
 Desc Rimestride sandals lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  32
 Cost 1959168
 Cond 100
@@ -2127,7 +2127,7 @@ Nest 0
 Name plain cuff common~
 ShD  a Plain cuff~
 Desc A Plain cuff lies here.~
-Wear -1
+Wear 14
 Lev  32
 Cost 489792
 Cond 100
