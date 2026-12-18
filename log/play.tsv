@@ -38683,3 +38683,19 @@
 1797557117	cmd	Trentlin	54	40045	dungeon.are	fighting	45	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury decimates A Dwarven Miner! // Your knife-edged fists of fury MASSACRES A Dwarven Miner!	-	+
 1797557122	cmd	Trentlin	54	40045	dungeon.are	fighting	45	0	fight	kick		Your kick injures A Dwarven Miner.	-	-
 1797557123	coin	Trentlin	54	40045	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23917715502
+1797557127	cmd	Trentlin	54	40045	dungeon.are	standing	41	0	-	look	in co	Corpse of A Dwarven Miner contains: //      Nothing.	-	-
+1797557128	coin	Trentlin	54	40045	dungeon.are	+104	loot	sacrifice	-	23917715606
+1797557128	cmd	Trentlin	54	40045	dungeon.are	standing	41	0	-	sacrifice	co	The Gods give you 104 copper coins for your sacrifice.	-	-
+1797557128	cmd	Trentlin	54	40044	dungeon.are	standing	41	0	-	south		A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797557130	cmd	Trentlin	54	40044	dungeon.are	standing	41	0	-	iron		Your skin is already as hard as iron.	-	-
+1797557132	cmd	Trentlin	54	40044	dungeon.are	standing	41	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1797557136	cmd	Trentlin	54	40044	dungeon.are	standing	41	0	-	inventory		You are carrying: //      a flawless ruby //      a Warding band of the Fox	-	+
+1797557143	refused	Trentlin	54	40044	dungeon.are	standing	41	0	-	(unknown)		Huh? Did you mean QUAFF?	refusal:unknown-command	-
+1797557146	cmd	Trentlin	54	40044	dungeon.are	standing	41	0	-	quaff	tea	You quaff a ruby container of tea. // You feel better! // You can't move any faster!	-	-
+1797557149	cmd	Trentlin	54	40045	dungeon.are	standing	43	0	-	north		A sunken mushroom grove //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797557149	cmd	Trentlin	54	40046	dungeon.are	standing	43	0	-	north		A hall of shelf fungus //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797557151	cmd	Trentlin	54	40046	dungeon.are	standing	43	0	-	kill	d	Your punch ^^^ DESTROYS ^^^ A Dwarven Miner! // A Dwarven Miner dodges your attack. // Your punch <<< ERADICATES >>> A Dwarven Miner!	-	-
+1797557153	cmd	Trentlin	54	40046	dungeon.are	fighting	43	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch injures A Dwarven Miner.	-	-
+1797557156	cmd	Trentlin	54	40046	dungeon.are	fighting	43	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury MUTILATES A Dwarven Miner! // Your crackling fists of fury wounds A Dwarven Miner.	-	+
+1797557162	cmd	Trentlin	54	40046	dungeon.are	fighting	36	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury grazes A Dwarven Miner. // Your frost-wreathed fists of fury wounds A Dwarven Miner.	-	+
+1797557165	coin	Trentlin	54	40046	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23917715608
