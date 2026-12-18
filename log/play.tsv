@@ -43109,3 +43109,5 @@
 1797573216	cmd	DaBotTwo	29	40108	dungeon.are	standing	6	0	-	south		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
 1797573217	cmd	DaBotTwo	29	40109	dungeon.are	standing	6	0	-	south		A Healing Room //   The air is hot and dry and tastes of iron and old coal smoke.  Bellows // the size of a house sag against the wall, their leather cracked.  This is	-	+
 1797573219	cmd	DaBotTwo	29	40109	dungeon.are	standing	6	0	-	sleep		You go to sleep.	-	-
+1797573264	item	DaBotTwo	29	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797573264	laid	-	0	0	-	2346	component	84	a vial of froghemoth saliva	10064	glitter.are	scatter
