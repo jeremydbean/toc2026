@@ -50037,3 +50037,11 @@
 1797633622	cmd	DaBotTwo	52	40031	dungeon.are	standing	52	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 52 (1/20 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1153 experience, 16 quest points.	-	+
 1797633623	cmd	DaBotTwo	52	40031	dungeon.are	standing	52	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1797633625	cmd	DaBotTwo	52	40032	dungeon.are	standing	92	0	-	north		A dripping catacomb //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797633626	cmd	DaBotTwo	52	40032	dungeon.are	standing	92	0	-	backstab	foe	Your backstab misses the lost soul.	-	-
+1797633658	coin	DaBotTwo	52	40032	dungeon.are	+1	loot	autoloot	corpse of the lost soul	983156955
+1797633658	coin	DaBotTwo	52	40032	dungeon.are	+104	loot	(violence)	corpse of the lost soul	983157059
+1797633658	cmd	DaBotTwo	52	40032	dungeon.are	standing	88	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 52 (2/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1292 experience, 16 quest points.	-	+
+1797633659	cmd	DaBotTwo	52	40033	dungeon.are	standing	88	0	-	west		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797633661	cmd	DaBotTwo	52	40033	dungeon.are	standing	88	0	-	fill	skin spring	Your container is full.	-	-
+1797633662	cmd	DaBotTwo	52	40034	dungeon.are	standing	88	0	-	south		A cold embalming room //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797633664	cmd	DaBotTwo	52	40034	dungeon.are	standing	88	0	-	kill	foe	Your stab misses the lost soul. // Your stab ^^^ DESTROYS ^^^ the lost soul! // Your stab ^^^ DESTROYS ^^^ the lost soul!	-	-
