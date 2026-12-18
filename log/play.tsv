@@ -45434,3 +45434,18 @@
 1797602716	laid	-	0	0	-	971	component	55	a unicorn horn	15030	campus.are	scatter
 1797602720	cmd	DaBotTwo	35	40033	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797602721	cmd	DaBotTwo	35	40034	dungeon.are	standing	100	0	-	north		A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797602722	cmd	DaBotTwo	35	40039	dungeon.are	standing	100	0	-	north		A sunken offering pool //   Bright birds scatter from the shadows, shrieking, and settle again.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797602724	cmd	DaBotTwo	35	40039	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The acolyte! // Your backstab ^^^ DESTROYS ^^^ The acolyte! // Your backstab ^^^ DESTROYS ^^^ The acolyte!	-	-
+1797602745	achieved	DaBotTwo	35	40039	dungeon.are	five-hundred-kills	15	455	(violence)
+1797602745	coin	DaBotTwo	35	40039	dungeon.are	+520400	loot	autoloot	corpse of The acolyte	52005688
+1797602745	coin	DaBotTwo	35	40039	dungeon.are	+1	loot	autoloot	corpse of The acolyte	52005689
+1797602745	coin	DaBotTwo	35	40039	dungeon.are	+66	loot	(violence)	corpse of The acolyte	52005755
+1797602745	cmd	DaBotTwo	35	40039	dungeon.are	standing	88	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 34 (6/21 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1311 experience, 54 quest points.	-	+
+1797602746	cmd	DaBotTwo	35	40034	dungeon.are	standing	88	0	-	south		A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797602747	cmd	DaBotTwo	35	40037	dungeon.are	standing	88	0	-	west		A sunken offering pool //   The stones here are carved with a calendar that ends in a picture of // fangs.  The air is hot, wet and loud with the drone of insects.  A faint	-	+
+1797602748	cmd	DaBotTwo	35	40037	dungeon.are	standing	88	0	-	backstab	foe	Your backstab devastates the Priest! // Your backstab ^^^ DESTROYS ^^^ the Priest! // Your backstab *** DEVASTATES *** the Priest!	-	-
+1797602763	coin	DaBotTwo	35	40037	dungeon.are	+520400	loot	autoloot	corpse of the Priest	52526155
+1797602763	coin	DaBotTwo	35	40037	dungeon.are	+1	loot	autoloot	corpse of the Priest	52526156
+1797602763	coin	DaBotTwo	35	40037	dungeon.are	+62	loot	(violence)	corpse of the Priest	52526218
+1797602763	cmd	DaBotTwo	35	40037	dungeon.are	standing	83	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 34 (7/21 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1411 experience, 54 quest points.	-	+
+1797602764	cmd	DaBotTwo	35	40038	dungeon.are	standing	83	0	-	west		A hall of carved serpents //   Water drips everywhere and runs down the steps in little green streams. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
