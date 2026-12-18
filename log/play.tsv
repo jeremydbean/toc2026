@@ -38584,3 +38584,11 @@
 1797556875	cmd	Trentlin	54	40031	dungeon.are	standing	98	0	-	west		A forgotten shrine //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.  A shrine of pale	-	+
 1797556876	cmd	Trentlin	54	40031	dungeon.are	standing	98	0	-	kill	m	Your punch === OBLITERATES === A Dwarven Miner! // Your punch ^^^ DESTROYS ^^^ A Dwarven Miner! // Your punch maims A Dwarven Miner!	-	-
 1797556887	cmd	Trentlin	54	40031	dungeon.are	fighting	94	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury MUTILATES A Dwarven Miner! // Your frost-wreathed fists of fury devastates A Dwarven Miner!	-	+
+1797556893	cmd	Trentlin	54	40031	dungeon.are	fighting	91	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury MASSACRES A Dwarven Miner! // Your blazing fists of fury wounds A Dwarven Miner.	-	+
+1797556894	coin	Trentlin	54	40031	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23917714644
+1797556900	cmd	Trentlin	54	40031	dungeon.are	standing	91	0	-	look	in co	Corpse of A Dwarven Miner contains: //      Nothing.	-	-
+1797556901	coin	Trentlin	54	40031	dungeon.are	+108	loot	sacrifice	-	23917714752
+1797556901	cmd	Trentlin	54	40031	dungeon.are	standing	91	0	-	sacrifice	co	The Gods give you 108 copper coins for your sacrifice.	-	-
+1797556902	cmd	Trentlin	54	40031	dungeon.are	standing	91	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
+1797556909	cmd	Trentlin	54	40031	dungeon.are	standing	91	0	-	scan		A Dwarven Miner                    -to the North.	-	-
+1797556911	cmd	Trentlin	54	40031	dungeon.are	standing	91	0	-	read	map	A tattered map of floor 2 of 4 of Gardens of Rot: //               [v] //   [ ]-[ ]-[ ]+[V] [ ]	-	+
