@@ -46238,3 +46238,48 @@
 1797608522	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'cracked band'	A) a Cracked band -- Junk, item level 36 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
 1797608523	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'moth-eaten signet'	A) a Moth-eaten signet -- Junk, item level 36 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
 1797608525	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 (+1 hidden) // B) Grim legguards of the Fox -- Magic, item level 27 (worn) //                        A            B	-	+
+1797608526	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'cracked sandals'	A) Cracked sandals -- Junk, item level 36 // B) Grim sandals of Branani -- Magic, item level 26 (worn) //                        A            B	-	+
+1797608528	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'fine buckler'	A) a Fine buckler -- Common, item level 36 // B) nothing -- the slot is empty //                        A            B	-	+
+1797608529	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 35 // B) Bonegrasp gauntlets -- Rare, item level 21 (worn) //                        A            B	-	+
+1797608531	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'plain sash'	A) a Plain sash -- Common, item level 35 // B) Ironbinding of Draga -- Epic, item level 21 (worn) //                        A            B	-	+
+1797608532	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'fine jerkin'	A) a Fine jerkin -- Common, item level 35 // B) a Stout robe of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797608534	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'battleworn cape'	A) a Battleworn cape -- Junk, item level 35 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797608535	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'legguards oak'	A) legguards of the Oak -- Magic, item level 34 // B) Grim legguards of the Fox -- Magic, item level 27 (worn) //                        A            B	-	+
+1797608537	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'fine torc'	A) a Fine torc -- Common, item level 34 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797608538	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'plain cuff'	A) a Plain cuff -- Common, item level 32 // B) a Keen cuff -- Magic, item level 36 (worn) //                        A            B	-	+
+1797608540	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'rimestride sandals'	A) Rimestride sandals -- Rare, item level 32 // B) Grim sandals of Branani -- Magic, item level 26 (worn) //                        A            B	-	+
+1797608541	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'bloodbite dagger'	A) Bloodbite, a dagger -- Rare, item level 28 (+1 hidden) // B) a Sturdy dirk -- Common, item level 23 (worn) //                        A            B	-	+
+1797608543	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'stout circlet'	A) a Stout circlet -- Magic, item level 17 // B) a coif of Draga -- Magic, item level 35 (worn) //                        A            B	-	+
+1797608544	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'shield oak'	A) a shield of the Oak -- Magic, item level 11 // B) nothing -- the slot is empty //                        A            B	-	+
+1797608546	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'rimemail jerkin'	A) Rimemail, a jerkin -- Rare, item level 10 (+1 hidden) // B) a Stout robe of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797608547	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797608549	cmd	DaBotTwo	37	39800	dungeon.are	standing	66	0	-	compare	'wrathmail robe'	A) Wrathmail, a robe -- Rare, item level 7 (+1 hidden) // B) a Stout robe of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797608550	cmd	DaBotTwo	37	39800	dungeon.are	standing	66	0	-	wear	upgrade	You stop using Grim sandals of Branani. // You wear Rimestride sandals on your feet.	-	-
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39820	a Frayed dagger	type=weapon level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39834	a Rusted amulet	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39828	Battleworn armguards	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39833	a Cracked band	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39833	a Moth-eaten signet	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39826	Cracked sandals	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39829	a Fine buckler	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39827	Plain gauntlets	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39831	a Plain sash	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39823	a Fine jerkin	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39830	a Battleworn cape	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39825	legguards of the Oak	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39834	a Fine torc	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	got	DaBotTwo	37	39800	dungeon.are	39915	a perfect emerald	treasure	30	2755080	salvage	-
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39832	a Plain cuff	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39826	Grim sandals of Branani	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39824	a Stout circlet	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39829	a shield of the Oak	type=armor level=11 worn=0 nested=0 timer=0 cond=0 inside=0	salvage
+1797608551	coin	DaBotTwo	37	39800	dungeon.are	+8898208	other	salvage	-	66786183
+1797608551	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect emerald. // 17 pieces: 8p 89g 82s 8c.	-	-
+1797608551	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	remove	'keen signet draga'	You stop using a Keen signet of Draga.	-	-
+1797608551	item	DaBotTwo	37	39800	dungeon.are	39925	a perfect amethyst	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797608551	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	socket	'perfect amethyst' 'keen signet draga'	Mirabel sets a perfect amethyst with a few quick turns of her pliers. // A Keen signet of Draga has 1 socket: //   1) a perfect amethyst	-	-
+1797608551	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	wear	'keen signet draga'	You wear a Keen signet of Draga on your right finger.	-	-
+1797608552	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	remove	'coif draga'	You stop using a coif of Draga.	-	-
+1797608553	item	DaBotTwo	37	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797608553	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	socket	'perfect emerald' 'coif draga'	Mirabel sets a perfect emerald with a few quick turns of her pliers. // A coif of Draga has 1 socket: //   1) a perfect emerald	-	-
+1797608553	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	wear	'coif draga'	You wear a coif of Draga on your head.	-	-
