@@ -38762,3 +38762,19 @@
 1797557341	refused	Trentlin	54	40051	dungeon.are	standing	68	0	-	(unknown)		Huh? Did you mean OPEN?	refusal:unknown-command	-
 1797557343	cmd	Trentlin	54	40051	dungeon.are	standing	68	0	-	open	ch	Ok.	-	-
 1797557344	cmd	Trentlin	54	40051	dungeon.are	standing	68	0	-	look	in ch	An iron-bound chest contains: //      a Sound amulet //      4380 gold coins	-	-
+1797557347	cmd	Trentlin	54	40051	dungeon.are	standing	68	0	-	get	gold chg	I see no chg here.	-	-
+1797557348	coin	Trentlin	54	40051	dungeon.are	+43800000	loot	get	an iron-bound chest	24005315822
+1797557348	cmd	Trentlin	54	40051	dungeon.are	standing	68	0	-	get	gold ch	You get 4380 gold coins from an iron-bound chest.	-	-
+1797557351	cmd	Trentlin	54	40051	dungeon.are	standing	68	0	-	read	map	A tattered map of floor 2 of 4 of Gardens of Rot: //               [v] //   [ ]-[ ]-[ ]+[V] [ ]	-	+
+1797557354	cmd	Trentlin	54	40033	dungeon.are	standing	68	0	-	north		A damp, spore-filled cavern //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797557355	cmd	Trentlin	54	40032	dungeon.are	standing	68	0	-	east		A grotto of giant toadstools //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797557355	cmd	Trentlin	54	40031	dungeon.are	standing	68	0	-	south		A forgotten shrine //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.  A shrine of pale	-	+
+1797557355	cmd	Trentlin	54	40040	dungeon.are	standing	68	0	-	south		A Healing Room //   A slow drip feeds a pool skinned over with a scum of yellow slime.  The // floor is soft and gives underfoot, like walking on a wet sponge.  This is	-	+
+1797557356	cmd	Trentlin	54	40041	dungeon.are	standing	68	0	-	east		A bend of rotting timbers //   Something has been dragged through here, leaving a trail of crushed caps. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797557356	cmd	Trentlin	54	40044	dungeon.are	standing	68	0	-	east		A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797557357	cmd	Trentlin	54	40045	dungeon.are	standing	68	0	-	north		A sunken mushroom grove //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797557357	cmd	Trentlin	54	40046	dungeon.are	standing	68	0	-	north		A hall of shelf fungus //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797557358	cmd	Trentlin	54	40047	dungeon.are	standing	68	0	-	north		A dripping fungal gallery //   The air is warm and wet, thick with a sweet, rotten smell.  Every step // raises a puff of drifting spores that glitter in the dark.	-	+
+1797557358	cmd	Trentlin	54	40048	dungeon.are	standing	68	0	-	west		A cavern of ripe puffballs //   Something has been dragged through here, leaving a trail of crushed caps. // The floor is soft and gives underfoot, like walking on a wet sponge.  The	-	+
+1797557361	cmd	Trentlin	54	40049	dungeon.are	standing	68	0	-	north		You choke and gag on noxious fumes that fill the air. // A spore-choked shaft going down //   Puffballs the size of barrels lean against each other, ready to burst.  A	-	+
+1797557363	cmd	Trentlin	54	40049	dungeon.are	standing	68	0	-	consider	n	Nerys the Ever-Watching is about your level. // Nerys the Ever-Watching has many times your hit points. // Blow for blow, you would need about 22 rounds to bring Nerys the Ever-Watching down; it would need about 39 rounds for you.	-	+
