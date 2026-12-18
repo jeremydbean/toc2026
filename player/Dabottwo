@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797565495
+LogO 1797565552
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 3874
+Plyd 3931
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 25 113 13
-MeleeRatio 1000 113
+SkillDamage 23 114 13
+MeleeRatio 1010 114
 Scro 22
 Room 39800
 Dungeon 115 1797565845 0 0 925
 DRenown 111 111 0 20805 51 20805 2 0 0 20805 2972 6 1 5 4 4 1 1 3 4 4 1 15 4 -
 DMastery drowned 1
 DMastery bandit 1
-HMV  157 193 329 412 172 172
+HMV  127 193 331 412 172 172
 NewGold 11
 NewPlat 0
-NewCopp 1201
+NewCopp 1245
 NewSilv 2769
 BankCP 0
 IntTime 1797561658
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 142
+AchKills 144
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -91,7 +91,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797565495
+LastOut  1797565552
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -103,7 +103,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1631
-Exp  30733
+Exp  30943
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -140,9 +140,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -3
 Alig  0
-Hit   4
-Dam   3
-ACs 72 72 72 72
+Hit   5
+Dam   2
+ACs 69 69 69 69
 Attr 18 13 12 18 15 8
 AMod 4 10 11 6 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -152,7 +152,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 175 410 172
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Sk 7 'axe'
 Sk 85 'dagger'
@@ -174,12 +174,12 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'bless'  15  20  -1  24          0          0
-AffD 'bless'  15  20   1  18          0          0
-AffD 'haste'  12  59   1   2    2097152          0
-AffD 'giant strength'  10   3   1  19          0          0
-AffD 'giant strength'   9   3   1   1          0          0
-AffD 'sanctuary'  18  59   0   0        128          0
+AffD 'bless'  15  19  -1  24          0          0
+AffD 'bless'  15  19   1  18          0          0
+AffD 'haste'  12  58   1   2    2097152          0
+AffD 'giant strength'   9   2   1  19          0          0
+AffD 'giant strength'   9   2   1   1          0          0
+AffD 'sanctuary'  18  58   0   0        128          0
 End
 
 #O
@@ -189,7 +189,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 135 0 0
+Val  0 0 134 0 0
 End
 
 #O
@@ -500,7 +500,7 @@ Name wrathmail robe rare~
 ShD  Wrathmail, a robe~
 Desc Wrathmail, a robe lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  7
 Cost 2856
 Cond 100
@@ -1333,6 +1333,43 @@ Val  2 2 2 2 0
 ExDe sound sleeves common provenance~ Sound sleeves, item level 13.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 4 of The Frozen Deep (run 115), 2026-12-18; serial 1797565483000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name superior breastplate hawk magic~
+ShD  a Superior breastplate of the Hawk~
+Desc A Superior breastplate of the Hawk lies here.~
+ExtF 64
+Wear 5
+Lev  13
+Cost 132704
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 13 -1 1 18 0 0
+Affect -1 13 -1 1 2 0 0
+ExDe superior breastplate hawk magic provenance~ a Superior breastplate of the Hawk, item level 13.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 4 of The Frozen Deep (run 115), 2026-12-18; serial 1797565499000.
 ~
 End
 
