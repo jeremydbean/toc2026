@@ -44755,3 +44755,18 @@
 1797596040	laid	-	0	0	-	986	component	59	a patch of lycanthrope fur	7123	sewer.are	scatter
 1797596081	laid	-	0	0	-	987	herb	42	a marjoram plant	17209	highland.are	scatter
 1797596081	laid	-	0	0	-	988	component	55	a unicorn horn	10116	glitter.are	scatter
+1797596136	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797596136	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1797596137	state	DaBot	55	39800	dungeon.are	lvl=55 hp=1876/1876 mana=1612/1612 mv=564/564 align=-1000 exp=187576 coin=25654191686 bank=0 qp=2621 prac=89 train=0 stash=1/50 remorts=1
+1797596137	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	score		| Name:        DaBot | Level:           55 | Class:     Thief | // | Played:   49 hours | Sex:           Male | Guild:     Thief | // | Age:      19 years | Race:         Dwarf | Castle:     None |	-	+
+1797596137	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	practice		identify           100%  infravision        100%  ventriloquate      100%   // psionic armor        1%  enervate             1%  telekinesis          1%   // torment              1%  axe                100%  dagger             100%  	-	+
+1797596137	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1125 (0 of the 300 a day allows earned today).  Bount	-	+
+1797596138	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'stormcharm amulet'	A) Stormcharm, an amulet -- Rare, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797596140	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'duskgrip gauntlets'	A) Duskgrip gauntlets -- Rare, item level 55 // B) Ravengrip gloves -- Rare, item level 46 (worn) //                        A            B	-	+
+1797596141	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'runecinch devota'	A) Runecinch of Devota -- Epic, item level 55 // B) The Belt of Seven Knots -- Legendary, item level 55 (worn) //                        A            B	-	+
+1797596143	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'deepdelvers harness'	A) the Deepdelver's harness -- Epic, item level 55 // B) Nighthide, a robe -- Rare, item level 38 (worn) //                        A            B	-	+
+1797596143	laid	-	0	0	-	989	herb	53	a huckleberry	2132	hood.are	scatter
+1797596143	laid	-	0	0	-	990	herb	42	a marjoram plant	2123	hood.are	scatter
+1797596144	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'bloodcharm amulet'	A) Bloodcharm, an amulet -- Rare, item level 55 // B) Branani's Long Watch -- Legendary, item level 50 (worn) //                        A            B	-	+
+1797596146	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'grimbinding belt'	A) Grimbinding, a belt -- Rare, item level 55 // B) The Belt of Seven Knots -- Legendary, item level 55 (worn) //                        A            B	-	+
+1797596147	cmd	DaBot	55	39800	dungeon.are	standing	100	0	-	compare	'bloodtread sabatons'	A) Bloodtread sabatons -- Rare, item level 55 // B) Miretread boots -- Rare, item level 53 (worn) //                        A            B	-	+
