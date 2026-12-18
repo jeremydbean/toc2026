@@ -41824,3 +41824,21 @@
 1797568611	cmd	DaBotTwo	22	40198	dungeon.are	standing	55	0	-	north		A ledge above glowing rock //   The stone underfoot is warm, and in places hot to the touch.  A channel // of molten rock glows sullen red along one wall.	-	+
 1797568612	laid	-	0	0	-	1931	herb	44	a sprig of aconite	1020	uargo.are	scatter
 1797568613	cmd	DaBotTwo	22	40198	dungeon.are	standing	56	0	-	backstab	foe	Your backstab misses a champion fire lizard.	-	-
+1797568639	got	DaBotTwo	22	40198	dungeon.are	39837	a healing draught	potion	22	112288	autoloot	corpse of a champion fire lizard
+1797568639	coin	DaBotTwo	22	40198	dungeon.are	+2	loot	autoloot	corpse of a champion fire lizard	10618765
+1797568639	coin	DaBotTwo	22	40198	dungeon.are	+42	loot	(violence)	corpse of a champion fire lizard	10618807
+1797568654	coin	DaBotTwo	22	40198	dungeon.are	+2	loot	autoloot	corpse of a fire newt priest	10618809
+1797568654	coin	DaBotTwo	22	40198	dungeon.are	+38	loot	(violence)	corpse of a fire newt priest	10618847
+1797568654	cmd	DaBotTwo	22	40198	dungeon.are	standing	53	0	-	dungeon		The Burning Below, floor 2 of 4 at level 22 (4/17 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1975 experience, 121 quest points.	-	+
+1797568655	cmd	DaBotTwo	22	40198	dungeon.are	standing	53	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797568657	cmd	DaBotTwo	22	40201	dungeon.are	standing	88	0	-	north		A hall of fused stone pillars //   Ash drifts down from cracks in the ceiling like grey snow.  The stink of // sulphur hangs heavy here.	-	+
+1797568659	skill	DaBotTwo	22	40201	dungeon.are	backstab	77	78	success	backstab
+1797568659	cmd	DaBotTwo	22	40201	dungeon.are	standing	88	0	-	backstab	foe	You have become better at backstab! // Your backstab *** DEMOLISHES *** the pyrohydra! // Your backstab wounds the pyrohydra.	-	+
+1797568672	laid	-	0	0	-	1937	herb	51	a piece of kelp	3516	midennir_xmas.are	scatter
+1797568672	laid	-	0	0	-	1938	component	71	a goblin's finger	681	ofcol.are	scatter
+1797568675	got	DaBotTwo	22	40201	dungeon.are	39830	a Sound cape	armor	22	224576	autoloot	corpse of the pyrohydra
+1797568675	got	DaBotTwo	22	40201	dungeon.are	39837	a mana draught	potion	22	112288	autoloot	corpse of the pyrohydra
+1797568675	coin	DaBotTwo	22	40201	dungeon.are	+2	loot	autoloot	corpse of the pyrohydra	10618849
+1797568675	coin	DaBotTwo	22	40201	dungeon.are	+44	loot	(violence)	corpse of the pyrohydra	10618893
+1797568675	cmd	DaBotTwo	22	40201	dungeon.are	standing	86	0	-	dungeon		The Burning Below, floor 2 of 4 at level 22 (5/17 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2159 experience, 121 quest points.	-	+
+1797568677	cmd	DaBotTwo	22	40201	dungeon.are	standing	86	0	-	kill	foe	Your stab MUTILATES the pyrohydra! // Your stab mauls the pyrohydra. // Your stab hits the pyrohydra.	-	-
