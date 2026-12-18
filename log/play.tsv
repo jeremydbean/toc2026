@@ -47389,3 +47389,8 @@
 1797616517	cmd	DaBotTwo	42	40000	dungeon.are	standing	72	0	-	west		The foot of the vine stair //   Bright birds scatter from the shadows, shrieking, and settle again. // Carved serpents coil along the walls, their eyes set with dull green	-	+
 1797616518	cmd	DaBotTwo	42	40001	dungeon.are	standing	72	0	-	south		A hall of carved serpents //   The air is hot, wet and loud with the drone of insects.  Bright birds // scatter from the shadows, shrieking, and settle again.	-	+
 1797616519	cmd	DaBotTwo	42	40001	dungeon.are	standing	72	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The giant rock snake! // Your backstab MASSACRES The giant rock snake! // Your backstab *** DEVASTATES *** The giant rock snake!	-	-
+1797616545	coin	DaBotTwo	42	40001	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	91878939
+1797616545	coin	DaBotTwo	42	40001	dungeon.are	+84	loot	(violence)	corpse of The giant rock snake	91879023
+1797616545	cmd	DaBotTwo	42	40001	dungeon.are	standing	60	0	-	dungeon		The Temple of the Coiled God, floor 1 of 4 at level 42 (8/18 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1144 experience, 0 quest points.	-	+
+1797616546	cmd	DaBotTwo	42	40004	dungeon.are	standing	60	0	-	south		A courtyard swallowed by trees //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Faded paintings show priests feeding something in a pit.	-	+
+1797616547	cmd	DaBotTwo	42	40004	dungeon.are	standing	60	0	-	kill	foe	Your stab MUTILATES the Priest! // The Priest parries your attack. // Your stab maims the Priest!	-	-
