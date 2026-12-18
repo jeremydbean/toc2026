@@ -38674,3 +38674,12 @@
 1797557100	cmd	Trentlin	54	40044	dungeon.are	fighting	64	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
 1797557102	cmd	Trentlin	54	40044	dungeon.are	fighting	60	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
 1797557105	coin	Trentlin	54	40044	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23917715394
+1797557106	cmd	Trentlin	54	40044	dungeon.are	standing	60	0	-	look	in co	Corpse of A Dwarven Miner contains: //      Nothing.	-	-
+1797557107	coin	Trentlin	54	40044	dungeon.are	+106	loot	sacrifice	-	23917715500
+1797557107	cmd	Trentlin	54	40044	dungeon.are	standing	60	0	-	sacrifice	co	The Gods give you 106 copper coins for your sacrifice.	-	-
+1797557108	cmd	Trentlin	54	40045	dungeon.are	standing	60	0	-	north		A sunken mushroom grove //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797557110	cmd	Trentlin	54	40045	dungeon.are	standing	50	0	-	kill	d	Your punch ^^^ DESTROYS ^^^ A Dwarven Miner! // Your punch <<< ERADICATES >>> A Dwarven Miner! // A Dwarven Miner parries your attack.	-	+
+1797557114	cmd	Trentlin	54	40045	dungeon.are	fighting	45	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch decimates A Dwarven Miner!	-	-
+1797557117	cmd	Trentlin	54	40045	dungeon.are	fighting	45	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury decimates A Dwarven Miner! // Your knife-edged fists of fury MASSACRES A Dwarven Miner!	-	+
+1797557122	cmd	Trentlin	54	40045	dungeon.are	fighting	45	0	fight	kick		Your kick injures A Dwarven Miner.	-	-
+1797557123	coin	Trentlin	54	40045	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23917715502
