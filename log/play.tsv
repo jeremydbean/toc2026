@@ -45643,3 +45643,17 @@
 1797603992	cmd	DaBotTwo	36	40062	dungeon.are	standing	36	0	-	sleep		You go to sleep.	-	-
 1797604028	laid	-	0	0	-	1058	herb	51	a piece of kelp	2459	dresden_xmas.are	scatter
 1797604028	laid	-	0	0	-	1059	component	71	a goblin's finger	10200	tritia.are	scatter
+1797604138	cmd	DaBotTwo	36	40062	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1797604139	cmd	DaBotTwo	36	40063	dungeon.are	standing	98	0	-	south		A narrow priests' stair //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797604140	cmd	DaBotTwo	36	40066	dungeon.are	standing	98	0	-	west		A chamber of fallen idols //   Old offering bowls are stacked by the wall, stained dark at the bottom.  A // snake's shed skin, longer than a rope, lies coiled in the corner.	-	+
+1797604142	cmd	DaBotTwo	36	40067	dungeon.are	standing	98	0	-	west		A narrow priests' stair //   Faded paintings show priests feeding something in a pit.  A snake's shed // skin, longer than a rope, lies coiled in the corner.	-	+
+1797604143	cmd	DaBotTwo	36	40068	dungeon.are	standing	98	0	-	west		A gallery of jade masks //   The air is hot, wet and loud with the drone of insects.  Roots as thick // as a man have split the floor stones apart.	-	+
+1797604144	cmd	DaBotTwo	36	40069	dungeon.are	standing	98	0	-	south		A moss-slick tunnel //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1797604145	cmd	DaBotTwo	36	40069	dungeon.are	standing	98	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the Treant! // Your backstab ^^^ DESTROYS ^^^ the Treant! // Your backstab ^^^ DESTROYS ^^^ the Treant!	-	-
+1797604159	coin	DaBotTwo	36	40069	dungeon.are	+1	loot	autoloot	corpse of the Treant	54608013
+1797604159	coin	DaBotTwo	36	40069	dungeon.are	+70	loot	(violence)	corpse of the Treant	54608083
+1797604160	cmd	DaBotTwo	36	40069	dungeon.are	standing	87	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 35 (9/17 cleared), 70 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 4090 experience, 244 quest points.	-	+
+1797604161	cmd	DaBotTwo	36	40070	dungeon.are	standing	87	0	-	west		A narrow priests' stair //   Thick vines hang from the ceiling, and some of them are moving.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
+1797604162	cmd	DaBotTwo	36	40070	dungeon.are	standing	87	0	-	kill	foe	Your stab MANGLES the Priest! // Your stab scratches the Priest. // Your stab mauls the Priest.	-	-
+1797604170	laid	-	0	0	-	1064	herb	45	a sarsaparilla vine	15228	campus.are	scatter
+1797604170	laid	-	0	0	-	1065	component	83	a vial of thessalhydra venom	15475	forsaken.are	scatter
