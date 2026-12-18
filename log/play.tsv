@@ -45451,3 +45451,11 @@
 1797602764	cmd	DaBotTwo	35	40038	dungeon.are	standing	83	0	-	west		A hall of carved serpents //   Water drips everywhere and runs down the steps in little green streams. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
 1797602765	cmd	DaBotTwo	35	40038	dungeon.are	standing	83	0	-	kill	foe	Your stab *** DEMOLISHES *** An ominous mummy! // Your stab *** DEVASTATES *** An ominous mummy! // An ominous mummy dodges your attack.	-	-
 1797602790	laid	-	0	0	-	978	herb	52	an asparagus shoot	13467	hell.are	scatter
+1797602799	coin	DaBotTwo	35	40038	dungeon.are	+520400	loot	autoloot	corpse of An ominous mummy	53046618
+1797602799	coin	DaBotTwo	35	40038	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	53046619
+1797602799	coin	DaBotTwo	35	40038	dungeon.are	+68	loot	(violence)	corpse of An ominous mummy	53046687
+1797602799	cmd	DaBotTwo	35	40038	dungeon.are	standing	61	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 34 (8/21 cleared), 93 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1537 experience, 54 quest points.	-	+
+1797602800	got	DaBotTwo	35	40038	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797602800	cmd	DaBotTwo	35	40038	dungeon.are	standing	61	0	-	get	key	You get a tarnished vault key.	-	-
+1797602802	cmd	DaBotTwo	35	40041	dungeon.are	standing	61	0	-	south		A courtyard swallowed by trees //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Thick // vines hang from the ceiling, and some of them are moving.	-	+
+1797602803	cmd	DaBotTwo	35	40041	dungeon.are	standing	61	0	-	kill	foe	Your stab *** DEVASTATES *** the Priest! // Your stab mauls the Priest. // Your stab *** DEMOLISHES *** the Priest!	-	-
