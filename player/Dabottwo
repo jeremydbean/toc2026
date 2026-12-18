@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797608850
+LogO 1797608868
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 32934
+Plyd 32952
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  553 792 982 994 316 322
+HMV  541 792 984 994 322 322
 NewGold 78
 NewPlat 66
-NewCopp 225
+NewCopp 300
 NewSilv 61
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 551
+AchKills 552
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -120,7 +120,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797608850
+LastOut  1797608868
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -181,7 +181,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 734 994 322
-Cond 0 37 37
+Cond 0 36 36
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -205,8 +205,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  56   4   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'   0  55   4   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -1881,6 +1881,21 @@ Lev  1
 Cost 0
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  38
+Cost 290814
+Cond 100
+Repd 0
+Val  38 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END
