@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797620439
+LogO 1797620485
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 44523
+Plyd 44569
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 102 620 44
-MeleeRatio 1359 620
+SkillDamage 92 621 44
+MeleeRatio 1319 621
 Scro 22
 Room 39800
 Dungeon 127 1797617241 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  550 907 1066 1066 358 358
+HMV  333 888 1066 1066 358 358
 NewGold 620
 NewPlat 91
-NewCopp 4559
+NewCopp 4642
 NewSilv 83
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 683
+AchKills 684
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -122,7 +122,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797620439
+LastOut  1797620485
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -134,7 +134,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7188
-Exp  103277
+Exp  103383
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -171,11 +171,11 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  -796
-Hit   14
-Dam   22
-ACs 31 31 31 31
+Hit   10
+Dam   19
+ACs 27 27 27 27
 Attr 20 13 12 18 19 8
-AMod 3 1 0 10 0 0
+AMod 4 1 0 10 1 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 851 1066 358
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -195,7 +195,7 @@ Sk 75 'sword'
 Sk 75 'whip'
 Sk 85 'backstab'
 Sk 1 'bash'
-Sk 81 'dodge'
+Sk 82 'dodge'
 Sk 75 'trip'
 Sk 75 'hide'
 Sk 75 'pick lock'
@@ -207,8 +207,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  33   4   2    2097152          0
-AffD 'sanctuary'   0  33   0   0        128          0
+AffD 'haste'   0  32   4   2    2097152          0
+AffD 'sanctuary'   0  32   0   0        128          0
 End
 
 #O
@@ -2003,7 +2003,7 @@ Name ravencuff cuff rare~
 ShD  Ravencuff, a cuff~
 Desc Ravencuff, a cuff lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  41
 Cost 2510184
 Cond 100
@@ -2521,6 +2521,28 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe fine hauberk common provenance~ a Fine hauberk, item level 44.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 3 of The Temple of the Coiled God (run 127), 2026-12-18; serial 1797620143001.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name superior cuff boar magic~
+ShD  a Superior cuff of the Boar~
+Desc A Superior cuff of the Boar lies here.~
+ExtF 64
+Wear 14
+Lev  44
+Cost 1346928
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 44 -1 1 5 0 0
+Affect -1 44 -1 1 1 0 0
+ExDe superior cuff boar magic provenance~ a Superior cuff of the Boar, item level 44.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 3 of The Temple of the Coiled God (run 127), 2026-12-18; serial 1797620467000.
 ~
 End
 
