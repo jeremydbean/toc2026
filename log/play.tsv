@@ -39907,3 +39907,13 @@
 1797564433	laid	-	0	0	-	1225	herb	43	a sprig of hyssop	24521	abyss.are	scatter
 1797564437	cmd	DaBotTwo	10	4532	dresden_xmas.are	standing	67	0	-	practice		You have 18 practice sessions left.	-	-
 1797564438	cmd	DaBotTwo	10	4532	dresden_xmas.are	standing	67	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797564442	cmd	DaBotTwo	10	4519	dresden_xmas.are	standing	67	0	-	practice		hide                75%  sneak               75%   // You have 18 practice sessions left.	-	-
+1797564444	cmd	DaBotTwo	10	4519	dresden_xmas.are	standing	67	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797564457	cmd	DaBotTwo	10	2405	dresden_xmas.are	standing	67	0	-	practice		axe                  7%  dagger              83%  flail                5%   // mace                10%  whip                20%  backstab            75%   // dodge                1%  hide                75%  pick lock            1%  	-	+
+1797564458	cmd	DaBotTwo	10	2405	dresden_xmas.are	standing	67	0	-	practice	pick lock max	But there is no one here to teach you!	-	-
+1797564460	cmd	DaBotTwo	10	2401	dresden_xmas.are	standing	67	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797564461	cmd	DaBotTwo	10	4649	dresden_xmas.are	standing	67	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797564462	area	DaBotTwo	10	39800	dungeon.are	dresden_xmas.are	dungeon.are	55	east
+1797564462	cmd	DaBotTwo	10	39800	dungeon.are	standing	67	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797564463	cmd	DaBotTwo	10	39800	dungeon.are	standing	67	0	-	dungeon		You are not in a dungeon.  You may start another in 3 minutes. // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 103 (43 of the 300 a day allows earned today).  Bounties: 2 of 3 done today, the	-	+
+1797564464	cmd	DaBotTwo	10	39800	dungeon.are	standing	67	0	-	sleep		You go to sleep.	-	-
