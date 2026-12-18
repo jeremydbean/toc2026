@@ -41797,3 +41797,30 @@
 1797568574	cmd	DaBotTwo	22	40190	dungeon.are	standing	60	0	-	down		Found for you: Champion's vambraces. // About the same as Stout vambraces. // Found for you: a Superior cape of Breas.	-	+
 1797568576	cmd	DaBotTwo	22	40190	dungeon.are	standing	60	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797568577	cmd	DaBotTwo	22	40193	dungeon.are	standing	60	0	-	east		A Healing Room //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.  This is a healing room.  Nothing	-	+
+1797568579	cmd	DaBotTwo	22	40197	dungeon.are	standing	60	0	-	east		A ledge above glowing rock //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.	-	+
+1797568580	cmd	DaBotTwo	22	40197	dungeon.are	standing	60	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the pyrohydra! // Your backstab mauls the pyrohydra. // Your backstab devastates the pyrohydra!	-	-
+1797568585	coin	DaBotTwo	22	40197	dungeon.are	+2	loot	autoloot	corpse of the pyrohydra	9944985
+1797568585	coin	DaBotTwo	22	40197	dungeon.are	+38	loot	(violence)	corpse of the pyrohydra	9945023
+1797568586	cmd	DaBotTwo	22	40197	dungeon.are	standing	57	0	-	dungeon		The Burning Below, floor 2 of 4 at level 22 (1/17 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1607 experience, 121 quest points.	-	+
+1797568587	cmd	DaBotTwo	22	40203	dungeon.are	standing	57	0	-	north		A hall of fused stone pillars //   Old chains hang from the walls, their links fused together by heat.  The // stink of sulphur hangs heavy here.	-	+
+1797568587	cmd	DaBotTwo	22	40203	dungeon.are	standing	57	0	-	backstab	foe	Your backstab misses the fire bat.	-	-
+1797568600	coin	DaBotTwo	22	40203	dungeon.are	+2	loot	autoloot	corpse of the fire bat	9945025
+1797568600	coin	DaBotTwo	22	40203	dungeon.are	+38	loot	(violence)	corpse of the fire bat	9945063
+1797568600	cmd	DaBotTwo	22	40203	dungeon.are	standing	55	0	-	dungeon		The Burning Below, floor 2 of 4 at level 22 (2/17 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1712 experience, 121 quest points.	-	+
+1797568601	cmd	DaBotTwo	22	40197	dungeon.are	standing	55	0	-	south		A ledge above glowing rock //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.	-	+
+1797568603	cmd	DaBotTwo	22	40197	dungeon.are	standing	55	0	-	unlock	south	*Click*	-	-
+1797568603	cmd	DaBotTwo	22	40197	dungeon.are	standing	55	0	-	open	south	Ok.	-	-
+1797568603	cmd	DaBotTwo	22	40202	dungeon.are	standing	55	0	-	south		A sealed ember vault //   The stone underfoot is warm, and in places hot to the touch.  The stink // of sulphur hangs heavy here.  An iron-bound chest sits here, its bands	-	+
+1797568604	cmd	DaBotTwo	22	40202	dungeon.are	standing	55	0	-	unlock	chest	*Click*	-	-
+1797568605	cmd	DaBotTwo	22	40202	dungeon.are	standing	55	0	-	open	chest	Ok.	-	-
+1797568605	got	DaBotTwo	22	40202	dungeon.are	39828	Champion's vambraces	armor	22	449152	get	an iron-bound chest
+1797568605	coin	DaBotTwo	22	40202	dungeon.are	+673700	loot	get	an iron-bound chest	10618763
+1797568605	achieved	DaBotTwo	22	40202	dungeon.are	carry-ten-platinum	10	325	get
+1797568605	cmd	DaBotTwo	22	40202	dungeon.are	standing	55	0	-	get	all chest	You get Champion's vambraces from an iron-bound chest. // About the same as Stout vambraces. // You get 6737 silver coins from an iron-bound chest.	-	+
+1797568606	cmd	DaBotTwo	22	40197	dungeon.are	standing	55	0	-	north		A ledge above glowing rock //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.	-	+
+1797568607	cmd	DaBotTwo	22	40193	dungeon.are	standing	55	0	-	west		A Healing Room //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.  This is a healing room.  Nothing	-	+
+1797568609	cmd	DaBotTwo	22	40190	dungeon.are	standing	55	0	-	west		The foot of the cinder stair //   Red light pulses dimly through cracks in the rock.  Embers drift past on // a hot wind from somewhere deeper.  The stair you came down has fallen	-	+
+1797568610	cmd	DaBotTwo	22	40194	dungeon.are	standing	55	0	-	north		A cinder-strewn gallery //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1797568611	cmd	DaBotTwo	22	40198	dungeon.are	standing	55	0	-	north		A ledge above glowing rock //   The stone underfoot is warm, and in places hot to the touch.  A channel // of molten rock glows sullen red along one wall.	-	+
+1797568612	laid	-	0	0	-	1931	herb	44	a sprig of aconite	1020	uargo.are	scatter
+1797568613	cmd	DaBotTwo	22	40198	dungeon.are	standing	56	0	-	backstab	foe	Your backstab misses a champion fire lizard.	-	-
