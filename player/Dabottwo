@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797567194
+LogO 1797567200
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 5573
+Plyd 5579
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -41,10 +41,10 @@ DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
-HMV  248 312 424 554 138 202
+HMV  255 312 427 554 150 202
 NewGold 61
 NewPlat 7
-NewCopp 148
+NewCopp 176
 NewSilv 43
 BankCP 0
 IntTime 1797561658
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 210
+AchKills 211
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -98,7 +98,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797567194
+LastOut  1797567200
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -159,7 +159,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 271 541 202
-Cond 0 12 12
+Cond 0 11 11
 Alias / who~
 Sk 7 'axe'
 Sk 89 'dagger'
@@ -181,9 +181,9 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'poison'  17   2   0   0          0          0
-AffD 'haste'   6  60   1   2    2097152          0
-AffD 'sanctuary'  13  60   0   0        128          0
+AffD 'poison'  16   1   0   0          0          0
+AffD 'haste'   5  59   1   2    2097152          0
+AffD 'sanctuary'  13  59   0   0        128          0
 End
 
 #O
@@ -193,7 +193,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 109 0 0
+Val  0 0 108 0 0
 End
 
 #O
