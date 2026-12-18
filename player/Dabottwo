@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797613184
+LogO 1797613255
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 37268
+Plyd 37339
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 139 544 40
-MeleeRatio 1511 544
+SkillDamage 114 546 40
+MeleeRatio 1499 546
 Scro 22
 Room 39800
 Dungeon 126 1797609834 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  617 839 1018 1018 334 334
+HMV  598 839 1018 1018 334 334
 NewGold 430
 NewPlat 66
-NewCopp 4376
+NewCopp 4534
 NewSilv 61
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 607
+AchKills 609
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -121,7 +121,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797613184
+LastOut  1797613255
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -133,7 +133,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6534
-Exp  94026
+Exp  94266
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -162,7 +162,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 3
 Trai 3
 Tutorial 1 2076607
@@ -170,9 +170,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  -796
-Hit   11
-Dam   14
-ACs 12 12 12 12
+Hit   13
+Dam   15
+ACs 24 24 24 24
 Attr 20 13 12 18 19 8
 AMod 4 1 0 11 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -182,7 +182,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 756 1018 334
-Cond 0 9 9
+Cond 0 8 8
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -206,8 +206,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  38   4   2    2097152          0
-AffD 'sanctuary'   0  38   0   0        128          0
+AffD 'haste'   0  37   4   2    2097152          0
+AffD 'sanctuary'   0  37   0   0        128          0
 End
 
 #O
@@ -1737,7 +1737,7 @@ Name coif draga magic~
 ShD  a coif of Draga~
 Desc A coif of Draga lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  35
 Cost 1071420
 Cond 100
@@ -2396,6 +2396,45 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe champions amulet magic provenance~ a Champion's amulet, item level 40.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 3 of Gloomwater Caverns (run 126), 2026-12-18; serial 1797613151000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name moth-eaten dirk junk~
+ShD  a Moth-eaten dirk~
+Desc A Moth-eaten dirk lies here.~
+Wear -1
+Lev  40
+Cost 612240
+Cond 100
+Repd 0
+Val  2 4 6 2 0
+ExDe moth-eaten dirk junk provenance~ a Moth-eaten dirk, item level 40.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 3 of Gloomwater Caverns (run 126), 2026-12-18; serial 1797613193000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name grim hood hawk magic~
+ShD  a Grim hood of the Hawk~
+Desc A Grim hood of the Hawk lies here.~
+ExtF 64
+Wear 6
+Lev  40
+Cost 1224480
+Cond 100
+Repd 0
+Affect -1 40 -1 3 19 0 0
+Affect -1 40 -1 2 18 0 0
+Affect -1 40 -1 1 2 0 0
+ExDe grim hood hawk magic provenance~ a Grim hood of the Hawk, item level 40.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 3 of Gloomwater Caverns (run 126), 2026-12-18; serial 1797613238000.
 ~
 End
 

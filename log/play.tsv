@@ -46929,3 +46929,17 @@
 1797613159	cmd	DaBotTwo	40	40070	dungeon.are	standing	82	0	-	south		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  The ceiling // drops so low here that you must stoop.	-	+
 1797613160	skill	DaBotTwo	40	40070	dungeon.are	backstab	83	84	mistake	backstab
 1797613160	cmd	DaBotTwo	40	40070	dungeon.are	standing	82	0	-	backstab	foe	You learn from your mistakes, and your backstab skill improves. // Your backstab misses The nasty, old troll.	-	-
+1797613193	got	DaBotTwo	40	40070	dungeon.are	39820	a Moth-eaten dirk	weapon	40	612240	autoloot	corpse of The nasty, old troll
+1797613193	coin	DaBotTwo	40	40070	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	70310477
+1797613193	coin	DaBotTwo	40	40070	dungeon.are	+78	loot	(violence)	corpse of The nasty, old troll	70310555
+1797613193	cmd	DaBotTwo	40	40070	dungeon.are	standing	71	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 40 (15/22 cleared), 45 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.1 levels (cap 0), 7011 experience, 427 quest points.	-	+
+1797613238	got	DaBotTwo	40	40070	dungeon.are	39824	a Grim hood of the Hawk	armor	40	1224480	autoloot	corpse of A Goblin Alchemist
+1797613238	coin	DaBotTwo	40	40070	dungeon.are	+1	loot	autoloot	corpse of A Goblin Alchemist	70310556
+1797613238	coin	DaBotTwo	40	40070	dungeon.are	+78	loot	(violence)	corpse of A Goblin Alchemist	70310634
+1797613239	cmd	DaBotTwo	40	40070	dungeon.are	standing	52	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 40 (16/22 cleared), 44 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.1 levels (cap 0), 7131 experience, 427 quest points.	-	+
+1797613239	cmd	DaBotTwo	40	40070	dungeon.are	standing	52	0	-	wear	'grim hood hawk'	You stop using a coif of Draga. // You wear a Grim hood of the Hawk on your head.	-	-
+1797613240	cmd	DaBotTwo	40	40064	dungeon.are	standing	52	0	-	north		A narrow crawlway //   A cold wind breathes out of a crack too narrow to follow.  The ceiling // drops so low here that you must stoop.	-	+
+1797613241	cmd	DaBotTwo	40	40074	dungeon.are	standing	52	0	-	north		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797613242	cmd	DaBotTwo	40	40069	dungeon.are	standing	52	0	-	north		A bat-haunted gallery //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797613244	cmd	DaBotTwo	40	40065	dungeon.are	standing	52	0	-	west		A Healing Room //   The walls are scored with claw marks, some of them fresh.  A crude fire // pit holds ashes that are not quite cold.  This is a healing room.  Nothing	-	+
+1797613245	cmd	DaBotTwo	40	40065	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
