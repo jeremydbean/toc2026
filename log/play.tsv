@@ -47760,3 +47760,12 @@
 1797619527	cmd	DaBotTwo	44	40062	dungeon.are	resting	95	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
 1797619528	cmd	DaBotTwo	44	40062	dungeon.are	resting	95	0	-	sleep		You go to sleep.	-	-
 1797619530	cmd	DaBotTwo	44	40062	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1797619531	cmd	DaBotTwo	44	40060	dungeon.are	standing	95	0	-	west		The foot of the vine stair //   Carved serpents coil along the walls, their eyes set with dull green // stone.  A snake's shed skin, longer than a rope, lies coiled in the	-	+
+1797619533	cmd	DaBotTwo	44	40061	dungeon.are	standing	95	0	-	north		A narrow priests' stair //   Bright birds scatter from the shadows, shrieking, and settle again.  Roots // as thick as a man have split the floor stones apart.	-	+
+1797619534	cmd	DaBotTwo	44	40061	dungeon.are	standing	95	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the High Priest! // Your backstab misses the High Priest. // Your backstab ^^^ DESTROYS ^^^ the High Priest!	-	-
+1797619560	got	DaBotTwo	44	40061	dungeon.are	39837	a strong mana draught	potion	44	336732	autoloot	corpse of the High Priest
+1797619560	coin	DaBotTwo	44	40061	dungeon.are	+1	loot	autoloot	corpse of the High Priest	95872269
+1797619560	coin	DaBotTwo	44	40061	dungeon.are	+82	loot	(violence)	corpse of the High Priest	95872351
+1797619560	cmd	DaBotTwo	44	40061	dungeon.are	standing	83	0	-	dungeon		The Temple of the Coiled God, floor 3 of 4 at level 44 (10/21 cleared), 62 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.7 levels (cap 0), 6173 experience, 404 quest points.	-	+
+1797619561	cmd	DaBotTwo	44	40064	dungeon.are	standing	83	0	-	north		A root-split chamber //   Old offering bowls are stacked by the wall, stained dark at the bottom. // The stones here are carved with a calendar that ends in a picture of	-	+
+1797619563	cmd	DaBotTwo	44	40064	dungeon.are	standing	83	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the Treant! // Your backstab *** DEVASTATES *** the Treant! // Your backstab MANGLES the Treant!	-	-
