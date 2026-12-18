@@ -38442,3 +38442,21 @@
 1797556494	cmd	Trentlin	54	40017	dungeon.are	standing	72	0	-	look	in book	That is not a container.	-	-
 1797556495	cmd	Trentlin	54	40017	dungeon.are	standing	72	0	-	get	book	You can't take that.	-	-
 1797556499	cmd	Trentlin	54	40017	dungeon.are	standing	73	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1797556506	cmd	Trentlin	54	40017	dungeon.are	standing	73	0	-	open	book	That's not a container.	-	-
+1797556511	cmd	Trentlin	54	40018	dungeon.are	standing	73	0	-	north		A damp, spore-filled cavern //   Something has been dragged through here, leaving a trail of crushed caps. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797556513	cmd	Trentlin	54	40018	dungeon.are	standing	73	0	-	kill	d	A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack. // Your punch === OBLITERATES === A Dwarven Miner!	-	-
+1797556516	cmd	Trentlin	54	40018	dungeon.are	fighting	71	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch devastates A Dwarven Miner!	-	-
+1797556519	cmd	Trentlin	54	40018	dungeon.are	fighting	71	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1797556523	cmd	Trentlin	54	40018	dungeon.are	fighting	71	0	fight	kick		Your kick misses A Dwarven Miner.	-	-
+1797556526	cmd	Trentlin	54	40018	dungeon.are	fighting	71	0	fight	kick		Your kick misses A Dwarven Miner.	-	-
+1797556540	coin	Trentlin	54	40018	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830114005
+1797556540	cmd	Trentlin	54	40018	dungeon.are	standing	67	0	-	look	in co	Corpse of A Dwarven Miner contains: //      Nothing.	-	-
+1797556542	coin	Trentlin	54	40018	dungeon.are	+108	loot	sacrifice	-	23830114113
+1797556542	cmd	Trentlin	54	40018	dungeon.are	standing	67	0	-	sacrifice	co	The Gods give you 108 copper coins for your sacrifice.	-	-
+1797556542	cmd	Trentlin	54	40018	dungeon.are	standing	67	0	-	look		A damp, spore-filled cavern //   Something has been dragged through here, leaving a trail of crushed caps. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797556543	cmd	Trentlin	54	40018	dungeon.are	standing	67	0	-	scan		A Dwarven Miner                    -to the East.	-	-
+1797556544	cmd	Trentlin	54	40018	dungeon.are	standing	67	0	-	read	map	A tattered map of floor 1 of 4 of Gardens of Rot: //                   [v] //               [V]+[ ]	-	+
+1797556546	cmd	Trentlin	54	40018	dungeon.are	standing	67	0	-	look	in ches	It is closed.	-	-
+1797556548	cmd	Trentlin	54	40018	dungeon.are	standing	67	0	-	open	ches	A curse lies on an old chest: its lid will not lift, and shapes boil up out of its shadow! // Slay them within 20 rounds, or the chest crumbles.	-	-
+1797556554	cmd	Trentlin	54	40018	dungeon.are	fighting	60	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury MASSACRES A Dwarven Miner! // Your blazing fists of fury MUTILATES A Dwarven Miner!	-	+
+1797556559	cmd	Trentlin	54	40018	dungeon.are	fighting	60	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury devastates A Dwarven Miner! // Your crackling fists of fury MUTILATES A Dwarven Miner!	-	+
