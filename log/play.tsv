@@ -41720,3 +41720,12 @@
 1797568363	cmd	DaBotTwo	21	40160	dungeon.are	standing	69	9	-	dungeon	start	Found for you: Fine vambraces. // About the same as Stout vambraces. // Hollis Vane unlocks the grille.  "The Burning Below," he says.	-	+
 1797568366	cmd	DaBotTwo	21	40160	dungeon.are	standing	69	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797568368	cmd	DaBotTwo	21	40161	dungeon.are	standing	69	0	-	east		A cinder-strewn gallery //   Black glass crunches underfoot where the rock once ran like water.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1797568370	cmd	DaBotTwo	21	40161	dungeon.are	standing	69	0	-	backstab	foe	Your backstab DISMEMBERS a fire lizard! // Your backstab MUTILATES a fire lizard! // Your backstab MUTILATES a fire lizard!	-	-
+1797568378	got	DaBotTwo	21	40161	dungeon.are	39837	a mana draught	potion	21	107184	autoloot	corpse of a fire lizard
+1797568378	coin	DaBotTwo	21	40161	dungeon.are	+2	loot	autoloot	corpse of a fire lizard	9944546
+1797568378	coin	DaBotTwo	21	40161	dungeon.are	+42	loot	(violence)	corpse of a fire lizard	9944588
+1797568378	cmd	DaBotTwo	21	40161	dungeon.are	standing	69	0	-	dungeon		The Burning Below, floor 1 of 4 at level 21 (1/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 148 experience, 0 quest points.	-	+
+1797568379	cmd	DaBotTwo	21	40162	dungeon.are	standing	69	0	-	east		A cinder-strewn gallery //   Red light pulses dimly through cracks in the rock.  Every so often the // floor trembles, and dust sifts down.	-	+
+1797568381	cmd	DaBotTwo	21	40162	dungeon.are	standing	69	0	-	backstab	foe	Your backstab MUTILATES the pyrohydra! // Your backstab *** DEVASTATES *** the pyrohydra! // Your backstab devastates the pyrohydra!	-	-
+1797568381	coin	DaBotTwo	21	40162	dungeon.are	+2	loot	autoloot	corpse of the pyrohydra	9944590
+1797568381	coin	DaBotTwo	21	40162	dungeon.are	+38	loot	(violence)	corpse of the pyrohydra	9944628
