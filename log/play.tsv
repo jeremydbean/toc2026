@@ -38859,3 +38859,10 @@
 1797561762	cmd	DaBotTwo	1	4207	dresden_xmas.are	standing	100	2	-	vnum	diploma	No mobiles by that name. // [ 3715] a mud school diploma	-	-
 1797561765	got	DaBotTwo	1	4207	dresden_xmas.are	3715	a mud school diploma	treasure	0	0	load	-
 1797561765	cmd	DaBotTwo	1	4207	dresden_xmas.are	standing	100	0	-	load	obj 3715	You create a mud school diploma.	-	-
+1797561768	cmd	DaBotTwo	1	4207	dresden_xmas.are	standing	100	0	-	wear	diploma	You hold a mud school diploma in your hands.	-	-
+1797561774	level	DaBotTwo	2	4207	dresden_xmas.are	1	2	T	0	2150	64	advance
+1797561774	level	DaBotTwo	3	4207	dresden_xmas.are	2	3	T	0	2150	0	advance
+1797561774	level	DaBotTwo	4	4207	dresden_xmas.are	3	4	T	0	2150	0	advance
+1797561774	level	DaBotTwo	5	4207	dresden_xmas.are	4	5	T	0	2150	0	advance
+1797561774	cmd	DaBotTwo	5	4207	dresden_xmas.are	standing	100	21	-	advance	self 5	DaBotTwo is now level 5. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 12/32 hp, 26/126 m, 6/106 end 5/5 prac.	-	+
+1797561780	cmd	DaBotTwo	5	4207	dresden_xmas.are	standing	28	0	-	restore	self	DaBotTwo restored.	-	-
