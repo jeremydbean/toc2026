@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797604170
+LogO 1797604214
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 28254
+Plyd 28298
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 224 460 36
-MeleeRatio 1627 460
+SkillDamage 182 462 36
+MeleeRatio 1716 462
 Scro 22
 Room 39800
 Dungeon 125 1797602347 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  600 728 970 970 310 310
+HMV  469 728 970 970 310 310
 NewGold 244
 NewPlat 48
-NewCopp 2283
+NewCopp 2421
 NewSilv 41658
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 523
+AchKills 525
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -117,7 +117,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797604170
+LastOut  1797604214
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -129,7 +129,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5750
-Exp  83838
+Exp  84101
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -166,11 +166,11 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  -796
-Hit   8
+Hit   10
 Dam   14
-ACs 21 21 21 21
+ACs 22 22 22 22
 Attr 20 13 12 18 19 8
-AMod 3 1 0 10 0 0
+AMod 3 1 0 9 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -178,7 +178,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 682 970 310
-Cond 0 20 20
+Cond 0 19 19
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -202,8 +202,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   5  50   4   2    2097152          0
-AffD 'sanctuary'   2  50   0   0        128          0
+AffD 'haste'   5  49   4   2    2097152          0
+AffD 'sanctuary'   2  49   0   0        128          0
 End
 
 #O
@@ -451,7 +451,7 @@ ExtF 64
 Wear 3
 Lev  8
 Cost 3264
-Cond 94
+Cond 93
 Repd 0
 Affect -1 8 -1 1 18 0 0
 Affect -1 8 -1 1 19 0 0
@@ -1769,7 +1769,7 @@ Nest 0
 Name plain cuff common~
 ShD  a Plain cuff~
 Desc A Plain cuff lies here.~
-Wear 14
+Wear -1
 Lev  32
 Cost 489792
 Cond 100
@@ -2017,6 +2017,41 @@ ExDe fine buckler common provenance~ a Fine buckler, item level 36.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 3 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797603922000.
 ~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name keen cuff magic~
+ShD  a Keen cuff~
+Desc A Keen cuff lies here.~
+ExtF 64
+Wear 14
+Lev  36
+Cost 1102032
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 36 -1 2 18 0 0
+ExDe keen cuff magic provenance~ a Keen cuff, item level 36.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 3 of Vault of the Jade Serpent (run 125), 2026-12-18; serial 1797604180000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  36
+Cost 275508
+Cond 100
+Repd 0
+Val  36 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END

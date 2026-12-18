@@ -45664,3 +45664,12 @@
 1797604181	cmd	DaBotTwo	36	40070	dungeon.are	standing	76	0	-	wear	'keen cuff'	You stop using a Plain cuff. // You wear a Keen cuff around your left wrist.	-	-
 1797604182	cmd	DaBotTwo	36	40071	dungeon.are	standing	76	0	-	north		A hall of painted pillars //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Carved serpents coil along the walls, their eyes set with dull green	-	+
 1797604183	cmd	DaBotTwo	36	40071	dungeon.are	standing	76	0	-	kill	foe	Your stab decimates a chimera! // Your stab injures a chimera. // A chimera parries your attack.	-	-
+1797604213	got	DaBotTwo	36	40071	dungeon.are	39837	a strong healing draught	potion	36	275508	autoloot	corpse of a chimera
+1797604213	coin	DaBotTwo	36	40071	dungeon.are	+1	loot	autoloot	corpse of a chimera	54608151
+1797604213	coin	DaBotTwo	36	40071	dungeon.are	+70	loot	(violence)	corpse of a chimera	54608221
+1797604214	cmd	DaBotTwo	36	40071	dungeon.are	standing	63	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 35 (11/17 cleared), 69 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 4353 experience, 244 quest points.	-	+
+1797604214	laid	-	0	0	-	1070	herb	39	a chervil leaf	29104	korzath1.are	scatter
+1797604214	laid	-	0	0	-	1071	herb	50	a head of cabbage	29012	korzath1.are	scatter
+1797604214	laid	-	0	0	-	1072	component	64	a manticore's spine	3618	dkforest.are	scatter
+1797604215	cmd	DaBotTwo	36	40072	dungeon.are	standing	64	0	-	west		A corridor of loose flagstones //   The stones here are carved with a calendar that ends in a picture of // fangs.  Thick vines hang from the ceiling, and some of them are moving.	-	+
+1797604216	cmd	DaBotTwo	36	40072	dungeon.are	standing	64	0	-	backstab	foe	Your backstab misses the Warrior-Priest.	-	-
