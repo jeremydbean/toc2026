@@ -48777,3 +48777,17 @@
 1797626642	cmd	DaBotTwo	48	40042	dungeon.are	standing	99	0	-	east		A hall of painted pillars //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Roots // as thick as a man have split the floor stones apart.	-	+
 1797626644	cmd	DaBotTwo	48	40043	dungeon.are	standing	99	0	-	south		A hall of carved serpents //   The air is hot, wet and loud with the drone of insects.  Bright birds // scatter from the shadows, shrieking, and settle again.	-	+
 1797626645	cmd	DaBotTwo	48	40044	dungeon.are	standing	99	0	-	south		A sunken offering pool //   Bright birds scatter from the shadows, shrieking, and settle again.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797626646	cmd	DaBotTwo	48	40045	dungeon.are	standing	99	0	-	west		A hall of carved serpents //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1797626648	cmd	DaBotTwo	48	40046	dungeon.are	standing	99	0	-	south		A chamber of fallen idols //   Faded paintings show priests feeding something in a pit.  Carved serpents // coil along the walls, their eyes set with dull green stone.	-	+
+1797626649	cmd	DaBotTwo	48	40047	dungeon.are	standing	99	0	-	south		A hall of carved serpents //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Light falls in green shafts through holes in the broken roof.	-	+
+1797626651	cmd	DaBotTwo	48	40048	dungeon.are	standing	99	0	-	south		A hall of carved serpents //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Roots as thick as a man have split the floor stones apart.	-	+
+1797626652	cmd	DaBotTwo	48	40053	dungeon.are	standing	99	0	-	west		A courtyard swallowed by trees //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797626653	cmd	DaBotTwo	48	40053	dungeon.are	standing	99	0	-	kill	foe	A giant spider dodges your attack. // Your stab ^^^ DESTROYS ^^^ a giant spider! // A giant spider parries your attack.	-	-
+1797626672	got	DaBotTwo	48	40053	dungeon.are	39832	a Plain cuff	armor	48	734688	autoloot	corpse of a giant spider
+1797626672	coin	DaBotTwo	48	40053	dungeon.are	+1	loot	autoloot	corpse of a giant spider	130950178
+1797626672	coin	DaBotTwo	48	40053	dungeon.are	+88	loot	(violence)	corpse of a giant spider	130950266
+1797626672	cmd	DaBotTwo	48	40053	dungeon.are	standing	97	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 47 (18/21 cleared), 84 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797626673	cmd	DaBotTwo	48	40053	dungeon.are	standing	97	0	-	backstab	foe	Your backstab misses a chimera.	-	-
+1797626693	coin	DaBotTwo	48	40053	dungeon.are	+1	loot	autoloot	corpse of a chimera	130950267
+1797626693	coin	DaBotTwo	48	40053	dungeon.are	+90	loot	(violence)	corpse of a chimera	130950357
+1797626693	cmd	DaBotTwo	48	40053	dungeon.are	standing	95	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 47 (19/21 cleared), 84 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
