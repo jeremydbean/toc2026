@@ -50023,3 +50023,12 @@
 1797633474	cmd	DaBotTwo	52	40019	dungeon.are	standing	75	0	-	west		A stair going down //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.  A narrow stair winds down	-	+
 1797633475	cmd	DaBotTwo	52	40019	dungeon.are	standing	75	0	-	west		Alas, you cannot go that way.	-	-
 1797633476	cmd	DaBotTwo	52	40019	dungeon.are	standing	75	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Velkor the Chained! // Your backstab >>> ANNIHILATES <<< Velkor the Chained! // Your backstab does UNSPEAKABLE things to Velkor the Chained!	-	-
+1797633594	got	DaBotTwo	52	40019	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Velkor the Chained
+1797633594	got	DaBotTwo	52	40019	dungeon.are	39828	vambraces of the Fox	armor	52	28121808	autoloot	corpse of Velkor the Chained
+1797633594	coin	DaBotTwo	52	40019	dungeon.are	+2	loot	autoloot	corpse of Velkor the Chained	983156753
+1797633594	coin	DaBotTwo	52	40019	dungeon.are	+102	loot	(violence)	corpse of Velkor the Chained	983156855
+1797633595	cmd	DaBotTwo	52	40019	dungeon.are	standing	55	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 51 (7/16 cleared), 113 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 1053 experience, 16 quest points.	-	+
+1797633596	cmd	DaBotTwo	52	40030	dungeon.are	standing	55	0	-	down		Found for you: Keen sabatons of the Hawk. // Not an upgrade: -6% damage per round over Grim sandals of Draga. // Found for you: a Moth-eaten hauberk.	-	+
+1797633597	cmd	DaBotTwo	52	40030	dungeon.are	standing	55	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797633599	cmd	DaBotTwo	52	40031	dungeon.are	standing	55	0	-	north		A hall of stone coffins //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1797633600	cmd	DaBotTwo	52	40031	dungeon.are	standing	55	0	-	backstab	foe	Your backstab misses a lacedon.	-	-
