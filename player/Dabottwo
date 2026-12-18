@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797566168
+LogO 1797566245
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 4547
+Plyd 4624
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 26 130 15
-MeleeRatio 1148 130
+SkillDamage 26 131 15
+MeleeRatio 1137 131
 Scro 22
 Room 39800
 Dungeon 116 1797567094 0 0 925
@@ -40,11 +40,11 @@ DRenown 155 155 0 20805 65 20805 3 0 0 20805 2972 7 1 5 5 4 1 1 3 4 4 1 15 5 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
-HMV  146 220 370 464 167 184
+HMV  123 220 372 464 173 184
 NewGold 48
 NewPlat 1
-NewCopp 624
-NewSilv 18596
+NewCopp 701
+NewSilv 20738
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 169
+AchKills 172
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -96,7 +96,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797566168
+LastOut  1797566245
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -107,8 +107,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1967
-Exp  35076
+QuestPnts 2064
+Exp  35578
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -157,7 +157,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 202 462 184
-Cond 0 27 27
+Cond 0 26 26
 Alias / who~
 Sk 7 'axe'
 Sk 88 'dagger'
@@ -179,10 +179,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'bless'  15   9  -1  24          0          0
-AffD 'bless'  12   9   1  18          0          0
-AffD 'haste'  10  58   1   2    2097152          0
-AffD 'sanctuary'  15  58   0   0        128          0
+AffD 'bless'  15   8  -1  24          0          0
+AffD 'bless'  12   8   1  18          0          0
+AffD 'haste'  10  59   1   2    2097152          0
+AffD 'sanctuary'  15  59   0   0        128          0
 End
 
 #O
@@ -192,7 +192,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 124 0 0
+Val  0 0 123 0 0
 End
 
 #O
@@ -1317,6 +1317,24 @@ Cond 100
 Repd 0
 Val  15 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name frayed cuff junk~
+ShD  a Frayed cuff~
+Desc A Frayed cuff lies here.~
+Wear -1
+Lev  15
+Cost 76560
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe frayed cuff junk provenance~ a Frayed cuff, item level 15.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 2 of The Mycelial Deep (run 116), 2026-12-18; serial 1797566233000.
+~
 End
 
 #END

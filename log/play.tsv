@@ -40720,3 +40720,16 @@
 1797566185	cmd	DaBotTwo	15	40211	dungeon.are	standing	66	0	-	north		A hall of shelf fungus //   Shelf fungus juts from the rock in tiers like the steps of a stair.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
 1797566185	cmd	DaBotTwo	15	40216	dungeon.are	standing	66	0	-	north		A spore-choked shaft going down //   Pale threads of fungus web the walls and creak softly when touched.  Shelf // fungus juts from the rock in tiers like the steps of a stair.  A shaft	-	+
 1797566186	cmd	DaBotTwo	15	40216	dungeon.are	standing	66	0	-	backstab	foe	Your backstab injures Obrecht Keeper of Keys. // Your backstab maims Obrecht Keeper of Keys! // Your backstab scratches Obrecht Keeper of Keys.	-	-
+1797566233	got	DaBotTwo	15	40216	dungeon.are	39832	a Frayed cuff	armor	15	76560	autoloot	corpse of Obrecht Keeper of Keys
+1797566233	coin	DaBotTwo	15	40216	dungeon.are	+71400	loot	autoloot	corpse of Obrecht Keeper of Keys	3554472
+1797566233	coin	DaBotTwo	15	40216	dungeon.are	+1	loot	autoloot	corpse of Obrecht Keeper of Keys	3554473
+1797566233	coin	DaBotTwo	15	40216	dungeon.are	+28	loot	(violence)	corpse of Obrecht Keeper of Keys	3554501
+1797566234	cmd	DaBotTwo	15	40216	dungeon.are	standing	56	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 14 (10/22 cleared), 115 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is right here: go DOWN.	-	+
+1797566235	cmd	DaBotTwo	15	40220	dungeon.are	standing	56	0	-	down		Found for you: a Plain bracer. // About the same as a Warding bracer. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797566236	cmd	DaBotTwo	15	40220	dungeon.are	standing	56	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797566238	cmd	DaBotTwo	15	40221	dungeon.are	standing	56	0	-	east		A forgotten shrine //   Every step raises a puff of drifting spores that glitter in the dark. // Clusters of tiny luminous mushrooms make a field of faint green stars.  A	-	+
+1797566239	cmd	DaBotTwo	15	40221	dungeon.are	standing	56	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1797566241	cmd	DaBotTwo	15	40221	dungeon.are	standing	56	0	-	backstab	foe	Your backstab hits a roth. // Your backstab devastates a roth! // Your backstab hits a roth.	-	-
+1797566245	item	DaBotTwo	15	40221	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797566245	item	DaBotTwo	15	40221	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797566245	laid	-	0	0	-	1547	herb	34	an amaranth plant	1045	uargo.are	scatter
