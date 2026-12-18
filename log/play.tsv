@@ -44317,3 +44317,32 @@
 1797595567	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	luck	Your luck is already at maximum.	-	-
 1797595569	cmd	Trentlin	4	3758	school.are	standing	97	0	-	help	luck	LUCK LCK // Luck (LCK) is your sixth attribute, beside strength, intelligence, wisdom, // dexterity and constitution.  SCORE and ATTRIBUTES show it as trained	-	+
 1797595571	census	-	0	0	-	herbs=11/150 components=11/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=19 spotted=0 picked=0 passed=0 cleared=0 rare=1 mobs_seen=32 mobs_fought=17 secs=900
+1797595603	refused	Trentlin	4	3758	school.are	standing	97	1	-	(unknown)		Huh? Did you mean TRAIN?	refusal:unknown-command	-
+1797595604	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train		You have 7 training sessions. // You can train: str int hp mana.	-	-
+1797595606	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	int	Your intelligence increases!	-	-
+1797595606	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	int	Your intelligence increases!	-	-
+1797595606	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	int	(Tip: TRAIN <stat> <number> trains several at once.) // Your intelligence increases!	-	-
+1797595607	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	int	Your intelligence increases!	-	-
+1797595607	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	int	Your intelligence increases!	-	-
+1797595607	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	int	Your intelligence increases!	-	-
+1797595607	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	int	Your intelligence is already at maximum.	-	-
+1797595609	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train		You have 1 training sessions. // You can train: str hp mana.	-	-
+1797595610	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	str	Your strength increases!	-	-
+1797595610	cmd	Trentlin	4	3758	school.are	standing	97	0	-	train	str	You don't have enough training sessions.	-	-
+1797595611	cmd	Trentlin	4	3758	school.are	standing	97	0	-	practice		dagger              80%  whip                20%  backstab             1%   // trip                 1%  hide                 1%  sneak                1%   // recall             100%  	-	+
+1797595611	cmd	Trentlin	4	3757	school.are	standing	97	0	-	east		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1797595612	cmd	Trentlin	4	3759	school.are	standing	97	0	-	east		Soulcrusher's Guild Room //   You are in a room filled with weapons, books, and many combat dummies, some // cut and stabbed many times, others burnt to a crisp.  The room is filled with	-	+
+1797595612	cmd	Trentlin	4	3759	school.are	standing	97	0	-	practice		recall             100%  sneak                1%  backstab             1%   // dagger              80%  trip                 1%   // You have 27 practice sessions left.	-	-
+1797595619	cmd	Trentlin	4	3759	school.are	standing	97	0	-	practice	back	You practice backstab.	-	-
+1797595619	cmd	Trentlin	4	3759	school.are	standing	97	0	-	practice	back	You practice backstab.	-	-
+1797595620	cmd	Trentlin	4	3759	school.are	standing	97	0	-	practice	back	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You are now learned at backstab.	-	-
+1797595620	cmd	Trentlin	4	3759	school.are	standing	97	0	-	practice	back	You are already learned at backstab.	-	-
+1797595623	laid	-	0	0	-	947	herb	35	a sprig of angelica	2564	limbo_xmas.are	scatter
+1797595623	laid	-	0	0	-	948	component	77	a vial of medusa eye fluid	6525	dwarves.are	scatter
+1797595623	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	sneak	You practice sneak.	-	-
+1797595623	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	sneak	You practice sneak.	-	-
+1797595623	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	sneak	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You practice sneak.	-	-
+1797595624	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	sneak	You are now learned at sneak.	-	-
+1797595624	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	tr	You practice trip.	-	-
+1797595625	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	tr	You practice trip.	-	-
+1797595625	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	tr	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You practice trip.	-	-
