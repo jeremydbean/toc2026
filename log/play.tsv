@@ -39638,3 +39638,24 @@
 1797563777	item	DaBotTwo	8	40221	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=62 cond=100 inside=0	obj_update
 1797563777	item	DaBotTwo	8	40221	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797563778	cmd	DaBotTwo	8	40221	dungeon.are	standing	90	0	-	backstab	foe	Your backstab hits the warrior. // Your backstab scratches the warrior. // Your backstab injures the warrior.	-	-
+1797563789	got	DaBotTwo	8	40221	dungeon.are	39837	a pale healing draught	potion	8	408	autoloot	corpse of the warrior
+1797563789	coin	DaBotTwo	8	40221	dungeon.are	+2	loot	autoloot	corpse of the warrior	4635
+1797563789	coin	DaBotTwo	8	40221	dungeon.are	+16	loot	(violence)	corpse of the warrior	4651
+1797563789	cmd	DaBotTwo	8	40221	dungeon.are	standing	85	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 8 (1/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2400 experience, 180 quest points.	-	+
+1797563790	cmd	DaBotTwo	8	40222	dungeon.are	standing	85	0	-	north		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797563791	cmd	DaBotTwo	8	40222	dungeon.are	standing	85	0	-	backstab	foe	Your backstab misses the ferocious warg. // Your backstab scratches the ferocious warg. // Your backstab scratches the ferocious warg.	-	-
+1797563801	got	DaBotTwo	8	40222	dungeon.are	39837	a pale healing draught	potion	8	408	autoloot	corpse of the ferocious warg
+1797563801	coin	DaBotTwo	8	40222	dungeon.are	+2	loot	autoloot	corpse of the ferocious warg	4653
+1797563801	coin	DaBotTwo	8	40222	dungeon.are	+10	loot	(violence)	corpse of the ferocious warg	4663
+1797563801	cmd	DaBotTwo	8	40222	dungeon.are	standing	85	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 8 (2/19 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2500 experience, 180 quest points.	-	+
+1797563802	cmd	DaBotTwo	8	40233	dungeon.are	standing	85	0	-	north		A cramped holding cell //   Somewhere a dog barks, and somebody curses it into silence.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1797563803	cmd	DaBotTwo	8	40233	dungeon.are	standing	85	0	-	backstab	foe	Your backstab scratches a punk. // Your backstab scratches a punk. // Your backstab hits a punk.	-	-
+1797563818	laid	-	0	0	-	1149	herb	46	a juniper berry	695	ofcol.are	scatter
+1797563818	laid	-	0	0	-	1150	herb	43	a sprig of hyssop	643	ofcol.are	scatter
+1797563822	got	DaBotTwo	8	40233	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a punk
+1797563822	coin	DaBotTwo	8	40233	dungeon.are	+2	loot	autoloot	corpse of a punk	4665
+1797563822	coin	DaBotTwo	8	40233	dungeon.are	+16	loot	(violence)	corpse of a punk	4681
+1797563822	cmd	DaBotTwo	8	40233	dungeon.are	standing	84	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 8 (3/19 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2664 experience, 180 quest points.	-	+
+1797563823	item	DaBotTwo	8	40233	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797563823	got	DaBotTwo	8	40233	dungeon.are	39900	a chipped ruby	treasure	1	1	open	-
+1797563823	cmd	DaBotTwo	8	40233	dungeon.are	standing	84	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a chipped ruby!	-	-
