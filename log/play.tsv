@@ -42989,3 +42989,26 @@
 1797572623	cmd	DaBotTwo	29	40094	dungeon.are	standing	70	0	-	kill	foe	The dwarven mine leader dodges your attack. // The dwarven mine leader parries your attack. // The dwarven mine leader parries your attack.	-	-
 1797572642	coin	DaBotTwo	29	40094	dungeon.are	+2	loot	autoloot	corpse of the dwarven mine leader	19222851
 1797572642	coin	DaBotTwo	29	40094	dungeon.are	+52	loot	(violence)	corpse of the dwarven mine leader	19222903
+1797572643	cmd	DaBotTwo	29	40094	dungeon.are	standing	60	0	-	dungeon		The Molten Holds, floor 4 of 4 at level 28 (13/19 cleared), 74 min left. // Below waits Ulfgar the Forge-Thane: Frenzied. // This run: +4.0 levels (cap 0), 9251 experience, 608 quest points.	-	+
+1797572644	cmd	DaBotTwo	29	40094	dungeon.are	standing	60	0	-	unlock	north	*Click*	-	-
+1797572644	cmd	DaBotTwo	29	40094	dungeon.are	standing	60	0	-	open	north	Ok.	-	-
+1797572644	cmd	DaBotTwo	29	40113	dungeon.are	standing	60	0	-	north		A sealed strongroom //   Heat breathes up through grates in the floor from fires far below.  Rails // for ore carts run along the floor and vanish into the dark.  An	-	+
+1797572646	cmd	DaBotTwo	29	40113	dungeon.are	standing	60	0	-	unlock	chest	*Click*	-	-
+1797572646	cmd	DaBotTwo	29	40113	dungeon.are	standing	60	0	-	open	chest	Ok.	-	-
+1797572646	got	DaBotTwo	29	40113	dungeon.are	39820	a Moth-eaten dagger	weapon	28	285824	get	an iron-bound chest
+1797572646	coin	DaBotTwo	29	40113	dungeon.are	+857400	loot	get	an iron-bound chest	20080303
+1797572646	cmd	DaBotTwo	29	40113	dungeon.are	standing	60	0	-	get	all chest	You get a Moth-eaten dagger from an iron-bound chest. // Not an upgrade: -24% damage per round over a Sturdy dirk. // You get 8574 silver coins from an iron-bound chest.	-	-
+1797572647	cmd	DaBotTwo	29	40094	dungeon.are	standing	60	0	-	south		A chamber of silent bellows //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797572649	cmd	DaBotTwo	29	40095	dungeon.are	standing	60	0	-	west		A hall of cold anvils //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797572650	cmd	DaBotTwo	29	40095	dungeon.are	standing	60	0	-	kill	foe	Your stab DISEMBOWELS A Fire Elemental! // Your stab maims A Fire Elemental! // A Fire Elemental parries your attack.	-	-
+1797572666	got	DaBotTwo	29	40095	dungeon.are	39820	a Sound whip	weapon	29	296032	autoloot	corpse of A Fire Elemental
+1797572666	coin	DaBotTwo	29	40095	dungeon.are	+2	loot	autoloot	corpse of A Fire Elemental	20080305
+1797572666	coin	DaBotTwo	29	40095	dungeon.are	+56	loot	(violence)	corpse of A Fire Elemental	20080361
+1797572667	cmd	DaBotTwo	29	40095	dungeon.are	standing	54	0	-	dungeon		The Molten Holds, floor 4 of 4 at level 28 (14/19 cleared), 73 min left. // Below waits Ulfgar the Forge-Thane: Frenzied. // This run: +4.1 levels (cap 0), 9392 experience, 608 quest points.	-	+
+1797572668	cmd	DaBotTwo	29	40094	dungeon.are	standing	54	0	-	east		A chamber of silent bellows //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797572669	cmd	DaBotTwo	29	40093	dungeon.are	standing	54	0	-	east		A soot-blackened gallery //   Coal dust lies thick on every ledge, printed with heavy boots.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1797572671	cmd	DaBotTwo	29	40092	dungeon.are	standing	54	0	-	east		A soot-blackened gallery //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Slag has run and set in black glassy puddles across the floor.	-	+
+1797572672	cmd	DaBotTwo	29	40091	dungeon.are	standing	54	0	-	east		A furnace-warm passage //   Half-finished armour hangs on racks, waiting for hands that never came // back.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797572673	cmd	DaBotTwo	29	40090	dungeon.are	standing	54	0	-	north		The foot of the forge stair //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Runes of oath and warning are cut deep into the stone above the	-	+
+1797572675	cmd	DaBotTwo	29	40109	dungeon.are	standing	54	0	-	north		A Healing Room //   The air is hot and dry and tastes of iron and old coal smoke.  Bellows // the size of a house sag against the wall, their leather cracked.  This is	-	+
+1797572676	cmd	DaBotTwo	29	40109	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
