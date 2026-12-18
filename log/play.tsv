@@ -38231,3 +38231,31 @@
 1797555974	cmd	Trentlin	54	2401	dresden_xmas.are	standing	84	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
 1797555975	cmd	Trentlin	54	4649	dresden_xmas.are	standing	84	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1797555978	cmd	Trentlin	54	2401	dresden_xmas.are	standing	84	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797555979	cmd	Trentlin	54	2401	dresden_xmas.are	standing	84	0	-	where	hermie	You didn't find any hermie.	-	-
+1797555980	cmd	Trentlin	54	4649	dresden_xmas.are	standing	84	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797555980	area	Trentlin	54	39800	dungeon.are	dresden_xmas.are	dungeon.are	33	east
+1797555980	cmd	Trentlin	54	39800	dungeon.are	standing	84	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797555982	cmd	Trentlin	54	39800	dungeon.are	standing	84	0	-	list		[Lv Price] Item // [ 1         5c] a chipped ruby. // [ 6    18s 36c] a flawed ruby.	-	+
+1797555987	cmd	Trentlin	54	39800	dungeon.are	standing	84	0	-	look	da	You see nothing special about him. // DaBot is in excellent condition. // DaBot is using:	-	+
+1797555993	cmd	Trentlin	54	39800	dungeon.are	standing	84	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797555998	area	Trentlin	54	4207	dresden_xmas.are	dungeon.are	dresden_xmas.are	18	recall
+1797555998	cmd	Trentlin	54	4207	dresden_xmas.are	standing	84	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797555998	cmd	Trentlin	54	4208	dresden_xmas.are	standing	84	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1797556000	coin	Trentlin	54	4208	dresden_xmas.are	-800000	spent	heal	-	23840112725
+1797556000	cmd	Trentlin	54	4208	dresden_xmas.are	standing	84	0	-	heal	refre	Santa Claus utters the words 'candusima'. // You feel fully refreshed! (8 castings, 80 gold.)	-	-
+1797556005	coin	Trentlin	54	4208	dresden_xmas.are	-5000000	spent	heal	-	23835112725
+1797556005	coin	Trentlin	54	4208	dresden_xmas.are	-5000000	spent	heal	-	23830112725
+1797556005	cmd	Trentlin	54	4208	dresden_xmas.are	standing	84	0	-	heal	heal	Santa Claus utters the words 'pzar'. // A warm feeling fills your body, and you are whole. (2 castings, 1000 gold.)	-	-
+1797556008	cmd	Trentlin	54	4207	dresden_xmas.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797556009	cmd	Trentlin	54	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797556009	cmd	Trentlin	54	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797556009	cmd	Trentlin	54	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797556009	cmd	Trentlin	54	2427	dresden_xmas.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797556010	cmd	Trentlin	54	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797556010	cmd	Trentlin	54	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797556010	cmd	Trentlin	54	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797556010	area	Trentlin	54	39800	dungeon.are	dresden_xmas.are	dungeon.are	12	east
+1797556010	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797556011	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	enter	dungeon	You can not enter the dungeon.	-	-
+1797556014	cmd	Trentlin	54	39800	dungeon.are	standing	100	0	-	help	dungeon	DUNGEON DUNGEONS // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
+1797556018	cmd	Trentlin	54	40000	dungeon.are	standing	100	8	-	dungeon	start	Found for you: a Warding band of the Fox. // Not an upgrade: +2% toughness over a sapphire ring. // Found for you: a Plain breastplate.	-	+
