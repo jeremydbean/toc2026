@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797596974
+LogO 1797597023
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 21809
+Plyd 21858
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 122 401 32
-MeleeRatio 1458 401
+SkillDamage 110 402 33
+MeleeRatio 1454 402
 Scro 22
 Room 39800
 Dungeon 124 1797598139 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  653 697 934 934 292 292
+HMV  544 697 934 934 292 292
 NewGold 21
 NewPlat 41
-NewCopp 81
+NewCopp 144
 NewSilv 33
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 464
+AchKills 465
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -115,7 +115,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207-4208 4216 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797596974
+LastOut  1797597023
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797595706
@@ -127,7 +127,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5297
-Exp  75912
+Exp  76044
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -175,7 +175,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 639 934 292
-Cond 0 31 31
+Cond 0 30 30
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -199,8 +199,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  27  59   0   0        128          0
-AffD 'haste'  31  59   4   2    2097152          0
+AffD 'sanctuary'  27  58   0   0        128          0
+AffD 'haste'  31  58   4   2    2097152          0
 End
 
 #O
