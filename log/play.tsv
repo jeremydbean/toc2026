@@ -46283,3 +46283,33 @@
 1797608553	item	DaBotTwo	37	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
 1797608553	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	socket	'perfect emerald' 'coif draga'	Mirabel sets a perfect emerald with a few quick turns of her pliers. // A coif of Draga has 1 socket: //   1) a perfect emerald	-	-
 1797608553	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	wear	'coif draga'	You wear a coif of Draga on your head.	-	-
+1797608554	cmd	DaBotTwo	37	39800	dungeon.are	standing	65	0	-	remove	'rimestride sandals'	You stop using Rimestride sandals.	-	-
+1797608555	item	DaBotTwo	37	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797608555	cmd	DaBotTwo	37	39800	dungeon.are	standing	66	0	-	socket	'flawless emerald' 'rimestride sandals'	Mirabel sets a flawless emerald with a few quick turns of her pliers. // Rimestride sandals has 1 socket: //   1) a flawless emerald	-	-
+1797608555	cmd	DaBotTwo	37	39800	dungeon.are	standing	66	0	-	wear	'rimestride sandals'	You wear Rimestride sandals on your feet.	-	-
+1797608557	area	DaBotTwo	37	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	7413	west
+1797608557	cmd	DaBotTwo	37	4649	dresden_xmas.are	standing	65	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797608559	cmd	DaBotTwo	37	2401	dresden_xmas.are	standing	65	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797608560	cmd	DaBotTwo	37	2402	dresden_xmas.are	standing	65	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797608560	cleared	-	0	0	-	1211	herb	42	a marjoram plant	641	0	scatter	mob 4613	(mobile_update)	0	-
+1797608561	cmd	DaBotTwo	37	2415	dresden_xmas.are	standing	65	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797608562	cmd	DaBotTwo	37	2470	dresden_xmas.are	standing	65	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797608564	cmd	DaBotTwo	37	2471	dresden_xmas.are	standing	65	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797608565	cmd	DaBotTwo	37	4319	dresden_xmas.are	standing	65	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797608566	cmd	DaBotTwo	37	4319	dresden_xmas.are	standing	65	0	-	train	dex	Your dexterity is already at maximum.	-	-
+1797608567	cmd	DaBotTwo	37	4319	dresden_xmas.are	standing	65	0	-	train	str	Your strength is already at maximum.	-	-
+1797608568	cmd	DaBotTwo	37	4319	dresden_xmas.are	standing	65	0	-	train	con	Your constitution is already at maximum.	-	-
+1797608569	cmd	DaBotTwo	37	4319	dresden_xmas.are	standing	65	0	-	train	hp	Your durability increases!	-	-
+1797608570	cmd	DaBotTwo	37	4319	dresden_xmas.are	standing	65	0	-	train	hp	Your durability increases!	-	-
+1797608571	cmd	DaBotTwo	37	4319	dresden_xmas.are	standing	65	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1797608572	cmd	DaBotTwo	37	2471	dresden_xmas.are	standing	66	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797608573	cmd	DaBotTwo	37	2470	dresden_xmas.are	standing	66	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797608575	cmd	DaBotTwo	37	2415	dresden_xmas.are	standing	66	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797608576	cmd	DaBotTwo	37	2402	dresden_xmas.are	standing	66	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797608577	cmd	DaBotTwo	37	2401	dresden_xmas.are	standing	66	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797608578	cmd	DaBotTwo	37	4649	dresden_xmas.are	standing	66	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797608580	area	DaBotTwo	37	39800	dungeon.are	dresden_xmas.are	dungeon.are	23	east
+1797608580	cmd	DaBotTwo	37	39800	dungeon.are	standing	66	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797608582	cmd	DaBotTwo	37	39800	dungeon.are	standing	66	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797608582	area	DaBotTwo	37	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
+1797608584	spotted	DaBotTwo	37	2420	dresden_xmas.are	929	herb	37	a sprig of catnip	6767	1	scatter	arrive
