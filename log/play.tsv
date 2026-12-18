@@ -46850,3 +46850,5 @@
 1797612602	cmd	DaBotTwo	40	40067	dungeon.are	standing	58	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 40 (7/21 cleared), 54 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.7 levels (cap 0), 6155 experience, 427 quest points.	-	+
 1797612603	cmd	DaBotTwo	40	40072	dungeon.are	standing	58	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. // A chamber of fallen rock	-	+
 1797612604	cmd	DaBotTwo	40	40072	dungeon.are	standing	57	0	-	kill	foe	A goblin captain dodges your attack. // A goblin captain parries your attack. // A goblin captain parries your attack.	-	-
+1797612613	laid	-	0	0	-	1449	component	81	a vial of squid ink	5209	oldthalo.are	scatter
+1797612614	skill	DaBotTwo	40	40072	dungeon.are	dodge	76	77	success	(violence)
