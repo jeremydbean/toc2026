@@ -49637,3 +49637,33 @@
 1797629871	cmd	DaBotTwo	51	40238	dungeon.are	standing	78	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 51 (12/16 cleared), 91 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 5401 experience, 38 quest points.	-	+
 1797629872	got	DaBotTwo	51	40238	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
 1797629872	cmd	DaBotTwo	51	40238	dungeon.are	standing	78	0	-	get	key	You get a tarnished vault key.	-	-
+1797629873	cmd	DaBotTwo	51	40238	dungeon.are	standing	78	0	-	unlock	west	*Click*	-	-
+1797629873	cmd	DaBotTwo	51	40238	dungeon.are	standing	78	0	-	open	west	Ok.	-	-
+1797629873	cmd	DaBotTwo	51	40239	dungeon.are	standing	78	0	-	west		A sealed ember vault //   A broken anvil lies half sunk in hardened slag.  The stone underfoot is // warm, and in places hot to the touch.  An iron-bound chest sits here, its	-	+
+1797629875	cmd	DaBotTwo	51	40239	dungeon.are	standing	78	0	-	unlock	chest	*Click*	-	-
+1797629875	cmd	DaBotTwo	51	40239	dungeon.are	standing	78	0	-	open	chest	Ok.	-	-
+1797629875	got	DaBotTwo	51	40239	dungeon.are	39832	a Keen armband of the Hawk	armor	51	27581004	get	an iron-bound chest
+1797629875	coin	DaBotTwo	51	40239	dungeon.are	+41370000	loot	get	an iron-bound chest	377478582
+1797629875	cmd	DaBotTwo	51	40239	dungeon.are	standing	78	0	-	get	all chest	You get a Keen armband of the Hawk from an iron-bound chest. // About the same as a Keen cuff. // You get 4137 gold coins from an iron-bound chest.	-	-
+1797629876	cmd	DaBotTwo	51	40238	dungeon.are	standing	78	0	-	east		A smoking fissure //   The air shimmers with heat, and every breath burns.  Every so often the // floor trembles, and dust sifts down.	-	+
+1797629878	cmd	DaBotTwo	51	40227	dungeon.are	standing	78	0	-	east		A hall of fused stone pillars //   Ash drifts down from cracks in the ceiling like grey snow.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797629879	cmd	DaBotTwo	51	40226	dungeon.are	standing	78	0	-	south		A cooling lava tube //   Ash drifts down from cracks in the ceiling like grey snow.  The stone // underfoot is warm, and in places hot to the touch.	-	+
+1797629880	cmd	DaBotTwo	51	40225	dungeon.are	standing	78	0	-	south		A hall of black glass //   Black glass crunches underfoot where the rock once ran like water.  Old // chains hang from the walls, their links fused together by heat.	-	+
+1797629882	cmd	DaBotTwo	51	40231	dungeon.are	standing	78	0	-	south		A smoking corridor //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.  Vents in the floor hiss with	-	+
+1797629883	cmd	DaBotTwo	51	40231	dungeon.are	standing	77	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ An Ember Drake! // Your stab ^^^ DESTROYS ^^^ An Ember Drake! // An Ember Drake parries your attack.	-	-
+1797629909	coin	DaBotTwo	51	40231	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	377478583
+1797629909	coin	DaBotTwo	51	40231	dungeon.are	+98	loot	(violence)	corpse of An Ember Drake	377478681
+1797629910	cmd	DaBotTwo	51	40231	dungeon.are	standing	77	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 51 (13/16 cleared), 91 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 5527 experience, 38 quest points.	-	+
+1797629911	cmd	DaBotTwo	51	40232	dungeon.are	standing	77	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A ledge above glowing rock	-	+
+1797629912	cmd	DaBotTwo	51	40232	dungeon.are	standing	76	0	-	kill	foe	Your stab <<< ERADICATES >>> a hellhound! // Your stab ^^^ DESTROYS ^^^ a hellhound! // Your stab *** DEVASTATES *** a hellhound!	-	-
+1797629924	got	DaBotTwo	51	40232	dungeon.are	39826	Keen boots	armor	51	27581004	autoloot	corpse of a hellhound
+1797629924	coin	DaBotTwo	51	40232	dungeon.are	+1	loot	autoloot	corpse of a hellhound	377478682
+1797629924	coin	DaBotTwo	51	40232	dungeon.are	+98	loot	(violence)	corpse of a hellhound	377478780
+1797629925	cmd	DaBotTwo	51	40232	dungeon.are	standing	70	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 51 (14/16 cleared), 91 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 5653 experience, 38 quest points.	-	+
+1797629926	cmd	DaBotTwo	51	40234	dungeon.are	standing	70	0	-	east		A furnace-hot vault //   Red light pulses dimly through cracks in the rock.  The stone underfoot // is warm, and in places hot to the touch.	-	+
+1797629927	cmd	DaBotTwo	51	40234	dungeon.are	standing	70	0	-	kill	foe	Your stab MASSACRES the hellhound! // Your stab ^^^ DESTROYS ^^^ the hellhound! // The hellhound dodges your attack.	-	-
+1797629939	coin	DaBotTwo	51	40234	dungeon.are	+1	loot	autoloot	corpse of the hellhound	377478781
+1797629939	coin	DaBotTwo	51	40234	dungeon.are	+98	loot	(violence)	corpse of the hellhound	377478879
+1797629940	cmd	DaBotTwo	51	40234	dungeon.are	standing	67	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 51 (15/16 cleared), 90 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 5779 experience, 38 quest points.	-	+
+1797629941	cmd	DaBotTwo	51	40235	dungeon.are	standing	67	0	-	north		A stair going down //   A broken anvil lies half sunk in hardened slag.  The stone underfoot is // warm, and in places hot to the touch.  Steps of black glass lead down	-	+
+1797629942	cmd	DaBotTwo	51	40235	dungeon.are	standing	68	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Nestor Stair-Holder! // Your backstab === OBLITERATES === Nestor Stair-Holder! // Your backstab >>> ANNIHILATES <<< Nestor Stair-Holder!	-	-
