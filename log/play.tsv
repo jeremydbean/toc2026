@@ -39974,3 +39974,11 @@
 1797564720	cmd	DaBotTwo	10	40008	dungeon.are	standing	93	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (7/23 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 749 experience, 0 quest points.	-	+
 1797564721	cmd	DaBotTwo	10	40009	dungeon.are	standing	93	0	-	north		A wind-scoured passage //   Old furs lie frozen stiff in a corner, their owner long gone.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.	-	+
 1797564722	cmd	DaBotTwo	10	40009	dungeon.are	standing	93	0	-	kill	foe	Your stab grazes a bear. // A bear parries your attack. // Your stab scratches a bear.	-	-
+1797564744	coin	DaBotTwo	10	40009	dungeon.are	+2	loot	autoloot	corpse of a bear	116704
+1797564744	coin	DaBotTwo	10	40009	dungeon.are	+20	loot	(violence)	corpse of a bear	116724
+1797564744	cmd	DaBotTwo	10	40009	dungeon.are	standing	85	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 10 (8/23 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 883 experience, 0 quest points.	-	+
+1797564745	cmd	DaBotTwo	10	40010	dungeon.are	standing	85	0	-	east		A cracked ice corridor //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.  The ice underfoot is cracked and	-	+
+1797564746	cmd	DaBotTwo	10	40011	dungeon.are	standing	84	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A cracked ice corridor	-	+
+1797564747	cmd	DaBotTwo	10	40012	dungeon.are	standing	83	0	-	east		You choke and gag on noxious fumes that fill the air. // A tunnel of blue ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as	-	+
+1797564749	cmd	DaBotTwo	10	40012	dungeon.are	standing	83	0	-	backstab	foe	Your backstab scratches an undead giant. // Your backstab scratches an undead giant. // Your backstab grazes an undead giant.	-	-
+1797564753	laid	-	0	0	-	1263	component	64	a manticore's spine	5638	tarin.are	scatter
