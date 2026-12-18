@@ -44822,3 +44822,28 @@
 1797596217	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	compare	'bloodbite dagger'	A) Bloodbite, a dagger -- Rare, item level 28 (+1 hidden) // B) a Sturdy dirk -- Common, item level 23 (worn) //                        A            B	-	+
 1797596218	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	compare	'rimemail jerkin'	A) Rimemail, a jerkin -- Rare, item level 10 (+1 hidden) // B) a Stout robe of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
 1797596220	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797596221	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	compare	'wrathmail robe'	A) Wrathmail, a robe -- Rare, item level 7 (+1 hidden) // B) a Stout robe of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797596223	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797596223	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797596224	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797596224	area	DaBotTwo	33	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	17	walkto
+1797596225	rare-seen	DaBotTwo	33	2401	dresden_xmas.are	hermie	98	993	arrive
+1797596225	rare-passed	DaBotTwo	33	2403	dresden_xmas.are	hermie	98	993	0	left
+1797596235	cmd	DaBotTwo	33	4504	dresden_xmas.are	standing	96	0	-	practice		steal               75%  search              75%   // You have 14 practice sessions left.	-	-
+1797596237	cmd	DaBotTwo	33	4504	dresden_xmas.are	standing	96	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797596239	cmd	DaBotTwo	33	4507	dresden_xmas.are	standing	96	0	-	practice		trip                75%  backstab            83%   // You have 14 practice sessions left.	-	-
+1797596241	cmd	DaBotTwo	33	4507	dresden_xmas.are	standing	96	0	-	walkto	stout	You set off for Stout the Fence (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797596243	cmd	DaBotTwo	33	4521	dresden_xmas.are	standing	96	0	-	practice		You have 14 practice sessions left.	-	-
+1797596245	cmd	DaBotTwo	33	4521	dresden_xmas.are	standing	96	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797596252	cmd	DaBotTwo	33	4532	dresden_xmas.are	standing	96	0	-	practice		You have 14 practice sessions left.	-	-
+1797596254	cmd	DaBotTwo	33	4532	dresden_xmas.are	standing	96	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797596258	cmd	DaBotTwo	33	4519	dresden_xmas.are	standing	96	0	-	practice		hide                75%  sneak               75%   // You have 14 practice sessions left.	-	-
+1797596259	cmd	DaBotTwo	33	4519	dresden_xmas.are	standing	96	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797596272	cmd	DaBotTwo	33	2405	dresden_xmas.are	standing	96	0	-	practice		axe                 75%  dagger             100%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               75%  whip                75%  backstab            83%  	-	+
+1797596273	cmd	DaBotTwo	33	2405	dresden_xmas.are	standing	96	0	-	practice	pick lock max	But there is no one here to teach you!	-	-
+1797596275	cmd	DaBotTwo	33	2401	dresden_xmas.are	standing	96	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797596276	cmd	DaBotTwo	33	4649	dresden_xmas.are	standing	96	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797596278	area	DaBotTwo	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	54	east
+1797596278	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797596279	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	sleep		You go to sleep.	-	-
+1797596279	refused	DaBotTwo	33	39800	dungeon.are	sleeping	96	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
