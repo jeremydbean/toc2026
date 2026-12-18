@@ -44193,3 +44193,18 @@
 1797595246	item	Trentlin	55	40016	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797595246	cmd	Trentlin	55	39800	dungeon.are	standing	75	8	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
 1797595249	cmd	Trentlin	55	39800	dungeon.are	standing	75	0	-	compare	glo	A) Superior gloves of Elestair -- Magic, item level 55 // B) a pair of pincer gauntlets, item level 40 (worn) //                        A            B	-	+
+1797595252	item	Trentlin	55	39800	dungeon.are	39827	Superior gloves of Elestair	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595252	coin	Trentlin	55	39800	dungeon.are	+29744220	other	salvage	-	24166471448
+1797595252	cmd	Trentlin	55	39800	dungeon.are	standing	75	0	-	salvage	glo	Mirabel breaks Superior gloves of Elestair down at her bench. // 1 piece: 29p 74g 42s 20c.	-	-
+1797595253	cmd	Trentlin	55	39800	dungeon.are	standing	75	0	-	inventory		You are carrying: // ( 2) a draught of deep healing //      (Magical) a Stout coif of the Bear	-	+
+1797595258	item	Trentlin	55	39800	dungeon.are	39824	a Stout coif of the Bear	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797595258	got	Trentlin	55	39800	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	salvage	-
+1797595258	achieved	Trentlin	55	39800	dungeon.are	bounty-first	10	2694	salvage
+1797595258	coin	Trentlin	55	39800	dungeon.are	+29203416	other	salvage	-	24195674864
+1797595258	cmd	Trentlin	55	39800	dungeon.are	standing	75	0	-	salvage	coif	Mirabel breaks a Stout coif of the Bear down at her bench. // A daily bounty complete: Salvage 5 dungeon pieces at Mirabel's bench. // You earn 30 Dungeon Marks (a bounty).	-	+
+1797595268	cmd	Trentlin	55	39800	dungeon.are	standing	75	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797595271	cmd	Trentlin	55	39800	dungeon.are	standing	75	0	-	inventory		You are carrying: // ( 2) a flawless amethyst // ( 2) a draught of deep healing	-	+
+1797595278	cmd	Trentlin	55	39800	dungeon.are	standing	75	0	-	help	remort	REMORT // Syntax: remort <password> <class> <guild> <race> // Starts your character over at level 3 in a new class, keeping the name.	-	+
+1797595292	cmd	Trentlin	55	39800	dungeon.are	standing	75	0	-	help	remort classes	'REMORT CLASSES' // Every life must be a class you have not lived before, until the fifth // remort, which lets you choose any; a refused class is answered with the	-	+
+1797595299	laid	-	0	0	-	926	herb	36	a belladonna plant	20571	emerald.are	scatter
+1797595299	laid	-	0	0	-	927	component	65	a dragon's scale	10202	tritia.are	scatter
