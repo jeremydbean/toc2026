@@ -47082,3 +47082,16 @@
 1797614859	cmd	DaBotTwo	41	40096	dungeon.are	standing	82	0	-	south		A cave of dripping stone //   The rock sweats, and the air tastes of iron and earth.  A cold wind // breathes out of a crack too narrow to follow.	-	+
 1797614860	cmd	DaBotTwo	41	40100	dungeon.are	standing	82	0	-	east		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  A cold // wind breathes out of a crack too narrow to follow.	-	+
 1797614861	cmd	DaBotTwo	41	40100	dungeon.are	standing	82	0	-	kill	foe	A Goblin Alchemist parries your attack. // A Goblin Alchemist dodges your attack. // A Goblin Alchemist dodges your attack.	-	-
+1797614890	got	DaBotTwo	41	40100	dungeon.are	39826	Grim sandals of Draga	armor	41	1255092	autoloot	corpse of A Goblin Alchemist
+1797614890	coin	DaBotTwo	41	40100	dungeon.are	+1	loot	autoloot	corpse of A Goblin Alchemist	70311270
+1797614890	coin	DaBotTwo	41	40100	dungeon.are	+78	loot	(violence)	corpse of A Goblin Alchemist	70311348
+1797614890	cmd	DaBotTwo	41	40100	dungeon.are	standing	80	0	-	dungeon		Gloomwater Caverns, floor 4 of 4 at level 41 (3/20 cleared), 16 min left. // Below waits Bogrot Lord of the Dripping Dark: Fire Enchanted. // This run: +3.6 levels (cap 0), 8315 experience, 644 quest points.	-	+
+1797614891	cmd	DaBotTwo	41	40100	dungeon.are	standing	80	0	-	wear	'grim sandals draga'	You stop using Rimestride sandals. // You wear Grim sandals of Draga on your feet.	-	-
+1797614892	cmd	DaBotTwo	41	40106	dungeon.are	standing	82	0	-	north		A muddy stream bank //   The rock sweats, and the air tastes of iron and earth.  Veins of pale // quartz catch what little light there is.	-	+
+1797614893	cmd	DaBotTwo	41	40106	dungeon.are	standing	82	0	-	backstab	foe	Your backstab === OBLITERATES === The nasty, old troll! // Your backstab decimates The nasty, old troll! // Your backstab misses The nasty, old troll.	-	-
+1797614923	got	DaBotTwo	41	40106	dungeon.are	39837	a strong healing draught	potion	41	313773	autoloot	corpse of The nasty, old troll
+1797614923	coin	DaBotTwo	41	40106	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	70311349
+1797614923	coin	DaBotTwo	41	40106	dungeon.are	+74	loot	(violence)	corpse of The nasty, old troll	70311423
+1797614923	cmd	DaBotTwo	41	40106	dungeon.are	standing	70	0	-	dungeon		Gloomwater Caverns, floor 4 of 4 at level 41 (4/20 cleared), 16 min left. // Below waits Bogrot Lord of the Dripping Dark: Fire Enchanted. // This run: +3.7 levels (cap 0), 8415 experience, 644 quest points.	-	+
+1797614924	cmd	DaBotTwo	41	40107	dungeon.are	standing	70	0	-	north		A chamber of fallen rock //   A crude fire pit holds ashes that are not quite cold.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797614926	cmd	DaBotTwo	41	40107	dungeon.are	standing	70	0	-	backstab	foe	Your backstab === OBLITERATES === a giant spider! // Your backstab === OBLITERATES === a giant spider! // Your backstab MANGLES a giant spider!	-	-
