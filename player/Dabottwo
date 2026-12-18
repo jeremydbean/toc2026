@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797562940
+LogO 1797562963
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,23 +24,23 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 6
+Levl 7
 Tru  70
-Plyd 1319
+Plyd 1342
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 11 28 6
-MeleeRatio 688 28
+SkillDamage 9 30 6
+MeleeRatio 786 30
 Scro 22
 Room 39800
 Dungeon 113 1797563380 0 0 0
 DRenown 4 4 0 20805 4 0 0 0 0 20805 2972 0 1 5 1 4 1 0 3 4 3 1 15 1 -
-HMV  55 85 208 229 130 130
+HMV  53 97 208 255 129 136
 NewGold 0
 NewPlat 0
-NewCopp 317
+NewCopp 327
 NewSilv 0
 BankCP 0
 IntTime 1797561658
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 38
+AchKills 39
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -69,7 +69,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4503 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797562940
+LastOut  1797562963
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -81,7 +81,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 389
-Exp  15865
+Exp  16203
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -111,8 +111,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 9
-Trai 1
+Prac 14
+Trai 2
 Tutorial 1 2002751
 TutSchool 1
 HeraldPamphlet 1
@@ -124,11 +124,11 @@ ACs 87 87 87 88
 Attr 14 13 12 17 15 8
 AMod 2 10 10 3 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
-Titl  the Pincher~
+Titl  the Cut-Purse~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 85 229 130
+HMVP 97 255 136
 Cond 0 32 32
 Alias / who~
 Sk 7 'axe'
@@ -151,6 +151,7 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
+AffD 'poison'   6   2   0   0          0          0
 AffD 'sanctuary'  28  59   0   0        128          0
 AffD 'haste'  27  59   3   2    2097152          0
 End
@@ -558,6 +559,21 @@ ExDe fine leggings common provenance~ Fine leggings, item level 6.
 Quality: common; made for a monk.
 Found by DaBotTwo on floor 4 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562933000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #END
