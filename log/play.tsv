@@ -47634,3 +47634,8 @@
 1797618360	cmd	DaBotTwo	44	40041	dungeon.are	standing	100	0	-	north		A hall of carved serpents //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Water // drips everywhere and runs down the steps in little green streams.	-	+
 1797618361	cmd	DaBotTwo	44	40045	dungeon.are	standing	100	0	-	north		A vine-choked corridor //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Faded paintings show priests feeding something in a pit.	-	+
 1797618362	cmd	DaBotTwo	44	40045	dungeon.are	standing	100	0	-	kill	foe	The High Priest dodges your attack. // The High Priest parries your attack. // Your stab ^^^ DESTROYS ^^^ the High Priest!	-	-
+1797618413	coin	DaBotTwo	44	40045	dungeon.are	+1	loot	autoloot	corpse of the High Priest	93851244
+1797618413	coin	DaBotTwo	44	40045	dungeon.are	+80	loot	(violence)	corpse of the High Priest	93851324
+1797618413	cmd	DaBotTwo	44	40045	dungeon.are	standing	83	0	-	dungeon		The Temple of the Coiled God, floor 2 of 4 at level 43 (18/20 cleared), 81 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4619 experience, 206 quest points.	-	+
+1797618414	cmd	DaBotTwo	44	40049	dungeon.are	standing	83	0	-	east		A root-split chamber //   Flowers the size of shields open slowly, breathing out a heavy perfume. // The stones here are carved with a calendar that ends in a picture of	-	+
+1797618416	cmd	DaBotTwo	44	40049	dungeon.are	standing	83	0	-	kill	foe	Your stab DISEMBOWELS the Hydra! // Your stab maims the Hydra! // The Hydra parries your attack.	-	-
