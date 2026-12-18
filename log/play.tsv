@@ -42081,3 +42081,10 @@
 1797569361	cmd	DaBotTwo	23	40245	dungeon.are	standing	86	0	-	west		A smoking fissure //   Old chains hang from the walls, their links fused together by heat.  The // stone underfoot is warm, and in places hot to the touch.	-	+
 1797569363	cmd	DaBotTwo	23	40246	dungeon.are	standing	86	0	-	north		A ledge above glowing rock //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.	-	+
 1797569364	cmd	DaBotTwo	23	40246	dungeon.are	standing	86	0	-	kill	foe	A fire newt leader parries your attack. // Your stab mauls a fire newt leader. // Your stab devastates a fire newt leader!	-	-
+1797569378	got	DaBotTwo	23	40246	dungeon.are	39837	a healing draught	potion	23	117392	autoloot	corpse of a fire newt leader
+1797569378	coin	DaBotTwo	23	40246	dungeon.are	+2	loot	autoloot	corpse of a fire newt leader	11293914
+1797569378	coin	DaBotTwo	23	40246	dungeon.are	+40	loot	(violence)	corpse of a fire newt leader	11293954
+1797569378	cmd	DaBotTwo	23	40246	dungeon.are	standing	83	0	-	dungeon		The Burning Below, floor 3 of 4 at level 22 (23/24 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 0), 5939 experience, 286 quest points.	-	+
+1797569379	cmd	DaBotTwo	23	40247	dungeon.are	standing	83	0	-	north		A stair going down //   Black glass crunches underfoot where the rock once ran like water.  A // channel of molten rock glows sullen red along one wall.  Steps of black	-	+
+1797569380	skill	DaBotTwo	23	40247	dungeon.are	backstab	78	79	success	backstab
+1797569380	cmd	DaBotTwo	23	40247	dungeon.are	standing	83	0	-	backstab	foe	You have become better at backstab! // Your backstab ^^^ DESTROYS ^^^ Hulda the Stair-Bound! // Your backstab devastates Hulda the Stair-Bound!	-	+
