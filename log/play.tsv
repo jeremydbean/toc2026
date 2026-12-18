@@ -48676,3 +48676,8 @@
 1797626112	cmd	DaBotTwo	47	40038	dungeon.are	standing	59	0	-	north		A chamber of fallen idols //   Thick vines hang from the ceiling, and some of them are moving.  Faded // paintings show priests feeding something in a pit.	-	+
 1797626113	cmd	DaBotTwo	47	40039	dungeon.are	standing	59	0	-	east		A sunken offering pool //   Water drips everywhere and runs down the steps in little green streams. // Light falls in green shafts through holes in the broken roof.	-	+
 1797626114	cmd	DaBotTwo	47	40039	dungeon.are	standing	59	0	-	kill	foe	Your stab *** DEVASTATES *** the Treant! // Your stab ^^^ DESTROYS ^^^ the Treant! // The Treant parries your attack.	-	-
+1797626131	coin	DaBotTwo	47	40039	dungeon.are	+1	loot	autoloot	corpse of the Treant	128799280
+1797626131	coin	DaBotTwo	47	40039	dungeon.are	+86	loot	(violence)	corpse of the Treant	128799366
+1797626132	cmd	DaBotTwo	47	40039	dungeon.are	standing	56	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 47 (8/21 cleared), 93 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797626133	cmd	DaBotTwo	47	40039	dungeon.are	standing	56	0	-	kill	foe	An ominous mummy parries your attack. // Your stab ^^^ DESTROYS ^^^ An ominous mummy! // Your stab scratches An ominous mummy.	-	-
+1797626144	cmd	DaBotTwo	47	40039	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
