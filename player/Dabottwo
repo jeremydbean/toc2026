@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797603556
+LogO 1797603597
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 35
 Tru  70
-Plyd 27640
+Plyd 27681
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -44,7 +44,7 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  600 717 958 958 304 304
+HMV  489 717 958 958 304 304
 NewGold 244
 NewPlat 48
 NewCopp 1610
@@ -117,7 +117,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797603556
+LastOut  1797603597
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -178,7 +178,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 671 958 304
-Cond 0 31 31
+Cond 0 30 30
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -202,8 +202,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   8  36   4   2    2097152          0
-AffD 'sanctuary'   4  36   0   0        128          0
+AffD 'haste'   7  35   4   2    2097152          0
+AffD 'sanctuary'   3  35   0   0        128          0
 End
 
 #O
@@ -929,7 +929,7 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 92
+Cond 90
 Repd 0
 Spell 1 'word of recall'
 End
