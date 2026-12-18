@@ -39086,3 +39086,11 @@
 1797562183	cmd	DaBotTwo	5	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1797562184	cmd	DaBotTwo	5	40001	dungeon.are	standing	100	0	-	east		A temple hall knee-deep in water //   A broken statue lies on its side, half sunk in silt.  The water here is // very still and very black.	-	+
 1797562185	cmd	DaBotTwo	5	40001	dungeon.are	standing	100	1	-	backstab	foe	Your backstab scratches a killer frog. // Your backstab scratches a killer frog. // Your backstab scratches a killer frog.	-	-
+1797562221	achieved	DaBotTwo	5	40001	dungeon.are	first-kill	5	20	(violence)
+1797562221	coin	DaBotTwo	5	40001	dungeon.are	+2	loot	autoloot	corpse of a killer frog	2
+1797562221	coin	DaBotTwo	5	40001	dungeon.are	+10	loot	(violence)	corpse of a killer frog	12
+1797562221	cmd	DaBotTwo	5	40001	dungeon.are	standing	87	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 164 experience, 0 quest points.	-	+
+1797562222	cmd	DaBotTwo	5	40002	dungeon.are	standing	87	0	-	east		A Healing Room //   A broken statue lies on its side, half sunk in silt.  Cold water swirls // about your knees, smelling of salt and rot.  This is a healing room.	-	+
+1797562224	cmd	DaBotTwo	5	40003	dungeon.are	standing	87	0	-	east		A flooded corridor //   The water here is very still and very black.  The air is damp and heavy, // and every sound echoes.  The water here hides sudden drops and sharp	-	+
+1797562225	cmd	DaBotTwo	5	40003	dungeon.are	standing	85	0	-	backstab	foe	Your backstab misses the guardian naga.	-	-
+1797562230	laid	-	0	0	-	909	component	78	a vial of demons blood	10019	glitter.are	scatter

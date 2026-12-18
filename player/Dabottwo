@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797562180
+LogO 1797562230
 Vers 4
 Prom ~
 Race dwarf~
@@ -25,19 +25,21 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 559
+Plyd 609
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
+SkillDamage 4 1 5
+MeleeRatio 673 1
 Scro 22
 Room 39800
 Dungeon 113 1797563380 0 0 0
 DRenown 0 0 0 20805 0 0 0 0 0 20805 2972 0 1 5 0 4 1 0 3 4 0 1 15 0 -
-HMV  71 71 204 204 56 124
+HMV  63 71 204 204 65 124
 NewGold 0
 NewPlat 0
-NewCopp 0
+NewCopp 12
 NewSilv 0
 BankCP 0
 IntTime 1797561658
@@ -46,7 +48,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 0
+AchKills 1
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -54,13 +56,14 @@ AchMaps 0
 AchCompass 0
 AchTriforce 0
 Achv level-5 1797561710
+Achv first-kill 1797562221
 Achv visit-mud-school 1797561644
 Achv funny-already-home 1797561651
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4503 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797562180
+LastOut  1797562230
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -71,9 +74,9 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  10750
+Exp  10914
 Act  65788
-AfBy 512
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -102,7 +105,7 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 5
-Tutorial 1 2002719
+Tutorial 1 2002751
 TutSchool 1
 HeraldPamphlet 1
 Save  -1
@@ -111,14 +114,14 @@ Hit   2
 Dam   2
 ACs 95 95 95 99
 Attr 14 13 12 17 15 8
-AMod 0 10 10 0 10 0
+AMod 0 10 10 3 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  the Sneak~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 71 204 124
-Cond 0 44 44
+Cond 0 43 43
 Alias / who~
 Sk 7 'axe'
 Sk 80 'dagger'
@@ -140,6 +143,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
+AffD 'sanctuary'  30  59   0   0        128          0
+AffD 'haste'  30  59   3   2    2097152          0
 End
 
 #O
@@ -149,7 +154,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 190 0 0
+Val  0 0 189 0 0
 End
 
 #O
