@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797573841
+LogO 1797573905
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 12220
+Plyd 12284
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 197 346 29
-MeleeRatio 1422 346
+SkillDamage 178 347 30
+MeleeRatio 1380 347
 Scro 22
 Room 39800
 Dungeon 120 1797574811 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  452 615 830 856 267 274
+HMV  440 615 832 856 274 274
 NewGold 86
 NewPlat 29
-NewCopp 296
+NewCopp 414
 NewSilv 9
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 408
+AchKills 410
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797573841
+LastOut  1797573905
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -123,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4673
-Exp  69056
+Exp  69197
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -172,7 +172,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 557 856 274
-Cond 0 44 44
+Cond 0 43 43
 Alias / who~
 Sk 7 'axe'
 Sk 95 'dagger'
@@ -194,8 +194,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'  13  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  13  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -1628,21 +1628,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  29
-Cost 148016
-Cond 100
-Repd 0
-Val  29 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a mana draught~
 Desc A mana draught lies here.~
@@ -1653,6 +1638,24 @@ Cond 100
 Repd 0
 Val  29 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name fine leggings common~
+ShD  Fine leggings~
+Desc Fine leggings lie here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe fine leggings common provenance~ Fine leggings, item level 30.
+Quality: common; made for a cleric.
+Found by DaBotTwo on floor 1 of Blackrook Hold (run 120), 2026-12-18; serial 1797573841000.
+~
 End
 
 #END

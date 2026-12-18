@@ -43293,3 +43293,10 @@
 1797573842	cmd	DaBotTwo	30	40163	dungeon.are	standing	73	0	-	get	key	You get a tarnished vault key.	-	-
 1797573843	cmd	DaBotTwo	30	40165	dungeon.are	standing	73	0	-	east		A barracks of filthy cots //   Arrow slits look out onto nothing but rock and darkness.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
 1797573844	cmd	DaBotTwo	30	40165	dungeon.are	standing	73	0	-	kill	foe	Your stab wounds The midshipman. // Your stab grazes The midshipman. // The midshipman parries your attack.	-	-
+1797573884	cmd	DaBotTwo	30	40165	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797573886	coin	DaBotTwo	30	40165	dungeon.are	+2	loot	autoloot	corpse of The midshipman	29861256
+1797573886	coin	DaBotTwo	30	40165	dungeon.are	+58	loot	(violence)	corpse of The midshipman	29861314
+1797573886	cmd	DaBotTwo	30	40165	dungeon.are	standing	80	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 29 (6/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 764 experience, 0 quest points.	-	+
+1797573887	cmd	DaBotTwo	30	40167	dungeon.are	standing	80	0	-	east		A torchlit tunnel //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797573888	cmd	DaBotTwo	30	40167	dungeon.are	standing	80	0	-	kill	foe	Your stab maims The midshipman! // Your stab scratches The midshipman. // Your stab wounds The midshipman.	-	-
+1797573905	laid	-	0	0	-	2381	component	57	a trolls fingernail	5945	mid_ruin.are	scatter
