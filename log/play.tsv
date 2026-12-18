@@ -44070,3 +44070,20 @@
 1797594971	cmd	Trentlin	54	40001	dungeon.are	standing	98	0	-	iron		Your skin hardens. // Blunt blows cannot hurt you while it lasts.	-	-
 1797594977	cmd	Trentlin	54	40001	dungeon.are	standing	98	0	-	look	in cor	Corpse of An Ash Wraith contains: //      Nothing.	-	-
 1797594978	cmd	Trentlin	54	40001	dungeon.are	standing	98	0	-	inventory		You are carrying: //      a flawless ruby //      a flawless amethyst	-	+
+1797594980	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	east		A ledge above glowing rock //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797594982	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	kill	he	Your punch ^^^ DESTROYS ^^^ the hellhound! // The hellhound dodges your attack. // Your punch === OBLITERATES === the hellhound!	-	-
+1797594986	cmd	Trentlin	54	40002	dungeon.are	fighting	98	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury *** DEVASTATES *** the hellhound! // Your knife-edged fists of fury mauls the hellhound.	-	+
+1797594990	coin	Trentlin	54	40002	dungeon.are	+1	loot	autogold	corpse of the hellhound	24092926073
+1797594994	cmd	Trentlin	54	40002	dungeon.are	standing	95	0	-	look	in co	Corpse of the hellhound contains: //      a draught of deep mana	-	-
+1797594995	cmd	Trentlin	54	40002	dungeon.are	standing	95	0	-	sacrifice	co	Corpse of the hellhound still holds 1 thing, which would go with it.  GET ALL from it first, or SACRIFICE co ALL to give the Gods the lot.	-	-
+1797594999	got	Trentlin	54	40002	dungeon.are	39837	a draught of deep mana	potion	54	7300854	get	corpse of the hellhound
+1797594999	cmd	Trentlin	54	40002	dungeon.are	standing	95	0	-	get	all co	You get a draught of deep mana from corpse of the hellhound.	-	-
+1797595000	coin	Trentlin	54	40002	dungeon.are	+100	loot	sacrifice	-	24092926173
+1797595000	cmd	Trentlin	54	40002	dungeon.are	standing	95	0	-	sacrifice	co	The Gods give you 100 copper coins for your sacrifice.	-	-
+1797595000	cmd	Trentlin	54	40002	dungeon.are	standing	95	0	-	look		A ledge above glowing rock //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797595001	cmd	Trentlin	54	40003	dungeon.are	standing	95	0	-	east		A Healing Room //   The stone underfoot is warm, and in places hot to the touch.  Ash drifts // down from cracks in the ceiling like grey snow.  This is a healing room.	-	+
+1797595002	cmd	Trentlin	54	40004	dungeon.are	standing	95	0	-	east		A ledge above glowing rock //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1797595003	cmd	Trentlin	54	40005	dungeon.are	standing	95	0	-	east		A furnace-hot vault //   Embers drift past on a hot wind from somewhere deeper.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797595003	cmd	Trentlin	54	40006	dungeon.are	standing	95	0	-	east		A furnace-hot vault //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
+1797595007	cmd	Trentlin	54	40006	dungeon.are	standing	95	0	-	kill	dra	Your punch >>> ANNIHILATES <<< the Great Red Dragon! // The Great Red Dragon dodges your attack. // Your punch <<< ERADICATES >>> the Great Red Dragon!	-	-
+1797595009	laid	-	0	0	-	888	component	54	eye of newt	4053	moria.are	scatter
