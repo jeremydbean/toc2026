@@ -50126,3 +50126,15 @@
 1797635743	cmd	DaBotTwo	52	40038	dungeon.are	standing	100	0	-	south		A low vaulted crypt //   A lid lies broken beside an open coffin, and the coffin is empty. // Something has gnawed the edges of the burial shelves.	-	+
 1797635745	cmd	DaBotTwo	52	40037	dungeon.are	standing	100	0	-	west		A hall of stone coffins //   Candle stubs line a ledge, every one burned to the stone.  Names were // carved over the niches once; the damp has taken most of them.	-	+
 1797635746	cmd	DaBotTwo	52	40040	dungeon.are	standing	100	0	-	west		A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.  Old	-	+
+1797635747	cmd	DaBotTwo	52	40040	dungeon.are	standing	99	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An Ash Wraith! // Your backstab does UNSPEAKABLE things to An Ash Wraith! // Your backstab misses An Ash Wraith.	-	-
+1797635754	coin	DaBotTwo	52	40040	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	983158066
+1797635754	coin	DaBotTwo	52	40040	dungeon.are	+96	loot	(violence)	corpse of An Ash Wraith	983158162
+1797635754	cmd	DaBotTwo	52	40040	dungeon.are	standing	97	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 52 (13/20 cleared), 77 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2510 experience, 16 quest points.	-	+
+1797635755	cmd	DaBotTwo	52	40041	dungeon.are	standing	97	0	-	north		You choke and gag on noxious fumes that fill the air. // A row of empty niches //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted	-	+
+1797635757	cmd	DaBotTwo	52	40042	dungeon.are	standing	97	0	-	north		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797635758	cmd	DaBotTwo	52	40043	dungeon.are	standing	97	0	-	north		A low vaulted crypt //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797635759	cmd	DaBotTwo	52	40044	dungeon.are	standing	97	0	-	west		A choked tomb corridor //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.	-	+
+1797635761	cmd	DaBotTwo	52	40045	dungeon.are	standing	97	0	-	north		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty. // Something has gnawed the edges of the burial shelves.  Old pressure	-	+
+1797635762	cmd	DaBotTwo	52	40046	dungeon.are	standing	97	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A crooked stair landing	-	+
+1797635764	cmd	DaBotTwo	52	40047	dungeon.are	standing	96	0	-	east		A crooked stair landing //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797635765	cmd	DaBotTwo	52	40047	dungeon.are	standing	96	0	-	kill	foe	An Ash Wraith dodges your attack. // Your stab === OBLITERATES === An Ash Wraith! // Your stab MANGLES An Ash Wraith!	-	-
