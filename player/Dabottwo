@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797579949
+LogO 1797580012
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 18328
+Plyd 18391
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -114,7 +114,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797579949
+LastOut  1797580012
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -128,7 +128,7 @@ SesQuest 0
 QuestPnts 5297
 Exp  75913
 Act  65788
-AfBy 2101888
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -167,7 +167,7 @@ Hit   6
 Dam   10
 ACs 27 27 27 27
 Attr 20 13 12 18 19 8
-AMod 1 11 10 7 10 0
+AMod 3 11 10 7 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -197,9 +197,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'poison'  25   0  -2   1       4096          0
-AffD 'haste'   4  24   2   2    2097152          0
-AffD 'sanctuary'   0  24   0   0        128          0
+AffD 'haste'   4  23   2   2    2097152          0
+AffD 'sanctuary'   0  23   0   0        128          0
 End
 
 #O
