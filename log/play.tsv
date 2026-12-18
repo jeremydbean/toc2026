@@ -43624,3 +43624,13 @@
 1797576108	cmd	DaBotTwo	31	40211	dungeon.are	standing	100	0	-	north		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
 1797576109	cmd	DaBotTwo	31	40212	dungeon.are	standing	100	0	-	east		A smugglers' stair going down //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Rusty manacles hang from a ring in the wall above a pile of	-	+
 1797576110	cmd	DaBotTwo	31	40212	dungeon.are	standing	100	0	-	kill	foe	Fenwick the Watchful parries your attack. // Fenwick the Watchful dodges your attack. // Fenwick the Watchful dodges your attack.	-	-
+1797576147	got	DaBotTwo	31	40212	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Fenwick the Watchful
+1797576147	got	DaBotTwo	31	40212	dungeon.are	39826	sabatons of Draga	armor	31	948972	autoloot	corpse of Fenwick the Watchful
+1797576147	got	DaBotTwo	31	40212	dungeon.are	39915	a perfect emerald	treasure	30	2755080	autoloot	corpse of Fenwick the Watchful
+1797576147	coin	DaBotTwo	31	40212	dungeon.are	+1	loot	autoloot	corpse of Fenwick the Watchful	29863100
+1797576147	coin	DaBotTwo	31	40212	dungeon.are	+60	loot	(violence)	corpse of Fenwick the Watchful	29863160
+1797576147	cmd	DaBotTwo	31	40212	dungeon.are	standing	67	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 30 (19/19 cleared), 78 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is right here: go DOWN.	-	+
+1797576149	cmd	DaBotTwo	31	40220	dungeon.are	standing	68	0	-	down		Found for you: an amulet of Valhalla. // Not an upgrade: -2% damage per round over a Keen pendant of the Bear. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out 	-	+
+1797576150	cmd	DaBotTwo	31	40220	dungeon.are	standing	68	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797576152	cmd	DaBotTwo	31	40221	dungeon.are	standing	68	0	-	east		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1797576153	cmd	DaBotTwo	31	40221	dungeon.are	standing	68	0	-	backstab	foe	Your backstab *** DEVASTATES *** the captain! // Your backstab injures the captain. // Your backstab DISEMBOWELS the captain!	-	-
