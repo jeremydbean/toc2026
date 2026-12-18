@@ -43646,3 +43646,10 @@
 1797576179	cmd	DaBotTwo	31	40221	dungeon.are	standing	51	0	-	west		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
 1797576180	cmd	DaBotTwo	31	40241	dungeon.are	standing	51	0	-	north		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  A crude map of // the trade roads is pinned up, the ambush spots circled.	-	+
 1797576181	cmd	DaBotTwo	31	40241	dungeon.are	standing	51	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the gangster! // Your backstab <<< ERADICATES >>> the gangster! // Your backstab MUTILATES the gangster!	-	-
+1797576186	got	DaBotTwo	31	40241	dungeon.are	39831	a Sound girdle	armor	31	474486	autoloot	corpse of the gangster
+1797576186	coin	DaBotTwo	31	40241	dungeon.are	+2	loot	autoloot	corpse of the gangster	29863282
+1797576186	coin	DaBotTwo	31	40241	dungeon.are	+54	loot	(violence)	corpse of the gangster	29863336
+1797576187	cmd	DaBotTwo	31	40241	dungeon.are	standing	48	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 31 (3/20 cleared), 78 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797576188	cmd	DaBotTwo	31	40221	dungeon.are	standing	48	0	-	south		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1797576189	cmd	DaBotTwo	31	40232	dungeon.are	standing	48	0	-	south		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797576190	cmd	DaBotTwo	31	40232	dungeon.are	standing	48	0	-	sleep		You go to sleep.	-	-
