@@ -47404,3 +47404,10 @@
 1797616577	cmd	DaBotTwo	42	40000	dungeon.are	standing	55	0	-	north		The foot of the vine stair //   Bright birds scatter from the shadows, shrieking, and settle again. // Carved serpents coil along the walls, their eyes set with dull green	-	+
 1797616579	cmd	DaBotTwo	42	40003	dungeon.are	standing	55	0	-	west		A root-split chamber //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Roots as thick as a man have split the floor stones apart.	-	+
 1797616580	cmd	DaBotTwo	42	40003	dungeon.are	standing	55	0	-	backstab	foe	Your backstab misses a giant spider.	-	-
+1797616596	cmd	DaBotTwo	42	40003	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797616614	got	DaBotTwo	42	40003	dungeon.are	39837	a strong healing draught	potion	42	321426	autoloot	corpse of a giant spider
+1797616614	coin	DaBotTwo	42	40003	dungeon.are	+1	loot	autoloot	corpse of a giant spider	91879107
+1797616614	coin	DaBotTwo	42	40003	dungeon.are	+76	loot	(violence)	corpse of a giant spider	91879183
+1797616614	cmd	DaBotTwo	42	40003	dungeon.are	standing	75	0	-	dungeon		The Temple of the Coiled God, floor 1 of 4 at level 42 (10/18 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1393 experience, 0 quest points.	-	+
+1797616615	cmd	DaBotTwo	42	40006	dungeon.are	standing	75	0	-	west		A collapsed step-court //   Thick vines hang from the ceiling, and some of them are moving.  Light // falls in green shafts through holes in the broken roof.	-	+
+1797616617	cmd	DaBotTwo	42	40006	dungeon.are	standing	75	0	-	kill	foe	Your stab DISEMBOWELS the Priest! // Your stab *** DEVASTATES *** the Priest! // Your stab mauls the Priest.	-	-
