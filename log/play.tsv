@@ -46958,3 +46958,16 @@
 1797613434	cmd	DaBotTwo	41	40068	dungeon.are	standing	78	0	-	spells		You know no spells.	-	-
 1797613435	cmd	DaBotTwo	41	40071	dungeon.are	standing	78	0	-	north		A muddy stream bank //   The ceiling drops so low here that you must stoop.  The rock sweats, and // the air tastes of iron and earth.	-	+
 1797613436	cmd	DaBotTwo	41	40071	dungeon.are	standing	78	0	-	kill	foe	The giant parries your attack. // The giant parries your attack. // The giant parries your attack.	-	-
+1797613473	coin	DaBotTwo	41	40071	dungeon.are	+1	loot	autoloot	corpse of the giant	70310714
+1797613473	coin	DaBotTwo	41	40071	dungeon.are	+76	loot	(violence)	corpse of the giant	70310790
+1797613473	cmd	DaBotTwo	41	40071	dungeon.are	standing	62	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 40 (18/22 cleared), 40 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.2 levels (cap 0), 7351 experience, 427 quest points.	-	+
+1797613474	got	DaBotTwo	41	40071	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797613474	cmd	DaBotTwo	41	40071	dungeon.are	standing	62	0	-	get	key	You get a tarnished vault key.	-	-
+1797613475	cmd	DaBotTwo	41	40068	dungeon.are	standing	62	0	-	south		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  Loose // stones shift underfoot, and the sound echoes away.	-	+
+1797613477	cmd	DaBotTwo	41	40062	dungeon.are	standing	62	0	-	east		A cave of dripping stone //   Loose stones shift underfoot, and the sound echoes away.  The floor is // slick with mud and the droppings of bats.	-	+
+1797613478	cmd	DaBotTwo	41	40061	dungeon.are	standing	62	0	-	east		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797613479	cmd	DaBotTwo	41	40064	dungeon.are	standing	62	0	-	east		A narrow crawlway //   A cold wind breathes out of a crack too narrow to follow.  The ceiling // drops so low here that you must stoop.	-	+
+1797613481	cmd	DaBotTwo	41	40067	dungeon.are	standing	62	0	-	east		A treacherous passage //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.  The ledge here is undercut and the	-	+
+1797613482	cmd	DaBotTwo	41	40072	dungeon.are	standing	62	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A chamber of fallen rock	-	+
+1797613483	cmd	DaBotTwo	41	40081	dungeon.are	standing	61	0	-	east		A den strewn with gnawed bones //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797613485	cmd	DaBotTwo	41	40081	dungeon.are	standing	61	0	-	kill	foe	A goblin captain dodges your attack. // Your stab maims a goblin captain! // A goblin captain parries your attack.	-	-
