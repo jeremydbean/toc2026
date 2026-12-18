@@ -50263,3 +50263,8 @@
 1797636635	cmd	DaBotTwo	52	40063	dungeon.are	standing	59	0	-	north		A dripping catacomb //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.	-	+
 1797636636	cmd	DaBotTwo	52	40064	dungeon.are	standing	59	0	-	north		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
 1797636637	cmd	DaBotTwo	52	40064	dungeon.are	standing	59	0	-	backstab	foe	Your backstab === OBLITERATES === A Death Knight! // Your backstab >>> ANNIHILATES <<< A Death Knight! // Your backstab >>> ANNIHILATES <<< A Death Knight!	-	-
+1797636658	coin	DaBotTwo	52	40064	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	1067519072
+1797636658	coin	DaBotTwo	52	40064	dungeon.are	+100	loot	(violence)	corpse of A Death Knight	1067519172
+1797636658	cmd	DaBotTwo	52	40064	dungeon.are	standing	56	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (2/17 cleared), 62 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3982 experience, 38 quest points.	-	+
+1797636659	cmd	DaBotTwo	52	40067	dungeon.are	standing	56	0	-	north		A hall of stone coffins //   Something has gnawed the edges of the burial shelves.  A draught moves // along the floor, though there is no door to let it in.	-	+
+1797636660	cmd	DaBotTwo	52	40067	dungeon.are	standing	56	0	-	backstab	foe	Your backstab === OBLITERATES === a lacedon! // Your backstab does UNSPEAKABLE things to a lacedon! // Your backstab === OBLITERATES === a lacedon!	-	-
