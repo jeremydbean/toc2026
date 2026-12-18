@@ -49562,3 +49562,10 @@
 1797629452	cmd	DaBotTwo	51	40221	dungeon.are	standing	97	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 51 (1/16 cleared), 98 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 3836 experience, 38 quest points.	-	+
 1797629452	cmd	DaBotTwo	51	40222	dungeon.are	standing	97	0	-	south		A chamber of cracked basalt //   Red light pulses dimly through cracks in the rock.  Old chains hang from // the walls, their links fused together by heat.	-	+
 1797629453	cmd	DaBotTwo	51	40222	dungeon.are	standing	97	0	-	south		A Scorched Giant lunges into your path before you can get away! // A Scorched Giant's crush devastates you!	-	-
+1797629480	got	DaBotTwo	51	40222	dungeon.are	39833	a Champion's ring of the Fox	armor	51	27581004	autoloot	corpse of A Scorched Giant
+1797629480	coin	DaBotTwo	51	40222	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	336107482
+1797629480	coin	DaBotTwo	51	40222	dungeon.are	+102	loot	(violence)	corpse of A Scorched Giant	336107584
+1797629480	cmd	DaBotTwo	51	40222	dungeon.are	standing	80	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 51 (2/16 cleared), 98 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 4013 experience, 38 quest points.	-	+
+1797629481	cmd	DaBotTwo	51	40223	dungeon.are	standing	80	0	-	south		A hall of black glass //   The stone underfoot is warm, and in places hot to the touch.  The air // shimmers with heat, and every breath burns.	-	+
+1797629483	cmd	DaBotTwo	51	40223	dungeon.are	standing	80	0	-	kill	foe	Your stab *** DEVASTATES *** An Ash Wraith! // An Ash Wraith dodges your attack. // An Ash Wraith dodges your attack.	-	-
+1797629486	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=21 mobs_fought=22 secs=900
