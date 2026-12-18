@@ -40867,3 +40867,28 @@
 1797566511	cmd	DaBotTwo	16	40252	dungeon.are	standing	86	0	-	east		A grotto of giant toadstools //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
 1797566513	cmd	DaBotTwo	16	40255	dungeon.are	standing	86	0	-	east		A Healing Room //   The air is warm and wet, thick with a sweet, rotten smell.  The floor is // soft and gives underfoot, like walking on a wet sponge.  This is a	-	+
 1797566514	cmd	DaBotTwo	16	40258	dungeon.are	standing	86	0	-	south		A cavern of ripe puffballs //   The floor is soft and gives underfoot, like walking on a wet sponge. // Every step raises a puff of drifting spores that glitter in the dark.  The	-	+
+1797566516	cmd	DaBotTwo	16	40258	dungeon.are	standing	86	0	-	backstab	foe	Your backstab DISEMBOWELS A fen worm! // Your backstab hits A fen worm. // Your backstab MUTILATES A fen worm!	-	-
+1797566516	coin	DaBotTwo	16	40258	dungeon.are	+81600	loot	autoloot	corpse of A fen worm	4937090
+1797566516	coin	DaBotTwo	16	40258	dungeon.are	+2	loot	autoloot	corpse of A fen worm	4937092
+1797566516	coin	DaBotTwo	16	40258	dungeon.are	+28	loot	(violence)	corpse of A fen worm	4937120
+1797566523	cmd	DaBotTwo	16	40262	dungeon.are	standing	86	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A grotto of giant toadstools	-	+
+1797566524	cmd	DaBotTwo	16	40262	dungeon.are	standing	85	0	-	backstab	foe	Your backstab misses the giant troll.	-	-
+1797566537	coin	DaBotTwo	16	40262	dungeon.are	+81600	loot	autoloot	corpse of the giant troll	5018720
+1797566537	coin	DaBotTwo	16	40262	dungeon.are	+2	loot	autoloot	corpse of the giant troll	5018722
+1797566537	coin	DaBotTwo	16	40262	dungeon.are	+24	loot	(violence)	corpse of the giant troll	5018746
+1797566537	cmd	DaBotTwo	16	40262	dungeon.are	standing	82	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 16 (2/20 cleared), 110 min left. // Below waits Old Puffcap Grandfather of the Bloom. // This run: +2.5 levels (cap 0), 5808 experience, 450 quest points.	-	+
+1797566538	cmd	DaBotTwo	16	40268	dungeon.are	standing	82	0	-	east		A chamber of puffball heaps //   Every step raises a puff of drifting spores that glitter in the dark. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797566539	cmd	DaBotTwo	16	40268	dungeon.are	standing	82	0	-	backstab	foe	Your backstab misses a champion troll.	-	-
+1797566558	got	DaBotTwo	16	40268	dungeon.are	39837	a draught of second wind	potion	16	40832	autoloot	corpse of a champion troll
+1797566558	coin	DaBotTwo	16	40268	dungeon.are	+81600	loot	autoloot	corpse of a champion troll	5100346
+1797566558	coin	DaBotTwo	16	40268	dungeon.are	+2	loot	autoloot	corpse of a champion troll	5100348
+1797566558	coin	DaBotTwo	16	40268	dungeon.are	+30	loot	(violence)	corpse of a champion troll	5100378
+1797566558	cmd	DaBotTwo	16	40268	dungeon.are	standing	60	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 16 (3/20 cleared), 109 min left. // Below waits Old Puffcap Grandfather of the Bloom. // This run: +2.6 levels (cap 0), 5941 experience, 450 quest points.	-	+
+1797566559	cmd	DaBotTwo	16	40268	dungeon.are	standing	60	0	-	backstab	foe	Your backstab mauls a champion troll. // Your backstab devastates a champion troll! // Your backstab grazes a champion troll.	-	-
+1797566570	coin	DaBotTwo	16	40268	dungeon.are	+81600	loot	autoloot	corpse of a champion troll	5181978
+1797566570	coin	DaBotTwo	16	40268	dungeon.are	+2	loot	autoloot	corpse of a champion troll	5181980
+1797566570	coin	DaBotTwo	16	40268	dungeon.are	+30	loot	(violence)	corpse of a champion troll	5182010
+1797566570	cmd	DaBotTwo	16	40268	dungeon.are	standing	51	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 16 (4/20 cleared), 109 min left. // Below waits Old Puffcap Grandfather of the Bloom. // This run: +2.6 levels (cap 0), 6074 experience, 450 quest points.	-	+
+1797566571	laid	-	0	0	-	1611	herb	42	a marjoram plant	2135	hood.are	scatter
+1797566571	laid	-	0	0	-	1612	component	86	an inert gelatinous cube	3642	dkforest.are	scatter
+1797566571	cmd	DaBotTwo	16	40268	dungeon.are	standing	54	0	-	backstab	foe	Your backstab injures The drow master. // Your backstab devastates The drow master! // Your backstab misses The drow master.	-	-

@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797566509
+LogO 1797566571
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 4888
+Plyd 4950
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 64 145 16
-MeleeRatio 1151 145
+SkillDamage 54 148 16
+MeleeRatio 1093 148
 Scro 22
 Room 39800
 Dungeon 116 1797567094 0 0 925
@@ -40,11 +40,11 @@ DRenown 159 159 0 20805 69 20805 3 0 0 20805 2972 7 1 5 5 4 1 1 3 4 4 1 15 6 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
-HMV  203 234 382 491 190 190
+HMV  127 234 385 491 190 190
 NewGold 48
 NewPlat 1
-NewCopp 1190
-NewSilv 33743
+NewCopp 1310
+NewSilv 37007
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 189
+AchKills 193
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -96,7 +96,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797566509
+LastOut  1797566571
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -108,7 +108,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2246
-Exp  37845
+Exp  38322
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -157,7 +157,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 216 489 190
-Cond 0 22 22
+Cond 0 21 21
 Alias / who~
 Sk 7 'axe'
 Sk 88 'dagger'
@@ -179,11 +179,11 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'poison'  14   0   0   0          0          0
-AffD 'bless'  14   4  -1  24          0          0
-AffD 'bless'  12   4   1  18          0          0
-AffD 'haste'   8  59   1   2    2097152          0
-AffD 'sanctuary'  14  59   0   0        128          0
+AffD 'poison'  16   1   0   0          0          0
+AffD 'bless'  14   3  -1  24          0          0
+AffD 'bless'  11   3   1  18          0          0
+AffD 'haste'   7  58   1   2    2097152          0
+AffD 'sanctuary'  14  58   0   0        128          0
 End
 
 #O
@@ -193,7 +193,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 119 0 0
+Val  0 0 118 0 0
 End
 
 #O
@@ -1315,6 +1315,21 @@ ExDe battleworn legguards junk provenance~ Battleworn legguards, item level 16.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 3 of The Mycelial Deep (run 116), 2026-12-18; serial 1797566507000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  16
+Cost 40832
+Cond 100
+Repd 0
+Val  16 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
