@@ -38394,3 +38394,22 @@
 1797556396	coin	Trentlin	54	40013	dungeon.are	+108	loot	sacrifice	-	23830113691
 1797556396	cmd	Trentlin	54	40013	dungeon.are	standing	83	0	-	sacrifice	co	The Gods give you 108 copper coins for your sacrifice.	-	-
 1797556397	cmd	Trentlin	54	40013	dungeon.are	standing	83	0	-	scan		A Dwarven Miner                    -to the North. // A Dwarven Miner                    -to the far East. // A Dwarven Miner                    -to the West.	-	-
+1797556400	cmd	Trentlin	54	40014	dungeon.are	standing	83	0	-	west		A cavern of ripe puffballs //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Pale threads of fungus web the walls and creak softly when touched.  The	-	+
+1797556400	cmd	Trentlin	54	40014	dungeon.are	standing	83	0	-	kill	d	Your punch ^^^ DESTROYS ^^^ A Dwarven Miner! // A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack.	-	-
+1797556407	cmd	Trentlin	54	40014	dungeon.are	fighting	83	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch *** DEVASTATES *** A Dwarven Miner!	-	-
+1797556410	cmd	Trentlin	54	40014	dungeon.are	fighting	83	0	fight	kick		Your kick misses A Dwarven Miner.	-	-
+1797556415	cmd	Trentlin	54	40014	dungeon.are	fighting	83	0	fight	kick		Your kick injures A Dwarven Miner.	-	-
+1797556418	cmd	Trentlin	54	40014	dungeon.are	fighting	83	0	fight	kick		Your kick decimates A Dwarven Miner!	-	-
+1797556420	coin	Trentlin	54	40014	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830113693
+1797556421	cmd	Trentlin	54	40014	dungeon.are	standing	83	0	-	look	in cor	Corpse of A Dwarven Miner contains: //      a flawless amethyst	-	-
+1797556425	got	Trentlin	54	40014	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	get	corpse of A Dwarven Miner
+1797556425	cmd	Trentlin	54	40014	dungeon.are	standing	83	0	-	get	all co	You get a flawless amethyst from corpse of A Dwarven Miner.	-	-
+1797556425	coin	Trentlin	54	40014	dungeon.are	+102	loot	sacrifice	-	23830113795
+1797556425	cmd	Trentlin	54	40014	dungeon.are	standing	83	0	-	sacrifice	co	The Gods give you 102 copper coins for your sacrifice.	-	-
+1797556426	cmd	Trentlin	54	40015	dungeon.are	standing	83	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison grazes you. // A bend of rotting timbers	-	+
+1797556427	cmd	Trentlin	54	40015	dungeon.are	standing	82	0	-	kill	d	Your punch misses A Dwarven Miner. // Your punch <<< ERADICATES >>> A Dwarven Miner! // A Dwarven Miner dodges your attack.	-	-
+1797556436	sightings	DaBot	55	2	limbo_xmas.are	mob	39801:1/0/0 39800:1/0/0
+1797556436	session	DaBot	55	2	limbo_xmas.are	quit	3169s	+0 levels	+0 exp	+0 copper	0 kills	0 deaths	0 quests	12 commands	0 refused	coin: other 59p 48g 84s 40c	spent on: none	exp: none
+1797556436	cmd	Trentlin	54	40015	dungeon.are	fighting	77	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch hits A Dwarven Miner.	-	-
+1797556436	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=9 players=1	laid=3 spotted=3 picked=3 passed=1 cleared=0 rare=0 mobs_seen=39 mobs_fought=15 secs=900
+1797556439	cmd	Trentlin	54	40015	dungeon.are	fighting	77	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
