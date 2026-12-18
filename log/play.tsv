@@ -46878,3 +46878,20 @@
 1797612818	cmd	DaBotTwo	40	40073	dungeon.are	standing	82	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 40 (10/21 cleared), 51 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.8 levels (cap 0), 6460 experience, 427 quest points.	-	+
 1797612819	cmd	DaBotTwo	40	40078	dungeon.are	standing	82	0	-	south		A cavern of broken columns //   Loose stones shift underfoot, and the sound echoes away.  The ceiling // drops so low here that you must stoop.	-	+
 1797612821	cmd	DaBotTwo	40	40078	dungeon.are	standing	82	0	-	kill	foe	Your stab misses a Black Troll. // A Black Troll parries your attack. // A Black Troll dodges your attack.	-	-
+1797612875	coin	DaBotTwo	40	40078	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	68480175
+1797612875	coin	DaBotTwo	40	40078	dungeon.are	+72	loot	(violence)	corpse of a Black Troll	68480247
+1797612875	cmd	DaBotTwo	40	40078	dungeon.are	standing	66	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 40 (11/21 cleared), 50 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.9 levels (cap 0), 6560 experience, 427 quest points.	-	+
+1797612876	cmd	DaBotTwo	40	40078	dungeon.are	standing	66	0	-	unlock	west	*Click*	-	-
+1797612876	cmd	DaBotTwo	40	40078	dungeon.are	standing	66	0	-	open	west	Ok.	-	-
+1797612877	cmd	DaBotTwo	40	40083	dungeon.are	standing	66	0	-	west		A sealed hoard-hole //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.  A chest sits on a ledge, half	-	+
+1797612878	cmd	DaBotTwo	40	40083	dungeon.are	standing	66	0	-	unlock	chest	*Click*	-	-
+1797612878	cmd	DaBotTwo	40	40083	dungeon.are	standing	66	0	-	open	chest	Ok.	-	-
+1797612878	got	DaBotTwo	40	40083	dungeon.are	39830	a Sound cloak	armor	40	612240	get	an iron-bound chest
+1797612878	coin	DaBotTwo	40	40083	dungeon.are	+1830000	loot	get	an iron-bound chest	70310247
+1797612878	cmd	DaBotTwo	40	40083	dungeon.are	standing	66	0	-	get	all chest	You get a Sound cloak from an iron-bound chest. // Not an upgrade: -4% damage per round over a Grim cape of the Sage. // You get 183 gold coins from an iron-bound chest.	-	-
+1797612879	cmd	DaBotTwo	40	40078	dungeon.are	standing	66	0	-	east		A cavern of broken columns //   Loose stones shift underfoot, and the sound echoes away.  The ceiling // drops so low here that you must stoop.	-	+
+1797612881	cmd	DaBotTwo	40	40073	dungeon.are	standing	66	0	-	north		A glittering crystal pocket //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797612882	cmd	DaBotTwo	40	40063	dungeon.are	standing	66	0	-	west		A cave of dripping stone //   Old bones lie in a heap, cracked open for the marrow.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797612884	cmd	DaBotTwo	40	40062	dungeon.are	standing	66	0	-	north		A cave of dripping stone //   Loose stones shift underfoot, and the sound echoes away.  The floor is // slick with mud and the droppings of bats.	-	+
+1797612885	cmd	DaBotTwo	40	40062	dungeon.are	standing	66	0	-	backstab	foe	Your backstab MANGLES The giant rock snake! // Your backstab MANGLES The giant rock snake! // Your backstab === OBLITERATES === The giant rock snake!	-	-
+1797612888	laid	-	0	0	-	1461	component	81	a vial of squid ink	10280	tritia.are	scatter
