@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797567595
+LogO 1797567661
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 5974
+Plyd 6040
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 115 179 19
-MeleeRatio 1157 179
+SkillDamage 101 181 19
+MeleeRatio 1093 181
 Scro 22
 Room 39800
 Dungeon 117 1797568345 0 0 925
@@ -41,10 +41,10 @@ DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
-HMV  167 328 444 581 192 208
+HMV  199 328 447 581 201 208
 NewGold 61
 NewPlat 7
-NewCopp 951
+NewCopp 1024
 NewSilv 43
 BankCP 0
 IntTime 1797561658
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 235
+AchKills 237
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -98,7 +98,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797567595
+LastOut  1797567661
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -109,8 +109,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2631
-Exp  44196
+QuestPnts 2739
+Exp  44598
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -148,10 +148,10 @@ HeraldPamphlet 1
 Save  -1
 Alig  0
 Hit   3
-Dam   4
+Dam   6
 ACs 60 60 60 60
 Attr 20 13 12 18 19 8
-AMod 2 10 11 5 10 0
+AMod 3 10 11 5 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -159,7 +159,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 287 568 208
-Cond 0 4 4
+Cond 0 3 3
 Alias / who~
 Sk 7 'axe'
 Sk 91 'dagger'
@@ -181,8 +181,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'   4  57   1   2    2097152          0
-AffD 'sanctuary'  13  57   0   0        128          0
+AffD 'giant strength'  18   9   2  19          0          0
+AffD 'giant strength'  19   9   1   1          0          0
+AffD 'haste'   3  59   1   2    2097152          0
+AffD 'sanctuary'  13  59   0   0        128          0
 End
 
 #O
@@ -192,7 +194,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 101 0 0
+Val  0 0 100 0 0
 End
 
 #O
@@ -438,21 +440,6 @@ Cond 100
 Repd 0
 Val  6 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  6
-Cost 306
-Cond 100
-Repd 0
-Val  6 35 -1 -1 1
-Spell 1 'cure light'
 End
 
 #O
@@ -1250,6 +1237,50 @@ ExDe fine shortsword common provenance~ a Fine shortsword, item level 19.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 2 of The Hollow Deeps (run 117), 2026-12-18; serial 1797567531000.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name plain mantle common~
+ShD  a Plain mantle~
+Desc A Plain mantle lies here.~
+Wear -1
+Lev  19
+Cost 96976
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain mantle common provenance~ a Plain mantle, item level 19.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 2 of The Hollow Deeps (run 117), 2026-12-18; serial 1797567627000.
+~
+End
+
+#O
+Vnum 39921
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  19
+Cost 48488
+Cond 100
+Repd 0
+Val  19 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
