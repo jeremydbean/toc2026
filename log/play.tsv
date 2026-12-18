@@ -40150,3 +40150,20 @@
 1797565136	cmd	DaBotTwo	11	40042	dungeon.are	standing	68	0	-	backstab	foe	They aren't here.	-	-
 1797565137	cmd	DaBotTwo	11	40050	dungeon.are	standing	68	0	-	south		A tunnel of blue ice //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
 1797565139	cmd	DaBotTwo	11	40050	dungeon.are	standing	68	0	-	backstab	foe	Your backstab misses the bear.	-	-
+1797565149	got	DaBotTwo	11	40050	dungeon.are	39837	a pale healing draught	potion	11	28072	autoloot	corpse of the bear
+1797565149	coin	DaBotTwo	11	40050	dungeon.are	+2	loot	autoloot	corpse of the bear	219083
+1797565149	coin	DaBotTwo	11	40050	dungeon.are	+18	loot	(violence)	corpse of the bear	219101
+1797565149	cmd	DaBotTwo	11	40050	dungeon.are	standing	68	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 11 (3/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 3030 experience, 214 quest points.	-	+
+1797565150	cmd	DaBotTwo	11	40054	dungeon.are	standing	68	0	-	south		A frost-touched shrine //   The floor is a sheet of black ice, treacherous underfoot.  Snow has // drifted in through cracks above and lies knee deep.  A shrine of pale	-	+
+1797565152	cmd	DaBotTwo	11	40054	dungeon.are	standing	68	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797565153	cmd	DaBotTwo	11	40054	dungeon.are	standing	68	0	-	kill	foe	Your stab grazes the brown bear. // The brown bear parries your attack. // Your stab grazes the brown bear.	-	-
+1797565170	got	DaBotTwo	11	40054	dungeon.are	39837	a pale mana draught	potion	11	28072	autoloot	corpse of the brown bear
+1797565170	coin	DaBotTwo	11	40054	dungeon.are	+2	loot	autoloot	corpse of the brown bear	219103
+1797565170	coin	DaBotTwo	11	40054	dungeon.are	+20	loot	(violence)	corpse of the brown bear	219123
+1797565170	cmd	DaBotTwo	11	40054	dungeon.are	standing	64	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 11 (4/20 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3163 experience, 214 quest points.	-	+
+1797565172	cmd	DaBotTwo	11	40050	dungeon.are	standing	64	0	-	north		A tunnel of blue ice //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797565173	cmd	DaBotTwo	11	40042	dungeon.are	standing	64	0	-	north		A cold vaulted hall //   Frost feathers every surface in delicate white ferns.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797565174	laid	-	0	0	-	1328	herb	45	a sarsaparilla vine	8001	mega1.are	scatter
+1797565174	laid	-	0	0	-	1329	component	82	a vial of purple worm stinger poison	6203	arac.are	scatter
+1797565175	cmd	DaBotTwo	11	40033	dungeon.are	standing	68	0	-	west		A frost-rimed landing //   Your breath smokes in the air and freezes on your collar.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797565176	cmd	DaBotTwo	11	40033	dungeon.are	standing	68	0	-	backstab	foe	Your backstab misses the wolf.	-	-
