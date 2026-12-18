@@ -44808,3 +44808,17 @@
 1797596199	cmd	DaBot	55	4532	dresden_xmas.are	standing	99	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797596201	sightings	DaBot	55	4518	dresden_xmas.are	mob	39801:1/0/0 39800:1/0/0 98:1/0/0 2411:1/0/0 4448:1/0/0 52:1/0/0 2432:1/0/0 2430:3/0/0 2433:1/0/0 4459:2/0/0 22:1/0/0 24:1/0/0 21:1/0/0 26:1/0/0
 1797596201	session	DaBot	55	4518	dresden_xmas.are	quit	202s	+0 levels	+0 exp	+0 copper	0 kills	0 deaths	0 quests	45 commands	1 refused	coin: none	spent on: none	exp: none
+1797596207	area	DaBotTwo	33	39800	dungeon.are	-	dungeon.are	-1	login
+1797596209	cmd	DaBotTwo	33	39800	dungeon.are	standing	95	0	-	equipment		You are using: // <worn on finger>    Hollowcoil, a band // <worn around neck>  Runecharm, a torc	-	+
+1797596210	cmd	DaBotTwo	33	39800	dungeon.are	standing	95	0	-	inventory		You are carrying: //      a clear gloomstone //      Rimestride sandals	-	+
+1797596213	cmd	DaBotTwo	33	39800	dungeon.are	standing	95	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797596213	cmd	DaBotTwo	33	39800	dungeon.are	standing	95	0	-	spells		You know no spells.	-	-
+1797596214	state	DaBotTwo	33	39800	dungeon.are	lvl=33 hp=666/697 mana=934/934 mv=268/292 align=-796 exp=75912 coin=41213381 bank=0 qp=5297 prac=14 train=0 stash=0/50 remorts=0
+1797596214	cmd	DaBotTwo	33	39800	dungeon.are	standing	95	0	-	score		| Name:     DaBotTwo | Level:         33 | Class:      Thief | // | Played:    5 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797596214	cmd	DaBotTwo	33	39800	dungeon.are	standing	95	0	-	practice		axe                 75%  dagger             100%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               75%  whip                75%  backstab            83%  	-	+
+1797596214	cmd	DaBotTwo	33	39800	dungeon.are	standing	95	0	-	dungeon		You are not in a dungeon.  You may start another in 12 minutes. // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 367 (157 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, t	-	+
+1797596215	cmd	DaBotTwo	33	39800	dungeon.are	standing	95	0	-	compare	'rimestride sandals'	A) Rimestride sandals -- Rare, item level 32 (+1 hidden) // B) Grim sandals of Branani -- Magic, item level 26 (worn) //                        A            B	-	+
+1797596216	laid	-	0	0	-	992	herb	42	a marjoram plant	5314	mirror.are	scatter
+1797596217	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	compare	'bloodbite dagger'	A) Bloodbite, a dagger -- Rare, item level 28 (+1 hidden) // B) a Sturdy dirk -- Common, item level 23 (worn) //                        A            B	-	+
+1797596218	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	compare	'rimemail jerkin'	A) Rimemail, a jerkin -- Rare, item level 10 (+1 hidden) // B) a Stout robe of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797596220	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
