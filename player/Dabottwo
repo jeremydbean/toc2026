@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797613811
+LogO 1797613869
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 37895
+Plyd 37953
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 84 549 41
-MeleeRatio 1463 549
+SkillDamage 76 550 41
+MeleeRatio 1475 550
 Scro 22
 Room 39800
 Dungeon 126 1797609834 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  644 825 1030 1030 340 340
+HMV  384 825 1030 1030 340 340
 NewGold 430
 NewPlat 66
-NewCopp 4771
+NewCopp 4852
 NewSilv 61
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 612
+AchKills 613
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -121,7 +121,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797613811
+LastOut  1797613869
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -133,7 +133,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6534
-Exp  94606
+Exp  94726
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -182,7 +182,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 767 1030 340
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -206,8 +206,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  28   4   2    2097152          0
-AffD 'sanctuary'   0  28   0   0        128          0
+AffD 'haste'   0  27   4   2    2097152          0
+AffD 'sanctuary'   0  27   0   0        128          0
 End
 
 #O
@@ -893,7 +893,7 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 81
+Cond 76
 Repd 0
 Spell 1 'word of recall'
 End
@@ -2487,6 +2487,21 @@ Lev  1
 Cost 0
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  41
+Cost 313773
+Cond 100
+Repd 0
+Val  41 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
