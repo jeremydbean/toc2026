@@ -48221,3 +48221,37 @@
 1797624251	level	Trentlin	6	6116	haon.are	5	6	T	2	14306	162	(violence)
 1797624251	coin	Trentlin	6	6116	haon.are	+700	loot	autogold	corpse of the vicious warg	24235922167
 1797624251	coin	Trentlin	6	6116	haon.are	+18	loot	autogold	corpse of the vicious warg	24235922185
+1797624257	cmd	Trentlin	6	6116	haon.are	standing	59	0	-	look		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  Giant, grey // trees loom ominously on all sides.  The path continues east and south.	-	+
+1797624258	cmd	Trentlin	6	6116	haon.are	standing	59	0	-	scan		You don't see anything near you.	-	-
+1797624259	cmd	Trentlin	6	6115	haon.are	standing	59	0	-	south		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  You feel as // if the ancient trees observe you in watchful silence.  The path continues	-	+
+1797624260	cmd	Trentlin	6	6115	haon.are	standing	59	0	-	scan		You don't see anything near you.	-	-
+1797624260	cmd	Trentlin	6	6114	haon.are	standing	59	0	-	west		A junction in the deep, dark forest //   You are by a junction where three paths meet.  Ancient grey trees tower above // you on all sides.  Paths lead north, east and west.	-	+
+1797624261	cmd	Trentlin	6	6114	haon.are	standing	59	0	-	scan		You don't see anything near you.	-	-
+1797624261	cmd	Trentlin	6	6122	haon.are	standing	59	0	-	west		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  Giant, grey // trees loom ominously all around.  The path continues east and south.	-	+
+1797624262	cmd	Trentlin	6	6122	haon.are	standing	59	0	-	scan		You don't see anything near you.	-	-
+1797624263	cmd	Trentlin	6	6122	haon.are	standing	59	0	-	west		Alas, you cannot go that way.	-	-
+1797624264	refused	Trentlin	6	6122	haon.are	standing	59	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1797624264	cmd	Trentlin	6	6123	haon.are	standing	59	0	-	south		A junction on the river bank in the deep, dark forest //   You are by a junction where three paths meet.  Ancient, grey trees seem to // observe you silently you from all around.  To the south a dark river flows	-	+
+1797624265	cmd	Trentlin	6	6123	haon.are	standing	59	0	-	scan		You don't see anything near you.	-	-
+1797624266	area	Trentlin	6	9774	newthalo.are	haon.are	newthalo.are	280	south
+1797624266	cmd	Trentlin	6	9774	newthalo.are	standing	59	0	-	south		On the Dark River //   The river continues east and west meandering through the woods. You // hear the sounds of wood being chopped far off in the distance.	-	+
+1797624266	cmd	Trentlin	6	9774	newthalo.are	standing	59	0	-	scan		You don't see anything near you.	-	-
+1797624267	cmd	Trentlin	6	9773	newthalo.are	standing	59	0	-	east		On the Dark River //   The river continues east and west meandering through the woods. // [Exits: east south west]	-	-
+1797624267	cmd	Trentlin	6	9773	newthalo.are	standing	59	0	-	scan		You don't see anything near you.	-	-
+1797624268	area	Trentlin	6	57	connect.are	newthalo.are	connect.are	2	south
+1797624268	cmd	Trentlin	6	57	connect.are	standing	59	0	-	south		On the river bank //   You have scampered up to the river bank and are standing on an escarpment,  // watching the dark river meander by.  As you look around, you notice a 	-	+
+1797624269	cmd	Trentlin	6	57	connect.are	standing	59	0	-	scan		You don't see anything near you.	-	-
+1797624269	area	Trentlin	6	17100	highland.are	connect.are	highland.are	1	down
+1797624269	cmd	Trentlin	6	17100	highland.are	standing	59	0	-	down		Entrance to a Valley in the Highlands //   You see before you a path that just stops, appearing not go to any further, // but degenerating into a mysterious bog.  If you dare to enter the bog, it is	-	+
+1797624270	cmd	Trentlin	6	17100	highland.are	standing	59	0	-	scan		You don't see anything near you.	-	-
+1797624272	cmd	Trentlin	6	17101	highland.are	standing	59	0	-	north		The Bog //   You are trudging through a dark and gloomy bog.  The darkness is so complete // that you have no sense of direction left.  The mud and mire suck at 	-	+
+1797624272	cmd	Trentlin	6	17109	highland.are	standing	59	0	-	north		The Bog //   You are trudging through a dark and gloomy bog.  The darkness is so complete // that you have no sense of direction left.  The mud and mire suck at 	-	+
+1797624273	cmd	Trentlin	6	17109	highland.are	standing	59	0	-	scan		You don't see anything near you.	-	-
+1797624274	cmd	Trentlin	6	17110	highland.are	standing	59	0	-	east		The Bog //   You are trudging through a dark and gloomy bog.  The darkness is so complete // that you have no sense of direction left.  The mud and mire suck at 	-	+
+1797624275	cmd	Trentlin	6	17110	highland.are	standing	59	0	-	scan		You don't see anything near you.	-	-
+1797624276	cmd	Trentlin	6	17102	highland.are	standing	62	0	-	south		The Bog //   You are trudging through a dark and gloomy bog.  The darkness is so complete // that you have no sense of direction left.  The mud and mire suck at 	-	+
+1797624277	cmd	Trentlin	6	17102	highland.are	standing	62	0	-	scan		You don't see anything near you.	-	-
+1797624277	cmd	Trentlin	6	17102	highland.are	standing	62	0	-	exits		Obvious exits: // North - The Bog // East  - The Bog	-	+
+1797624278	area	Trentlin	6	4207	dresden_xmas.are	highland.are	dresden_xmas.are	9	recall
+1797624278	cmd	Trentlin	6	4207	dresden_xmas.are	standing	62	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797624279	cmd	Trentlin	6	4208	dresden_xmas.are	standing	62	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
