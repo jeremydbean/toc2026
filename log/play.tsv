@@ -38356,3 +38356,12 @@
 1797556290	cmd	Trentlin	54	40010	dungeon.are	standing	93	0	-	north		A narrow root-choked crawl //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
 1797556293	cmd	Trentlin	54	40010	dungeon.are	standing	93	0	-	look	map	A tattered map of floor 1 of 4 of Gardens of Rot: //                   [v] //               [V]+[ ]	-	+
 1797556298	cmd	Trentlin	54	40010	dungeon.are	fighting	93	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury wounds A Dwarven Miner. // Your blazing fists of fury *** DEMOLISHES *** A Dwarven Miner!	-	+
+1797556304	cmd	Trentlin	54	40010	dungeon.are	fighting	87	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury DISMEMBERS A Dwarven Miner! // Your frost-wreathed fists of fury scratches A Dwarven Miner.	-	+
+1797556310	cmd	Trentlin	54	40010	dungeon.are	fighting	84	0	fight	nerve		You missed the nerve. // Your nerve pinch scratches A Dwarven Miner.	-	-
+1797556312	cmd	Trentlin	54	40010	dungeon.are	fighting	84	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch maims A Dwarven Miner!	-	-
+1797556315	skill	Trentlin	54	40010	dungeon.are	kick	84	85	success	kick
+1797556315	cmd	Trentlin	54	40010	dungeon.are	fighting	84	0	fight	kick		Your kick hits A Dwarven Miner. // You have become better at kick!	-	-
+1797556319	cmd	Trentlin	54	40010	dungeon.are	fighting	84	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1797556322	cmd	Trentlin	54	40010	dungeon.are	fighting	84	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1797556325	coin	Trentlin	54	40010	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830113371
+1797556325	cmd	Trentlin	54	40010	dungeon.are	fighting	84	1	fight	kick		Your kick hits A Dwarven Miner. // A Dwarven Miner is DEAD!! // You receive 240 experience points (120 of them rested).	-	+
