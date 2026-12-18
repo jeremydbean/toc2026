@@ -45593,3 +45593,12 @@
 1797603723	laid	-	0	0	-	1034	herb	52	an asparagus shoot	15020	campus.are	scatter
 1797603723	laid	-	0	0	-	1035	component	88	a vial of green slime	8748	kerofk.are	scatter
 1797603774	laid	-	0	0	-	1036	herb	47	a sprig of saffron	7620	ultima.are	scatter
+1797603780	cmd	DaBotTwo	36	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797603781	cmd	DaBotTwo	36	40063	dungeon.are	standing	100	0	-	south		A narrow priests' stair //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797603783	cmd	DaBotTwo	36	40063	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses An ominous mummy. // Your backstab DISMEMBERS An ominous mummy! // Your backstab MUTILATES An ominous mummy!	-	-
+1797603811	coin	DaBotTwo	36	40063	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	54607546
+1797603811	coin	DaBotTwo	36	40063	dungeon.are	+64	loot	(violence)	corpse of An ominous mummy	54607610
+1797603811	cmd	DaBotTwo	36	40063	dungeon.are	standing	81	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 35 (2/17 cleared), 76 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3237 experience, 244 quest points.	-	+
+1797603812	cmd	DaBotTwo	36	40063	dungeon.are	standing	81	0	-	backstab	foe	They aren't here.	-	-
+1797603814	cmd	DaBotTwo	36	40064	dungeon.are	standing	81	0	-	south		A moss-slick tunnel //   Light falls in green shafts through holes in the broken roof.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
+1797603821	refused	DaBotTwo	36	40064	dungeon.are	fighting	66	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
