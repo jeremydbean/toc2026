@@ -44891,3 +44891,8 @@
 1797596984	cmd	DaBotTwo	33	40004	dungeon.are	standing	91	0	-	east		A ruined forge //   A broken anvil lies half sunk in hardened slag.  A channel of molten rock // glows sullen red along one wall.	-	+
 1797596986	cmd	DaBotTwo	33	40004	dungeon.are	standing	91	0	-	kill	foe	Your stab devastates The flaming beast from hell! // Your stab maims The flaming beast from hell! // The flaming beast from hell dodges your attack.	-	-
 1797597023	laid	-	0	0	-	1027	component	56	a dragons claw	4524	dresden_xmas.are	scatter
+1797597033	coin	DaBotTwo	33	40004	dungeon.are	+1	loot	autoloot	corpse of The flaming beast from hell	41213445
+1797597033	coin	DaBotTwo	33	40004	dungeon.are	+64	loot	(violence)	corpse of The flaming beast from hell	41213509
+1797597033	cmd	DaBotTwo	33	40004	dungeon.are	standing	72	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 33 (2/17 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 290 experience, 0 quest points.	-	+
+1797597034	cmd	DaBotTwo	33	40005	dungeon.are	standing	72	0	-	east		A smoking fissure //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797597036	cmd	DaBotTwo	33	40005	dungeon.are	standing	72	0	-	backstab	foe	Your backstab maims the red dragon! // Your backstab <<< ERADICATES >>> the red dragon! // Your backstab injures the red dragon.	-	-
