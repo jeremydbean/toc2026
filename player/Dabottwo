@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797568027
+LogO 1797568104
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 20
 Tru  70
-Plyd 6406
+Plyd 6483
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 222 202 20
-MeleeRatio 1141 202
+SkillDamage 198 207 20
+MeleeRatio 951 207
 Scro 22
 Room 39800
 Dungeon 117 1797568345 0 0 925
@@ -41,10 +41,10 @@ DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
-HMV  247 343 458 606 214 214
+HMV  235 360 460 595 214 214
 NewGold 61
 NewPlat 7
-NewCopp 1823
+NewCopp 2019
 NewSilv 43
 BankCP 0
 IntTime 1797561658
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 259
+AchKills 264
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -69,6 +69,7 @@ Achv hundred-kills 1797564828
 Achv visit-mud-school 1797561644
 Achv carry-one-platinum 1797565676
 Achv four-denominations 1797565676
+Achv disaster-flood 1797568030
 Achv funny-sleepwalk 1797563424
 Achv funny-already-home 1797561651
 Achv dungeon-first 1797563143
@@ -99,7 +100,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797568027
+LastOut  1797568104
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -111,7 +112,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2989
-Exp  47190
+Exp  47773
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -147,12 +148,12 @@ Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
 Save  -3
-Alig  -142
+Alig  -186
 Hit   4
-Dam   7
-ACs 30 30 30 30
+Dam   6
+ACs 9 9 9 9
 Attr 20 13 12 18 19 8
-AMod 3 10 11 5 10 0
+AMod 3 10 11 4 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -160,7 +161,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 302 593 214
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Sk 7 'axe'
 Sk 91 'dagger'
@@ -182,13 +183,13 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'stone skin'  20   9 -30  17          0          0
-AffD 'bless'  18  21  -2  24          0          0
-AffD 'bless'  18  21   2  18          0          0
-AffD 'giant strength'  16   4   2  19          0          0
-AffD 'giant strength'  19   4   1   1          0          0
-AffD 'haste'   1  59   1   2    2097152          0
-AffD 'sanctuary'  11  59   0   0        128          0
+AffD 'stone skin'  19   8 -30  17          0          0
+AffD 'bless'  17  20  -2  24          0          0
+AffD 'bless'  18  20   2  18          0          0
+AffD 'giant strength'  16   3   2  19          0          0
+AffD 'giant strength'  19   3   1   1          0          0
+AffD 'haste'   1  58   1   2    2097152          0
+AffD 'sanctuary'  10  58   0   0        128          0
 End
 
 #O
@@ -198,7 +199,7 @@ Wear 0
 Cost 0
 Cond 95
 Repd 0
-Val  0 0 95 0 0
+Val  0 0 94 0 0
 End
 
 #O
@@ -619,7 +620,7 @@ Name rimemail jerkin rare~
 ShD  Rimemail, a jerkin~
 Desc Rimemail, a jerkin lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  10
 Cost 204160
 Cond 100
@@ -1312,21 +1313,6 @@ ExDe grim dagger abyss magic provenance~ a Grim dagger of the Abyss, item level 
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  19
-Cost 48488
-Cond 100
-Repd 0
-Val  19 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 29933
 Nest 0
 Wear -1
@@ -1461,6 +1447,43 @@ Val  3 3 3 3 0
 ExDe fine sash common provenance~ a Fine sash, item level 20.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 4 of The Hollow Deeps (run 117), 2026-12-18; serial 1797568023000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  20
+Cost 102080
+Cond 100
+Repd 0
+Val  20 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name stout robe oak magic~
+ShD  a Stout robe of the Oak~
+Desc A Stout robe of the Oak lies here.~
+ExtF 64
+Wear 5
+Lev  20
+Cost 408320
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 20 -1 14 13 0 0
+Affect -1 20 -1 14 13 0 0
+ExDe stout robe oak magic provenance~ a Stout robe of the Oak, item level 20.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 4 of The Hollow Deeps (run 117), 2026-12-18; serial 1797568097000.
 ~
 End
 
