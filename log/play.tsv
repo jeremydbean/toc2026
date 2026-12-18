@@ -47426,3 +47426,18 @@
 1797616671	cmd	DaBotTwo	42	40017	dungeon.are	standing	57	0	-	west		A collapsed step-court //   Roots as thick as a man have split the floor stones apart.  Water drips // everywhere and runs down the steps in little green streams.	-	+
 1797616672	cmd	DaBotTwo	42	40017	dungeon.are	standing	57	0	-	kill	foe	The Priest dodges your attack. // The Priest dodges your attack. // Your stab *** DEVASTATES *** the Priest!	-	-
 1797616690	cmd	DaBotTwo	42	40017	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797616707	got	DaBotTwo	42	40017	dungeon.are	39837	a strong healing draught	potion	42	321426	autoloot	corpse of the Priest
+1797616707	coin	DaBotTwo	42	40017	dungeon.are	+1	loot	autoloot	corpse of the Priest	91879344
+1797616707	coin	DaBotTwo	42	40017	dungeon.are	+78	loot	(violence)	corpse of the Priest	91879422
+1797616707	cmd	DaBotTwo	42	40017	dungeon.are	standing	78	0	-	dungeon		The Temple of the Coiled God, floor 1 of 4 at level 42 (13/18 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1742 experience, 0 quest points.	-	+
+1797616708	cmd	DaBotTwo	42	40020	dungeon.are	standing	78	0	-	north		A gallery of jade masks //   Faded paintings show priests feeding something in a pit.  The stones here // are carved with a calendar that ends in a picture of fangs.	-	+
+1797616710	cmd	DaBotTwo	42	40020	dungeon.are	standing	78	0	-	kill	foe	The Treant parries your attack. // Your stab ^^^ DESTROYS ^^^ the Treant! // Your stab *** DEMOLISHES *** the Treant!	-	-
+1797616725	got	DaBotTwo	42	40020	dungeon.are	39828	Plain sleeves	armor	42	642852	autoloot	corpse of the Treant
+1797616725	coin	DaBotTwo	42	40020	dungeon.are	+1	loot	autoloot	corpse of the Treant	91879423
+1797616725	coin	DaBotTwo	42	40020	dungeon.are	+78	loot	(violence)	corpse of the Treant	91879501
+1797616725	cmd	DaBotTwo	42	40020	dungeon.are	standing	73	0	-	dungeon		The Temple of the Coiled God, floor 1 of 4 at level 42 (14/18 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1842 experience, 0 quest points.	-	+
+1797616726	cmd	DaBotTwo	42	40017	dungeon.are	standing	73	0	-	south		A collapsed step-court //   Roots as thick as a man have split the floor stones apart.  Water drips // everywhere and runs down the steps in little green streams.	-	+
+1797616728	cmd	DaBotTwo	42	40010	dungeon.are	standing	73	0	-	east		A root-split chamber //   Water drips everywhere and runs down the steps in little green streams. // Faded paintings show priests feeding something in a pit.	-	+
+1797616729	cmd	DaBotTwo	42	40006	dungeon.are	standing	73	0	-	south		A collapsed step-court //   Thick vines hang from the ceiling, and some of them are moving.  Light // falls in green shafts through holes in the broken roof.	-	+
+1797616730	cmd	DaBotTwo	42	40011	dungeon.are	standing	73	0	-	south		A courtyard swallowed by trees //   Faded paintings show priests feeding something in a pit.  The air is hot, // wet and loud with the drone of insects.	-	+
+1797616732	cmd	DaBotTwo	42	40011	dungeon.are	standing	73	0	-	backstab	foe	Your backstab *** DEVASTATES *** the Warrior-Priest! // Your backstab <<< ERADICATES >>> the Warrior-Priest! // Your backstab ^^^ DESTROYS ^^^ the Warrior-Priest!	-	-
