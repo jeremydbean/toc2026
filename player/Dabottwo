@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797562865
+LogO 1797562940
 Vers 4
 Prom ~
 Race dwarf~
@@ -14,7 +14,7 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown ~
 FeatUsed 82
-FeatHint 32
+FeatHint 544
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 1
@@ -26,21 +26,21 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 1244
+Plyd 1319
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 12 26 6
-MeleeRatio 682 26
+SkillDamage 11 28 6
+MeleeRatio 688 28
 Scro 22
 Room 39800
 Dungeon 113 1797563380 0 0 0
-DRenown 0 0 0 20805 0 0 0 0 0 20805 2972 0 1 5 0 4 1 0 3 4 2 1 15 0 -
-HMV  60 85 207 229 130 130
+DRenown 4 4 0 20805 4 0 0 0 0 20805 2972 0 1 5 1 4 1 0 3 4 3 1 15 1 -
+HMV  55 85 208 229 130 130
 NewGold 0
 NewPlat 0
-NewCopp 288
+NewCopp 317
 NewSilv 0
 BankCP 0
 IntTime 1797561658
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 35
+AchKills 38
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -64,11 +64,12 @@ Achv loot-magic 1797562293
 Achv loot-rare 1797562602
 Achv gem-first 1797562456
 Achv champion-pack 1797562293
+AchCount dungeon-floors 1
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4503 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797562865
+LastOut  1797562940
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -79,8 +80,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 218
-Exp  15294
+QuestPnts 389
+Exp  15865
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -117,6 +118,7 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
+Hit   1
 Dam   1
 ACs 87 87 87 88
 Attr 14 13 12 17 15 8
@@ -127,7 +129,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 85 229 130
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Sk 7 'axe'
 Sk 81 'dagger'
@@ -149,8 +151,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'sanctuary'  28  55   0   0        128          0
-AffD 'haste'  27  55   3   2    2097152          0
+AffD 'sanctuary'  28  59   0   0        128          0
+AffD 'haste'  27  59   3   2    2097152          0
 End
 
 #O
@@ -160,7 +162,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 179 0 0
+Val  0 0 178 0 0
 End
 
 #O
@@ -214,7 +216,7 @@ Nest 0
 Name sturdy knife common~
 ShD  a Sturdy knife~
 Desc A Sturdy knife lies here.~
-Wear 16
+Wear -1
 Lev  5
 Cost 510
 Cond 100
@@ -483,6 +485,79 @@ Cond 100
 Repd 0
 Val  6 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name stiletto valhalla magic~
+ShD  a stiletto of Valhalla~
+Desc A stiletto of Valhalla lies here.~
+ExtF 64
+Wear 16
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  2 1 9 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 6 -1 1 18 0 0
+ExDe stiletto valhalla magic provenance~ a stiletto of Valhalla, item level 6.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 3 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562903000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sturdy pendant common~
+ShD  a Sturdy pendant~
+Desc A Sturdy pendant lies here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe sturdy pendant common provenance~ a Sturdy pendant, item level 6.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 4 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562930000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name fine leggings common~
+ShD  Fine leggings~
+Desc Fine leggings lie here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine leggings common provenance~ Fine leggings, item level 6.
+Quality: common; made for a monk.
+Found by DaBotTwo on floor 4 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562933000.
+~
 End
 
 #END
