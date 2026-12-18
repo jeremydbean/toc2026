@@ -42158,3 +42158,23 @@
 1797569676	cmd	DaBotTwo	24	40267	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797569686	laid	-	0	0	-	2079	herb	46	a juniper berry	15133	campus.are	scatter
 1797569686	laid	-	0	0	-	2080	component	86	an inert gelatinous cube	3714	school.are	scatter
+1797569693	achieved	DaBotTwo	25	40267	dungeon.are	level-25	10	335	(violence)
+1797569693	level	DaBotTwo	25	40267	dungeon.are	24	25	T	0	57704	255	(violence)
+1797569693	achieved	DaBotTwo	25	40267	dungeon.are	theme-ember	10	345	(violence)
+1797569693	got	DaBotTwo	25	40267	dungeon.are	39831	a sash of Branani	armor	25	510400	autoloot	corpse of Smeltgrim Lord of the Slag
+1797569693	got	DaBotTwo	25	40267	dungeon.are	39912	a cut emerald	treasure	12	183744	autoloot	corpse of Smeltgrim Lord of the Slag
+1797569693	coin	DaBotTwo	25	40267	dungeon.are	+1	loot	autoloot	corpse of Smeltgrim Lord of the Slag	11294377
+1797569693	coin	DaBotTwo	25	40267	dungeon.are	+48	loot	(violence)	corpse of Smeltgrim Lord of the Slag	11294425
+1797569693	cmd	DaBotTwo	25	40267	dungeon.are	standing	72	0	-	dungeon		The Burning Below, floor 4 of 4 at level 24 (8/17 cleared), 98 min left. // This run: +3.7 levels (cap 0), 8556 experience, 688 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797569694	cmd	DaBotTwo	25	40267	dungeon.are	standing	72	0	-	spells		You know no spells.	-	-
+1797569694	cmd	DaBotTwo	25	40267	dungeon.are	standing	72	0	-	wear	'sash branani'	You stop using Ironbinding of Draga. // You wear a sash of Branani about your waist.	-	-
+1797569694	cmd	DaBotTwo	25	40267	dungeon.are	standing	72	0	-	wear	'sash branani'	You do not have that item.	-	-
+1797569694	item	DaBotTwo	25	40267	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797569694	item	DaBotTwo	25	40267	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=44 cond=100 inside=0	dungeon
+1797569694	item	DaBotTwo	25	40267	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=56 cond=100 inside=0	dungeon
+1797569694	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	7	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797569695	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797569699	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'superior band fox'	A) a Superior band of the Fox -- Magic, item level 24 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797569701	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'frayed mantle'	A) a Frayed mantle -- Junk, item level 23 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797569703	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'rusted legguards'	A) Rusted legguards -- Junk, item level 22 // B) greaves of the Bear -- Magic, item level 5 (worn) //                        A            B	-	+
+1797569704	cmd	DaBotTwo	25	39800	dungeon.are	standing	72	0	-	compare	'sound ring'	A) a Sound ring -- Common, item level 23 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
