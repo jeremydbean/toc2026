@@ -45549,3 +45549,19 @@
 1797603444	cmd	DaBotTwo	35	40037	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
 1797603444	cmd	DaBotTwo	35	40037	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
 1797603444	cmd	DaBotTwo	35	40053	dungeon.are	standing	100	0	-	south		A sealed offering vault //   Faded paintings show priests feeding something in a pit.  The air is hot, // wet and loud with the drone of insects.  An iron-bound chest sits here	-	+
+1797603446	cmd	DaBotTwo	35	40053	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797603446	cmd	DaBotTwo	35	40053	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797603446	got	DaBotTwo	35	40053	dungeon.are	39833	a Keen signet of Draga	armor	34	1040808	get	an iron-bound chest
+1797603446	coin	DaBotTwo	35	40053	dungeon.are	+1560000	loot	get	an iron-bound chest	54607343
+1797603446	cmd	DaBotTwo	35	40053	dungeon.are	standing	100	0	-	get	all chest	You get a Keen signet of Draga from an iron-bound chest. // Upgrade: +2% damage per round over Hollowcoil, a band. // You get 156 gold coins from an iron-bound chest.	-	-
+1797603446	cmd	DaBotTwo	35	40053	dungeon.are	standing	100	0	-	wear	'keen signet draga'	You wear a Keen signet of Draga on your right finger.	-	-
+1797603447	cmd	DaBotTwo	35	40037	dungeon.are	standing	100	0	-	north		A sunken offering pool //   The stones here are carved with a calendar that ends in a picture of // fangs.  The air is hot, wet and loud with the drone of insects.  A faint	-	+
+1797603449	cmd	DaBotTwo	35	40038	dungeon.are	standing	100	0	-	west		A hall of carved serpents //   Water drips everywhere and runs down the steps in little green streams. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797603450	cmd	DaBotTwo	35	40045	dungeon.are	standing	100	0	-	west		A root-split chamber //   Light falls in green shafts through holes in the broken roof.  Faded // paintings show priests feeding something in a pit.	-	+
+1797603451	cmd	DaBotTwo	35	40045	dungeon.are	standing	100	0	-	kill	foe	The acolyte dodges your attack. // Your stab *** DEVASTATES *** The acolyte! // The acolyte parries your attack.	-	-
+1797603475	got	DaBotTwo	35	40045	dungeon.are	39837	a strong healing draught	potion	35	267855	autoloot	corpse of The acolyte
+1797603475	coin	DaBotTwo	35	40045	dungeon.are	+1	loot	autoloot	corpse of The acolyte	54607344
+1797603475	coin	DaBotTwo	35	40045	dungeon.are	+66	loot	(violence)	corpse of The acolyte	54607410
+1797603475	cmd	DaBotTwo	35	40045	dungeon.are	standing	82	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 34 (19/21 cleared), 82 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2730 experience, 54 quest points.	-	+
+1797603476	cmd	DaBotTwo	35	40046	dungeon.are	standing	82	0	-	south		A priests' stair going down //   Light falls in green shafts through holes in the broken roof.  Faded // paintings show priests feeding something in a pit.  Steep, worn steps	-	+
+1797603477	cmd	DaBotTwo	35	40046	dungeon.are	standing	82	0	-	backstab	foe	Your backstab misses Quillon the Silent.	-	-
