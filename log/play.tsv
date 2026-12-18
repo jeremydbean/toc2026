@@ -49091,3 +49091,34 @@
 1797627600	cmd	DaBotTwo	50	40108	dungeon.are	standing	57	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 49 (22/28 cleared), 68 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Old Xochi Keeper of the Jade Idol: Extra Strong.	-	+
 1797627601	cmd	DaBotTwo	50	40109	dungeon.are	standing	57	0	-	west		A chamber of fallen idols //   Faded paintings show priests feeding something in a pit.  Roots as thick // as a man have split the floor stones apart.	-	+
 1797627603	cmd	DaBotTwo	50	40109	dungeon.are	standing	47	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ the High Priest! // Your stab DISEMBOWELS the High Priest! // Your stab MANGLES the High Priest!	-	-
+1797627606	cmd	DaBotTwo	50	40109	dungeon.are	fighting	46	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797627615	got	DaBotTwo	50	40109	dungeon.are	39953	a clear gloomstone	treasure	18	367488	autoloot	corpse of the High Priest
+1797627615	got	DaBotTwo	50	40109	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of the High Priest
+1797627615	coin	DaBotTwo	50	40109	dungeon.are	+1	loot	autoloot	corpse of the High Priest	135344589
+1797627615	coin	DaBotTwo	50	40109	dungeon.are	+90	loot	(violence)	corpse of the High Priest	135344679
+1797627615	cmd	DaBotTwo	50	40109	dungeon.are	standing	81	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 49 (23/28 cleared), 68 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Old Xochi Keeper of the Jade Idol: Extra Strong.	-	+
+1797627616	cmd	DaBotTwo	50	40110	dungeon.are	standing	81	0	-	south		A hall of painted pillars //   Thick vines hang from the ceiling, and some of them are moving.  Faded // paintings show priests feeding something in a pit.	-	+
+1797627618	cmd	DaBotTwo	50	40110	dungeon.are	standing	81	0	-	kill	foe	Your stab misses the High Priest. // Your stab *** DEMOLISHES *** the High Priest! // Your stab ^^^ DESTROYS ^^^ the High Priest!	-	-
+1797627636	got	DaBotTwo	50	40110	dungeon.are	39823	a Battleworn jerkin	armor	50	13520100	autoloot	corpse of the High Priest
+1797627636	coin	DaBotTwo	50	40110	dungeon.are	+1	loot	autoloot	corpse of the High Priest	135344680
+1797627636	coin	DaBotTwo	50	40110	dungeon.are	+92	loot	(violence)	corpse of the High Priest	135344772
+1797627636	cmd	DaBotTwo	50	40110	dungeon.are	standing	74	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 49 (24/28 cleared), 68 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Old Xochi Keeper of the Jade Idol: Extra Strong.	-	+
+1797627637	cmd	DaBotTwo	50	40110	dungeon.are	standing	74	0	-	unlock	east	*Click*	-	-
+1797627637	cmd	DaBotTwo	50	40110	dungeon.are	standing	74	0	-	open	east	Ok.	-	-
+1797627638	cmd	DaBotTwo	50	40118	dungeon.are	standing	74	0	-	east		A sealed offering vault //   Water drips everywhere and runs down the steps in little green streams.  A // snake's shed skin, longer than a rope, lies coiled in the corner.  An	-	+
+1797627639	cmd	DaBotTwo	50	40118	dungeon.are	standing	74	0	-	unlock	chest	*Click*	-	-
+1797627639	cmd	DaBotTwo	50	40118	dungeon.are	standing	74	0	-	open	chest	Ok.	-	-
+1797627639	got	DaBotTwo	50	40118	dungeon.are	39823	Doommail, a hauberk	armor	49	2999976	get	an iron-bound chest
+1797627639	coin	DaBotTwo	50	40118	dungeon.are	+2240000	loot	get	an iron-bound chest	137584772
+1797627639	cmd	DaBotTwo	50	40118	dungeon.are	standing	74	0	-	get	all chest	You get Doommail, a hauberk from an iron-bound chest. // Upgrade: +3% toughness over a Champion's jerkin of Draga (+1 hidden). // You get 224 gold coins from an iron-bound chest.	-	-
+1797627640	cmd	DaBotTwo	50	40118	dungeon.are	standing	74	0	-	wear	'doommail hauberk'	You stop using a Champion's jerkin of Draga. // You wear Doommail, a hauberk on your body.	-	-
+1797627640	cmd	DaBotTwo	50	40110	dungeon.are	standing	72	0	-	west		A hall of painted pillars //   Thick vines hang from the ceiling, and some of them are moving.  Faded // paintings show priests feeding something in a pit.	-	+
+1797627642	cmd	DaBotTwo	50	40111	dungeon.are	standing	72	0	-	west		A collapsed step-court //   Faded paintings show priests feeding something in a pit.  Roots as thick // as a man have split the floor stones apart.	-	+
+1797627643	cmd	DaBotTwo	50	40112	dungeon.are	standing	72	0	-	north		A chamber of fallen idols //   Carved serpents coil along the walls, their eyes set with dull green // stone.  The air is hot, wet and loud with the drone of insects.	-	+
+1797627644	cmd	DaBotTwo	50	40112	dungeon.are	standing	72	0	-	kill	foe	Your stab *** DEVASTATES *** A Prism Cat! // Your stab *** DEVASTATES *** A Prism Cat! // Your stab === OBLITERATES === A Prism Cat!	-	-
+1797627651	got	DaBotTwo	50	40112	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Prism Cat
+1797627651	coin	DaBotTwo	50	40112	dungeon.are	+1	loot	autoloot	corpse of A Prism Cat	137584773
+1797627651	coin	DaBotTwo	50	40112	dungeon.are	+94	loot	(violence)	corpse of A Prism Cat	137584867
+1797627651	cmd	DaBotTwo	50	40112	dungeon.are	standing	72	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 49 (25/28 cleared), 68 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Old Xochi Keeper of the Jade Idol: Extra Strong.	-	+
+1797627652	cmd	DaBotTwo	50	40113	dungeon.are	standing	72	0	-	north		A corridor of loose flagstones //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Roots // as thick as a man have split the floor stones apart.  Some of the	-	+
+1797627654	cmd	DaBotTwo	50	40113	dungeon.are	standing	71	0	-	kill	foe	Your stab *** DEVASTATES *** the guardian demon! // Your stab ^^^ DESTROYS ^^^ the guardian demon! // Your stab ^^^ DESTROYS ^^^ the guardian demon!	-	-
