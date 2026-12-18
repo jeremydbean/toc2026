@@ -40511,3 +40511,11 @@
 1797565867	laid	-	0	0	-	1442	herb	36	a belladonna plant	1388	htower.are	scatter
 1797565867	laid	-	0	0	-	1443	herb	38	a foxglove flower	1368	htower.are	scatter
 1797565867	laid	-	0	0	-	1444	component	81	a vial of squid ink	5263	oldthalo.are	scatter
+1797565885	cmd	DaBotTwo	14	39800	dungeon.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1797565886	cmd	DaBotTwo	14	39800	dungeon.are	standing	97	0	-	sleep		You go to sleep.	-	-
+1797565886	refused	DaBotTwo	14	39800	dungeon.are	sleeping	97	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797565891	cmd	DaBotTwo	14	39800	dungeon.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1797565892	cmd	DaBotTwo	14	39800	dungeon.are	standing	97	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 121 (61 of the 300 a day allows earned today).  Bount	-	+
+1797565894	cmd	DaBotTwo	14	40160	dungeon.are	standing	97	9	-	dungeon	start	Found for you: Fine gloves. // About the same as gauntlets of the Fox. // Found for you: a Fine stiletto.	-	+
+1797565897	cmd	DaBotTwo	14	40160	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797565898	cmd	DaBotTwo	14	40161	dungeon.are	standing	97	0	-	north		A forgotten shrine //   Something has been dragged through here, leaving a trail of crushed caps. // Shelf fungus juts from the rock in tiers like the steps of a stair.  A	-	+
