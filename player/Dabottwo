@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797572191
+LogO 1797572263
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 10570
+Plyd 10642
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 266 322 28
-MeleeRatio 1255 322
+SkillDamage 337 326 28
+MeleeRatio 1303 326
 Scro 22
 Room 39800
 Dungeon 119 1797571027 0 0 925
@@ -43,11 +43,11 @@ DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
-HMV  533 548 803 803 253 262
+HMV  397 548 803 803 261 262
 NewGold 70
 NewPlat 16
-NewCopp 2960
-NewSilv 16619
+NewCopp 3168
+NewSilv 25193
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 385
+AchKills 389
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -107,7 +107,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797572191
+LastOut  1797572263
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -119,7 +119,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4449
-Exp  65350
+Exp  65795
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 490 803 262
-Cond 0 23 23
+Cond 0 22 22
 Alias / who~
 Sk 7 'axe'
 Sk 95 'dagger'
@@ -178,7 +178,7 @@ Sk 3 'polearm'
 Sk 5 'spear'
 Sk 15 'sword'
 Sk 20 'whip'
-Sk 82 'backstab'
+Sk 83 'backstab'
 Sk 1 'bash'
 Sk 1 'dodge'
 Sk 75 'hide'
@@ -190,8 +190,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'  19  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  19  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -199,9 +199,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 94
+Cond 92
 Repd 0
-Val  0 0 24 0 0
+Val  0 0 23 0 0
 End
 
 #O
@@ -236,7 +236,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 93
+Cond 92
 Repd 0
 End
 
@@ -309,7 +309,7 @@ ExtF 64
 Wear 1
 Lev  5
 Cost 2040
-Cond 95
+Cond 94
 Repd 0
 Affect -1 5 -1 -1 17 0 0
 Affect -1 5 -1 -2 17 0 0
@@ -1920,6 +1920,70 @@ Affect -1 28 -1 4 12 0 0
 ExDe arcane sandals magic provenance~ Arcane sandals, item level 28.
 Quality: magic; made for a necromancer.
 Found by DaBotTwo on floor 3 of The Molten Holds (run 119), 2026-12-18; serial 1797572015000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  28
+Cost 142912
+Cond 100
+Repd 0
+Val  28 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name sound breastplate common~
+ShD  a Sound breastplate~
+Desc A Sound breastplate lies here.~
+Wear -1
+Lev  28
+Cost 285824
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound breastplate common provenance~ a Sound breastplate, item level 28.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572216000.
+~
+End
+
+#O
+Vnum 39932
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name grim dirk magic~
+ShD  a Grim dirk~
+Desc A Grim dirk lies here.~
+ExtF 64
+Wear -1
+Lev  28
+Cost 571648
+Cond 100
+Repd 0
+Val  2 3 9 2 0
+Affect -1 28 -1 2 19 0 0
+ExDe grim dirk magic provenance~ a Grim dirk, item level 28.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572178000.
 ~
 End
 
