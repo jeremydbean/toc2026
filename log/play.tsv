@@ -41341,3 +41341,12 @@
 1797567533	cmd	DaBotTwo	19	40040	dungeon.are	standing	75	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 18 (9/23 cleared), 114 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
 1797567534	cmd	DaBotTwo	19	40041	dungeon.are	standing	75	0	-	south		A low winding tunnel //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.	-	+
 1797567534	cmd	DaBotTwo	19	40041	dungeon.are	standing	75	0	-	south		The snake lunges into your path before you can get away! // The snake's bite grazes you.	-	-
+1797567555	coin	DaBotTwo	19	40041	dungeon.are	+2	loot	autoloot	corpse of the snake	7615215
+1797567555	coin	DaBotTwo	19	40041	dungeon.are	+36	loot	(violence)	corpse of the snake	7615251
+1797567555	cmd	DaBotTwo	19	40041	dungeon.are	standing	60	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 18 (10/23 cleared), 114 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797567556	cmd	DaBotTwo	19	40042	dungeon.are	standing	60	0	-	east		A shaft going down //   A crude fire pit holds ashes that are not quite cold.  The walls are // scored with claw marks, some of them fresh.  A black shaft drops away	-	+
+1797567558	cmd	DaBotTwo	19	40042	dungeon.are	standing	60	0	-	backstab	foe	Your backstab hits Ilsabet Holder of the Way Down. // Your backstab wounds Ilsabet Holder of the Way Down. // Your backstab devastates Ilsabet Holder of the Way Down!	-	-
+1797567595	laid	-	0	0	-	1755	herb	34	an amaranth plant	1114	shire.are	scatter
+1797567595	laid	-	0	0	-	1756	herb	53	a huckleberry	1146	shire.are	scatter
+1797567595	laid	-	0	0	-	1757	component	85	a vial of crushed tarrasque scale	5147	drow1.are	scatter
+1797567597	cmd	DaBotTwo	19	40042	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
