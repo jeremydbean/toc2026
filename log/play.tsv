@@ -50277,3 +50277,9 @@
 1797636680	cmd	DaBotTwo	52	40062	dungeon.are	standing	49	0	-	south		A Healing Room //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.  This is a	-	+
 1797636681	cmd	DaBotTwo	52	40062	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
 1797636686	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=10 mobs_fought=10 secs=900
+1797636834	cmd	DaBotTwo	52	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797636835	cmd	DaBotTwo	52	40063	dungeon.are	standing	100	0	-	north		A dripping catacomb //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797636836	cmd	DaBotTwo	52	40064	dungeon.are	standing	100	0	-	north		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797636838	cmd	DaBotTwo	52	40065	dungeon.are	standing	100	0	-	west		A sunken mourning chapel //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797636839	cmd	DaBotTwo	52	40065	dungeon.are	standing	100	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Death Knight! // A Death Knight dodges your attack. // Your stab *** DEVASTATES *** A Death Knight!	-	-
+1797636841	skill	DaBotTwo	52	40065	dungeon.are	dodge	90	91	success	(violence)
