@@ -44137,3 +44137,13 @@
 1797595134	cmd	Trentlin	54	40009	dungeon.are	standing	93	0	-	south		A Scorched Giant lunges into your path before you can get away! // You dodge A Scorched Giant's attack.	-	-
 1797595136	cmd	Trentlin	54	40009	dungeon.are	fighting	93	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury *** DEVASTATES *** A Scorched Giant! // Your blazing fists of fury DISEMBOWELS A Scorched Giant!	-	+
 1797595142	cmd	Trentlin	54	40009	dungeon.are	fighting	93	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury ^^^ DESTROYS ^^^ A Scorched Giant! // Your blazing fists of fury *** DEVASTATES *** A Scorched Giant!	-	+
+1797595147	coin	Trentlin	54	40009	dungeon.are	+1	loot	autogold	corpse of A Scorched Giant	24136726702
+1797595148	cmd	Trentlin	54	40009	dungeon.are	fighting	93	0	fight	look	in co	Corpse of A Scorched Giant contains: //      a draught of deep healing	-	-
+1797595149	laid	-	0	0	-	911	herb	45	a sarsaparilla vine	25209	mushroom.are	scatter
+1797595149	laid	-	0	0	-	912	herb	41	a sprig of mistletoe	25280	mushroom.are	scatter
+1797595151	got	Trentlin	54	40009	dungeon.are	39837	a draught of deep healing	potion	54	7300854	get	corpse of A Scorched Giant
+1797595151	cmd	Trentlin	54	40009	dungeon.are	fighting	94	0	fight	get	all co	You get a draught of deep healing from corpse of A Scorched Giant.	-	-
+1797595151	coin	Trentlin	54	40009	dungeon.are	+108	loot	sacrifice	-	24136726810
+1797595151	cmd	Trentlin	54	40009	dungeon.are	fighting	94	0	fight	sacrifice	co	The Gods give you 108 copper coins for your sacrifice.	-	-
+1797595152	cmd	Trentlin	54	40009	dungeon.are	fighting	94	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury DISMEMBERS the Great Red Dragon! // Your knife-edged fists of fury DISEMBOWELS the Great Red Dragon!	-	+
+1797595158	cmd	Trentlin	54	40009	dungeon.are	fighting	94	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury grazes the Great Red Dragon. // Your knife-edged fists of fury *** DEVASTATES *** the Great Red Dragon!	-	+
