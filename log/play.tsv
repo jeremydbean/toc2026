@@ -39039,3 +39039,8 @@
 1797562096	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	16	-	set	char self guild thief	Your Guild is now thief.	-	-
 1797562101	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797562101	area	DaBotTwo	5	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	24	walkto
+1797562106	cmd	DaBotTwo	5	2442	dresden_xmas.are	standing	100	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797562108	laid	-	0	0	-	884	herb	40	a clove	10108	glitter.are	scatter
+1797562108	laid	-	0	0	-	885	herb	46	a juniper berry	10091	glitter.are	scatter
+1797562113	cmd	DaBotTwo	5	4507	dresden_xmas.are	standing	100	0	-	practice		backstab             1%   // You have 19 practice sessions left.	-	-
+1797562114	cmd	DaBotTwo	5	4507	dresden_xmas.are	standing	100	0	-	practice	backstab max	You are now learned at backstab.	-	-
