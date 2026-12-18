@@ -46730,3 +46730,17 @@
 1797611630	cmd	DaBotTwo	39	40055	dungeon.are	standing	55	0	-	north		A low winding tunnel //   Stalactites hang from the ceiling like teeth, dripping slowly.  Veins of // pale quartz catch what little light there is.	-	+
 1797611631	cmd	DaBotTwo	39	40055	dungeon.are	standing	55	0	-	kill	foe	Your stab scratches a Black Troll. // A Black Troll parries your attack. // Your stab misses a Black Troll.	-	-
 1797611641	laid	-	0	0	-	1401	herb	46	a juniper berry	7518	astral.are	scatter
+1797611647	cmd	DaBotTwo	39	40055	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797611665	coin	DaBotTwo	39	40055	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	68478875
+1797611665	coin	DaBotTwo	39	40055	dungeon.are	+70	loot	(violence)	corpse of a Black Troll	68478945
+1797611665	cmd	DaBotTwo	39	40055	dungeon.are	standing	77	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 39 (18/27 cleared), 70 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797611666	cmd	DaBotTwo	39	40054	dungeon.are	standing	77	0	-	east		A bat-haunted gallery //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1797611668	cmd	DaBotTwo	39	40054	dungeon.are	standing	77	0	-	backstab	foe	Your backstab devastates a Giant! // Your backstab ^^^ DESTROYS ^^^ a Giant! // Your backstab maims a Giant!	-	-
+1797611691	cmd	DaBotTwo	39	40054	dungeon.are	fighting	69	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797611691	cmd	DaBotTwo	39	40054	dungeon.are	fighting	69	0	fight	spells		You know no spells.	-	-
+1797611691	state	DaBotTwo	39	40054	dungeon.are	lvl=39 hp=556/802 mana=1006/1006 mv=327/328 align=-796 exp=91606 coin=68478945 bank=0 qp=6319 prac=2 train=2 stash=0/50 remorts=0
+1797611691	cmd	DaBotTwo	39	40054	dungeon.are	fighting	69	0	fight	score		| Name:     DaBotTwo | Level:           39 | Class:     Thief | // | Played:    9 hours | Sex:           Male | Guild:     Thief | // | Age:      17 years | Race:         Dwarf | Castle:     None |	-	+
+1797611691	cmd	DaBotTwo	39	40054	dungeon.are	fighting	69	0	fight	practice		axe                 75%  dagger             100%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               75%  whip                75%  backstab            83%  	-	+
+1797611692	cmd	DaBotTwo	39	40054	dungeon.are	fighting	69	0	fight	dungeon		Gloomwater Caverns, floor 2 of 4 at level 39 (18/27 cleared), 70 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797611701	coin	DaBotTwo	39	40054	dungeon.are	+1	loot	autoloot	corpse of a Giant	68478946
+1797611701	coin	DaBotTwo	39	40054	dungeon.are	+78	loot	(violence)	corpse of a Giant	68479024
