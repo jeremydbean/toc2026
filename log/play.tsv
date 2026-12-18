@@ -38592,3 +38592,23 @@
 1797556902	cmd	Trentlin	54	40031	dungeon.are	standing	91	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
 1797556909	cmd	Trentlin	54	40031	dungeon.are	standing	91	0	-	scan		A Dwarven Miner                    -to the North.	-	-
 1797556911	cmd	Trentlin	54	40031	dungeon.are	standing	91	0	-	read	map	A tattered map of floor 2 of 4 of Gardens of Rot: //               [v] //   [ ]-[ ]-[ ]+[V] [ ]	-	+
+1797556927	cmd	Trentlin	54	40032	dungeon.are	standing	91	0	-	north		A grotto of giant toadstools //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797556928	cmd	Trentlin	54	40032	dungeon.are	standing	91	0	-	kill	d	A Dwarven Miner parries your attack. // Your punch ^^^ DESTROYS ^^^ A Dwarven Miner! // Your punch ^^^ DESTROYS ^^^ A Dwarven Miner!	-	-
+1797556932	cmd	Trentlin	54	40032	dungeon.are	fighting	91	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch ^^^ DESTROYS ^^^ A Dwarven Miner!	-	-
+1797556934	cmd	Trentlin	54	40032	dungeon.are	fighting	88	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury maims A Dwarven Miner! // Your blazing fists of fury MUTILATES A Dwarven Miner!	-	+
+1797556939	coin	Trentlin	54	40032	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23917714754
+1797556940	cmd	Trentlin	54	40032	dungeon.are	standing	88	0	-	kick		You aren't fighting anyone.	-	-
+1797556942	cmd	Trentlin	54	40032	dungeon.are	standing	88	0	-	look	in co	Corpse of A Dwarven Miner contains: //      a Fine buckler	-	-
+1797556944	coin	Trentlin	54	40032	dungeon.are	+104	loot	sacrifice	-	23917714858
+1797556944	cmd	Trentlin	54	40032	dungeon.are	standing	88	0	-	sacrifice	co all	The Gods give you 104 copper coins for your sacrifice.	-	-
+1797556944	cmd	Trentlin	54	40033	dungeon.are	standing	88	0	-	west		A damp, spore-filled cavern //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797556946	cmd	Trentlin	54	40034	dungeon.are	standing	88	0	-	west		A tunnel furred with mould //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797556947	cmd	Trentlin	54	40034	dungeon.are	standing	88	0	-	kill	d	Your punch <<< ERADICATES >>> A Dwarven Miner! // Your punch ^^^ DESTROYS ^^^ A Dwarven Miner! // A Dwarven Miner parries your attack.	-	-
+1797556950	cmd	Trentlin	54	40034	dungeon.are	fighting	88	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch grazes A Dwarven Miner.	-	-
+1797556953	cmd	Trentlin	54	40034	dungeon.are	fighting	88	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury injures A Dwarven Miner. // Your blazing fists of fury MANGLES A Dwarven Miner!	-	+
+1797556954	coin	Trentlin	54	40034	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23917714860
+1797556960	cmd	Trentlin	54	40034	dungeon.are	standing	90	0	-	look	in co	A stinking corpse contains: //      Nothing.	-	-
+1797556962	coin	Trentlin	54	40034	dungeon.are	+108	loot	sacrifice	-	23917714968
+1797556962	cmd	Trentlin	54	40034	dungeon.are	standing	90	0	-	sacrifice	co	The Gods give you 108 copper coins for your sacrifice.	-	-
+1797556962	cmd	Trentlin	54	40035	dungeon.are	standing	90	0	-	south		A damp, spore-filled cavern //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Clusters of tiny luminous mushrooms make a field of faint green	-	+
+1797556964	cmd	Trentlin	54	40035	dungeon.are	standing	90	0	-	kill	d	Your punch === OBLITERATES === a champion Dwarven Miner! // Your punch <<< ERADICATES >>> a champion Dwarven Miner! // A champion Dwarven Miner parries your attack.	-	+
