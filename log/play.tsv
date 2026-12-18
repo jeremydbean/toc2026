@@ -41620,3 +41620,18 @@
 1797568235	item	DaBotTwo	21	40105	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=65 cond=100 inside=0	dungeon
 1797568235	item	DaBotTwo	21	40105	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797568235	cmd	DaBotTwo	21	39800	dungeon.are	standing	62	6	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797568239	cmd	DaBotTwo	21	39800	dungeon.are	standing	62	0	-	compare	'plain helm'	A) a Plain helm -- Common, item level 20 // B) a Stout circlet -- Magic, item level 17 (worn) //                        A            B	-	+
+1797568241	cmd	DaBotTwo	21	39800	dungeon.are	standing	62	0	-	compare	'sturdy armguards'	A) Sturdy armguards -- Common, item level 20 // B) Stout vambraces -- Magic, item level 12 (worn) //                        A            B	-	+
+1797568243	cmd	DaBotTwo	21	39800	dungeon.are	standing	62	0	-	compare	'battleworn helm'	A) a Battleworn helm -- Junk, item level 20 // B) a Stout circlet -- Magic, item level 17 (worn) //                        A            B	-	+
+1797568244	census	-	0	0	-	herbs=111/150 components=58/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=51 mobs_fought=50 secs=900
+1797568244	cmd	DaBotTwo	21	39800	dungeon.are	standing	62	0	-	compare	'sound torc'	A) a Sound torc -- Common, item level 20 // B) a Superior torc -- Magic, item level 5 (worn) //                        A            B	-	+
+1797568246	cmd	DaBotTwo	21	39800	dungeon.are	standing	62	0	-	compare	'fine armguards'	A) Fine armguards -- Common, item level 20 // B) Stout vambraces -- Magic, item level 12 (worn) //                        A            B	-	+
+1797568248	cmd	DaBotTwo	21	39800	dungeon.are	standing	62	0	-	compare	'moth-eaten belt'	A) a Moth-eaten belt -- Junk, item level 20 // B) Ironbinding of Draga -- Epic, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1797568249	cmd	DaBotTwo	21	39800	dungeon.are	standing	62	0	-	compare	'cracked legguards'	A) Cracked legguards -- Junk, item level 19 // B) greaves of the Bear -- Magic, item level 5 (worn) //                        A            B	-	+
+1797568251	cmd	DaBotTwo	21	39800	dungeon.are	standing	62	0	-	compare	'plain mantle'	A) a Plain mantle -- Common, item level 19 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797568253	cmd	DaBotTwo	21	39800	dungeon.are	standing	62	0	-	compare	'fine shortsword'	A) a Fine shortsword -- Common, item level 19 // B) a Grim dagger of the Abyss -- Magic, item level 19 (worn) //                        A            B	-	+
+1797568253	laid	-	0	0	-	1877	herb	49	a pomegranate	13423	hell.are	scatter
+1797568253	laid	-	0	0	-	1878	component	79	a glass container of cobwebs	4612	dresden_xmas.are	scatter
+1797568255	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'frayed cloak'	A) a Frayed cloak -- Junk, item level 19 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797568256	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'sound hood'	A) a Sound hood -- Common, item level 18 // B) a Stout circlet -- Magic, item level 17 (worn) //                        A            B	-	+
+1797568258	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'battleworn sabatons'	A) Battleworn sabatons -- Junk, item level 18 // B) Plain sandals -- Common, item level 8 (worn) //                        A            B	-	+
