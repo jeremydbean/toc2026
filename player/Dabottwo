@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797572588
+LogO 1797572637
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 10967
+Plyd 11016
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 289 332 28
-MeleeRatio 1430 332
+SkillDamage 261 333 29
+MeleeRatio 1395 333
 Scro 22
 Room 39800
 Dungeon 119 1797571027 0 0 925
@@ -43,10 +43,10 @@ DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
-HMV  493 562 803 830 259 268
+HMV  346 562 805 830 268 268
 NewGold 70
 NewPlat 16
-NewCopp 3441
+NewCopp 3549
 NewSilv 25193
 BankCP 0
 IntTime 1797561658
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 394
+AchKills 396
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -107,7 +107,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797572588
+LastOut  1797572637
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -118,8 +118,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4449
-Exp  66730
+QuestPnts 4476
+Exp  66847
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 504 830 268
-Cond 0 16 16
+Cond 0 15 15
 Alias / who~
 Sk 7 'axe'
 Sk 95 'dagger'
@@ -190,10 +190,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'bless'  25   4   2  19          0          0
-AffD 'bless'  27   4   4  18          0          0
-AffD 'haste'  17  52   3   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'bless'  25   3   2  19          0          0
+AffD 'bless'  27   3   4  18          0          0
+AffD 'haste'  17  51   3   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -203,7 +203,7 @@ Wear 0
 Cost 0
 Cond 92
 Repd 0
-Val  0 0 17 0 0
+Val  0 0 16 0 0
 End
 
 #O
