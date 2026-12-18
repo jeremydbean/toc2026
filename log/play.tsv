@@ -43269,3 +43269,16 @@
 1797573776	cmd	DaBotTwo	29	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797573777	cmd	DaBotTwo	29	40164	dungeon.are	standing	100	0	-	north		A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1797573778	cmd	DaBotTwo	29	40164	dungeon.are	standing	100	0	-	backstab	foe	Your backstab *** DEVASTATES *** The sailor! // Your backstab *** DEVASTATES *** The sailor! // Your backstab *** DEVASTATES *** The sailor!	-	-
+1797573790	got	DaBotTwo	29	40164	dungeon.are	39837	a healing draught	potion	29	148016	autoloot	corpse of The sailor
+1797573790	coin	DaBotTwo	29	40164	dungeon.are	+2	loot	autoloot	corpse of The sailor	29861086
+1797573790	coin	DaBotTwo	29	40164	dungeon.are	+52	loot	(violence)	corpse of The sailor	29861138
+1797573790	cmd	DaBotTwo	29	40164	dungeon.are	standing	96	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 29 (3/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 341 experience, 0 quest points.	-	+
+1797573791	cmd	DaBotTwo	29	40181	dungeon.are	standing	96	0	-	north		A narrow smugglers' passage //   Stolen crates are stacked to the ceiling, their markings scraped off. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797573792	cmd	DaBotTwo	29	40181	dungeon.are	standing	96	0	-	kill	foe	Your stab wounds the captain. // Your stab scratches the captain. // The captain parries your attack.	-	-
+1797573811	got	DaBotTwo	29	40181	dungeon.are	39837	a mana draught	potion	29	148016	autoloot	corpse of the captain
+1797573811	coin	DaBotTwo	29	40181	dungeon.are	+2	loot	autoloot	corpse of the captain	29861140
+1797573811	coin	DaBotTwo	29	40181	dungeon.are	+56	loot	(violence)	corpse of the captain	29861196
+1797573811	cmd	DaBotTwo	29	40181	dungeon.are	standing	88	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 29 (4/19 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 482 experience, 0 quest points.	-	+
+1797573812	cmd	DaBotTwo	29	40163	dungeon.are	standing	88	0	-	east		A barracks of filthy cots //   A crude map of the trade roads is pinned up, the ambush spots circled. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797573813	cmd	DaBotTwo	29	40163	dungeon.are	standing	88	0	-	backstab	foe	Your backstab mauls The sleepy pirate. // Your backstab *** DEMOLISHES *** The sleepy pirate! // Your backstab ^^^ DESTROYS ^^^ The sleepy pirate!	-	-
+1797573835	laid	-	0	0	-	2375	component	80	a glass encased wing of a fairy	8762	kerofk.are	scatter
