@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797601012
+LogO 1797601064
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 34
 Tru  70
-Plyd 25096
+Plyd 25148
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -44,11 +44,11 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  690 708 946 946 298 298
-NewGold 21
-NewPlat 41
-NewCopp 1752
-NewSilv 30333
+HMV  708 718 946 946 291 298
+NewGold 88
+NewPlat 48
+NewCopp 70
+NewSilv 27
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -115,7 +115,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207-4208 4216 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797601012
+LastOut  1797601064
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -156,9 +156,8 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 15
-Trai 1
 Tutorial 1 2076607
 TutSchool 1
 HeraldPamphlet 1
@@ -175,8 +174,8 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 650 946 298
-Cond 0 25 25
+HMVP 660 946 298
+Cond 0 24 24
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -200,8 +199,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  18  27   4   2    2097152          0
-AffD 'sanctuary'  12  27   0   0        128          0
+AffD 'haste'  18  26   4   2    2097152          0
+AffD 'sanctuary'  12  26   0   0        128          0
 End
 
 #O
@@ -1781,97 +1780,6 @@ ExDe plain cuff common provenance~ a Plain cuff, item level 32.
 End
 
 #O
-Vnum 39831
-Nest 0
-Name moth-eaten sash junk~
-ShD  a Moth-eaten sash~
-Desc A Moth-eaten sash lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe moth-eaten sash junk provenance~ a Moth-eaten sash, item level 33.
-Quality: junk; made for a cleric.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 124), 2026-12-18; serial 1797597156000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name frayed signet junk~
-ShD  a Frayed signet~
-Desc A Frayed signet lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe frayed signet junk provenance~ a Frayed signet, item level 33.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 124), 2026-12-18; serial 1797597534000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name rusted cuff junk~
-ShD  a Rusted cuff~
-Desc A Rusted cuff lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe rusted cuff junk provenance~ a Rusted cuff, item level 33.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 124), 2026-12-18; serial 1797597756000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound armband common~
-ShD  a Sound armband~
-Desc A Sound armband lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound armband common provenance~ a Sound armband, item level 34.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 124), 2026-12-18; serial 1797598231000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy hood common~
-ShD  a Sturdy hood~
-Desc A Sturdy hood lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy hood common provenance~ a Sturdy hood, item level 34.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 124), 2026-12-18; serial 1797598345000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1884,62 +1792,6 @@ Cond 100
 Repd 0
 Val  34 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy amulet common~
-ShD  a Sturdy amulet~
-Desc A Sturdy amulet lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe sturdy amulet common provenance~ a Sturdy amulet, item level 34.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 124), 2026-12-18; serial 1797598868000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name gloves fox magic~
-ShD  gloves of the Fox~
-Desc Gloves of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  34
-Cost 1040808
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 34 -1 1 2 0 0
-ExDe gloves fox magic provenance~ gloves of the Fox, item level 34.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 124), 2026-12-18; serial 1797598898000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name battleworn girdle junk~
-ShD  a Battleworn girdle~
-Desc A Battleworn girdle lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn girdle junk provenance~ a Battleworn girdle, item level 34.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 124), 2026-12-18; serial 1797599144000.
-~
 End
 
 #END

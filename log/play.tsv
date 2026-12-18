@@ -45214,3 +45214,53 @@
 1797600937	laid	-	0	0	-	868	herb	43	a sprig of hyssop	4017	moria.are	scatter
 1797600937	laid	-	0	0	-	869	component	55	a unicorn horn	28156	azeroth.are	scatter
 1797601018	cmd	DaBotTwo	34	39800	dungeon.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1797601019	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	compare	'battleworn girdle'	A) a Battleworn girdle -- Junk, item level 34 // B) Ironbinding of Draga -- Epic, item level 21 (worn) //                        A            B	-	+
+1797601021	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	compare	'gloves fox'	A) gloves of the Fox -- Magic, item level 34 // B) Bonegrasp gauntlets -- Rare, item level 21 (worn) //                        A            B	-	+
+1797601022	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	compare	'sturdy amulet'	A) a Sturdy amulet -- Common, item level 34 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797601024	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	compare	'sturdy hood'	A) a Sturdy hood -- Common, item level 34 // B) a Stout circlet -- Magic, item level 17 (worn) //                        A            B	-	+
+1797601026	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	compare	'sound armband'	A) a Sound armband -- Common, item level 34 // B) a Plain cuff -- Common, item level 32 (worn) //                        A            B	-	+
+1797601027	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	compare	'rusted cuff'	A) a Rusted cuff -- Junk, item level 33 // B) a Plain cuff -- Common, item level 32 (worn) //                        A            B	-	+
+1797601029	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	compare	'frayed signet'	A) a Frayed signet -- Junk, item level 33 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797601031	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	compare	'moth-eaten sash'	A) a Moth-eaten sash -- Junk, item level 33 // B) Ironbinding of Draga -- Epic, item level 21 (worn) //                        A            B	-	+
+1797601032	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	compare	'rimestride sandals'	A) Rimestride sandals -- Rare, item level 32 (+1 hidden) // B) Grim sandals of Branani -- Magic, item level 26 (worn) //                        A            B	-	+
+1797601034	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	compare	'bloodbite dagger'	A) Bloodbite, a dagger -- Rare, item level 28 (+1 hidden) // B) a Sturdy dirk -- Common, item level 23 (worn) //                        A            B	-	+
+1797601036	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	compare	'rimemail jerkin'	A) Rimemail, a jerkin -- Rare, item level 10 (+1 hidden) // B) a Stout robe of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797601037	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	5	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797601039	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	compare	'wrathmail robe'	A) Wrathmail, a robe -- Rare, item level 7 (+1 hidden) // B) a Stout robe of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797601041	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797601041	item	DaBotTwo	34	39800	dungeon.are	39831	a Battleworn girdle	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797601041	item	DaBotTwo	34	39800	dungeon.are	39827	gloves of the Fox	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797601041	item	DaBotTwo	34	39800	dungeon.are	39834	a Sturdy amulet	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797601041	item	DaBotTwo	34	39800	dungeon.are	39824	a Sturdy hood	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797601041	item	DaBotTwo	34	39800	dungeon.are	39832	a Sound armband	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797601041	item	DaBotTwo	34	39800	dungeon.are	39832	a Rusted cuff	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797601041	item	DaBotTwo	34	39800	dungeon.are	39833	a Frayed signet	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797601041	item	DaBotTwo	34	39800	dungeon.are	39831	a Moth-eaten sash	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797601041	coin	DaBotTwo	34	39800	dungeon.are	+4637718	other	salvage	-	48882770
+1797601041	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 8 pieces: 4p 63g 77s 18c.	-	-
+1797601042	area	DaBotTwo	34	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1015	west
+1797601042	cmd	DaBotTwo	34	4649	dresden_xmas.are	standing	97	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797601043	rare-seen	DaBotTwo	34	2401	dresden_xmas.are	hermie	98	870	arrive
+1797601043	cmd	DaBotTwo	34	2401	dresden_xmas.are	standing	97	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797601045	rare-passed	DaBotTwo	34	2402	dresden_xmas.are	hermie	98	870	2	left
+1797601045	cmd	DaBotTwo	34	2402	dresden_xmas.are	standing	97	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797601046	cmd	DaBotTwo	34	2415	dresden_xmas.are	standing	97	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797601047	cmd	DaBotTwo	34	2470	dresden_xmas.are	standing	97	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797601048	cmd	DaBotTwo	34	2471	dresden_xmas.are	standing	97	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797601050	cmd	DaBotTwo	34	4319	dresden_xmas.are	standing	97	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797601051	cmd	DaBotTwo	34	4319	dresden_xmas.are	standing	97	0	-	train	dex	Your dexterity is already at maximum.	-	-
+1797601052	cmd	DaBotTwo	34	4319	dresden_xmas.are	standing	97	0	-	train	str	Your strength is already at maximum.	-	-
+1797601053	cmd	DaBotTwo	34	4319	dresden_xmas.are	standing	97	0	-	train	con	Your constitution is already at maximum.	-	-
+1797601054	cmd	DaBotTwo	34	4319	dresden_xmas.are	standing	97	0	-	train	hp	Your durability increases!	-	-
+1797601056	cmd	DaBotTwo	34	2471	dresden_xmas.are	standing	97	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797601057	cmd	DaBotTwo	34	2470	dresden_xmas.are	standing	97	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797601058	cmd	DaBotTwo	34	2415	dresden_xmas.are	standing	97	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797601060	cmd	DaBotTwo	34	2402	dresden_xmas.are	standing	97	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797601061	cmd	DaBotTwo	34	2401	dresden_xmas.are	standing	97	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797601062	cmd	DaBotTwo	34	4649	dresden_xmas.are	standing	97	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797601064	area	DaBotTwo	34	39800	dungeon.are	dresden_xmas.are	dungeon.are	22	east
+1797601064	cmd	DaBotTwo	34	39800	dungeon.are	standing	97	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797601064	laid	-	0	0	-	879	herb	36	a belladonna plant	1585	gnome.are	scatter
+1797601064	laid	-	0	0	-	880	herb	38	a foxglove flower	1505	gnome.are	scatter
+1797601066	cmd	DaBotTwo	34	39800	dungeon.are	standing	98	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797601066	area	DaBotTwo	34	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
