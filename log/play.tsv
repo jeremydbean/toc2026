@@ -43913,3 +43913,7 @@
 1797579944	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
 1797580844	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
 1797580870	item	DaBotTwo	33	40252	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797581716	death	DaBotTwo	33	39800	dungeon.are	self	killer_lvl=33 last=1 hit hp_before=-10 from=0 age=0s big=1 hit from=0 age=0s max_hp=657 foes=0 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=1 burst_secs=0 cause=(char)
+1797581716	achieved	DaBotTwo	33	39800	dungeon.are	first-death	5	430	(char)
+1797581716	area	DaBotTwo	33	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	8107	death
+1797581720	cmd	DaBotTwo	33	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
