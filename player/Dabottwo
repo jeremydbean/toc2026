@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797567734
+LogO 1797567805
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 6113
+Plyd 6184
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 109 184 19
-MeleeRatio 1114 184
+SkillDamage 106 189 19
+MeleeRatio 1111 189
 Scro 22
 Room 39800
 Dungeon 117 1797568345 0 0 925
@@ -41,10 +41,10 @@ DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
-HMV  228 328 449 581 208 208
+HMV  184 328 451 581 208 208
 NewGold 61
 NewPlat 7
-NewCopp 1132
+NewCopp 1314
 NewSilv 43
 BankCP 0
 IntTime 1797561658
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 240
+AchKills 245
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -98,7 +98,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797567734
+LastOut  1797567805
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -110,7 +110,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2781
-Exp  44939
+Exp  45500
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -145,9 +145,9 @@ Trai 2
 Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
-Save  -1
+Save  -3
 Alig  0
-Hit   3
+Hit   5
 Dam   6
 ACs 60 60 60 60
 Attr 20 13 12 18 19 8
@@ -159,7 +159,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 287 568 208
-Cond 0 2 2
+Cond 0 1 1
 Alias / who~
 Sk 7 'axe'
 Sk 91 'dagger'
@@ -181,10 +181,12 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'giant strength'  17   8   2  19          0          0
-AffD 'giant strength'  19   8   1   1          0          0
-AffD 'haste'   2  58   1   2    2097152          0
-AffD 'sanctuary'  13  58   0   0        128          0
+AffD 'bless'  19  24  -2  24          0          0
+AffD 'bless'  18  24   2  18          0          0
+AffD 'giant strength'  17   7   2  19          0          0
+AffD 'giant strength'  19   7   1   1          0          0
+AffD 'haste'   1  57   1   2    2097152          0
+AffD 'sanctuary'  13  57   0   0        128          0
 End
 
 #O
@@ -194,7 +196,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 99 0 0
+Val  0 0 98 0 0
 End
 
 #O
