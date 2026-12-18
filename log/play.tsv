@@ -46983,3 +46983,13 @@
 1797613569	cmd	DaBotTwo	41	40069	dungeon.are	standing	29	0	-	north		A bat-haunted gallery //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.	-	+
 1797613570	cmd	DaBotTwo	41	40065	dungeon.are	standing	29	0	-	west		A Healing Room //   The walls are scored with claw marks, some of them fresh.  A crude fire // pit holds ashes that are not quite cold.  This is a healing room.  Nothing	-	+
 1797613572	cmd	DaBotTwo	41	40065	dungeon.are	standing	29	0	-	sleep		You go to sleep.	-	-
+1797613752	cmd	DaBotTwo	41	40065	dungeon.are	resting	95	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1797613753	cmd	DaBotTwo	41	40065	dungeon.are	resting	95	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1797613753	cmd	DaBotTwo	41	40065	dungeon.are	resting	95	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1797613754	got	DaBotTwo	41	40065	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1797613754	cmd	DaBotTwo	41	40065	dungeon.are	resting	95	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1797613754	got	DaBotTwo	41	40065	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1797613754	cmd	DaBotTwo	41	40065	dungeon.are	resting	95	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1797613755	cmd	DaBotTwo	41	40069	dungeon.are	resting	95	0	-	east		You stand up. // A bat-haunted gallery //   Veins of pale quartz catch what little light there is.  Loose stones	-	+
+1797613756	cmd	DaBotTwo	41	40074	dungeon.are	standing	95	0	-	south		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797613757	cmd	DaBotTwo	41	40064	dungeon.are	standing	95	0	-	south		A narrow crawlway //   A cold wind breathes out of a crack too narrow to follow.  The ceiling // drops so low here that you must stoop.	-	+
