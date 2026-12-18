@@ -47194,3 +47194,14 @@
 1797615571	cmd	DaBotTwo	42	40092	dungeon.are	standing	10	0	-	sleep		You go to sleep.	-	-
 1797615816	cmd	DaBotTwo	42	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797615817	cmd	DaBotTwo	42	40090	dungeon.are	standing	100	0	-	south		The foot of the scree //   The walls are scored with claw marks, some of them fresh.  A crude fire // pit holds ashes that are not quite cold.  The way you came in is a slope	-	+
+1797615818	cmd	DaBotTwo	42	40091	dungeon.are	standing	100	0	-	west		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1797615820	cmd	DaBotTwo	42	40094	dungeon.are	standing	100	0	-	west		A wide grotto //   The rock sweats, and the air tastes of iron and earth.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797615821	cmd	DaBotTwo	42	40098	dungeon.are	standing	100	0	-	south		A narrow crawlway //   A crude fire pit holds ashes that are not quite cold.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1797615822	cmd	DaBotTwo	42	40098	dungeon.are	standing	100	0	-	backstab	foe	Your backstab MANGLES The giant rock snake! // Your backstab *** DEMOLISHES *** The giant rock snake! // Your backstab === OBLITERATES === The giant rock snake!	-	-
+1797615836	got	DaBotTwo	42	40098	dungeon.are	39826	Sound sabatons	armor	42	642852	autoloot	corpse of The giant rock snake
+1797615836	got	DaBotTwo	42	40098	dungeon.are	39837	a strong mana draught	potion	42	321426	autoloot	corpse of The giant rock snake
+1797615836	coin	DaBotTwo	42	40098	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	70312137
+1797615836	coin	DaBotTwo	42	40098	dungeon.are	+74	loot	(violence)	corpse of The giant rock snake	70312211
+1797615836	cmd	DaBotTwo	42	40098	dungeon.are	standing	94	0	-	dungeon		Gloomwater Caverns, floor 4 of 4 at level 41 (14/20 cleared), 0 min left. // Below waits Bogrot Lord of the Dripping Dark: Fire Enchanted. // This run: +4.2 levels (cap 0), 9624 experience, 644 quest points.	-	+
+1797615837	cmd	DaBotTwo	42	40104	dungeon.are	standing	94	0	-	west		A treacherous passage //   Loose stones shift underfoot, and the sound echoes away.  The floor is // slick with mud and the droppings of bats.  The ledge here is undercut and	-	+
+1797615839	cmd	DaBotTwo	42	40104	dungeon.are	standing	94	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a Giant! // Your backstab grazes a Giant. // Your backstab <<< ERADICATES >>> a Giant!	-	-
