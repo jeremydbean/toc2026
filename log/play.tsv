@@ -49713,3 +49713,18 @@
 1797630419	cmd	DaBotTwo	51	40256	dungeon.are	standing	75	0	-	east		A cavern of ash //   Ash drifts down from cracks in the ceiling like grey snow.  The stone // underfoot is warm, and in places hot to the touch.	-	+
 1797630420	cmd	DaBotTwo	51	40260	dungeon.are	standing	75	0	-	north		A smoking fissure //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.	-	+
 1797630421	cmd	DaBotTwo	51	40260	dungeon.are	standing	75	0	-	backstab	foe	Your backstab misses the hellhound.	-	-
+1797630447	coin	DaBotTwo	51	40260	dungeon.are	+1	loot	autoloot	corpse of the hellhound	377479186
+1797630447	coin	DaBotTwo	51	40260	dungeon.are	+94	loot	(violence)	corpse of the hellhound	377479280
+1797630447	cmd	DaBotTwo	51	40260	dungeon.are	standing	66	0	-	dungeon		Slag-Pits of the Wastes, floor 4 of 4 at level 51 (3/20 cleared), 82 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Pyrrha the Undying Flame: Extra Strong.	-	+
+1797630448	cmd	DaBotTwo	51	40260	dungeon.are	standing	66	0	-	unlock	north	*Click*	-	-
+1797630449	cmd	DaBotTwo	51	40260	dungeon.are	standing	66	0	-	open	north	Ok.	-	-
+1797630449	cmd	DaBotTwo	51	40265	dungeon.are	standing	66	0	-	north		A sealed ember vault //   The stone underfoot is warm, and in places hot to the touch.  A channel // of molten rock glows sullen red along one wall.  An iron-bound chest sits	-	+
+1797630450	cmd	DaBotTwo	51	40265	dungeon.are	standing	66	0	-	unlock	chest	*Click*	-	-
+1797630450	cmd	DaBotTwo	51	40265	dungeon.are	standing	66	0	-	open	chest	Ok.	-	-
+1797630451	got	DaBotTwo	51	40265	dungeon.are	39834	a Cracked amulet	armor	51	13790502	get	an iron-bound chest
+1797630451	coin	DaBotTwo	51	40265	dungeon.are	+41370000	loot	get	an iron-bound chest	418849280
+1797630451	cmd	DaBotTwo	51	40265	dungeon.are	standing	66	0	-	get	all chest	You get a Cracked amulet from an iron-bound chest. // Not an upgrade: +1% toughness over a Keen pendant of the Bear. // You get 4137 gold coins from an iron-bound chest.	-	-
+1797630452	cmd	DaBotTwo	51	40260	dungeon.are	standing	66	0	-	south		A smoking fissure //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.	-	+
+1797630453	cmd	DaBotTwo	51	40256	dungeon.are	standing	67	0	-	south		A cavern of ash //   Ash drifts down from cracks in the ceiling like grey snow.  The stone // underfoot is warm, and in places hot to the touch.	-	+
+1797630455	cmd	DaBotTwo	51	40259	dungeon.are	standing	67	0	-	south		A cinder-strewn gallery //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.	-	+
+1797630456	cmd	DaBotTwo	51	40259	dungeon.are	standing	67	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the Great Red Dragon! // Your backstab <<< ERADICATES >>> the Great Red Dragon! // Your backstab <<< ERADICATES >>> the Great Red Dragon!	-	-
