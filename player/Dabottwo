@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797561774
+LogO 1797561823
 Vers 4
 Prom ~
 Race dwarf~
@@ -13,6 +13,7 @@ Psionic  0
 PsiGrant 0
 PsiSpec ~
 PsiKnown ~
+FeatUsed 66
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 1
@@ -24,14 +25,15 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 153
+Plyd 202
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
 Scro 22
-Room 4207
-HMV  20 71 100 204 100 124
+Room 4652
+DRenown 0 0 0 20805 0 0 0 0 0 20805 2972 0 1 5 0 4 1 0 3 4 0 1 15 0 -
+HMV  71 71 204 204 76 124
 NewGold 0
 NewPlat 0
 NewCopp 0
@@ -54,8 +56,8 @@ Achv level-5 1797561710
 Achv visit-mud-school 1797561644
 Achv funny-already-home 1797561651
 AchSet areas 1103516333 1674073230 ~
-AchSet rooms 3700 4207 ~
-LastOut  1797561774
+AchSet rooms 2401 2404 2427 3700 4201-4202 4207 4649 4652 ~
+LastOut  1797561823
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -98,9 +100,9 @@ Color 18 12
 Pos  8
 Prac 19
 Trai 5
-Tutorial 1 1836831
+Tutorial 1 2002719
 TutSchool 1
-TutPending 2048
+HeraldPamphlet 1
 Save  -1
 Alig  0
 Hit   2
@@ -114,7 +116,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 71 204 124
-Cond 0 45 45
+Cond 0 48 48
 Alias / who~
 Sk 7 'axe'
 Sk 80 'dagger'
@@ -145,7 +147,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 197 0 0
+Val  0 0 196 0 0
 End
 
 #O
@@ -179,6 +181,15 @@ End
 Vnum 3715
 Nest 0
 Wear 17
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39805
+Nest 0
+Wear -1
 Cost 0
 Cond 100
 Repd 0
