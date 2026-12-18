@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797571660
+LogO 1797571696
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 10039
+Plyd 10075
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 227 316 27
-MeleeRatio 1399 316
+SkillDamage 205 317 28
+MeleeRatio 1415 317
 Scro 22
 Room 39800
 Dungeon 119 1797571027 0 0 925
@@ -43,10 +43,10 @@ DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
-HMV  391 548 776 803 251 262
+HMV  352 548 778 803 262 262
 NewGold 70
 NewPlat 16
-NewCopp 2589
+NewCopp 2689
 NewSilv 16619
 BankCP 0
 IntTime 1797561658
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 378
+AchKills 380
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -107,7 +107,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797571660
+LastOut  1797571696
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -119,7 +119,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4249
-Exp  64449
+Exp  64549
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -158,7 +158,7 @@ Save  -3
 Alig  -796
 Hit   6
 Dam   10
-ACs 30 30 30 30
+ACs 26 26 26 26
 Attr 20 13 12 18 19 8
 AMod 3 11 10 6 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 490 803 262
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Sk 7 'axe'
 Sk 95 'dagger'
@@ -190,8 +190,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'  22  53   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'haste'  22  52   3   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -201,7 +201,7 @@ Wear 0
 Cost 0
 Cond 94
 Repd 0
-Val  0 0 34 0 0
+Val  0 0 33 0 0
 End
 
 #O
@@ -1157,7 +1157,7 @@ Cond 100
 Repd 0
 Val  1 1 1 1 0
 AffD 'socket' 22 -1 1 2 0 0
-AffD 'socket' 317 -1 -4 0 0 0
+Affect -1 21 -1 -4 17 0 0
 Affect -1 21 -1 2 18 0 0
 Affect -1 21 -1 2 19 0 0
 ExDe bonegrasp gauntlets rare provenance~ Bonegrasp gauntlets, item level 21.
