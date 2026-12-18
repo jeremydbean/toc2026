@@ -38520,3 +38520,17 @@
 1797556732	cmd	Trentlin	54	40021	dungeon.are	standing	88	0	-	kill	ha	Hadrik the Old Sentinel dodges your attack. // Your punch <<< ERADICATES >>> Hadrik the Old Sentinel! // Your punch <<< ERADICATES >>> Hadrik the Old Sentinel!	-	-
 1797556735	cmd	Trentlin	54	40021	dungeon.are	fighting	88	0	fight	nerve		You jab Hadrik the Old Sentinel with wedged fingers, paralyzing a nerve. // Your nerve pinch maims Hadrik the Old Sentinel!	-	-
 1797556738	cmd	Trentlin	54	40021	dungeon.are	fighting	88	0	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury DISMEMBERS Hadrik the Old Sentinel! // Your blazing fists of fury MUTILATES Hadrik the Old Sentinel!	-	+
+1797556746	cmd	Trentlin	54	40021	dungeon.are	fighting	89	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury wounds Hadrik the Old Sentinel. // Your knife-edged fists of fury ^^^ DESTROYS ^^^ Hadrik the Old Sentinel!	-	+
+1797556752	skill	Trentlin	54	40021	dungeon.are	kick	85	86	success	kick
+1797556752	cmd	Trentlin	54	40021	dungeon.are	fighting	89	0	fight	kick		Your kick DISMEMBERS Hadrik the Old Sentinel! // You have become better at kick!	-	-
+1797556755	cmd	Trentlin	54	40021	dungeon.are	fighting	89	0	fight	trip		You trip Hadrik the Old Sentinel and Hadrik the Old Sentinel goes down! // Your trip grazes Hadrik the Old Sentinel.	-	-
+1797556760	cmd	Trentlin	54	40021	dungeon.are	fighting	81	0	fight	trip		Your trip misses Hadrik the Old Sentinel.	-	-
+1797556766	cmd	Trentlin	54	40021	dungeon.are	fighting	77	0	fight	trip		You trip Hadrik the Old Sentinel and Hadrik the Old Sentinel goes down! // Your trip scratches Hadrik the Old Sentinel.	-	-
+1797556772	cmd	Trentlin	54	40021	dungeon.are	fighting	77	0	fight	trip		Your trip misses Hadrik the Old Sentinel.	-	-
+1797556776	cmd	Trentlin	54	40021	dungeon.are	fighting	77	0	fight	trip		You trip Hadrik the Old Sentinel and Hadrik the Old Sentinel goes down! // Your trip scratches Hadrik the Old Sentinel.	-	-
+1797556782	cmd	Trentlin	54	40021	dungeon.are	fighting	74	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury *** DEMOLISHES *** Hadrik the Old Sentinel! // Your frost-wreathed fists of fury ^^^ DESTROYS ^^^ Hadrik the Old Sentinel!	-	+
+1797556788	cmd	Trentlin	54	40021	dungeon.are	fighting	74	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury mauls Hadrik the Old Sentinel. // Your crackling fists of fury ^^^ DESTROYS ^^^ Hadrik the Old Sentinel!	-	+
+1797556792	skill	Trentlin	54	40021	dungeon.are	second attack	89	90	success	(violence)
+1797556796	cmd	Trentlin	54	40021	dungeon.are	fighting	74	0	fight	kick		Your kick misses Hadrik the Old Sentinel.	-	-
+1797556800	cmd	Trentlin	54	40021	dungeon.are	fighting	74	0	fight	kick		Your kick DISEMBOWELS Hadrik the Old Sentinel!	-	-
+1797556801	coin	Trentlin	54	40021	dungeon.are	+1	loot	autogold	corpse of Hadrik the Old Sentinel	23830114642
