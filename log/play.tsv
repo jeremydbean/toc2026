@@ -49464,3 +49464,16 @@
 1797628980	cmd	DaBotTwo	51	40195	dungeon.are	standing	51	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1797628981	cmd	DaBotTwo	51	40204	dungeon.are	standing	90	0	-	east		A ruined forge //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
 1797628983	cmd	DaBotTwo	51	40204	dungeon.are	standing	90	0	-	kill	foe	A Scorched Giant parries your attack. // Your stab MANGLES A Scorched Giant! // Your stab decimates A Scorched Giant!	-	-
+1797628993	got	DaBotTwo	51	40204	dungeon.are	39837	a draught of second wind	potion	51	6895251	autoloot	corpse of A Scorched Giant
+1797628993	coin	DaBotTwo	51	40204	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	294736582
+1797628993	coin	DaBotTwo	51	40204	dungeon.are	+98	loot	(violence)	corpse of A Scorched Giant	294736680
+1797628994	cmd	DaBotTwo	51	40204	dungeon.are	standing	87	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 51 (3/19 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 2680 experience, 16 quest points.	-	+
+1797628995	cmd	DaBotTwo	51	40205	dungeon.are	standing	87	0	-	east		A cinder-strewn gallery //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797628997	cmd	DaBotTwo	51	40206	dungeon.are	standing	87	0	-	east		A scorched tunnel //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1797628998	cmd	DaBotTwo	51	40206	dungeon.are	standing	87	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Lava Horror! // Your backstab <<< ERADICATES >>> A Lava Horror! // Your backstab >>> ANNIHILATES <<< A Lava Horror!	-	-
+1797629014	got	DaBotTwo	51	40206	dungeon.are	39820	a Plain whip	weapon	51	13790502	autoloot	corpse of A Lava Horror
+1797629014	coin	DaBotTwo	51	40206	dungeon.are	+1	loot	autoloot	corpse of A Lava Horror	294736681
+1797629014	coin	DaBotTwo	51	40206	dungeon.are	+102	loot	(violence)	corpse of A Lava Horror	294736783
+1797629015	cmd	DaBotTwo	51	40206	dungeon.are	standing	82	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 51 (4/19 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 2827 experience, 16 quest points.	-	+
+1797629016	cmd	DaBotTwo	51	40207	dungeon.are	standing	82	0	-	north		A chamber of cracked basalt //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797629017	cmd	DaBotTwo	51	40207	dungeon.are	standing	82	0	-	kill	foe	Your stab === OBLITERATES === A Scorched Giant! // A Scorched Giant parries your attack. // Your stab misses A Scorched Giant.	-	-
