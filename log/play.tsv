@@ -40080,3 +40080,20 @@
 1797564962	cmd	DaBotTwo	11	40006	dungeon.are	standing	57	0	-	north		A cold vaulted hall //   Your breath smokes in the air and freezes on your collar.  Frozen // footprints, far too large, lead off into the dark.	-	+
 1797564963	cmd	DaBotTwo	11	40007	dungeon.are	standing	57	0	-	north		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
 1797564964	cmd	DaBotTwo	11	40008	dungeon.are	standing	57	0	-	north		A wind-scoured passage //   Snow has drifted in through cracks above and lies knee deep.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
+1797564965	cmd	DaBotTwo	11	40009	dungeon.are	standing	57	0	-	north		A wind-scoured passage //   Old furs lie frozen stiff in a corner, their owner long gone.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797564967	cmd	DaBotTwo	11	40010	dungeon.are	standing	57	0	-	east		A cracked ice corridor //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.  The ice underfoot is cracked and	-	+
+1797564968	cmd	DaBotTwo	11	40011	dungeon.are	standing	55	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A cracked ice corridor	-	+
+1797564969	cmd	DaBotTwo	11	40011	dungeon.are	standing	54	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797564971	cmd	DaBotTwo	11	40012	dungeon.are	standing	89	0	-	east		You choke and gag on noxious fumes that fill the air. // A tunnel of blue ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as	-	+
+1797564972	cmd	DaBotTwo	11	40013	dungeon.are	standing	89	0	-	east		A drift-choked corridor //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
+1797564974	cmd	DaBotTwo	11	40014	dungeon.are	standing	89	0	-	east		A frozen gallery //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797564975	cmd	DaBotTwo	11	40015	dungeon.are	standing	89	0	-	east		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797564976	cmd	DaBotTwo	11	40016	dungeon.are	standing	89	0	-	south		A chamber of frozen pillars //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Every sound is muffled, as if the cold swallows it.	-	+
+1797564978	cmd	DaBotTwo	11	40017	dungeon.are	standing	89	0	-	east		A chamber of frozen pillars //   Snow has drifted in through cracks above and lies knee deep.  Old furs // lie frozen stiff in a corner, their owner long gone.	-	+
+1797564978	item	DaBotTwo	11	40017	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797564978	laid	-	0	0	-	1294	herb	38	a foxglove flower	24138	coven.are	scatter
+1797564978	laid	-	0	0	-	1295	herb	41	a sprig of mistletoe	24137	coven.are	scatter
+1797564979	cmd	DaBotTwo	11	40018	dungeon.are	standing	93	0	-	south		A cave of black ice //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // The floor is a sheet of black ice, treacherous underfoot.	-	+
+1797564980	cmd	DaBotTwo	11	40019	dungeon.are	standing	93	0	-	west		A tunnel of blue ice //   Your breath smokes in the air and freezes on your collar.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797564981	cmd	DaBotTwo	11	40020	dungeon.are	standing	93	0	-	west		A cave of packed snow //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.	-	+
+1797564983	cmd	DaBotTwo	11	40021	dungeon.are	standing	93	0	-	west		A cave of packed snow //   Blue light seeps through the ice from somewhere far above.  Icicles as // long as spears hang from the ceiling.	-	+
