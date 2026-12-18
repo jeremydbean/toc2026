@@ -38275,3 +38275,33 @@
 1797556076	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	quaff	mana	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1797556078	coin	Trentlin	54	40002	dungeon.are	+102	loot	sacrifice	-	23830112829
 1797556078	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	sacrifice	co	The Gods give you 102 copper coins for your sacrifice.	-	-
+1797556079	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	inventory		You are carrying: //      an off-white container of tea //      a flawless gloomstone	-	+
+1797556082	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	drink	tea	An off-white container of tea is a potion: QUAFF it.	-	-
+1797556084	cmd	Trentlin	54	40002	dungeon.are	standing	98	0	-	quaff	tea	You quaff an off-white container of tea. // You feel better! // Your eyes tingle.	-	-
+1797556086	cmd	Trentlin	54	40002	dungeon.are	standing	100	0	-	look		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1797556087	cmd	Trentlin	54	40002	dungeon.are	standing	100	0	-	scan		A Dwarven Miner                    -to the East.	-	-
+1797556088	cmd	Trentlin	54	40003	dungeon.are	standing	100	0	-	east		A cave of glowing caps //   Every step raises a puff of drifting spores that glitter in the dark. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797556089	cmd	Trentlin	54	40003	dungeon.are	standing	100	0	-	kill	m	Your punch <<< ERADICATES >>> A Dwarven Miner! // Your punch <<< ERADICATES >>> A Dwarven Miner! // Your punch *** DEVASTATES *** A Dwarven Miner!	-	-
+1797556092	cmd	Trentlin	54	40003	dungeon.are	fighting	100	0	fight	trip		Your trip misses A Dwarven Miner.	-	-
+1797556096	cmd	Trentlin	54	40003	dungeon.are	fighting	100	0	fight	nerve		You missed the nerve. // Your nerve pinch scratches A Dwarven Miner.	-	-
+1797556097	cmd	Trentlin	54	40003	dungeon.are	fighting	100	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch grazes A Dwarven Miner.	-	-
+1797556101	cmd	Trentlin	54	40003	dungeon.are	fighting	100	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury *** DEVASTATES *** A Dwarven Miner! // Your crackling fists of fury MANGLES A Dwarven Miner!	-	+
+1797556104	coin	Trentlin	54	40003	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830112831
+1797556107	cmd	Trentlin	54	40003	dungeon.are	standing	97	0	-	look	in co	Corpse of A Dwarven Miner contains: //      Nothing.	-	-
+1797556108	coin	Trentlin	54	40003	dungeon.are	+106	loot	sacrifice	-	23830112937
+1797556108	cmd	Trentlin	54	40003	dungeon.are	standing	97	0	-	sacrifice	co	The Gods give you 106 copper coins for your sacrifice.	-	-
+1797556109	cmd	Trentlin	54	40003	dungeon.are	standing	97	0	-	look		A cave of glowing caps //   Every step raises a puff of drifting spores that glitter in the dark. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797556109	cmd	Trentlin	54	40004	dungeon.are	standing	97	0	-	south		A tunnel furred with mould //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797556111	cmd	Trentlin	54	40004	dungeon.are	standing	97	0	-	kill	m	Your punch <<< ERADICATES >>> A Dwarven Miner! // A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack.	-	+
+1797556114	cmd	Trentlin	54	40004	dungeon.are	fighting	97	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury mauls A Dwarven Miner. // Your knife-edged fists of fury scratches A Dwarven Miner.	-	+
+1797556119	cmd	Trentlin	54	40004	dungeon.are	fighting	97	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury injures A Dwarven Miner. // Your frost-wreathed fists of fury injures A Dwarven Miner.	-	+
+1797556119	coin	Trentlin	54	40004	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830112939
+1797556128	cmd	Trentlin	54	40004	dungeon.are	standing	97	0	-	look	in co	Corpse of A Dwarven Miner contains: //      Nothing.	-	-
+1797556131	coin	Trentlin	54	40004	dungeon.are	+100	loot	sacrifice	-	23830113039
+1797556131	cmd	Trentlin	54	40004	dungeon.are	standing	97	0	-	sacrifice	co	The Gods give you 100 copper coins for your sacrifice.	-	-
+1797556131	cmd	Trentlin	54	40004	dungeon.are	standing	97	0	-	look		A tunnel furred with mould //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797556132	cmd	Trentlin	54	40004	dungeon.are	standing	97	0	-	scan		A Dwarven Miner                    -to the East. // a giant spider                     -to the far East.	-	-
+1797556133	cmd	Trentlin	54	40001	dungeon.are	standing	97	0	-	west		A Healing Room //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.  This is a healing	-	+
+1797556134	cmd	Trentlin	54	40004	dungeon.are	standing	97	0	-	east		A tunnel furred with mould //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797556138	cmd	Trentlin	54	40005	dungeon.are	standing	97	0	-	east		A hall of shelf fungus //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797556139	cmd	Trentlin	54	40005	dungeon.are	standing	97	0	-	kill	d	Your punch === OBLITERATES === A Dwarven Miner! // A Dwarven Miner parries your attack. // Your punch <<< ERADICATES >>> A Dwarven Miner!	-	+
