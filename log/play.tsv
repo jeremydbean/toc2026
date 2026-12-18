@@ -49434,3 +49434,10 @@
 1797628767	cmd	DaBotTwo	51	40179	dungeon.are	standing	51	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1797628768	cmd	DaBotTwo	51	40180	dungeon.are	standing	91	0	-	south		A hall of fused stone pillars //   A channel of molten rock glows sullen red along one wall.  Embers drift // past on a hot wind from somewhere deeper.	-	+
 1797628770	cmd	DaBotTwo	51	40180	dungeon.are	standing	91	0	-	kill	foe	Your stab === OBLITERATES === a hellhound! // Your stab *** DEVASTATES *** a hellhound! // A hellhound parries your attack.	-	-
+1797628786	coin	DaBotTwo	51	40180	dungeon.are	+1	loot	autoloot	corpse of a hellhound	294736189
+1797628786	coin	DaBotTwo	51	40180	dungeon.are	+96	loot	(violence)	corpse of a hellhound	294736285
+1797628786	cmd	DaBotTwo	51	40180	dungeon.are	standing	84	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 51 (19/20 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2058 experience, 0 quest points.	-	+
+1797628788	got	DaBotTwo	51	40180	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797628788	cmd	DaBotTwo	51	40180	dungeon.are	standing	84	0	-	get	key	You get a tarnished vault key.	-	-
+1797628789	cmd	DaBotTwo	51	40181	dungeon.are	standing	84	0	-	south		A stair going down //   Black glass crunches underfoot where the rock once ran like water.  Red // light pulses dimly through cracks in the rock.  Steps of black glass lead	-	+
+1797628790	cmd	DaBotTwo	51	40181	dungeon.are	standing	84	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Belisar Watcher Below! // Your backstab DISEMBOWELS Belisar Watcher Below! // Your backstab >>> ANNIHILATES <<< Belisar Watcher Below!	-	-
