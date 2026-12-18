@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797577994
+LogO 1797578061
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 16373
+Plyd 16440
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  422 657 908 934 286 292
+HMV  205 657 926 934 285 292
 NewGold 228
 NewPlat 29
-NewCopp 3531
+NewCopp 3597
 NewSilv 9
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 463
+AchKills 464
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -75,6 +75,8 @@ Achv visit-mud-school 1797561644
 Achv carry-one-platinum 1797565676
 Achv four-denominations 1797565676
 Achv carry-ten-platinum 1797568605
+Achv mastered-1 1797578009
+Achv weapons-1 1797578009
 Achv disaster-flood 1797568030
 Achv funny-sleepwalk 1797563424
 Achv funny-already-home 1797561651
@@ -112,7 +114,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797577994
+LastOut  1797578061
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -124,9 +126,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5297
-Exp  75939
+Exp  75913
 Act  65788
-AfBy 2097792
+AfBy 2101888
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -165,7 +167,7 @@ Hit   6
 Dam   10
 ACs 27 27 27 27
 Attr 20 13 12 18 19 8
-AMod 3 11 10 7 10 0
+AMod 1 11 10 7 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -173,10 +175,10 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 599 934 292
-Cond 0 23 23
+Cond 0 22 22
 Alias / who~
 Sk 7 'axe'
-Sk 99 'dagger'
+Sk 100 'dagger'
 Sk 5 'flail'
 Sk 10 'mace'
 Sk 3 'polearm'
@@ -195,8 +197,9 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'  11  56   2   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'poison'  32  31  -2   1       4096          0
+AffD 'haste'  11  55   2   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -231,7 +234,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 87
+Cond 85
 Repd 0
 End
 
