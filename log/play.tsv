@@ -43337,3 +43337,7 @@
 1797574012	cmd	DaBotTwo	30	40177	dungeon.are	standing	61	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 29 (12/19 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1398 experience, 0 quest points.	-	+
 1797574013	cmd	DaBotTwo	30	40185	dungeon.are	standing	61	0	-	west		A smugglers' stair going down //   The smell of stale ale and old sweat hangs heavy in the air.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.  A	-	+
 1797574015	cmd	DaBotTwo	30	40185	dungeon.are	standing	61	0	-	backstab	foe	Your backstab MANGLES Zoltan the Cruel! // Your backstab *** DEVASTATES *** Zoltan the Cruel! // Your backstab *** DEVASTATES *** Zoltan the Cruel!	-	-
+1797574031	cmd	DaBotTwo	30	40185	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797574080	item	DaBotTwo	30	40185	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797574080	item	DaBotTwo	30	40185	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797574080	laid	-	0	0	-	2397	component	55	a unicorn horn	20130	prison.are	scatter
