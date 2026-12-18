@@ -47129,3 +47129,12 @@
 1797615081	cmd	DaBotTwo	41	40092	dungeon.are	standing	42	0	-	north		A Healing Room //   A cold wind breathes out of a crack too narrow to follow.  Veins of pale // quartz catch what little light there is.  This is a healing room.  Nothing	-	+
 1797615082	cmd	DaBotTwo	41	40092	dungeon.are	standing	42	0	-	sleep		You go to sleep.	-	-
 1797615086	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=9 mobs_fought=8 secs=900
+1797615264	cmd	DaBotTwo	41	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797615265	cmd	DaBotTwo	41	40090	dungeon.are	standing	100	0	-	south		The foot of the scree //   The walls are scored with claw marks, some of them fresh.  A crude fire // pit holds ashes that are not quite cold.  The way you came in is a slope	-	+
+1797615267	cmd	DaBotTwo	41	40091	dungeon.are	standing	100	0	-	west		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1797615268	cmd	DaBotTwo	41	40091	dungeon.are	standing	100	0	-	kill	foe	Your stab devastates The nasty, old troll! // Your stab misses The nasty, old troll. // The nasty, old troll parries your attack.	-	-
+1797615286	skill	DaBotTwo	41	40091	dungeon.are	dodge	78	79	success	(violence)
+1797615304	got	DaBotTwo	41	40091	dungeon.are	39834	a Frayed torc	armor	41	627546	autoloot	corpse of The nasty, old troll
+1797615304	coin	DaBotTwo	41	40091	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	70311740
+1797615304	coin	DaBotTwo	41	40091	dungeon.are	+78	loot	(violence)	corpse of The nasty, old troll	70311818
+1797615305	cmd	DaBotTwo	41	40091	dungeon.are	standing	89	0	-	dungeon		Gloomwater Caverns, floor 4 of 4 at level 41 (9/20 cleared), 9 min left. // Below waits Bogrot Lord of the Dripping Dark: Fire Enchanted. // This run: +3.9 levels (cap 0), 9014 experience, 644 quest points.	-	+
