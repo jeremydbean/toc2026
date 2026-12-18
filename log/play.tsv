@@ -46382,3 +46382,21 @@
 1797608852	cmd	DaBotTwo	38	40010	dungeon.are	standing	69	0	-	east		A sloping shaft of loose scree //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes // out of a crack too narrow to follow.	-	+
 1797608853	cmd	DaBotTwo	38	40010	dungeon.are	standing	69	0	-	kill	foe	Your stab mauls The nasty, old troll. // Your stab MASSACRES The nasty, old troll! // Your stab *** DEVASTATES *** The nasty, old troll!	-	-
 1797608868	laid	-	0	0	-	1249	component	79	a glass container of cobwebs	2366	mahntor.are	scatter
+1797608892	got	DaBotTwo	38	40010	dungeon.are	39837	a strong mana draught	potion	38	290814	autoloot	corpse of The nasty, old troll
+1797608892	coin	DaBotTwo	38	40010	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	66786401
+1797608892	coin	DaBotTwo	38	40010	dungeon.are	+72	loot	(violence)	corpse of The nasty, old troll	66786473
+1797608893	cmd	DaBotTwo	38	40010	dungeon.are	standing	64	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 37 (4/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 515 experience, 0 quest points.	-	+
+1797608894	cmd	DaBotTwo	38	40017	dungeon.are	standing	64	0	-	east		A chamber of fallen rock //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
+1797608895	cmd	DaBotTwo	38	40010	dungeon.are	standing	64	0	-	west		A sloping shaft of loose scree //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes // out of a crack too narrow to follow.	-	+
+1797608896	cmd	DaBotTwo	38	40023	dungeon.are	standing	64	0	-	north		A muddy stream bank //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1797608897	cmd	DaBotTwo	38	40023	dungeon.are	standing	64	0	-	backstab	foe	Your backstab *** DEVASTATES *** a Black Troll! // Your backstab === OBLITERATES === a Black Troll! // Your backstab ^^^ DESTROYS ^^^ a Black Troll!	-	-
+1797608912	laid	-	0	0	-	1252	herb	37	a sprig of catnip	20545	emerald.are	scatter
+1797608912	laid	-	0	0	-	1253	herb	37	a sprig of catnip	20567	emerald.are	scatter
+1797608912	laid	-	0	0	-	1254	component	76	a vial of dragons blood	4024	moria.are	scatter
+1797608914	coin	DaBotTwo	38	40023	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	66786474
+1797608914	coin	DaBotTwo	38	40023	dungeon.are	+68	loot	(violence)	corpse of a Black Troll	66786542
+1797608914	cmd	DaBotTwo	38	40023	dungeon.are	standing	61	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 37 (5/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 615 experience, 0 quest points.	-	+
+1797608915	got	DaBotTwo	38	40023	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797608915	cmd	DaBotTwo	38	40023	dungeon.are	standing	61	0	-	get	key	You get a tarnished vault key.	-	-
+1797608916	cmd	DaBotTwo	38	40015	dungeon.are	standing	61	0	-	west		A cramped side passage //   Somewhere water runs, loud in the dark and never seen.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1797608917	cmd	DaBotTwo	38	40015	dungeon.are	standing	61	0	-	kill	foe	The nasty, old troll parries your attack. // Your stab devastates The nasty, old troll! // Your stab scratches The nasty, old troll.	-	-
