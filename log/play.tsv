@@ -50146,3 +50146,22 @@
 1797635803	cmd	DaBotTwo	52	40048	dungeon.are	standing	92	0	-	north		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.	-	+
 1797635805	cmd	DaBotTwo	52	40048	dungeon.are	standing	92	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Sexton Mordaunt! // Your backstab <<< ERADICATES >>> Sexton Mordaunt! // Your backstab does UNSPEAKABLE things to Sexton Mordaunt!	-	-
 1797635926	cmd	DaBotTwo	52	40048	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797635943	skill	DaBotTwo	52	40048	dungeon.are	dodge	89	90	success	(violence)
+1797635961	got	DaBotTwo	52	40048	dungeon.are	39828	Warding vambraces	armor	52	28121808	autoloot	corpse of Sexton Mordaunt
+1797635961	coin	DaBotTwo	52	40048	dungeon.are	+2	loot	autoloot	corpse of Sexton Mordaunt	983158267
+1797635961	coin	DaBotTwo	52	40048	dungeon.are	+104	loot	(violence)	corpse of Sexton Mordaunt	983158371
+1797635961	cmd	DaBotTwo	52	40048	dungeon.are	standing	73	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 52 (14/20 cleared), 74 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2947 experience, 16 quest points.	-	+
+1797635982	got	DaBotTwo	52	40048	dungeon.are	39826	Sound boots	armor	52	14060904	autoloot	corpse of The Demi-Lich
+1797635982	coin	DaBotTwo	52	40048	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	983158372
+1797635982	coin	DaBotTwo	52	40048	dungeon.are	+98	loot	(violence)	corpse of The Demi-Lich	983158470
+1797635982	cmd	DaBotTwo	52	40048	dungeon.are	standing	73	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 52 (15/20 cleared), 73 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3047 experience, 16 quest points.	-	+
+1797635983	cmd	DaBotTwo	52	40049	dungeon.are	standing	73	0	-	east		A sunken mourning chapel //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797635985	cmd	DaBotTwo	52	40049	dungeon.are	standing	73	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Demi-Lich! // Your backstab <<< ERADICATES >>> The Demi-Lich! // Your backstab does UNSPEAKABLE things to The Demi-Lich!	-	-
+1797635985	got	DaBotTwo	52	40049	dungeon.are	39831	a Sound sash	armor	52	14060904	autoloot	corpse of The Demi-Lich
+1797635985	got	DaBotTwo	52	40049	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of The Demi-Lich
+1797635985	coin	DaBotTwo	52	40049	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	983158471
+1797635985	coin	DaBotTwo	52	40049	dungeon.are	+98	loot	(violence)	corpse of The Demi-Lich	983158569
+1797635991	cmd	DaBotTwo	52	40049	dungeon.are	standing	73	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 52 (16/20 cleared), 73 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3147 experience, 16 quest points.	-	+
+1797635991	cmd	DaBotTwo	52	40050	dungeon.are	standing	73	0	-	south		A narrow burial passage //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797635991	cmd	DaBotTwo	52	40051	dungeon.are	standing	73	0	-	south		A collapsed ossuary //   Roots have pushed through the ceiling and hang down like grey hair.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797635992	cmd	DaBotTwo	52	40051	dungeon.are	standing	73	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ a lacedon! // Your stab MASSACRES a lacedon! // Your stab ^^^ DESTROYS ^^^ a lacedon!	-	-
