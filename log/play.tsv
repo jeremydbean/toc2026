@@ -44147,3 +44147,20 @@
 1797595151	cmd	Trentlin	54	40009	dungeon.are	fighting	94	0	fight	sacrifice	co	The Gods give you 108 copper coins for your sacrifice.	-	-
 1797595152	cmd	Trentlin	54	40009	dungeon.are	fighting	94	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury DISMEMBERS the Great Red Dragon! // Your knife-edged fists of fury DISEMBOWELS the Great Red Dragon!	-	+
 1797595158	cmd	Trentlin	54	40009	dungeon.are	fighting	94	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury grazes the Great Red Dragon. // Your knife-edged fists of fury *** DEVASTATES *** the Great Red Dragon!	-	+
+1797595162	coin	Trentlin	54	40009	dungeon.are	+1	loot	autogold	corpse of the Great Red Dragon	24136726811
+1797595166	cmd	Trentlin	54	40009	dungeon.are	standing	94	0	-	look	in co	Corpse of the Great Red Dragon contains: //      Nothing.	-	-
+1797595167	coin	Trentlin	54	40009	dungeon.are	+108	loot	sacrifice	-	24136726919
+1797595167	cmd	Trentlin	54	40009	dungeon.are	standing	94	0	-	sacrifice	co	The Gods give you 108 copper coins for your sacrifice.	-	-
+1797595167	cmd	Trentlin	54	40009	dungeon.are	standing	94	0	-	look		A cinder-strewn gallery //   The stink of sulphur hangs heavy here.  Old chains hang from the walls, // their links fused together by heat.	-	+
+1797595168	cmd	Trentlin	54	40010	dungeon.are	standing	94	0	-	south		A ledge above glowing rock //   Embers drift past on a hot wind from somewhere deeper.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
+1797595171	cmd	Trentlin	54	40011	dungeon.are	standing	84	0	-	west		A smoking corridor //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.  Vents in the floor hiss with scalding steam;	-	+
+1797595172	cmd	Trentlin	54	40012	dungeon.are	standing	83	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. // A smoking corridor	-	+
+1797595173	cmd	Trentlin	54	40012	dungeon.are	standing	82	0	-	west		A Scorched Giant lunges into your path before you can get away! // You dodge A Scorched Giant's attack.	-	-
+1797595175	cmd	Trentlin	54	40012	dungeon.are	fighting	79	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury mauls A Scorched Giant. // Your knife-edged fists of fury MANGLES A Scorched Giant!	-	+
+1797595180	cmd	Trentlin	54	40012	dungeon.are	fighting	79	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury DISMEMBERS A Scorched Giant! // Your frost-wreathed fists of fury MANGLES A Scorched Giant!	-	+
+1797595186	cmd	Trentlin	54	40012	dungeon.are	fighting	79	0	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury maims A Scorched Giant! // Your knife-edged fists of fury hits A Scorched Giant.	-	+
+1797595192	coin	Trentlin	54	40012	dungeon.are	+1	loot	autogold	corpse of A Scorched Giant	24136726920
+1797595192	cmd	Trentlin	54	40012	dungeon.are	fighting	77	1	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury *** DEVASTATES *** A Scorched Giant! // A Scorched Giant is DEAD!!	-	+
+1797595198	laid	-	0	0	-	918	herb	36	a belladonna plant	1527	gnome.are	scatter
+1797595198	laid	-	0	0	-	919	component	84	a vial of froghemoth saliva	7581	astral.are	scatter
+1797595201	cmd	Trentlin	54	40012	dungeon.are	standing	78	0	-	look	in co	A stinking corpse contains: //      a tattered dungeon map	-	-
