@@ -42368,3 +42368,10 @@
 1797570147	cmd	DaBotTwo	25	40020	dungeon.are	standing	85	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (11/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1397 experience, 0 quest points.	-	+
 1797570148	cmd	DaBotTwo	25	40004	dungeon.are	standing	85	0	-	west		A hall of cold anvils //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
 1797570150	cmd	DaBotTwo	25	40005	dungeon.are	standing	85	0	-	north		A cart-track tunnel //   Rails for ore carts run along the floor and vanish into the dark.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797570151	cmd	DaBotTwo	25	40005	dungeon.are	standing	85	0	-	kill	foe	A HUGE elemental parries your attack. // A HUGE elemental parries your attack. // Your stab wounds a HUGE elemental.	-	-
+1797570171	got	DaBotTwo	25	40005	dungeon.are	39837	a healing draught	potion	25	127600	autoloot	corpse of a HUGE elemental
+1797570171	coin	DaBotTwo	25	40005	dungeon.are	+2	loot	autoloot	corpse of a HUGE elemental	16708871
+1797570171	coin	DaBotTwo	25	40005	dungeon.are	+50	loot	(violence)	corpse of a HUGE elemental	16708921
+1797570171	cmd	DaBotTwo	25	40005	dungeon.are	standing	76	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (12/19 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1561 experience, 0 quest points.	-	+
+1797570172	cmd	DaBotTwo	25	40006	dungeon.are	standing	76	0	-	north		A narrow ore chute //   Coal dust lies thick on every ledge, printed with heavy boots.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797570174	cmd	DaBotTwo	25	40006	dungeon.are	standing	76	0	-	backstab	foe	Your backstab misses a duergar mercenary.	-	-
