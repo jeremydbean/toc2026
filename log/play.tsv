@@ -45823,3 +45823,6 @@
 1797605000	cmd	Rockcrusher	52	4203	dresden_xmas.are	standing	90	0	-	info		Info channel is now ON.	-	-
 1797605003	cmd	Rockcrusher	52	4203	dresden_xmas.are	standing	90	0	-	whois	rockcrusher	[52 Dwarf   Hero  ] Rockcrusher the Madness in Your Mind	-	-
 1797605011	laid	-	0	0	-	1106	herb	37	a sprig of catnip	15164	campus.are	scatter
+1797605023	cmd	Rockcrusher	52	4203	dresden_xmas.are	standing	93	0	-	exits		Obvious exits: // North - Room of Peace and Healing. // South - Halls of Healing.	-	+
+1797605028	refused	Rockcrusher	52	4203	dresden_xmas.are	standing	93	0	-	(unknown)		Huh? To leave the game, type QUIT.	refusal:unknown-command	-
+1797605031	session	Rockcrusher	52	4203	dresden_xmas.are	quit	255s	+0 levels	+0 exp	+0 copper	0 kills	0 deaths	0 quests	28 commands	6 refused	coin: none	spent on: none	exp: none
