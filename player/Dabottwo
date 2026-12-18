@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797568432
+LogO 1797568488
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 6811
+Plyd 6867
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 180 214 21
-MeleeRatio 1112 214
+SkillDamage 217 218 21
+MeleeRatio 1048 218
 Scro 22
 Room 39800
 Dungeon 118 1797569563 0 0 925
@@ -42,10 +42,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
-HMV  299 414 473 621 154 220
+HMV  300 414 475 621 163 220
 NewGold 94
 NewPlat 9
-NewCopp 210
+NewCopp 366
 NewSilv 45
 BankCP 0
 IntTime 1797561658
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 273
+AchKills 277
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -103,7 +103,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797568432
+LastOut  1797568488
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -115,7 +115,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3153
-Exp  49633
+Exp  50085
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -150,7 +150,7 @@ Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
 Save  -3
-Alig  -316
+Alig  -362
 Hit   4
 Dam   7
 ACs 0 0 0 0
@@ -163,10 +163,10 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 356 619 220
-Cond 0 40 40
+Cond 0 39 39
 Alias / who~
 Sk 7 'axe'
-Sk 92 'dagger'
+Sk 93 'dagger'
 Sk 5 'flail'
 Sk 10 'mace'
 Sk 3 'polearm'
@@ -185,11 +185,11 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'stone skin'  18   3 -30  17          0          0
-AffD 'bless'  17  15  -2  24          0          0
-AffD 'bless'  16  15   2  18          0          0
-AffD 'haste'   1  58   1   2    2097152          0
-AffD 'sanctuary'   9  58   0   0        128          0
+AffD 'stone skin'  18   2 -30  17          0          0
+AffD 'bless'  17  14  -2  24          0          0
+AffD 'bless'  16  14   2  18          0          0
+AffD 'haste'   1  57   1   2    2097152          0
+AffD 'sanctuary'   9  57   0   0        128          0
 End
 
 #O
@@ -199,7 +199,7 @@ Wear 0
 Cost 0
 Cond 95
 Repd 0
-Val  0 0 89 0 0
+Val  0 0 88 0 0
 End
 
 #O
@@ -1271,6 +1271,42 @@ Affect -1 21 -1 2 19 0 0
 ExDe bonegrasp gauntlets rare provenance~ Bonegrasp gauntlets, item level 21.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-18; serial 1797568396000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  21
+Cost 107184
+Cond 100
+Repd 0
+Val  21 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name keen mantle valhalla magic~
+ShD  a Keen mantle of Valhalla~
+Desc A Keen mantle of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  21
+Cost 428736
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 21 -1 1 18 0 0
+Affect -1 21 -1 2 18 0 0
+ExDe keen mantle valhalla magic provenance~ a Keen mantle of Valhalla, item level 21.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 1 of The Burning Below (run 118), 2026-12-18; serial 1797568474000.
 ~
 End
 
