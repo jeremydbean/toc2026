@@ -44346,3 +44346,32 @@
 1797595624	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	tr	You practice trip.	-	-
 1797595625	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	tr	You practice trip.	-	-
 1797595625	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	tr	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You practice trip.	-	-
+1797595625	cmd	Trentlin	4	3757	school.are	standing	100	0	-	west		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1797595626	cmd	Trentlin	4	3758	school.are	standing	100	0	-	west		Eclipse's Training Room //   You are in Eclipse's Training Room.  Around you are all sorts of physical // and mental training tools.  The whole room is filled with magic, holiness, 	-	+
+1797595626	cmd	Trentlin	4	3758	school.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797595626	cmd	Trentlin	4	3758	school.are	standing	100	0	-	practice		dagger              80%  whip                20%  backstab            75%   // trip                52%  hide                 1%  sneak               75%   // recall             100%  	-	+
+1797595628	cmd	Trentlin	4	3758	school.are	standing	100	0	-	practice	hide	But there is no one here to teach you!	-	-
+1797595631	cmd	Trentlin	4	3757	school.are	standing	100	0	-	east		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1797595631	cmd	Trentlin	4	3759	school.are	standing	100	0	-	east		Soulcrusher's Guild Room //   You are in a room filled with weapons, books, and many combat dummies, some // cut and stabbed many times, others burnt to a crisp.  The room is filled with	-	+
+1797595631	cmd	Trentlin	4	3759	school.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797595632	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	tr	You practice trip.	-	-
+1797595633	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	tr	You are now learned at trip.	-	-
+1797595633	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	tr	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You are already learned at trip.	-	-
+1797595633	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	tr	You are already learned at trip.	-	-
+1797595634	cmd	Trentlin	4	3759	school.are	standing	100	0	-	practice	tr	You are already learned at trip.	-	-
+1797595634	cmd	Trentlin	4	3757	school.are	standing	100	0	-	west		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1797595635	cmd	Trentlin	4	3700	school.are	standing	100	0	-	south		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797595635	cmd	Trentlin	4	3700	school.are	standing	100	0	-	south		The door is closed.	-	-
+1797595635	cmd	Trentlin	4	3700	school.are	standing	100	0	-	south		The door is closed.	-	-
+1797595636	area	Trentlin	4	4207	dresden_xmas.are	school.are	dresden_xmas.are	90	down
+1797595636	cmd	Trentlin	4	4207	dresden_xmas.are	standing	100	0	-	down		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797595636	cmd	Trentlin	4	4207	dresden_xmas.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797595638	cmd	Trentlin	4	4207	dresden_xmas.are	standing	100	0	-	help	hide	HIDE // Syntax: hide // Slips you into the shadows: you vanish from the room's list for anybody	-	+
+1797595647	refused	Trentlin	4	4207	dresden_xmas.are	standing	100	1	-	(unknown)		Huh? Did you mean GAINLIST?	refusal:unknown-command	-
+1797595649	cmd	Trentlin	4	4207	dresden_xmas.are	standing	100	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1797595652	cmd	Trentlin	4	4207	dresden_xmas.are	standing	100	0	-	walkto	trainers	Guildmasters and trainers, by where they are: // University of Magic -- members of the mage guild: //     Danko the mystic knight, Creole the magician, Chamis the master charmer,	-	+
+1797595661	cmd	Trentlin	4	4207	dresden_xmas.are	standing	100	0	-	walkto	picky	You set off for Picky the locksmith (House of Thieves), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797595675	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	practice		You have 15 practice sessions left.	-	-
+1797595678	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 0 training sessions and 15 practices (GAIN CONVERT: 10 practices for one s	-	+
+1797595683	cmd	Trentlin	4	4505	dresden_xmas.are	standing	100	1	-	gainlist		Abilities for a level 4 thief of the thief guild: 17 learned, 29 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X haggle (3 trains):	-	+
+1797595684	laid	-	0	0	-	959	herb	35	a sprig of angelica	14019	whouse.are	scatter
