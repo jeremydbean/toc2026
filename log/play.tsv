@@ -41520,3 +41520,25 @@
 1797567949	laid	-	0	0	-	1825	component	73	a roper's tentacle	17029	ag.are	scatter
 1797567951	cmd	DaBotTwo	20	40085	dungeon.are	standing	89	0	-	north		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Old bones lie in // a heap, cracked open for the marrow.  A faint draught stirs along one	-	+
 1797567952	cmd	DaBotTwo	20	40085	dungeon.are	standing	89	0	-	backstab	foe	Your backstab *** DEVASTATES *** the hill giant! // Your backstab devastates the hill giant! // Your backstab DISEMBOWELS the hill giant!	-	-
+1797567957	coin	DaBotTwo	20	40085	dungeon.are	+2	loot	autoloot	corpse of the hill giant	7616014
+1797567957	coin	DaBotTwo	20	40085	dungeon.are	+34	loot	(violence)	corpse of the hill giant	7616048
+1797567959	cmd	DaBotTwo	20	40085	dungeon.are	standing	91	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 19 (21/22 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5752 experience, 279 quest points.	-	+
+1797567959	cmd	DaBotTwo	20	40086	dungeon.are	standing	91	0	-	north		A shaft going down //   Old bones lie in a heap, cracked open for the marrow.  Somewhere water // runs, loud in the dark and never seen.  A black shaft drops away into	-	+
+1797567959	cmd	DaBotTwo	20	40086	dungeon.are	standing	91	0	-	north		Alas, you cannot go that way.	-	-
+1797567960	cmd	DaBotTwo	20	40086	dungeon.are	standing	91	0	-	backstab	foe	Your backstab MASSACRES Oriel the Wrathful! // Your backstab mauls Oriel the Wrathful. // Your backstab *** DEVASTATES *** Oriel the Wrathful!	-	-
+1797568011	got	DaBotTwo	20	40086	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Oriel the Wrathful
+1797568011	got	DaBotTwo	20	40086	dungeon.are	39828	Sturdy armguards	armor	20	204160	autoloot	corpse of Oriel the Wrathful
+1797568011	got	DaBotTwo	20	40086	dungeon.are	39901	a flawed ruby	treasure	6	1224	autoloot	corpse of Oriel the Wrathful
+1797568011	coin	DaBotTwo	20	40086	dungeon.are	+1	loot	autoloot	corpse of Oriel the Wrathful	7616049
+1797568011	coin	DaBotTwo	20	40086	dungeon.are	+38	loot	(violence)	corpse of Oriel the Wrathful	7616087
+1797568012	cmd	DaBotTwo	20	40086	dungeon.are	standing	69	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 19 (22/22 cleared), 106 min left. // The stair down is right here: go DOWN. // This run: +2.6 levels (cap 0), 6054 experience, 487 quest points.	-	+
+1797568013	cmd	DaBotTwo	20	40090	dungeon.are	standing	69	1	-	down		Found for you: Rusted boots. // About the same as Plain sandals. // Found for you: a Plain armband.	-	+
+1797568014	cmd	DaBotTwo	20	40090	dungeon.are	standing	69	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797568016	cmd	DaBotTwo	20	40091	dungeon.are	standing	69	0	-	west		A miners' shrine //   A crude fire pit holds ashes that are not quite cold.  The floor is slick // with mud and the droppings of bats.  A cairn of pale stone left by	-	+
+1797568017	cmd	DaBotTwo	20	40091	dungeon.are	standing	69	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797568019	cmd	DaBotTwo	20	40091	dungeon.are	standing	69	0	-	backstab	foe	Your backstab injures the black bat. // Your backstab *** DEVASTATES *** the black bat! // Your backstab injures the black bat.	-	-
+1797568023	got	DaBotTwo	20	40091	dungeon.are	39831	a Fine sash	armor	20	204160	autoloot	corpse of the black bat
+1797568023	coin	DaBotTwo	20	40091	dungeon.are	+2	loot	autoloot	corpse of the black bat	7616089
+1797568023	coin	DaBotTwo	20	40091	dungeon.are	+34	loot	(violence)	corpse of the black bat	7616123
+1797568025	cmd	DaBotTwo	20	40091	dungeon.are	standing	71	0	-	dungeon		The Hollow Deeps, floor 4 of 4 at level 20 (1/23 cleared), 106 min left. // Below waits Ulgo King under the Stone: Summoner. // This run: +2.7 levels (cap 0), 6154 experience, 487 quest points.	-	+
+1797568025	cmd	DaBotTwo	20	40092	dungeon.are	standing	71	0	-	south		A treacherous passage //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.  The ledge here is undercut and the	-	+
