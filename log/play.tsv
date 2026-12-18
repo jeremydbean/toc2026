@@ -48162,3 +48162,6 @@
 1797623970	cmd	Trentlin	4	2497	dresden_xmas.are	standing	100	0	-	up		Alas, you cannot go that way.	-	-
 1797623972	quest	Trentlin	4	2497	dresden_xmas.are	rush	recover	25041	The Sceptre of Gravestone	59	ultima.are	5
 1797623972	cmd	Trentlin	4	2497	dresden_xmas.are	standing	100	21	-	aquest	request	You approach Questor Thews and ask for a quest. // Questor Thews says 'Ah, a brave soul! Well met, Trentlin.' // Questor Thews tells you 'Bandits have made off with The Sceptre of Gravestone!'	-	+
+1797623978	cmd	Trentlin	4	2401	dresden_xmas.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1797623980	cmd	Trentlin	4	2401	dresden_xmas.are	standing	100	2	-	walkto	ultima	You set off for Ultima (Casret), about 34 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797623986	area	Trentlin	4	6000	haon.are	dresden_xmas.are	haon.are	100	walkto
