@@ -41085,3 +41085,20 @@
 1797566917	cmd	DaBotTwo	17	2402	dresden_xmas.are	standing	72	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
 1797566918	cmd	DaBotTwo	17	2415	dresden_xmas.are	standing	72	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1797566919	cmd	DaBotTwo	17	2470	dresden_xmas.are	standing	72	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797566920	cmd	DaBotTwo	17	2471	dresden_xmas.are	standing	72	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797566922	cmd	DaBotTwo	17	4319	dresden_xmas.are	standing	72	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797566923	cmd	DaBotTwo	17	4319	dresden_xmas.are	standing	72	0	-	train	con	Your constitution increases!	-	-
+1797566924	cmd	DaBotTwo	17	4319	dresden_xmas.are	standing	72	0	-	train	con	Your constitution is already at maximum.	-	-
+1797566925	cmd	DaBotTwo	17	4319	dresden_xmas.are	standing	72	0	-	train	hp	Your durability increases!	-	-
+1797566926	cmd	DaBotTwo	17	4319	dresden_xmas.are	standing	73	0	-	train	hp	Your durability increases!	-	-
+1797566927	cmd	DaBotTwo	17	4319	dresden_xmas.are	standing	74	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1797566928	cmd	DaBotTwo	17	2471	dresden_xmas.are	standing	75	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797566929	cmd	DaBotTwo	17	2470	dresden_xmas.are	standing	75	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797566930	cmd	DaBotTwo	17	2415	dresden_xmas.are	standing	75	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797566932	cmd	DaBotTwo	17	2402	dresden_xmas.are	standing	75	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797566933	cmd	DaBotTwo	17	2401	dresden_xmas.are	standing	75	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797566934	cmd	DaBotTwo	17	4649	dresden_xmas.are	standing	75	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797566935	area	DaBotTwo	17	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
+1797566935	cmd	DaBotTwo	17	39800	dungeon.are	standing	75	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797566938	cmd	DaBotTwo	17	39800	dungeon.are	standing	75	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797566938	area	DaBotTwo	17	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
