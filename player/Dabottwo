@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797570585
+LogO 1797570601
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 8964
+Plyd 8980
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -43,10 +43,10 @@ DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
-HMV  416 520 724 749 239 250
+HMV  391 520 729 749 250 250
 NewGold 70
 NewPlat 16
-NewCopp 817
+NewCopp 865
 NewSilv 83
 BankCP 0
 IntTime 1797561658
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 343
+AchKills 344
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -107,7 +107,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797570585
+LastOut  1797570601
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 462 749 250
-Cond 0 4 4
+Cond 0 3 3
 Alias / who~
 Sk 7 'axe'
 Sk 94 'dagger'
@@ -190,7 +190,7 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'sanctuary'   1  47   0   0        128          0
+AffD 'sanctuary'   1  46   0   0        128          0
 End
 
 #O
@@ -198,9 +198,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 95
+Cond 94
 Repd 0
-Val  0 0 53 0 0
+Val  0 0 52 0 0
 End
 
 #O
@@ -1516,6 +1516,24 @@ Val  3 3 3 3 0
 ExDe moth-eaten armband junk provenance~ a Moth-eaten armband, item level 25.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 1 of The Molten Holds (run 119), 2026-12-18; serial 1797570255000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sturdy circlet common~
+ShD  a Sturdy circlet~
+Desc A Sturdy circlet lies here.~
+Wear -1
+Lev  26
+Cost 265408
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe sturdy circlet common provenance~ a Sturdy circlet, item level 26.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 1 of The Molten Holds (run 119), 2026-12-18; serial 1797570585000.
 ~
 End
 
