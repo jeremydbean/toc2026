@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797599110
+LogO 1797599176
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 34
 Tru  70
-Plyd 23945
+Plyd 24011
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 157 426 34
-MeleeRatio 1492 426
+SkillDamage 142 427 34
+MeleeRatio 1463 427
 Scro 22
 Room 39800
 Dungeon 124 1797598139 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  539 708 946 946 298 298
+HMV  407 708 946 946 298 298
 NewGold 21
 NewPlat 41
-NewCopp 1687
+NewCopp 1752
 NewSilv 30333
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 489
+AchKills 490
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -115,7 +115,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207-4208 4216 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797599110
+LastOut  1797599176
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797595706
@@ -127,7 +127,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5506
-Exp  79636
+Exp  79768
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -176,7 +176,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 650 946 298
-Cond 0 44 44
+Cond 0 43 43
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -200,8 +200,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  17  46   0   0        128          0
-AffD 'haste'  23  46   4   2    2097152          0
+AffD 'sanctuary'  17  45   0   0        128          0
+AffD 'haste'  23  45   4   2    2097152          0
 End
 
 #O
@@ -1921,6 +1921,24 @@ Affect -1 34 -1 1 2 0 0
 ExDe gloves fox magic provenance~ gloves of the Fox, item level 34.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 124), 2026-12-18; serial 1797598898000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name battleworn girdle junk~
+ShD  a Battleworn girdle~
+Desc A Battleworn girdle lies here.~
+Wear -1
+Lev  34
+Cost 520404
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe battleworn girdle junk provenance~ a Battleworn girdle, item level 34.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 124), 2026-12-18; serial 1797599144000.
 ~
 End
 
