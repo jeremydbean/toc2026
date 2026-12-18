@@ -38375,3 +38375,15 @@
 1797556343	cmd	Trentlin	54	40012	dungeon.are	standing	86	0	-	west		A narrow root-choked crawl //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
 1797556344	cmd	Trentlin	54	40012	dungeon.are	standing	86	0	-	scan		A Dwarven Miner                    -to the far North. // A Dwarven Miner                    -to the East. // A Dwarven Miner                    -to the West.	-	+
 1797556345	cmd	Trentlin	54	40012	dungeon.are	standing	86	0	-	west		A Dwarven Miner lunges into your path before you can get away! // A Dwarven Miner's punch maims you!	-	-
+1797556351	cmd	Trentlin	54	40012	dungeon.are	fighting	82	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch mauls A Dwarven Miner.	-	-
+1797556353	cmd	Trentlin	54	40012	dungeon.are	fighting	82	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1797556358	cmd	Trentlin	54	40012	dungeon.are	fighting	82	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1797556363	coin	Trentlin	54	40012	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830113479
+1797556365	cmd	Trentlin	54	40012	dungeon.are	standing	82	0	-	look	in co	Corpse of A Dwarven Miner contains: //      Fine legguards	-	-
+1797556367	coin	Trentlin	54	40012	dungeon.are	+102	loot	sacrifice	-	23830113581
+1797556367	cmd	Trentlin	54	40012	dungeon.are	standing	82	0	-	sacrifice	cor all	The Gods give you 102 copper coins for your sacrifice.	-	-
+1797556369	cmd	Trentlin	54	40012	dungeon.are	standing	82	0	-	read	map	A tattered map of floor 1 of 4 of Gardens of Rot: //                   [v] //               [V]+[ ]	-	+
+1797556377	cmd	Trentlin	54	40013	dungeon.are	standing	82	0	-	west		A damp, spore-filled cavern //   Something has been dragged through here, leaving a trail of crushed caps. // The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797556378	cmd	Trentlin	54	40013	dungeon.are	standing	82	0	-	west		A Dwarven Miner lunges into your path before you can get away! // You dodge A Dwarven Miner's attack.	-	-
+1797556380	cmd	Trentlin	54	40013	dungeon.are	fighting	82	0	fight	kick		Your kick misses A Dwarven Miner.	-	-
+1797556384	cmd	Trentlin	54	40013	dungeon.are	fighting	82	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
