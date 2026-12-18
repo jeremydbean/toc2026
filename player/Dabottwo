@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797627604
+LogO 1797627673
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 51688
+Plyd 51757
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 549 725 50
-MeleeRatio 1822 725
+SkillDamage 362 729 50
+MeleeRatio 2081 729
 Scro 22
 Room 39800
 Dungeon 128 1797625676 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  454 976 1134 1138 394 394
-NewGold 933
+HMV  688 1006 1136 1138 394 394
+NewGold 1157
 NewPlat 126
-NewCopp 7688
+NewCopp 8066
 NewSilv 69
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 791
+AchKills 795
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -125,7 +125,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797627604
+LastOut  1797627673
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -174,11 +174,11 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -7
 Alig  -796
-Hit   21
+Hit   24
 Dam   29
-ACs 17 17 17 17
+ACs 22 22 22 22
 Attr 20 13 12 18 19 8
-AMod 3 1 0 9 2 0
+AMod 3 1 0 11 2 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -186,7 +186,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 967 1138 394
-Cond 0 7 7
+Cond 0 6 6
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -210,8 +210,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  48   3   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'haste'  48   2   3   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -2395,7 +2395,7 @@ Name champions jerkin draga magic~
 ShD  a Champion's jerkin of Draga~
 Desc A Champion's jerkin of Draga lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  46
 Cost 1408152
 Cond 100
@@ -3044,6 +3044,74 @@ Affect -1 50 -1 2 18 0 0
 ExDe lucky pendant valhalla magic provenance~ a Lucky pendant of Valhalla, item level 50.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 4 of The Overgrown Ziggurat (run 128), 2026-12-18; serial 1797627558000.
+~
+End
+
+#O
+Vnum 39953
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name battleworn jerkin junk~
+ShD  a Battleworn jerkin~
+Desc A Battleworn jerkin lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe battleworn jerkin junk provenance~ a Battleworn jerkin, item level 50.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 4 of The Overgrown Ziggurat (run 128), 2026-12-18; serial 1797627636000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name doommail hauberk rare~
+ShD  Doommail, a hauberk~
+Desc Doommail, a hauberk lies here.~
+ExtF 64
+Wear 5
+Lev  49
+Cost 2999976
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 319 -1 2 0 0 0
+Affect -1 49 -1 2 2 0 0
+Affect -1 49 -1 -10 17 0 0
+Affect -1 49 -1 30 13 0 0
+Affect -1 49 -1 3 19 0 0
+Affect -1 49 -1 3 18 0 0
+ExDe doommail hauberk rare provenance~ Doommail, a hauberk, item level 49.
+Quality: rare; made for a thief.
+Found by DaBotTwo on floor 4 of The Overgrown Ziggurat (run 128), 2026-12-18; serial 1797627217000.
 ~
 End
 
