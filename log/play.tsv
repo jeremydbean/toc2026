@@ -38816,3 +38816,18 @@
 1797557477	coin	Trentlin	54	39800	dungeon.are	+29203416	other	salvage	-	24063722655
 1797557477	cmd	Trentlin	54	39800	dungeon.are	standing	35	0	-	salvage	vamb	Mirabel breaks vambraces of Breas down at her bench. // 1 piece: 29p 20g 34s 16c.	-	-
 1797557481	cmd	Trentlin	54	39800	dungeon.are	standing	37	0	-	inventory		You are carrying: //      a flawless ruby //      a Stout bracer	-	+
+1797557484	item	Trentlin	54	39800	dungeon.are	39832	a Stout bracer	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797557484	coin	Trentlin	54	39800	dungeon.are	+29203416	other	salvage	-	24092926071
+1797557484	cmd	Trentlin	54	39800	dungeon.are	standing	37	0	-	salvage	bra	Mirabel breaks a Stout bracer down at her bench. // 1 piece: 29p 20g 34s 16c.	-	-
+1797557488	cmd	Trentlin	54	39800	dungeon.are	standing	37	0	-	inventory		You are carrying: //      a flawless ruby //      a flawless amethyst	-	+
+1797557495	cmd	Trentlin	54	39800	dungeon.are	standing	37	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797557496	area	Trentlin	54	4207	dresden_xmas.are	dungeon.are	dresden_xmas.are	1486	recall
+1797557496	cmd	Trentlin	54	4207	dresden_xmas.are	standing	37	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797557498	cmd	Trentlin	54	4202	dresden_xmas.are	standing	37	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797557498	cmd	Trentlin	54	4203	dresden_xmas.are	standing	37	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797557499	cmd	Trentlin	54	4210	dresden_xmas.are	standing	37	0	-	north		Room of Peace and Healing. //   There are two cots in this room as well as a wash basin and a few towels. // This room is for those who need healing and rest without fear of being	-	+
+1797557499	cmd	Trentlin	54	4210	dresden_xmas.are	standing	37	0	-	north		Alas, you cannot go that way.	-	-
+1797557500	cmd	Trentlin	54	4210	dresden_xmas.are	standing	37	0	-	sleep		You go to sleep.	-	-
+1797557502	sightings	Trentlin	54	4210	dresden_xmas.are	mob	4201:1/0/0 4202:1/0/0 53:1/0/0 2434:2/0/0 4458:2/0/0 201:1/0/0 29931:1/0/0 4451:1/0/0 4459:1/0/0 2431:2/0/0 4457:1/0/0 1111:1/0/0 1110:2/0/0 1112:1/0/0 1126:3/1/0 1121:1/0/0 39801:1/0/0 39800:1/0/0 39810:34/33/8 39811:2/2/1
+1797557502	sightings	Trentlin	54	4210	dresden_xmas.are	item	12:1/0 13:3/0 16:2/0 17:1/0 15:1/0 39830:1/0 39800:1/0
+1797557502	session	Trentlin	54	4210	dresden_xmas.are	quit	1651s	+0 levels	+8690 exp	+325022089 copper	35 kills	0 deaths	1 quests	572 commands	4 refused	coin: loot 175p 20g 33s 1c, quests 73p 85s 40c, other 87p 61g 2s 48c, spent 10p 80g	spent on: heal 10p 80g	exp: dungeon +8670, skilluse +30, flee -10
