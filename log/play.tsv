@@ -43033,3 +43033,15 @@
 1797572773	cmd	DaBotTwo	29	40095	dungeon.are	standing	91	0	-	west		A hall of cold anvils //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Rails for ore carts run along the floor and vanish into the dark.	-	+
 1797572774	cmd	DaBotTwo	29	40096	dungeon.are	standing	91	0	-	west		A collapsed smelting room //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
 1797572776	cmd	DaBotTwo	29	40096	dungeon.are	standing	91	0	-	kill	foe	A Fire Elemental dodges your attack. // Your stab scratches A Fire Elemental. // A Fire Elemental parries your attack.	-	-
+1797572805	got	DaBotTwo	29	40096	dungeon.are	39837	a healing draught	potion	29	148016	autoloot	corpse of A Fire Elemental
+1797572805	coin	DaBotTwo	29	40096	dungeon.are	+2	loot	autoloot	corpse of A Fire Elemental	20080419
+1797572805	coin	DaBotTwo	29	40096	dungeon.are	+56	loot	(violence)	corpse of A Fire Elemental	20080475
+1797572805	cmd	DaBotTwo	29	40096	dungeon.are	standing	76	0	-	dungeon		The Molten Holds, floor 4 of 4 at level 28 (16/19 cleared), 71 min left. // Below waits Ulfgar the Forge-Thane: Frenzied. // This run: +4.2 levels (cap 0), 9650 experience, 765 quest points.	-	+
+1797572806	cmd	DaBotTwo	29	40097	dungeon.are	standing	76	0	-	north		A quenching hall //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797572808	cmd	DaBotTwo	29	40097	dungeon.are	standing	76	0	-	backstab	foe	Your backstab *** DEVASTATES *** a schlepper! // Your backstab *** DEVASTATES *** a schlepper! // Your backstab ^^^ DESTROYS ^^^ a schlepper!	-	-
+1797572814	got	DaBotTwo	29	40097	dungeon.are	39837	a healing draught	potion	29	148016	autoloot	corpse of a schlepper
+1797572814	coin	DaBotTwo	29	40097	dungeon.are	+2	loot	autoloot	corpse of a schlepper	20080477
+1797572814	coin	DaBotTwo	29	40097	dungeon.are	+56	loot	(violence)	corpse of a schlepper	20080533
+1797572814	cmd	DaBotTwo	29	40097	dungeon.are	standing	72	0	-	dungeon		The Molten Holds, floor 4 of 4 at level 28 (17/19 cleared), 71 min left. // Below waits Ulfgar the Forge-Thane: Frenzied. // This run: +4.3 levels (cap 0), 9791 experience, 765 quest points.	-	+
+1797572815	cmd	DaBotTwo	29	40098	dungeon.are	standing	72	0	-	north		A narrow ore chute //   Heat breathes up through grates in the floor from fires far below.  Coal // dust lies thick on every ledge, printed with heavy boots.	-	+
+1797572817	cmd	DaBotTwo	29	40098	dungeon.are	standing	72	0	-	kill	foe	A schlepper dodges your attack. // Your stab MANGLES a schlepper! // Your stab decimates a schlepper!	-	-
