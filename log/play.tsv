@@ -47691,3 +47691,20 @@
 1797618943	cmd	DaBotTwo	44	40072	dungeon.are	standing	60	0	-	north		A gallery of jade masks //   The air is hot, wet and loud with the drone of insects.  Carved serpents // coil along the walls, their eyes set with dull green stone.  A faint	-	+
 1797618944	cmd	DaBotTwo	44	40072	dungeon.are	standing	60	0	-	backstab	foe	Your backstab decimates the Hydra! // Your backstab *** DEVASTATES *** the Hydra! // Your backstab wounds the Hydra.	-	-
 1797618960	cmd	DaBotTwo	44	40072	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797618969	coin	DaBotTwo	44	40072	dungeon.are	+1	loot	autoloot	corpse of the Hydra	93851670
+1797618969	coin	DaBotTwo	44	40072	dungeon.are	+86	loot	(violence)	corpse of the Hydra	93851756
+1797618969	cmd	DaBotTwo	44	40072	dungeon.are	standing	77	0	-	dungeon		The Temple of the Coiled God, floor 3 of 4 at level 44 (3/21 cleared), 72 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 5389 experience, 404 quest points.	-	+
+1797618970	cmd	DaBotTwo	44	40072	dungeon.are	standing	77	0	-	unlock	west	*Click*	-	-
+1797618970	cmd	DaBotTwo	44	40072	dungeon.are	standing	77	0	-	open	west	Ok.	-	-
+1797618970	cmd	DaBotTwo	44	40075	dungeon.are	standing	77	0	-	west		A sealed offering vault //   Faded paintings show priests feeding something in a pit.  Roots as thick // as a man have split the floor stones apart.  An iron-bound chest sits	-	+
+1797618972	cmd	DaBotTwo	44	40075	dungeon.are	standing	77	0	-	unlock	chest	*Click*	-	-
+1797618972	cmd	DaBotTwo	44	40075	dungeon.are	standing	77	0	-	open	chest	Ok.	-	-
+1797618972	got	DaBotTwo	44	40075	dungeon.are	39923	a clear amethyst	treasure	18	367488	get	an iron-bound chest
+1797618972	got	DaBotTwo	44	40075	dungeon.are	39828	Plain vambraces	armor	44	673464	get	an iron-bound chest
+1797618972	coin	DaBotTwo	44	40075	dungeon.are	+2020000	loot	get	an iron-bound chest	95871756
+1797618972	cmd	DaBotTwo	44	40075	dungeon.are	standing	77	0	-	get	all chest	You get a clear amethyst from an iron-bound chest. // You get Plain vambraces from an iron-bound chest. // About the same as Stout vambraces.	-	+
+1797618973	cmd	DaBotTwo	44	40072	dungeon.are	standing	77	0	-	east		A gallery of jade masks //   The air is hot, wet and loud with the drone of insects.  Carved serpents // coil along the walls, their eyes set with dull green stone.  A faint	-	+
+1797618974	cmd	DaBotTwo	44	40068	dungeon.are	standing	77	0	-	south		A hall of painted pillars //   Faded paintings show priests feeding something in a pit.  Bright birds // scatter from the shadows, shrieking, and settle again.	-	+
+1797618976	cmd	DaBotTwo	44	40065	dungeon.are	standing	77	0	-	south		A collapsed step-court //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Light // falls in green shafts through holes in the broken roof.	-	+
+1797618977	cmd	DaBotTwo	44	40067	dungeon.are	standing	77	0	-	south		A corridor of loose flagstones //   Thick vines hang from the ceiling, and some of them are moving.  Carved // serpents coil along the walls, their eyes set with dull green stone.  Some	-	+
+1797618978	cmd	DaBotTwo	44	40067	dungeon.are	standing	76	0	-	kill	foe	Your stab wounds An ominous mummy. // An ominous mummy dodges your attack. // An ominous mummy dodges your attack.	-	-
