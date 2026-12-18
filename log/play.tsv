@@ -45846,3 +45846,16 @@
 1797605148	cmd	DaBotTwo	36	40090	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797605150	cmd	DaBotTwo	36	40091	dungeon.are	standing	96	0	-	north		A narrow priests' stair //   Carved serpents coil along the walls, their eyes set with dull green // stone.  A snake's shed skin, longer than a rope, lies coiled in the	-	+
 1797605151	cmd	DaBotTwo	36	40091	dungeon.are	standing	96	0	-	backstab	foe	Your backstab *** DEMOLISHES *** a roc! // Your backstab ^^^ DESTROYS ^^^ a roc! // Your backstab *** DEVASTATES *** a roc!	-	-
+1797605171	got	DaBotTwo	36	40091	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a roc
+1797605171	got	DaBotTwo	36	40091	dungeon.are	39837	a strong mana draught	potion	36	275508	autoloot	corpse of a roc
+1797605171	coin	DaBotTwo	36	40091	dungeon.are	+1	loot	autoloot	corpse of a roc	56208623
+1797605171	coin	DaBotTwo	36	40091	dungeon.are	+66	loot	(violence)	corpse of a roc	56208689
+1797605172	cmd	DaBotTwo	36	40091	dungeon.are	standing	83	0	-	dungeon		Vault of the Jade Serpent, floor 4 of 4 at level 36 (1/18 cleared), 53 min left. // Below waits Kaaxtun the Jaguar King: Summoner. // This run: +2.3 levels (cap 0), 5270 experience, 416 quest points.	-	+
+1797605173	item	DaBotTwo	36	40091	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797605173	cmd	DaBotTwo	36	40091	dungeon.are	standing	83	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 151 silver coins!	-	-
+1797605174	cmd	DaBotTwo	36	40092	dungeon.are	standing	83	0	-	north		A root-split chamber //   Faded paintings show priests feeding something in a pit.  The air is hot, // wet and loud with the drone of insects.	-	+
+1797605175	cmd	DaBotTwo	36	40092	dungeon.are	standing	83	0	-	backstab	foe	Your backstab *** DEVASTATES *** the Weeping Willow! // Your backstab misses the Weeping Willow. // Your backstab ^^^ DESTROYS ^^^ the Weeping Willow!	-	-
+1797605186	census	-	0	0	-	herbs=69/150 components=43/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=19 spotted=0 picked=0 passed=0 cleared=2 rare=0 mobs_seen=5 mobs_fought=5 secs=900
+1797605190	laid	-	0	0	-	1119	herb	48	an alfalfa sprout	8020	mega1.are	scatter
+1797605190	laid	-	0	0	-	1120	herb	38	a foxglove flower	8018	mega1.are	scatter
+1797605190	laid	-	0	0	-	1121	component	78	a vial of demons blood	809	club.are	scatter
