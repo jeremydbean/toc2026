@@ -49988,3 +49988,12 @@
 1797633167	cmd	DaBotTwo	51	40002	dungeon.are	standing	36	0	-	fill	skin spring	Your container is full.	-	-
 1797633168	cmd	DaBotTwo	51	40002	dungeon.are	standing	36	0	-	sleep		You go to sleep.	-	-
 1797633384	cmd	DaBotTwo	51	40002	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797633385	cmd	DaBotTwo	51	40005	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
+1797633386	cmd	DaBotTwo	51	40005	dungeon.are	standing	100	0	-	backstab	foe	Your backstab === OBLITERATES === A Skeletal Warrior! // Your backstab *** DEVASTATES *** A Skeletal Warrior! // Your backstab <<< ERADICATES >>> A Skeletal Warrior!	-	-
+1797633393	coin	DaBotTwo	51	40005	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	983156156
+1797633393	coin	DaBotTwo	51	40005	dungeon.are	+98	loot	(violence)	corpse of A Skeletal Warrior	983156254
+1797633394	cmd	DaBotTwo	51	40005	dungeon.are	standing	97	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 51 (1/16 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 126 experience, 0 quest points.	-	+
+1797633395	cmd	DaBotTwo	51	40007	dungeon.are	standing	97	0	-	east		A hall of stone coffins //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.	-	+
+1797633396	cmd	DaBotTwo	51	40007	dungeon.are	standing	97	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ An ominous mummy! // Your backstab <<< ERADICATES >>> An ominous mummy! // Your backstab does UNSPEAKABLE things to An ominous mummy!	-	-
+1797633399	coin	DaBotTwo	51	40007	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	983156255
+1797633399	coin	DaBotTwo	51	40007	dungeon.are	+96	loot	(violence)	corpse of An ominous mummy	983156351
