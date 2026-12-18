@@ -39094,3 +39094,25 @@
 1797562224	cmd	DaBotTwo	5	40003	dungeon.are	standing	87	0	-	east		A flooded corridor //   The water here is very still and very black.  The air is damp and heavy, // and every sound echoes.  The water here hides sudden drops and sharp	-	+
 1797562225	cmd	DaBotTwo	5	40003	dungeon.are	standing	85	0	-	backstab	foe	Your backstab misses the guardian naga.	-	-
 1797562230	laid	-	0	0	-	909	component	78	a vial of demons blood	10019	glitter.are	scatter
+1797562239	got	DaBotTwo	5	40003	dungeon.are	39820	a Sturdy knife	weapon	5	510	autoloot	corpse of the guardian naga
+1797562239	coin	DaBotTwo	5	40003	dungeon.are	+2	loot	autoloot	corpse of the guardian naga	14
+1797562239	coin	DaBotTwo	5	40003	dungeon.are	+6	loot	(violence)	corpse of the guardian naga	20
+1797562239	cmd	DaBotTwo	5	40003	dungeon.are	standing	85	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 281 experience, 0 quest points.	-	+
+1797562239	cmd	DaBotTwo	5	40003	dungeon.are	standing	85	0	-	wear	'sturdy knife'	You stop using a sub issue dagger. // You wield a Sturdy knife. // You are skilled with a Sturdy knife.	-	-
+1797562240	cmd	DaBotTwo	5	40004	dungeon.are	standing	85	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A coral-crusted gallery	-	+
+1797562242	cmd	DaBotTwo	5	40005	dungeon.are	standing	84	0	-	east		A collapsed sea cave //   The water here is very still and very black.  A tide line runs along the // wall well above your head.	-	+
+1797562243	cmd	DaBotTwo	5	40005	dungeon.are	standing	84	0	-	backstab	foe	Your backstab grazes the sea-horse. // Your backstab hits the sea-horse. // Your backstab hits the sea-horse.	-	-
+1797562249	cmd	DaBotTwo	5	40005	dungeon.are	fighting	84	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797562249	cmd	DaBotTwo	5	40005	dungeon.are	fighting	84	0	fight	spells		You know no spells.	-	-
+1797562249	state	DaBotTwo	5	40005	dungeon.are	lvl=5 hp=60/71 mana=204/204 mv=63/124 align=0 exp=11031 coin=20 bank=0 qp=0 prac=5 train=0 stash=0/50 remorts=0
+1797562249	cmd	DaBotTwo	5	40005	dungeon.are	fighting	84	0	fight	score		| Name:     DaBotTwo | Level:          5 | Class:      Thief | // | Played:    0 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797562249	cmd	DaBotTwo	5	40005	dungeon.are	fighting	84	0	fight	practice		dagger              80%  whip                20%  backstab            75%   // dodge                1%  hide                75%  sneak               75%   // recall              50%  	-	+
+1797562250	cmd	DaBotTwo	5	40005	dungeon.are	fighting	84	0	fight	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (2/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 281 experience, 0 quest points.	-	+
+1797562263	coin	DaBotTwo	5	40005	dungeon.are	+2	loot	autoloot	corpse of the sea-horse	22
+1797562263	coin	DaBotTwo	5	40005	dungeon.are	+10	loot	(violence)	corpse of the sea-horse	32
+1797562263	cmd	DaBotTwo	5	40005	dungeon.are	standing	83	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (3/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 445 experience, 0 quest points.	-	+
+1797562264	cmd	DaBotTwo	5	40005	dungeon.are	standing	83	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797562266	cmd	DaBotTwo	5	40006	dungeon.are	standing	83	0	-	east		A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  The floor is // slick with green slime.	-	+
+1797562267	cmd	DaBotTwo	5	40006	dungeon.are	standing	83	0	-	shove	foe west	You must learn this skill to use it.	-	-
+1797562269	cmd	DaBotTwo	5	40006	dungeon.are	standing	83	0	-	backstab	foe	Your backstab scratches a champion giant leech. // Your backstab grazes a champion giant leech. // Your backstab grazes a champion giant leech.	-	-
+1797562270	laid	-	0	0	-	915	herb	37	a sprig of catnip	26702	ashen_wastes.are	scatter
