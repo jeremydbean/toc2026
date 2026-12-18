@@ -41635,3 +41635,71 @@
 1797568255	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'frayed cloak'	A) a Frayed cloak -- Junk, item level 19 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
 1797568256	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'sound hood'	A) a Sound hood -- Common, item level 18 // B) a Stout circlet -- Magic, item level 17 (worn) //                        A            B	-	+
 1797568258	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'battleworn sabatons'	A) Battleworn sabatons -- Junk, item level 18 // B) Plain sandals -- Common, item level 8 (worn) //                        A            B	-	+
+1797568260	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'sound armguards'	A) Sound armguards -- Common, item level 18 // B) Stout vambraces -- Magic, item level 12 (worn) //                        A            B	-	+
+1797568261	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'plain girdle'	A) a Plain girdle -- Common, item level 18 // B) Ironbinding of Draga -- Epic, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1797568263	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'keen stiletto draga'	A) a Keen stiletto of Draga -- Magic, item level 14 // B) a Grim dagger of the Abyss -- Magic, item level 19 (worn) //                        A            B	-	+
+1797568265	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797568266	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'plain belt'	A) a Plain belt -- Common, item level 6 // B) Ironbinding of Draga -- Epic, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1797568268	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39824	a Plain helm	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39831	a Fine sash	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39828	Sturdy armguards	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39824	a Battleworn helm	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39834	a Sound torc	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39828	Fine armguards	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39831	a Moth-eaten belt	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39825	Cracked legguards	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39830	a Plain mantle	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39820	a Fine shortsword	type=weapon level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39830	a Frayed cloak	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39824	a Sound hood	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39826	Battleworn sabatons	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39828	Sound armguards	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39831	a Plain girdle	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39820	a Keen stiletto of Draga	type=weapon level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	item	DaBotTwo	21	39800	dungeon.are	39831	a Plain belt	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797568268	coin	DaBotTwo	21	39800	dungeon.are	+2328036	other	salvage	-	9944544
+1797568268	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 17 pieces: 2p 32g 80s 36c.	-	-
+1797568269	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	remove	'ironbinding draga'	You stop using Ironbinding of Draga.	-	-
+1797568269	item	DaBotTwo	21	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797568269	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	socket	'clear emerald' 'ironbinding draga'	Mirabel sets a clear emerald with a few quick turns of her pliers. // Ironbinding of Draga has 1 socket: //   1) a clear emerald	-	-
+1797568269	achieved	DaBotTwo	21	39800	dungeon.are	full-sockets	15	315	wear
+1797568269	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	wear	'ironbinding draga'	You wear Ironbinding of Draga about your waist. //                     ACHIEVEMENT EARNED // Set in Stone  +15 points	-	+
+1797568270	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	remove	'stout robe oak'	You stop using a Stout robe of the Oak.	-	-
+1797568270	item	DaBotTwo	21	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797568270	cmd	DaBotTwo	21	39800	dungeon.are	standing	69	0	-	socket	'flawed ruby' 'stout robe oak'	Mirabel sets a flawed ruby with a few quick turns of her pliers. // A Stout robe of the Oak has 1 socket: //   1) a flawed ruby	-	-
+1797568271	cmd	DaBotTwo	21	39800	dungeon.are	standing	69	0	-	wear	'stout robe oak'	You wear a Stout robe of the Oak on your body.	-	-
+1797568272	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	remove	'grim dagger abyss'	You stop using a Grim dagger of the Abyss.	-	-
+1797568273	item	DaBotTwo	21	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797568273	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	socket	'flawed emerald' 'grim dagger abyss'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // A Grim dagger of the Abyss has 1 socket: //   1) a flawed emerald	-	-
+1797568273	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	wear	'grim dagger abyss'	You wield a Grim dagger of the Abyss. // You feel quite confident with a Grim dagger of the Abyss.	-	-
+1797568275	state	DaBotTwo	21	39800	dungeon.are	lvl=21 hp=241/374 mana=465/621 mv=220/220 align=-269 exp=49132 coin=9944544 bank=0 qp=3153 prac=63 train=4 stash=0/50 remorts=0
+1797568275	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	score		| Name:     DaBotTwo | Level:         21 | Class:      Thief | // | Played:    1 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797568275	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	practice		axe                  7%  dagger              92%  flail                5%   // mace                10%  spear                5%  sword               15%   // whip                20%  backstab            77%  bash                 1%  	-	+
+1797568277	area	DaBotTwo	21	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1260	west
+1797568277	cmd	DaBotTwo	21	4649	dresden_xmas.are	standing	64	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797568279	cmd	DaBotTwo	21	2401	dresden_xmas.are	standing	64	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797568280	cmd	DaBotTwo	21	2402	dresden_xmas.are	standing	64	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797568281	cmd	DaBotTwo	21	2415	dresden_xmas.are	standing	64	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797568283	cmd	DaBotTwo	21	2470	dresden_xmas.are	standing	64	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797568284	cmd	DaBotTwo	21	2471	dresden_xmas.are	standing	64	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797568286	cmd	DaBotTwo	21	4319	dresden_xmas.are	standing	64	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797568287	cmd	DaBotTwo	21	4319	dresden_xmas.are	standing	64	0	-	train	hp	Your durability increases!	-	-
+1797568288	cmd	DaBotTwo	21	4319	dresden_xmas.are	standing	65	0	-	train	hp	Your durability increases!	-	-
+1797568290	cmd	DaBotTwo	21	4319	dresden_xmas.are	standing	66	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1797568291	cmd	DaBotTwo	21	4319	dresden_xmas.are	standing	67	0	-	train	hp	Your durability increases!	-	-
+1797568292	cmd	DaBotTwo	21	2471	dresden_xmas.are	standing	67	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797568294	cmd	DaBotTwo	21	2470	dresden_xmas.are	standing	67	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797568295	cmd	DaBotTwo	21	2415	dresden_xmas.are	standing	67	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797568297	cmd	DaBotTwo	21	2402	dresden_xmas.are	standing	67	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797568298	cmd	DaBotTwo	21	2401	dresden_xmas.are	standing	67	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797568299	cmd	DaBotTwo	21	4649	dresden_xmas.are	standing	67	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797568301	area	DaBotTwo	21	39800	dungeon.are	dresden_xmas.are	dungeon.are	24	east
+1797568301	cmd	DaBotTwo	21	39800	dungeon.are	standing	67	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797568304	cmd	DaBotTwo	21	39800	dungeon.are	standing	67	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797568304	area	DaBotTwo	21	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1797568314	laid	-	0	0	-	1880	herb	36	a belladonna plant	17800	landoz.are	scatter
+1797568314	laid	-	0	0	-	1881	herb	51	a piece of kelp	17771	landoz.are	scatter
+1797568315	cmd	DaBotTwo	21	4504	dresden_xmas.are	standing	69	0	-	practice		steal               75%  search              75%   // You have 63 practice sessions left.	-	-
+1797568317	cmd	DaBotTwo	21	4504	dresden_xmas.are	standing	69	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797568319	cmd	DaBotTwo	21	4507	dresden_xmas.are	standing	69	0	-	practice		backstab            77%   // You have 63 practice sessions left.	-	-
