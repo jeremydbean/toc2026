@@ -38660,3 +38660,17 @@
 1797557075	cmd	Trentlin	54	40041	dungeon.are	fighting	67	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
 1797557078	cmd	Trentlin	54	40041	dungeon.are	fighting	67	0	fight	kick		Your kick injures A Dwarven Miner.	-	-
 1797557080	coin	Trentlin	54	40041	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23917715290
+1797557083	cmd	Trentlin	54	40041	dungeon.are	standing	67	0	-	look	in co	Corpse of A Dwarven Miner contains: //      a draught of deep mana	-	-
+1797557085	got	Trentlin	54	40041	dungeon.are	39837	a draught of deep mana	potion	54	7300854	get	corpse of A Dwarven Miner
+1797557085	cmd	Trentlin	54	40041	dungeon.are	standing	67	0	-	get	all co	You get a draught of deep mana from corpse of A Dwarven Miner.	-	-
+1797557086	coin	Trentlin	54	40041	dungeon.are	+102	loot	sacrifice	-	23917715392
+1797557086	cmd	Trentlin	54	40041	dungeon.are	standing	67	0	-	sacrifice	co	The Gods give you 102 copper coins for your sacrifice.	-	-
+1797557087	refused	Trentlin	54	40041	dungeon.are	standing	67	0	-	(unknown)		Huh? Did you mean QUAFF?	refusal:unknown-command	-
+1797557088	cmd	Trentlin	54	40044	dungeon.are	standing	67	0	-	east		A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797557090	cmd	Trentlin	54	40044	dungeon.are	standing	67	0	-	quaff	man	You quaff a draught of deep mana. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1797557090	cmd	Trentlin	54	40044	dungeon.are	standing	67	0	-	kill	d	A Dwarven Miner dodges your attack. // A Dwarven Miner dodges your attack. // Your punch === OBLITERATES === A Dwarven Miner!	-	+
+1797557094	cmd	Trentlin	54	40044	dungeon.are	fighting	65	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch ^^^ DESTROYS ^^^ A Dwarven Miner!	-	-
+1797557097	cmd	Trentlin	54	40044	dungeon.are	fighting	64	0	fight	kick		Your kick DISEMBOWELS A Dwarven Miner!	-	-
+1797557100	cmd	Trentlin	54	40044	dungeon.are	fighting	64	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1797557102	cmd	Trentlin	54	40044	dungeon.are	fighting	60	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1797557105	coin	Trentlin	54	40044	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23917715394
