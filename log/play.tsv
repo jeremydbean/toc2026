@@ -43479,3 +43479,12 @@
 1797574969	cmd	DaBotTwo	31	40191	dungeon.are	standing	50	0	-	sleep		You go to sleep.	-	-
 1797575052	cmd	DaBotTwo	31	40191	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
 1797575053	cmd	DaBotTwo	31	40192	dungeon.are	standing	98	0	-	east		A drinking den //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797575054	cmd	DaBotTwo	31	40193	dungeon.are	standing	98	0	-	north		A hall of dice tables //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  A faint	-	+
+1797575056	cmd	DaBotTwo	31	40194	dungeon.are	standing	98	0	-	north		A rough-cut stair landing //   Bedrolls and dirty blankets lie in heaps along the walls.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797575057	cmd	DaBotTwo	31	40195	dungeon.are	standing	98	0	-	west		A hall of dice tables //   Rusty manacles hang from a ring in the wall above a pile of straw.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797575058	cmd	DaBotTwo	31	40195	dungeon.are	standing	98	0	-	kill	foe	Your stab devastates the captain! // The captain parries your attack. // Your stab devastates the captain!	-	-
+1797575099	coin	DaBotTwo	31	40195	dungeon.are	+2	loot	autoloot	corpse of the captain	29862397
+1797575099	coin	DaBotTwo	31	40195	dungeon.are	+60	loot	(violence)	corpse of the captain	29862457
+1797575099	cmd	DaBotTwo	31	40195	dungeon.are	standing	71	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 30 (7/19 cleared), 96 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797575101	cmd	DaBotTwo	31	40196	dungeon.are	standing	71	0	-	south		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.	-	+
+1797575102	cmd	DaBotTwo	31	40196	dungeon.are	standing	71	0	-	backstab	foe	Your backstab scratches The sleepy pirate. // Your backstab *** DEVASTATES *** The sleepy pirate! // Your backstab maims The sleepy pirate!	-	-
