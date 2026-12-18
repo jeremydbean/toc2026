@@ -42664,3 +42664,24 @@
 1797571391	cmd	DaBotTwo	27	40066	dungeon.are	standing	67	0	-	north		You choke and gag on noxious fumes that fill the air. // A forge-lit corridor //   Coal dust lies thick on every ledge, printed with heavy boots.	-	+
 1797571393	cmd	DaBotTwo	27	40066	dungeon.are	standing	67	0	-	kill	foe	Your stab MANGLES A Fire Elemental! // A Fire Elemental dodges your attack. // Your stab DISMEMBERS A Fire Elemental!	-	-
 1797571394	laid	-	0	0	-	2239	component	58	some pixie dust	9183	dylan.are	scatter
+1797571402	got	DaBotTwo	27	40066	dungeon.are	39837	a mana draught	potion	27	137808	autoloot	corpse of A Fire Elemental
+1797571402	coin	DaBotTwo	27	40066	dungeon.are	+2	loot	autoloot	corpse of A Fire Elemental	16710429
+1797571402	coin	DaBotTwo	27	40066	dungeon.are	+48	loot	(violence)	corpse of A Fire Elemental	16710477
+1797571402	cmd	DaBotTwo	27	40066	dungeon.are	standing	63	0	-	dungeon		The Molten Holds, floor 3 of 4 at level 27 (5/19 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5735 experience, 408 quest points.	-	+
+1797571404	cmd	DaBotTwo	27	40067	dungeon.are	standing	63	0	-	north		A chamber of silent bellows //   Heat breathes up through grates in the floor from fires far below.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797571405	cmd	DaBotTwo	27	40068	dungeon.are	standing	63	0	-	north		A forge-lit corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797571406	cmd	DaBotTwo	27	40068	dungeon.are	standing	63	0	-	backstab	foe	Your backstab MANGLES a HUGE elemental! // Your backstab *** DEVASTATES *** a HUGE elemental! // Your backstab MUTILATES a HUGE elemental!	-	-
+1797571411	got	DaBotTwo	27	40068	dungeon.are	39830	a Rusted cloak	armor	27	275616	autoloot	corpse of a HUGE elemental
+1797571411	coin	DaBotTwo	27	40068	dungeon.are	+2	loot	autoloot	corpse of a HUGE elemental	16710479
+1797571411	coin	DaBotTwo	27	40068	dungeon.are	+48	loot	(violence)	corpse of a HUGE elemental	16710527
+1797571412	cmd	DaBotTwo	27	40068	dungeon.are	standing	59	0	-	dungeon		The Molten Holds, floor 3 of 4 at level 27 (6/19 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5835 experience, 408 quest points.	-	+
+1797571413	cmd	DaBotTwo	27	40069	dungeon.are	standing	59	0	-	north		A cart-track tunnel //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797571414	skill	DaBotTwo	27	40069	dungeon.are	backstab	79	82	mistake	backstab
+1797571414	cmd	DaBotTwo	27	40069	dungeon.are	standing	59	0	-	backstab	foe	You learn from your mistakes, and your backstab skill improves. // Your backstab misses The dark dwarf.	-	-
+1797571429	coin	DaBotTwo	27	40069	dungeon.are	+2	loot	autoloot	corpse of The dark dwarf	16710529
+1797571429	coin	DaBotTwo	27	40069	dungeon.are	+48	loot	(violence)	corpse of The dark dwarf	16710577
+1797571429	cmd	DaBotTwo	27	40069	dungeon.are	standing	51	0	-	dungeon		The Molten Holds, floor 3 of 4 at level 27 (7/19 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 0), 5935 experience, 408 quest points.	-	+
+1797571431	cmd	DaBotTwo	27	40069	dungeon.are	standing	51	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797571432	cmd	DaBotTwo	27	40070	dungeon.are	standing	85	0	-	east		A cart-track tunnel //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1797571434	cmd	DaBotTwo	27	40071	dungeon.are	standing	85	0	-	east		A furnace-warm passage //   Slag has run and set in black glassy puddles across the floor.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797571435	cmd	DaBotTwo	27	40071	dungeon.are	standing	85	0	-	backstab	foe	Your backstab decimates the elemental guardian! // Your backstab DISMEMBERS the elemental guardian! // Your backstab maims the elemental guardian!	-	-
