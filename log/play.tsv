@@ -45154,3 +45154,9 @@
 1797599061	cmd	DaBotTwo	34	40036	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797599062	cmd	DaBotTwo	34	40041	dungeon.are	standing	100	0	-	north		A scorched tunnel //   The air shimmers with heat, and every breath burns.  Embers drift past on // a hot wind from somewhere deeper.	-	+
 1797599064	cmd	DaBotTwo	34	40041	dungeon.are	standing	100	0	-	kill	foe	Your stab decimates an Efreet! // An Efreet dodges your attack. // Your stab injures an Efreet.	-	-
+1797599099	coin	DaBotTwo	34	40041	dungeon.are	+1	loot	autoloot	corpse of an Efreet	44244923
+1797599099	coin	DaBotTwo	34	40041	dungeon.are	+64	loot	(violence)	corpse of an Efreet	44244987
+1797599099	cmd	DaBotTwo	34	40041	dungeon.are	standing	78	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 34 (8/17 cleared), 84 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3728 experience, 209 quest points.	-	+
+1797599100	cmd	DaBotTwo	34	40043	dungeon.are	standing	78	0	-	west		A cavern of ash //   The walls are streaked with soot in the shape of reaching hands.  The // stink of sulphur hangs heavy here.	-	+
+1797599102	cmd	DaBotTwo	34	40043	dungeon.are	standing	78	0	-	kill	foe	Your stab scratches the red dragon. // The red dragon parries your attack. // Your stab decimates the red dragon!	-	-
+1797599102	skill	DaBotTwo	34	40043	dungeon.are	dodge	1	2	success	(violence)
