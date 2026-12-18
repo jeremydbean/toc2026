@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797573506
+LogO 1797573585
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 11885
+Plyd 11964
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,7 +34,7 @@ NoteSeq 79
 SkillDamage 170 341 29
 MeleeRatio 1524 341
 Scro 22
-Room 39800
+Room 4528
 Dungeon 0 1797571027 0 0 925
 DRenown 355 355 0 20805 145 20805 4 0 0 20805 2972 15 1 5 5 4 1 1 3 4 4 1 15 15 -
 DMastery drowned 1
@@ -44,11 +44,11 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  304 562 830 830 268 268
-NewGold 70
-NewPlat 16
-NewCopp 3998
-NewSilv 33767
+HMV  322 602 830 830 219 268
+NewGold 86
+NewPlat 29
+NewCopp 74
+NewSilv 9
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -110,7 +110,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797573506
+LastOut  1797573585
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -153,7 +153,6 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 95
-Trai 4
 Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
@@ -163,15 +162,15 @@ Hit   6
 Dam   10
 ACs 26 26 26 26
 Attr 20 13 12 18 19 8
-AMod 3 11 10 6 10 0
+AMod 3 11 10 7 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 504 830 268
-Cond 0 1 1
+HMVP 544 830 268
+Cond 0 0 0
 Alias / who~
 Sk 7 'axe'
 Sk 95 'dagger'
@@ -193,8 +192,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'  14  37   3   2    2097152          0
-AffD 'sanctuary'   0  37   0   0        128          0
+AffD 'haste'  14  36   3   2    2097152          0
+AffD 'sanctuary'   0  36   0   0        128          0
 End
 
 #O
@@ -204,7 +203,7 @@ Wear 0
 Cost 0
 Cond 82
 Repd 0
-Val  0 0 2 0 0
+Val  0 0 1 0 0
 End
 
 #O
@@ -265,26 +264,6 @@ Cond 100
 Repd 0
 Val  5 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name greaves bear magic~
-ShD  greaves of the Bear~
-Desc Greaves of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  5
-Cost 1020
-Cond 99
-Repd 0
-AffD 'socket' 21 -1 1 2 0 0
-Affect -1 5 -1 1 1 0 0
-ExDe greaves bear magic provenance~ greaves of the Bear, item level 5.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562347000.
-~
 End
 
 #O
@@ -1127,26 +1106,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name bracer valhalla magic~
-ShD  a bracer of Valhalla~
-Desc A bracer of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  21
-Cost 428736
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 21 -1 1 19 0 0
-ExDe bracer valhalla magic provenance~ a bracer of Valhalla, item level 21.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 1 of The Burning Below (run 118), 2026-12-18; serial 1797568393000.
-~
-End
-
-#O
 Vnum 39827
 Nest 0
 Name bonegrasp gauntlets rare~
@@ -1335,27 +1294,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name grim sabatons magic~
-ShD  Grim sabatons~
-Desc Grim sabatons lie here.~
-ExtF 64
-Wear -1
-Lev  23
-Cost 469568
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 22 -1 1 2 0 0
-Affect -1 23 -1 1 19 0 0
-ExDe grim sabatons magic provenance~ Grim sabatons, item level 23.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569237000.
-~
-End
-
-#O
 Vnum 39820
 Nest 0
 Name sturdy dirk common~
@@ -1420,24 +1358,6 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sound cloak common~
-ShD  a Sound cloak~
-Desc A Sound cloak lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sound cloak common provenance~ a Sound cloak, item level 25.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of The Molten Holds (run 119), 2026-12-18; serial 1797569990000.
-~
-End
-
-#O
 Vnum 39832
 Nest 0
 Name keen cuff magic~
@@ -1454,24 +1374,6 @@ Affect -1 25 -1 1 18 0 0
 ExDe keen cuff magic provenance~ a Keen cuff, item level 25.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 1 of The Molten Holds (run 119), 2026-12-18; serial 1797570123000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name moth-eaten sash junk~
-ShD  a Moth-eaten sash~
-Desc A Moth-eaten sash lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe moth-eaten sash junk provenance~ a Moth-eaten sash, item level 25.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 1 of The Molten Holds (run 119), 2026-12-18; serial 1797570198000.
 ~
 End
 
@@ -1506,42 +1408,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name moth-eaten armband junk~
-ShD  a Moth-eaten armband~
-Desc A Moth-eaten armband lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe moth-eaten armband junk provenance~ a Moth-eaten armband, item level 25.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 1 of The Molten Holds (run 119), 2026-12-18; serial 1797570255000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy circlet common~
-ShD  a Sturdy circlet~
-Desc A Sturdy circlet lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sturdy circlet common provenance~ a Sturdy circlet, item level 26.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of The Molten Holds (run 119), 2026-12-18; serial 1797570585000.
-~
-End
-
-#O
 Vnum 39826
 Nest 0
 Name grim sandals branani magic~
@@ -1563,60 +1429,6 @@ ExDe grim sandals branani magic provenance~ Grim sandals of Branani, item level 
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sound cloak common~
-ShD  a Sound cloak~
-Desc A Sound cloak lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe sound cloak common provenance~ a Sound cloak, item level 26.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of The Molten Holds (run 119), 2026-12-18; serial 1797570651000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name frayed bracer junk~
-ShD  a Frayed bracer~
-Desc A Frayed bracer lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe frayed bracer junk provenance~ a Frayed bracer, item level 26.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of The Molten Holds (run 119), 2026-12-18; serial 1797570759000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name moth-eaten armband junk~
-ShD  a Moth-eaten armband~
-Desc A Moth-eaten armband lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe moth-eaten armband junk provenance~ a Moth-eaten armband, item level 26.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of The Molten Holds (run 119), 2026-12-18; serial 1797570822000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1629,65 +1441,6 @@ Cond 100
 Repd 0
 Val  26 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name gauntlets valhalla magic~
-ShD  gauntlets of Valhalla~
-Desc Gauntlets of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  26
-Cost 530816
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 26 -1 1 19 0 0
-Affect -1 26 -1 1 18 0 0
-ExDe gauntlets valhalla magic provenance~ gauntlets of Valhalla, item level 26.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 2 of The Molten Holds (run 119), 2026-12-18; serial 1797570946000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound circlet common~
-ShD  a Sound circlet~
-Desc A Sound circlet lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sound circlet common provenance~ a Sound circlet, item level 26.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of The Molten Holds (run 119), 2026-12-18; serial 1797570958000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name superior longsword magic~
-ShD  a Superior longsword~
-Desc A Superior longsword lies here.~
-ExtF 64
-Wear -1
-Lev  27
-Cost 551232
-Cond 100
-Repd 0
-Val  1 3 9 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe superior longsword magic provenance~ a Superior longsword, item level 27.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 2 of The Molten Holds (run 119), 2026-12-18; serial 1797571003000.
-~
 End
 
 #O
@@ -1718,7 +1471,7 @@ Cost 551232
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 23 -1 1 2 0 0
 Affect -1 27 -1 1 2 0 0
 Affect -1 27 -1 2 19 0 0
 ExDe grim legguards fox magic provenance~ Grim legguards of the Fox, item level 27.
@@ -1743,24 +1496,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name frayed sash junk~
-ShD  a Frayed sash~
-Desc A Frayed sash lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe frayed sash junk provenance~ a Frayed sash, item level 27.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of The Molten Holds (run 119), 2026-12-18; serial 1797571375000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1773,42 +1508,6 @@ Cond 100
 Repd 0
 Val  27 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name rusted cloak junk~
-ShD  a Rusted cloak~
-Desc A Rusted cloak lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted cloak junk provenance~ a Rusted cloak, item level 27.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of The Molten Holds (run 119), 2026-12-18; serial 1797571411000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name fine jerkin common~
-ShD  a Fine jerkin~
-Desc A Fine jerkin lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe fine jerkin common provenance~ a Fine jerkin, item level 27.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of The Molten Holds (run 119), 2026-12-18; serial 1797571489000.
-~
 End
 
 #O
@@ -1837,61 +1536,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name plain sleeves common~
-ShD  Plain sleeves~
-Desc Plain sleeves lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain sleeves common provenance~ Plain sleeves, item level 27.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of The Molten Holds (run 119), 2026-12-18; serial 1797571330001.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name battleworn cloak junk~
-ShD  a Battleworn cloak~
-Desc A Battleworn cloak lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe battleworn cloak junk provenance~ a Battleworn cloak, item level 27.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of The Molten Holds (run 119), 2026-12-18; serial 1797571330000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound helm common~
-ShD  a Sound helm~
-Desc A Sound helm lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sound helm common provenance~ a Sound helm, item level 27.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of The Molten Holds (run 119), 2026-12-18; serial 1797571639000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1907,45 +1551,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name arcane sandals magic~
-ShD  Arcane sandals~
-Desc Arcane sandals lie here.~
-ExtF 64
-Wear -1
-Lev  28
-Cost 571648
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 28 -1 4 12 0 0
-ExDe arcane sandals magic provenance~ Arcane sandals, item level 28.
-Quality: magic; made for a necromancer.
-Found by DaBotTwo on floor 3 of The Molten Holds (run 119), 2026-12-18; serial 1797572015000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound breastplate common~
-ShD  a Sound breastplate~
-Desc A Sound breastplate lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound breastplate common provenance~ a Sound breastplate, item level 28.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572216000.
-~
-End
-
-#O
 Vnum 39932
 Nest 0
 Wear -1
@@ -1953,81 +1558,6 @@ Lev  12
 Cost 183744
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name grim dirk magic~
-ShD  a Grim dirk~
-Desc A Grim dirk lies here.~
-ExtF 64
-Wear -1
-Lev  28
-Cost 571648
-Cond 100
-Repd 0
-Val  2 3 9 2 0
-Affect -1 28 -1 2 19 0 0
-ExDe grim dirk magic provenance~ a Grim dirk, item level 28.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572178000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name frayed cape junk~
-ShD  a Frayed cape~
-Desc A Frayed cape lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe frayed cape junk provenance~ a Frayed cape, item level 28.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572276000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name plain coif common~
-ShD  a Plain coif~
-Desc A Plain coif lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain coif common provenance~ a Plain coif, item level 28.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572309000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name fine armguards common~
-ShD  Fine armguards~
-Desc Fine armguards lie here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine armguards common provenance~ Fine armguards, item level 28.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572402000.
-~
 End
 
 #O
@@ -2054,52 +1584,6 @@ ExDe bloodbite dagger rare provenance~ Bloodbite, a dagger, item level 28.
 End
 
 #O
-Vnum 39820
-Nest 0
-Name moth-eaten dagger junk~
-ShD  a Moth-eaten dagger~
-Desc A Moth-eaten dagger lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  2 3 6 2 0
-ExDe moth-eaten dagger junk provenance~ a Moth-eaten dagger, item level 28.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572178001.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sound whip common~
-ShD  a Sound whip~
-Desc A Sound whip lies here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  7 3 7 4 0
-ExDe sound whip common provenance~ a Sound whip, item level 29.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572666000.
-~
-End
-
-#O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39913
 Nest 0
 Wear -1
@@ -2120,76 +1604,23 @@ Repd 0
 End
 
 #O
-Vnum 39833
+Vnum 39911
 Nest 0
-Name sound band common~
-ShD  a Sound band~
-Desc A Sound band lies here.~
 Wear -1
-Lev  29
-Cost 296032
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  6 6 6 6 0
-ExDe sound band common provenance~ a Sound band, item level 29.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572766000.
-~
 End
 
 #O
-Vnum 39823
+Vnum 39912
 Nest 0
-Name sturdy jerkin common~
-ShD  a Sturdy jerkin~
-Desc A Sturdy jerkin lies here.~
 Wear -1
-Lev  29
-Cost 296032
+Lev  12
+Cost 183744
 Cond 100
 Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 29.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572832000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name moth-eaten dagger junk~
-ShD  a Moth-eaten dagger~
-Desc A Moth-eaten dagger lies here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  2 3 6 2 0
-ExDe moth-eaten dagger junk provenance~ a Moth-eaten dagger, item level 29.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797572853000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name fine stiletto common~
-ShD  a Fine stiletto~
-Desc A Fine stiletto lies here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  2 3 9 2 0
-ExDe fine stiletto common provenance~ a Fine stiletto, item level 29.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of The Molten Holds (run 119), 2026-12-18; serial 1797573474000.
-~
 End
 
 #O
