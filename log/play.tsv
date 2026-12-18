@@ -42323,3 +42323,23 @@
 1797569947	cmd	DaBotTwo	25	40018	dungeon.are	standing	58	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
 1797569948	cmd	DaBotTwo	25	40018	dungeon.are	standing	58	0	-	kill	foe	Your stab mauls a duergar mercenary. // A duergar mercenary parries your attack. // A duergar mercenary parries your attack.	-	-
 1797569958	laid	-	0	0	-	2114	herb	36	a belladonna plant	18061	icekeep.are	scatter
+1797569969	coin	DaBotTwo	25	40018	dungeon.are	+2	loot	autoloot	corpse of a duergar mercenary	16708631
+1797569969	coin	DaBotTwo	25	40018	dungeon.are	+44	loot	(violence)	corpse of a duergar mercenary	16708675
+1797569970	cmd	DaBotTwo	25	40018	dungeon.are	standing	49	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (7/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 869 experience, 0 quest points.	-	+
+1797569971	cmd	DaBotTwo	25	40010	dungeon.are	standing	49	0	-	north		A cart-track tunnel //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797569972	cmd	DaBotTwo	25	40011	dungeon.are	standing	49	0	-	east		A forge-lit corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797569974	cmd	DaBotTwo	25	40012	dungeon.are	standing	49	0	-	east		A slag-run corridor //   The air is hot and dry and tastes of iron and old coal smoke.  Statues of // bearded smiths stand guard in alcoves, hammers raised.  Molten slag still	-	+
+1797569975	cmd	DaBotTwo	25	40013	dungeon.are	standing	48	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A hall of broken moulds	-	+
+1797569976	cmd	DaBotTwo	25	40014	dungeon.are	standing	48	0	-	south		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  The air // is hot and dry and tastes of iron and old coal smoke.	-	+
+1797569978	cmd	DaBotTwo	25	40015	dungeon.are	standing	48	0	-	south		A soot-blackened gallery //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797569979	cmd	DaBotTwo	25	40016	dungeon.are	standing	48	0	-	south		A forge-lit corridor //   Statues of bearded smiths stand guard in alcoves, hammers raised.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797569980	cmd	DaBotTwo	25	40016	dungeon.are	standing	48	0	-	kill	foe	Your stab misses a HUGE elemental. // Your stab devastates a HUGE elemental! // Your stab wounds a HUGE elemental.	-	-
+1797569990	got	DaBotTwo	25	40016	dungeon.are	39830	a Sound cloak	armor	25	255200	autoloot	corpse of a HUGE elemental
+1797569990	coin	DaBotTwo	25	40016	dungeon.are	+2	loot	autoloot	corpse of a HUGE elemental	16708677
+1797569990	coin	DaBotTwo	25	40016	dungeon.are	+50	loot	(violence)	corpse of a HUGE elemental	16708727
+1797569991	cmd	DaBotTwo	25	40016	dungeon.are	standing	46	0	-	dungeon		The Molten Holds, floor 1 of 4 at level 25 (8/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 1033 experience, 0 quest points.	-	+
+1797569992	cmd	DaBotTwo	25	40017	dungeon.are	standing	46	0	-	south		A soot-blackened gallery //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797569993	cmd	DaBotTwo	25	40000	dungeon.are	standing	46	0	-	west		The foot of the forge stair //   Coal dust lies thick on every ledge, printed with heavy boots.  Rows of // anvils stand in the gloom, every one worn into a shallow bowl.  The stair	-	+
+1797569995	cmd	DaBotTwo	25	40001	dungeon.are	standing	46	0	-	west		A quenching hall //   Bellows the size of a house sag against the wall, their leather cracked. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797569996	cmd	DaBotTwo	25	40002	dungeon.are	standing	46	0	-	west		A Healing Room //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797569997	cmd	DaBotTwo	25	40002	dungeon.are	standing	46	0	-	sleep		You go to sleep.	-	-
