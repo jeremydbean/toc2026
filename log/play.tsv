@@ -50177,3 +50177,10 @@
 1797636018	cmd	DaBotTwo	52	40052	dungeon.are	standing	72	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 52 (18/20 cleared), 73 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3347 experience, 16 quest points.	-	+
 1797636019	cmd	DaBotTwo	52	40053	dungeon.are	standing	72	0	-	south		A sunken mourning chapel //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
 1797636021	cmd	DaBotTwo	52	40053	dungeon.are	standing	72	0	-	kill	foe	An animated vampire parries your attack. // An animated vampire dodges your attack. // An animated vampire dodges your attack.	-	-
+1797636042	coin	DaBotTwo	52	40053	dungeon.are	+1	loot	autoloot	corpse of an animated vampire	983158766
+1797636042	coin	DaBotTwo	52	40053	dungeon.are	+100	loot	(violence)	corpse of an animated vampire	983158866
+1797636042	cmd	DaBotTwo	52	40053	dungeon.are	standing	66	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 52 (19/20 cleared), 72 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3447 experience, 16 quest points.	-	+
+1797636043	got	DaBotTwo	52	40053	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797636043	cmd	DaBotTwo	52	40053	dungeon.are	standing	66	0	-	get	key	You get a tarnished vault key.	-	-
+1797636045	cmd	DaBotTwo	52	40054	dungeon.are	standing	66	0	-	west		A stair going down //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.  A narrow	-	+
+1797636046	cmd	DaBotTwo	52	40054	dungeon.are	standing	66	0	-	backstab	foe	Your backstab === OBLITERATES === Corvin the Gatekeeper! // Your backstab does UNSPEAKABLE things to Corvin the Gatekeeper! // Your backstab <<< ERADICATES >>> Corvin the Gatekeeper!	-	-
