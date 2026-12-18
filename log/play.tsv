@@ -50244,3 +50244,22 @@
 1797636538	cmd	DaBotTwo	52	40052	dungeon.are	standing	99	0	-	east		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
 1797636539	cmd	DaBotTwo	52	40053	dungeon.are	standing	99	0	-	south		A sunken mourning chapel //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
 1797636540	cmd	DaBotTwo	52	40054	dungeon.are	standing	99	0	-	west		A stair going down //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.  A narrow	-	+
+1797636616	got	DaBotTwo	52	40054	dungeon.are	39820	a Plain stiletto	weapon	52	14060904	autoloot	corpse of Corvin the Gatekeeper
+1797636616	coin	DaBotTwo	52	40054	dungeon.are	+2	loot	autoloot	corpse of Corvin the Gatekeeper	1067518868
+1797636616	coin	DaBotTwo	52	40054	dungeon.are	+104	loot	(violence)	corpse of Corvin the Gatekeeper	1067518972
+1797636616	cmd	DaBotTwo	52	40054	dungeon.are	standing	63	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 52 (20/20 cleared), 63 min left. // The stair down is right here: go DOWN. // This run: +0.3 levels (cap 0), 3764 experience, 38 quest points.	-	+
+1797636617	cmd	DaBotTwo	52	40060	dungeon.are	standing	63	0	-	down		Found for you: Grim vambraces of the Hawk. // Upgrade: +2% damage per round over Stout vambraces. // Found for you: Nightbinding, a belt.	-	+
+1797636618	cmd	DaBotTwo	52	40060	dungeon.are	standing	63	0	-	wear	'grim vambraces hawk'	You do not have that item.	-	-
+1797636619	cmd	DaBotTwo	52	40060	dungeon.are	standing	63	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797636620	cmd	DaBotTwo	52	40061	dungeon.are	standing	63	0	-	south		A forgotten shrine //   A lid lies broken beside an open coffin, and the coffin is empty.  A // draught moves along the floor, though there is no door to let it in.  A	-	+
+1797636622	cmd	DaBotTwo	52	40061	dungeon.are	standing	63	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797636623	cmd	DaBotTwo	52	40061	dungeon.are	standing	63	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Skeletal Warrior! // Your backstab >>> ANNIHILATES <<< A Skeletal Warrior! // Your backstab >>> ANNIHILATES <<< A Skeletal Warrior!	-	-
+1797636631	got	DaBotTwo	52	40061	dungeon.are	39830	a Frayed mantle	armor	52	14060904	autoloot	corpse of A Skeletal Warrior
+1797636631	coin	DaBotTwo	52	40061	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	1067518973
+1797636631	coin	DaBotTwo	52	40061	dungeon.are	+98	loot	(violence)	corpse of A Skeletal Warrior	1067519071
+1797636631	cmd	DaBotTwo	52	40061	dungeon.are	standing	59	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (1/17 cleared), 63 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3864 experience, 38 quest points.	-	+
+1797636632	cmd	DaBotTwo	52	40062	dungeon.are	standing	59	0	-	east		A Healing Room //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.  This is a	-	+
+1797636634	cmd	DaBotTwo	52	40062	dungeon.are	standing	59	0	-	fill	skin spring	Your container is full.	-	-
+1797636635	cmd	DaBotTwo	52	40063	dungeon.are	standing	59	0	-	north		A dripping catacomb //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797636636	cmd	DaBotTwo	52	40064	dungeon.are	standing	59	0	-	north		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797636637	cmd	DaBotTwo	52	40064	dungeon.are	standing	59	0	-	backstab	foe	Your backstab === OBLITERATES === A Death Knight! // Your backstab >>> ANNIHILATES <<< A Death Knight! // Your backstab >>> ANNIHILATES <<< A Death Knight!	-	-
