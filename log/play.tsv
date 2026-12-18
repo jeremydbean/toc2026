@@ -41744,3 +41744,13 @@
 1797568396	cmd	DaBotTwo	21	40163	dungeon.are	standing	72	0	-	open	gift	I see no gift here.	-	-
 1797568396	cmd	DaBotTwo	21	40164	dungeon.are	standing	72	0	-	east		A cavern of ash //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
 1797568398	cmd	DaBotTwo	21	40164	dungeon.are	standing	72	0	-	kill	foe	Your stab maims a fire lizard! // Your stab injures a fire lizard. // Your stab wounds a fire lizard.	-	-
+1797568411	got	DaBotTwo	21	40164	dungeon.are	39837	a mana draught	potion	21	107184	autoloot	corpse of a fire lizard
+1797568411	coin	DaBotTwo	21	40164	dungeon.are	+2	loot	autoloot	corpse of a fire lizard	9944668
+1797568411	coin	DaBotTwo	21	40164	dungeon.are	+42	loot	(violence)	corpse of a fire lizard	9944710
+1797568411	cmd	DaBotTwo	21	40164	dungeon.are	standing	72	0	-	dungeon		The Burning Below, floor 1 of 4 at level 21 (4/21 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 501 experience, 0 quest points.	-	+
+1797568412	cmd	DaBotTwo	21	40165	dungeon.are	standing	72	0	-	east		A cavern of ash //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.	-	+
+1797568414	cmd	DaBotTwo	21	40166	dungeon.are	standing	72	0	-	east		A ruined forge //   Ash drifts down from cracks in the ceiling like grey snow.  Every so // often the floor trembles, and dust sifts down.	-	+
+1797568415	cmd	DaBotTwo	21	40166	dungeon.are	standing	72	0	-	kill	foe	The pyrohydra parries your attack. // The pyrohydra parries your attack. // Your stab hits the pyrohydra.	-	-
+1797568432	laid	-	0	0	-	1898	herb	39	a chervil leaf	20172	prison.are	scatter
+1797568432	laid	-	0	0	-	1899	herb	36	a belladonna plant	20142	prison.are	scatter
+1797568432	laid	-	0	0	-	1900	component	71	a goblin's finger	13205	solace.are	scatter
