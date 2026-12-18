@@ -41325,3 +41325,19 @@
 1797567506	cmd	DaBotTwo	19	40038	dungeon.are	standing	80	0	-	spells		You know no spells.	-	-
 1797567506	cmd	DaBotTwo	19	40039	dungeon.are	standing	80	0	-	west		A wide grotto //   A cold wind breathes out of a crack too narrow to follow.  Somewhere // water runs, loud in the dark and never seen.	-	+
 1797567507	cmd	DaBotTwo	19	40039	dungeon.are	standing	80	0	-	west		A shadow lunges into your path before you can get away! // A shadow's wrath scratches you.	-	-
+1797567516	skill	DaBotTwo	19	40039	dungeon.are	dagger	90	91	success	(violence)
+1797567516	coin	DaBotTwo	19	40039	dungeon.are	+2	loot	autoloot	corpse of a shadow	7615117
+1797567516	coin	DaBotTwo	19	40039	dungeon.are	+36	loot	(violence)	corpse of a shadow	7615153
+1797567525	coin	DaBotTwo	19	40039	dungeon.are	+2	loot	autoloot	corpse of the troll	7615155
+1797567525	coin	DaBotTwo	19	40039	dungeon.are	+28	loot	(violence)	corpse of the troll	7615183
+1797567525	cmd	DaBotTwo	19	40039	dungeon.are	standing	74	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 18 (8/23 cleared), 114 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797567526	cmd	DaBotTwo	19	40040	dungeon.are	standing	74	0	-	west		A muddy stream bank //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1797567527	cmd	DaBotTwo	19	40040	dungeon.are	standing	74	0	-	backstab	foe	Your backstab DISEMBOWELS A hooded cobra snake! // Your backstab devastates A hooded cobra snake! // Your backstab misses A hooded cobra snake.	-	-
+1797567531	got	DaBotTwo	19	40040	dungeon.are	39820	a Fine shortsword	weapon	19	96976	autoloot	corpse of A hooded cobra snake
+1797567531	coin	DaBotTwo	19	40040	dungeon.are	+2	loot	autoloot	corpse of A hooded cobra snake	7615185
+1797567531	coin	DaBotTwo	19	40040	dungeon.are	+28	loot	(violence)	corpse of A hooded cobra snake	7615213
+1797567533	laid	-	0	0	-	1749	herb	35	a sprig of angelica	3227	school.are	scatter
+1797567533	laid	-	0	0	-	1750	component	88	a vial of green slime	15085	campus.are	scatter
+1797567533	cmd	DaBotTwo	19	40040	dungeon.are	standing	75	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 18 (9/23 cleared), 114 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797567534	cmd	DaBotTwo	19	40041	dungeon.are	standing	75	0	-	south		A low winding tunnel //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.	-	+
+1797567534	cmd	DaBotTwo	19	40041	dungeon.are	standing	75	0	-	south		The snake lunges into your path before you can get away! // The snake's bite grazes you.	-	-
