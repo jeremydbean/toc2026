@@ -39840,3 +39840,52 @@
 1797564357	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	compare	'sound helm'	A) a Sound helm -- Common, item level 10 // B) a Lucky helm of the Bear -- Magic, item level 6 (worn) //                        A            B	-	+
 1797564359	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	compare	'cracked armguards'	A) Cracked armguards -- Junk, item level 9 // B) Rusted armguards -- Junk, item level 9 (worn) //                        A            B	-	+
 1797564361	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	compare	'frayed bracer'	A) a Frayed bracer -- Junk, item level 9 // B) a Warding bracer -- Magic, item level 9 (worn) //                        A            B	-	+
+1797564362	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	compare	'sturdy gauntlets'	A) Sturdy gauntlets -- Common, item level 9 // B) Plain gauntlets -- Common, item level 8 (worn) //                        A            B	-	+
+1797564364	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	compare	'cracked bracer'	A) a Cracked bracer -- Junk, item level 9 // B) a Warding bracer -- Magic, item level 9 (worn) //                        A            B	-	+
+1797564366	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	compare	'battleworn pendant'	A) a Battleworn pendant -- Junk, item level 9 // B) Runecharm, a torc -- Rare, item level 8 (worn) (+1 hidden) //                        A            B	-	+
+1797564368	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	compare	'battleworn torc'	A) a Battleworn torc -- Junk, item level 8 // B) Runecharm, a torc -- Rare, item level 8 (worn) (+1 hidden) //                        A            B	-	+
+1797564369	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	compare	'sturdy band'	A) a Sturdy band -- Common, item level 8 // B) Hollowcoil, a band -- Rare, item level 5 (worn) (+1 hidden) //                        A            B	-	+
+1797564371	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	compare	'plain signet'	A) a Plain signet -- Common, item level 7 // B) Hollowcoil, a band -- Rare, item level 5 (worn) (+1 hidden) //                        A            B	-	+
+1797564373	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	compare	'rusted jerkin'	A) a Rusted jerkin -- Junk, item level 5 // B) Wrathmail, a robe -- Rare, item level 7 (worn) (+1 hidden) //                        A            B	-	+
+1797564375	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	compare	'fine mantle'	A) a Fine mantle -- Common, item level 5 // B) the Blackrook cloak -- Epic, item level 8 (worn) //                        A            B	-	+
+1797564376	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	wear	upgrade	You stop using a Superior torc. // You wear a Battleworn torc around your neck. // You stop using a Battleworn torc.	-	+
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39824	a Sound helm	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39831	a Fine sash	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39828	Cracked armguards	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39832	a Frayed bracer	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39832	a Cracked bracer	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39834	a Battleworn pendant	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39824	a Sound helm	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39834	a Battleworn torc	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39833	a Sturdy band	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39833	a Plain signet	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39823	a Rusted jerkin	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39830	a Fine mantle	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797564377	coin	DaBotTwo	10	39800	dungeon.are	+111566	other	salvage	-	116582
+1797564377	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 14 pieces: 11g 15s 66c.	-	-
+1797564377	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	remove	'warding bracer'	You stop using a Warding bracer.	-	-
+1797564377	item	DaBotTwo	10	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797564377	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	socket	'flawed emerald' 'warding bracer'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // A Warding bracer has 1 socket: //   1) a flawed emerald	-	-
+1797564377	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	wear	'warding bracer'	You wear a Warding bracer around your left wrist.	-	-
+1797564378	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	remove	'runecharm torc'	You stop using Runecharm, a torc.	-	-
+1797564379	item	DaBotTwo	10	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797564379	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	socket	'chipped ruby' 'runecharm torc'	Mirabel sets a chipped ruby with a few quick turns of her pliers. // Runecharm, a torc has 1 socket: //   1) a chipped ruby	-	-
+1797564379	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	wear	'runecharm torc'	You wear Runecharm, a torc around your neck.	-	-
+1797564380	state	DaBotTwo	10	39800	dungeon.are	lvl=10 hp=78/133 mana=269/334 mv=154/154 align=0 exp=23974 coin=116582 bank=0 qp=1122 prac=25 train=3 stash=0/50 remorts=0
+1797564380	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	score		| Name:     DaBotTwo | Level:         10 | Class:      Thief | // | Played:    0 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797564381	cmd	DaBotTwo	10	39800	dungeon.are	standing	58	0	-	practice		axe                  7%  dagger              83%  flail                5%   // mace                10%  whip                20%  backstab            75%   // dodge                1%  hide                75%  pick lock            1%  	-	+
+1797564383	area	DaBotTwo	10	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1140	west
+1797564383	cmd	DaBotTwo	10	4649	dresden_xmas.are	standing	58	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797564384	cmd	DaBotTwo	10	2401	dresden_xmas.are	standing	58	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797564386	cmd	DaBotTwo	10	2402	dresden_xmas.are	standing	63	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797564387	cmd	DaBotTwo	10	2415	dresden_xmas.are	standing	63	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797564388	cmd	DaBotTwo	10	2470	dresden_xmas.are	standing	63	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797564390	cmd	DaBotTwo	10	2471	dresden_xmas.are	standing	63	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797564391	cmd	DaBotTwo	10	4319	dresden_xmas.are	standing	63	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797564392	cmd	DaBotTwo	10	4319	dresden_xmas.are	standing	63	0	-	train	str	Your strength increases!	-	-
+1797564394	cmd	DaBotTwo	10	4319	dresden_xmas.are	standing	63	0	-	train	str	Your strength increases!	-	-
+1797564395	cmd	DaBotTwo	10	4319	dresden_xmas.are	standing	63	0	-	train	str	(Tip: TRAIN <stat> <number> trains several at once.) // Your strength increases!	-	-
+1797564396	cmd	DaBotTwo	10	2471	dresden_xmas.are	standing	63	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797564397	cmd	DaBotTwo	10	2470	dresden_xmas.are	standing	63	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+

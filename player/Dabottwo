@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797564357
+LogO 1797564386
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 2736
+Plyd 2765
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,16 +34,16 @@ NoteSeq 79
 SkillDamage 22 72 10
 MeleeRatio 854 72
 Scro 22
-Room 39800
+Room 2401
 Dungeon 0 1797564631 0 0 925
 DRenown 103 103 0 20805 43 20805 2 0 0 20805 2972 6 1 5 2 4 1 1 3 4 4 1 15 2 -
 DMastery drowned 1
 DMastery bandit 1
-HMV  78 133 269 334 154 154
-NewGold 0
+HMV  84 133 272 334 154 154
+NewGold 11
 NewPlat 0
-NewCopp 616
-NewSilv 44
+NewCopp 82
+NewSilv 65
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -90,7 +90,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797564357
+LastOut  1797564386
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -143,7 +143,7 @@ Hit   4
 Dam   2
 ACs 54 54 54 55
 Attr 15 13 12 18 15 8
-AMod 2 10 11 3 10 0
+AMod 3 10 11 4 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -151,7 +151,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 133 332 154
-Cond 0 9 9
+Cond 0 8 8
 Alias / who~
 Sk 7 'axe'
 Sk 83 'dagger'
@@ -173,9 +173,9 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'stone skin'   6   7 -19  17          0          0
-AffD 'haste'   8  55   1   2    2097152          0
-AffD 'sanctuary'  21  55   0   0        128          0
+AffD 'stone skin'   6   6 -19  17          0          0
+AffD 'haste'   8  54   1   2    2097152          0
+AffD 'sanctuary'  21  54   0   0        128          0
 End
 
 #O
@@ -185,7 +185,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 155 0 0
+Val  0 0 154 0 0
 End
 
 #O
@@ -285,23 +285,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name fine mantle common~
-ShD  a Fine mantle~
-Desc A Fine mantle lies here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-ExDe fine mantle common provenance~ a Fine mantle, item level 5.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562338000.
-~
-End
-
-#O
 Vnum 39825
 Nest 0
 Name greaves bear magic~
@@ -318,24 +301,6 @@ Affect -1 5 -1 1 1 0 0
 ExDe greaves bear magic provenance~ greaves of the Bear, item level 5.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 1 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562347000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name rusted jerkin junk~
-ShD  a Rusted jerkin~
-Desc A Rusted jerkin lies here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe rusted jerkin junk provenance~ a Rusted jerkin, item level 5.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 1 of Halls beneath the Tide (run 113), 2026-12-18; serial 1797562449000.
 ~
 End
 
@@ -525,42 +490,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name sturdy gauntlets common~
-ShD  Sturdy gauntlets~
-Desc Sturdy gauntlets lie here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 7.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of Fort Ransom (run 114), 2026-12-18; serial 1797563440000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain signet common~
-ShD  a Plain signet~
-Desc A Plain signet lies here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe plain signet common provenance~ a Plain signet, item level 7.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of Fort Ransom (run 114), 2026-12-18; serial 1797563527000.
-~
-End
-
-#O
 Vnum 39823
 Nest 0
 Name wrathmail robe rare~
@@ -601,24 +530,6 @@ ExDe blackrook cloak set epic provenance~ the Blackrook cloak, item level 8.
 Quality: epic; made for a thief.
 Found by DaBotTwo on floor 1 of Fort Ransom (run 114), 2026-12-18; serial 1797563629000.
 One of The Blackrook Leathers.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy band common~
-ShD  a Sturdy band~
-Desc A Sturdy band lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sturdy band common provenance~ a Sturdy band, item level 8.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Fort Ransom (run 114), 2026-12-18; serial 1797563642000.
 ~
 End
 
@@ -689,43 +600,6 @@ ExDe plain gauntlets common provenance~ Plain gauntlets, item level 8.
 End
 
 #O
-Vnum 39834
-Nest 0
-Name battleworn torc junk~
-ShD  a Battleworn torc~
-Desc A Battleworn torc lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe battleworn torc junk provenance~ a Battleworn torc, item level 8.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of Fort Ransom (run 114), 2026-12-18; serial 1797563699001.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound helm common~
-ShD  a Sound helm~
-Desc A Sound helm lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound helm common provenance~ a Sound helm, item level 8.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Fort Ransom (run 114), 2026-12-18; serial 1797563771000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -753,16 +627,6 @@ Cond 100
 Repd 0
 Val  8 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
 End
 
 #O
@@ -792,8 +656,8 @@ Lev  8
 Cost 3264
 Cond 100
 Repd 0
+AffD 'socket' 10 -1 1 1 0 0
 AffD 'socket' 319 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 8 -1 1 18 0 0
 ExDe runecharm torc rare provenance~ Runecharm, a torc, item level 8.
 Quality: rare; made for a thief.
@@ -817,23 +681,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name battleworn pendant junk~
-ShD  a Battleworn pendant~
-Desc A Battleworn pendant lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-ExDe battleworn pendant junk provenance~ a Battleworn pendant, item level 9.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 114), 2026-12-18; serial 1797563879000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -846,42 +693,6 @@ Cond 100
 Repd 0
 Val  9 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cracked bracer junk~
-ShD  a Cracked bracer~
-Desc A Cracked bracer lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe cracked bracer junk provenance~ a Cracked bracer, item level 9.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 114), 2026-12-18; serial 1797563891000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gauntlets common~
-ShD  Sturdy gauntlets~
-Desc Sturdy gauntlets lie here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 9.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 114), 2026-12-18; serial 1797563897000.
-~
 End
 
 #O
@@ -933,24 +744,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name frayed bracer junk~
-ShD  a Frayed bracer~
-Desc A Frayed bracer lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe frayed bracer junk provenance~ a Frayed bracer, item level 9.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 114), 2026-12-18; serial 1797563966000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -999,24 +792,6 @@ ExDe sturdy cuff common provenance~ a Sturdy cuff, item level 9.
 End
 
 #O
-Vnum 39828
-Nest 0
-Name cracked armguards junk~
-ShD  Cracked armguards~
-Desc Cracked armguards lie here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe cracked armguards junk provenance~ Cracked armguards, item level 9.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of Fort Ransom (run 114), 2026-12-18; serial 1797564107000.
-~
-End
-
-#O
 Vnum 39832
 Nest 0
 Name warding bracer magic~
@@ -1028,59 +803,12 @@ Lev  9
 Cost 1836
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 21 -1 1 2 0 0
 Affect -1 9 -1 -2 17 0 0
 ExDe warding bracer magic provenance~ a Warding bracer, item level 9.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 4 of Fort Ransom (run 114), 2026-12-18; serial 1797564149000.
 ~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  10
-Cost 51040
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe fine sash common provenance~ a Fine sash, item level 10.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Fort Ransom (run 114), 2026-12-18; serial 1797564224000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound helm common~
-ShD  a Sound helm~
-Desc A Sound helm lies here.~
-Wear -1
-Lev  10
-Cost 51040
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound helm common provenance~ a Sound helm, item level 10.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of Fort Ransom (run 114), 2026-12-18; serial 1797564356000.
-~
-End
-
-#O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
 End
 
 #END
