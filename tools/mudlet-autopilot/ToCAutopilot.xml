@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-18.1"
+AP.VERSION = "2026-12-18.2"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -221,6 +221,11 @@ local ERRAND_PATHS = {
     room = 2452,
     steps = { [39800] = "w", [4649] = "u", [2401] = "e", [2403] = "e",
               [2420] = "e",  [2421] = "s", [2441] = "e", [2442] = "n" },
+  },
+  fountain = {
+    room = 2483,
+    steps = { [39800] = "w", [4649] = "u", [2401] = "n", [2402] = "n",
+              [2415] = "e",  [2485] = "n", [2482] = "e" },
   },
 }
 
@@ -535,6 +540,9 @@ function AP:reset_all()
   self.food_count = 0
   self.recall_scrolls = 0
   self.vendor_junk = {}
+  self.drink_empty = false
+  self.filled_here = {}
+  self.bread_taken = {}
   self.bag_full = false
   self.return_to_dungeon = false
   self.portal_tried_at = nil
@@ -650,6 +658,8 @@ function AP:reset_floor()
   self.chests_looted = {}
   self.floor_loot_here = nil
   self.floor_looted = {}
+  self.filled_here = {}
+  self.bread_taken = {}
   self.kinds = {}           -- num -&gt; kind from Dungeon.Map/Room
   self.bad = {}             -- "num:dir" -&gt; failures
   self.shrine_done = false
@@ -1540,6 +1550,10 @@ function AP:line(text)
     if self.trains then self.trains = self.trains + 1 end
     if self.practices then self.practices = self.practices + 3 end
   end
+  if has(text, "It is empty.") and self.last_need_cmd == "drink" then
+    self.drink_empty = true
+    self.thirsty = true
+  end
   if has(text, "You can't carry that many items.") or has(text, "You can't carry that much weight.")
       or has(text, "cannot carry that much weight") or has(text, "too heavy for you to carry") then
     self.bag_full = true
@@ -2251,21 +2265,26 @@ end
 function AP:tend_needs(in_healing)
   local acted = false
   if self.thirsty then
-    if self.has_jug ~= false then
+    if in_healing then
+      self:send("drink spring")
+      self:send("drink spring")
+      if self.has_jug == false and self.drink_word then
+        self:send("fill " .. self.drink_word .. " spring")
+        self.drink_empty = false
+        if self.room then self.filled_here[self.room] = true end
+      end
+      self.thirsty = false
+      acted = true
+    elseif self.has_jug ~= false then
       self.last_need_cmd = "jug"
       self:send("drink jug")
       self:send("drink jug")
       self.thirsty = false
       acted = true
-    elseif self.drink_word then
+    elseif self.drink_word and not self.drink_empty then
       self.last_need_cmd = "drink"
       self:send("drink " .. self.drink_word)
       self:send("drink " .. self.drink_word)
-      self.thirsty = false
-      acted = true
-    elseif in_healing then
-      self:send("drink spring")
-      self:send("drink spring")
       self.thirsty = false
       acted = true
     end
@@ -2522,8 +2541,20 @@ function AP:decide(now)
     return
   end
 
-  -- 3. Asleep: until mended.
+  -- 3. Asleep: until mended (but always wake briefly if hungry/thirsty so we never starve in our sleep).
   if self.sleeping then
+    local in_heal = self:in_dungeon() and self.room and self.kinds[self.room] == "healing"
+    local can_eat = self.has_snack ~= false or self.food_word ~= nil or in_heal or not self:in_dungeon()
+    local can_drink = self.has_jug ~= false or (self.drink_word ~= nil and not self.drink_empty)
+        or in_heal or not self:in_dungeon()
+    if (self.hungry and can_eat) or (self.thirsty and can_drink) then
+      self:say("waking to eat/drink.")
+      self:send("wake")
+      self.sleeping = false
+      self:tend_needs(in_heal)
+      self:wait(1.5)
+      return
+    end
     local want = self.cfg.rest_until
     local mv_ok = not self.tired
         or (self.maxmv and self.maxmv &gt; 0 and (100 * (self.mv or 0) / self.maxmv) &gt;= 60)
@@ -2733,8 +2764,24 @@ function AP:run_errand(now)
         self:wait(1)
         return true
       end
+      if e.kind == "baker" and self.hungry then
+        self:send("eat bread")
+        self.hungry = false
+      end
       self.errand = nil
       return false
+    elseif e.kind == "fountain" then
+      self:say("drinking and refilling at the Market Plaza fountain.")
+      self:send("drink fountain")
+      self:send("drink fountain")
+      if self.drink_word then
+        self:send("fill " .. self.drink_word .. " fountain")
+      end
+      self.thirsty = false
+      self.drink_empty = false
+      self.errand = nil
+      self:wait(1.5)
+      return true
     elseif e.kind == "sell" then
       if not e.sold_here then
         e.sold_here = true
@@ -2845,7 +2892,28 @@ function AP:tend_errands(now)
     return true
   end
 
-  -- 6. Buy recall scrolls at Bidom's if level 5+ with gold (food &amp; water come from dungeon Healing Rooms).
+  -- 6. Town water container, fountain refill, emergency food, and recall scrolls.
+  if self.has_jug == false and not self.drink_word and now &gt;= (self.broke_until or 0) then
+    local p = ERRAND_PATHS.grocer
+    self:say("no water container: walking to the Grocer to buy a water skin.")
+    self:start_errand("grocer", { room = p.room, steps = p.steps, buy_word = "skin", want = 1 })
+    self:wait(1)
+    return true
+  end
+  if self.has_jug == false and (self.thirsty or self.drink_empty) then
+    local p = ERRAND_PATHS.fountain
+    self:say("thirsty/empty water skin: walking to the Market Plaza fountain.")
+    self:start_errand("fountain", { room = p.room, steps = p.steps })
+    self:wait(1)
+    return true
+  end
+  if self.hungry and self.has_snack == false and not self.food_word and now &gt;= (self.broke_until or 0) then
+    local p = ERRAND_PATHS.baker
+    self:say("hungry with no food: walking to the Bakery.")
+    self:start_errand("baker", { room = p.room, steps = p.steps, buy_word = "bread", want = 2 })
+    self:wait(1)
+    return true
+  end
   if now &gt;= (self.broke_until or 0) then
     if (self.recall_scrolls or 0) &lt; 2 and (self.level or 1) &gt;= 5
         and ((self.gold or 0) + (self.platinum or 0) * 100) &gt;= 200 then
@@ -3390,6 +3458,27 @@ function AP:decide_dungeon(now)
     end
     self:wait(1.5)
     return
+  end
+
+  -- In a dungeon Healing Room: stock up on free bread and refill our water container.
+  if self.room and self.kinds[self.room] == "healing" and not self.fighting and not self.sleeping then
+    local stocked = false
+    if self.has_jug == false and self.drink_word and not self.filled_here[self.room] then
+      self.filled_here[self.room] = true
+      self:send("fill " .. self.drink_word .. " spring")
+      self.drink_empty = false
+      stocked = true
+    end
+    if self.has_snack == false and (self.food_count or 0) &lt; 2 and not self.bread_taken[self.room] then
+      self.bread_taken[self.room] = true
+      self:send("get bread basket")
+      self:send("get bread basket")
+      stocked = true
+    end
+    if stocked then
+      self:wait(1)
+      return
+    end
   end
 
   -- Still hurt or drained with no draught left: mend, in the Healing Room when there is one.

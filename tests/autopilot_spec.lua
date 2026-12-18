@@ -1583,7 +1583,7 @@ test("town errands: buys recall scrolls at Bidom's when level 5+ with gold, back
   b.ap:start()
   b.ap:gmcp("Char.Status", { level = 6, class = "warrior" })
   b.ap:line("| Mana: 100 (100)  | Gold: 300 |")
-  b.ap:gmcp("Char.Items", { inventory = {}, equipment = {} })
+  b.ap:gmcp("Char.Items", { inventory = { { name = "a buffalo water skin" } }, equipment = {} })
   b.room(39800)
   b.take()
   b.tick(2)
@@ -1668,6 +1668,54 @@ test("AP:send interleaves a breaker before 25 identical commands can trigger PUT
   for _ = 1, 15 do b.ap:send("dungeon") end
   local sent = b.take()
   yes(has(sent, "time"), "interleaves harmless time command to reset server repeat counter")
+end)
+
+test("wakes from sleep in Healing Room when hungry/thirsty so it never starves", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Items", {
+    inventory = { { name = "a buffalo water skin" } },
+    equipment = {},
+  })
+  b.ap:gmcp("Char.Vitals", { hp = 50, maxhp = 100, mana = 100, maxmana = 100 })
+  b.ap:gmcp("Dungeon.Map", { run = 9, floor = 1, floors = 4, rooms = { { num = 40010, kind = "healing" } } })
+  b.room(40010, { e = 40011 })
+  b.ap.sleeping = true
+  b.take()
+  b.ap:line("You are hungry.")
+  b.ap:line("You are thirsty.")
+  b.tick(2)
+  local sent = b.take()
+  yes(has(sent, "wake"), "wakes up when hungry/thirsty while sleeping")
+  yes(has(sent, "drink spring"), "drinks from the Healing Room spring")
+  yes(has(sent, "fill skin spring"), "refills water skin at the Healing Room spring")
+  yes(has(sent, "get bread basket") and has(sent, "eat bread"), "gets and eats bread from the Healing Room basket")
+end)
+
+test("town errands: buys water skin when missing one, drinks/refills at Market Plaza fountain", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { level = 6, class = "warrior" })
+  b.ap:gmcp("Char.Items", { inventory = {}, equipment = {} })
+  b.room(39800)
+  b.take()
+  b.tick(2)
+  b.take()
+  b.ap:gmcp("Room.Info", { num = 2493, exits = {} })
+  b.tick(2)
+  yes(has(b.take(), "buy skin"), "buys a water skin at the Grocer when missing a water container")
+  -- Now carrying an empty water skin and thirsty in the hall -> walks to fountain (2483).
+  b.ap:gmcp("Char.Items", { inventory = { { name = "a buffalo water skin" } }, equipment = {} })
+  b.ap.errand = nil
+  b.ap.thirsty = true
+  b.ap.drink_empty = true
+  b.room(39800)
+  b.tick(2)
+  b.take()
+  b.ap:gmcp("Room.Info", { num = 2483, exits = {} })
+  b.tick(2)
+  local sent = b.take()
+  yes(has(sent, "drink fountain") and has(sent, "fill skin fountain"), "drinks and refills water skin at Market Plaza fountain")
 end)
 
 print(string.format("%d tests, %d failures", count, failures))
