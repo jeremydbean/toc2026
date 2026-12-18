@@ -49145,3 +49145,20 @@
 1797627787	cmd	DaBotTwo	50	40117	dungeon.are	standing	64	0	-	backstab	foe	Your backstab misses Old Xochi Keeper of the Jade Idol.	-	-
 1797627838	cmd	DaBotTwo	50	40117	dungeon.are	fighting	47	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1797627916	cmd	DaBotTwo	50	40117	dungeon.are	fighting	47	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797627948	achieved	DaBotTwo	50	40117	dungeon.are	theme-jungle	10	590	(violence)
+1797627948	got	DaBotTwo	50	40117	dungeon.are	39829	a Keen kite shield of Breas	armor	50	27040200	autoloot	corpse of Old Xochi Keeper of the Jade Idol
+1797627948	got	DaBotTwo	50	40117	dungeon.are	39916	a radiant emerald	treasure	36	3857112	autoloot	corpse of Old Xochi Keeper of the Jade Idol
+1797627948	coin	DaBotTwo	50	40117	dungeon.are	+1	loot	autoloot	corpse of Old Xochi Keeper of the Jade Idol	137585158
+1797627948	coin	DaBotTwo	50	40117	dungeon.are	+98	loot	(violence)	corpse of Old Xochi Keeper of the Jade Idol	137585256
+1797627949	cmd	DaBotTwo	50	40117	dungeon.are	standing	64	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 49 (28/28 cleared), 63 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This run: +3.7 levels (cap 0), 8524 experience, 667 quest points.	-	+
+1797627949	item	DaBotTwo	50	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797627949	item	DaBotTwo	50	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=45 cond=100 inside=0	dungeon
+1797627949	item	DaBotTwo	50	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=39 cond=100 inside=0	dungeon
+1797627949	item	DaBotTwo	50	40117	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797627949	item	DaBotTwo	50	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797627949	cmd	DaBotTwo	50	39800	dungeon.are	standing	64	7	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797627949	cmd	DaBotTwo	50	39800	dungeon.are	standing	64	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797627954	cmd	DaBotTwo	50	39800	dungeon.are	standing	64	0	-	compare	'keen kite shield breas'	A) a Keen kite shield of Breas -- Magic, item level 50 // B) nothing -- the slot is empty //                        A            B	-	+
+1797627956	cmd	DaBotTwo	50	39800	dungeon.are	standing	64	0	-	compare	'battleworn jerkin'	A) a Battleworn jerkin -- Junk, item level 50 // B) Doommail, a hauberk -- Rare, item level 49 (worn) (+1 hidden) //                        A            B	-	+
+1797627957	cmd	DaBotTwo	50	39800	dungeon.are	standing	64	0	-	compare	'rusted broadsword'	A) a Rusted broadsword -- Junk, item level 50 // B) Gloomfang, a dagger -- Rare, item level 46 (worn) (+1 hidden) //                        A            B	-	+
+1797627959	cmd	DaBotTwo	50	39800	dungeon.are	standing	64	0	-	compare	'frayed ring'	A) a Frayed ring -- Junk, item level 50 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
