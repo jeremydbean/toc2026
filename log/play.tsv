@@ -42422,3 +42422,11 @@
 1797570529	cmd	DaBotTwo	25	40001	dungeon.are	standing	100	0	-	east		A quenching hall //   Bellows the size of a house sag against the wall, their leather cracked. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
 1797570530	cmd	DaBotTwo	25	40000	dungeon.are	standing	100	0	-	east		The foot of the forge stair //   Coal dust lies thick on every ledge, printed with heavy boots.  Rows of // anvils stand in the gloom, every one worn into a shallow bowl.  The stair	-	+
 1797570532	cmd	DaBotTwo	25	40017	dungeon.are	standing	100	0	-	east		A soot-blackened gallery //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797570533	cmd	DaBotTwo	25	40016	dungeon.are	standing	100	0	-	north		A forge-lit corridor //   Statues of bearded smiths stand guard in alcoves, hammers raised.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797570534	cmd	DaBotTwo	25	40021	dungeon.are	standing	100	0	-	west		A furnace-warm passage //   Slag has run and set in black glassy puddles across the floor.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797570536	cmd	DaBotTwo	25	40021	dungeon.are	standing	100	0	-	backstab	foe	Your backstab *** DEMOLISHES *** a champion large elemental! // Your backstab ^^^ DESTROYS ^^^ a champion large elemental!	-	-
+1797570585	level	DaBotTwo	26	40021	dungeon.are	25	26	T	0	59884	892	(violence)
+1797570585	got	DaBotTwo	26	40021	dungeon.are	39824	a Sturdy circlet	armor	26	265408	autoloot	corpse of a champion large elemental
+1797570585	coin	DaBotTwo	26	40021	dungeon.are	+2	loot	autoloot	corpse of a champion large elemental	16709119
+1797570585	coin	DaBotTwo	26	40021	dungeon.are	+46	loot	(violence)	corpse of a champion large elemental	16709165
+1797570585	cmd	DaBotTwo	26	40021	dungeon.are	fighting	78	0	fight	spells		You know no spells.	-	-
