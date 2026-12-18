@@ -49503,3 +49503,11 @@
 1797629103	cmd	DaBotTwo	51	40211	dungeon.are	standing	65	0	-	unlock	south	*Click*	-	-
 1797629104	cmd	DaBotTwo	51	40211	dungeon.are	standing	65	0	-	open	south	Ok.	-	-
 1797629104	cmd	DaBotTwo	51	40215	dungeon.are	standing	65	0	-	south		A sealed ember vault //   Embers drift past on a hot wind from somewhere deeper.  The stone // underfoot is warm, and in places hot to the touch.  An iron-bound chest	-	+
+1797629106	cmd	DaBotTwo	51	40215	dungeon.are	standing	65	0	-	unlock	chest	*Click*	-	-
+1797629106	cmd	DaBotTwo	51	40215	dungeon.are	standing	65	0	-	open	chest	Ok.	-	-
+1797629106	got	DaBotTwo	51	40215	dungeon.are	39820	a Superior dirk	weapon	51	27581004	get	an iron-bound chest
+1797629106	coin	DaBotTwo	51	40215	dungeon.are	+41370000	loot	get	an iron-bound chest	336107177
+1797629106	cmd	DaBotTwo	51	40215	dungeon.are	standing	65	0	-	get	all chest	You get a Superior dirk from an iron-bound chest. // Not an upgrade: -14% damage per round over Gloomfang, a dagger. // You get 4137 gold coins from an iron-bound chest.	-	-
+1797629107	cmd	DaBotTwo	51	40211	dungeon.are	standing	65	0	-	north		A ruined forge //   The walls are streaked with soot in the shape of reaching hands.  The air // shimmers with heat, and every breath burns.	-	+
+1797629108	cmd	DaBotTwo	51	40212	dungeon.are	standing	65	0	-	west		A cooling lava tube //   The walls are streaked with soot in the shape of reaching hands.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797629110	cmd	DaBotTwo	51	40212	dungeon.are	standing	66	0	-	kill	foe	Your stab DISEMBOWELS the hellhound! // The hellhound parries your attack. // The hellhound dodges your attack.	-	-
