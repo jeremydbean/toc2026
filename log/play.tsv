@@ -44570,3 +44570,33 @@
 1797595759	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'fine armband'	You stop using a Sturdy cuff. // You wear a Fine armband around your left wrist.	-	-
 1797595760	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'sturdy cloak'	You stop using a Grim cape of the Sage. // You wear a Sturdy cloak about your body.	-	-
 1797595760	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'plain leggings'	You stop using Fine leggings. // You wear Plain leggings on your legs.	-	-
+1797595760	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'moth-eaten amulet'	You stop using Runecharm, a torc. // You wear a Moth-eaten amulet around your neck.	-	-
+1797595760	cmd	DaBotTwo	33	39800	dungeon.are	standing	90	0	-	wear	'sturdy armguards'	You stop using Stout vambraces. // You wear Sturdy armguards on your arms.	-	-
+1797595761	cmd	DaBotTwo	33	39800	dungeon.are	standing	92	0	-	wear	'sturdy cuff'	You stop using a Fine armband. // You wear a Sturdy cuff around your left wrist.	-	-
+1797595761	cmd	DaBotTwo	33	39800	dungeon.are	standing	92	0	-	wear	'superior torc'	You stop using a Moth-eaten amulet. // You wear a Superior torc around your neck.	-	-
+1797595761	cmd	DaBotTwo	33	39800	dungeon.are	standing	92	0	-	wear	'rusted gloves'	You stop using Bonegrasp gauntlets. // You wear Rusted gloves on your hands.	-	-
+1797595761	cmd	DaBotTwo	33	39800	dungeon.are	standing	92	0	-	wear	'rusted robe'	You stop using a Stout robe of the Oak. // You wear a Rusted robe on your body.	-	-
+1797595762	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	wear	'moth-eaten belt'	You stop using Ironbinding of Draga. // You wear a Moth-eaten belt about your waist.	-	-
+1797595762	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	wear	'sabatons draga'	You stop using Grim sandals of Branani. // You wear sabatons of Draga on your feet.	-	-
+1797595762	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	wear	'sound girdle'	You stop using a Moth-eaten belt. // You wear a Sound girdle about your waist.	-	-
+1797595762	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	wear	'sound belt'	You stop using a Sound girdle. // You wear a Sound belt about your waist.	-	-
+1797595763	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	wear	'cracked boots'	You stop using sabatons of Draga. // You wear Cracked boots on your feet.	-	-
+1797595763	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	wear	'sound sandals'	You stop using Cracked boots. // You wear Sound sandals on your feet.	-	-
+1797595763	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	wear	'amulet valhalla'	You stop using a Superior torc. // You wear an amulet of Valhalla around your neck.	-	-
+1797595763	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	wear	'rusted girdle'	You stop using a Sound belt. // You wear a Rusted girdle about your waist.	-	-
+1797595764	cmd	DaBotTwo	33	39800	dungeon.are	standing	96	0	-	wear	'rimestride sandals'	You stop using Sound sandals. // You wear Rimestride sandals on your feet.	-	-
+1797595764	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	wear	'plain cuff'	You stop using a Sturdy cuff. // You wear a Plain cuff around your left wrist.	-	-
+1797595764	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	wear	all	You hold a scroll of recall in your hands.	-	-
+1797595764	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	get	all cor	I see nothing in the cor.	-	-
+1797595764	cmd	Trentlin	4	4507	dresden_xmas.are	standing	100	0	-	walkto	trainers	Guildmasters and trainers, by where they are: // University of Magic -- members of the mage guild: //     Danko the mystic knight, Creole the magician, Chamis the master charmer,	-	+
+1797595765	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	wear	all		-	-
+1797595768	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	look	in cor	Corpse of DaBotTwo contains: //      Nothing.	-	-
+1797595770	coin	DaBotTwo	33	39800	dungeon.are	+66	loot	sacrifice	-	31263563
+1797595770	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	11	-	sacrifice	cor	The Gods give you 66 copper coins for your sacrifice.	-	-
+1797595773	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797595773	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	spells		You know no spells.	-	-
+1797595773	state	DaBotTwo	33	39800	dungeon.are	lvl=33 hp=634/681 mana=934/934 mv=292/292 align=-796 exp=75912 coin=31263563 bank=0 qp=5297 prac=111 train=0 stash=0/50 remorts=0
+1797595773	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	score		| Name:     DaBotTwo | Level:         33 | Class:      Thief | // | Played:    5 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Dwarf | Castle:      None |	-	+
+1797595774	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	practice		axe                  7%  dagger             100%  flail                5%   // mace                10%  polearm              3%  spear                5%   // sword               15%  whip                20%  backstab            83%  	-	+
+1797595774	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	dungeon		Charnel Deep, floor 1 of 4 at level 33 (0/22 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797595775	cmd	DaBotTwo	33	39800	dungeon.are	standing	93	0	-	compare	'sound sandals'	A) Sound sandals -- Common, item level 32 // B) Rimestride sandals -- Rare, item level 32 (worn) (+1 hidden) //                        A            B	-	+
