@@ -38413,3 +38413,13 @@
 1797556436	cmd	Trentlin	54	40015	dungeon.are	fighting	77	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch hits A Dwarven Miner.	-	-
 1797556436	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=9 players=1	laid=3 spotted=3 picked=3 passed=1 cleared=0 rare=0 mobs_seen=39 mobs_fought=15 secs=900
 1797556439	cmd	Trentlin	54	40015	dungeon.are	fighting	77	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1797556445	cmd	Trentlin	54	40015	dungeon.are	fighting	70	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1797556450	coin	Trentlin	54	40015	dungeon.are	+2	loot	autogold	corpse of A Dwarven Miner	23830113797
+1797556450	cmd	Trentlin	54	40015	dungeon.are	standing	70	0	-	look	in co	Corpse of A Dwarven Miner contains: //      a draught of deep healing	-	-
+1797556452	got	Trentlin	54	40015	dungeon.are	39837	a draught of deep healing	potion	54	7300854	get	corpse of A Dwarven Miner
+1797556452	cmd	Trentlin	54	40015	dungeon.are	standing	72	0	-	get	all co	You get a draught of deep healing from corpse of A Dwarven Miner.	-	-
+1797556453	coin	Trentlin	54	40015	dungeon.are	+104	loot	sacrifice	-	23830113901
+1797556453	cmd	Trentlin	54	40015	dungeon.are	standing	72	0	-	sacrifice	co	The Gods give you 104 copper coins for your sacrifice.	-	-
+1797556456	cmd	Trentlin	54	40015	dungeon.are	standing	72	0	-	look		A bend of rotting timbers //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797556457	cmd	Trentlin	54	40016	dungeon.are	standing	72	0	-	east		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797556458	cmd	Trentlin	54	40016	dungeon.are	standing	72	0	-	kill	d	A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack.	-	+
