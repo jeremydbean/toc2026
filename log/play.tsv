@@ -44185,3 +44185,11 @@
 1797595226	level	Trentlin	55	40016	dungeon.are	54	55	Monk 	1	187332	-1	fists
 1797595226	coin	Trentlin	55	40016	dungeon.are	+1	loot	autogold	corpse of An Ember Drake	24136727126
 1797595226	cmd	Trentlin	55	40016	dungeon.are	fighting	75	37	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury injures An Ember Drake. // Your crackling fists of fury grazes An Ember Drake.	-	+
+1797595239	cmd	Trentlin	55	40016	dungeon.are	standing	74	0	-	look	in co	Corpse of An Ember Drake contains: //      (Magical) Superior gloves of Elestair	-	-
+1797595242	got	Trentlin	55	40016	dungeon.are	39827	Superior gloves of Elestair	armor	55	29744220	get	corpse of An Ember Drake
+1797595242	cmd	Trentlin	55	40016	dungeon.are	standing	74	0	-	get	all co	You get Superior gloves of Elestair from corpse of An Ember Drake. // Not an upgrade: -1% damage per round over a pair of pincer gauntlets.	-	-
+1797595244	coin	Trentlin	55	40016	dungeon.are	+102	loot	sacrifice	-	24136727228
+1797595244	cmd	Trentlin	55	40016	dungeon.are	standing	74	0	-	sacrifice	co	The Gods give you 102 copper coins for your sacrifice.	-	-
+1797595246	item	Trentlin	55	40016	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797595246	cmd	Trentlin	55	39800	dungeon.are	standing	75	8	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
+1797595249	cmd	Trentlin	55	39800	dungeon.are	standing	75	0	-	compare	glo	A) Superior gloves of Elestair -- Magic, item level 55 // B) a pair of pincer gauntlets, item level 40 (worn) //                        A            B	-	+
