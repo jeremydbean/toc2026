@@ -48155,3 +48155,10 @@
 1797623890	cmd	Trentlin	4	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
 1797623894	cmd	Trentlin	4	2401	dresden_xmas.are	standing	100	0	-	where	hermie	You didn't find any hermie.	-	-
 1797623899	coin	Trentlin	4	2401	dresden_xmas.are	+40745874	bank	interest	bank	24235920738
+1797623969	cmd	Trentlin	4	2410	dresden_xmas.are	standing	100	0	-	up		Climbing the Christmas Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1797623969	cmd	Trentlin	4	2411	dresden_xmas.are	standing	100	0	-	up		Up in the Christmas Tree. //   You must be at the heart of the tree now. The surrounding leaves are blocking // any light from penetrating. You hold tightly to the nearest branch as a breeze	-	+
+1797623970	cmd	Trentlin	4	2414	dresden_xmas.are	standing	100	0	-	up		Top of the tree. //   The branches begin to get smaller and the leaf cover thinner as you climb // higher.  When you look up you are almost blinded by a brilliant light	-	+
+1797623970	cmd	Trentlin	4	2497	dresden_xmas.are	standing	100	0	-	up		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797623970	cmd	Trentlin	4	2497	dresden_xmas.are	standing	100	0	-	up		Alas, you cannot go that way.	-	-
+1797623972	quest	Trentlin	4	2497	dresden_xmas.are	rush	recover	25041	The Sceptre of Gravestone	59	ultima.are	5
+1797623972	cmd	Trentlin	4	2497	dresden_xmas.are	standing	100	21	-	aquest	request	You approach Questor Thews and ask for a quest. // Questor Thews says 'Ah, a brave soul! Well met, Trentlin.' // Questor Thews tells you 'Bandits have made off with The Sceptre of Gravestone!'	-	+
