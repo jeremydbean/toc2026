@@ -50349,3 +50349,18 @@
 1797637040	cmd	DaBotTwo	52	40081	dungeon.are	standing	59	0	-	wear	'grim vambraces hawk'	You stop using Stout vambraces. // You wear Grim vambraces of the Hawk on your arms.	-	-
 1797637041	cmd	DaBotTwo	52	40074	dungeon.are	standing	60	0	-	north		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
 1797637042	cmd	DaBotTwo	52	40075	dungeon.are	standing	60	0	-	west		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797637043	cmd	DaBotTwo	52	40075	dungeon.are	standing	60	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the lost soul! // Your backstab >>> ANNIHILATES <<< the lost soul! // Your backstab <<< ERADICATES >>> the lost soul!	-	-
+1797637060	got	DaBotTwo	52	40075	dungeon.are	39828	armguards of Valhalla	armor	52	28121808	autoloot	corpse of the lost soul
+1797637060	got	DaBotTwo	52	40075	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of the lost soul
+1797637060	coin	DaBotTwo	52	40075	dungeon.are	+1	loot	autoloot	corpse of the lost soul	1151880080
+1797637060	coin	DaBotTwo	52	40075	dungeon.are	+104	loot	(violence)	corpse of the lost soul	1151880184
+1797637061	cmd	DaBotTwo	52	40075	dungeon.are	standing	60	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (12/17 cleared), 55 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 5264 experience, 38 quest points.	-	+
+1797637062	cmd	DaBotTwo	52	40076	dungeon.are	standing	60	0	-	north		A row of empty niches //   A lid lies broken beside an open coffin, and the coffin is empty.  The // air is cold and smells of wet stone and old incense.	-	+
+1797637063	cmd	DaBotTwo	52	40076	dungeon.are	standing	60	0	-	backstab	foe	Your backstab === OBLITERATES === The Demi-Lich! // Your backstab does UNSPEAKABLE things to The Demi-Lich! // Your backstab does UNSPEAKABLE things to The Demi-Lich!	-	-
+1797637063	got	DaBotTwo	52	40076	dungeon.are	39827	Frayed gloves	armor	52	14060904	autoloot	corpse of The Demi-Lich
+1797637063	coin	DaBotTwo	52	40076	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	1151880185
+1797637063	coin	DaBotTwo	52	40076	dungeon.are	+98	loot	(violence)	corpse of The Demi-Lich	1151880283
+1797637069	cmd	DaBotTwo	52	40076	dungeon.are	standing	60	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (13/17 cleared), 55 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 5364 experience, 38 quest points.	-	+
+1797637069	cmd	DaBotTwo	52	40077	dungeon.are	standing	60	0	-	west		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.  Old pressure	-	+
+1797637069	cmd	DaBotTwo	52	40077	dungeon.are	standing	60	0	-	kill	foe	Your stab MANGLES The Demi-Lich! // The Demi-Lich dodges your attack. // Your stab === OBLITERATES === The Demi-Lich!	-	-
+1797637075	skill	DaBotTwo	52	40077	dungeon.are	dodge	91	92	success	(violence)
