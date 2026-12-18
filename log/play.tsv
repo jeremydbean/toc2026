@@ -43707,3 +43707,12 @@
 1797576551	cmd	DaBotTwo	32	40235	dungeon.are	standing	67	0	-	get	key	You get a tarnished vault key.	-	-
 1797576552	cmd	DaBotTwo	32	40236	dungeon.are	standing	67	0	-	north		A rough-cut stair landing //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
 1797576554	cmd	DaBotTwo	32	40236	dungeon.are	standing	67	0	-	backstab	foe	Your backstab MUTILATES the thief! // Your backstab devastates the thief! // Your backstab *** DEVASTATES *** the thief!	-	-
+1797576607	got	DaBotTwo	32	40236	dungeon.are	39826	Sound sandals	armor	32	489792	autoloot	corpse of the thief
+1797576607	coin	DaBotTwo	32	40236	dungeon.are	+2	loot	autoloot	corpse of the thief	29863644
+1797576607	coin	DaBotTwo	32	40236	dungeon.are	+60	loot	(violence)	corpse of the thief	29863704
+1797576607	cmd	DaBotTwo	32	40236	dungeon.are	standing	36	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 31 (9/20 cleared), 71 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797576608	cmd	DaBotTwo	32	40235	dungeon.are	standing	36	0	-	south		A narrow smugglers' passage //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797576609	cmd	DaBotTwo	32	40222	dungeon.are	standing	37	0	-	south		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797576610	cmd	DaBotTwo	32	40221	dungeon.are	standing	37	0	-	west		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1797576612	cmd	DaBotTwo	32	40232	dungeon.are	standing	37	0	-	south		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797576613	cmd	DaBotTwo	32	40232	dungeon.are	standing	37	0	-	sleep		You go to sleep.	-	-

@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797576562
+LogO 1797576608
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 14941
+Plyd 14987
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 182 387 32
-MeleeRatio 1389 387
+SkillDamage 172 388 32
+MeleeRatio 1338 388
 Scro 22
 Room 39800
 Dungeon 120 1797574811 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  413 644 908 908 286 286
+HMV  244 644 908 908 286 286
 NewGold 86
 NewPlat 29
-NewCopp 2742
+NewCopp 2804
 NewSilv 9
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 450
+AchKills 451
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -112,7 +112,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797576562
+LastOut  1797576608
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -124,7 +124,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5062
-Exp  74184
+Exp  74295
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -173,7 +173,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 586 908 286
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Sk 7 'axe'
 Sk 98 'dagger'
@@ -195,8 +195,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'  18  52   2   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'haste'  17  51   2   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -1980,6 +1980,24 @@ Val  9 9 9 9 0
 ExDe cracked boots junk provenance~ Cracked boots, item level 32.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 3 of Blackrook Hold (run 120), 2026-12-18; serial 1797576409000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sound sandals common~
+ShD  Sound sandals~
+Desc Sound sandals lie here.~
+Wear -1
+Lev  32
+Cost 489792
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe sound sandals common provenance~ Sound sandals, item level 32.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 3 of Blackrook Hold (run 120), 2026-12-18; serial 1797576607000.
 ~
 End
 
