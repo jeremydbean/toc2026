@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-17.8"
+AP.VERSION = "2026-12-18.1"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -564,8 +564,27 @@ end
 
 function AP:now() return self.io.now and self.io.now() or os.time() end
 
+local DIR_CMD = { n = true, e = true, s = true, w = true, u = true, d = true,
+                  north = true, east = true, south = true, west = true, up = true, down = true }
+
 function AP:send(cmd)
-  if self.io.send then self.io.send(cmd) end
+  if not self.io.send then return end
+  if type(cmd) == "string" and #cmd > 1 and not DIR_CMD[cmd] then
+    if cmd == self.last_sent_cmd then
+      self.last_sent_repeat = (self.last_sent_repeat or 0) + 1
+      -- Server disconnects at 25 identical non-direction commands ("PUT A LID ON IT").
+      -- Interleave a harmless command at 10 repeats so d->repeat always resets to 0.
+      if self.last_sent_repeat >= 10 then
+        local breaker = (cmd == "time") and "look" or "time"
+        self.io.send(breaker)
+        self.last_sent_repeat = 0
+      end
+    else
+      self.last_sent_cmd = cmd
+      self.last_sent_repeat = 0
+    end
+  end
+  self.io.send(cmd)
 end
 
 function AP:say(msg)
@@ -1511,7 +1530,8 @@ function AP:line(text)
   elseif has(text, "The dungeons are not open yet") then
     self.cooldown_until = self:now() + 300
     self:say("the dungeons are closed; checking every 5 minutes.")
-  elseif has(text, "You are already in a dungeon") then
+  elseif has(text, "You are already in a dungeon")
+      or has(text, "DUNGEON RETURN takes you back") then
     self.in_run = true
     self.start_tries = 0
     self.start_sent_at = nil

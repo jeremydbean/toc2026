@@ -1653,5 +1653,22 @@ test("side vault floor transition preserves parent floor map and never loops bac
   yes(has(sent, "e") and not has(sent, "n"), "continues exploring floor 2 (east) instead of looping back into 40150")
 end)
 
+test("hall DUNGEON saying DUNGEON RETURN takes you back triggers dungeon return", function()
+  local b = bot()
+  b.ap:start()
+  b.room(39800)
+  b.take()
+  b.ap:line("You are out of it: DUNGEON RETURN takes you back.")
+  b.tick(2)
+  yes(has(b.take(), "dungeon return"), "re-enters active run instead of polling dungeon forever")
+end)
+
+test("AP:send interleaves a breaker before 25 identical commands can trigger PUT A LID ON IT", function()
+  local b = bot()
+  for _ = 1, 15 do b.ap:send("dungeon") end
+  local sent = b.take()
+  yes(has(sent, "time"), "interleaves harmless time command to reset server repeat counter")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)
