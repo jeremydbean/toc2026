@@ -47464,3 +47464,13 @@
 1797616873	cmd	DaBotTwo	43	40021	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797616886	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=21 mobs_fought=18 secs=900
 1797616975	cmd	DaBotTwo	43	40021	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797617001	got	DaBotTwo	43	40021	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Rusk the Hungry
+1797617001	got	DaBotTwo	43	40021	dungeon.are	39827	Sturdy gloves	armor	43	658158	autoloot	corpse of Rusk the Hungry
+1797617001	coin	DaBotTwo	43	40021	dungeon.are	+2	loot	autoloot	corpse of Rusk the Hungry	91879750
+1797617001	coin	DaBotTwo	43	40021	dungeon.are	+84	loot	(violence)	corpse of Rusk the Hungry	91879834
+1797617002	cmd	DaBotTwo	43	40021	dungeon.are	standing	73	0	-	dungeon		The Temple of the Coiled God, floor 1 of 4 at level 42 (18/18 cleared), 104 min left. // The stair down is right here: go DOWN. // This run: +1.1 levels (cap 0), 2566 experience, 206 quest points.	-	+
+1797617003	cmd	DaBotTwo	43	40030	dungeon.are	standing	73	0	-	down		Found for you: a circlet of Valhalla. // Not an upgrade: -3% damage per round over a Grim hood of the Hawk. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to 	-	+
+1797617004	cmd	DaBotTwo	43	40030	dungeon.are	standing	73	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797617006	cmd	DaBotTwo	43	40033	dungeon.are	standing	73	0	-	north		A moss-slick tunnel //   Light falls in green shafts through holes in the broken roof.  The air is // hot, wet and loud with the drone of insects.	-	+
+1797617007	skill	DaBotTwo	43	40033	dungeon.are	backstab	84	85	success	backstab
+1797617007	cmd	DaBotTwo	43	40033	dungeon.are	standing	74	0	-	backstab	foe	You have become better at backstab! // Your backstab devastates the Hydra! // Your backstab mauls the Hydra.	-	+

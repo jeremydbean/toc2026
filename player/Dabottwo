@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797616956
+LogO 1797617006
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 41040
+Plyd 41090
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 129 583 42
-MeleeRatio 1588 583
+SkillDamage 125 584 43
+MeleeRatio 1557 584
 Scro 22
 Room 39800
 Dungeon 127 1797617241 0 0 925
-DRenown 395 395 0 20805 185 20805 4 0 0 20805 2972 15 1 5 5 4 1 1 3 4 4 1 15 15 -
+DRenown 399 399 0 20805 189 20805 4 0 0 20805 2972 15 1 5 5 4 1 1 3 4 4 1 15 15 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  532 895 1046 1054 352 352
+HMV  669 895 1050 1054 352 352
 NewGold 87
 NewPlat 91
-NewCopp 1448
+NewCopp 1534
 NewSilv 83
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 646
+AchKills 647
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -112,7 +112,7 @@ Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount dungeon-runs 7
-AchCount dungeon-floors 25
+AchCount dungeon-floors 26
 AchCount dungeon-bosses 7
 AchCount dungeon-epics 3
 AchCount dungeon-legendaries 1
@@ -122,7 +122,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797616956
+LastOut  1797617006
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -133,8 +133,8 @@ SesKill  26
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6784
-Exp  98949
+QuestPnts 6990
+Exp  99251
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 839 1054 352
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -207,8 +207,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  44   4   2    2097152          0
-AffD 'sanctuary'   0  44   0   0        128          0
+AffD 'haste'   0  59   4   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -2142,21 +2142,6 @@ ExDe fine gauntlets common provenance~ Fine gauntlets, item level 42.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  42
-Cost 321426
-Cond 100
-Repd 0
-Val  42 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39830
 Nest 0
 Name gravemantle wastes cape epic~
@@ -2211,6 +2196,25 @@ Val  7 7 7 7 0
 ExDe plain ring common provenance~ a Plain ring, item level 42.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 1 of The Temple of the Coiled God (run 127), 2026-12-18; serial 1797616803000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sturdy gloves common~
+ShD  Sturdy gloves~
+Desc Sturdy gloves lie here.~
+Wear -1
+Lev  43
+Cost 658158
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy gloves common provenance~ Sturdy gloves, item level 43.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 1 of The Temple of the Coiled God (run 127), 2026-12-18; serial 1797617001000.
 ~
 End
 
