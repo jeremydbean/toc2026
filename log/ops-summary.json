@@ -1,7 +1,7 @@
 {
  "checks": {
   "disk": {
-   "free_mb": 39732,
+   "free_mb": 39714,
    "inodes_free_pct": 96,
    "ok": true
   },
@@ -13,41 +13,41 @@
   "game_archives": {
    "characters": 43,
    "count": 279,
-   "newest_min": 60,
+   "newest_min": 65,
    "ok": true,
    "total_mb": 1137,
    "verified": true
   },
   "mirror": {
-   "commit": "ce6bf537339a",
+   "commit": "26ae7c36fcca",
    "configured": true,
-   "last_min": 2,
+   "last_min": 0,
    "ok": true,
-   "public_commit": "ce6bf537339a",
-   "reason": "mirror holds ce6bf537339a",
+   "public_commit": "26ae7c36fcca",
+   "reason": "mirror holds 26ae7c36fcca",
    "status": "ok"
   },
   "public_sync": {
    "kind": "pushed",
-   "last_attempt": "skipped",
+   "last_attempt": "ok",
    "last_attempt_min": 0,
-   "last_success_min": 2,
+   "last_success_min": 0,
    "ok": true,
-   "reason": "a deploy is running; skipping this sync",
-   "remote_commit": "ce6bf537339a"
+   "reason": "pushed 2 files (1 characters)",
+   "remote_commit": "26ae7c36fcca"
   },
   "recovery": {
    "exit": "0",
    "failed_restarts": 0,
-   "last_run_min": 1,
+   "last_run_min": 0,
    "ok": true,
-   "said": "a deploy is running; leaving the game to it."
+   "said": "started"
   },
   "units": {
-   "ok": true,
+   "ok": false,
    "units": {
     "toc-auto-deploy.service": {
-     "active": "activating",
+     "active": "failed",
      "enabled": "static",
      "from_shipped_file": true,
      "load": "loaded",
@@ -157,12 +157,14 @@
    "ok": true
   }
  },
- "generated": 1797632280,
- "generated_utc": "2026-12-18T22:18:00Z",
+ "generated": 1797632580,
+ "generated_utc": "2026-12-18T22:23:00Z",
  "heartbeat": {
   "heartbeat": "not-configured"
  },
- "overall": "ok",
- "problems": [],
+ "overall": "degraded",
+ "problems": [
+  "units: toc-auto-deploy.service failed on its last run"
+ ],
  "schema": 1
 }
