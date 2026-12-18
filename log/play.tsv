@@ -46658,3 +46658,7 @@
 1797611033	laid	-	0	0	-	1365	herb	37	a sprig of catnip	4655	dresden_xmas.are	scatter
 1797611033	laid	-	0	0	-	1366	herb	34	an amaranth plant	4456	dresden_xmas.are	scatter
 1797611033	laid	-	0	0	-	1367	component	84	a vial of froghemoth saliva	19136	rome.are	scatter
+1797611156	cmd	DaBotTwo	39	40045	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797611157	cmd	DaBotTwo	39	40046	dungeon.are	standing	100	0	-	east		A wide grotto //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797611158	cmd	DaBotTwo	39	40047	dungeon.are	standing	100	0	-	north		A chamber of fallen rock //   The rock sweats, and the air tastes of iron and earth.  The ceiling drops // so low here that you must stoop.	-	+
+1797611160	cmd	DaBotTwo	39	40047	dungeon.are	standing	100	0	-	backstab	foe	Your backstab DISEMBOWELS the giant! // Your backstab ^^^ DESTROYS ^^^ the giant! // Your backstab *** DEVASTATES *** the giant!	-	-
