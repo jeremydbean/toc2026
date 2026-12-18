@@ -45608,3 +45608,10 @@
 1797603856	cmd	DaBotTwo	36	40064	dungeon.are	standing	50	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 35 (3/17 cleared), 75 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3337 experience, 244 quest points.	-	+
 1797603857	cmd	DaBotTwo	36	40064	dungeon.are	standing	50	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797603859	cmd	DaBotTwo	36	40065	dungeon.are	standing	85	0	-	west		A corridor of loose flagstones //   Roots as thick as a man have split the floor stones apart.  A snake's // shed skin, longer than a rope, lies coiled in the corner.  Some of the	-	+
+1797603860	cmd	DaBotTwo	36	40065	dungeon.are	standing	85	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a giant spider! // Your backstab *** DEVASTATES *** a giant spider! // Your backstab <<< ERADICATES >>> a giant spider!	-	-
+1797603868	coin	DaBotTwo	36	40065	dungeon.are	+1	loot	autoloot	corpse of a giant spider	54607676
+1797603868	coin	DaBotTwo	36	40065	dungeon.are	+64	loot	(violence)	corpse of a giant spider	54607740
+1797603868	cmd	DaBotTwo	36	40065	dungeon.are	standing	81	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 35 (4/17 cleared), 75 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3437 experience, 244 quest points.	-	+
+1797603870	cmd	DaBotTwo	36	40066	dungeon.are	standing	81	0	-	north		You choke and gag on noxious fumes that fill the air. // A chamber of fallen idols //   Old offering bowls are stacked by the wall, stained dark at the bottom.  A	-	+
+1797603871	cmd	DaBotTwo	36	40066	dungeon.are	standing	81	0	-	backstab	foe	Your backstab *** DEVASTATES *** The acolyte! // Your backstab misses The acolyte. // Your backstab ^^^ DESTROYS ^^^ The acolyte!	-	-
+1797603895	laid	-	0	0	-	1046	component	88	a vial of green slime	8800	kerofk.are	scatter
