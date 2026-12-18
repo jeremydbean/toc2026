@@ -50399,3 +50399,22 @@
 1797637308	cmd	DaBotTwo	52	40062	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1797637578	cmd	DaBotTwo	52	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797637579	cmd	DaBotTwo	52	40063	dungeon.are	standing	100	0	-	north		A dripping catacomb //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797637580	cmd	DaBotTwo	52	40064	dungeon.are	standing	100	0	-	north		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797637581	cmd	DaBotTwo	52	40067	dungeon.are	standing	100	0	-	north		A hall of stone coffins //   Something has gnawed the edges of the burial shelves.  A draught moves // along the floor, though there is no door to let it in.	-	+
+1797637582	cmd	DaBotTwo	52	40068	dungeon.are	standing	100	0	-	north		A trapped corridor //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // lid lies broken beside an open coffin, and the coffin is empty.  Old	-	+
+1797637584	cmd	DaBotTwo	52	40069	dungeon.are	standing	100	0	-	west		You choke and gag on noxious fumes that fill the air. // A cramped burial cell //   Names were carved over the niches once; the damp has taken most of them.	-	+
+1797637585	cmd	DaBotTwo	52	40070	dungeon.are	standing	100	0	-	west		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797637586	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=14 mobs_fought=14 secs=900
+1797637586	cmd	DaBotTwo	52	40071	dungeon.are	standing	100	0	-	north		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797637588	cmd	DaBotTwo	52	40072	dungeon.are	standing	100	0	-	west		A choked tomb corridor //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797637589	cmd	DaBotTwo	52	40073	dungeon.are	standing	100	0	-	west		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797637590	cmd	DaBotTwo	52	40074	dungeon.are	standing	100	0	-	south		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797637592	cmd	DaBotTwo	52	40075	dungeon.are	standing	100	0	-	west		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797637593	cmd	DaBotTwo	52	40078	dungeon.are	standing	100	0	-	west		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797637594	cmd	DaBotTwo	52	40079	dungeon.are	standing	100	0	-	south		A hall of stone coffins //   Candle stubs line a ledge, every one burned to the stone.  The air is // cold and smells of wet stone and old incense.	-	+
+1797637595	cmd	DaBotTwo	52	40080	dungeon.are	standing	100	0	-	east		A stair going down //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.  A narrow	-	+
+1797637597	cmd	DaBotTwo	52	40080	dungeon.are	standing	100	0	-	kill	foe	Isolt the Patient parries your attack. // Isolt the Patient parries your attack. // Isolt the Patient dodges your attack.	-	-
+1797637625	got	DaBotTwo	52	40080	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Isolt the Patient
+1797637625	got	DaBotTwo	52	40080	dungeon.are	39827	Champion's gauntlets	armor	52	28121808	autoloot	corpse of Isolt the Patient
+1797637625	coin	DaBotTwo	52	40080	dungeon.are	+2	loot	autoloot	corpse of Isolt the Patient	1151880598
+1797637625	coin	DaBotTwo	52	40080	dungeon.are	+104	loot	(violence)	corpse of Isolt the Patient	1151880702
