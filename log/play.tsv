@@ -47205,3 +47205,11 @@
 1797615836	cmd	DaBotTwo	42	40098	dungeon.are	standing	94	0	-	dungeon		Gloomwater Caverns, floor 4 of 4 at level 41 (14/20 cleared), 0 min left. // Below waits Bogrot Lord of the Dripping Dark: Fire Enchanted. // This run: +4.2 levels (cap 0), 9624 experience, 644 quest points.	-	+
 1797615837	cmd	DaBotTwo	42	40104	dungeon.are	standing	94	0	-	west		A treacherous passage //   Loose stones shift underfoot, and the sound echoes away.  The floor is // slick with mud and the droppings of bats.  The ledge here is undercut and	-	+
 1797615839	cmd	DaBotTwo	42	40104	dungeon.are	standing	94	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a Giant! // Your backstab grazes a Giant. // Your backstab <<< ERADICATES >>> a Giant!	-	-
+1797615882	item	DaBotTwo	42	40104	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797615882	item	DaBotTwo	42	40104	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797615882	item	DaBotTwo	42	40104	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797615882	item	DaBotTwo	42	40104	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797615882	item	DaBotTwo	42	40104	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797615884	cmd	DaBotTwo	42	39800	dungeon.are	standing	80	0	-	compare	'sound sabatons'	A) Sound sabatons -- Common, item level 42 // B) Grim sandals of Draga -- Magic, item level 41 (worn) //                        A            B	-	+
+1797615885	cmd	DaBotTwo	42	39800	dungeon.are	standing	80	0	-	compare	'frayed torc'	A) a Frayed torc -- Junk, item level 41 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797615887	cmd	DaBotTwo	42	39800	dungeon.are	standing	80	0	-	compare	girdle	A) a girdle -- Magic, item level 41 // B) Ironbinding of Draga -- Epic, item level 21 (worn) //                        A            B	-	+
