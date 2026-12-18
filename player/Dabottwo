@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797569320
+LogO 1797569371
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 7699
+Plyd 7750
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 73 254 23
-MeleeRatio 1436 254
+SkillDamage 54 257 23
+MeleeRatio 1397 257
 Scro 22
 Room 39800
 Dungeon 118 1797569563 0 0 925
@@ -42,10 +42,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery fungal 1
 DMastery cave 1
-HMV  284 441 647 673 232 232
+HMV  376 441 649 673 232 232
 NewGold 94
 NewPlat 9
-NewCopp 1886
+NewCopp 2012
 NewSilv 13519
 BankCP 0
 IntTime 1797561658
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 313
+AchKills 316
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -104,7 +104,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797569320
+LastOut  1797569371
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -116,7 +116,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3439
-Exp  54673
+Exp  54983
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -151,9 +151,9 @@ Trai 2
 Tutorial 1 2010943
 TutSchool 1
 HeraldPamphlet 1
-Save  -3
+Save  -1
 Alig  -796
-Hit   3
+Hit   1
 Dam   6
 ACs 31 31 31 31
 Attr 20 13 12 18 19 8
@@ -165,7 +165,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 383 671 232
-Cond 0 25 25
+Cond 0 24 24
 Alias / who~
 Sk 7 'axe'
 Sk 94 'dagger'
@@ -187,10 +187,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'haste'  21   4   2   2    2097152          0
-AffD 'bless'  16   0  -2  24          0          0
-AffD 'bless'  13   0   2  18          0          0
-AffD 'sanctuary'   4  54   0   0        128          0
+AffD 'haste'  21   3   2   2    2097152          0
+AffD 'sanctuary'   4  53   0   0        128          0
 End
 
 #O
@@ -200,7 +198,7 @@ Wear 0
 Cost 0
 Cond 95
 Repd 0
-Val  0 0 74 0 0
+Val  0 0 73 0 0
 End
 
 #O
@@ -235,7 +233,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 98
+Cond 97
 Repd 0
 End
 
@@ -1684,21 +1682,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  23
-Cost 117392
-Cond 100
-Repd 0
-Val  23 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39826
 Nest 0
 Name grim sabatons magic~
@@ -1770,6 +1753,24 @@ Val  2 2 2 2 0
 ExDe rusted legguards junk provenance~ Rusted legguards, item level 22.
 Quality: junk; made for a mage.
 Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797568975001.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name frayed mantle junk~
+ShD  a Frayed mantle~
+Desc A Frayed mantle lies here.~
+Wear -1
+Lev  23
+Cost 234784
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe frayed mantle junk provenance~ a Frayed mantle, item level 23.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 3 of The Burning Below (run 118), 2026-12-18; serial 1797569360000.
 ~
 End
 

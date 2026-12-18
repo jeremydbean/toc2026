@@ -42068,3 +42068,16 @@
 1797569324	cmd	DaBotTwo	23	40242	dungeon.are	standing	64	0	-	dungeon		The Burning Below, floor 3 of 4 at level 22 (20/24 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 5629 experience, 286 quest points.	-	+
 1797569325	cmd	DaBotTwo	23	40243	dungeon.are	standing	64	0	-	west		A cooling lava tube //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.	-	+
 1797569326	cmd	DaBotTwo	23	40243	dungeon.are	standing	64	0	-	backstab	foe	Your backstab misses the fire bat.	-	-
+1797569348	coin	DaBotTwo	23	40243	dungeon.are	+2	loot	autoloot	corpse of the fire bat	11293828
+1797569348	coin	DaBotTwo	23	40243	dungeon.are	+44	loot	(violence)	corpse of the fire bat	11293872
+1797569348	cmd	DaBotTwo	23	40243	dungeon.are	standing	54	0	-	dungeon		The Burning Below, floor 3 of 4 at level 22 (21/24 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5739 experience, 286 quest points.	-	+
+1797569349	cmd	DaBotTwo	23	40243	dungeon.are	standing	54	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797569351	cmd	DaBotTwo	23	40244	dungeon.are	standing	87	0	-	west		A cavern of ash //   Old chains hang from the walls, their links fused together by heat.  The // stink of sulphur hangs heavy here.	-	+
+1797569352	cmd	DaBotTwo	23	40244	dungeon.are	standing	87	0	-	kill	foe	Your stab maims a fire lizard! // A fire lizard dodges your attack. // Your stab decimates a fire lizard!	-	-
+1797569360	got	DaBotTwo	23	40244	dungeon.are	39830	a Frayed mantle	armor	23	234784	autoloot	corpse of a fire lizard
+1797569360	coin	DaBotTwo	23	40244	dungeon.are	+2	loot	autoloot	corpse of a fire lizard	11293874
+1797569360	coin	DaBotTwo	23	40244	dungeon.are	+38	loot	(violence)	corpse of a fire lizard	11293912
+1797569360	cmd	DaBotTwo	23	40244	dungeon.are	standing	86	0	-	dungeon		The Burning Below, floor 3 of 4 at level 22 (22/24 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5839 experience, 286 quest points.	-	+
+1797569361	cmd	DaBotTwo	23	40245	dungeon.are	standing	86	0	-	west		A smoking fissure //   Old chains hang from the walls, their links fused together by heat.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1797569363	cmd	DaBotTwo	23	40246	dungeon.are	standing	86	0	-	north		A ledge above glowing rock //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.	-	+
+1797569364	cmd	DaBotTwo	23	40246	dungeon.are	standing	86	0	-	kill	foe	A fire newt leader parries your attack. // Your stab mauls a fire newt leader. // Your stab devastates a fire newt leader!	-	-
