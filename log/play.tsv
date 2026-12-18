@@ -38744,3 +38744,21 @@
 1797557319	cmd	Trentlin	54	40040	dungeon.are	sleeping	68	0	-	wake		You wake and stand up.	-	-
 1797557319	cmd	Trentlin	54	40031	dungeon.are	standing	68	0	-	north		A forgotten shrine //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.  A shrine of pale	-	+
 1797557320	cmd	Trentlin	54	40032	dungeon.are	standing	68	0	-	north		A grotto of giant toadstools //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797557322	cmd	Trentlin	54	40032	dungeon.are	standing	68	0	-	unlock	east	*Click*	-	-
+1797557323	cmd	Trentlin	54	40032	dungeon.are	standing	68	0	-	open	east	Ok.	-	-
+1797557323	cmd	Trentlin	54	40050	dungeon.are	standing	68	0	-	east		A sealed spore cellar //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The air is warm and wet, thick with a sweet, rotten smell.  An	-	+
+1797557325	cmd	Trentlin	54	40050	dungeon.are	standing	68	0	-	unlock	chest	*Click*	-	-
+1797557326	cmd	Trentlin	54	40050	dungeon.are	standing	68	0	-	open	chest	Ok.	-	-
+1797557328	cmd	Trentlin	54	40050	dungeon.are	standing	68	0	-	look	in chest	An iron-bound chest contains: //      a Sound band //      4380 gold coins	-	-
+1797557332	coin	Trentlin	54	40050	dungeon.are	+43800000	loot	get	an iron-bound chest	23961515822
+1797557332	cmd	Trentlin	54	40050	dungeon.are	standing	68	0	-	get	gold chest	You get 4380 gold coins from an iron-bound chest.	-	-
+1797557333	cmd	Trentlin	54	40032	dungeon.are	standing	68	0	-	west		A grotto of giant toadstools //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797557333	cmd	Trentlin	54	40033	dungeon.are	standing	68	0	-	west		A damp, spore-filled cavern //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797557336	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=9 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=20 mobs_fought=20 secs=900
+1797557336	cmd	Trentlin	54	40033	dungeon.are	standing	68	0	-	unlock	south	*Click*	-	-
+1797557337	cmd	Trentlin	54	40033	dungeon.are	standing	68	0	-	open	south	Ok.	-	-
+1797557338	cmd	Trentlin	54	40051	dungeon.are	standing	68	0	-	south		A sealed spore cellar //   Puffballs the size of barrels lean against each other, ready to burst. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797557339	cmd	Trentlin	54	40051	dungeon.are	standing	68	0	-	unlock	chest	*Click*	-	-
+1797557341	refused	Trentlin	54	40051	dungeon.are	standing	68	0	-	(unknown)		Huh? Did you mean OPEN?	refusal:unknown-command	-
+1797557343	cmd	Trentlin	54	40051	dungeon.are	standing	68	0	-	open	ch	Ok.	-	-
+1797557344	cmd	Trentlin	54	40051	dungeon.are	standing	68	0	-	look	in ch	An iron-bound chest contains: //      a Sound amulet //      4380 gold coins	-	-
