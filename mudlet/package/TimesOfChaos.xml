@@ -64,7 +64,7 @@ mudlet.mapper_script = true
 tocMudlet = tocMudlet or {}
 if type(tocMudlet.teardown) == "function" then pcall(tocMudlet.teardown) end
 
-tocMudlet.version = "1.5.38"
+tocMudlet.version = "1.5.39"
 tocMudlet.handlers = {}
 tocMudlet.ui = {}
 tocMudlet.lastRoom = nil
@@ -127,7 +127,7 @@ local ENVIRONMENT = {
 }
 
 local DUNGEON_KIND_ENV = {
-  entry = 35, stairs = 36, vault = 37, shrine = 38, boss = 39,
+  entry = 35, stairs = 36, vault = 37, shrine = 38, boss = 39, healing = 71,
 }
 
 -- NES Legend of Zelda (First Quest) Hyrule dungeon ranges (30400..30645):
@@ -336,9 +336,9 @@ local function setupEnvironmentColours()
     [33] = {44, 46, 58},    -- Dark Interior
     [34] = {214, 38, 42},   -- Death Trap (live once discovered)
     -- Random Dungeon special rooms
-    [35] = {56, 130, 198},  -- Entry (E)
+    [35] = {52, 178, 88},   -- Entry (E)
     [36] = {44, 186, 182},  -- Stairs (v)
-    [37] = {218, 170, 52},  -- Vault (V)
+    [37] = {232, 204, 48},  -- Vault / Chest (V)
     [38] = {146, 112, 212}, -- Shrine (S)
     [39] = {196, 54, 62},   -- Boss (B)
     -- NES First Quest Hyrule Overworld
@@ -376,6 +376,7 @@ local function setupEnvironmentColours()
     [68] = {156, 206, 232}, -- Ice / Frost (Ice Keep, Mahn-Tor)
     [69] = {136, 128, 206}, -- Astral Plane
     [70] = {78, 56, 108},   -- Underdark / Drow
+    [71] = {56, 130, 214},  -- Dungeon Healing Room (H)
   }
   for idx, rgb in pairs(custom) do
     pcall(setCustomEnvColor, idx, rgb[1], rgb[2], rgb[3])
@@ -630,7 +631,7 @@ local function markRoom(roomId, info)
   if not mark and tocMudlet.isDungeonRoom and tocMudlet.isDungeonRoom(roomId) then
     local dr = tocMudlet.dungeon and tocMudlet.dungeon.rooms and tocMudlet.dungeon.rooms[roomId]
     if dr and dr.kind then
-      local dm = { entry = "E", stairs = "v", vault = "V", shrine = "S", boss = "B" }
+      local dm = { entry = "E", stairs = "v", vault = "V", shrine = "S", boss = "B", healing = "H" }
       mark = dm[dr.kind]
     end
   end
@@ -2744,7 +2745,7 @@ end
 -- walked, and the whole Dungeon.Map takes off the rooms it no longer names.
 local DUNGEON_LO, DUNGEON_HI = 40000, 59999
 local DUNGEON_AREA = "^Dungeon %d+%-%d+$"
-local DUNGEON_MARK = { entry = "E", stairs = "v", vault = "V", shrine = "S", boss = "B" }
+local DUNGEON_MARK = { entry = "E", stairs = "v", vault = "V", shrine = "S", boss = "B", healing = "H" }
 
 function tocMudlet.isDungeonRoom(id)
   id = tonumber(id)
