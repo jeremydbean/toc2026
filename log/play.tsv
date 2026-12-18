@@ -49285,3 +49285,17 @@
 1797628078	cmd	DaBotTwo	51	4509	dresden_xmas.are	standing	69	0	-	walkto	picky	You set off for Picky the locksmith (House of Thieves), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797628082	cmd	DaBotTwo	51	4505	dresden_xmas.are	standing	69	0	-	practice		pick lock           75%   // You have 14 practice sessions left.	-	-
 1797628084	cmd	DaBotTwo	51	4505	dresden_xmas.are	standing	69	0	-	walkto	stout	You set off for Stout the Fence (House of Thieves), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797628086	cmd	DaBotTwo	51	4521	dresden_xmas.are	standing	69	0	-	practice		You have 14 practice sessions left.	-	-
+1797628088	cmd	DaBotTwo	51	4521	dresden_xmas.are	standing	69	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797628096	cmd	DaBotTwo	51	4532	dresden_xmas.are	standing	69	0	-	practice		You have 14 practice sessions left.	-	-
+1797628098	cmd	DaBotTwo	51	4532	dresden_xmas.are	standing	69	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797628102	cmd	DaBotTwo	51	4519	dresden_xmas.are	standing	69	0	-	practice		hide                75%  sneak               75%   // You have 14 practice sessions left.	-	-
+1797628104	cmd	DaBotTwo	51	4519	dresden_xmas.are	standing	69	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797628117	cmd	DaBotTwo	51	2405	dresden_xmas.are	standing	69	0	-	practice		axe                 75%  dagger             100%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               75%  whip                75%  backstab            85%  	-	+
+1797628119	cmd	DaBotTwo	51	2405	dresden_xmas.are	standing	69	0	-	practice	bash max	But there is no one here to teach you!	-	-
+1797628121	cmd	DaBotTwo	51	2401	dresden_xmas.are	standing	69	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797628122	cmd	DaBotTwo	51	4649	dresden_xmas.are	standing	69	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797628124	area	DaBotTwo	51	39800	dungeon.are	dresden_xmas.are	dungeon.are	68	east
+1797628124	cmd	DaBotTwo	51	39800	dungeon.are	standing	70	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797628125	cmd	DaBotTwo	51	39800	dungeon.are	standing	70	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 437 (227 of the 300 a day allows earned today).  Boun	-	+
+1797628126	cmd	DaBotTwo	51	40160	dungeon.are	standing	70	8	-	dungeon	start	Found for you: a Superior cloak of the Hawk. // Not an upgrade: -2% damage per round over a Grim cape of the Sage. // Found for you: a Keen amulet of the Fox.	-	+
