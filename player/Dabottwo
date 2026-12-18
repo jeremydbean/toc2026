@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797566384
+LogO 1797566441
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 4763
+Plyd 4820
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 32 140 15
-MeleeRatio 1132 140
+SkillDamage 73 143 16
+MeleeRatio 1142 143
 Scro 22
 Room 39800
 Dungeon 116 1797567094 0 0 925
@@ -40,11 +40,11 @@ DRenown 155 155 0 20805 65 20805 3 0 0 20805 2972 7 1 5 5 4 1 1 3 4 4 1 15 5 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
-HMV  143 234 377 491 183 190
+HMV  234 234 379 491 189 190
 NewGold 48
 NewPlat 1
-NewCopp 935
-NewSilv 26858
+NewCopp 1103
+NewSilv 31448
 BankCP 0
 IntTime 1797561658
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 180
+AchKills 186
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -96,7 +96,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797566384
+LastOut  1797566441
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -108,7 +108,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2064
-Exp  36809
+Exp  37326
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -147,7 +147,7 @@ Save  -2
 Alig  0
 Hit   5
 Dam   3
-ACs 63 63 63 63
+ACs 62 62 62 62
 Attr 20 13 12 18 18 8
 AMod 2 10 11 6 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -157,7 +157,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 216 489 190
-Cond 0 24 24
+Cond 0 23 23
 Alias / who~
 Sk 7 'axe'
 Sk 88 'dagger'
@@ -179,10 +179,11 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'bless'  14   6  -1  24          0          0
-AffD 'bless'  12   6   1  18          0          0
-AffD 'haste'  10  57   1   2    2097152          0
-AffD 'sanctuary'  14  57   0   0        128          0
+AffD 'poison'  14   1   0   0          0          0
+AffD 'bless'  14   5  -1  24          0          0
+AffD 'bless'  12   5   1  18          0          0
+AffD 'haste'   9  56   1   2    2097152          0
+AffD 'sanctuary'  14  56   0   0        128          0
 End
 
 #O
@@ -192,7 +193,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 121 0 0
+Val  0 0 120 0 0
 End
 
 #O
@@ -338,7 +339,7 @@ Lev  5
 Cost 2040
 Cond 100
 Repd 0
-AffD 'socket' 317 -1 -1 0 0 0
+Affect -1 5 -1 -1 17 0 0
 Affect -1 5 -1 -2 17 0 0
 Affect -1 5 -1 1 19 0 0
 ExDe hollowcoil band rare provenance~ Hollowcoil, a band, item level 5.
@@ -616,36 +617,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  9
-Cost 459
-Cond 100
-Repd 0
-Val  9 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a pale mana draught~
 Desc A pale mana draught lies here.~
@@ -656,21 +627,6 @@ Cond 100
 Repd 0
 Val  9 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  9
-Cost 459
-Cond 100
-Repd 0
-Val  9 35 -1 -1 1
-Spell 1 'cure light'
 End
 
 #O
@@ -827,21 +783,6 @@ Cond 100
 Repd 0
 Val  11 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  11
-Cost 28072
-Cond 100
-Repd 0
-Val  11 35 -1 -1 1
-Spell 1 'cure light'
 End
 
 #O
@@ -1307,6 +1248,21 @@ Cost 38280
 Cond 100
 Repd 0
 Val  15 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  16
+Cost 40832
+Cond 100
+Repd 0
+Val  16 107 -1 -1 2
 Spell 1 'restore mana'
 End
 
