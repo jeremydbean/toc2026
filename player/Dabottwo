@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797611827
+LogO 1797611889
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 35911
+Plyd 35973
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 91 528 39
-MeleeRatio 1507 528
+SkillDamage 112 529 40
+MeleeRatio 1523 529
 Scro 22
 Room 39800
 Dungeon 126 1797609834 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  473 814 1008 1018 334 334
+HMV  682 814 1010 1018 334 334
 NewGold 247
 NewPlat 66
-NewCopp 3147
+NewCopp 3222
 NewSilv 61
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 591
+AchKills 592
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -121,7 +121,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797611827
+LastOut  1797611889
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -133,7 +133,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6319
-Exp  92019
+Exp  92119
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -182,7 +182,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 756 1018 334
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -206,8 +206,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  40   4   2    2097152          0
-AffD 'sanctuary'   0  40   0   0        128          0
+AffD 'haste'   0  39   4   2    2097152          0
+AffD 'sanctuary'   0  39   0   0        128          0
 End
 
 #O
@@ -2220,33 +2220,21 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
+Vnum 39834
 Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
+Name plain amulet common~
+ShD  a Plain amulet~
+Desc A Plain amulet lies here.~
 Wear -1
 Lev  40
-Cost 306120
+Cost 612240
 Cond 100
 Repd 0
-Val  40 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  40
-Cost 306120
-Cond 100
-Repd 0
-Val  40 33 -1 -1 1
-Spell 1 'cure critical'
+Val  9 9 9 9 0
+ExDe plain amulet common provenance~ a Plain amulet, item level 40.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 2 of Gloomwater Caverns (run 126), 2026-12-18; serial 1797611839000.
+~
 End
 
 #END
