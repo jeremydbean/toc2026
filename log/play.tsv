@@ -50375,3 +50375,9 @@
 1797637124	cmd	DaBotTwo	52	40078	dungeon.are	standing	81	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (15/17 cleared), 54 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 5672 experience, 38 quest points.	-	+
 1797637125	cmd	DaBotTwo	52	40079	dungeon.are	standing	81	0	-	south		A hall of stone coffins //   Candle stubs line a ledge, every one burned to the stone.  The air is // cold and smells of wet stone and old incense.	-	+
 1797637126	cmd	DaBotTwo	52	40079	dungeon.are	standing	81	0	-	kill	foe	Your stab injures an animated vampire. // An animated vampire parries your attack. // Your stab misses an animated vampire.	-	-
+1797637165	coin	DaBotTwo	52	40079	dungeon.are	+1	loot	autoloot	corpse of an animated vampire	1151880492
+1797637165	coin	DaBotTwo	52	40079	dungeon.are	+104	loot	(violence)	corpse of an animated vampire	1151880596
+1797637166	cmd	DaBotTwo	52	40079	dungeon.are	standing	75	291	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 52 (16/17 cleared), 54 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 5838 experience, 38 quest points.	-	+
+1797637166	stall	-	0	0	-	292ms	slowest input 291ms	command dungeon 291ms	1 players	0 more since
+1797637167	cmd	DaBotTwo	52	40080	dungeon.are	standing	75	0	-	east		A stair going down //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.  A narrow	-	+
+1797637168	cmd	DaBotTwo	52	40080	dungeon.are	standing	75	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Isolt the Patient! // Your backstab does UNSPEAKABLE things to Isolt the Patient! // Your backstab does UNSPEAKABLE things to Isolt the Patient!	-	-
