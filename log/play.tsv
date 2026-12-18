@@ -49020,3 +49020,9 @@
 1797627403	cmd	DaBotTwo	50	40099	dungeon.are	standing	50	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1797627405	cmd	DaBotTwo	50	40100	dungeon.are	standing	90	0	-	south		A hall of carved serpents //   Thick vines hang from the ceiling, and some of them are moving.  Bright // birds scatter from the shadows, shrieking, and settle again.	-	+
 1797627406	cmd	DaBotTwo	50	40100	dungeon.are	standing	90	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the High Priest! // Your backstab does UNSPEAKABLE things to the High Priest! // Your backstab <<< ERADICATES >>> the High Priest!	-	-
+1797627408	got	DaBotTwo	50	40100	dungeon.are	39829	a Fine tower shield	armor	50	13520100	autoloot	corpse of the High Priest
+1797627408	coin	DaBotTwo	50	40100	dungeon.are	+1	loot	autoloot	corpse of the High Priest	135343455
+1797627408	coin	DaBotTwo	50	40100	dungeon.are	+94	loot	(violence)	corpse of the High Priest	135343549
+1797627412	cmd	DaBotTwo	50	40100	dungeon.are	standing	88	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 49 (11/28 cleared), 72 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Old Xochi Keeper of the Jade Idol: Extra Strong.	-	+
+1797627412	cmd	DaBotTwo	50	40101	dungeon.are	standing	88	0	-	west		A courtyard swallowed by trees //   The stones here are carved with a calendar that ends in a picture of // fangs.  Carved serpents coil along the walls, their eyes set with dull	-	+
+1797627414	cmd	DaBotTwo	50	40101	dungeon.are	standing	88	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the Treant! // Your backstab <<< ERADICATES >>> the Treant! // Your backstab >>> ANNIHILATES <<< the Treant!	-	-
