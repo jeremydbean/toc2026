@@ -46866,3 +46866,7 @@
 1797612763	cmd	DaBotTwo	40	40065	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797612765	cmd	DaBotTwo	40	40060	dungeon.are	standing	100	0	-	south		The foot of the scree //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.  The way you came in is a slope	-	+
 1797612766	cmd	DaBotTwo	40	40061	dungeon.are	standing	100	0	-	south		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797612767	cmd	DaBotTwo	40	40061	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a Black Troll! // Your backstab >>> ANNIHILATES <<< a Black Troll! // Your backstab DISMEMBERS a Black Troll!	-	-
+1797612785	coin	DaBotTwo	40	40061	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	68480025
+1797612785	coin	DaBotTwo	40	40061	dungeon.are	+74	loot	(violence)	corpse of a Black Troll	68480099
+1797612785	cmd	DaBotTwo	40	40061	dungeon.are	standing	94	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 40 (9/21 cleared), 51 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.8 levels (cap 0), 6360 experience, 427 quest points.	-	+
