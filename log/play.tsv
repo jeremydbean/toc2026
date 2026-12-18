@@ -40733,3 +40733,16 @@
 1797566245	item	DaBotTwo	15	40221	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797566245	item	DaBotTwo	15	40221	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797566245	laid	-	0	0	-	1547	herb	34	an amaranth plant	1045	uargo.are	scatter
+1797566254	got	DaBotTwo	15	40221	dungeon.are	39838	a scroll of plain sight	scroll	15	38280	autoloot	corpse of a roth
+1797566254	coin	DaBotTwo	15	40221	dungeon.are	+76500	loot	autoloot	corpse of a roth	3631001
+1797566254	coin	DaBotTwo	15	40221	dungeon.are	+2	loot	autoloot	corpse of a roth	3631003
+1797566254	coin	DaBotTwo	15	40221	dungeon.are	+28	loot	(violence)	corpse of a roth	3631031
+1797566255	cmd	DaBotTwo	15	40221	dungeon.are	standing	53	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 15 (1/19 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3471 experience, 268 quest points.	-	+
+1797566256	cmd	DaBotTwo	15	40221	dungeon.are	standing	53	0	-	recite	sight 'runecharm torc'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 damage roll. // Runecharm, a torc	-	+
+1797566263	cmd	DaBotTwo	15	40221	dungeon.are	standing	53	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797566263	cmd	DaBotTwo	15	40221	dungeon.are	standing	87	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797566264	cmd	DaBotTwo	15	40221	dungeon.are	standing	100	0	-	quaff	healing	You quaff a pale healing draught. // You feel better!	-	-
+1797566264	cmd	DaBotTwo	15	40221	dungeon.are	standing	100	0	-	quaff	healing	You quaff a pale healing draught. // You feel better!	-	-
+1797566264	cmd	DaBotTwo	15	40222	dungeon.are	standing	100	0	-	north		A Healing Room //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797566266	cmd	DaBotTwo	15	40223	dungeon.are	standing	100	0	-	west		A tunnel furred with mould //   Pale threads of fungus web the walls and creak softly when touched. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797566267	cmd	DaBotTwo	15	40223	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses a champion medium troll.	-	-
