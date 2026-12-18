@@ -40397,3 +40397,16 @@
 1797565591	cmd	DaBotTwo	13	40111	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797565611	laid	-	0	0	-	1431	herb	53	a huckleberry	17747	landoz.are	scatter
 1797565611	laid	-	0	0	-	1432	component	80	a glass encased wing of a fairy	4331	dresden_xmas.are	scatter
+1797565621	skill	DaBotTwo	13	40111	dungeon.are	dagger	85	86	success	(violence)
+1797565639	level	DaBotTwo	14	40111	dungeon.are	13	14	T	0	32240	243	(violence)
+1797565639	achieved	DaBotTwo	14	40111	dungeon.are	theme-frost	10	245	(violence)
+1797565639	got	DaBotTwo	14	40111	dungeon.are	39826	Fine sandals	armor	14	71456	autoloot	corpse of Hrimvald the Frozen Jarl
+1797565639	got	DaBotTwo	14	40111	dungeon.are	39910	a chipped emerald	treasure	1	1	autoloot	corpse of Hrimvald the Frozen Jarl
+1797565639	coin	DaBotTwo	14	40111	dungeon.are	+1	loot	autoloot	corpse of Hrimvald the Frozen Jarl	391773
+1797565639	coin	DaBotTwo	14	40111	dungeon.are	+26	loot	(violence)	corpse of Hrimvald the Frozen Jarl	391799
+1797565639	cmd	DaBotTwo	14	40111	dungeon.are	standing	70	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 13 (6/17 cleared), 104 min left. // This run: +3.6 levels (cap 0), 8254 experience, 664 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797565639	cmd	DaBotTwo	14	40111	dungeon.are	standing	70	0	-	spells		You know no spells.	-	-
+1797565639	item	DaBotTwo	14	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=37 cond=100 inside=0	dungeon
+1797565639	item	DaBotTwo	14	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=54 cond=100 inside=0	dungeon
+1797565639	item	DaBotTwo	14	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=48 cond=100 inside=0	dungeon
+1797565639	cmd	DaBotTwo	14	39800	dungeon.are	standing	70	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
