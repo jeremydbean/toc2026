@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797563431
+LogO 1797563452
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 1810
+Plyd 1831
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 9 33 7
-MeleeRatio 816 33
+SkillDamage 9 34 7
+MeleeRatio 817 34
 Scro 22
 Room 39800
 Dungeon 114 1797564631 0 0 963
 DRenown 89 89 0 20805 29 20805 2 0 0 20805 2972 6 1 5 1 4 1 1 3 4 4 1 15 1 -
 DMastery drowned 1
-HMV  97 97 243 257 121 136
+HMV  97 97 244 257 130 136
 NewGold 0
 NewPlat 0
-NewCopp 33
+NewCopp 41
 NewSilv 30
 BankCP 0
 IntTime 1797561658
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 43
+AchKills 44
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -84,7 +84,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2471 2479 2482 2485 2488 2496 3700 4201-4202 4207 4319 4501-4504 4506-4507 4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204448-204449 204451 204458-204459 ~
-LastOut  1797563431
+LastOut  1797563452
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -96,7 +96,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 560
-Exp  17480
+Exp  17580
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -134,7 +134,7 @@ Save  -2
 Alig  0
 Hit   2
 Dam   1
-ACs 87 87 87 88
+ACs 86 86 86 87
 Attr 15 13 12 18 15 8
 AMod 2 10 11 4 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -144,7 +144,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 97 255 136
-Cond 0 25 25
+Cond 0 24 24
 Alias / who~
 Sk 7 'axe'
 Sk 81 'dagger'
@@ -166,8 +166,8 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'sanctuary'  24  52   0   0        128          0
-AffD 'haste'  27  52   3   2    2097152          0
+AffD 'sanctuary'  24  59   0   0        128          0
+AffD 'haste'  27  59   3   2    2097152          0
 End
 
 #O
@@ -177,7 +177,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 171 0 0
+Val  0 0 170 0 0
 End
 
 #O
@@ -514,6 +514,24 @@ Cond 100
 Repd 0
 Val  6 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sturdy gauntlets common~
+ShD  Sturdy gauntlets~
+Desc Sturdy gauntlets lie here.~
+Wear 9
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 7.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 1 of Fort Ransom (run 114), 2026-12-18; serial 1797563440000.
+~
 End
 
 #END

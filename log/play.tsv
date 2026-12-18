@@ -39511,3 +39511,15 @@
 1797563431	cmd	DaBotTwo	7	40160	dungeon.are	standing	100	9	-	dungeon	start	Found for you: a Fine band. // Not an upgrade: -10% damage per round over Hollowcoil, a band. // Found for you: a Rusted stiletto.	-	+
 1797563434	cmd	DaBotTwo	7	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797563435	cmd	DaBotTwo	7	40175	dungeon.are	standing	100	0	-	north		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A crude map of the trade roads is pinned up, the ambush spots	-	+
+1797563437	cmd	DaBotTwo	7	40175	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses the vicious warg.	-	-
+1797563440	got	DaBotTwo	7	40175	dungeon.are	39827	Sturdy gauntlets	armor	7	714	autoloot	corpse of the vicious warg
+1797563440	coin	DaBotTwo	7	40175	dungeon.are	+2	loot	autoloot	corpse of the vicious warg	3035
+1797563440	coin	DaBotTwo	7	40175	dungeon.are	+6	loot	(violence)	corpse of the vicious warg	3041
+1797563443	cmd	DaBotTwo	7	40175	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 7 (1/20 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797563443	cmd	DaBotTwo	7	40175	dungeon.are	standing	100	0	-	wear	'sturdy gauntlets'	You wear Sturdy gauntlets on your hands.	-	-
+1797563443	cmd	DaBotTwo	7	40174	dungeon.are	standing	100	0	-	north		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Somewhere a dog // barks, and somebody curses it into silence.  This is a healing room.	-	+
+1797563443	cmd	DaBotTwo	7	40174	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797563445	cmd	DaBotTwo	7	40173	dungeon.are	standing	100	0	-	west		A hall of dice tables //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1797563446	cmd	DaBotTwo	7	40173	dungeon.are	standing	100	0	-	backstab	foe	Your backstab hits the thief. // Your backstab scratches the thief. // Your backstab scratches the thief.	-	-
+1797563452	laid	-	0	0	-	1082	herb	46	a juniper berry	3633	dkforest.are	scatter
+1797563452	laid	-	0	0	-	1083	herb	34	an amaranth plant	3633	dkforest.are	scatter
