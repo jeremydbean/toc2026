@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797561703
+LogO 1797561710
 Vers 4
 Prom ~
 Race dwarf~
@@ -22,15 +22,15 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 1
-Plyd 82
+Levl 5
+Plyd 89
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
 Scro 22
 Room 4207
-HMV  20 20 100 100 100 100
+HMV  20 57 100 140 100 124
 NewGold 0
 NewPlat 0
 NewCopp 0
@@ -49,11 +49,12 @@ AchExplore 0
 AchMaps 0
 AchCompass 0
 AchTriforce 0
+Achv level-5 1797561710
 Achv visit-mud-school 1797561644
 Achv funny-already-home 1797561651
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 3700 4207 ~
-LastOut  1797561703
+LastOut  1797561710
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -64,7 +65,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  0
+Exp  10750
 Act  65788
 AfBy 512
 Comm 24576
@@ -94,10 +95,11 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 5
-Trai 3
+Prac 11
+Trai 7
 Tutorial 1 262663
 TutSchool 1
+TutPending 525568
 Save  -1
 Alig  0
 Hit   2
@@ -106,11 +108,11 @@ ACs 95 95 95 99
 Attr 14 13 12 12 15 8
 AMod 0 0 0 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
-Titl  the Pilferer~
+Titl  the Sneak~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 20 100 100
+HMVP 57 140 124
 Cond 0 46 46
 Alias / who~
 Sk 7 'axe'
