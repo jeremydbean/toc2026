@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797619110
+LogO 1797619178
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 43194
+Plyd 43262
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 116 610 44
-MeleeRatio 1493 610
+SkillDamage 129 612 44
+MeleeRatio 1479 612
 Scro 22
 Room 39800
 Dungeon 127 1797617241 0 0 925
@@ -44,10 +44,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery ember 1
 DMastery forge 1
-HMV  647 907 1066 1066 358 358
+HMV  679 907 1066 1066 358 358
 NewGold 486
 NewPlat 91
-NewCopp 3713
+NewCopp 3883
 NewSilv 83
 BankCP 0
 IntTime 1797561658
@@ -56,7 +56,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 673
+AchKills 675
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -122,7 +122,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797619110
+LastOut  1797619178
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -134,7 +134,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7188
-Exp  102423
+Exp  102649
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -183,7 +183,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 851 1066 358
-Cond 0 7 7
+Cond 0 6 6
 Alias / who~
 Sk 75 'axe'
 Sk 100 'dagger'
@@ -207,8 +207,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  55   4   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'   0  54   4   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -894,7 +894,7 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 67
+Cond 61
 Repd 0
 Spell 1 'word of recall'
 End
@@ -2407,6 +2407,24 @@ Val  6 6 6 6 0
 ExDe cracked cuff junk provenance~ a Cracked cuff, item level 44.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 3 of The Temple of the Coiled God (run 127), 2026-12-18; serial 1797619056000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name plain breastplate common~
+ShD  a Plain breastplate~
+Desc A Plain breastplate lies here.~
+Wear -1
+Lev  44
+Cost 673464
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe plain breastplate common provenance~ a Plain breastplate, item level 44.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 3 of The Temple of the Coiled God (run 127), 2026-12-18; serial 1797619119000.
 ~
 End
 
