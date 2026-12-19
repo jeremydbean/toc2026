@@ -52527,3 +52527,18 @@
 1797651986	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=24 mobs_fought=24 secs=900
 1797651987	cmd	DaBotTwo	53	40093	dungeon.are	standing	51	0	-	east		A Healing Room //   Old mining timbers have rotted to sponge, bearded with grey mould.  Every // step raises a puff of drifting spores that glitter in the dark.  This is	-	+
 1797651988	cmd	DaBotTwo	53	40093	dungeon.are	standing	51	0	-	sleep		You go to sleep.	-	-
+1797652177	cmd	DaBotTwo	53	40093	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797652178	cmd	DaBotTwo	53	40096	dungeon.are	standing	100	0	-	west		A tunnel furred with mould //   A slow drip feeds a pool skinned over with a scum of yellow slime.  The // floor is soft and gives underfoot, like walking on a wet sponge.  A faint	-	+
+1797652179	cmd	DaBotTwo	53	40097	dungeon.are	standing	100	0	-	south		A cavern of ripe puffballs //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797652181	cmd	DaBotTwo	53	40098	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A narrow root-choked crawl	-	+
+1797652182	cmd	DaBotTwo	53	40099	dungeon.are	standing	99	0	-	south		A narrow root-choked crawl //   The air is warm and wet, thick with a sweet, rotten smell.  Every step // raises a puff of drifting spores that glitter in the dark.	-	+
+1797652183	cmd	DaBotTwo	53	40099	dungeon.are	standing	99	0	-	kill	foe	Your stab MANGLES A Dwarven Miner! // Your stab devastates A Dwarven Miner! // A Dwarven Miner dodges your attack.	-	-
+1797652203	got	DaBotTwo	53	40099	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A Dwarven Miner
+1797652203	got	DaBotTwo	53	40099	dungeon.are	39820	a Plain knife	weapon	53	14331306	autoloot	corpse of A Dwarven Miner
+1797652203	got	DaBotTwo	53	40099	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A Dwarven Miner
+1797652203	coin	DaBotTwo	53	40099	dungeon.are	+14330000	loot	autoloot	corpse of A Dwarven Miner	3142213933
+1797652203	coin	DaBotTwo	53	40099	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3142213934
+1797652203	coin	DaBotTwo	53	40099	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	3142214034
+1797652203	cmd	DaBotTwo	53	40099	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 53 (10/27 cleared), 64 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Lichenmaw Eater of the Fallen: Summoner.	-	+
+1797652204	got	DaBotTwo	53	40099	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797652204	cmd	DaBotTwo	53	40099	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
