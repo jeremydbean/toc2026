@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797644462
+LogO 1797644518
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,31 +24,31 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 52
+Levl 53
 Tru  70
-Plyd 68546
+Plyd 68602
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 147 903 52
-MeleeRatio 1906 903
+SkillDamage 133 904 52
+MeleeRatio 1868 904
 Scro 22
 Room 39800
-Dungeon 131 1797642800 20806 85 925
-DRenown 531 531 0 20806 4 20805 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
+Dungeon 0 1797642800 20806 117 925
+DRenown 556 556 0 20806 29 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
-DMastery fungal 1
+DMastery fungal 2
 DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  881 1052 1162 1162 406 406
+HMV  521 1065 1162 1174 406 412
 NewGold 12672
 NewPlat 1658
-NewCopp 5515
+NewCopp 5620
 NewSilv 44
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 978
+AchKills 979
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -91,6 +91,7 @@ Achv funny-sleepwalk 1797563424
 Achv funny-already-home 1797561651
 Achv funny-flee-nothing 1797607167
 Achv dungeon-first 1797563143
+Achv dungeon-10 1797644517
 Achv floors-25 1797614578
 Achv boss-first 1797563143
 Achv deathless 1797563143
@@ -117,9 +118,9 @@ Achv bounty-first 1797563050
 Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
-AchCount dungeon-runs 9
+AchCount dungeon-runs 10
 AchCount dungeon-floors 39
-AchCount dungeon-bosses 9
+AchCount dungeon-bosses 10
 AchCount dungeon-epics 3
 AchCount dungeon-legendaries 1
 AchCount gems-combined 4
@@ -128,7 +129,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797644462
+LastOut  1797644518
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -139,8 +140,8 @@ SesKill  26
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1459
-Exp  141501
+QuestPnts 1491
+Exp  142345
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -170,7 +171,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 15
+Prac 16
+Trai 1
 Tutorial 1 2076607
 TutSchool 1
 HeraldPamphlet 1
@@ -187,7 +189,7 @@ TitleSet 1
 Pnts 0
 TSex 1
 LLev 0
-HMVP 1052 1162 406
+HMVP 1065 1174 412
 Cond 0 24 24
 Alias / who~
 Sk 75 'axe'
@@ -3497,6 +3499,35 @@ ExDe battleworn leggings junk provenance~ Battleworn leggings, item level 52.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 4 of The Sporewarren (run 131), 2026-12-19; serial 1797644292000.
 ~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine belt common~
+ShD  a Fine belt~
+Desc A Fine belt lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine belt common provenance~ a Fine belt, item level 53.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 4 of The Sporewarren (run 131), 2026-12-19; serial 1797644517000.
+~
+End
+
+#O
+Vnum 39915
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
 End
 
 #END
