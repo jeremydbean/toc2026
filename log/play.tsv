@@ -55469,3 +55469,22 @@
 1797670015	cmd	DaBotTwo	54	40031	dungeon.are	standing	89	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 54 (11/19 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
 1797670017	cmd	DaBotTwo	54	40032	dungeon.are	standing	89	0	-	north		A shard of drifting rock //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.	-	+
 1797670018	cmd	DaBotTwo	54	40032	dungeon.are	standing	89	0	-	kill	foe	A towering, black scaled demon dodges your attack. // A towering, black scaled demon parries your attack. // Your stab <<< ERADICATES >>> A towering, black scaled demon!	-	-
+1797670042	got	DaBotTwo	54	40032	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A towering, black scaled demon
+1797670042	got	DaBotTwo	54	40032	dungeon.are	39834	a Rusted torc	armor	54	14601708	autoloot	corpse of A towering, black scaled demon
+1797670042	got	DaBotTwo	54	40032	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of A towering, black scaled demon
+1797670042	coin	DaBotTwo	54	40032	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	5937557409
+1797670042	coin	DaBotTwo	54	40032	dungeon.are	+108	loot	(violence)	corpse of A towering, black scaled demon	5937557517
+1797670043	cmd	DaBotTwo	54	40032	dungeon.are	standing	85	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 54 (12/19 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797670044	item	DaBotTwo	54	40032	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797670044	cmd	DaBotTwo	54	40032	dungeon.are	standing	85	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // You feel righteous. // You can't move any faster!	-	+
+1797670045	cmd	DaBotTwo	54	40033	dungeon.are	standing	85	0	-	north		A corridor that goes on too long //   Shards of rock hang in the air, turning slowly, never falling.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797670046	cmd	DaBotTwo	54	40034	dungeon.are	standing	85	0	-	east		A crumbling causeway //   The air tastes of metal and of nothing, both at once.  Shards of rock // hang in the air, turning slowly, never falling.  The stones here crumble	-	+
+1797670047	cmd	DaBotTwo	54	40034	dungeon.are	standing	85	0	-	kill	foe	Your stab <<< ERADICATES >>> The Guardian! // The Guardian parries your attack. // Your stab <<< ERADICATES >>> The Guardian!	-	-
+1797670066	got	DaBotTwo	54	40034	dungeon.are	39825	Rusted greaves	armor	54	14601708	autoloot	corpse of The Guardian
+1797670066	got	DaBotTwo	54	40034	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of The Guardian
+1797670066	coin	DaBotTwo	54	40034	dungeon.are	+1	loot	autoloot	corpse of The Guardian	5937557518
+1797670066	coin	DaBotTwo	54	40034	dungeon.are	+102	loot	(violence)	corpse of The Guardian	5937557620
+1797670067	cmd	DaBotTwo	54	40034	dungeon.are	standing	87	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 54 (13/19 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797670068	cmd	DaBotTwo	54	40035	dungeon.are	standing	87	0	-	east		You choke and gag on noxious fumes that fill the air. // A hall of upside-down pillars //   Pale lines of frost trace patterns no hand made on every surface.  Your	-	+
+1797670069	cmd	DaBotTwo	54	40040	dungeon.are	standing	87	0	-	north		A gallery of frozen light //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797670070	cmd	DaBotTwo	54	40040	dungeon.are	standing	87	0	-	kill	foe	The lost soul parries your attack. // Your stab ^^^ DESTROYS ^^^ the lost soul! // Your stab *** DEVASTATES *** the lost soul!	-	-
