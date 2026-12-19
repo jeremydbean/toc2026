@@ -58585,3 +58585,12 @@
 1797686340	cmd	Trentlin	9	40018	dungeon.are	standing	100	0	-	unlock	ches	*Click*	-	-
 1797686341	cmd	Trentlin	9	40018	dungeon.are	standing	100	0	-	open	ches	Ok.	-	-
 1797686342	cmd	Trentlin	9	40018	dungeon.are	standing	100	0	-	look	in ch	An iron-bound chest contains: //      Sturdy sleeves //      27 silver coins	-	-
+1797686346	coin	Trentlin	9	40018	dungeon.are	+2700	loot	get	an iron-bound chest	24230239285
+1797686346	cmd	Trentlin	9	40018	dungeon.are	standing	100	0	-	get	coin ch	You get 27 silver coins from an iron-bound chest.	-	-
+1797686346	cmd	Trentlin	9	40008	dungeon.are	standing	100	0	-	west		A chamber of cracked basalt //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.	-	+
+1797686346	cmd	Trentlin	9	40004	dungeon.are	standing	100	0	-	west		A cavern of ash //   The stone underfoot is warm, and in places hot to the touch.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797686347	laid	-	0	0	-	1079	herb	51	a piece of kelp	1431	htower.are	scatter
+1797686347	laid	-	0	0	-	1080	component	84	a vial of froghemoth saliva	13402	hell.are	scatter
+1797686349	cmd	Trentlin	9	40004	dungeon.are	standing	100	0	-	read	map	A tattered map of floor 1 of 4 of The Burning Below: //       [S]-[ ]-[ ] [?] //   [v] [?] [ ] [ ] [ ]	-	+
+1797686355	cmd	Trentlin	9	40000	dungeon.are	standing	100	0	-	north		The foot of the cinder stair //   Black glass crunches underfoot where the rock once ran like water.  The // stone underfoot is warm, and in places hot to the touch.  The stair you	-	+
+1797686356	cmd	Trentlin	9	40003	dungeon.are	standing	100	0	-	north		A smoking corridor //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.  Vents in the floor hiss with scalding steam;	-	+
