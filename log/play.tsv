@@ -53939,3 +53939,14 @@
 1797661511	cmd	DaBotTwo	54	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797661512	cmd	DaBotTwo	54	40255	dungeon.are	standing	100	0	-	west		A bone-lined gallery //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
 1797661513	cmd	DaBotTwo	54	40255	dungeon.are	standing	100	0	-	kill	foe	A Skeletal Warrior parries your attack. // A Skeletal Warrior parries your attack. // A Skeletal Warrior parries your attack.	-	-
+1797661546	got	DaBotTwo	54	40255	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of A Skeletal Warrior
+1797661546	coin	DaBotTwo	54	40255	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	4300938841
+1797661546	coin	DaBotTwo	54	40255	dungeon.are	+102	loot	(violence)	corpse of A Skeletal Warrior	4300938943
+1797661546	cmd	DaBotTwo	54	40255	dungeon.are	standing	98	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 54 (4/20 cleared), 80 min left. // Below waits Morthal the Hollow King: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797661547	cmd	DaBotTwo	54	40256	dungeon.are	standing	98	0	-	south		A crooked stair landing //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797661549	cmd	DaBotTwo	54	40256	dungeon.are	standing	98	0	-	backstab	foe	Your backstab grazes a lacedon. // Your backstab >>> ANNIHILATES <<< a lacedon! // Your backstab does UNSPEAKABLE things to a lacedon!	-	-
+1797661564	coin	DaBotTwo	54	40256	dungeon.are	+1	loot	autoloot	corpse of a lacedon	4300938944
+1797661564	coin	DaBotTwo	54	40256	dungeon.are	+108	loot	(violence)	corpse of a lacedon	4300939052
+1797661564	cmd	DaBotTwo	54	40256	dungeon.are	standing	93	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 54 (5/20 cleared), 80 min left. // Below waits Morthal the Hollow King: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797661566	cmd	DaBotTwo	54	40257	dungeon.are	standing	93	0	-	south		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797661567	cmd	DaBotTwo	54	40257	dungeon.are	standing	93	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the lost soul! // Your backstab does UNSPEAKABLE things to the lost soul! // Your backstab >>> ANNIHILATES <<< the lost soul!	-	-
