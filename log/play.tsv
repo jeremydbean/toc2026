@@ -52582,3 +52582,16 @@
 1797652350	coin	DaBotTwo	53	40101	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Miner	3213864549
 1797652350	cmd	DaBotTwo	53	40101	dungeon.are	standing	70	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 53 (15/27 cleared), 62 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Lichenmaw Eater of the Fallen: Summoner.	-	+
 1797652351	cmd	DaBotTwo	53	40101	dungeon.are	standing	70	0	-	recite	sight 'bloodbrow wastes'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 strength. // Bloodbrow of the Wastes	-	+
+1797652359	cmd	DaBotTwo	53	40102	dungeon.are	standing	71	0	-	east		A bend of rotting timbers //   Pale threads of fungus web the walls and creak softly when touched.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1797652360	cmd	DaBotTwo	53	40102	dungeon.are	standing	71	0	-	unlock	north	*Click*	-	-
+1797652360	cmd	DaBotTwo	53	40102	dungeon.are	standing	71	0	-	open	north	Ok.	-	-
+1797652361	cmd	DaBotTwo	53	40103	dungeon.are	standing	71	0	-	north		A sealed spore cellar //   Old mining timbers have rotted to sponge, bearded with grey mould. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797652362	cmd	DaBotTwo	53	40103	dungeon.are	standing	71	0	-	unlock	chest	*Click*	-	-
+1797652362	cmd	DaBotTwo	53	40103	dungeon.are	standing	71	0	-	open	chest	Ok.	-	-
+1797652362	got	DaBotTwo	53	40103	dungeon.are	39827	Grim gloves of Valhalla	armor	53	28662612	get	an iron-bound chest
+1797652362	coin	DaBotTwo	53	40103	dungeon.are	+42990000	loot	get	an iron-bound chest	3256854549
+1797652362	cmd	DaBotTwo	53	40103	dungeon.are	standing	71	0	-	get	all chest	You get Grim gloves of Valhalla from an iron-bound chest. // Upgrade: +2% damage per round over Irongrip gloves. // You get 4299 gold coins from an iron-bound chest.	-	-
+1797652363	cmd	DaBotTwo	53	40103	dungeon.are	standing	71	0	-	wear	'grim gloves valhalla'	You stop using Irongrip gloves. // You wear Grim gloves of Valhalla on your hands.	-	-
+1797652364	cmd	DaBotTwo	53	40102	dungeon.are	standing	71	0	-	south		A bend of rotting timbers //   Pale threads of fungus web the walls and creak softly when touched.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1797652365	cmd	DaBotTwo	53	40104	dungeon.are	standing	71	0	-	south		A narrow root-choked crawl //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797652367	cmd	DaBotTwo	53	40104	dungeon.are	standing	71	0	-	kill	foe	Your stab *** DEVASTATES *** A Dwarven Miner! // A Dwarven Miner dodges your attack. // A Dwarven Miner dodges your attack.	-	-
