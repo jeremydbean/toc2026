@@ -1804,5 +1804,32 @@ test("auto-relogin: aborts cleanly on wrong password", function()
   yes(ap.relogin_state == nil and not ap.relogin_should_resume, "aborts auto-relogin on wrong password")
 end)
 
+test("auto-remort: automatically picks next unused class and skips already-lived classes", function()
+  local clock = 100
+  local secrets = {}
+  local ap = AP.new({
+    send = function() end,
+    send_secret = function(cmd) secrets[#secrets + 1] = cmd end,
+    log = function() end,
+    now = function() return clock end,
+  })
+  ap:command("relogin examplepass")
+  ap:start()
+  ap:gmcp("Char.Status", { name = "TestHero", level = 54, class = "thief" })
+  ap:gmcp("Room.Info", { num = 39800, exits = {} })
+  ap.hall_upgraded = true
+  ap.hall_salvaged = true
+  clock = clock + 20
+  ap:tick()
+  yes(has(secrets, "remort examplepass warrior cleric human"),
+      "auto-picks first unused class (warrior) using saved relogin password")
+  ap:line("You have already lived as a warrior.  Every life before the last must be a new one.")
+  secrets = {}
+  clock = clock + 5
+  ap:tick()
+  yes(has(secrets, "remort examplepass cleric warrior human"),
+      "skips already-lived class and immediately tries next class (cleric)")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)

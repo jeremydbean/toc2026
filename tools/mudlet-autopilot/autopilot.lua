@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-18.5"
+AP.VERSION = "2026-12-18.6"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -62,7 +62,8 @@ AP.defaults = {
   poll_hall = 60,           -- seconds between DUNGEON checks while waiting
   sleep_in_hall = true,
   auto_hero = true,         -- at level 50 with enough QP, walk to Questmaster & buy Hero
-  remort_cmd = nil,         -- set via AP REMORT <password> <class> <guild> <race>
+  auto_remort = true,       -- automatically progress through unused classes at level cap
+  remort_cmd = nil,         -- optional explicit override via AP REMORT <pw> <class> <guild> <race>
   town_errands = true,      -- train stats, practice skills, buy food/water/recalls, sell when full
 }
 
@@ -324,6 +325,8 @@ function AP.new(io)
   for k, v in pairs(AP.defaults) do self.cfg[k] = v end
   self.char_name = nil
   self.relogin_pw = (self.io.load_relogin and self.io.load_relogin()) or nil
+  self.remort_pw = nil
+  self.remort_used = {}
   self.relogin_state = nil
   self.relogin_at = nil
   self.relogin_should_resume = false
@@ -874,7 +877,9 @@ function AP:gmcp(name, data)
       local lv = tonumber(data.level)
       self.level = lv
       if prev_lv and prev_lv >= 50 and lv < 10 then
-        -- Remorted back to level 1: reset climb ladder & hero/remort state.
+        -- Remorted back to level 3: record previous class & reset climb ladder / hero state.
+        if self.class then self.remort_used[self.class] = true end
+        self.cfg.remort_cmd = nil
         self.climb_idx = 1
         self.best_beaten = 1
         self.holding_at_best = false
@@ -1964,12 +1969,23 @@ function AP:line(text)
     self.qp = nil
     self:say("Hero unlocked! Heading back to the hall.")
     self:send("recall")
+  elseif string.match(text, "You have already lived as a (%a+)%.") then
+    local prev_cls = string.match(text, "You have already lived as a (%a+)%.")
+    if prev_cls then
+      self.remort_used[prev_cls:lower()] = true
+      self.cfg.remort_cmd = nil
+      self.remort_tried_at = 0
+      self.last_said = nil
+      self:say("already lived as " .. prev_cls:lower() .. "; trying next class.")
+    end
   elseif string.match(text, "You need to advance till level (%d+)%.") then
     self.remort_at_level = tonumber(string.match(text, "You need to advance till level (%d+)%."))
   elseif has(text, "You are not allowed to remort anymore.") then
+    self.cfg.auto_remort = false
     self.cfg.remort_cmd = nil
     self:say("max remorts reached; auto-remort disabled.")
-  elseif has(text, "Wrong password.") and self.cfg.remort_cmd then
+  elseif has(text, "Wrong password.") and (self.cfg.remort_cmd or (self:now() - (self.remort_tried_at or 0) < 15)) then
+    self.cfg.auto_remort = false
     self.cfg.remort_cmd = nil
     self:say("auto-remort disabled (wrong password).")
   elseif string.match(text, "Your luck is %+(%d+) %(at most %+(%d+)%)") then
@@ -2986,6 +3002,37 @@ function AP:print_stats()
   self:say("stats: " .. table.concat(parts, ", "))
 end
 
+local REMORT_LADDER = {
+  { cls = "warrior",     guild = "cleric",  race = "human" },
+  { cls = "cleric",      guild = "warrior", race = "human" },
+  { cls = "thief",       guild = "warrior", race = "human" },
+  { cls = "mage",        guild = "cleric",  race = "human" },
+  { cls = "monk",        guild = "none",    race = "human" },
+  { cls = "necromancer", guild = "none",    race = "human" },
+}
+
+function AP:next_remort_cmd()
+  if self.cfg.remort_cmd then
+    return self.cfg.remort_cmd, nil
+  end
+  if not self.cfg.auto_remort then return nil, nil end
+  local pw = self.remort_pw or self.relogin_pw
+  if not pw or pw == "" then return nil, nil end
+  local used = {}
+  for k, v in pairs(self.remort_used or {}) do if v then used[k] = true end end
+  if self.class then used[self.class] = true end
+  local pick = nil
+  for _, entry in ipairs(REMORT_LADDER) do
+    if not used[entry.cls] then
+      pick = entry
+      break
+    end
+  end
+  if not pick then pick = REMORT_LADDER[1] end
+  return "remort " .. pw .. " " .. pick.cls .. " " .. pick.guild .. " " .. pick.race,
+         pick.cls .. "/" .. pick.guild .. "/" .. pick.race
+end
+
 function AP:decide_outside(now)
   local cfg = self.cfg
   if self.room == nil then
@@ -3137,14 +3184,20 @@ function AP:decide_outside(now)
     end
   end
 
-  -- Auto-Remort at level cap (54 + remorts) when configured via AP REMORT.
-  if cfg.remort_cmd and self.level and self.level >= (self.remort_at_level or 54)
+  -- Auto-Remort at level cap (54 + remorts): uses explicit AP REMORT override,
+  -- or automatically progresses through unused classes using saved password.
+  if self.level and self.level >= (self.remort_at_level or 54)
       and not self.sleeping and now - (self.remort_tried_at or 0) >= 15 then
-    self.remort_tried_at = now
-    self:say("reached level " .. self.level .. ": remorting.")
-    self:send(cfg.remort_cmd)
-    self:wait(4)
-    return
+    local rcmd, rlabel = self:next_remort_cmd()
+    if rcmd then
+      self.remort_tried_at = now
+      self:say("reached level " .. self.level .. ": remorting"
+               .. (rlabel and (" -> " .. rlabel) or "") .. ".")
+      local send_sec = self.io.send_secret or self.io.send
+      if send_sec then send_sec(rcmd) end
+      self:wait(4)
+      return
+    end
   end
 
   -- Town errands: bag-full clearing/return, training stats, practicing skills, buying supplies.
@@ -3689,21 +3742,43 @@ function AP:command(arg)
   elseif verb == "remort" then
     local w = rest:lower()
     if w == "off" or w == "none" then
+      self.cfg.auto_remort = false
       self.cfg.remort_cmd = nil
       self.last_said = nil
       self:say("auto-remort: off.")
-    elseif w == "" then
+    elseif w == "on" or w == "auto" then
+      self.cfg.auto_remort = true
+      self.cfg.remort_cmd = nil
+      local _, rlabel = self:next_remort_cmd()
       self.last_said = nil
-      self:say("auto-remort: " .. (self.cfg.remort_cmd and ("on (at level " .. tostring(self.remort_at_level or 54) .. ")") or "off (use AP REMORT <password> <class> <guild> <race>)"))
+      self:say("auto-remort: on" .. (rlabel and (" (next: " .. rlabel .. " at level " .. tostring(self.remort_at_level or 54) .. ")")
+               or " (set password via AP RELOGIN <pw> or AP REMORT <pw>)") .. ".")
+    elseif w == "" then
+      local rcmd, rlabel = self:next_remort_cmd()
+      self.last_said = nil
+      self:say("auto-remort: " .. (rcmd
+        and ("on (" .. (rlabel or "custom") .. " at level " .. tostring(self.remort_at_level or 54) .. ")")
+        or (self.cfg.auto_remort and "waiting for password (use AP RELOGIN <pw> or AP REMORT <pw>)"
+            or "off (use AP REMORT ON or AP REMORT <pw>)")))
     else
       local pw, cls, gld, rce = rest:match("^(%S+)%s+(%S+)%s+(%S+)%s+(%S+)$")
-      if not pw then
-        self.last_said = nil
-        self:say("usage: AP REMORT <password> <class> <guild> <race>  (or AP REMORT OFF)")
-      else
+      local single_pw = rest:match("^(%S+)$")
+      if pw then
+        self.remort_pw = pw
+        self.cfg.auto_remort = true
         self.cfg.remort_cmd = "remort " .. pw .. " " .. cls .. " " .. gld .. " " .. rce
         self.last_said = nil
         self:say("auto-remort armed for " .. cls .. "/" .. gld .. "/" .. rce .. " (password hidden).")
+      elseif single_pw then
+        self.remort_pw = single_pw
+        self.cfg.auto_remort = true
+        self.cfg.remort_cmd = nil
+        local _, rlabel = self:next_remort_cmd()
+        self.last_said = nil
+        self:say("auto-remort armed: next " .. (rlabel or "auto") .. " at level " .. tostring(self.remort_at_level or 54) .. " (password hidden).")
+      else
+        self.last_said = nil
+        self:say("usage: AP REMORT ON|OFF|<password>  (or AP REMORT <pw> <class> <guild> <race>)")
       end
     end
   elseif verb == "gear" then
