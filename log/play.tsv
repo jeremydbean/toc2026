@@ -31532,3 +31532,22 @@
 1797724144	coin	DaBotTwo	28	40034	dungeon.are	+2	loot	autoloot	corpse of the Queen Wasp	7069766374
 1797724144	coin	DaBotTwo	28	40034	dungeon.are	+48	loot	(violence)	corpse of the Queen Wasp	7069766422
 1797724144	cmd	DaBotTwo	28	40034	dungeon.are	standing	62	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 28 (4/17 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2856 experience, 141 quest points.	-	+
+1797724145	cmd	DaBotTwo	28	40034	dungeon.are	standing	62	0	-	unlock	north	*Click*	-	-
+1797724146	cmd	DaBotTwo	28	40034	dungeon.are	standing	62	0	-	open	north	Ok.	-	-
+1797724146	cmd	DaBotTwo	28	40048	dungeon.are	standing	62	0	-	north		A sealed offering vault //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Bright birds scatter from the shadows, shrieking, and settle again.  An	-	+
+1797724147	cmd	DaBotTwo	28	40048	dungeon.are	standing	62	0	-	unlock	chest	*Click*	-	-
+1797724147	cmd	DaBotTwo	28	40048	dungeon.are	standing	62	0	-	open	chest	Ok.	-	-
+1797724148	got	DaBotTwo	28	40048	dungeon.are	39902	a cut ruby	treasure	12	183744	get	an iron-bound chest
+1797724148	got	DaBotTwo	28	40048	dungeon.are	39828	Fine armguards	armor	28	285824	get	an iron-bound chest
+1797724148	coin	DaBotTwo	28	40048	dungeon.are	+857400	loot	get	an iron-bound chest	7070623822
+1797724148	cmd	DaBotTwo	28	40048	dungeon.are	standing	62	0	-	get	all chest	You get a cut ruby from an iron-bound chest. // You get Fine armguards from an iron-bound chest. // Not an upgrade: -5% damage per round over Runeguard armguards.	-	+
+1797724149	cmd	DaBotTwo	28	40034	dungeon.are	standing	62	0	-	south		A gallery of jade masks //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Light falls in green shafts through holes in the broken roof.	-	+
+1797724150	cmd	DaBotTwo	28	40035	dungeon.are	standing	62	0	-	south		A hall of painted pillars //   Faded paintings show priests feeding something in a pit.  The stones here // are carved with a calendar that ends in a picture of fangs.	-	+
+1797724151	cmd	DaBotTwo	28	40035	dungeon.are	standing	62	0	-	kill	foe	Your punch DISEMBOWELS the giant lizard! // Your punch hits the giant lizard. // Your punch decimates the giant lizard!	-	-
+1797724171	got	DaBotTwo	28	40035	dungeon.are	39823	a Champion's robe of Breas	armor	28	571648	autoloot	corpse of the giant lizard
+1797724171	coin	DaBotTwo	28	40035	dungeon.are	+285800	loot	autoloot	corpse of the giant lizard	7070909622
+1797724171	coin	DaBotTwo	28	40035	dungeon.are	+2	loot	autoloot	corpse of the giant lizard	7070909624
+1797724171	coin	DaBotTwo	28	40035	dungeon.are	+56	loot	(violence)	corpse of the giant lizard	7070909680
+1797724171	cmd	DaBotTwo	28	40035	dungeon.are	standing	55	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 28 (5/17 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3028 experience, 141 quest points.	-	+
+1797724173	cmd	DaBotTwo	28	40036	dungeon.are	standing	55	0	-	south		A moss-slick tunnel //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
+1797724174	cmd	DaBotTwo	28	40036	dungeon.are	standing	55	0	-	kill	foe	The Weeping Willow dodges your attack. // Your punch maims the Weeping Willow! // The Weeping Willow parries your attack.	-	-
