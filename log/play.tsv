@@ -30807,3 +30807,7 @@
 1797712120	cmd	DaBotTwo	26	40239	dungeon.are	standing	52	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797712122	cmd	DaBotTwo	26	40240	dungeon.are	standing	85	0	-	south		A corridor of loose flagstones //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // air is hot, wet and loud with the drone of insects.  Some of the	-	+
 1797712123	cmd	DaBotTwo	26	40240	dungeon.are	standing	84	0	-	kill	foe	Your punch hits a large hydra. // Your punch misses a large hydra. // Your punch misses a large hydra.	-	-
+1797712143	coin	DaBotTwo	26	40240	dungeon.are	+2	loot	autoloot	corpse of a large hydra	7058327842
+1797712143	coin	DaBotTwo	26	40240	dungeon.are	+48	loot	(violence)	corpse of a large hydra	7058327890
+1797712143	cmd	DaBotTwo	26	40240	dungeon.are	standing	82	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 25 (18/22 cleared), 223 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797712144	cmd	DaBotTwo	26	40241	dungeon.are	standing	82	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A courtyard swallowed by trees	-	+
