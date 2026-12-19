@@ -51486,3 +51486,14 @@
 1797645801	cmd	DaBotTwo	53	40195	dungeon.are	standing	65	0	-	west		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1797645803	cmd	DaBotTwo	53	40195	dungeon.are	standing	65	0	-	kill	foe	The Hired Assassin Guard parries your attack. // Your stab <<< ERADICATES >>> The Hired Assassin Guard! // Your stab grazes The Hired Assassin Guard.	-	-
 1797645833	cmd	DaBotTwo	53	40195	dungeon.are	fighting	47	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797645854	got	DaBotTwo	53	40195	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of The Hired Assassin Guard
+1797645854	coin	DaBotTwo	53	40195	dungeon.are	+1	loot	autoloot	corpse of The Hired Assassin Guard	2195665052
+1797645854	coin	DaBotTwo	53	40195	dungeon.are	+106	loot	(violence)	corpse of The Hired Assassin Guard	2195665158
+1797645854	cmd	DaBotTwo	53	40195	dungeon.are	standing	68	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 53 (18/22 cleared), 101 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3740 experience, 16 quest points.	-	+
+1797645855	cmd	DaBotTwo	53	40199	dungeon.are	standing	68	0	-	west		A torchlit tunnel //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797645857	cmd	DaBotTwo	53	40199	dungeon.are	standing	68	0	-	kill	foe	The Captain parries your attack. // The Captain dodges your attack. // The Captain dodges your attack.	-	-
+1797645893	coin	DaBotTwo	53	40199	dungeon.are	+1	loot	autoloot	corpse of the Captain	2195665159
+1797645893	coin	DaBotTwo	53	40199	dungeon.are	+106	loot	(violence)	corpse of the Captain	2195665265
+1797645893	cmd	DaBotTwo	53	40199	dungeon.are	standing	56	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 53 (19/22 cleared), 100 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3866 experience, 16 quest points.	-	+
+1797645894	cmd	DaBotTwo	53	40204	dungeon.are	standing	56	0	-	north		A watch post //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797645895	cmd	DaBotTwo	53	40204	dungeon.are	standing	56	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Journeyman Assassin! // Your backstab <<< ERADICATES >>> A Journeyman Assassin! // Your backstab does UNSPEAKABLE things to A Journeyman Assassin!	-	-
