@@ -52433,3 +52433,18 @@
 1797651557	cmd	DaBotTwo	53	40083	dungeon.are	standing	78	0	-	south		A slime-slick passage //   Old mining timbers have rotted to sponge, bearded with grey mould.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
 1797651558	cmd	DaBotTwo	53	40078	dungeon.are	standing	78	0	-	north		A sunken mushroom grove //   Pale threads of fungus web the walls and creak softly when touched.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
 1797651560	cmd	DaBotTwo	53	40061	dungeon.are	standing	78	0	-	north		A Healing Room //   Puffballs the size of barrels lean against each other, ready to burst. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1797651561	cmd	DaBotTwo	53	40062	dungeon.are	standing	78	0	-	west		A damp, spore-filled cavern //   The floor is soft and gives underfoot, like walking on a wet sponge.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797651562	cmd	DaBotTwo	53	40062	dungeon.are	standing	78	0	-	unlock	north	*Click*	-	-
+1797651562	cmd	DaBotTwo	53	40062	dungeon.are	standing	78	0	-	open	north	Ok.	-	-
+1797651563	cmd	DaBotTwo	53	40080	dungeon.are	standing	78	0	-	north		A sealed spore cellar //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Pale threads of fungus web the walls and creak softly when touched.  An	-	+
+1797651564	cmd	DaBotTwo	53	40080	dungeon.are	standing	78	0	-	unlock	chest	*Click*	-	-
+1797651564	cmd	DaBotTwo	53	40080	dungeon.are	standing	78	0	-	open	chest	Ok.	-	-
+1797651565	got	DaBotTwo	53	40080	dungeon.are	39833	a Fine band	armor	53	14331306	get	an iron-bound chest
+1797651565	coin	DaBotTwo	53	40080	dungeon.are	+42990000	loot	get	an iron-bound chest	2998912795
+1797651565	cmd	DaBotTwo	53	40080	dungeon.are	standing	78	0	-	get	all chest	You get a Fine band from an iron-bound chest. // Not an upgrade: -1% damage per round over Hollowcoil, a band. // You get 4299 gold coins from an iron-bound chest.	-	-
+1797651566	cmd	DaBotTwo	53	40062	dungeon.are	standing	78	0	-	south		A damp, spore-filled cavern //   The floor is soft and gives underfoot, like walking on a wet sponge.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797651567	cmd	DaBotTwo	53	40063	dungeon.are	standing	78	0	-	west		A bend of rotting timbers //   Puffballs the size of barrels lean against each other, ready to burst. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1797651569	cmd	DaBotTwo	53	40064	dungeon.are	standing	78	0	-	west		A cavern of ripe puffballs //   The air is warm and wet, thick with a sweet, rotten smell.  The floor is // soft and gives underfoot, like walking on a wet sponge.  The puffballs	-	+
+1797651570	cmd	DaBotTwo	53	40065	dungeon.are	standing	77	0	-	west		You choke and gag on noxious fumes that fill the air. // A slime-slick passage //   A bone pokes out of a mound of fungus, half eaten away by the growth.  Old	-	+
+1797651571	cmd	DaBotTwo	53	40072	dungeon.are	standing	77	0	-	south		A chamber of puffball heaps //   Puffballs the size of barrels lean against each other, ready to burst. // The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797651572	cmd	DaBotTwo	53	40072	dungeon.are	standing	77	0	-	kill	foe	Your stab *** DEVASTATES *** A Dwarven Miner! // A Dwarven Miner dodges your attack. // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner!	-	-
