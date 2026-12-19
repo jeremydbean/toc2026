@@ -58662,3 +58662,43 @@
 1797686512	laid	-	0	0	-	1104	herb	35	a sprig of angelica	18115	icekeep.are	scatter
 1797686512	laid	-	0	0	-	1105	component	67	a beholder's eye	13029	lakes.are	scatter
 1797686518	cmd	Trentlin	9	40022	dungeon.are	standing	91	0	-	look		A stair going down //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.  Steps of black glass lead down toward a	-	+
+1797686518	cmd	Trentlin	9	40030	dungeon.are	standing	91	0	-	down		Found for you: Warding legguards. // About the same as some soldier leggings. // Found for you: a Rusted cape.	-	+
+1797686521	cmd	Trentlin	9	40030	dungeon.are	standing	91	0	-	read	map	A tattered map of floor 2 of 4 of The Burning Below: //               [ ] [V]+[ ] //               [ ]     [H]	-	+
+1797686533	cmd	Trentlin	9	40030	dungeon.are	standing	91	0	-	sneak		You attempt to move silently.	-	-
+1797686535	cmd	Trentlin	9	40033	dungeon.are	standing	91	0	-	south		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1797686535	cmd	Trentlin	9	40033	dungeon.are	standing	91	0	-	south		A fire newt worker lunges into your path before you can get away! // You dodge a fire newt worker's attack.	-	-
+1797686536	refused	Trentlin	9	40033	dungeon.are	fighting	91	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797686537	cmd	Trentlin	9	40033	dungeon.are	fighting	91	0	fight	trip		You trip a fire newt worker and a fire newt worker goes down! // Your trip scratches a fire newt worker.	-	-
+1797686540	coin	Trentlin	9	40033	dungeon.are	+2	loot	autogold	corpse of a fire newt worker	24230239339
+1797686544	cmd	Trentlin	9	40033	dungeon.are	fighting	91	0	fight	look	in co	Corpse of a fire newt worker contains: //      (Glowing) a small wrapped gift	-	-
+1797686546	coin	Trentlin	9	40033	dungeon.are	+2	loot	autogold	corpse of a fire newt leader	24230239341
+1797686547	coin	Trentlin	9	40033	dungeon.are	+12	loot	sacrifice	corpse of a fire newt leader	24230239353
+1797686547	cmd	Trentlin	9	40033	dungeon.are	standing	91	0	-	sacrifice	cor all	The Gods give you 12 copper coins for your sacrifice.	-	-
+1797686548	coin	Trentlin	9	40033	dungeon.are	+12	loot	sacrifice	-	24230239365
+1797686548	cmd	Trentlin	9	40033	dungeon.are	standing	91	0	-	sacrifice	cor all	The Gods give you 12 copper coins for your sacrifice.	-	-
+1797686548	cmd	Trentlin	9	40033	dungeon.are	standing	91	0	-	look		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1797686549	cmd	Trentlin	9	40037	dungeon.are	standing	91	0	-	south		A scorched tunnel //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797686550	cmd	Trentlin	9	40041	dungeon.are	standing	91	0	-	west		A chamber of cracked basalt //   The walls are streaked with soot in the shape of reaching hands.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797686550	cmd	Trentlin	9	40045	dungeon.are	standing	91	0	-	west		Luck is with you: you slip past the fire bat before it can lunge. // A cavern of ash //   The air shimmers with heat, and every breath burns.  Old chains hang from	-	+
+1797686551	cmd	Trentlin	9	40047	dungeon.are	standing	91	0	-	west		A smoking fissure //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.	-	+
+1797686552	cmd	Trentlin	9	40047	dungeon.are	standing	91	0	-	south		A fire newt priest lunges into your path before you can get away! // A fire newt priest's divine power misses you.	-	-
+1797686553	cmd	Trentlin	9	40047	dungeon.are	fighting	91	0	fight	trip		You trip a fire newt priest and a fire newt priest goes down! // Your trip scratches a fire newt priest.	-	-
+1797686558	coin	Trentlin	9	40047	dungeon.are	+2	loot	autogold	corpse of a fire newt priest	24230239367
+1797686559	cmd	Trentlin	9	40047	dungeon.are	standing	91	0	-	look	in co	Corpse of a fire newt priest contains: //      a Rusted ring	-	-
+1797686560	cmd	Trentlin	9	40047	dungeon.are	standing	91	0	-	sacrifice	co	Corpse of a fire newt priest still holds 1 thing, which would go with it.  GET ALL from it first, or SACRIFICE co ALL to give the Gods the lot.	-	-
+1797686562	coin	Trentlin	9	40047	dungeon.are	+14	loot	sacrifice	-	24230239381
+1797686562	cmd	Trentlin	9	40047	dungeon.are	standing	91	0	-	sacrifice	co all	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797686562	cmd	Trentlin	9	40047	dungeon.are	standing	91	0	-	inventory		You are carrying: //      Superior gloves of Valhalla //      gloves of the Hawk	-	+
+1797686564	cmd	Trentlin	9	40047	dungeon.are	standing	91	0	-	read	map	A tattered map of floor 2 of 4 of The Burning Below: //               [ ] [V]+[ ] //               [ ]     [H]	-	+
+1797686567	cmd	Trentlin	9	40049	dungeon.are	standing	91	0	-	south		A hall of black glass //   The walls are streaked with soot in the shape of reaching hands.  Red // light pulses dimly through cracks in the rock.	-	+
+1797686567	cmd	Trentlin	9	40049	dungeon.are	standing	91	0	-	south		A fire newt leader lunges into your path before you can get away! // You dodge a fire newt leader's attack.	-	-
+1797686567	refused	Trentlin	9	40049	dungeon.are	fighting	91	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797686568	refused	Trentlin	9	40049	dungeon.are	fighting	91	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797686568	refused	Trentlin	9	40049	dungeon.are	fighting	91	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797686569	cmd	Trentlin	9	40049	dungeon.are	fighting	91	0	fight	trip		You trip a fire newt leader and a fire newt leader goes down! // Your trip scratches a fire newt leader.	-	-
+1797686573	level	Trentlin	10	40049	dungeon.are	9	10	T	2	23078	-1	(violence)
+1797686573	coin	Trentlin	10	40049	dungeon.are	+2	loot	autogold	corpse of a fire newt leader	24230239383
+1797686574	cmd	Trentlin	10	40049	dungeon.are	standing	88	0	-	trip		But you aren't fighting anyone!	-	-
+1797686576	cmd	Trentlin	10	40049	dungeon.are	standing	88	0	-	look	in co	Corpse of a fire newt leader contains: //      a pale mana draught	-	-
+1797686578	coin	Trentlin	10	40049	dungeon.are	+16	loot	sacrifice	-	24230239399
+1797686578	cmd	Trentlin	10	40049	dungeon.are	standing	88	0	-	sacrifice	co all	The Gods give you 16 copper coins for your sacrifice.	-	-
