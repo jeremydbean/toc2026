@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797662943
+LogO 1797662986
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 87027
+Plyd 87070
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 213 1000 54
-MeleeRatio 1716 1000
+SkillDamage 679 1000 54
+MeleeRatio 1752 1000
 Scro 22
 Room 39800
 Dungeon 136 1797663972 20806 473 925
@@ -46,10 +46,10 @@ DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
 DMastery crypt 1
-HMV  645 1151 1214 1214 418 418
+HMV  1026 1151 1214 1214 418 418
 NewGold 88
 NewPlat 4714
-NewCopp 539
+NewCopp 745
 NewSilv 28
 BankCP 0
 IntTime 1797648058
@@ -58,7 +58,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1267
+AchKills 1269
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -137,7 +137,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797662943
+LastOut  1797662986
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -221,11 +221,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'weaken'  52  10 -10   1   16777216          0
-AffD 'bless'  47   5  -6  24          0          0
-AffD 'bless'  40   5   6  18          0          0
-AffD 'sanctuary'  35  57   0   0        128          0
-AffD 'haste'  33  57   4   2    2097152          0
+AffD 'weaken'  52   9 -10   1   16777216          0
+AffD 'bless'  47   4  -6  24          0          0
+AffD 'bless'  40   4   6  18          0          0
+AffD 'sanctuary'  35  56   0   0        128          0
+AffD 'haste'  33  56   4   2    2097152          0
 End
 
 #O
@@ -3905,21 +3905,6 @@ ExDe cracked gloves junk provenance~ Cracked gloves, item level 54.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39827
 Nest 0
 Name warding gloves boar magic~
@@ -3957,6 +3942,26 @@ Val  13 13 13 13 0
 ExDe sturdy cape common provenance~ a Sturdy cape, item level 54.
 Quality: common; made for a mage.
 Found by DaBotTwo on floor 1 of The Echoing Deep (run 136), 2026-12-19; serial 1797662943000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name keen cape magic~
+ShD  a Keen cape~
+Desc A Keen cape lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 3 18 0 0
+ExDe keen cape magic provenance~ a Keen cape, item level 54.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 1 of The Echoing Deep (run 136), 2026-12-19; serial 1797662964000.
 ~
 End
 
