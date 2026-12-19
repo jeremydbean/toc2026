@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797662743
+LogO 1797662772
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 86827
+Plyd 86856
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -35,7 +35,7 @@ SkillDamage 235 1000 54
 MeleeRatio 1585 1000
 Scro 22
 Room 39800
-Dungeon 0 1797660311 20806 473 925
+Dungeon 136 1797663972 20806 473 925
 DRenown 622 622 0 20806 95 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 2
@@ -46,11 +46,11 @@ DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
 DMastery crypt 1
-HMV  999 1123 1214 1214 418 418
-NewGold 8792
-NewPlat 4213
-NewCopp 6641
-NewSilv 142
+HMV  999 1151 1214 1214 400 418
+NewGold 88
+NewPlat 4714
+NewCopp 15
+NewSilv 28
 BankCP 0
 IntTime 1797648058
 IntTotal 0
@@ -125,7 +125,7 @@ Achv bounty-first 1797563050
 Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
-AchCount repairs 7
+AchCount repairs 18
 AchCount dungeon-runs 13
 AchCount dungeon-floors 48
 AchCount dungeon-bosses 13
@@ -137,7 +137,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797662743
+LastOut  1797662772
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -183,13 +183,13 @@ Prac 17
 Tutorial 1 2076607
 TutSchool 1
 HeraldPamphlet 1
-Save  -17
+Save  -13
 Alig  -796
-Hit   31
+Hit   37
 Dam   51
-ACs -76 -76 -76 -76
+ACs -50 -50 -50 -50
 Attr 20 13 12 18 19 8
-AMod -1 3 0 15 5 0
+AMod 1 3 0 15 5 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -333,8 +333,8 @@ ExtF 64
 Wear -1
 Lev  5
 Cost 2040
-Cond 84
-Repd 1
+Cond 100
+Repd 2
 Affect -1 5 -1 1 19 0 0
 Affect -1 5 -1 -2 17 0 0
 Affect -1 5 -1 -1 17 0 0
@@ -473,8 +473,8 @@ ExtF 64
 Wear -1
 Lev  8
 Cost 3264
-Cond 91
-Repd 1
+Cond 100
+Repd 2
 Affect -1 8 -1 1 18 0 0
 Affect -1 8 -1 1 19 0 0
 AffD 'socket' 10 -1 1 1 0 0
@@ -892,8 +892,8 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 58
-Repd 1
+Cond 100
+Repd 2
 Spell 1 'word of recall'
 End
 
@@ -986,8 +986,8 @@ ExtF 64
 Wear 12
 Lev  20
 Cost 408320
-Cond 95
-Repd 1
+Cond 100
+Repd 2
 Val  5 5 5 5 0
 Affect -1 20 -1 1 3 0 0
 Affect -1 20 -1 2 19 0 0
@@ -1292,8 +1292,8 @@ ExtF 64
 Wear 15
 Lev  25
 Cost 510400
-Cond 96
-Repd 1
+Cond 100
+Repd 2
 Val  3 3 3 3 0
 Affect -1 25 -1 1 18 0 0
 ExDe keen cuff magic provenance~ a Keen cuff, item level 25.
@@ -1657,8 +1657,8 @@ ExtF 64
 Wear 2
 Lev  34
 Cost 1040808
-Cond 85
-Repd 0
+Cond 100
+Repd 1
 Val  9 9 9 9 0
 AffD 'socket' 135 -1 -1 24 0 0
 AffD 'socket' 35 -1 -2 17 0 0
@@ -2286,8 +2286,8 @@ ExtF 64
 Wear -1
 Lev  46
 Cost 2816304
-Cond 92
-Repd 0
+Cond 100
+Repd 1
 Val  2 4 14 2 2
 AffD 'socket' 313 -1 21 0 0 0
 Affect -1 46 -1 3 18 0 0
@@ -2808,8 +2808,8 @@ ExtF 64
 Wear -1
 Lev  52
 Cost 56243616
-Cond 92
-Repd 0
+Cond 100
+Repd 1
 AffD 'socket' 319 -1 2 0 0 0
 Affect -1 52 -1 3 18 0 0
 Affect -1 52 -1 2 2 0 0
@@ -2960,8 +2960,8 @@ ExtF 64
 Wear 14
 Lev  52
 Cost 56243616
-Cond 94
-Repd 0
+Cond 100
+Repd 1
 Val  14 14 14 14 0
 AffD 'socket' 319 -1 2 0 0 0
 Affect -1 52 -1 4 18 0 0
@@ -3225,8 +3225,8 @@ ExtF 192
 Wear 6
 Lev  53
 Cost 85987836
-Cond 99
-Repd 0
+Cond 100
+Repd 1
 Val  1 1 1 1 0
 AffD 'socket' 26 -1 2 2 0 0
 AffD 'socket' 27 -1 2 2 0 0
@@ -3426,8 +3426,8 @@ ExtF 64
 Wear 9
 Lev  53
 Cost 28662612
-Cond 94
-Repd 0
+Cond 100
+Repd 1
 Val  10 10 10 10 0
 Affect -1 53 -1 2 19 0 0
 Affect -1 53 -1 2 18 0 0
@@ -3524,7 +3524,7 @@ Name mirebinding girdle rare~
 ShD  Mirebinding, a girdle~
 Desc Mirebinding, a girdle lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  54
 Cost 58406832
 Cond 100
@@ -3635,59 +3635,13 @@ ExDe ravenbrace vambraces rare provenance~ Ravenbrace vambraces, item level 54.
 End
 
 #O
-Vnum 39916
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name moth-eaten mantle junk~
-ShD  a Moth-eaten mantle~
-Desc A Moth-eaten mantle lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe moth-eaten mantle junk provenance~ a Moth-eaten mantle, item level 54.
-Quality: junk; made for a necromancer.
-Found by DaBotTwo on floor 1 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797659200000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name frayed legguards junk~
-ShD  Frayed legguards~
-Desc Frayed legguards lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe frayed legguards junk provenance~ Frayed legguards, item level 54.
-Quality: junk; made for a cleric.
-Found by DaBotTwo on floor 1 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797659242000.
-~
-End
-
-#O
 Vnum 39831
 Nest 0
 Name ironbinding sash rare~
 ShD  Ironbinding, a sash~
 Desc Ironbinding, a sash lies here.~
 ExtF 64
-Wear 13
+Wear -1
 Lev  54
 Cost 58406832
 Cond 100
@@ -3720,26 +3674,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name champions belt magic~
-ShD  a Champion's belt~
-Desc A Champion's belt lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe champions belt magic provenance~ a Champion's belt, item level 54.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797659111001.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3752,29 +3686,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name lucky greaves valhalla magic~
-ShD  Lucky greaves of Valhalla~
-Desc Lucky greaves of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 -3 24 0 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 3 18 0 0
-ExDe lucky greaves valhalla magic provenance~ Lucky greaves of Valhalla, item level 54.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797659381000.
-~
 End
 
 #O
@@ -3808,25 +3719,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sound cloak common~
-ShD  a Sound cloak~
-Desc A Sound cloak lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound cloak common provenance~ a Sound cloak, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797659621000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3839,45 +3731,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name superior scourge valhalla magic~
-ShD  a Superior scourge of Valhalla~
-Desc A Superior scourge of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  7 5 12 4 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 3 18 0 0
-ExDe superior scourge valhalla magic provenance~ a Superior scourge of Valhalla, item level 54.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 2 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797660113000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cracked cuff junk~
-ShD  a Cracked cuff~
-Desc A Cracked cuff lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe cracked cuff junk provenance~ a Cracked cuff, item level 54.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797660180000.
-~
 End
 
 #O
@@ -3922,80 +3775,18 @@ ExDe kite shield draga magic provenance~ a kite shield of Draga, item level 54.
 End
 
 #O
-Vnum 39825
+Vnum 39837
 Nest 0
-Name plain leggings common~
-ShD  Plain leggings~
-Desc Plain leggings lie here.~
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
 Wear -1
 Lev  54
-Cost 14601708
+Cost 7300854
 Cond 100
 Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain leggings common provenance~ Plain leggings, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797660690000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name fine knife common~
-ShD  a Fine knife~
-Desc A Fine knife lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  2 5 9 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine knife common provenance~ a Fine knife, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797660708000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name warding armguards fox magic~
-ShD  Warding armguards of the Fox~
-Desc Warding armguards of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 -4 17 0 0
-Affect -1 54 -1 2 2 0 0
-ExDe warding armguards fox magic provenance~ Warding armguards of the Fox, item level 54.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797660585001.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy ring common~
-ShD  a Sturdy ring~
-Desc A Sturdy ring lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sturdy ring common provenance~ a Sturdy ring, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797660741000.
-~
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
@@ -4014,39 +3805,18 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
+Vnum 39837
 Nest 0
-Name sound belt common~
-ShD  a Sound belt~
-Desc A Sound belt lies here.~
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
 Wear -1
 Lev  54
-Cost 14601708
+Cost 7300854
 Cond 100
 Repd 0
-Val  15 15 15 15 0
-ExDe sound belt common provenance~ a Sound belt, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797660969000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine sandals common~
-ShD  Fine sandals~
-Desc Fine sandals lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine sandals common provenance~ Fine sandals, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797661020000.
-~
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
@@ -4065,47 +3835,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name warding robe valhalla magic~
-ShD  a Warding robe of Valhalla~
-Desc A Warding robe of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 -11 17 0 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 3 18 0 0
-ExDe warding robe valhalla magic provenance~ a Warding robe of Valhalla, item level 54.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797661261000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name cracked ring junk~
-ShD  a Cracked ring~
-Desc A Cracked ring lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe cracked ring junk provenance~ a Cracked ring, item level 54.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797661279000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4118,192 +3847,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sandals breas magic~
-ShD  sandals of Breas~
-Desc Sandals of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 -8 17 0 0
-Affect -1 54 -1 25 13 0 0
-ExDe sandals breas magic provenance~ sandals of Breas, item level 54.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797661303000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name superior shield hawk magic~
-ShD  a Superior shield of the Hawk~
-Desc A Superior shield of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 1 2 0 0
-ExDe superior shield hawk magic provenance~ a Superior shield of the Hawk, item level 54.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 4 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797661327000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name moth-eaten dagger junk~
-ShD  a Moth-eaten dagger~
-Desc A Moth-eaten dagger lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  2 5 7 2 0
-ExDe moth-eaten dagger junk provenance~ a Moth-eaten dagger, item level 54.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797661573000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sturdy sabatons common~
-ShD  Sturdy sabatons~
-Desc Sturdy sabatons lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797661795000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797661840000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797661960000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name plain kite shield common~
-ShD  a Plain kite shield~
-Desc A Plain kite shield lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain kite shield common provenance~ a Plain kite shield, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797661993000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sturdy armband common~
-ShD  a Sturdy armband~
-Desc A Sturdy armband lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sturdy armband common provenance~ a Sturdy armband, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797662279000.
-~
 End
 
 #O
@@ -4319,8 +3862,8 @@ Cost 58406832
 Cond 100
 Repd 0
 Val  2 5 13 2 0
+AffD 'socket' 26 -1 2 18 0 0
 AffD 'socket' 319 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 54 -1 2 5 0 0
 Affect -1 54 -1 2 1 0 0
 Affect -1 54 -1 3 19 0 0
