@@ -53018,3 +53018,11 @@
 1797656048	cmd	DaBotTwo	53	40093	dungeon.are	standing	20	0	-	sleep		You go to sleep.	-	-
 1797656075	item	DaBotTwo	53	40093	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797656486	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1797656573	cmd	DaBotTwo	53	39800	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1797656574	cmd	DaBotTwo	53	39800	dungeon.are	standing	99	0	-	compare	'battleworn bracer'	A) a Battleworn bracer -- Junk, item level 53 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797656576	cmd	DaBotTwo	53	39800	dungeon.are	standing	99	0	-	compare	'sound pendant'	A) a Sound pendant -- Common, item level 53 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797656577	cmd	DaBotTwo	53	39800	dungeon.are	standing	99	0	-	compare	'battleworn sandals'	A) Battleworn sandals -- Junk, item level 53 // B) Grim sandals of Draga -- Magic, item level 41 (worn) //                        A            B	-	+
+1797656579	cmd	DaBotTwo	53	39800	dungeon.are	standing	99	0	-	compare	'bloodgrip gloves'	A) Bloodgrip gloves -- Rare, item level 53 (+1 hidden) // B) Grim gloves of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
+1797656581	cmd	DaBotTwo	53	39800	dungeon.are	standing	99	0	-	compare	'sturdy stiletto'	A) a Sturdy stiletto -- Common, item level 53 // B) Gloomfang, a dagger -- Rare, item level 46 (worn) (+1 hidden) //                        A            B	-	+
+1797656582	cmd	DaBotTwo	53	39800	dungeon.are	standing	99	0	-	compare	'cracked legguards'	A) Cracked legguards -- Junk, item level 53 // B) Grim legguards of Breas -- Magic, item level 47 (worn) //                        A            B	-	+
+1797656584	cmd	DaBotTwo	53	39800	dungeon.are	standing	99	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 53 // B) Grim gloves of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
