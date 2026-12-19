@@ -51945,3 +51945,63 @@
 1797648781	cmd	DaBotTwo	53	39800	dungeon.are	standing	33	0	-	compare	'moth-eaten pendant'	A) a Moth-eaten pendant -- Junk, item level 53 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
 1797648782	cmd	DaBotTwo	53	39800	dungeon.are	standing	33	0	-	compare	'greaves breas'	A) greaves of Breas -- Magic, item level 53 // B) Grim legguards of Breas -- Magic, item level 47 (worn) //                        A            B	-	+
 1797648784	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'fine ring'	A) a Fine ring -- Common, item level 53 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797648786	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'sturdy signet'	A) a Sturdy signet -- Common, item level 53 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797648787	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'warding girdle'	A) a Warding girdle -- Magic, item level 53 // B) Nightbinding, a belt -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
+1797648789	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'plain hauberk'	A) a Plain hauberk -- Common, item level 53 // B) Runehide, a hauberk -- Rare, item level 51 (worn) //                        A            B	-	+
+1797648790	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'arcane signet devota'	A) an Arcane signet of Devota -- Magic, item level 53 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797648792	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'sturdy sabatons'	A) Sturdy sabatons -- Common, item level 53 // B) Grim sandals of Draga -- Magic, item level 41 (worn) //                        A            B	-	+
+1797648794	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'cracked ring'	A) a Cracked ring -- Junk, item level 53 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797648796	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'sturdy legguards'	A) Sturdy legguards -- Common, item level 53 // B) Grim legguards of Breas -- Magic, item level 47 (worn) //                        A            B	-	+
+1797648797	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'frayed bracer'	A) a Frayed bracer -- Junk, item level 53 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797648799	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'battleworn armband'	A) a Battleworn armband -- Junk, item level 53 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797648801	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'keen sash fox'	A) a Keen sash of the Fox -- Magic, item level 53 // B) Nightbinding, a belt -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
+1797648802	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'gloomband armband'	A) Gloomband, an armband -- Rare, item level 52 (+1 hidden) // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797648804	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	compare	'grim hood hawk'	A) a Grim hood of the Hawk -- Magic, item level 40 // B) Bloodbrow of the Wastes -- Epic, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1797648806	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	3	-	wear	upgrade	You stop using a bracer of Valhalla. // You wear Ravencuff, a cuff around your left wrist. // You stop using Ravencuff, a cuff.	-	+
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39834	a Cracked torc	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39826	Sound sabatons	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39826	Superior boots of the Ox	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39826	Moth-eaten boots	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39834	a Sturdy amulet	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39827	Grim gauntlets of the Fox	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39820	a Battleworn whip	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39826	Grim sabatons of the Fox	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39826	sabatons of Valhalla	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39830	a Cracked mantle	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39834	a Moth-eaten pendant	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39825	greaves of Breas	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39833	a Fine ring	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39833	a Sturdy signet	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39831	a Warding girdle	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39823	a Plain hauberk	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39833	an Arcane signet of Devota	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39832	a bracer of Valhalla	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39833	a Cracked ring	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39825	Sturdy legguards	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39832	a Frayed bracer	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39831	a Warding girdle	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39832	a Battleworn armband	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39826	Sound boots	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39831	a Keen sash of the Fox	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	got	DaBotTwo	53	39800	dungeon.are	39915	a perfect emerald	treasure	30	2755080	salvage	-
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39828	Grim vambraces of the Hawk	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39824	a Grim hood of the Hawk	type=armor level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797648806	coin	DaBotTwo	53	39800	dungeon.are	+545273304	other	salvage	-	2869913306
+1797648806	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect emerald. // 28 pieces: 545p 27g 33s 4c.	-	-
+1797648806	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	remove	'bloodbrow wastes'	You stop using Bloodbrow of the Wastes.	-	-
+1797648806	item	DaBotTwo	53	39800	dungeon.are	39917	a brilliant emerald	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797648806	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	socket	'brilliant emerald' 'bloodbrow wastes'	Mirabel sets a brilliant emerald with a few quick turns of her pliers. // Bloodbrow of the Wastes has 2 sockets: //   1) a brilliant emerald	-	+
+1797648807	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	wear	'bloodbrow wastes'	You wear Bloodbrow of the Wastes on your head.	-	-
+1797648808	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	remove	'bloodbrow wastes'	You stop using Bloodbrow of the Wastes.	-	-
+1797648808	item	DaBotTwo	53	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797648808	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	socket	'radiant emerald' 'bloodbrow wastes'	Mirabel sets a radiant emerald with a few quick turns of her pliers. // Bloodbrow of the Wastes has 2 sockets: //   1) a brilliant emerald	-	+
+1797648808	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	wear	'bloodbrow wastes'	You wear Bloodbrow of the Wastes on your head.	-	-
+1797648810	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	remove	'doombrace sleeves'	You stop using Doombrace sleeves.	-	-
+1797648810	item	DaBotTwo	53	39800	dungeon.are	39966	a radiant diamond	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797648810	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	socket	'radiant diamond' 'doombrace sleeves'	Mirabel sets a radiant diamond with a few quick turns of her pliers. // Doombrace sleeves has 1 socket: //   1) a radiant diamond	-	-
+1797648810	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	wear	'doombrace sleeves'	You wear Doombrace sleeves on your arms.	-	-
+1797648812	cmd	DaBotTwo	53	39800	dungeon.are	standing	35	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 578 (51 of the 300 a day allows earned today).  Bount	-	+
+1797648813	cmd	DaBotTwo	53	40000	dungeon.are	standing	35	12	-	dungeon	start	Found for you: a Sound signet. // Not an upgrade: -1% damage per round over Hollowcoil, a band. // Hollis Vane unlocks the grille.  "Caverns of the Pale Bloom," he says.	-	+
+1797648816	cmd	DaBotTwo	53	40000	dungeon.are	standing	35	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // The ward will hold for an hour.  Go carefully.	-	-
+1797648818	cmd	DaBotTwo	53	40003	dungeon.are	standing	35	0	-	east		A Healing Room //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+

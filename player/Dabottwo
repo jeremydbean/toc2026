@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797648784
+LogO 1797648813
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 72868
+Plyd 72897
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -35,7 +35,7 @@ SkillDamage 593 984 53
 MeleeRatio 1536 984
 Scro 22
 Room 39800
-Dungeon 0 1797645870 20806 214 925
+Dungeon 133 1797650013 20806 214 925
 DRenown 578 578 0 20806 51 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 2
@@ -45,11 +45,11 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  379 1075 1195 1195 412 412
-NewGold 21561
-NewPlat 2109
-NewCopp 8302
-NewSilv 217
+HMV  379 1075 1195 1199 412 412
+NewGold 91
+NewPlat 2869
+NewCopp 6
+NewSilv 33
 BankCP 0
 IntTime 1797648058
 IntTotal 0
@@ -133,7 +133,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797648784
+LastOut  1797648813
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -179,13 +179,13 @@ Prac 16
 Tutorial 1 2076607
 TutSchool 1
 HeraldPamphlet 1
-Save  -5
+Save  -7
 Alig  -796
-Hit   27
-Dam   39
+Hit   29
+Dam   37
 ACs -7 -7 -7 -7
 Attr 20 13 12 18 19 8
-AMod 4 3 0 4 3 0
+AMod 6 3 0 10 3 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -1883,27 +1883,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name grim hood hawk magic~
-ShD  a Grim hood of the Hawk~
-Desc A Grim hood of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  40
-Cost 1224480
-Cond 100
-Repd 0
-Affect -1 40 -1 3 19 0 0
-Affect -1 40 -1 2 18 0 0
-Affect -1 40 -1 1 2 0 0
-ExDe grim hood hawk magic provenance~ a Grim hood of the Hawk, item level 40.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Gloomwater Caverns (run 126), 2026-12-18; serial 1797613238000.
-~
-End
-
-#O
 Vnum 39832
 Nest 0
 Name ravencuff cuff rare~
@@ -2845,27 +2824,6 @@ ExDe nightbinding belt rare provenance~ Nightbinding, a belt, item level 52.
 End
 
 #O
-Vnum 39828
-Nest 0
-Name grim vambraces hawk magic~
-ShD  Grim vambraces of the Hawk~
-Desc Grim vambraces of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-AffD 'socket' 25 -1 1 2 0 0
-Affect -1 52 -1 2 18 0 0
-Affect -1 52 -1 2 19 0 0
-ExDe grim vambraces hawk magic provenance~ Grim vambraces of the Hawk, item level 52.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Barrow of the Nameless (run 130), 2026-12-18; serial 1797636617000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2968,16 +2926,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39916
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
 End
 
 #O
@@ -3021,7 +2969,7 @@ Name gloomband armband rare~
 ShD  Gloomband, an armband~
 Desc Gloomband, an armband lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  52
 Cost 56243616
 Cond 100
@@ -3053,38 +3001,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39917
-Nest 0
-Wear -1
-Lev  42
-Cost 5142816
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39831
-Nest 0
-Name keen sash fox magic~
-ShD  a Keen sash of the Fox~
-Desc A Keen sash of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 2 2 0 0
-Affect -1 53 -1 3 18 0 0
-ExDe keen sash fox magic provenance~ a Keen sash of the Fox, item level 53.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of Fort Ransom (run 132), 2026-12-19; serial 1797644680000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3100,43 +3016,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name sound boots common~
-ShD  Sound boots~
-Desc Sound boots lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound boots common provenance~ Sound boots, item level 53.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of Fort Ransom (run 132), 2026-12-19; serial 1797644971000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name battleworn armband junk~
-ShD  a Battleworn armband~
-Desc A Battleworn armband lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe battleworn armband junk provenance~ a Battleworn armband, item level 53.
-Quality: junk; made for a cleric.
-Found by DaBotTwo on floor 1 of Fort Ransom (run 132), 2026-12-19; serial 1797645121000.
-~
-End
-
-#O
 Vnum 39913
 Nest 0
 Wear -1
@@ -3144,54 +3023,6 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39966
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39831
-Nest 0
-Name warding girdle magic~
-ShD  a Warding girdle~
-Desc A Warding girdle lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-Affect -1 53 -1 -11 17 0 0
-ExDe warding girdle magic provenance~ a Warding girdle, item level 53.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of Fort Ransom (run 132), 2026-12-19; serial 1797645397000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name frayed bracer junk~
-ShD  a Frayed bracer~
-Desc A Frayed bracer lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe frayed bracer junk provenance~ a Frayed bracer, item level 53.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of Fort Ransom (run 132), 2026-12-19; serial 1797645463000.
-~
 End
 
 #O
@@ -3217,121 +3048,6 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sturdy legguards common~
-ShD  Sturdy legguards~
-Desc Sturdy legguards lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy legguards common provenance~ Sturdy legguards, item level 53.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of Fort Ransom (run 132), 2026-12-19; serial 1797645399000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name cracked ring junk~
-ShD  a Cracked ring~
-Desc A Cracked ring lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe cracked ring junk provenance~ a Cracked ring, item level 53.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of Fort Ransom (run 132), 2026-12-19; serial 1797645680000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name bracer valhalla magic~
-ShD  a bracer of Valhalla~
-Desc A bracer of Valhalla lies here.~
-ExtF 64
-Wear 14
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 53 -1 2 19 0 0
-Affect -1 53 -1 2 18 0 0
-ExDe bracer valhalla magic provenance~ a bracer of Valhalla, item level 53.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 2 of Fort Ransom (run 132), 2026-12-19; serial 1797645399001.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sturdy sabatons common~
-ShD  Sturdy sabatons~
-Desc Sturdy sabatons lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 53.
-Quality: common; made for a mage.
-Found by DaBotTwo on floor 2 of Fort Ransom (run 132), 2026-12-19; serial 1797645791000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name arcane signet devota magic~
-ShD  an Arcane signet of Devota~
-Desc An Arcane signet of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Affect -1 53 -1 33 12 0 0
-Affect -1 53 -1 4 12 0 0
-Affect -1 53 -1 1 4 0 0
-ExDe arcane signet devota magic provenance~ an Arcane signet of Devota, item level 53.
-Quality: magic; made for a mage.
-Found by DaBotTwo on floor 2 of Fort Ransom (run 132), 2026-12-19; serial 1797646127000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name plain hauberk common~
-ShD  a Plain hauberk~
-Desc A Plain hauberk lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain hauberk common provenance~ a Plain hauberk, item level 53.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646169000.
-~
 End
 
 #O
@@ -3365,44 +3081,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name warding girdle magic~
-ShD  a Warding girdle~
-Desc A Warding girdle lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-Affect -1 53 -1 -11 17 0 0
-ExDe warding girdle magic provenance~ a Warding girdle, item level 53.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646229000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy signet common~
-ShD  a Sturdy signet~
-Desc A Sturdy signet lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sturdy signet common provenance~ a Sturdy signet, item level 53.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646271000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3433,180 +3111,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name fine ring common~
-ShD  a Fine ring~
-Desc A Fine ring lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe fine ring common provenance~ a Fine ring, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646404000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name greaves breas magic~
-ShD  greaves of Breas~
-Desc Greaves of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-Affect -1 53 -1 -8 17 0 0
-Affect -1 53 -1 24 13 0 0
-ExDe greaves breas magic provenance~ greaves of Breas, item level 53.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646440000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name moth-eaten pendant junk~
-ShD  a Moth-eaten pendant~
-Desc A Moth-eaten pendant lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 53.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646452000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name cracked mantle junk~
-ShD  a Cracked mantle~
-Desc A Cracked mantle lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe cracked mantle junk provenance~ a Cracked mantle, item level 53.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646485000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sabatons valhalla magic~
-ShD  sabatons of Valhalla~
-Desc Sabatons of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 53 -1 2 19 0 0
-Affect -1 53 -1 2 18 0 0
-ExDe sabatons valhalla magic provenance~ sabatons of Valhalla, item level 53.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646130000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name grim sabatons fox magic~
-ShD  Grim sabatons of the Fox~
-Desc Grim sabatons of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 53 -1 3 19 0 0
-Affect -1 53 -1 2 2 0 0
-ExDe grim sabatons fox magic provenance~ Grim sabatons of the Fox, item level 53.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646130001.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name battleworn whip junk~
-ShD  a Battleworn whip~
-Desc A Battleworn whip lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  7 5 5 4 0
-ExDe battleworn whip junk provenance~ a Battleworn whip, item level 53.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646797000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name grim gauntlets fox magic~
-ShD  Grim gauntlets of the Fox~
-Desc Grim gauntlets of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 53 -1 2 2 0 0
-Affect -1 53 -1 3 19 0 0
-ExDe grim gauntlets fox magic provenance~ Grim gauntlets of the Fox, item level 53.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646995000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy amulet common~
-ShD  a Sturdy amulet~
-Desc A Sturdy amulet lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy amulet common provenance~ a Sturdy amulet, item level 53.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 4 of Fort Ransom (run 132), 2026-12-19; serial 1797647022000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3622,24 +3126,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name moth-eaten boots junk~
-ShD  Moth-eaten boots~
-Desc Moth-eaten boots lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe moth-eaten boots junk provenance~ Moth-eaten boots, item level 53.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of Fort Ransom (run 132), 2026-12-19; serial 1797647061000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3652,26 +3138,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name superior boots ox magic~
-ShD  Superior boots of the Ox~
-Desc Superior boots of the Ox lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 53 -1 2 5 0 0
-ExDe superior boots ox magic provenance~ Superior boots of the Ox, item level 53.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 4 of Fort Ransom (run 132), 2026-12-19; serial 1797647139000.
-~
 End
 
 #O
@@ -3701,33 +3167,15 @@ Lev  53
 Cost 57325224
 Cond 100
 Repd 0
+AffD 'socket' 176 -1 -2 24 0 0
+AffD 'socket' 76 -1 4 12 0 0
 AffD 'socket' 313 -1 24 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 53 -1 -4 24 0 0
 Affect -1 53 -1 2 3 0 0
 Affect -1 53 -1 21 12 0 0
 ExDe doombrace sleeves rare provenance~ Doombrace sleeves, item level 53.
 Quality: rare; made for a mage.
 Found by DaBotTwo on floor 4 of Fort Ransom (run 132), 2026-12-19; serial 1797646997000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound sabatons common~
-ShD  Sound sabatons~
-Desc Sound sabatons lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound sabatons common provenance~ Sound sabatons, item level 53.
-Quality: common; made for a necromancer.
-Found by DaBotTwo on floor 4 of Fort Ransom (run 132), 2026-12-19; serial 1797647632000.
 ~
 End
 
@@ -3770,24 +3218,6 @@ ExDe ravenbrow coif rare provenance~ Ravenbrow, a coif, item level 53.
 End
 
 #O
-Vnum 39834
-Nest 0
-Name cracked torc junk~
-ShD  a Cracked torc~
-Desc A Cracked torc lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe cracked torc junk provenance~ a Cracked torc, item level 53.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of Fort Ransom (run 132), 2026-12-19; serial 1797648136000.
-~
-End
-
-#O
 Vnum 29929
 Nest 0
 Wear -1
@@ -3810,9 +3240,9 @@ Cost 85987836
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 26 -1 2 2 0 0
+AffD 'socket' 27 -1 2 2 0 0
 AffD 'socket' 301 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 53 -1 5 19 0 0
 Affect -1 53 -1 3 5 0 0
 Affect -1 53 -1 -16 17 0 0
@@ -3828,6 +3258,16 @@ Nest 0
 Wear -1
 Lev  18
 Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39915
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
 End
