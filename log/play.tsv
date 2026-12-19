@@ -58763,3 +58763,25 @@
 1797686703	cmd	Trentlin	10	40081	dungeon.are	standing	100	0	-	run	n	A hall of fused stone pillars // [Exits: south] // You slam into a wall!.	-	-
 1797686704	cmd	Trentlin	10	40081	dungeon.are	resting	100	0	-	wake		You stand up.	-	-
 1797686704	cmd	Trentlin	10	40081	dungeon.are	standing	100	0	-	look		A hall of fused stone pillars //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.	-	+
+1797686708	cmd	Trentlin	10	40081	dungeon.are	standing	100	0	-	look	book	A recipe for a salve against burns, crossed out, and beneath it: // "Useless.  Just run." // Scrawled in the margin, in a hurried hand:	-	+
+1797686717	coin	Trentlin	10	40081	dungeon.are	+2	loot	autogold	corpse of a fire newt leader	24230239455
+1797686721	cmd	Trentlin	10	40081	dungeon.are	standing	99	0	-	look	in co	Corpse of a fire newt leader contains: //      Nothing.	-	-
+1797686722	coin	Trentlin	10	40081	dungeon.are	+18	loot	sacrifice	-	24230239473
+1797686722	cmd	Trentlin	10	40081	dungeon.are	standing	99	0	-	sacrifice	co	The Gods give you 18 copper coins for your sacrifice.	-	-
+1797686725	cmd	Trentlin	10	40081	dungeon.are	standing	99	0	-	read	map	A tattered map of floor 3 of 4 of The Burning Below: //   [?] [@] [ ]-[ ]-[v] //       [ ]+[V] [ ]	-	+
+1797686730	cmd	Trentlin	10	40081	dungeon.are	standing	99	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797686734	cmd	Trentlin	10	40081	dungeon.are	standing	99	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797686737	cmd	Trentlin	10	40081	dungeon.are	standing	99	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797686741	cmd	Trentlin	10	40066	dungeon.are	standing	99	0	-	south		A cinder-strewn gallery //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
+1797686741	cmd	Trentlin	10	40067	dungeon.are	standing	99	0	-	east		A ledge above glowing rock //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.	-	+
+1797686742	cmd	Trentlin	10	40068	dungeon.are	standing	99	0	-	east		A smoking fissure //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1797686742	cmd	Trentlin	10	40079	dungeon.are	standing	99	0	-	north		A hall of black glass //   Black glass crunches underfoot where the rock once ran like water.  Old // chains hang from the walls, their links fused together by heat.	-	+
+1797686743	cmd	Trentlin	10	40083	dungeon.are	standing	99	0	-	east		Luck is with you: you slip past a fire newt guard before it can lunge. // A stair going down //   Red light pulses dimly through cracks in the rock.  Every so often the	-	+
+1797686745	cmd	Trentlin	10	40083	dungeon.are	standing	99	0	-	sneak		You attempt to move silently.	-	-
+1797686746	cmd	Trentlin	10	40083	dungeon.are	standing	99	0	-	backstab	as	Your backstab hits Askel the Stair-Sworn. // Your backstab mauls Askel the Stair-Sworn. // Your backstab maims Askel the Stair-Sworn!	-	-
+1797686752	cmd	Trentlin	10	40083	dungeon.are	fighting	99	0	fight	trip		You trip Askel the Stair-Sworn and Askel the Stair-Sworn goes down! // Your trip scratches Askel the Stair-Sworn.	-	-
+1797686756	skill	Trentlin	10	40083	dungeon.are	dagger	83	84	success	(violence)
+1797686758	cmd	Trentlin	10	40083	dungeon.are	fighting	99	0	fight	trip		You trip Askel the Stair-Sworn and Askel the Stair-Sworn goes down! // Your trip scratches Askel the Stair-Sworn.	-	-
+1797686758	laid	-	0	0	-	1152	herb	42	a marjoram plant	2389	mahntor.are	scatter
+1797686758	laid	-	0	0	-	1153	component	61	a mummy's wrapping	13307	solace.are	scatter
+1797686764	cmd	Trentlin	10	40083	dungeon.are	fighting	99	0	fight	trip		You trip Askel the Stair-Sworn and Askel the Stair-Sworn goes down! // Your trip scratches Askel the Stair-Sworn.	-	-
