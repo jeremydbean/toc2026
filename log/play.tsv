@@ -58366,3 +58366,12 @@
 1797685123	coin	Trentlin	9	40095	dungeon.are	+2	loot	autogold	corpse of Pellam Shield of the Deep	24230232523
 1797685127	cmd	Trentlin	9	40095	dungeon.are	standing	91	0	-	trip		But you aren't fighting anyone!	-	-
 1797685128	cmd	Trentlin	9	40095	dungeon.are	standing	91	0	-	look	in co	Corpse of Pellam Shield of the Deep contains: //      a longsword of the Abyss	-	-
+1797685133	got	Trentlin	9	40095	dungeon.are	39820	a longsword of the Abyss	weapon	9	1836	get	corpse of Pellam Shield of the Deep
+1797685133	cmd	Trentlin	9	40095	dungeon.are	standing	91	0	-	get	all co	You get a longsword of the Abyss from corpse of Pellam Shield of the Deep. // Not an upgrade: -93% damage per round over a long slim dagger.	-	-
+1797685135	cmd	Trentlin	9	40095	dungeon.are	standing	91	0	-	compare	long	A) a longsword of the Abyss -- Magic, item level 9 // B) a long slim dagger, item level 8 (worn) //                        A            B	-	+
+1797685138	cmd	Trentlin	9	40095	dungeon.are	standing	91	0	-	look		A threshold of broken light //   Beyond the edge of the floor there is nothing at all, not even darkness. // The air tastes of metal and of nothing, both at once.  Beyond a ring of	-	+
+1797685138	cmd	Trentlin	9	40094	dungeon.are	standing	91	0	-	west		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797685139	cmd	Trentlin	9	40093	dungeon.are	standing	91	0	-	west		A hall of upside-down pillars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Shards of rock hang in the air, turning slowly, never falling.	-	+
+1797685140	cmd	Trentlin	9	40092	dungeon.are	standing	91	0	-	south		A shard of drifting rock //   Something vast moves in the black beyond the edge, and is gone.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797685142	cmd	Trentlin	9	40091	dungeon.are	standing	91	0	-	west		A Healing Room //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.  This is a	-	+
+1797685145	cmd	Trentlin	9	40091	dungeon.are	standing	91	0	-	recall		The Gods have forsaken you.  (You cannot recall from inside a dungeon -- use the entrance portal or DUNGEON LEAVE.)	-	-
