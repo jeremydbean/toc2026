@@ -51800,3 +51800,8 @@
 1797647558	cmd	DaBotTwo	53	40265	dungeon.are	standing	99	0	-	west		A cellar of stolen crates //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
 1797647560	cmd	DaBotTwo	53	40266	dungeon.are	standing	99	0	-	north		A rough-cut stair landing //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1797647561	cmd	DaBotTwo	53	40266	dungeon.are	standing	99	0	-	kill	foe	The pirate dodges your attack. // Your stab ^^^ DESTROYS ^^^ The pirate! // The pirate dodges your attack.	-	-
+1797647590	coin	DaBotTwo	53	40266	dungeon.are	+1	loot	autoloot	corpse of The pirate	2324638966
+1797647590	coin	DaBotTwo	53	40266	dungeon.are	+106	loot	(violence)	corpse of The pirate	2324639072
+1797647590	cmd	DaBotTwo	53	40266	dungeon.are	standing	87	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 53 (14/22 cleared), 72 min left. // Below waits Sly Tobiah King of the Low Road: Vampiric. // This run: +0.4 levels (cap 0), 8253 experience, 65 quest points.	-	+
+1797647591	cmd	DaBotTwo	53	40267	dungeon.are	standing	87	0	-	west		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797647593	cmd	DaBotTwo	53	40267	dungeon.are	standing	87	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a champion warrior-woman! // Your backstab === OBLITERATES === a champion warrior-woman! // Your backstab <<< ERADICATES >>> a champion warrior-woman!	-	-
