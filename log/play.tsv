@@ -31285,3 +31285,24 @@
 1797723441	cmd	Ravagger	22	4804	dresden_xmas.are	standing	100	0	-	score		| Name:     Ravagger | Level:          22 | Class:      Monk | // | Played:   12 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
 1797723469	cmd	Ravagger	22	4804	dresden_xmas.are	standing	100	0	-	look		The Quiet Place //   Silent trees surround you as you appear in this room, a gentle breeze stirs // at your feet and you can see that exits lead in most of the compass	-	+
 1797723473	cmd	Ravagger	22	4804	dresden_xmas.are	standing	100	0	-	areas		[  0  0] Built-In  Seasonal Items      [ 5 15] PinkF   Mob Factory             // [  0  0] Built-In  Holiday Fairs       [ ALL ] Drakk   City of Dresden         // [None ] Diku    Limbo                  [ ALL ] ToC     Training Dummy Yard 	-	+
+1797723556	cmd	Ravagger	22	4804	dresden_xmas.are	standing	100	4	-	walkto	pirate ship	You set off for Pirate Ship (Lance), about 55 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797723556	passed	Ravagger	22	4809	dresden_xmas.are	880	herb	41	a sprig of mistletoe	39647	119	3	scatter	4804	left
+1797723574	spotted	Ravagger	22	2440	dresden_xmas.are	1259	herb	46	a juniper berry	15911	1	scatter	arrive
+1797723574	area	Ravagger	22	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	157	walkto
+1797723574	passed	Ravagger	22	3503	midennir_xmas.are	1259	herb	46	a juniper berry	15911	0	1	scatter	2440	left
+1797723582	area	Ravagger	22	42	connect.are	midennir_xmas.are	connect.are	8	walkto
+1797723583	area	Ravagger	22	9669	newthalo.are	connect.are	newthalo.are	1	walkto
+1797723593	cmd	DaBotTwo	27	4807	dresden_xmas.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797723594	cmd	DaBotTwo	27	4807	dresden_xmas.are	standing	100	0	-	spells		You know no spells.	-	-
+1797723594	state	DaBotTwo	27	4807	dresden_xmas.are	lvl=27 hp=638/638 mana=610/610 mv=368/368 align=-796 exp=59097 coin=7066968562 bank=0 qp=5355 prac=23 train=0 stash=1/50 remorts=1
+1797723594	cmd	DaBotTwo	27	4807	dresden_xmas.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:          27 | Class:      Monk | // | Played:   33 hours | Sex:          Male | Guild:      Monk | // | Age:      18 years | Race:        Human | Castle:     None |	-	+
+1797723594	cmd	DaBotTwo	27	4807	dresden_xmas.are	standing	100	0	-	practice		meditation          76%  stealth             75%   // You have 23 practice sessions left.	-	-
+1797723594	cmd	DaBotTwo	27	4807	dresden_xmas.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 806 (279 of the 300 a day allows earned today).  Boun	-	+
+1797723595	cmd	DaBotTwo	27	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797723597	area	Ravagger	22	41	connect.are	newthalo.are	connect.are	14	walkto
+1797723598	area	Ravagger	22	16000	pirate.are	connect.are	pirate.are	1	walkto
+1797723599	cmd	DaBotTwo	27	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797723601	cmd	DaBotTwo	27	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797723602	cmd	DaBotTwo	27	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797723603	cmd	DaBotTwo	27	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797723604	cmd	DaBotTwo	27	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
