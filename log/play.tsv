@@ -57348,3 +57348,13 @@
 1797678510	cmd	DaBotTwo	9	40046	dungeon.are	standing	87	0	-	west		A choked tomb corridor //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
 1797678512	cmd	DaBotTwo	9	40047	dungeon.are	standing	87	0	-	west		A stair going down //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.  A narrow	-	+
 1797678513	cmd	DaBotTwo	9	40047	dungeon.are	standing	87	0	-	kill	foe	Your punch scratches Kaelith the Stonehearted. // Your punch misses Kaelith the Stonehearted. // Your punch misses Kaelith the Stonehearted.	-	-
+1797678563	got	DaBotTwo	9	40047	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Kaelith the Stonehearted
+1797678563	got	DaBotTwo	9	40047	dungeon.are	39833	a Fine ring	armor	9	918	autoloot	corpse of Kaelith the Stonehearted
+1797678563	coin	DaBotTwo	9	40047	dungeon.are	+2	loot	autoloot	corpse of Kaelith the Stonehearted	7040308481
+1797678563	coin	DaBotTwo	9	40047	dungeon.are	+18	loot	(violence)	corpse of Kaelith the Stonehearted	7040308499
+1797678563	cmd	DaBotTwo	9	40047	dungeon.are	standing	86	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 9 (12/16 cleared), 115 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // The stair down is right here: go DOWN.	-	+
+1797678564	cmd	DaBotTwo	9	40060	dungeon.are	standing	86	1	-	down		Found for you: a cuff. // About the same as an Arcane bracer of Breas. // Found for you: Lucky sandals of the Owl.	-	+
+1797678565	cmd	DaBotTwo	9	40060	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797678567	cmd	DaBotTwo	9	40061	dungeon.are	standing	88	0	-	east		A forgotten shrine //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.  A shrine of pale	-	+
+1797678569	cmd	DaBotTwo	9	40061	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1797678570	cmd	DaBotTwo	9	40061	dungeon.are	standing	88	0	-	kill	foe	Your punch misses the white bat. // Your punch misses the white bat. // Your punch hits the white bat.	-	-

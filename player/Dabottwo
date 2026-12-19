@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797678494
+LogO 1797678566
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 102578
+Plyd 102650
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -48,8 +48,8 @@ LegacyPct 1 75 'search'
 LegacyPct 1 75 'steal'
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 45 9
-MeleeRatio 1123 45
+SkillDamage 0 47 9
+MeleeRatio 1132 47
 Scro 22
 Room 39800
 Dungeon 142 1797679429 20806 926 786
@@ -64,10 +64,10 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
 DMastery void 1
-HMV  242 274 300 309 232 242
+HMV  242 274 303 309 239 242
 NewGold 30
 NewPlat 7040
-NewCopp 349
+NewCopp 399
 NewSilv 81
 BankCP 0
 IntTime 1797648058
@@ -76,7 +76,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1636
+AchKills 1639
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -158,7 +158,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797678494
+LastOut  1797678566
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -169,8 +169,8 @@ SesKill  26
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3057
-Exp  20856
+QuestPnts 3165
+Exp  21449
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -239,10 +239,10 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'bless'   9   8   1  19          0          0
-AffD 'bless'   8   8   2  18          0          0
-AffD 'sanctuary'  24  57   0   0        128          0
-AffD 'haste'  27  57   3   2    2097152          0
+AffD 'bless'   9   7   1  19          0          0
+AffD 'bless'   8   7   2  18          0          0
+AffD 'sanctuary'  24  59   0   0        128          0
+AffD 'haste'  27  59   3   2    2097152          0
 End
 
 #O
@@ -594,7 +594,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 171 0 0
+Val  0 0 170 0 0
 End
 
 #O
@@ -1117,6 +1117,24 @@ Cond 100
 Repd 0
 Val  9 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name fine ring common~
+ShD  a Fine ring~
+Desc A Fine ring lies here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe fine ring common provenance~ a Fine ring, item level 9.
+Quality: common; made for a monk.
+Found by DaBotTwo on floor 2 of Charnel Deep (run 142), 2026-12-19; serial 1797678563000.
+~
 End
 
 #STASH
