@@ -51427,3 +51427,19 @@
 1797645640	cmd	DaBotTwo	53	40193	dungeon.are	standing	92	0	-	south		A storeroom of plunder //   Someone has chalked a tally of shares on the wall, crossed out many // times.  The smell of stale ale and old sweat hangs heavy in the air.	-	+
 1797645641	cmd	DaBotTwo	53	40197	dungeon.are	standing	92	0	-	south		A narrow smugglers' passage //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
 1797645643	cmd	DaBotTwo	53	40197	dungeon.are	standing	92	0	-	kill	foe	Your stab injures The Master Assassin. // The Master Assassin dodges your attack. // Your stab devastates The Master Assassin!	-	-
+1797645671	coin	DaBotTwo	53	40197	dungeon.are	+1	loot	autoloot	corpse of The Master Assassin	2152674333
+1797645671	coin	DaBotTwo	53	40197	dungeon.are	+102	loot	(violence)	corpse of The Master Assassin	2152674435
+1797645671	cmd	DaBotTwo	53	40197	dungeon.are	standing	88	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 53 (11/22 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2998 experience, 16 quest points.	-	+
+1797645672	cmd	DaBotTwo	53	40200	dungeon.are	standing	88	0	-	south		A watch post //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.  A faint	-	+
+1797645674	cmd	DaBotTwo	53	40200	dungeon.are	standing	88	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to an insane lieutenant! // Your backstab does UNSPEAKABLE things to an insane lieutenant! // Your backstab >>> ANNIHILATES <<< an insane lieutenant!	-	-
+1797645680	got	DaBotTwo	53	40200	dungeon.are	39833	a Cracked ring	armor	53	14331306	autoloot	corpse of an insane lieutenant
+1797645680	coin	DaBotTwo	53	40200	dungeon.are	+1	loot	autoloot	corpse of an insane lieutenant	2152674436
+1797645680	coin	DaBotTwo	53	40200	dungeon.are	+102	loot	(violence)	corpse of an insane lieutenant	2152674538
+1797645680	cmd	DaBotTwo	53	40200	dungeon.are	standing	85	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 53 (12/22 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3098 experience, 16 quest points.	-	+
+1797645681	cmd	DaBotTwo	53	40207	dungeon.are	standing	85	0	-	east		A rough-cut stair landing //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797645682	cmd	DaBotTwo	53	40207	dungeon.are	standing	85	0	-	backstab	foe	Your backstab === OBLITERATES === The pirate! // Your backstab >>> ANNIHILATES <<< The pirate! // Your backstab >>> ANNIHILATES <<< The pirate!	-	-
+1797645686	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=28 mobs_fought=27 secs=900
+1797645707	coin	DaBotTwo	53	40207	dungeon.are	+1	loot	autoloot	corpse of The pirate	2152674539
+1797645707	coin	DaBotTwo	53	40207	dungeon.are	+104	loot	(violence)	corpse of The pirate	2152674643
+1797645707	cmd	DaBotTwo	53	40207	dungeon.are	standing	81	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 53 (13/22 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3206 experience, 16 quest points.	-	+
+1797645708	cmd	DaBotTwo	53	40211	dungeon.are	standing	81	0	-	east		A kennel of iron cages //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
