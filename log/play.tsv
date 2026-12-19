@@ -31330,3 +31330,19 @@
 1797723621	cmd	DaBotTwo	27	40000	dungeon.are	standing	100	23	-	dungeon	start	Found for you: a Fine robe. // Not an upgrade: -2% damage per round over a jerkin of the Bear. // Found for you: a Sturdy cape.	-	+
 1797723624	cmd	DaBotTwo	27	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1797723626	cmd	DaBotTwo	27	40001	dungeon.are	standing	100	0	-	east		A gallery of jade masks //   Water drips everywhere and runs down the steps in little green streams. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1797723627	cmd	DaBotTwo	27	40013	dungeon.are	standing	100	0	-	east		A collapsed step-court //   Thick vines hang from the ceiling, and some of them are moving.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797723628	cmd	Ravagger	22	16001	pirate.are	fighting	82	0	fight	kick		Your kick injures The sailor.	-	-
+1797723628	cmd	DaBotTwo	27	40013	dungeon.are	standing	100	0	-	kill	foe	Your punch scratches The acolyte. // Your punch misses The acolyte. // Your punch DISEMBOWELS The acolyte!	-	-
+1797723631	cmd	Ravagger	22	16001	pirate.are	fighting	74	0	fight	trip		Your trip misses The sailor.	-	-
+1797723637	cmd	Ravagger	22	16001	pirate.are	fighting	62	0	fight	kick		Your kick hits The sailor.	-	-
+1797723640	cmd	Ravagger	22	16001	pirate.are	fighting	59	0	fight	trip		Your trip misses The sailor.	-	-
+1797723644	skill	Ravagger	22	16001	pirate.are	kick	68	69	success	kick
+1797723644	cmd	Ravagger	22	16001	pirate.are	fighting	49	0	fight	kick		Your kick scratches The sailor. // You have become better at kick!	-	-
+1797723647	cmd	Ravagger	22	16001	pirate.are	fighting	43	0	fight	trip		Your trip misses The sailor.	-	-
+1797723648	coin	DaBotTwo	27	40013	dungeon.are	+2	loot	autoloot	corpse of The acolyte	7066968564
+1797723648	coin	DaBotTwo	27	40013	dungeon.are	+52	loot	(violence)	corpse of The acolyte	7066968616
+1797723650	cmd	Ravagger	22	16001	pirate.are	fighting	42	0	fight	kick		Your kick misses The sailor.	-	-
+1797723653	cmd	Ravagger	22	16001	pirate.are	fighting	39	0	fight	trip		Your trip misses The sailor.	-	-
+1797723657	cmd	Ravagger	22	16001	pirate.are	fighting	25	0	fight	kick		Your kick hits The sailor.	-	-
+1797723660	cmd	Ravagger	22	16001	pirate.are	fighting	21	0	fight	trip		Your trip misses The sailor.	-	-
+1797723663	cmd	Ravagger	22	16001	pirate.are	fighting	21	0	fight	kick		Your kick scratches The sailor.	-	-
