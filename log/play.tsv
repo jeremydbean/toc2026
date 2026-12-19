@@ -59570,3 +59570,15 @@
 1797709040	cmd	DaBotTwo	17	40200	dungeon.are	standing	63	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 16 (14/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4256 experience, 139 quest points.	-	+
 1797709041	cmd	DaBotTwo	17	40201	dungeon.are	standing	63	0	-	west		A stair of floating stones //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.  Stepping	-	+
 1797709041	cmd	DaBotTwo	17	40201	dungeon.are	standing	63	0	-	kill	foe	Your punch hits Velkor Stair-Holder. // Your punch injures Velkor Stair-Holder. // Your punch scratches Velkor Stair-Holder.	-	-
+1797709092	got	DaBotTwo	17	40201	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Velkor Stair-Holder
+1797709092	got	DaBotTwo	17	40201	dungeon.are	39832	Hollowcuff, a cuff	armor	17	347072	autoloot	corpse of Velkor Stair-Holder
+1797709092	got	DaBotTwo	17	40201	dungeon.are	39921	a flawed amethyst	treasure	6	1224	autoloot	corpse of Velkor Stair-Holder
+1797709092	coin	DaBotTwo	17	40201	dungeon.are	+2	loot	autoloot	corpse of Velkor Stair-Holder	7043910661
+1797709092	coin	DaBotTwo	17	40201	dungeon.are	+32	loot	(violence)	corpse of Velkor Stair-Holder	7043910693
+1797709092	cmd	DaBotTwo	17	40201	dungeon.are	standing	59	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 16 (15/16 cleared), 232 min left. // The stair down is right here: go DOWN. // This run: +2.1 levels (cap 0), 4539 experience, 277 quest points.	-	+
+1797709092	cmd	DaBotTwo	17	40201	dungeon.are	standing	59	0	-	wear	'hollowcuff cuff'	You wear Hollowcuff, a cuff around your right wrist.	-	-
+1797709092	cmd	DaBotTwo	17	40201	dungeon.are	standing	59	0	-	wear	'hollowcuff cuff'	You do not have that item.	-	-
+1797709093	cmd	DaBotTwo	17	40220	dungeon.are	standing	59	0	-	down		Found for you: Grim gauntlets. // Not an upgrade: -9% damage per round over Irongrasp gloves. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797709094	cmd	DaBotTwo	17	40220	dungeon.are	standing	59	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797709096	cmd	DaBotTwo	17	40221	dungeon.are	standing	59	0	-	north		A floating causeway of black stone //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1797709097	cmd	DaBotTwo	17	40221	dungeon.are	standing	59	0	-	kill	foe	Your punch misses An imprisoned githzerai. // An imprisoned githzerai dodges your attack. // Your punch hits An imprisoned githzerai.	-	-
