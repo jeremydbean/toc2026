@@ -56629,3 +56629,9 @@
 1797676665	cmd	DaBotTwo	54	40102	dungeon.are	standing	84	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 54 (19/22 cleared), 71 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Hrimvald the Frozen Jarl: Stoneskin.	-	+
 1797676666	cmd	DaBotTwo	54	40103	dungeon.are	standing	84	0	-	south		A tunnel of blue ice //   Icicles as long as spears hang from the ceiling.  The walls are sheathed // in clear ice; dark shapes are frozen inside it.	-	+
 1797676667	cmd	DaBotTwo	54	40103	dungeon.are	standing	85	0	-	kill	foe	Your stab <<< ERADICATES >>> A Blizzard Demon! // A Blizzard Demon parries your attack. // Your stab === OBLITERATES === A Blizzard Demon!	-	-
+1797676689	coin	DaBotTwo	54	40103	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	7040296045
+1797676689	coin	DaBotTwo	54	40103	dungeon.are	+104	loot	(violence)	corpse of A Blizzard Demon	7040296149
+1797676689	cmd	DaBotTwo	54	40103	dungeon.are	standing	86	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 54 (20/22 cleared), 70 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Hrimvald the Frozen Jarl: Stoneskin.	-	+
+1797676690	cmd	DaBotTwo	54	40104	dungeon.are	standing	86	0	-	east		A drift-choked corridor //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797676691	cmd	DaBotTwo	54	40104	dungeon.are	standing	86	0	-	shove	foe west	You must learn this skill to use it.	-	-
+1797676693	cmd	DaBotTwo	54	40104	dungeon.are	standing	86	0	-	backstab	foe	Your backstab misses a champion Blizzard Demon.	-	-
