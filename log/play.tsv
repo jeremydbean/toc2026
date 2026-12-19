@@ -53478,3 +53478,68 @@
 1797658988	item	DaBotTwo	54	40114	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797658988	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	8	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797658993	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'ravenbrace vambraces'	A) Ravenbrace vambraces -- Rare, item level 54 (+1 hidden) // B) Doombrace sleeves -- Rare, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1797658995	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'moth-eaten armguards'	A) Moth-eaten armguards -- Junk, item level 54 // B) Doombrace sleeves -- Rare, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1797658996	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'plain sabatons'	A) Plain sabatons -- Common, item level 54 // B) Grim sandals of Draga -- Magic, item level 41 (worn) //                        A            B	-	+
+1797658998	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'moth-eaten sash'	A) a Moth-eaten sash -- Junk, item level 54 // B) Mirebinding, a girdle -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797659000	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'warding tower shield'	A) a Warding tower shield -- Magic, item level 54 // B) nothing -- the slot is empty //                        A            B	-	+
+1797659001	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'plain sash'	A) a Plain sash -- Common, item level 54 // B) Mirebinding, a girdle -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797659003	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'sturdy cuff'	A) a Sturdy cuff -- Common, item level 54 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797659004	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'armguards ox'	A) armguards of the Ox -- Magic, item level 54 // B) Doombrace sleeves -- Rare, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1797659006	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'plain girdle'	A) a Plain girdle -- Common, item level 54 // B) Mirebinding, a girdle -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797659008	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'jerkin breas'	A) a jerkin of Breas -- Magic, item level 54 // B) Runehide, a hauberk -- Rare, item level 51 (worn) //                        A            B	-	+
+1797659009	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'frayed cuff'	A) a Frayed cuff -- Junk, item level 54 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797659011	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'plain torc'	A) a Plain torc -- Common, item level 53 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797659012	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	7	-	wear	upgrade	You stop using a Stout cuff. // You wear Ravencuff, a cuff around your left wrist. // You stop using a Keen torc of Valhalla.	-	+
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39827	Sound gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39828	Moth-eaten armguards	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39833	a Rusted ring	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39827	Fine gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39826	Battleworn sandals	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39832	a Stout cuff	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39820	a Sturdy dirk	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39826	Plain sabatons	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39831	a Moth-eaten sash	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39829	a Warding tower shield	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39831	a Plain sash	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39832	a Sturdy cuff	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39832	a Sturdy cuff	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39828	armguards of the Ox	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39828	Plain vambraces	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39831	a Plain girdle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39823	a jerkin of Breas	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39832	a Frayed cuff	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39834	a Plain torc	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797659013	coin	DaBotTwo	54	39800	dungeon.are	+335568882	other	salvage	-	4224341312
+1797659013	cmd	DaBotTwo	54	39800	dungeon.are	standing	45	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 335p 56g 88s 82c.	-	-
+1797659013	coin	DaBotTwo	54	39800	dungeon.are	-11020320	spent	combine	-	4213320992
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797659013	item	DaBotTwo	54	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797659013	got	DaBotTwo	54	39800	dungeon.are	39906	a radiant ruby	treasure	36	3857112	combine	-
+1797659013	cmd	DaBotTwo	54	39800	dungeon.are	standing	45	0	-	combine	all ruby	You pay Mirabel 11p 2g 3s 20c, and she works down the tray: //   3 perfect rubies into a radiant ruby	-	-
+1797659014	cmd	DaBotTwo	54	39800	dungeon.are	standing	45	0	-	remove	'mirebinding girdle'	You stop using Mirebinding, a girdle.	-	-
+1797659015	item	DaBotTwo	54	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797659015	cmd	DaBotTwo	54	39800	dungeon.are	standing	46	0	-	socket	'radiant ruby' 'mirebinding girdle'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // Mirebinding, a girdle has 1 socket: //   1) a radiant ruby	-	-
+1797659015	cmd	DaBotTwo	54	39800	dungeon.are	standing	46	0	-	wear	'mirebinding girdle'	You wear Mirebinding, a girdle about your waist.	-	-
+1797659017	state	DaBotTwo	54	39800	dungeon.are	lvl=54 hp=510/1117 mana=1214/1214 mv=418/418 align=-796 exp=162400 coin=4213320992 bank=0 qp=1845 prac=17 train=1 stash=0/50 remorts=0
+1797659017	cmd	DaBotTwo	54	39800	dungeon.are	standing	45	0	-	score		| Name:     DaBotTwo | Level:           54 | Class:     Thief | // | Played:   23 hours | Sex:           Male | Guild:     Thief | // | Age:      18 years | Race:         Dwarf | Castle:     None |	-	+
+1797659017	cmd	DaBotTwo	54	39800	dungeon.are	standing	45	0	-	practice		axe                 75%  dagger             100%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               75%  whip                75%  backstab            86%  	-	+
+1797659019	area	DaBotTwo	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2375	west
+1797659019	cmd	DaBotTwo	54	4649	dresden_xmas.are	standing	45	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797659021	cmd	DaBotTwo	54	2401	dresden_xmas.are	standing	45	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797659022	cmd	DaBotTwo	54	2402	dresden_xmas.are	standing	45	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797659023	cmd	DaBotTwo	54	2415	dresden_xmas.are	standing	45	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797659025	cmd	DaBotTwo	54	2470	dresden_xmas.are	standing	45	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797659026	cmd	DaBotTwo	54	2471	dresden_xmas.are	standing	45	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797659027	cmd	DaBotTwo	54	4319	dresden_xmas.are	standing	45	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797659029	cmd	DaBotTwo	54	4319	dresden_xmas.are	standing	45	0	-	train	hp	Your durability increases!	-	-
+1797659030	cmd	DaBotTwo	54	2471	dresden_xmas.are	standing	46	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797659031	cmd	DaBotTwo	54	2470	dresden_xmas.are	standing	46	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797659032	cmd	DaBotTwo	54	2415	dresden_xmas.are	standing	46	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797659034	cmd	DaBotTwo	54	2402	dresden_xmas.are	standing	46	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797659035	cmd	DaBotTwo	54	2401	dresden_xmas.are	standing	47	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797659037	cmd	DaBotTwo	54	4649	dresden_xmas.are	standing	47	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797659038	area	DaBotTwo	54	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1797659038	cmd	DaBotTwo	54	39800	dungeon.are	standing	47	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797659040	cmd	DaBotTwo	54	39800	dungeon.are	standing	47	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797659040	area	DaBotTwo	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
