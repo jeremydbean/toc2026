@@ -53110,3 +53110,17 @@
 1797656650	cmd	DaBotTwo	53	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1797656652	cmd	DaBotTwo	53	40001	dungeon.are	standing	100	0	-	west		A cavern of broken columns //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.	-	+
 1797656653	cmd	DaBotTwo	53	40001	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The nasty, old troll! // Your backstab <<< ERADICATES >>> The nasty, old troll! // Your backstab <<< ERADICATES >>> The nasty, old troll!	-	-
+1797656675	got	DaBotTwo	53	40001	dungeon.are	39834	a Plain torc	armor	53	14331306	autoloot	corpse of The nasty, old troll
+1797656675	coin	DaBotTwo	53	40001	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	3815766748
+1797656675	coin	DaBotTwo	53	40001	dungeon.are	+98	loot	(violence)	corpse of The nasty, old troll	3815766846
+1797656675	cmd	DaBotTwo	53	40001	dungeon.are	standing	91	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 53 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797656676	cmd	DaBotTwo	53	40002	dungeon.are	standing	91	0	-	west		A low winding tunnel //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797656677	cmd	DaBotTwo	53	40002	dungeon.are	standing	91	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a goblin captain! // Your backstab does UNSPEAKABLE things to a goblin captain! // Your backstab >>> ANNIHILATES <<< a goblin captain!	-	-
+1797656696	level	DaBotTwo	54	40002	dungeon.are	53	54	T	0	162400	12179	(violence)
+1797656696	coin	DaBotTwo	54	40002	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	3815766847
+1797656696	coin	DaBotTwo	54	40002	dungeon.are	+104	loot	(violence)	corpse of a goblin captain	3815766951
+1797656696	cmd	DaBotTwo	54	40002	dungeon.are	standing	87	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 53 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 226 experience, 0 quest points.	-	+
+1797656696	cmd	DaBotTwo	54	40002	dungeon.are	standing	87	0	-	spells		You know no spells.	-	-
+1797656697	cmd	DaBotTwo	54	40003	dungeon.are	standing	87	0	-	north		A Healing Room //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.  This is a healing room.  Nothing is	-	+
+1797656698	cmd	DaBotTwo	54	40003	dungeon.are	standing	87	0	-	fill	skin spring	Your container is full.	-	-
+1797656700	cmd	DaBotTwo	54	40004	dungeon.are	standing	87	0	-	north		A cramped side passage //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.	-	+
