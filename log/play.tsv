@@ -58017,3 +58017,10 @@
 1797684239	cmd	Trentlin	7	40020	dungeon.are	standing	84	0	-	south		A spiral of hanging stones //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
 1797684240	cmd	Trentlin	7	40023	dungeon.are	standing	84	0	-	east		A stair of floating stones //   Sound comes a moment late, as if the air must think about carrying it. // Shards of rock hang in the air, turning slowly, never falling.  Stepping	-	+
 1797684244	cmd	Trentlin	7	40023	dungeon.are	standing	84	0	-	backstab	v	Your backstab hits Vidar the Watchful. // Your backstab scratches Vidar the Watchful. // Your backstab grazes Vidar the Watchful.	-	-
+1797684250	cmd	Trentlin	7	40023	dungeon.are	fighting	84	0	fight	trip		Your trip misses Vidar the Watchful.	-	-
+1797684256	cmd	Trentlin	7	40023	dungeon.are	fighting	83	0	fight	trip		You trip Vidar the Watchful and Vidar the Watchful goes down! // Your trip scratches Vidar the Watchful.	-	-
+1797684260	laid	-	0	0	-	910	herb	52	an asparagus shoot	9552	newthalo.are	scatter
+1797684260	laid	-	0	0	-	911	herb	38	a foxglove flower	9535	newthalo.are	scatter
+1797684260	laid	-	0	0	-	912	component	70	a dragon tooth	5147	drow1.are	scatter
+1797684261	skill	Trentlin	7	40023	dungeon.are	trip	76	77	success	trip
+1797684261	cmd	Trentlin	7	40023	dungeon.are	fighting	84	0	fight	trip		You trip Vidar the Watchful and Vidar the Watchful goes down! // You have become better at trip! // Your trip grazes Vidar the Watchful.	-	-
