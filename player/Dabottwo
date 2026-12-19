@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797650452
+LogO 1797650523
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 74536
+Plyd 74607
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 482 1000 53
-MeleeRatio 1687 1000
+SkillDamage 391 1000 53
+MeleeRatio 1674 1000
 Scro 22
 Room 39800
 Dungeon 133 1797650013 20806 230 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  835 1075 1199 1199 412 412
+HMV  615 1075 1199 1199 412 412
 NewGold 91
 NewPlat 2869
-NewCopp 2887
+NewCopp 3099
 NewSilv 273
 BankCP 0
 IntTime 1797648058
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1087
+AchKills 1089
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797650452
+LastOut  1797650523
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -145,7 +145,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1655
-Exp  155693
+Exp  156021
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -217,8 +217,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  49  54   4   2    2097152          0
-AffD 'sanctuary'  21  54   0   0        128          0
+AffD 'haste'  48  53   4   2    2097152          0
+AffD 'sanctuary'  21  53   0   0        128          0
 End
 
 #O
@@ -3483,6 +3483,21 @@ ExDe fine gloves common provenance~ Fine gloves, item level 53.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 133), 2026-12-19; serial 1797650395000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
