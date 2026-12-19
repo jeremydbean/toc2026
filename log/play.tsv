@@ -58060,3 +58060,24 @@
 1797684378	laid	-	0	0	-	927	herb	41	a sprig of mistletoe	9594	newthalo.are	scatter
 1797684379	cmd	Trentlin	7	40046	dungeon.are	standing	86	0	-	open	ches	Ok.	-	-
 1797684380	cmd	Trentlin	7	40046	dungeon.are	standing	86	0	-	look	in ches	An iron-bound chest contains: //      a Sound cloak //      21 silver coins	-	-
+1797684385	coin	Trentlin	7	40046	dungeon.are	+2100	loot	get	an iron-bound chest	24230225539
+1797684385	cmd	Trentlin	7	40046	dungeon.are	standing	86	0	-	get	coins ches	You get 21 silver coins from an iron-bound chest.	-	-
+1797684385	cmd	Trentlin	7	40042	dungeon.are	standing	86	0	-	west		A room that folds in on itself //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797684386	cmd	Trentlin	7	40035	dungeon.are	standing	86	0	-	north		A chamber of silent bells //   Beyond the edge of the floor there is nothing at all, not even darkness. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797684386	cmd	Trentlin	7	40031	dungeon.are	standing	86	0	-	east		A room that folds in on itself //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797684386	cmd	Trentlin	7	40030	dungeon.are	standing	86	0	-	east		The edge of the rift //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.  The way you	-	+
+1797684388	cmd	Trentlin	7	40030	dungeon.are	standing	86	0	-	read	map	A tattered map of floor 2 of 4 of The Rift Below: //               [ ]     [S]-[ ]-[ ]-[v] //       [ ]-[ ]-[@]-[H]-[ ]-[ ]	-	+
+1797684391	cmd	Trentlin	7	40033	dungeon.are	standing	86	0	-	east		A Healing Room //   Faint, dying stars drift past far below, too slow to watch.  A whisper // repeats your last words back to you, slightly wrong.  This is a healing	-	+
+1797684392	cmd	Trentlin	7	40037	dungeon.are	standing	86	0	-	east		A room that folds in on itself //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797684393	cmd	Trentlin	7	40040	dungeon.are	standing	86	0	-	east		A floating causeway of black stone //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
+1797684394	cmd	Trentlin	7	40040	dungeon.are	standing	86	0	-	north		A githyanki guardian lunges into your path before you can get away! // A githyanki guardian's slice misses you.	-	-
+1797684396	cmd	Trentlin	7	40040	dungeon.are	fighting	86	0	fight	trip		You trip A githyanki guardian and A githyanki guardian goes down! // Your trip scratches A githyanki guardian.	-	-
+1797684402	cmd	Trentlin	7	40040	dungeon.are	fighting	85	0	fight	trip		You trip A githyanki guardian and A githyanki guardian goes down! // Your trip scratches A githyanki guardian.	-	-
+1797684407	cmd	Trentlin	7	40040	dungeon.are	fighting	85	0	fight	trip		Your trip misses A githyanki guardian.	-	-
+1797684408	coin	Trentlin	7	40040	dungeon.are	+2	loot	autogold	corpse of A githyanki guardian	24230225541
+1797684414	cmd	Trentlin	7	40040	dungeon.are	standing	85	0	-	look	in co	Corpse of A githyanki guardian contains: //      gauntlets //      a chipped ruby	-	-
+1797684414	cmd	Trentlin	7	40040	dungeon.are	standing	85	0	-	scan		the senior mindflayer              -to the North. // a mysterious wraith                -to the West.	-	-
+1797684417	got	Trentlin	7	40040	dungeon.are	39827	gauntlets	armor	7	1428	get	corpse of A githyanki guardian
+1797684417	got	Trentlin	7	40040	dungeon.are	39900	a chipped ruby	treasure	1	1	get	corpse of A githyanki guardian
+1797684417	cmd	Trentlin	7	40040	dungeon.are	standing	85	0	-	get	all co	You get gauntlets from corpse of A githyanki guardian. // Not an upgrade: -16% damage per round over gauntlets of the Boar. // You get a chipped ruby from corpse of A githyanki guardian.	-	-
+1797684419	cmd	Trentlin	7	40040	dungeon.are	standing	85	0	-	compare	gaun	A) gauntlets -- Magic, item level 7 // B) gauntlets of the Boar -- Magic, item level 7 (worn) //                        A            B	-	+
