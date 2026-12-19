@@ -58170,3 +58170,39 @@
 1797684651	cmd	Trentlin	7	40070	dungeon.are	fighting	92	0	fight	trip		You trip a mysterious wraith and a mysterious wraith goes down! // Your trip scratches a mysterious wraith.	-	-
 1797684651	level	Trentlin	8	40070	dungeon.are	7	8	T	2	18412	706	(violence)
 1797684651	coin	Trentlin	8	40070	dungeon.are	+2	loot	autogold	corpse of a mysterious wraith	24230225551
+1797684660	cmd	Trentlin	8	40070	dungeon.are	standing	89	0	-	look	in co	Corpse of a mysterious wraith contains: //      Nothing.	-	-
+1797684661	coin	Trentlin	8	40070	dungeon.are	+6	loot	sacrifice	-	24230225557
+1797684661	cmd	Trentlin	8	40070	dungeon.are	standing	89	0	-	sacrifice	co	The Gods give you 6 copper coins for your sacrifice.	-	-
+1797684662	cmd	Trentlin	8	40070	dungeon.are	standing	89	0	-	wear	da	You stop using a stiletto of Valhalla. // You wield a long slim dagger. // You are skilled with a long slim dagger.	-	-
+1797684664	cmd	Trentlin	8	40070	dungeon.are	standing	89	0	-	scan		a mysterious wraith                -to the North. // An imprisoned githzerai            -to the North.	-	-
+1797684666	cmd	Trentlin	8	40071	dungeon.are	standing	89	0	-	south		A hall of upside-down pillars //   Your shadow stretches the wrong way, toward nothing.  Faint, dying stars // drift past far below, too slow to watch.  A faint draught stirs along one	-	+
+1797684666	cmd	Trentlin	8	40072	dungeon.are	standing	89	0	-	south		A crumbling causeway //   Your shadow stretches the wrong way, toward nothing.  Something vast // moves in the black beyond the edge, and is gone.  The stones here crumble	-	+
+1797684666	cmd	Trentlin	8	40073	dungeon.are	standing	89	0	-	south		Luck is with you: you slip past An evil gish before it can lunge. // A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You miss yourself.	-	+
+1797684667	cmd	Trentlin	8	40073	dungeon.are	standing	89	0	-	south		Alas, you cannot go that way.	-	-
+1797684667	cmd	Trentlin	8	40073	dungeon.are	standing	89	0	-	south		Alas, you cannot go that way.	-	-
+1797684670	cmd	Trentlin	8	40074	dungeon.are	standing	89	0	-	west		Luck is with you: you slip past A githyanki hunter before it can lunge. // A hall of upside-down pillars //   Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1797684670	cmd	Trentlin	8	40075	dungeon.are	standing	89	0	-	west		A narrow bridge over nothing //   Pale lines of frost trace patterns no hand made on every surface. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797684670	cmd	Trentlin	8	40076	dungeon.are	standing	89	0	-	west		A chamber of silent bells //   Gravity leans a little to one side, then rights itself.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1797684670	cmd	Trentlin	8	40076	dungeon.are	standing	89	0	-	west		A githyanki hunter lunges into your path before you can get away! // A githyanki hunter misses you.	-	-
+1797684671	refused	Trentlin	8	40076	dungeon.are	fighting	89	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797684671	refused	Trentlin	8	40076	dungeon.are	fighting	89	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797684671	refused	Trentlin	8	40076	dungeon.are	fighting	89	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797684672	cmd	Trentlin	8	40076	dungeon.are	fighting	89	0	fight	trip		You trip A githyanki hunter and A githyanki hunter goes down! // Your trip scratches A githyanki hunter.	-	-
+1797684672	coin	Trentlin	8	40076	dungeon.are	+2	loot	autogold	corpse of A githyanki hunter	24230225559
+1797684681	cmd	Trentlin	8	40076	dungeon.are	standing	89	0	-	look	in co	Corpse of A githyanki hunter contains: //      leggings of the Boar //      a pale mana draught	-	-
+1797684684	got	Trentlin	8	40076	dungeon.are	39825	leggings of the Boar	armor	8	1632	get	corpse of A githyanki hunter
+1797684684	got	Trentlin	8	40076	dungeon.are	39837	a pale mana draught	potion	8	408	get	corpse of A githyanki hunter
+1797684684	cmd	Trentlin	8	40076	dungeon.are	standing	89	0	-	get	all co	You get leggings of the Boar from corpse of A githyanki hunter. // Upgrade: -17% toughness over some soldier leggings. // You get a pale mana draught from corpse of A githyanki hunter.	-	-
+1797684687	cmd	Trentlin	8	40076	dungeon.are	standing	89	0	-	compare	leg	A) leggings of the Boar -- Magic, item level 8 // B) some soldier leggings, item level 3 (worn) //                        A            B	-	+
+1797684706	cmd	Trentlin	8	40076	dungeon.are	standing	89	0	-	read	map	A tattered map of floor 3 of 4 of The Rift Below: //   [H] [ ]-[ ]-[v]         [ ] //   [E] [ ]+[V]             [ ]	-	+
+1797684709	cmd	Trentlin	8	40076	dungeon.are	standing	89	0	-	sneak		You attempt to move silently.	-	-
+1797684711	cmd	Trentlin	8	40076	dungeon.are	standing	89	0	-	affect		You are affected by: // Skill: 'sneak'. // Spell: 'sanctuary'.	-	+
+1797684714	cmd	Trentlin	8	40077	dungeon.are	standing	90	0	-	west		A crumbling causeway //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.  The stones here crumble	-	+
+1797684714	cmd	Trentlin	8	40078	dungeon.are	standing	90	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You miss yourself. // A corridor that goes on too long	-	+
+1797684715	cmd	Trentlin	8	40079	dungeon.are	standing	90	0	-	west		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1797684715	cmd	Trentlin	8	40079	dungeon.are	standing	90	0	-	west		Alas, you cannot go that way.	-	-
+1797684715	cmd	Trentlin	8	40079	dungeon.are	standing	90	0	-	west		Alas, you cannot go that way.	-	-
+1797684716	cmd	Trentlin	8	40080	dungeon.are	standing	90	0	-	north		A floating causeway of black stone //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797684716	cmd	Trentlin	8	40081	dungeon.are	standing	90	0	-	north		A pocket of whispering dark //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.	-	+
+1797684716	cmd	Trentlin	8	40081	dungeon.are	standing	90	0	-	north		Alas, you cannot go that way.	-	-
+1797684717	cmd	Trentlin	8	40081	dungeon.are	standing	90	0	-	north		Alas, you cannot go that way.	-	-
