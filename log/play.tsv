@@ -30159,3 +30159,28 @@
 1797710385	cmd	DaBotTwo	21	40072	dungeon.are	standing	61	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A collapsed smelting room	-	+
 1797710386	cmd	DaBotTwo	21	40073	dungeon.are	standing	61	0	-	west		A furnace-warm passage //   Bellows the size of a house sag against the wall, their leather cracked. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
 1797710388	cmd	DaBotTwo	21	40073	dungeon.are	standing	61	0	-	kill	foe	The dark dwarf dodges your attack. // Your punch hits The dark dwarf. // The dark dwarf parries your attack.	-	-
+1797710407	coin	DaBotTwo	21	40073	dungeon.are	+214300	loot	autoloot	corpse of The dark dwarf	7048296667
+1797710407	coin	DaBotTwo	21	40073	dungeon.are	+2	loot	autoloot	corpse of The dark dwarf	7048296669
+1797710407	coin	DaBotTwo	21	40073	dungeon.are	+40	loot	(violence)	corpse of The dark dwarf	7048296709
+1797710407	cmd	DaBotTwo	21	40073	dungeon.are	standing	58	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 21 (11/17 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4939 experience, 211 quest points.	-	+
+1797710408	cmd	DaBotTwo	21	40074	dungeon.are	standing	58	0	-	west		A quenching hall //   Coal dust lies thick on every ledge, printed with heavy boots.  Slag has // run and set in black glassy puddles across the floor.	-	+
+1797710410	cmd	DaBotTwo	21	40074	dungeon.are	standing	58	0	-	kill	foe	A medium elemental parries your attack. // Your punch scratches a medium elemental. // A medium elemental parries your attack.	-	-
+1797710416	got	DaBotTwo	21	40074	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a medium elemental
+1797710416	got	DaBotTwo	21	40074	dungeon.are	39921	a flawed amethyst	treasure	6	1224	autoloot	corpse of a medium elemental
+1797710416	got	DaBotTwo	21	40074	dungeon.are	39837	a draught of second wind	potion	21	107184	autoloot	corpse of a medium elemental
+1797710416	coin	DaBotTwo	21	40074	dungeon.are	+214300	loot	autoloot	corpse of a medium elemental	7048511009
+1797710416	coin	DaBotTwo	21	40074	dungeon.are	+2	loot	autoloot	corpse of a medium elemental	7048511011
+1797710416	coin	DaBotTwo	21	40074	dungeon.are	+34	loot	(violence)	corpse of a medium elemental	7048511045
+1797710417	cmd	DaBotTwo	21	40074	dungeon.are	standing	59	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 21 (12/17 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 5039 experience, 211 quest points.	-	+
+1797710418	item	DaBotTwo	21	40074	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797710418	cmd	DaBotTwo	21	40074	dungeon.are	standing	59	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 62 silver coins!	-	-
+1797710419	cmd	DaBotTwo	21	40075	dungeon.are	standing	59	0	-	south		A furnace-warm passage //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Somewhere far off a hammer rings, slow and steady, though no one	-	+
+1797710420	cmd	DaBotTwo	21	40075	dungeon.are	standing	59	0	-	kill	foe	Your punch mauls a lesser golem. // Your punch devastates a lesser golem! // Your punch maims a lesser golem!	-	-
+1797710425	got	DaBotTwo	21	40075	dungeon.are	39830	a Frayed mantle	armor	21	214368	autoloot	corpse of a lesser golem
+1797710425	coin	DaBotTwo	21	40075	dungeon.are	+214300	loot	autoloot	corpse of a lesser golem	7048731545
+1797710425	coin	DaBotTwo	21	40075	dungeon.are	+2	loot	autoloot	corpse of a lesser golem	7048731547
+1797710425	coin	DaBotTwo	21	40075	dungeon.are	+34	loot	(violence)	corpse of a lesser golem	7048731581
+1797710425	cmd	DaBotTwo	21	40075	dungeon.are	standing	58	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 21 (13/17 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 5139 experience, 211 quest points.	-	+
+1797710426	laid	-	0	0	-	1693	herb	47	a sprig of saffron	29556	lud.are	scatter
+1797710426	cmd	DaBotTwo	21	40076	dungeon.are	standing	60	0	-	south		A collapsed smelting room //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797710428	cmd	DaBotTwo	21	40076	dungeon.are	standing	50	0	-	kill	foe	The dwarven mine leader parries your attack. // Your punch mauls the dwarven mine leader. // Your punch hits the dwarven mine leader.	-	-
