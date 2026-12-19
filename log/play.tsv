@@ -53681,3 +53681,15 @@
 1797659633	cmd	DaBotTwo	54	40178	dungeon.are	standing	25	0	-	sleep		You go to sleep.	-	-
 1797659654	item	DaBotTwo	54	40178	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797659654	item	DaBotTwo	54	40178	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797659913	cmd	DaBotTwo	54	40178	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797659915	cmd	DaBotTwo	54	40160	dungeon.are	standing	100	0	-	west		The foot of the stair //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // floor slopes gently downward, worn smooth by a thousand funerals.  The	-	+
+1797659916	cmd	DaBotTwo	54	40161	dungeon.are	standing	100	0	-	south		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797659917	cmd	DaBotTwo	54	40162	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797659919	cmd	DaBotTwo	54	40163	dungeon.are	standing	100	0	-	west		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797659920	cmd	DaBotTwo	54	40164	dungeon.are	standing	100	0	-	west		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797659921	cmd	DaBotTwo	54	40165	dungeon.are	standing	100	0	-	west		A choked tomb corridor //   Rusted iron rings are set into the walls at shoulder height.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797659922	cmd	DaBotTwo	54	40166	dungeon.are	standing	100	0	-	west		A stair going down //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.  A narrow stair winds	-	+
+1797659924	cmd	DaBotTwo	54	40190	dungeon.are	standing	100	0	-	down		Found for you: Sturdy boots. // Not an upgrade: -5% damage per round over Grim sandals of Draga. // Found for you: Battleworn legguards.	-	+
+1797659925	cmd	DaBotTwo	54	40190	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797659927	cmd	DaBotTwo	54	40191	dungeon.are	standing	100	0	-	east		A crooked stair landing //   Roots have pushed through the ceiling and hang down like grey hair.  Names // were carved over the niches once; the damp has taken most of them.  A	-	+
+1797659928	cmd	DaBotTwo	54	40191	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Skeletal Warrior! // Your backstab MANGLES A Skeletal Warrior! // Your backstab does UNSPEAKABLE things to A Skeletal Warrior!	-	-
