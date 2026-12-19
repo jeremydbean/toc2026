@@ -51295,3 +51295,13 @@
 1797645064	coin	DaBotTwo	53	40170	dungeon.are	+1	loot	autoloot	corpse of the Captain	2109682476
 1797645064	coin	DaBotTwo	53	40170	dungeon.are	+104	loot	(violence)	corpse of the Captain	2109682580
 1797645064	cmd	DaBotTwo	53	40170	dungeon.are	standing	64	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 53 (8/20 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 957 experience, 0 quest points.	-	+
+1797645066	cmd	DaBotTwo	53	40171	dungeon.are	standing	64	0	-	south		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797645067	cmd	DaBotTwo	53	40171	dungeon.are	standing	64	0	-	backstab	foe	Your backstab misses a champion Lookout.	-	-
+1797645116	cmd	DaBotTwo	53	40171	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797645118	item	DaBotTwo	53	40171	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797645121	got	DaBotTwo	53	40171	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of a champion Lookout
+1797645121	got	DaBotTwo	53	40171	dungeon.are	39832	a Battleworn armband	armor	53	14331306	autoloot	corpse of a champion Lookout
+1797645121	got	DaBotTwo	53	40171	dungeon.are	39913	a clear emerald	treasure	18	367488	autoloot	corpse of a champion Lookout
+1797645121	coin	DaBotTwo	53	40171	dungeon.are	+1	loot	autoloot	corpse of a champion Lookout	2109682581
+1797645121	coin	DaBotTwo	53	40171	dungeon.are	+102	loot	(violence)	corpse of a champion Lookout	2109682683
+1797645121	cmd	DaBotTwo	53	40171	dungeon.are	standing	85	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 53 (9/20 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1057 experience, 0 quest points.	-	+
