@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797671140
+LogO 1797671186
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 95224
+Plyd 95270
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 450 1000 54
-MeleeRatio 2107 1000
+SkillDamage 365 1000 54
+MeleeRatio 2094 1000
 Scro 22
 Room 39800
 Dungeon 139 1797672143 20806 764 925
@@ -47,10 +47,10 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
 DMastery void 1
-HMV  739 1123 1214 1214 418 418
+HMV  680 1123 1214 1214 418 418
 NewGold 81
 NewPlat 6324
-NewCopp 980
+NewCopp 1198
 NewSilv 90
 BankCP 0
 IntTime 1797648058
@@ -59,7 +59,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1462
+AchKills 1464
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -140,7 +140,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797671140
+LastOut  1797671186
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -224,10 +224,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  48  42  -6  24          0          0
-AffD 'bless'  51  42   6  18          0          0
-AffD 'haste'  39  56   3   2    2097152          0
-AffD 'sanctuary'   3  56   0   0        128          0
+AffD 'bless'  48  41  -6  24          0          0
+AffD 'bless'  51  41   6  18          0          0
+AffD 'haste'  39  55   3   2    2097152          0
+AffD 'sanctuary'   3  55   0   0        128          0
 End
 
 #O
@@ -4403,6 +4403,21 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
