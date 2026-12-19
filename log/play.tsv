@@ -58899,3 +58899,13 @@
 1797687033	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	combine	am	You pay Mirabel 12s 24c; she fuses three chipped amethysts into a flawed amethyst.	-	-
 1797687042	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	aquest	info	.-[ Quest Summary ]-------------------------------------------. // | Quest Points: 1736 // | Next Quest  : Ready! Find a questmaster and type AQUEST REQUEST.	-	+
 1797687044	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	bounty		Today's bounties (new ones at midnight UTC, in 10 h 29 min): //   1) Complete a dungeon.                                  done, paid. //   2) Slay 4 floor guardians.                              done, paid.	-	+
+1797687064	area	Trentlin	11	4207	dresden_xmas.are	dungeon.are	dresden_xmas.are	843	recall
+1797687064	cmd	Trentlin	11	4207	dresden_xmas.are	standing	98	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797687065	cmd	Trentlin	11	4202	dresden_xmas.are	standing	98	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797687065	cmd	Trentlin	11	4203	dresden_xmas.are	standing	98	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797687065	cmd	Trentlin	11	4210	dresden_xmas.are	standing	98	0	-	north		Room of Peace and Healing. //   There are two cots in this room as well as a wash basin and a few towels. // This room is for those who need healing and rest without fear of being	-	+
+1797687066	cmd	Trentlin	11	4210	dresden_xmas.are	standing	98	0	-	north		Alas, you cannot go that way.	-	-
+1797687066	cmd	Trentlin	11	4210	dresden_xmas.are	standing	98	0	-	sleep		You go to sleep.	-	-
+1797687067	sightings	Trentlin	11	4210	dresden_xmas.are	mob	29931:1/0/0 39801:1/0/0 39800:1/0/0 39810:37/22/7 39811:4/4/1 39812:1/1/0 4202:1/0/0
+1797687067	sightings	Trentlin	11	4210	dresden_xmas.are	item	39824:1/0 12:3/0 39800:3/1 16:2/0 13:1/0
+1797687067	session	Trentlin	11	4210	dresden_xmas.are	quit	858s	+2 levels	+4644 exp	+6878 copper	27 kills	0 deaths	0 quests	304 commands	10 refused	coin: loot 44s 40c, other 48s 96c, spent 24s 58c	spent on: buy 10c, combine 24s 48c	exp: dungeon +4628, skilluse +16
