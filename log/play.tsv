@@ -50650,3 +50650,11 @@
 1797641600	cmd	DaBotTwo	52	40000	dungeon.are	standing	100	9	-	dungeon	start	Found for you: a helm of the Hawk. // Not an upgrade: -2% damage per round over a Grim hood of the Hawk. // Hollis Vane unlocks the grille.  "The Sporewarren," he says.	-	+
 1797641603	cmd	DaBotTwo	52	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1797641605	cmd	DaBotTwo	52	40001	dungeon.are	standing	100	0	-	south		A forgotten shrine //   Puffballs the size of barrels lean against each other, ready to burst. // The floor is soft and gives underfoot, like walking on a wet sponge.  A	-	+
+1797641606	cmd	DaBotTwo	52	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797641608	cmd	DaBotTwo	52	40001	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses a giant spider.	-	-
+1797641625	got	DaBotTwo	52	40001	dungeon.are	39824	a Fine helm	armor	52	14060904	autoloot	corpse of a giant spider
+1797641625	coin	DaBotTwo	52	40001	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1658184432
+1797641625	coin	DaBotTwo	52	40001	dungeon.are	+100	loot	(violence)	corpse of a giant spider	1658184532
+1797641626	cmd	DaBotTwo	52	40001	dungeon.are	standing	93	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 52 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 105 experience, 0 quest points.	-	+
+1797641627	cmd	DaBotTwo	52	40002	dungeon.are	standing	93	0	-	south		A cave of glowing caps //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797641628	cmd	DaBotTwo	52	40002	dungeon.are	standing	93	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The nasty, old troll! // Your backstab >>> ANNIHILATES <<< The nasty, old troll! // Your backstab does UNSPEAKABLE things to The nasty, old troll!	-	-

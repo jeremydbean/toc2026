@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797641600
+LogO 1797641629
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 65684
+Plyd 65713
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 672 850 52
-MeleeRatio 1664 850
+SkillDamage 605 851 52
+MeleeRatio 1703 851
 Scro 22
 Room 39800
 Dungeon 131 1797642800 20805 162 925
-DRenown 467 467 0 20806 0 20805 4 0 0 20806 2972 8 3 2 0 2 30 0 8 1 0 1 15 15 -
+DRenown 467 467 0 20806 0 20805 4 0 0 20806 2972 8 3 2 0 2 30 1 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  1071 1071 1162 1162 366 406
+HMV  998 1071 1162 1162 390 406
 NewGold 18
 NewPlat 1658
-NewCopp 31
+NewCopp 132
 NewSilv 44
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 924
+AchKills 925
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -128,7 +128,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797641600
+LastOut  1797641629
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -140,9 +140,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1374
-Exp  134350
+Exp  134455
 Act  65788
-AfBy 512
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -178,9 +178,9 @@ Save  -4
 Alig  -796
 Hit   30
 Dam   40
-ACs 11 11 11 11
+ACs -51 -51 -51 -51
 Attr 20 13 12 18 19 8
-AMod 5 1 0 12 2 0
+AMod 5 1 0 16 2 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -212,6 +212,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
+AffD 'stone skin'  52   9 -62  17          0          0
+AffD 'sanctuary'  52  59   0   0        128          0
+AffD 'haste'  52  59   4   2    2097152          0
 End
 
 #O
@@ -2965,6 +2968,24 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name fine helm common~
+ShD  a Fine helm~
+Desc A Fine helm lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe fine helm common provenance~ a Fine helm, item level 52.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 1 of The Sporewarren (run 131), 2026-12-19; serial 1797641625000.
+~
 End
 
 #END
