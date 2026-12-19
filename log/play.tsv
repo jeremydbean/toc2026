@@ -59822,3 +59822,45 @@
 1797709742	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	compare	'warding boots'	A) Warding boots -- Magic, item level 15 // B) sandals of Breas -- Magic, item level 15 (worn) //                        A            B	-	+
 1797709743	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	compare	'fine amulet'	A) a Fine amulet -- Common, item level 15 // B) a Grim amulet -- Magic, item level 5 (worn) //                        A            B	-	+
 1797709745	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	compare	'champions mantle draga'	A) a Champion's mantle of Draga -- Magic, item level 15 // B) the Blackrook cloak -- Epic, item level 8 (worn) //                        A            B	-	+
+1797709746	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	compare	'plain boots'	A) Plain boots -- Common, item level 15 // B) sandals of Breas -- Magic, item level 15 (worn) //                        A            B	-	+
+1797709748	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	compare	'champions armband'	A) a Champion's armband -- Magic, item level 15 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797709749	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	compare	'sound sabatons'	A) Sound sabatons -- Common, item level 13 // B) sandals of Breas -- Magic, item level 15 (worn) //                        A            B	-	+
+1797709751	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	compare	'gloomgrasp gauntlets'	A) Gloomgrasp gauntlets -- Rare, item level 10 (+1 hidden) // B) Irongrasp gloves -- Rare, item level 15 (worn) (+1 hidden) //                        A            B	-	+
+1797709752	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	compare	'ironmarch leggings'	A) Ironmarch leggings -- Rare, item level 5 // B) leggings of Valhalla -- Magic, item level 19 (worn) //                        A            B	-	+
+1797709754	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39832	a Battleworn bracer	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39833	a Sound signet	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39834	a Plain torc	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39823	a Sound breastplate	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39829	a Battleworn shield	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39834	a Sound pendant	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39827	Grim gauntlets	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39824	a Sturdy circlet	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39832	a Sound cuff	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39826	Warding boots	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39834	a Fine amulet	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39830	a Champion's mantle of Draga	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39826	Plain boots	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39832	a Champion's armband	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39826	Sound sabatons	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797709754	coin	DaBotTwo	19	39800	dungeon.are	+1561824	other	salvage	-	7046182967
+1797709754	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 15 pieces: 1p 56g 18s 24c.	-	-
+1797709754	coin	DaBotTwo	19	39800	dungeon.are	-244992	spent	combine	-	7045937975
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39921	a flawed amethyst	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39921	a flawed amethyst	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797709754	item	DaBotTwo	19	39800	dungeon.are	39921	a flawed amethyst	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797709754	got	DaBotTwo	19	39800	dungeon.are	39922	a cut amethyst	treasure	12	183744	combine	-
+1797709754	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	combine	all amethyst	You pay Mirabel 24g 49s 92c, and she works down the tray: //   3 flawed amethysts into a cut amethyst	-	-
+1797709755	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	remove	'irongrasp gloves'	You stop using Irongrasp gloves.	-	-
+1797709755	item	DaBotTwo	19	39800	dungeon.are	39963	a clear diamond	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797709755	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	socket	'clear diamond' 'irongrasp gloves'	Mirabel sets a clear diamond with a few quick turns of her pliers. // Irongrasp gloves has 1 socket: //   1) a clear diamond	-	-
+1797709756	cmd	DaBotTwo	19	39800	dungeon.are	standing	78	0	-	wear	'irongrasp gloves'	You wear Irongrasp gloves on your hands.	-	-
+1797709756	laid	-	0	0	-	1564	herb	44	a sprig of aconite	13249	solace.are	scatter
+1797709756	laid	-	0	0	-	1565	herb	47	a sprig of saffron	13212	solace.are	scatter
+1797709756	laid	-	0	0	-	1566	component	86	an inert gelatinous cube	2602	arena.are	scatter
+1797709757	state	DaBotTwo	19	39800	dungeon.are	lvl=19 hp=335/417 mana=459/481 mv=312/312 align=-796 exp=41818 coin=7045937975 bank=0 qp=4348 prac=18 train=4 stash=1/50 remorts=1
+1797709757	cmd	DaBotTwo	19	39800	dungeon.are	standing	80	0	-	score		| Name:     DaBotTwo | Level:          19 | Class:      Monk | // | Played:   30 hours | Sex:          Male | Guild:      Monk | // | Age:      18 years | Race:        Human | Castle:     None |	-	+
+1797709757	cmd	DaBotTwo	19	39800	dungeon.are	standing	80	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  spear                7%  sword                3%   // whip                15%  dodge               79%  hand to hand        81%  	-	+
+1797709760	area	DaBotTwo	19	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1471	west
+1797709760	cmd	DaBotTwo	19	4649	dresden_xmas.are	standing	80	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797709761	cmd	DaBotTwo	19	2401	dresden_xmas.are	standing	80	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+

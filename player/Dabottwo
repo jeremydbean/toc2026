@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797709723
+LogO 1797709756
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 108512
+Plyd 108545
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -66,11 +66,11 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 3
 DMastery void 2
-HMV  328 417 453 479 312 312
-NewGold 75
-NewPlat 7043
-NewCopp 2143
-NewSilv 8690
+HMV  335 417 459 481 312 312
+NewGold 93
+NewPlat 7045
+NewCopp 75
+NewSilv 79
 BankCP 0
 IntTime 1797648058
 IntTotal 0
@@ -154,13 +154,13 @@ AchCount dungeon-floors 64
 AchCount dungeon-bosses 21
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 2
-AchCount gems-combined 12
+AchCount gems-combined 13
 AchCount dungeon-bounties 6
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797709723
+LastOut  1797709756
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797600027
@@ -207,7 +207,7 @@ Trai 4
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -3
+Save  -4
 Alig  -796
 Hit   4
 Dam   6
@@ -242,8 +242,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'haste'   6  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'   5  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -595,7 +595,7 @@ Wear 0
 Cost 0
 Cond 98
 Repd 0
-Val  0 0 73 0 0
+Val  0 0 72 0 0
 End
 
 #O
@@ -1293,16 +1293,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39921
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1330,24 +1320,6 @@ Cond 100
 Repd 0
 Val  13 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound sabatons common~
-ShD  Sound sabatons~
-Desc Sound sabatons lie here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sound sabatons common provenance~ Sound sabatons, item level 13.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 146), 2026-12-19; serial 1797707761000.
-~
 End
 
 #O
@@ -1435,25 +1407,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name champions armband magic~
-ShD  a Champion's armband~
-Desc A Champion's armband lies here.~
-ExtF 64
-Wear -1
-Lev  15
-Cost 153120
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe champions armband magic provenance~ a Champion's armband, item level 15.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708620000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1466,24 +1419,6 @@ Cond 100
 Repd 0
 Val  15 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain boots common~
-ShD  Plain boots~
-Desc Plain boots lie here.~
-Wear -1
-Lev  15
-Cost 76560
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain boots common provenance~ Plain boots, item level 15.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708656000.
-~
 End
 
 #O
@@ -1523,45 +1458,6 @@ ExDe sandals breas magic provenance~ sandals of Breas, item level 15.
 End
 
 #O
-Vnum 39830
-Nest 0
-Name champions mantle draga magic~
-ShD  a Champion's mantle of Draga~
-Desc A Champion's mantle of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  15
-Cost 153120
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 15 -1 1 19 0 0
-ExDe champions mantle draga magic provenance~ a Champion's mantle of Draga, item level 15.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708689000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine amulet common~
-ShD  a Fine amulet~
-Desc A Fine amulet lies here.~
-Wear -1
-Lev  15
-Cost 76560
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe fine amulet common provenance~ a Fine amulet, item level 15.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 1 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708695000.
-~
-End
-
-#O
 Vnum 39827
 Nest 0
 Name irongrasp gloves rare~
@@ -1574,34 +1470,14 @@ Cost 306240
 Cond 100
 Repd 0
 Val  3 3 3 3 0
+AffD 'socket' 173 -1 -1 24 0 0
+AffD 'socket' 73 -1 2 12 0 0
 AffD 'socket' 318 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 15 -1 2 19 0 0
 Affect -1 15 -1 1 18 0 0
 ExDe irongrasp gloves rare provenance~ Irongrasp gloves, item level 15.
 Quality: rare; made for a monk.
 Found by DaBotTwo on floor 1 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708746000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name warding boots magic~
-ShD  Warding boots~
-Desc Warding boots lie here.~
-ExtF 64
-Wear -1
-Lev  15
-Cost 153120
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 15 -1 -4 17 0 0
-ExDe warding boots magic provenance~ Warding boots, item level 15.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708773000.
 ~
 End
 
@@ -1651,24 +1527,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name sound cuff common~
-ShD  a Sound cuff~
-Desc A Sound cuff lies here.~
-Wear -1
-Lev  16
-Cost 81664
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sound cuff common provenance~ a Sound cuff, item level 16.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708857000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1726,24 +1584,6 @@ Cond 100
 Repd 0
 Val  16 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy circlet common~
-ShD  a Sturdy circlet~
-Desc A Sturdy circlet lies here.~
-Wear -1
-Lev  16
-Cost 81664
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy circlet common provenance~ a Sturdy circlet, item level 16.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708992000.
-~
 End
 
 #O
@@ -1782,36 +1622,6 @@ ExDe hollowcuff cuff rare provenance~ Hollowcuff, a cuff, item level 17.
 End
 
 #O
-Vnum 39921
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name grim gauntlets magic~
-ShD  Grim gauntlets~
-Desc Grim gauntlets lie here.~
-ExtF 64
-Wear -1
-Lev  17
-Cost 173536
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-Affect -1 17 -1 1 19 0 0
-ExDe grim gauntlets magic provenance~ Grim gauntlets, item level 17.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 3 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797709093000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1827,42 +1637,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name sound pendant common~
-ShD  a Sound pendant~
-Desc A Sound pendant lies here.~
-Wear -1
-Lev  17
-Cost 86768
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sound pendant common provenance~ a Sound pendant, item level 17.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797709266000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name battleworn shield junk~
-ShD  a Battleworn shield~
-Desc A Battleworn shield lies here.~
-Wear -1
-Lev  17
-Cost 86768
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe battleworn shield junk provenance~ a Battleworn shield, item level 17.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 3 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797709296000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1875,58 +1649,6 @@ Cond 100
 Repd 0
 Val  18 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound breastplate common~
-ShD  a Sound breastplate~
-Desc A Sound breastplate lies here.~
-Wear -1
-Lev  18
-Cost 91872
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound breastplate common provenance~ a Sound breastplate, item level 18.
-Quality: common; made for a mage.
-Found by DaBotTwo on floor 3 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797709383000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a mana draught~
-Desc A mana draught lies here.~
-Wear -1
-Lev  18
-Cost 45936
-Cond 100
-Repd 0
-Val  18 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name plain torc common~
-ShD  a Plain torc~
-Desc A Plain torc lies here.~
-Wear -1
-Lev  18
-Cost 91872
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe plain torc common provenance~ a Plain torc, item level 18.
-Quality: common; made for a mage.
-Found by DaBotTwo on floor 3 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797709470000.
-~
 End
 
 #O
@@ -1975,31 +1697,18 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39963
+Vnum 39837
 Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
 Wear -1
 Lev  18
-Cost 367488
+Cost 45936
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound signet common~
-ShD  a Sound signet~
-Desc A Sound signet lies here.~
-Wear -1
-Lev  18
-Cost 91872
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe sound signet common provenance~ a Sound signet, item level 18.
-Quality: common; made for a necromancer.
-Found by DaBotTwo on floor 4 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797709471001.
-~
+Val  18 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
@@ -2030,23 +1739,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name battleworn bracer junk~
-ShD  a Battleworn bracer~
-Desc A Battleworn bracer lies here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-ExDe battleworn bracer junk provenance~ a Battleworn bracer, item level 19.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 4 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797709644000.
-~
-End
-
-#O
 Vnum 39825
 Nest 0
 Name leggings valhalla magic~
@@ -2066,11 +1758,11 @@ ExDe leggings valhalla magic provenance~ leggings of Valhalla, item level 19.
 End
 
 #O
-Vnum 39921
+Vnum 39922
 Nest 0
 Wear -1
-Lev  6
-Cost 1224
+Lev  12
+Cost 183744
 Cond 100
 Repd 0
 End
