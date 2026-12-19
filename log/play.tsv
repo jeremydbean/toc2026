@@ -57278,3 +57278,29 @@
 1797678375	item	DaBotTwo	9	40031	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=79 cond=100 inside=0	obj_update
 1797678375	item	DaBotTwo	9	40031	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797678376	cmd	DaBotTwo	9	40031	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797678378	cmd	DaBotTwo	9	40031	dungeon.are	standing	96	0	-	kill	foe	Your punch misses the Ghost. // Your punch injures the Ghost. // The Ghost parries your attack.	-	-
+1797678382	got	DaBotTwo	9	40031	dungeon.are	39837	a pale healing draught	potion	9	459	autoloot	corpse of the Ghost
+1797678382	coin	DaBotTwo	9	40031	dungeon.are	+1	loot	autoloot	corpse of the Ghost	7040305817
+1797678382	coin	DaBotTwo	9	40031	dungeon.are	+12	loot	(violence)	corpse of the Ghost	7040305829
+1797678383	cmd	DaBotTwo	9	40031	dungeon.are	standing	96	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 9 (1/16 cleared), 118 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797678384	cmd	DaBotTwo	9	40031	dungeon.are	standing	96	0	-	kill	foe	Your punch hits a black bat. // Your punch hits a black bat. // Your punch misses a black bat.	-	-
+1797678385	coin	DaBotTwo	9	40031	dungeon.are	+1	loot	autoloot	corpse of a black bat	7040305830
+1797678385	coin	DaBotTwo	9	40031	dungeon.are	+10	loot	(violence)	corpse of a black bat	7040305840
+1797678387	cmd	DaBotTwo	9	40031	dungeon.are	standing	96	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 9 (2/16 cleared), 118 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797678387	cmd	DaBotTwo	9	40038	dungeon.are	standing	96	0	-	north		A Healing Room //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.  This is a	-	+
+1797678387	cmd	DaBotTwo	9	40038	dungeon.are	standing	96	0	-	north		Alas, you cannot go that way.	-	-
+1797678388	cmd	DaBotTwo	9	40038	dungeon.are	standing	96	0	-	fill	skin spring	Your container is full.	-	-
+1797678390	cmd	DaBotTwo	9	40039	dungeon.are	standing	96	0	-	east		A hall of stone coffins //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.	-	+
+1797678391	cmd	DaBotTwo	9	40039	dungeon.are	standing	96	0	-	kill	foe	The vampire parries your attack. // The vampire parries your attack. // Your punch scratches The vampire.	-	-
+1797678406	coin	DaBotTwo	9	40039	dungeon.are	+1	loot	autoloot	corpse of The vampire	7040305841
+1797678406	coin	DaBotTwo	9	40039	dungeon.are	+16	loot	(violence)	corpse of The vampire	7040305857
+1797678407	cmd	DaBotTwo	9	40039	dungeon.are	standing	96	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 9 (3/16 cleared), 118 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797678408	cmd	DaBotTwo	9	40039	dungeon.are	standing	96	0	-	kill	foe	Your punch scratches a shadow. // Your punch grazes a shadow. // Your punch misses a shadow.	-	-
+1797678409	skill	DaBotTwo	9	40039	dungeon.are	dodge	75	76	success	(violence)
+1797678415	got	DaBotTwo	9	40039	dungeon.are	39837	a pale healing draught	potion	9	459	autoloot	corpse of a shadow
+1797678415	coin	DaBotTwo	9	40039	dungeon.are	+1	loot	autoloot	corpse of a shadow	7040305858
+1797678415	coin	DaBotTwo	9	40039	dungeon.are	+16	loot	(violence)	corpse of a shadow	7040305874
+1797678416	cmd	DaBotTwo	9	40039	dungeon.are	standing	95	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 9 (4/16 cleared), 117 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797678417	cmd	DaBotTwo	9	40040	dungeon.are	standing	95	0	-	east		A dripping catacomb //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.	-	+
+1797678418	cmd	DaBotTwo	9	40041	dungeon.are	standing	95	0	-	south		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1797678419	cmd	DaBotTwo	9	40041	dungeon.are	standing	95	0	-	kill	foe	Your punch misses the white bat. // The white bat dodges your attack. // Your punch misses the white bat.	-	-
