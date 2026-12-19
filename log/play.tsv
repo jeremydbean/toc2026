@@ -52298,3 +52298,27 @@
 1797650818	cmd	DaBotTwo	53	40031	dungeon.are	standing	29	0	-	west		A damp, spore-filled cavern //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
 1797650819	cmd	DaBotTwo	53	40042	dungeon.are	standing	29	0	-	south		A Healing Room //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
 1797650821	cmd	DaBotTwo	53	40042	dungeon.are	standing	29	0	-	sleep		You go to sleep.	-	-
+1797650997	cmd	DaBotTwo	53	40042	dungeon.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
+1797650998	cmd	DaBotTwo	53	40031	dungeon.are	standing	96	0	-	north		A damp, spore-filled cavern //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797651000	cmd	DaBotTwo	53	40032	dungeon.are	standing	96	0	-	east		A cave of glowing caps //   The air is warm and wet, thick with a sweet, rotten smell.  Puffballs the // size of barrels lean against each other, ready to burst.	-	+
+1797651001	cmd	DaBotTwo	53	40033	dungeon.are	standing	96	0	-	east		A slime-slick passage //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797651002	cmd	DaBotTwo	53	40034	dungeon.are	standing	96	0	-	east		A tunnel furred with mould //   Old mining timbers have rotted to sponge, bearded with grey mould.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797651004	cmd	DaBotTwo	53	40035	dungeon.are	standing	96	0	-	east		A tunnel furred with mould //   Every step raises a puff of drifting spores that glitter in the dark. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797651005	cmd	DaBotTwo	53	40036	dungeon.are	standing	96	0	-	east		A dripping fungal gallery //   Every step raises a puff of drifting spores that glitter in the dark. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797651006	cmd	DaBotTwo	53	40037	dungeon.are	standing	96	0	-	east		A dripping fungal gallery //   Something has been dragged through here, leaving a trail of crushed caps. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797651007	cmd	DaBotTwo	53	40044	dungeon.are	standing	96	0	-	north		A slime-slick passage //   Every step raises a puff of drifting spores that glitter in the dark. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797651009	cmd	DaBotTwo	53	40045	dungeon.are	standing	96	0	-	north		A cavern of ripe puffballs //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Shelf fungus juts from the rock in tiers like the steps of a stair.  The	-	+
+1797651010	cmd	DaBotTwo	53	40046	dungeon.are	standing	96	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A spore-choked shaft going down	-	+
+1797651011	cmd	DaBotTwo	53	40060	dungeon.are	standing	96	0	-	down		Found for you: a Keen torc of Valhalla. // Upgrade: +2% damage per round over a Keen pendant of the Bear. // Found for you: a Fine band.	-	+
+1797651011	cmd	DaBotTwo	53	40060	dungeon.are	standing	96	0	-	wear	'keen torc valhalla'	You do not have that item.	-	-
+1797651012	cmd	DaBotTwo	53	40060	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797651014	cmd	DaBotTwo	53	40071	dungeon.are	standing	96	0	-	north		A bend of rotting timbers //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Old mining timbers have rotted to sponge, bearded with grey mould.  A	-	+
+1797651015	cmd	DaBotTwo	53	40071	dungeon.are	standing	96	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Dwarven Miner! // Your backstab >>> ANNIHILATES <<< A Dwarven Miner! // Your backstab ^^^ DESTROYS ^^^ A Dwarven Miner!	-	-
+1797651023	coin	DaBotTwo	53	40071	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	2912931021
+1797651023	coin	DaBotTwo	53	40071	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	2912931121
+1797651023	cmd	DaBotTwo	53	40071	dungeon.are	standing	97	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 53 (1/21 cleared), 84 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4589 experience, 38 quest points.	-	+
+1797651024	cmd	DaBotTwo	53	40074	dungeon.are	standing	97	0	-	north		A forest of pale stalks //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The floor is soft and gives underfoot, like walking on a wet	-	+
+1797651025	cmd	DaBotTwo	53	40074	dungeon.are	standing	97	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a champion Dwarven Miner! // Your backstab >>> ANNIHILATES <<< a champion Dwarven Miner! // Your backstab misses a champion Dwarven Miner.	-	-
+1797651050	coin	DaBotTwo	53	40074	dungeon.are	+1	loot	autoloot	corpse of a champion Dwarven Miner	2912931122
+1797651050	coin	DaBotTwo	53	40074	dungeon.are	+104	loot	(violence)	corpse of a champion Dwarven Miner	2912931226
+1797651050	cmd	DaBotTwo	53	40074	dungeon.are	standing	82	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 53 (2/21 cleared), 83 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4703 experience, 38 quest points.	-	+
