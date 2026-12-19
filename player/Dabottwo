@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797648506
+LogO 1797648586
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 72590
+Plyd 72670
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -45,7 +45,7 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  909 1075 1195 1195 412 412
+HMV  1075 1075 1195 1195 412 412
 NewGold 21561
 NewPlat 2109
 NewCopp 8195
@@ -133,7 +133,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797648506
+LastOut  1797648586
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -147,7 +147,7 @@ SesQuest 0
 QuestPnts 1556
 Exp  151645
 Act  65788
-AfBy 2097792
+AfBy 640
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -185,7 +185,7 @@ Hit   30
 Dam   38
 ACs 1 1 1 1
 Attr 20 13 12 18 19 8
-AMod 4 3 0 9 0 0
+AMod 4 3 0 6 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -217,8 +217,7 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  53   0   3   2    2097152          0
-AffD 'sanctuary'  26  34   0   0        128          0
+AffD 'sanctuary'  26  33   0   0        128          0
 End
 
 #O
