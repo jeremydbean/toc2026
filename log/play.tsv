@@ -57489,3 +57489,23 @@
 1797678809	coin	DaBotTwo	10	40086	dungeon.are	+18	loot	(violence)	corpse of Quillon the Cold	7040325834
 1797678813	cmd	DaBotTwo	10	40086	dungeon.are	standing	82	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 9 (16/23 cleared), 111 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is right here: go DOWN.	-	+
 1797678813	cmd	DaBotTwo	10	40090	dungeon.are	standing	82	0	-	down		Found for you: Gloomgrasp gauntlets. // Upgrade: +3% toughness over Sound gauntlets (+1 hidden). // Found for you: Frayed sleeves.	-	+
+1797678819	cmd	DaBotTwo	10	40090	dungeon.are	standing	84	0	-	wear	'gloomgrasp gauntlets'	You do not have that item.	-	-
+1797678819	cmd	DaBotTwo	10	40090	dungeon.are	standing	84	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797678820	cmd	DaBotTwo	10	40091	dungeon.are	standing	84	0	-	west		A forgotten shrine //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.  A shrine of pale stone	-	+
+1797678822	cmd	DaBotTwo	10	40091	dungeon.are	standing	84	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797678823	cmd	DaBotTwo	10	40091	dungeon.are	standing	84	0	-	kill	foe	Your punch misses the centipede. // The centipede dodges your attack. // Your punch misses the centipede.	-	-
+1797678833	got	DaBotTwo	10	40091	dungeon.are	39831	a Plain girdle	armor	10	51040	autoloot	corpse of the centipede
+1797678833	coin	DaBotTwo	10	40091	dungeon.are	+51000	loot	autoloot	corpse of the centipede	7040376834
+1797678833	coin	DaBotTwo	10	40091	dungeon.are	+1	loot	autoloot	corpse of the centipede	7040376835
+1797678833	coin	DaBotTwo	10	40091	dungeon.are	+14	loot	(violence)	corpse of the centipede	7040376849
+1797678833	cmd	DaBotTwo	10	40091	dungeon.are	standing	84	0	-	dungeon		Charnel Deep, floor 4 of 4 at level 10 (1/23 cleared), 110 min left. // Below waits Dunmarrow the Unburied. // This run: +2.4 levels (cap 0), 5248 experience, 314 quest points.	-	+
+1797678834	cmd	DaBotTwo	10	40092	dungeon.are	standing	84	0	-	west		A cold embalming room //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797678836	got	DaBotTwo	10	40092	dungeon.are	39827	Sturdy gloves	armor	10	51040	autoloot	corpse of the red bat
+1797678836	coin	DaBotTwo	10	40092	dungeon.are	+51000	loot	autoloot	corpse of the red bat	7040427849
+1797678836	coin	DaBotTwo	10	40092	dungeon.are	+1	loot	autoloot	corpse of the red bat	7040427850
+1797678836	coin	DaBotTwo	10	40092	dungeon.are	+12	loot	kill	corpse of the red bat	7040427862
+1797678836	cmd	DaBotTwo	10	40092	dungeon.are	standing	84	2	-	kill	foe	Your punch injures the red bat. // Your punch injures the red bat. // Your punch injures the red bat.	-	+
+1797678840	cmd	DaBotTwo	10	40093	dungeon.are	standing	84	0	-	west		A Healing Room //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.  This	-	+
+1797678841	cmd	DaBotTwo	10	40093	dungeon.are	standing	84	0	-	fill	skin spring	Your container is full.	-	-
+1797678843	cmd	DaBotTwo	10	40094	dungeon.are	standing	84	0	-	west		A crooked stair landing //   The air is cold and smells of wet stone and old incense.  Faded paintings // of mourners walk in procession along the plaster.  A faint draught stirs	-	+
+1797678844	cmd	DaBotTwo	10	40094	dungeon.are	standing	84	0	-	kill	foe	An evil wight dodges your attack. // Your punch misses an evil wight. // Your punch misses an evil wight.	-	-
