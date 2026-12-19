@@ -56733,3 +56733,10 @@
 1797676922	cmd	DaBotTwo	5	2471	dresden_xmas.are	standing	96	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
 1797676923	cmd	DaBotTwo	5	2470	dresden_xmas.are	standing	96	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
 1797676925	cmd	DaBotTwo	5	2415	dresden_xmas.are	standing	96	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797676926	cmd	DaBotTwo	5	2402	dresden_xmas.are	standing	96	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797676927	cmd	DaBotTwo	5	2401	dresden_xmas.are	standing	96	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797676928	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	96	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797676930	area	DaBotTwo	5	39800	dungeon.are	dresden_xmas.are	dungeon.are	31	east
+1797676930	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797676932	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797676932	area	DaBotTwo	5	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
