@@ -30591,3 +30591,14 @@
 1797711347	cmd	DaBotTwo	24	40174	dungeon.are	standing	57	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 23 (15/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1590 experience, 0 quest points.	-	+
 1797711348	cmd	DaBotTwo	24	40178	dungeon.are	standing	57	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A steaming, overgrown passage	-	+
 1797711350	cmd	DaBotTwo	24	40178	dungeon.are	standing	57	0	-	kill	foe	Your punch devastates The ravening beast! // Your punch mauls The ravening beast. // Your punch decimates The ravening beast!	-	-
+1797711356	got	DaBotTwo	24	40178	dungeon.are	39837	a healing draught	potion	24	122496	autoloot	corpse of The ravening beast
+1797711356	coin	DaBotTwo	24	40178	dungeon.are	+2	loot	autoloot	corpse of The ravening beast	7058326378
+1797711356	coin	DaBotTwo	24	40178	dungeon.are	+40	loot	(violence)	corpse of The ravening beast	7058326418
+1797711356	cmd	DaBotTwo	24	40178	dungeon.are	standing	58	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 23 (16/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1690 experience, 0 quest points.	-	+
+1797711357	cmd	DaBotTwo	24	40182	dungeon.are	standing	58	0	-	east		A priests' stair going down //   The stones here are carved with a calendar that ends in a picture of // fangs.  Old offering bowls are stacked by the wall, stained dark at the	-	+
+1797711359	cmd	DaBotTwo	24	40182	dungeon.are	standing	58	0	-	kill	foe	Faelan the Bloodsworn dodges your attack. // Your punch wounds Faelan the Bloodsworn. // Your punch injures Faelan the Bloodsworn.	-	-
+1797711375	cmd	DaBotTwo	24	40182	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797711420	laid	-	0	0	-	1820	herb	41	a sprig of mistletoe	29542	lud.are	scatter
+1797711420	laid	-	0	0	-	1821	herb	47	a sprig of saffron	29566	lud.are	scatter
+1797711420	laid	-	0	0	-	1822	component	71	a goblin's finger	1466	htower.are	scatter
+1797711425	skill	DaBotTwo	24	40182	dungeon.are	hand to hand	86	87	success	(violence)
