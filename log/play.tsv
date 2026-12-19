@@ -31280,3 +31280,8 @@
 1797723425	passed	Ravagger	22	4802	dresden_xmas.are	1356	component	67	a beholder's eye	15147	1	2	scatter	4801	left
 1797723425	cmd	Ravagger	22	4802	dresden_xmas.are	standing	100	0	-	south		The narrow entrance //   You have reached the entrance of a narrow box canyon. Standing beside you is // an odd weather worn stone statue, that seems oddly out of place in the	-	+
 1797723430	cmd	Ravagger	22	4803	dresden_xmas.are	standing	100	0	-	south		The Palm of the Creator //   A large stone hand rises out of the earth and points skyward...the only place // you find to stand in the room is at the center of the giant stone effigy.	-	+
+1797723437	spotted	Ravagger	22	4804	dresden_xmas.are	880	herb	41	a sprig of mistletoe	39528	3	scatter	look
+1797723441	state	Ravagger	22	4804	dresden_xmas.are	lvl=22 hp=279/279 mana=953/953 mv=224/226 align=167 exp=49045 coin=16283417 bank=0 qp=109 prac=0 train=3 stash=0/50 remorts=0
+1797723441	cmd	Ravagger	22	4804	dresden_xmas.are	standing	100	0	-	score		| Name:     Ravagger | Level:          22 | Class:      Monk | // | Played:   12 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1797723469	cmd	Ravagger	22	4804	dresden_xmas.are	standing	100	0	-	look		The Quiet Place //   Silent trees surround you as you appear in this room, a gentle breeze stirs // at your feet and you can see that exits lead in most of the compass	-	+
+1797723473	cmd	Ravagger	22	4804	dresden_xmas.are	standing	100	0	-	areas		[  0  0] Built-In  Seasonal Items      [ 5 15] PinkF   Mob Factory             // [  0  0] Built-In  Holiday Fairs       [ ALL ] Drakk   City of Dresden         // [None ] Diku    Limbo                  [ ALL ] ToC     Training Dummy Yard 	-	+
