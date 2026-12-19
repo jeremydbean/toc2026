@@ -53664,3 +53664,18 @@
 1797659466	cmd	DaBotTwo	54	40165	dungeon.are	standing	77	0	-	north		A choked tomb corridor //   Rusted iron rings are set into the walls at shoulder height.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
 1797659467	cmd	DaBotTwo	54	40166	dungeon.are	standing	77	0	-	west		A stair going down //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.  A narrow stair winds	-	+
 1797659468	cmd	DaBotTwo	54	40166	dungeon.are	standing	77	0	-	backstab	foe	Your backstab misses Xerxa the Unbroken.	-	-
+1797659621	got	DaBotTwo	54	40166	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of Xerxa the Unbroken
+1797659621	got	DaBotTwo	54	40166	dungeon.are	39830	a Sound cloak	armor	54	14601708	autoloot	corpse of Xerxa the Unbroken
+1797659621	coin	DaBotTwo	54	40166	dungeon.are	+2	loot	autoloot	corpse of Xerxa the Unbroken	4257122149
+1797659621	coin	DaBotTwo	54	40166	dungeon.are	+108	loot	(violence)	corpse of Xerxa the Unbroken	4257122257
+1797659621	cmd	DaBotTwo	54	40166	dungeon.are	standing	22	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 54 (12/20 cleared), 112 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797659622	item	DaBotTwo	54	40166	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797659622	cmd	DaBotTwo	54	40166	dungeon.are	standing	22	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797659624	cmd	DaBotTwo	54	40165	dungeon.are	standing	25	0	-	east		A choked tomb corridor //   Rusted iron rings are set into the walls at shoulder height.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797659625	cmd	DaBotTwo	54	40164	dungeon.are	standing	25	0	-	east		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797659626	cmd	DaBotTwo	54	40163	dungeon.are	standing	25	0	-	east		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797659628	cmd	DaBotTwo	54	40162	dungeon.are	standing	25	0	-	east		A sunken mourning chapel //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797659629	cmd	DaBotTwo	54	40161	dungeon.are	standing	25	0	-	north		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797659630	cmd	DaBotTwo	54	40160	dungeon.are	standing	25	0	-	north		The foot of the stair //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // floor slopes gently downward, worn smooth by a thousand funerals.  The	-	+
+1797659632	cmd	DaBotTwo	54	40178	dungeon.are	standing	25	0	-	east		A Healing Room //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
+1797659633	cmd	DaBotTwo	54	40178	dungeon.are	standing	25	0	-	sleep		You go to sleep.	-	-
