@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797670292
+LogO 1797670372
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 94376
+Plyd 94456
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -46,7 +46,7 @@ DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
-HMV  600 1123 1214 1214 418 418
+HMV  961 1123 1214 1214 418 418
 NewGold 5855
 NewPlat 5879
 NewCopp 3861
@@ -137,7 +137,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797670292
+LastOut  1797670372
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -221,11 +221,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52  56  -6  24          0          0
-AffD 'bless'  52  56   6  18          0          0
-AffD 'luck'  54   2   2  26          0          0
-AffD 'haste'  42  59   3   2    2097152          0
-AffD 'sanctuary'   3  59   0   0        128          0
+AffD 'bless'  52  55  -6  24          0          0
+AffD 'bless'  52  55   6  18          0          0
+AffD 'luck'  54   1   2  26          0          0
+AffD 'haste'  41  58   3   2    2097152          0
+AffD 'sanctuary'   3  58   0   0        128          0
 End
 
 #O
@@ -4501,21 +4501,6 @@ ExDe sound circlet common provenance~ a Sound circlet, item level 54.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 2 of The Starless Reach (run 138), 2026-12-19; serial 1797670234000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #O
