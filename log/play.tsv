@@ -58839,3 +58839,12 @@
 1797686906	level	Trentlin	11	40102	dungeon.are	10	11	T	2	25672	333	(violence)
 1797686906	achieved	Trentlin	11	40102	dungeon.are	theme-ember	10	2844	(violence)
 1797686906	coin	Trentlin	11	40102	dungeon.are	+2	loot	autogold	corpse of Smeltgrim Lord of the Slag	24230239513
+1797686912	cmd	Trentlin	11	40102	dungeon.are	standing	95	0	-	look	in co	Corpse of Smeltgrim Lord of the Slag contains: //      a Sturdy robe //      a chipped emerald	-	-
+1797686914	got	Trentlin	11	40102	dungeon.are	39910	a chipped emerald	treasure	1	1	get	corpse of Smeltgrim Lord of the Slag
+1797686914	cmd	Trentlin	11	40102	dungeon.are	standing	95	0	-	get	em co	You get a chipped emerald from corpse of Smeltgrim Lord of the Slag.	-	-
+1797686921	item	Trentlin	11	40102	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797686921	item	Trentlin	11	40102	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797686921	cmd	Trentlin	11	39800	dungeon.are	standing	95	8	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797686922	cmd	Trentlin	11	39800	dungeon.are	standing	95	0	-	inventory		You are carrying: //      a chipped emerald // ( 2) a chipped ruby	-	+
+1797686925	laid	-	0	0	-	1183	herb	35	a sprig of angelica	6510	dwarves.are	scatter
+1797686926	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	remove	jerk	You stop using a jerkin of the Oak.	-	-
