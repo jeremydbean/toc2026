@@ -58640,3 +58640,25 @@
 1797686455	cmd	Trentlin	9	40012	dungeon.are	standing	90	0	-	backstab	g	Your backstab hits a champion fire newt guard. // Your backstab injures a champion fire newt guard. // Your backstab injures a champion fire newt guard.	-	-
 1797686461	laid	-	0	0	-	1094	herb	47	a sprig of saffron	5659	tarin.are	scatter
 1797686461	laid	-	0	0	-	1095	component	58	some pixie dust	15095	campus.are	scatter
+1797686468	coin	Trentlin	9	40012	dungeon.are	+2	loot	autogold	corpse of a champion fire newt guard	24230239321
+1797686468	refused	Trentlin	9	40012	dungeon.are	fighting	90	0	fight	backstab	pr	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797686470	cmd	Trentlin	9	40012	dungeon.are	fighting	90	0	fight	trip		You trip a fire newt priest and a fire newt priest goes down! // Your trip scratches a fire newt priest.	-	-
+1797686471	coin	Trentlin	9	40012	dungeon.are	+2	loot	autogold	corpse of a fire newt priest	24230239323
+1797686479	cmd	Trentlin	9	40012	dungeon.are	standing	90	0	-	look	in co	Corpse of a fire newt priest contains: //      Nothing.	-	-
+1797686480	coin	Trentlin	9	40012	dungeon.are	+12	loot	sacrifice	-	24230239335
+1797686480	cmd	Trentlin	9	40012	dungeon.are	standing	90	0	-	sacrifice	co	The Gods give you 12 copper coins for your sacrifice.	-	-
+1797686481	cmd	Trentlin	9	40012	dungeon.are	standing	90	0	-	look	in co	Corpse of a champion fire newt guard contains: //      Nothing.	-	-
+1797686482	cmd	Trentlin	9	40022	dungeon.are	standing	90	0	-	north		A stair going down //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.  Steps of black glass lead down toward a	-	+
+1797686484	cmd	Trentlin	9	40022	dungeon.are	standing	90	0	-	backstab	ni	Your backstab mauls Nimue the Old Sentinel. // Your backstab mauls Nimue the Old Sentinel. // Your backstab hits Nimue the Old Sentinel.	-	-
+1797686490	cmd	Trentlin	9	40022	dungeon.are	fighting	90	0	fight	trip		You trip Nimue the Old Sentinel and Nimue the Old Sentinel goes down! // Your trip scratches Nimue the Old Sentinel.	-	-
+1797686496	cmd	Trentlin	9	40022	dungeon.are	fighting	90	0	fight	trip		You trip Nimue the Old Sentinel and Nimue the Old Sentinel goes down! // Your trip scratches Nimue the Old Sentinel.	-	-
+1797686502	cmd	Trentlin	9	40022	dungeon.are	fighting	90	0	fight	trip		You trip Nimue the Old Sentinel and Nimue the Old Sentinel goes down! // Your trip scratches Nimue the Old Sentinel.	-	-
+1797686507	coin	Trentlin	9	40022	dungeon.are	+2	loot	autogold	corpse of Nimue the Old Sentinel	24230239337
+1797686508	cmd	Trentlin	9	40022	dungeon.are	standing	90	0	-	look	in co	Corpse of Nimue the Old Sentinel contains: //      Superior gloves of Valhalla	-	-
+1797686510	got	Trentlin	9	40022	dungeon.are	39827	Superior gloves of Valhalla	armor	9	1836	get	corpse of Nimue the Old Sentinel
+1797686510	cmd	Trentlin	9	40022	dungeon.are	standing	90	0	-	get	all co	You get Superior gloves of Valhalla from corpse of Nimue the Old Sentinel. // About the same as gauntlets of the Boar.	-	-
+1797686512	cmd	Trentlin	9	40022	dungeon.are	standing	90	0	-	compare	glo	A) Superior gloves of Valhalla -- Magic, item level 9 // B) gauntlets of the Boar -- Magic, item level 7 (worn) //                        A            B	-	+
+1797686512	laid	-	0	0	-	1103	herb	37	a sprig of catnip	18026	icekeep.are	scatter
+1797686512	laid	-	0	0	-	1104	herb	35	a sprig of angelica	18115	icekeep.are	scatter
+1797686512	laid	-	0	0	-	1105	component	67	a beholder's eye	13029	lakes.are	scatter
+1797686518	cmd	Trentlin	9	40022	dungeon.are	standing	91	0	-	look		A stair going down //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.  Steps of black glass lead down toward a	-	+
