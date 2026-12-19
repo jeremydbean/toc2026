@@ -57928,3 +57928,11 @@
 1797683960	cmd	Trentlin	7	6127	haon.are	standing	76	0	-	wear	cloa	You must be level 11 to use a Blue rimmed, white cloak.	-	-
 1797683964	area	Trentlin	7	4207	dresden_xmas.are	haon.are	dresden_xmas.are	213	recall
 1797683964	cmd	Trentlin	7	4207	dresden_xmas.are	standing	76	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797683996	cmd	Trentlin	7	4208	dresden_xmas.are	standing	78	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1797684001	got	Trentlin	7	4208	dresden_xmas.are	29006	some soldier arm plates	armor	3	120	stash	-
+1797684001	cmd	Trentlin	7	4208	dresden_xmas.are	standing	78	10	-	stash	get sold	You take some soldier arm plates out of your stash.	-	-
+1797684001	got	Trentlin	7	4208	dresden_xmas.are	29007	some soldier leggings	armor	3	120	stash	-
+1797684001	cmd	Trentlin	7	4208	dresden_xmas.are	standing	78	7	-	stash	get sold	You take some soldier leggings out of your stash.	-	-
+1797684002	cmd	Trentlin	7	4208	dresden_xmas.are	standing	78	0	-	stash	get sold	There is nothing like that in your stash.  STASH GET takes a name or the number STASH shows, and // STASH GET ALL.<name> takes every one by that name.	-	-
+1797684003	cmd	Trentlin	7	4208	dresden_xmas.are	standing	78	0	-	wear	sold	You wear some soldier leggings on your legs.	-	-
+1797684004	cmd	Trentlin	7	4208	dresden_xmas.are	standing	78	0	-	wear	sold	You wear some soldier arm plates on your arms.	-	-
