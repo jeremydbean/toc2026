@@ -57684,3 +57684,10 @@
 1797679167	item	DaBotTwo	12	40116	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=48 cond=100 inside=0	dungeon
 1797679167	cmd	DaBotTwo	12	39800	dungeon.are	standing	60	12	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797679168	cmd	DaBotTwo	12	39800	dungeon.are	standing	60	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797679172	cmd	DaBotTwo	12	39800	dungeon.are	standing	60	0	-	compare	'cape hawk'	A) a cape of the Hawk -- Magic, item level 11 // B) a Champion's mantle of the Fox -- Magic, item level 12 (worn) //                        A            B	-	+
+1797679173	cmd	DaBotTwo	12	39800	dungeon.are	standing	60	0	-	compare	'sound gauntlets'	A) Sound gauntlets -- Common, item level 11 // B) Gloomgrasp gauntlets -- Rare, item level 10 (worn) (+1 hidden) //                        A            B	-	+
+1797679175	cmd	DaBotTwo	12	39800	dungeon.are	standing	60	0	-	compare	'moth-eaten band'	A) a Moth-eaten band -- Junk, item level 11 // B) a ring of Valhalla -- Magic, item level 5 (worn) //                        A            B	-	+
+1797679177	cmd	DaBotTwo	12	39800	dungeon.are	standing	60	0	-	compare	'battleworn signet'	A) a Battleworn signet -- Junk, item level 11 // B) a ring of Valhalla -- Magic, item level 5 (worn) //                        A            B	-	+
+1797679179	cmd	DaBotTwo	12	39800	dungeon.are	standing	62	0	-	compare	'sound signet'	A) a Sound signet -- Common, item level 11 // B) a ring of Valhalla -- Magic, item level 5 (worn) //                        A            B	-	+
+1797679181	cmd	DaBotTwo	12	39800	dungeon.are	standing	62	0	-	compare	'gauntlets oak'	A) gauntlets of the Oak -- Magic, item level 11 // B) Gloomgrasp gauntlets -- Rare, item level 10 (worn) (+1 hidden) //                        A            B	-	+
+1797679183	cmd	DaBotTwo	12	39800	dungeon.are	standing	62	0	-	compare	'fine band'	A) a Fine band -- Common, item level 10 // B) a ring of Valhalla -- Magic, item level 5 (worn) //                        A            B	-	+

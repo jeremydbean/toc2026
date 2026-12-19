@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797679167
+LogO 1797679178
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 103251
+Plyd 103262
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -64,7 +64,7 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 3
 DMastery void 1
-HMV  188 309 329 360 256 263
+HMV  194 309 333 360 263 263
 NewGold 30
 NewPlat 7040
 NewCopp 1029
@@ -158,7 +158,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797679167
+LastOut  1797679178
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -239,10 +239,10 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'bless'  10   5   1  19          0          0
-AffD 'bless'  10   5   3  18          0          0
-AffD 'sanctuary'  21  55   0   0        128          0
-AffD 'haste'  26  55   3   2    2097152          0
+AffD 'bless'  10   4   1  19          0          0
+AffD 'bless'  10   4   3  18          0          0
+AffD 'sanctuary'  20  54   0   0        128          0
+AffD 'haste'  26  54   3   2    2097152          0
 End
 
 #O
@@ -594,7 +594,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 161 0 0
+Val  0 0 160 0 0
 End
 
 #O
