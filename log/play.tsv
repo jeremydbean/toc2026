@@ -53206,3 +53206,27 @@
 1797657170	cmd	DaBotTwo	54	40032	dungeon.are	standing	76	0	-	fill	skin spring	Your container is full.	-	-
 1797657171	cmd	DaBotTwo	54	40033	dungeon.are	standing	76	0	-	west		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  The floor is // slick with mud and the droppings of bats.  The ledge here is undercut and	-	+
 1797657173	cmd	DaBotTwo	54	40033	dungeon.are	standing	75	0	-	kill	foe	Your stab MASSACRES An iron golem! // Your stab maims An iron golem! // An iron golem parries your attack.	-	-
+1797657185	got	DaBotTwo	54	40033	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of An iron golem
+1797657185	coin	DaBotTwo	54	40033	dungeon.are	+1	loot	autoloot	corpse of An iron golem	3815768215
+1797657185	coin	DaBotTwo	54	40033	dungeon.are	+102	loot	(violence)	corpse of An iron golem	3815768317
+1797657186	cmd	DaBotTwo	54	40033	dungeon.are	standing	77	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 54 (2/18 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 226 experience, 16 quest points.	-	+
+1797657187	cmd	DaBotTwo	54	40034	dungeon.are	standing	77	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A glittering crystal pocket	-	+
+1797657188	cmd	DaBotTwo	54	40034	dungeon.are	standing	76	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a goblin captain! // Your backstab <<< ERADICATES >>> a goblin captain! // Your backstab >>> ANNIHILATES <<< a goblin captain!	-	-
+1797657200	coin	DaBotTwo	54	40034	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	3815768318
+1797657200	coin	DaBotTwo	54	40034	dungeon.are	+102	loot	(violence)	corpse of a goblin captain	3815768420
+1797657201	cmd	DaBotTwo	54	40034	dungeon.are	standing	75	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 54 (3/18 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 226 experience, 16 quest points.	-	+
+1797657202	cmd	DaBotTwo	54	40034	dungeon.are	standing	75	0	-	unlock	north	*Click*	-	-
+1797657202	cmd	DaBotTwo	54	40034	dungeon.are	standing	75	0	-	open	north	Ok.	-	-
+1797657202	cmd	DaBotTwo	54	40051	dungeon.are	standing	75	0	-	north		A sealed hoard-hole //   Pale fungus glows faintly in the seams of the rock.  The rock sweats, and // the air tastes of iron and earth.  A chest sits on a ledge, half buried	-	+
+1797657204	cmd	DaBotTwo	54	40051	dungeon.are	standing	75	0	-	unlock	chest	*Click*	-	-
+1797657204	cmd	DaBotTwo	54	40051	dungeon.are	standing	75	0	-	open	chest	Ok.	-	-
+1797657204	got	DaBotTwo	54	40051	dungeon.are	39955	a perfect gloomstone	treasure	30	2755080	get	an iron-bound chest
+1797657204	got	DaBotTwo	54	40051	dungeon.are	39828	armguards of the Ox	armor	54	29203416	get	an iron-bound chest
+1797657204	coin	DaBotTwo	54	40051	dungeon.are	+43800000	loot	get	an iron-bound chest	3859568420
+1797657204	cmd	DaBotTwo	54	40051	dungeon.are	standing	75	0	-	get	all chest	You get a perfect gloomstone from an iron-bound chest. // You get armguards of the Ox from an iron-bound chest. // Not an upgrade: -7% toughness over Doombrace sleeves.	-	+
+1797657206	cmd	DaBotTwo	54	40034	dungeon.are	standing	75	0	-	south		A glittering crystal pocket //   A crude fire pit holds ashes that are not quite cold.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797657207	cmd	DaBotTwo	54	40035	dungeon.are	standing	75	0	-	west		A cavern of broken columns //   Pale fungus glows faintly in the seams of the rock.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797657208	cmd	DaBotTwo	54	40035	dungeon.are	standing	75	0	-	backstab	foe	Your backstab misses a Giant.	-	-
+1797657242	coin	DaBotTwo	54	40035	dungeon.are	+1	loot	autoloot	corpse of a Giant	3859568421
+1797657242	coin	DaBotTwo	54	40035	dungeon.are	+102	loot	(violence)	corpse of a Giant	3859568523
+1797657243	cmd	DaBotTwo	54	40035	dungeon.are	standing	69	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 54 (4/18 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 226 experience, 16 quest points.	-	+
