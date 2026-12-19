@@ -50544,3 +50544,8 @@
 1797640403	item	DaBotTwo	52	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=2 cond=100 inside=0	obj_update
 1797640403	item	DaBotTwo	52	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797641186	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1797641457	cmd	DaBotTwo	52	39800	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1797641458	cmd	DaBotTwo	52	39800	dungeon.are	standing	98	0	-	compare	'champions helm breas'	A) a Champion's helm of Breas -- Magic, item level 52 // B) a Grim hood of the Hawk -- Magic, item level 40 (worn) //                        A            B	-	+
+1797641460	cmd	DaBotTwo	52	39800	dungeon.are	standing	98	0	-	compare	'cracked bracer'	A) a Cracked bracer -- Junk, item level 52 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797641462	cmd	DaBotTwo	52	39800	dungeon.are	standing	98	0	-	compare	'keen gloves hawk'	A) Keen gloves of the Hawk -- Magic, item level 52 // B) Irongrip gloves -- Rare, item level 46 (worn) (+1 hidden) //                        A            B	-	+
+1797641464	cmd	DaBotTwo	52	39800	dungeon.are	standing	98	0	-	compare	'moth-eaten hauberk'	A) a Moth-eaten hauberk -- Junk, item level 52 // B) Runehide, a hauberk -- Rare, item level 51 (worn) //                        A            B	-	+
