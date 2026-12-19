@@ -30828,3 +30828,9 @@
 1797712176	cmd	DaBotTwo	26	40243	dungeon.are	standing	77	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 25 (20/22 cleared), 222 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797712177	cmd	DaBotTwo	26	40244	dungeon.are	standing	77	0	-	south		A hall of carved serpents //   Water drips everywhere and runs down the steps in little green streams. // Light falls in green shafts through holes in the broken roof.	-	+
 1797712179	cmd	DaBotTwo	26	40244	dungeon.are	standing	77	0	-	kill	foe	Your punch misses Quetza the Idol-Speaker. // Your punch decimates Quetza the Idol-Speaker! // Your punch decimates Quetza the Idol-Speaker!	-	-
+1797712266	got	DaBotTwo	26	40244	dungeon.are	39827	Arcane gauntlets of Devota	armor	26	530816	autoloot	corpse of Quetza the Idol-Speaker
+1797712266	coin	DaBotTwo	26	40244	dungeon.are	+2	loot	autoloot	corpse of Quetza the Idol-Speaker	7058327990
+1797712266	coin	DaBotTwo	26	40244	dungeon.are	+50	loot	(violence)	corpse of Quetza the Idol-Speaker	7058328040
+1797712269	skill	DaBotTwo	26	40244	dungeon.are	dodge	79	80	success	(violence)
+1797712274	laid	-	0	0	-	1934	herb	47	a sprig of saffron	3236	school.are	scatter
+1797712274	laid	-	0	0	-	1935	component	72	a minotaur's ear	795	camelot.are	scatter
