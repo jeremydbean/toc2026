@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797671028
+LogO 1797671072
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 95112
+Plyd 95156
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 758 1000 54
-MeleeRatio 1873 1000
+SkillDamage 615 1000 54
+MeleeRatio 1954 1000
 Scro 22
 Room 39800
 Dungeon 139 1797672143 20806 764 925
@@ -47,10 +47,10 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
 DMastery void 1
-HMV  810 1123 1214 1214 418 418
+HMV  787 1123 1214 1214 418 418
 NewGold 81
 NewPlat 6324
-NewCopp 451
+NewCopp 663
 NewSilv 90
 BankCP 0
 IntTime 1797648058
@@ -59,7 +59,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1457
+AchKills 1459
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -140,7 +140,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797671028
+LastOut  1797671072
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -224,10 +224,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  49  44  -6  24          0          0
-AffD 'bless'  51  44   6  18          0          0
-AffD 'haste'  40  58   3   2    2097152          0
-AffD 'sanctuary'   3  58   0   0        128          0
+AffD 'bless'  48  43  -6  24          0          0
+AffD 'bless'  51  43   6  18          0          0
+AffD 'haste'  39  57   3   2    2097152          0
+AffD 'sanctuary'   3  57   0   0        128          0
 End
 
 #O
@@ -4388,6 +4388,21 @@ Cond 100
 Repd 0
 Val  54 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
