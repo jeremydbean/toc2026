@@ -55033,3 +55033,10 @@
 1797667803	item	DaBotTwo	54	40222	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
 1797667803	cmd	DaBotTwo	54	40222	dungeon.are	standing	82	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
 1797667804	cmd	DaBotTwo	54	40223	dungeon.are	standing	82	0	-	north		A narrow burial passage //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797667806	cmd	DaBotTwo	54	40223	dungeon.are	standing	82	0	-	backstab	foe	Your backstab <<< ERADICATES >>> an animated vampire! // Your backstab >>> ANNIHILATES <<< an animated vampire! // Your backstab ^^^ DESTROYS ^^^ an animated vampire!	-	-
+1797667820	got	DaBotTwo	54	40223	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of an animated vampire
+1797667820	coin	DaBotTwo	54	40223	dungeon.are	+1	loot	autoloot	corpse of an animated vampire	5546623168
+1797667820	coin	DaBotTwo	54	40223	dungeon.are	+108	loot	(violence)	corpse of an animated vampire	5546623276
+1797667820	cmd	DaBotTwo	54	40223	dungeon.are	standing	79	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 54 (3/21 cleared), 98 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797667821	cmd	DaBotTwo	54	40224	dungeon.are	standing	79	0	-	east		A bone-lined gallery //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
+1797667822	cmd	DaBotTwo	54	40224	dungeon.are	standing	80	0	-	kill	foe	Your stab *** DEVASTATES *** an animated vampire! // An animated vampire dodges your attack. // Your stab <<< ERADICATES >>> an animated vampire!	-	-

@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797667746
+LogO 1797667822
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 91830
+Plyd 91906
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 204 1000 54
-MeleeRatio 1859 1000
+SkillDamage 565 1000 54
+MeleeRatio 1762 1000
 Scro 22
 Room 39800
-Dungeon 137 1797667669 20806 586 925
-DRenown 644 644 0 20806 117 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
+Dungeon 137 1797667669 20806 608 925
+DRenown 648 648 0 20806 121 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 2
 DMastery frost 1
@@ -46,10 +46,10 @@ DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
 DMastery crypt 1
-HMV  625 1151 1214 1214 418 418
+HMV  925 1151 1214 1214 418 418
 NewGold 4461
 NewPlat 5502
-NewCopp 3943
+NewCopp 4376
 NewSilv 89
 BankCP 0
 IntTime 1797648058
@@ -58,7 +58,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1366
+AchKills 1370
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -127,7 +127,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 18
 AchCount dungeon-runs 14
-AchCount dungeon-floors 51
+AchCount dungeon-floors 52
 AchCount dungeon-bosses 14
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 2
@@ -137,7 +137,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797667746
+LastOut  1797667822
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -148,7 +148,7 @@ SesKill  26
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2099
+QuestPnts 2121
 Exp  162400
 Act  65788
 AfBy 2097792
@@ -189,7 +189,7 @@ Hit   41
 Dam   50
 ACs -42 -42 -42 -42
 Attr 20 13 12 18 19 8
-AMod 11 3 0 16 5 0
+AMod 11 3 0 16 5 2
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -207,7 +207,7 @@ Sk 75 'polearm'
 Sk 75 'spear'
 Sk 75 'sword'
 Sk 75 'whip'
-Sk 88 'backstab'
+Sk 89 'backstab'
 Sk 1 'bash'
 Sk 100 'dodge'
 Sk 75 'trip'
@@ -221,10 +221,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  53   7   3   2    2097152          0
-AffD 'bless'  44  16  -6  24          0          0
-AffD 'bless'  46  16   6  18          0          0
-AffD 'sanctuary'  13  45   0   0        128          0
+AffD 'luck'  54   5   2  26          0          0
+AffD 'haste'  54   9   3   2    2097152          0
+AffD 'bless'  44  15  -6  24          0          0
+AffD 'bless'  46  15   6  18          0          0
+AffD 'sanctuary'  13  59   0   0        128          0
 End
 
 #O
@@ -4283,21 +4284,6 @@ ExDe sturdy cape common provenance~ a Sturdy cape, item level 54.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39829
 Nest 0
 Name warding buckler breas magic~
@@ -4318,6 +4304,39 @@ ExDe warding buckler breas magic provenance~ a Warding buckler of Breas, item le
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 137), 2026-12-19; serial 1797666926001.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name cracked dirk junk~
+ShD  a Cracked dirk~
+Desc A Cracked dirk lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  2 5 8 2 0
+ExDe cracked dirk junk provenance~ a Cracked dirk, item level 54.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 137), 2026-12-19; serial 1797667766000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
