@@ -58206,3 +58206,37 @@
 1797684716	cmd	Trentlin	8	40081	dungeon.are	standing	90	0	-	north		A pocket of whispering dark //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.	-	+
 1797684716	cmd	Trentlin	8	40081	dungeon.are	standing	90	0	-	north		Alas, you cannot go that way.	-	-
 1797684717	cmd	Trentlin	8	40081	dungeon.are	standing	90	0	-	north		Alas, you cannot go that way.	-	-
+1797684720	cmd	Trentlin	8	40081	dungeon.are	fighting	90	0	fight	look		A pocket of whispering dark //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.	-	+
+1797684724	cmd	Trentlin	8	40081	dungeon.are	fighting	90	0	fight	trip		You trip An invisible stalker and An invisible stalker goes down! // Your trip scratches An invisible stalker.	-	-
+1797684729	coin	Trentlin	8	40081	dungeon.are	+2	loot	autogold	corpse of An invisible stalker	24230225561
+1797684733	cmd	Trentlin	8	40081	dungeon.are	standing	90	0	-	look	in co	Corpse of An invisible stalker contains: //      Nothing.	-	-
+1797684736	coin	Trentlin	8	40081	dungeon.are	+14	loot	sacrifice	-	24230225575
+1797684736	cmd	Trentlin	8	40081	dungeon.are	standing	90	0	-	sacrifice	co	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797684737	cmd	Trentlin	8	40081	dungeon.are	standing	90	0	-	read	map	A tattered map of floor 3 of 4 of The Rift Below: //   [H] [ ]-[ ]-[v]         [ ] //   [E] [ ]+[V]             [ ]	-	+
+1797684740	cmd	Trentlin	8	40082	dungeon.are	standing	90	0	-	east		A gallery of frozen light //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
+1797684741	cmd	Trentlin	8	40082	dungeon.are	standing	90	0	-	north		The master mindflayer lunges into your path before you can get away! // The master mindflayer's whip misses you.	-	-
+1797684742	cmd	Trentlin	8	40082	dungeon.are	fighting	90	0	fight	trip		You trip the master mindflayer and the master mindflayer goes down! // Your trip scratches the master mindflayer.	-	-
+1797684744	coin	Trentlin	8	40082	dungeon.are	+2	loot	autogold	corpse of the master mindflayer	24230225577
+1797684750	cmd	Trentlin	8	40082	dungeon.are	standing	90	0	-	look	in co	Corpse of the master mindflayer contains: //      a Plain coif	-	-
+1797684751	cmd	Trentlin	8	40082	dungeon.are	standing	90	0	-	sacrifice	co	Corpse of the master mindflayer still holds 1 thing, which would go with it.  GET ALL from it first, or SACRIFICE co ALL to give the Gods the lot.	-	-
+1797684752	cmd	Trentlin	8	40083	dungeon.are	standing	90	0	-	north		A shard of drifting rock //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a // little to one side, then rights itself.	-	+
+1797684755	cmd	Trentlin	8	40083	dungeon.are	standing	90	0	-	unlock	east	*Click*	-	-
+1797684756	cmd	Trentlin	8	40083	dungeon.are	standing	90	0	-	open	east	Ok.	-	-
+1797684756	cmd	Trentlin	8	40087	dungeon.are	standing	90	0	-	east		A sealed starvault //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.  An	-	+
+1797684758	cmd	Trentlin	8	40087	dungeon.are	standing	90	0	-	unlock	ches	*Click*	-	-
+1797684759	cmd	Trentlin	8	40087	dungeon.are	standing	90	0	-	open	ches	Ok.	-	-
+1797684760	cmd	Trentlin	8	40087	dungeon.are	standing	90	0	-	look	in ches	An iron-bound chest contains: //      a chipped amethyst //      a Champion's ring of Draga	-	+
+1797684763	got	Trentlin	8	40087	dungeon.are	39920	a chipped amethyst	treasure	1	1	get	an iron-bound chest
+1797684763	got	Trentlin	8	40087	dungeon.are	39833	a Champion's ring of Draga	armor	7	1428	get	an iron-bound chest
+1797684763	coin	Trentlin	8	40087	dungeon.are	+2100	loot	get	an iron-bound chest	24230227677
+1797684763	cmd	Trentlin	8	40087	dungeon.are	standing	90	0	-	get	all ches	You get a chipped amethyst from an iron-bound chest. // You get a Champion's ring of Draga from an iron-bound chest. // Upgrade: +6% damage per round over an empty slot.	-	+
+1797684765	cmd	Trentlin	8	40087	dungeon.are	standing	90	0	-	compare	ri	A) a Champion's ring of Draga -- Magic, item level 7 // B) nothing -- the slot is empty //                        A            B	-	+
+1797684766	cmd	Trentlin	8	40087	dungeon.are	standing	90	0	-	wear	ri	You wear a Champion's ring of Draga on your left finger.	-	-
+1797684767	cmd	Trentlin	8	40083	dungeon.are	standing	90	0	-	west		A shard of drifting rock //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a // little to one side, then rights itself.	-	+
+1797684768	cmd	Trentlin	8	40084	dungeon.are	standing	90	0	-	north		A corridor that goes on too long //   Something vast moves in the black beyond the edge, and is gone.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797684768	cmd	Trentlin	8	40084	dungeon.are	standing	90	0	-	east		The nightmare lunges into your path before you can get away! // The nightmare's crush misses you.	-	-
+1797684770	cmd	Trentlin	8	40084	dungeon.are	fighting	90	0	fight	trip		You trip the nightmare and the nightmare goes down! // Your trip scratches the nightmare.	-	-
+1797684771	coin	Trentlin	8	40084	dungeon.are	+6	loot	autogold	corpse of the nightmare	24230227683
+1797684779	cmd	Trentlin	8	40084	dungeon.are	standing	90	0	-	look	in co	Corpse of the nightmare contains: //      a Sound armband //      a pale mana draught	-	-
+1797684781	cmd	Trentlin	8	40084	dungeon.are	standing	90	0	-	scan		a tentacle                         -to the East.	-	-
+1797684783	cmd	Trentlin	8	40084	dungeon.are	standing	90	0	-	read	map	A tattered map of floor 3 of 4 of The Rift Below: //   [H] [@]-[ ]-[v]         [ ] //   [E] [ ]+[V]             [ ]	-	+
