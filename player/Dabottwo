@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797668446
+LogO 1797668506
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 92530
+Plyd 92590
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 766 1000 54
-MeleeRatio 1827 1000
+SkillDamage 572 1000 54
+MeleeRatio 1913 1000
 Scro 22
 Room 39800
 Dungeon 137 1797667669 20806 635 925
@@ -46,10 +46,10 @@ DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
 DMastery crypt 1
-HMV  717 1151 1214 1214 418 418
+HMV  963 1151 1214 1214 418 418
 NewGold 8841
 NewPlat 5502
-NewCopp 5972
+NewCopp 6396
 NewSilv 89
 BankCP 0
 IntTime 1797648058
@@ -58,7 +58,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1385
+AchKills 1389
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -137,7 +137,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797668446
+LastOut  1797668506
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -221,10 +221,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  52  58   3   2    2097152          0
-AffD 'bless'  41   5  -6  24          0          0
-AffD 'bless'  44   5   6  18          0          0
-AffD 'sanctuary'  10  58   0   0        128          0
+AffD 'haste'  52  57   3   2    2097152          0
+AffD 'bless'  41   4  -6  24          0          0
+AffD 'bless'  44   4   6  18          0          0
+AffD 'sanctuary'  10  57   0   0        128          0
 End
 
 #O
@@ -4394,21 +4394,6 @@ ExDe sound torc common provenance~ a Sound torc, item level 54.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39830
 Nest 0
 Name fine cape common~
@@ -4470,6 +4455,40 @@ ExDe sturdy scourge common provenance~ a Sturdy scourge, item level 54.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 137), 2026-12-19; serial 1797668430000.
 ~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name plain boots common~
+ShD  Plain boots~
+Desc Plain boots lie here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain boots common provenance~ Plain boots, item level 54.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 137), 2026-12-19; serial 1797668460000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
