@@ -53467,3 +53467,14 @@
 1797658835	cmd	DaBotTwo	54	40111	dungeon.are	standing	83	0	-	west		A wide cavern //   A cold wind breathes out of a crack too narrow to follow.  Stalactites // hang from the ceiling like teeth, dripping slowly.  At its far end a	-	+
 1797658837	cmd	DaBotTwo	54	40114	dungeon.are	standing	83	0	-	west		The great cavern //   Loose stones shift underfoot, and the sound echoes away.  Stalactites // hang from the ceiling like teeth, dripping slowly.  The roof is lost in	-	+
 1797658838	cmd	DaBotTwo	54	40114	dungeon.are	standing	83	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Old Mother Skarr the Blind Matriarch! // Your backstab >>> ANNIHILATES <<< Old Mother Skarr the Blind Matriarch! // Your backstab <<< ERADICATES >>> Old Mother Skarr the Blind Matriarch!	-	-
+1797658987	got	DaBotTwo	54	40114	dungeon.are	39828	Ravenbrace vambraces	armor	54	58406832	autoloot	corpse of Old Mother Skarr the Blind Matriarch
+1797658987	got	DaBotTwo	54	40114	dungeon.are	39916	a radiant emerald	treasure	36	3857112	autoloot	corpse of Old Mother Skarr the Blind Matriarch
+1797658987	coin	DaBotTwo	54	40114	dungeon.are	+1	loot	autoloot	corpse of Old Mother Skarr the Blind Matriarch	3888772322
+1797658987	coin	DaBotTwo	54	40114	dungeon.are	+108	loot	(violence)	corpse of Old Mother Skarr the Blind Matriarch	3888772430
+1797658987	cmd	DaBotTwo	54	40114	dungeon.are	standing	44	0	-	dungeon		The Hollow Deeps, floor 4 of 4 at level 54 (7/19 cleared), 81 min left. // This run: +0.0 levels (cap 0), 226 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797658988	item	DaBotTwo	54	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=42 cond=100 inside=0	dungeon
+1797658988	item	DaBotTwo	54	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797658988	item	DaBotTwo	54	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=33 cond=100 inside=0	dungeon
+1797658988	item	DaBotTwo	54	40114	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797658988	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	8	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797658993	cmd	DaBotTwo	54	39800	dungeon.are	standing	44	0	-	compare	'ravenbrace vambraces'	A) Ravenbrace vambraces -- Rare, item level 54 (+1 hidden) // B) Doombrace sleeves -- Rare, item level 53 (worn) (+1 hidden) //                        A            B	-	+
