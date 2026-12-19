@@ -55798,3 +55798,15 @@
 1797671100	cmd	DaBotTwo	54	40160	dungeon.are	standing	63	0	-	south		The foot of the root stair //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Shelf fungus juts from the rock in tiers like the steps of a stair.  The	-	+
 1797671102	cmd	DaBotTwo	54	40161	dungeon.are	standing	63	0	-	south		A dripping fungal gallery //   Pale threads of fungus web the walls and creak softly when touched. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
 1797671103	cmd	DaBotTwo	54	40161	dungeon.are	standing	63	0	-	kill	foe	Your stab *** DEVASTATES *** A Dwarven Miner! // Your stab <<< ERADICATES >>> A Dwarven Miner! // Your stab *** DEMOLISHES *** A Dwarven Miner!	-	-
+1797671120	coin	DaBotTwo	54	40161	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6324819771
+1797671120	coin	DaBotTwo	54	40161	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	6324819879
+1797671121	cmd	DaBotTwo	54	40161	dungeon.are	standing	62	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (8/19 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797671122	cmd	DaBotTwo	54	40164	dungeon.are	standing	62	0	-	south		A tunnel furred with mould //   Puffballs the size of barrels lean against each other, ready to burst. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797671123	cmd	DaBotTwo	54	40164	dungeon.are	standing	62	0	-	kill	foe	Your stab <<< ERADICATES >>> a giant spider! // Your stab <<< ERADICATES >>> a giant spider! // A giant spider dodges your attack.	-	-
+1797671129	got	DaBotTwo	54	40164	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a giant spider
+1797671129	coin	DaBotTwo	54	40164	dungeon.are	+1	loot	autoloot	corpse of a giant spider	6324819880
+1797671129	coin	DaBotTwo	54	40164	dungeon.are	+100	loot	(violence)	corpse of a giant spider	6324819980
+1797671130	cmd	DaBotTwo	54	40164	dungeon.are	standing	64	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (9/19 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797671131	cmd	DaBotTwo	54	40167	dungeon.are	standing	64	0	-	south		A sunken mushroom grove //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The floor is soft and gives underfoot, like walking on a wet	-	+
+1797671132	cmd	DaBotTwo	54	40172	dungeon.are	standing	64	0	-	east		A cave of glowing caps //   Pale threads of fungus web the walls and creak softly when touched. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797671133	cmd	DaBotTwo	54	40172	dungeon.are	standing	64	0	-	kill	foe	A Dwarven Miner parries your attack. // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your stab MUTILATES A Dwarven Miner!	-	-
