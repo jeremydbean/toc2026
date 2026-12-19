@@ -30751,3 +30751,15 @@
 1797711948	cmd	DaBotTwo	25	40231	dungeon.are	standing	56	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 25 (9/22 cleared), 226 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797711949	cmd	DaBotTwo	25	40232	dungeon.are	standing	56	0	-	north		A hall of carved serpents //   Faded paintings show priests feeding something in a pit.  Flowers the // size of shields open slowly, breathing out a heavy perfume.	-	+
 1797711951	cmd	DaBotTwo	25	40232	dungeon.are	standing	56	0	-	kill	foe	Your punch MUTILATES a roc! // Your punch scratches a roc. // A roc dodges your attack.	-	-
+1797711967	laid	-	0	0	-	1899	herb	36	a belladonna plant	7765	ultima.are	scatter
+1797711967	laid	-	0	0	-	1900	component	87	a vial of grey ooze	25135	underdrk.are	scatter
+1797711972	got	DaBotTwo	25	40232	dungeon.are	39831	a Battleworn belt	armor	25	255200	autoloot	corpse of a roc
+1797711972	coin	DaBotTwo	25	40232	dungeon.are	+2	loot	autoloot	corpse of a roc	7058327452
+1797711972	coin	DaBotTwo	25	40232	dungeon.are	+46	loot	(violence)	corpse of a roc	7058327498
+1797711972	cmd	DaBotTwo	25	40232	dungeon.are	standing	48	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 25 (10/22 cleared), 225 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797711973	cmd	DaBotTwo	25	40232	dungeon.are	standing	48	0	-	unlock	chest	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1797711973	cmd	DaBotTwo	25	40232	dungeon.are	standing	48	0	-	open	chest	It's locked.	-	-
+1797711974	cmd	DaBotTwo	25	40232	dungeon.are	standing	48	0	-	get	all chest	The chest is closed.	-	-
+1797711975	cmd	DaBotTwo	25	40232	dungeon.are	standing	48	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797711976	cmd	DaBotTwo	25	40233	dungeon.are	standing	80	0	-	north		A collapsed step-court //   Faded paintings show priests feeding something in a pit.  Light falls in // green shafts through holes in the broken roof.	-	+
+1797711977	cmd	DaBotTwo	25	40233	dungeon.are	standing	80	0	-	kill	foe	Your punch maims The ravening beast! // Your punch maims The ravening beast! // Your punch grazes The ravening beast.	-	-
