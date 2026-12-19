@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797649585
+LogO 1797649630
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 73669
+Plyd 73714
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 363 1000 53
-MeleeRatio 1807 1000
+SkillDamage 295 1000 53
+MeleeRatio 1840 1000
 Scro 22
 Room 39800
 Dungeon 133 1797650013 20806 214 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  908 1075 1199 1199 412 412
+HMV  734 1075 1199 1199 412 412
 NewGold 91
 NewPlat 2869
-NewCopp 2064
+NewCopp 2272
 NewSilv 273
 BankCP 0
 IntTime 1797648058
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1079
+AchKills 1081
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797649585
+LastOut  1797649630
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -145,7 +145,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1639
-Exp  154593
+Exp  154808
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -217,10 +217,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  53   3   4  19          0          0
-AffD 'bless'  52   3   7  18          0          0
-AffD 'haste'  51  46   4   2    2097152          0
-AffD 'sanctuary'  23  46   0   0        128          0
+AffD 'bless'  52   2   4  19          0          0
+AffD 'bless'  52   2   7  18          0          0
+AffD 'haste'  51  45   4   2    2097152          0
+AffD 'sanctuary'  23  45   0   0        128          0
 End
 
 #O
@@ -328,7 +328,7 @@ ExtF 64
 Wear 1
 Lev  5
 Cost 2040
-Cond 100
+Cond 96
 Repd 1
 Affect -1 5 -1 1 19 0 0
 Affect -1 5 -1 -2 17 0 0
@@ -887,7 +887,7 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 90
+Cond 86
 Repd 1
 Spell 1 'word of recall'
 End
