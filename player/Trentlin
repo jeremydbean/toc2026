@@ -2,7 +2,7 @@
 Name Trentlin~
 Id   18408
 Serial 16564030
-LogO 1797686590
+LogO 1797686656
 Vers 4
 Prom < %h/%H hp %m/%M mana %v/%V mv>%c~
 Race elf~
@@ -25,7 +25,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 10
-Plyd 174487
+Plyd 174553
 ListRemorts 3  3  4 ~
 NumRemorts 2
 LegacyLife 1 2 0
@@ -92,18 +92,18 @@ LegacyPct 2 20 'heroism'
 Legacy 2 'iron skin'
 Note 1795363297
 StashMax 150
-SkillDamage 19 41 9
-MeleeRatio 839 41
+SkillDamage 17 43 10
+MeleeRatio 896 43
 HyruleSecrets 67108864
 Scro 22
 Room 39800
 Dungeon 145 1797687426 20805 48 981
 DRenown 123 123 0 20806 25 20806 3 0 0 20806 2972 3 4 1 1 3 4 4 1 4 0 10 1 0 cave
 DMastery void 1
-HMV  456 509 614 667 243 481
+HMV  462 509 617 667 250 481
 NewGold 13
 NewPlat 7891
-NewCopp 254
+NewCopp 292
 NewSilv 134
 BankCP 16339095745
 IntTime 1797620412
@@ -112,7 +112,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1614
+AchKills 1616
 AchQuests 204
 AchDeaths 12
 AchExplore 511
@@ -312,7 +312,7 @@ AchSet bestiary-slain 600 616 618 704 706-707 709 712 721 726 730 749 917-918 10
 AchSet bestiary-seen 600 616 618 704 706-707 709 712 721 726 730 749 911 917-919 1014-1020 1110-1112 1121 1126 1303-1304 1326 1503 1710 2005 2008 2101-2102 2107 2201 2223 2226 2242 2319 2324-2325 2430-2435 2442 2806 2910 3501 3505 3700-3703 3705-3706 3709-3710 3712-3713 3720 3738 4102 4151 4444 4448 4451 4456-4459 4468 4470-4471 4801 5009 5106-5109 5201 5303 5321 5324 5602 5606-5607 5609-5610 5619-5621 5623-5628 5701-5702 5711 5720-5721 5726 6100-6103 6112 6116 6301-6302 6305 6308 6310 6517 6601-6605 7002 7200 7505 7507 7518 8301 8700 8906 9101 9103-9104 9201 9302 9401 9405 9533 9542 9545 9548 9592 10000-10001 10005-10006 10012 10017 10028 10035 10038 11000-11005 11008-11015 12009 13011 13204 13206 13212 13215 13238 13241 14012 14016 14018 15005-15007 15014 15022 16000 16003 16006-16011 16013 17000-17001 17003 17005 17008 17100 17105 17109 17112 17702 17705 17713 18008 18011 18210 19106 20100 20115 20501 20503 20508-20509 20511 20519 20537 20540 20543 20554 20558-20560 20563 20568-20569 20573-20576 20578-20579 20581 20584 20590-20591 24101 24103 24112 24114-24115 24300 24302 24309 24318 25008 25108 25200-25201 25208-25209 25213-25214 28004 28008 28015 28103 28112 28114 29012-29013 29015 29017 29019-29029 29031-29032 29201-29212 29214-29216 29218-29219 29232 29350 29355 29407 29502 29910 30218 30222-30223 30305 30309 30314 30316 31032 31035 31088 31110 31112 31114-31116 31118 31120 31126 31132 31134-31135 31140-31141 31146 31155 31158 31184 31194 31202 31215 31218 32000-32001 32008 32010 32016 32021 32026 32065 32068 32084 32096 32105 32108 32121 32126 32157 32178 32188 32212-32213 32222 32275 32353 32355 32364 32366 ~
 AchSet bestiary-holiday 102435 102442 104470-104471 129910 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204448 204451 204456-204459 204468 ~
-LastOut  1797686590
+LastOut  1797686656
 Rested 0 0
 Daily 18 20767 0 2 20754
 SesLogin 1797683688
@@ -323,9 +323,9 @@ SesKill  32
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1565
+QuestPnts 1612
 CasinoLost 4
-Exp  23078
+Exp  23484
 Act  204
 AfBy 2097792
 Comm 24576
@@ -378,7 +378,7 @@ Sk 1 'mindbar'
 Sk 1 'mind leech'
 Sk 1 'nightmare'
 Sk 7 'axe'
-Sk 82 'dagger'
+Sk 83 'dagger'
 Sk 5 'flail'
 Sk 10 'mace'
 Sk 3 'polearm'
@@ -401,10 +401,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'   9   7   1  19          0          0
-AffD 'bless'   9   7   2  18          0          0
-AffD 'haste'  28  27   3   2    2097152          0
-AffD 'sanctuary'  17  27   0   0        128          0
+AffD 'bless'   9   6   1  19          0          0
+AffD 'bless'   9   6   2  18          0          0
+AffD 'haste'  28  26   3   2    2097152          0
+AffD 'sanctuary'  17  26   0   0        128          0
 End
 
 #O
@@ -676,7 +676,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 143 0 0
+Val  0 0 142 0 0
 End
 
 #O
@@ -1030,6 +1030,42 @@ Affect -1 9 -1 1 18 0 0
 ExDe superior gloves valhalla magic provenance~ Superior gloves of Valhalla, item level 9.
 Quality: magic; made for a thief.
 Found by Trentlin on floor 1 of The Burning Below (run 145), 2026-12-19; serial 1797686507000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name jerkin oak magic~
+ShD  a jerkin of the Oak~
+Desc A jerkin of the Oak lies here.~
+ExtF 64
+Wear -1
+Lev  10
+Cost 102080
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 10 -1 8 13 0 0
+ExDe jerkin oak magic provenance~ a jerkin of the Oak, item level 10.
+Quality: magic; made for a thief.
+Found by Trentlin on floor 2 of The Burning Below (run 145), 2026-12-19; serial 1797686648000.
 ~
 End
 

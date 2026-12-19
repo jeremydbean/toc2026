@@ -58736,3 +58736,12 @@
 1797686628	cmd	Trentlin	10	40056	dungeon.are	fighting	89	0	fight	trip		You trip Tybalt the Ever-Watching and Tybalt the Ever-Watching goes down! // Your trip scratches Tybalt the Ever-Watching.	-	-
 1797686634	cmd	Trentlin	10	40056	dungeon.are	fighting	89	0	fight	trip		You trip Tybalt the Ever-Watching and Tybalt the Ever-Watching goes down! // Your trip scratches Tybalt the Ever-Watching.	-	-
 1797686640	cmd	Trentlin	10	40056	dungeon.are	fighting	89	0	fight	trip		You trip Tybalt the Ever-Watching and Tybalt the Ever-Watching goes down! // Your trip scratches Tybalt the Ever-Watching.	-	-
+1797686646	cmd	Trentlin	10	40056	dungeon.are	fighting	89	0	fight	trip		Your trip misses Tybalt the Ever-Watching.	-	-
+1797686648	coin	Trentlin	10	40056	dungeon.are	+2	loot	autogold	corpse of Tybalt the Ever-Watching	24230239419
+1797686652	cmd	Trentlin	10	40056	dungeon.are	standing	89	0	-	look	in co	Corpse of Tybalt the Ever-Watching contains: //      a jerkin of the Oak	-	-
+1797686654	got	Trentlin	10	40056	dungeon.are	39823	a jerkin of the Oak	armor	10	102080	get	corpse of Tybalt the Ever-Watching
+1797686654	cmd	Trentlin	10	40056	dungeon.are	standing	89	0	-	get	all co	You get a jerkin of the Oak from corpse of Tybalt the Ever-Watching. // About the same as a silvery skin.	-	-
+1797686655	coin	Trentlin	10	40056	dungeon.are	+18	loot	sacrifice	-	24230239437
+1797686655	cmd	Trentlin	10	40056	dungeon.are	standing	89	0	-	sacrifice	co	The Gods give you 18 copper coins for your sacrifice.	-	-
+1797686656	laid	-	0	0	-	1133	herb	36	a belladonna plant	7870	valley.are	scatter
+1797686658	cmd	Trentlin	10	40056	dungeon.are	standing	90	0	-	compare	jerk	A) a jerkin of the Oak -- Magic, item level 10 // B) a silvery skin, item level 3 (worn) //                        A            B	-	+
