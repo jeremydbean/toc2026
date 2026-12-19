@@ -56448,3 +56448,17 @@
 1797675706	cmd	DaBotTwo	54	40067	dungeon.are	standing	94	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 54 (4/18 cleared), 87 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
 1797675706	cmd	DaBotTwo	54	40072	dungeon.are	standing	94	0	-	north		The shore of a frozen lake //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
 1797675706	cmd	DaBotTwo	54	40072	dungeon.are	standing	94	0	-	north		A Giant lunges into your path before you can get away! // You dodge a Giant's attack.	-	-
+1797675727	cmd	DaBotTwo	54	40072	dungeon.are	fighting	91	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797675728	cmd	DaBotTwo	54	40072	dungeon.are	fighting	92	0	fight	spells		You know no spells.	-	-
+1797675728	state	DaBotTwo	54	40072	dungeon.are	lvl=54 hp=1121/1217 mana=1214/1214 mv=417/418 align=-796 exp=162400 coin=6908893809 bank=0 qp=2485 prac=17 train=0 stash=0/50 remorts=0
+1797675728	cmd	DaBotTwo	54	40072	dungeon.are	fighting	92	0	fight	score		| Name:     DaBotTwo | Level:           54 | Class:     Thief | // | Played:   27 hours | Sex:           Male | Guild:     Thief | // | Age:      18 years | Race:         Dwarf | Castle:     None |	-	+
+1797675728	cmd	DaBotTwo	54	40072	dungeon.are	fighting	92	0	fight	practice		axe                 75%  dagger             100%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               75%  whip                75%  backstab            89%  	-	+
+1797675728	cmd	DaBotTwo	54	40072	dungeon.are	fighting	92	0	fight	dungeon		The Frozen Deep, floor 3 of 4 at level 54 (4/18 cleared), 86 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797675736	got	DaBotTwo	54	40072	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a Giant
+1797675736	coin	DaBotTwo	54	40072	dungeon.are	+1	loot	autoloot	corpse of a Giant	6908893810
+1797675736	coin	DaBotTwo	54	40072	dungeon.are	+108	loot	(violence)	corpse of a Giant	6908893918
+1797675737	cmd	DaBotTwo	54	40072	dungeon.are	standing	90	0	-	dungeon		The Frozen Deep, floor 3 of 4 at level 54 (5/18 cleared), 86 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797675738	cmd	DaBotTwo	54	40072	dungeon.are	standing	90	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797675739	cmd	DaBotTwo	54	40075	dungeon.are	standing	90	0	-	north		A narrow ice crevasse //   The floor is a sheet of black ice, treacherous underfoot.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797675740	cmd	DaBotTwo	54	40080	dungeon.are	standing	90	0	-	north		A frozen stair going down //   Frozen footprints, far too large, lead off into the dark.  Every sound is // muffled, as if the cold swallows it.  Steps cut into the ice spiral down	-	+
+1797675742	cmd	DaBotTwo	54	40080	dungeon.are	standing	90	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Nerys Keeper of the Deep Stair! // Your backstab does UNSPEAKABLE things to Nerys Keeper of the Deep Stair! // Your backstab does UNSPEAKABLE things to Nerys Keeper of the Deep Stair!	-	-
