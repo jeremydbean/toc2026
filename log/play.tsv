@@ -59955,3 +59955,18 @@
 1797709966	cmd	DaBotTwo	19	40009	dungeon.are	standing	63	0	-	wear	'runeguard armguards'	You stop using Warding sleeves of Branani. // You wear Runeguard armguards on your arms.	-	-
 1797709966	cmd	DaBotTwo	19	40009	dungeon.are	standing	63	0	-	wear	'runeguard armguards'	You do not have that item.	-	-
 1797709967	cmd	DaBotTwo	19	40030	dungeon.are	standing	63	0	-	down		Found for you: Moth-eaten legguards. // Not an upgrade: -2% damage per round over leggings of Valhalla. // Found for you: a Rusted shield.	-	+
+1797709969	cmd	DaBotTwo	19	40030	dungeon.are	standing	63	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797709970	cmd	DaBotTwo	19	40031	dungeon.are	standing	63	0	-	south		A smiths' shrine //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Slag has run and set in black glassy puddles across the floor.  A	-	+
+1797709972	cmd	DaBotTwo	19	40031	dungeon.are	standing	63	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797709973	cmd	DaBotTwo	19	40031	dungeon.are	standing	63	0	-	kill	foe	Your punch injures a medium elemental. // Your punch wounds a medium elemental. // Your punch maims a medium elemental!	-	-
+1797709975	level	DaBotTwo	20	40031	dungeon.are	19	20	Monk 	1	43076	331	(violence)
+1797709975	got	DaBotTwo	20	40031	dungeon.are	39826	Plain sabatons	armor	20	204160	autoloot	corpse of a medium elemental
+1797709975	coin	DaBotTwo	20	40031	dungeon.are	+2	loot	autoloot	corpse of a medium elemental	7045938237
+1797709975	coin	DaBotTwo	20	40031	dungeon.are	+30	loot	(violence)	corpse of a medium elemental	7045938267
+1797709976	cmd	DaBotTwo	20	40031	dungeon.are	standing	61	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 19 (1/20 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1244 experience, 70 quest points.	-	+
+1797709976	cmd	DaBotTwo	20	40031	dungeon.are	standing	61	0	-	spells		You know no spells.	-	-
+1797709977	cmd	DaBotTwo	20	40032	dungeon.are	standing	61	0	-	south		A Healing Room //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Rails for ore carts run along the floor and vanish into the dark.  This	-	+
+1797709977	cmd	DaBotTwo	20	40032	dungeon.are	standing	61	0	-	south		Alas, you cannot go that way.	-	-
+1797709978	cmd	DaBotTwo	20	40032	dungeon.are	standing	61	0	-	fill	skin spring	Your container is full.	-	-
+1797709979	cmd	DaBotTwo	20	40033	dungeon.are	standing	61	0	-	west		A chamber of silent bellows //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Runes // of oath and warning are cut deep into the stone above the doors.  A faint	-	+
+1797709980	cmd	DaBotTwo	20	40033	dungeon.are	standing	61	0	-	kill	foe	The gnome guard parries your attack. // Your punch hits the gnome guard. // Your punch maims the gnome guard!	-	-
