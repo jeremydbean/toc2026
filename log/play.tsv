@@ -30763,3 +30763,14 @@
 1797711975	cmd	DaBotTwo	25	40232	dungeon.are	standing	48	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797711976	cmd	DaBotTwo	25	40233	dungeon.are	standing	80	0	-	north		A collapsed step-court //   Faded paintings show priests feeding something in a pit.  Light falls in // green shafts through holes in the broken roof.	-	+
 1797711977	cmd	DaBotTwo	25	40233	dungeon.are	standing	80	0	-	kill	foe	Your punch maims The ravening beast! // Your punch maims The ravening beast! // Your punch grazes The ravening beast.	-	-
+1797711999	got	DaBotTwo	25	40233	dungeon.are	39826	Fine sandals	armor	25	255200	autoloot	corpse of The ravening beast
+1797711999	coin	DaBotTwo	25	40233	dungeon.are	+2	loot	autoloot	corpse of The ravening beast	7058327500
+1797711999	coin	DaBotTwo	25	40233	dungeon.are	+46	loot	(violence)	corpse of The ravening beast	7058327546
+1797711999	cmd	DaBotTwo	25	40233	dungeon.are	standing	79	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 25 (11/22 cleared), 225 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797712000	cmd	DaBotTwo	25	40234	dungeon.are	standing	79	0	-	west		A moss-slick tunnel //   Old offering bowls are stacked by the wall, stained dark at the bottom. // The stones here are carved with a calendar that ends in a picture of	-	+
+1797712001	cmd	DaBotTwo	25	40235	dungeon.are	standing	79	0	-	west		A courtyard swallowed by trees //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Light // falls in green shafts through holes in the broken roof.	-	+
+1797712003	cmd	DaBotTwo	25	40235	dungeon.are	standing	79	0	-	kill	foe	The Weeping Willow parries your attack. // The Weeping Willow dodges your attack. // Your punch mauls the Weeping Willow.	-	-
+1797712020	got	DaBotTwo	25	40235	dungeon.are	39825	Sturdy leggings	armor	25	255200	autoloot	corpse of the Weeping Willow
+1797712020	got	DaBotTwo	25	40235	dungeon.are	39837	a healing draught	potion	25	127600	autoloot	corpse of the Weeping Willow
+1797712020	coin	DaBotTwo	25	40235	dungeon.are	+2	loot	autoloot	corpse of the Weeping Willow	7058327548
+1797712020	coin	DaBotTwo	25	40235	dungeon.are	+50	loot	(violence)	corpse of the Weeping Willow	7058327598
