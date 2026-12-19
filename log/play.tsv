@@ -51392,3 +51392,20 @@
 1797645566	cmd	DaBotTwo	53	40205	dungeon.are	standing	68	0	-	east		A rigged corridor //   Arrow slits look out onto nothing but rock and darkness.  A crude map of // the trade roads is pinned up, the ambush spots circled.  Tripwires are	-	+
 1797645566	cmd	DaBotTwo	53	40205	dungeon.are	standing	68	0	-	east		Alas, you cannot go that way.	-	-
 1797645567	cmd	DaBotTwo	53	40205	dungeon.are	standing	68	0	-	kill	foe	The First Mate dodges your attack. // Your stab misses The First Mate. // The First Mate parries your attack.	-	-
+1797645596	coin	DaBotTwo	53	40205	dungeon.are	+1	loot	autoloot	corpse of The First Mate	2109684028
+1797645596	coin	DaBotTwo	53	40205	dungeon.are	+104	loot	(violence)	corpse of The First Mate	2109684132
+1797645596	cmd	DaBotTwo	53	40205	dungeon.are	standing	57	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 53 (8/22 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2698 experience, 16 quest points.	-	+
+1797645597	cmd	DaBotTwo	53	40205	dungeon.are	standing	57	0	-	unlock	north	*Click*	-	-
+1797645597	cmd	DaBotTwo	53	40205	dungeon.are	standing	57	0	-	open	north	Ok.	-	-
+1797645597	cmd	DaBotTwo	53	40214	dungeon.are	standing	57	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A locked strongroom	-	+
+1797645599	cmd	DaBotTwo	53	40214	dungeon.are	standing	57	0	-	unlock	chest	*Click*	-	-
+1797645599	cmd	DaBotTwo	53	40214	dungeon.are	standing	57	0	-	open	chest	Ok.	-	-
+1797645599	got	DaBotTwo	53	40214	dungeon.are	39904	a flawless ruby	treasure	24	1224960	get	an iron-bound chest
+1797645599	got	DaBotTwo	53	40214	dungeon.are	39825	Sturdy legguards	armor	53	14331306	get	an iron-bound chest
+1797645599	coin	DaBotTwo	53	40214	dungeon.are	+42990000	loot	get	an iron-bound chest	2152674132
+1797645599	cmd	DaBotTwo	53	40214	dungeon.are	standing	57	0	-	get	all chest	You get a flawless ruby from an iron-bound chest. // You get Sturdy legguards from an iron-bound chest. // Not an upgrade: -3% damage per round over Grim legguards of Breas.	-	+
+1797645600	cmd	DaBotTwo	53	40205	dungeon.are	standing	57	0	-	south		A rigged corridor //   Arrow slits look out onto nothing but rock and darkness.  A crude map of // the trade roads is pinned up, the ambush spots circled.  Tripwires are	-	+
+1797645601	cmd	DaBotTwo	53	40201	dungeon.are	standing	56	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A storeroom of plunder	-	+
+1797645603	cmd	DaBotTwo	53	40196	dungeon.are	standing	56	0	-	west		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797645604	cmd	DaBotTwo	53	40202	dungeon.are	standing	56	0	-	west		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Torches gutter in iron brackets, filling the passage with greasy	-	+
+1797645605	cmd	DaBotTwo	53	40202	dungeon.are	standing	56	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< The pirate! // Your backstab *** DEVASTATES *** The pirate! // Your backstab <<< ERADICATES >>> The pirate!	-	-
