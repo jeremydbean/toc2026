@@ -30471,3 +30471,13 @@
 1797711062	cmd	DaBotTwo	23	39800	dungeon.are	standing	55	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1797711064	cmd	DaBotTwo	23	39800	dungeon.are	standing	55	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 788 (261 of the 300 a day allows earned today).  Boun	-	+
 1797711065	cmd	DaBotTwo	23	40160	dungeon.are	standing	55	12	-	dungeon	start	Found for you: Thorncinch, a girdle. // Not an upgrade: -2% toughness over Ironbinding of Draga (+1 hidden). // Found for you: a Battleworn helm.	-	+
+1797711068	cmd	DaBotTwo	23	40160	dungeon.are	standing	55	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797711070	cmd	DaBotTwo	23	40162	dungeon.are	standing	55	0	-	east		A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Faded // paintings show priests feeding something in a pit.	-	+
+1797711072	got	DaBotTwo	23	40162	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797711072	cmd	DaBotTwo	23	40162	dungeon.are	standing	55	0	-	get	key	You get a tarnished vault key.	-	-
+1797711073	cmd	DaBotTwo	23	40165	dungeon.are	standing	55	0	-	east		A moss-slick tunnel //   The stones here are carved with a calendar that ends in a picture of // fangs.  Flowers the size of shields open slowly, breathing out a heavy	-	+
+1797711074	cmd	DaBotTwo	23	40165	dungeon.are	standing	55	0	-	kill	foe	Your punch wounds a black cat. // Your punch hits a black cat. // Your punch mauls a black cat.	-	-
+1797711080	coin	DaBotTwo	23	40165	dungeon.are	+2	loot	autoloot	corpse of a black cat	7057621420
+1797711080	coin	DaBotTwo	23	40165	dungeon.are	+38	loot	(violence)	corpse of a black cat	7057621458
+1797711080	cmd	DaBotTwo	23	40165	dungeon.are	standing	55	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 23 (1/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797711081	cmd	DaBotTwo	23	40170	dungeon.are	standing	55	0	-	south		A vine-choked corridor //   The stones here are carved with a calendar that ends in a picture of // fangs.  The air is hot, wet and loud with the drone of insects.	-	+
