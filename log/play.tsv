@@ -30671,3 +30671,13 @@
 1797711669	cmd	DaBotTwo	25	40210	dungeon.are	standing	73	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 24 (10/22 cleared), 230 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
 1797711669	cmd	DaBotTwo	25	40210	dungeon.are	standing	73	0	-	spells		You know no spells.	-	-
 1797711670	cmd	DaBotTwo	25	40210	dungeon.are	standing	73	0	-	recite	sight 'runeguard armguards'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 constitution. // Runeguard armguards	-	+
+1797711677	cmd	DaBotTwo	25	40211	dungeon.are	standing	73	0	-	south		A gallery of jade masks //   Thick vines hang from the ceiling, and some of them are moving.  The air // is hot, wet and loud with the drone of insects.	-	+
+1797711678	cmd	DaBotTwo	25	40212	dungeon.are	standing	73	0	-	west		A courtyard swallowed by trees //   Bright birds scatter from the shadows, shrieking, and settle again.  Light // falls in green shafts through holes in the broken roof.	-	+
+1797711680	cmd	DaBotTwo	25	40212	dungeon.are	standing	73	0	-	kill	foe	Your punch maims The acolyte! // Your punch devastates The acolyte! // The acolyte parries your attack.	-	-
+1797711689	got	DaBotTwo	25	40212	dungeon.are	39827	Warding gloves of the Owl	armor	25	510400	autoloot	corpse of The acolyte
+1797711689	coin	DaBotTwo	25	40212	dungeon.are	+2	loot	autoloot	corpse of The acolyte	7058326932
+1797711689	coin	DaBotTwo	25	40212	dungeon.are	+42	loot	(violence)	corpse of The acolyte	7058326974
+1797711690	cmd	DaBotTwo	25	40212	dungeon.are	standing	71	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 24 (11/22 cleared), 230 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797711691	cmd	DaBotTwo	25	40213	dungeon.are	standing	71	0	-	south		A priests' stair going down //   The air is hot, wet and loud with the drone of insects.  Flowers the size // of shields open slowly, breathing out a heavy perfume.  Steep, worn steps	-	+
+1797711692	cmd	DaBotTwo	25	40213	dungeon.are	standing	71	0	-	kill	foe	Lorcan the Ashen parries your attack. // Your punch misses Lorcan the Ashen. // Your punch misses Lorcan the Ashen.	-	-
+1797711707	laid	-	0	0	-	1860	herb	34	an amaranth plant	17705	landoz.are	scatter
