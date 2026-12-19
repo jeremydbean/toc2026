@@ -51631,3 +51631,39 @@
 1797646586	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=25 mobs_fought=25 secs=900
 1797646759	cmd	DaBotTwo	53	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797646760	cmd	DaBotTwo	53	40223	dungeon.are	standing	100	0	-	north		A drinking den //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.	-	+
+1797646762	cmd	DaBotTwo	53	40224	dungeon.are	standing	100	0	-	east		A storeroom of plunder //   A crude map of the trade roads is pinned up, the ambush spots circled. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797646763	cmd	DaBotTwo	53	40225	dungeon.are	standing	100	0	-	east		A kennel of iron cages //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1797646764	cmd	DaBotTwo	53	40226	dungeon.are	standing	100	0	-	south		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1797646766	cmd	DaBotTwo	53	40227	dungeon.are	standing	100	0	-	south		A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797646767	cmd	DaBotTwo	53	40228	dungeon.are	standing	100	0	-	south		A hall of dice tables //   Torches gutter in iron brackets, filling the passage with greasy smoke. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797646768	cmd	DaBotTwo	53	40229	dungeon.are	standing	100	0	-	south		A kennel of iron cages //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797646769	cmd	DaBotTwo	53	40240	dungeon.are	standing	100	0	-	south		A cramped holding cell //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1797646771	cmd	DaBotTwo	53	40240	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1797646771	cmd	DaBotTwo	53	40240	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
+1797646771	cmd	DaBotTwo	53	40241	dungeon.are	standing	100	0	-	south		A locked strongroom //   The smell of stale ale and old sweat hangs heavy in the air.  Arrow slits // look out onto nothing but rock and darkness.  An iron-bound chest sits	-	+
+1797646772	cmd	DaBotTwo	53	40241	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797646773	cmd	DaBotTwo	53	40241	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797646773	got	DaBotTwo	53	40241	dungeon.are	39826	sabatons of Valhalla	armor	53	28662612	get	an iron-bound chest
+1797646773	coin	DaBotTwo	53	40241	dungeon.are	+42990000	loot	get	an iron-bound chest	2238657221
+1797646773	cmd	DaBotTwo	53	40241	dungeon.are	standing	100	0	-	get	all chest	You get sabatons of Valhalla from an iron-bound chest. // Not an upgrade: -4% damage per round over Grim sandals of Draga. // You get 4299 gold coins from an iron-bound chest.	-	-
+1797646774	cmd	DaBotTwo	53	40240	dungeon.are	standing	100	0	-	north		A cramped holding cell //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1797646775	cmd	DaBotTwo	53	40239	dungeon.are	standing	100	0	-	west		A storeroom of plunder //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797646777	cmd	DaBotTwo	53	40239	dungeon.are	standing	100	0	-	unlock	west	*Click*	-	-
+1797646777	cmd	DaBotTwo	53	40239	dungeon.are	standing	100	0	-	open	west	Ok.	-	-
+1797646777	cmd	DaBotTwo	53	40242	dungeon.are	standing	100	0	-	west		A locked strongroom //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has // chalked a tally of shares on the wall, crossed out many times.  An	-	+
+1797646779	cmd	DaBotTwo	53	40242	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797646779	cmd	DaBotTwo	53	40242	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797646779	got	DaBotTwo	53	40242	dungeon.are	39826	Grim sabatons of the Fox	armor	53	28662612	get	an iron-bound chest
+1797646779	coin	DaBotTwo	53	40242	dungeon.are	+42990000	loot	get	an iron-bound chest	2281647221
+1797646779	cmd	DaBotTwo	53	40242	dungeon.are	standing	100	0	-	get	all chest	You get Grim sabatons of the Fox from an iron-bound chest. // Not an upgrade: -3% damage per round over Grim sandals of Draga. // You get 4299 gold coins from an iron-bound chest.	-	-
+1797646780	cmd	DaBotTwo	53	40239	dungeon.are	standing	100	0	-	east		A storeroom of plunder //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797646782	cmd	DaBotTwo	53	40230	dungeon.are	standing	100	0	-	north		A drinking den //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797646783	cmd	DaBotTwo	53	40231	dungeon.are	standing	100	0	-	west		A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797646785	cmd	DaBotTwo	53	40231	dungeon.are	standing	100	0	-	kill	foe	A stealthy thief parries your attack. // Your stab *** DEVASTATES *** a stealthy thief! // Your stab ^^^ DESTROYS ^^^ a stealthy thief!	-	-
+1797646797	got	DaBotTwo	53	40231	dungeon.are	39820	a Battleworn whip	weapon	53	14331306	autoloot	corpse of a stealthy thief
+1797646797	coin	DaBotTwo	53	40231	dungeon.are	+1	loot	autoloot	corpse of a stealthy thief	2281647222
+1797646797	coin	DaBotTwo	53	40231	dungeon.are	+100	loot	(violence)	corpse of a stealthy thief	2281647322
+1797646797	cmd	DaBotTwo	53	40231	dungeon.are	standing	95	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 53 (17/20 cleared), 85 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 6266 experience, 38 quest points.	-	+
+1797646798	cmd	DaBotTwo	53	40232	dungeon.are	standing	95	0	-	west		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1797646800	cmd	DaBotTwo	53	40233	dungeon.are	standing	95	0	-	west		A barracks of filthy cots //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1797646801	cmd	DaBotTwo	53	40233	dungeon.are	standing	96	0	-	kill	foe	The First Mate dodges your attack. // Your stab *** DEVASTATES *** The First Mate! // Your stab *** DEVASTATES *** The First Mate!	-	-

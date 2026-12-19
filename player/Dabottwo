@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797646755
+LogO 1797646801
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 70839
+Plyd 70885
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 865 957 53
-MeleeRatio 1504 957
+SkillDamage 779 958 53
+MeleeRatio 1596 958
 Scro 22
 Room 39800
 Dungeon 132 1797645870 20806 155 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  1075 1075 1174 1174 412 412
-NewGold 8664
+HMV  1032 1075 1174 1174 412 412
+NewGold 17262
 NewPlat 2109
-NewCopp 5521
+NewCopp 5622
 NewSilv 217
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1032
+AchKills 1033
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -132,7 +132,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797646755
+LastOut  1797646801
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -144,7 +144,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1529
-Exp  148517
+Exp  148617
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -173,7 +173,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 16
 Tutorial 1 2076607
 TutSchool 1
@@ -216,8 +216,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  44  48   3   2    2097152          0
-AffD 'sanctuary'  31  48   0   0        128          0
+AffD 'haste'  44  47   3   2    2097152          0
+AffD 'sanctuary'  30  47   0   0        128          0
 End
 
 #O
@@ -3504,6 +3504,66 @@ Val  6 6 6 6 0
 ExDe cracked mantle junk provenance~ a Cracked mantle, item level 53.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646485000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sabatons valhalla magic~
+ShD  sabatons of Valhalla~
+Desc Sabatons of Valhalla lie here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 53 -1 2 19 0 0
+Affect -1 53 -1 2 18 0 0
+ExDe sabatons valhalla magic provenance~ sabatons of Valhalla, item level 53.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646130000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name grim sabatons fox magic~
+ShD  Grim sabatons of the Fox~
+Desc Grim sabatons of the Fox lie here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 53 -1 3 19 0 0
+Affect -1 53 -1 2 2 0 0
+ExDe grim sabatons fox magic provenance~ Grim sabatons of the Fox, item level 53.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646130001.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name battleworn whip junk~
+ShD  a Battleworn whip~
+Desc A Battleworn whip lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  7 5 5 4 0
+ExDe battleworn whip junk provenance~ a Battleworn whip, item level 53.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646797000.
 ~
 End
 
