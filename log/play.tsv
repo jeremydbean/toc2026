@@ -56512,3 +56512,20 @@
 1797675954	cmd	DaBotTwo	54	40098	dungeon.are	standing	56	0	-	south		A drift-choked corridor //   Every sound is muffled, as if the cold swallows it.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
 1797675954	cmd	DaBotTwo	54	40098	dungeon.are	standing	56	0	-	put	remort smoke007 monk monk	I see no smoke007 here.	-	-
 1797675955	cmd	DaBotTwo	54	40098	dungeon.are	standing	56	0	-	kill	foe	Your stab *** DEVASTATES *** A Blizzard Demon! // A Blizzard Demon parries your attack. // A Blizzard Demon parries your attack.	-	-
+1797675971	got	DaBotTwo	54	40098	dungeon.are	39831	a Frayed sash	armor	54	14601708	autoloot	corpse of A Blizzard Demon
+1797675971	got	DaBotTwo	54	40098	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of A Blizzard Demon
+1797675971	coin	DaBotTwo	54	40098	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	6967294546
+1797675971	coin	DaBotTwo	54	40098	dungeon.are	+100	loot	(violence)	corpse of A Blizzard Demon	6967294646
+1797675971	cmd	DaBotTwo	54	40098	dungeon.are	standing	53	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 54 (6/22 cleared), 82 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Hrimvald the Frozen Jarl: Stoneskin.	-	+
+1797675972	cmd	DaBotTwo	54	40098	dungeon.are	standing	53	0	-	unlock	chest	*Click*	-	-
+1797675972	cmd	DaBotTwo	54	40098	dungeon.are	standing	53	0	-	open	chest	Ok.	-	-
+1797675972	coin	DaBotTwo	54	40098	dungeon.are	+29200000	loot	get	an iron-bound chest	6996494646
+1797675972	cmd	DaBotTwo	54	40098	dungeon.are	standing	53	0	-	get	all chest	You get 2920 gold coins from an iron-bound chest.	-	-
+1797675973	cmd	DaBotTwo	54	40098	dungeon.are	standing	53	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797675975	cmd	DaBotTwo	54	40099	dungeon.are	standing	92	0	-	west		The shore of a frozen lake //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Blue light seeps through the ice from somewhere far above.	-	+
+1797675976	cmd	DaBotTwo	54	40099	dungeon.are	standing	92	0	-	kill	foe	Your stab <<< ERADICATES >>> a Giant! // A Giant parries your attack. // A Giant parries your attack.	-	-
+1797676007	coin	DaBotTwo	54	40099	dungeon.are	+1	loot	autoloot	corpse of a Giant	6996494647
+1797676007	coin	DaBotTwo	54	40099	dungeon.are	+106	loot	(violence)	corpse of a Giant	6996494753
+1797676007	cmd	DaBotTwo	54	40099	dungeon.are	standing	89	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 54 (7/22 cleared), 82 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Hrimvald the Frozen Jarl: Stoneskin.	-	+
+1797676008	cmd	DaBotTwo	54	40105	dungeon.are	standing	89	0	-	south		The shore of a frozen lake //   The floor is a sheet of black ice, treacherous underfoot.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797676009	cmd	DaBotTwo	54	40105	dungeon.are	standing	89	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ a Giant! // A Giant parries your attack. // Your stab === OBLITERATES === a Giant!	-	-
