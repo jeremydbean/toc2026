@@ -54699,3 +54699,18 @@
 1797666336	cmd	DaBotTwo	54	40112	dungeon.are	standing	91	0	-	west		The great cavern //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.  The roof is lost in	-	+
 1797666337	cmd	DaBotTwo	54	40112	dungeon.are	standing	91	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Old Mother Skarr the Blind Matriarch! // Your backstab >>> ANNIHILATES <<< Old Mother Skarr the Blind Matriarch! // Your backstab <<< ERADICATES >>> Old Mother Skarr the Blind Matriarch!	-	-
 1797666386	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=8 mobs_fought=8 secs=900
+1797666438	got	DaBotTwo	54	40112	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of Old Mother Skarr the Blind Matriarch
+1797666438	got	DaBotTwo	54	40112	dungeon.are	39834	The Charm of Grey Hours	armor	54	87610248	autoloot	corpse of Old Mother Skarr the Blind Matriarch
+1797666438	got	DaBotTwo	54	40112	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	autoloot	corpse of Old Mother Skarr the Blind Matriarch
+1797666438	coin	DaBotTwo	54	40112	dungeon.are	+1	loot	autoloot	corpse of Old Mother Skarr the Blind Matriarch	5109089817
+1797666438	coin	DaBotTwo	54	40112	dungeon.are	+108	loot	(violence)	corpse of Old Mother Skarr the Blind Matriarch	5109089925
+1797666439	cmd	DaBotTwo	54	40112	dungeon.are	standing	61	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 54 (14/25 cleared), 59 min left. // This run: +0.0 levels (cap 0), 0 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797666439	cmd	DaBotTwo	54	40112	dungeon.are	standing	61	0	-	wear	'charm grey hours'	You stop using a Keen torc of Valhalla. // You wear The Charm of Grey Hours around your neck.	-	-
+1797666439	cmd	DaBotTwo	54	40112	dungeon.are	standing	61	0	-	wear	'charm grey hours'	You do not have that item.	-	-
+1797666439	item	DaBotTwo	54	40112	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797666439	cmd	DaBotTwo	54	40112	dungeon.are	standing	61	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 237 silver coins!	-	-
+1797666440	item	DaBotTwo	54	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797666440	item	DaBotTwo	54	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797666440	item	DaBotTwo	54	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797666440	item	DaBotTwo	54	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=5 cond=100 inside=0	dungeon
+1797666440	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
