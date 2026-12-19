@@ -56882,3 +56882,31 @@
 1797677226	cmd	DaBotTwo	6	40190	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797677227	cmd	DaBotTwo	6	40191	dungeon.are	standing	83	0	-	east		A dripping grotto //   The walls are crusted with barnacles and pale coral.  Small things dart // away through the water at your feet.	-	+
 1797677228	cmd	DaBotTwo	6	40191	dungeon.are	standing	83	0	-	kill	foe	Your punch misses the triton archer. // Your punch scratches the triton archer. // Your punch scratches the triton archer.	-	-
+1797677241	got	DaBotTwo	6	40191	dungeon.are	39830	a Frayed cloak	armor	6	612	autoloot	corpse of the triton archer
+1797677241	got	DaBotTwo	6	40191	dungeon.are	39838	a scroll of plain sight	scroll	6	306	autoloot	corpse of the triton archer
+1797677241	coin	DaBotTwo	6	40191	dungeon.are	+1	loot	autoloot	corpse of the triton archer	7040296497
+1797677241	coin	DaBotTwo	6	40191	dungeon.are	+12	loot	(violence)	corpse of the triton archer	7040296509
+1797677241	cmd	DaBotTwo	6	40191	dungeon.are	standing	81	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 6 (1/19 cleared), 116 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still ho	-	+
+1797677242	cmd	DaBotTwo	6	40191	dungeon.are	standing	81	0	-	wear	'frayed cloak'	You wear a Frayed cloak about your body.	-	-
+1797677242	cmd	DaBotTwo	6	40191	dungeon.are	standing	81	0	-	recite	sight 'ironmarch leggings'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +4 hp. // Ironmarch leggings	-	+
+1797677250	cmd	DaBotTwo	6	40192	dungeon.are	standing	80	0	-	east		A coral-crusted gallery //   The floor is slick with green slime.  Somewhere the tide booms against // stone, far off and deep.	-	+
+1797677251	cmd	DaBotTwo	6	40192	dungeon.are	standing	80	0	-	kill	foe	Your punch hits the sea-horse. // Your punch misses the sea-horse. // Your punch grazes the sea-horse.	-	-
+1797677253	coin	DaBotTwo	6	40192	dungeon.are	+1	loot	autoloot	corpse of the sea-horse	7040296510
+1797677253	coin	DaBotTwo	6	40192	dungeon.are	+6	loot	(violence)	corpse of the sea-horse	7040296516
+1797677254	cmd	DaBotTwo	6	40192	dungeon.are	standing	80	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 6 (2/19 cleared), 116 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still ho	-	+
+1797677255	cmd	DaBotTwo	6	40193	dungeon.are	standing	80	0	-	east		A half-sunken colonnade //   Small things dart away through the water at your feet.  The water here is // very still and very black.	-	+
+1797677256	cmd	DaBotTwo	6	40193	dungeon.are	standing	80	0	-	kill	foe	Your punch misses the triton archer. // Your punch grazes the triton archer. // Your punch grazes the triton archer.	-	-
+1797677256	got	DaBotTwo	6	40193	dungeon.are	39837	a pale healing draught	potion	6	306	autoloot	corpse of the triton archer
+1797677256	coin	DaBotTwo	6	40193	dungeon.are	+1	loot	autoloot	corpse of the triton archer	7040296517
+1797677256	coin	DaBotTwo	6	40193	dungeon.are	+6	loot	(violence)	corpse of the triton archer	7040296523
+1797677260	cmd	DaBotTwo	6	40194	dungeon.are	standing	80	0	-	south		A flooded corridor //   Cold water swirls about your knees, smelling of salt and rot.  Strands of // black weed hang from the ceiling, dripping.  The water here hides sudden	-	+
+1797677262	cmd	DaBotTwo	6	40194	dungeon.are	standing	80	0	-	kill	foe	Your punch grazes the sea-horse. // Your punch misses the sea-horse. // Your punch grazes the sea-horse.	-	-
+1797677268	got	DaBotTwo	6	40194	dungeon.are	39837	a pale healing draught	potion	6	306	autoloot	corpse of the sea-horse
+1797677268	coin	DaBotTwo	6	40194	dungeon.are	+1	loot	autoloot	corpse of the sea-horse	7040296524
+1797677268	coin	DaBotTwo	6	40194	dungeon.are	+8	loot	(violence)	corpse of the sea-horse	7040296532
+1797677268	cmd	DaBotTwo	6	40194	dungeon.are	standing	80	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 6 (4/19 cleared), 116 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still ho	-	+
+1797677270	cmd	DaBotTwo	6	40195	dungeon.are	standing	80	0	-	south		You choke and gag on noxious fumes that fill the air. // A half-sunken colonnade //   Cold water swirls about your knees, smelling of salt and rot.  Small	-	+
+1797677271	got	DaBotTwo	6	40195	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797677271	cmd	DaBotTwo	6	40195	dungeon.are	standing	80	0	-	get	key	You get a tarnished vault key.	-	-
+1797677272	cmd	DaBotTwo	6	40196	dungeon.are	standing	80	0	-	south		A flooded passage //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.	-	+
+1797677273	cmd	DaBotTwo	6	40196	dungeon.are	standing	80	0	-	kill	foe	Your punch misses the triton lieutenant. // Your punch scratches the triton lieutenant. // Your punch grazes the triton lieutenant.	-	-
