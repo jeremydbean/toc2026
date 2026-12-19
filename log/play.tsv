@@ -55010,3 +55010,26 @@
 1797667658	cmd	DaBotTwo	54	40207	dungeon.are	standing	86	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 54 (21/22 cleared), 101 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
 1797667659	cmd	DaBotTwo	54	40208	dungeon.are	standing	86	0	-	north		A stair going down //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.  A narrow	-	+
 1797667661	cmd	DaBotTwo	54	40208	dungeon.are	standing	86	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Harrow Keeper of the Deep Stair! // Your backstab does UNSPEAKABLE things to Harrow Keeper of the Deep Stair! // Your backstab does UNSPEAKABLE things to Harrow Keeper of the Deep Stair!	-	-
+1797667761	cmd	DaBotTwo	54	40208	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797667766	got	DaBotTwo	54	40208	dungeon.are	39820	a Cracked dirk	weapon	54	14601708	autoloot	corpse of Harrow Keeper of the Deep Stair
+1797667766	coin	DaBotTwo	54	40208	dungeon.are	+2	loot	autoloot	corpse of Harrow Keeper of the Deep Stair	5546622845
+1797667766	coin	DaBotTwo	54	40208	dungeon.are	+108	loot	(violence)	corpse of Harrow Keeper of the Deep Stair	5546622953
+1797667766	cmd	DaBotTwo	54	40208	dungeon.are	standing	86	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 54 (22/22 cleared), 99 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797667767	cmd	DaBotTwo	54	40220	dungeon.are	standing	86	0	-	down		Found for you: a Fine circlet. // Not an upgrade: -4% damage per round over Bloodbrow of the Wastes. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hal	-	+
+1797667769	cmd	DaBotTwo	54	40220	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797667770	cmd	DaBotTwo	54	40221	dungeon.are	standing	86	0	-	north		A forgotten shrine //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.  A shrine of pale	-	+
+1797667772	cmd	DaBotTwo	54	40221	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797667773	cmd	DaBotTwo	54	40222	dungeon.are	standing	86	0	-	north		A choked tomb corridor //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797667775	skill	DaBotTwo	54	40222	dungeon.are	backstab	88	89	success	backstab
+1797667775	cmd	DaBotTwo	54	40222	dungeon.are	standing	86	0	-	backstab	foe	You have become better at backstab! // Your backstab >>> ANNIHILATES <<< an animated vampire! // Your backstab does UNSPEAKABLE things to an animated vampire!	-	+
+1797667784	coin	DaBotTwo	54	40222	dungeon.are	+1	loot	autoloot	corpse of an animated vampire	5546622954
+1797667784	coin	DaBotTwo	54	40222	dungeon.are	+106	loot	(violence)	corpse of an animated vampire	5546623060
+1797667784	cmd	DaBotTwo	54	40222	dungeon.are	standing	85	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 54 (1/21 cleared), 99 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797667785	cmd	DaBotTwo	54	40222	dungeon.are	standing	85	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the lost soul! // Your backstab does UNSPEAKABLE things to the lost soul! // Your backstab does UNSPEAKABLE things to the lost soul!	-	-
+1797667802	got	DaBotTwo	54	40222	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the lost soul
+1797667802	coin	DaBotTwo	54	40222	dungeon.are	+1	loot	autoloot	corpse of the lost soul	5546623061
+1797667802	coin	DaBotTwo	54	40222	dungeon.are	+106	loot	(violence)	corpse of the lost soul	5546623167
+1797667802	cmd	DaBotTwo	54	40222	dungeon.are	standing	82	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 54 (2/21 cleared), 98 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797667803	item	DaBotTwo	54	40222	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797667803	cmd	DaBotTwo	54	40222	dungeon.are	standing	82	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
+1797667804	cmd	DaBotTwo	54	40223	dungeon.are	standing	82	0	-	north		A narrow burial passage //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
