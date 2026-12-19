@@ -53618,3 +53618,14 @@
 1797659283	cmd	DaBotTwo	54	40179	dungeon.are	standing	87	0	-	north		A sealed burial vault //   Something has gnawed the edges of the burial shelves.  The floor slopes // gently downward, worn smooth by a thousand funerals.  An iron-bound chest	-	+
 1797659285	cmd	DaBotTwo	54	40179	dungeon.are	standing	87	0	-	unlock	chest	*Click*	-	-
 1797659285	cmd	DaBotTwo	54	40179	dungeon.are	standing	87	0	-	open	chest	Ok.	-	-
+1797659285	got	DaBotTwo	54	40179	dungeon.are	39831	a Champion's belt	armor	54	29203416	get	an iron-bound chest
+1797659285	coin	DaBotTwo	54	40179	dungeon.are	+43800000	loot	get	an iron-bound chest	4257121511
+1797659285	cmd	DaBotTwo	54	40179	dungeon.are	standing	87	0	-	get	all chest	You get a Champion's belt from an iron-bound chest. // Not an upgrade: -4% toughness over Ironbinding, a sash. // You get 4380 gold coins from an iron-bound chest.	-	-
+1797659287	cmd	DaBotTwo	54	40163	dungeon.are	standing	87	0	-	south		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797659288	cmd	DaBotTwo	54	40164	dungeon.are	standing	87	0	-	west		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797659290	cmd	DaBotTwo	54	40164	dungeon.are	standing	87	0	-	backstab	foe	Your backstab <<< ERADICATES >>> An Ash Wraith! // Your backstab <<< ERADICATES >>> An Ash Wraith! // Your backstab === OBLITERATES === An Ash Wraith!	-	-
+1797659315	coin	DaBotTwo	54	40164	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	4257121512
+1797659315	coin	DaBotTwo	54	40164	dungeon.are	+108	loot	(violence)	corpse of An Ash Wraith	4257121620
+1797659315	cmd	DaBotTwo	54	40164	dungeon.are	standing	80	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 54 (6/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797659316	cmd	DaBotTwo	54	40172	dungeon.are	standing	80	0	-	north		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797659317	cmd	DaBotTwo	54	40172	dungeon.are	standing	80	0	-	kill	foe	Your stab === OBLITERATES === A Skeletal Warrior! // A Skeletal Warrior dodges your attack. // A Skeletal Warrior parries your attack.	-	-
