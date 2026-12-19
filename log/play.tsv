@@ -58745,3 +58745,9 @@
 1797686655	cmd	Trentlin	10	40056	dungeon.are	standing	89	0	-	sacrifice	co	The Gods give you 18 copper coins for your sacrifice.	-	-
 1797686656	laid	-	0	0	-	1133	herb	36	a belladonna plant	7870	valley.are	scatter
 1797686658	cmd	Trentlin	10	40056	dungeon.are	standing	90	0	-	compare	jerk	A) a jerkin of the Oak -- Magic, item level 10 // B) a silvery skin, item level 3 (worn) //                        A            B	-	+
+1797686664	cmd	Trentlin	10	40056	dungeon.are	standing	90	0	-	read	jerk	a jerkin of the Oak, item level 10. // Quality: magic; made for a thief. // Found by Trentlin on floor 2 of The Burning Below, 2026-12-19.	-	+
+1797686669	cmd	Trentlin	10	40056	dungeon.are	standing	90	0	-	wear	jerk	You stop using a silvery skin. // You wear a jerkin of the Oak on your body.	-	-
+1797686673	cmd	Trentlin	10	40056	dungeon.are	standing	89	8	-	stash	put skin	You put a silvery skin away for safe keeping.	-	-
+1797686674	cmd	Trentlin	10	40056	dungeon.are	standing	89	0	-	look		A stair going down //   The stone underfoot is warm, and in places hot to the touch.  A broken // anvil lies half sunk in hardened slag.  Steps of black glass lead down	-	+
+1797686674	cmd	Trentlin	10	40060	dungeon.are	standing	89	0	-	down		Luck is with you: what you turn up is finer than it might have been. // Found for you: Doombrow, a helm. // Not an upgrade: -9% damage per round over Hollowbrow, a circlet (+1 hidden).	-	+
+1797686677	cmd	Trentlin	10	40060	dungeon.are	standing	89	0	-	read	map	A tattered map of floor 3 of 4 of The Burning Below: //   [?] [ ] [ ]-[ ]-[v] //       [ ]+[V] [ ]	-	+
