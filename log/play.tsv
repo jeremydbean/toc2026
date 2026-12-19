@@ -30075,3 +30075,12 @@
 1797710171	cmd	DaBotTwo	20	40051	dungeon.are	standing	99	0	-	get	key	You get a tarnished vault key.	-	-
 1797710172	cmd	DaBotTwo	20	40052	dungeon.are	standing	99	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A cart ramp going down	-	+
 1797710173	cmd	DaBotTwo	20	40052	dungeon.are	standing	99	0	-	kill	foe	Your punch misses Zorvek Bane of Delvers. // Your punch grazes Zorvek Bane of Delvers. // Zorvek Bane of Delvers dodges your attack.	-	-
+1797710218	level	DaBotTwo	21	40052	dungeon.are	20	21	Monk 	1	45291	243	(violence)
+1797710218	got	DaBotTwo	21	40052	dungeon.are	39833	a Fine band	armor	21	214368	autoloot	corpse of Zorvek Bane of Delvers
+1797710218	coin	DaBotTwo	21	40052	dungeon.are	+2	loot	autoloot	corpse of Zorvek Bane of Delvers	7045938921
+1797710218	coin	DaBotTwo	21	40052	dungeon.are	+38	loot	(violence)	corpse of Zorvek Bane of Delvers	7045938959
+1797710218	cmd	DaBotTwo	21	40052	dungeon.are	standing	88	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 19 (20/20 cleared), 234 min left. // The stair down is right here: go DOWN. // This run: +1.6 levels (cap 0), 3459 experience, 211 quest points.	-	+
+1797710218	cmd	DaBotTwo	21	40052	dungeon.are	standing	88	0	-	spells		You know no spells.	-	-
+1797710219	cmd	DaBotTwo	21	40060	dungeon.are	standing	88	0	-	down		Found for you: Sturdy sleeves. // Not an upgrade: -11% damage per round over Runeguard armguards. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797710220	cmd	DaBotTwo	21	40060	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797710222	cmd	DaBotTwo	21	40061	dungeon.are	standing	88	0	-	east		A smiths' shrine //   Runes of oath and warning are cut deep into the stone above the doors. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
