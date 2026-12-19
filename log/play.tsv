@@ -57956,3 +57956,18 @@
 1797684055	cmd	Trentlin	7	39800	dungeon.are	standing	81	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1797684058	cmd	Trentlin	7	40000	dungeon.are	standing	81	21	-	dungeon	enter	Found for you: greaves of the Ox. // About the same as some soldier leggings. // Hollis Vane unlocks the grille.  "The Rift Below," he says.	-	+
 1797684064	cmd	Trentlin	7	40000	dungeon.are	standing	81	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1797684065	cmd	Trentlin	7	40007	dungeon.are	standing	81	0	-	south		A chamber of silent bells //   Faint, dying stars drift past far below, too slow to watch.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797684067	cmd	Trentlin	7	40007	dungeon.are	standing	81	0	-	kill	g	Your pierce scratches An evil gish. // Your pierce scratches An evil gish. // Your pierce grazes An evil gish.	-	-
+1797684074	coin	Trentlin	7	40007	dungeon.are	+2	loot	autogold	corpse of An evil gish	24230223425
+1797684078	cmd	Trentlin	7	40007	dungeon.are	standing	81	0	-	look	in co	Corpse of An evil gish contains: //      a Sound circlet	-	-
+1797684080	got	Trentlin	7	40007	dungeon.are	39824	a Sound circlet	armor	7	714	get	corpse of An evil gish
+1797684080	cmd	Trentlin	7	40007	dungeon.are	standing	81	0	-	get	all co	You get a Sound circlet from corpse of An evil gish. // About the same as an empty slot.	-	-
+1797684084	cmd	Trentlin	7	40007	dungeon.are	standing	81	0	-	compare	cir	A) a Sound circlet -- Common, item level 7 // B) nothing -- the slot is empty //                        A            B	-	+
+1797684088	cmd	Trentlin	7	40007	dungeon.are	standing	81	0	-	drop	cir	You drop a Sound circlet.	-	-
+1797684090	cmd	Trentlin	7	40006	dungeon.are	standing	81	0	-	east		A floating causeway of black stone //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797684091	cmd	Trentlin	7	40006	dungeon.are	standing	81	0	-	kill	s	A shadow dodges your attack. // Your pierce scratches a shadow. // Your pierce scratches a shadow.	-	-
+1797684094	cmd	Trentlin	7	40006	dungeon.are	fighting	81	0	fight	trip		You trip a shadow and a shadow goes down! // Your trip scratches a shadow.	-	-
+1797684100	cmd	Trentlin	7	40006	dungeon.are	fighting	81	0	fight	trip		Your trip misses a shadow.	-	-
+1797684103	laid	-	0	0	-	898	component	63	a phoenix feather	24103	coven.are	scatter
+1797684103	cmd	Trentlin	7	40006	dungeon.are	fighting	82	0	fight	trip		You trip a shadow and a shadow goes down! // Your trip scratches a shadow.	-	-
+1797684107	coin	Trentlin	7	40006	dungeon.are	+2	loot	autogold	corpse of a shadow	24230223427
