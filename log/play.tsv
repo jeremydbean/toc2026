@@ -30952,3 +30952,15 @@
 1797712726	cmd	DaBotTwo	27	40270	dungeon.are	fighting	46	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797712772	laid	-	0	0	-	1983	herb	34	an amaranth plant	24137	coven.are	scatter
 1797712783	cmd	DaBotTwo	27	40270	dungeon.are	fighting	46	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797712810	cmd	DaBotTwo	27	40270	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797712828	got	DaBotTwo	27	40270	dungeon.are	39832	Oakband, a bracer	armor	27	1102464	autoloot	corpse of Kaaxtun the Jaguar King
+1797712828	got	DaBotTwo	27	40270	dungeon.are	39921	a flawed amethyst	treasure	6	1224	autoloot	corpse of Kaaxtun the Jaguar King
+1797712828	coin	DaBotTwo	27	40270	dungeon.are	+2	loot	autoloot	corpse of Kaaxtun the Jaguar King	7059124890
+1797712828	coin	DaBotTwo	27	40270	dungeon.are	+52	loot	(violence)	corpse of Kaaxtun the Jaguar King	7059124942
+1797712828	cmd	DaBotTwo	27	40270	dungeon.are	standing	57	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 26 (11/19 cleared), 211 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This run: +3.9 levels (cap 0), 8369 experience, 51	-	+
+1797712828	cmd	DaBotTwo	27	40270	dungeon.are	standing	57	0	-	wear	'oakband bracer'	You stop using a Stout armband. // You wear Oakband, a bracer around your left wrist.	-	-
+1797712828	cmd	DaBotTwo	27	40270	dungeon.are	standing	58	0	-	wear	'oakband bracer'	You do not have that item.	-	-
+1797712829	item	DaBotTwo	27	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=39 cond=100 inside=0	dungeon
+1797712829	item	DaBotTwo	27	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=43 cond=100 inside=0	dungeon
+1797712829	cmd	DaBotTwo	27	39800	dungeon.are	standing	58	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797712829	cmd	DaBotTwo	27	39800	dungeon.are	standing	58	0	-	dungeon	leave	You are not in a dungeon.	-	-
