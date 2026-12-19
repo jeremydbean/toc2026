@@ -53712,3 +53712,13 @@
 1797660033	cmd	DaBotTwo	54	40214	dungeon.are	standing	72	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 54 (4/22 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
 1797660034	cmd	DaBotTwo	54	40213	dungeon.are	standing	72	0	-	south		A choked tomb corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
 1797660035	cmd	DaBotTwo	54	40213	dungeon.are	standing	72	0	-	backstab	foe	Your backstab misses a lacedon. // Your backstab >>> ANNIHILATES <<< a lacedon! // Your backstab does UNSPEAKABLE things to a lacedon!	-	-
+1797660050	got	DaBotTwo	54	40213	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a lacedon
+1797660050	got	DaBotTwo	54	40213	dungeon.are	39838	a scroll of plain sight	scroll	54	7300854	autoloot	corpse of a lacedon
+1797660050	coin	DaBotTwo	54	40213	dungeon.are	+1	loot	autoloot	corpse of a lacedon	4257122678
+1797660050	coin	DaBotTwo	54	40213	dungeon.are	+102	loot	(violence)	corpse of a lacedon	4257122780
+1797660051	cmd	DaBotTwo	54	40213	dungeon.are	standing	69	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 54 (5/22 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797660052	item	DaBotTwo	54	40213	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797660052	cmd	DaBotTwo	54	40213	dungeon.are	standing	69	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 133 silver coins!	-	-
+1797660053	cmd	DaBotTwo	54	40213	dungeon.are	standing	69	0	-	recite	sight 'doombrace sleeves'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +24 hp. // Doombrace sleeves	-	+
+1797660060	cmd	DaBotTwo	54	40212	dungeon.are	standing	67	0	-	east		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797660062	cmd	DaBotTwo	54	40212	dungeon.are	standing	67	0	-	kill	foe	Your stab devastates a lacedon! // Your stab === OBLITERATES === a lacedon! // Your stab *** DEVASTATES *** a lacedon!	-	-
