@@ -31749,3 +31749,16 @@
 1797724775	cmd	Ravagger	23	7900	redfern.are	standing	100	0	-	north		The door is closed.	-	-
 1797724777	cmd	Ravagger	23	7918	redfern.are	standing	100	0	-	down		The Mighty Chain of Naris //   This place offers a splendid view of the WHOLE COUNTRY SIDE!!! A magnificent // light shines upon you and the way up through the clouds is opened. Up there	-	+
 1797724779	cmd	Ravagger	23	7918	redfern.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797724784	cmd	Ravagger	23	7900	redfern.are	standing	100	0	-	up		Outside Redferne's residence //   A huge cloud forms the plateau on which you are now standing. The wind here // is absolutely quiet and the sun is shining warmly upon you. From under the	-	+
+1797724787	level	DaBotTwo	30	40092	dungeon.are	29	30	Monk 	1	64505	559	(violence)
+1797724787	got	DaBotTwo	30	40092	dungeon.are	39837	a draught of second wind	potion	30	229590	autoloot	corpse of the Priest
+1797724787	coin	DaBotTwo	30	40092	dungeon.are	+2	loot	autoloot	corpse of the Priest	7073829826
+1797724787	coin	DaBotTwo	30	40092	dungeon.are	+56	loot	(violence)	corpse of the Priest	7073829882
+1797724787	cmd	Ravagger	23	7900	redfern.are	standing	100	0	-	open	n	Ok.	-	-
+1797724787	cmd	DaBotTwo	30	40092	dungeon.are	standing	55	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 29 (2/20 cleared), 221 min left. // Below waits Mother Venom High Priestess of the Fang: Stoneskin. // This run: +2.5 levels (cap 0), 5404 experience, 316 quest points.	-	+
+1797724787	cmd	DaBotTwo	30	40092	dungeon.are	standing	55	0	-	spells		You know no spells.	-	-
+1797724788	cmd	DaBotTwo	30	40093	dungeon.are	standing	55	0	-	east		A steaming, overgrown passage //   Bright birds scatter from the shadows, shrieking, and settle again.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797724788	cmd	DaBotTwo	30	40093	dungeon.are	standing	55	0	-	who		[23 Human   Monk  ] Ravagger the Monk of the Mind // [30 Human   Monk  ] DaBotTwo is da' dungeon testing bot. [*AFK*] // Players found: 2	-	-
+1797724789	cmd	DaBotTwo	30	40093	dungeon.are	standing	55	0	-	kill	foe	The Queen Wasp dodges your attack. // Your punch MUTILATES the Queen Wasp! // The Queen Wasp dodges your attack.	-	-
+1797724789	cmd	Ravagger	23	7901	redfern.are	standing	100	0	-	north		The Southern end of the hall //   You are standing in a vast hall that is dimly lit, but wherefrom the // light comes, is a mystery. The walls seem to radiate warmth and give	-	+
+1797724793	cmd	Ravagger	23	7901	redfern.are	standing	100	0	-	consider	red	Redferne is far above your level. // Redferne has many times your hit points. // Blow for blow, you would need over a hundred rounds to bring Redferne down; he would need about 3 rounds for you.	-	+
