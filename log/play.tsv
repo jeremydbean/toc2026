@@ -59160,3 +59160,23 @@
 1797707815	cmd	DaBotTwo	14	40063	dungeon.are	standing	69	0	-	south		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Somewhere a dog barks, and somebody curses it into silence.	-	+
 1797707815	cmd	DaBotTwo	14	40064	dungeon.are	standing	69	0	-	south		A rigged corridor //   Arrow slits look out onto nothing but rock and darkness.  Somewhere a dog // barks, and somebody curses it into silence.  Tripwires are strung low	-	+
 1797707816	cmd	DaBotTwo	14	40064	dungeon.are	standing	69	0	-	kill	foe	Your punch misses the thief. // Your punch misses the thief. // Your punch scratches the thief.	-	-
+1797707827	got	DaBotTwo	14	40064	dungeon.are	39830	a Fine cape	armor	14	71456	autoloot	corpse of the thief
+1797707827	coin	DaBotTwo	14	40064	dungeon.are	+2	loot	autoloot	corpse of the thief	7043004133
+1797707827	coin	DaBotTwo	14	40064	dungeon.are	+24	loot	(violence)	corpse of the thief	7043004157
+1797707827	cmd	DaBotTwo	14	40064	dungeon.are	standing	69	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 13 (6/22 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3701 experience, 189 quest points.	-	+
+1797707829	cmd	DaBotTwo	14	40065	dungeon.are	standing	69	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A storeroom of plunder	-	+
+1797707830	cmd	DaBotTwo	14	40065	dungeon.are	standing	68	0	-	kill	foe	Your punch hits the warrior. // Your punch hits the warrior. // The warrior dodges your attack.	-	-
+1797707836	coin	DaBotTwo	14	40065	dungeon.are	+2	loot	autoloot	corpse of the warrior	7043004159
+1797707836	coin	DaBotTwo	14	40065	dungeon.are	+26	loot	(violence)	corpse of the warrior	7043004185
+1797707836	cmd	DaBotTwo	14	40065	dungeon.are	standing	68	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 13 (7/22 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3814 experience, 189 quest points.	-	+
+1797707837	cmd	DaBotTwo	14	40066	dungeon.are	standing	68	0	-	south		A kennel of iron cages //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797707839	cmd	DaBotTwo	14	40066	dungeon.are	standing	68	0	-	kill	foe	Your punch hits a sailor. // Your punch wounds a sailor. // Your punch misses a sailor.	-	-
+1797707839	got	DaBotTwo	14	40066	dungeon.are	39837	a pale mana draught	potion	14	35728	autoloot	corpse of a sailor
+1797707839	coin	DaBotTwo	14	40066	dungeon.are	+2	loot	autoloot	corpse of a sailor	7043004187
+1797707839	coin	DaBotTwo	14	40066	dungeon.are	+18	loot	(violence)	corpse of a sailor	7043004205
+1797707842	cmd	DaBotTwo	14	40066	dungeon.are	standing	68	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 13 (8/22 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3914 experience, 189 quest points.	-	+
+1797707842	cmd	DaBotTwo	14	40074	dungeon.are	standing	68	0	-	east		A smugglers' stair going down //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Bedrolls and dirty blankets lie in heaps along the walls.  A	-	+
+1797707842	cmd	DaBotTwo	14	40074	dungeon.are	standing	68	0	-	kill	foe	Dravna the Stair-Bound parries your attack. // Dravna the Stair-Bound dodges your attack. // Dravna the Stair-Bound dodges your attack.	-	-
+1797707851	skill	DaBotTwo	14	40074	dungeon.are	dodge	76	77	success	(violence)
+1797707884	census	-	0	0	-	herbs=49/150 components=23/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=14 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=48 mobs_fought=33 secs=900
+1797707884	skill	DaBotTwo	14	40074	dungeon.are	dodge	77	78	success	(violence)
