@@ -58245,3 +58245,14 @@
 1797684788	cmd	Trentlin	8	40086	dungeon.are	standing	90	0	-	east		Luck is with you: you slip past a tentacle before it can lunge. // A stair of floating stones //   Something vast moves in the black beyond the edge, and is gone.  A	-	+
 1797684792	cmd	Trentlin	8	40086	dungeon.are	standing	90	0	-	backstab	iv	Your backstab grazes Ivo Bane of Delvers. // Your backstab injures Ivo Bane of Delvers. // Your backstab misses Ivo Bane of Delvers.	-	-
 1797684792	laid	-	0	0	-	989	herb	39	a chervil leaf	17293	highland.are	scatter
+1797684798	cmd	Trentlin	8	40086	dungeon.are	fighting	91	0	fight	trip		You trip Ivo Bane of Delvers and Ivo Bane of Delvers goes down! // Your trip scratches Ivo Bane of Delvers.	-	-
+1797684803	cmd	Trentlin	8	40086	dungeon.are	fighting	91	0	fight	trip		Your trip misses Ivo Bane of Delvers.	-	-
+1797684807	cmd	Trentlin	8	40086	dungeon.are	fighting	91	0	fight	trip		You trip Ivo Bane of Delvers and Ivo Bane of Delvers goes down! // Your trip scratches Ivo Bane of Delvers.	-	-
+1797684813	cmd	Trentlin	8	40086	dungeon.are	fighting	91	0	fight	trip		You trip Ivo Bane of Delvers and Ivo Bane of Delvers goes down! // Your trip grazes Ivo Bane of Delvers.	-	-
+1797684813	coin	Trentlin	8	40086	dungeon.are	+2	loot	autogold	corpse of Ivo Bane of Delvers	24230227685
+1797684830	cmd	Trentlin	8	40086	dungeon.are	standing	91	0	-	look	in co	Corpse of Ivo Bane of Delvers contains: //      a tarnished vault key //      a torc of the Bear	-	-
+1797684835	got	Trentlin	8	40086	dungeon.are	39834	a torc of the Bear	armor	8	1632	get	corpse of Ivo Bane of Delvers
+1797684835	cmd	Trentlin	8	40086	dungeon.are	standing	91	0	-	get	tor cor	You get a torc of the Bear from corpse of Ivo Bane of Delvers. // Upgrade: +5% damage per round over an empty slot.	-	-
+1797684836	cmd	Trentlin	8	40086	dungeon.are	standing	91	0	-	compare	tor	A) a torc of the Bear -- Magic, item level 8 // B) nothing -- the slot is empty //                        A            B	-	+
+1797684843	cmd	Trentlin	8	40086	dungeon.are	standing	91	0	-	look	tor	a torc of the Bear, item level 8. // Quality: magic; made for a thief. // Found by Trentlin on floor 3 of The Rift Below, 2026-12-19.	-	+
+1797684845	cmd	Trentlin	8	40086	dungeon.are	standing	91	0	-	wear	tor	You wear a torc of the Bear around your neck.	-	-
