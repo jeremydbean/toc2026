@@ -56183,3 +56183,12 @@
 1797673505	cmd	DaBotTwo	54	40272	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
 1797673506	cmd	DaBotTwo	54	40273	dungeon.are	standing	95	0	-	north		The heart of the bloom //   Old mining timbers have rotted to sponge, bearded with grey mould.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  A	-	+
 1797673586	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1797673661	got	DaBotTwo	54	40273	dungeon.are	39831	a Keen girdle of Valhalla	armor	54	29203416	autoloot	corpse of Szelgaroth the Mind in the Mould
+1797673661	got	DaBotTwo	54	40273	dungeon.are	39915	a perfect emerald	treasure	30	2755080	autoloot	corpse of Szelgaroth the Mind in the Mould
+1797673661	coin	DaBotTwo	54	40273	dungeon.are	+1	loot	autoloot	corpse of Szelgaroth the Mind in the Mould	6573051455
+1797673661	coin	DaBotTwo	54	40273	dungeon.are	+108	loot	(violence)	corpse of Szelgaroth the Mind in the Mould	6573051563
+1797673661	cmd	DaBotTwo	54	40273	dungeon.are	standing	22	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 54 (7/21 cleared), 75 min left. // This run: +0.0 levels (cap 0), 0 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797673662	item	DaBotTwo	54	40273	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=54 cond=100 inside=0	dungeon
+1797673662	item	DaBotTwo	54	40273	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=31 cond=100 inside=0	dungeon
+1797673662	item	DaBotTwo	54	40273	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797673662	cmd	DaBotTwo	54	39800	dungeon.are	standing	22	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
