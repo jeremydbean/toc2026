@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797651596
+LogO 1797651653
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 75680
+Plyd 75737
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 93 1000 53
-MeleeRatio 1704 1000
+SkillDamage 84 1000 53
+MeleeRatio 1719 1000
 Scro 22
 Room 39800
 Dungeon 133 1797650013 20806 252 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  768 1075 1199 1199 412 412
+HMV  570 1075 1199 1199 412 412
 NewGold 12988
 NewPlat 2869
-NewCopp 5495
+NewCopp 5602
 NewSilv 273
 BankCP 0
 IntTime 1797648058
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1112
+AchKills 1113
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797651596
+LastOut  1797651653
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -145,7 +145,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1721
-Exp  158954
+Exp  159086
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -217,10 +217,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  53   1   0   0          0          0
-AffD 'stone skin'  52   3 -63  17          0          0
-AffD 'haste'  47  50   4   2    2097152          0
-AffD 'sanctuary'  16  50   0   0        128          0
+AffD 'poison'  53   0   0   0          0          0
+AffD 'stone skin'  52   2 -63  17          0          0
+AffD 'haste'  47  49   4   2    2097152          0
+AffD 'sanctuary'  16  49   0   0        128          0
 End
 
 #O
@@ -3751,6 +3751,43 @@ ExDe fine band common provenance~ a Fine band, item level 53.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 133), 2026-12-19; serial 1797651011001.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name stout dirk bear magic~
+ShD  a Stout dirk of the Bear~
+Desc A Stout dirk of the Bear lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  2 5 11 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 33 13 0 0
+Affect -1 53 -1 2 1 0 0
+ExDe stout dirk bear magic provenance~ a Stout dirk of the Bear, item level 53.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 133), 2026-12-19; serial 1797651605000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
