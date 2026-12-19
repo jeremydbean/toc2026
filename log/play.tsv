@@ -57265,3 +57265,16 @@
 1797678307	cmd	DaBotTwo	8	40010	dungeon.are	standing	100	0	-	dungeon		Charnel Deep, floor 1 of 4 at level 8 (9/15 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1243 experience, 0 quest points.	-	+
 1797678307	cmd	DaBotTwo	8	40011	dungeon.are	standing	100	0	-	west		You sweat profusely, and your skin burns. // You miss yourself. // A stair going down	-	+
 1797678308	cmd	DaBotTwo	8	40011	dungeon.are	standing	100	0	-	kill	foe	Your punch hits Drusilla the Unbroken. // Your punch misses Drusilla the Unbroken. // Your punch misses Drusilla the Unbroken.	-	-
+1797678370	level	DaBotTwo	9	40011	dungeon.are	8	9	Monk 	1	19672	663	(violence)
+1797678370	got	DaBotTwo	9	40011	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Drusilla the Unbroken
+1797678370	got	DaBotTwo	9	40011	dungeon.are	39834	a pendant	armor	9	1836	autoloot	corpse of Drusilla the Unbroken
+1797678370	coin	DaBotTwo	9	40011	dungeon.are	+2	loot	autoloot	corpse of Drusilla the Unbroken	7040305800
+1797678370	coin	DaBotTwo	9	40011	dungeon.are	+16	loot	(violence)	corpse of Drusilla the Unbroken	7040305816
+1797678371	cmd	DaBotTwo	9	40011	dungeon.are	standing	94	0	-	dungeon		Charnel Deep, floor 1 of 4 at level 8 (10/15 cleared), 118 min left. // The stair down is right here: go DOWN. // This run: +0.7 levels (cap 0), 1573 experience, 96 quest points.	-	+
+1797678371	cmd	DaBotTwo	9	40011	dungeon.are	standing	94	0	-	spells		You know no spells.	-	-
+1797678372	cmd	DaBotTwo	9	40030	dungeon.are	standing	94	0	-	down		Found for you: a Keen bracer. // About the same as an Arcane bracer of Breas. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797678373	cmd	DaBotTwo	9	40030	dungeon.are	standing	94	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797678375	cmd	DaBotTwo	9	40031	dungeon.are	standing	94	0	-	west		A forgotten shrine //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797678375	item	DaBotTwo	9	40031	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=79 cond=100 inside=0	obj_update
+1797678375	item	DaBotTwo	9	40031	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797678376	cmd	DaBotTwo	9	40031	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
