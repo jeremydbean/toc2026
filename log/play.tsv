@@ -59266,3 +59266,45 @@
 1797708208	cmd	DaBotTwo	15	39800	dungeon.are	standing	60	0	-	compare	'sound greaves'	A) Sound greaves -- Common, item level 13 // B) Ironmarch leggings -- Rare, item level 5 (worn) //                        A            B	-	+
 1797708210	cmd	DaBotTwo	15	39800	dungeon.are	standing	60	0	-	compare	'rusted leggings'	A) Rusted leggings -- Junk, item level 13 // B) Ironmarch leggings -- Rare, item level 5 (worn) //                        A            B	-	+
 1797708211	cmd	DaBotTwo	15	39800	dungeon.are	standing	60	0	-	compare	'lucky sandals owl'	A) Lucky sandals of the Owl -- Magic, item level 9 // B) Sound sabatons -- Common, item level 13 (worn) //                        A            B	-	+
+1797708213	cmd	DaBotTwo	15	39800	dungeon.are	standing	60	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797708213	item	DaBotTwo	15	39800	dungeon.are	39829	a Sound shield	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797708213	item	DaBotTwo	15	39800	dungeon.are	39823	a Sound jerkin	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797708213	item	DaBotTwo	15	39800	dungeon.are	39830	a Fine cape	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797708213	item	DaBotTwo	15	39800	dungeon.are	39831	a Frayed girdle	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797708213	item	DaBotTwo	15	39800	dungeon.are	39827	Warding gauntlets of the Fox	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797708213	item	DaBotTwo	15	39800	dungeon.are	39831	a Battleworn sash	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797708213	item	DaBotTwo	15	39800	dungeon.are	39831	a Cracked sash	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797708213	item	DaBotTwo	15	39800	dungeon.are	39825	Sound greaves	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797708213	item	DaBotTwo	15	39800	dungeon.are	39825	Rusted leggings	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797708213	item	DaBotTwo	15	39800	dungeon.are	39829	a Sound shield	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797708213	item	DaBotTwo	15	39800	dungeon.are	39826	Lucky sandals of the Owl	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797708213	coin	DaBotTwo	15	39800	dungeon.are	+752124	other	salvage	-	7043756573
+1797708213	cmd	DaBotTwo	15	39800	dungeon.are	standing	60	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 11 pieces: 75g 21s 24c.	-	-
+1797708214	state	DaBotTwo	15	39800	dungeon.are	lvl=15 hp=211/348 mana=394/411 mv=219/284 align=-796 exp=32846 coin=7043756573 bank=0 qp=3801 prac=16 train=5 stash=1/50 remorts=1
+1797708214	cmd	DaBotTwo	15	39800	dungeon.are	standing	60	0	-	score		| Name:     DaBotTwo | Level:          15 | Class:      Monk | // | Played:   29 hours | Sex:          Male | Guild:      Monk | // | Age:      18 years | Race:        Human | Castle:     None |	-	+
+1797708214	cmd	DaBotTwo	15	39800	dungeon.are	standing	60	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  spear                7%  sword                3%   // whip                15%  dodge               79%  hand to hand        77%  	-	+
+1797708216	area	DaBotTwo	15	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	854	west
+1797708216	cmd	DaBotTwo	15	4649	dresden_xmas.are	standing	60	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797708217	cmd	DaBotTwo	15	2401	dresden_xmas.are	standing	60	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797708219	cmd	DaBotTwo	15	2402	dresden_xmas.are	standing	60	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797708220	cmd	DaBotTwo	15	2415	dresden_xmas.are	standing	60	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797708221	cmd	DaBotTwo	15	2470	dresden_xmas.are	standing	60	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797708222	cmd	DaBotTwo	15	2471	dresden_xmas.are	standing	60	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797708224	cmd	DaBotTwo	15	4319	dresden_xmas.are	standing	60	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797708225	cmd	DaBotTwo	15	4319	dresden_xmas.are	standing	60	0	-	train	dex	Your dexterity is already at maximum.	-	-
+1797708226	cmd	DaBotTwo	15	4319	dresden_xmas.are	standing	60	0	-	train	wis	Your wisdom is already at maximum.	-	-
+1797708227	cmd	DaBotTwo	15	4319	dresden_xmas.are	standing	60	0	-	train	con	Your constitution is already at maximum.	-	-
+1797708229	cmd	DaBotTwo	15	4319	dresden_xmas.are	standing	60	0	-	train	str	Your strength increases!	-	-
+1797708230	cmd	DaBotTwo	15	4319	dresden_xmas.are	standing	60	0	-	train	str	Your strength increases!	-	-
+1797708231	cmd	DaBotTwo	15	4319	dresden_xmas.are	standing	60	0	-	train	str	(Tip: TRAIN <stat> <number> trains several at once.) // Your strength increases!	-	-
+1797708232	cmd	DaBotTwo	15	4319	dresden_xmas.are	standing	60	0	-	train	str	Your strength is already at maximum.	-	-
+1797708234	cmd	DaBotTwo	15	4319	dresden_xmas.are	standing	60	0	-	train	hp	Your durability increases!	-	-
+1797708235	cmd	DaBotTwo	15	4319	dresden_xmas.are	standing	61	0	-	train	hp	Your durability increases!	-	-
+1797708236	cmd	DaBotTwo	15	2471	dresden_xmas.are	standing	62	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797708237	cmd	DaBotTwo	15	2470	dresden_xmas.are	standing	62	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797708239	cmd	DaBotTwo	15	2415	dresden_xmas.are	standing	62	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797708240	cmd	DaBotTwo	15	2402	dresden_xmas.are	standing	62	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797708241	cmd	DaBotTwo	15	2401	dresden_xmas.are	standing	62	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797708242	cmd	DaBotTwo	15	4649	dresden_xmas.are	standing	62	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797708244	area	DaBotTwo	15	39800	dungeon.are	dresden_xmas.are	dungeon.are	28	east
+1797708244	cmd	DaBotTwo	15	39800	dungeon.are	standing	62	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
