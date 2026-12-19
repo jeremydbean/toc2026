@@ -59477,3 +59477,21 @@
 1797708821	cmd	DaBotTwo	16	40168	dungeon.are	standing	73	0	-	kill	foe	Percival Keeper of the Deep Stair dodges your attack. // Your punch hits Percival Keeper of the Deep Stair. // Your punch misses Percival Keeper of the Deep Stair.	-	-
 1797708841	item	DaBotTwo	16	40168	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797708841	item	DaBotTwo	16	40168	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797708857	got	DaBotTwo	16	40168	dungeon.are	39832	a Sound cuff	armor	16	81664	autoloot	corpse of Percival Keeper of the Deep Stair
+1797708857	coin	DaBotTwo	16	40168	dungeon.are	+2	loot	autoloot	corpse of Percival Keeper of the Deep Stair	7043910199
+1797708857	coin	DaBotTwo	16	40168	dungeon.are	+30	loot	(violence)	corpse of Percival Keeper of the Deep Stair	7043910229
+1797708858	cmd	DaBotTwo	16	40168	dungeon.are	standing	70	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 15 (18/18 cleared), 236 min left. // The stair down is right here: go DOWN. // This run: +1.1 levels (cap 0), 2279 experience, 139 quest points.	-	+
+1797708859	cmd	DaBotTwo	16	40190	dungeon.are	standing	70	0	-	down		Found for you: a Sound coif. // Not an upgrade: +8% toughness over a Keen helm of the Ox. // Found for you: a Warding band.	-	+
+1797708860	cmd	DaBotTwo	16	40190	dungeon.are	standing	70	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797708862	cmd	DaBotTwo	16	40195	dungeon.are	standing	70	0	-	east		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797708863	cmd	DaBotTwo	16	40195	dungeon.are	standing	70	0	-	kill	foe	Your punch misses the senior mindflayer. // Your punch scratches the senior mindflayer. // Your punch misses the senior mindflayer.	-	-
+1797708875	coin	DaBotTwo	16	40195	dungeon.are	+2	loot	autoloot	corpse of the senior mindflayer	7043910231
+1797708875	coin	DaBotTwo	16	40195	dungeon.are	+32	loot	(violence)	corpse of the senior mindflayer	7043910263
+1797708876	cmd	DaBotTwo	16	40195	dungeon.are	standing	68	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 16 (1/16 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2463 experience, 139 quest points.	-	+
+1797708877	cmd	DaBotTwo	16	40192	dungeon.are	standing	68	0	-	north		A pocket of whispering dark //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
+1797708878	cmd	DaBotTwo	16	40192	dungeon.are	standing	68	0	-	kill	foe	Your punch mauls A vrock. // Your punch hits A vrock. // Your punch injures A vrock.	-	-
+1797708902	coin	DaBotTwo	16	40192	dungeon.are	+2	loot	autoloot	corpse of A vrock	7043910265
+1797708902	coin	DaBotTwo	16	40192	dungeon.are	+32	loot	(violence)	corpse of A vrock	7043910297
+1797708903	cmd	DaBotTwo	16	40192	dungeon.are	standing	65	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 16 (2/16 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2647 experience, 139 quest points.	-	+
+1797708904	cmd	DaBotTwo	16	40207	dungeon.are	standing	65	0	-	north		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1797708905	cmd	DaBotTwo	16	40207	dungeon.are	standing	65	0	-	kill	foe	Your punch grazes a wraith. // Your punch scratches a wraith. // Your punch wounds a wraith.	-	-
