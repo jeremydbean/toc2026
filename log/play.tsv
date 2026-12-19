@@ -50929,3 +50929,25 @@
 1797643503	cmd	DaBotTwo	52	40068	dungeon.are	standing	65	0	-	dungeon		The Sporewarren, floor 3 of 4 at level 52 (5/16 cleared), 89 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4189 experience, 38 quest points.	-	+
 1797643504	cmd	DaBotTwo	52	40072	dungeon.are	standing	66	0	-	north		A slime-slick passage //   Puffballs the size of barrels lean against each other, ready to burst. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
 1797643505	cmd	DaBotTwo	52	40072	dungeon.are	standing	66	0	-	unlock	east	*Click*	-	-
+1797643505	cmd	DaBotTwo	52	40072	dungeon.are	standing	66	0	-	open	east	Ok.	-	-
+1797643506	cmd	DaBotTwo	52	40079	dungeon.are	standing	66	0	-	east		A sealed spore cellar //   Something has been dragged through here, leaving a trail of crushed caps. // Clusters of tiny luminous mushrooms make a field of faint green stars.  An	-	+
+1797643507	cmd	DaBotTwo	52	40079	dungeon.are	standing	66	0	-	unlock	chest	*Click*	-	-
+1797643507	cmd	DaBotTwo	52	40079	dungeon.are	standing	66	0	-	open	chest	Ok.	-	-
+1797643507	got	DaBotTwo	52	40079	dungeon.are	39834	a Lucky torc of Valhalla	armor	52	28121808	get	an iron-bound chest
+1797643507	coin	DaBotTwo	52	40079	dungeon.are	+42180000	loot	get	an iron-bound chest	1742547885
+1797643507	cmd	DaBotTwo	52	40079	dungeon.are	standing	66	0	-	get	all chest	You get a Lucky torc of Valhalla from an iron-bound chest. // Upgrade: +5% toughness over a Keen pendant of the Bear. // You get 4218 gold coins from an iron-bound chest.	-	-
+1797643508	cmd	DaBotTwo	52	40079	dungeon.are	standing	66	0	-	wear	'lucky torc valhalla'	You stop using a Lucky pendant of Valhalla. // You wear a Lucky torc of Valhalla around your neck.	-	-
+1797643508	cmd	DaBotTwo	52	40072	dungeon.are	standing	66	0	-	west		A slime-slick passage //   Puffballs the size of barrels lean against each other, ready to burst. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797643510	cmd	DaBotTwo	52	40073	dungeon.are	standing	66	0	-	west		A slime-slick passage //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Pale threads of fungus web the walls and creak softly when touched.  A	-	+
+1797643511	cmd	DaBotTwo	52	40073	dungeon.are	standing	66	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a giant spider! // Your backstab <<< ERADICATES >>> a giant spider! // Your backstab does UNSPEAKABLE things to a giant spider!	-	-
+1797643520	got	DaBotTwo	52	40073	dungeon.are	39905	a perfect ruby	treasure	30	2755080	autoloot	corpse of a giant spider
+1797643520	coin	DaBotTwo	52	40073	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1742547886
+1797643520	coin	DaBotTwo	52	40073	dungeon.are	+96	loot	(violence)	corpse of a giant spider	1742547982
+1797643521	cmd	DaBotTwo	52	40073	dungeon.are	standing	62	0	-	dungeon		The Sporewarren, floor 3 of 4 at level 52 (6/16 cleared), 88 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4289 experience, 38 quest points.	-	+
+1797643522	cmd	DaBotTwo	52	40067	dungeon.are	standing	62	0	-	west		A chamber of puffball heaps //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797643523	cmd	DaBotTwo	52	40067	dungeon.are	standing	62	0	-	kill	foe	Your stab <<< ERADICATES >>> a giant spider! // A giant spider dodges your attack. // Your stab maims a giant spider!	-	-
+1797643535	coin	DaBotTwo	52	40067	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1742547983
+1797643535	coin	DaBotTwo	52	40067	dungeon.are	+98	loot	(violence)	corpse of a giant spider	1742548081
+1797643536	cmd	DaBotTwo	52	40067	dungeon.are	standing	61	0	-	dungeon		The Sporewarren, floor 3 of 4 at level 52 (7/16 cleared), 88 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4390 experience, 38 quest points.	-	+
+1797643537	cmd	DaBotTwo	52	40065	dungeon.are	standing	61	0	-	south		A narrow root-choked crawl //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797643538	cmd	DaBotTwo	52	40065	dungeon.are	standing	61	0	-	kill	foe	A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack.	-	-
