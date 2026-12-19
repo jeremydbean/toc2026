@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797712340
+LogO 1797712407
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 111129
+Plyd 111196
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,12 +50,12 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 288 26
-MeleeRatio 1148 288
+SkillDamage 0 289 26
+MeleeRatio 1126 289
 Scro 22
 Room 39800
 Dungeon 149 1797712265 20806 926 786
-DRenown 792 792 0 20806 265 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
+DRenown 796 796 0 20806 269 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 2
 DMastery bandit 3
 DMastery frost 1
@@ -66,10 +66,10 @@ DMastery forge 2
 DMastery jungle 1
 DMastery crypt 3
 DMastery void 2
-HMV  395 587 598 600 276 361
+HMV  495 589 600 600 287 361
 NewGold 62
 NewPlat 7057
-NewCopp 2390
+NewCopp 2442
 NewSilv 7057
 BankCP 0
 IntTime 1797648058
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1902
+AchKills 1903
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -151,7 +151,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 23
 AchCount dungeon-runs 22
-AchCount dungeon-floors 68
+AchCount dungeon-floors 69
 AchCount dungeon-bosses 22
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 2
@@ -161,7 +161,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797712340
+LastOut  1797712407
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797600027
@@ -172,8 +172,8 @@ SesKill  1191
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5055
-Exp  56675
+QuestPnts 5224
+Exp  56958
 Act  65788
 AfBy 2098304
 Comm 24576
@@ -209,11 +209,11 @@ Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
 Alig  -796
-Hit   3
-Dam   7
-ACs 39 39 39 39
+Hit   8
+Dam   8
+ACs 74 74 74 74
 Attr 18 13 18 18 21 8
-AMod 1 0 0 4 2 0
+AMod 1 0 0 5 2 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -242,11 +242,12 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'curse'  23  47   3  24       1024          0
-AffD 'curse'  25  47  -3  18       1024          0
-AffD 'stone skin'  20   0 -35  17          0          0
-AffD 'haste'   0  50   3   2    2097152          0
-AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'bless'  26   9   2  19          0          0
+AffD 'bless'  26   9   4  18          0          0
+AffD 'curse'  23  46   3  24       1024          0
+AffD 'curse'  25  46  -3  18       1024          0
+AffD 'haste'   0  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -598,7 +599,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 1
-Val  0 0 30 0 0
+Val  0 0 29 0 0
 End
 
 #O
@@ -681,7 +682,7 @@ Name ring valhalla magic~
 ShD  a ring of Valhalla~
 Desc A ring of Valhalla lies here.~
 ExtF 64
-Wear 1
+Wear -1
 Lev  5
 Cost 1020
 Cond 99
@@ -1268,21 +1269,6 @@ Cond 100
 Repd 0
 Val  12 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  13
-Cost 33176
-Cond 100
-Repd 0
-Val  13 35 -1 -1 1
-Spell 1 'cure light'
 End
 
 #O
@@ -2291,6 +2277,27 @@ Val  7 7 7 7 0
 ExDe plain belt common provenance~ a Plain belt, item level 26.
 Quality: common; made for a monk.
 Found by DaBotTwo on floor 3 of The Overgrown Ziggurat (run 149), 2026-12-19; serial 1797712287000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name stout band hawk magic~
+ShD  a Stout band of the Hawk~
+Desc A Stout band of the Hawk lies here.~
+ExtF 64
+Wear 1
+Lev  26
+Cost 530816
+Cond 100
+Repd 0
+Affect -1 26 -1 1 18 0 0
+Affect -1 26 -1 1 2 0 0
+Affect -1 26 -1 2 13 0 0
+ExDe stout band hawk magic provenance~ a Stout band of the Hawk, item level 26.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 3 of The Overgrown Ziggurat (run 149), 2026-12-19; serial 1797712398000.
 ~
 End
 

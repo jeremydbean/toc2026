@@ -30842,3 +30842,21 @@
 1797712288	cmd	DaBotTwo	26	40245	dungeon.are	standing	81	0	-	south		A priests' stair going down //   Water drips everywhere and runs down the steps in little green streams. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
 1797712290	cmd	DaBotTwo	26	40245	dungeon.are	standing	81	0	-	kill	foe	Sabeth the Merciless parries your attack. // Your punch decimates Sabeth the Merciless! // Sabeth the Merciless dodges your attack.	-	-
 1797712384	census	-	0	0	-	herbs=91/150 components=51/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=13 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=34 mobs_fought=34 secs=900
+1797712398	got	DaBotTwo	26	40245	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Sabeth the Merciless
+1797712398	got	DaBotTwo	26	40245	dungeon.are	39833	a Stout band of the Hawk	armor	26	530816	autoloot	corpse of Sabeth the Merciless
+1797712398	coin	DaBotTwo	26	40245	dungeon.are	+2	loot	autoloot	corpse of Sabeth the Merciless	7058328092
+1797712398	coin	DaBotTwo	26	40245	dungeon.are	+50	loot	(violence)	corpse of Sabeth the Merciless	7058328142
+1797712398	cmd	DaBotTwo	26	40245	dungeon.are	standing	50	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 25 (22/22 cleared), 218 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // The stair down is right here: go DOWN.	-	+
+1797712399	cmd	DaBotTwo	26	40245	dungeon.are	standing	50	0	-	wear	'stout band hawk'	You stop using a ring of Valhalla. // You wear a Stout band of the Hawk on your left finger.	-	-
+1797712399	cmd	DaBotTwo	26	40245	dungeon.are	standing	50	0	-	wear	'stout band hawk'	You do not have that item.	-	-
+1797712400	cmd	DaBotTwo	26	40245	dungeon.are	standing	50	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797712401	cmd	DaBotTwo	26	40250	dungeon.are	standing	82	0	-	down		Found for you: a jerkin of the Bear. // Upgrade: +3% toughness over a robe of Valhalla. // Kaaxtun the Jaguar King waits on this floor: Frenzied.	-	+
+1797712402	cmd	DaBotTwo	26	40250	dungeon.are	standing	82	0	-	wear	'jerkin bear'	You do not have that item.	-	-
+1797712403	cmd	DaBotTwo	26	40250	dungeon.are	standing	82	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797712404	cmd	DaBotTwo	26	40251	dungeon.are	standing	82	0	-	north		A forgotten shrine //   Faded paintings show priests feeding something in a pit.  The air is hot, // wet and loud with the drone of insects.  A shrine of pale stone glows	-	+
+1797712406	cmd	DaBotTwo	26	40251	dungeon.are	standing	82	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797712407	laid	-	0	0	-	1948	herb	39	a chervil leaf	65	connect.are	scatter
+1797712407	laid	-	0	0	-	1949	herb	43	a sprig of hyssop	21	connect.are	scatter
+1797712407	laid	-	0	0	-	1950	component	84	a vial of froghemoth saliva	2396	mahntor.are	scatter
+1797712407	skill	DaBotTwo	26	40251	dungeon.are	hand to hand	87	88	success	kill
+1797712407	cmd	DaBotTwo	26	40251	dungeon.are	standing	84	0	-	kill	foe	A roc dodges your attack. // Your punch scratches a roc. // You have become better at hand to hand!	-	+
