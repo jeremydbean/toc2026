@@ -58346,3 +58346,9 @@
 1797685039	got	Trentlin	8	40096	dungeon.are	39911	a flawed emerald	treasure	6	1224	trip	-
 1797685039	coin	Trentlin	8	40096	dungeon.are	+2	loot	autogold	corpse of Vael the Eye Between Worlds	24230232521
 1797685039	cmd	Trentlin	8	40096	dungeon.are	fighting	94	24	fight	trip		You trip Vael the Eye Between Worlds and Vael the Eye Between Worlds goes down! // Your trip grazes Vael the Eye Between Worlds. // Vael the Eye Between Worlds is DEAD!!	-	+
+1797685049	cmd	Trentlin	8	40096	dungeon.are	standing	94	0	-	look	in co	Corpse of Vael the Eye Between Worlds contains: //      a robe of Branani //      a chipped emerald	-	-
+1797685073	got	Trentlin	8	40096	dungeon.are	39823	a robe of Branani	armor	8	1632	get	corpse of Vael the Eye Between Worlds
+1797685073	got	Trentlin	8	40096	dungeon.are	39910	a chipped emerald	treasure	1	1	get	corpse of Vael the Eye Between Worlds
+1797685073	cmd	Trentlin	8	40096	dungeon.are	standing	94	0	-	get	all co	You get a robe of Branani from corpse of Vael the Eye Between Worlds. // About the same as a silvery skin. // You get a chipped emerald from corpse of Vael the Eye Between Worlds.	-	-
+1797685079	cmd	Trentlin	8	40096	dungeon.are	standing	94	0	-	compare	bra	A) a robe of Branani -- Magic, item level 8 // B) a silvery skin, item level 3 (worn) //                        A            B	-	+
+1797685083	cmd	Trentlin	8	40096	dungeon.are	standing	95	0	-	look		The heart of the rift //   Sound comes a moment late, as if the air must think about carrying it. // Pale lines of frost trace patterns no hand made on every surface.  A pit	-	+
