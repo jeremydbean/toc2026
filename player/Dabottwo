@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797647161
+LogO 1797647203
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 71245
+Plyd 71287
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 776 970 53
-MeleeRatio 1795 970
+SkillDamage 1045 973 53
+MeleeRatio 1591 973
 Scro 22
 Room 39800
 Dungeon 132 1797645870 20806 182 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  721 1075 1174 1174 412 412
-NewGold 17262
+HMV  613 1075 1179 1195 412 412
+NewGold 21561
 NewPlat 2109
-NewCopp 6857
+NewCopp 7160
 NewSilv 217
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1045
+AchKills 1048
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -132,7 +132,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797647161
+LastOut  1797647203
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -144,7 +144,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1556
-Exp  150070
+Exp  150370
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -178,13 +178,13 @@ Prac 16
 Tutorial 1 2076607
 TutSchool 1
 HeraldPamphlet 1
-Save  -1
+Save  -5
 Alig  -796
-Hit   31
-Dam   39
+Hit   29
+Dam   37
 ACs 11 11 11 11
 Attr 20 13 12 18 19 8
-AMod 4 1 0 9 0 0
+AMod 4 3 0 8 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -216,8 +216,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  43  57   3   2    2097152          0
-AffD 'sanctuary'  30  57   0   0        128          0
+AffD 'haste'  43  56   3   2    2097152          0
+AffD 'sanctuary'  30  56   0   0        128          0
 End
 
 #O
@@ -2851,7 +2851,7 @@ Name grim vambraces hawk magic~
 ShD  Grim vambraces of the Hawk~
 Desc Grim vambraces of the Hawk lie here.~
 ExtF 64
-Wear 10
+Wear -1
 Lev  52
 Cost 28121808
 Cond 100
@@ -3671,6 +3671,44 @@ Affect -1 53 -1 2 5 0 0
 ExDe superior boots ox magic provenance~ Superior boots of the Ox, item level 53.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 4 of Fort Ransom (run 132), 2026-12-19; serial 1797647139000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name doombrace sleeves rare~
+ShD  Doombrace sleeves~
+Desc Doombrace sleeves lie here.~
+ExtF 64
+Wear 10
+Lev  53
+Cost 57325224
+Cond 100
+Repd 0
+AffD 'socket' 313 -1 24 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 -4 24 0 0
+Affect -1 53 -1 2 3 0 0
+Affect -1 53 -1 21 12 0 0
+ExDe doombrace sleeves rare provenance~ Doombrace sleeves, item level 53.
+Quality: rare; made for a mage.
+Found by DaBotTwo on floor 4 of Fort Ransom (run 132), 2026-12-19; serial 1797646997000.
 ~
 End
 
