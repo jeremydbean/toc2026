@@ -58111,3 +58111,11 @@
 1797684521	got	Trentlin	7	40048	dungeon.are	39837	a pale healing draught	potion	7	357	get	a stinking corpse
 1797684521	cmd	Trentlin	7	40048	dungeon.are	standing	89	0	-	get	all co	You get a pale healing draught from a stinking corpse.	-	-
 1797684521	cmd	Trentlin	7	40048	dungeon.are	standing	89	0	-	scan		the nightmare                      -to the East. // the junior mindflayer              -to the West.	-	-
+1797684526	cmd	Trentlin	7	40053	dungeon.are	standing	89	0	-	east		A chamber with no walls //   The stone underfoot is cold and smooth, and holds no reflection.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797684526	cmd	Trentlin	7	40053	dungeon.are	standing	89	0	-	backstab	ni	Your backstab grazes the nightmare. // Your backstab scratches the nightmare. // Your backstab scratches the nightmare.	-	-
+1797684532	cmd	Trentlin	7	40053	dungeon.are	fighting	89	0	fight	trip		You trip the nightmare and the nightmare goes down! // Your trip scratches the nightmare.	-	-
+1797684534	coin	Trentlin	7	40053	dungeon.are	+2	loot	autogold	corpse of the nightmare	24230225547
+1797684541	cmd	Trentlin	7	40053	dungeon.are	standing	89	0	-	look	in co	Corpse of the nightmare contains: //      a stiletto of Valhalla	-	-
+1797684543	got	Trentlin	7	40053	dungeon.are	39820	a stiletto of Valhalla	weapon	7	1428	get	corpse of the nightmare
+1797684543	cmd	Trentlin	7	40053	dungeon.are	standing	89	0	-	get	all co	You get a stiletto of Valhalla from corpse of the nightmare. // Upgrade: +23% damage per round over a sub issue dagger.	-	-
+1797684544	cmd	Trentlin	7	40053	dungeon.are	standing	89	0	-	compare	st	A) a stiletto of Valhalla -- Magic, item level 7 // B) a sub issue dagger, item level 0 (worn) //                        A            B	-	+
