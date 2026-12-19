@@ -53644,3 +53644,16 @@
 1797659382	cmd	DaBotTwo	54	40175	dungeon.are	standing	79	0	-	recite	sight 'ironbinding sash'	You recite a scroll of plain sight. // Ironbinding of Draga // Epic Armor                             Waist	-	+
 1797659389	cmd	DaBotTwo	54	40184	dungeon.are	standing	79	0	-	south		A narrow burial passage //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
 1797659391	cmd	DaBotTwo	54	40184	dungeon.are	standing	79	0	-	kill	foe	Your stab MASSACRES the lost soul! // Your stab misses the lost soul. // The lost soul dodges your attack.	-	-
+1797659408	got	DaBotTwo	54	40184	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of the lost soul
+1797659408	coin	DaBotTwo	54	40184	dungeon.are	+1	loot	autoloot	corpse of the lost soul	4257121831
+1797659408	coin	DaBotTwo	54	40184	dungeon.are	+100	loot	(violence)	corpse of the lost soul	4257121931
+1797659408	cmd	DaBotTwo	54	40184	dungeon.are	standing	80	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 54 (9/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797659409	cmd	DaBotTwo	54	40175	dungeon.are	standing	80	0	-	north		A choked tomb corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797659411	cmd	DaBotTwo	54	40164	dungeon.are	standing	80	0	-	north		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797659412	cmd	DaBotTwo	54	40165	dungeon.are	standing	80	0	-	west		A choked tomb corridor //   Rusted iron rings are set into the walls at shoulder height.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797659414	cmd	DaBotTwo	54	40165	dungeon.are	standing	80	0	-	kill	foe	Your stab wounds the lost soul. // The lost soul parries your attack. // Your stab injures the lost soul.	-	-
+1797659441	coin	DaBotTwo	54	40165	dungeon.are	+1	loot	autoloot	corpse of the lost soul	4257121932
+1797659441	coin	DaBotTwo	54	40165	dungeon.are	+106	loot	(violence)	corpse of the lost soul	4257122038
+1797659441	cmd	DaBotTwo	54	40165	dungeon.are	standing	77	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 54 (10/20 cleared), 115 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797659442	cmd	DaBotTwo	54	40181	dungeon.are	standing	77	0	-	south		A hall of stone coffins //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797659444	cmd	DaBotTwo	54	40181	dungeon.are	standing	77	0	-	kill	foe	An Ash Wraith parries your attack. // An Ash Wraith dodges your attack. // Your stab === OBLITERATES === An Ash Wraith!	-	-
