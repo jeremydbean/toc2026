@@ -31492,3 +31492,19 @@
 1797723983	cmd	DaBotTwo	28	40012	dungeon.are	standing	58	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A priests' stair going down	-	+
 1797723984	cmd	DaBotTwo	28	40012	dungeon.are	standing	58	0	-	kill	foe	Your punch MUTILATES Rurik the Undying! // Your punch decimates Rurik the Undying! // Your punch grazes Rurik the Undying.	-	-
 1797724000	cmd	DaBotTwo	28	40012	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797724048	got	DaBotTwo	28	40012	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Rurik the Undying
+1797724048	got	DaBotTwo	28	40012	dungeon.are	39827	Sturdy gloves	armor	28	285824	autoloot	corpse of Rurik the Undying
+1797724048	coin	DaBotTwo	28	40012	dungeon.are	+275600	loot	autoloot	corpse of Rurik the Undying	7068622948
+1797724048	coin	DaBotTwo	28	40012	dungeon.are	+2	loot	autoloot	corpse of Rurik the Undying	7068622950
+1797724048	coin	DaBotTwo	28	40012	dungeon.are	+54	loot	(violence)	corpse of Rurik the Undying	7068623004
+1797724048	cmd	DaBotTwo	28	40012	dungeon.are	standing	60	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 27 (16/16 cleared), 233 min left. // The stair down is right here: go DOWN. // This run: +1.1 levels (cap 0), 2313 experience, 141 quest points.	-	+
+1797724049	cmd	DaBotTwo	28	40030	dungeon.are	standing	60	0	-	down		Found for you: a Superior torc. // Not an upgrade: -3% damage per round over a Grim amulet. // Found for you: Fine armguards.	-	+
+1797724050	cmd	DaBotTwo	28	40030	dungeon.are	standing	60	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797724052	cmd	DaBotTwo	28	40031	dungeon.are	standing	60	0	-	east		A corridor of loose flagstones //   Water drips everywhere and runs down the steps in little green streams. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797724053	cmd	DaBotTwo	28	40031	dungeon.are	standing	60	0	-	kill	foe	The Old Treant parries your attack. // Your punch MASSACRES the Old Treant! // The Old Treant parries your attack.	-	-
+1797724063	got	DaBotTwo	28	40031	dungeon.are	39831	a sash of Breas	armor	28	571648	autoloot	corpse of the Old Treant
+1797724063	got	DaBotTwo	28	40031	dungeon.are	39837	a mana draught	potion	28	142912	autoloot	corpse of the Old Treant
+1797724063	coin	DaBotTwo	28	40031	dungeon.are	+285800	loot	autoloot	corpse of the Old Treant	7068908804
+1797724063	coin	DaBotTwo	28	40031	dungeon.are	+2	loot	autoloot	corpse of the Old Treant	7068908806
+1797724063	coin	DaBotTwo	28	40031	dungeon.are	+52	loot	(violence)	corpse of the Old Treant	7068908858
+1797724063	cmd	DaBotTwo	28	40031	dungeon.are	standing	58	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 28 (1/17 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2436 experience, 141 quest points.	-	+
