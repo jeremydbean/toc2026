@@ -58050,3 +58050,13 @@
 1797684361	cmd	Trentlin	7	40035	dungeon.are	standing	85	0	-	west		A chamber of silent bells //   Beyond the edge of the floor there is nothing at all, not even darkness. // Light bends around the corners of the room and pools on the ceiling.	-	+
 1797684362	cmd	Trentlin	7	40042	dungeon.are	standing	85	0	-	south		A room that folds in on itself //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
 1797684364	cmd	Trentlin	7	40042	dungeon.are	standing	85	0	-	backstab	g	Your backstab misses An evil gish. // Your backstab scratches An evil gish. // Your backstab scratches An evil gish.	-	-
+1797684366	coin	Trentlin	7	40042	dungeon.are	+2	loot	autogold	corpse of An evil gish	24230223439
+1797684373	cmd	Trentlin	7	40042	dungeon.are	standing	85	0	-	look	in co	Corpse of An evil gish contains: //      Nothing.	-	-
+1797684373	cmd	Trentlin	7	40042	dungeon.are	standing	85	0	-	unlock	east	*Click*	-	-
+1797684373	cmd	Trentlin	7	40042	dungeon.are	standing	85	0	-	open	east	Ok.	-	-
+1797684374	cmd	Trentlin	7	40046	dungeon.are	standing	85	0	-	east		A sealed starvault //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.  An iron-bound chest	-	+
+1797684378	cmd	Trentlin	7	40046	dungeon.are	standing	85	0	-	unlock	ches	*Click*	-	-
+1797684378	laid	-	0	0	-	926	herb	45	a sarsaparilla vine	9555	newthalo.are	scatter
+1797684378	laid	-	0	0	-	927	herb	41	a sprig of mistletoe	9594	newthalo.are	scatter
+1797684379	cmd	Trentlin	7	40046	dungeon.are	standing	86	0	-	open	ches	Ok.	-	-
+1797684380	cmd	Trentlin	7	40046	dungeon.are	standing	86	0	-	look	in ches	An iron-bound chest contains: //      a Sound cloak //      21 silver coins	-	-
