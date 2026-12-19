@@ -30646,3 +30646,21 @@
 1797711585	cmd	DaBotTwo	24	40206	dungeon.are	standing	64	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 24 (6/22 cleared), 232 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
 1797711594	item	DaBotTwo	24	40206	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797711594	item	DaBotTwo	24	40206	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797711602	coin	DaBotTwo	24	40206	dungeon.are	+2	loot	autoloot	corpse of the Weeping Willow	7058326746
+1797711602	coin	DaBotTwo	24	40206	dungeon.are	+42	loot	(violence)	corpse of the Weeping Willow	7058326788
+1797711603	cmd	DaBotTwo	24	40206	dungeon.are	standing	60	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 24 (7/22 cleared), 232 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797711604	cmd	DaBotTwo	24	40207	dungeon.are	standing	60	0	-	east		A collapsed step-court //   Water drips everywhere and runs down the steps in little green streams. // Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797711605	cmd	DaBotTwo	24	40207	dungeon.are	standing	60	0	-	kill	foe	Your punch misses the Priest. // Your punch grazes the Priest. // Your punch wounds the Priest.	-	-
+1797711629	got	DaBotTwo	24	40207	dungeon.are	39837	a mana draught	potion	24	122496	autoloot	corpse of the Priest
+1797711629	coin	DaBotTwo	24	40207	dungeon.are	+2	loot	autoloot	corpse of the Priest	7058326790
+1797711629	coin	DaBotTwo	24	40207	dungeon.are	+48	loot	(violence)	corpse of the Priest	7058326838
+1797711630	cmd	DaBotTwo	24	40207	dungeon.are	standing	52	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 24 (8/22 cleared), 231 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797711631	cmd	DaBotTwo	24	40207	dungeon.are	standing	52	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797711632	cmd	DaBotTwo	24	40208	dungeon.are	standing	85	0	-	east		A narrow priests' stair //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Faded // paintings show priests feeding something in a pit.	-	+
+1797711634	cmd	DaBotTwo	24	40208	dungeon.are	standing	85	0	-	kill	foe	Your punch decimates a roc! // A roc dodges your attack. // Your punch decimates a roc!	-	-
+1797711650	coin	DaBotTwo	24	40208	dungeon.are	+2	loot	autoloot	corpse of a roc	7058326840
+1797711650	coin	DaBotTwo	24	40208	dungeon.are	+48	loot	(violence)	corpse of a roc	7058326888
+1797711651	cmd	DaBotTwo	24	40208	dungeon.are	standing	79	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 24 (9/22 cleared), 231 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1797711652	cmd	DaBotTwo	24	40209	dungeon.are	standing	79	0	-	east		A hall of painted pillars //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Light falls in green shafts through holes in the broken roof.	-	+
+1797711653	cmd	DaBotTwo	24	40210	dungeon.are	standing	79	0	-	east		A moss-slick tunnel //   Bright birds scatter from the shadows, shrieking, and settle again.  Light // falls in green shafts through holes in the broken roof.	-	+
+1797711654	cmd	DaBotTwo	24	40210	dungeon.are	standing	79	0	-	kill	foe	The acolyte dodges your attack. // Your punch hits The acolyte. // Your punch wounds The acolyte.	-	-
