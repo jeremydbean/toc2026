@@ -55898,3 +55898,10 @@
 1797671497	item	DaBotTwo	54	40198	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797671498	cmd	DaBotTwo	54	40197	dungeon.are	standing	81	0	-	west		A narrow root-choked crawl //   Every step raises a puff of drifting spores that glitter in the dark.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
 1797671499	cmd	DaBotTwo	54	40197	dungeon.are	standing	81	0	-	kill	foe	A Dwarven Miner parries your attack. // Your stab *** DEVASTATES *** A Dwarven Miner! // Your stab DISMEMBERS A Dwarven Miner!	-	-
+1797671526	coin	DaBotTwo	54	40197	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6368621153
+1797671526	coin	DaBotTwo	54	40197	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	6368621257
+1797671526	cmd	DaBotTwo	54	40197	dungeon.are	standing	80	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (2/18 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797671527	cmd	DaBotTwo	54	40196	dungeon.are	standing	80	0	-	west		A narrow root-choked crawl //   Every step raises a puff of drifting spores that glitter in the dark.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797671528	cmd	DaBotTwo	54	40196	dungeon.are	standing	80	0	-	kill	foe	Your stab *** DEVASTATES *** A Dwarven Miner! // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your stab *** DEVASTATES *** A Dwarven Miner!	-	-
+1797671547	coin	DaBotTwo	54	40196	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6368621258
+1797671547	coin	DaBotTwo	54	40196	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	6368621366
