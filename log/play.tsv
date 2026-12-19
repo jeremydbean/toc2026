@@ -31372,3 +31372,22 @@
 1797723715	cmd	Ravagger	22	16002	pirate.are	standing	77	0	-	inventory		You are carrying: //      a can of PopCoke //      (Magical) the rainbow staff	-	+
 1797723717	cmd	Ravagger	22	16002	pirate.are	standing	77	0	-	look		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
 1797723722	cmd	Ravagger	22	16002	pirate.are	standing	77	0	-	consider	sail	The sailor is far above your level. // The sailor has several times your hit points. // Blow for blow, you would need about 3 rounds to bring The sailor down; he would need about 11 rounds for you.	-	+
+1797723727	got	DaBotTwo	27	40016	dungeon.are	39830	a Rusted cloak	armor	27	275616	autoloot	corpse of the Old Treant
+1797723727	coin	DaBotTwo	27	40016	dungeon.are	+2	loot	autoloot	corpse of the Old Treant	7066968724
+1797723727	coin	DaBotTwo	27	40016	dungeon.are	+46	loot	(violence)	corpse of the Old Treant	7066968770
+1797723727	cmd	DaBotTwo	27	40016	dungeon.are	standing	81	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 27 (4/16 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 547 experience, 0 quest points.	-	+
+1797723728	cmd	DaBotTwo	27	40015	dungeon.are	standing	81	0	-	north		A courtyard swallowed by trees //   The air is hot, wet and loud with the drone of insects.  Light falls in // green shafts through holes in the broken roof.	-	+
+1797723729	cmd	DaBotTwo	27	40013	dungeon.are	standing	81	0	-	north		A collapsed step-court //   Thick vines hang from the ceiling, and some of them are moving.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797723731	cmd	DaBotTwo	27	40001	dungeon.are	standing	81	0	-	west		A gallery of jade masks //   Water drips everywhere and runs down the steps in little green streams. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1797723731	cmd	Ravagger	22	16002	pirate.are	standing	77	0	-	kill	sail	Your punch MANGLES The sailor! // The sailor dodges your attack. // The sailor dodges your attack.	-	-
+1797723732	cmd	DaBotTwo	27	40002	dungeon.are	standing	81	0	-	south		A collapsed step-court //   Bright birds scatter from the shadows, shrieking, and settle again.  Light // falls in green shafts through holes in the broken roof.	-	+
+1797723733	cmd	DaBotTwo	27	40002	dungeon.are	standing	81	0	-	kill	foe	Your punch DISMEMBERS the Queen Wasp! // The Queen Wasp parries your attack. // Your punch wounds the Queen Wasp.	-	-
+1797723736	level	Ravagger	23	16002	pirate.are	22	23	Monk 	0	50623	-1	(violence)
+1797723736	got	Ravagger	23	16002	pirate.are	16012	a sailor's cap	armor	33	11200000	autoloot	corpse of The sailor
+1797723736	coin	Ravagger	23	16002	pirate.are	+2000000	loot	autoloot	corpse of The sailor	18283417
+1797723736	coin	Ravagger	23	16002	pirate.are	+1000	loot	autoloot	corpse of The sailor	18284417
+1797723736	coin	Ravagger	23	16002	pirate.are	+13	loot	autoloot	corpse of The sailor	18284430
+1797723736	coin	Ravagger	23	16002	pirate.are	+50000	loot	autoloot	corpse of The sailor	18334430
+1797723736	coin	Ravagger	23	16002	pirate.are	+70	loot	(violence)	corpse of The sailor	18334500
+1797723736	cmd	Ravagger	23	16002	pirate.are	standing	59	0	-	kick		You aren't fighting anyone.	-	-
+1797723736	cmd	Ravagger	23	16002	pirate.are	standing	59	0	-	trip		But you aren't fighting anyone!	-	-
