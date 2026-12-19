@@ -53830,3 +53830,23 @@
 1797660720	cmd	DaBotTwo	54	40222	dungeon.are	standing	64	0	-	north		A Healing Room //   A draught moves along the floor, though there is no door to let it in. // The air is cold and smells of wet stone and old incense.  This is a	-	+
 1797660721	cmd	DaBotTwo	54	40222	dungeon.are	standing	64	0	-	fill	skin spring	Your container is full.	-	-
 1797660722	cmd	DaBotTwo	54	40226	dungeon.are	standing	64	0	-	north		A narrow burial passage //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797660724	cmd	DaBotTwo	54	40226	dungeon.are	standing	64	0	-	backstab	foe	Your backstab <<< ERADICATES >>> An Ash Wraith! // Your backstab does UNSPEAKABLE things to An Ash Wraith! // Your backstab >>> ANNIHILATES <<< An Ash Wraith!	-	-
+1797660735	coin	DaBotTwo	54	40226	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	4300937253
+1797660735	coin	DaBotTwo	54	40226	dungeon.are	+102	loot	(violence)	corpse of An Ash Wraith	4300937355
+1797660735	cmd	DaBotTwo	54	40226	dungeon.are	standing	63	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 54 (7/21 cleared), 93 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797660737	cmd	DaBotTwo	54	40231	dungeon.are	standing	63	0	-	east		A choked tomb corridor //   Candle stubs line a ledge, every one burned to the stone.  The air is // cold and smells of wet stone and old incense.	-	+
+1797660738	cmd	DaBotTwo	54	40231	dungeon.are	standing	63	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Demi-Lich! // Your backstab does UNSPEAKABLE things to The Demi-Lich! // Your backstab does UNSPEAKABLE things to The Demi-Lich!	-	-
+1797660741	got	DaBotTwo	54	40231	dungeon.are	39833	a Sturdy ring	armor	54	14601708	autoloot	corpse of The Demi-Lich
+1797660741	coin	DaBotTwo	54	40231	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	4300937356
+1797660741	coin	DaBotTwo	54	40231	dungeon.are	+108	loot	(violence)	corpse of The Demi-Lich	4300937464
+1797660744	cmd	DaBotTwo	54	40231	dungeon.are	standing	61	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 54 (8/21 cleared), 93 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797660744	cmd	DaBotTwo	54	40237	dungeon.are	standing	61	0	-	south		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797660745	cmd	DaBotTwo	54	40237	dungeon.are	standing	61	0	-	south		Alas, you cannot go that way.	-	-
+1797660746	cmd	DaBotTwo	54	40237	dungeon.are	standing	61	0	-	kill	foe	The Demi-Lich dodges your attack. // The Demi-Lich parries your attack. // Your stab <<< ERADICATES >>> The Demi-Lich!	-	-
+1797660765	coin	DaBotTwo	54	40237	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	4300937465
+1797660765	coin	DaBotTwo	54	40237	dungeon.are	+108	loot	(violence)	corpse of The Demi-Lich	4300937573
+1797660765	cmd	DaBotTwo	54	40237	dungeon.are	standing	53	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 54 (9/21 cleared), 93 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797660766	cmd	DaBotTwo	54	40231	dungeon.are	standing	53	0	-	north		A choked tomb corridor //   Candle stubs line a ledge, every one burned to the stone.  The air is // cold and smells of wet stone and old incense.	-	+
+1797660768	cmd	DaBotTwo	54	40226	dungeon.are	standing	53	0	-	west		A narrow burial passage //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797660769	cmd	DaBotTwo	54	40222	dungeon.are	standing	53	0	-	south		A Healing Room //   A draught moves along the floor, though there is no door to let it in. // The air is cold and smells of wet stone and old incense.  This is a	-	+
+1797660771	cmd	DaBotTwo	54	40222	dungeon.are	standing	53	0	-	sleep		You go to sleep.	-	-
