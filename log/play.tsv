@@ -54532,3 +54532,23 @@
 1797664910	cmd	DaBotTwo	54	40064	dungeon.are	standing	56	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (8/18 cleared), 85 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
 1797664911	cmd	DaBotTwo	54	40068	dungeon.are	standing	56	0	-	south		A treacherous passage //   Loose stones shift underfoot, and the sound echoes away.  A crude fire // pit holds ashes that are not quite cold.  The ledge here is undercut and	-	+
 1797664912	cmd	DaBotTwo	54	40068	dungeon.are	standing	56	0	-	kill	foe	Your stab === OBLITERATES === An iron golem! // An iron golem parries your attack. // Your stab MUTILATES An iron golem!	-	-
+1797664934	got	DaBotTwo	54	40068	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of An iron golem
+1797664934	coin	DaBotTwo	54	40068	dungeon.are	+14600000	loot	autoloot	corpse of An iron golem	4875487460
+1797664934	coin	DaBotTwo	54	40068	dungeon.are	+1	loot	autoloot	corpse of An iron golem	4875487461
+1797664934	coin	DaBotTwo	54	40068	dungeon.are	+106	loot	(violence)	corpse of An iron golem	4875487567
+1797664934	cmd	DaBotTwo	54	40068	dungeon.are	standing	54	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (9/18 cleared), 84 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797664935	cmd	DaBotTwo	54	40068	dungeon.are	standing	54	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797664937	cmd	DaBotTwo	54	40072	dungeon.are	standing	93	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A glittering crystal pocket	-	+
+1797664938	cmd	DaBotTwo	54	40072	dungeon.are	standing	92	0	-	kill	foe	An iron golem dodges your attack. // Your stab maims An iron golem! // An iron golem dodges your attack.	-	-
+1797664964	coin	DaBotTwo	54	40072	dungeon.are	+14600000	loot	autoloot	corpse of An iron golem	4890087567
+1797664964	coin	DaBotTwo	54	40072	dungeon.are	+1	loot	autoloot	corpse of An iron golem	4890087568
+1797664964	coin	DaBotTwo	54	40072	dungeon.are	+108	loot	(violence)	corpse of An iron golem	4890087676
+1797664964	cmd	DaBotTwo	54	40072	dungeon.are	standing	82	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (10/18 cleared), 84 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797664965	cmd	DaBotTwo	54	40072	dungeon.are	standing	82	0	-	unlock	east	*Click*	-	-
+1797664965	cmd	DaBotTwo	54	40072	dungeon.are	standing	82	0	-	open	east	Ok.	-	-
+1797664965	cmd	DaBotTwo	54	40079	dungeon.are	standing	82	0	-	east		A sealed hoard-hole //   Stalactites hang from the ceiling like teeth, dripping slowly.  The floor // is slick with mud and the droppings of bats.  A chest sits on a ledge,	-	+
+1797664967	cmd	DaBotTwo	54	40079	dungeon.are	standing	82	0	-	unlock	chest	*Click*	-	-
+1797664967	cmd	DaBotTwo	54	40079	dungeon.are	standing	82	0	-	open	chest	Ok.	-	-
+1797664967	got	DaBotTwo	54	40079	dungeon.are	39820	a Superior dagger of the Wastes	weapon	54	29203416	get	an iron-bound chest
+1797664967	coin	DaBotTwo	54	40079	dungeon.are	+43800000	loot	get	an iron-bound chest	4933887676
+1797664967	cmd	DaBotTwo	54	40079	dungeon.are	standing	82	0	-	get	all chest	You get a Superior dagger of the Wastes from an iron-bound chest. // Not an upgrade: -9% damage per round over Oakreaver, a stiletto. // You get 4380 gold coins from an iron-bound chest.	-	-
