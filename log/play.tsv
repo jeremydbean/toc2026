@@ -56069,3 +56069,20 @@
 1797672232	coin	DaBotTwo	54	40231	dungeon.are	+1	loot	autoloot	corpse of Ishkar the Deathless	6485435470
 1797672232	coin	DaBotTwo	54	40231	dungeon.are	+108	loot	(violence)	corpse of Ishkar the Deathless	6485435578
 1797672233	cmd	DaBotTwo	54	40231	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797672253	got	DaBotTwo	54	40231	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Dwarven Miner
+1797672253	got	DaBotTwo	54	40231	dungeon.are	39826	Sturdy sabatons	armor	54	14601708	autoloot	corpse of A Dwarven Miner
+1797672253	coin	DaBotTwo	54	40231	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6485435579
+1797672253	coin	DaBotTwo	54	40231	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	6485435681
+1797672253	cmd	DaBotTwo	54	40231	dungeon.are	standing	91	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 54 (9/18 cleared), 99 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797672254	item	DaBotTwo	54	40231	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797672254	cmd	DaBotTwo	54	40231	dungeon.are	standing	91	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 144 silver coins!	-	-
+1797672256	cmd	DaBotTwo	54	40231	dungeon.are	standing	92	0	-	unlock	north	*Click*	-	-
+1797672256	cmd	DaBotTwo	54	40231	dungeon.are	standing	92	0	-	open	north	Ok.	-	-
+1797672256	cmd	DaBotTwo	54	40242	dungeon.are	standing	92	0	-	north		A sealed spore cellar //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.  An	-	+
+1797672257	cmd	DaBotTwo	54	40242	dungeon.are	standing	92	0	-	unlock	chest	*Click*	-	-
+1797672258	cmd	DaBotTwo	54	40242	dungeon.are	standing	92	0	-	open	chest	Ok.	-	-
+1797672258	got	DaBotTwo	54	40242	dungeon.are	39833	Boneloop, a signet	armor	54	58406832	get	an iron-bound chest
+1797672258	coin	DaBotTwo	54	40242	dungeon.are	+43800000	loot	get	an iron-bound chest	6529250081
+1797672258	cmd	DaBotTwo	54	40242	dungeon.are	standing	92	0	-	get	all chest	You get Boneloop, a signet from an iron-bound chest. // Upgrade: +5% damage per round over a Keen signet of Draga (+1 hidden). // You get 4380 gold coins from an iron-bound chest.	-	-
+1797672258	cmd	DaBotTwo	54	40242	dungeon.are	standing	92	0	-	wear	'boneloop signet'	You stop using a Superior ring of Valhalla. // You wear Boneloop, a signet on your left finger.	-	-
+1797672259	cmd	DaBotTwo	54	40231	dungeon.are	standing	88	0	-	south		A slime-slick passage //   Puffballs the size of barrels lean against each other, ready to burst.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
