@@ -53013,3 +53013,7 @@
 1797656042	cmd	DaBotTwo	53	40099	dungeon.are	standing	22	0	-	north		A narrow root-choked crawl //   The air is warm and wet, thick with a sweet, rotten smell.  Every step // raises a puff of drifting spores that glitter in the dark.	-	+
 1797656043	cmd	DaBotTwo	53	40098	dungeon.are	standing	22	0	-	north		A narrow root-choked crawl //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
 1797656044	cmd	DaBotTwo	53	40097	dungeon.are	standing	22	0	-	west		A cavern of ripe puffballs //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797656046	cmd	DaBotTwo	53	40096	dungeon.are	standing	21	0	-	north		You sweat profusely, and your skin burns. // You injure yourself. // You sure are BLEEDING!	-	+
+1797656047	cmd	DaBotTwo	53	40093	dungeon.are	standing	20	0	-	east		A Healing Room //   Old mining timbers have rotted to sponge, bearded with grey mould.  Every // step raises a puff of drifting spores that glitter in the dark.  This is	-	+
+1797656048	cmd	DaBotTwo	53	40093	dungeon.are	standing	20	0	-	sleep		You go to sleep.	-	-
+1797656075	item	DaBotTwo	53	40093	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
