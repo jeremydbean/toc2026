@@ -56953,3 +56953,7 @@
 1797677384	cmd	DaBotTwo	6	40222	dungeon.are	standing	75	0	-	wear	'cape oak'	You stop using a Frayed cloak. // You wear a cape of the Oak about your body.	-	-
 1797677384	cmd	DaBotTwo	6	40226	dungeon.are	standing	73	0	-	east		A temple hall knee-deep in water //   The air is damp and heavy, and every sound echoes.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
 1797677385	cmd	DaBotTwo	6	40226	dungeon.are	standing	75	0	-	kill	foe	Your punch grazes the sea-horse. // Your punch misses the sea-horse. // Your punch misses the sea-horse.	-	-
+1797677403	coin	DaBotTwo	6	40226	dungeon.are	+1	loot	autoloot	corpse of the sea-horse	7040296596
+1797677403	coin	DaBotTwo	6	40226	dungeon.are	+12	loot	(violence)	corpse of the sea-horse	7040296608
+1797677404	cmd	DaBotTwo	6	40226	dungeon.are	standing	75	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 6 (3/21 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3824 experience, 211 quest points.	-	+
+1797677405	cmd	DaBotTwo	6	40245	dungeon.are	standing	75	0	-	north		A pool-filled chamber //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The walls are crusted with barnacles and pale coral.	-	+
