@@ -58622,3 +58622,21 @@
 1797686415	cmd	Trentlin	9	40017	dungeon.are	standing	98	0	-	north		A hall of black glass //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.  A faint draught	-	+
 1797686418	refused	Trentlin	9	40017	dungeon.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
 1797686420	refused	Trentlin	9	40017	dungeon.are	fighting	100	0	fight	backstab	n	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797686422	cmd	Trentlin	9	40017	dungeon.are	fighting	100	0	fight	trip		You trip a fire newt worker and a fire newt worker goes down! // Your trip scratches a fire newt worker.	-	-
+1797686428	cmd	Trentlin	9	40017	dungeon.are	fighting	100	0	fight	trip		You trip a fire newt worker and a fire newt worker goes down! // Your trip scratches a fire newt worker.	-	-
+1797686429	coin	Trentlin	9	40017	dungeon.are	+2	loot	autogold	corpse of a fire newt worker	24230239305
+1797686437	cmd	Trentlin	9	40017	dungeon.are	standing	100	0	-	look	in co	Corpse of a fire newt worker contains: //      Nothing.	-	-
+1797686438	coin	Trentlin	9	40017	dungeon.are	+14	loot	sacrifice	-	24230239319
+1797686438	cmd	Trentlin	9	40017	dungeon.are	standing	100	0	-	sacrifice	co	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797686439	cmd	Trentlin	9	40017	dungeon.are	standing	100	0	-	search		You find a hidden way west!	-	-
+1797686443	cmd	Trentlin	9	40026	dungeon.are	standing	100	0	-	west		A forgotten fire shrine //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.  A shrine of pale stone glows	-	+
+1797686446	cmd	Trentlin	9	40026	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797686447	cmd	Trentlin	9	40017	dungeon.are	standing	100	0	-	east		A hall of black glass //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.  A faint draught	-	+
+1797686448	cmd	Trentlin	9	40001	dungeon.are	standing	100	0	-	south		A Healing Room //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.  This is a healing room.	-	+
+1797686448	cmd	Trentlin	9	40016	dungeon.are	standing	100	0	-	west		A cinder-strewn gallery //   The stone underfoot is warm, and in places hot to the touch.  A broken // anvil lies half sunk in hardened slag.	-	+
+1797686450	cmd	Trentlin	9	40006	dungeon.are	standing	90	0	-	south		A sulphur-choked passage //   A broken anvil lies half sunk in hardened slag.  The stink of sulphur // hangs heavy here.	-	+
+1797686451	cmd	Trentlin	9	40011	dungeon.are	standing	90	0	-	west		Luck is with you: you slip past a fire newt general before it can lunge. // A cooling lava tube //   Black glass crunches underfoot where the rock once ran like water.  The	-	+
+1797686452	cmd	Trentlin	9	40012	dungeon.are	standing	90	0	-	north		Luck is with you: you slip past a fire newt mother before it can lunge. // A ledge above glowing rock //   The stone underfoot is warm, and in places hot to the touch.  The walls	-	+
+1797686455	cmd	Trentlin	9	40012	dungeon.are	standing	90	0	-	backstab	g	Your backstab hits a champion fire newt guard. // Your backstab injures a champion fire newt guard. // Your backstab injures a champion fire newt guard.	-	-
+1797686461	laid	-	0	0	-	1094	herb	47	a sprig of saffron	5659	tarin.are	scatter
+1797686461	laid	-	0	0	-	1095	component	58	some pixie dust	15095	campus.are	scatter
