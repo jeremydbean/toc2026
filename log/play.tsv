@@ -57980,3 +57980,17 @@
 1797684122	cmd	Trentlin	7	40006	dungeon.are	standing	82	0	-	compare	gir	A) a girdle -- Magic, item level 7 // B) nothing -- the slot is empty //                        A            B	-	+
 1797684124	cmd	Trentlin	7	40006	dungeon.are	standing	82	0	-	wear	gir	You wear a girdle about your waist.	-	-
 1797684125	cmd	Trentlin	7	40006	dungeon.are	standing	82	0	-	scan		You don't see anything near you.	-	-
+1797684126	cmd	Trentlin	7	40005	dungeon.are	standing	82	0	-	east		A hall of upside-down pillars //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797684128	cmd	Trentlin	7	40005	dungeon.are	standing	82	0	-	scan		a tentacle                         -to the North.	-	-
+1797684131	cmd	Trentlin	7	40004	dungeon.are	standing	82	0	-	north		A hall of upside-down pillars //   Something vast moves in the black beyond the edge, and is gone.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1797684132	cmd	Trentlin	7	40004	dungeon.are	standing	82	0	-	backstab	te	Your backstab scratches a tentacle. // Your backstab misses a tentacle. // Your backstab hits a tentacle.	-	-
+1797684139	cmd	Trentlin	7	40004	dungeon.are	fighting	82	0	fight	trip		You trip a tentacle and a tentacle goes down! // Your trip scratches a tentacle.	-	-
+1797684143	coin	Trentlin	7	40004	dungeon.are	+2	loot	autogold	corpse of a tentacle	24230223429
+1797684145	cmd	Trentlin	7	40004	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
+1797684145	cmd	Trentlin	7	40004	dungeon.are	standing	82	0	-	look	in co	Corpse of a tentacle contains: //      a chipped amethyst	-	-
+1797684151	got	Trentlin	7	40004	dungeon.are	39920	a chipped amethyst	treasure	1	1	get	corpse of a tentacle
+1797684151	cmd	Trentlin	7	40004	dungeon.are	standing	82	0	-	get	all co	You get a chipped amethyst from corpse of a tentacle.	-	-
+1797684151	cmd	Trentlin	7	40009	dungeon.are	standing	82	0	-	west		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1797684154	cmd	Trentlin	7	40009	dungeon.are	standing	82	0	-	backstab	g	Your backstab grazes An imprisoned githzerai. // Your backstab scratches An imprisoned githzerai. // Your backstab scratches An imprisoned githzerai.	-	-
+1797684159	laid	-	0	0	-	903	herb	46	a juniper berry	29356	voyage.are	scatter
+1797684161	cmd	Trentlin	7	40009	dungeon.are	fighting	82	0	fight	trip		Your trip misses An imprisoned githzerai.	-	-
