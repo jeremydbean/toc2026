@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797667186
+LogO 1797667236
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 91270
+Plyd 91320
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 468 1000 54
-MeleeRatio 1887 1000
+SkillDamage 380 1000 54
+MeleeRatio 1847 1000
 Scro 22
 Room 39800
 Dungeon 137 1797667669 20806 586 925
@@ -46,10 +46,10 @@ DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
 DMastery crypt 1
-HMV  862 1151 1214 1214 418 418
+HMV  663 1151 1214 1214 418 418
 NewGold 81
 NewPlat 5502
-NewCopp 2772
+NewCopp 2990
 NewSilv 89
 BankCP 0
 IntTime 1797648058
@@ -58,7 +58,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1355
+AchKills 1357
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -137,7 +137,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797667186
+LastOut  1797667236
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -187,7 +187,7 @@ Save  -13
 Alig  -796
 Hit   41
 Dam   50
-ACs -106 -106 -106 -106
+ACs -42 -42 -42 -42
 Attr 20 13 12 18 19 8
 AMod 11 3 0 17 5 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -221,11 +221,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  51   0 -64  17          0          0
-AffD 'bless'  45  26  -6  24          0          0
-AffD 'bless'  49  26   6  18          0          0
-AffD 'sanctuary'  16  55   0   0        128          0
-AffD 'haste'  21  55   4   2    2097152          0
+AffD 'bless'  44  25  -6  24          0          0
+AffD 'bless'  49  25   6  18          0          0
+AffD 'sanctuary'  16  54   0   0        128          0
+AffD 'haste'  21  54   4   2    2097152          0
 End
 
 #O
@@ -4180,6 +4179,39 @@ Val  2 5 8 2 0
 ExDe frayed knife junk provenance~ a Frayed knife, item level 54.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 137), 2026-12-19; serial 1797667168000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name battleworn scourge junk~
+ShD  a Battleworn scourge~
+Desc A Battleworn scourge lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  7 5 4 4 0
+ExDe battleworn scourge junk provenance~ a Battleworn scourge, item level 54.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 137), 2026-12-19; serial 1797667207000.
 ~
 End
 
