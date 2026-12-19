@@ -30563,3 +30563,12 @@
 1797711235	cmd	DaBotTwo	24	40164	dungeon.are	standing	58	0	-	west		A collapsed step-court //   The stones here are carved with a calendar that ends in a picture of // fangs.  Old offering bowls are stacked by the wall, stained dark at the	-	+
 1797711237	cmd	DaBotTwo	24	40169	dungeon.are	standing	58	0	-	west		A hall of carved serpents //   The stones here are carved with a calendar that ends in a picture of // fangs.  Water drips everywhere and runs down the steps in little green	-	+
 1797711238	cmd	DaBotTwo	24	40169	dungeon.are	standing	58	0	-	kill	foe	Your punch injures a champion roc. // A champion roc dodges your attack. // A champion roc dodges your attack.	-	-
+1797711258	cmd	DaBotTwo	24	40169	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797711263	got	DaBotTwo	24	40169	dungeon.are	39830	a Battleworn mantle	armor	24	244992	autoloot	corpse of a champion roc
+1797711263	got	DaBotTwo	24	40169	dungeon.are	39831	a girdle of Draga	armor	24	489984	autoloot	corpse of a champion roc
+1797711263	coin	DaBotTwo	24	40169	dungeon.are	+2	loot	autoloot	corpse of a champion roc	7058326196
+1797711263	coin	DaBotTwo	24	40169	dungeon.are	+44	loot	(violence)	corpse of a champion roc	7058326240
+1797711263	cmd	DaBotTwo	24	40169	dungeon.are	fighting	77	0	fight	wear	'girdle draga'	You stop using Ironbinding of Draga. // You wear a girdle of Draga about your waist.	-	-
+1797711263	cmd	DaBotTwo	24	40169	dungeon.are	fighting	77	0	fight	wear	'girdle draga'	You do not have that item.	-	-
+1797711299	skill	DaBotTwo	24	40169	dungeon.are	hand to hand	85	86	success	(violence)
+1797711299	laid	-	0	0	-	1810	component	79	a glass container of cobwebs	24336	chess.are	scatter
