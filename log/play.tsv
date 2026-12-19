@@ -54277,3 +54277,10 @@
 1797663349	cmd	DaBotTwo	54	40014	dungeon.are	standing	92	0	-	east		A cave of dripping stone //   Old bones lie in a heap, cracked open for the marrow.  A crude fire pit // holds ashes that are not quite cold.	-	+
 1797663350	cmd	DaBotTwo	54	40015	dungeon.are	standing	92	0	-	south		A cramped side passage //   Somewhere water runs, loud in the dark and never seen.  The walls are // scored with claw marks, some of them fresh.  A faint draught stirs along	-	+
 1797663352	cmd	DaBotTwo	54	40015	dungeon.are	standing	92	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ An iron golem! // An iron golem parries your attack. // Your stab DISMEMBERS An iron golem!	-	-
+1797663367	item	DaBotTwo	54	40015	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797663369	got	DaBotTwo	54	40015	dungeon.are	39829	a Plain shield	armor	54	14601708	autoloot	corpse of An iron golem
+1797663369	coin	DaBotTwo	54	40015	dungeon.are	+1	loot	autoloot	corpse of An iron golem	4714884283
+1797663369	coin	DaBotTwo	54	40015	dungeon.are	+102	loot	(violence)	corpse of An iron golem	4714884385
+1797663369	cmd	DaBotTwo	54	40015	dungeon.are	standing	93	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (14/21 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797663370	cmd	DaBotTwo	54	40016	dungeon.are	standing	93	0	-	east		A narrow crawlway //   Pale fungus glows faintly in the seams of the rock.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1797663372	cmd	DaBotTwo	54	40016	dungeon.are	standing	93	0	-	kill	foe	A Giant dodges your attack. // A Giant parries your attack. // Your stab ^^^ DESTROYS ^^^ a Giant!	-	-
