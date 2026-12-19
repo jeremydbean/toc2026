@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797712153
+LogO 1797712210
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 110942
+Plyd 110999
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 284 26
-MeleeRatio 1090 284
+SkillDamage 0 286 26
+MeleeRatio 1166 286
 Scro 22
 Room 39800
 Dungeon 149 1797712265 20806 926 786
@@ -66,10 +66,10 @@ DMastery forge 2
 DMastery jungle 1
 DMastery crypt 3
 DMastery void 2
-HMV  466 587 586 600 241 361
+HMV  399 587 590 600 251 361
 NewGold 62
 NewPlat 7057
-NewCopp 2190
+NewCopp 2288
 NewSilv 7057
 BankCP 0
 IntTime 1797648058
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1898
+AchKills 1900
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -161,7 +161,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797712153
+LastOut  1797712210
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797600027
@@ -173,9 +173,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5055
-Exp  56086
+Exp  56286
 Act  65788
-AfBy 2097280
+AfBy 2098304
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -208,9 +208,8 @@ Trai 3
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -3
 Alig  -796
-Hit   6
+Hit   3
 Dam   7
 ACs 39 39 39 39
 Attr 18 13 18 18 21 8
@@ -243,9 +242,11 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'stone skin'  21   3 -35  17          0          0
-AffD 'haste'   0  53   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'curse'  24  49   3  24       1024          0
+AffD 'curse'  25  49  -3  18       1024          0
+AffD 'stone skin'  20   2 -35  17          0          0
+AffD 'haste'   0  52   3   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -597,7 +598,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 1
-Val  0 0 33 0 0
+Val  0 0 32 0 0
 End
 
 #O
