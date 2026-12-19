@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797650121
+LogO 1797650170
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 74205
+Plyd 74254
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 266 1000 53
-MeleeRatio 1796 1000
+SkillDamage 240 1000 53
+MeleeRatio 1750 1000
 Scro 22
 Room 39800
-Dungeon 133 1797650013 20806 214 925
-DRenown 578 578 0 20806 51 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
+Dungeon 133 1797650013 20806 230 925
+DRenown 582 582 0 20806 55 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 2
 DMastery frost 1
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  717 1075 1199 1199 412 412
+HMV  638 1075 1199 1199 412 412
 NewGold 91
 NewPlat 2869
-NewCopp 2371
+NewCopp 2479
 NewSilv 273
 BankCP 0
 IntTime 1797648058
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1082
+AchKills 1083
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -123,7 +123,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 7
 AchCount dungeon-runs 11
-AchCount dungeon-floors 42
+AchCount dungeon-floors 43
 AchCount dungeon-bosses 11
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
@@ -133,7 +133,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797650121
+LastOut  1797650170
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -144,8 +144,8 @@ SesKill  26
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1639
-Exp  154898
+QuestPnts 1655
+Exp  155215
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -217,8 +217,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  50  37   4   2    2097152          0
-AffD 'sanctuary'  21  37   0   0        128          0
+AffD 'haste'  49  59   4   2    2097152          0
+AffD 'sanctuary'  21  59   0   0        128          0
 End
 
 #O
@@ -3445,6 +3445,25 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sturdy cape common~
+ShD  a Sturdy cape~
+Desc A Sturdy cape lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy cape common provenance~ a Sturdy cape, item level 53.
+Quality: common; made for a cleric.
+Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 133), 2026-12-19; serial 1797650149000.
+~
 End
 
 #END
