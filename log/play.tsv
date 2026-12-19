@@ -58375,3 +58375,12 @@
 1797685140	cmd	Trentlin	9	40092	dungeon.are	standing	91	0	-	south		A shard of drifting rock //   Something vast moves in the black beyond the edge, and is gone.  Light // bends around the corners of the room and pools on the ceiling.	-	+
 1797685142	cmd	Trentlin	9	40091	dungeon.are	standing	91	0	-	west		A Healing Room //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.  This is a	-	+
 1797685145	cmd	Trentlin	9	40091	dungeon.are	standing	91	0	-	recall		The Gods have forsaken you.  (You cannot recall from inside a dungeon -- use the entrance portal or DUNGEON LEAVE.)	-	-
+1797685145	laid	-	0	0	-	1028	herb	42	a marjoram plant	20595	emerald.are	scatter
+1797685145	laid	-	0	0	-	1029	component	59	a patch of lycanthrope fur	4117	moria.are	scatter
+1797685150	item	Trentlin	9	40091	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=48 cond=100 inside=0	dungeon
+1797685150	item	Trentlin	9	40091	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797685150	cmd	Trentlin	9	39800	dungeon.are	standing	94	8	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797685153	cmd	Trentlin	9	39800	dungeon.are	standing	94	0	-	inventory		You are carrying: //      a longsword of the Abyss // ( 2) a flawed emerald	-	+
+1797685158	item	Trentlin	9	39800	dungeon.are	39820	a longsword of the Abyss	type=weapon level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797685158	coin	Trentlin	9	39800	dungeon.are	+1836	other	salvage	-	24230234359
+1797685158	cmd	Trentlin	9	39800	dungeon.are	standing	94	0	-	salvage	long	Mirabel breaks a longsword of the Abyss down at her bench. // 1 piece: 18s 36c.	-	-
