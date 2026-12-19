@@ -55430,3 +55430,18 @@
 1797669713	item	DaBotTwo	54	40035	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797669715	coin	DaBotTwo	54	40035	dungeon.are	+1	loot	autoloot	corpse of The Guardian	5937556767
 1797669715	coin	DaBotTwo	54	40035	dungeon.are	+108	loot	(violence)	corpse of The Guardian	5937556875
+1797669733	coin	DaBotTwo	54	40035	dungeon.are	+1	loot	autoloot	corpse of The Guardian	5937556876
+1797669733	coin	DaBotTwo	54	40035	dungeon.are	+104	loot	(violence)	corpse of The Guardian	5937556980
+1797669733	cmd	DaBotTwo	54	40035	dungeon.are	standing	55	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 54 (7/19 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797669734	cmd	DaBotTwo	54	40045	dungeon.are	standing	55	0	-	east		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Shards of rock // hang in the air, turning slowly, never falling.	-	+
+1797669735	cmd	DaBotTwo	54	40045	dungeon.are	standing	55	0	-	backstab	foe	Your backstab === OBLITERATES === the guardian demon! // Your backstab does UNSPEAKABLE things to the guardian demon! // Your backstab >>> ANNIHILATES <<< the guardian demon!	-	-
+1797669745	coin	DaBotTwo	54	40045	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	5937556981
+1797669745	coin	DaBotTwo	54	40045	dungeon.are	+104	loot	(violence)	corpse of the guardian demon	5937557085
+1797669745	cmd	DaBotTwo	54	40045	dungeon.are	standing	51	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 54 (8/19 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797669746	cmd	DaBotTwo	54	40035	dungeon.are	standing	51	0	-	west		A hall of upside-down pillars //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797669748	cmd	DaBotTwo	54	40036	dungeon.are	standing	51	0	-	south		A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.	-	+
+1797669749	cmd	DaBotTwo	54	40037	dungeon.are	standing	51	0	-	south		A narrow bridge over nothing //   Something vast moves in the black beyond the edge, and is gone.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797669751	cmd	DaBotTwo	54	40030	dungeon.are	standing	51	0	-	west		The edge of the rift //   Light bends around the corners of the room and pools on the ceiling. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1797669752	cmd	DaBotTwo	54	40039	dungeon.are	standing	51	0	-	north		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Sound // comes a moment late, as if the air must think about carrying it.  This is	-	+
+1797669753	cmd	DaBotTwo	54	40039	dungeon.are	standing	51	0	-	fill	skin spring	Your container is full.	-	-
+1797669754	cmd	DaBotTwo	54	40039	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
