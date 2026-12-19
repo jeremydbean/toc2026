@@ -56868,3 +56868,17 @@
 1797677120	cmd	DaBotTwo	5	40181	dungeon.are	standing	88	0	-	kill	foe	Your punch misses Crovan Keeper of the Deep Stair. // Your punch misses Crovan Keeper of the Deep Stair. // Your punch misses Crovan Keeper of the Deep Stair.	-	-
 1797677186	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=33 mobs_fought=24 secs=900
 1797677210	item	DaBotTwo	5	40181	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797677223	level	DaBotTwo	6	40181	dungeon.are	5	6	Monk 	1	13000	378	(violence)
+1797677223	got	DaBotTwo	6	40181	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Crovan Keeper of the Deep Stair
+1797677223	got	DaBotTwo	6	40181	dungeon.are	39828	Warding sleeves of Branani	armor	6	1224	autoloot	corpse of Crovan Keeper of the Deep Stair
+1797677223	got	DaBotTwo	6	40181	dungeon.are	39900	a chipped ruby	treasure	1	1	autoloot	corpse of Crovan Keeper of the Deep Stair
+1797677223	coin	DaBotTwo	6	40181	dungeon.are	+2	loot	autoloot	corpse of Crovan Keeper of the Deep Stair	7040296486
+1797677223	coin	DaBotTwo	6	40181	dungeon.are	+10	loot	(violence)	corpse of Crovan Keeper of the Deep Stair	7040296496
+1797677223	cmd	DaBotTwo	6	40181	dungeon.are	standing	83	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (18/20 cleared), 116 min left. // The stair down is right here: go DOWN. // This run: +1.0 levels (cap 0), 2250 experience, 138 quest points.	-	+
+1797677224	cmd	DaBotTwo	6	40181	dungeon.are	standing	83	0	-	spells		You know no spells.	-	-
+1797677224	cmd	DaBotTwo	6	40181	dungeon.are	standing	83	0	-	wear	'warding sleeves branani'	You wear Warding sleeves of Branani on your arms.	-	-
+1797677224	cmd	DaBotTwo	6	40181	dungeon.are	standing	83	0	-	wear	'warding sleeves branani'	You do not have that item.	-	-
+1797677224	cmd	DaBotTwo	6	40190	dungeon.are	standing	83	0	-	down		Found for you: a Warding amulet of the Ox. // Not an upgrade: -7% damage per round over a Grim amulet. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the h	-	+
+1797677226	cmd	DaBotTwo	6	40190	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797677227	cmd	DaBotTwo	6	40191	dungeon.are	standing	83	0	-	east		A dripping grotto //   The walls are crusted with barnacles and pale coral.  Small things dart // away through the water at your feet.	-	+
+1797677228	cmd	DaBotTwo	6	40191	dungeon.are	standing	83	0	-	kill	foe	Your punch misses the triton archer. // Your punch scratches the triton archer. // Your punch scratches the triton archer.	-	-
