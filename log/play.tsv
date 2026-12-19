@@ -58557,3 +58557,31 @@
 1797686296	cmd	Trentlin	9	40019	dungeon.are	standing	100	0	-	backstab	ne	Your backstab injures a fire newt leader. // Your backstab wounds a fire newt leader. // Your backstab mauls a fire newt leader.	-	-
 1797686297	coin	Trentlin	9	40019	dungeon.are	+700	loot	autogold	corpse of a fire newt leader	24230236551
 1797686297	coin	Trentlin	9	40019	dungeon.are	+16	loot	autogold	corpse of a fire newt leader	24230236567
+1797686305	cmd	Trentlin	9	40019	dungeon.are	standing	100	0	-	look	in co	Corpse of a fire newt leader contains: //      Nothing.	-	-
+1797686306	coin	Trentlin	9	40019	dungeon.are	+14	loot	sacrifice	-	24230236581
+1797686306	cmd	Trentlin	9	40019	dungeon.are	standing	100	0	-	sacrifice	co	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797686306	cmd	Trentlin	9	40019	dungeon.are	standing	100	0	-	scan		a fire newt baby                   -to the North. // a fire newt general                -to the West.	-	-
+1797686311	cmd	Trentlin	9	40007	dungeon.are	standing	100	0	-	west		A furnace-hot vault //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.	-	+
+1797686312	coin	Trentlin	9	40007	dungeon.are	+2	loot	autogold	corpse of a fire newt general	24230236583
+1797686312	cmd	Trentlin	9	40007	dungeon.are	standing	100	1	-	backstab	ge	Your backstab injures a fire newt general. // Your backstab injures a fire newt general. // Your backstab hits a fire newt general.	-	+
+1797686315	got	Trentlin	9	40007	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797686315	cmd	Trentlin	9	40007	dungeon.are	standing	100	0	-	get	ke	You get a tarnished vault key.	-	-
+1797686315	cmd	Trentlin	9	40007	dungeon.are	standing	100	0	-	look	in co	Corpse of a fire newt general contains: //      Nothing.	-	-
+1797686317	cmd	Trentlin	9	40007	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a tarnished vault key // ( 2) a pale healing draught	-	+
+1797686319	cmd	Trentlin	9	40007	dungeon.are	standing	100	0	-	scan		a fire newt sergeant               -to the North.	-	-
+1797686321	cmd	Trentlin	9	40005	dungeon.are	standing	100	0	-	north		A smoking fissure //   Ash drifts down from cracks in the ceiling like grey snow.  Embers drift // past on a hot wind from somewhere deeper.	-	+
+1797686322	cmd	Trentlin	9	40005	dungeon.are	standing	100	0	-	backstab	se	Your backstab mauls a fire newt sergeant. // Your backstab hits a fire newt sergeant. // Your backstab decimates a fire newt sergeant!	-	-
+1797686324	coin	Trentlin	9	40005	dungeon.are	+2	loot	autogold	corpse of a fire newt sergeant	24230236585
+1797686328	cmd	Trentlin	9	40005	dungeon.are	standing	100	0	-	look	in co	Corpse of a fire newt sergeant contains: //      a tattered dungeon map	-	-
+1797686328	got	Trentlin	9	40005	dungeon.are	39804	a tattered dungeon map	map	1	0	get	corpse of a fire newt sergeant
+1797686328	cmd	Trentlin	9	40005	dungeon.are	standing	100	0	-	get	map co	You get a tattered dungeon map from corpse of a fire newt sergeant.	-	-
+1797686329	cmd	Trentlin	9	40005	dungeon.are	standing	100	0	-	read	map	A tattered map of floor 1 of 4 of The Burning Below: //       [S]-[ ]-[ ] [?] //   [v] [?] [ ] [ ] [ ]	-	+
+1797686334	cmd	Trentlin	9	40015	dungeon.are	standing	100	0	-	east		A cavern of ash //   Every so often the floor trembles, and dust sifts down.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
+1797686334	cmd	Trentlin	9	40020	dungeon.are	standing	100	0	-	east		A hall of black glass //   Ash drifts down from cracks in the ceiling like grey snow.  The stink of // sulphur hangs heavy here.	-	+
+1797686334	cmd	Trentlin	9	40008	dungeon.are	standing	100	0	-	north		A chamber of cracked basalt //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.	-	+
+1797686337	cmd	Trentlin	9	40008	dungeon.are	standing	100	0	-	unlock	eas	*Click*	-	-
+1797686338	cmd	Trentlin	9	40008	dungeon.are	standing	100	0	-	open	eas	Ok.	-	-
+1797686338	cmd	Trentlin	9	40018	dungeon.are	standing	100	0	-	east		A sealed ember vault //   A broken anvil lies half sunk in hardened slag.  Black glass crunches // underfoot where the rock once ran like water.  An iron-bound chest sits	-	+
+1797686340	cmd	Trentlin	9	40018	dungeon.are	standing	100	0	-	unlock	ches	*Click*	-	-
+1797686341	cmd	Trentlin	9	40018	dungeon.are	standing	100	0	-	open	ches	Ok.	-	-
+1797686342	cmd	Trentlin	9	40018	dungeon.are	standing	100	0	-	look	in ch	An iron-bound chest contains: //      Sturdy sleeves //      27 silver coins	-	-
