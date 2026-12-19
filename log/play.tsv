@@ -51116,3 +51116,88 @@
 1797644532	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	compare	'cracked vambraces'	A) Cracked vambraces -- Junk, item level 52 // B) Grim vambraces of the Hawk -- Magic, item level 52 (worn) //                        A            B	-	+
 1797644533	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	compare	'stiletto branani'	A) a stiletto of Branani -- Magic, item level 52 // B) Gloomfang, a dagger -- Rare, item level 46 (worn) (+1 hidden) //                        A            B	-	+
 1797644535	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	compare	'rusted ring'	A) a Rusted ring -- Junk, item level 52 // B) Hollowcoil, a band -- Rare, item level 5 (worn) //                        A            B	-	+
+1797644536	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	compare	'leggings branani'	A) leggings of Branani -- Magic, item level 52 // B) Grim legguards of Breas -- Magic, item level 47 (worn) //                        A            B	-	+
+1797644538	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	compare	'cracked scourge'	A) a Cracked scourge -- Junk, item level 52 // B) Gloomfang, a dagger -- Rare, item level 46 (worn) (+1 hidden) //                        A            B	-	+
+1797644540	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	compare	'keen gloves'	A) Keen gloves -- Magic, item level 52 // B) Irongrip gloves -- Rare, item level 46 (worn) (+1 hidden) //                        A            B	-	+
+1797644542	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	compare	'sturdy amulet'	A) a Sturdy amulet -- Common, item level 52 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797644543	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	compare	'plain kite shield'	A) a Plain kite shield -- Common, item level 52 // B) nothing -- the slot is empty //                        A            B	-	+
+1797644545	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	compare	'sturdy helm'	A) a Sturdy helm -- Common, item level 52 // B) a Grim hood of the Hawk -- Magic, item level 40 (worn) //                        A            B	-	+
+1797644547	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	compare	'plain greaves'	A) Plain greaves -- Common, item level 52 // B) Grim legguards of Breas -- Magic, item level 47 (worn) //                        A            B	-	+
+1797644549	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	compare	'sound leggings'	A) Sound leggings -- Common, item level 52 // B) Grim legguards of Breas -- Magic, item level 47 (worn) //                        A            B	-	+
+1797644551	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	compare	'fine helm'	A) a Fine helm -- Common, item level 52 // B) a Grim hood of the Hawk -- Magic, item level 40 (worn) //                        A            B	-	+
+1797644552	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	5	-	wear	upgrade	You stop using Gloomband, an armband. // You wear Ravencuff, a cuff around your left wrist. // You stop using a Lucky torc of Valhalla.	-	+
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39831	a Fine belt	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39825	Battleworn leggings	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39830	a Battleworn cloak	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39832	a Sturdy bracer	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39825	Rusted greaves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39828	Cracked vambraces	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39820	a stiletto of Branani	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39834	a Lucky torc of Valhalla	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39833	a Rusted ring	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39826	Sound sabatons	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39825	leggings of Branani	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39820	a Cracked scourge	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39827	Keen gloves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39834	a Sturdy amulet	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39832	a Moth-eaten bracer	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39829	a Plain kite shield	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39824	a Sturdy helm	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39825	Plain greaves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39825	Sound leggings	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39824	a Fine helm	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	got	DaBotTwo	53	39800	dungeon.are	39916	a radiant emerald	treasure	36	3857112	salvage	-
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39834	a Lucky pendant of Valhalla	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797644553	coin	DaBotTwo	53	39800	dungeon.are	+364772298	other	salvage	-	2149502318
+1797644553	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a radiant emerald. // 21 pieces: 364p 77g 22s 98c.	-	-
+1797644553	coin	DaBotTwo	53	39800	dungeon.are	-39643500	spent	combine	-	2109858818
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797644553	item	DaBotTwo	53	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797644553	got	DaBotTwo	53	39800	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	combine	-
+1797644553	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	combine	all emerald	You pay Mirabel 39p 64g 35s, and she works down the tray: //   3 clear emeralds into a flawless emerald //   3 flawless emeralds into a perfect emerald	-	+
+1797644554	state	DaBotTwo	53	39800	dungeon.are	lvl=53 hp=531/1065 mana=1166/1174 mv=412/412 align=-796 exp=142345 coin=2109858818 bank=0 qp=1491 prac=16 train=1 stash=0/50 remorts=0
+1797644554	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	score		| Name:     DaBotTwo | Level:           53 | Class:     Thief | // | Played:   19 hours | Sex:           Male | Guild:     Thief | // | Age:      17 years | Race:         Dwarf | Castle:     None |	-	+
+1797644554	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	practice		axe                 75%  dagger             100%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               75%  whip                75%  backstab            86%  	-	+
+1797644557	area	DaBotTwo	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2960	west
+1797644557	cmd	DaBotTwo	53	4649	dresden_xmas.are	standing	49	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797644558	cmd	DaBotTwo	53	2401	dresden_xmas.are	standing	49	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797644560	cmd	DaBotTwo	53	2402	dresden_xmas.are	standing	49	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797644561	cmd	DaBotTwo	53	2415	dresden_xmas.are	standing	49	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797644562	cmd	DaBotTwo	53	2485	dresden_xmas.are	standing	49	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797644564	cmd	DaBotTwo	53	2494	dresden_xmas.are	standing	49	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1797644565	coin	DaBotTwo	53	2494	dresden_xmas.are	-10	spent	repair	-	2109858808
+1797644565	achieved	DaBotTwo	53	2494	dresden_xmas.are	repairs-1	5	640	repair
+1797644565	outcome	DaBotTwo	53	2494	dresden_xmas.are	repair	success	-	-	vnum=3138 cond=90 ac=20/20/0/0 -> cond=100 ac=20/20/0/0 cost=10
+1797644565	coin	DaBotTwo	53	2494	dresden_xmas.are	-10	spent	repair	-	2109858798
+1797644565	outcome	DaBotTwo	53	2494	dresden_xmas.are	repair	success	-	-	vnum=3042 cond=8 ac=20/133/-1/-1 -> cond=100 ac=20/133/-1/-1 cost=10
+1797644565	coin	DaBotTwo	53	2494	dresden_xmas.are	-10	spent	repair	-	2109858788
+1797644565	outcome	DaBotTwo	53	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=85 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1797644565	coin	DaBotTwo	53	2494	dresden_xmas.are	-935	spent	repair	-	2109857853
+1797644565	outcome	DaBotTwo	53	2494	dresden_xmas.are	repair	success	-	-	vnum=39834 cond=73 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=935
+1797644565	coin	DaBotTwo	53	2494	dresden_xmas.are	-1121	spent	repair	-	2109856732
+1797644565	outcome	DaBotTwo	53	2494	dresden_xmas.are	repair	success	-	-	vnum=39833 cond=50 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=1121
+1797644565	coin	DaBotTwo	53	2494	dresden_xmas.are	-83684	spent	repair	-	2109773048
+1797644565	outcome	DaBotTwo	53	2494	dresden_xmas.are	repair	success	-	-	vnum=39830 cond=97 ac=5/5/5/5 -> cond=100 ac=5/5/5/5 cost=83684
+1797644565	coin	DaBotTwo	53	2494	dresden_xmas.are	-104100	spent	repair	-	2109668948
+1797644565	outcome	DaBotTwo	53	2494	dresden_xmas.are	repair	success	-	-	vnum=39832 cond=99 ac=3/3/3/3 -> cond=100 ac=3/3/3/3 cost=104100
+1797644565	cmd	DaBotTwo	53	2494	dresden_xmas.are	standing	49	0	-	repair	all	                    ACHIEVEMENT EARNED // Good as New I  +5 points // Pay to have a damaged item repaired.	success:-	+
+1797644565	cmd	DaBotTwo	53	2494	dresden_xmas.are	standing	49	1	-	wear	upgrade	You stop using Gloomband, an armband. // You wear Ravencuff, a cuff around your left wrist. // You stop using Ravencuff, a cuff.	-	+
+1797644567	cmd	DaBotTwo	53	2485	dresden_xmas.are	standing	49	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797644568	cmd	DaBotTwo	53	2415	dresden_xmas.are	standing	49	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797644570	cmd	DaBotTwo	53	2402	dresden_xmas.are	standing	49	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797644571	cmd	DaBotTwo	53	2401	dresden_xmas.are	standing	49	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797644573	cmd	DaBotTwo	53	4649	dresden_xmas.are	standing	49	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797644574	area	DaBotTwo	53	39800	dungeon.are	dresden_xmas.are	dungeon.are	17	east
+1797644574	cmd	DaBotTwo	53	39800	dungeon.are	standing	49	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797644577	area	DaBotTwo	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	west
+1797644577	cmd	DaBotTwo	53	4649	dresden_xmas.are	standing	50	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797644578	cmd	DaBotTwo	53	2401	dresden_xmas.are	standing	50	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797644579	cmd	DaBotTwo	53	2402	dresden_xmas.are	standing	50	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797644581	cmd	DaBotTwo	53	2415	dresden_xmas.are	standing	50	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
