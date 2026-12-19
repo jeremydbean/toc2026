@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797678575
+LogO 1797678609
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 102659
+Plyd 102693
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -48,8 +48,8 @@ LegacyPct 1 75 'search'
 LegacyPct 1 75 'steal'
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 48 9
-MeleeRatio 1110 48
+SkillDamage 0 51 10
+MeleeRatio 1120 51
 Scro 22
 Room 39800
 Dungeon 142 1797679429 20806 926 786
@@ -64,11 +64,11 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
 DMastery void 1
-HMV  242 284 303 326 238 249
+HMV  242 284 305 326 247 249
 NewGold 30
 NewPlat 7040
-NewCopp 399
-NewSilv 81
+NewCopp 457
+NewSilv 117
 BankCP 0
 IntTime 1797648058
 IntTotal 0
@@ -76,7 +76,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1639
+AchKills 1643
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -158,7 +158,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797678575
+LastOut  1797678609
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -170,7 +170,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3165
-Exp  21549
+Exp  21856
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -211,7 +211,7 @@ Hit   2
 Dam   4
 ACs 78 78 78 78
 Attr 13 13 18 18 18 8
-AMod 1 0 0 5 0 0
+AMod 1 0 0 5 0 2
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -239,10 +239,11 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'bless'   9   7   1  19          0          0
-AffD 'bless'   8   7   2  18          0          0
-AffD 'sanctuary'  24  59   0   0        128          0
-AffD 'haste'  27  59   3   2    2097152          0
+AffD 'luck'  10   5   2  26          0          0
+AffD 'bless'   9   6   1  19          0          0
+AffD 'bless'   8   6   2  18          0          0
+AffD 'sanctuary'  24  58   0   0        128          0
+AffD 'haste'  26  58   3   2    2097152          0
 End
 
 #O
@@ -594,7 +595,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 170 0 0
+Val  0 0 169 0 0
 End
 
 #O
@@ -1135,6 +1136,68 @@ ExDe fine ring common provenance~ a Fine ring, item level 9.
 Quality: common; made for a monk.
 Found by DaBotTwo on floor 2 of Charnel Deep (run 142), 2026-12-19; serial 1797678563000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name battleworn pendant junk~
+ShD  a Battleworn pendant~
+Desc A Battleworn pendant lies here.~
+Wear -1
+Lev  10
+Cost 51040
+Cond 100
+Repd 0
+ExDe battleworn pendant junk provenance~ a Battleworn pendant, item level 10.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 3 of Charnel Deep (run 142), 2026-12-19; serial 1797678605000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #STASH

@@ -57384,3 +57384,12 @@
 1797678605	coin	DaBotTwo	10	40063	dungeon.are	+1	loot	autoloot	corpse of an animated skeleton	7040312139
 1797678605	coin	DaBotTwo	10	40063	dungeon.are	+18	loot	(violence)	corpse of an animated skeleton	7040312157
 1797678605	cmd	DaBotTwo	10	40063	dungeon.are	standing	84	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 9 (4/23 cleared), 114 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds the st	-	+
+1797678606	item	DaBotTwo	10	40063	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797678606	cmd	DaBotTwo	10	40063	dungeon.are	standing	84	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
+1797678607	cmd	DaBotTwo	10	40064	dungeon.are	standing	84	0	-	south		A low vaulted crypt //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797678609	cmd	DaBotTwo	10	40064	dungeon.are	standing	84	0	-	kill	foe	Your punch grazes the wraith knight. // Your punch injures the wraith knight. // Your punch misses the wraith knight.	-	-
+1797678617	got	DaBotTwo	10	40064	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of the wraith knight
+1797678617	coin	DaBotTwo	10	40064	dungeon.are	+900	loot	autoloot	corpse of the wraith knight	7040313057
+1797678617	coin	DaBotTwo	10	40064	dungeon.are	+1	loot	autoloot	corpse of the wraith knight	7040313058
+1797678617	coin	DaBotTwo	10	40064	dungeon.are	+12	loot	(violence)	corpse of the wraith knight	7040313070
+1797678617	cmd	DaBotTwo	10	40064	dungeon.are	standing	85	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 9 (5/23 cleared), 114 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds the st	-	+
