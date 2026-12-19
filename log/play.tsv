@@ -31671,3 +31671,23 @@
 1797724449	cmd	DaBotTwo	29	40074	dungeon.are	standing	54	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797724450	cmd	DaBotTwo	29	40073	dungeon.are	standing	87	0	-	north		A steaming, overgrown passage //   Faded paintings show priests feeding something in a pit.  Water drips // everywhere and runs down the steps in little green streams.	-	+
 1797724452	cmd	DaBotTwo	29	40073	dungeon.are	standing	87	0	-	kill	foe	The Hydra dodges your attack. // Your punch scratches the Hydra. // The Hydra parries your attack.	-	-
+1797724471	cmd	Ravagger	23	2474	dresden_xmas.are	standing	100	0	-	look		Bidom's Magic Shop. //   You enter what seems to be a small shop from the outside and are amazed to see // how large it really is.  Every wall has shelving to the ceiling filled with	-	+
+1797724471	got	DaBotTwo	29	40073	dungeon.are	39825	Superior leggings of Draga	armor	29	592064	autoloot	corpse of the Hydra
+1797724471	coin	DaBotTwo	29	40073	dungeon.are	+296000	loot	autoloot	corpse of the Hydra	7073829374
+1797724471	coin	DaBotTwo	29	40073	dungeon.are	+2	loot	autoloot	corpse of the Hydra	7073829376
+1797724471	coin	DaBotTwo	29	40073	dungeon.are	+54	loot	(violence)	corpse of the Hydra	7073829430
+1797724472	cmd	DaBotTwo	29	40073	dungeon.are	standing	83	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 29 (6/21 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4306 experience, 226 quest points.	-	+
+1797724472	cmd	DaBotTwo	29	40073	dungeon.are	standing	83	0	-	wear	'superior leggings draga'	You stop using leggings of Valhalla. // You wear Superior leggings of Draga on your legs.	-	-
+1797724473	cmd	Ravagger	23	2474	dresden_xmas.are	standing	100	0	-	areas		[  0  0] Built-In  Seasonal Items      [ 5 15] PinkF   Mob Factory             // [  0  0] Built-In  Holiday Fairs       [ ALL ] Drakk   City of Dresden         // [None ] Diku    Limbo                  [ ALL ] ToC     Training Dummy Yard 	-	+
+1797724473	cmd	DaBotTwo	29	40072	dungeon.are	standing	83	0	-	west		A vine-choked corridor //   Old offering bowls are stacked by the wall, stained dark at the bottom. // The air is hot, wet and loud with the drone of insects.	-	+
+1797724474	cmd	DaBotTwo	29	40072	dungeon.are	standing	83	0	-	kill	foe	Your punch misses The acolyte. // The acolyte dodges your attack. // The acolyte dodges your attack.	-	-
+1797724475	state	Ravagger	23	2474	dresden_xmas.are	lvl=23 hp=293/293 mana=908/1003 mv=232/232 align=167 exp=50623 coin=18334500 bank=0 qp=109 prac=4 train=4 stash=0/50 remorts=0
+1797724475	cmd	Ravagger	23	2474	dresden_xmas.are	standing	100	0	-	score		| Name:     Ravagger | Level:          23 | Class:      Monk | // | Played:   13 hours | Sex:          Male | Guild:      Monk | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1797724489	coin	DaBotTwo	29	40072	dungeon.are	+2	loot	autoloot	corpse of The acolyte	7073829432
+1797724489	coin	DaBotTwo	29	40072	dungeon.are	+56	loot	(violence)	corpse of The acolyte	7073829488
+1797724490	cmd	DaBotTwo	29	40072	dungeon.are	standing	79	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 29 (7/21 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4424 experience, 226 quest points.	-	+
+1797724491	cmd	DaBotTwo	29	40083	dungeon.are	standing	79	0	-	south		A chamber of fallen idols //   Bright birds scatter from the shadows, shrieking, and settle again.  Light // falls in green shafts through holes in the broken roof.	-	+
+1797724492	cmd	DaBotTwo	29	40083	dungeon.are	standing	79	0	-	kill	foe	Your punch DISEMBOWELS a large hydra! // A large hydra parries your attack. // Your punch decimates a large hydra!	-	-
+1797724493	cmd	Ravagger	23	2474	dresden_xmas.are	standing	100	0	-	areas	20-30	Areas covering levels 20 to 30: // [15 35] Andi    The Astral Plane       [ 5 20] Alfa    Holy Grove              // [25 52] Lok     Camelot                [15 25] DAWS    Dylan's Area           	-	+
+1797724493	cmd	Ravagger	23	2474	dresden_xmas.are	standing	100	0	-	areas	20-30	Areas covering levels 20 to 30: // [15 35] Andi    The Astral Plane       [ 5 20] Alfa    Holy Grove              // [25 52] Lok     Camelot                [15 25] DAWS    Dylan's Area           	-	+
+1797724501	coin	Ravagger	23	2474	dresden_xmas.are	-1000000	spent	stolen	Santa's elf	17334500
