@@ -58352,3 +58352,17 @@
 1797685073	cmd	Trentlin	8	40096	dungeon.are	standing	94	0	-	get	all co	You get a robe of Branani from corpse of Vael the Eye Between Worlds. // About the same as a silvery skin. // You get a chipped emerald from corpse of Vael the Eye Between Worlds.	-	-
 1797685079	cmd	Trentlin	8	40096	dungeon.are	standing	94	0	-	compare	bra	A) a robe of Branani -- Magic, item level 8 // B) a silvery skin, item level 3 (worn) //                        A            B	-	+
 1797685083	cmd	Trentlin	8	40096	dungeon.are	standing	95	0	-	look		The heart of the rift //   Sound comes a moment late, as if the air must think about carrying it. // Pale lines of frost trace patterns no hand made on every surface.  A pit	-	+
+1797685087	cmd	Trentlin	8	40096	dungeon.are	standing	95	0	-	exits		Obvious exits: // North - A threshold of broken light // South - A hall of upside-down pillars	-	-
+1797685091	cmd	Trentlin	8	40096	dungeon.are	standing	95	0	-	east		Alas, you cannot go that way.	-	-
+1797685095	cmd	Trentlin	8	40096	dungeon.are	standing	95	0	-	read	map	A tattered map of floor 4 of 4 of The Rift Below: //   [V]+[ ]-[S] [E] [ ]-[ ]-[ ] //       [ ]-[ ]-[H]-[ ] [V] [@]	-	+
+1797685096	cmd	Trentlin	8	40095	dungeon.are	standing	95	0	-	north		A threshold of broken light //   Beyond the edge of the floor there is nothing at all, not even darkness. // The air tastes of metal and of nothing, both at once.  Beyond a ring of	-	+
+1797685101	cmd	Trentlin	8	40095	dungeon.are	standing	95	0	-	compare	pe	A) a pair of pebble-hide mitts, item level 14 // B) gauntlets of the Boar -- Magic, item level 7 (worn) //                        A            B	-	+
+1797685104	cmd	Trentlin	8	40095	dungeon.are	fighting	95	0	fight	trip		You trip Pellam Shield of the Deep and Pellam Shield of the Deep goes down! // Your trip scratches Pellam Shield of the Deep.	-	-
+1797685110	cmd	Trentlin	8	40095	dungeon.are	fighting	94	0	fight	trip		You trip Pellam Shield of the Deep and Pellam Shield of the Deep goes down! // Your trip scratches Pellam Shield of the Deep.	-	-
+1797685116	cmd	Trentlin	8	40095	dungeon.are	fighting	94	0	fight	trip		You trip Pellam Shield of the Deep and Pellam Shield of the Deep goes down! // Your trip scratches Pellam Shield of the Deep.	-	-
+1797685121	cmd	Trentlin	8	40095	dungeon.are	fighting	94	0	fight	trip		You trip Pellam Shield of the Deep and Pellam Shield of the Deep goes down! // Your trip scratches Pellam Shield of the Deep.	-	-
+1797685123	level	Trentlin	9	40095	dungeon.are	8	9	T	2	21028	472	(violence)
+1797685123	got	Trentlin	9	40095	dungeon.are	39911	a flawed emerald	treasure	6	1224	(violence)	-
+1797685123	coin	Trentlin	9	40095	dungeon.are	+2	loot	autogold	corpse of Pellam Shield of the Deep	24230232523
+1797685127	cmd	Trentlin	9	40095	dungeon.are	standing	91	0	-	trip		But you aren't fighting anyone!	-	-
+1797685128	cmd	Trentlin	9	40095	dungeon.are	standing	91	0	-	look	in co	Corpse of Pellam Shield of the Deep contains: //      a longsword of the Abyss	-	-
