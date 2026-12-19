@@ -54851,3 +54851,18 @@
 1797666833	cmd	DaBotTwo	54	40170	dungeon.are	standing	68	0	-	north		A stair going down //   Roots have pushed through the ceiling and hang down like grey hair.  A // draught moves along the floor, though there is no door to let it in.  A	-	+
 1797666835	skill	DaBotTwo	54	40170	dungeon.are	backstab	86	87	success	backstab
 1797666835	cmd	DaBotTwo	54	40170	dungeon.are	standing	68	0	-	backstab	foe	You have become better at backstab! // Your backstab does UNSPEAKABLE things to Brakka Watcher Below! // Your backstab does UNSPEAKABLE things to Brakka Watcher Below!	-	+
+1797666925	got	DaBotTwo	54	40170	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Brakka Watcher Below
+1797666925	got	DaBotTwo	54	40170	dungeon.are	39833	a Cracked ring	armor	54	14601708	autoloot	corpse of Brakka Watcher Below
+1797666925	coin	DaBotTwo	54	40170	dungeon.are	+2	loot	autoloot	corpse of Brakka Watcher Below	5502820504
+1797666925	coin	DaBotTwo	54	40170	dungeon.are	+108	loot	(violence)	corpse of Brakka Watcher Below	5502820612
+1797666925	cmd	DaBotTwo	54	40170	dungeon.are	standing	70	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 54 (16/17 cleared), 113 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797666926	cmd	DaBotTwo	54	40190	dungeon.are	standing	70	0	-	down		Found for you: Hollowcinch, a sash. // Not an upgrade: -3% damage per round over Mirebinding, a girdle (+1 hidden). // Found for you: a Warding buckler of Breas.	-	+
+1797666928	cmd	DaBotTwo	54	40190	dungeon.are	standing	70	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797666929	cmd	DaBotTwo	54	40191	dungeon.are	standing	70	0	-	east		A bone-lined gallery //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797666931	cmd	DaBotTwo	54	40191	dungeon.are	standing	70	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the lost soul! // Your backstab misses the lost soul. // Your backstab <<< ERADICATES >>> the lost soul!	-	-
+1797666943	got	DaBotTwo	54	40191	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of the lost soul
+1797666943	coin	DaBotTwo	54	40191	dungeon.are	+1	loot	autoloot	corpse of the lost soul	5502820613
+1797666943	coin	DaBotTwo	54	40191	dungeon.are	+108	loot	(violence)	corpse of the lost soul	5502820721
+1797666943	cmd	DaBotTwo	54	40191	dungeon.are	standing	70	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 54 (1/22 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797666944	cmd	DaBotTwo	54	40192	dungeon.are	standing	70	0	-	east		A cramped burial cell //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797666945	cmd	DaBotTwo	54	40192	dungeon.are	standing	70	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Demi-Lich! // Your backstab <<< ERADICATES >>> The Demi-Lich! // Your backstab <<< ERADICATES >>> The Demi-Lich!	-	-
