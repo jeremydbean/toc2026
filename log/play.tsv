@@ -30977,3 +30977,81 @@
 1797712851	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'grim vambraces draga'	A) Grim vambraces of Draga -- Magic, item level 25 // B) Runeguard armguards -- Rare, item level 19 (worn) //                        A            B	-	+
 1797712852	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'arcane armguards'	A) Arcane armguards -- Magic, item level 25 // B) Runeguard armguards -- Rare, item level 19 (worn) //                        A            B	-	+
 1797712854	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'runecinch breas'	A) Runecinch of Breas -- Epic, item level 25 (+1 hidden) // B) a girdle of Draga -- Magic, item level 24 (worn) //                        A            B	-	+
+1797712855	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'warding gloves owl'	A) Warding gloves of the Owl -- Magic, item level 25 // B) Irongrasp gloves -- Rare, item level 15 (worn) (+1 hidden) //                        A            B	-	+
+1797712857	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'battleworn jerkin'	A) a Battleworn jerkin -- Junk, item level 24 // B) a jerkin of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
+1797712859	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'sturdy coif'	A) a Sturdy coif -- Common, item level 24 // B) a Keen helm of the Ox -- Magic, item level 11 (worn) //                        A            B	-	+
+1797712860	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'warding band'	A) a Warding band -- Magic, item level 24 // B) a Superior signet of the Hawk -- Magic, item level 14 (worn) //                        A            B	-	+
+1797712862	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'plain shield'	A) a Plain shield -- Common, item level 24 // B) a Stout shield -- Magic, item level 5 (worn) //                        A            B	-	+
+1797712864	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'battleworn mantle'	A) a Battleworn mantle -- Junk, item level 24 // B) the Blackrook cloak -- Epic, item level 8 (worn) //                        A            B	-	+
+1797712865	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'rusted sash'	A) a Rusted sash -- Junk, item level 23 // B) a girdle of Draga -- Magic, item level 24 (worn) //                        A            B	-	+
+1797712867	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'moth-eaten cape'	A) a Moth-eaten cape -- Junk, item level 23 // B) the Blackrook cloak -- Epic, item level 8 (worn) //                        A            B	-	+
+1797712869	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'moth-eaten greaves'	A) Moth-eaten greaves -- Junk, item level 23 // B) leggings of Valhalla -- Magic, item level 19 (worn) //                        A            B	-	+
+1797712871	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'battleworn helm'	A) a Battleworn helm -- Junk, item level 23 // B) a Keen helm of the Ox -- Magic, item level 11 (worn) //                        A            B	-	+
+1797712873	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'arcane bracer breas'	A) an Arcane bracer of Breas -- Magic, item level 8 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
+1797712874	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'robe valhalla'	A) a robe of Valhalla -- Magic, item level 6 // B) a jerkin of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
+1797712876	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	compare	'ring valhalla'	A) a ring of Valhalla -- Magic, item level 5 // B) a Superior signet of the Hawk -- Magic, item level 14 (worn) //                        A            B	-	+
+1797712877	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	1	-	wear	upgrade	You stop using a Stout band of the Hawk. // You wear a ring of Valhalla on your left finger. // You stop using a ring of Valhalla.	-	+
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39829	a Moth-eaten buckler	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39832	a Stout armband	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39823	a Fine robe	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39831	a Plain belt	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39827	Arcane gauntlets of Devota	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39828	Sturdy vambraces	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39825	Sturdy leggings	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39826	Fine sandals	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39831	a Battleworn belt	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39830	a Rusted mantle	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39823	a Cracked breastplate	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39828	Grim vambraces of Draga	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39825	Sturdy greaves	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39828	Arcane armguards	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39827	Warding gloves of the Owl	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39823	a Battleworn jerkin	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39824	a Sturdy coif	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39833	a Warding band	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39829	a Plain shield	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39825	Sturdy greaves	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39830	a Battleworn mantle	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39831	a Rusted sash	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39830	a Moth-eaten cape	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39825	Moth-eaten greaves	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39824	a Battleworn helm	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39832	an Arcane bracer of Breas	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797712878	got	DaBotTwo	27	39800	dungeon.are	39910	a chipped emerald	treasure	1	1	salvage	-
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39823	a robe of Valhalla	type=armor level=6 worn=0 nested=0 timer=0 cond=99 inside=0	salvage
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39833	a ring of Valhalla	type=armor level=5 worn=0 nested=0 timer=0 cond=99 inside=0	salvage
+1797712878	coin	DaBotTwo	27	39800	dungeon.are	+7843620	other	salvage	-	7066968562
+1797712878	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a chipped emerald. // 28 pieces: 7p 84g 36s 20c.	-	-
+1797712878	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	remove	'girdle draga'	You stop using a girdle of Draga.	-	-
+1797712878	item	DaBotTwo	27	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797712878	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	socket	'clear amethyst' 'girdle draga'	Mirabel sets a clear amethyst with a few quick turns of her pliers. // A girdle of Draga has 1 socket: //   1) a clear amethyst	-	-
+1797712878	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	wear	'girdle draga'	You wear a girdle of Draga about your waist.	-	-
+1797712880	state	DaBotTwo	27	39800	dungeon.are	lvl=27 hp=359/598 mana=610/610 mv=368/368 align=-796 exp=59097 coin=7066968562 bank=0 qp=5355 prac=23 train=4 stash=1/50 remorts=1
+1797712880	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	score		| Name:     DaBotTwo | Level:          27 | Class:      Monk | // | Played:   31 hours | Sex:          Male | Guild:      Monk | // | Age:      18 years | Race:        Human | Castle:     None |	-	+
+1797712880	cmd	DaBotTwo	27	39800	dungeon.are	standing	60	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               80%  	-	+
+1797712883	area	DaBotTwo	27	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1821	west
+1797712883	cmd	DaBotTwo	27	4649	dresden_xmas.are	standing	60	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797712884	cmd	DaBotTwo	27	2401	dresden_xmas.are	standing	60	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797712886	cmd	DaBotTwo	27	2402	dresden_xmas.are	standing	60	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797712887	cmd	DaBotTwo	27	2415	dresden_xmas.are	standing	60	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797712888	cmd	DaBotTwo	27	2470	dresden_xmas.are	standing	60	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797712890	cmd	DaBotTwo	27	2471	dresden_xmas.are	standing	60	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797712891	cmd	DaBotTwo	27	4319	dresden_xmas.are	standing	60	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797712892	cmd	DaBotTwo	27	4319	dresden_xmas.are	standing	60	0	-	train	hp	Your durability increases!	-	-
+1797712893	cmd	DaBotTwo	27	4319	dresden_xmas.are	standing	60	0	-	train	hp	Your durability increases!	-	-
+1797712895	cmd	DaBotTwo	27	4319	dresden_xmas.are	standing	61	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1797712896	cmd	DaBotTwo	27	4319	dresden_xmas.are	standing	61	0	-	train	hp	Your durability increases!	-	-
+1797712897	cmd	DaBotTwo	27	2471	dresden_xmas.are	standing	62	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797712898	cmd	DaBotTwo	27	2470	dresden_xmas.are	standing	62	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797712900	cmd	DaBotTwo	27	2415	dresden_xmas.are	standing	62	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797712901	cmd	DaBotTwo	27	2402	dresden_xmas.are	standing	62	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797712903	cmd	DaBotTwo	27	2401	dresden_xmas.are	standing	62	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797712904	cmd	DaBotTwo	27	4649	dresden_xmas.are	standing	62	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797712905	area	DaBotTwo	27	39800	dungeon.are	dresden_xmas.are	dungeon.are	22	east
+1797712905	cmd	DaBotTwo	27	39800	dungeon.are	standing	62	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797712908	cmd	DaBotTwo	27	39800	dungeon.are	standing	62	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797712908	area	DaBotTwo	27	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1797712912	spotted	DaBotTwo	27	2435	dresden_xmas.are	1909	herb	41	a sprig of mistletoe	873	1	scatter	arrive
+1797712912	passed	DaBotTwo	27	2436	dresden_xmas.are	1909	herb	41	a sprig of mistletoe	873	0	1	scatter	2435	left
+1797712916	laid	-	0	0	-	1988	herb	40	a clove	7852	valley.are	scatter
+1797712916	laid	-	0	0	-	1989	herb	53	a huckleberry	7837	valley.are	scatter
