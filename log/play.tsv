@@ -58872,3 +58872,30 @@
 1797686991	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	socket	ruby glo	Mirabel sets a flawed ruby with a few quick turns of her pliers. // Superior gloves of Valhalla has 1 socket: //   1) a flawed ruby	-	-
 1797686995	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	read	glo	Superior gloves of Valhalla, item level 9. // Quality: magic; made for a thief. // Found by Trentlin on floor 1 of The Burning Below, 2026-12-19.	-	+
 1797687000	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	wear	glo	You stop using gauntlets of the Boar. // You wear Superior gloves of Valhalla on your hands.	-	-
+1797687003	item	Trentlin	11	39800	dungeon.are	39827	gloves of the Hawk	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797687003	coin	Trentlin	11	39800	dungeon.are	+1836	other	salvage	-	24230240120
+1797687003	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	salvage	glo	Mirabel breaks gloves of the Hawk down at her bench. // 1 piece: 18s 36c.	-	-
+1797687005	item	Trentlin	11	39800	dungeon.are	39827	gauntlets of the Boar	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797687005	coin	Trentlin	11	39800	dungeon.are	+1428	other	salvage	-	24230241548
+1797687005	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	salvage	gaunt	Mirabel breaks gauntlets of the Boar down at her bench. // 1 piece: 14s 28c.	-	-
+1797687006	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	inventory		You are carrying: // ( 3) a pale healing draught //      a pale mana draught	-	+
+1797687012	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	compare	cloa	A) a Blue rimmed, white cloak, item level 11 // B) a torc of the Bear -- Magic, item level 8 (worn) //                        A            B	-	+
+1797687017	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	remove	tor	You stop using a torc of the Bear.	-	-
+1797687019	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	wear	cloa	You wear a Blue rimmed, white cloak around your neck.	-	-
+1797687019	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	wear	cloa	You wear a Blue rimmed, white cloak around your neck.	-	-
+1797687022	got	Trentlin	11	39800	dungeon.are	39920	a chipped amethyst	treasure	1	1	salvage	-
+1797687022	item	Trentlin	11	39800	dungeon.are	39834	a torc of the Bear	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797687022	coin	Trentlin	11	39800	dungeon.are	+1632	other	salvage	-	24230243180
+1797687022	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	salvage	tor	Mirabel breaks a torc of the Bear down at her bench. // First the stones set in it, back whole: a chipped amethyst. // 1 piece: 16s 32c.	-	-
+1797687028	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	inventory		You are carrying: // ( 2) a chipped amethyst // ( 3) a pale healing draught	-	+
+1797687031	coin	Trentlin	11	39800	dungeon.are	-5	spent	buy	-	24230243175
+1797687031	got	Trentlin	11	39800	dungeon.are	39920	a chipped amethyst	treasure	1	1	buy	-
+1797687031	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	buy	am	You buy a chipped amethyst from Mirabel for 5c.	-	-
+1797687033	coin	Trentlin	11	39800	dungeon.are	-1224	spent	combine	-	24230241951
+1797687033	item	Trentlin	11	39800	dungeon.are	39920	a chipped amethyst	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797687033	item	Trentlin	11	39800	dungeon.are	39920	a chipped amethyst	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797687033	item	Trentlin	11	39800	dungeon.are	39920	a chipped amethyst	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797687033	got	Trentlin	11	39800	dungeon.are	39921	a flawed amethyst	treasure	6	1224	combine	-
+1797687033	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	combine	am	You pay Mirabel 12s 24c; she fuses three chipped amethysts into a flawed amethyst.	-	-
+1797687042	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	aquest	info	.-[ Quest Summary ]-------------------------------------------. // | Quest Points: 1736 // | Next Quest  : Ready! Find a questmaster and type AQUEST REQUEST.	-	+
+1797687044	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	bounty		Today's bounties (new ones at midnight UTC, in 10 h 29 min): //   1) Complete a dungeon.                                  done, paid. //   2) Slay 4 floor guardians.                              done, paid.	-	+
