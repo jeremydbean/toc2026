@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797648119
+LogO 1797648198
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 72203
+Plyd 72282
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 712 982 53
-MeleeRatio 1514 982
+SkillDamage 658 983 53
+MeleeRatio 1548 983
 Scro 22
 Room 39800
 Dungeon 132 1797645870 20806 182 925
-DRenown 564 564 0 20806 37 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
+DRenown 568 568 0 20806 41 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  850 1075 1195 1195 412 412
+HMV  545 1075 1195 1195 412 412
 NewGold 21561
 NewPlat 2109
-NewCopp 8087
+NewCopp 8195
 NewSilv 217
 BankCP 0
 IntTime 1797648058
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1057
+AchKills 1058
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -123,7 +123,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 7
 AchCount dungeon-runs 10
-AchCount dungeon-floors 41
+AchCount dungeon-floors 42
 AchCount dungeon-bosses 10
 AchCount dungeon-epics 3
 AchCount dungeon-legendaries 1
@@ -133,7 +133,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797648119
+LastOut  1797648198
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -145,7 +145,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1556
-Exp  151338
+Exp  151655
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -217,8 +217,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  53   6   3   2    2097152          0
-AffD 'sanctuary'  26  40   0   0        128          0
+AffD 'haste'  53   5   3   2    2097152          0
+AffD 'sanctuary'  26  39   0   0        128          0
 End
 
 #O
@@ -3768,6 +3768,34 @@ ExDe ravenbrow coif rare provenance~ Ravenbrow, a coif, item level 53.
 Quality: rare; made for a thief.
 Found by DaBotTwo on floor 4 of Fort Ransom (run 132), 2026-12-19; serial 1797647980000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name cracked torc junk~
+ShD  a Cracked torc~
+Desc A Cracked torc lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe cracked torc junk provenance~ a Cracked torc, item level 53.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 4 of Fort Ransom (run 132), 2026-12-19; serial 1797648136000.
+~
+End
+
+#O
+Vnum 29929
+Nest 0
+Wear -1
+Cost 1000000
+Cond 100
+Repd 0
+Affect -1 0 -1 -4 4 0 0
 End
 
 #END
