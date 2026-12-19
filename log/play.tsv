@@ -58785,3 +58785,33 @@
 1797686758	laid	-	0	0	-	1152	herb	42	a marjoram plant	2389	mahntor.are	scatter
 1797686758	laid	-	0	0	-	1153	component	61	a mummy's wrapping	13307	solace.are	scatter
 1797686764	cmd	Trentlin	10	40083	dungeon.are	fighting	99	0	fight	trip		You trip Askel the Stair-Sworn and Askel the Stair-Sworn goes down! // Your trip scratches Askel the Stair-Sworn.	-	-
+1797686769	cmd	Trentlin	10	40083	dungeon.are	fighting	99	0	fight	trip		You trip Askel the Stair-Sworn and Askel the Stair-Sworn goes down! // Your trip scratches Askel the Stair-Sworn.	-	-
+1797686774	coin	Trentlin	10	40083	dungeon.are	+2	loot	autogold	corpse of Askel the Stair-Sworn	24230239475
+1797686776	cmd	Trentlin	10	40083	dungeon.are	standing	98	0	-	look	in cor	Corpse of Askel the Stair-Sworn contains: //      a tarnished vault key //      Sturdy sleeves	-	-
+1797686778	cmd	Trentlin	10	40090	dungeon.are	standing	98	0	-	down		Found for you: Plain sleeves. // Not an upgrade: -4% damage per round over some soldier arm plates. // Smeltgrim Lord of the Slag: He swims in the molten rock as a fish swims in a stream.	-	+
+1797686780	cmd	Trentlin	10	40090	dungeon.are	standing	98	0	-	read	map	A tattered map of floor 4 of 4 of The Burning Below: //   [ ]-[B] [ ]-[ ]-[ ] //   [ ]+[V] [ ]-[ ]-[ ]-[ ]-[S]	-	+
+1797686785	cmd	Trentlin	10	40091	dungeon.are	standing	98	0	-	east		A Healing Room //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.  This is a healing room.  Nothing is	-	+
+1797686786	cmd	Trentlin	10	40092	dungeon.are	standing	98	0	-	east		A scorched tunnel //   The stink of sulphur hangs heavy here.  Every so often the floor // trembles, and dust sifts down.	-	+
+1797686787	cmd	Trentlin	10	40092	dungeon.are	standing	98	0	-	north		The red bat lunges into your path before you can get away! // You dodge the red bat's attack.	-	-
+1797686787	refused	Trentlin	10	40092	dungeon.are	fighting	98	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797686789	cmd	Trentlin	10	40092	dungeon.are	fighting	98	0	fight	trip		You trip the red bat and the red bat goes down! // Your trip scratches the red bat.	-	-
+1797686792	coin	Trentlin	10	40092	dungeon.are	+2	loot	autogold	corpse of the red bat	24230239477
+1797686794	cmd	Trentlin	10	40092	dungeon.are	standing	98	0	-	trip		But you aren't fighting anyone!	-	-
+1797686796	cmd	Trentlin	10	40092	dungeon.are	fighting	98	0	fight	look	in c	Corpse of the red bat contains: //      a pale mana draught	-	-
+1797686798	coin	Trentlin	10	40092	dungeon.are	+14	loot	sacrifice	-	24230239491
+1797686798	cmd	Trentlin	10	40092	dungeon.are	fighting	98	0	fight	sacrifice	cor all	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797686798	coin	Trentlin	10	40092	dungeon.are	+2	loot	autogold	corpse of a fire newt sergeant	24230239493
+1797686799	cmd	Trentlin	10	40092	dungeon.are	standing	98	0	-	trip		But you aren't fighting anyone!	-	-
+1797686801	cmd	Trentlin	10	40092	dungeon.are	standing	98	0	-	look	in co	Corpse of a fire newt sergeant contains: //      Nothing.	-	-
+1797686802	coin	Trentlin	10	40092	dungeon.are	+14	loot	sacrifice	-	24230239507
+1797686802	cmd	Trentlin	10	40092	dungeon.are	standing	98	0	-	sacrifice	co	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797686802	cmd	Trentlin	10	40093	dungeon.are	standing	98	0	-	north		A cinder-strewn gallery //   Black glass crunches underfoot where the rock once ran like water.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797686802	cmd	Trentlin	10	40098	dungeon.are	standing	98	0	-	north		A smoking fissure //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1797686803	cmd	Trentlin	10	40099	dungeon.are	standing	98	0	-	west		A smoking corridor //   The air shimmers with heat, and every breath burns.  Old chains hang from // the walls, their links fused together by heat.  Vents in the floor hiss	-	+
+1797686804	cmd	Trentlin	10	40100	dungeon.are	standing	97	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A hall of black glass	-	+
+1797686805	cmd	Trentlin	10	40101	dungeon.are	standing	97	0	-	north		Luck is with you: you slip past a fire newt worker before it can lunge. // An antechamber of black basalt //   The walls are streaked with soot in the shape of reaching hands.  The	-	+
+1797686811	cmd	Trentlin	10	40101	dungeon.are	fighting	97	0	fight	trip		You trip Gunnhild the Stubborn and Gunnhild the Stubborn goes down! // Your trip scratches Gunnhild the Stubborn.	-	-
+1797686817	cmd	Trentlin	10	40101	dungeon.are	fighting	97	0	fight	trip		You trip Gunnhild the Stubborn and Gunnhild the Stubborn goes down! // Your trip scratches Gunnhild the Stubborn.	-	-
+1797686819	laid	-	0	0	-	1172	herb	48	an alfalfa sprout	7580	astral.are	scatter
+1797686819	laid	-	0	0	-	1173	herb	37	a sprig of catnip	7584	astral.are	scatter
+1797686823	cmd	Trentlin	10	40101	dungeon.are	fighting	98	0	fight	trip		You trip Gunnhild the Stubborn and Gunnhild the Stubborn goes down! // Your trip scratches Gunnhild the Stubborn.	-	-
