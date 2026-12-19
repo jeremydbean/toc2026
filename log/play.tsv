@@ -57029,3 +57029,36 @@
 1797677514	cmd	DaBotTwo	7	40223	dungeon.are	standing	71	0	-	fill	skin spring	Your container is full.	-	-
 1797677515	cmd	DaBotTwo	7	40241	dungeon.are	standing	71	0	-	west		A weed-choked corridor //   Strands of black weed hang from the ceiling, dripping.  The air is damp // and heavy, and every sound echoes.	-	+
 1797677516	cmd	DaBotTwo	7	40241	dungeon.are	standing	71	0	-	kill	foe	Your punch grazes the triton archer. // Your punch scratches the triton archer. // Your punch misses the triton archer.	-	-
+1797677526	got	DaBotTwo	7	40241	dungeon.are	39824	a Sturdy hood	armor	7	714	autoloot	corpse of the triton archer
+1797677526	coin	DaBotTwo	7	40241	dungeon.are	+1	loot	autoloot	corpse of the triton archer	7040298507
+1797677526	coin	DaBotTwo	7	40241	dungeon.are	+12	loot	(violence)	corpse of the triton archer	7040298519
+1797677527	cmd	DaBotTwo	7	40241	dungeon.are	standing	71	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 6 (14/21 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 5036 experience, 211 quest points.	-	+
+1797677527	cmd	DaBotTwo	7	40241	dungeon.are	standing	71	0	-	wear	'sturdy hood'	You stop using a Rusted hood. // You wear a Sturdy hood on your head.	-	-
+1797677528	cmd	DaBotTwo	7	40223	dungeon.are	standing	71	0	-	east		A Healing Room //   Shells crunch underfoot among the bones of drowned things.  A broken // statue lies on its side, half sunk in silt.  This is a healing room.	-	+
+1797677529	cmd	DaBotTwo	7	40220	dungeon.are	standing	71	0	-	east		The foot of the flooded stair //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.  The stair you came down has	-	+
+1797677530	cmd	DaBotTwo	7	40221	dungeon.are	standing	71	0	-	east		A pool-filled chamber //   The water here is very still and very black.  The floor is slick with // green slime.	-	+
+1797677531	cmd	DaBotTwo	7	40227	dungeon.are	standing	71	0	-	south		A temple hall knee-deep in water //   The air is damp and heavy, and every sound echoes.  The walls are crusted // with barnacles and pale coral.	-	+
+1797677533	coin	DaBotTwo	7	40227	dungeon.are	+1	loot	autoloot	corpse of the sea-horse	7040298520
+1797677533	coin	DaBotTwo	7	40227	dungeon.are	+4	loot	kill	corpse of the sea-horse	7040298524
+1797677533	cmd	DaBotTwo	7	40227	dungeon.are	standing	71	1	-	kill	foe	Your punch injures the sea-horse. // The sea-horse is DEAD!! // You receive 100 experience points.	-	+
+1797677537	cmd	DaBotTwo	7	40224	dungeon.are	standing	71	0	-	east		A weed-choked corridor //   A tide line runs along the wall well above your head.  The water here is // very still and very black.	-	+
+1797677538	got	DaBotTwo	7	40224	dungeon.are	39828	Battleworn sleeves	armor	7	714	autoloot	corpse of the sea-horse
+1797677538	coin	DaBotTwo	7	40224	dungeon.are	+1	loot	autoloot	corpse of the sea-horse	7040298525
+1797677538	coin	DaBotTwo	7	40224	dungeon.are	+6	loot	kill	corpse of the sea-horse	7040298531
+1797677538	cmd	DaBotTwo	7	40224	dungeon.are	standing	71	1	-	kill	foe	Your punch hits the sea-horse. // Your punch grazes the sea-horse. // Your punch hits the sea-horse.	-	+
+1797677542	cmd	DaBotTwo	7	40225	dungeon.are	standing	71	0	-	east		A temple hall knee-deep in water //   The air is damp and heavy, and every sound echoes.  The walls are crusted // with barnacles and pale coral.	-	+
+1797677544	cmd	DaBotTwo	7	40225	dungeon.are	standing	71	0	-	kill	foe	Your punch scratches A giant leech. // A giant leech dodges your attack. // Your punch misses A giant leech.	-	-
+1797677565	coin	DaBotTwo	7	40225	dungeon.are	+1	loot	autoloot	corpse of A giant leech	7040298532
+1797677565	coin	DaBotTwo	7	40225	dungeon.are	+10	loot	(violence)	corpse of A giant leech	7040298542
+1797677566	cmd	DaBotTwo	7	40225	dungeon.are	standing	71	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 6 (17/21 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5336 experience, 211 quest points.	-	+
+1797677567	cmd	DaBotTwo	7	40229	dungeon.are	standing	71	0	-	south		A flooded corridor //   The floor is slick with green slime.  Somewhere the tide booms against // stone, far off and deep.  The water here hides sudden drops and sharp	-	+
+1797677568	skill	DaBotTwo	7	40229	dungeon.are	hand to hand	75	76	success	kill
+1797677568	cmd	DaBotTwo	7	40229	dungeon.are	standing	71	0	-	kill	foe	Your punch grazes the triton sergeant. // You have become better at hand to hand! // Your punch hits the triton sergeant.	-	+
+1797677568	got	DaBotTwo	7	40229	dungeon.are	39837	a pale healing draught	potion	7	357	autoloot	corpse of the triton sergeant
+1797677568	coin	DaBotTwo	7	40229	dungeon.are	+1	loot	autoloot	corpse of the triton sergeant	7040298543
+1797677568	coin	DaBotTwo	7	40229	dungeon.are	+8	loot	(violence)	corpse of the triton sergeant	7040298551
+1797677571	cmd	DaBotTwo	7	40229	dungeon.are	standing	71	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 6 (18/21 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5436 experience, 211 quest points.	-	+
+1797677571	cmd	DaBotTwo	7	40232	dungeon.are	standing	71	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A coral-crusted gallery	-	+
+1797677571	cmd	DaBotTwo	7	40232	dungeon.are	standing	71	0	-	east		Alas, you cannot go that way.	-	-
+1797677572	cmd	DaBotTwo	7	40235	dungeon.are	standing	71	0	-	south		A stair going down //   Somewhere the tide booms against stone, far off and deep.  The walls are // crusted with barnacles and pale coral.  Worn steps lead down into deeper,	-	+
+1797677574	cmd	DaBotTwo	7	40235	dungeon.are	standing	71	0	-	kill	foe	Your punch misses Ostrava the Doorbreaker. // Your punch scratches Ostrava the Doorbreaker. // Your punch hits Ostrava the Doorbreaker.	-	-
