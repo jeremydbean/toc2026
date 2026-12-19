@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797646408
+LogO 1797646460
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 70492
+Plyd 70544
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 790 953 53
-MeleeRatio 1537 953
+SkillDamage 920 955 53
+MeleeRatio 1584 955
 Scro 22
 Room 39800
 Dungeon 132 1797645870 20806 155 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  794 1075 1174 1174 412 412
+HMV  623 1075 1174 1174 412 412
 NewGold 8664
 NewPlat 2109
-NewCopp 5107
+NewCopp 5319
 NewSilv 217
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1028
+AchKills 1030
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -132,7 +132,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797646408
+LastOut  1797646460
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -144,7 +144,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1529
-Exp  148058
+Exp  148317
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -216,9 +216,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  52   4 -63  17          0          0
-AffD 'haste'  45  54   3   2    2097152          0
-AffD 'sanctuary'  33  54   0   0        128          0
+AffD 'stone skin'  52   3 -63  17          0          0
+AffD 'haste'  44  53   3   2    2097152          0
+AffD 'sanctuary'  33  53   0   0        128          0
 End
 
 #O
@@ -3448,6 +3448,45 @@ Val  11 11 11 11 0
 ExDe fine ring common provenance~ a Fine ring, item level 53.
 Quality: common; made for a monk.
 Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646404000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name greaves breas magic~
+ShD  greaves of Breas~
+Desc Greaves of Breas lie here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+Affect -1 53 -1 -8 17 0 0
+Affect -1 53 -1 24 13 0 0
+ExDe greaves breas magic provenance~ greaves of Breas, item level 53.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646440000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name moth-eaten pendant junk~
+ShD  a Moth-eaten pendant~
+Desc A Moth-eaten pendant lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 53.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646452000.
 ~
 End
 
