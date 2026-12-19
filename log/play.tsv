@@ -31346,3 +31346,16 @@
 1797723657	cmd	Ravagger	22	16001	pirate.are	fighting	25	0	fight	kick		Your kick hits The sailor.	-	-
 1797723660	cmd	Ravagger	22	16001	pirate.are	fighting	21	0	fight	trip		Your trip misses The sailor.	-	-
 1797723663	cmd	Ravagger	22	16001	pirate.are	fighting	21	0	fight	kick		Your kick scratches The sailor.	-	-
+1797723666	cmd	Ravagger	22	16001	pirate.are	standing	21	0	-	trip		But you aren't fighting anyone!	-	-
+1797723667	cmd	Ravagger	22	16002	pirate.are	standing	21	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1797723669	cmd	Ravagger	22	16002	pirate.are	standing	21	0	-	kill	sai	The sailor dodges your attack. // Your punch injures The sailor. // The sailor dodges your attack.	-	-
+1797723672	cmd	Ravagger	22	16002	pirate.are	fighting	17	0	fight	kill	sai	You do the best you can!	-	-
+1797723672	skill	Ravagger	22	16002	pirate.are	dodge	62	63	success	(violence)
+1797723676	refused	Ravagger	22	16002	pirate.are	stunned	0	0	-	kick		You are too stunned to do that.	refusal:position	-
+1797723677	refused	Ravagger	22	16002	pirate.are	stunned	0	0	-	trip		You are too stunned to do that.	refusal:position	-
+1797723678	coin	DaBotTwo	27	40013	dungeon.are	+2	loot	autoloot	corpse of the giant lizard	7066968618
+1797723678	coin	DaBotTwo	27	40013	dungeon.are	+50	loot	(violence)	corpse of the giant lizard	7066968668
+1797723679	cmd	DaBotTwo	27	40013	dungeon.are	standing	90	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 27 (2/16 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 289 experience, 0 quest points.	-	+
+1797723680	cmd	DaBotTwo	27	40015	dungeon.are	standing	90	0	-	south		A courtyard swallowed by trees //   The air is hot, wet and loud with the drone of insects.  Light falls in // green shafts through holes in the broken roof.	-	+
+1797723681	cmd	DaBotTwo	27	40015	dungeon.are	standing	90	0	-	kill	foe	The Priest dodges your attack. // Your punch grazes the Priest. // Your punch maims the Priest!	-	-
+1797723704	cmd	Ravagger	22	16002	pirate.are	standing	77	0	-	stand		You are already standing.	-	-
