@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797645482
+LogO 1797645531
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 69566
+Plyd 69615
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 675 922 53
-MeleeRatio 1647 922
+SkillDamage 625 924 53
+MeleeRatio 1682 924
 Scro 22
 Room 39800
 Dungeon 132 1797645870 20806 133 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  874 1075 1174 1174 412 412
+HMV  802 1075 1174 1174 412 412
 NewGold 66
 NewPlat 2109
-NewCopp 1913
+NewCopp 2121
 NewSilv 217
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 997
+AchKills 999
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -131,7 +131,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797645482
+LastOut  1797645531
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -143,7 +143,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1507
-Exp  144525
+Exp  144733
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -215,8 +215,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  45  58   3   2    2097152          0
-AffD 'sanctuary'  35  58   0   0        128          0
+AffD 'haste'  45  57   3   2    2097152          0
+AffD 'sanctuary'  35  57   0   0        128          0
 End
 
 #O
@@ -3206,6 +3206,21 @@ ExDe frayed bracer junk provenance~ a Frayed bracer, item level 53.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 2 of Fort Ransom (run 132), 2026-12-19; serial 1797645463000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
