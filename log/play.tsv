@@ -59344,3 +59344,18 @@
 1797708598	cmd	DaBotTwo	15	40160	dungeon.are	standing	98	0	-	wear	'starless breastplate'	You do not have that item.	-	-
 1797708601	cmd	DaBotTwo	15	40160	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797708603	cmd	DaBotTwo	15	40161	dungeon.are	standing	98	0	-	west		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  Shards of rock hang // in the air, turning slowly, never falling.  This is a healing room.	-	+
+1797708604	cmd	DaBotTwo	15	40161	dungeon.are	standing	98	0	-	fill	skin spring	Your container is full.	-	-
+1797708605	cmd	DaBotTwo	15	40174	dungeon.are	standing	98	0	-	north		A chamber with no walls //   Shards of rock hang in the air, turning slowly, never falling.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1797708606	cmd	DaBotTwo	15	40174	dungeon.are	standing	98	0	-	kill	foe	Your punch wounds the nightmare. // Your punch injures the nightmare. // Your punch hits the nightmare.	-	-
+1797708611	got	DaBotTwo	15	40174	dungeon.are	39837	a healing draught	potion	15	38280	autoloot	corpse of the nightmare
+1797708611	coin	DaBotTwo	15	40174	dungeon.are	+2	loot	autoloot	corpse of the nightmare	7043756575
+1797708611	coin	DaBotTwo	15	40174	dungeon.are	+24	loot	(violence)	corpse of the nightmare	7043756599
+1797708611	cmd	DaBotTwo	15	40174	dungeon.are	standing	98	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 15 (1/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797708612	cmd	DaBotTwo	15	40177	dungeon.are	standing	98	0	-	east		A shard of drifting rock //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797708614	cmd	DaBotTwo	15	40177	dungeon.are	standing	98	0	-	kill	foe	Your punch misses A hezrou. // Your punch misses A hezrou. // Your punch decimates A hezrou!	-	-
+1797708615	laid	-	0	0	-	1374	herb	38	a foxglove flower	5703	mid_ruin.are	scatter
+1797708615	laid	-	0	0	-	1375	herb	48	an alfalfa sprout	5828	mid_ruin.are	scatter
+1797708620	got	DaBotTwo	15	40177	dungeon.are	39832	a Champion's armband	armor	15	153120	autoloot	corpse of A hezrou
+1797708620	coin	DaBotTwo	15	40177	dungeon.are	+2	loot	autoloot	corpse of A hezrou	7043756601
+1797708620	coin	DaBotTwo	15	40177	dungeon.are	+28	loot	(violence)	corpse of A hezrou	7043756629
+1797708620	cmd	DaBotTwo	15	40177	dungeon.are	standing	97	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 15 (2/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 239 experience, 0 quest points.	-	+
