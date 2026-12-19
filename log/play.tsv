@@ -57509,3 +57509,20 @@
 1797678841	cmd	DaBotTwo	10	40093	dungeon.are	standing	84	0	-	fill	skin spring	Your container is full.	-	-
 1797678843	cmd	DaBotTwo	10	40094	dungeon.are	standing	84	0	-	west		A crooked stair landing //   The air is cold and smells of wet stone and old incense.  Faded paintings // of mourners walk in procession along the plaster.  A faint draught stirs	-	+
 1797678844	cmd	DaBotTwo	10	40094	dungeon.are	standing	84	0	-	kill	foe	An evil wight dodges your attack. // Your punch misses an evil wight. // Your punch misses an evil wight.	-	-
+1797678857	got	DaBotTwo	10	40094	dungeon.are	39833	a Fine band	armor	10	51040	autoloot	corpse of an evil wight
+1797678857	got	DaBotTwo	10	40094	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of an evil wight
+1797678857	coin	DaBotTwo	10	40094	dungeon.are	+51000	loot	autoloot	corpse of an evil wight	7040478862
+1797678857	coin	DaBotTwo	10	40094	dungeon.are	+1	loot	autoloot	corpse of an evil wight	7040478863
+1797678857	coin	DaBotTwo	10	40094	dungeon.are	+20	loot	(violence)	corpse of an evil wight	7040478883
+1797678857	cmd	DaBotTwo	10	40094	dungeon.are	standing	84	0	-	dungeon		Charnel Deep, floor 4 of 4 at level 10 (3/23 cleared), 110 min left. // Below waits Dunmarrow the Unburied. // This run: +2.5 levels (cap 0), 5473 experience, 314 quest points.	-	+
+1797678859	cmd	DaBotTwo	10	40095	dungeon.are	standing	84	0	-	west		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797678866	cmd	DaBotTwo	10	40095	dungeon.are	fighting	75	0	fight	kill	foe	You do the best you can!	-	-
+1797678872	level	DaBotTwo	11	40095	dungeon.are	10	11	Monk 	1	23678	297	(violence)
+1797678872	coin	DaBotTwo	11	40095	dungeon.are	+51000	loot	autoloot	corpse of a Draconian zombie	7040529883
+1797678872	coin	DaBotTwo	11	40095	dungeon.are	+1	loot	autoloot	corpse of a Draconian zombie	7040529884
+1797678872	coin	DaBotTwo	11	40095	dungeon.are	+12	loot	(violence)	corpse of a Draconian zombie	7040529896
+1797678872	cmd	DaBotTwo	11	40095	dungeon.are	standing	71	0	-	dungeon		Charnel Deep, floor 4 of 4 at level 10 (4/23 cleared), 110 min left. // Below waits Dunmarrow the Unburied. // This run: +2.6 levels (cap 0), 5573 experience, 314 quest points.	-	+
+1797678872	cmd	DaBotTwo	11	40095	dungeon.are	standing	71	0	-	spells		You know no spells.	-	-
+1797678873	cmd	DaBotTwo	11	40096	dungeon.are	standing	71	0	-	south		A cramped burial cell //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1797678875	cmd	DaBotTwo	11	40097	dungeon.are	standing	71	0	-	south		A hall of stone coffins //   Roots have pushed through the ceiling and hang down like grey hair.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797678876	cmd	DaBotTwo	11	40097	dungeon.are	standing	71	0	-	kill	foe	Your punch grazes the ghoul. // The ghoul parries your attack. // Your punch grazes the ghoul.	-	-
