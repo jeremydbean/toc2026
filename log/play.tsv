@@ -30274,3 +30274,21 @@
 1797710642	cmd	DaBotTwo	22	40098	dungeon.are	standing	65	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 22 (7/16 cleared), 227 min left. // Below waits Kessa Coalheart the Furnace Queen: Summoner. // This run: +3.1 levels (cap 0), 6637 experience, 352 quest points.	-	+
 1797710643	cmd	DaBotTwo	22	40099	dungeon.are	standing	65	0	-	south		A storeroom of rusted ingots //   Rows of anvils stand in the gloom, every one worn into a shallow bowl.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
 1797710644	cmd	DaBotTwo	22	40099	dungeon.are	standing	65	0	-	kill	foe	The dwarf parries your attack. // Your punch MUTILATES the dwarf! // Your punch scratches the dwarf.	-	-
+1797710656	got	DaBotTwo	22	40099	dungeon.are	39823	a Cracked hauberk	armor	22	224576	autoloot	corpse of the dwarf
+1797710656	coin	DaBotTwo	22	40099	dungeon.are	+224500	loot	autoloot	corpse of the dwarf	7051392131
+1797710656	coin	DaBotTwo	22	40099	dungeon.are	+2	loot	autoloot	corpse of the dwarf	7051392133
+1797710656	coin	DaBotTwo	22	40099	dungeon.are	+40	loot	(violence)	corpse of the dwarf	7051392173
+1797710657	cmd	DaBotTwo	22	40099	dungeon.are	standing	60	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 22 (8/16 cleared), 227 min left. // Below waits Kessa Coalheart the Furnace Queen: Summoner. // This run: +3.1 levels (cap 0), 6768 experience, 352 quest points.	-	+
+1797710658	cmd	DaBotTwo	22	40099	dungeon.are	standing	60	0	-	unlock	east	*Click*	-	-
+1797710658	cmd	DaBotTwo	22	40099	dungeon.are	standing	60	0	-	open	east	Ok.	-	-
+1797710658	cmd	DaBotTwo	22	40110	dungeon.are	standing	60	0	-	east		A sealed strongroom //   The air is hot and dry and tastes of iron and old coal smoke.  Rows of // anvils stand in the gloom, every one worn into a shallow bowl.  An	-	+
+1797710660	cmd	DaBotTwo	22	40110	dungeon.are	standing	60	0	-	unlock	chest	*Click*	-	-
+1797710660	cmd	DaBotTwo	22	40110	dungeon.are	standing	60	0	-	open	chest	Ok.	-	-
+1797710660	got	DaBotTwo	22	40110	dungeon.are	39830	a Rusted mantle	armor	22	224576	get	an iron-bound chest
+1797710660	coin	DaBotTwo	22	40110	dungeon.are	+673700	loot	get	an iron-bound chest	7052065873
+1797710660	cmd	DaBotTwo	22	40110	dungeon.are	standing	60	0	-	get	all chest	You get a Rusted mantle from an iron-bound chest. // Not an upgrade: -6% damage per round over the Blackrook cloak. // You get 6737 silver coins from an iron-bound chest.	-	-
+1797710661	cmd	DaBotTwo	22	40099	dungeon.are	standing	60	0	-	west		A storeroom of rusted ingots //   Rows of anvils stand in the gloom, every one worn into a shallow bowl.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797710662	cmd	DaBotTwo	22	40100	dungeon.are	standing	60	0	-	west		A storeroom of rusted ingots //   Rails for ore carts run along the floor and vanish into the dark. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797710664	cmd	DaBotTwo	22	40100	dungeon.are	standing	60	0	-	kill	foe	The dwarf dodges your attack. // Your punch scratches the dwarf. // Your punch scratches the dwarf.	-	-
+1797710670	laid	-	0	0	-	1733	herb	42	a marjoram plant	7405	sewer.are	scatter
+1797710670	laid	-	0	0	-	1734	component	54	eye of newt	13504	hell.are	scatter
