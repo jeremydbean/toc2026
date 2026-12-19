@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797641741
+LogO 1797641785
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 65825
+Plyd 65869
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 549 856 52
-MeleeRatio 1695 856
+SkillDamage 495 857 52
+MeleeRatio 1670 857
 Scro 22
 Room 39800
 Dungeon 131 1797642800 20805 162 925
-DRenown 467 467 0 20806 0 20805 4 0 0 20806 2972 8 3 2 0 2 30 6 8 1 0 1 15 15 -
+DRenown 467 467 0 20806 0 20805 4 0 0 20806 2972 8 3 2 0 2 30 7 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  608 1071 1162 1162 406 406
+HMV  871 1071 1162 1162 406 406
 NewGold 18
 NewPlat 1658
-NewCopp 637
+NewCopp 740
 NewSilv 44
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 930
+AchKills 931
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -128,7 +128,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797641741
+LastOut  1797641785
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -140,7 +140,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1374
-Exp  135033
+Exp  135159
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -212,9 +212,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  52   7 -62  17          0          0
-AffD 'sanctuary'  52  57   0   0        128          0
-AffD 'haste'  51  57   4   2    2097152          0
+AffD 'stone skin'  52   6 -62  17          0          0
+AffD 'sanctuary'  51  56   0   0        128          0
+AffD 'haste'  51  56   4   2    2097152          0
 End
 
 #O
@@ -3023,21 +3023,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39825
 Nest 0
 Name plain greaves common~
@@ -3053,6 +3038,39 @@ ExDe plain greaves common provenance~ Plain greaves, item level 52.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 1 of The Sporewarren (run 131), 2026-12-19; serial 1797641730000.
 ~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sturdy helm common~
+ShD  a Sturdy helm~
+Desc A Sturdy helm lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  16 16 16 16 0
+ExDe sturdy helm common provenance~ a Sturdy helm, item level 52.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 1 of The Sporewarren (run 131), 2026-12-19; serial 1797641766000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
