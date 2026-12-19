@@ -52048,3 +52048,23 @@
 1797649186	cmd	DaBotTwo	53	40017	dungeon.are	standing	90	0	-	west		A tunnel furred with mould //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
 1797649187	cmd	DaBotTwo	53	40023	dungeon.are	standing	90	0	-	west		A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
 1797649189	cmd	DaBotTwo	53	40023	dungeon.are	standing	90	0	-	backstab	foe	Your backstab misses a giant spider.	-	-
+1797649206	coin	DaBotTwo	53	40023	dungeon.are	+1	loot	autoloot	corpse of a giant spider	2869937919
+1797649206	coin	DaBotTwo	53	40023	dungeon.are	+98	loot	(violence)	corpse of a giant spider	2869938017
+1797649206	cmd	DaBotTwo	53	40023	dungeon.are	standing	87	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 53 (7/23 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 723 experience, 0 quest points.	-	+
+1797649207	cmd	DaBotTwo	53	40017	dungeon.are	standing	87	0	-	east		A tunnel furred with mould //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797649208	cmd	DaBotTwo	53	40014	dungeon.are	standing	87	0	-	south		A sunken mushroom grove //   Something has been dragged through here, leaving a trail of crushed caps. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1797649210	cmd	DaBotTwo	53	40011	dungeon.are	standing	87	0	-	south		A chamber of puffball heaps //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797649211	cmd	DaBotTwo	53	40007	dungeon.are	standing	87	0	-	south		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797649212	cmd	DaBotTwo	53	40003	dungeon.are	standing	87	0	-	west		A Healing Room //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797649213	cmd	DaBotTwo	53	40000	dungeon.are	standing	87	0	-	west		The foot of the root stair //   The floor is soft and gives underfoot, like walking on a wet sponge.  The // air is warm and wet, thick with a sweet, rotten smell.  The roots you	-	+
+1797649215	cmd	DaBotTwo	53	40004	dungeon.are	standing	87	0	-	north		A grotto of giant toadstools //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1797649222	cmd	DaBotTwo	53	40004	dungeon.are	standing	77	0	-	kill	foe	A Dwarven Miner parries your attack. // Your stab === OBLITERATES === A Dwarven Miner! // Your stab === OBLITERATES === A Dwarven Miner!	-	-
+1797649224	cmd	DaBotTwo	53	40004	dungeon.are	fighting	78	0	fight	kill	foe	You do the best you can!	-	-
+1797649233	got	DaBotTwo	53	40004	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Dwarven Miner
+1797649233	coin	DaBotTwo	53	40004	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	2869938018
+1797649233	coin	DaBotTwo	53	40004	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Miner	2869938116
+1797649233	cmd	DaBotTwo	53	40004	dungeon.are	standing	78	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 53 (8/23 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 823 experience, 0 quest points.	-	+
+1797649234	item	DaBotTwo	53	40004	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797649234	cmd	DaBotTwo	53	40004	dungeon.are	standing	78	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 26 quest points!	-	-
+1797649235	cmd	DaBotTwo	53	40008	dungeon.are	standing	78	0	-	north		A cave of glowing caps //   Old mining timbers have rotted to sponge, bearded with grey mould. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797649237	cmd	DaBotTwo	53	40008	dungeon.are	standing	78	0	-	kill	foe	A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack. // A Dwarven Miner dodges your attack.	-	-
