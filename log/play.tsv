@@ -58719,3 +58719,20 @@
 1797686594	cmd	Trentlin	10	40053	dungeon.are	standing	89	0	-	east		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  The // stone underfoot is warm, and in places hot to the touch.	-	+
 1797686595	cmd	Trentlin	10	40055	dungeon.are	standing	89	0	-	east		A hall of fused stone pillars //   The walls are streaked with soot in the shape of reaching hands.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
 1797686595	cmd	Trentlin	10	40055	dungeon.are	standing	89	0	-	east		Alas, you cannot go that way.	-	-
+1797686596	cmd	Trentlin	10	40055	dungeon.are	standing	89	0	-	north		A fire newt sergeant lunges into your path before you can get away! // A fire newt sergeant's chop misses you.	-	-
+1797686597	skill	Trentlin	10	40055	dungeon.are	dagger	82	83	success	(violence)
+1797686598	cmd	Trentlin	10	40055	dungeon.are	fighting	89	0	fight	trip		Your trip misses a fire newt sergeant.	-	-
+1797686600	coin	Trentlin	10	40055	dungeon.are	+2	loot	autogold	corpse of a fire newt sergeant	24230239401
+1797686605	cmd	Trentlin	10	40055	dungeon.are	standing	89	0	-	look	in co	Corpse of a fire newt sergeant contains: //      a pale healing draught	-	-
+1797686608	got	Trentlin	10	40055	dungeon.are	39837	a pale healing draught	potion	10	25520	get	corpse of a fire newt sergeant
+1797686608	cmd	Trentlin	10	40055	dungeon.are	standing	89	0	-	get	all co	You get a pale healing draught from corpse of a fire newt sergeant.	-	-
+1797686609	coin	Trentlin	10	40055	dungeon.are	+16	loot	sacrifice	-	24230239417
+1797686609	cmd	Trentlin	10	40055	dungeon.are	standing	89	0	-	sacrifice	co	The Gods give you 16 copper coins for your sacrifice.	-	-
+1797686611	cmd	Trentlin	10	40056	dungeon.are	standing	89	0	-	north		A stair going down //   The stone underfoot is warm, and in places hot to the touch.  A broken // anvil lies half sunk in hardened slag.  Steps of black glass lead down	-	+
+1797686611	cmd	Trentlin	10	40056	dungeon.are	standing	89	0	-	north		Alas, you cannot go that way.	-	-
+1797686613	cmd	Trentlin	10	40056	dungeon.are	standing	89	0	-	backstab	ty	Your backstab misses Tybalt the Ever-Watching.	-	-
+1797686618	cmd	Trentlin	10	40056	dungeon.are	fighting	89	0	fight	trip		Your trip misses Tybalt the Ever-Watching.	-	-
+1797686622	cmd	Trentlin	10	40056	dungeon.are	fighting	89	0	fight	trip		You trip Tybalt the Ever-Watching and Tybalt the Ever-Watching goes down! // Your trip scratches Tybalt the Ever-Watching.	-	-
+1797686628	cmd	Trentlin	10	40056	dungeon.are	fighting	89	0	fight	trip		You trip Tybalt the Ever-Watching and Tybalt the Ever-Watching goes down! // Your trip scratches Tybalt the Ever-Watching.	-	-
+1797686634	cmd	Trentlin	10	40056	dungeon.are	fighting	89	0	fight	trip		You trip Tybalt the Ever-Watching and Tybalt the Ever-Watching goes down! // Your trip scratches Tybalt the Ever-Watching.	-	-
+1797686640	cmd	Trentlin	10	40056	dungeon.are	fighting	89	0	fight	trip		You trip Tybalt the Ever-Watching and Tybalt the Ever-Watching goes down! // Your trip scratches Tybalt the Ever-Watching.	-	-
