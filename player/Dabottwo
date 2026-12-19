@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797676982
+LogO 1797677047
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 101066
+Plyd 101131
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -48,8 +48,8 @@ LegacyPct 1 75 'search'
 LegacyPct 1 75 'steal'
 Note 1795983333
 NoteSeq 79
-SkillDamage 124 1000 54
-MeleeRatio 1651 1000
+SkillDamage 0 4 5
+MeleeRatio 1243 4
 Scro 22
 Room 39800
 Dungeon 141 1797678178 20806 926 925
@@ -64,10 +64,10 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
 DMastery void 1
-HMV  217 217 214 234 85 214
+HMV  217 217 216 234 91 214
 NewGold 13229
 NewPlat 6908
-NewCopp 5563
+NewCopp 5613
 NewSilv 8
 BankCP 0
 IntTime 1797648058
@@ -76,7 +76,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1565
+AchKills 1571
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -158,7 +158,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797676982
+LastOut  1797677047
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -170,7 +170,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2512
-Exp  10750
+Exp  11485
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -206,7 +206,8 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  -796
-ACs 95 95 95 99
+Dam   1
+ACs 93 93 93 96
 Attr 13 13 18 18 15 8
 AMod 0 0 0 3 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -236,8 +237,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'sanctuary'  30  59   0   0        128          0
-AffD 'haste'  30  59   3   2    2097152          0
+AffD 'sanctuary'  30  58   0   0        128          0
+AffD 'haste'  30  58   3   2    2097152          0
 End
 
 #O
@@ -272,7 +273,7 @@ End
 #O
 Vnum 3704
 Nest 0
-Wear 11
+Wear -1
 Cost 0
 Cond 100
 Repd 0
@@ -589,7 +590,76 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 197 0 0
+Val  0 0 196 0 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name rusted kite shield junk~
+ShD  a Rusted kite shield~
+Desc A Rusted kite shield lies here.~
+Wear 11
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe rusted kite shield junk provenance~ a Rusted kite shield, item level 5.
+Quality: junk; made for a monk.
+Found by DaBotTwo on floor 1 of Halls beneath the Tide (run 141), 2026-12-19; serial 1797677016000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name grim amulet magic~
+ShD  a Grim amulet~
+Desc A Grim amulet lies here.~
+ExtF 64
+Wear 3
+Lev  5
+Cost 1020
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 5 -1 1 19 0 0
+ExDe grim amulet magic provenance~ a Grim amulet, item level 5.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 1 of Halls beneath the Tide (run 141), 2026-12-19; serial 1797677043000.
+~
 End
 
 #STASH
