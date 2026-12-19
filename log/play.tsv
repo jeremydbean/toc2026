@@ -58966,3 +58966,8 @@
 1797707365	cmd	DaBotTwo	12	40000	dungeon.are	standing	100	0	-	wear	'gravewardens coat'	You do not have that item.	-	-
 1797707368	cmd	DaBotTwo	12	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797707369	cmd	DaBotTwo	12	40001	dungeon.are	standing	100	0	-	east		A kennel of iron cages //   Bedrolls and dirty blankets lie in heaps along the walls.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1797707371	cmd	DaBotTwo	12	40001	dungeon.are	standing	100	0	-	shove	foe west	You must learn this skill to use it.	-	-
+1797707372	cmd	DaBotTwo	12	40001	dungeon.are	standing	100	0	-	kill	foe	Your punch scratches the vicious warg. // Your punch injures the vicious warg. // Your punch scratches the vicious warg.	-	-
+1797707383	coin	DaBotTwo	12	40001	dungeon.are	+2	loot	autoloot	corpse of the vicious warg	7043003457
+1797707383	coin	DaBotTwo	12	40001	dungeon.are	+18	loot	(violence)	corpse of the vicious warg	7043003475
+1797707397	laid	-	0	0	-	1205	herb	46	a juniper berry	13	connect.are	scatter
