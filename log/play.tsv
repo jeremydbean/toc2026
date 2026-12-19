@@ -57994,3 +57994,10 @@
 1797684154	cmd	Trentlin	7	40009	dungeon.are	standing	82	0	-	backstab	g	Your backstab grazes An imprisoned githzerai. // Your backstab scratches An imprisoned githzerai. // Your backstab scratches An imprisoned githzerai.	-	-
 1797684159	laid	-	0	0	-	903	herb	46	a juniper berry	29356	voyage.are	scatter
 1797684161	cmd	Trentlin	7	40009	dungeon.are	fighting	82	0	fight	trip		Your trip misses An imprisoned githzerai.	-	-
+1797684165	cmd	Trentlin	7	40009	dungeon.are	fighting	82	0	fight	trip		You trip An imprisoned githzerai and An imprisoned githzerai goes down! // Your trip grazes An imprisoned githzerai.	-	-
+1797684165	coin	Trentlin	7	40009	dungeon.are	+2	loot	autogold	corpse of An imprisoned githzerai	24230223431
+1797684173	cmd	Trentlin	7	40009	dungeon.are	standing	82	0	-	look	in co	Corpse of An imprisoned githzerai contains: //      a scroll of plain sight	-	-
+1797684177	got	Trentlin	7	40009	dungeon.are	39838	a scroll of plain sight	scroll	7	357	get	corpse of An imprisoned githzerai
+1797684177	cmd	Trentlin	7	40009	dungeon.are	standing	82	0	-	get	all co	You get a scroll of plain sight from corpse of An imprisoned githzerai.	-	-
+1797684178	cmd	Trentlin	7	40009	dungeon.are	standing	82	0	-	recite	scr	A scroll of plain sight works on an object: RECITE it at something you carry.	-	-
+1797684182	cmd	Trentlin	7	40009	dungeon.are	standing	82	0	-	recite	scroll	A scroll of plain sight works on an object: RECITE it at something you carry.	-	-
