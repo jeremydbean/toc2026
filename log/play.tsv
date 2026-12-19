@@ -52542,3 +52542,12 @@
 1797652203	cmd	DaBotTwo	53	40099	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 53 (10/27 cleared), 64 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Lichenmaw Eater of the Fallen: Summoner.	-	+
 1797652204	got	DaBotTwo	53	40099	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
 1797652204	cmd	DaBotTwo	53	40099	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797652206	cmd	DaBotTwo	53	40100	dungeon.are	standing	100	0	-	south		A dripping fungal gallery //   Puffballs the size of barrels lean against each other, ready to burst. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797652207	cmd	DaBotTwo	53	40100	dungeon.are	standing	100	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // A Dwarven Miner dodges your attack. // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner!	-	-
+1797652236	got	DaBotTwo	53	40100	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A Dwarven Miner
+1797652236	coin	DaBotTwo	53	40100	dungeon.are	+14330000	loot	autoloot	corpse of A Dwarven Miner	3156544034
+1797652236	coin	DaBotTwo	53	40100	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3156544035
+1797652236	coin	DaBotTwo	53	40100	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	3156544135
+1797652236	cmd	DaBotTwo	53	40100	dungeon.are	standing	95	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 53 (11/27 cleared), 63 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Lichenmaw Eater of the Fallen: Summoner.	-	+
+1797652237	cmd	DaBotTwo	53	40101	dungeon.are	standing	95	0	-	south		A hall of shelf fungus //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1797652239	cmd	DaBotTwo	53	40101	dungeon.are	standing	95	0	-	kill	foe	Your stab *** DEVASTATES *** A Dwarven Miner! // Your stab misses A Dwarven Miner. // A Dwarven Miner dodges your attack.	-	-
