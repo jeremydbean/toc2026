@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797723763
+LogO 1797723823
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 27
+Levl 28
 Tru  70
-Plyd 122547
+Plyd 122607
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 306 27
-MeleeRatio 1035 306
+SkillDamage 0 309 27
+MeleeRatio 1043 309
 Scro 22
 Room 39800
 Dungeon 150 1797724821 20806 926 786
@@ -66,10 +66,10 @@ DMastery forge 2
 DMastery jungle 2
 DMastery crypt 3
 DMastery void 2
-HMV  485 638 610 610 218 368
+HMV  358 651 610 627 229 375
 NewGold 96
 NewPlat 7066
-NewCopp 324
+NewCopp 436
 NewSilv 85
 BankCP 0
 IntTime 1797648058
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1920
+AchKills 1922
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -161,7 +161,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797723763
+LastOut  1797723823
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -173,7 +173,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5355
-Exp  59802
+Exp  60328
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -203,7 +203,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 23
+Prac 26
+Trai 1
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
@@ -220,7 +221,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 623 608 368
+HMVP 636 625 375
 Cond 0 -1 -1
 Alias / who~
 Sk 8 'axe'
@@ -242,8 +243,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'sanctuary'  30  58   0   0        128          0
-AffD 'haste'  30  58   3   2    2097152          0
+AffD 'sanctuary'  29  57   0   0        128          0
+AffD 'haste'  30  57   3   2    2097152          0
 End
 
 #O
@@ -1875,6 +1876,24 @@ Cond 100
 Repd 0
 Val  27 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name cracked ring junk~
+ShD  a Cracked ring~
+Desc A Cracked ring lies here.~
+Wear -1
+Lev  27
+Cost 275616
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe cracked ring junk provenance~ a Cracked ring, item level 27.
+Quality: junk; made for a monk.
+Found by DaBotTwo on floor 1 of The Overgrown Ziggurat (run 150), 2026-12-19; serial 1797723772000.
+~
 End
 
 #STASH

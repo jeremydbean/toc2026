@@ -31405,3 +31405,23 @@
 1797723772	cmd	DaBotTwo	27	40003	dungeon.are	standing	74	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 27 (6/16 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 889 experience, 0 quest points.	-	+
 1797723773	cmd	DaBotTwo	27	40004	dungeon.are	standing	74	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // A gallery of jade masks	-	+
 1797723774	cmd	DaBotTwo	27	40004	dungeon.are	standing	73	0	-	kill	foe	The Weeping Willow parries your attack. // Your punch misses the Weeping Willow. // The Weeping Willow dodges your attack.	-	-
+1797723805	got	DaBotTwo	27	40004	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the Weeping Willow
+1797723805	coin	DaBotTwo	27	40004	dungeon.are	+2	loot	autoloot	corpse of the Weeping Willow	7066968882
+1797723805	coin	DaBotTwo	27	40004	dungeon.are	+54	loot	(violence)	corpse of the Weeping Willow	7066968936
+1797723805	cmd	DaBotTwo	27	40004	dungeon.are	standing	62	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 27 (7/16 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1073 experience, 0 quest points.	-	+
+1797723806	cmd	DaBotTwo	27	40005	dungeon.are	standing	62	0	-	west		A sunken offering pool //   Bright birds scatter from the shadows, shrieking, and settle again.  Thick // vines hang from the ceiling, and some of them are moving.	-	+
+1797723807	cmd	Ravagger	23	16003	pirate.are	standing	62	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1797723807	cmd	DaBotTwo	27	40005	dungeon.are	standing	62	0	-	kill	foe	Your punch maims the monstrous snake! // Your punch misses the monstrous snake. // Your punch grazes the monstrous snake.	-	-
+1797723811	cmd	Ravagger	23	16003	pirate.are	standing	62	0	-	consider	sail	The sailor is far above your level. // The sailor has several times your hit points. // Blow for blow, you would need about 17 rounds to bring The sailor down; he would need about 9 rounds for you.	-	+
+1797723812	cmd	Ravagger	23	16003	pirate.are	standing	62	0	-	look		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1797723815	cmd	Ravagger	23	16004	pirate.are	standing	62	0	-	north		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
+1797723820	cmd	Ravagger	23	16004	pirate.are	standing	62	0	-	consider	pir	The drunk pirate is far above your level. // The drunk pirate has several times your hit points. // Blow for blow, you would need about 20 rounds to bring The drunk pirate down; he would need about 9 rounds for you.	-	+
+1797723822	skill	Ravagger	23	16004	pirate.are	meditation	58	59	success	(char)
+1797723823	level	DaBotTwo	28	40005	dungeon.are	27	28	Monk 	1	60328	-1	(violence)
+1797723823	coin	DaBotTwo	28	40005	dungeon.are	+2	loot	autoloot	corpse of the monstrous snake	7066968938
+1797723823	coin	DaBotTwo	28	40005	dungeon.are	+52	loot	(violence)	corpse of the monstrous snake	7066968990
+1797723823	cmd	DaBotTwo	28	40005	dungeon.are	standing	54	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 27 (8/16 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1231 experience, 0 quest points.	-	+
+1797723823	cmd	DaBotTwo	28	40005	dungeon.are	standing	54	0	-	spells		You know no spells.	-	-
+1797723824	cmd	DaBotTwo	28	40005	dungeon.are	standing	54	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797723826	cmd	DaBotTwo	28	40006	dungeon.are	standing	86	0	-	north		A courtyard swallowed by trees //   The stones here are carved with a calendar that ends in a picture of // fangs.  Faded paintings show priests feeding something in a pit.	-	+
+1797723826	cmd	Ravagger	23	16005	pirate.are	fighting	48	0	fight	flee		Plankway to the Royal Eagle //   You are on the walkway to the Royal Eagle.  Men are bustling about running // errands for the Admiral Amos and his Highness.  These men looked like	-	+
