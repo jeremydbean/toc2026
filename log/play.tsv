@@ -54951,3 +54951,14 @@
 1797667281	cmd	DaBotTwo	54	40215	dungeon.are	standing	39	0	-	fill	skin spring	Your container is full.	-	-
 1797667282	cmd	DaBotTwo	54	40215	dungeon.are	standing	39	0	-	sleep		You go to sleep.	-	-
 1797667286	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=33 mobs_fought=30 secs=900
+1797667459	cmd	DaBotTwo	54	40215	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797667460	cmd	DaBotTwo	54	40190	dungeon.are	standing	100	0	-	east		The foot of the stair //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.  The stair	-	+
+1797667462	cmd	DaBotTwo	54	40191	dungeon.are	standing	100	0	-	east		A bone-lined gallery //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797667463	cmd	DaBotTwo	54	40206	dungeon.are	standing	100	0	-	south		A choked tomb corridor //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797667464	cmd	DaBotTwo	54	40206	dungeon.are	standing	100	0	-	kill	foe	A Skeletal Warrior parries your attack. // Your stab MANGLES A Skeletal Warrior! // A Skeletal Warrior parries your attack.	-	-
+1797667483	coin	DaBotTwo	54	40206	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	5502822103
+1797667483	coin	DaBotTwo	54	40206	dungeon.are	+108	loot	(violence)	corpse of A Skeletal Warrior	5502822211
+1797667484	cmd	DaBotTwo	54	40206	dungeon.are	standing	96	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 54 (15/22 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797667485	cmd	DaBotTwo	54	40193	dungeon.are	standing	96	0	-	east		A narrow burial passage //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797667486	skill	DaBotTwo	54	40193	dungeon.are	backstab	87	88	success	backstab
+1797667486	cmd	DaBotTwo	54	40193	dungeon.are	standing	96	0	-	backstab	foe	You have become better at backstab! // Your backstab ^^^ DESTROYS ^^^ a champion Ash Wraith! // Your backstab does UNSPEAKABLE things to a champion Ash Wraith!	-	+
