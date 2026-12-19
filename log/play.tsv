@@ -59582,3 +59582,34 @@
 1797709094	cmd	DaBotTwo	17	40220	dungeon.are	standing	59	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797709096	cmd	DaBotTwo	17	40221	dungeon.are	standing	59	0	-	north		A floating causeway of black stone //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.	-	+
 1797709097	cmd	DaBotTwo	17	40221	dungeon.are	standing	59	0	-	kill	foe	Your punch misses An imprisoned githzerai. // An imprisoned githzerai dodges your attack. // Your punch hits An imprisoned githzerai.	-	-
+1797709104	coin	DaBotTwo	17	40221	dungeon.are	+2	loot	autoloot	corpse of An imprisoned githzerai	7043910695
+1797709104	coin	DaBotTwo	17	40221	dungeon.are	+28	loot	(violence)	corpse of An imprisoned githzerai	7043910723
+1797709104	cmd	DaBotTwo	17	40221	dungeon.are	standing	56	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 17 (1/19 cleared), 232 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797709105	cmd	DaBotTwo	17	40228	dungeon.are	standing	56	0	-	east		A hall of upside-down pillars //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1797709106	cmd	DaBotTwo	17	40228	dungeon.are	standing	56	0	-	kill	foe	Your punch hits the senior mindflayer. // Your punch misses the senior mindflayer. // The senior mindflayer parries your attack.	-	-
+1797709113	got	DaBotTwo	17	40228	dungeon.are	39837	a healing draught	potion	17	43384	autoloot	corpse of the senior mindflayer
+1797709113	coin	DaBotTwo	17	40228	dungeon.are	+2	loot	autoloot	corpse of the senior mindflayer	7043910725
+1797709113	coin	DaBotTwo	17	40228	dungeon.are	+26	loot	(violence)	corpse of the senior mindflayer	7043910751
+1797709113	cmd	DaBotTwo	17	40228	dungeon.are	standing	56	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 17 (2/19 cleared), 232 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797709114	cmd	DaBotTwo	17	40227	dungeon.are	standing	56	0	-	north		A shard of drifting rock //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797709115	cmd	DaBotTwo	17	40227	dungeon.are	standing	56	0	-	kill	foe	An evil gish parries your attack. // Your punch hits An evil gish. // Your punch mauls An evil gish.	-	-
+1797709122	coin	DaBotTwo	17	40227	dungeon.are	+2	loot	autoloot	corpse of An evil gish	7043910753
+1797709122	coin	DaBotTwo	17	40227	dungeon.are	+28	loot	(violence)	corpse of An evil gish	7043910781
+1797709122	cmd	DaBotTwo	17	40227	dungeon.are	standing	54	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 17 (3/19 cleared), 232 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797709123	cmd	DaBotTwo	17	40227	dungeon.are	standing	54	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797709125	cmd	DaBotTwo	17	40227	dungeon.are	standing	86	0	-	unlock	east	*Click*	-	-
+1797709125	cmd	DaBotTwo	17	40227	dungeon.are	standing	86	0	-	open	east	Ok.	-	-
+1797709125	cmd	DaBotTwo	17	40243	dungeon.are	standing	86	0	-	east		A sealed starvault //   Pale lines of frost trace patterns no hand made on every surface.  Shards // of rock hang in the air, turning slowly, never falling.  An iron-bound	-	+
+1797709126	cmd	DaBotTwo	17	40243	dungeon.are	standing	86	0	-	unlock	chest	*Click*	-	-
+1797709127	cmd	DaBotTwo	17	40243	dungeon.are	standing	86	0	-	open	chest	Ok.	-	-
+1797709127	got	DaBotTwo	17	40243	dungeon.are	39827	Grim gauntlets	armor	17	173536	get	an iron-bound chest
+1797709127	coin	DaBotTwo	17	40243	dungeon.are	+260300	loot	get	an iron-bound chest	7044171081
+1797709127	cmd	DaBotTwo	17	40243	dungeon.are	standing	86	0	-	get	all chest	You get Grim gauntlets from an iron-bound chest. // Not an upgrade: -9% damage per round over Irongrasp gloves. // You get 2603 silver coins from an iron-bound chest.	-	-
+1797709128	cmd	DaBotTwo	17	40227	dungeon.are	standing	86	0	-	west		A shard of drifting rock //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1797709129	cmd	DaBotTwo	17	40226	dungeon.are	standing	86	0	-	north		A cavern lit by dead stars //   Something vast moves in the black beyond the edge, and is gone.  The air // tastes of metal and of nothing, both at once.	-	+
+1797709131	cmd	DaBotTwo	17	40226	dungeon.are	standing	86	0	-	kill	foe	Your punch devastates A vrock! // Your punch grazes A vrock. // Your punch injures A vrock.	-	-
+1797709137	coin	DaBotTwo	17	40226	dungeon.are	+2	loot	autoloot	corpse of A vrock	7044171083
+1797709137	coin	DaBotTwo	17	40226	dungeon.are	+30	loot	(violence)	corpse of A vrock	7044171113
+1797709137	cmd	DaBotTwo	17	40226	dungeon.are	standing	86	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 17 (4/19 cleared), 232 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797709138	cmd	DaBotTwo	17	40225	dungeon.are	standing	86	0	-	north		A corridor that goes on too long //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.	-	+
+1797709139	cmd	DaBotTwo	17	40225	dungeon.are	standing	86	0	-	kill	foe	Your punch decimates the nightmare! // The nightmare dodges your attack. // Your punch mauls the nightmare.	-	-
