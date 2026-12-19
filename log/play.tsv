@@ -55852,3 +55852,8 @@
 1797671278	cmd	DaBotTwo	54	40165	dungeon.are	standing	50	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1797671280	cmd	DaBotTwo	54	40168	dungeon.are	standing	89	0	-	west		You choke and gag on noxious fumes that fill the air. // A sunken mushroom grove //   A slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
 1797671281	cmd	DaBotTwo	54	40168	dungeon.are	standing	89	0	-	kill	foe	A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack. // Your stab scratches A Dwarven Miner.	-	-
+1797671304	coin	DaBotTwo	54	40168	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6324820621
+1797671304	coin	DaBotTwo	54	40168	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	6324820725
+1797671304	cmd	DaBotTwo	54	40168	dungeon.are	standing	88	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (16/19 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797671305	cmd	DaBotTwo	54	40173	dungeon.are	standing	88	0	-	south		A bend of rotting timbers //   The air is warm and wet, thick with a sweet, rotten smell.  Clusters of // tiny luminous mushrooms make a field of faint green stars.	-	+
+1797671306	cmd	DaBotTwo	54	40173	dungeon.are	standing	88	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // A Dwarven Miner dodges your attack. // Your stab MANGLES A Dwarven Miner!	-	-
