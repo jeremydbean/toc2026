@@ -58138,3 +58138,17 @@
 1797684603	got	Trentlin	7	40053	dungeon.are	5252	a long slim dagger	weapon	8	4200000	get	the floor
 1797684603	cmd	Trentlin	7	40053	dungeon.are	standing	90	0	-	get	da	You get a long slim dagger.	-	-
 1797684603	cmd	Trentlin	7	40053	dungeon.are	standing	90	0	-	compare	da	A) a long slim dagger, item level 8 // B) a stiletto of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797684612	cmd	Trentlin	7	40055	dungeon.are	standing	90	0	-	east		A stair of floating stones //   A whisper repeats your last words back to you, slightly wrong.  Light // bends around the corners of the room and pools on the ceiling.  Stepping	-	+
+1797684614	cmd	Trentlin	7	40055	dungeon.are	standing	90	0	-	look	in co	Corpse of Dagmar the Scarred contains: //      Ironcuff, a bracer //      a flawed amethyst	-	-
+1797684617	got	Trentlin	7	40055	dungeon.are	39832	Ironcuff, a bracer	armor	7	2856	get	corpse of Dagmar the Scarred
+1797684617	got	Trentlin	7	40055	dungeon.are	39921	a flawed amethyst	treasure	6	1224	get	corpse of Dagmar the Scarred
+1797684617	cmd	Trentlin	7	40055	dungeon.are	standing	90	0	-	get	all co	You get Ironcuff, a bracer from corpse of Dagmar the Scarred. // Upgrade: +33% toughness over an empty slot (+1 hidden). // You get a flawed amethyst from corpse of Dagmar the Scarred.	-	-
+1797684620	cmd	Trentlin	7	40055	dungeon.are	standing	90	0	-	compare	iron	A) Ironcuff, a bracer -- Rare, item level 7 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1797684621	cmd	Trentlin	7	40055	dungeon.are	standing	90	0	-	wear	iron	You wear Ironcuff, a bracer around your left wrist.	-	-
+1797684626	cmd	Trentlin	7	40060	dungeon.are	standing	90	0	-	down		Found for you: a Champion's ring of Draga. // Upgrade: +9% damage per round over an empty slot. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797684628	cmd	Trentlin	7	40061	dungeon.are	standing	90	0	-	north		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  Something vast // moves in the black beyond the edge, and is gone.  This is a healing room.	-	+
+1797684631	cmd	Trentlin	7	40061	dungeon.are	standing	90	0	-	read	ma	a stiletto of Valhalla, item level 7. // Quality: magic; made for a thief. // Found by Trentlin on floor 2 of The Rift Below, 2026-12-19.	-	+
+1797684636	laid	-	0	0	-	958	herb	51	a piece of kelp	9902	valhalla.are	scatter
+1797684636	laid	-	0	0	-	959	herb	36	a belladonna plant	9927	valhalla.are	scatter
+1797684636	laid	-	0	0	-	960	component	86	an inert gelatinous cube	28026	pyramid.are	scatter
+1797684639	cmd	Trentlin	7	40061	dungeon.are	standing	92	0	-	read	map	A tattered map of floor 3 of 4 of The Rift Below: //   [@] [ ]-[ ]-[v]         [ ] //   [E] [ ]+[V]             [ ]	-	+
