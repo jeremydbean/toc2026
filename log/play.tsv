@@ -56764,3 +56764,43 @@
 1797676978	cmd	DaBotTwo	5	40160	dungeon.are	standing	100	0	-	wear	coif	You must be level 53 to use Bloodbrow of the Wastes.	-	-
 1797676981	cmd	DaBotTwo	5	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1797676982	cmd	DaBotTwo	5	40161	dungeon.are	standing	100	0	-	north		A half-sunken colonnade //   The water here is very still and very black.  Somewhere the tide booms // against stone, far off and deep.	-	+
+1797676984	cmd	DaBotTwo	5	40161	dungeon.are	standing	100	0	-	kill	foe	Your punch grazes the sea-horse. // Your punch scratches the sea-horse. // Your punch scratches the sea-horse.	-	-
+1797676986	coin	DaBotTwo	5	40161	dungeon.are	+1	loot	autoloot	corpse of the sea-horse	7040296364
+1797676986	coin	DaBotTwo	5	40161	dungeon.are	+6	loot	(violence)	corpse of the sea-horse	7040296370
+1797676987	cmd	DaBotTwo	5	40161	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 109 experience, 0 quest points.	-	+
+1797676987	cmd	DaBotTwo	5	40164	dungeon.are	standing	100	0	-	north		A Healing Room //   The water here is very still and very black.  A broken statue lies on its // side, half sunk in silt.  This is a healing room.  Nothing is placed to	-	+
+1797676988	cmd	DaBotTwo	5	40164	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797676989	cmd	DaBotTwo	5	40165	dungeon.are	standing	100	0	-	north		A drowned chapel //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.	-	+
+1797676991	cmd	DaBotTwo	5	40165	dungeon.are	standing	100	0	-	kill	foe	Your punch misses the sea-horse. // Your punch scratches the sea-horse. // Your punch scratches the sea-horse.	-	-
+1797676992	coin	DaBotTwo	5	40165	dungeon.are	+1	loot	autoloot	corpse of the sea-horse	7040296371
+1797676992	coin	DaBotTwo	5	40165	dungeon.are	+6	loot	(violence)	corpse of the sea-horse	7040296377
+1797676994	cmd	DaBotTwo	5	40165	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 218 experience, 0 quest points.	-	+
+1797676994	cmd	DaBotTwo	5	40166	dungeon.are	standing	100	0	-	east		A flooded passage //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1797676994	cmd	DaBotTwo	5	40166	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797676995	cmd	DaBotTwo	5	40166	dungeon.are	standing	100	0	-	kill	foe	Your punch misses the winged serpent. // Your punch misses the winged serpent. // Your punch scratches the winged serpent.	-	-
+1797677016	got	DaBotTwo	5	40166	dungeon.are	39829	a Rusted kite shield	armor	5	510	autoloot	corpse of the winged serpent
+1797677016	got	DaBotTwo	5	40166	dungeon.are	39837	a pale mana draught	potion	5	255	autoloot	corpse of the winged serpent
+1797677016	coin	DaBotTwo	5	40166	dungeon.are	+1	loot	autoloot	corpse of the winged serpent	7040296378
+1797677016	coin	DaBotTwo	5	40166	dungeon.are	+10	loot	(violence)	corpse of the winged serpent	7040296388
+1797677016	cmd	DaBotTwo	5	40166	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (3/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 371 experience, 0 quest points.	-	+
+1797677016	cmd	DaBotTwo	5	40166	dungeon.are	standing	100	0	-	wear	'rusted kite shield'	You stop using a sub issue shield. // You wear a Rusted kite shield as a shield.	-	-
+1797677017	refused	DaBotTwo	5	40166	dungeon.are	standing	100	1	-	(unknown)		Huh?	refusal:unknown-command	-
+1797677017	cmd	DaBotTwo	5	40167	dungeon.are	standing	100	0	-	north		A flooded corridor //   A tide line runs along the wall well above your head.  Small things dart // away through the water at your feet.  The water here hides sudden drops	-	+
+1797677018	state	DaBotTwo	5	40167	dungeon.are	lvl=5 hp=216/217 mana=214/234 mv=80/214 align=-796 exp=11121 coin=7040296388 bank=0 qp=2512 prac=13 train=0 stash=1/50 remorts=1
+1797677018	cmd	DaBotTwo	5	40167	dungeon.are	standing	99	0	-	score		| Name:     DaBotTwo | Level:          5 | Class:       Monk | // | Played:   28 hours | Sex:         Male | Guild:       Monk | // | Age:      18 years | Race:       Human | Castle:      None |	-	+
+1797677018	cmd	DaBotTwo	5	40167	dungeon.are	standing	99	0	-	kill	foe	Your punch misses A giant leech. // Your punch misses A giant leech. // Your punch grazes A giant leech.	-	-
+1797677028	got	DaBotTwo	5	40167	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of A giant leech
+1797677028	coin	DaBotTwo	5	40167	dungeon.are	+1	loot	autoloot	corpse of A giant leech	7040296389
+1797677028	coin	DaBotTwo	5	40167	dungeon.are	+8	loot	(violence)	corpse of A giant leech	7040296397
+1797677028	cmd	DaBotTwo	5	40167	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (4/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 502 experience, 0 quest points.	-	+
+1797677034	coin	DaBotTwo	5	40167	dungeon.are	+1	loot	autoloot	corpse of the triton archer	7040296398
+1797677034	coin	DaBotTwo	5	40167	dungeon.are	+6	loot	(violence)	corpse of the triton archer	7040296404
+1797677034	cmd	DaBotTwo	5	40167	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (5/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 611 experience, 0 quest points.	-	+
+1797677035	cmd	DaBotTwo	5	40168	dungeon.are	standing	99	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You miss yourself. // A drowned chapel	-	+
+1797677036	cmd	DaBotTwo	5	40168	dungeon.are	standing	99	0	-	shove	foe south	You must learn this skill to use it.	-	-
+1797677038	cmd	DaBotTwo	5	40168	dungeon.are	standing	99	0	-	kill	foe	Your punch misses the triton sergeant. // Your punch grazes the triton sergeant. // Your punch scratches the triton sergeant.	-	-
+1797677043	got	DaBotTwo	5	40168	dungeon.are	39834	a Grim amulet	armor	5	1020	autoloot	corpse of the triton sergeant
+1797677043	coin	DaBotTwo	5	40168	dungeon.are	+1	loot	autoloot	corpse of the triton sergeant	7040296405
+1797677043	coin	DaBotTwo	5	40168	dungeon.are	+8	loot	(violence)	corpse of the triton sergeant	7040296413
+1797677043	cmd	DaBotTwo	5	40168	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 5 (6/20 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 735 experience, 0 quest points.	-	+
+1797677043	cmd	DaBotTwo	5	40168	dungeon.are	standing	99	0	-	wear	'grim amulet'	You wear a Grim amulet around your neck.	-	-
