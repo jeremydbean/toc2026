@@ -54653,3 +54653,7 @@
 1797665408	cmd	DaBotTwo	54	40094	dungeon.are	standing	32	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 54 (7/25 cleared), 77 min left. // Below waits Old Mother Skarr the Blind Matriarch: Extra Strong. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
 1797665410	cmd	DaBotTwo	54	40094	dungeon.are	standing	32	0	-	sleep		You go to sleep.	-	-
 1797665486	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=24 mobs_fought=25 secs=900
+1797666073	cmd	DaBotTwo	54	40094	dungeon.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
+1797666074	cmd	DaBotTwo	54	40095	dungeon.are	standing	96	0	-	east		A muddy stream bank //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.	-	+
+1797666075	cmd	DaBotTwo	54	40095	dungeon.are	standing	96	0	-	backstab	foe	Your backstab misses a champion goblin captain. // Your backstab does UNSPEAKABLE things to a champion goblin captain! // Your backstab does UNSPEAKABLE things to a champion goblin captain!	-	-
+1797666096	skill	DaBotTwo	54	40095	dungeon.are	dodge	99	100	success	(violence)
