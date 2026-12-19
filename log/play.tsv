@@ -59018,3 +59018,16 @@
 1797707492	cmd	DaBotTwo	12	40012	dungeon.are	standing	94	0	-	north		A drinking den //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1797707494	cmd	DaBotTwo	12	40012	dungeon.are	standing	94	0	-	kill	foe	Your punch misses a sailor. // Your punch hits a sailor. // A sailor dodges your attack.	-	-
 1797707498	laid	-	0	0	-	1222	component	79	a glass container of cobwebs	9344	galaxy.are	scatter
+1797707509	coin	DaBotTwo	12	40012	dungeon.are	+2	loot	autoloot	corpse of a sailor	7043003633
+1797707509	coin	DaBotTwo	12	40012	dungeon.are	+22	loot	(violence)	corpse of a sailor	7043003655
+1797707509	cmd	DaBotTwo	12	40012	dungeon.are	standing	94	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 12 (9/19 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1064 experience, 0 quest points.	-	+
+1797707510	cmd	DaBotTwo	12	40013	dungeon.are	standing	94	0	-	north		A storeroom of plunder //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797707511	cmd	DaBotTwo	12	40013	dungeon.are	standing	94	0	-	kill	foe	A tomb thief dodges your attack. // Your punch hits A tomb thief. // A tomb thief parries your attack.	-	-
+1797707518	level	DaBotTwo	13	40013	dungeon.are	12	13	Monk 	1	27955	-1	(violence)
+1797707518	got	DaBotTwo	13	40013	dungeon.are	39825	Rusted leggings	armor	13	66352	autoloot	corpse of A tomb thief
+1797707518	coin	DaBotTwo	13	40013	dungeon.are	+2	loot	autoloot	corpse of A tomb thief	7043003657
+1797707518	coin	DaBotTwo	13	40013	dungeon.are	+22	loot	(violence)	corpse of A tomb thief	7043003679
+1797707518	cmd	DaBotTwo	13	40013	dungeon.are	standing	88	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 12 (10/19 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1195 experience, 0 quest points.	-	+
+1797707518	cmd	DaBotTwo	13	40013	dungeon.are	standing	88	0	-	spells		You know no spells.	-	-
+1797707519	cmd	DaBotTwo	13	40014	dungeon.are	standing	88	0	-	east		A kennel of iron cages //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Arrow slits look out onto nothing but rock and darkness.	-	+
+1797707520	cmd	DaBotTwo	13	40014	dungeon.are	standing	88	0	-	kill	foe	Your punch injures a gang member. // Your punch injures a gang member. // Your punch misses a gang member.	-	-
