@@ -52081,3 +52081,13 @@
 1797649296	got	DaBotTwo	53	40006	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A Dwarven Miner
 1797649296	coin	DaBotTwo	53	40006	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	2869938220
 1797649296	coin	DaBotTwo	53	40006	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	2869938326
+1797649329	cmd	DaBotTwo	53	40006	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797649341	got	DaBotTwo	53	40006	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Dwarven Miner
+1797649341	got	DaBotTwo	53	40006	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of A Dwarven Miner
+1797649341	coin	DaBotTwo	53	40006	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	2869938327
+1797649341	coin	DaBotTwo	53	40006	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	2869938433
+1797649341	cmd	DaBotTwo	53	40006	dungeon.are	standing	84	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 53 (11/23 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1163 experience, 0 quest points.	-	+
+1797649342	item	DaBotTwo	53	40006	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797649342	cmd	DaBotTwo	53	40006	dungeon.are	standing	84	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 25 quest points!	-	-
+1797649343	cmd	DaBotTwo	53	40010	dungeon.are	standing	84	0	-	west		A tunnel furred with mould //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797649344	cmd	DaBotTwo	53	40010	dungeon.are	standing	84	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a Black Troll! // Your backstab does UNSPEAKABLE things to a Black Troll! // Your backstab >>> ANNIHILATES <<< a Black Troll!	-	-
