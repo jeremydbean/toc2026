@@ -52654,3 +52654,9 @@
 1797652663	cmd	DaBotTwo	53	40110	dungeon.are	standing	78	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 53 (25/27 cleared), 56 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Lichenmaw Eater of the Fallen: Summoner.	-	+
 1797652664	cmd	DaBotTwo	53	40111	dungeon.are	standing	78	0	-	north		A slime-slick passage //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
 1797652665	cmd	DaBotTwo	53	40111	dungeon.are	standing	78	0	-	kill	foe	Your stab === OBLITERATES === A Dwarven Miner! // Your stab <<< ERADICATES >>> A Dwarven Miner! // A Dwarven Miner parries your attack.	-	-
+1797652698	got	DaBotTwo	53	40111	dungeon.are	39826	Battleworn sandals	armor	53	14331306	autoloot	corpse of A Dwarven Miner
+1797652698	coin	DaBotTwo	53	40111	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3256855584
+1797652698	coin	DaBotTwo	53	40111	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	3256855690
+1797652699	cmd	DaBotTwo	53	40111	dungeon.are	standing	64	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 53 (26/27 cleared), 56 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Lichenmaw Eater of the Fallen: Summoner.	-	+
+1797652700	cmd	DaBotTwo	53	40112	dungeon.are	standing	64	0	-	north		A cavern of giant caps //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // floor is soft and gives underfoot, like walking on a wet sponge.  Beyond	-	+
+1797652701	cmd	DaBotTwo	53	40112	dungeon.are	standing	64	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Norrin the Black Warden! // Your backstab decimates Norrin the Black Warden! // Your backstab === OBLITERATES === Norrin the Black Warden!	-	-
