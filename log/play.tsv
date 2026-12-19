@@ -30362,3 +30362,16 @@
 1797710888	cmd	DaBotTwo	23	40109	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797710918	cmd	DaBotTwo	23	40109	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797710936	laid	-	0	0	-	1765	component	83	a vial of thessalhydra venom	4501	dresden_xmas.are	scatter
+1797710945	got	DaBotTwo	23	40109	dungeon.are	39830	a Plain cloak	armor	23	234784	autoloot	corpse of Kessa Coalheart the Furnace Queen
+1797710945	got	DaBotTwo	23	40109	dungeon.are	39923	a clear amethyst	treasure	18	367488	autoloot	corpse of Kessa Coalheart the Furnace Queen
+1797710945	coin	DaBotTwo	23	40109	dungeon.are	+2	loot	autoloot	corpse of Kessa Coalheart the Furnace Queen	7053862259
+1797710945	coin	DaBotTwo	23	40109	dungeon.are	+44	loot	(violence)	corpse of Kessa Coalheart the Furnace Queen	7053862303
+1797710945	cmd	DaBotTwo	23	40109	dungeon.are	standing	51	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 22 (17/17 cleared), 222 min left. // This run: +4.1 levels (cap 0), 8866 experience, 495 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797710945	item	DaBotTwo	23	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=70 cond=100 inside=0	dungeon
+1797710945	item	DaBotTwo	23	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=66 cond=100 inside=0	dungeon
+1797710945	cmd	DaBotTwo	23	39800	dungeon.are	standing	51	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797710945	cmd	DaBotTwo	23	39800	dungeon.are	standing	51	0	-	compare	'plain cloak'	A) a Plain cloak -- Common, item level 23 // B) the Blackrook cloak -- Epic, item level 8 (worn) //                        A            B	-	+
+1797710947	cmd	DaBotTwo	23	39800	dungeon.are	standing	51	0	-	compare	'sturdy greaves'	A) Sturdy greaves -- Common, item level 23 // B) leggings of Valhalla -- Magic, item level 19 (worn) //                        A            B	-	+
+1797710949	cmd	DaBotTwo	23	39800	dungeon.are	standing	51	0	-	compare	'plain coif'	A) a Plain coif -- Common, item level 22 // B) a Keen helm of the Ox -- Magic, item level 11 (worn) //                        A            B	-	+
+1797710951	cmd	DaBotTwo	23	39800	dungeon.are	standing	51	0	-	compare	'grim amulet'	A) a Grim amulet -- Magic, item level 22 // B) a Grim amulet -- Magic, item level 5 (worn) //                        A            B	-	+
+1797710953	cmd	DaBotTwo	23	39800	dungeon.are	standing	51	0	-	compare	'rusted mantle'	A) a Rusted mantle -- Junk, item level 22 // B) the Blackrook cloak -- Epic, item level 8 (worn) //                        A            B	-	+
