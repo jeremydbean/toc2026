@@ -56021,3 +56021,23 @@
 1797672048	cmd	DaBotTwo	54	40224	dungeon.are	standing	93	0	-	east		A Healing Room //   Puffballs the size of barrels lean against each other, ready to burst. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
 1797672049	cmd	DaBotTwo	54	40225	dungeon.are	standing	93	0	-	east		A sunken mushroom grove //   Puffballs the size of barrels lean against each other, ready to burst. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
 1797672050	cmd	DaBotTwo	54	40225	dungeon.are	standing	93	0	-	kill	foe	A giant spider parries your attack. // Your stab DISEMBOWELS a giant spider! // A giant spider parries your attack.	-	-
+1797672069	coin	DaBotTwo	54	40225	dungeon.are	+1	loot	autoloot	corpse of a giant spider	6397834957
+1797672069	coin	DaBotTwo	54	40225	dungeon.are	+100	loot	(violence)	corpse of a giant spider	6397835057
+1797672070	cmd	DaBotTwo	54	40225	dungeon.are	standing	94	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 54 (3/18 cleared), 102 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797672071	cmd	DaBotTwo	54	40226	dungeon.are	standing	94	0	-	south		A hall of shelf fungus //   The air is warm and wet, thick with a sweet, rotten smell.  Every step // raises a puff of drifting spores that glitter in the dark.	-	+
+1797672072	cmd	DaBotTwo	54	40226	dungeon.are	standing	94	0	-	kill	foe	A Dwarven Miner dodges your attack. // Your stab <<< ERADICATES >>> A Dwarven Miner! // Your stab === OBLITERATES === A Dwarven Miner!	-	-
+1797672087	got	DaBotTwo	54	40226	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A Dwarven Miner
+1797672087	coin	DaBotTwo	54	40226	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6397835058
+1797672087	coin	DaBotTwo	54	40226	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	6397835162
+1797672088	cmd	DaBotTwo	54	40226	dungeon.are	standing	94	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 54 (4/18 cleared), 101 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797672089	cmd	DaBotTwo	54	40226	dungeon.are	standing	94	0	-	unlock	chest	*Click*	-	-
+1797672089	cmd	DaBotTwo	54	40226	dungeon.are	standing	94	0	-	open	chest	Ok.	-	-
+1797672089	got	DaBotTwo	54	40226	dungeon.are	39837	a draught of deep healing	potion	54	7300854	get	an iron-bound chest
+1797672089	coin	DaBotTwo	54	40226	dungeon.are	+29200000	loot	get	an iron-bound chest	6427035162
+1797672089	cmd	DaBotTwo	54	40226	dungeon.are	standing	94	0	-	get	all chest	You get a draught of deep healing from an iron-bound chest. // You get 2920 gold coins from an iron-bound chest.	-	-
+1797672091	cmd	DaBotTwo	54	40227	dungeon.are	standing	94	0	-	east		A tunnel furred with mould //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797672092	cmd	DaBotTwo	54	40227	dungeon.are	standing	94	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // A Dwarven Miner dodges your attack. // A Dwarven Miner dodges your attack.	-	-
+1797672124	coin	DaBotTwo	54	40227	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6427035163
+1797672124	coin	DaBotTwo	54	40227	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	6427035267
+1797672124	cmd	DaBotTwo	54	40227	dungeon.are	standing	86	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 54 (5/18 cleared), 101 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797672125	cmd	DaBotTwo	54	40228	dungeon.are	standing	86	0	-	south		A dripping fungal gallery //   Something has been dragged through here, leaving a trail of crushed caps. // The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
