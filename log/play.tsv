@@ -54293,3 +54293,10 @@
 1797663412	cmd	DaBotTwo	54	40019	dungeon.are	standing	83	0	-	north		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.	-	+
 1797663413	cmd	DaBotTwo	54	40020	dungeon.are	standing	83	0	-	north		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  Old bones lie in // a heap, cracked open for the marrow.	-	+
 1797663415	cmd	DaBotTwo	54	40020	dungeon.are	standing	83	0	-	kill	foe	Your stab MASSACRES a goblin captain! // A goblin captain parries your attack. // Your stab ^^^ DESTROYS ^^^ a goblin captain!	-	-
+1797663435	got	DaBotTwo	54	40020	dungeon.are	39832	a Sturdy armband	armor	54	14601708	autoloot	corpse of a goblin captain
+1797663435	got	DaBotTwo	54	40020	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a goblin captain
+1797663435	coin	DaBotTwo	54	40020	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	4714884493
+1797663435	coin	DaBotTwo	54	40020	dungeon.are	+104	loot	(violence)	corpse of a goblin captain	4714884597
+1797663435	cmd	DaBotTwo	54	40020	dungeon.are	standing	85	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 54 (16/21 cleared), 109 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797663436	cmd	DaBotTwo	54	40021	dungeon.are	standing	85	0	-	west		A bat-haunted gallery //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797663438	cmd	DaBotTwo	54	40021	dungeon.are	standing	85	0	-	kill	foe	A goblin captain parries your attack. // A goblin captain dodges your attack. // Your stab *** DEVASTATES *** a goblin captain!	-	-
