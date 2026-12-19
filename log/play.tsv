@@ -55648,3 +55648,64 @@
 1797670860	item	DaBotTwo	54	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=60 cond=100 inside=0	dungeon
 1797670860	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797670860	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797670865	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'superior pendant fox'	A) a Superior pendant of the Fox -- Magic, item level 54 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797670867	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'rusted sandals'	A) Rusted sandals -- Junk, item level 54 // B) Grim sandals of Draga -- Magic, item level 41 (worn) //                        A            B	-	+
+1797670869	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'rusted amulet'	A) a Rusted amulet -- Junk, item level 54 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797670870	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'superior buckler fox'	A) a Superior buckler of the Fox -- Magic, item level 54 // B) a kite shield of Draga -- Magic, item level 54 (worn) //                        A            B	-	+
+1797670872	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'embermail hauberk'	A) Embermail, a hauberk -- Rare, item level 54 (+1 hidden) // B) Runehide, a hauberk -- Rare, item level 51 (worn) //                        A            B	-	+
+1797670874	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'superior pendant'	A) a Superior pendant of the Fox -- Magic, item level 54 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797670876	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'battleworn cuff'	A) a Battleworn cuff -- Junk, item level 54 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797670877	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'fine buckler'	A) a Fine buckler -- Common, item level 54 // B) a kite shield of Draga -- Magic, item level 54 (worn) //                        A            B	-	+
+1797670879	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'warding jerkin'	A) a Warding jerkin -- Magic, item level 54 // B) Runehide, a hauberk -- Rare, item level 51 (worn) //                        A            B	-	+
+1797670881	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'sound circlet'	A) a Sound circlet -- Common, item level 54 // B) Bloodbrow of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1797670882	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'rusted torc'	A) a Rusted torc -- Junk, item level 54 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797670884	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'sturdy sash'	A) a Sturdy sash -- Common, item level 54 // B) Ironbinding, a sash -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797670886	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'grim dagger bear'	A) a Grim dagger of the Bear -- Magic, item level 54 // B) Oakreaver, a stiletto -- Rare, item level 54 (worn) //                        A            B	-	+
+1797670886	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=25 mobs_fought=25 secs=900
+1797670887	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'sturdy girdle'	A) a Sturdy girdle -- Common, item level 54 // B) Ironbinding, a sash -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797670889	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'frayed pendant'	A) a Frayed pendant -- Junk, item level 54 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797670891	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'rusted pendant'	A) a Rusted pendant -- Junk, item level 54 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797670893	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	compare	'sturdy boots'	A) Sturdy boots -- Common, item level 54 // B) Grim sandals of Draga -- Magic, item level 41 (worn) //                        A            B	-	+
+1797670894	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	6	-	wear	upgrade	You stop using Gloomband, an armband. // You wear Ravencuff, a cuff around your left wrist. // You stop using The Charm of Grey Hours.	-	+
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39834	a Superior pendant of the Fox	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39826	Rusted sandals	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39834	a Rusted amulet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39829	a Superior buckler of the Fox	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39827	Cracked gloves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39834	a Superior pendant	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39832	a Battleworn cuff	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39829	a Fine buckler	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39823	a Warding jerkin	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39824	a Sound circlet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39825	Rusted greaves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39834	a Rusted torc	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39831	a Sturdy sash	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39831	a Plain girdle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39820	a Grim dagger of the Bear	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39834	a Frayed pendant	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39834	a Rusted pendant	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	item	DaBotTwo	54	39800	dungeon.are	39826	Sturdy boots	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797670894	coin	DaBotTwo	54	39800	dungeon.are	+350440992	other	salvage	-	6331800929
+1797670894	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 350p 44g 9s 92c.	-	-
+1797670895	coin	DaBotTwo	54	39800	dungeon.are	-6887700	spent	combine	-	6324913229
+1797670895	item	DaBotTwo	54	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797670895	item	DaBotTwo	54	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797670895	item	DaBotTwo	54	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797670895	got	DaBotTwo	54	39800	dungeon.are	39925	a perfect amethyst	treasure	30	2755080	combine	-
+1797670895	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	combine	all amethyst	You pay Mirabel 6p 88g 77s, and she works down the tray: //   3 flawless amethysts into a perfect amethyst	-	-
+1797670897	area	DaBotTwo	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	8128	west
+1797670897	cmd	DaBotTwo	54	4649	dresden_xmas.are	standing	83	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797670898	cmd	DaBotTwo	54	2401	dresden_xmas.are	standing	83	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797670900	cmd	DaBotTwo	54	2402	dresden_xmas.are	standing	83	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797670901	cmd	DaBotTwo	54	2415	dresden_xmas.are	standing	83	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797670903	cmd	DaBotTwo	54	2485	dresden_xmas.are	standing	83	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797670904	cmd	DaBotTwo	54	2494	dresden_xmas.are	standing	84	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1797670905	coin	DaBotTwo	54	2494	dresden_xmas.are	-10	spent	repair	-	6324913219
+1797670905	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=3042 cond=75 ac=20/133/-1/-1 -> cond=100 ac=20/133/-1/-1 cost=10
+1797670905	coin	DaBotTwo	54	2494	dresden_xmas.are	-83684	spent	repair	-	6324829535
+1797670905	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39830 cond=93 ac=5/5/5/5 -> cond=100 ac=5/5/5/5 cost=83684
+1797670905	cmd	DaBotTwo	54	2494	dresden_xmas.are	standing	84	0	-	repair	all	The weaponsmith repairs your a scroll of recall. // It cost you 10c to repair a scroll of recall.  It's been repaired 3 times now. // The weaponsmith repairs your a Grim cape of the Sage.	success:-	+
+1797670906	cmd	DaBotTwo	54	2494	dresden_xmas.are	standing	84	4	-	wear	upgrade	You stop using Gloomband, an armband. // You wear Ravencuff, a cuff around your left wrist. // You stop using The Charm of Grey Hours.	-	+
+1797670907	cmd	DaBotTwo	54	2485	dresden_xmas.are	standing	84	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797670908	cmd	DaBotTwo	54	2415	dresden_xmas.are	standing	84	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+

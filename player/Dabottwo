@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797670860
+LogO 1797670903
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 94944
+Plyd 94987
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,7 +34,7 @@ NoteSeq 79
 SkillDamage 401 1000 54
 MeleeRatio 1807 1000
 Scro 22
-Room 39800
+Room 2485
 Dungeon 0 1797670279 20806 764 925
 DRenown 676 676 0 20806 149 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 1
@@ -47,11 +47,11 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
 DMastery void 1
-HMV  943 1123 1214 1214 418 418
-NewGold 10235
-NewPlat 5879
-NewCopp 5337
-NewSilv 46
+HMV  953 1123 1214 1214 418 418
+NewGold 91
+NewPlat 6324
+NewCopp 29
+NewSilv 32
 BankCP 0
 IntTime 1797648058
 IntTotal 0
@@ -134,13 +134,13 @@ AchCount dungeon-floors 54
 AchCount dungeon-bosses 16
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 2
-AchCount gems-combined 11
+AchCount gems-combined 12
 AchCount dungeon-bounties 6
 AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797670860
+LastOut  1797670903
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -224,10 +224,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  50  47  -6  24          0          0
-AffD 'bless'  51  47   6  18          0          0
-AffD 'haste'  41  52   3   2    2097152          0
-AffD 'sanctuary'   3  52   0   0        128          0
+AffD 'bless'  50  46  -6  24          0          0
+AffD 'bless'  51  46   6  18          0          0
+AffD 'haste'  41  51   3   2    2097152          0
+AffD 'sanctuary'   3  51   0   0        128          0
 End
 
 #O
@@ -2198,16 +2198,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39924
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2680,16 +2670,6 @@ ExDe graveedge stiletto rare provenance~ Graveedge, a stiletto, item level 51.
 Quality: rare; made for a mage.
 Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 129), 2026-12-18; serial 1797633111000.
 ~
-End
-
-#O
-Vnum 39924
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
 End
 
 #O
@@ -4196,89 +4176,6 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name sturdy boots common~
-ShD  Sturdy boots~
-Desc Sturdy boots lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy boots common provenance~ Sturdy boots, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of The Starless Reach (run 138), 2026-12-19; serial 1797669168000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rusted pendant junk~
-ShD  a Rusted pendant~
-Desc A Rusted pendant lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe rusted pendant junk provenance~ a Rusted pendant, item level 54.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 1 of The Starless Reach (run 138), 2026-12-19; serial 1797669192000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name frayed pendant junk~
-ShD  a Frayed pendant~
-Desc A Frayed pendant lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe frayed pendant junk provenance~ a Frayed pendant, item level 54.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 1 of The Starless Reach (run 138), 2026-12-19; serial 1797669270000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy girdle common~
-ShD  a Sturdy girdle~
-Desc A Sturdy girdle lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe sturdy girdle common provenance~ a Sturdy girdle, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of The Starless Reach (run 138), 2026-12-19; serial 1797669270001.
-~
-End
-
-#O
-Vnum 39924
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4294,24 +4191,18 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
+Vnum 39837
 Nest 0
-Name grim dagger bear magic~
-ShD  a Grim dagger of the Bear~
-Desc A Grim dagger of the Bear lies here.~
-ExtF 64
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
 Wear -1
 Lev  54
-Cost 29203416
+Cost 7300854
 Cond 100
 Repd 0
-Val  2 5 12 2 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 2 1 0 0
-ExDe grim dagger bear magic provenance~ a Grim dagger of the Bear, item level 54.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 1 of The Starless Reach (run 138), 2026-12-19; serial 1797669508000.
-~
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
@@ -4345,24 +4236,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name plain girdle common~
-ShD  a Plain girdle~
-Desc A Plain girdle lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe plain girdle common provenance~ a Plain girdle, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of The Starless Reach (run 138), 2026-12-19; serial 1797669658000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4375,75 +4248,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy sash common~
-ShD  a Sturdy sash~
-Desc A Sturdy sash lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe sturdy sash common provenance~ a Sturdy sash, item level 54.
-Quality: common; made for a mage.
-Found by DaBotTwo on floor 2 of The Starless Reach (run 138), 2026-12-19; serial 1797670015000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rusted torc junk~
-ShD  a Rusted torc~
-Desc A Rusted torc lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe rusted torc junk provenance~ a Rusted torc, item level 54.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of The Starless Reach (run 138), 2026-12-19; serial 1797670042000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name rusted greaves junk~
-ShD  Rusted greaves~
-Desc Rusted greaves lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe rusted greaves junk provenance~ Rusted greaves, item level 54.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 2 of The Starless Reach (run 138), 2026-12-19; serial 1797670066000.
-~
 End
 
 #O
@@ -4487,118 +4291,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name sound circlet common~
-ShD  a Sound circlet~
-Desc A Sound circlet lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound circlet common provenance~ a Sound circlet, item level 54.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 2 of The Starless Reach (run 138), 2026-12-19; serial 1797670234000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name warding jerkin magic~
-ShD  a Warding jerkin~
-Desc A Warding jerkin lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-Affect -1 54 -1 -11 17 0 0
-ExDe warding jerkin magic provenance~ a Warding jerkin, item level 54.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 3 of The Starless Reach (run 138), 2026-12-19; serial 1797670292000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name fine buckler common~
-ShD  a Fine buckler~
-Desc A Fine buckler lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe fine buckler common provenance~ a Fine buckler, item level 54.
-Quality: common; made for a mage.
-Found by DaBotTwo on floor 3 of The Starless Reach (run 138), 2026-12-19; serial 1797670397000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name battleworn cuff junk~
-ShD  a Battleworn cuff~
-Desc A Battleworn cuff lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe battleworn cuff junk provenance~ a Battleworn cuff, item level 54.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of The Starless Reach (run 138), 2026-12-19; serial 1797670421000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name superior pendant magic~
-ShD  a Superior pendant~
-Desc A Superior pendant lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe superior pendant magic provenance~ a Superior pendant, item level 54.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 4 of The Starless Reach (run 138), 2026-12-19; serial 1797670398000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name cracked gloves junk~
-ShD  Cracked gloves~
-Desc Cracked gloves lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe cracked gloves junk provenance~ Cracked gloves, item level 54.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of The Starless Reach (run 138), 2026-12-19; serial 1797670469000.
-~
-End
-
-#O
 Vnum 39823
 Nest 0
 Name embermail hauberk rare~
@@ -4624,45 +4316,6 @@ ExDe embermail hauberk rare provenance~ Embermail, a hauberk, item level 54.
 End
 
 #O
-Vnum 39829
-Nest 0
-Name superior buckler fox magic~
-ShD  a Superior buckler of the Fox~
-Desc A Superior buckler of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 2 2 0 0
-ExDe superior buckler fox magic provenance~ a Superior buckler of the Fox, item level 54.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 4 of The Starless Reach (run 138), 2026-12-19; serial 1797670580000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rusted amulet junk~
-ShD  a Rusted amulet~
-Desc A Rusted amulet lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe rusted amulet junk provenance~ a Rusted amulet, item level 54.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of The Starless Reach (run 138), 2026-12-19; serial 1797670598000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4678,49 +4331,21 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name rusted sandals junk~
-ShD  Rusted sandals~
-Desc Rusted sandals lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe rusted sandals junk provenance~ Rusted sandals, item level 54.
-Quality: junk; made for a thief.
-Found by DaBotTwo on floor 4 of The Starless Reach (run 138), 2026-12-19; serial 1797670745000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name superior pendant fox magic~
-ShD  a Superior pendant of the Fox~
-Desc A Superior pendant of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 54 -1 2 2 0 0
-ExDe superior pendant fox magic provenance~ a Superior pendant of the Fox, item level 54.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 4 of The Starless Reach (run 138), 2026-12-19; serial 1797670859000.
-~
-End
-
-#O
 Vnum 39916
 Nest 0
 Wear -1
 Lev  36
 Cost 3857112
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39925
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
 End
