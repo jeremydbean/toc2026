@@ -54462,3 +54462,9 @@
 1797664406	cmd	DaBotTwo	54	40062	dungeon.are	standing	29	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (1/18 cleared), 93 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
 1797664407	cmd	DaBotTwo	54	40062	dungeon.are	standing	29	0	-	sleep		You go to sleep.	-	-
 1797664586	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=13 mobs_fought=12 secs=900
+1797664714	cmd	DaBotTwo	54	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797664715	cmd	DaBotTwo	54	40066	dungeon.are	standing	100	0	-	east		A den strewn with gnawed bones //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.	-	+
+1797664720	got	DaBotTwo	54	40066	dungeon.are	39824	a Plain helm	armor	54	14601708	autoloot	corpse of Quillon the Unbowed
+1797664720	coin	DaBotTwo	54	40066	dungeon.are	+29200000	loot	autoloot	corpse of Quillon the Unbowed	4744086717
+1797664720	coin	DaBotTwo	54	40066	dungeon.are	+1	loot	autoloot	corpse of Quillon the Unbowed	4744086718
+1797664720	coin	DaBotTwo	54	40066	dungeon.are	+108	loot	(violence)	corpse of Quillon the Unbowed	4744086826
