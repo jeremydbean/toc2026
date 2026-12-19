@@ -58848,3 +58848,8 @@
 1797686922	cmd	Trentlin	11	39800	dungeon.are	standing	95	0	-	inventory		You are carrying: //      a chipped emerald // ( 2) a chipped ruby	-	+
 1797686925	laid	-	0	0	-	1183	herb	35	a sprig of angelica	6510	dwarves.are	scatter
 1797686926	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	remove	jerk	You stop using a jerkin of the Oak.	-	-
+1797686934	item	Trentlin	11	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797686934	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	socket	em jerk	Mirabel sets a chipped emerald with a few quick turns of her pliers. // A jerkin of the Oak has 1 socket: //   1) a chipped emerald	-	-
+1797686937	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	read	jer	a jerkin of the Oak, item level 10. // Quality: magic; made for a thief. // Found by Trentlin on floor 2 of The Burning Below, 2026-12-19.	-	+
+1797686942	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	wear	jer	You wear a jerkin of the Oak on your body.	-	-
+1797686945	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	inventory		You are carrying: // ( 2) a chipped ruby // ( 3) a pale healing draught	-	+
