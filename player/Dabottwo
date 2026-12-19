@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797667020
+LogO 1797667062
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 91104
+Plyd 91146
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 650 1000 54
-MeleeRatio 1863 1000
+SkillDamage 585 1000 54
+MeleeRatio 1824 1000
 Scro 22
 Room 39800
 Dungeon 137 1797667669 20806 586 925
@@ -46,10 +46,10 @@ DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
 DMastery crypt 1
-HMV  736 1151 1214 1214 418 418
+HMV  691 1151 1214 1214 418 418
 NewGold 81
 NewPlat 5502
-NewCopp 2142
+NewCopp 2247
 NewSilv 89
 BankCP 0
 IntTime 1797648058
@@ -58,7 +58,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1349
+AchKills 1350
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -137,7 +137,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797667020
+LastOut  1797667062
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -221,11 +221,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  53   3 -64  17          0          0
-AffD 'bless'  46  29  -6  24          0          0
-AffD 'bless'  50  29   6  18          0          0
-AffD 'sanctuary'  18  58   0   0        128          0
-AffD 'haste'  21  58   4   2    2097152          0
+AffD 'stone skin'  52   2 -64  17          0          0
+AffD 'bless'  46  28  -6  24          0          0
+AffD 'bless'  50  28   6  18          0          0
+AffD 'sanctuary'  17  57   0   0        128          0
+AffD 'haste'  21  57   4   2    2097152          0
 End
 
 #O

@@ -54884,3 +54884,15 @@
 1797667007	cmd	DaBotTwo	54	40197	dungeon.are	standing	60	0	-	south		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
 1797667009	cmd	DaBotTwo	54	40195	dungeon.are	standing	60	0	-	west		A sunken mourning chapel //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
 1797667010	cmd	DaBotTwo	54	40195	dungeon.are	standing	60	0	-	kill	foe	Your stab <<< ERADICATES >>> the lost soul! // The lost soul parries your attack. // Your stab *** DEVASTATES *** the lost soul!	-	-
+1797667045	coin	DaBotTwo	54	40195	dungeon.are	+1	loot	autoloot	corpse of the lost soul	5502821043
+1797667045	coin	DaBotTwo	54	40195	dungeon.are	+104	loot	(violence)	corpse of the lost soul	5502821147
+1797667045	cmd	DaBotTwo	54	40195	dungeon.are	standing	63	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 54 (5/22 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797667046	cmd	DaBotTwo	54	40194	dungeon.are	standing	63	0	-	west		A cold embalming room //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
+1797667048	cmd	DaBotTwo	54	40194	dungeon.are	standing	63	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Skeletal Warrior! // Your backstab ^^^ DESTROYS ^^^ A Skeletal Warrior! // Your backstab does UNSPEAKABLE things to A Skeletal Warrior!	-	-
+1797667062	item	DaBotTwo	54	40194	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=70 cond=100 inside=0	obj_update
+1797667062	item	DaBotTwo	54	40194	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797667063	coin	DaBotTwo	54	40194	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	5502821148
+1797667063	coin	DaBotTwo	54	40194	dungeon.are	+104	loot	(violence)	corpse of A Skeletal Warrior	5502821252
+1797667063	cmd	DaBotTwo	54	40194	dungeon.are	standing	57	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 54 (6/22 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797667065	cmd	DaBotTwo	54	40196	dungeon.are	standing	57	0	-	north		A cold embalming room //   Candle stubs line a ledge, every one burned to the stone.  The air is // cold and smells of wet stone and old incense.  A faint draught stirs	-	+
+1797667066	cmd	DaBotTwo	54	40196	dungeon.are	standing	57	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An Ash Wraith! // Your backstab === OBLITERATES === An Ash Wraith! // Your backstab >>> ANNIHILATES <<< An Ash Wraith!	-	-
