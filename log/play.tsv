@@ -31712,3 +31712,9 @@
 1797724610	cmd	DaBotTwo	29	40069	dungeon.are	standing	87	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A priests' stair going down	-	+
 1797724611	cmd	DaBotTwo	29	40069	dungeon.are	standing	86	0	-	kill	foe	Your punch MANGLES Ebon the Stairwarden! // Ebon the Stairwarden parries your attack. // Ebon the Stairwarden dodges your attack.	-	-
 1797724674	cmd	Ravagger	23	2474	dresden_xmas.are	standing	100	3	-	walkto	redferne	You set off for Redferne's Residence (Diku), about 47 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797724689	area	Ravagger	23	300	plains.are	dresden_xmas.are	plains.are	859	walkto
+1797724697	area	Ravagger	23	52	connect.are	plains.are	connect.are	8	walkto
+1797724698	area	Ravagger	23	5550	ofcol.are	connect.are	ofcol.are	1	walkto
+1797724700	spotted	Ravagger	23	601	ofcol.are	1014	herb	41	a sprig of mistletoe	39746	1	scatter	arrive
+1797724701	passed	Ravagger	23	666	ofcol.are	1014	herb	41	a sprig of mistletoe	39747	1	1	scatter	601	left
+1797724709	area	Ravagger	23	7914	redfern.are	ofcol.are	redfern.are	11	walkto
