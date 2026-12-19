@@ -56041,3 +56041,25 @@
 1797672124	coin	DaBotTwo	54	40227	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	6427035267
 1797672124	cmd	DaBotTwo	54	40227	dungeon.are	standing	86	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 54 (5/18 cleared), 101 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797672125	cmd	DaBotTwo	54	40228	dungeon.are	standing	86	0	-	south		A dripping fungal gallery //   Something has been dragged through here, leaving a trail of crushed caps. // The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797672126	cmd	DaBotTwo	54	40228	dungeon.are	standing	86	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The nasty, old troll! // Your backstab <<< ERADICATES >>> The nasty, old troll! // Your backstab <<< ERADICATES >>> The nasty, old troll!	-	-
+1797672133	got	DaBotTwo	54	40228	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of The nasty, old troll
+1797672133	coin	DaBotTwo	54	40228	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	6427035268
+1797672133	coin	DaBotTwo	54	40228	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	6427035368
+1797672133	cmd	DaBotTwo	54	40228	dungeon.are	standing	88	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 54 (6/18 cleared), 101 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797672134	cmd	DaBotTwo	54	40228	dungeon.are	standing	88	0	-	unlock	chest	*Click*	-	-
+1797672134	cmd	DaBotTwo	54	40228	dungeon.are	standing	88	0	-	open	chest	Ok.	-	-
+1797672135	coin	DaBotTwo	54	40228	dungeon.are	+29200000	loot	get	an iron-bound chest	6456235368
+1797672135	cmd	DaBotTwo	54	40228	dungeon.are	standing	88	0	-	get	all chest	You get 2920 gold coins from an iron-bound chest.	-	-
+1797672136	cmd	DaBotTwo	54	40229	dungeon.are	standing	88	0	-	west		A slime-slick passage //   Pale threads of fungus web the walls and creak softly when touched.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797672137	cmd	DaBotTwo	54	40230	dungeon.are	standing	88	0	-	south		A cavern of ripe puffballs //   Something has been dragged through here, leaving a trail of crushed caps. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797672138	cmd	DaBotTwo	54	40230	dungeon.are	standing	88	0	-	kill	foe	Your stab <<< ERADICATES >>> a giant spider! // A giant spider dodges your attack. // Your stab misses a giant spider.	-	-
+1797672157	got	DaBotTwo	54	40230	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a giant spider
+1797672157	got	DaBotTwo	54	40230	dungeon.are	39831	a Fine belt	armor	54	14601708	autoloot	corpse of a giant spider
+1797672157	got	DaBotTwo	54	40230	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a giant spider
+1797672157	coin	DaBotTwo	54	40230	dungeon.are	+1	loot	autoloot	corpse of a giant spider	6456235369
+1797672157	coin	DaBotTwo	54	40230	dungeon.are	+100	loot	(violence)	corpse of a giant spider	6456235469
+1797672157	cmd	DaBotTwo	54	40230	dungeon.are	standing	84	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 54 (7/18 cleared), 100 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797672158	item	DaBotTwo	54	40230	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797672158	cmd	DaBotTwo	54	40230	dungeon.are	standing	84	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
+1797672159	cmd	DaBotTwo	54	40231	dungeon.are	standing	84	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // A slime-slick passage	-	+
+1797672161	cmd	DaBotTwo	54	40231	dungeon.are	standing	84	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Ishkar the Deathless! // Your backstab misses Ishkar the Deathless. // Your backstab does UNSPEAKABLE things to Ishkar the Deathless!	-	-
