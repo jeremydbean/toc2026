@@ -53290,3 +53290,12 @@
 1797657538	cmd	DaBotTwo	54	40045	dungeon.are	standing	61	0	-	west		A glittering crystal pocket //   Loose stones shift underfoot, and the sound echoes away.  Veins of pale // quartz catch what little light there is.	-	+
 1797657539	cmd	DaBotTwo	54	40046	dungeon.are	standing	61	0	-	north		A treacherous passage //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.  The ledge here is undercut	-	+
 1797657540	cmd	DaBotTwo	54	40046	dungeon.are	standing	61	0	-	kill	foe	An iron golem parries your attack. // An iron golem parries your attack. // An iron golem dodges your attack.	-	-
+1797657570	got	DaBotTwo	54	40046	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of An iron golem
+1797657570	coin	DaBotTwo	54	40046	dungeon.are	+1	loot	autoloot	corpse of An iron golem	3859569669
+1797657570	coin	DaBotTwo	54	40046	dungeon.are	+106	loot	(violence)	corpse of An iron golem	3859569775
+1797657570	cmd	DaBotTwo	54	40046	dungeon.are	standing	53	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 54 (16/19 cleared), 105 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 226 experience, 16 quest points.	-	+
+1797657571	got	DaBotTwo	54	40046	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797657571	cmd	DaBotTwo	54	40046	dungeon.are	standing	53	0	-	get	key	You get a tarnished vault key.	-	-
+1797657572	cmd	DaBotTwo	54	40046	dungeon.are	standing	53	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797657574	cmd	DaBotTwo	54	40047	dungeon.are	standing	93	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A wide grotto	-	+
+1797657576	cmd	DaBotTwo	54	40047	dungeon.are	standing	92	0	-	kill	foe	An iron golem parries your attack. // An iron golem dodges your attack. // Your stab === OBLITERATES === An iron golem!	-	-
