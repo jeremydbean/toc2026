@@ -53679,3 +53679,5 @@
 1797659630	cmd	DaBotTwo	54	40160	dungeon.are	standing	25	0	-	north		The foot of the stair //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // floor slopes gently downward, worn smooth by a thousand funerals.  The	-	+
 1797659632	cmd	DaBotTwo	54	40178	dungeon.are	standing	25	0	-	east		A Healing Room //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
 1797659633	cmd	DaBotTwo	54	40178	dungeon.are	standing	25	0	-	sleep		You go to sleep.	-	-
+1797659654	item	DaBotTwo	54	40178	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797659654	item	DaBotTwo	54	40178	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
