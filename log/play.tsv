@@ -56392,3 +56392,9 @@
 1797675278	cmd	DaBotTwo	54	40037	dungeon.are	standing	69	0	-	west		A drift-choked corridor //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.	-	+
 1797675279	cmd	DaBotTwo	54	40040	dungeon.are	standing	69	0	-	north		A frost-rimed landing //   Your breath smokes in the air and freezes on your collar.  Snow has // drifted in through cracks above and lies knee deep.	-	+
 1797675280	cmd	DaBotTwo	54	40040	dungeon.are	standing	69	0	-	kill	foe	A Blizzard Demon dodges your attack. // Your stab ^^^ DESTROYS ^^^ A Blizzard Demon! // Your stab DISMEMBERS A Blizzard Demon!	-	-
+1797675301	got	DaBotTwo	54	40040	dungeon.are	39820	a Cracked stiletto	weapon	54	14601708	autoloot	corpse of A Blizzard Demon
+1797675301	got	DaBotTwo	54	40040	dungeon.are	39838	a scroll of plain sight	scroll	54	7300854	autoloot	corpse of A Blizzard Demon
+1797675301	coin	DaBotTwo	54	40040	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	6908893175
+1797675301	coin	DaBotTwo	54	40040	dungeon.are	+104	loot	(violence)	corpse of A Blizzard Demon	6908893279
+1797675301	cmd	DaBotTwo	54	40040	dungeon.are	standing	63	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 54 (13/21 cleared), 94 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797675302	cmd	DaBotTwo	54	40040	dungeon.are	standing	63	0	-	recite	sight 'boneloop signet'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +25 hp. // Boneloop, a signet	-	+
