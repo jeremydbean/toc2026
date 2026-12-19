@@ -54492,3 +54492,23 @@
 1797664773	cmd	DaBotTwo	54	40063	dungeon.are	standing	88	0	-	north		A wide grotto //   The floor is slick with mud and the droppings of bats.  A cold wind // breathes out of a crack too narrow to follow.	-	+
 1797664774	cmd	DaBotTwo	54	40067	dungeon.are	standing	88	0	-	north		A cavern of broken columns //   Loose stones shift underfoot, and the sound echoes away.  The floor is // slick with mud and the droppings of bats.	-	+
 1797664776	cmd	DaBotTwo	54	40067	dungeon.are	standing	88	0	-	backstab	foe	Your backstab misses a Giant.	-	-
+1797664811	coin	DaBotTwo	54	40067	dungeon.are	+14600000	loot	autoloot	corpse of a Giant	4802486931
+1797664811	coin	DaBotTwo	54	40067	dungeon.are	+1	loot	autoloot	corpse of a Giant	4802486932
+1797664811	coin	DaBotTwo	54	40067	dungeon.are	+106	loot	(violence)	corpse of a Giant	4802487038
+1797664811	cmd	DaBotTwo	54	40067	dungeon.are	standing	82	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (4/18 cleared), 87 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797664812	got	DaBotTwo	54	40067	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797664812	cmd	DaBotTwo	54	40067	dungeon.are	standing	82	0	-	get	key	You get a tarnished vault key.	-	-
+1797664813	cmd	DaBotTwo	54	40071	dungeon.are	standing	82	0	-	north		A bat-haunted gallery //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1797664814	cmd	DaBotTwo	54	40071	dungeon.are	standing	82	0	-	kill	foe	An iron golem parries your attack. // Your stab <<< ERADICATES >>> An iron golem! // An iron golem parries your attack.	-	-
+1797664844	coin	DaBotTwo	54	40071	dungeon.are	+14600000	loot	autoloot	corpse of An iron golem	4817087038
+1797664844	coin	DaBotTwo	54	40071	dungeon.are	+1	loot	autoloot	corpse of An iron golem	4817087039
+1797664844	coin	DaBotTwo	54	40071	dungeon.are	+108	loot	(violence)	corpse of An iron golem	4817087147
+1797664844	cmd	DaBotTwo	54	40071	dungeon.are	standing	70	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (5/18 cleared), 86 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797664845	cmd	DaBotTwo	54	40077	dungeon.are	standing	70	0	-	east		A den strewn with gnawed bones //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1797664846	cmd	DaBotTwo	54	40077	dungeon.are	standing	70	0	-	kill	foe	Your stab DISEMBOWELS a Giant! // A Giant parries your attack. // Your stab === OBLITERATES === a Giant!	-	-
+1797664859	got	DaBotTwo	54	40077	dungeon.are	39827	Fine gauntlets	armor	54	14601708	autoloot	corpse of a Giant
+1797664859	coin	DaBotTwo	54	40077	dungeon.are	+14600000	loot	autoloot	corpse of a Giant	4831687147
+1797664859	coin	DaBotTwo	54	40077	dungeon.are	+1	loot	autoloot	corpse of a Giant	4831687148
+1797664859	coin	DaBotTwo	54	40077	dungeon.are	+102	loot	(violence)	corpse of a Giant	4831687250
+1797664859	cmd	DaBotTwo	54	40077	dungeon.are	standing	70	0	-	dungeon		The Echoing Deep, floor 3 of 4 at level 54 (6/18 cleared), 86 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797664860	cmd	DaBotTwo	54	40071	dungeon.are	standing	70	0	-	west		A bat-haunted gallery //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.	-	+
