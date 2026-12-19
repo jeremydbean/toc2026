@@ -58037,3 +58037,16 @@
 1797684308	cmd	Trentlin	7	40023	dungeon.are	standing	83	0	-	wear	gaunt	You wear gauntlets of the Boar on your hands.	-	-
 1797684310	cmd	Trentlin	7	40020	dungeon.are	standing	83	0	-	west		A spiral of hanging stones //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
 1797684312	cmd	Trentlin	7	40020	dungeon.are	standing	85	0	-	read	map	A tattered map of floor 1 of 4 of The Rift Below: //       [ ]     [ ]-[ ]     [S] //   [ ]-[ ]-[ ]-[ ]-[H]-[ ]-[ ]-[ ]	-	+
+1797684324	cmd	Trentlin	7	40023	dungeon.are	standing	85	0	-	east		A stair of floating stones //   Sound comes a moment late, as if the air must think about carrying it. // Shards of rock hang in the air, turning slowly, never falling.  Stepping	-	+
+1797684324	cmd	Trentlin	7	40030	dungeon.are	standing	85	0	-	down		Found for you: a Sound cloak. // About the same as an empty slot. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797684336	refused	Trentlin	7	40030	dungeon.are	standing	85	0	-	(unknown)		Huh? Did you mean READ?	refusal:unknown-command	-
+1797684337	cmd	Trentlin	7	40030	dungeon.are	standing	85	0	-	read	map	A tattered map of floor 2 of 4 of The Rift Below: //               [ ]     [S]-[ ]-[ ]-[v] //       [ ]-[ ]-[@]-[H]-[ ]-[ ]	-	+
+1797684343	cmd	Trentlin	7	40031	dungeon.are	standing	85	0	-	west		A room that folds in on itself //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797684346	cmd	Trentlin	7	40031	dungeon.are	standing	85	0	-	backstab	g	Your backstab hits An imprisoned githzerai. // Your backstab scratches An imprisoned githzerai. // Your backstab scratches An imprisoned githzerai.	-	-
+1797684351	cmd	Trentlin	7	40031	dungeon.are	fighting	85	0	fight	trip		You trip An imprisoned githzerai and An imprisoned githzerai goes down! // Your trip scratches An imprisoned githzerai.	-	-
+1797684357	coin	Trentlin	7	40031	dungeon.are	+2	loot	autogold	corpse of An imprisoned githzerai	24230223437
+1797684357	cmd	Trentlin	7	40031	dungeon.are	standing	85	0	-	trip		But you aren't fighting anyone!	-	-
+1797684359	cmd	Trentlin	7	40031	dungeon.are	standing	85	0	-	look	in co	Corpse of An imprisoned githzerai contains: //      a Fine cape	-	-
+1797684361	cmd	Trentlin	7	40035	dungeon.are	standing	85	0	-	west		A chamber of silent bells //   Beyond the edge of the floor there is nothing at all, not even darkness. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797684362	cmd	Trentlin	7	40042	dungeon.are	standing	85	0	-	south		A room that folds in on itself //   Something vast moves in the black beyond the edge, and is gone.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797684364	cmd	Trentlin	7	40042	dungeon.are	standing	85	0	-	backstab	g	Your backstab misses An evil gish. // Your backstab scratches An evil gish. // Your backstab scratches An evil gish.	-	-
