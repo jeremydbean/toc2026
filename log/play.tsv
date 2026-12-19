@@ -58918,3 +58918,29 @@
 1797707283	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	legacy	choose 19	Syntax: LEGACY CHOOSE <life> <ability>  (LEGACY LIST numbers your lives)	-	-
 1797707287	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	legacy	choose 1 19	Keep Stealth from your thief life? CONFIRM (or YES) / CHANGE (or NO)	-	-
 1797707294	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797707297	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a ring of Valhalla	-	+
+1797707300	got	DaBotTwo	12	39800	dungeon.are	39824	a Sound circlet	armor	7	714	get	the floor
+1797707300	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	get	all	You get a Sound circlet. // Not an upgrade: -10% damage per round over a Keen helm of the Ox.	-	-
+1797707303	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: //      a Sound circlet //      a chipped amethyst	-	+
+1797707309	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797707309	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	spells		You know no spells.	-	-
+1797707309	state	DaBotTwo	12	39800	dungeon.are	lvl=12 hp=309/309 mana=360/360 mv=263/263 align=-796 exp=26760 coin=7042880245 bank=0 qp=3430 prac=7 train=0 stash=1/50 remorts=1
+1797707309	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:          12 | Class:      Monk | // | Played:   29 hours | Sex:          Male | Guild:      Monk | // | Age:      18 years | Race:        Human | Castle:     None |	-	+
+1797707309	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  sword                3%  whip                15%   // dodge               76%  hand to hand        77%  kick                75%  	-	+
+1797707310	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 734 (207 of the 300 a day allows earned today).  Boun	-	+
+1797707311	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	compare	'sound circlet'	A) a Sound circlet -- Common, item level 7 // B) a Keen helm of the Ox -- Magic, item level 11 (worn) //                        A            B	-	+
+1797707312	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	compare	'charm grey hours'	A) The Charm of Grey Hours -- Legendary, item level 54 // B) a Grim amulet -- Magic, item level 5 (worn) //                        A            B	-	+
+1797707314	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	compare	'bloodbrow wastes'	A) Bloodbrow of the Wastes -- Epic, item level 53 // B) a Keen helm of the Ox -- Magic, item level 11 (worn) //                        A            B	-	+
+1797707315	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 (+1 hidden) // B) a Champion's mantle of the Fox -- Magic, item level 12 (worn) //                        A            B	-	+
+1797707317	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 (+1 hidden) // B) Ironmarch leggings -- Rare, item level 5 (worn) //                        A            B	-	+
+1797707318	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	compare	'ironbinding draga'	A) Ironbinding of Draga -- Epic, item level 21 // B) a Superior girdle of the Fox -- Magic, item level 8 (worn) //                        A            B	-	+
+1797707320	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) a Champion's mantle of the Fox -- Magic, item level 12 (worn) //                        A            B	-	+
+1797707321	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	wear	upgrade	You stop using a Champion's mantle of the Fox. // You wear the Blackrook cloak about your body.	-	-
+1797707322	item	DaBotTwo	12	39800	dungeon.are	39824	a Sound circlet	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797707322	item	DaBotTwo	12	39800	dungeon.are	39830	a Champion's mantle of the Fox	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797707322	coin	DaBotTwo	12	39800	dungeon.are	+123210	other	salvage	-	7043003455
+1797707322	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 2 pieces: 12g 32s 10c.	-	-
+1797707322	cmd	DaBotTwo	12	39800	dungeon.are	standing	100	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797707322	area	DaBotTwo	12	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	93	walkto
+1797707325	laid	-	0	0	-	1187	herb	35	a sprig of angelica	4314	dresden_xmas.are	scatter
+1797707325	laid	-	0	0	-	1188	herb	51	a piece of kelp	4501	dresden_xmas.are	scatter
