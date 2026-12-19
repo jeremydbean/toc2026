@@ -53852,3 +53852,17 @@
 1797660771	cmd	DaBotTwo	54	40222	dungeon.are	standing	53	0	-	sleep		You go to sleep.	-	-
 1797660914	cmd	DaBotTwo	54	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797660915	cmd	DaBotTwo	54	40226	dungeon.are	standing	100	0	-	north		A narrow burial passage //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797660916	cmd	DaBotTwo	54	40232	dungeon.are	standing	100	0	-	west		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797660918	cmd	DaBotTwo	54	40232	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Skeletal Warrior! // Your backstab >>> ANNIHILATES <<< A Skeletal Warrior! // Your backstab <<< ERADICATES >>> A Skeletal Warrior!	-	-
+1797660945	got	DaBotTwo	54	40232	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of A Skeletal Warrior
+1797660945	coin	DaBotTwo	54	40232	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	4300937574
+1797660945	coin	DaBotTwo	54	40232	dungeon.are	+104	loot	(violence)	corpse of A Skeletal Warrior	4300937678
+1797660946	cmd	DaBotTwo	54	40232	dungeon.are	standing	94	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 54 (10/21 cleared), 90 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797660947	cmd	DaBotTwo	54	40233	dungeon.are	standing	94	0	-	west		A collapsed ossuary //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797660948	cmd	DaBotTwo	54	40233	dungeon.are	standing	94	0	-	kill	foe	An Ash Wraith parries your attack. // Your stab MASSACRES An Ash Wraith! // An Ash Wraith parries your attack.	-	-
+1797660969	got	DaBotTwo	54	40233	dungeon.are	39831	a Sound belt	armor	54	14601708	autoloot	corpse of An Ash Wraith
+1797660969	got	DaBotTwo	54	40233	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of An Ash Wraith
+1797660969	coin	DaBotTwo	54	40233	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	4300937679
+1797660969	coin	DaBotTwo	54	40233	dungeon.are	+102	loot	(violence)	corpse of An Ash Wraith	4300937781
+1797660970	cmd	DaBotTwo	54	40233	dungeon.are	standing	93	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 54 (11/21 cleared), 90 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797660971	cmd	DaBotTwo	54	40238	dungeon.are	standing	93	0	-	west		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
