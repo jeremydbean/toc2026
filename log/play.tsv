@@ -57481,3 +57481,11 @@
 1797678717	cmd	DaBotTwo	10	40085	dungeon.are	standing	84	2	-	kill	foe	Your punch wounds the fire bat. // Your punch wounds the fire bat. // Your punch injures the fire bat.	-	+
 1797678721	cmd	DaBotTwo	10	40086	dungeon.are	standing	84	0	-	north		A stair going down //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.  A narrow	-	+
 1797678722	cmd	DaBotTwo	10	40086	dungeon.are	standing	84	0	-	kill	foe	Your punch misses Quillon the Cold. // Your punch wounds Quillon the Cold. // Your punch injures Quillon the Cold.	-	-
+1797678809	got	DaBotTwo	10	40086	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Quillon the Cold
+1797678809	got	DaBotTwo	10	40086	dungeon.are	39831	a girdle	armor	10	102080	autoloot	corpse of Quillon the Cold
+1797678809	got	DaBotTwo	10	40086	dungeon.are	39834	a pendant	armor	10	102080	autoloot	corpse of Quillon the Cold
+1797678809	coin	DaBotTwo	10	40086	dungeon.are	+900	loot	autoloot	corpse of Quillon the Cold	7040325814
+1797678809	coin	DaBotTwo	10	40086	dungeon.are	+2	loot	autoloot	corpse of Quillon the Cold	7040325816
+1797678809	coin	DaBotTwo	10	40086	dungeon.are	+18	loot	(violence)	corpse of Quillon the Cold	7040325834
+1797678813	cmd	DaBotTwo	10	40086	dungeon.are	standing	82	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 9 (16/23 cleared), 111 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is right here: go DOWN.	-	+
+1797678813	cmd	DaBotTwo	10	40090	dungeon.are	standing	82	0	-	down		Found for you: Gloomgrasp gauntlets. // Upgrade: +3% toughness over Sound gauntlets (+1 hidden). // Found for you: Frayed sleeves.	-	+
