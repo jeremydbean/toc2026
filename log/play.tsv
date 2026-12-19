@@ -59426,3 +59426,15 @@
 1797708710	cmd	DaBotTwo	15	40169	dungeon.are	standing	82	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 15 (11/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1240 experience, 0 quest points.	-	+
 1797708711	cmd	DaBotTwo	15	40166	dungeon.are	standing	82	0	-	south		A pocket of whispering dark //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.	-	+
 1797708713	cmd	DaBotTwo	15	40166	dungeon.are	standing	82	0	-	kill	foe	Your punch wounds Ishkar the Hollow-Eyed. // Your punch misses Ishkar the Hollow-Eyed. // Your punch misses Ishkar the Hollow-Eyed.	-	-
+1797708734	skill	DaBotTwo	15	40166	dungeon.are	hand to hand	78	79	success	(violence)
+1797708746	got	DaBotTwo	15	40166	dungeon.are	39827	Irongrasp gloves	armor	15	306240	autoloot	corpse of Ishkar the Hollow-Eyed
+1797708746	coin	DaBotTwo	15	40166	dungeon.are	+153100	loot	autoloot	corpse of Ishkar the Hollow-Eyed	7043909965
+1797708746	coin	DaBotTwo	15	40166	dungeon.are	+2	loot	autoloot	corpse of Ishkar the Hollow-Eyed	7043909967
+1797708746	coin	DaBotTwo	15	40166	dungeon.are	+30	loot	(violence)	corpse of Ishkar the Hollow-Eyed	7043909997
+1797708746	cmd	DaBotTwo	15	40166	dungeon.are	fighting	76	0	fight	wear	'irongrasp gloves'	You stop using Gloomgrasp gauntlets. // You wear Irongrasp gloves on your hands.	-	-
+1797708747	cmd	DaBotTwo	15	40166	dungeon.are	fighting	78	0	fight	wear	'irongrasp gloves'	You do not have that item.	-	-
+1797708752	coin	DaBotTwo	15	40166	dungeon.are	+2	loot	autoloot	corpse of An imprisoned githzerai	7043909999
+1797708752	coin	DaBotTwo	15	40166	dungeon.are	+26	loot	(violence)	corpse of An imprisoned githzerai	7043910025
+1797708758	coin	DaBotTwo	15	40166	dungeon.are	+2	loot	autoloot	corpse of A githyanki hunter	7043910027
+1797708758	coin	DaBotTwo	15	40166	dungeon.are	+26	loot	(violence)	corpse of A githyanki hunter	7043910053
+1797708758	cmd	DaBotTwo	15	40166	dungeon.are	standing	77	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 15 (12/18 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1402 experience, 0 quest points.	-	+
