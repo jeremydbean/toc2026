@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797646107
+LogO 1797646153
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 70191
+Plyd 70237
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 680 940 53
-MeleeRatio 1602 940
+SkillDamage 621 941 53
+MeleeRatio 1581 941
 Scro 22
 Room 39800
-Dungeon 132 1797645870 20806 133 925
-DRenown 556 556 0 20806 29 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
+Dungeon 132 1797645870 20806 155 925
+DRenown 560 560 0 20806 33 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 1
 DMastery frost 1
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  612 1075 1174 1174 412 412
+HMV  922 1075 1174 1174 412 412
 NewGold 8664
 NewPlat 2109
-NewCopp 3775
+NewCopp 3883
 NewSilv 217
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1015
+AchKills 1016
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -122,7 +122,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 7
 AchCount dungeon-runs 10
-AchCount dungeon-floors 39
+AchCount dungeon-floors 40
 AchCount dungeon-bosses 10
 AchCount dungeon-epics 3
 AchCount dungeon-legendaries 1
@@ -132,7 +132,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797646107
+LastOut  1797646153
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -143,8 +143,8 @@ SesKill  26
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1507
-Exp  146443
+QuestPnts 1529
+Exp  146760
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -182,7 +182,7 @@ Save  -1
 Alig  -796
 Hit   31
 Dam   39
-ACs 11 11 11 11
+ACs -52 -52 -52 -52
 Attr 20 13 12 18 19 8
 AMod 4 1 0 9 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -216,8 +216,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  45  48   3   2    2097152          0
-AffD 'sanctuary'  33  48   0   0        128          0
+AffD 'stone skin'  53   9 -63  17          0          0
+AffD 'haste'  45  59   3   2    2097152          0
+AffD 'sanctuary'  33  59   0   0        128          0
 End
 
 #O
@@ -3100,21 +3101,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  53
-Cost 7165653
-Cond 100
-Repd 0
-Val  53 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39826
 Nest 0
 Name sound boots common~
@@ -3306,6 +3292,27 @@ Val  13 13 13 13 0
 ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 53.
 Quality: common; made for a mage.
 Found by DaBotTwo on floor 2 of Fort Ransom (run 132), 2026-12-19; serial 1797645791000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name arcane signet devota magic~
+ShD  an Arcane signet of Devota~
+Desc An Arcane signet of Devota lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Affect -1 53 -1 33 12 0 0
+Affect -1 53 -1 4 12 0 0
+Affect -1 53 -1 1 4 0 0
+ExDe arcane signet devota magic provenance~ an Arcane signet of Devota, item level 53.
+Quality: magic; made for a mage.
+Found by DaBotTwo on floor 2 of Fort Ransom (run 132), 2026-12-19; serial 1797646127000.
 ~
 End
 
