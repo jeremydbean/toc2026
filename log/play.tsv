@@ -58119,3 +58119,13 @@
 1797684543	got	Trentlin	7	40053	dungeon.are	39820	a stiletto of Valhalla	weapon	7	1428	get	corpse of the nightmare
 1797684543	cmd	Trentlin	7	40053	dungeon.are	standing	89	0	-	get	all co	You get a stiletto of Valhalla from corpse of the nightmare. // Upgrade: +23% damage per round over a sub issue dagger.	-	-
 1797684544	cmd	Trentlin	7	40053	dungeon.are	standing	89	0	-	compare	st	A) a stiletto of Valhalla -- Magic, item level 7 // B) a sub issue dagger, item level 0 (worn) //                        A            B	-	+
+1797684556	cmd	Trentlin	7	40053	dungeon.are	standing	89	0	-	wear	st	You stop using a sub issue dagger. // You wield a stiletto of Valhalla. // You are skilled with a stiletto of Valhalla.	-	-
+1797684558	cmd	Trentlin	7	40053	dungeon.are	standing	89	0	-	drop	da	You drop a long slim dagger.	-	-
+1797684559	cmd	Trentlin	7	40055	dungeon.are	standing	89	0	-	east		A stair of floating stones //   A whisper repeats your last words back to you, slightly wrong.  Light // bends around the corners of the room and pools on the ceiling.  Stepping	-	+
+1797684563	skill	Trentlin	7	40055	dungeon.are	dagger	80	81	success	backstab
+1797684563	cmd	Trentlin	7	40055	dungeon.are	standing	89	0	-	backstab	da	You have become better at dagger! // Your backstab scratches Dagmar the Scarred. // Your backstab hits Dagmar the Scarred.	-	+
+1797684567	skill	Trentlin	7	40055	dungeon.are	dagger	81	82	success	(violence)
+1797684570	cmd	Trentlin	7	40055	dungeon.are	fighting	89	0	fight	trip		You trip Dagmar the Scarred and Dagmar the Scarred goes down! // Your trip scratches Dagmar the Scarred.	-	-
+1797684570	laid	-	0	0	-	948	herb	46	a juniper berry	17248	highland.are	scatter
+1797684570	laid	-	0	0	-	949	component	81	a vial of squid ink	7065	sewer.are	scatter
+1797684575	cmd	Trentlin	7	40055	dungeon.are	fighting	90	0	fight	trip		Your trip misses Dagmar the Scarred.	-	-
