@@ -56740,3 +56740,27 @@
 1797676930	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1797676932	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797676932	area	DaBotTwo	5	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
+1797676949	cmd	DaBotTwo	5	4805	dresden_xmas.are	standing	100	0	-	practice		dagger              20%  dodge                1%  hand to hand        40%   // kick                 1%  recall             100%   // You have 36 practice sessions left.	-	-
+1797676950	cmd	DaBotTwo	5	4805	dresden_xmas.are	standing	100	0	-	practice	kick max	But there is no one here to teach you!	-	-
+1797676952	cmd	DaBotTwo	5	4805	dresden_xmas.are	standing	100	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797676954	cmd	DaBotTwo	5	4806	dresden_xmas.are	standing	100	0	-	practice		hand to hand        40%  kick                 1%  dodge                1%   // You have 36 practice sessions left.	-	-
+1797676956	cmd	DaBotTwo	5	4806	dresden_xmas.are	standing	100	0	-	practice	kick max	You are now learned at kick.	-	-
+1797676957	cmd	DaBotTwo	5	4806	dresden_xmas.are	standing	100	0	-	practice	dodge max	You are now learned at dodge.	-	-
+1797676958	cmd	DaBotTwo	5	4806	dresden_xmas.are	standing	100	0	-	practice	hand to hand max	You are now learned at hand to hand.	-	-
+1797676960	cmd	DaBotTwo	5	4806	dresden_xmas.are	standing	100	0	-	walkto	master movement	You set off for Master of Movement (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797676962	cmd	DaBotTwo	5	4807	dresden_xmas.are	standing	100	0	-	practice		You have 13 practice sessions left.	-	-
+1797676964	cmd	DaBotTwo	5	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797676968	cmd	DaBotTwo	5	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797676969	cmd	DaBotTwo	5	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797676971	cmd	DaBotTwo	5	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797676972	cmd	DaBotTwo	5	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797676973	cmd	DaBotTwo	5	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797676974	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797676976	area	DaBotTwo	5	39800	dungeon.are	dresden_xmas.are	dungeon.are	44	east
+1797676976	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797676977	cmd	DaBotTwo	5	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 702 (175 of the 300 a day allows earned today).  Boun	-	+
+1797676978	cmd	DaBotTwo	5	40160	dungeon.are	standing	100	11	-	dungeon	start	Found for you: gauntlets. // Upgrade: +2% toughness over an empty slot. // Found for you: a coif.	-	+
+1797676978	cmd	DaBotTwo	5	40160	dungeon.are	standing	100	0	-	wear	gauntlets	You do not have that item.	-	-
+1797676978	cmd	DaBotTwo	5	40160	dungeon.are	standing	100	0	-	wear	coif	You must be level 53 to use Bloodbrow of the Wastes.	-	-
+1797676981	cmd	DaBotTwo	5	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1797676982	cmd	DaBotTwo	5	40161	dungeon.are	standing	100	0	-	north		A half-sunken colonnade //   The water here is very still and very black.  Somewhere the tide booms // against stone, far off and deep.	-	+
