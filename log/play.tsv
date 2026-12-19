@@ -55256,3 +55256,12 @@
 1797668916	cmd	DaBotTwo	54	40268	dungeon.are	standing	84	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 54 (20/20 cleared), 80 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Extra Strong. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
 1797668918	cmd	DaBotTwo	54	40271	dungeon.are	standing	84	0	-	north		The burial throne //   Rusted iron rings are set into the walls at shoulder height.  Something // has gnawed the edges of the burial shelves.  A throne of fused bones	-	+
 1797668919	cmd	DaBotTwo	54	40271	dungeon.are	standing	84	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Corran Ashfell Lord of the Low Vaults! // Your backstab <<< ERADICATES >>> Corran Ashfell Lord of the Low Vaults! // Your backstab >>> ANNIHILATES <<< Corran Ashfell Lord of the Low Vaults!	-	-
+1797669048	got	DaBotTwo	54	40271	dungeon.are	39823	a Plain hauberk	armor	54	14601708	autoloot	corpse of Corran Ashfell Lord of the Low Vaults
+1797669048	got	DaBotTwo	54	40271	dungeon.are	39915	a perfect emerald	treasure	30	2755080	autoloot	corpse of Corran Ashfell Lord of the Low Vaults
+1797669048	coin	DaBotTwo	54	40271	dungeon.are	+1	loot	autoloot	corpse of Corran Ashfell Lord of the Low Vaults	5590426681
+1797669048	coin	DaBotTwo	54	40271	dungeon.are	+108	loot	(violence)	corpse of Corran Ashfell Lord of the Low Vaults	5590426789
+1797669048	cmd	DaBotTwo	54	40271	dungeon.are	standing	61	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 54 (20/20 cleared), 78 min left. // This run: +0.0 levels (cap 0), 0 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797669049	item	DaBotTwo	54	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=72 cond=100 inside=0	dungeon
+1797669049	item	DaBotTwo	54	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797669049	item	DaBotTwo	54	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797669049	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
