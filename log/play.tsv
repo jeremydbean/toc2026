@@ -54633,3 +54633,15 @@
 1797665328	cmd	DaBotTwo	54	40091	dungeon.are	standing	44	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A den strewn with gnawed bones	-	+
 1797665330	cmd	DaBotTwo	54	40115	dungeon.are	standing	44	0	-	south		A den strewn with gnawed bones //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
 1797665331	cmd	DaBotTwo	54	40115	dungeon.are	standing	44	0	-	kill	foe	An iron golem dodges your attack. // An iron golem parries your attack. // Your stab ^^^ DESTROYS ^^^ An iron golem!	-	-
+1797665360	got	DaBotTwo	54	40115	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of An iron golem
+1797665360	coin	DaBotTwo	54	40115	dungeon.are	+14600000	loot	autoloot	corpse of An iron golem	5109088852
+1797665360	coin	DaBotTwo	54	40115	dungeon.are	+1	loot	autoloot	corpse of An iron golem	5109088853
+1797665360	coin	DaBotTwo	54	40115	dungeon.are	+104	loot	(violence)	corpse of An iron golem	5109088957
+1797665360	cmd	DaBotTwo	54	40115	dungeon.are	standing	41	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 54 (6/25 cleared), 77 min left. // Below waits Old Mother Skarr the Blind Matriarch: Extra Strong. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797665362	got	DaBotTwo	54	40115	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797665362	cmd	DaBotTwo	54	40115	dungeon.are	standing	41	0	-	get	key	You get a tarnished vault key.	-	-
+1797665363	cmd	DaBotTwo	54	40115	dungeon.are	standing	41	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797665364	cmd	DaBotTwo	54	40091	dungeon.are	standing	80	0	-	north		A den strewn with gnawed bones //   A cold wind breathes out of a crack too narrow to follow.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797665366	cmd	DaBotTwo	54	40092	dungeon.are	standing	80	0	-	east		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797665367	cmd	DaBotTwo	54	40093	dungeon.are	standing	80	0	-	east		A sloping shaft of loose scree //   Stalactites hang from the ceiling like teeth, dripping slowly.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1797665369	cmd	DaBotTwo	54	40093	dungeon.are	standing	80	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Brannoch the Ironhide! // Your backstab <<< ERADICATES >>> Brannoch the Ironhide! // Your backstab <<< ERADICATES >>> Brannoch the Ironhide!	-	-
