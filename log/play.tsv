@@ -54134,3 +54134,38 @@
 1797662748	item	DaBotTwo	54	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
 1797662748	cmd	DaBotTwo	54	39800	dungeon.are	standing	86	0	-	socket	'radiant emerald' 'oakreaver stiletto'	Mirabel sets a radiant emerald with a few quick turns of her pliers. // Oakreaver, a stiletto has 1 socket: //   1) a radiant emerald	-	-
 1797662748	cmd	DaBotTwo	54	39800	dungeon.are	standing	86	0	-	wear	'oakreaver stiletto'	You wield Oakreaver, a stiletto. // Oakreaver, a stiletto feels like a part of you!	-	-
+1797662749	cmd	DaBotTwo	54	39800	dungeon.are	standing	86	0	-	compare	'ironbinding sash'	A) Ironbinding, a sash -- Rare, item level 54 (+1 hidden) // B) Mirebinding, a girdle -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797662752	area	DaBotTwo	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3643	west
+1797662752	cmd	DaBotTwo	54	4649	dresden_xmas.are	standing	86	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797662754	cmd	DaBotTwo	54	2401	dresden_xmas.are	standing	86	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797662755	cmd	DaBotTwo	54	2402	dresden_xmas.are	standing	86	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797662757	cmd	DaBotTwo	54	2415	dresden_xmas.are	standing	86	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797662758	cmd	DaBotTwo	54	2485	dresden_xmas.are	standing	86	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797662759	cmd	DaBotTwo	54	2494	dresden_xmas.are	standing	86	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1797662761	coin	DaBotTwo	54	2494	dresden_xmas.are	-10	spent	repair	-	4738992071
+1797662761	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=3042 cond=58 ac=20/133/-1/-1 -> cond=100 ac=20/133/-1/-1 cost=10
+1797662761	coin	DaBotTwo	54	2494	dresden_xmas.are	-346	spent	repair	-	4738991725
+1797662761	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39834 cond=91 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=346
+1797662761	coin	DaBotTwo	54	2494	dresden_xmas.are	-358	spent	repair	-	4738991367
+1797662761	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39833 cond=84 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=358
+1797662761	coin	DaBotTwo	54	2494	dresden_xmas.are	-83684	spent	repair	-	4738907683
+1797662761	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39830 cond=95 ac=5/5/5/5 -> cond=100 ac=5/5/5/5 cost=83684
+1797662761	coin	DaBotTwo	54	2494	dresden_xmas.are	-104100	spent	repair	-	4738803583
+1797662761	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39832 cond=96 ac=3/3/3/3 -> cond=100 ac=3/3/3/3 cost=104100
+1797662761	coin	DaBotTwo	54	2494	dresden_xmas.are	-283650	spent	repair	-	4738519933
+1797662761	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39820 cond=92 ac=2/4/14/2 -> cond=100 ac=2/4/14/2 cost=283650
+1797662761	coin	DaBotTwo	54	2494	dresden_xmas.are	-315272	spent	repair	-	4738204661
+1797662761	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39833 cond=85 ac=9/9/9/9 -> cond=100 ac=9/9/9/9 cost=315272
+1797662761	coin	DaBotTwo	54	2494	dresden_xmas.are	-5826381	spent	repair	-	4732378280
+1797662761	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39832 cond=94 ac=14/14/14/14 -> cond=100 ac=14/14/14/14 cost=5826381
+1797662761	coin	DaBotTwo	54	2494	dresden_xmas.are	-5826381	spent	repair	-	4726551899
+1797662761	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39831 cond=92 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=5826381
+1797662761	coin	DaBotTwo	54	2494	dresden_xmas.are	-5834542	spent	repair	-	4720717357
+1797662761	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39827 cond=94 ac=10/10/10/10 -> cond=100 ac=10/10/10/10 cost=5834542
+1797662761	coin	DaBotTwo	54	2494	dresden_xmas.are	-5834542	spent	repair	-	4714882815
+1797662761	outcome	DaBotTwo	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39824 cond=99 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=5834542
+1797662761	cmd	DaBotTwo	54	2494	dresden_xmas.are	standing	86	0	-	repair	all	The weaponsmith repairs your a scroll of recall. // It cost you 10c to repair a scroll of recall.  It's been repaired 2 times now. // The weaponsmith repairs your Runecharm, a torc.	success:-	+
+1797662761	cmd	DaBotTwo	54	2494	dresden_xmas.are	standing	86	3	-	wear	upgrade	You stop using Gloomband, an armband. // You wear Ravencuff, a cuff around your left wrist. // You stop using Ravencuff, a cuff.	-	+
+1797662762	cmd	DaBotTwo	54	2485	dresden_xmas.are	standing	86	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797662764	cmd	DaBotTwo	54	2415	dresden_xmas.are	standing	86	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797662765	cmd	DaBotTwo	54	2402	dresden_xmas.are	standing	86	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
