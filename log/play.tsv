@@ -50615,3 +50615,27 @@
 1797641515	cmd	DaBotTwo	52	4319	dresden_xmas.are	standing	99	0	-	train	hp	Your durability increases!	-	-
 1797641516	cmd	DaBotTwo	52	2471	dresden_xmas.are	standing	99	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
 1797641517	cmd	DaBotTwo	52	2470	dresden_xmas.are	standing	99	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797641519	cmd	DaBotTwo	52	2415	dresden_xmas.are	standing	99	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797641520	cmd	DaBotTwo	52	2402	dresden_xmas.are	standing	99	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797641521	cmd	DaBotTwo	52	2401	dresden_xmas.are	standing	99	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797641523	cmd	DaBotTwo	52	4649	dresden_xmas.are	standing	99	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797641524	area	DaBotTwo	52	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1797641524	cmd	DaBotTwo	52	39800	dungeon.are	standing	99	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797641527	cmd	DaBotTwo	52	39800	dungeon.are	standing	99	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797641527	area	DaBotTwo	52	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1797641529	spotted	DaBotTwo	52	2420	dresden_xmas.are	929	herb	37	a sprig of catnip	39712	3	scatter	arrive
+1797641530	passed	DaBotTwo	52	2421	dresden_xmas.are	929	herb	37	a sprig of catnip	39713	1	3	scatter	2420	left
+1797641537	cmd	DaBotTwo	52	4504	dresden_xmas.are	standing	99	0	-	practice		steal               75%  search              75%   // You have 15 practice sessions left.	-	-
+1797641539	cmd	DaBotTwo	52	4504	dresden_xmas.are	standing	99	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797641542	cmd	DaBotTwo	52	4507	dresden_xmas.are	standing	99	0	-	practice		trip                75%  backstab            86%   // You have 15 practice sessions left.	-	-
+1797641544	cmd	DaBotTwo	52	4507	dresden_xmas.are	standing	99	0	-	walkto	suma	You set off for Suma the chef (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797641546	cmd	DaBotTwo	52	4509	dresden_xmas.are	standing	99	0	-	practice		dodge               92%   // You have 15 practice sessions left.	-	-
+1797641549	cmd	DaBotTwo	52	4509	dresden_xmas.are	standing	99	0	-	walkto	picky	You set off for Picky the locksmith (House of Thieves), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797641553	cmd	DaBotTwo	52	4505	dresden_xmas.are	standing	99	0	-	practice		pick lock           75%   // You have 15 practice sessions left.	-	-
+1797641555	cmd	DaBotTwo	52	4505	dresden_xmas.are	standing	99	0	-	walkto	stout	You set off for Stout the Fence (House of Thieves), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797641558	cmd	DaBotTwo	52	4521	dresden_xmas.are	standing	99	0	-	practice		You have 15 practice sessions left.	-	-
+1797641560	cmd	DaBotTwo	52	4521	dresden_xmas.are	standing	99	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797641568	cmd	DaBotTwo	52	4532	dresden_xmas.are	standing	99	0	-	practice		You have 15 practice sessions left.	-	-
+1797641570	cmd	DaBotTwo	52	4532	dresden_xmas.are	standing	99	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797641574	cmd	DaBotTwo	52	4519	dresden_xmas.are	standing	99	0	-	practice		hide                75%  sneak               75%   // You have 15 practice sessions left.	-	-
+1797641577	cmd	DaBotTwo	52	4519	dresden_xmas.are	standing	99	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
