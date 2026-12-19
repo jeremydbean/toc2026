@@ -53796,3 +53796,37 @@
 1797660645	coin	DaBotTwo	54	40229	dungeon.are	+106	loot	(violence)	corpse of A Skeletal Warrior	4257136933
 1797660645	cmd	DaBotTwo	54	40229	dungeon.are	standing	74	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 54 (3/21 cleared), 95 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
 1797660646	cmd	DaBotTwo	54	40229	dungeon.are	standing	74	0	-	wear	'kite shield draga'	You wear a kite shield of Draga as a shield.	-	-
+1797660675	coin	DaBotTwo	54	40229	dungeon.are	+1	loot	autoloot	corpse of a lacedon	4257136934
+1797660675	coin	DaBotTwo	54	40229	dungeon.are	+108	loot	(violence)	corpse of a lacedon	4257137042
+1797660675	cmd	DaBotTwo	54	40229	dungeon.are	standing	62	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 54 (4/21 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797660676	item	DaBotTwo	54	40229	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797660676	cmd	DaBotTwo	54	40229	dungeon.are	standing	62	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 44 quest points!	-	-
+1797660678	cmd	DaBotTwo	54	40235	dungeon.are	standing	62	0	-	north		A cold embalming room //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.	-	+
+1797660679	cmd	DaBotTwo	54	40235	dungeon.are	standing	62	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the lost soul! // Your backstab does UNSPEAKABLE things to the lost soul! // Your backstab does UNSPEAKABLE things to the lost soul!	-	-
+1797660690	got	DaBotTwo	54	40235	dungeon.are	39825	Plain leggings	armor	54	14601708	autoloot	corpse of the lost soul
+1797660690	coin	DaBotTwo	54	40235	dungeon.are	+1	loot	autoloot	corpse of the lost soul	4257137043
+1797660690	coin	DaBotTwo	54	40235	dungeon.are	+108	loot	(violence)	corpse of the lost soul	4257137151
+1797660690	cmd	DaBotTwo	54	40235	dungeon.are	standing	62	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 54 (5/21 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797660692	cmd	DaBotTwo	54	40229	dungeon.are	standing	62	0	-	south		A bone-lined gallery //   Roots have pushed through the ceiling and hang down like grey hair.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797660693	cmd	DaBotTwo	54	40234	dungeon.are	standing	62	0	-	south		A narrow burial passage //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797660694	cmd	DaBotTwo	54	40234	dungeon.are	standing	62	0	-	kill	foe	Your stab scratches the lost soul. // Your stab *** DEVASTATES *** the lost soul! // Your stab ^^^ DESTROYS ^^^ the lost soul!	-	-
+1797660708	got	DaBotTwo	54	40234	dungeon.are	39820	a Fine knife	weapon	54	14601708	autoloot	corpse of the lost soul
+1797660708	coin	DaBotTwo	54	40234	dungeon.are	+1	loot	autoloot	corpse of the lost soul	4257137152
+1797660708	coin	DaBotTwo	54	40234	dungeon.are	+100	loot	(violence)	corpse of the lost soul	4257137252
+1797660708	cmd	DaBotTwo	54	40234	dungeon.are	standing	63	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 54 (6/21 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797660709	cmd	DaBotTwo	54	40234	dungeon.are	standing	63	0	-	unlock	east	*Click*	-	-
+1797660710	cmd	DaBotTwo	54	40234	dungeon.are	standing	63	0	-	open	east	Ok.	-	-
+1797660710	cmd	DaBotTwo	54	40239	dungeon.are	standing	63	0	-	east		A sealed burial vault //   Bones are stacked in the walls here, skulls facing out in neat rows. // Something has gnawed the edges of the burial shelves.  An iron-bound	-	+
+1797660711	cmd	DaBotTwo	54	40239	dungeon.are	standing	63	0	-	unlock	chest	*Click*	-	-
+1797660712	cmd	DaBotTwo	54	40239	dungeon.are	standing	63	0	-	open	chest	Ok.	-	-
+1797660712	got	DaBotTwo	54	40239	dungeon.are	39828	Warding armguards of the Fox	armor	54	29203416	get	an iron-bound chest
+1797660712	coin	DaBotTwo	54	40239	dungeon.are	+43800000	loot	get	an iron-bound chest	4300937252
+1797660712	cmd	DaBotTwo	54	40239	dungeon.are	standing	63	0	-	get	all chest	You get Warding armguards of the Fox from an iron-bound chest. // About the same as Doombrace sleeves. // You get 4380 gold coins from an iron-bound chest.	-	-
+1797660713	cmd	DaBotTwo	54	40234	dungeon.are	standing	63	0	-	west		A narrow burial passage //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797660714	cmd	DaBotTwo	54	40229	dungeon.are	standing	63	0	-	north		A bone-lined gallery //   Roots have pushed through the ceiling and hang down like grey hair.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797660716	cmd	DaBotTwo	54	40227	dungeon.are	standing	63	2	-	west		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797660717	cmd	DaBotTwo	54	40223	dungeon.are	standing	63	0	-	west		A collapsed ossuary //   Something has gnawed the edges of the burial shelves.  Candle stubs line // a ledge, every one burned to the stone.	-	+
+1797660718	cmd	DaBotTwo	54	40220	dungeon.are	standing	64	0	-	west		The foot of the stair //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.  The stair you	-	+
+1797660720	cmd	DaBotTwo	54	40222	dungeon.are	standing	64	0	-	north		A Healing Room //   A draught moves along the floor, though there is no door to let it in. // The air is cold and smells of wet stone and old incense.  This is a	-	+
+1797660721	cmd	DaBotTwo	54	40222	dungeon.are	standing	64	0	-	fill	skin spring	Your container is full.	-	-
+1797660722	cmd	DaBotTwo	54	40226	dungeon.are	standing	64	0	-	north		A narrow burial passage //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
