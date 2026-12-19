@@ -52200,3 +52200,16 @@
 1797650151	cmd	DaBotTwo	53	40030	dungeon.are	standing	63	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797650153	cmd	DaBotTwo	53	40031	dungeon.are	standing	63	0	-	east		A damp, spore-filled cavern //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
 1797650155	cmd	DaBotTwo	53	40031	dungeon.are	standing	63	0	-	backstab	foe	Your backstab misses A Dwarven Miner.	-	-
+1797650182	coin	DaBotTwo	53	40031	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	2869939780
+1797650182	coin	DaBotTwo	53	40031	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	2869939880
+1797650182	cmd	DaBotTwo	53	40031	dungeon.are	standing	55	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 53 (1/16 cleared), 98 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2837 experience, 16 quest points.	-	+
+1797650183	cmd	DaBotTwo	53	40032	dungeon.are	standing	55	0	-	east		A cave of glowing caps //   The air is warm and wet, thick with a sweet, rotten smell.  Puffballs the // size of barrels lean against each other, ready to burst.	-	+
+1797650184	cmd	DaBotTwo	53	40032	dungeon.are	standing	55	0	-	kill	foe	A Dwarven Miner parries your attack. // Your stab DISEMBOWELS A Dwarven Miner! // A Dwarven Miner parries your attack.	-	-
+1797650186	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=15 mobs_fought=16 secs=900
+1797650209	coin	DaBotTwo	53	40032	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	2869939881
+1797650209	coin	DaBotTwo	53	40032	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	2869939983
+1797650209	cmd	DaBotTwo	53	40032	dungeon.are	standing	41	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 53 (2/16 cleared), 97 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2963 experience, 16 quest points.	-	+
+1797650210	cmd	DaBotTwo	53	40031	dungeon.are	standing	41	0	-	west		A damp, spore-filled cavern //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797650211	cmd	DaBotTwo	53	40042	dungeon.are	standing	41	0	-	south		A Healing Room //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797650213	cmd	DaBotTwo	53	40042	dungeon.are	standing	41	0	-	fill	skin spring	Your container is full.	-	-
+1797650214	cmd	DaBotTwo	53	40042	dungeon.are	standing	41	0	-	sleep		You go to sleep.	-	-
