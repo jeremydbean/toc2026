@@ -31425,3 +31425,9 @@
 1797723824	cmd	DaBotTwo	28	40005	dungeon.are	standing	54	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797723826	cmd	DaBotTwo	28	40006	dungeon.are	standing	86	0	-	north		A courtyard swallowed by trees //   The stones here are carved with a calendar that ends in a picture of // fangs.  Faded paintings show priests feeding something in a pit.	-	+
 1797723826	cmd	Ravagger	23	16005	pirate.are	fighting	48	0	fight	flee		Plankway to the Royal Eagle //   You are on the walkway to the Royal Eagle.  Men are bustling about running // errands for the Admiral Amos and his Highness.  These men looked like	-	+
+1797723827	cmd	DaBotTwo	28	40006	dungeon.are	standing	86	0	-	kill	foe	The Queen Wasp parries your attack. // The Queen Wasp parries your attack. // The Queen Wasp dodges your attack.	-	-
+1797723830	area	Ravagger	23	4207	dresden_xmas.are	pirate.are	dresden_xmas.are	219	recall
+1797723830	cmd	Ravagger	23	4207	dresden_xmas.are	standing	48	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797723832	cmd	Ravagger	23	4208	dresden_xmas.are	standing	48	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1797723833	cmd	Ravagger	23	4208	dresden_xmas.are	standing	48	0	-	west		Alas, you cannot go that way.	-	-
+1797723839	cmd	Ravagger	23	4208	dresden_xmas.are	standing	48	0	-	rest		You rest.	-	-
