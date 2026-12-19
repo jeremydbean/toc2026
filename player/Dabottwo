@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797708615
+LogO 1797708692
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 107404
+Plyd 107481
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 119 15
-MeleeRatio 1113 119
+SkillDamage 0 124 15
+MeleeRatio 1076 124
 Scro 22
 Room 39800
 Dungeon 147 1797709798 20806 926 786
@@ -66,10 +66,10 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 3
 DMastery void 1
-HMV  366 368 411 411 229 284
+HMV  311 376 411 411 230 284
 NewGold 75
 NewPlat 7043
-NewCopp 99
+NewCopp 287
 NewSilv 65
 BankCP 0
 IntTime 1797648058
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1723
+AchKills 1730
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -160,7 +160,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797708615
+LastOut  1797708692
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797600027
@@ -172,7 +172,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3801
-Exp  32946
+Exp  33747
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -210,7 +210,7 @@ Save  -4
 Alig  -796
 Hit   3
 Dam   3
-ACs 69 69 69 69
+ACs 64 64 64 64
 Attr 18 13 18 18 21 8
 AMod 1 0 0 6 1 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -241,8 +241,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'haste'   9  59   3   2    2097152          0
-AffD 'sanctuary'   1  59   0   0        128          0
+AffD 'haste'   9  58   3   2    2097152          0
+AffD 'sanctuary'   1  58   0   0        128          0
 End
 
 #O
@@ -594,7 +594,7 @@ Wear 0
 Cost 0
 Cond 98
 Repd 0
-Val  0 0 90 0 0
+Val  0 0 89 0 0
 End
 
 #O
@@ -1337,7 +1337,7 @@ Nest 0
 Name sound sabatons common~
 ShD  Sound sabatons~
 Desc Sound sabatons lie here.~
-Wear 8
+Wear -1
 Lev  13
 Cost 66352
 Cond 100
@@ -1431,6 +1431,115 @@ Cond 100
 Repd 0
 Val  15 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name champions armband magic~
+ShD  a Champion's armband~
+Desc A Champion's armband lies here.~
+ExtF 64
+Wear -1
+Lev  15
+Cost 153120
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe champions armband magic provenance~ a Champion's armband, item level 15.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 1 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708620000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  15
+Cost 38280
+Cond 100
+Repd 0
+Val  15 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name plain boots common~
+ShD  Plain boots~
+Desc Plain boots lie here.~
+Wear -1
+Lev  15
+Cost 76560
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe plain boots common provenance~ Plain boots, item level 15.
+Quality: common; made for a monk.
+Found by DaBotTwo on floor 1 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708656000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  15
+Cost 38280
+Cond 100
+Repd 0
+Val  15 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sandals breas magic~
+ShD  sandals of Breas~
+Desc Sandals of Breas lie here.~
+ExtF 64
+Wear 8
+Lev  15
+Cost 153120
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+Affect -1 15 -1 -3 17 0 0
+Affect -1 15 -1 8 13 0 0
+ExDe sandals breas magic provenance~ sandals of Breas, item level 15.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 1 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708683000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name champions mantle draga magic~
+ShD  a Champion's mantle of Draga~
+Desc A Champion's mantle of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  15
+Cost 153120
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 15 -1 1 19 0 0
+ExDe champions mantle draga magic provenance~ a Champion's mantle of Draga, item level 15.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 1 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708689000.
+~
 End
 
 #STASH
