@@ -230,10 +230,10 @@ class BossLiveTests(unittest.TestCase):
         # blow, three affixes from level 40.
         self.assertGreaterEqual(int(hard["boss"]["dmg"]), 150, hard)
         self.assertEqual(len(hard["boss"]["affixes"].split(",")), 3, hard)
-        # Normal: 2.4 times (the guardian's 2), the world's blow and a
+        # Normal: 2.4 times (the guardian's 1.75), the world's blow and a
         # little, one affix at most.
         boss, mini = normal["boss"], normal["mini"]
-        self.assertAlmostEqual(int(boss["hp"]) / int(mini["hp"]), 1.2, delta=0.02)
+        self.assertAlmostEqual(int(boss["hp"]) / int(mini["hp"]), 2.4 / 1.75, delta=0.02)
         # 6 / 2.4 x 1.1 is 2.75; affixes and the seed move it a little.
         self.assertLess(int(boss["hp"]) * 2.3, int(hard["boss"]["hp"]), (normal, hard))
         # The seed comes from number_range, so a change that draws one more
