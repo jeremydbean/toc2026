@@ -31619,3 +31619,25 @@
 1797724346	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	gain		This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
 1797724347	cmd	DaBotTwo	29	40060	dungeon.are	standing	74	0	-	west		The foot of the vine stair //   Bright birds scatter from the shadows, shrieking, and settle again.  A // snake's shed skin, longer than a rope, lies coiled in the corner.  The	-	+
 1797724348	cmd	DaBotTwo	29	40077	dungeon.are	standing	74	0	-	north		A chamber of fallen idols //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.  A faint	-	+
+1797724349	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	train		You have 4 training sessions. // You can train: lck hp mana.	-	-
+1797724350	cmd	DaBotTwo	29	40077	dungeon.are	standing	74	0	-	kill	foe	Your punch MASSACRES a black cat! // A black cat parries your attack. // Your punch DISEMBOWELS a black cat!	-	-
+1797724353	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	look		Maliki's Wands and Things. //   This very small shop has almost nothing at all in it.  There are 2 cabinets in // the room and a small closet.  Inside one of the glass cabinets you see an	-	+
+1797724357	skill	DaBotTwo	29	40077	dungeon.are	hand to hand	88	89	success	(violence)
+1797724358	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	list		[Lv Price] Item // [10     5g 27s] a grey-silver wand. // [17    13g 94s] a wand of oak.	-	+
+1797724360	coin	DaBotTwo	29	40077	dungeon.are	+296000	loot	autoloot	corpse of a black cat	7072349104
+1797724360	coin	DaBotTwo	29	40077	dungeon.are	+2	loot	autoloot	corpse of a black cat	7072349106
+1797724360	coin	DaBotTwo	29	40077	dungeon.are	+50	loot	(violence)	corpse of a black cat	7072349156
+1797724360	cmd	DaBotTwo	29	40077	dungeon.are	standing	71	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 29 (1/21 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3806 experience, 226 quest points.	-	+
+1797724361	cmd	DaBotTwo	29	40076	dungeon.are	standing	71	0	-	north		A steaming, overgrown passage //   Carved serpents coil along the walls, their eyes set with dull green // stone.  The stones here are carved with a calendar that ends in a picture	-	+
+1797724363	cmd	DaBotTwo	29	40076	dungeon.are	standing	71	0	-	shove	foe south	You must learn this skill to use it.	-	-
+1797724364	cmd	Ravagger	23	2476	dresden_xmas.are	standing	100	0	-	south		Fireball Lane. //   The stones making up the street change from a brownish grey to a deep // black.  It looks as if a very fine layer of soot has covered the street,	-	+
+1797724364	cmd	DaBotTwo	29	40076	dungeon.are	standing	71	0	-	kill	foe	The giant rock snake parries your attack. // Your punch maims The giant rock snake! // The giant rock snake dodges your attack.	-	-
+1797724366	cmd	Ravagger	23	2475	dresden_xmas.are	standing	100	0	-	west		Corner of Magic Street and Fireball Lane. //   You are on an extremely clean cobblestone street, but it does not look normal. // It seems there is a slight glow coming from beneath the stones of the street.	-	+
+1797724370	cmd	Ravagger	23	2476	dresden_xmas.are	standing	100	0	-	east		Fireball Lane. //   The stones making up the street change from a brownish grey to a deep // black.  It looks as if a very fine layer of soot has covered the street,	-	+
+1797724374	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	north		Maliki's Wands and Things. //   This very small shop has almost nothing at all in it.  There are 2 cabinets in // the room and a small closet.  Inside one of the glass cabinets you see an	-	+
+1797724379	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797724381	coin	DaBotTwo	29	40076	dungeon.are	+296000	loot	autoloot	corpse of The giant rock snake	7072645156
+1797724381	coin	DaBotTwo	29	40076	dungeon.are	+2	loot	autoloot	corpse of The giant rock snake	7072645158
+1797724381	coin	DaBotTwo	29	40076	dungeon.are	+54	loot	(violence)	corpse of The giant rock snake	7072645212
+1797724381	cmd	DaBotTwo	29	40076	dungeon.are	standing	69	0	-	dungeon		The Overgrown Ziggurat, floor 3 of 4 at level 29 (2/21 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3906 experience, 226 quest points.	-	+
+1797724383	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	open	n	I see no door n here.	-	-
