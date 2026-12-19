@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797669236
+LogO 1797669310
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 93320
+Plyd 93394
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 529 1000 54
-MeleeRatio 1848 1000
+SkillDamage 452 1000 54
+MeleeRatio 1735 1000
 Scro 22
 Room 39800
 Dungeon 138 1797670279 20806 667 925
@@ -46,10 +46,10 @@ DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
-HMV  783 1123 1214 1214 418 418
-NewGold 15
+HMV  877 1123 1214 1214 418 418
+NewGold 2935
 NewPlat 5879
-NewCopp 570
+NewCopp 784
 NewSilv 46
 BankCP 0
 IntTime 1797648058
@@ -58,7 +58,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1408
+AchKills 1410
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -137,7 +137,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797669236
+LastOut  1797669310
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -221,8 +221,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  47  57   3   2    2097152          0
-AffD 'sanctuary'   7  57   0   0        128          0
+AffD 'haste'  47  56   3   2    2097152          0
+AffD 'sanctuary'   7  56   0   0        128          0
 End
 
 #O
@@ -4138,21 +4138,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a draught of deep mana~
 Desc A draught of deep mana lies here.~
@@ -4240,6 +4225,52 @@ ExDe rusted pendant junk provenance~ a Rusted pendant, item level 54.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 1 of The Starless Reach (run 138), 2026-12-19; serial 1797669192000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name frayed pendant junk~
+ShD  a Frayed pendant~
+Desc A Frayed pendant lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe frayed pendant junk provenance~ a Frayed pendant, item level 54.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 1 of The Starless Reach (run 138), 2026-12-19; serial 1797669270000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sturdy girdle common~
+ShD  a Sturdy girdle~
+Desc A Sturdy girdle lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe sturdy girdle common provenance~ a Sturdy girdle, item level 54.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 1 of The Starless Reach (run 138), 2026-12-19; serial 1797669270001.
+~
+End
+
+#O
+Vnum 39924
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #END
