@@ -59335,3 +59335,12 @@
 1797708431	laid	-	0	0	-	1360	herb	38	a foxglove flower	1147	shire.are	scatter
 1797708431	laid	-	0	0	-	1361	component	88	a vial of green slime	10286	tritia.are	scatter
 1797708472	laid	-	0	0	-	1362	component	58	some pixie dust	7061	sewer.are	scatter
+1797708589	cmd	DaBotTwo	15	39800	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1797708590	cmd	DaBotTwo	15	39800	dungeon.are	standing	98	0	-	sleep		You go to sleep.	-	-
+1797708590	refused	DaBotTwo	15	39800	dungeon.are	sleeping	98	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797708595	cmd	DaBotTwo	15	39800	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1797708596	cmd	DaBotTwo	15	39800	dungeon.are	standing	98	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 744 (217 of the 300 a day allows earned today).  Boun	-	+
+1797708598	cmd	DaBotTwo	15	40160	dungeon.are	standing	98	25	-	dungeon	start	Found for you: Warding sleeves. // About the same as Warding sleeves of Branani. // Found for you: the Starless breastplate.	-	+
+1797708598	cmd	DaBotTwo	15	40160	dungeon.are	standing	98	0	-	wear	'starless breastplate'	You do not have that item.	-	-
+1797708601	cmd	DaBotTwo	15	40160	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797708603	cmd	DaBotTwo	15	40161	dungeon.are	standing	98	0	-	west		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  Shards of rock hang // in the air, turning slowly, never falling.  This is a healing room.	-	+
