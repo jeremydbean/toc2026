@@ -59308,3 +59308,16 @@
 1797708242	cmd	DaBotTwo	15	4649	dresden_xmas.are	standing	62	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1797708244	area	DaBotTwo	15	39800	dungeon.are	dresden_xmas.are	dungeon.are	28	east
 1797708244	cmd	DaBotTwo	15	39800	dungeon.are	standing	62	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797708246	cmd	DaBotTwo	15	39800	dungeon.are	standing	62	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797708246	area	DaBotTwo	15	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
+1797708263	cmd	DaBotTwo	15	4805	dresden_xmas.are	standing	62	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  spear                7%  sword                3%   // whip                15%  dodge               79%  hand to hand        77%  	-	+
+1797708265	cmd	DaBotTwo	15	4805	dresden_xmas.are	standing	62	0	-	practice	nerve damage max	But there is no one here to teach you!	-	-
+1797708267	cmd	DaBotTwo	15	4805	dresden_xmas.are	standing	62	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797708269	cmd	DaBotTwo	15	4806	dresden_xmas.are	standing	62	0	-	practice		nerve damage         1%  hand to hand        77%  kick                75%   // dodge               79%  trip                75%   // You have 16 practice sessions left.	-	-
+1797708270	cmd	DaBotTwo	15	4806	dresden_xmas.are	standing	62	0	-	practice	nerve damage max	You are now learned at nerve damage.	-	-
+1797708272	cmd	DaBotTwo	15	4806	dresden_xmas.are	standing	62	0	-	walkto	master movement	You set off for Master of Movement (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797708275	cmd	DaBotTwo	15	4807	dresden_xmas.are	standing	62	0	-	practice		meditation          75%   // You have 6 practice sessions left.	-	-
+1797708277	cmd	DaBotTwo	15	4207	dresden_xmas.are	standing	62	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797708278	laid	-	0	0	-	1356	component	67	a beholder's eye	4801	dresden_xmas.are	scatter
+1797708281	cmd	DaBotTwo	15	4202	dresden_xmas.are	standing	64	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797708282	cmd	DaBotTwo	15	4201	dresden_xmas.are	standing	64	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
