@@ -52068,3 +52068,12 @@
 1797649234	cmd	DaBotTwo	53	40004	dungeon.are	standing	78	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 26 quest points!	-	-
 1797649235	cmd	DaBotTwo	53	40008	dungeon.are	standing	78	0	-	north		A cave of glowing caps //   Old mining timbers have rotted to sponge, bearded with grey mould. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
 1797649237	cmd	DaBotTwo	53	40008	dungeon.are	standing	78	0	-	kill	foe	A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack. // A Dwarven Miner dodges your attack.	-	-
+1797649269	got	DaBotTwo	53	40008	dungeon.are	39831	a Lucky girdle	armor	53	28662612	autoloot	corpse of A Dwarven Miner
+1797649269	coin	DaBotTwo	53	40008	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	2869938117
+1797649269	coin	DaBotTwo	53	40008	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	2869938219
+1797649269	cmd	DaBotTwo	53	40008	dungeon.are	standing	65	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 53 (9/23 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 923 experience, 0 quest points.	-	+
+1797649270	cmd	DaBotTwo	53	40004	dungeon.are	standing	66	0	-	south		A grotto of giant toadstools //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1797649271	cmd	DaBotTwo	53	40000	dungeon.are	standing	66	0	-	south		The foot of the root stair //   The floor is soft and gives underfoot, like walking on a wet sponge.  The // air is warm and wet, thick with a sweet, rotten smell.  The roots you	-	+
+1797649273	cmd	DaBotTwo	53	40002	dungeon.are	standing	66	0	-	south		A hall of shelf fungus //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797649274	cmd	DaBotTwo	53	40006	dungeon.are	standing	66	0	-	south		A grotto of giant toadstools //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797649276	cmd	DaBotTwo	53	40006	dungeon.are	standing	66	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Miner! // Your backstab === OBLITERATES === A Dwarven Miner! // Your backstab >>> ANNIHILATES <<< A Dwarven Miner!	-	-
