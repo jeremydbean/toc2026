@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797661854
+LogO 1797661897
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 85938
+Plyd 85981
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -45,7 +45,7 @@ DMastery cave 2
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  835 1123 1214 1214 418 418
+HMV  697 1123 1214 1214 418 418
 NewGold 8792
 NewPlat 4213
 NewCopp 6007
@@ -134,7 +134,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797661854
+LastOut  1797661897
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -184,7 +184,7 @@ Save  -17
 Alig  -796
 Hit   31
 Dam   48
-ACs -140 -140 -140 -140
+ACs -76 -76 -76 -76
 Attr 20 13 12 18 19 8
 AMod 7 3 0 13 3 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -218,11 +218,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  51   0 -64  17          0          0
-AffD 'bless'  50  23  -6  24          0          0
-AffD 'bless'  45  23   6  18          0          0
-AffD 'sanctuary'  38  49   0   0        128          0
-AffD 'haste'  39  49   4   2    2097152          0
+AffD 'bless'  49  22  -6  24          0          0
+AffD 'bless'  44  22   6  18          0          0
+AffD 'sanctuary'  38  48   0   0        128          0
+AffD 'haste'  39  48   4   2    2097152          0
 End
 
 #O
@@ -889,7 +888,7 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 64
+Cond 60
 Repd 1
 Spell 1 'word of recall'
 End
