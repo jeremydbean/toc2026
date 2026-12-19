@@ -58454,3 +58454,13 @@
 1797685350	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	read	hollow	Hollowbrow, a circlet, item level 8. // Quality: rare; made for a thief. // Found by Trentlin on floor 4 of The Rift Below, 2026-12-19.	-	+
 1797685352	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	inventory		You are carrying: // ( 2) a chipped amethyst //      a pale mana draught	-	+
 1797685353	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Champion's ring of Draga	-	+
+1797685355	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	read	tor	a torc of the Bear, item level 8. // Quality: magic; made for a thief. // Found by Trentlin on floor 3 of The Rift Below, 2026-12-19.	-	+
+1797685357	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	remove	tor	You stop using a torc of the Bear.	-	-
+1797685358	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	inventory		You are carrying: //      a torc of the Bear // ( 2) a chipped amethyst	-	+
+1797685363	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	socket	am hollow	Mirabel Ashgrove, jewel-wright tells you 'Take Hollowbrow, a circlet off first; I do not work on a moving hand.'	-	-
+1797685369	item	Trentlin	9	39800	dungeon.are	39920	a chipped amethyst	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797685369	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	socket	am tor	Mirabel sets a chipped amethyst with a few quick turns of her pliers. // A torc of the Bear has 1 socket: //   1) a chipped amethyst	-	-
+1797685372	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	wear	tor	You wear a torc of the Bear around your neck.	-	-
+1797685374	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	read	tor	a torc of the Bear, item level 8. // Quality: magic; made for a thief. // Found by Trentlin on floor 3 of The Rift Below, 2026-12-19.	-	+
+1797685377	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	help	read	LOOK READ // Syntax: look                        the room //         look room                   the full room, even with BRIEF on	-	+
+1797685384	census	-	0	0	-	herbs=23/150 components=13/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=17 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=37 mobs_fought=16 secs=900
