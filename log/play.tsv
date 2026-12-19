@@ -55418,3 +55418,9 @@
 1797669598	cmd	DaBotTwo	54	40036	dungeon.are	standing	81	0	-	west		A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.	-	+
 1797669599	cmd	DaBotTwo	54	40035	dungeon.are	standing	81	0	-	north		A hall of upside-down pillars //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.	-	+
 1797669600	cmd	DaBotTwo	54	40035	dungeon.are	standing	81	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Corvath the Pale! // Your backstab does UNSPEAKABLE things to Corvath the Pale! // Your backstab MASSACRES Corvath the Pale!	-	-
+1797669652	cmd	DaBotTwo	54	40035	dungeon.are	fighting	44	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797669658	got	DaBotTwo	54	40035	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of Corvath the Pale
+1797669658	got	DaBotTwo	54	40035	dungeon.are	39831	a Plain girdle	armor	54	14601708	autoloot	corpse of Corvath the Pale
+1797669658	coin	DaBotTwo	54	40035	dungeon.are	+29200000	loot	autoloot	corpse of Corvath the Pale	5937556552
+1797669658	coin	DaBotTwo	54	40035	dungeon.are	+1	loot	autoloot	corpse of Corvath the Pale	5937556553
+1797669658	coin	DaBotTwo	54	40035	dungeon.are	+108	loot	(violence)	corpse of Corvath the Pale	5937556661
