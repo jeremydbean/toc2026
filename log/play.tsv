@@ -55265,3 +55265,10 @@
 1797669049	item	DaBotTwo	54	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797669049	item	DaBotTwo	54	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797669049	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797669054	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'fine dagger'	A) a Fine dagger -- Common, item level 54 // B) Oakreaver, a stiletto -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797669056	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'plain boots'	A) Plain boots -- Common, item level 54 // B) Grim sandals of Draga -- Magic, item level 41 (worn) //                        A            B	-	+
+1797669057	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'sturdy scourge'	A) a Sturdy scourge -- Common, item level 54 // B) Oakreaver, a stiletto -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797669059	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'fine cape'	A) a Fine cape -- Common, item level 54 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797669061	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'sound torc'	A) a Sound torc -- Common, item level 54 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797669062	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'keen hauberk draga'	A) a Keen hauberk of Draga -- Magic, item level 54 // B) Runehide, a hauberk -- Rare, item level 51 (worn) //                        A            B	-	+
+1797669064	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'cracked dirk'	A) a Cracked dirk -- Junk, item level 54 // B) Oakreaver, a stiletto -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
