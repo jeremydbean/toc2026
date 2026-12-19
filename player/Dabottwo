@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797651653
+LogO 1797651727
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 75737
+Plyd 75811
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -45,7 +45,7 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  570 1075 1199 1199 412 412
+HMV  720 1075 1199 1199 412 412
 NewGold 12988
 NewPlat 2869
 NewCopp 5602
@@ -133,7 +133,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797651653
+LastOut  1797651727
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -217,10 +217,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  53   0   0   0          0          0
-AffD 'stone skin'  52   2 -63  17          0          0
-AffD 'haste'  47  49   4   2    2097152          0
-AffD 'sanctuary'  16  49   0   0        128          0
+AffD 'stone skin'  51   1 -63  17          0          0
+AffD 'haste'  47  48   4   2    2097152          0
+AffD 'sanctuary'  16  48   0   0        128          0
 End
 
 #O
@@ -328,7 +327,7 @@ ExtF 64
 Wear 1
 Lev  5
 Cost 2040
-Cond 96
+Cond 92
 Repd 1
 Affect -1 5 -1 1 19 0 0
 Affect -1 5 -1 -2 17 0 0
@@ -3773,21 +3772,6 @@ ExDe stout dirk bear magic provenance~ a Stout dirk of the Bear, item level 53.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 133), 2026-12-19; serial 1797651605000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  53
-Cost 7165653
-Cond 100
-Repd 0
-Val  53 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #END
