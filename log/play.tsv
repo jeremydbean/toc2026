@@ -55379,3 +55379,17 @@
 1797669419	cmd	DaBotTwo	54	40009	dungeon.are	standing	60	0	-	south		A room that folds in on itself //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
 1797669420	cmd	DaBotTwo	54	40008	dungeon.are	standing	60	0	-	south		A stair of floating stones //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.  Stepping stones hang in	-	+
 1797669422	cmd	DaBotTwo	54	40008	dungeon.are	standing	60	0	-	backstab	foe	Your backstab *** DEVASTATES *** Roderick the Stairwarden! // Your backstab does UNSPEAKABLE things to Roderick the Stairwarden! // Your backstab does UNSPEAKABLE things to Roderick the Stairwarden!	-	-
+1797669496	cmd	DaBotTwo	54	40008	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797669508	got	DaBotTwo	54	40008	dungeon.are	39820	a Grim dagger of the Bear	weapon	54	29203416	autoloot	corpse of Roderick the Stairwarden
+1797669508	coin	DaBotTwo	54	40008	dungeon.are	+2	loot	autoloot	corpse of Roderick the Stairwarden	5908355913
+1797669508	coin	DaBotTwo	54	40008	dungeon.are	+108	loot	(violence)	corpse of Roderick the Stairwarden	5908356021
+1797669508	cmd	DaBotTwo	54	40008	dungeon.are	standing	83	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 54 (11/17 cleared), 113 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797669509	cmd	DaBotTwo	54	40030	dungeon.are	standing	83	0	-	down		Found for you: Sound boots. // Not an upgrade: -5% damage per round over Grim sandals of Draga. // Found for you: a dirk of the Hawk.	-	+
+1797669510	cmd	DaBotTwo	54	40030	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797669512	cmd	DaBotTwo	54	40037	dungeon.are	standing	83	0	-	east		A narrow bridge over nothing //   Something vast moves in the black beyond the edge, and is gone.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797669514	cmd	DaBotTwo	54	40037	dungeon.are	standing	83	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Black Guardian! // Your backstab does UNSPEAKABLE things to A Black Guardian! // Your backstab <<< ERADICATES >>> A Black Guardian!	-	-
+1797669517	coin	DaBotTwo	54	40037	dungeon.are	+1	loot	autoloot	corpse of A Black Guardian	5908356022
+1797669517	coin	DaBotTwo	54	40037	dungeon.are	+100	loot	(violence)	corpse of A Black Guardian	5908356122
+1797669520	cmd	DaBotTwo	54	40037	dungeon.are	standing	85	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 54 (1/19 cleared), 113 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797669520	cmd	DaBotTwo	54	40042	dungeon.are	standing	85	0	-	east		A gallery of frozen light //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.	-	+
+1797669520	cmd	DaBotTwo	54	40042	dungeon.are	standing	85	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The Guardian! // Your backstab <<< ERADICATES >>> The Guardian! // Your backstab >>> ANNIHILATES <<< The Guardian!	-	-
