@@ -54714,3 +54714,46 @@
 1797666440	item	DaBotTwo	54	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797666440	item	DaBotTwo	54	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=5 cond=100 inside=0	dungeon
 1797666440	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797666445	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	compare	'mirecrown helm'	A) Mirecrown, a helm -- Rare, item level 54 (+1 hidden) // B) Bloodbrow of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1797666447	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	compare	'sound hauberk'	A) a Sound hauberk -- Common, item level 54 // B) Runehide, a hauberk -- Rare, item level 51 (worn) //                        A            B	-	+
+1797666449	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	compare	'superior dagger wastes'	A) a Superior dagger of the Wastes -- Magic, item level 54 // B) Oakreaver, a stiletto -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797666450	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	compare	'sturdy breastplate'	A) a Sturdy breastplate -- Common, item level 54 // B) Runehide, a hauberk -- Rare, item level 51 (worn) //                        A            B	-	+
+1797666452	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	compare	'keen sash boar'	A) a Keen sash of the Boar -- Magic, item level 54 // B) Mirebinding, a girdle -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797666454	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	compare	'lucky coif hawk'	A) a Lucky coif of the Hawk -- Magic, item level 54 // B) Bloodbrow of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1797666456	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	compare	'lucky girdle hawk'	A) a Lucky girdle of the Hawk -- Magic, item level 54 // B) Mirebinding, a girdle -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797666457	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	compare	'plain shield'	A) a Plain shield -- Common, item level 54 // B) a kite shield of Draga -- Magic, item level 54 (worn) //                        A            B	-	+
+1797666459	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	compare	'keen cape'	A) a Keen cape -- Magic, item level 54 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797666461	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	compare	'warding gloves boar'	A) Warding gloves of the Boar -- Magic, item level 54 // B) Grim gloves of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
+1797666462	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	compare	'cracked gloves'	A) Cracked gloves -- Junk, item level 54 // B) Grim gloves of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
+1797666464	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	compare	'keen torc valhalla'	A) a Keen torc of Valhalla -- Magic, item level 53 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
+1797666466	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	6	-	wear	upgrade	You stop using Gloomband, an armband. // You wear Ravencuff, a cuff around your left wrist. // You stop using The Charm of Grey Hours.	-	+
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39828	Fine armguards	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39823	a Sound hauberk	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39826	Sound boots	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39820	a Superior dagger of the Wastes	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39825	Plain leggings	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39827	Fine gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39823	a Sturdy breastplate	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39824	a Plain helm	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39831	a Keen sash of the Boar	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39830	a Sound cape	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39824	a Lucky coif of the Hawk	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39831	a Lucky girdle of the Hawk	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39832	a Sturdy armband	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39826	Sturdy sandals	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39829	a Plain shield	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39830	a Keen cape	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39830	a Sturdy cape	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39827	Warding gloves of the Boar	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39827	Cracked gloves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39834	a Keen torc of Valhalla	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797666466	coin	DaBotTwo	54	39800	dungeon.are	+393705312	other	salvage	-	5502818937
+1797666466	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 20 pieces: 393p 70g 53s 12c.	-	-
+1797666466	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	remove	'charm grey hours'	You do not have that item.	-	-
+1797666466	item	DaBotTwo	54	39800	dungeon.are	39917	a brilliant emerald	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797666466	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	socket	'brilliant emerald' 'charm grey hours'	Mirabel sets a brilliant emerald with a few quick turns of her pliers. // The Charm of Grey Hours has 1 socket: //   1) a brilliant emerald	-	-
+1797666467	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	wear	'charm grey hours'	You stop using Runecharm, a torc. // You wear The Charm of Grey Hours around your neck.	-	-
+1797666468	cmd	DaBotTwo	54	39800	dungeon.are	standing	62	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 640 (113 of the 300 a day allows earned today).  Boun	-	+
+1797666469	cmd	DaBotTwo	54	40160	dungeon.are	standing	62	9	-	dungeon	start	Found for you: a Lucky hood of the Oak. // Not an upgrade: +5% toughness over Bloodbrow of the Wastes. // Hollis Vane unlocks the grille.  "Barrow of the Nameless," he says.	-	+
+1797666472	cmd	DaBotTwo	54	40160	dungeon.are	standing	62	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797666474	cmd	DaBotTwo	54	40173	dungeon.are	standing	62	0	-	east		A low vaulted crypt //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
