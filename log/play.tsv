@@ -56575,3 +56575,10 @@
 1797676209	cmd	DaBotTwo	54	40112	dungeon.are	standing	87	0	-	south		A cave of packed snow //   Frost feathers every surface in delicate white ferns.  A low wind moans // through the passages, bitterly cold.	-	+
 1797676210	cmd	DaBotTwo	54	40111	dungeon.are	standing	87	0	-	west		A cave of packed snow //   Blue light seeps through the ice from somewhere far above.  Your breath // smokes in the air and freezes on your collar.  A faint draught stirs	-	+
 1797676212	cmd	DaBotTwo	54	40111	dungeon.are	standing	87	0	-	kill	foe	Your stab <<< ERADICATES >>> A Blizzard Demon! // A Blizzard Demon parries your attack. // A Blizzard Demon parries your attack.	-	-
+1797676241	coin	DaBotTwo	54	40111	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	6996495616
+1797676241	coin	DaBotTwo	54	40111	dungeon.are	+106	loot	(violence)	corpse of A Blizzard Demon	6996495722
+1797676241	cmd	DaBotTwo	54	40111	dungeon.are	standing	77	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 54 (16/22 cleared), 78 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Hrimvald the Frozen Jarl: Stoneskin.	-	+
+1797676243	cmd	DaBotTwo	54	40112	dungeon.are	standing	77	0	-	east		A cave of packed snow //   Frost feathers every surface in delicate white ferns.  A low wind moans // through the passages, bitterly cold.	-	+
+1797676244	cmd	DaBotTwo	54	40113	dungeon.are	standing	77	0	-	south		A tunnel of blue ice //   Snow has drifted in through cracks above and lies knee deep.  A low wind // moans through the passages, bitterly cold.	-	+
+1797676245	cmd	DaBotTwo	54	40114	dungeon.are	standing	77	0	-	south		An antechamber of black ice //   Frost feathers every surface in delicate white ferns.  Snow has drifted // in through cracks above and lies knee deep.  A great arch of ice opens on	-	+
+1797676246	cmd	DaBotTwo	54	40114	dungeon.are	standing	77	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Thorne Stair-Holder! // Your backstab >>> ANNIHILATES <<< Thorne Stair-Holder! // Your backstab does UNSPEAKABLE things to Thorne Stair-Holder!	-	-
