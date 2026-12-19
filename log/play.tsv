@@ -52114,3 +52114,8 @@
 1797649402	cmd	DaBotTwo	53	40020	dungeon.are	standing	80	0	-	west		A cavern of ripe puffballs //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Clusters of tiny luminous mushrooms make a field of faint green	-	+
 1797649403	cmd	DaBotTwo	53	40020	dungeon.are	standing	80	0	-	kill	foe	Your stab grazes A Dwarven Miner. // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your stab === OBLITERATES === A Dwarven Miner!	-	-
 1797649417	item	DaBotTwo	53	40020	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797649434	coin	DaBotTwo	53	40020	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	2869938741
+1797649434	coin	DaBotTwo	53	40020	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	2869938845
+1797649434	cmd	DaBotTwo	53	40020	dungeon.are	standing	69	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 53 (15/23 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1586 experience, 0 quest points.	-	+
+1797649435	cmd	DaBotTwo	53	40025	dungeon.are	standing	69	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // A hall of shelf fungus	-	+
+1797649437	cmd	DaBotTwo	53	40025	dungeon.are	standing	68	0	-	kill	foe	Your stab misses A Dwarven Miner. // A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack.	-	-
