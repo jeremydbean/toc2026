@@ -31359,3 +31359,16 @@
 1797723680	cmd	DaBotTwo	27	40015	dungeon.are	standing	90	0	-	south		A courtyard swallowed by trees //   The air is hot, wet and loud with the drone of insects.  Light falls in // green shafts through holes in the broken roof.	-	+
 1797723681	cmd	DaBotTwo	27	40015	dungeon.are	standing	90	0	-	kill	foe	The Priest dodges your attack. // Your punch grazes the Priest. // Your punch maims the Priest!	-	-
 1797723704	cmd	Ravagger	22	16002	pirate.are	standing	77	0	-	stand		You are already standing.	-	-
+1797723705	cmd	Ravagger	22	16002	pirate.are	standing	77	0	-	look		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1797723705	got	DaBotTwo	27	40015	dungeon.are	39837	a mana draught	potion	27	137808	autoloot	corpse of the Priest
+1797723705	coin	DaBotTwo	27	40015	dungeon.are	+2	loot	autoloot	corpse of the Priest	7066968670
+1797723705	coin	DaBotTwo	27	40015	dungeon.are	+52	loot	(violence)	corpse of the Priest	7066968722
+1797723706	cmd	DaBotTwo	27	40015	dungeon.are	standing	84	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 27 (3/16 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 447 experience, 0 quest points.	-	+
+1797723707	cmd	DaBotTwo	27	40016	dungeon.are	standing	84	0	-	south		A steaming, overgrown passage //   Water drips everywhere and runs down the steps in little green streams. // Light falls in green shafts through holes in the broken roof.	-	+
+1797723708	cmd	DaBotTwo	27	40016	dungeon.are	standing	84	0	-	kill	foe	Your punch grazes the Old Treant. // Your punch wounds the Old Treant. // The Old Treant dodges your attack.	-	-
+1797723710	cmd	Ravagger	22	16001	pirate.are	standing	77	0	-	south		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1797723711	cmd	Ravagger	22	16002	pirate.are	standing	77	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1797723713	cmd	Ravagger	22	16002	pirate.are	standing	77	0	-	equipment		You are using: // <used as light>     an oil lamp // <worn on finger>    a Fine band	-	+
+1797723715	cmd	Ravagger	22	16002	pirate.are	standing	77	0	-	inventory		You are carrying: //      a can of PopCoke //      (Magical) the rainbow staff	-	+
+1797723717	cmd	Ravagger	22	16002	pirate.are	standing	77	0	-	look		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1797723722	cmd	Ravagger	22	16002	pirate.are	standing	77	0	-	consider	sail	The sailor is far above your level. // The sailor has several times your hit points. // Blow for blow, you would need about 3 rounds to bring The sailor down; he would need about 11 rounds for you.	-	+
