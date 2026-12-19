@@ -58544,3 +58544,16 @@
 1797686282	cmd	Trentlin	9	40020	dungeon.are	standing	100	0	-	south		A hall of black glass //   Ash drifts down from cracks in the ceiling like grey snow.  The stink of // sulphur hangs heavy here.	-	+
 1797686284	census	-	0	0	-	herbs=26/150 components=14/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=4 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=18 mobs_fought=3 secs=900
 1797686285	cmd	Trentlin	9	40020	dungeon.are	standing	100	0	-	backstab	dr	Your backstab misses a firedrake.	-	-
+1797686288	coin	Trentlin	9	40020	dungeon.are	+2	loot	autogold	corpse of a firedrake	24230235837
+1797686290	cmd	Trentlin	9	40020	dungeon.are	standing	100	0	-	trip		But you aren't fighting anyone!	-	-
+1797686291	cmd	Trentlin	9	40020	dungeon.are	standing	100	0	-	look	in co	Corpse of a firedrake contains: //      Nothing.	-	-
+1797686291	coin	Trentlin	9	40020	dungeon.are	+14	loot	sacrifice	-	24230235851
+1797686291	cmd	Trentlin	9	40020	dungeon.are	standing	100	0	-	sacrifice	co	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797686292	cmd	Trentlin	9	40020	dungeon.are	standing	100	0	-	scan		a fire newt baby                   -to the West.	-	-
+1797686293	cmd	Trentlin	9	40025	dungeon.are	standing	100	0	-	south		A ledge above glowing rock //   A channel of molten rock glows sullen red along one wall.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1797686294	cmd	Trentlin	9	40019	dungeon.are	standing	100	0	-	west		A cavern of ash //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1797686295	laid	-	0	0	-	1070	herb	36	a belladonna plant	4486	dresden_xmas.are	scatter
+1797686295	laid	-	0	0	-	1071	component	79	a glass container of cobwebs	18019	icekeep.are	scatter
+1797686296	cmd	Trentlin	9	40019	dungeon.are	standing	100	0	-	backstab	ne	Your backstab injures a fire newt leader. // Your backstab wounds a fire newt leader. // Your backstab mauls a fire newt leader.	-	-
+1797686297	coin	Trentlin	9	40019	dungeon.are	+700	loot	autogold	corpse of a fire newt leader	24230236551
+1797686297	coin	Trentlin	9	40019	dungeon.are	+16	loot	autogold	corpse of a fire newt leader	24230236567
