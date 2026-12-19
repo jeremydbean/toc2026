@@ -50863,3 +50863,10 @@
 1797642709	cmd	DaBotTwo	52	40030	dungeon.are	standing	41	0	-	north		The foot of the root stair //   Puffballs the size of barrels lean against each other, ready to burst. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
 1797642710	cmd	DaBotTwo	52	40045	dungeon.are	standing	41	0	-	west		A hall of shelf fungus //   A slow drip feeds a pool skinned over with a scum of yellow slime.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
 1797642712	cmd	DaBotTwo	52	40045	dungeon.are	standing	41	0	-	backstab	foe	Your backstab === OBLITERATES === A Dwarven Miner! // Your backstab >>> ANNIHILATES <<< A Dwarven Miner! // Your backstab >>> ANNIHILATES <<< A Dwarven Miner!	-	-
+1797642726	cmd	DaBotTwo	52	40044	dungeon.are	fighting	33	0	fight	flee		A tunnel furred with mould //   Puffballs the size of barrels lean against each other, ready to burst. // The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797642726	cmd	DaBotTwo	52	40044	dungeon.are	standing	33	0	-	dungeon		The Sporewarren, floor 2 of 4 at level 52 (13/24 cleared), 102 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is in A spore-choked shaft going down, 7 rooms away: head 	-	+
+1797642727	cmd	DaBotTwo	52	40044	dungeon.are	standing	33	0	-	kill	foe	A Dwarven Miner dodges your attack. // Your stab === OBLITERATES === A Dwarven Miner! // A Dwarven Miner parries your attack.	-	-
+1797642740	coin	DaBotTwo	52	40044	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	1700367080
+1797642740	coin	DaBotTwo	52	40044	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Miner	1700367178
+1797642740	cmd	DaBotTwo	52	40044	dungeon.are	standing	33	0	-	dungeon		The Sporewarren, floor 2 of 4 at level 52 (14/24 cleared), 101 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is in A spore-choked shaft going down, 7 rooms away: head 	-	+
+1797642741	cmd	DaBotTwo	52	40044	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
