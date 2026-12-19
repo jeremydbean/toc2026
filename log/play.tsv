@@ -58473,3 +58473,10 @@
 1797685413	laid	-	0	0	-	1037	component	86	an inert gelatinous cube	1606	wyvern.are	scatter
 1797685436	cmd	Trentlin	9	39800	dungeon.are	standing	100	0	-	walkto	ni hi	You set off for Ni Hi the ninja master (House of Thieves), about 15 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797685436	area	Trentlin	9	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1381	walkto
+1797685448	state	Trentlin	9	4507	dresden_xmas.are	lvl=9 hp=492/492 mana=588/628 mv=428/473 align=554 exp=21028 coin=7891139328 bank=16339095745 qp=1472 prac=27 train=3 stash=62/150 remorts=2
+1797685448	cmd	Trentlin	9	4507	dresden_xmas.are	standing	100	0	-	score		| Name:     Trentlin | Level:          9 | Class:      Thief | // | Played:   48 hours | Sex:         Male | Guild:      Thief | // | Age:      19 years | Race:         Elf | Castle:      None |	-	+
+1797685450	cmd	Trentlin	9	4507	dresden_xmas.are	standing	100	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dirt kicking       4     second attack      3     	-	+
+1797685454	cmd	Trentlin	9	4507	dresden_xmas.are	standing	100	0	-	gain	second attack	Ni Hi the ninja master trains you in the art of second attack.	-	-
+1797685455	cmd	Trentlin	9	4507	dresden_xmas.are	standing	100	0	-	practice		trip                77%  backstab            75%   // You have 27 practice sessions left.	-	-
+1797685460	cmd	Trentlin	9	4507	dresden_xmas.are	standing	100	1	-	gainlist		Abilities for a level 9 thief of the thief guild: 18 learned, 28 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X haggle (3 trains):	-	+
+1797685466	laid	-	0	0	-	1049	herb	49	a pomegranate	5118	drow1.are	scatter
