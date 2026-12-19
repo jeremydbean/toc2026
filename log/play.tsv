@@ -55869,3 +55869,32 @@
 1797671359	cmd	DaBotTwo	54	40180	dungeon.are	standing	72	0	-	south		A spore-choked shaft going down //   Something has been dragged through here, leaving a trail of crushed caps. // Clusters of tiny luminous mushrooms make a field of faint green stars.  A	-	+
 1797671360	cmd	DaBotTwo	54	40180	dungeon.are	standing	73	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Obrecht the Oathbound! // Your backstab >>> ANNIHILATES <<< Obrecht the Oathbound! // Your backstab ^^^ DESTROYS ^^^ Obrecht the Oathbound!	-	-
 1797671461	cmd	DaBotTwo	54	40180	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797671472	got	DaBotTwo	54	40180	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Obrecht the Oathbound
+1797671472	got	DaBotTwo	54	40180	dungeon.are	39828	Plain sleeves	armor	54	14601708	autoloot	corpse of Obrecht the Oathbound
+1797671472	got	DaBotTwo	54	40180	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	autoloot	corpse of Obrecht the Oathbound
+1797671472	coin	DaBotTwo	54	40180	dungeon.are	+2	loot	autoloot	corpse of Obrecht the Oathbound	6324820941
+1797671472	coin	DaBotTwo	54	40180	dungeon.are	+108	loot	(violence)	corpse of Obrecht the Oathbound	6324821049
+1797671472	cmd	DaBotTwo	54	40180	dungeon.are	standing	86	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (19/19 cleared), 112 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797671473	cmd	DaBotTwo	54	40190	dungeon.are	standing	86	0	-	down		Found for you: a Sound cloak. // Not an upgrade: -2% damage per round over a Grim cape of the Sage. // Found for you: a Rusted sash.	-	+
+1797671474	cmd	DaBotTwo	54	40190	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797671476	cmd	DaBotTwo	54	40191	dungeon.are	standing	86	0	-	west		A forgotten shrine //   Puffballs the size of barrels lean against each other, ready to burst. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797671477	cmd	DaBotTwo	54	40191	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797671479	cmd	DaBotTwo	54	40191	dungeon.are	standing	86	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Dwarven Miner! // Your backstab does UNSPEAKABLE things to A Dwarven Miner! // Your backstab does UNSPEAKABLE things to A Dwarven Miner!	-	-
+1797671490	coin	DaBotTwo	54	40191	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6324821050
+1797671490	coin	DaBotTwo	54	40191	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	6324821152
+1797671490	cmd	DaBotTwo	54	40191	dungeon.are	standing	79	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (1/18 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797671491	cmd	DaBotTwo	54	40198	dungeon.are	standing	79	0	-	south		A Healing Room //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Pale threads of fungus web the walls and creak softly when touched.  This	-	+
+1797671493	cmd	DaBotTwo	54	40198	dungeon.are	standing	79	0	-	fill	skin spring	Your container is full.	-	-
+1797671494	cmd	DaBotTwo	54	40198	dungeon.are	standing	79	0	-	unlock	east	*Click*	-	-
+1797671494	cmd	DaBotTwo	54	40198	dungeon.are	standing	79	0	-	open	east	Ok.	-	-
+1797671494	cmd	DaBotTwo	54	40199	dungeon.are	standing	79	0	-	east		A sealed spore cellar //   Puffballs the size of barrels lean against each other, ready to burst. // Every step raises a puff of drifting spores that glitter in the dark.  An	-	+
+1797671495	cmd	DaBotTwo	54	40199	dungeon.are	standing	79	0	-	unlock	chest	*Click*	-	-
+1797671496	cmd	DaBotTwo	54	40199	dungeon.are	standing	79	0	-	open	chest	Ok.	-	-
+1797671496	got	DaBotTwo	54	40199	dungeon.are	39830	a Sound cloak	armor	54	14601708	get	an iron-bound chest
+1797671496	coin	DaBotTwo	54	40199	dungeon.are	+43800000	loot	get	an iron-bound chest	6368621152
+1797671496	cmd	DaBotTwo	54	40199	dungeon.are	standing	79	0	-	get	all chest	You get a Sound cloak from an iron-bound chest. // Not an upgrade: -2% damage per round over a Grim cape of the Sage. // You get 4380 gold coins from an iron-bound chest.	-	-
+1797671497	cmd	DaBotTwo	54	40198	dungeon.are	standing	79	0	-	west		A Healing Room //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Pale threads of fungus web the walls and creak softly when touched.  This	-	+
+1797671497	item	DaBotTwo	54	40198	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=44 cond=100 inside=0	obj_update
+1797671497	item	DaBotTwo	54	40198	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797671498	cmd	DaBotTwo	54	40197	dungeon.are	standing	81	0	-	west		A narrow root-choked crawl //   Every step raises a puff of drifting spores that glitter in the dark.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797671499	cmd	DaBotTwo	54	40197	dungeon.are	standing	81	0	-	kill	foe	A Dwarven Miner parries your attack. // Your stab *** DEVASTATES *** A Dwarven Miner! // Your stab DISMEMBERS A Dwarven Miner!	-	-

@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797671430
+LogO 1797671497
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 95514
+Plyd 95581
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 178 1000 54
-MeleeRatio 2117 1000
+SkillDamage 355 1000 54
+MeleeRatio 1993 1000
 Scro 22
 Room 39800
-Dungeon 139 1797672143 20806 764 925
-DRenown 676 676 0 20806 149 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
+Dungeon 139 1797672143 20806 780 925
+DRenown 680 680 0 20806 153 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 2
 DMastery frost 1
@@ -47,10 +47,10 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
 DMastery void 1
-HMV  700 1123 1214 1214 418 418
-NewGold 81
+HMV  912 1123 1214 1214 418 418
+NewGold 4461
 NewPlat 6324
-NewCopp 1939
+NewCopp 2152
 NewSilv 90
 BankCP 0
 IntTime 1797648058
@@ -59,7 +59,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1471
+AchKills 1473
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -130,7 +130,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 20
 AchCount dungeon-runs 16
-AchCount dungeon-floors 54
+AchCount dungeon-floors 55
 AchCount dungeon-bosses 16
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 2
@@ -140,7 +140,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797671430
+LastOut  1797671497
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -151,7 +151,7 @@ SesKill  26
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2350
+QuestPnts 2366
 Exp  162400
 Act  65788
 AfBy 2097792
@@ -190,7 +190,7 @@ Save  -17
 Alig  -796
 Hit   37
 Dam   59
-ACs -68 -68 -68 -68
+ACs -132 -132 -132 -132
 Attr 20 13 12 18 19 8
 AMod 9 3 0 16 5 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -224,10 +224,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  47  37  -6  24          0          0
-AffD 'bless'  50  37   6  18          0          0
-AffD 'haste'  37  51   3   2    2097152          0
-AffD 'sanctuary'   3  51   0   0        128          0
+AffD 'stone skin'  54   9 -64  17          0          0
+AffD 'bless'  46  36  -6  24          0          0
+AffD 'bless'  50  36   6  18          0          0
+AffD 'haste'  37  59   3   2    2097152          0
+AffD 'sanctuary'   3  59   0   0        128          0
 End
 
 #O
@@ -4424,18 +4425,50 @@ ExDe frayed knife junk provenance~ a Frayed knife, item level 54.
 End
 
 #O
-Vnum 39837
+Vnum 39828
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
+Name plain sleeves common~
+ShD  Plain sleeves~
+Desc Plain sleeves lie here.~
 Wear -1
 Lev  54
-Cost 7300854
+Cost 14601708
 Cond 100
 Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
+Val  13 13 13 13 0
+ExDe plain sleeves common provenance~ Plain sleeves, item level 54.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 139), 2026-12-19; serial 1797671472000.
+~
+End
+
+#O
+Vnum 39924
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39830
+Nest 0
+Name sound cloak common~
+ShD  a Sound cloak~
+Desc A Sound cloak lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound cloak common provenance~ a Sound cloak, item level 54.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 139), 2026-12-19; serial 1797671473000.
+~
 End
 
 #END
