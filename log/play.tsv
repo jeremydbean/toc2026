@@ -57951,3 +57951,8 @@
 1797684043	laid	-	0	0	-	884	herb	49	a pomegranate	29274	korzath2.are	scatter
 1797684043	laid	-	0	0	-	885	herb	37	a sprig of catnip	29247	korzath2.are	scatter
 1797684043	laid	-	0	0	-	886	component	77	a vial of medusa eye fluid	13019	lakes.are	scatter
+1797684054	cmd	Trentlin	7	4649	dresden_xmas.are	standing	81	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797684055	area	Trentlin	7	39800	dungeon.are	dresden_xmas.are	dungeon.are	91	east
+1797684055	cmd	Trentlin	7	39800	dungeon.are	standing	81	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797684058	cmd	Trentlin	7	40000	dungeon.are	standing	81	21	-	dungeon	enter	Found for you: greaves of the Ox. // About the same as some soldier leggings. // Hollis Vane unlocks the grille.  "The Rift Below," he says.	-	+
+1797684064	cmd	Trentlin	7	40000	dungeon.are	standing	81	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
