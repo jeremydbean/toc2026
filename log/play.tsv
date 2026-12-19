@@ -53736,3 +53736,8 @@
 1797660115	cmd	DaBotTwo	54	40205	dungeon.are	standing	54	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1797660116	cmd	DaBotTwo	54	40206	dungeon.are	standing	93	0	-	east		A cold embalming room //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
 1797660118	cmd	DaBotTwo	54	40206	dungeon.are	standing	93	0	-	backstab	foe	Your backstab <<< ERADICATES >>> an animated vampire! // Your backstab does UNSPEAKABLE things to an animated vampire! // Your backstab MASSACRES an animated vampire!	-	-
+1797660137	coin	DaBotTwo	54	40206	dungeon.are	+1	loot	autoloot	corpse of an animated vampire	4257136291
+1797660137	coin	DaBotTwo	54	40206	dungeon.are	+106	loot	(violence)	corpse of an animated vampire	4257136397
+1797660138	cmd	DaBotTwo	54	40206	dungeon.are	standing	90	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 54 (8/22 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797660139	cmd	DaBotTwo	54	40207	dungeon.are	standing	90	0	-	north		A low vaulted crypt //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797660140	cmd	DaBotTwo	54	40207	dungeon.are	standing	90	0	-	kill	foe	An animated vampire dodges your attack. // Your stab ^^^ DESTROYS ^^^ an animated vampire! // An animated vampire dodges your attack.	-	-
