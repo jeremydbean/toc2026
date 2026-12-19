@@ -58415,3 +58415,26 @@
 1797685242	cmd	Trentlin	9	39800	dungeon.are	standing	95	0	-	inventory		You are carrying: // ( 2) a flawed emerald //      a chipped emerald	-	+
 1797685248	cmd	Trentlin	9	39800	dungeon.are	standing	95	0	-	socket	emerald iron	Mirabel Ashgrove, jewel-wright tells you 'Take Ironcuff, a bracer off first; I do not work on a moving hand.'	-	-
 1797685253	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	remove	iron	You stop using Ironcuff, a bracer.	-	-
+1797685257	item	Trentlin	9	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797685257	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	socket	emer iron	Mirabel sets a flawed emerald with a few quick turns of her pliers. // Ironcuff, a bracer has 1 socket: //   1) a flawed emerald	-	-
+1797685260	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	wear	iron	You wear Ironcuff, a bracer around your left wrist.	-	-
+1797685262	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	read	iron	Ironcuff, a bracer, item level 7. // Quality: rare; made for a thief. // Found by Trentlin on floor 2 of The Rift Below, 2026-12-19.	-	+
+1797685268	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	inventory		You are carrying: //      a chipped emerald //      a flawed emerald	-	+
+1797685269	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Champion's ring of Draga	-	+
+1797685272	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	read	rime	Rimemantle, a mantle, item level 8. // Quality: rare; made for a thief. // Found by Trentlin on floor 4 of The Rift Below, 2026-12-19.	-	+
+1797685276	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	remove	rime	You stop using Rimemantle, a mantle.	-	-
+1797685279	coin	Trentlin	9	39800	dungeon.are	-2448	spent	identify	-	24230237521
+1797685279	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	identify	rime	You pay Mirabel 24s 48c; she examines Rimemantle, a mantle closely. // Identifying it awakens a hidden power: -1 save vs spell.	-	-
+1797685283	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	socket	emer rime	Mirabel Ashgrove, jewel-wright tells you 'Rimemantle, a mantle has no sockets to fill.'	-	-
+1797685290	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	wear	rime	You wear Rimemantle, a mantle about your body.	-	-
+1797685291	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	inventory		You are carrying: //      a chipped emerald //      a flawed emerald	-	+
+1797685292	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Champion's ring of Draga	-	+
+1797685298	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	read	gir	a girdle, item level 7. // Quality: magic; made for a monk. // Found by Trentlin on floor 1 of The Rift Below, 2026-12-19.	-	+
+1797685301	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	remove	gir	You stop using a girdle.	-	-
+1797685303	item	Trentlin	9	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797685303	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	socket	eme gir	Mirabel sets a chipped emerald with a few quick turns of her pliers. // A girdle has 1 socket: //   1) a chipped emerald	-	-
+1797685304	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	wear	gir	You wear a girdle about your waist.	-	-
+1797685305	laid	-	0	0	-	1033	component	58	some pixie dust	13026	lakes.are	scatter
+1797685306	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	inventory		You are carrying: //      a flawed emerald // ( 2) a chipped amethyst	-	+
+1797685308	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	read	gir	a girdle, item level 7. // Quality: magic; made for a monk. // Found by Trentlin on floor 1 of The Rift Below, 2026-12-19.	-	+
+1797685310	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	inventory		You are carrying: //      a flawed emerald // ( 2) a chipped amethyst	-	+
