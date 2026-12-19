@@ -57393,3 +57393,48 @@
 1797678617	coin	DaBotTwo	10	40064	dungeon.are	+1	loot	autoloot	corpse of the wraith knight	7040313058
 1797678617	coin	DaBotTwo	10	40064	dungeon.are	+12	loot	(violence)	corpse of the wraith knight	7040313070
 1797678617	cmd	DaBotTwo	10	40064	dungeon.are	standing	85	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 9 (5/23 cleared), 114 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds the st	-	+
+1797678618	cmd	DaBotTwo	10	40065	dungeon.are	standing	85	0	-	south		A Healing Room //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.  This is a healing	-	+
+1797678619	cmd	DaBotTwo	10	40065	dungeon.are	standing	85	0	-	fill	skin spring	Your container is full.	-	-
+1797678621	cmd	DaBotTwo	10	40072	dungeon.are	standing	85	0	-	south		A narrow burial passage //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797678622	cmd	DaBotTwo	10	40072	dungeon.are	standing	85	0	-	kill	foe	Your punch hits the green crystal spider. // Your punch injures the green crystal spider. // Your punch hits the green crystal spider.	-	-
+1797678623	got	DaBotTwo	10	40072	dungeon.are	39825	Champion's greaves	armor	10	102080	autoloot	corpse of the green crystal spider
+1797678623	coin	DaBotTwo	10	40072	dungeon.are	+900	loot	autoloot	corpse of the green crystal spider	7040313970
+1797678623	coin	DaBotTwo	10	40072	dungeon.are	+1	loot	autoloot	corpse of the green crystal spider	7040313971
+1797678623	coin	DaBotTwo	10	40072	dungeon.are	+10	loot	(violence)	corpse of the green crystal spider	7040313981
+1797678625	cmd	DaBotTwo	10	40072	dungeon.are	standing	85	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 9 (6/23 cleared), 114 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds the st	-	+
+1797678626	cmd	DaBotTwo	10	40073	dungeon.are	standing	85	0	-	east		A cramped burial cell //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797678626	cmd	DaBotTwo	10	40073	dungeon.are	standing	85	0	-	east		The door is closed.	-	-
+1797678627	cmd	DaBotTwo	10	40073	dungeon.are	standing	85	0	-	unlock	east	*Click*	-	-
+1797678627	cmd	DaBotTwo	10	40073	dungeon.are	standing	85	0	-	open	east	Ok.	-	-
+1797678627	cmd	DaBotTwo	10	40087	dungeon.are	standing	85	0	-	east		A sealed burial vault //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.  An iron-bound chest	-	+
+1797678629	cmd	DaBotTwo	10	40087	dungeon.are	standing	85	0	-	unlock	chest	*Click*	-	-
+1797678629	cmd	DaBotTwo	10	40087	dungeon.are	standing	85	0	-	open	chest	Ok.	-	-
+1797678629	got	DaBotTwo	10	40087	dungeon.are	39941	a flawed sapphire	treasure	6	1224	get	an iron-bound chest
+1797678629	got	DaBotTwo	10	40087	dungeon.are	39826	Lucky sandals of the Owl	armor	9	1836	get	an iron-bound chest
+1797678629	coin	DaBotTwo	10	40087	dungeon.are	+2700	loot	get	an iron-bound chest	7040316681
+1797678629	cmd	DaBotTwo	10	40087	dungeon.are	standing	85	0	-	get	all chest	You get a flawed sapphire from an iron-bound chest. // You get Lucky sandals of the Owl from an iron-bound chest. // About the same as Frayed sabatons.	-	+
+1797678629	cmd	DaBotTwo	10	40087	dungeon.are	standing	85	0	-	wear	'lucky sandals owl'	You stop using Frayed sabatons. // You wear Lucky sandals of the Owl on your feet.	-	-
+1797678631	cmd	DaBotTwo	10	40073	dungeon.are	standing	85	0	-	west		A cramped burial cell //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797678632	cmd	DaBotTwo	10	40074	dungeon.are	standing	85	0	-	south		A sunken mourning chapel //   A draught moves along the floor, though there is no door to let it in. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797678633	cmd	DaBotTwo	10	40074	dungeon.are	standing	85	0	-	kill	foe	Your punch misses the green crystal spider. // Your punch misses the green crystal spider. // Your punch misses the green crystal spider.	-	-
+1797678644	got	DaBotTwo	10	40074	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of the green crystal spider
+1797678644	coin	DaBotTwo	10	40074	dungeon.are	+900	loot	autoloot	corpse of the green crystal spider	7040317581
+1797678644	coin	DaBotTwo	10	40074	dungeon.are	+1	loot	autoloot	corpse of the green crystal spider	7040317582
+1797678644	coin	DaBotTwo	10	40074	dungeon.are	+16	loot	(violence)	corpse of the green crystal spider	7040317598
+1797678644	cmd	DaBotTwo	10	40074	dungeon.are	standing	85	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 9 (7/23 cleared), 114 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds the st	-	+
+1797678645	cmd	DaBotTwo	10	40075	dungeon.are	standing	85	0	-	east		A collapsed ossuary //   Faded paintings of mourners walk in procession along the plaster. // Something has gnawed the edges of the burial shelves.	-	+
+1797678647	cmd	DaBotTwo	10	40076	dungeon.are	standing	85	0	-	east		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.  Old pressure plates	-	+
+1797678648	cmd	DaBotTwo	10	40076	dungeon.are	standing	84	0	-	kill	foe	Your punch injures the centipede. // Your punch hits the centipede. // Your punch injures the centipede.	-	-
+1797678650	got	DaBotTwo	10	40076	dungeon.are	39824	a Plain hood	armor	10	51040	autoloot	corpse of the centipede
+1797678650	coin	DaBotTwo	10	40076	dungeon.are	+900	loot	autoloot	corpse of the centipede	7040318498
+1797678650	coin	DaBotTwo	10	40076	dungeon.are	+1	loot	autoloot	corpse of the centipede	7040318499
+1797678650	coin	DaBotTwo	10	40076	dungeon.are	+12	loot	(violence)	corpse of the centipede	7040318511
+1797678651	cmd	DaBotTwo	10	40076	dungeon.are	standing	84	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 9 (8/23 cleared), 113 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds the st	-	+
+1797678651	cmd	DaBotTwo	10	40077	dungeon.are	standing	84	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You miss yourself. // A trapped corridor	-	+
+1797678653	cmd	DaBotTwo	10	40077	dungeon.are	standing	84	0	-	kill	foe	Your punch misses the centipede. // Your punch misses the centipede. // Your punch grazes the centipede.	-	-
+1797678665	got	DaBotTwo	10	40077	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of the centipede
+1797678665	got	DaBotTwo	10	40077	dungeon.are	39837	a pale healing draught	potion	10	25520	autoloot	corpse of the centipede
+1797678665	coin	DaBotTwo	10	40077	dungeon.are	+900	loot	autoloot	corpse of the centipede	7040319411
+1797678665	coin	DaBotTwo	10	40077	dungeon.are	+1	loot	autoloot	corpse of the centipede	7040319412
+1797678665	coin	DaBotTwo	10	40077	dungeon.are	+18	loot	(violence)	corpse of the centipede	7040319430
+1797678665	cmd	DaBotTwo	10	40077	dungeon.are	standing	84	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 9 (9/23 cleared), 113 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds the st	-	+
