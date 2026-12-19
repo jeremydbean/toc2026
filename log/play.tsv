@@ -56401,3 +56401,19 @@
 1797675310	cmd	DaBotTwo	54	40041	dungeon.are	standing	62	0	-	north		A drift-choked corridor //   The floor is a sheet of black ice, treacherous underfoot.  Your breath // smokes in the air and freezes on your collar.	-	+
 1797675311	cmd	DaBotTwo	54	40042	dungeon.are	standing	62	0	-	east		A frozen stair going down //   Somewhere ice cracks with a sound like a breaking bone.  Snow has drifted // in through cracks above and lies knee deep.  Steps cut into the ice	-	+
 1797675313	cmd	DaBotTwo	54	40042	dungeon.are	standing	62	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Hadrik Watcher Below! // Your backstab misses Hadrik Watcher Below. // Your backstab does UNSPEAKABLE things to Hadrik Watcher Below!	-	-
+1797675386	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=24 mobs_fought=24 secs=900
+1797675394	got	DaBotTwo	54	40042	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Hadrik Watcher Below
+1797675394	got	DaBotTwo	54	40042	dungeon.are	39820	a Plain stiletto	weapon	54	14601708	autoloot	corpse of Hadrik Watcher Below
+1797675394	got	DaBotTwo	54	40042	dungeon.are	39926	a radiant amethyst	treasure	36	3857112	autoloot	corpse of Hadrik Watcher Below
+1797675394	coin	DaBotTwo	54	40042	dungeon.are	+2	loot	autoloot	corpse of Hadrik Watcher Below	6908893281
+1797675394	coin	DaBotTwo	54	40042	dungeon.are	+108	loot	(violence)	corpse of Hadrik Watcher Below	6908893389
+1797675394	cmd	DaBotTwo	54	40042	dungeon.are	standing	44	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 54 (14/21 cleared), 92 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // The stair down is right here: go DOWN.	-	+
+1797675396	cmd	DaBotTwo	54	40041	dungeon.are	standing	44	0	-	west		A drift-choked corridor //   The floor is a sheet of black ice, treacherous underfoot.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797675397	cmd	DaBotTwo	54	40040	dungeon.are	standing	44	0	-	south		A frost-rimed landing //   Your breath smokes in the air and freezes on your collar.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1797675398	cmd	DaBotTwo	54	40037	dungeon.are	standing	44	0	-	south		A drift-choked corridor //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797675400	cmd	DaBotTwo	54	40036	dungeon.are	standing	44	0	-	west		A frozen gallery //   Every sound is muffled, as if the cold swallows it.  Snow has drifted in // through cracks above and lies knee deep.	-	+
+1797675401	cmd	DaBotTwo	54	40035	dungeon.are	standing	44	0	-	west		A wind-scoured passage //   A low wind moans through the passages, bitterly cold.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797675403	cmd	DaBotTwo	54	40034	dungeon.are	standing	44	0	-	west		A hall of icicles //   Frozen footprints, far too large, lead off into the dark.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797675404	cmd	DaBotTwo	54	40033	dungeon.are	standing	45	0	-	west		A wind-scoured passage //   Old furs lie frozen stiff in a corner, their owner long gone.  A low wind // moans through the passages, bitterly cold.	-	+
+1797675405	cmd	DaBotTwo	54	40032	dungeon.are	standing	45	0	-	west		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.  This is a	-	+
+1797675407	cmd	DaBotTwo	54	40032	dungeon.are	standing	45	0	-	sleep		You go to sleep.	-	-
