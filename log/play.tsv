@@ -56263,3 +56263,8 @@
 1797674554	cmd	DaBotTwo	54	40005	dungeon.are	standing	90	0	-	wear	'cuff breas'	You stop using Gloomband, an armband. // You wear a cuff of Breas around your left wrist.	-	-
 1797674555	cmd	DaBotTwo	54	40006	dungeon.are	standing	88	0	-	south		A cave of packed snow //   Every sound is muffled, as if the cold swallows it.  Old furs lie frozen // stiff in a corner, their owner long gone.	-	+
 1797674556	cmd	DaBotTwo	54	40006	dungeon.are	standing	89	0	-	kill	foe	Your stab <<< ERADICATES >>> A Blizzard Demon! // A Blizzard Demon parries your attack. // A Blizzard Demon dodges your attack.	-	-
+1797674577	coin	DaBotTwo	54	40006	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	6908891266
+1797674577	coin	DaBotTwo	54	40006	dungeon.are	+108	loot	(violence)	corpse of A Blizzard Demon	6908891374
+1797674577	cmd	DaBotTwo	54	40006	dungeon.are	standing	79	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 54 (5/17 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797674579	cmd	DaBotTwo	54	40007	dungeon.are	standing	79	0	-	south		A tunnel of blue ice //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.	-	+
+1797674580	cmd	DaBotTwo	54	40007	dungeon.are	standing	79	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a champion Blizzard Demon! // Your backstab >>> ANNIHILATES <<< a champion Blizzard Demon! // Your backstab >>> ANNIHILATES <<< a champion Blizzard Demon!	-	-
