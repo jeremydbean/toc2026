@@ -58006,3 +58006,14 @@
 1797684201	cmd	Trentlin	7	40004	dungeon.are	standing	82	0	-	scan		the senior mindflayer              -to the North. // An evil gish                       -to the East.	-	-
 1797684205	cmd	Trentlin	7	40012	dungeon.are	standing	84	0	-	east		A shard of drifting rock //   Faint, dying stars drift past far below, too slow to watch.  Shards of // rock hang in the air, turning slowly, never falling.	-	+
 1797684207	cmd	Trentlin	7	40012	dungeon.are	standing	84	0	-	backstab	st g	They aren't here.	-	-
+1797684209	cmd	Trentlin	7	40012	dungeon.are	standing	84	0	-	backstab	g	Your backstab scratches An evil gish. // Your backstab scratches An evil gish. // Your backstab grazes An evil gish.	-	-
+1797684219	coin	Trentlin	7	40012	dungeon.are	+2	loot	autogold	corpse of An evil gish	24230223433
+1797684221	cmd	Trentlin	7	40012	dungeon.are	standing	84	0	-	look	in co	Corpse of An evil gish contains: //      a tattered dungeon map //      a Fine girdle	-	+
+1797684225	cmd	Trentlin	7	40012	dungeon.are	standing	84	0	-	get	map go	I see no go here.	-	-
+1797684227	cmd	Trentlin	7	40012	dungeon.are	standing	84	0	-	read	ma	a girdle, item level 7. // Quality: magic; made for a monk. // Found by Trentlin on floor 1 of The Rift Below, 2026-12-19.	-	+
+1797684230	got	Trentlin	7	40012	dungeon.are	39804	a tattered dungeon map	map	1	0	get	corpse of An evil gish
+1797684230	cmd	Trentlin	7	40012	dungeon.are	standing	84	0	-	get	map co	You get a tattered dungeon map from corpse of An evil gish.	-	-
+1797684233	cmd	Trentlin	7	40012	dungeon.are	standing	84	0	-	read	map	A tattered map of floor 1 of 4 of The Rift Below: //       [ ]     [ ]-[ ]     [S] //   [ ]-[ ]-[ ]-[ ]-[H]-[ ]-[ ]-[ ]	-	+
+1797684239	cmd	Trentlin	7	40020	dungeon.are	standing	84	0	-	south		A spiral of hanging stones //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1797684240	cmd	Trentlin	7	40023	dungeon.are	standing	84	0	-	east		A stair of floating stones //   Sound comes a moment late, as if the air must think about carrying it. // Shards of rock hang in the air, turning slowly, never falling.  Stepping	-	+
+1797684244	cmd	Trentlin	7	40023	dungeon.are	standing	84	0	-	backstab	v	Your backstab hits Vidar the Watchful. // Your backstab scratches Vidar the Watchful. // Your backstab grazes Vidar the Watchful.	-	-
