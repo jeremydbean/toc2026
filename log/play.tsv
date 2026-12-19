@@ -51252,3 +51252,23 @@
 1797644871	cmd	DaBotTwo	53	40162	dungeon.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
 1797644872	cmd	DaBotTwo	53	40163	dungeon.are	standing	97	0	-	east		A watch post //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A crude map of the trade roads is pinned up, the ambush spots	-	+
 1797644873	cmd	DaBotTwo	53	40163	dungeon.are	standing	97	0	-	backstab	foe	Your backstab misses The Hired Assassin Guard.	-	-
+1797644905	got	DaBotTwo	53	40163	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of The Hired Assassin Guard
+1797644905	coin	DaBotTwo	53	40163	dungeon.are	+1	loot	autoloot	corpse of The Hired Assassin Guard	2109669048
+1797644905	coin	DaBotTwo	53	40163	dungeon.are	+104	loot	(violence)	corpse of The Hired Assassin Guard	2109669152
+1797644905	cmd	DaBotTwo	53	40163	dungeon.are	standing	93	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 53 (2/20 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 220 experience, 0 quest points.	-	+
+1797644906	cmd	DaBotTwo	53	40164	dungeon.are	standing	93	0	-	east		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797644908	cmd	DaBotTwo	53	40164	dungeon.are	standing	92	0	-	backstab	foe	Your backstab misses the warrior-woman. // Your backstab does UNSPEAKABLE things to the warrior-woman! // Your backstab === OBLITERATES === the warrior-woman!	-	-
+1797644917	got	DaBotTwo	53	40164	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the warrior-woman
+1797644917	got	DaBotTwo	53	40164	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of the warrior-woman
+1797644917	coin	DaBotTwo	53	40164	dungeon.are	+1	loot	autoloot	corpse of the warrior-woman	2109669153
+1797644917	coin	DaBotTwo	53	40164	dungeon.are	+98	loot	(violence)	corpse of the warrior-woman	2109669251
+1797644917	cmd	DaBotTwo	53	40164	dungeon.are	standing	90	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 53 (3/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 320 experience, 0 quest points.	-	+
+1797644918	item	DaBotTwo	53	40164	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797644918	cmd	DaBotTwo	53	40164	dungeon.are	standing	90	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 128 silver coins!	-	-
+1797644919	cmd	DaBotTwo	53	40165	dungeon.are	standing	90	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A rough-cut stair landing	-	+
+1797644921	cmd	DaBotTwo	53	40165	dungeon.are	standing	90	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The bucaneer! // Your backstab does UNSPEAKABLE things to The bucaneer! // Your backstab misses The bucaneer.	-	-
+1797644941	coin	DaBotTwo	53	40165	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	2109682052
+1797644941	coin	DaBotTwo	53	40165	dungeon.are	+102	loot	(violence)	corpse of The bucaneer	2109682154
+1797644941	cmd	DaBotTwo	53	40165	dungeon.are	standing	87	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 53 (4/20 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 420 experience, 0 quest points.	-	+
+1797644942	cmd	DaBotTwo	53	40166	dungeon.are	standing	87	0	-	east		A narrow smugglers' passage //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.  A faint draught	-	+
+1797644944	cmd	DaBotTwo	53	40166	dungeon.are	standing	88	0	-	kill	foe	Your stab <<< ERADICATES >>> The Hired Assassin Guard! // Your stab ^^^ DESTROYS ^^^ The Hired Assassin Guard! // Your stab ^^^ DESTROYS ^^^ The Hired Assassin Guard!	-	-
