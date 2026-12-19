@@ -57336,3 +57336,15 @@
 1797678489	item	DaBotTwo	9	40043	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
 1797678489	cmd	DaBotTwo	9	40043	dungeon.are	standing	87	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 25 silver coins!	-	-
 1797678490	cmd	DaBotTwo	9	40043	dungeon.are	standing	87	0	-	kill	foe	Your punch hits a bat. // Your punch misses a bat. // Your punch grazes a bat.	-	-
+1797678502	coin	DaBotTwo	9	40043	dungeon.are	+1	loot	autoloot	corpse of a bat	7040308450
+1797678502	coin	DaBotTwo	9	40043	dungeon.are	+16	loot	(violence)	corpse of a bat	7040308466
+1797678503	cmd	DaBotTwo	9	40043	dungeon.are	standing	88	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 9 (10/16 cleared), 116 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797678504	cmd	DaBotTwo	9	40044	dungeon.are	standing	88	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A sunken mourning chapel	-	+
+1797678505	cmd	DaBotTwo	9	40045	dungeon.are	standing	87	0	-	west		A crooked stair landing //   The air is cold and smells of wet stone and old incense.  Candle stubs // line a ledge, every one burned to the stone.	-	+
+1797678506	cmd	DaBotTwo	9	40045	dungeon.are	standing	87	0	-	kill	foe	Your punch injures the blue bat. // Your punch hits the blue bat. // Your punch misses the blue bat.	-	-
+1797678508	coin	DaBotTwo	9	40045	dungeon.are	+1	loot	autoloot	corpse of the blue bat	7040308467
+1797678508	coin	DaBotTwo	9	40045	dungeon.are	+12	loot	(violence)	corpse of the blue bat	7040308479
+1797678510	cmd	DaBotTwo	9	40045	dungeon.are	standing	87	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 9 (11/16 cleared), 116 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797678510	cmd	DaBotTwo	9	40046	dungeon.are	standing	87	0	-	west		A choked tomb corridor //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797678512	cmd	DaBotTwo	9	40047	dungeon.are	standing	87	0	-	west		A stair going down //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.  A narrow	-	+
+1797678513	cmd	DaBotTwo	9	40047	dungeon.are	standing	87	0	-	kill	foe	Your punch scratches Kaelith the Stonehearted. // Your punch misses Kaelith the Stonehearted. // Your punch misses Kaelith the Stonehearted.	-	-
