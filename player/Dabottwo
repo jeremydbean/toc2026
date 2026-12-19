@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797711420
+LogO 1797711463
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 24
 Tru  70
-Plyd 110209
+Plyd 110252
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -66,7 +66,7 @@ DMastery forge 2
 DMastery jungle 1
 DMastery crypt 3
 DMastery void 2
-HMV  367 563 561 566 132 347
+HMV  303 563 564 566 144 347
 NewGold 62
 NewPlat 7057
 NewCopp 718
@@ -160,7 +160,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797711420
+LastOut  1797711463
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797600027
@@ -172,7 +172,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4843
-Exp  52404
+Exp  52408
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -232,7 +232,7 @@ Sk 7 'spear'
 Sk 3 'sword'
 Sk 15 'whip'
 Sk 79 'dodge'
-Sk 86 'hand to hand'
+Sk 87 'hand to hand'
 Sk 75 'kick'
 Sk 75 'trip'
 Sk 75 'nerve damage'
@@ -242,8 +242,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'haste'   0  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'   0  53   3   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -595,7 +595,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 1
-Val  0 0 45 0 0
+Val  0 0 44 0 0
 End
 
 #O
@@ -681,7 +681,7 @@ ExtF 64
 Wear 1
 Lev  5
 Cost 1020
-Cond 100
+Cond 99
 Repd 0
 Affect -1 5 -1 1 19 0 0
 ExDe ring valhalla magic provenance~ a ring of Valhalla, item level 5.
@@ -715,7 +715,7 @@ ExtF 64
 Wear 11
 Lev  5
 Cost 1020
-Cond 100
+Cond 99
 Repd 0
 Val  1 1 1 1 0
 Affect -1 5 -1 5 13 0 0
