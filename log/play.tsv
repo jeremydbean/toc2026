@@ -56199,3 +56199,34 @@
 1797673673	cmd	DaBotTwo	54	39800	dungeon.are	standing	23	0	-	compare	'fine hood'	A) a Fine hood -- Common, item level 54 // B) Bloodbrow of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
 1797673675	cmd	DaBotTwo	54	39800	dungeon.are	standing	23	0	-	compare	'plain tower shield'	A) a Plain tower shield -- Common, item level 54 // B) a kite shield of Draga -- Magic, item level 54 (worn) //                        A            B	-	+
 1797673677	cmd	DaBotTwo	54	39800	dungeon.are	standing	23	0	-	compare	'sound breastplate'	A) a Sound breastplate -- Common, item level 54 // B) Runehide, a hauberk -- Rare, item level 51 (worn) //                        A            B	-	+
+1797673679	cmd	DaBotTwo	54	39800	dungeon.are	standing	23	0	-	compare	'superior ring valhalla'	A) a Superior ring of Valhalla -- Magic, item level 54 // B) a Keen signet of Draga -- Magic, item level 34 (worn) //                        A            B	-	+
+1797673680	cmd	DaBotTwo	54	39800	dungeon.are	standing	23	10	-	wear	upgrade	You stop using Gloomband, an armband. // You wear Ravencuff, a cuff around your left wrist. // You stop using The Charm of Grey Hours.	-	+
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39831	a Keen girdle of Valhalla	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39820	a Lucky dirk	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39829	a Rusted kite shield	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39820	a Sturdy stiletto	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39828	Battleworn vambraces	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39825	Plain greaves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39824	a Frayed helm	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39824	a Fine hood	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39831	a Fine belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39828	Champion's vambraces of Valhalla	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39823	a Sturdy jerkin	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39823	a Fine hauberk	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39829	a Plain tower shield	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39823	a Sound breastplate	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39830	a Sound cloak	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39828	Plain sleeves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39820	a Frayed knife	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39833	a Superior ring of Valhalla	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797673681	coin	DaBotTwo	54	39800	dungeon.are	+335839284	other	salvage	-	6908890847
+1797673681	cmd	DaBotTwo	54	39800	dungeon.are	standing	22	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 335p 83g 92s 84c.	-	-
+1797673681	cmd	DaBotTwo	54	39800	dungeon.are	standing	22	0	-	remove	'boneloop signet'	You stop using Boneloop, a signet.	-	-
+1797673681	item	DaBotTwo	54	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797673681	cmd	DaBotTwo	54	39800	dungeon.are	standing	23	0	-	socket	'radiant emerald' 'boneloop signet'	Mirabel sets a radiant emerald with a few quick turns of her pliers. // Boneloop, a signet has 1 socket: //   1) a radiant emerald	-	-
+1797673681	cmd	DaBotTwo	54	39800	dungeon.are	standing	23	0	-	wear	'boneloop signet'	You wear Boneloop, a signet on your left finger.	-	-
+1797673683	cmd	DaBotTwo	54	39800	dungeon.are	standing	22	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 698 (171 of the 300 a day allows earned today).  Boun	-	+
+1797673684	cmd	DaBotTwo	54	40000	dungeon.are	standing	22	9	-	dungeon	start	Found for you: a Plain cuff. // About the same as a Keen cuff. // Hollis Vane unlocks the grille.  "The Frozen Deep," he says.	-	+
+1797673687	cmd	DaBotTwo	54	40000	dungeon.are	standing	22	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797673689	cmd	DaBotTwo	54	40000	dungeon.are	standing	22	0	-	sleep		You go to sleep.	-	-
