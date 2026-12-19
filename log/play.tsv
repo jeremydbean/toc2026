@@ -30481,3 +30481,25 @@
 1797711080	coin	DaBotTwo	23	40165	dungeon.are	+38	loot	(violence)	corpse of a black cat	7057621458
 1797711080	cmd	DaBotTwo	23	40165	dungeon.are	standing	55	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 23 (1/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
 1797711081	cmd	DaBotTwo	23	40170	dungeon.are	standing	55	0	-	south		A vine-choked corridor //   The stones here are carved with a calendar that ends in a picture of // fangs.  The air is hot, wet and loud with the drone of insects.	-	+
+1797711083	cmd	DaBotTwo	23	40170	dungeon.are	standing	55	0	-	kill	foe	A lion dodges your attack. // Your punch grazes A lion. // A lion dodges your attack.	-	-
+1797711089	coin	DaBotTwo	23	40170	dungeon.are	+2	loot	autoloot	corpse of A lion	7057621460
+1797711089	coin	DaBotTwo	23	40170	dungeon.are	+38	loot	(violence)	corpse of A lion	7057621498
+1797711089	cmd	DaBotTwo	23	40170	dungeon.are	standing	55	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 23 (2/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1797711090	cmd	DaBotTwo	23	40175	dungeon.are	standing	55	0	-	east		A collapsed step-court //   Water drips everywhere and runs down the steps in little green streams. // The stones here are carved with a calendar that ends in a picture of	-	+
+1797711091	cmd	DaBotTwo	23	40175	dungeon.are	standing	55	0	-	kill	foe	A white cat parries your attack. // Your punch hits a white cat. // A white cat parries your attack.	-	-
+1797711108	cmd	DaBotTwo	23	40175	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797711110	got	DaBotTwo	23	40175	dungeon.are	39837	a mana draught	potion	23	117392	autoloot	corpse of a white cat
+1797711110	coin	DaBotTwo	23	40175	dungeon.are	+2	loot	autoloot	corpse of a white cat	7057621500
+1797711110	coin	DaBotTwo	23	40175	dungeon.are	+42	loot	(violence)	corpse of a white cat	7057621542
+1797711110	cmd	DaBotTwo	23	40175	dungeon.are	standing	80	0	-	dungeon		The Overgrown Ziggurat, floor 1 of 4 at level 23 (3/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 300 experience, 0 quest points.	-	+
+1797711111	cmd	DaBotTwo	23	40175	dungeon.are	standing	80	0	-	unlock	north	*Click*	-	-
+1797711112	cmd	DaBotTwo	23	40175	dungeon.are	standing	80	0	-	open	north	Ok.	-	-
+1797711112	cmd	DaBotTwo	23	40180	dungeon.are	standing	80	0	-	north		A sealed offering vault //   Roots as thick as a man have split the floor stones apart.  Flowers the // size of shields open slowly, breathing out a heavy perfume.  An	-	+
+1797711113	cmd	DaBotTwo	23	40180	dungeon.are	standing	80	0	-	unlock	chest	*Click*	-	-
+1797711113	cmd	DaBotTwo	23	40180	dungeon.are	standing	80	0	-	open	chest	Ok.	-	-
+1797711114	got	DaBotTwo	23	40180	dungeon.are	39824	a Battleworn helm	armor	23	234784	get	an iron-bound chest
+1797711114	coin	DaBotTwo	23	40180	dungeon.are	+704300	loot	get	an iron-bound chest	7058325842
+1797711114	cmd	DaBotTwo	23	40180	dungeon.are	standing	80	0	-	get	all chest	You get a Battleworn helm from an iron-bound chest. // Not an upgrade: -6% damage per round over a Keen helm of the Ox. // You get 7043 silver coins from an iron-bound chest.	-	-
+1797711115	cmd	DaBotTwo	23	40175	dungeon.are	standing	80	0	-	south		A collapsed step-court //   Water drips everywhere and runs down the steps in little green streams. // The stones here are carved with a calendar that ends in a picture of	-	+
+1797711116	cmd	DaBotTwo	23	40179	dungeon.are	standing	80	0	-	south		A steaming, overgrown passage //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Water drips everywhere and runs down the steps in little green streams.	-	+
+1797711118	cmd	DaBotTwo	23	40179	dungeon.are	standing	80	0	-	kill	foe	Your punch wounds The coral snake. // Your punch decimates The coral snake! // Your punch MUTILATES The coral snake!	-	-
