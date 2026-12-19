@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797646214
+LogO 1797646269
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 70298
+Plyd 70353
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 504 943 53
-MeleeRatio 1552 943
+SkillDamage 949 946 53
+MeleeRatio 1428 946
 Scro 22
 Room 39800
 Dungeon 132 1797645870 20806 155 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  727 1075 1174 1174 412 412
+HMV  633 1075 1174 1174 412 412
 NewGold 8664
 NewPlat 2109
-NewCopp 4089
+NewCopp 4386
 NewSilv 217
 BankCP 0
 IntTime 1797561658
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1018
+AchKills 1021
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -132,7 +132,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797646214
+LastOut  1797646269
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -144,7 +144,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1529
-Exp  146960
+Exp  147260
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -216,9 +216,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  53   8 -63  17          0          0
-AffD 'haste'  45  58   3   2    2097152          0
-AffD 'sanctuary'  33  58   0   0        128          0
+AffD 'stone skin'  53   7 -63  17          0          0
+AffD 'haste'  45  57   3   2    2097152          0
+AffD 'sanctuary'  33  57   0   0        128          0
 End
 
 #O
@@ -3348,6 +3348,56 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name warding girdle magic~
+ShD  a Warding girdle~
+Desc A Warding girdle lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+Affect -1 53 -1 -11 17 0 0
+ExDe warding girdle magic provenance~ a Warding girdle, item level 53.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 3 of Fort Ransom (run 132), 2026-12-19; serial 1797646229000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
