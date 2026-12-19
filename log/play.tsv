@@ -56690,3 +56690,26 @@
 1797676858	cmd	DaBotTwo	5	39800	dungeon.are	standing	96	0	-	compare	'charm grey hours'	A) The Charm of Grey Hours -- Legendary, item level 54 // B) nothing -- the slot is empty //                        A            B	-	+
 1797676860	cmd	DaBotTwo	5	39800	dungeon.are	standing	96	0	-	compare	'bloodbrow wastes'	A) Bloodbrow of the Wastes -- Epic, item level 53 // B) nothing -- the slot is empty //                        A            B	-	+
 1797676861	cmd	DaBotTwo	5	39800	dungeon.are	standing	96	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1797676863	cmd	DaBotTwo	5	39800	dungeon.are	standing	96	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1797676864	cmd	DaBotTwo	5	39800	dungeon.are	standing	96	0	-	compare	'ironbinding draga'	A) Ironbinding of Draga -- Epic, item level 21 // B) nothing -- the slot is empty //                        A            B	-	+
+1797676866	cmd	DaBotTwo	5	39800	dungeon.are	standing	96	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) nothing -- the slot is empty //                        A            B	-	+
+1797676867	cmd	DaBotTwo	5	39800	dungeon.are	standing	96	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797676868	cmd	DaBotTwo	5	39800	dungeon.are	standing	96	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797676868	cmd	DaBotTwo	5	40090	dungeon.are	standing	96	0	-	dungeon	return	You make your way back down to your party. // The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  The floor is a	-	+
+1797676870	cmd	DaBotTwo	5	40090	dungeon.are	standing	96	0	-	dungeon	shrine	The shrine has warded you once on this floor already; the next floor's will ward you again.	-	-
+1797676872	cmd	DaBotTwo	5	40090	dungeon.are	standing	96	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 54 (22/22 cleared), 67 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Hrimvald the Frozen Jarl: Stoneskin.	-	+
+1797676892	cmd	DaBotTwo	5	40090	dungeon.are	standing	96	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 54 (22/22 cleared), 67 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Hrimvald the Frozen Jarl: Stoneskin.	-	+
+1797676897	item	DaBotTwo	5	40090	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=34 cond=100 inside=0	dungeon
+1797676897	item	DaBotTwo	5	40090	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=62 cond=100 inside=0	dungeon
+1797676897	item	DaBotTwo	5	40090	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=35 cond=100 inside=0	dungeon
+1797676897	item	DaBotTwo	5	40090	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797676897	item	DaBotTwo	5	40090	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797676897	cmd	DaBotTwo	5	39800	dungeon.are	standing	96	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
+1797676898	cmd	DaBotTwo	5	39800	dungeon.are	standing	96	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797676898	cmd	DaBotTwo	5	39800	dungeon.are	standing	96	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797676899	area	DaBotTwo	5	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	42	west
+1797676899	cmd	DaBotTwo	5	4649	dresden_xmas.are	standing	96	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797676900	cmd	DaBotTwo	5	2401	dresden_xmas.are	standing	96	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797676900	cmd	DaBotTwo	5	2401	dresden_xmas.are	standing	96	0	-	dungeon	start	Hollis Vane opens the dungeons in his hall under the great oak: from the centre // of the Oak Tree Square go DOWN, then EAST.	-	-
+1797676901	cmd	DaBotTwo	5	2402	dresden_xmas.are	standing	96	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797676903	cmd	DaBotTwo	5	2415	dresden_xmas.are	standing	96	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
