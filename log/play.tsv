@@ -58083,3 +58083,11 @@
 1797684419	cmd	Trentlin	7	40040	dungeon.are	standing	85	0	-	compare	gaun	A) gauntlets -- Magic, item level 7 // B) gauntlets of the Boar -- Magic, item level 7 (worn) //                        A            B	-	+
 1797684427	cmd	Trentlin	7	40040	dungeon.are	standing	85	0	-	drop	gau	You drop gauntlets.	-	-
 1797684433	cmd	Trentlin	7	40040	dungeon.are	standing	85	0	-	help	gems	GEMS GEM // Seven stones drop in the dungeons, each some class's best: //   ruby        warrior      damroll and hit points in a weapon, strength	-	+
+1797684454	cmd	Trentlin	7	40040	dungeon.are	standing	87	0	-	help	jeweler	JEWELER JEWELLER MIRABEL SOCKET UNSOCKET 'ADD SOCKET' // Syntax: socket <item>              what is set in a piece's sockets //         socket <gem> <item> [n]    set a stone, free	-	+
+1797684467	cmd	Trentlin	7	40040	dungeon.are	standing	87	0	-	look		A floating causeway of black stone //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
+1797684470	got	Trentlin	7	40040	dungeon.are	39827	gauntlets	armor	7	1428	get	the floor
+1797684470	cmd	Trentlin	7	40040	dungeon.are	standing	87	0	-	get	ga	You get gauntlets. // Not an upgrade: -16% damage per round over gauntlets of the Boar.	-	-
+1797684473	cmd	Trentlin	7	40040	dungeon.are	standing	87	0	-	scan		the senior mindflayer              -to the North. // a mysterious wraith                -to the West.	-	-
+1797684475	cmd	Trentlin	7	40044	dungeon.are	standing	87	0	-	north		A crumbling causeway //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.  The stones	-	+
+1797684475	laid	-	0	0	-	934	herb	37	a sprig of catnip	25053	mountain.are	scatter
+1797684476	cmd	Trentlin	7	40044	dungeon.are	standing	88	0	-	backstab	m	Your backstab misses the senior mindflayer.	-	-
