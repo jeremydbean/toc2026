@@ -58081,3 +58081,5 @@
 1797684417	got	Trentlin	7	40040	dungeon.are	39900	a chipped ruby	treasure	1	1	get	corpse of A githyanki guardian
 1797684417	cmd	Trentlin	7	40040	dungeon.are	standing	85	0	-	get	all co	You get gauntlets from corpse of A githyanki guardian. // Not an upgrade: -16% damage per round over gauntlets of the Boar. // You get a chipped ruby from corpse of A githyanki guardian.	-	-
 1797684419	cmd	Trentlin	7	40040	dungeon.are	standing	85	0	-	compare	gaun	A) gauntlets -- Magic, item level 7 // B) gauntlets of the Boar -- Magic, item level 7 (worn) //                        A            B	-	+
+1797684427	cmd	Trentlin	7	40040	dungeon.are	standing	85	0	-	drop	gau	You drop gauntlets.	-	-
+1797684433	cmd	Trentlin	7	40040	dungeon.are	standing	85	0	-	help	gems	GEMS GEM // Seven stones drop in the dungeons, each some class's best: //   ruby        warrior      damroll and hit points in a weapon, strength	-	+
