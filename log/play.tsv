@@ -55555,3 +55555,18 @@
 1797670402	cmd	DaBotTwo	54	40091	dungeon.are	standing	84	0	-	fill	skin spring	Your container is full.	-	-
 1797670403	cmd	DaBotTwo	54	40104	dungeon.are	standing	84	0	-	east		A floating causeway of black stone //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
 1797670404	cmd	DaBotTwo	54	40104	dungeon.are	standing	84	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The Demi-Lich! // Your backstab does UNSPEAKABLE things to The Demi-Lich! // Your backstab >>> ANNIHILATES <<< The Demi-Lich!	-	-
+1797670421	got	DaBotTwo	54	40104	dungeon.are	39832	a Battleworn cuff	armor	54	14601708	autoloot	corpse of The Demi-Lich
+1797670421	coin	DaBotTwo	54	40104	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	5937558572
+1797670421	coin	DaBotTwo	54	40104	dungeon.are	+104	loot	(violence)	corpse of The Demi-Lich	5937558676
+1797670421	cmd	DaBotTwo	54	40104	dungeon.are	standing	81	2	-	dungeon		The Starless Reach, floor 4 of 4 at level 54 (1/21 cleared), 98 min left. // Below waits Xoth Hunger at the Edge: Fire Enchanted. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797670422	cmd	DaBotTwo	54	40104	dungeon.are	standing	81	0	-	unlock	east	*Click*	-	-
+1797670422	cmd	DaBotTwo	54	40104	dungeon.are	standing	81	0	-	open	east	Ok.	-	-
+1797670422	cmd	DaBotTwo	54	40105	dungeon.are	standing	81	0	-	east		A sealed starvault //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.  An iron-bound	-	+
+1797670424	cmd	DaBotTwo	54	40105	dungeon.are	standing	81	0	-	unlock	chest	*Click*	-	-
+1797670424	cmd	DaBotTwo	54	40105	dungeon.are	standing	81	0	-	open	chest	Ok.	-	-
+1797670424	got	DaBotTwo	54	40105	dungeon.are	39834	a Superior pendant	armor	54	29203416	get	an iron-bound chest
+1797670424	coin	DaBotTwo	54	40105	dungeon.are	+43800000	loot	get	an iron-bound chest	5981358676
+1797670424	cmd	DaBotTwo	54	40105	dungeon.are	standing	81	0	-	get	all chest	You get a Superior pendant from an iron-bound chest. // About the same as a Keen pendant of the Bear. // You get 4380 gold coins from an iron-bound chest.	-	-
+1797670425	cmd	DaBotTwo	54	40104	dungeon.are	standing	81	0	-	west		A floating causeway of black stone //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
+1797670427	cmd	DaBotTwo	54	40103	dungeon.are	standing	81	0	-	south		A hall of upside-down pillars //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1797670428	cmd	DaBotTwo	54	40103	dungeon.are	standing	81	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the guardian demon! // Your backstab >>> ANNIHILATES <<< the guardian demon! // Your backstab <<< ERADICATES >>> the guardian demon!	-	-
