@@ -59253,3 +59253,16 @@
 1797708192	item	DaBotTwo	15	40115	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797708192	cmd	DaBotTwo	15	39800	dungeon.are	standing	58	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797708192	cmd	DaBotTwo	15	39800	dungeon.are	standing	58	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797708196	cmd	DaBotTwo	15	39800	dungeon.are	standing	58	0	-	compare	'sound shield'	A) a Sound shield -- Common, item level 15 // B) a Stout shield -- Magic, item level 5 (worn) //                        A            B	-	+
+1797708198	cmd	DaBotTwo	15	39800	dungeon.are	standing	58	0	-	compare	'sound jerkin'	A) a Sound jerkin -- Common, item level 14 // B) a robe of Valhalla -- Magic, item level 6 (worn) //                        A            B	-	+
+1797708200	cmd	DaBotTwo	15	39800	dungeon.are	standing	58	0	-	compare	'fine cape'	A) a Fine cape -- Common, item level 14 // B) the Blackrook cloak -- Epic, item level 8 (worn) //                        A            B	-	+
+1797708201	cmd	DaBotTwo	15	39800	dungeon.are	standing	58	0	-	compare	'frayed girdle'	A) a Frayed girdle -- Junk, item level 14 // B) a Superior girdle of the Fox -- Magic, item level 8 (worn) //                        A            B	-	+
+1797708203	cmd	DaBotTwo	15	39800	dungeon.are	standing	58	0	-	compare	'warding gauntlets fox'	A) Warding gauntlets of the Fox -- Magic, item level 13 // B) Gloomgrasp gauntlets -- Rare, item level 10 (worn) (+1 hidden) //                        A            B	-	+
+1797708205	cmd	DaBotTwo	15	39800	dungeon.are	standing	58	0	-	compare	'battleworn sash'	A) a Battleworn sash -- Junk, item level 13 // B) a Superior girdle of the Fox -- Magic, item level 8 (worn) //                        A            B	-	+
+1797708206	cmd	DaBotTwo	15	39800	dungeon.are	standing	58	0	-	compare	'cracked sash'	A) a Cracked sash -- Junk, item level 13 // B) a Superior girdle of the Fox -- Magic, item level 8 (worn) //                        A            B	-	+
+1797708207	laid	-	0	0	-	1347	herb	42	a marjoram plant	7424	sewer.are	scatter
+1797708207	laid	-	0	0	-	1348	herb	35	a sprig of angelica	7101	sewer.are	scatter
+1797708207	laid	-	0	0	-	1349	component	63	a phoenix feather	9545	newthalo.are	scatter
+1797708208	cmd	DaBotTwo	15	39800	dungeon.are	standing	60	0	-	compare	'sound greaves'	A) Sound greaves -- Common, item level 13 // B) Ironmarch leggings -- Rare, item level 5 (worn) //                        A            B	-	+
+1797708210	cmd	DaBotTwo	15	39800	dungeon.are	standing	60	0	-	compare	'rusted leggings'	A) Rusted leggings -- Junk, item level 13 // B) Ironmarch leggings -- Rare, item level 5 (worn) //                        A            B	-	+
+1797708211	cmd	DaBotTwo	15	39800	dungeon.are	standing	60	0	-	compare	'lucky sandals owl'	A) Lucky sandals of the Owl -- Magic, item level 9 // B) Sound sabatons -- Common, item level 13 (worn) //                        A            B	-	+
