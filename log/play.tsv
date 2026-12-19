@@ -55065,3 +55065,16 @@
 1797667905	cmd	DaBotTwo	54	40225	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
 1797668113	cmd	DaBotTwo	54	40225	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797668114	cmd	DaBotTwo	54	40226	dungeon.are	standing	100	0	-	east		A bone-lined gallery //   Names were carved over the niches once; the damp has taken most of them. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797668116	cmd	DaBotTwo	54	40227	dungeon.are	standing	100	0	-	north		A dripping catacomb //   Roots have pushed through the ceiling and hang down like grey hair. // Something has gnawed the edges of the burial shelves.	-	+
+1797668117	cmd	DaBotTwo	54	40227	dungeon.are	standing	100	0	-	kill	foe	A Skeletal Warrior parries your attack. // A Skeletal Warrior dodges your attack. // Your stab ^^^ DESTROYS ^^^ A Skeletal Warrior!	-	-
+1797668141	coin	DaBotTwo	54	40227	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	5546623600
+1797668141	coin	DaBotTwo	54	40227	dungeon.are	+104	loot	(violence)	corpse of A Skeletal Warrior	5546623704
+1797668141	cmd	DaBotTwo	54	40227	dungeon.are	standing	90	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 54 (7/21 cleared), 93 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797668142	cmd	DaBotTwo	54	40228	dungeon.are	standing	90	0	-	east		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797668144	cmd	DaBotTwo	54	40228	dungeon.are	standing	90	0	-	kill	foe	A Skeletal Warrior parries your attack. // A Skeletal Warrior parries your attack. // Your stab *** DEMOLISHES *** A Skeletal Warrior!	-	-
+1797668159	coin	DaBotTwo	54	40228	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	5546623705
+1797668159	coin	DaBotTwo	54	40228	dungeon.are	+108	loot	(violence)	corpse of A Skeletal Warrior	5546623813
+1797668159	cmd	DaBotTwo	54	40228	dungeon.are	standing	88	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 54 (8/21 cleared), 92 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1797668160	cmd	DaBotTwo	54	40229	dungeon.are	standing	88	0	-	south		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797668162	cmd	DaBotTwo	54	40240	dungeon.are	standing	88	0	-	east		A hall of stone coffins //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797668163	cmd	DaBotTwo	54	40240	dungeon.are	standing	88	0	-	kill	foe	A Skeletal Warrior dodges your attack. // Your stab === OBLITERATES === A Skeletal Warrior! // Your stab maims A Skeletal Warrior!	-	-
