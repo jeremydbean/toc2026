@@ -58152,3 +58152,21 @@
 1797684636	laid	-	0	0	-	959	herb	36	a belladonna plant	9927	valhalla.are	scatter
 1797684636	laid	-	0	0	-	960	component	86	an inert gelatinous cube	28026	pyramid.are	scatter
 1797684639	cmd	Trentlin	7	40061	dungeon.are	standing	92	0	-	read	map	A tattered map of floor 3 of 4 of The Rift Below: //   [@] [ ]-[ ]-[v]         [ ] //   [E] [ ]+[V]             [ ]	-	+
+1797684646	cmd	Trentlin	7	40062	dungeon.are	standing	92	0	-	north		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797684646	cmd	Trentlin	7	40063	dungeon.are	standing	92	0	-	east		Luck is with you: you slip past An evil gish before it can lunge. // A room that folds in on itself //   Something vast moves in the black beyond the edge, and is gone.  Your	-	+
+1797684647	cmd	Trentlin	7	40064	dungeon.are	standing	92	0	-	east		A narrow bridge over nothing //   Faint, dying stars drift past far below, too slow to watch.  Sound comes // a moment late, as if the air must think about carrying it.	-	+
+1797684647	cmd	Trentlin	7	40065	dungeon.are	standing	92	0	-	east		A narrow bridge over nothing //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797684647	cmd	Trentlin	7	40066	dungeon.are	standing	92	0	-	east		Luck is with you: you slip past the nightmare before it can lunge. // A spiral of hanging stones //   Gravity leans a little to one side, then rights itself.  The stone	-	+
+1797684647	cmd	Trentlin	7	40067	dungeon.are	standing	92	0	-	east		A chamber of silent bells //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1797684648	cmd	Trentlin	7	40068	dungeon.are	standing	92	0	-	east		A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797684648	cmd	Trentlin	7	40068	dungeon.are	standing	92	0	-	east		Alas, you cannot go that way.	-	-
+1797684648	cmd	Trentlin	7	40068	dungeon.are	standing	92	0	-	east		Alas, you cannot go that way.	-	-
+1797684648	cmd	Trentlin	7	40069	dungeon.are	standing	92	0	-	south		A narrow bridge over nothing //   Faint, dying stars drift past far below, too slow to watch.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797684649	cmd	Trentlin	7	40070	dungeon.are	standing	92	0	-	south		Luck is with you: you slip past An imprisoned githzerai before it can lunge. // A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797684649	cmd	Trentlin	7	40070	dungeon.are	standing	92	0	-	south		A mysterious wraith lunges into your path before you can get away! // You dodge a mysterious wraith's attack.	-	-
+1797684649	refused	Trentlin	7	40070	dungeon.are	fighting	92	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797684649	refused	Trentlin	7	40070	dungeon.are	fighting	92	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797684650	refused	Trentlin	7	40070	dungeon.are	fighting	92	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797684651	cmd	Trentlin	7	40070	dungeon.are	fighting	92	0	fight	trip		You trip a mysterious wraith and a mysterious wraith goes down! // Your trip scratches a mysterious wraith.	-	-
+1797684651	level	Trentlin	8	40070	dungeon.are	7	8	T	2	18412	706	(violence)
+1797684651	coin	Trentlin	8	40070	dungeon.are	+2	loot	autogold	corpse of a mysterious wraith	24230225551
