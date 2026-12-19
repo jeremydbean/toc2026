@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797660910
+LogO 1797660972
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 84994
+Plyd 85056
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 1016 1000 54
-MeleeRatio 1716 1000
+SkillDamage 873 1000 54
+MeleeRatio 1683 1000
 Scro 22
 Room 39800
 Dungeon 135 1797660311 20806 414 925
@@ -45,10 +45,10 @@ DMastery cave 2
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  1123 1123 1214 1214 418 418
+HMV  1058 1123 1214 1214 418 418
 NewGold 8792
 NewPlat 4213
-NewCopp 3373
+NewCopp 3581
 NewSilv 142
 BankCP 0
 IntTime 1797648058
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1231
+AchKills 1233
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -134,7 +134,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797660910
+LastOut  1797660972
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -175,7 +175,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 17
 Tutorial 1 2076607
 TutSchool 1
@@ -218,10 +218,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52  39  -6  24          0          0
-AffD 'bless'  47  39   6  18          0          0
-AffD 'sanctuary'  41  55   0   0        128          0
-AffD 'haste'  41  55   4   2    2097152          0
+AffD 'bless'  52  38  -6  24          0          0
+AffD 'bless'  47  38   6  18          0          0
+AffD 'sanctuary'  41  54   0   0        128          0
+AffD 'haste'  41  54   4   2    2097152          0
 End
 
 #O
@@ -3992,6 +3992,54 @@ ExDe sturdy ring common provenance~ a Sturdy ring, item level 54.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 3 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797660741000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sound belt common~
+ShD  a Sound belt~
+Desc A Sound belt lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+ExDe sound belt common provenance~ a Sound belt, item level 54.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 3 of Vaults of the Last Vigil (run 135), 2026-12-19; serial 1797660969000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
