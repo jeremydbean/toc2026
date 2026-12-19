@@ -52360,3 +52360,8 @@
 1797651180	cmd	DaBotTwo	53	40073	dungeon.are	standing	57	0	-	south		A forgotten shrine //   Something has been dragged through here, leaving a trail of crushed caps. // Puffballs the size of barrels lean against each other, ready to burst.  A	-	+
 1797651181	cmd	DaBotTwo	53	40073	dungeon.are	standing	57	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
 1797651183	cmd	DaBotTwo	53	40073	dungeon.are	standing	57	0	-	kill	foe	A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack. // A Dwarven Miner dodges your attack.	-	-
+1797651209	cmd	DaBotTwo	53	40073	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797651227	coin	DaBotTwo	53	40073	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	2955921647
+1797651227	coin	DaBotTwo	53	40073	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	2955921753
+1797651227	cmd	DaBotTwo	53	40073	dungeon.are	standing	81	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 53 (7/21 cleared), 80 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5313 experience, 38 quest points.	-	+
+1797651228	cmd	DaBotTwo	53	40068	dungeon.are	standing	81	0	-	north		A narrow root-choked crawl //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
