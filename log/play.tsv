@@ -52410,3 +52410,14 @@
 1797651458	cmd	DaBotTwo	53	40063	dungeon.are	standing	89	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 53 (14/21 cleared), 76 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 6123 experience, 38 quest points.	-	+
 1797651460	cmd	DaBotTwo	53	40062	dungeon.are	standing	89	0	-	east		A damp, spore-filled cavern //   The floor is soft and gives underfoot, like walking on a wet sponge.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
 1797651461	cmd	DaBotTwo	53	40062	dungeon.are	standing	89	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your stab === OBLITERATES === A Dwarven Miner! // A Dwarven Miner dodges your attack.	-	-
+1797651488	got	DaBotTwo	53	40062	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Dwarven Miner
+1797651488	got	DaBotTwo	53	40062	dungeon.are	39827	gauntlets of the Fox	armor	53	28662612	autoloot	corpse of A Dwarven Miner
+1797651488	coin	DaBotTwo	53	40062	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	2955922483
+1797651488	coin	DaBotTwo	53	40062	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	2955922587
+1797651488	cmd	DaBotTwo	53	40062	dungeon.are	standing	88	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 53 (15/21 cleared), 76 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 6237 experience, 38 quest points.	-	+
+1797651490	item	DaBotTwo	53	40062	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797651490	cmd	DaBotTwo	53	40062	dungeon.are	standing	88	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 44 quest points!	-	-
+1797651491	cmd	DaBotTwo	53	40061	dungeon.are	standing	88	0	-	east		A Healing Room //   Puffballs the size of barrels lean against each other, ready to burst. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1797651492	cmd	DaBotTwo	53	40061	dungeon.are	standing	88	0	-	fill	skin spring	Your container is full.	-	-
+1797651493	cmd	DaBotTwo	53	40078	dungeon.are	standing	88	0	-	south		A sunken mushroom grove //   Pale threads of fungus web the walls and creak softly when touched.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797651495	cmd	DaBotTwo	53	40078	dungeon.are	standing	88	0	-	backstab	foe	Your backstab misses The nasty, old troll.	-	-
