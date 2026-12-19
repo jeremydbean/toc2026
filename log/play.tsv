@@ -31223,3 +31223,18 @@
 1797723219	cmd	Ravagger	22	2402	dresden_xmas.are	standing	100	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
 1797723233	cmd	Ravagger	22	2402	dresden_xmas.are	standing	100	0	-	look		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
 1797723238	cmd	Ravagger	22	2402	dresden_xmas.are	standing	100	0	-	consider	elf	Santa's elf is far below your level. // Santa's elf has about a third of your hit points. // Santa's elf could barely scratch you; you would need a single round to bring her down.	-	+
+1797723247	cmd	Ravagger	22	2402	dresden_xmas.are	standing	100	0	-	look		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797723249	refused	Ravagger	22	2402	dresden_xmas.are	standing	100	0	-	(unknown)		Huh? Did you mean HIT, LIST or SIT?	refusal:unknown-command	-
+1797723252	coin	Ravagger	22	2402	dresden_xmas.are	-8	spent	stolen	Santa's elf	16263080
+1797723253	cmd	Ravagger	22	2402	dresden_xmas.are	standing	100	0	-	list		You can't do that here -- there is no shopkeeper.	-	-
+1797723255	cmd	Ravagger	22	2402	dresden_xmas.are	standing	100	0	-	look		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797723260	cmd	Ravagger	22	2402	dresden_xmas.are	standing	100	0	-	examine	elf	She is a very hardworking and loyal helper to Santa. // Santa's elf is in excellent condition.	-	-
+1797723264	coin	Ravagger	22	2402	dresden_xmas.are	+300	loot	autoloot	corpse of Santa's elf	16263380
+1797723264	coin	Ravagger	22	2402	dresden_xmas.are	+13	loot	autoloot	corpse of Santa's elf	16263393
+1797723264	coin	Ravagger	22	2402	dresden_xmas.are	+20000	loot	autoloot	corpse of Santa's elf	16283393
+1797723264	coin	Ravagger	22	2402	dresden_xmas.are	+20	loot	kill	corpse of Santa's elf	16283413
+1797723264	cmd	Ravagger	22	2402	dresden_xmas.are	standing	100	1	-	kill	elf	Your punch MANGLES Santa's elf! // Your punch MANGLES Santa's elf! // Santa's elf is DEAD!!	-	+
+1797723277	cmd	Ravagger	22	2402	dresden_xmas.are	standing	100	0	-	look		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797723277	cmd	Ravagger	22	2402	dresden_xmas.are	standing	100	0	-	look		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797723279	cmd	Ravagger	22	2415	dresden_xmas.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797723286	cmd	Ravagger	22	2415	dresden_xmas.are	standing	100	0	-	kill	rai	They aren't here.	-	-
