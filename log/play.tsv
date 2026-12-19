@@ -51459,3 +51459,16 @@
 1797645723	cmd	DaBotTwo	53	40216	dungeon.are	standing	80	0	-	wear	'bracer valhalla'	You stop using Gloomband, an armband. // You wear a bracer of Valhalla around your left wrist.	-	-
 1797645723	cmd	DaBotTwo	53	40211	dungeon.are	standing	80	0	-	north		A kennel of iron cages //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
 1797645725	cmd	DaBotTwo	53	40207	dungeon.are	standing	80	0	-	west		A rough-cut stair landing //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797645726	cmd	DaBotTwo	53	40200	dungeon.are	standing	80	0	-	west		A watch post //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.  A faint	-	+
+1797645727	cmd	DaBotTwo	53	40206	dungeon.are	standing	80	0	-	west		A rigged corridor //   The smell of stale ale and old sweat hangs heavy in the air.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.  Tripwires	-	+
+1797645729	cmd	DaBotTwo	53	40206	dungeon.are	standing	80	0	-	kill	foe	The pirate dodges your attack. // The pirate parries your attack. // The pirate parries your attack.	-	-
+1797645755	coin	DaBotTwo	53	40206	dungeon.are	+1	loot	autoloot	corpse of The pirate	2195664745
+1797645755	coin	DaBotTwo	53	40206	dungeon.are	+104	loot	(violence)	corpse of The pirate	2195664849
+1797645755	cmd	DaBotTwo	53	40206	dungeon.are	standing	69	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 53 (15/22 cleared), 102 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3414 experience, 16 quest points.	-	+
+1797645756	cmd	DaBotTwo	53	40210	dungeon.are	standing	69	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A watch post	-	+
+1797645758	cmd	DaBotTwo	53	40210	dungeon.are	standing	68	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the Captain! // Your backstab === OBLITERATES === the Captain! // Your backstab >>> ANNIHILATES <<< the Captain!	-	-
+1797645764	coin	DaBotTwo	53	40210	dungeon.are	+1	loot	autoloot	corpse of the Captain	2195664850
+1797645764	coin	DaBotTwo	53	40210	dungeon.are	+100	loot	(violence)	corpse of the Captain	2195664950
+1797645764	cmd	DaBotTwo	53	40210	dungeon.are	standing	68	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 53 (16/22 cleared), 102 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3514 experience, 16 quest points.	-	+
+1797645765	cmd	DaBotTwo	53	40215	dungeon.are	standing	68	0	-	north		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1797645767	cmd	DaBotTwo	53	40215	dungeon.are	standing	68	0	-	backstab	foe	Your backstab misses The Captain.	-	-
