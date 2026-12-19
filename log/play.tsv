@@ -31601,3 +31601,21 @@
 1797724319	cmd	DaBotTwo	29	40038	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797724321	cmd	Ravagger	23	2417	dresden_xmas.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1797724325	cmd	Ravagger	23	2416	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797724327	cmd	Ravagger	23	2478	dresden_xmas.are	standing	100	0	-	west		Fireball Lane. //   The stones making up the street change from a brownish grey to a deep // black.  It looks as if a very fine layer of soot has covered the street,	-	+
+1797724330	cmd	Ravagger	23	2476	dresden_xmas.are	standing	100	0	-	west		Fireball Lane. //   The stones making up the street change from a brownish grey to a deep // black.  It looks as if a very fine layer of soot has covered the street,	-	+
+1797724333	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	north		Maliki's Wands and Things. //   This very small shop has almost nothing at all in it.  There are 2 cabinets in // the room and a small closet.  Inside one of the glass cabinets you see an	-	+
+1797724337	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	list		[Lv Price] Item // [10     5g 27s] a grey-silver wand. // [17    13g 94s] a wand of oak.	-	+
+1797724339	got	DaBotTwo	29	40038	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Xerxa the Forsaken
+1797724339	got	DaBotTwo	29	40038	dungeon.are	39834	a Warding amulet of the Fox	armor	29	592064	autoloot	corpse of Xerxa the Forsaken
+1797724339	got	DaBotTwo	29	40038	dungeon.are	39922	a cut amethyst	treasure	12	183744	autoloot	corpse of Xerxa the Forsaken
+1797724339	coin	DaBotTwo	29	40038	dungeon.are	+285800	loot	autoloot	corpse of Xerxa the Forsaken	7072053046
+1797724339	coin	DaBotTwo	29	40038	dungeon.are	+2	loot	autoloot	corpse of Xerxa the Forsaken	7072053048
+1797724339	coin	DaBotTwo	29	40038	dungeon.are	+56	loot	(violence)	corpse of Xerxa the Forsaken	7072053104
+1797724340	cmd	DaBotTwo	29	40038	dungeon.are	standing	73	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 28 (9/17 cleared), 229 min left. // The stair down is right here: go DOWN. // This run: +1.7 levels (cap 0), 3706 experience, 226 quest points.	-	+
+1797724341	cmd	DaBotTwo	29	40060	dungeon.are	standing	73	1	-	down		Found for you: a Fine amulet. // Not an upgrade: -3% damage per round over a Grim amulet. // Found for you: a Fine robe.	-	+
+1797724343	cmd	DaBotTwo	29	40060	dungeon.are	standing	73	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797724344	cmd	DaBotTwo	29	40081	dungeon.are	standing	74	0	-	east		A Healing Room //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797724346	cmd	DaBotTwo	29	40081	dungeon.are	standing	74	0	-	fill	skin spring	Your container is full.	-	-
+1797724346	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	gain		This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797724347	cmd	DaBotTwo	29	40060	dungeon.are	standing	74	0	-	west		The foot of the vine stair //   Bright birds scatter from the shadows, shrieking, and settle again.  A // snake's shed skin, longer than a rope, lies coiled in the corner.  The	-	+
+1797724348	cmd	DaBotTwo	29	40077	dungeon.are	standing	74	0	-	north		A chamber of fallen idols //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.  A faint	-	+
