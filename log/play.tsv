@@ -54071,3 +54071,21 @@
 1797662690	cmd	DaBotTwo	54	40267	dungeon.are	standing	99	0	-	east		A low vaulted crypt //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
 1797662692	cmd	DaBotTwo	54	40268	dungeon.are	standing	99	0	-	east		A row of empty niches //   Candle stubs line a ledge, every one burned to the stone.  Faded // paintings of mourners walk in procession along the plaster.	-	+
 1797662693	cmd	DaBotTwo	54	40269	dungeon.are	standing	99	0	-	east		A crooked stair landing //   Names were carved over the niches once; the damp has taken most of them. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797662705	coin	DaBotTwo	54	40269	dungeon.are	+1	loot	autoloot	corpse of an animated vampire	4300940632
+1797662705	coin	DaBotTwo	54	40269	dungeon.are	+100	loot	(violence)	corpse of an animated vampire	4300940732
+1797662706	cmd	DaBotTwo	54	40269	dungeon.are	standing	98	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 54 (20/20 cleared), 61 min left. // Below waits Morthal the Hollow King: Frenzied. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797662707	cmd	DaBotTwo	54	40270	dungeon.are	standing	98	0	-	north		The burial throne //   Rusted iron rings are set into the walls at shoulder height.  Faded // paintings of mourners walk in procession along the plaster.  A throne of	-	+
+1797662708	cmd	DaBotTwo	54	40270	dungeon.are	standing	98	0	-	kill	foe	Your stab grazes Morthal the Hollow King. // Your stab decimates Morthal the Hollow King! // Morthal the Hollow King parries your attack.	-	-
+1797662714	achieved	DaBotTwo	54	40270	dungeon.are	theme-crypt	10	710	(violence)
+1797662714	got	DaBotTwo	54	40270	dungeon.are	39820	Oakreaver, a stiletto	weapon	54	58406832	autoloot	corpse of Morthal the Hollow King
+1797662714	got	DaBotTwo	54	40270	dungeon.are	39914	a flawless emerald	treasure	24	1224960	autoloot	corpse of Morthal the Hollow King
+1797662714	coin	DaBotTwo	54	40270	dungeon.are	+1	loot	autoloot	corpse of Morthal the Hollow King	4300940733
+1797662714	coin	DaBotTwo	54	40270	dungeon.are	+108	loot	(violence)	corpse of Morthal the Hollow King	4300940841
+1797662715	cmd	DaBotTwo	54	40270	dungeon.are	standing	88	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 54 (20/20 cleared), 60 min left. // This run: +0.0 levels (cap 0), 0 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797662715	cmd	DaBotTwo	54	40270	dungeon.are	standing	88	0	-	wear	'oakreaver stiletto'	You stop using Gloomfang, a dagger. // You wield Oakreaver, a stiletto. // Oakreaver, a stiletto feels like a part of you!	-	-
+1797662715	cmd	DaBotTwo	54	40270	dungeon.are	standing	88	0	-	wear	'oakreaver stiletto'	You do not have that item.	-	-
+1797662715	item	DaBotTwo	54	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797662715	item	DaBotTwo	54	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=16 cond=100 inside=0	dungeon
+1797662715	item	DaBotTwo	54	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=2 cond=100 inside=0	dungeon
+1797662715	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797662720	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'sturdy armband'	A) a Sturdy armband -- Common, item level 54 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
