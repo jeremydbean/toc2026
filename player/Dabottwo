@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797679264
+LogO 1797679343
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 103348
+Plyd 103427
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -51,7 +51,7 @@ NoteSeq 79
 SkillDamage 0 78 11
 MeleeRatio 975 78
 Scro 22
-Room 4806
+Room 39800
 Dungeon 0 1797679429 20806 926 786
 DRenown 734 734 0 20806 207 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 2
@@ -64,7 +64,7 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 3
 DMastery void 1
-HMV  206 309 341 360 224 263
+HMV  226 309 358 360 122 263
 NewGold 88
 NewPlat 7042
 NewCopp 3
@@ -158,7 +158,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797679264
+LastOut  1797679343
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -199,8 +199,8 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
-Prac 22
+Pos  4
+Prac 7
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
@@ -233,15 +233,15 @@ Sk 77 'hand to hand'
 Sk 75 'kick'
 Sk 75 'trip'
 Sk 1 'nerve damage'
-Sk 1 'meditation'
+Sk 75 'meditation'
 Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'bless'  10   2   1  19          0          0
-AffD 'bless'  10   2   3  18          0          0
-AffD 'sanctuary'  20  52   0   0        128          0
-AffD 'haste'  25  52   3   2    2097152          0
+AffD 'bless'  10   1   1  19          0          0
+AffD 'bless'  10   1   3  18          0          0
+AffD 'sanctuary'  20  51   0   0        128          0
+AffD 'haste'  25  51   3   2    2097152          0
 End
 
 #O
@@ -593,7 +593,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 158 0 0
+Val  0 0 157 0 0
 End
 
 #O
