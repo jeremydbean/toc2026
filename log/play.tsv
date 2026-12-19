@@ -58407,3 +58407,11 @@
 1797685199	laid	-	0	0	-	1030	herb	46	a juniper berry	1374	htower.are	scatter
 1797685199	laid	-	0	0	-	1031	component	82	a vial of purple worm stinger poison	1637	wyvern.are	scatter
 1797685202	cmd	Trentlin	9	39800	dungeon.are	standing	95	0	-	inventory		You are carrying: // ( 2) a flawed emerald //      a chipped emerald	-	+
+1797685205	cmd	Trentlin	9	39800	dungeon.are	standing	95	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Champion's ring of Draga	-	+
+1797685212	cmd	Trentlin	9	39800	dungeon.are	standing	95	0	-	help	jeweler	JEWELER JEWELLER MIRABEL SOCKET UNSOCKET 'ADD SOCKET' // Syntax: socket <item>              what is set in a piece's sockets //         socket <gem> <item> [n]    set a stone, free	-	+
+1797685226	cmd	Trentlin	9	39800	dungeon.are	standing	95	0	-	read	iron	Ironcuff, a bracer, item level 7. // Quality: rare; made for a thief. // Found by Trentlin on floor 2 of The Rift Below, 2026-12-19.	-	+
+1797685236	coin	Trentlin	9	39800	dungeon.are	-2142	spent	identify	-	24230239969
+1797685236	cmd	Trentlin	9	39800	dungeon.are	standing	95	0	-	identify	iron	You pay Mirabel 21s 42c; she examines Ironcuff, a bracer closely. // Identifying it awakens a hidden power: +1 damage roll.	-	-
+1797685242	cmd	Trentlin	9	39800	dungeon.are	standing	95	0	-	inventory		You are carrying: // ( 2) a flawed emerald //      a chipped emerald	-	+
+1797685248	cmd	Trentlin	9	39800	dungeon.are	standing	95	0	-	socket	emerald iron	Mirabel Ashgrove, jewel-wright tells you 'Take Ironcuff, a bracer off first; I do not work on a moving hand.'	-	-
+1797685253	cmd	Trentlin	9	39800	dungeon.are	standing	96	0	-	remove	iron	You stop using Ironcuff, a bracer.	-	-
