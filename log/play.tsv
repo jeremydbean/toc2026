@@ -50871,3 +50871,6 @@
 1797642740	cmd	DaBotTwo	52	40044	dungeon.are	standing	33	0	-	dungeon		The Sporewarren, floor 2 of 4 at level 52 (14/24 cleared), 101 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is in A spore-choked shaft going down, 7 rooms away: head 	-	+
 1797642741	cmd	DaBotTwo	52	40044	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
 1797642986	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=16 mobs_fought=15 secs=900
+1797643374	cmd	DaBotTwo	52	40044	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1797643375	cmd	DaBotTwo	52	40045	dungeon.are	standing	95	0	-	east		A hall of shelf fungus //   A slow drip feeds a pool skinned over with a scum of yellow slime.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797643376	cmd	DaBotTwo	52	40045	dungeon.are	standing	95	0	-	kill	foe	A Dwarven Miner parries your attack. // Your stab === OBLITERATES === A Dwarven Miner! // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner!	-	-
