@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797660038
+LogO 1797660084
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 84122
+Plyd 84168
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 500 1000 54
-MeleeRatio 1603 1000
+SkillDamage 534 1000 54
+MeleeRatio 1606 1000
 Scro 22
 Room 39800
 Dungeon 135 1797660311 20806 392 925
@@ -45,11 +45,11 @@ DMastery cave 2
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  805 1099 1214 1214 418 418
+HMV  662 1123 1214 1214 418 418
 NewGold 4412
 NewPlat 4213
-NewCopp 1777
-NewSilv 9
+NewCopp 1880
+NewSilv 142
 BankCP 0
 IntTime 1797648058
 IntTotal 0
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1216
+AchKills 1217
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -134,7 +134,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797660038
+LastOut  1797660084
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -218,10 +218,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  54  53  -6  24          0          0
-AffD 'bless'  53  53   6  18          0          0
-AffD 'sanctuary'  46  58   0   0        128          0
-AffD 'haste'  42  58   4   2    2097152          0
+AffD 'bless'  54  52  -6  24          0          0
+AffD 'bless'  53  52   6  18          0          0
+AffD 'sanctuary'  45  57   0   0        128          0
+AffD 'haste'  42  57   4   2    2097152          0
 End
 
 #O
@@ -888,7 +888,7 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 69
+Cond 64
 Repd 1
 Spell 1 'word of recall'
 End
@@ -3153,7 +3153,7 @@ Cond 100
 Repd 0
 AffD 'socket' 176 -1 -2 24 0 0
 AffD 'socket' 76 -1 4 12 0 0
-AffD 'socket' 313 -1 24 0 0 0
+Affect -1 53 -1 24 13 0 0
 Affect -1 53 -1 -4 24 0 0
 Affect -1 53 -1 2 3 0 0
 Affect -1 53 -1 21 12 0 0
