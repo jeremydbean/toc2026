@@ -59143,3 +59143,20 @@
 1797707795	cmd	DaBotTwo	14	40073	dungeon.are	standing	68	0	-	spells		You know no spells.	-	-
 1797707796	cmd	DaBotTwo	14	40086	dungeon.are	standing	68	0	-	east		A hall of dice tables //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1797707797	cmd	DaBotTwo	14	40086	dungeon.are	standing	68	0	-	kill	foe	Your punch grazes the thief. // The thief parries your attack. // Your punch scratches the thief.	-	-
+1797707806	got	DaBotTwo	14	40086	dungeon.are	39831	a Frayed girdle	armor	14	71456	autoloot	corpse of the thief
+1797707806	coin	DaBotTwo	14	40086	dungeon.are	+2	loot	autoloot	corpse of the thief	7043004085
+1797707806	coin	DaBotTwo	14	40086	dungeon.are	+24	loot	(violence)	corpse of the thief	7043004109
+1797707806	cmd	DaBotTwo	14	40086	dungeon.are	standing	67	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 13 (4/22 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3501 experience, 189 quest points.	-	+
+1797707807	cmd	DaBotTwo	14	40073	dungeon.are	standing	67	0	-	west		A kennel of iron cages //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797707809	cmd	DaBotTwo	14	40063	dungeon.are	standing	67	0	-	west		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797707810	cmd	DaBotTwo	14	40079	dungeon.are	standing	67	0	-	north		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1797707812	cmd	DaBotTwo	14	40079	dungeon.are	standing	67	0	-	kill	foe	Your punch grazes the gang leader. // Your punch mauls the gang leader. // Your punch misses the gang leader.	-	-
+1797707812	coin	DaBotTwo	14	40079	dungeon.are	+2	loot	autoloot	corpse of the gang leader	7043004111
+1797707812	coin	DaBotTwo	14	40079	dungeon.are	+20	loot	(violence)	corpse of the gang leader	7043004131
+1797707814	laid	-	0	0	-	1294	herb	41	a sprig of mistletoe	1619	wyvern.are	scatter
+1797707814	laid	-	0	0	-	1295	herb	42	a marjoram plant	1703	wyvern.are	scatter
+1797707814	laid	-	0	0	-	1296	component	76	a vial of dragons blood	12	connect.are	scatter
+1797707815	cmd	DaBotTwo	14	40079	dungeon.are	standing	69	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 13 (5/22 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3601 experience, 189 quest points.	-	+
+1797707815	cmd	DaBotTwo	14	40063	dungeon.are	standing	69	0	-	south		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797707815	cmd	DaBotTwo	14	40064	dungeon.are	standing	69	0	-	south		A rigged corridor //   Arrow slits look out onto nothing but rock and darkness.  Somewhere a dog // barks, and somebody curses it into silence.  Tripwires are strung low	-	+
+1797707816	cmd	DaBotTwo	14	40064	dungeon.are	standing	69	0	-	kill	foe	Your punch misses the thief. // Your punch misses the thief. // Your punch scratches the thief.	-	-
