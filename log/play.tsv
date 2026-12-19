@@ -53604,3 +53604,17 @@
 1797659255	coin	DaBotTwo	54	40180	dungeon.are	+100	loot	(violence)	corpse of The Demi-Lich	4213321408
 1797659255	cmd	DaBotTwo	54	40180	dungeon.are	standing	89	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 54 (4/20 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797659256	cmd	DaBotTwo	54	40174	dungeon.are	standing	89	0	-	east		A trapped corridor //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.  Old pressure plates are set	-	+
+1797659257	cmd	DaBotTwo	54	40162	dungeon.are	standing	88	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A sunken mourning chapel	-	+
+1797659259	cmd	DaBotTwo	54	40163	dungeon.are	standing	88	0	-	west		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797659260	cmd	DaBotTwo	54	40163	dungeon.are	standing	88	0	-	backstab	foe	Your backstab misses A Skeletal Warrior. // Your backstab misses A Skeletal Warrior. // Your backstab does UNSPEAKABLE things to A Skeletal Warrior!	-	-
+1797659282	got	DaBotTwo	54	40163	dungeon.are	39831	Ironbinding, a sash	armor	54	58406832	autoloot	corpse of A Skeletal Warrior
+1797659282	got	DaBotTwo	54	40163	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of A Skeletal Warrior
+1797659282	coin	DaBotTwo	54	40163	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	4213321409
+1797659282	coin	DaBotTwo	54	40163	dungeon.are	+102	loot	(violence)	corpse of A Skeletal Warrior	4213321511
+1797659282	cmd	DaBotTwo	54	40163	dungeon.are	standing	85	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 54 (5/20 cleared), 118 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797659282	cmd	DaBotTwo	54	40163	dungeon.are	standing	85	0	-	wear	'ironbinding sash'	You stop using Mirebinding, a girdle. // You wear Ironbinding, a sash about your waist.	-	-
+1797659283	cmd	DaBotTwo	54	40163	dungeon.are	standing	87	0	-	unlock	north	*Click*	-	-
+1797659283	cmd	DaBotTwo	54	40163	dungeon.are	standing	87	0	-	open	north	Ok.	-	-
+1797659283	cmd	DaBotTwo	54	40179	dungeon.are	standing	87	0	-	north		A sealed burial vault //   Something has gnawed the edges of the burial shelves.  The floor slopes // gently downward, worn smooth by a thousand funerals.  An iron-bound chest	-	+
+1797659285	cmd	DaBotTwo	54	40179	dungeon.are	standing	87	0	-	unlock	chest	*Click*	-	-
+1797659285	cmd	DaBotTwo	54	40179	dungeon.are	standing	87	0	-	open	chest	Ok.	-	-
