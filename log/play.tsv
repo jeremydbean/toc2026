@@ -56910,3 +56910,23 @@
 1797677271	cmd	DaBotTwo	6	40195	dungeon.are	standing	80	0	-	get	key	You get a tarnished vault key.	-	-
 1797677272	cmd	DaBotTwo	6	40196	dungeon.are	standing	80	0	-	south		A flooded passage //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.	-	+
 1797677273	cmd	DaBotTwo	6	40196	dungeon.are	standing	80	0	-	kill	foe	Your punch misses the triton lieutenant. // Your punch scratches the triton lieutenant. // Your punch grazes the triton lieutenant.	-	-
+1797677289	got	DaBotTwo	6	40196	dungeon.are	39837	a pale healing draught	potion	6	306	autoloot	corpse of the triton lieutenant
+1797677289	coin	DaBotTwo	6	40196	dungeon.are	+1	loot	autoloot	corpse of the triton lieutenant	7040296533
+1797677289	coin	DaBotTwo	6	40196	dungeon.are	+12	loot	(violence)	corpse of the triton lieutenant	7040296545
+1797677289	cmd	DaBotTwo	6	40196	dungeon.are	standing	79	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 6 (5/19 cleared), 115 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still ho	-	+
+1797677290	cmd	DaBotTwo	6	40212	dungeon.are	standing	79	0	-	east		A half-sunken colonnade //   Shells crunch underfoot among the bones of drowned things.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1797677292	got	DaBotTwo	6	40212	dungeon.are	39822	Plain fist wraps	armor	6	612	autoloot	corpse of the guardian naga
+1797677292	coin	DaBotTwo	6	40212	dungeon.are	+1	loot	autoloot	corpse of the guardian naga	7040296546
+1797677292	coin	DaBotTwo	6	40212	dungeon.are	+4	loot	kill	corpse of the guardian naga	7040296550
+1797677292	cmd	DaBotTwo	6	40212	dungeon.are	standing	79	1	-	kill	foe	Your punch grazes the guardian naga. // Your punch hits the guardian naga. // The guardian naga is DEAD!!	-	+
+1797677296	cmd	DaBotTwo	6	40196	dungeon.are	standing	79	0	-	west		A flooded passage //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.	-	+
+1797677297	cmd	DaBotTwo	6	40197	dungeon.are	standing	79	0	-	south		A flooded corridor //   The water here is very still and very black.  Somewhere the tide booms // against stone, far off and deep.  The water here hides sudden drops and	-	+
+1797677298	cmd	DaBotTwo	6	40197	dungeon.are	standing	79	0	-	kill	foe	The guardian naga parries your attack. // Your punch misses the guardian naga. // Your punch misses the guardian naga.	-	-
+1797677313	got	DaBotTwo	6	40197	dungeon.are	39828	Sturdy sleeves	armor	6	612	autoloot	corpse of the guardian naga
+1797677313	got	DaBotTwo	6	40197	dungeon.are	39837	a pale mana draught	potion	6	306	autoloot	corpse of the guardian naga
+1797677313	coin	DaBotTwo	6	40197	dungeon.are	+1	loot	autoloot	corpse of the guardian naga	7040296551
+1797677313	coin	DaBotTwo	6	40197	dungeon.are	+12	loot	(violence)	corpse of the guardian naga	7040296563
+1797677313	cmd	DaBotTwo	6	40197	dungeon.are	standing	78	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 6 (7/19 cleared), 115 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still ho	-	+
+1797677315	cmd	DaBotTwo	6	40198	dungeon.are	standing	78	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A weed-choked corridor	-	+
+1797677316	cmd	DaBotTwo	6	40199	dungeon.are	standing	77	0	-	west		A stair going down //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.  Worn steps lead down into deeper, colder water.	-	+
+1797677317	cmd	DaBotTwo	6	40199	dungeon.are	standing	79	0	-	kill	foe	Your punch misses Ivar Stair-Holder. // Your punch misses Ivar Stair-Holder. // Your punch hits Ivar Stair-Holder.	-	-
