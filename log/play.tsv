@@ -53188,3 +53188,13 @@
 1797656999	cmd	DaBotTwo	54	40022	dungeon.are	standing	92	0	-	north		You choke and gag on noxious fumes that fill the air. // A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  A cold wind	-	+
 1797657006	cmd	DaBotTwo	54	40023	dungeon.are	standing	83	0	-	west		A shaft going down //   The walls are scored with claw marks, some of them fresh.  The ceiling // drops so low here that you must stoop.  A black shaft drops away into	-	+
 1797657008	cmd	DaBotTwo	54	40023	dungeon.are	standing	83	0	-	backstab	foe	Your backstab misses Thorne the Unyielding. // Your backstab <<< ERADICATES >>> Thorne the Unyielding! // Your backstab does UNSPEAKABLE things to Thorne the Unyielding!	-	-
+1797657125	got	DaBotTwo	54	40023	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Thorne the Unyielding
+1797657125	got	DaBotTwo	54	40023	dungeon.are	39828	Plain vambraces	armor	54	14601708	autoloot	corpse of Thorne the Unyielding
+1797657125	coin	DaBotTwo	54	40023	dungeon.are	+2	loot	autoloot	corpse of Thorne the Unyielding	3815768001
+1797657125	coin	DaBotTwo	54	40023	dungeon.are	+106	loot	(violence)	corpse of Thorne the Unyielding	3815768107
+1797657125	cmd	DaBotTwo	54	40023	dungeon.are	standing	51	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 53 (13/19 cleared), 113 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 226 experience, 16 quest points.	-	+
+1797657127	cmd	DaBotTwo	54	40023	dungeon.are	standing	51	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797657128	cmd	DaBotTwo	54	40030	dungeon.are	standing	90	0	-	down		Found for you: a Warding jerkin of the Hawk. // Not an upgrade: -8% damage per round over Runehide, a hauberk. // Found for you: armguards of the Ox.	-	+
+1797657130	cmd	DaBotTwo	54	40030	dungeon.are	standing	90	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797657132	cmd	DaBotTwo	54	40031	dungeon.are	standing	90	0	-	west		A chamber of fallen rock //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1797657133	cmd	DaBotTwo	54	40031	dungeon.are	standing	90	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to An iron golem! // Your backstab <<< ERADICATES >>> An iron golem! // Your backstab >>> ANNIHILATES <<< An iron golem!	-	-
