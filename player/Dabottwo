@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797672393
+LogO 1797672459
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 96477
+Plyd 96543
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 257 1000 54
-MeleeRatio 2294 1000
+SkillDamage 535 1000 54
+MeleeRatio 2236 1000
 Scro 22
 Room 39800
-Dungeon 139 1797672143 20806 802 925
-DRenown 684 684 0 20806 157 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
+Dungeon 139 1797672143 20806 829 925
+DRenown 688 688 0 20806 161 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 2
 DMastery frost 1
@@ -47,10 +47,10 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
 DMastery void 1
-HMV  729 1143 1189 1189 418 418
+HMV  1048 1143 1189 1189 418 418
 NewGold 24901
 NewPlat 6324
-NewCopp 5408
+NewCopp 5726
 NewSilv 352
 BankCP 0
 IntTime 1797648058
@@ -59,7 +59,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1504
+AchKills 1507
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -130,7 +130,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 20
 AchCount dungeon-runs 16
-AchCount dungeon-floors 56
+AchCount dungeon-floors 57
 AchCount dungeon-bosses 16
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 2
@@ -140,7 +140,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797672393
+LastOut  1797672459
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -151,7 +151,7 @@ SesKill  26
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2388
+QuestPnts 2415
 Exp  162400
 Act  65788
 AfBy 2097792
@@ -224,11 +224,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  52   1   2  26          0          0
-AffD 'bless'  43  20  -6  24          0          0
-AffD 'bless'  47  20   6  18          0          0
-AffD 'haste'  33  53   3   2    2097152          0
-AffD 'sanctuary'   1  53   0   0        128          0
+AffD 'luck'  52   0   2  26          0          0
+AffD 'bless'  43  19  -6  24          0          0
+AffD 'bless'  46  19   6  18          0          0
+AffD 'haste'  33  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -4554,21 +4554,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a draught of deep mana~
 Desc A draught of deep mana lies here.~
@@ -4722,6 +4707,58 @@ ExDe battleworn vambraces junk provenance~ Battleworn vambraces, item level 54.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 139), 2026-12-19; serial 1797672304000.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sturdy stiletto common~
+ShD  a Sturdy stiletto~
+Desc A Sturdy stiletto lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  2 5 10 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy stiletto common provenance~ a Sturdy stiletto, item level 54.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 139), 2026-12-19; serial 1797672418000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name rusted kite shield junk~
+ShD  a Rusted kite shield~
+Desc A Rusted kite shield lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe rusted kite shield junk provenance~ a Rusted kite shield, item level 54.
+Quality: junk; made for a cleric.
+Found by DaBotTwo on floor 4 of Caverns of the Pale Bloom (run 139), 2026-12-19; serial 1797672448000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END

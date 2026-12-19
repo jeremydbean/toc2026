@@ -56135,3 +56135,16 @@
 1797672421	cmd	DaBotTwo	54	40250	dungeon.are	standing	90	0	-	down		Found for you: a Warding sash of the Hawk. // Not an upgrade: -3% toughness over Ironbinding, a sash. // Szelgaroth the Mind in the Mould waits on this floor: Stoneskin.	-	+
 1797672423	cmd	DaBotTwo	54	40250	dungeon.are	standing	90	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797672424	cmd	DaBotTwo	54	40252	dungeon.are	standing	90	0	-	east		A sunken mushroom grove //   Something has been dragged through here, leaving a trail of crushed caps. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797672425	cmd	DaBotTwo	54	40252	dungeon.are	standing	90	0	-	backstab	foe	Your backstab misses The nasty, old troll. // Your backstab === OBLITERATES === The nasty, old troll! // Your backstab does UNSPEAKABLE things to The nasty, old troll!	-	-
+1797672430	coin	DaBotTwo	54	40252	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	6573050719
+1797672430	coin	DaBotTwo	54	40252	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	6573050819
+1797672431	cmd	DaBotTwo	54	40252	dungeon.are	standing	92	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 54 (1/21 cleared), 96 min left. // Below waits Szelgaroth the Mind in the Mould: Stoneskin. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797672432	cmd	DaBotTwo	54	40256	dungeon.are	standing	92	0	-	east		A bend of rotting timbers //   Every step raises a puff of drifting spores that glitter in the dark.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797672433	cmd	DaBotTwo	54	40256	dungeon.are	standing	92	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Miner! // Your backstab >>> ANNIHILATES <<< A Dwarven Miner! // Your backstab >>> ANNIHILATES <<< A Dwarven Miner!	-	-
+1797672448	got	DaBotTwo	54	40256	dungeon.are	39829	a Rusted kite shield	armor	54	14601708	autoloot	corpse of A Dwarven Miner
+1797672448	got	DaBotTwo	54	40256	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of A Dwarven Miner
+1797672448	coin	DaBotTwo	54	40256	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6573050820
+1797672448	coin	DaBotTwo	54	40256	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	6573050926
+1797672448	cmd	DaBotTwo	54	40256	dungeon.are	standing	89	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 54 (2/21 cleared), 95 min left. // Below waits Szelgaroth the Mind in the Mould: Stoneskin. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1797672449	cmd	DaBotTwo	54	40262	dungeon.are	standing	89	0	-	north		A narrow root-choked crawl //   A bone pokes out of a mound of fungus, half eaten away by the growth.  A // slow drip feeds a pool skinned over with a scum of yellow slime.  A faint	-	+
+1797672450	cmd	DaBotTwo	54	40262	dungeon.are	standing	89	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // A Dwarven Miner parries your attack. // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner!	-	-
