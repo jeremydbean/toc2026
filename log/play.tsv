@@ -57770,3 +57770,17 @@
 1797679260	cmd	DaBotTwo	12	4805	dresden_xmas.are	standing	64	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797679263	cmd	DaBotTwo	12	4806	dresden_xmas.are	standing	64	0	-	practice		hand to hand        77%  kick                75%  dodge               76%   // trip                 1%   // You have 35 practice sessions left.	-	-
 1797679264	cmd	DaBotTwo	12	4806	dresden_xmas.are	standing	64	0	-	practice	trip max	You are now learned at trip.	-	-
+1797679267	cmd	DaBotTwo	12	4806	dresden_xmas.are	standing	66	0	-	walkto	master movement	You set off for Master of Movement (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797679269	cmd	DaBotTwo	12	4807	dresden_xmas.are	standing	66	0	-	practice		meditation           1%   // You have 22 practice sessions left.	-	-
+1797679270	cmd	DaBotTwo	12	4807	dresden_xmas.are	standing	66	0	-	practice	meditation max	You are now learned at meditation.	-	-
+1797679272	cmd	DaBotTwo	12	4207	dresden_xmas.are	standing	66	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797679276	cmd	DaBotTwo	12	4202	dresden_xmas.are	standing	66	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797679278	cmd	DaBotTwo	12	4201	dresden_xmas.are	standing	66	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797679279	cmd	DaBotTwo	12	2427	dresden_xmas.are	standing	66	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797679281	cmd	DaBotTwo	12	2404	dresden_xmas.are	standing	66	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797679282	cmd	DaBotTwo	12	2401	dresden_xmas.are	standing	66	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797679284	cmd	DaBotTwo	12	4649	dresden_xmas.are	standing	66	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797679285	area	DaBotTwo	12	39800	dungeon.are	dresden_xmas.are	dungeon.are	46	east
+1797679285	cmd	DaBotTwo	12	39800	dungeon.are	standing	66	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797679286	cmd	DaBotTwo	12	39800	dungeon.are	standing	66	0	-	dungeon		You are not in a dungeon.  You may start another in 3 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 734 (207 of the 300 a day allows earned today).  Bounties: 2 of 3 done today, th	-	+
+1797679287	cmd	DaBotTwo	12	39800	dungeon.are	standing	66	0	-	sleep		You go to sleep.	-	-
