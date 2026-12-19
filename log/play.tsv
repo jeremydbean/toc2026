@@ -54972,3 +54972,36 @@
 1797667538	cmd	DaBotTwo	54	40193	dungeon.are	standing	94	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 54 (17/22 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
 1797667539	cmd	DaBotTwo	54	40202	dungeon.are	standing	94	0	-	east		A trapped corridor //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.  Old pressure	-	+
 1797667541	cmd	DaBotTwo	54	40202	dungeon.are	standing	94	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ An Ash Wraith! // An Ash Wraith parries your attack. // Your stab ^^^ DESTROYS ^^^ An Ash Wraith!	-	-
+1797667568	coin	DaBotTwo	54	40202	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	5502822424
+1797667568	coin	DaBotTwo	54	40202	dungeon.are	+104	loot	(violence)	corpse of An Ash Wraith	5502822528
+1797667568	cmd	DaBotTwo	54	40202	dungeon.are	standing	96	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 54 (18/22 cleared), 102 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797667569	cmd	DaBotTwo	54	40216	dungeon.are	standing	96	0	-	south		You choke and gag on noxious fumes that fill the air. // A forgotten shrine //   Faded paintings of mourners walk in procession along the plaster.  Roots	-	+
+1797667570	cmd	DaBotTwo	54	40216	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797667572	cmd	DaBotTwo	54	40216	dungeon.are	standing	96	0	-	kill	foe	A Skeletal Warrior parries your attack. // A Skeletal Warrior parries your attack. // Your stab === OBLITERATES === A Skeletal Warrior!	-	-
+1797667595	coin	DaBotTwo	54	40216	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	5502822529
+1797667595	coin	DaBotTwo	54	40216	dungeon.are	+106	loot	(violence)	corpse of A Skeletal Warrior	5502822635
+1797667595	cmd	DaBotTwo	54	40216	dungeon.are	standing	91	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 54 (19/22 cleared), 102 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797667596	cmd	DaBotTwo	54	40202	dungeon.are	standing	91	0	-	north		A trapped corridor //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.  Old pressure	-	+
+1797667598	cmd	DaBotTwo	54	40193	dungeon.are	standing	91	0	-	west		You choke and gag on noxious fumes that fill the air. // A narrow burial passage //   Names were carved over the niches once; the damp has taken most of them.	-	+
+1797667599	cmd	DaBotTwo	54	40206	dungeon.are	standing	91	0	-	west		A choked tomb corridor //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797667601	cmd	DaBotTwo	54	40206	dungeon.are	standing	91	0	-	unlock	south	*Click*	-	-
+1797667601	cmd	DaBotTwo	54	40206	dungeon.are	standing	91	0	-	open	south	Ok.	-	-
+1797667601	cmd	DaBotTwo	54	40214	dungeon.are	standing	91	0	-	south		A sealed burial vault //   Something has gnawed the edges of the burial shelves.  A lid lies broken // beside an open coffin, and the coffin is empty.  An iron-bound chest sits	-	+
+1797667602	cmd	DaBotTwo	54	40214	dungeon.are	standing	91	0	-	unlock	chest	*Click*	-	-
+1797667603	cmd	DaBotTwo	54	40214	dungeon.are	standing	91	0	-	open	chest	Ok.	-	-
+1797667603	got	DaBotTwo	54	40214	dungeon.are	39829	a Warding buckler of Breas	armor	54	29203416	get	an iron-bound chest
+1797667603	coin	DaBotTwo	54	40214	dungeon.are	+43800000	loot	get	an iron-bound chest	5546622635
+1797667603	cmd	DaBotTwo	54	40214	dungeon.are	standing	91	0	-	get	all chest	You get a Warding buckler of Breas from an iron-bound chest. // Not an upgrade: +3% toughness over a kite shield of Draga. // You get 4380 gold coins from an iron-bound chest.	-	-
+1797667604	cmd	DaBotTwo	54	40206	dungeon.are	standing	91	0	-	north		A choked tomb corridor //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797667605	cmd	DaBotTwo	54	40191	dungeon.are	standing	91	0	-	north		A bone-lined gallery //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797667607	cmd	DaBotTwo	54	40195	dungeon.are	standing	91	0	-	north		A sunken mourning chapel //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
+1797667608	cmd	DaBotTwo	54	40194	dungeon.are	standing	91	0	-	west		A cold embalming room //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
+1797667609	cmd	DaBotTwo	54	40200	dungeon.are	standing	91	0	-	west		A collapsed ossuary //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797667611	cmd	DaBotTwo	54	40200	dungeon.are	standing	91	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a lacedon! // Your backstab does UNSPEAKABLE things to a lacedon! // Your backstab <<< ERADICATES >>> a lacedon!	-	-
+1797667613	coin	DaBotTwo	54	40200	dungeon.are	+1	loot	autoloot	corpse of a lacedon	5546622636
+1797667613	coin	DaBotTwo	54	40200	dungeon.are	+100	loot	(violence)	corpse of a lacedon	5546622736
+1797667617	cmd	DaBotTwo	54	40200	dungeon.are	standing	92	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 54 (20/22 cleared), 101 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797667617	cmd	DaBotTwo	54	40201	dungeon.are	standing	92	0	-	north		A cramped burial cell //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797667617	cmd	DaBotTwo	54	40203	dungeon.are	standing	92	0	-	west		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797667619	cmd	DaBotTwo	54	40207	dungeon.are	standing	92	0	-	west		A dripping catacomb //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797667620	cmd	DaBotTwo	54	40207	dungeon.are	standing	92	0	-	kill	foe	Your stab MASSACRES an animated vampire! // An animated vampire parries your attack. // Your stab hits an animated vampire.	-	-
