@@ -50802,3 +50802,12 @@
 1797642387	cmd	DaBotTwo	52	40035	dungeon.are	standing	58	0	-	south		A dripping fungal gallery //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
 1797642388	cmd	DaBotTwo	52	40035	dungeon.are	standing	58	0	-	kill	foe	Your stab === OBLITERATES === A Dwarven Miner! // A Dwarven Miner dodges your attack. // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner!	-	-
 1797642417	cmd	DaBotTwo	52	40035	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797642427	got	DaBotTwo	52	40035	dungeon.are	39838	a scroll of plain sight	scroll	52	7030452	autoloot	corpse of A Dwarven Miner
+1797642427	got	DaBotTwo	52	40035	dungeon.are	39913	a clear emerald	treasure	18	367488	autoloot	corpse of A Dwarven Miner
+1797642427	coin	DaBotTwo	52	40035	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	1658186364
+1797642427	coin	DaBotTwo	52	40035	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	1658186468
+1797642427	cmd	DaBotTwo	52	40035	dungeon.are	standing	84	0	-	dungeon		The Sporewarren, floor 2 of 4 at level 52 (7/24 cleared), 107 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797642428	cmd	DaBotTwo	52	40035	dungeon.are	standing	84	0	-	recite	sight 'doomcinch girdle'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 hit roll. // Doomcinch, a girdle	-	+
+1797642436	cmd	DaBotTwo	52	40051	dungeon.are	standing	84	0	-	east		A cave of glowing caps //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797642436	cmd	DaBotTwo	52	40051	dungeon.are	standing	84	0	-	east		Alas, you cannot go that way.	-	-
+1797642437	cmd	DaBotTwo	52	40051	dungeon.are	standing	84	0	-	kill	foe	A Dwarven Miner dodges your attack. // A Dwarven Miner dodges your attack. // Your stab *** DEMOLISHES *** A Dwarven Miner!	-	-
