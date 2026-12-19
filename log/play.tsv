@@ -50715,3 +50715,15 @@
 1797641828	cmd	DaBotTwo	52	40017	dungeon.are	standing	66	0	-	north		A cave of glowing caps //   Something has been dragged through here, leaving a trail of crushed caps. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
 1797641829	cmd	DaBotTwo	52	40018	dungeon.are	standing	66	0	-	west		A slime-slick passage //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
 1797641831	cmd	DaBotTwo	52	40018	dungeon.are	standing	66	0	-	kill	foe	The nasty, old troll parries your attack. // Your stab MANGLES The nasty, old troll! // The nasty, old troll dodges your attack.	-	-
+1797641851	got	DaBotTwo	52	40018	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of The nasty, old troll
+1797641851	coin	DaBotTwo	52	40018	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	1658185444
+1797641851	coin	DaBotTwo	52	40018	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	1658185544
+1797641851	cmd	DaBotTwo	52	40018	dungeon.are	standing	64	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 52 (11/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1266 experience, 0 quest points.	-	+
+1797641852	cmd	DaBotTwo	52	40021	dungeon.are	standing	64	0	-	north		A tunnel furred with mould //   Every step raises a puff of drifting spores that glitter in the dark.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797641854	cmd	DaBotTwo	52	40021	dungeon.are	standing	64	0	-	kill	foe	A giant spider dodges your attack. // A giant spider dodges your attack. // Your stab DISEMBOWELS a giant spider!	-	-
+1797641872	got	DaBotTwo	52	40021	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of a giant spider
+1797641872	coin	DaBotTwo	52	40021	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1658185545
+1797641872	coin	DaBotTwo	52	40021	dungeon.are	+98	loot	(violence)	corpse of a giant spider	1658185643
+1797641872	cmd	DaBotTwo	52	40021	dungeon.are	standing	62	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 52 (12/19 cleared), 116 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1366 experience, 0 quest points.	-	+
+1797641873	cmd	DaBotTwo	52	40020	dungeon.are	standing	62	0	-	west		A spore-choked shaft going down //   The air is warm and wet, thick with a sweet, rotten smell.  A slow drip // feeds a pool skinned over with a scum of yellow slime.  A shaft furred	-	+
+1797641874	cmd	DaBotTwo	52	40020	dungeon.are	standing	62	0	-	backstab	foe	Your backstab misses Mirka the Deep Warden.	-	-
