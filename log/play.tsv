@@ -59119,3 +59119,27 @@
 1797707762	cmd	DaBotTwo	13	40044	dungeon.are	standing	73	0	-	wear	'sound sabatons'	You do not have that item.	-	-
 1797707762	cmd	DaBotTwo	13	40060	dungeon.are	standing	73	0	-	down		Found for you: Plain boots. // About the same as Sound sabatons. // Found for you: Sound boots.	-	+
 1797707764	cmd	DaBotTwo	13	40060	dungeon.are	standing	73	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797707765	cmd	DaBotTwo	13	40061	dungeon.are	standing	73	0	-	east		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Torches gutter in iron brackets, filling the passage with greasy	-	+
+1797707767	cmd	DaBotTwo	13	40061	dungeon.are	standing	73	0	-	kill	foe	Your punch wounds a hunter. // Your punch grazes a hunter. // Your punch grazes a hunter.	-	-
+1797707770	got	DaBotTwo	13	40061	dungeon.are	39837	a pale mana draught	potion	13	33176	autoloot	corpse of a hunter
+1797707770	coin	DaBotTwo	13	40061	dungeon.are	+2	loot	autoloot	corpse of a hunter	7043004019
+1797707770	coin	DaBotTwo	13	40061	dungeon.are	+18	loot	(violence)	corpse of a hunter	7043004037
+1797707770	cmd	DaBotTwo	13	40061	dungeon.are	standing	73	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 13 (1/22 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3188 experience, 189 quest points.	-	+
+1797707772	cmd	DaBotTwo	13	40062	dungeon.are	standing	73	0	-	east		A Healing Room //   Bedrolls and dirty blankets lie in heaps along the walls.  A crude map of // the trade roads is pinned up, the ambush spots circled.  This is a	-	+
+1797707773	cmd	DaBotTwo	13	40062	dungeon.are	standing	73	0	-	fill	skin spring	Your container is full.	-	-
+1797707774	cmd	DaBotTwo	13	40063	dungeon.are	standing	73	0	-	east		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797707775	cmd	DaBotTwo	13	40063	dungeon.are	standing	73	0	-	kill	foe	Your punch hits the hoodlum. // Your punch scratches the hoodlum. // Your punch wounds the hoodlum.	-	-
+1797707779	got	DaBotTwo	13	40063	dungeon.are	39827	Warding gauntlets of the Fox	armor	13	132704	autoloot	corpse of the hoodlum
+1797707779	coin	DaBotTwo	13	40063	dungeon.are	+2	loot	autoloot	corpse of the hoodlum	7043004039
+1797707779	coin	DaBotTwo	13	40063	dungeon.are	+18	loot	(violence)	corpse of the hoodlum	7043004057
+1797707779	cmd	DaBotTwo	13	40063	dungeon.are	standing	72	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 13 (2/22 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3288 experience, 189 quest points.	-	+
+1797707780	cmd	DaBotTwo	13	40073	dungeon.are	standing	72	0	-	east		A kennel of iron cages //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797707782	cmd	DaBotTwo	13	40073	dungeon.are	standing	72	0	-	kill	foe	A bruiser parries your attack. // A bruiser dodges your attack. // Your punch grazes a bruiser.	-	-
+1797707794	level	DaBotTwo	14	40073	dungeon.are	13	14	Monk 	1	30161	276	(violence)
+1797707794	got	DaBotTwo	14	40073	dungeon.are	39837	a pale healing draught	potion	14	35728	autoloot	corpse of a bruiser
+1797707794	coin	DaBotTwo	14	40073	dungeon.are	+2	loot	autoloot	corpse of a bruiser	7043004059
+1797707794	coin	DaBotTwo	14	40073	dungeon.are	+24	loot	(violence)	corpse of a bruiser	7043004083
+1797707794	cmd	DaBotTwo	14	40073	dungeon.are	standing	68	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 13 (3/22 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3401 experience, 189 quest points.	-	+
+1797707795	cmd	DaBotTwo	14	40073	dungeon.are	standing	68	0	-	spells		You know no spells.	-	-
+1797707796	cmd	DaBotTwo	14	40086	dungeon.are	standing	68	0	-	east		A hall of dice tables //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797707797	cmd	DaBotTwo	14	40086	dungeon.are	standing	68	0	-	kill	foe	Your punch grazes the thief. // The thief parries your attack. // Your punch scratches the thief.	-	-
