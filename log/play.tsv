@@ -58091,3 +58091,23 @@
 1797684475	cmd	Trentlin	7	40044	dungeon.are	standing	87	0	-	north		A crumbling causeway //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.  The stones	-	+
 1797684475	laid	-	0	0	-	934	herb	37	a sprig of catnip	25053	mountain.are	scatter
 1797684476	cmd	Trentlin	7	40044	dungeon.are	standing	88	0	-	backstab	m	Your backstab misses the senior mindflayer.	-	-
+1797684482	cmd	Trentlin	7	40044	dungeon.are	fighting	88	0	fight	trip		You trip the senior mindflayer and the senior mindflayer goes down! // Your trip scratches the senior mindflayer.	-	-
+1797684484	census	-	0	0	-	herbs=12/150 components=7/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=19 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=30 mobs_fought=16 secs=900
+1797684488	cmd	Trentlin	7	40044	dungeon.are	fighting	88	0	fight	trip		You trip the senior mindflayer and the senior mindflayer goes down! // Your trip scratches the senior mindflayer.	-	-
+1797684493	cmd	Trentlin	7	40044	dungeon.are	fighting	88	0	fight	trip		Your trip misses the senior mindflayer.	-	-
+1797684495	coin	Trentlin	7	40044	dungeon.are	+2	loot	autogold	corpse of the senior mindflayer	24230225543
+1797684498	cmd	Trentlin	7	40044	dungeon.are	standing	88	0	-	look	in co	Corpse of the senior mindflayer contains: //      Fine greaves //      a pale mana draught	-	-
+1797684499	cmd	Trentlin	7	40048	dungeon.are	standing	88	0	-	north		You choke and gag on noxious fumes that fill the air. // A floating causeway of black stone //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost	-	+
+1797684502	cmd	Trentlin	7	40048	dungeon.are	standing	88	0	-	scan		the nightmare                      -to the East. // the junior mindflayer              -to the West.	-	-
+1797684504	refused	Trentlin	7	40048	dungeon.are	fighting	88	0	fight	backstab	n	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797684506	cmd	Trentlin	7	40048	dungeon.are	fighting	88	0	fight	trip		You trip the nightmare and the nightmare goes down! // Your trip scratches the nightmare.	-	-
+1797684512	cmd	Trentlin	7	40048	dungeon.are	fighting	88	0	fight	trip		Your trip misses the nightmare.	-	-
+1797684516	coin	Trentlin	7	40048	dungeon.are	+2	loot	autogold	corpse of the nightmare	24230225545
+1797684517	cmd	Trentlin	7	40048	dungeon.are	standing	88	0	-	read	map	A tattered map of floor 2 of 4 of The Rift Below: //               [ ]     [S]-[@]-[ ]-[v] //       [ ]-[ ]-[E]-[H]-[ ]-[ ]	-	+
+1797684517	laid	-	0	0	-	939	herb	48	an alfalfa sprout	8789	kerofk.are	scatter
+1797684517	laid	-	0	0	-	940	herb	45	a sarsaparilla vine	8742	kerofk.are	scatter
+1797684517	laid	-	0	0	-	941	component	85	a vial of crushed tarrasque scale	4401	dresden_xmas.are	scatter
+1797684518	cmd	Trentlin	7	40048	dungeon.are	standing	89	0	-	look	in co	A stinking corpse contains: //      a pale healing draught	-	-
+1797684521	got	Trentlin	7	40048	dungeon.are	39837	a pale healing draught	potion	7	357	get	a stinking corpse
+1797684521	cmd	Trentlin	7	40048	dungeon.are	standing	89	0	-	get	all co	You get a pale healing draught from a stinking corpse.	-	-
+1797684521	cmd	Trentlin	7	40048	dungeon.are	standing	89	0	-	scan		the nightmare                      -to the East. // the junior mindflayer              -to the West.	-	-
