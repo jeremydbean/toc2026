@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797709221
+LogO 1797709294
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 108010
+Plyd 108083
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 153 17
-MeleeRatio 1101 153
+SkillDamage 0 157 17
+MeleeRatio 1017 157
 Scro 22
 Room 39800
 Dungeon 147 1797709798 20806 926 786
@@ -66,11 +66,11 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 3
 DMastery void 1
-HMV  281 397 433 445 285 298
+HMV  227 397 435 445 296 298
 NewGold 75
 NewPlat 7043
-NewCopp 1247
-NewSilv 4199
+NewCopp 1377
+NewSilv 5934
 BankCP 0
 IntTime 1797648058
 IntTotal 0
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1762
+AchKills 1766
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -160,7 +160,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797709221
+LastOut  1797709294
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797600027
@@ -172,7 +172,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4078
-Exp  37933
+Exp  38186
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -242,8 +242,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'haste'   6  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'   6  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -595,7 +595,7 @@ Wear 0
 Cost 0
 Cond 98
 Repd 0
-Val  0 0 81 0 0
+Val  0 0 80 0 0
 End
 
 #O
@@ -1762,18 +1762,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 15
-Nest 0
-ShD  the leg of A tortured mindflayer prisoner~
-Desc The sliced-off leg of A tortured mindflayer prisoner is lying here.~
-Wear -1
-Time 1
-Cost 0
-Cond 25
-Repd 0
-End
-
-#O
 Vnum 39832
 Nest 0
 Name hollowcuff cuff rare~
@@ -1836,6 +1824,24 @@ Cond 100
 Repd 0
 Val  17 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sound pendant common~
+ShD  a Sound pendant~
+Desc A Sound pendant lies here.~
+Wear -1
+Lev  17
+Cost 86768
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe sound pendant common provenance~ a Sound pendant, item level 17.
+Quality: common; made for a monk.
+Found by DaBotTwo on floor 3 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797709266000.
+~
 End
 
 #STASH
