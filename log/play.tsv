@@ -58259,3 +58259,23 @@
 1797684848	cmd	Trentlin	8	40086	dungeon.are	standing	91	0	-	look		A stair of floating stones //   Something vast moves in the black beyond the edge, and is gone.  A // whisper repeats your last words back to you, slightly wrong.  Stepping	-	+
 1797684851	cmd	Trentlin	8	40090	dungeon.are	standing	91	1	-	down		Found for you: a Plain amulet. // Not an upgrade: -5% damage per round over a torc of the Bear. // Found for you: a Battleworn cape.	-	+
 1797684855	cmd	Trentlin	8	40090	dungeon.are	standing	91	0	-	read	map	A tattered map of floor 4 of 4 of The Rift Below: //   [V]+[ ]-[S] [@] [ ]-[ ]-[ ] //       [ ]-[ ]-[H]-[ ] [V] [B]	-	+
+1797684868	cmd	Trentlin	8	40091	dungeon.are	standing	92	0	-	south		A Healing Room //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.  This is a	-	+
+1797684868	cmd	Trentlin	8	40103	dungeon.are	standing	92	0	-	south		A floating causeway of black stone //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.  A faint draught stirs along	-	+
+1797684871	coin	Trentlin	8	40103	dungeon.are	+2	loot	autogold	corpse of a shadow	24230227687
+1797684871	cmd	Trentlin	8	40103	dungeon.are	standing	92	1	-	backstab	s	Your backstab devastates a shadow! // A shadow is DEAD!! // You receive 100 experience points.	-	+
+1797684874	cmd	Trentlin	8	40103	dungeon.are	standing	92	0	-	look	in co	Corpse of a shadow contains: //      Nothing.	-	-
+1797684876	cmd	Trentlin	8	40103	dungeon.are	standing	92	0	-	search	south	You know too little of searching for traps to try; practise SEARCH first.	-	-
+1797684879	cmd	Trentlin	8	40103	dungeon.are	standing	92	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797684883	cmd	Trentlin	8	40103	dungeon.are	standing	92	0	-	look		A floating causeway of black stone //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.  A faint draught stirs along	-	+
+1797684884	cmd	Trentlin	8	40103	dungeon.are	standing	92	0	-	search		You find a hidden way south!	-	-
+1797684888	cmd	Trentlin	8	40111	dungeon.are	standing	92	0	-	south		A sealed starvault //   Shards of rock hang in the air, turning slowly, never falling.  Gravity // leans a little to one side, then rights itself.  An iron-bound chest	-	+
+1797684891	cmd	Trentlin	8	40111	dungeon.are	standing	92	0	-	open	che	It's locked.	-	-
+1797684894	cmd	Trentlin	8	40111	dungeon.are	standing	92	0	-	unlock	ches	*Click*	-	-
+1797684895	cmd	Trentlin	8	40111	dungeon.are	standing	92	0	-	open	ches	Ok.	-	-
+1797684896	cmd	Trentlin	8	40111	dungeon.are	standing	92	0	-	look	in ches	An iron-bound chest contains: //      Hollowbrow, a circlet //      24 silver coins	-	-
+1797684898	got	Trentlin	8	40111	dungeon.are	39824	Hollowbrow, a circlet	armor	8	3264	get	an iron-bound chest
+1797684898	coin	Trentlin	8	40111	dungeon.are	+2400	loot	get	an iron-bound chest	24230230087
+1797684898	cmd	Trentlin	8	40111	dungeon.are	standing	92	0	-	get	all ches	You get Hollowbrow, a circlet from an iron-bound chest. // About the same as an empty slot (+1 hidden). // You get 24 silver coins from an iron-bound chest.	-	-
+1797684901	cmd	Trentlin	8	40111	dungeon.are	standing	92	0	-	compare	hol	A) Hollowbrow, a circlet -- Rare, item level 8 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1797684903	cmd	Trentlin	8	40111	dungeon.are	standing	92	0	-	wear	holl	You wear Hollowbrow, a circlet on your head.	-	-
+1797684904	cmd	Trentlin	8	40103	dungeon.are	standing	92	0	-	north		A floating causeway of black stone //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.  A faint draught stirs along	-	+
