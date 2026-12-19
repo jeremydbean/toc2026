@@ -53198,3 +53198,11 @@
 1797657130	cmd	DaBotTwo	54	40030	dungeon.are	standing	90	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797657132	cmd	DaBotTwo	54	40031	dungeon.are	standing	90	0	-	west		A chamber of fallen rock //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.	-	+
 1797657133	cmd	DaBotTwo	54	40031	dungeon.are	standing	90	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to An iron golem! // Your backstab <<< ERADICATES >>> An iron golem! // Your backstab >>> ANNIHILATES <<< An iron golem!	-	-
+1797657167	got	DaBotTwo	54	40031	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of An iron golem
+1797657167	coin	DaBotTwo	54	40031	dungeon.are	+1	loot	autoloot	corpse of An iron golem	3815768108
+1797657167	coin	DaBotTwo	54	40031	dungeon.are	+106	loot	(violence)	corpse of An iron golem	3815768214
+1797657167	cmd	DaBotTwo	54	40031	dungeon.are	standing	76	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 54 (1/18 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 226 experience, 16 quest points.	-	+
+1797657169	cmd	DaBotTwo	54	40032	dungeon.are	standing	76	0	-	south		A Healing Room //   Loose stones shift underfoot, and the sound echoes away.  The rock // sweats, and the air tastes of iron and earth.  This is a healing room.	-	+
+1797657170	cmd	DaBotTwo	54	40032	dungeon.are	standing	76	0	-	fill	skin spring	Your container is full.	-	-
+1797657171	cmd	DaBotTwo	54	40033	dungeon.are	standing	76	0	-	west		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  The floor is // slick with mud and the droppings of bats.  The ledge here is undercut and	-	+
+1797657173	cmd	DaBotTwo	54	40033	dungeon.are	standing	75	0	-	kill	foe	Your stab MASSACRES An iron golem! // Your stab maims An iron golem! // An iron golem parries your attack.	-	-
