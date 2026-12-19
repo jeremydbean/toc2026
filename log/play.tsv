@@ -57211,3 +57211,10 @@
 1797678228	cmd	DaBotTwo	8	39800	dungeon.are	standing	99	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 720 (193 of the 300 a day allows earned today).  Boun	-	+
 1797678229	cmd	DaBotTwo	8	40000	dungeon.are	standing	99	10	-	dungeon	start	Found for you: an amulet. // Not an upgrade: -10% damage per round over a Grim amulet. // Found for you: a Cracked ring.	-	+
 1797678232	cmd	DaBotTwo	8	40000	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797678234	cmd	DaBotTwo	8	40001	dungeon.are	standing	99	0	-	east		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797678235	cmd	DaBotTwo	8	40001	dungeon.are	standing	99	0	-	kill	foe	Your punch injures an animated skeleton. // Your punch hits an animated skeleton. // Your punch misses an animated skeleton.	-	-
+1797678235	got	DaBotTwo	8	40001	dungeon.are	39825	Sound leggings	armor	8	816	autoloot	corpse of an animated skeleton
+1797678235	coin	DaBotTwo	8	40001	dungeon.are	+1	loot	autoloot	corpse of an animated skeleton	7040305686
+1797678235	coin	DaBotTwo	8	40001	dungeon.are	+10	loot	(violence)	corpse of an animated skeleton	7040305696
+1797678239	cmd	DaBotTwo	8	40002	dungeon.are	standing	99	0	-	east		A crooked stair landing //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797678241	cmd	DaBotTwo	8	40002	dungeon.are	standing	99	0	-	kill	foe	Your punch misses the red bat. // Your punch hits the red bat. // Your punch misses the red bat.	-	-
