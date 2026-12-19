@@ -50709,3 +50709,9 @@
 1797641808	cmd	DaBotTwo	52	40015	dungeon.are	standing	72	0	-	north		A narrow root-choked crawl //   The floor is soft and gives underfoot, like walking on a wet sponge. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
 1797641809	cmd	DaBotTwo	52	40016	dungeon.are	standing	72	0	-	north		A bend of rotting timbers //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
 1797641810	cmd	DaBotTwo	52	40016	dungeon.are	standing	72	0	-	kill	foe	Your stab *** DEVASTATES *** a giant spider! // Your stab MUTILATES a giant spider! // Your stab MANGLES a giant spider!	-	-
+1797641827	coin	DaBotTwo	52	40016	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1658185343
+1797641827	coin	DaBotTwo	52	40016	dungeon.are	+100	loot	(violence)	corpse of a giant spider	1658185443
+1797641827	cmd	DaBotTwo	52	40016	dungeon.are	standing	66	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 52 (10/19 cleared), 117 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1161 experience, 0 quest points.	-	+
+1797641828	cmd	DaBotTwo	52	40017	dungeon.are	standing	66	0	-	north		A cave of glowing caps //   Something has been dragged through here, leaving a trail of crushed caps. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797641829	cmd	DaBotTwo	52	40018	dungeon.are	standing	66	0	-	west		A slime-slick passage //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797641831	cmd	DaBotTwo	52	40018	dungeon.are	standing	66	0	-	kill	foe	The nasty, old troll parries your attack. // Your stab MANGLES The nasty, old troll! // The nasty, old troll dodges your attack.	-	-
