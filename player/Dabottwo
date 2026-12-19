@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797710945
+LogO 1797711007
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 109734
+Plyd 109796
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -53,7 +53,7 @@ NoteSeq 79
 SkillDamage 0 237 23
 MeleeRatio 1161 237
 Scro 22
-Room 39800
+Room 2471
 Dungeon 0 1797711028 20806 926 786
 DRenown 788 788 0 20806 261 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 2
@@ -66,11 +66,11 @@ DMastery forge 2
 DMastery jungle 1
 DMastery crypt 3
 DMastery void 2
-HMV  261 511 526 549 271 340
-NewGold 93
-NewPlat 7045
-NewCopp 2503
-NewSilv 79298
+HMV  308 551 534 549 251 340
+NewGold 62
+NewPlat 7057
+NewCopp 18
+NewSilv 14
 BankCP 0
 IntTime 1797648058
 IntTotal 0
@@ -148,7 +148,7 @@ Achv bounty-first 1797563050
 Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
-AchCount repairs 20
+AchCount repairs 23
 AchCount dungeon-runs 22
 AchCount dungeon-floors 67
 AchCount dungeon-bosses 22
@@ -160,7 +160,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797710945
+LastOut  1797711007
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797600027
@@ -203,7 +203,6 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 12
-Trai 4
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
@@ -213,14 +212,14 @@ Hit   6
 Dam   6
 ACs 73 73 73 73
 Attr 18 13 18 18 21 8
-AMod 1 0 0 5 1 0
+AMod 1 0 0 6 1 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 493 540 340
+HMVP 533 540 340
 Cond 0 -1 -1
 Alias / who~
 Sk 8 'axe'
@@ -242,8 +241,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'haste'   0  53   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'haste'   0  52   3   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -358,8 +357,8 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 90
-Repd 3
+Cond 100
+Repd 4
 Spell 1 'word of recall'
 End
 
@@ -379,7 +378,7 @@ Name ironbinding draga sash epic~
 ShD  Ironbinding of Draga~
 Desc Ironbinding of Draga lies here.~
 ExtF 192
-Wear -1
+Wear 13
 Lev  21
 Cost 1286208
 Cond 100
@@ -593,9 +592,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 91
-Repd 0
-Val  0 0 52 0 0
+Cond 100
+Repd 1
+Val  0 0 51 0 0
 End
 
 #O
@@ -726,26 +725,6 @@ ExDe stout shield magic provenance~ a Stout shield, item level 5.
 End
 
 #O
-Vnum 39828
-Nest 0
-Name warding sleeves branani magic~
-ShD  Warding sleeves of Branani~
-Desc Warding sleeves of Branani lie here.~
-ExtF 64
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Affect -1 6 -1 -1 24 0 0
-Affect -1 6 -1 -2 17 0 0
-ExDe warding sleeves branani magic provenance~ Warding sleeves of Branani, item level 6.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Halls beneath the Tide (run 141), 2026-12-19; serial 1797677223000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -815,8 +794,8 @@ ExtF 64
 Wear 5
 Lev  6
 Cost 1224
-Cond 99
-Repd 0
+Cond 100
+Repd 1
 Affect -1 6 -1 1 19 0 0
 AffD 'socket' 20 -1 1 2 0 0
 ExDe robe valhalla magic provenance~ a robe of Valhalla, item level 6.
@@ -874,26 +853,6 @@ Affect -1 8 -1 7 12 0 0
 ExDe arcane bracer breas magic provenance~ an Arcane bracer of Breas, item level 8.
 Quality: magic; made for a monk.
 Found by DaBotTwo on floor 4 of Halls beneath the Tide (run 141), 2026-12-19; serial 1797677764000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name superior girdle fox magic~
-ShD  a Superior girdle of the Fox~
-Desc A Superior girdle of the Fox lies here.~
-ExtF 64
-Wear 13
-Lev  8
-Cost 1632
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 8 -1 1 2 0 0
-ExDe superior girdle fox magic provenance~ a Superior girdle of the Fox, item level 8.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Charnel Deep (run 142), 2026-12-19; serial 1797678253000.
 ~
 End
 
@@ -1701,24 +1660,6 @@ ExDe runeguard armguards rare provenance~ Runeguard armguards, item level 19.
 End
 
 #O
-Vnum 39826
-Nest 0
-Name plain sabatons common~
-ShD  Plain sabatons~
-Desc Plain sabatons lie here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain sabatons common provenance~ Plain sabatons, item level 20.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797709975000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1749,24 +1690,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name battleworn gloves junk~
-ShD  Battleworn gloves~
-Desc Battleworn gloves lie here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn gloves junk provenance~ Battleworn gloves, item level 20.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710056000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1779,61 +1702,6 @@ Cond 100
 Repd 0
 Val  20 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name fine band common~
-ShD  a Fine band~
-Desc A Fine band lies here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe fine band common provenance~ a Fine band, item level 21.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710218000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gloves common~
-ShD  Plain gloves~
-Desc Plain gloves lie here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain gloves common provenance~ Plain gloves, item level 21.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710266000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name cracked coif junk~
-ShD  a Cracked coif~
-Desc A Cracked coif lies here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe cracked coif junk provenance~ a Cracked coif, item level 21.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 3 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710308000.
-~
 End
 
 #O
@@ -1862,45 +1730,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name frayed mantle junk~
-ShD  a Frayed mantle~
-Desc A Frayed mantle lies here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe frayed mantle junk provenance~ a Frayed mantle, item level 21.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 3 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710425000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name warding pendant magic~
-ShD  a Warding pendant~
-Desc A Warding pendant lies here.~
-ExtF 64
-Wear -1
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 22 -1 -5 17 0 0
-ExDe warding pendant magic provenance~ a Warding pendant, item level 22.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 3 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710533000.
-~
-End
-
-#O
 Vnum 39902
 Nest 0
 Wear -1
@@ -1926,26 +1755,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name warding sabatons magic~
-ShD  Warding sabatons~
-Desc Warding sabatons lie here.~
-ExtF 64
-Wear -1
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 22 -1 -4 17 0 0
-ExDe warding sabatons magic provenance~ Warding sabatons, item level 22.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710641000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -1958,118 +1767,6 @@ Cond 100
 Repd 0
 Val  22 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name cracked hauberk junk~
-ShD  a Cracked hauberk~
-Desc A Cracked hauberk lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe cracked hauberk junk provenance~ a Cracked hauberk, item level 22.
-Quality: junk; made for a cleric.
-Found by DaBotTwo on floor 4 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710656000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name rusted mantle junk~
-ShD  a Rusted mantle~
-Desc A Rusted mantle lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe rusted mantle junk provenance~ a Rusted mantle, item level 22.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710536001.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name grim amulet magic~
-ShD  a Grim amulet~
-Desc A Grim amulet lies here.~
-ExtF 64
-Wear -1
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 22 -1 2 19 0 0
-ExDe grim amulet magic provenance~ a Grim amulet, item level 22.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710716000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name plain coif common~
-ShD  a Plain coif~
-Desc A Plain coif lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain coif common provenance~ a Plain coif, item level 22.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710752000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sturdy greaves common~
-ShD  Sturdy greaves~
-Desc Sturdy greaves lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy greaves common provenance~ Sturdy greaves, item level 23.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710861000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name plain cloak common~
-ShD  a Plain cloak~
-Desc A Plain cloak lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain cloak common provenance~ a Plain cloak, item level 23.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Iron Oath (run 148), 2026-12-19; serial 1797710945000.
-~
 End
 
 #O
