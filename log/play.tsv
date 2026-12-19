@@ -56988,3 +56988,33 @@
 1797677462	cmd	DaBotTwo	7	40233	dungeon.are	standing	71	0	-	north		A temple hall knee-deep in water //   Cold water swirls about your knees, smelling of salt and rot.  A tide // line runs along the wall well above your head.	-	+
 1797677463	cmd	DaBotTwo	7	40239	dungeon.are	standing	71	0	-	east		A narrow water tunnel //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
 1797677464	cmd	DaBotTwo	7	40239	dungeon.are	standing	71	0	-	kill	foe	Your punch hits the guardian naga. // Your punch grazes the guardian naga. // Your punch grazes the guardian naga.	-	-
+1797677466	coin	DaBotTwo	7	40239	dungeon.are	+1	loot	autoloot	corpse of the guardian naga	7040296658
+1797677466	coin	DaBotTwo	7	40239	dungeon.are	+8	loot	(violence)	corpse of the guardian naga	7040296666
+1797677467	cmd	DaBotTwo	7	40239	dungeon.are	standing	71	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 6 (9/21 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4500 experience, 211 quest points.	-	+
+1797677468	cmd	DaBotTwo	7	40233	dungeon.are	standing	71	0	-	west		A temple hall knee-deep in water //   Cold water swirls about your knees, smelling of salt and rot.  A tide // line runs along the wall well above your head.	-	+
+1797677469	cmd	DaBotTwo	7	40233	dungeon.are	standing	71	0	-	unlock	north	*Click*	-	-
+1797677469	cmd	DaBotTwo	7	40233	dungeon.are	standing	71	0	-	open	north	Ok.	-	-
+1797677469	cmd	DaBotTwo	7	40240	dungeon.are	standing	71	0	-	north		A sealed tide vault //   Shells crunch underfoot among the bones of drowned things.  A broken // statue lies on its side, half sunk in silt.  An iron-bound chest sits on	-	+
+1797677471	cmd	DaBotTwo	7	40240	dungeon.are	standing	71	0	-	unlock	chest	*Click*	-	-
+1797677471	cmd	DaBotTwo	7	40240	dungeon.are	standing	71	0	-	open	chest	Ok.	-	-
+1797677471	got	DaBotTwo	7	40240	dungeon.are	39823	a robe of Valhalla	armor	6	1224	get	an iron-bound chest
+1797677471	coin	DaBotTwo	7	40240	dungeon.are	+1800	loot	get	an iron-bound chest	7040298466
+1797677471	cmd	DaBotTwo	7	40240	dungeon.are	standing	71	0	-	get	all chest	You get a robe of Valhalla from an iron-bound chest. // Upgrade: -16% toughness over a sub issue vest. // You get 18 silver coins from an iron-bound chest.	-	-
+1797677471	cmd	DaBotTwo	7	40240	dungeon.are	standing	71	0	-	wear	'robe valhalla'	You stop using a sub issue vest. // You wear a robe of Valhalla on your body.	-	-
+1797677472	cmd	DaBotTwo	7	40233	dungeon.are	standing	71	0	-	south		A temple hall knee-deep in water //   Cold water swirls about your knees, smelling of salt and rot.  A tide // line runs along the wall well above your head.	-	+
+1797677473	cmd	DaBotTwo	7	40237	dungeon.are	standing	71	0	-	west		A tidal cistern //   The water here is very still and very black.  Somewhere the tide booms // against stone, far off and deep.	-	+
+1797677475	cmd	DaBotTwo	7	40237	dungeon.are	standing	71	0	-	kill	foe	Your punch misses the triton archer. // Your punch misses the triton archer. // Your punch misses the triton archer.	-	-
+1797677484	coin	DaBotTwo	7	40237	dungeon.are	+1	loot	autoloot	corpse of the triton archer	7040298467
+1797677484	coin	DaBotTwo	7	40237	dungeon.are	+12	loot	(violence)	corpse of the triton archer	7040298479
+1797677485	cmd	DaBotTwo	7	40237	dungeon.are	standing	71	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 6 (10/21 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4618 experience, 211 quest points.	-	+
+1797677486	cmd	DaBotTwo	7	40242	dungeon.are	standing	71	0	-	south		A flooded corridor //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.  The water here hides sudden drops	-	+
+1797677487	cmd	DaBotTwo	7	40242	dungeon.are	standing	70	0	-	kill	foe	Your punch misses the sea-horse. // Your punch misses the sea-horse. // Your punch grazes the sea-horse.	-	-
+1797677499	got	DaBotTwo	7	40242	dungeon.are	39823	a Moth-eaten jerkin	armor	7	714	autoloot	corpse of the sea-horse
+1797677499	coin	DaBotTwo	7	40242	dungeon.are	+1	loot	autoloot	corpse of the sea-horse	7040298480
+1797677499	coin	DaBotTwo	7	40242	dungeon.are	+10	loot	(violence)	corpse of the sea-horse	7040298490
+1797677500	cmd	DaBotTwo	7	40242	dungeon.are	standing	70	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 6 (11/21 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4718 experience, 211 quest points.	-	+
+1797677501	cmd	DaBotTwo	7	40236	dungeon.are	standing	72	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A collapsed sea cave	-	+
+1797677502	cmd	DaBotTwo	7	40236	dungeon.are	standing	71	0	-	kill	foe	Your punch scratches the sea-horse. // Your punch hits the sea-horse. // Your punch misses the sea-horse.	-	-
+1797677505	coin	DaBotTwo	7	40236	dungeon.are	+1	loot	autoloot	corpse of the sea-horse	7040298491
+1797677505	coin	DaBotTwo	7	40236	dungeon.are	+10	loot	(violence)	corpse of the sea-horse	7040298501
+1797677506	cmd	DaBotTwo	7	40236	dungeon.are	standing	71	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 6 (12/21 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4818 experience, 211 quest points.	-	+
