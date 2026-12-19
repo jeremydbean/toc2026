@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797678609
+LogO 1797678673
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 102693
+Plyd 102757
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -48,8 +48,8 @@ LegacyPct 1 75 'search'
 LegacyPct 1 75 'steal'
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 51 10
-MeleeRatio 1120 51
+SkillDamage 0 54 10
+MeleeRatio 1084 54
 Scro 22
 Room 39800
 Dungeon 142 1797679429 20806 926 786
@@ -64,11 +64,11 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
 DMastery void 1
-HMV  242 284 305 326 247 249
+HMV  244 284 308 326 247 249
 NewGold 30
 NewPlat 7040
-NewCopp 457
-NewSilv 117
+NewCopp 541
+NewSilv 198
 BankCP 0
 IntTime 1797648058
 IntTotal 0
@@ -76,7 +76,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1643
+AchKills 1649
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -158,7 +158,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797678609
+LastOut  1797678673
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -170,7 +170,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3165
-Exp  21856
+Exp  22463
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -202,16 +202,16 @@ Color 18 12
 Pos  8
 Prac 28
 Trai 3
-Tutorial 1 2076607
+Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -4
+Save  -5
 Alig  -796
 Hit   2
 Dam   4
-ACs 78 78 78 78
+ACs 80 80 80 80
 Attr 13 13 18 18 18 8
-AMod 1 0 0 5 0 2
+AMod 1 0 1 5 0 2
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -239,11 +239,11 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'luck'  10   5   2  26          0          0
-AffD 'bless'   9   6   1  19          0          0
-AffD 'bless'   8   6   2  18          0          0
-AffD 'sanctuary'  24  58   0   0        128          0
-AffD 'haste'  26  58   3   2    2097152          0
+AffD 'luck'   9   4   2  26          0          0
+AffD 'bless'   9   5   1  19          0          0
+AffD 'bless'   7   5   2  18          0          0
+AffD 'sanctuary'  24  57   0   0        128          0
+AffD 'haste'  26  57   3   2    2097152          0
 End
 
 #O
@@ -595,7 +595,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 169 0 0
+Val  0 0 168 0 0
 End
 
 #O
@@ -940,7 +940,7 @@ Nest 0
 Name frayed sabatons junk~
 ShD  Frayed sabatons~
 Desc Frayed sabatons lie here.~
-Wear 8
+Wear -1
 Lev  8
 Cost 816
 Cond 100
@@ -1198,6 +1198,169 @@ Cond 100
 Repd 0
 Val  10 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name champions greaves magic~
+ShD  Champion's greaves~
+Desc Champion's greaves lie here.~
+ExtF 64
+Wear -1
+Lev  10
+Cost 102080
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe champions greaves magic provenance~ Champion's greaves, item level 10.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 3 of Charnel Deep (run 142), 2026-12-19; serial 1797678623000.
+~
+End
+
+#O
+Vnum 39941
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39826
+Nest 0
+Name lucky sandals owl magic~
+ShD  Lucky sandals of the Owl~
+Desc Lucky sandals of the Owl lie here.~
+ExtF 64
+Wear 8
+Lev  9
+Cost 1836
+Cond 100
+Repd 0
+Affect -1 9 -1 -1 24 0 0
+Affect -1 9 -1 1 4 0 0
+ExDe lucky sandals owl magic provenance~ Lucky sandals of the Owl, item level 9.
+Quality: magic; made for a mage.
+Found by DaBotTwo on floor 3 of Charnel Deep (run 142), 2026-12-19; serial 1797678564001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name plain hood common~
+ShD  a Plain hood~
+Desc A Plain hood lies here.~
+Wear -1
+Lev  10
+Cost 51040
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain hood common provenance~ a Plain hood, item level 10.
+Quality: common; made for a monk.
+Found by DaBotTwo on floor 3 of Charnel Deep (run 142), 2026-12-19; serial 1797678650000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  10
+Cost 25520
+Cond 100
+Repd 0
+Val  10 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sturdy shield common~
+ShD  a Sturdy shield~
+Desc A Sturdy shield lies here.~
+Wear -1
+Lev  10
+Cost 51040
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy shield common provenance~ a Sturdy shield, item level 10.
+Quality: common; made for a monk.
+Found by DaBotTwo on floor 3 of Charnel Deep (run 142), 2026-12-19; serial 1797678668000.
+~
 End
 
 #STASH
