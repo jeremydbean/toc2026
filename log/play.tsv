@@ -57124,3 +57124,68 @@
 1797677765	item	DaBotTwo	8	40263	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=64 cond=100 inside=0	dungeon
 1797677765	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	12	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797677765	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797677769	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	compare	'frayed leggings'	A) Frayed leggings -- Junk, item level 7 // B) Ironmarch leggings -- Rare, item level 5 (worn) //                        A            B	-	+
+1797677771	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	compare	'battleworn cape'	A) a Battleworn cape -- Junk, item level 7 // B) a cape of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1797677773	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	compare	'sound sleeves'	A) Sound sleeves -- Common, item level 7 // B) Warding sleeves of Branani -- Magic, item level 6 (worn) //                        A            B	-	+
+1797677774	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	compare	'battleworn sleeves'	A) Battleworn sleeves -- Junk, item level 7 // B) Warding sleeves of Branani -- Magic, item level 6 (worn) //                        A            B	-	+
+1797677776	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	compare	'moth-eaten jerkin'	A) a Moth-eaten jerkin -- Junk, item level 7 // B) a robe of Valhalla -- Magic, item level 6 (worn) //                        A            B	-	+
+1797677778	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	compare	'rusted hood'	A) a Rusted hood -- Junk, item level 6 // B) a Sturdy hood -- Common, item level 7 (worn) //                        A            B	-	+
+1797677780	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	compare	'sturdy sleeves'	A) Sturdy sleeves -- Common, item level 6 // B) Warding sleeves of Branani -- Magic, item level 6 (worn) //                        A            B	-	+
+1797677781	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	compare	'plain fist wraps'	A) Plain fist wraps -- Common, item level 6 // B) Sound gauntlets -- Common, item level 5 (worn) //                        A            B	-	+
+1797677783	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	compare	'frayed cloak'	A) a Frayed cloak -- Junk, item level 6 // B) a cape of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1797677784	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	compare	'frayed kite shield'	A) a Frayed kite shield -- Junk, item level 5 // B) a Stout shield -- Magic, item level 5 (worn) //                        A            B	-	+
+1797677786	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	compare	'rusted kite shield'	A) a Rusted kite shield -- Junk, item level 5 // B) a Stout shield -- Magic, item level 5 (worn) //                        A            B	-	+
+1797677788	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797677788	item	DaBotTwo	8	39800	dungeon.are	39825	Frayed leggings	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797677788	item	DaBotTwo	8	39800	dungeon.are	39830	a Battleworn cape	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797677788	item	DaBotTwo	8	39800	dungeon.are	39828	Sound sleeves	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797677788	item	DaBotTwo	8	39800	dungeon.are	39828	Battleworn sleeves	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797677788	item	DaBotTwo	8	39800	dungeon.are	39823	a Moth-eaten jerkin	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797677788	item	DaBotTwo	8	39800	dungeon.are	39824	a Rusted hood	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797677788	item	DaBotTwo	8	39800	dungeon.are	39828	Sturdy sleeves	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797677788	item	DaBotTwo	8	39800	dungeon.are	39822	Plain fist wraps	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797677788	item	DaBotTwo	8	39800	dungeon.are	39830	a Frayed cloak	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797677788	item	DaBotTwo	8	39800	dungeon.are	39829	a Frayed kite shield	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797677788	item	DaBotTwo	8	39800	dungeon.are	39829	a Rusted kite shield	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797677788	coin	DaBotTwo	8	39800	dungeon.are	+7038	other	salvage	-	7040305685
+1797677788	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 11 pieces: 70s 38c.	-	-
+1797677788	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	remove	'sturdy hood'	You stop using a Sturdy hood.	-	-
+1797677789	item	DaBotTwo	8	39800	dungeon.are	39920	a chipped amethyst	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797677789	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	socket	'chipped amethyst' 'sturdy hood'	Mirabel sets a chipped amethyst with a few quick turns of her pliers. // A Sturdy hood has 1 socket: //   1) a chipped amethyst	-	-
+1797677789	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	wear	'sturdy hood'	You wear a Sturdy hood on your head.	-	-
+1797677790	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	remove	'robe valhalla'	You stop using a robe of Valhalla.	-	-
+1797677790	item	DaBotTwo	8	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797677790	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	socket	'chipped emerald' 'robe valhalla'	Mirabel sets a chipped emerald with a few quick turns of her pliers. // A robe of Valhalla has 1 socket: //   1) a chipped emerald	-	-
+1797677791	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	wear	'robe valhalla'	You wear a robe of Valhalla on your body.	-	-
+1797677792	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	remove	'ironmarch leggings'	You stop using Ironmarch leggings.	-	-
+1797677792	item	DaBotTwo	8	39800	dungeon.are	39920	a chipped amethyst	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797677792	cmd	DaBotTwo	8	39800	dungeon.are	standing	58	0	-	socket	'chipped amethyst' 'ironmarch leggings'	Mirabel sets a chipped amethyst with a few quick turns of her pliers. // Ironmarch leggings has 1 socket: //   1) a chipped amethyst	-	-
+1797677793	cmd	DaBotTwo	8	39800	dungeon.are	standing	58	0	-	wear	'ironmarch leggings'	You wear Ironmarch leggings on your legs.	-	-
+1797677794	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	remove	'grim amulet'	You stop using a Grim amulet.	-	-
+1797677795	item	DaBotTwo	8	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797677795	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	socket	'chipped ruby' 'grim amulet'	Mirabel sets a chipped ruby with a few quick turns of her pliers. // A Grim amulet has 1 socket: //   1) a chipped ruby	-	-
+1797677795	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	wear	'grim amulet'	You wear a Grim amulet around your neck.	-	-
+1797677796	state	DaBotTwo	8	39800	dungeon.are	lvl=8 hp=156/270 mana=245/296 mv=173/235 align=-796 exp=18095 coin=7040305685 bank=0 qp=2961 prac=22 train=3 stash=1/50 remorts=1
+1797677796	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	score		| Name:     DaBotTwo | Level:           8 | Class:      Monk | // | Played:   28 hours | Sex:          Male | Guild:      Monk | // | Age:      18 years | Race:        Human | Castle:     None |	-	+
+1797677797	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	practice		dagger              20%  whip                15%  dodge               75%   // hand to hand        76%  kick                75%  recall             100%   // You have 22 practice sessions left.	-	-
+1797677799	area	DaBotTwo	8	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	823	west
+1797677799	cmd	DaBotTwo	8	4649	dresden_xmas.are	standing	57	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797677800	cmd	DaBotTwo	8	2401	dresden_xmas.are	standing	57	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797677802	cmd	DaBotTwo	8	2402	dresden_xmas.are	standing	57	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797677803	cmd	DaBotTwo	8	2415	dresden_xmas.are	standing	57	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797677805	cmd	DaBotTwo	8	2470	dresden_xmas.are	standing	57	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797677806	cmd	DaBotTwo	8	2471	dresden_xmas.are	standing	57	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797677808	cmd	DaBotTwo	8	4319	dresden_xmas.are	standing	57	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797677809	cmd	DaBotTwo	8	4319	dresden_xmas.are	standing	57	0	-	train	con	Your constitution increases!	-	-
+1797677810	cmd	DaBotTwo	8	4319	dresden_xmas.are	standing	57	0	-	train	con	Your constitution increases!	-	-
+1797677811	cmd	DaBotTwo	8	4319	dresden_xmas.are	standing	57	0	-	train	con	(Tip: TRAIN <stat> <number> trains several at once.) // Your constitution increases!	-	-
+1797677812	cmd	DaBotTwo	8	2471	dresden_xmas.are	standing	57	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797677814	cmd	DaBotTwo	8	2470	dresden_xmas.are	standing	57	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797677815	cmd	DaBotTwo	8	2415	dresden_xmas.are	standing	57	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797677816	cmd	DaBotTwo	8	2402	dresden_xmas.are	standing	57	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797677818	cmd	DaBotTwo	8	2401	dresden_xmas.are	standing	57	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797677819	cmd	DaBotTwo	8	4649	dresden_xmas.are	standing	57	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797677821	area	DaBotTwo	8	39800	dungeon.are	dresden_xmas.are	dungeon.are	22	east
+1797677821	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797677823	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797677823	area	DaBotTwo	8	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
