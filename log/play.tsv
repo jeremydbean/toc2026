@@ -57111,3 +57111,16 @@
 1797677708	cmd	DaBotTwo	8	40262	dungeon.are	standing	58	0	-	wear	'frayed sabatons'	You do not have that item.	-	-
 1797677708	cmd	DaBotTwo	8	40263	dungeon.are	standing	58	0	-	south		The drowned sanctum //   The walls are crusted with barnacles and pale coral.  The water here is // very still and very black.  A throne of coral and bone rises from a black	-	+
 1797677709	cmd	DaBotTwo	8	40263	dungeon.are	standing	58	0	-	kill	foe	Mother Brine the Sunken Queen dodges your attack. // Your punch hits Mother Brine the Sunken Queen. // Your punch scratches Mother Brine the Sunken Queen.	-	-
+1797677764	got	DaBotTwo	8	40263	dungeon.are	39832	an Arcane bracer of Breas	armor	8	1632	autoloot	corpse of Mother Brine the Sunken Queen
+1797677764	got	DaBotTwo	8	40263	dungeon.are	39920	a chipped amethyst	treasure	1	1	autoloot	corpse of Mother Brine the Sunken Queen
+1797677764	coin	DaBotTwo	8	40263	dungeon.are	+1	loot	autoloot	corpse of Mother Brine the Sunken Queen	7040298633
+1797677764	coin	DaBotTwo	8	40263	dungeon.are	+14	loot	(violence)	corpse of Mother Brine the Sunken Queen	7040298647
+1797677764	cmd	DaBotTwo	8	40263	dungeon.are	standing	58	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 7 (6/21 cleared), 107 min left. // This run: +3.4 levels (cap 0), 7341 experience, 449 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797677764	cmd	DaBotTwo	8	40263	dungeon.are	standing	58	0	-	wear	'arcane bracer breas'	You wear an Arcane bracer of Breas around your left wrist.	-	-
+1797677764	cmd	DaBotTwo	8	40263	dungeon.are	standing	57	0	-	wear	'arcane bracer breas'	You do not have that item.	-	-
+1797677765	item	DaBotTwo	8	40263	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=59 cond=100 inside=0	dungeon
+1797677765	item	DaBotTwo	8	40263	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=53 cond=100 inside=0	dungeon
+1797677765	item	DaBotTwo	8	40263	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797677765	item	DaBotTwo	8	40263	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=64 cond=100 inside=0	dungeon
+1797677765	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	12	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797677765	cmd	DaBotTwo	8	39800	dungeon.are	standing	57	0	-	dungeon	leave	You are not in a dungeon.	-	-

@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797677707
+LogO 1797677765
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 8
 Tru  70
-Plyd 101791
+Plyd 101849
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -48,13 +48,13 @@ LegacyPct 1 75 'search'
 LegacyPct 1 75 'steal'
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 31 7
-MeleeRatio 1170 31
+SkillDamage 0 32 8
+MeleeRatio 1181 32
 Scro 22
 Room 39800
-Dungeon 141 1797678178 20806 926 925
-DRenown 710 710 0 20806 183 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
-DMastery drowned 1
+Dungeon 0 1797678178 20806 926 786
+DRenown 720 720 0 20806 193 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
+DMastery drowned 2
 DMastery bandit 2
 DMastery frost 1
 DMastery fungal 3
@@ -64,10 +64,10 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
 DMastery void 1
-HMV  154 265 243 289 162 235
+HMV  156 270 245 296 173 235
 NewGold 13229
 NewPlat 6908
-NewCopp 6016
+NewCopp 6047
 NewSilv 26
 BankCP 0
 IntTime 1797648058
@@ -76,7 +76,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1615
+AchKills 1617
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -147,9 +147,9 @@ Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 20
-AchCount dungeon-runs 17
+AchCount dungeon-runs 18
 AchCount dungeon-floors 60
-AchCount dungeon-bosses 17
+AchCount dungeon-bosses 18
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 2
 AchCount gems-combined 12
@@ -158,7 +158,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797677707
+LastOut  1797677765
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -169,8 +169,8 @@ SesKill  26
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2862
-Exp  17341
+QuestPnts 2961
+Exp  18095
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -208,7 +208,7 @@ HeraldPamphlet 1
 Save  -2
 Alig  -796
 Dam   3
-ACs 71 71 71 71
+ACs 66 66 66 66
 Attr 13 13 18 18 15 8
 AMod 0 0 1 3 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -238,9 +238,9 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'stone skin'   7   8 -17  17          0          0
-AffD 'sanctuary'  27  58   0   0        128          0
-AffD 'haste'  28  58   3   2    2097152          0
+AffD 'stone skin'   7   7 -17  17          0          0
+AffD 'sanctuary'  27  57   0   0        128          0
+AffD 'haste'  28  57   3   2    2097152          0
 End
 
 #O
@@ -592,7 +592,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 185 0 0
+Val  0 0 184 0 0
 End
 
 #O
@@ -1152,6 +1152,56 @@ Cond 100
 Repd 0
 Val  7 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name frayed sabatons junk~
+ShD  Frayed sabatons~
+Desc Frayed sabatons lie here.~
+Wear 8
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe frayed sabatons junk provenance~ Frayed sabatons, item level 8.
+Quality: junk; made for a cleric.
+Found by DaBotTwo on floor 4 of Halls beneath the Tide (run 141), 2026-12-19; serial 1797677707000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name arcane bracer breas magic~
+ShD  an Arcane bracer of Breas~
+Desc An Arcane bracer of Breas lies here.~
+ExtF 64
+Wear 14
+Lev  8
+Cost 1632
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 8 -1 7 12 0 0
+Affect -1 8 -1 -2 17 0 0
+Affect -1 8 -1 5 13 0 0
+ExDe arcane bracer breas magic provenance~ an Arcane bracer of Breas, item level 8.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 4 of Halls beneath the Tide (run 141), 2026-12-19; serial 1797677764000.
+~
+End
+
+#O
+Vnum 39920
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
 End
 
 #STASH
