@@ -56305,3 +56305,27 @@
 1797674775	cmd	DaBotTwo	54	40003	dungeon.are	standing	40	0	-	west		A chamber of frozen pillars //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.	-	+
 1797674776	cmd	DaBotTwo	54	40002	dungeon.are	standing	40	0	-	west		A Healing Room //   Somewhere ice cracks with a sound like a breaking bone.  A low wind moans // through the passages, bitterly cold.  This is a healing room.  Nothing is	-	+
 1797674777	cmd	DaBotTwo	54	40002	dungeon.are	standing	40	0	-	sleep		You go to sleep.	-	-
+1797675000	cmd	DaBotTwo	54	40002	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797675001	cmd	DaBotTwo	54	40003	dungeon.are	standing	100	0	-	east		A chamber of frozen pillars //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1797675002	cmd	DaBotTwo	54	40004	dungeon.are	standing	100	0	-	east		A cold vaulted hall //   Frost feathers every surface in delicate white ferns.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797675004	cmd	DaBotTwo	54	40005	dungeon.are	standing	100	0	-	east		A cold vaulted hall //   Snow has drifted in through cracks above and lies knee deep.  Every sound // is muffled, as if the cold swallows it.	-	+
+1797675005	cmd	DaBotTwo	54	40006	dungeon.are	standing	100	0	-	south		A cave of packed snow //   Every sound is muffled, as if the cold swallows it.  Old furs lie frozen // stiff in a corner, their owner long gone.	-	+
+1797675006	cmd	DaBotTwo	54	40007	dungeon.are	standing	100	0	-	south		A tunnel of blue ice //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.	-	+
+1797675008	cmd	DaBotTwo	54	40008	dungeon.are	standing	100	0	-	south		A cave of black ice //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frozen footprints, far too large, lead off into the dark.	-	+
+1797675009	cmd	DaBotTwo	54	40009	dungeon.are	standing	100	0	-	south		A frozen stair going down //   Blue light seeps through the ice from somewhere far above.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.  Steps cut into	-	+
+1797675010	cmd	DaBotTwo	54	40030	dungeon.are	standing	100	0	-	down		Found for you: a Rusted girdle. // Not an upgrade: -4% toughness over Ironbinding, a sash. // Found for you: a Plain circlet.	-	+
+1797675012	cmd	DaBotTwo	54	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797675013	cmd	DaBotTwo	54	40031	dungeon.are	standing	100	0	-	east		A frost-rimed landing //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797675015	cmd	DaBotTwo	54	40031	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Blizzard Demon! // Your backstab >>> ANNIHILATES <<< A Blizzard Demon! // Your backstab does UNSPEAKABLE things to A Blizzard Demon!	-	-
+1797675037	got	DaBotTwo	54	40031	dungeon.are	39834	a Champion's amulet of the Fox	armor	54	29203416	autoloot	corpse of A Blizzard Demon
+1797675037	coin	DaBotTwo	54	40031	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	6908891907
+1797675037	coin	DaBotTwo	54	40031	dungeon.are	+106	loot	(violence)	corpse of A Blizzard Demon	6908892013
+1797675037	cmd	DaBotTwo	54	40031	dungeon.are	standing	89	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 54 (1/21 cleared), 98 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797675038	cmd	DaBotTwo	54	40032	dungeon.are	standing	89	0	-	east		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.  This is a	-	+
+1797675039	cmd	DaBotTwo	54	40032	dungeon.are	standing	89	0	-	fill	skin spring	Your container is full.	-	-
+1797675040	cmd	DaBotTwo	54	40033	dungeon.are	standing	89	0	-	east		A wind-scoured passage //   Old furs lie frozen stiff in a corner, their owner long gone.  A low wind // moans through the passages, bitterly cold.	-	+
+1797675042	cmd	DaBotTwo	54	40033	dungeon.are	standing	89	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a Giant! // Your backstab >>> ANNIHILATES <<< a Giant! // Your backstab does UNSPEAKABLE things to a Giant!	-	-
+1797675064	coin	DaBotTwo	54	40033	dungeon.are	+1	loot	autoloot	corpse of a Giant	6908892014
+1797675064	coin	DaBotTwo	54	40033	dungeon.are	+104	loot	(violence)	corpse of a Giant	6908892118
+1797675064	cmd	DaBotTwo	54	40033	dungeon.are	standing	82	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 54 (2/21 cleared), 97 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797675065	cmd	DaBotTwo	54	40033	dungeon.are	standing	82	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a Storm Giant! // Your backstab >>> ANNIHILATES <<< a Storm Giant! // Your backstab does UNSPEAKABLE things to a Storm Giant!	-	-
