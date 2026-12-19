@@ -56086,3 +56086,35 @@
 1797672258	cmd	DaBotTwo	54	40242	dungeon.are	standing	92	0	-	get	all chest	You get Boneloop, a signet from an iron-bound chest. // Upgrade: +5% damage per round over a Keen signet of Draga (+1 hidden). // You get 4380 gold coins from an iron-bound chest.	-	-
 1797672258	cmd	DaBotTwo	54	40242	dungeon.are	standing	92	0	-	wear	'boneloop signet'	You stop using a Superior ring of Valhalla. // You wear Boneloop, a signet on your left finger.	-	-
 1797672259	cmd	DaBotTwo	54	40231	dungeon.are	standing	88	0	-	south		A slime-slick passage //   Puffballs the size of barrels lean against each other, ready to burst.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797672261	cmd	DaBotTwo	54	40232	dungeon.are	standing	88	0	-	south		A damp, spore-filled cavern //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797672262	cmd	DaBotTwo	54	40232	dungeon.are	standing	88	0	-	kill	foe	A Dwarven Miner dodges your attack. // Your stab <<< ERADICATES >>> A Dwarven Miner! // Your stab <<< ERADICATES >>> A Dwarven Miner!	-	-
+1797672271	coin	DaBotTwo	54	40232	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6529250082
+1797672271	coin	DaBotTwo	54	40232	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	6529250190
+1797672271	cmd	DaBotTwo	54	40232	dungeon.are	standing	85	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 54 (10/18 cleared), 98 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797672272	cmd	DaBotTwo	54	40239	dungeon.are	standing	85	0	-	south		A damp, spore-filled cavern //   Clusters of tiny luminous mushrooms make a field of faint green stars. // The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797672274	cmd	DaBotTwo	54	40239	dungeon.are	standing	85	0	-	kill	foe	A Dwarven Miner dodges your attack. // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your stab *** DEVASTATES *** A Dwarven Miner!	-	-
+1797672280	got	DaBotTwo	54	40239	dungeon.are	39824	a Frayed helm	armor	54	14601708	autoloot	corpse of A Dwarven Miner
+1797672280	coin	DaBotTwo	54	40239	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6529250191
+1797672280	coin	DaBotTwo	54	40239	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	6529250291
+1797672280	cmd	DaBotTwo	54	40239	dungeon.are	standing	86	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 54 (11/18 cleared), 98 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797672281	cmd	DaBotTwo	54	40240	dungeon.are	standing	86	0	-	east		A hall of shelf fungus //   Puffballs the size of barrels lean against each other, ready to burst. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797672282	cmd	DaBotTwo	54	40240	dungeon.are	standing	86	0	-	kill	foe	Your stab <<< ERADICATES >>> A Dwarven Miner! // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your stab <<< ERADICATES >>> A Dwarven Miner!	-	-
+1797672295	coin	DaBotTwo	54	40240	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6529250292
+1797672295	coin	DaBotTwo	54	40240	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	6529250398
+1797672295	cmd	DaBotTwo	54	40240	dungeon.are	standing	87	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 54 (12/18 cleared), 98 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797672296	cmd	DaBotTwo	54	40240	dungeon.are	standing	87	0	-	unlock	east	*Click*	-	-
+1797672296	cmd	DaBotTwo	54	40240	dungeon.are	standing	87	0	-	open	east	Ok.	-	-
+1797672296	cmd	DaBotTwo	54	40241	dungeon.are	standing	87	0	-	east		A sealed spore cellar //   Puffballs the size of barrels lean against each other, ready to burst. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797672298	cmd	DaBotTwo	54	40241	dungeon.are	standing	87	0	-	unlock	chest	*Click*	-	-
+1797672298	cmd	DaBotTwo	54	40241	dungeon.are	standing	87	0	-	open	chest	Ok.	-	-
+1797672298	got	DaBotTwo	54	40241	dungeon.are	39964	a flawless diamond	treasure	24	1224960	get	an iron-bound chest
+1797672298	got	DaBotTwo	54	40241	dungeon.are	39825	Plain greaves	armor	54	14601708	get	an iron-bound chest
+1797672298	coin	DaBotTwo	54	40241	dungeon.are	+43800000	loot	get	an iron-bound chest	6573050398
+1797672298	cmd	DaBotTwo	54	40241	dungeon.are	standing	87	0	-	get	all chest	You get a flawless diamond from an iron-bound chest. // You get Plain greaves from an iron-bound chest. // Not an upgrade: -2% damage per round over Grim legguards of Breas.	-	+
+1797672300	cmd	DaBotTwo	54	40240	dungeon.are	standing	87	0	-	west		A hall of shelf fungus //   Puffballs the size of barrels lean against each other, ready to burst. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797672301	cmd	DaBotTwo	54	40239	dungeon.are	standing	87	0	-	west		A damp, spore-filled cavern //   Clusters of tiny luminous mushrooms make a field of faint green stars. // The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797672302	cmd	DaBotTwo	54	40238	dungeon.are	standing	87	0	-	west		A damp, spore-filled cavern //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1797672304	cmd	DaBotTwo	54	40238	dungeon.are	standing	87	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Miner! // Your backstab >>> ANNIHILATES <<< A Dwarven Miner! // Your backstab does UNSPEAKABLE things to A Dwarven Miner!	-	-
+1797672304	got	DaBotTwo	54	40238	dungeon.are	39828	Battleworn vambraces	armor	54	14601708	autoloot	corpse of A Dwarven Miner
+1797672304	coin	DaBotTwo	54	40238	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6573050399
+1797672304	coin	DaBotTwo	54	40238	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	6573050499
