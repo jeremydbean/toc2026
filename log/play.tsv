@@ -55272,3 +55272,43 @@
 1797669061	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'sound torc'	A) a Sound torc -- Common, item level 54 // B) a Keen pendant of the Bear -- Magic, item level 24 (worn) //                        A            B	-	+
 1797669062	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'keen hauberk draga'	A) a Keen hauberk of Draga -- Magic, item level 54 // B) Runehide, a hauberk -- Rare, item level 51 (worn) //                        A            B	-	+
 1797669064	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'cracked dirk'	A) a Cracked dirk -- Junk, item level 54 // B) Oakreaver, a stiletto -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797669066	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'warding buckler breas'	A) a Warding buckler of Breas -- Magic, item level 54 // B) a kite shield of Draga -- Magic, item level 54 (worn) //                        A            B	-	+
+1797669067	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'rusted sabatons'	A) Rusted sabatons -- Junk, item level 54 // B) Grim sandals of Draga -- Magic, item level 41 (worn) //                        A            B	-	+
+1797669069	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'battleworn scourge'	A) a Battleworn scourge -- Junk, item level 54 // B) Oakreaver, a stiletto -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797669071	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'frayed knife'	A) a Frayed knife -- Junk, item level 54 // B) Oakreaver, a stiletto -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797669072	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'cracked boots'	A) Cracked boots -- Junk, item level 54 // B) Grim sandals of Draga -- Magic, item level 41 (worn) //                        A            B	-	+
+1797669074	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	0	-	compare	'grimshroud robe'	A) Grimshroud, a robe -- Rare, item level 54 (+1 hidden) // B) Runehide, a hauberk -- Rare, item level 51 (worn) //                        A            B	-	+
+1797669076	cmd	DaBotTwo	54	39800	dungeon.are	standing	61	7	-	wear	upgrade	You stop using Gloomband, an armband. // You wear Ravencuff, a cuff around your left wrist. // You stop using The Charm of Grey Hours.	-	+
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39823	a Plain hauberk	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39820	a Fine dagger	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39826	Fine sandals	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39826	Plain boots	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39820	a Sturdy scourge	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39823	a Plain breastplate	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39830	a Fine cape	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39834	a Sound torc	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39823	a Keen hauberk of Draga	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39820	a Cracked dirk	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39829	a Warding buckler of Breas	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39830	a Sturdy cape	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39826	Rusted sabatons	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39820	a Battleworn scourge	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39820	a Frayed knife	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39833	a Cracked ring	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39820	a Sound knife	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39826	Cracked boots	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	item	DaBotTwo	54	39800	dungeon.are	39833	a Rusted ring	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797669076	coin	DaBotTwo	54	39800	dungeon.are	+306635868	other	salvage	-	5897062657
+1797669076	cmd	DaBotTwo	54	39800	dungeon.are	standing	63	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 306p 63g 58s 68c.	-	-
+1797669077	coin	DaBotTwo	54	39800	dungeon.are	-17908020	spent	combine	-	5879154637
+1797669077	item	DaBotTwo	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797669077	item	DaBotTwo	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797669077	item	DaBotTwo	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797669077	item	DaBotTwo	54	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797669077	item	DaBotTwo	54	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797669077	got	DaBotTwo	54	39800	dungeon.are	39916	a radiant emerald	treasure	36	3857112	combine	-
+1797669077	cmd	DaBotTwo	54	39800	dungeon.are	standing	63	0	-	combine	all emerald	You pay Mirabel 17p 90g 80s 20c, and she works down the tray: //   3 flawless emeralds into a perfect emerald //   3 perfect emeralds into a radiant emerald	-	-
+1797669078	cmd	DaBotTwo	54	39800	dungeon.are	standing	63	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 662 (135 of the 300 a day allows earned today).  Boun	-	+
+1797669079	cmd	DaBotTwo	54	40000	dungeon.are	standing	63	10	-	dungeon	start	Found for you: a Sturdy pendant. // About the same as a Keen pendant of the Bear. // Hollis Vane unlocks the grille.  "The Starless Reach," he says.	-	+
+1797669082	cmd	DaBotTwo	54	40000	dungeon.are	standing	63	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797669084	cmd	DaBotTwo	54	40015	dungeon.are	standing	63	0	-	north		A Healing Room //   Faint, dying stars drift past far below, too slow to watch.  Shards of // rock hang in the air, turning slowly, never falling.  This is a healing	-	+
