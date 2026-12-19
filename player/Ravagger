@@ -2,7 +2,7 @@
 Name Ravagger~
 Id   56640
 Serial 3950626
-LogO 1797723736
+LogO 1797723763
 Vers 4
 Prom ~
 Race human~
@@ -25,7 +25,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 23
-Plyd 46442
+Plyd 46469
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -35,11 +35,11 @@ Scro 22
 Room 16002
 Dungeon 0 1796520777 0 0 0
 DRenown 4 4 0 20793 4 0 0 0 0 20793 2970 0 7 4 0 5 1 0 1 5 1 1 15 1 -
-HMV  174 293 723 1003 179 232
-NewGold 28
-NewPlat 16
-NewCopp 117
-NewSilv 33
+HMV  182 293 729 1003 191 232
+NewGold 33
+NewPlat 18
+NewCopp 200
+NewSilv 43
 BankCP 0
 IntTime 1797650564
 IntTotal 0
@@ -47,7 +47,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 181
+AchKills 182
 AchQuests 0
 AchDeaths 7
 AchExplore 0
@@ -104,11 +104,11 @@ AchSet rooms 17 24-25 29 38 40-42 44-45 51 53 55 58 61 63 101-129 300 305 315-32
 AchSet psi-disciplines 2-3 ~
 AchSet map-areas 125046133 ~
 AchSet explored-areas 477615788 1879269688 ~
-AchSet bestiary-slain 101-109 1100 1110-1112 2104-2105 2107 2430 2433-2435 3501 3503-3505 3702-3706 3709-3716 3720 3724 3738 3806 4457-4459 5101-5107 6000 6002 6600-6608 7002 7520-7521 9201 9205 9401 9403-9406 9519 9562 14004 14007 14009 14012-14013 14017 15018 24300-24301 24303 24305 24307 24309-24311 24313 25104 25106 25110 28120 ~
+AchSet bestiary-slain 101-109 1100 1110-1112 2104-2105 2107 2430 2433-2435 3501 3503-3505 3702-3706 3709-3716 3720 3724 3738 3806 4457-4459 5101-5107 6000 6002 6600-6608 7002 7520-7521 9201 9205 9401 9403-9406 9519 9562 14004 14007 14009 14012-14013 14017 15018 16012 24300-24301 24303 24305 24307 24309-24311 24313 25104 25106 25110 28120 ~
 AchSet bestiary-seen 101-111 113 300 309 804 1100 1110-1112 1114-1115 1122 1125 1133 1502-1505 1507-1515 2101 2104-2105 2107 2425 2430-2435 3501-3505 3702-3706 3709-3716 3720 3724 3738 3801 3806 4200 4400 4444-4446 4448-4452 4456-4459 4468-4469 4600 4801 5101-5107 5619-5620 6000 6002-6003 6005 6102-6103 6600-6608 7000 7002 7005-7006 7500-7501 7504-7505 7508 7515 7520-7521 9201 9204-9205 9207 9232 9401 9403-9406 9519-9520 9533 9537 9540 9542-9544 9562 9568 9592 11007-11008 13003 14000-14001 14003-14007 14009 14011-14013 14017-14018 14021 15006 15011 15013 15015-15016 15018-15019 15021 15030 16012 20111 24001-24008 24103 24300-24301 24303 24305-24311 24313-24314 24318 25104 25106 25110 28114 28120 28122 ~
 AchSet bestiary-holiday 202433-202434 204459 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204456 204458-204459 204468 ~
-LastOut  1797723736
+LastOut  1797723763
 Rested 2442 0
 Daily 0 0 0 0 0
 SesLogin 1796940888
@@ -168,7 +168,7 @@ Pnts 40
 TSex 1
 LLev 1
 HMVP 301 1003 232
-Cond 0 39 39
+Cond 0 38 38
 Sk 43 'ego whip'
 Sk 43 'psionic armor'
 Sk 44 'pyrotechnics'
@@ -193,44 +193,44 @@ Sk 75 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'armor'  66   5 -20  17          0          0
-AffD 'bless'  65   5   8  18          0          0
-AffD 'bless'  67   5  -8  24          0          0
-AffD 'shield'  64   5 -20  17          0          0
-AffD 'sanctuary'  59   5   0   0        128          0
-AffD 'haste'  61   5   4   2    2097152          0
-AffD 'fly'  67   5   0   0     524288          0
-AffD 'pass door'  63   5   0   0    1048576          0
-AffD 'protection evil'  68   5   0   0       8192          0
-AffD 'fire shield'  70   5   0   0          0          8
-AffD 'giant strength'  64   5   4   1          0          0
-AffD 'frenzy'  64   5  11  18          0          0
-AffD 'frenzy'  70   5  11  19          0          0
-AffD 'frenzy'  66   5 110  17          0          0
-AffD 'infravision'  64   5   0   0        512          0
-AffD 'detect invis'  63   5   0   0          8          0
-AffD 'detect hidden'  63   5   0   0         32          0
-AffD 'detect magic'  66   5   0   0         16          0
-AffD 'detect good'  64   5   0   0          0          2
-AffD 'detect evil'  64   5   0   0          4          0
-AffD 'power gloves'  68   5   7  19          0          0
-AffD 'shroud'  64   5 -35  17          0          0
-AffD 'empower'  16   5   0   0          0          0
-AffD 'sanctuary'  20   5   0   0        128          0
-AffD 'haste'  14   5   4   2    2097152          0
-AffD 'fly'  17   5   0   0     524288          0
-AffD 'pass door'  15   5   0   0    1048576          0
-AffD 'protection evil'  17   5   0   0       8192          0
-AffD 'fire shield'  19   5   0   0          0          8
-AffD 'giant strength'  16   5  15   1          0          0
-AffD 'empower'  17   5  15   3          0          0
-AffD 'empower'  19   5  15   4          0          0
-AffD 'empower'  17   5  11   2          0          0
-AffD 'empower'  18   5  15   5          0          0
-AffD 'empower'  20   5  20  18          0          0
-AffD 'empower'  17   5  20  19          0          0
-AffD 'empower'  16   5 -100  17          0          0
-AffD 'empower'  16   5  50  16          0          0
+AffD 'armor'  66   4 -20  17          0          0
+AffD 'bless'  65   4   8  18          0          0
+AffD 'bless'  67   4  -8  24          0          0
+AffD 'shield'  64   4 -20  17          0          0
+AffD 'sanctuary'  58   4   0   0        128          0
+AffD 'haste'  60   4   4   2    2097152          0
+AffD 'fly'  67   4   0   0     524288          0
+AffD 'pass door'  63   4   0   0    1048576          0
+AffD 'protection evil'  67   4   0   0       8192          0
+AffD 'fire shield'  70   4   0   0          0          8
+AffD 'giant strength'  63   4   4   1          0          0
+AffD 'frenzy'  63   4  11  18          0          0
+AffD 'frenzy'  70   4  11  19          0          0
+AffD 'frenzy'  65   4 110  17          0          0
+AffD 'infravision'  64   4   0   0        512          0
+AffD 'detect invis'  63   4   0   0          8          0
+AffD 'detect hidden'  63   4   0   0         32          0
+AffD 'detect magic'  66   4   0   0         16          0
+AffD 'detect good'  64   4   0   0          0          2
+AffD 'detect evil'  64   4   0   0          4          0
+AffD 'power gloves'  68   4   7  19          0          0
+AffD 'shroud'  63   4 -35  17          0          0
+AffD 'empower'  16   4   0   0          0          0
+AffD 'sanctuary'  20   4   0   0        128          0
+AffD 'haste'  14   4   4   2    2097152          0
+AffD 'fly'  17   4   0   0     524288          0
+AffD 'pass door'  15   4   0   0    1048576          0
+AffD 'protection evil'  17   4   0   0       8192          0
+AffD 'fire shield'  19   4   0   0          0          8
+AffD 'giant strength'  15   4  15   1          0          0
+AffD 'empower'  17   4  15   3          0          0
+AffD 'empower'  18   4  15   4          0          0
+AffD 'empower'  17   4  11   2          0          0
+AffD 'empower'  17   4  15   5          0          0
+AffD 'empower'  20   4  20  18          0          0
+AffD 'empower'  17   4  20  19          0          0
+AffD 'empower'  16   4 -100  17          0          0
+AffD 'empower'  16   4  50  16          0          0
 End
 
 #O
@@ -567,6 +567,17 @@ Cost 100000
 Cond 100
 Repd 0
 Val  1 0 15 0 0
+End
+
+#O
+Vnum 16012
+Nest 0
+Wear -1
+Lev  33
+Cost 11200000
+Cond 100
+Repd 0
+Affect -1 33 -1 2 17 0 0
 End
 
 #END
