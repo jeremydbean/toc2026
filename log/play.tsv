@@ -52191,3 +52191,12 @@
 1797650060	cmd	DaBotTwo	53	40019	dungeon.are	standing	100	0	-	west		A hall of shelf fungus //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
 1797650062	cmd	DaBotTwo	53	40024	dungeon.are	standing	100	0	-	west		A spore-choked shaft going down //   A slow drip feeds a pool skinned over with a scum of yellow slime.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  A	-	+
 1797650063	cmd	DaBotTwo	53	40024	dungeon.are	standing	100	0	-	kill	foe	Ursel the Stairwarden dodges your attack. // Your stab MANGLES Ursel the Stairwarden! // Ursel the Stairwarden parries your attack.	-	-
+1797650149	got	DaBotTwo	53	40024	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Ursel the Stairwarden
+1797650149	got	DaBotTwo	53	40024	dungeon.are	39830	a Sturdy cape	armor	53	14331306	autoloot	corpse of Ursel the Stairwarden
+1797650149	coin	DaBotTwo	53	40024	dungeon.are	+2	loot	autoloot	corpse of Ursel the Stairwarden	2869939673
+1797650149	coin	DaBotTwo	53	40024	dungeon.are	+106	loot	(violence)	corpse of Ursel the Stairwarden	2869939779
+1797650149	cmd	DaBotTwo	53	40024	dungeon.are	standing	63	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 53 (24/24 cleared), 98 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 2736 experience, 16 quest points.	-	+
+1797650150	cmd	DaBotTwo	53	40030	dungeon.are	standing	63	0	-	down		Found for you: a Plain halberd. // Not an upgrade: -43% damage per round over Gloomfang, a dagger. // Found for you: Keen legguards.	-	+
+1797650151	cmd	DaBotTwo	53	40030	dungeon.are	standing	63	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797650153	cmd	DaBotTwo	53	40031	dungeon.are	standing	63	0	-	east		A damp, spore-filled cavern //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797650155	cmd	DaBotTwo	53	40031	dungeon.are	standing	63	0	-	backstab	foe	Your backstab misses A Dwarven Miner.	-	-
