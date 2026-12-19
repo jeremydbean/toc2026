@@ -58515,3 +58515,32 @@
 1797686230	cmd	Trentlin	9	40010	dungeon.are	standing	100	0	-	east		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.	-	+
 1797686231	cmd	Trentlin	9	40014	dungeon.are	standing	100	0	-	north		A sulphur-choked passage //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.	-	+
 1797686233	cmd	Trentlin	9	40014	dungeon.are	standing	100	0	-	backstab	new	Your backstab misses a fire newt mother.	-	-
+1797686239	cmd	Trentlin	9	40014	dungeon.are	fighting	100	0	fight	trip		You trip a fire newt mother and a fire newt mother goes down! // Your trip scratches a fire newt mother.	-	-
+1797686240	coin	Trentlin	9	40014	dungeon.are	+2	loot	autogold	corpse of a fire newt mother	24230235075
+1797686247	cmd	Trentlin	9	40014	dungeon.are	standing	100	0	-	look	in co	Corpse of a fire newt mother contains: //      Nothing.	-	-
+1797686249	coin	Trentlin	9	40014	dungeon.are	+14	loot	sacrifice	-	24230235089
+1797686249	cmd	Trentlin	9	40014	dungeon.are	standing	100	0	-	sacrifice	co	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797686249	cmd	Trentlin	9	40014	dungeon.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797686251	cmd	Trentlin	9	40014	dungeon.are	standing	100	0	-	look		A sulphur-choked passage //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.	-	+
+1797686253	cmd	Trentlin	9	40010	dungeon.are	standing	100	0	-	south		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.	-	+
+1797686254	cmd	Trentlin	9	40000	dungeon.are	standing	100	0	-	west		The foot of the cinder stair //   Black glass crunches underfoot where the rock once ran like water.  The // stone underfoot is warm, and in places hot to the touch.  The stair you	-	+
+1797686255	cmd	Trentlin	9	40004	dungeon.are	standing	100	0	-	south		A cavern of ash //   The stone underfoot is warm, and in places hot to the touch.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797686258	coin	Trentlin	9	40004	dungeon.are	+700	loot	autogold	corpse of a fire newt mother	24230235789
+1797686258	coin	Trentlin	9	40004	dungeon.are	+16	loot	autogold	corpse of a fire newt mother	24230235805
+1797686258	cmd	Trentlin	9	40004	dungeon.are	standing	100	1	-	backstab	new	Your backstab mauls a fire newt mother. // Your backstab hits a fire newt mother. // Your backstab wounds a fire newt mother.	-	+
+1797686261	cmd	Trentlin	9	40004	dungeon.are	standing	100	0	-	look	in co	Corpse of a fire newt mother contains: //      Nothing.	-	-
+1797686264	coin	Trentlin	9	40004	dungeon.are	+14	loot	sacrifice	-	24230235819
+1797686264	cmd	Trentlin	9	40004	dungeon.are	standing	100	0	-	sacrifice	co	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797686265	cmd	Trentlin	9	40008	dungeon.are	standing	100	0	-	east		A chamber of cracked basalt //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.	-	+
+1797686267	cmd	Trentlin	9	40008	dungeon.are	standing	100	0	-	backstab	ba	Your backstab misses the fire bat. // Your backstab wounds the fire bat. // Your backstab mauls the fire bat.	-	-
+1797686267	coin	Trentlin	9	40008	dungeon.are	+2	loot	autogold	corpse of the fire bat	24230235821
+1797686274	cmd	Trentlin	9	40008	dungeon.are	standing	100	0	-	look	in co	Corpse of the fire bat contains: //      Sound greaves //      a pale healing draught	-	-
+1797686277	cmd	Trentlin	9	40008	dungeon.are	standing	100	0	-	sacrifice	co	Corpse of the fire bat still holds 2 things, which would go with it.  GET ALL from it first, or SACRIFICE co ALL to give the Gods the lot.	-	-
+1797686280	got	Trentlin	9	40008	dungeon.are	39837	a pale healing draught	potion	9	459	get	corpse of the fire bat
+1797686280	cmd	Trentlin	9	40008	dungeon.are	standing	100	0	-	get	heal co	You get a pale healing draught from corpse of the fire bat.	-	-
+1797686281	coin	Trentlin	9	40008	dungeon.are	+14	loot	sacrifice	-	24230235835
+1797686281	cmd	Trentlin	9	40008	dungeon.are	standing	100	0	-	sacrifice	co all	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797686281	cmd	Trentlin	9	40008	dungeon.are	standing	100	0	-	look		A chamber of cracked basalt //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.	-	+
+1797686282	cmd	Trentlin	9	40020	dungeon.are	standing	100	0	-	south		A hall of black glass //   Ash drifts down from cracks in the ceiling like grey snow.  The stink of // sulphur hangs heavy here.	-	+
+1797686284	census	-	0	0	-	herbs=26/150 components=14/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=4 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=18 mobs_fought=3 secs=900
+1797686285	cmd	Trentlin	9	40020	dungeon.are	standing	100	0	-	backstab	dr	Your backstab misses a firedrake.	-	-
