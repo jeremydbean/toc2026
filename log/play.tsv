@@ -56478,3 +56478,16 @@
 1797675857	cmd	DaBotTwo	54	40091	dungeon.are	standing	67	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 54 (1/22 cleared), 84 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Hrimvald the Frozen Jarl: Stoneskin.	-	+
 1797675858	cmd	DaBotTwo	54	40092	dungeon.are	standing	68	0	-	north		A cracked ice corridor //   Old furs lie frozen stiff in a corner, their owner long gone.  Snow has // drifted in through cracks above and lies knee deep.  The ice underfoot is	-	+
 1797675859	cmd	DaBotTwo	54	40092	dungeon.are	standing	68	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a Giant! // Your backstab >>> ANNIHILATES <<< a Giant! // Your backstab <<< ERADICATES >>> a Giant!	-	-
+1797675881	coin	DaBotTwo	54	40092	dungeon.are	+1	loot	autoloot	corpse of a Giant	6908894132
+1797675881	coin	DaBotTwo	54	40092	dungeon.are	+106	loot	(violence)	corpse of a Giant	6908894238
+1797675881	cmd	DaBotTwo	54	40092	dungeon.are	standing	61	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 54 (2/22 cleared), 84 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Hrimvald the Frozen Jarl: Stoneskin.	-	+
+1797675882	cmd	DaBotTwo	54	40093	dungeon.are	standing	61	0	-	east		You choke and gag on noxious fumes that fill the air. // A drift-choked corridor //   Your breath smokes in the air and freezes on your collar.  Frost feathers	-	+
+1797675884	cmd	DaBotTwo	54	40093	dungeon.are	standing	61	0	-	kill	foe	Your stab === OBLITERATES === a Giant! // A Giant parries your attack. // Your stab <<< ERADICATES >>> a Giant!	-	-
+1797675902	coin	DaBotTwo	54	40093	dungeon.are	+1	loot	autoloot	corpse of a Giant	6908894239
+1797675902	coin	DaBotTwo	54	40093	dungeon.are	+102	loot	(violence)	corpse of a Giant	6908894341
+1797675902	cmd	DaBotTwo	54	40093	dungeon.are	standing	60	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 54 (3/22 cleared), 84 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Hrimvald the Frozen Jarl: Stoneskin.	-	+
+1797675903	cmd	DaBotTwo	54	40093	dungeon.are	standing	60	0	-	unlock	chest	*Click*	-	-
+1797675903	cmd	DaBotTwo	54	40093	dungeon.are	standing	60	0	-	open	chest	Ok.	-	-
+1797675903	coin	DaBotTwo	54	40093	dungeon.are	+29200000	loot	get	an iron-bound chest	6938094341
+1797675903	cmd	DaBotTwo	54	40093	dungeon.are	standing	60	0	-	get	all chest	You get 2920 gold coins from an iron-bound chest.	-	-
+1797675904	cmd	DaBotTwo	54	40094	dungeon.are	standing	60	0	-	south		A cold vaulted hall //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.	-	+
