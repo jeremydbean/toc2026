@@ -51225,3 +51225,17 @@
 1797644627	cmd	DaBotTwo	53	4505	dresden_xmas.are	standing	51	0	-	walkto	stout	You set off for Stout the Fence (House of Thieves), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797644629	cmd	DaBotTwo	53	4521	dresden_xmas.are	standing	51	0	-	practice		You have 16 practice sessions left.	-	-
 1797644631	cmd	DaBotTwo	53	4521	dresden_xmas.are	standing	51	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797644639	cmd	DaBotTwo	53	4532	dresden_xmas.are	standing	52	0	-	practice		You have 16 practice sessions left.	-	-
+1797644641	cmd	DaBotTwo	53	4532	dresden_xmas.are	standing	52	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797644645	cmd	DaBotTwo	53	4519	dresden_xmas.are	standing	52	0	-	practice		hide                75%  sneak               75%   // You have 16 practice sessions left.	-	-
+1797644648	cmd	DaBotTwo	53	4519	dresden_xmas.are	standing	52	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797644661	cmd	DaBotTwo	53	2405	dresden_xmas.are	standing	52	0	-	practice		axe                 75%  dagger             100%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               75%  whip                75%  backstab            86%  	-	+
+1797644662	cmd	DaBotTwo	53	2405	dresden_xmas.are	standing	52	0	-	practice	bash max	But there is no one here to teach you!	-	-
+1797644665	cmd	DaBotTwo	53	2401	dresden_xmas.are	standing	52	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797644666	cmd	DaBotTwo	53	4649	dresden_xmas.are	standing	52	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797644668	area	DaBotTwo	53	39800	dungeon.are	dresden_xmas.are	dungeon.are	70	east
+1797644668	cmd	DaBotTwo	53	39800	dungeon.are	standing	52	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797644669	cmd	DaBotTwo	53	39800	dungeon.are	standing	52	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 16 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 556 (29 of the 300 a day allows earned today).  Bount	-	+
+1797644670	cmd	DaBotTwo	53	40160	dungeon.are	standing	52	8	-	dungeon	start	Found for you: a Battleworn ring. // Not an upgrade: -1% damage per round over Hollowcoil, a band. // Found for you: Lucky leggings.	-	+
+1797644673	cmd	DaBotTwo	53	40160	dungeon.are	standing	52	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797644675	cmd	DaBotTwo	53	40161	dungeon.are	standing	52	0	-	south		A narrow smugglers' passage //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
