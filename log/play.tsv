@@ -56238,3 +56238,28 @@
 1797674523	coin	DaBotTwo	54	40001	dungeon.are	+102	loot	(violence)	corpse of a Whitish Troll	6908890950
 1797674523	cmd	DaBotTwo	54	40001	dungeon.are	standing	97	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 54 (1/17 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1797674525	cmd	DaBotTwo	54	40002	dungeon.are	standing	97	0	-	east		A Healing Room //   Somewhere ice cracks with a sound like a breaking bone.  A low wind moans // through the passages, bitterly cold.  This is a healing room.  Nothing is	-	+
+1797674526	cmd	DaBotTwo	54	40002	dungeon.are	standing	97	0	-	fill	skin spring	Your container is full.	-	-
+1797674527	cmd	DaBotTwo	54	40003	dungeon.are	standing	97	0	-	east		A chamber of frozen pillars //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1797674528	cmd	DaBotTwo	54	40003	dungeon.are	standing	97	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Blizzard Demon! // Your backstab does UNSPEAKABLE things to A Blizzard Demon! // Your backstab does UNSPEAKABLE things to A Blizzard Demon!	-	-
+1797674535	got	DaBotTwo	54	40003	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Blizzard Demon
+1797674535	coin	DaBotTwo	54	40003	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	6908890951
+1797674535	coin	DaBotTwo	54	40003	dungeon.are	+104	loot	(violence)	corpse of A Blizzard Demon	6908891055
+1797674535	cmd	DaBotTwo	54	40003	dungeon.are	standing	93	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 54 (2/17 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797674537	item	DaBotTwo	54	40003	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797674537	got	DaBotTwo	54	40003	dungeon.are	39833	Nightcoil, a signet	armor	54	58406832	open	-
+1797674537	cmd	DaBotTwo	54	40003	dungeon.are	standing	93	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // A Winter Veil marvel!  Inside you find Nightcoil, a signet! // Upgrade: +4% damage per round over a Keen signet of Draga (+1 hidden).	-	-
+1797674537	cmd	DaBotTwo	54	40003	dungeon.are	standing	93	0	-	wear	'copper coin'	You do not have that item.	-	-
+1797674538	cmd	DaBotTwo	54	40004	dungeon.are	standing	93	0	-	east		A cold vaulted hall //   Frost feathers every surface in delicate white ferns.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797674539	cmd	DaBotTwo	54	40004	dungeon.are	standing	93	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a Storm Giant! // Your backstab === OBLITERATES === a Storm Giant! // Your backstab does UNSPEAKABLE things to a Storm Giant!	-	-
+1797674544	coin	DaBotTwo	54	40004	dungeon.are	+1	loot	autoloot	corpse of a Storm Giant	6908891056
+1797674544	coin	DaBotTwo	54	40004	dungeon.are	+100	loot	(violence)	corpse of a Storm Giant	6908891156
+1797674545	cmd	DaBotTwo	54	40004	dungeon.are	standing	93	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 54 (3/17 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797674546	cmd	DaBotTwo	54	40005	dungeon.are	standing	93	0	-	east		A cold vaulted hall //   Snow has drifted in through cracks above and lies knee deep.  Every sound // is muffled, as if the cold swallows it.	-	+
+1797674547	cmd	DaBotTwo	54	40005	dungeon.are	standing	93	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a Giant! // Your backstab >>> ANNIHILATES <<< a Giant! // Your backstab does UNSPEAKABLE things to a Giant!	-	-
+1797674553	got	DaBotTwo	54	40005	dungeon.are	39832	a cuff of Breas	armor	54	29203416	autoloot	corpse of a Giant
+1797674553	coin	DaBotTwo	54	40005	dungeon.are	+1	loot	autoloot	corpse of a Giant	6908891157
+1797674553	coin	DaBotTwo	54	40005	dungeon.are	+108	loot	(violence)	corpse of a Giant	6908891265
+1797674553	cmd	DaBotTwo	54	40005	dungeon.are	standing	90	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 54 (4/17 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797674554	cmd	DaBotTwo	54	40005	dungeon.are	standing	90	0	-	wear	'cuff breas'	You stop using Gloomband, an armband. // You wear a cuff of Breas around your left wrist.	-	-
+1797674555	cmd	DaBotTwo	54	40006	dungeon.are	standing	88	0	-	south		A cave of packed snow //   Every sound is muffled, as if the cold swallows it.  Old furs lie frozen // stiff in a corner, their owner long gone.	-	+
+1797674556	cmd	DaBotTwo	54	40006	dungeon.are	standing	89	0	-	kill	foe	Your stab <<< ERADICATES >>> A Blizzard Demon! // A Blizzard Demon parries your attack. // A Blizzard Demon dodges your attack.	-	-

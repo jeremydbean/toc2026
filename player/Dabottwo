@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797674501
+LogO 1797674556
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 98585
+Plyd 98640
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 299 1000 54
-MeleeRatio 2114 1000
+SkillDamage 1110 1000 54
+MeleeRatio 1998 1000
 Scro 22
 Room 39800
 Dungeon 140 1797674884 20806 861 925
@@ -47,10 +47,10 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
 DMastery void 1
-HMV  1133 1167 1214 1214 418 418
+HMV  1066 1192 1214 1214 418 418
 NewGold 89
 NewPlat 6908
-NewCopp 47
+NewCopp 465
 NewSilv 8
 BankCP 0
 IntTime 1797648058
@@ -59,7 +59,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1513
+AchKills 1517
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -140,7 +140,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797674501
+LastOut  1797674556
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -181,18 +181,18 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 17
 Tutorial 1 2076607
 TutSchool 1
 HeraldPamphlet 1
 Save  -11
 Alig  -796
-Hit   28
+Hit   24
 Dam   64
-ACs -68 -68 -68 -68
+ACs -75 -75 -75 -75
 Attr 20 13 12 18 19 8
-AMod 9 3 0 18 5 0
+AMod 7 3 0 16 5 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -224,8 +224,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  32  46   3   2    2097152          0
-AffD 'sanctuary'   0  46   0   0        128          0
+AffD 'haste'  31  45   3   2    2097152          0
+AffD 'sanctuary'   0  45   0   0        128          0
 End
 
 #O
@@ -2937,7 +2937,7 @@ Name gloomband armband rare~
 ShD  Gloomband, an armband~
 Desc Gloomband, an armband lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  52
 Cost 56243616
 Cond 100
@@ -4454,6 +4454,53 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39833
+Nest 0
+Name nightcoil signet rare~
+ShD  Nightcoil, a signet~
+Desc Nightcoil, a signet lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 58406832
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 318 -1 3 0 0 0
+Affect -1 54 -1 4 19 0 0
+Affect -1 54 -1 4 19 0 0
+Affect -1 54 -1 2 5 0 0
+Affect -1 54 -1 2 1 0 0
+Affect -1 54 -1 2 2 0 0
+ExDe nightcoil signet rare provenance~ Nightcoil, a signet, item level 54.
+Quality: rare; made for a thief.
+Made in the warden's hall, 2026-12-19; serial 1797674537000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name cuff breas magic~
+ShD  a cuff of Breas~
+Desc A cuff of Breas lies here.~
+ExtF 64
+Wear 14
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 -8 17 0 0
+Affect -1 54 -1 25 13 0 0
+ExDe cuff breas magic provenance~ a cuff of Breas, item level 54.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 1 of The Frozen Deep (run 140), 2026-12-19; serial 1797674553000.
+~
 End
 
 #END
