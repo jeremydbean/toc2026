@@ -56930,3 +56930,26 @@
 1797677315	cmd	DaBotTwo	6	40198	dungeon.are	standing	78	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A weed-choked corridor	-	+
 1797677316	cmd	DaBotTwo	6	40199	dungeon.are	standing	77	0	-	west		A stair going down //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.  Worn steps lead down into deeper, colder water.	-	+
 1797677317	cmd	DaBotTwo	6	40199	dungeon.are	standing	79	0	-	kill	foe	Your punch misses Ivar Stair-Holder. // Your punch misses Ivar Stair-Holder. // Your punch hits Ivar Stair-Holder.	-	-
+1797677364	got	DaBotTwo	6	40199	dungeon.are	39824	a Rusted hood	armor	6	612	autoloot	corpse of Ivar Stair-Holder
+1797677364	got	DaBotTwo	6	40199	dungeon.are	39920	a chipped amethyst	treasure	1	1	autoloot	corpse of Ivar Stair-Holder
+1797677364	coin	DaBotTwo	6	40199	dungeon.are	+2	loot	autoloot	corpse of Ivar Stair-Holder	7040296565
+1797677364	coin	DaBotTwo	6	40199	dungeon.are	+12	loot	(violence)	corpse of Ivar Stair-Holder	7040296577
+1797677364	cmd	DaBotTwo	6	40199	dungeon.are	standing	76	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 6 (8/19 cleared), 114 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is right here: go	-	+
+1797677365	cmd	DaBotTwo	6	40199	dungeon.are	standing	76	0	-	wear	'rusted hood'	You wear a Rusted hood on your head.	-	-
+1797677365	cmd	DaBotTwo	6	40199	dungeon.are	standing	76	0	-	wear	'rusted hood'	You do not have that item.	-	-
+1797677365	cmd	DaBotTwo	6	40220	dungeon.are	standing	76	0	-	down		Found for you: a robe of Valhalla. // Upgrade: -17% toughness over a sub issue vest. // Found for you: sabatons.	-	+
+1797677366	cmd	DaBotTwo	6	40220	dungeon.are	standing	76	0	-	wear	'robe valhalla'	You do not have that item.	-	-
+1797677367	cmd	DaBotTwo	6	40220	dungeon.are	standing	76	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797677368	cmd	DaBotTwo	6	40221	dungeon.are	standing	76	0	-	east		A pool-filled chamber //   The water here is very still and very black.  The floor is slick with // green slime.	-	+
+1797677369	cmd	DaBotTwo	6	40222	dungeon.are	standing	76	0	-	east		A temple hall knee-deep in water //   The floor is slick with green slime.  The walls are crusted with // barnacles and pale coral.	-	+
+1797677371	cmd	DaBotTwo	6	40222	dungeon.are	standing	76	0	-	kill	foe	Your punch grazes the guardian naga. // Your punch scratches the guardian naga. // Your punch grazes the guardian naga.	-	-
+1797677379	coin	DaBotTwo	6	40222	dungeon.are	+1	loot	autoloot	corpse of the guardian naga	7040296578
+1797677379	coin	DaBotTwo	6	40222	dungeon.are	+12	loot	(violence)	corpse of the guardian naga	7040296590
+1797677380	cmd	DaBotTwo	6	40222	dungeon.are	standing	75	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 6 (1/21 cleared), 114 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3586 experience, 211 quest points.	-	+
+1797677381	got	DaBotTwo	6	40222	dungeon.are	39830	a cape of the Oak	armor	6	1224	autoloot	corpse of the guardian naga
+1797677381	coin	DaBotTwo	6	40222	dungeon.are	+1	loot	autoloot	corpse of the guardian naga	7040296591
+1797677381	coin	DaBotTwo	6	40222	dungeon.are	+4	loot	kill	corpse of the guardian naga	7040296595
+1797677381	cmd	DaBotTwo	6	40222	dungeon.are	standing	75	2	-	kill	foe	Your punch hits the guardian naga. // Your punch grazes the guardian naga. // The guardian naga is DEAD!!	-	+
+1797677384	cmd	DaBotTwo	6	40222	dungeon.are	standing	75	0	-	wear	'cape oak'	You stop using a Frayed cloak. // You wear a cape of the Oak about your body.	-	-
+1797677384	cmd	DaBotTwo	6	40226	dungeon.are	standing	73	0	-	east		A temple hall knee-deep in water //   The air is damp and heavy, and every sound echoes.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797677385	cmd	DaBotTwo	6	40226	dungeon.are	standing	75	0	-	kill	foe	Your punch grazes the sea-horse. // Your punch misses the sea-horse. // Your punch misses the sea-horse.	-	-
