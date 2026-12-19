@@ -55637,3 +55637,14 @@
 1797670747	cmd	DaBotTwo	54	40117	dungeon.are	standing	65	0	-	east		The heart of the rift //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.  A pit of perfect black	-	+
 1797670748	cmd	DaBotTwo	54	40117	dungeon.are	standing	65	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Xoth Hunger at the Edge! // Your backstab does UNSPEAKABLE things to Xoth Hunger at the Edge! // Your backstab >>> ANNIHILATES <<< Xoth Hunger at the Edge!	-	-
 1797670826	cmd	DaBotTwo	54	40117	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797670859	achieved	DaBotTwo	54	40117	dungeon.are	theme-void	10	720	(violence)
+1797670859	achieved	DaBotTwo	54	40117	dungeon.are	theme-all	30	750	(violence)
+1797670859	got	DaBotTwo	54	40117	dungeon.are	39834	a Superior pendant of the Fox	armor	54	29203416	autoloot	corpse of Xoth Hunger at the Edge
+1797670859	got	DaBotTwo	54	40117	dungeon.are	39916	a radiant emerald	treasure	36	3857112	autoloot	corpse of Xoth Hunger at the Edge
+1797670859	coin	DaBotTwo	54	40117	dungeon.are	+1	loot	autoloot	corpse of Xoth Hunger at the Edge	5981359829
+1797670859	coin	DaBotTwo	54	40117	dungeon.are	+108	loot	(violence)	corpse of Xoth Hunger at the Edge	5981359937
+1797670859	cmd	DaBotTwo	54	40117	dungeon.are	standing	83	0	-	dungeon		The Starless Reach, floor 4 of 4 at level 54 (12/21 cleared), 91 min left. // This run: +0.0 levels (cap 0), 0 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797670860	item	DaBotTwo	54	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=57 cond=100 inside=0	dungeon
+1797670860	item	DaBotTwo	54	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=60 cond=100 inside=0	dungeon
+1797670860	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797670860	cmd	DaBotTwo	54	39800	dungeon.are	standing	83	0	-	dungeon	leave	You are not in a dungeon.	-	-

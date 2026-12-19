@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797670848
+LogO 1797670860
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 94932
+Plyd 94944
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 419 1000 54
-MeleeRatio 1809 1000
+SkillDamage 401 1000 54
+MeleeRatio 1807 1000
 Scro 22
 Room 39800
-Dungeon 138 1797670279 20806 732 925
-DRenown 666 666 0 20806 139 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
+Dungeon 0 1797670279 20806 764 925
+DRenown 676 676 0 20806 149 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 2
 DMastery frost 1
@@ -46,10 +46,11 @@ DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
 DMastery crypt 2
-HMV  962 1123 1214 1214 418 418
+DMastery void 1
+HMV  943 1123 1214 1214 418 418
 NewGold 10235
 NewPlat 5879
-NewCopp 5228
+NewCopp 5337
 NewSilv 46
 BankCP 0
 IntTime 1797648058
@@ -58,7 +59,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1452
+AchKills 1453
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -117,18 +118,20 @@ Achv theme-cave 1797568234
 Achv theme-frost 1797565639
 Achv theme-ember 1797569693
 Achv theme-drowned 1797563143
+Achv theme-all 1797670859
 Achv theme-fungal 1797566882
 Achv theme-forge 1797573474
 Achv theme-jungle 1797627948
 Achv theme-bandit 1797564356
+Achv theme-void 1797670859
 Achv bounty-first 1797563050
 Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 18
-AchCount dungeon-runs 15
+AchCount dungeon-runs 16
 AchCount dungeon-floors 54
-AchCount dungeon-bosses 15
+AchCount dungeon-bosses 16
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 2
 AchCount gems-combined 11
@@ -137,7 +140,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797670848
+LastOut  1797670860
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -148,7 +151,7 @@ SesKill  26
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2274
+QuestPnts 2306
 Exp  162400
 Act  65788
 AfBy 2097792
@@ -4690,6 +4693,36 @@ ExDe rusted sandals junk provenance~ Rusted sandals, item level 54.
 Quality: junk; made for a thief.
 Found by DaBotTwo on floor 4 of The Starless Reach (run 138), 2026-12-19; serial 1797670745000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name superior pendant fox magic~
+ShD  a Superior pendant of the Fox~
+Desc A Superior pendant of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 54 -1 2 2 0 0
+ExDe superior pendant fox magic provenance~ a Superior pendant of the Fox, item level 54.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 4 of The Starless Reach (run 138), 2026-12-19; serial 1797670859000.
+~
+End
+
+#O
+Vnum 39916
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
+Cond 100
+Repd 0
 End
 
 #END
