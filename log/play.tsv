@@ -58944,3 +58944,9 @@
 1797707322	area	DaBotTwo	12	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	93	walkto
 1797707325	laid	-	0	0	-	1187	herb	35	a sprig of angelica	4314	dresden_xmas.are	scatter
 1797707325	laid	-	0	0	-	1188	herb	51	a piece of kelp	4501	dresden_xmas.are	scatter
+1797707331	spotted	DaBotTwo	12	4803	dresden_xmas.are	880	herb	41	a sprig of mistletoe	23422	1	scatter	arrive
+1797707339	passed	DaBotTwo	12	4804	dresden_xmas.are	880	herb	41	a sprig of mistletoe	23430	8	1	scatter	4803	left
+1797707340	cmd	DaBotTwo	12	4805	dresden_xmas.are	standing	100	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  sword                3%  whip                15%   // dodge               76%  hand to hand        77%  kick                75%  	-	+
+1797707341	cmd	DaBotTwo	12	4805	dresden_xmas.are	standing	100	0	-	practice	sword max	But there is no one here to teach you!	-	-
+1797707343	cmd	DaBotTwo	12	4805	dresden_xmas.are	standing	100	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797707345	cmd	DaBotTwo	12	4806	dresden_xmas.are	standing	100	0	-	practice		hand to hand        77%  kick                75%  dodge               76%   // trip                75%   // You have 7 practice sessions left.	-	-
