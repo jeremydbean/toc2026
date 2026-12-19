@@ -58853,3 +58853,22 @@
 1797686937	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	read	jer	a jerkin of the Oak, item level 10. // Quality: magic; made for a thief. // Found by Trentlin on floor 2 of The Burning Below, 2026-12-19.	-	+
 1797686942	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	wear	jer	You wear a jerkin of the Oak on your body.	-	-
 1797686945	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	inventory		You are carrying: // ( 2) a chipped ruby // ( 3) a pale healing draught	-	+
+1797686948	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	compare	glo	A) Superior gloves of Valhalla -- Magic, item level 9 // B) gauntlets of the Boar -- Magic, item level 7 (worn) //                        A            B	-	+
+1797686951	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	compare	2.glo	A) gloves of the Hawk -- Magic, item level 9 // B) gauntlets of the Boar -- Magic, item level 7 (worn) //                        A            B	-	+
+1797686966	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	help	gem	GEMS GEM // Seven stones drop in the dungeons, each some class's best: //   ruby        warrior      damroll and hit points in a weapon, strength	-	+
+1797686974	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	inventory		You are carrying: // ( 2) a chipped ruby // ( 3) a pale healing draught	-	+
+1797686977	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	list		[Lv Price] Item // [ 1         5c] a chipped ruby. // [ 6    18s 36c] a flawed ruby.	-	+
+1797686980	coin	Trentlin	11	39800	dungeon.are	-5	spent	buy	-	24230239508
+1797686980	got	Trentlin	11	39800	dungeon.are	39900	a chipped ruby	treasure	1	1	buy	-
+1797686980	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	buy	ruby	You buy a chipped ruby from Mirabel for 5c.	-	-
+1797686982	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	compare	rub	A chipped ruby is not something you can wear.	-	-
+1797686987	coin	Trentlin	11	39800	dungeon.are	-1224	spent	combine	-	24230238284
+1797686987	item	Trentlin	11	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797686987	item	Trentlin	11	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797686987	item	Trentlin	11	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797686987	got	Trentlin	11	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	combine	-
+1797686987	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	combine	ruby	You pay Mirabel 12s 24c; she fuses three chipped rubies into a flawed ruby.	-	-
+1797686991	item	Trentlin	11	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797686991	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	socket	ruby glo	Mirabel sets a flawed ruby with a few quick turns of her pliers. // Superior gloves of Valhalla has 1 socket: //   1) a flawed ruby	-	-
+1797686995	cmd	Trentlin	11	39800	dungeon.are	standing	96	0	-	read	glo	Superior gloves of Valhalla, item level 9. // Quality: magic; made for a thief. // Found by Trentlin on floor 1 of The Burning Below, 2026-12-19.	-	+
+1797687000	cmd	Trentlin	11	39800	dungeon.are	standing	97	0	-	wear	glo	You stop using gauntlets of the Boar. // You wear Superior gloves of Valhalla on your hands.	-	-
