@@ -54089,3 +54089,48 @@
 1797662715	item	DaBotTwo	54	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=2 cond=100 inside=0	dungeon
 1797662715	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797662720	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'sturdy armband'	A) a Sturdy armband -- Common, item level 54 // B) a Keen cuff -- Magic, item level 25 (worn) //                        A            B	-	+
+1797662722	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'moth-eaten dagger'	A) a Moth-eaten dagger -- Junk, item level 54 // B) Oakreaver, a stiletto -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797662723	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'superior shield hawk'	A) a Superior shield of the Hawk -- Magic, item level 54 // B) a kite shield of Draga -- Magic, item level 54 (worn) //                        A            B	-	+
+1797662725	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'sandals breas'	A) sandals of Breas -- Magic, item level 54 // B) Grim sandals of Draga -- Magic, item level 41 (worn) //                        A            B	-	+
+1797662727	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'warding robe valhalla'	A) a Warding robe of Valhalla -- Magic, item level 54 // B) Runehide, a hauberk -- Rare, item level 51 (worn) //                        A            B	-	+
+1797662728	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'sound belt'	A) a Sound belt -- Common, item level 54 // B) Ironbinding, a sash -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797662730	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'sturdy ring'	A) a Sturdy ring -- Common, item level 54 // B) a Keen signet of Draga -- Magic, item level 34 (worn) //                        A            B	-	+
+1797662732	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'warding armguards fox'	A) Warding armguards of the Fox -- Magic, item level 54 // B) Doombrace sleeves -- Rare, item level 53 (worn) //                        A            B	-	+
+1797662733	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'fine knife'	A) a Fine knife -- Common, item level 54 // B) Oakreaver, a stiletto -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797662735	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'plain leggings'	A) Plain leggings -- Common, item level 54 // B) Grim legguards of Breas -- Magic, item level 47 (worn) //                        A            B	-	+
+1797662737	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'superior scourge valhalla'	A) a Superior scourge of Valhalla -- Magic, item level 54 // B) Oakreaver, a stiletto -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797662738	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'lucky greaves valhalla'	A) Lucky greaves of Valhalla -- Magic, item level 54 // B) Grim legguards of Breas -- Magic, item level 47 (worn) //                        A            B	-	+
+1797662740	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'champions belt'	A) a Champion's belt -- Magic, item level 54 // B) Ironbinding, a sash -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797662742	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'frayed legguards'	A) Frayed legguards -- Junk, item level 54 // B) Grim legguards of Breas -- Magic, item level 47 (worn) //                        A            B	-	+
+1797662744	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'moth-eaten mantle'	A) a Moth-eaten mantle -- Junk, item level 54 // B) a Grim cape of the Sage -- Magic, item level 20 (worn) //                        A            B	-	+
+1797662745	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	0	-	compare	'gloomfang dagger'	A) Gloomfang, a dagger -- Rare, item level 46 (+1 hidden) // B) Oakreaver, a stiletto -- Rare, item level 54 (worn) (+1 hidden) //                        A            B	-	+
+1797662747	cmd	DaBotTwo	54	39800	dungeon.are	standing	88	6	-	wear	upgrade	You stop using Gloomband, an armband. // You wear Ravencuff, a cuff around your left wrist. // You stop using Ravencuff, a cuff.	-	+
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39832	a Sturdy armband	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39829	a Plain kite shield	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39827	Plain gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39827	Plain gauntlets	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39820	a Moth-eaten dagger	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39829	a Superior shield of the Hawk	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39826	sandals of Breas	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39833	a Cracked ring	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39823	a Warding robe of Valhalla	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39826	Fine sandals	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39831	a Sound belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39833	a Sturdy ring	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39828	Warding armguards of the Fox	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39820	a Fine knife	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39825	Plain leggings	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39832	a Cracked cuff	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39820	a Superior scourge of Valhalla	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39830	a Sound cloak	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39825	Lucky greaves of Valhalla	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39831	a Champion's belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39825	Frayed legguards	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	item	DaBotTwo	54	39800	dungeon.are	39830	a Moth-eaten mantle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797662747	coin	DaBotTwo	54	39800	dungeon.are	+438051240	other	salvage	-	4738992081
+1797662747	cmd	DaBotTwo	54	39800	dungeon.are	standing	86	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 23 pieces: 438p 5g 12s 40c.	-	-
+1797662748	cmd	DaBotTwo	54	39800	dungeon.are	standing	86	0	-	remove	'oakreaver stiletto'	You stop using Oakreaver, a stiletto.	-	-
+1797662748	item	DaBotTwo	54	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797662748	cmd	DaBotTwo	54	39800	dungeon.are	standing	86	0	-	socket	'radiant emerald' 'oakreaver stiletto'	Mirabel sets a radiant emerald with a few quick turns of her pliers. // Oakreaver, a stiletto has 1 socket: //   1) a radiant emerald	-	-
+1797662748	cmd	DaBotTwo	54	39800	dungeon.are	standing	86	0	-	wear	'oakreaver stiletto'	You wield Oakreaver, a stiletto. // Oakreaver, a stiletto feels like a part of you!	-	-
