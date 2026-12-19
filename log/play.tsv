@@ -53411,3 +53411,22 @@
 1797658352	cmd	DaBotTwo	54	40061	dungeon.are	standing	34	0	-	sleep		You go to sleep.	-	-
 1797658566	cmd	DaBotTwo	54	40061	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
 1797658567	cmd	DaBotTwo	54	40062	dungeon.are	standing	99	0	-	east		A cave of dripping stone //   The ceiling drops so low here that you must stoop.  The floor is slick // with mud and the droppings of bats.	-	+
+1797658568	cmd	DaBotTwo	54	40063	dungeon.are	standing	99	0	-	east		A cramped side passage //   A cold wind breathes out of a crack too narrow to follow.  A crude fire // pit holds ashes that are not quite cold.  A faint draught stirs along one	-	+
+1797658569	cmd	DaBotTwo	54	40064	dungeon.are	standing	99	0	-	east		A cramped side passage //   Somewhere water runs, loud in the dark and never seen.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797658571	cmd	DaBotTwo	54	40065	dungeon.are	standing	99	0	-	east		A cave of dripping stone //   A cold wind breathes out of a crack too narrow to follow.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1797658572	cmd	DaBotTwo	54	40066	dungeon.are	standing	99	0	-	east		A den strewn with gnawed bones //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1797658573	cmd	DaBotTwo	54	40067	dungeon.are	standing	99	0	-	east		A narrow crawlway //   A cold wind breathes out of a crack too narrow to follow.  Veins of pale // quartz catch what little light there is.	-	+
+1797658574	cmd	DaBotTwo	54	40081	dungeon.are	standing	99	0	-	south		A treacherous passage //   The ceiling drops so low here that you must stoop.  Stalactites hang from // the ceiling like teeth, dripping slowly.  The ledge here is undercut and	-	+
+1797658576	cmd	DaBotTwo	54	40082	dungeon.are	standing	99	0	-	south		You choke and gag on noxious fumes that fill the air. // A shaft going down //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes	-	+
+1797658577	cmd	DaBotTwo	54	40090	dungeon.are	standing	99	0	-	down		Found for you: a Plain torc. // About the same as a Keen pendant of the Bear. // Old Mother Skarr the Blind Matriarch waits on this floor: Stoneskin.	-	+
+1797658579	cmd	DaBotTwo	54	40090	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797658580	cmd	DaBotTwo	54	40091	dungeon.are	standing	99	0	-	north		A Healing Room //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.  This is a healing room.  Nothing is	-	+
+1797658582	cmd	DaBotTwo	54	40091	dungeon.are	standing	99	0	-	fill	skin spring	Your container is full.	-	-
+1797658583	cmd	DaBotTwo	54	40094	dungeon.are	standing	99	0	-	north		A chamber of fallen rock //   A crude fire pit holds ashes that are not quite cold.  The floor is slick // with mud and the droppings of bats.	-	+
+1797658585	cmd	DaBotTwo	54	40094	dungeon.are	standing	99	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ An iron golem! // Your backstab ^^^ DESTROYS ^^^ An iron golem! // Your backstab does UNSPEAKABLE things to An iron golem!	-	-
+1797658603	got	DaBotTwo	54	40094	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of An iron golem
+1797658603	coin	DaBotTwo	54	40094	dungeon.are	+1	loot	autoloot	corpse of An iron golem	3888771576
+1797658603	coin	DaBotTwo	54	40094	dungeon.are	+108	loot	(violence)	corpse of An iron golem	3888771684
+1797658603	cmd	DaBotTwo	54	40094	dungeon.are	standing	97	0	-	dungeon		The Hollow Deeps, floor 4 of 4 at level 54 (1/19 cleared), 88 min left. // Below waits Old Mother Skarr the Blind Matriarch: Stoneskin. // This run: +0.0 levels (cap 0), 226 experience, 65 quest points.	-	+
+1797658604	cmd	DaBotTwo	54	40099	dungeon.are	standing	97	0	-	east		A narrow crawlway //   The ceiling drops so low here that you must stoop.  The floor is slick // with mud and the droppings of bats.	-	+
+1797658605	cmd	DaBotTwo	54	40099	dungeon.are	standing	97	0	-	kill	foe	An iron golem dodges your attack. // Your stab *** DEVASTATES *** An iron golem! // Your stab misses An iron golem.	-	-
