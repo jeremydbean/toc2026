@@ -52261,3 +52261,12 @@
 1797650584	cmd	DaBotTwo	53	40038	dungeon.are	standing	91	0	-	unlock	north	*Click*	-	-
 1797650584	cmd	DaBotTwo	53	40038	dungeon.are	standing	91	0	-	open	north	Ok.	-	-
 1797650584	cmd	DaBotTwo	53	40051	dungeon.are	standing	91	0	-	north		A sealed spore cellar //   Puffballs the size of barrels lean against each other, ready to burst. // Every step raises a puff of drifting spores that glitter in the dark.  An	-	+
+1797650586	cmd	DaBotTwo	53	40051	dungeon.are	standing	91	0	-	unlock	chest	*Click*	-	-
+1797650586	cmd	DaBotTwo	53	40051	dungeon.are	standing	91	0	-	open	chest	Ok.	-	-
+1797650586	got	DaBotTwo	53	40051	dungeon.are	39825	Keen legguards	armor	53	28662612	get	an iron-bound chest
+1797650586	coin	DaBotTwo	53	40051	dungeon.are	+42990000	loot	get	an iron-bound chest	2912930704
+1797650586	cmd	DaBotTwo	53	40051	dungeon.are	standing	91	0	-	get	all chest	You get Keen legguards from an iron-bound chest. // Not an upgrade: -3% damage per round over Grim legguards of Breas. // You get 4299 gold coins from an iron-bound chest.	-	-
+1797650587	cmd	DaBotTwo	53	40038	dungeon.are	standing	91	0	-	south		A chamber of puffball heaps //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
+1797650589	cmd	DaBotTwo	53	40037	dungeon.are	standing	91	0	-	west		A dripping fungal gallery //   Something has been dragged through here, leaving a trail of crushed caps. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797650590	cmd	DaBotTwo	53	40044	dungeon.are	standing	91	0	-	north		A slime-slick passage //   Every step raises a puff of drifting spores that glitter in the dark. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797650591	cmd	DaBotTwo	53	40044	dungeon.are	standing	91	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack.	-	-
