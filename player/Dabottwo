@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797662307
+LogO 1797662380
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 86391
+Plyd 86464
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -45,7 +45,7 @@ DMastery cave 2
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  846 1123 1214 1214 418 418
+HMV  535 1123 1214 1214 418 418
 NewGold 8792
 NewPlat 4213
 NewCopp 6431
@@ -72,6 +72,7 @@ Achv level-25 1797569693
 Achv level-30 1797573841
 Achv level-40 1797611818
 Achv level-50 1797627402
+Achv day-played 1797662380
 Achv first-kill 1797562221
 Achv hundred-kills 1797564828
 Achv thousand-kills 1797645557
@@ -134,7 +135,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797662307
+LastOut  1797662380
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -218,11 +219,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'weaken'  52  20 -10   1   16777216          0
-AffD 'bless'  48  15  -6  24          0          0
-AffD 'bless'  42  15   6  18          0          0
-AffD 'sanctuary'  37  41   0   0        128          0
-AffD 'haste'  37  41   4   2    2097152          0
+AffD 'weaken'  52  19 -10   1   16777216          0
+AffD 'bless'  48  14  -6  24          0          0
+AffD 'bless'  42  14   6  18          0          0
+AffD 'sanctuary'  37  40   0   0        128          0
+AffD 'haste'  36  40   4   2    2097152          0
 End
 
 #O
@@ -889,7 +890,7 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 60
+Cond 58
 Repd 1
 Spell 1 'word of recall'
 End
