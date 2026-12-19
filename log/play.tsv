@@ -56285,3 +56285,11 @@
 1797674636	cmd	DaBotTwo	54	40007	dungeon.are	standing	66	0	-	west		A tunnel of blue ice //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.	-	+
 1797674637	cmd	DaBotTwo	54	40008	dungeon.are	standing	66	0	-	south		A cave of black ice //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frozen footprints, far too large, lead off into the dark.	-	+
 1797674639	cmd	DaBotTwo	54	40008	dungeon.are	standing	66	0	-	kill	foe	A Giant dodges your attack. // Your stab === OBLITERATES === a Giant! // A Giant dodges your attack.	-	-
+1797674652	got	DaBotTwo	54	40008	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of a Giant
+1797674652	coin	DaBotTwo	54	40008	dungeon.are	+1	loot	autoloot	corpse of a Giant	6908891694
+1797674652	coin	DaBotTwo	54	40008	dungeon.are	+102	loot	(violence)	corpse of a Giant	6908891796
+1797674653	cmd	DaBotTwo	54	40008	dungeon.are	standing	61	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 54 (9/17 cleared), 104 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797674654	got	DaBotTwo	54	40008	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797674654	cmd	DaBotTwo	54	40008	dungeon.are	standing	61	0	-	get	key	You get a tarnished vault key.	-	-
+1797674655	cmd	DaBotTwo	54	40009	dungeon.are	standing	61	0	-	south		A frozen stair going down //   Blue light seeps through the ice from somewhere far above.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.  Steps cut into	-	+
+1797674657	cmd	DaBotTwo	54	40009	dungeon.are	standing	61	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Bastok the Gaunt! // Your backstab does UNSPEAKABLE things to Bastok the Gaunt! // Your backstab does UNSPEAKABLE things to Bastok the Gaunt!	-	-
