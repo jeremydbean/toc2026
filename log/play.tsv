@@ -54943,3 +54943,11 @@
 1797667253	cmd	DaBotTwo	54	40190	dungeon.are	standing	53	0	-	south		The foot of the stair //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.  The stair	-	+
 1797667255	cmd	DaBotTwo	54	40212	dungeon.are	standing	53	0	-	south		A narrow burial passage //   Rusted iron rings are set into the walls at shoulder height.  A draught // moves along the floor, though there is no door to let it in.	-	+
 1797667256	cmd	DaBotTwo	54	40212	dungeon.are	standing	53	0	-	kill	foe	Your stab DISMEMBERS The Demi-Lich! // The Demi-Lich parries your attack. // Your stab misses The Demi-Lich.	-	-
+1797667276	coin	DaBotTwo	54	40212	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	5502821994
+1797667276	coin	DaBotTwo	54	40212	dungeon.are	+108	loot	(violence)	corpse of The Demi-Lich	5502822102
+1797667277	cmd	DaBotTwo	54	40212	dungeon.are	standing	39	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 54 (14/22 cleared), 107 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797667278	cmd	DaBotTwo	54	40190	dungeon.are	standing	39	0	-	north		The foot of the stair //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.  The stair	-	+
+1797667279	cmd	DaBotTwo	54	40215	dungeon.are	standing	39	0	-	west		A Healing Room //   A lid lies broken beside an open coffin, and the coffin is empty.  The // air is cold and smells of wet stone and old incense.  This is a healing	-	+
+1797667281	cmd	DaBotTwo	54	40215	dungeon.are	standing	39	0	-	fill	skin spring	Your container is full.	-	-
+1797667282	cmd	DaBotTwo	54	40215	dungeon.are	standing	39	0	-	sleep		You go to sleep.	-	-
+1797667286	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=33 mobs_fought=30 secs=900
