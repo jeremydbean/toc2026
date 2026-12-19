@@ -53124,3 +53124,11 @@
 1797656697	cmd	DaBotTwo	54	40003	dungeon.are	standing	87	0	-	north		A Healing Room //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.  This is a healing room.  Nothing is	-	+
 1797656698	cmd	DaBotTwo	54	40003	dungeon.are	standing	87	0	-	fill	skin spring	Your container is full.	-	-
 1797656700	cmd	DaBotTwo	54	40004	dungeon.are	standing	87	0	-	north		A cramped side passage //   The ceiling drops so low here that you must stoop.  The walls are scored // with claw marks, some of them fresh.	-	+
+1797656701	cmd	DaBotTwo	54	40004	dungeon.are	standing	87	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a giant spider! // Your backstab misses a giant spider. // Your backstab >>> ANNIHILATES <<< a giant spider!	-	-
+1797656708	got	DaBotTwo	54	40004	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of a giant spider
+1797656708	coin	DaBotTwo	54	40004	dungeon.are	+1	loot	autoloot	corpse of a giant spider	3815766952
+1797656708	coin	DaBotTwo	54	40004	dungeon.are	+100	loot	(violence)	corpse of a giant spider	3815767052
+1797656708	cmd	DaBotTwo	54	40004	dungeon.are	standing	84	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 53 (3/19 cleared), 119 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 226 experience, 0 quest points.	-	+
+1797656709	cmd	DaBotTwo	54	40005	dungeon.are	standing	84	0	-	north		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  Veins of pale // quartz catch what little light there is.	-	+
+1797656711	cmd	DaBotTwo	54	40006	dungeon.are	standing	84	0	-	east		A cavern of broken columns //   Stalactites hang from the ceiling like teeth, dripping slowly.  Veins of // pale quartz catch what little light there is.	-	+
+1797656712	cmd	DaBotTwo	54	40006	dungeon.are	standing	84	0	-	backstab	foe	Your backstab === OBLITERATES === a Giant! // Your backstab === OBLITERATES === a Giant! // Your backstab misses a Giant.	-	-
