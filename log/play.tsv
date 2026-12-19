@@ -56608,3 +56608,24 @@
 1797676607	cmd	DaBotTwo	54	40099	dungeon.are	standing	100	0	-	west		The shore of a frozen lake //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Blue light seeps through the ice from somewhere far above.	-	+
 1797676608	cmd	DaBotTwo	54	40100	dungeon.are	standing	100	0	-	west		The shore of a frozen lake //   Blue light seeps through the ice from somewhere far above.  Snow has // drifted in through cracks above and lies knee deep.	-	+
 1797676609	cmd	DaBotTwo	54	40100	dungeon.are	standing	100	0	-	kill	foe	A Giant dodges your attack. // A Giant parries your attack. // Your stab ^^^ DESTROYS ^^^ a Giant!	-	-
+1797676628	coin	DaBotTwo	54	40100	dungeon.are	+1	loot	autoloot	corpse of a Giant	6996495833
+1797676628	coin	DaBotTwo	54	40100	dungeon.are	+106	loot	(violence)	corpse of a Giant	6996495939
+1797676629	cmd	DaBotTwo	54	40100	dungeon.are	standing	92	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 54 (18/22 cleared), 71 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Hrimvald the Frozen Jarl: Stoneskin.	-	+
+1797676630	cmd	DaBotTwo	54	40100	dungeon.are	standing	92	0	-	unlock	north	*Click*	-	-
+1797676630	cmd	DaBotTwo	54	40100	dungeon.are	standing	92	0	-	open	north	Ok.	-	-
+1797676630	cmd	DaBotTwo	54	40101	dungeon.are	standing	92	0	-	north		A sealed ice vault //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.  An iron-bound chest sits	-	+
+1797676631	cmd	DaBotTwo	54	40101	dungeon.are	standing	92	0	-	unlock	chest	*Click*	-	-
+1797676632	cmd	DaBotTwo	54	40101	dungeon.are	standing	92	0	-	open	chest	Ok.	-	-
+1797676632	got	DaBotTwo	54	40101	dungeon.are	39905	a perfect ruby	treasure	30	2755080	get	an iron-bound chest
+1797676632	got	DaBotTwo	54	40101	dungeon.are	39825	Bonemarch legguards	armor	54	58406832	get	an iron-bound chest
+1797676632	coin	DaBotTwo	54	40101	dungeon.are	+43800000	loot	get	an iron-bound chest	7040295939
+1797676632	cmd	DaBotTwo	54	40101	dungeon.are	standing	92	0	-	get	all chest	You get a perfect ruby from an iron-bound chest. // You get Bonemarch legguards from an iron-bound chest. // Upgrade: +1% damage per round over Grim legguards of Breas (+1 hidden).	-	+
+1797676632	cmd	DaBotTwo	54	40101	dungeon.are	standing	92	0	-	wear	'bonemarch legguards'	You stop using Grim legguards of Breas. // You wear Bonemarch legguards on your legs.	-	-
+1797676633	cmd	DaBotTwo	54	40100	dungeon.are	standing	92	0	-	south		The shore of a frozen lake //   Blue light seeps through the ice from somewhere far above.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1797676634	cmd	DaBotTwo	54	40102	dungeon.are	standing	92	0	-	south		A frozen gallery //   Somewhere ice cracks with a sound like a breaking bone.  Icicles as long // as spears hang from the ceiling.	-	+
+1797676635	cmd	DaBotTwo	54	40102	dungeon.are	standing	92	0	-	kill	foe	A Giant parries your attack. // A Giant parries your attack. // Your stab ^^^ DESTROYS ^^^ a Giant!	-	-
+1797676664	coin	DaBotTwo	54	40102	dungeon.are	+1	loot	autoloot	corpse of a Giant	7040295940
+1797676664	coin	DaBotTwo	54	40102	dungeon.are	+104	loot	(violence)	corpse of a Giant	7040296044
+1797676665	cmd	DaBotTwo	54	40102	dungeon.are	standing	84	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 54 (19/22 cleared), 71 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Hrimvald the Frozen Jarl: Stoneskin.	-	+
+1797676666	cmd	DaBotTwo	54	40103	dungeon.are	standing	84	0	-	south		A tunnel of blue ice //   Icicles as long as spears hang from the ceiling.  The walls are sheathed // in clear ice; dark shapes are frozen inside it.	-	+
+1797676667	cmd	DaBotTwo	54	40103	dungeon.are	standing	85	0	-	kill	foe	Your stab <<< ERADICATES >>> A Blizzard Demon! // A Blizzard Demon parries your attack. // Your stab === OBLITERATES === A Blizzard Demon!	-	-
