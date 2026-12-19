@@ -51443,3 +51443,19 @@
 1797645707	coin	DaBotTwo	53	40207	dungeon.are	+104	loot	(violence)	corpse of The pirate	2152674643
 1797645707	cmd	DaBotTwo	53	40207	dungeon.are	standing	81	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 53 (13/22 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3206 experience, 16 quest points.	-	+
 1797645708	cmd	DaBotTwo	53	40211	dungeon.are	standing	81	0	-	east		A kennel of iron cages //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797645709	cmd	DaBotTwo	53	40211	dungeon.are	standing	81	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ The First Mate! // The First Mate parries your attack. // The First Mate parries your attack.	-	-
+1797645719	got	DaBotTwo	53	40211	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of The First Mate
+1797645719	coin	DaBotTwo	53	40211	dungeon.are	+1	loot	autoloot	corpse of The First Mate	2152674644
+1797645719	coin	DaBotTwo	53	40211	dungeon.are	+100	loot	(violence)	corpse of The First Mate	2152674744
+1797645719	cmd	DaBotTwo	53	40211	dungeon.are	standing	80	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 53 (14/22 cleared), 103 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3306 experience, 16 quest points.	-	+
+1797645720	cmd	DaBotTwo	53	40211	dungeon.are	standing	80	0	-	unlock	south	*Click*	-	-
+1797645720	cmd	DaBotTwo	53	40211	dungeon.are	standing	80	0	-	open	south	Ok.	-	-
+1797645721	cmd	DaBotTwo	53	40216	dungeon.are	standing	80	0	-	south		A locked strongroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797645722	cmd	DaBotTwo	53	40216	dungeon.are	standing	80	0	-	unlock	chest	*Click*	-	-
+1797645722	cmd	DaBotTwo	53	40216	dungeon.are	standing	80	0	-	open	chest	Ok.	-	-
+1797645722	got	DaBotTwo	53	40216	dungeon.are	39832	a bracer of Valhalla	armor	53	28662612	get	an iron-bound chest
+1797645722	coin	DaBotTwo	53	40216	dungeon.are	+42990000	loot	get	an iron-bound chest	2195664744
+1797645722	cmd	DaBotTwo	53	40216	dungeon.are	standing	80	0	-	get	all chest	You get a bracer of Valhalla from an iron-bound chest. // Upgrade: +2% damage per round over a Keen cuff. // You get 4299 gold coins from an iron-bound chest.	-	-
+1797645723	cmd	DaBotTwo	53	40216	dungeon.are	standing	80	0	-	wear	'bracer valhalla'	You stop using Gloomband, an armband. // You wear a bracer of Valhalla around your left wrist.	-	-
+1797645723	cmd	DaBotTwo	53	40211	dungeon.are	standing	80	0	-	north		A kennel of iron cages //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797645725	cmd	DaBotTwo	53	40207	dungeon.are	standing	80	0	-	west		A rough-cut stair landing //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
