@@ -58702,3 +58702,20 @@
 1797686576	cmd	Trentlin	10	40049	dungeon.are	standing	88	0	-	look	in co	Corpse of a fire newt leader contains: //      a pale mana draught	-	-
 1797686578	coin	Trentlin	10	40049	dungeon.are	+16	loot	sacrifice	-	24230239399
 1797686578	cmd	Trentlin	10	40049	dungeon.are	standing	88	0	-	sacrifice	co all	The Gods give you 16 copper coins for your sacrifice.	-	-
+1797686579	cmd	Trentlin	10	40050	dungeon.are	standing	88	0	-	south		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.	-	+
+1797686579	cmd	Trentlin	10	40051	dungeon.are	standing	88	0	-	south		Luck is with you: you slip past a fire newt worker before it can lunge. // A ruined forge //   A broken anvil lies half sunk in hardened slag.  Black glass crunches	-	+
+1797686580	cmd	Trentlin	10	40052	dungeon.are	standing	88	0	-	west		A cavern of ash //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797686580	cmd	Trentlin	10	40052	dungeon.are	standing	88	0	-	west		The door is closed.	-	-
+1797686584	cmd	Trentlin	10	40052	dungeon.are	standing	88	0	-	unlock	west	*Click*	-	-
+1797686585	cmd	Trentlin	10	40052	dungeon.are	standing	88	0	-	open	west	Ok.	-	-
+1797686585	cmd	Trentlin	10	40054	dungeon.are	standing	88	0	-	west		A sealed ember vault //   A channel of molten rock glows sullen red along one wall.  Red light // pulses dimly through cracks in the rock.  An iron-bound chest sits here,	-	+
+1797686588	cmd	Trentlin	10	40054	dungeon.are	standing	88	0	-	unlock	ches	*Click*	-	-
+1797686589	cmd	Trentlin	10	40054	dungeon.are	standing	88	0	-	open	chbes	I see no chbes here.	-	-
+1797686590	laid	-	0	0	-	1128	herb	34	an amaranth plant	1421	htower.are	scatter
+1797686590	cmd	Trentlin	10	40054	dungeon.are	standing	89	0	-	open	ch	Ok.	-	-
+1797686593	cmd	Trentlin	10	40054	dungeon.are	standing	89	0	-	look	in ch	An iron-bound chest contains: //      a Rusted cape //      27 silver coins	-	-
+1797686594	cmd	Trentlin	10	40052	dungeon.are	standing	89	0	-	east		A cavern of ash //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797686594	cmd	Trentlin	10	40051	dungeon.are	standing	89	0	-	east		A ruined forge //   A broken anvil lies half sunk in hardened slag.  Black glass crunches // underfoot where the rock once ran like water.	-	+
+1797686594	cmd	Trentlin	10	40053	dungeon.are	standing	89	0	-	east		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1797686595	cmd	Trentlin	10	40055	dungeon.are	standing	89	0	-	east		A hall of fused stone pillars //   The walls are streaked with soot in the shape of reaching hands.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1797686595	cmd	Trentlin	10	40055	dungeon.are	standing	89	0	-	east		Alas, you cannot go that way.	-	-
