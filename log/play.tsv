@@ -58282,3 +58282,24 @@
 1797684906	cmd	Trentlin	8	40103	dungeon.are	standing	92	0	-	read	map	A tattered map of floor 4 of 4 of The Rift Below: //   [V]+[ ]-[S] [E] [ ]-[ ]-[ ] //       [ ]-[ ]-[H]-[ ] [V] [B]	-	+
 1797684915	cmd	Trentlin	8	40102	dungeon.are	standing	93	0	-	east		A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.	-	+
 1797684915	cmd	Trentlin	8	40102	dungeon.are	standing	93	0	-	east		The shadow lunges into your path before you can get away! // The shadow's claw scratches you.	-	-
+1797684918	coin	Trentlin	8	40102	dungeon.are	+2	loot	autogold	corpse of the shadow	24230230089
+1797684920	cmd	Trentlin	8	40102	dungeon.are	standing	92	0	-	look	in co	Corpse of the shadow contains: //      Nothing.	-	-
+1797684921	cmd	Trentlin	8	40100	dungeon.are	standing	92	0	-	east		A chamber of silent bells //   Sound comes a moment late, as if the air must think about carrying it. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797684924	cmd	Trentlin	8	40100	dungeon.are	standing	92	0	-	backstab	s	Your backstab misses a shadow.	-	-
+1797684930	coin	Trentlin	8	40100	dungeon.are	+2	loot	autogold	corpse of a shadow	24230230091
+1797684932	cmd	Trentlin	8	40100	dungeon.are	standing	92	0	-	backstab	g	Your backstab misses An insubstantial ghost.	-	-
+1797684939	coin	Trentlin	8	40100	dungeon.are	+2	loot	autogold	corpse of An insubstantial ghost	24230230093
+1797684941	cmd	Trentlin	8	40100	dungeon.are	standing	92	0	-	look	in co	Corpse of An insubstantial ghost contains: //      an Arcane breastplate	-	-
+1797684944	got	Trentlin	8	40100	dungeon.are	39823	an Arcane breastplate	armor	8	1632	get	corpse of An insubstantial ghost
+1797684944	cmd	Trentlin	8	40100	dungeon.are	standing	92	0	-	get	all co	You get an Arcane breastplate from corpse of An insubstantial ghost. // Not an upgrade: -18% toughness over a silvery skin.	-	-
+1797684946	cmd	Trentlin	8	40100	dungeon.are	standing	92	0	-	compare	bre	A) an Arcane breastplate -- Magic, item level 8 // B) a silvery skin, item level 3 (worn) //                        A            B	-	+
+1797684950	coin	Trentlin	8	40100	dungeon.are	+12	loot	sacrifice	-	24230230105
+1797684950	cmd	Trentlin	8	40100	dungeon.are	standing	92	0	-	sacrifice	co	The Gods give you 12 copper coins for your sacrifice.	-	-
+1797684952	cmd	Trentlin	8	40100	dungeon.are	standing	92	0	-	look	in cio	You do not see that here.	-	-
+1797684954	cmd	Trentlin	8	40100	dungeon.are	standing	92	0	-	look	in co	Corpse of a shadow contains: //      a Fine bracer	-	-
+1797684954	laid	-	0	0	-	1013	herb	50	a head of cabbage	651	ofcol.are	scatter
+1797684954	laid	-	0	0	-	1014	herb	41	a sprig of mistletoe	601	ofcol.are	scatter
+1797684956	coin	Trentlin	8	40100	dungeon.are	+12	loot	sacrifice	-	24230230117
+1797684956	cmd	Trentlin	8	40100	dungeon.are	standing	93	0	-	sacrifice	co all	The Gods give you 12 copper coins for your sacrifice.	-	-
+1797684956	cmd	Trentlin	8	40100	dungeon.are	standing	93	0	-	look		A chamber of silent bells //   Sound comes a moment late, as if the air must think about carrying it. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797684958	cmd	Trentlin	8	40100	dungeon.are	standing	93	0	-	unlock	north	*Click*	-	-
