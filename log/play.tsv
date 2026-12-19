@@ -51349,3 +51349,8 @@
 1797645410	cmd	DaBotTwo	53	40194	dungeon.are	standing	64	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 53 (1/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1974 experience, 16 quest points.	-	+
 1797645411	cmd	DaBotTwo	53	40198	dungeon.are	standing	64	0	-	east		A storeroom of plunder //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.	-	+
 1797645412	cmd	DaBotTwo	53	40198	dungeon.are	standing	64	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a goblin captain! // Your backstab <<< ERADICATES >>> a goblin captain! // Your backstab >>> ANNIHILATES <<< a goblin captain!	-	-
+1797645415	skill	DaBotTwo	53	40198	dungeon.are	dodge	93	94	success	(violence)
+1797645424	got	DaBotTwo	53	40198	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of a goblin captain
+1797645424	coin	DaBotTwo	53	40198	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	2109683408
+1797645424	coin	DaBotTwo	53	40198	dungeon.are	+102	loot	(violence)	corpse of a goblin captain	2109683510
+1797645425	cmd	DaBotTwo	53	40198	dungeon.are	standing	62	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 53 (2/22 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2074 experience, 16 quest points.	-	+
