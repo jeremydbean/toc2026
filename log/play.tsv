@@ -52105,3 +52105,12 @@
 1797649368	cmd	DaBotTwo	53	40021	dungeon.are	standing	82	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 53 (13/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1363 experience, 0 quest points.	-	+
 1797649369	cmd	DaBotTwo	53	40026	dungeon.are	standing	82	0	-	east		A tunnel furred with mould //   The floor is soft and gives underfoot, like walking on a wet sponge. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
 1797649371	cmd	DaBotTwo	53	40026	dungeon.are	standing	82	0	-	kill	foe	A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack. // Your stab *** DEVASTATES *** A Dwarven Miner!	-	-
+1797649398	got	DaBotTwo	53	40026	dungeon.are	39834	a Fine amulet	armor	53	14331306	autoloot	corpse of A Dwarven Miner
+1797649398	coin	DaBotTwo	53	40026	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	2869938634
+1797649398	coin	DaBotTwo	53	40026	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	2869938740
+1797649398	cmd	DaBotTwo	53	40026	dungeon.are	standing	80	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 53 (14/23 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1483 experience, 0 quest points.	-	+
+1797649399	cmd	DaBotTwo	53	40021	dungeon.are	standing	80	0	-	west		A narrow root-choked crawl //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797649401	cmd	DaBotTwo	53	40016	dungeon.are	standing	80	0	-	west		A sunken mushroom grove //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797649402	cmd	DaBotTwo	53	40020	dungeon.are	standing	80	0	-	west		A cavern of ripe puffballs //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Clusters of tiny luminous mushrooms make a field of faint green	-	+
+1797649403	cmd	DaBotTwo	53	40020	dungeon.are	standing	80	0	-	kill	foe	Your stab grazes A Dwarven Miner. // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your stab === OBLITERATES === A Dwarven Miner!	-	-
+1797649417	item	DaBotTwo	53	40020	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
