@@ -52647,3 +52647,10 @@
 1797652625	cmd	DaBotTwo	53	40109	dungeon.are	standing	43	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1797652627	cmd	DaBotTwo	53	40110	dungeon.are	standing	82	0	-	west		A damp, spore-filled cavern //   Puffballs the size of barrels lean against each other, ready to burst. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
 1797652628	cmd	DaBotTwo	53	40110	dungeon.are	standing	82	0	-	kill	foe	A Dwarven Miner parries your attack. // Your stab <<< ERADICATES >>> A Dwarven Miner! // A Dwarven Miner parries your attack.	-	-
+1797652662	got	DaBotTwo	53	40110	dungeon.are	39830	a Sound cape	armor	53	14331306	autoloot	corpse of A Dwarven Miner
+1797652662	got	DaBotTwo	53	40110	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A Dwarven Miner
+1797652662	coin	DaBotTwo	53	40110	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3256855479
+1797652662	coin	DaBotTwo	53	40110	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	3256855583
+1797652663	cmd	DaBotTwo	53	40110	dungeon.are	standing	78	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 53 (25/27 cleared), 56 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Lichenmaw Eater of the Fallen: Summoner.	-	+
+1797652664	cmd	DaBotTwo	53	40111	dungeon.are	standing	78	0	-	north		A slime-slick passage //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797652665	cmd	DaBotTwo	53	40111	dungeon.are	standing	78	0	-	kill	foe	Your stab === OBLITERATES === A Dwarven Miner! // Your stab <<< ERADICATES >>> A Dwarven Miner! // A Dwarven Miner parries your attack.	-	-
