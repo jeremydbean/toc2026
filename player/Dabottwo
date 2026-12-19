@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797659035
+LogO 1797659111
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 83119
+Plyd 83195
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,8 +34,8 @@ NoteSeq 79
 SkillDamage 713 1000 54
 MeleeRatio 1772 1000
 Scro 22
-Room 2402
-Dungeon 0 1797657847 20806 376 925
+Room 39800
+Dungeon 135 1797660311 20806 376 925
 DRenown 604 604 0 20806 77 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 1
 DMastery bandit 2
@@ -45,7 +45,7 @@ DMastery cave 2
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  530 1127 1214 1214 418 418
+HMV  540 1127 1214 1214 363 418
 NewGold 32
 NewPlat 4213
 NewCopp 92
@@ -133,7 +133,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797659035
+LastOut  1797659111
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -217,8 +217,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  47  52   0   0        128          0
-AffD 'haste'  46  52   4   2    2097152          0
+AffD 'sanctuary'  47  51   0   0        128          0
+AffD 'haste'  45  51   4   2    2097152          0
 End
 
 #O
