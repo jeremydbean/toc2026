@@ -30664,3 +30664,10 @@
 1797711652	cmd	DaBotTwo	24	40209	dungeon.are	standing	79	0	-	east		A hall of painted pillars //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Light falls in green shafts through holes in the broken roof.	-	+
 1797711653	cmd	DaBotTwo	24	40210	dungeon.are	standing	79	0	-	east		A moss-slick tunnel //   Bright birds scatter from the shadows, shrieking, and settle again.  Light // falls in green shafts through holes in the broken roof.	-	+
 1797711654	cmd	DaBotTwo	24	40210	dungeon.are	standing	79	0	-	kill	foe	The acolyte dodges your attack. // Your punch hits The acolyte. // Your punch wounds The acolyte.	-	-
+1797711668	level	DaBotTwo	25	40210	dungeon.are	24	25	Monk 	1	53802	468	(violence)
+1797711668	got	DaBotTwo	25	40210	dungeon.are	39838	a scroll of plain sight	scroll	25	127600	autoloot	corpse of The acolyte
+1797711668	coin	DaBotTwo	25	40210	dungeon.are	+2	loot	autoloot	corpse of The acolyte	7058326890
+1797711668	coin	DaBotTwo	25	40210	dungeon.are	+40	loot	(violence)	corpse of The acolyte	7058326930
+1797711669	cmd	DaBotTwo	25	40210	dungeon.are	standing	73	0	-	dungeon		The Overgrown Ziggurat, floor 2 of 4 at level 24 (10/22 cleared), 230 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still 	-	+
+1797711669	cmd	DaBotTwo	25	40210	dungeon.are	standing	73	0	-	spells		You know no spells.	-	-
+1797711670	cmd	DaBotTwo	25	40210	dungeon.are	standing	73	0	-	recite	sight 'runeguard armguards'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 constitution. // Runeguard armguards	-	+
