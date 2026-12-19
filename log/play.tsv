@@ -57328,3 +57328,11 @@
 1797678479	cmd	DaBotTwo	9	40042	dungeon.are	standing	87	0	-	west		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
 1797678481	cmd	DaBotTwo	9	40043	dungeon.are	standing	87	0	-	west		A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.  Old pressure	-	+
 1797678482	cmd	DaBotTwo	9	40043	dungeon.are	standing	87	0	-	kill	foe	Your punch misses the zombie gnome. // Your punch injures the zombie gnome. // Your punch injures the zombie gnome.	-	-
+1797678487	got	DaBotTwo	9	40043	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the zombie gnome
+1797678487	got	DaBotTwo	9	40043	dungeon.are	39837	a pale mana draught	potion	9	459	autoloot	corpse of the zombie gnome
+1797678487	coin	DaBotTwo	9	40043	dungeon.are	+1	loot	autoloot	corpse of the zombie gnome	7040305937
+1797678487	coin	DaBotTwo	9	40043	dungeon.are	+12	loot	(violence)	corpse of the zombie gnome	7040305949
+1797678488	cmd	DaBotTwo	9	40043	dungeon.are	standing	87	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 9 (9/16 cleared), 116 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797678489	item	DaBotTwo	9	40043	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797678489	cmd	DaBotTwo	9	40043	dungeon.are	standing	87	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 25 silver coins!	-	-
+1797678490	cmd	DaBotTwo	9	40043	dungeon.are	standing	87	0	-	kill	foe	Your punch hits a bat. // Your punch misses a bat. // Your punch grazes a bat.	-	-
