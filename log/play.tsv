@@ -58615,3 +58615,10 @@
 1797686398	cmd	Trentlin	9	40027	dungeon.are	standing	99	0	-	open	ches	I see no ches here.	-	-
 1797686401	cmd	Trentlin	9	40027	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
 1797686404	cmd	Trentlin	9	40009	dungeon.are	standing	99	0	-	west		A cinder-strewn gallery //   The walls are streaked with soot in the shape of reaching hands.  The // stink of sulphur hangs heavy here.  A faint draught stirs along one wall.	-	+
+1797686407	cmd	Trentlin	9	40009	dungeon.are	standing	99	0	-	read	map	A tattered map of floor 1 of 4 of The Burning Below: //       [S]-[ ]-[@]-[?] //   [v] [?] [ ] [ ] [ ]	-	+
+1797686414	cmd	Trentlin	9	40003	dungeon.are	standing	99	0	-	south		A smoking corridor //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.  Vents in the floor hiss with scalding steam;	-	+
+1797686414	cmd	Trentlin	9	40000	dungeon.are	standing	99	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // The foot of the cinder stair	-	+
+1797686415	cmd	Trentlin	9	40001	dungeon.are	standing	98	0	-	west		A Healing Room //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.  This is a healing room.	-	+
+1797686415	cmd	Trentlin	9	40017	dungeon.are	standing	98	0	-	north		A hall of black glass //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.  A faint draught	-	+
+1797686418	refused	Trentlin	9	40017	dungeon.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1797686420	refused	Trentlin	9	40017	dungeon.are	fighting	100	0	fight	backstab	n	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
