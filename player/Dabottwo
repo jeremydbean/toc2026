@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797709756
+LogO 1797709819
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 108545
+Plyd 108608
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -53,7 +53,7 @@ NoteSeq 79
 SkillDamage 0 179 19
 MeleeRatio 1006 179
 Scro 22
-Room 39800
+Room 4201
 Dungeon 0 1797709798 20806 926 786
 DRenown 766 766 0 20806 239 20806 6 0 0 20806 2972 11 3 2 2 2 30 30 8 1 0 1 15 15 -
 DMastery drowned 2
@@ -66,7 +66,7 @@ DMastery forge 1
 DMastery jungle 1
 DMastery crypt 3
 DMastery void 2
-HMV  335 417 459 481 312 312
+HMV  382 457 466 481 130 312
 NewGold 93
 NewPlat 7045
 NewCopp 75
@@ -160,7 +160,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797709756
+LastOut  1797709819
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797600027
@@ -202,8 +202,6 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 18
-Trai 4
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
@@ -220,7 +218,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 399 472 312
+HMVP 439 472 312
 Cond 0 -1 -1
 Alias / who~
 Sk 8 'axe'
@@ -237,13 +235,13 @@ Sk 75 'kick'
 Sk 75 'trip'
 Sk 75 'nerve damage'
 Sk 75 'meditation'
-Sk 20 'stealth'
+Sk 74 'stealth'
 Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'haste'   5  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'   5  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -595,7 +593,7 @@ Wear 0
 Cost 0
 Cond 98
 Repd 0
-Val  0 0 72 0 0
+Val  0 0 71 0 0
 End
 
 #O
@@ -1717,7 +1715,7 @@ Nest 0
 ShD  the heart of A tortured mindflayer prisoner~
 Desc The torn-out heart of A tortured mindflayer prisoner is lying here.~
 Wear -1
-Time 2
+Time 1
 Cost 0
 Cond 25
 Repd 0
