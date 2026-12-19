@@ -58751,3 +58751,15 @@
 1797686674	cmd	Trentlin	10	40056	dungeon.are	standing	89	0	-	look		A stair going down //   The stone underfoot is warm, and in places hot to the touch.  A broken // anvil lies half sunk in hardened slag.  Steps of black glass lead down	-	+
 1797686674	cmd	Trentlin	10	40060	dungeon.are	standing	89	0	-	down		Luck is with you: what you turn up is finer than it might have been. // Found for you: Doombrow, a helm. // Not an upgrade: -9% damage per round over Hollowbrow, a circlet (+1 hidden).	-	+
 1797686677	cmd	Trentlin	10	40060	dungeon.are	standing	89	0	-	read	map	A tattered map of floor 3 of 4 of The Burning Below: //   [?] [ ] [ ]-[ ]-[v] //       [ ]+[V] [ ]	-	+
+1797686686	cmd	Trentlin	10	40066	dungeon.are	standing	89	0	-	run	n	A Healing Room // [Exits: north south west] // A cooling lava tube	-	+
+1797686688	coin	Trentlin	10	40066	dungeon.are	+2	loot	autogold	corpse of a fire newt worker	24230239439
+1797686688	cmd	Trentlin	10	40066	dungeon.are	fighting	79	1	fight	trip		You trip a fire newt worker and a fire newt worker goes down! // Your trip scratches a fire newt worker. // A fire newt worker is DEAD!!	-	+
+1797686696	cmd	Trentlin	10	40066	dungeon.are	standing	79	0	-	look	in co	Corpse of a fire newt worker contains: //      a pale healing draught	-	-
+1797686699	got	Trentlin	10	40066	dungeon.are	39837	a pale healing draught	potion	10	25520	get	corpse of a fire newt worker
+1797686699	cmd	Trentlin	10	40066	dungeon.are	standing	79	0	-	get	all co	You get a pale healing draught from corpse of a fire newt worker.	-	-
+1797686700	coin	Trentlin	10	40066	dungeon.are	+14	loot	sacrifice	-	24230239453
+1797686700	cmd	Trentlin	10	40066	dungeon.are	standing	79	0	-	sacrifice	co	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797686701	cmd	Trentlin	10	40066	dungeon.are	standing	80	0	-	quaff	heal	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797686703	cmd	Trentlin	10	40081	dungeon.are	standing	100	0	-	run	n	A hall of fused stone pillars // [Exits: south] // You slam into a wall!.	-	-
+1797686704	cmd	Trentlin	10	40081	dungeon.are	resting	100	0	-	wake		You stand up.	-	-
+1797686704	cmd	Trentlin	10	40081	dungeon.are	standing	100	0	-	look		A hall of fused stone pillars //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.	-	+
