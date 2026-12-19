@@ -55743,3 +55743,18 @@
 1797670943	cmd	DaBotTwo	54	40160	dungeon.are	standing	84	23	-	dungeon	start	Found for you: a Sound cloak. // Not an upgrade: -2% damage per round over a Grim cape of the Sage. // Hollis Vane unlocks the grille.  "Caverns of the Pale Bloom," he says.	-	+
 1797670947	cmd	DaBotTwo	54	40160	dungeon.are	standing	84	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797670948	cmd	DaBotTwo	54	40163	dungeon.are	standing	84	0	-	north		A grotto of giant toadstools //   Every step raises a puff of drifting spores that glitter in the dark. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797670950	cmd	DaBotTwo	54	40163	dungeon.are	standing	84	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a giant spider! // Your backstab does UNSPEAKABLE things to a giant spider! // Your backstab <<< ERADICATES >>> a giant spider!	-	-
+1797670955	coin	DaBotTwo	54	40163	dungeon.are	+1	loot	autoloot	corpse of a giant spider	6324819036
+1797670955	coin	DaBotTwo	54	40163	dungeon.are	+100	loot	(violence)	corpse of a giant spider	6324819136
+1797670956	cmd	DaBotTwo	54	40163	dungeon.are	standing	84	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (1/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797670957	cmd	DaBotTwo	54	40166	dungeon.are	standing	84	0	-	north		A Healing Room //   Puffballs the size of barrels lean against each other, ready to burst. // Old mining timbers have rotted to sponge, bearded with grey mould.  This	-	+
+1797670958	cmd	DaBotTwo	54	40166	dungeon.are	standing	84	0	-	fill	skin spring	Your container is full.	-	-
+1797670959	cmd	DaBotTwo	54	40169	dungeon.are	standing	84	0	-	east		A dripping fungal gallery //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797670960	cmd	DaBotTwo	54	40169	dungeon.are	standing	84	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your backstab <<< ERADICATES >>> A Dwarven Miner! // Your backstab does UNSPEAKABLE things to A Dwarven Miner!	-	-
+1797670964	got	DaBotTwo	54	40169	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A Dwarven Miner
+1797670964	coin	DaBotTwo	54	40169	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6324819137
+1797670964	coin	DaBotTwo	54	40169	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	6324819237
+1797670966	cmd	DaBotTwo	54	40169	dungeon.are	standing	83	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 54 (2/19 cleared), 120 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1797670967	cmd	DaBotTwo	54	40174	dungeon.are	standing	83	0	-	east		A slime-slick passage //   Something has been dragged through here, leaving a trail of crushed caps. // A bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797670967	cmd	DaBotTwo	54	40174	dungeon.are	standing	83	0	-	east		Alas, you cannot go that way.	-	-
+1797670968	cmd	DaBotTwo	54	40174	dungeon.are	standing	83	0	-	kill	foe	Your stab === OBLITERATES === A Dwarven Miner! // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your stab MUTILATES A Dwarven Miner!	-	-
