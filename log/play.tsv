@@ -55905,3 +55905,14 @@
 1797671528	cmd	DaBotTwo	54	40196	dungeon.are	standing	80	0	-	kill	foe	Your stab *** DEVASTATES *** A Dwarven Miner! // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your stab *** DEVASTATES *** A Dwarven Miner!	-	-
 1797671547	coin	DaBotTwo	54	40196	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6368621258
 1797671547	coin	DaBotTwo	54	40196	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	6368621366
+1797671547	cmd	DaBotTwo	54	40196	dungeon.are	standing	70	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (3/18 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797671548	cmd	DaBotTwo	54	40195	dungeon.are	standing	70	0	-	west		A narrow root-choked crawl //   Something has been dragged through here, leaving a trail of crushed caps. // A bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797671550	cmd	DaBotTwo	54	40195	dungeon.are	standing	70	0	-	kill	foe	Your stab misses A Dwarven Miner. // A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack.	-	-
+1797671574	got	DaBotTwo	54	40195	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Dwarven Miner
+1797671574	coin	DaBotTwo	54	40195	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	6368621367
+1797671574	coin	DaBotTwo	54	40195	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	6368621473
+1797671574	cmd	DaBotTwo	54	40195	dungeon.are	standing	64	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 54 (4/18 cleared), 110 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1797671575	item	DaBotTwo	54	40195	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797671575	cmd	DaBotTwo	54	40195	dungeon.are	standing	64	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 118 silver coins!	-	-
+1797671577	cmd	DaBotTwo	54	40194	dungeon.are	standing	64	0	-	north		A chamber of puffball heaps //   A bone pokes out of a mound of fungus, half eaten away by the growth.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797671578	cmd	DaBotTwo	54	40194	dungeon.are	standing	64	0	-	kill	foe	A Dwarven Miner dodges your attack. // A Dwarven Miner dodges your attack. // Your stab === OBLITERATES === A Dwarven Miner!	-	-
