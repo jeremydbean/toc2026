@@ -58511,3 +58511,7 @@
 1797686221	area	Trentlin	9	39800	dungeon.are	dresden_xmas.are	dungeon.are	12	east
 1797686221	cmd	Trentlin	9	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1797686222	refused	Trentlin	9	39800	dungeon.are	standing	100	1	-	(unknown)		Huh? Did you mean DUNGEON?	refusal:unknown-command	-
+1797686226	cmd	Trentlin	9	40000	dungeon.are	standing	100	9	-	dungeon	enter	Found for you: Sturdy sleeves. // Not an upgrade: -5% damage per round over some soldier arm plates. // Hollis Vane unlocks the grille.  "The Burning Below," he says.	-	+
+1797686230	cmd	Trentlin	9	40010	dungeon.are	standing	100	0	-	east		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.	-	+
+1797686231	cmd	Trentlin	9	40014	dungeon.are	standing	100	0	-	north		A sulphur-choked passage //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.	-	+
+1797686233	cmd	Trentlin	9	40014	dungeon.are	standing	100	0	-	backstab	new	Your backstab misses a fire newt mother.	-	-
