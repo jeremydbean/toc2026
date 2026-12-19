@@ -58441,3 +58441,16 @@
 1797685311	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Champion's ring of Draga	-	+
 1797685313	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	read	gaun	gauntlets of the Boar, item level 7. // Quality: magic; made for a thief. // Found by Trentlin on floor 1 of The Rift Below, 2026-12-19.	-	+
 1797685319	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	read	holl	A spare, grey man in a long coat of faded green, with a ring of old iron // keys at his belt and a lantern that never seems to need oil.  He has // watched more people go down those stairs than he will say, and he counts	-	+
+1797685332	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	read	hollow	Hollowbrow, a circlet, item level 8. // Quality: rare; made for a thief. // Found by Trentlin on floor 4 of The Rift Below, 2026-12-19.	-	+
+1797685334	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	remove	hollw	You do not have that item.	-	-
+1797685337	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	remove	hollow	You stop using Hollowbrow, a circlet.	-	-
+1797685341	coin	Trentlin	9	39800	dungeon.are	-2448	spent	identify	-	24230235073
+1797685341	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	identify	hollow	You pay Mirabel 24s 48c; she examines Hollowbrow, a circlet closely. // Identifying it awakens a hidden power: +1 strength.	-	-
+1797685344	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	socket	emer hollw	Mirabel Ashgrove, jewel-wright tells you 'You carry nothing by that name.'	-	-
+1797685346	item	Trentlin	9	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797685346	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	socket	emer holl	Mirabel sets a flawed emerald with a few quick turns of her pliers. // Hollowbrow, a circlet has 1 socket: //   1) a flawed emerald	-	-
+1797685348	cmd	Trentlin	9	39800	dungeon.are	standing	98	0	-	wear	holl	You wear Hollowbrow, a circlet on your head.	-	-
+1797685348	laid	-	0	0	-	1034	herb	35	a sprig of angelica	2131	hood.are	scatter
+1797685350	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	read	hollow	Hollowbrow, a circlet, item level 8. // Quality: rare; made for a thief. // Found by Trentlin on floor 4 of The Rift Below, 2026-12-19.	-	+
+1797685352	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	inventory		You are carrying: // ( 2) a chipped amethyst //      a pale mana draught	-	+
+1797685353	cmd	Trentlin	9	39800	dungeon.are	standing	99	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Champion's ring of Draga	-	+
