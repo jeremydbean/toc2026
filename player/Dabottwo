@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797657855
+LogO 1797657905
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 81939
+Plyd 81989
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 173 1000 54
-MeleeRatio 1553 1000
+SkillDamage 162 1000 54
+MeleeRatio 1686 1000
 Scro 22
 Room 39800
 Dungeon 134 1797657847 20806 317 925
@@ -45,10 +45,10 @@ DMastery cave 1
 DMastery ember 2
 DMastery forge 1
 DMastery jungle 1
-HMV  922 1115 1214 1214 418 418
-NewGold 4456
+HMV  646 1148 1214 1214 418 418
+NewGold 7376
 NewPlat 3815
-NewCopp 3492
+NewCopp 3706
 NewSilv 67
 BankCP 0
 IntTime 1797648058
@@ -57,7 +57,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1179
+AchKills 1181
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2416 2420-2421 2427 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 ~
 AchSet bestiary-seen 2430 2432-2435 4446 4448-4449 4451 4458-4459 ~
 AchSet bestiary-holiday-seen 202433-202435 204446 204448-204449 204451 204458-204459 ~
-LastOut  1797657855
+LastOut  1797657905
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797596207
@@ -182,11 +182,11 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -7
 Alig  -796
-Hit   26
+Hit   22
 Dam   43
-ACs -27 -27 -27 -27
+ACs -20 -20 -20 -20
 Attr 20 13 12 18 19 8
-AMod 7 3 0 13 3 0
+AMod 5 3 0 11 3 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -218,8 +218,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  50  58   0   0        128          0
-AffD 'haste'  50  58   4   2    2097152          0
+AffD 'sanctuary'  50  57   0   0        128          0
+AffD 'haste'  50  57   4   2    2097152          0
 End
 
 #O
@@ -2971,7 +2971,7 @@ Name gloomband armband rare~
 ShD  Gloomband, an armband~
 Desc Gloomband, an armband lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  52
 Cost 56243616
 Cond 94
@@ -3819,6 +3819,45 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sturdy dirk common~
+ShD  a Sturdy dirk~
+Desc A Sturdy dirk lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  2 5 11 2 0
+ExDe sturdy dirk common provenance~ a Sturdy dirk, item level 54.
+Quality: common; made for a thief.
+Found by DaBotTwo on floor 3 of The Hollow Deeps (run 134), 2026-12-19; serial 1797657879000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name stout cuff magic~
+ShD  a Stout cuff~
+Desc A Stout cuff lies here.~
+ExtF 64
+Wear 14
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 33 13 0 0
+ExDe stout cuff magic provenance~ a Stout cuff, item level 54.
+Quality: magic; made for a cleric.
+Found by DaBotTwo on floor 3 of The Hollow Deeps (run 134), 2026-12-19; serial 1797657879001.
+~
 End
 
 #END
