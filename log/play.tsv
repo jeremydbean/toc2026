@@ -52216,3 +52216,13 @@
 1797650389	cmd	DaBotTwo	53	40042	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797650390	cmd	DaBotTwo	53	40043	dungeon.are	standing	100	0	-	south		A dripping fungal gallery //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
 1797650392	cmd	DaBotTwo	53	40043	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a Black Troll! // Your backstab <<< ERADICATES >>> a Black Troll! // Your backstab <<< ERADICATES >>> a Black Troll!	-	-
+1797650395	got	DaBotTwo	53	40043	dungeon.are	39827	Fine gloves	armor	53	14331306	autoloot	corpse of a Black Troll
+1797650395	coin	DaBotTwo	53	40043	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	2869939984
+1797650395	coin	DaBotTwo	53	40043	dungeon.are	+98	loot	(violence)	corpse of a Black Troll	2869940082
+1797650398	cmd	DaBotTwo	53	40043	dungeon.are	standing	98	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 53 (3/16 cleared), 94 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3063 experience, 16 quest points.	-	+
+1797650398	cmd	DaBotTwo	53	40042	dungeon.are	standing	98	0	-	north		A Healing Room //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797650398	cmd	DaBotTwo	53	40031	dungeon.are	standing	98	0	-	north		A damp, spore-filled cavern //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797650400	cmd	DaBotTwo	53	40032	dungeon.are	standing	98	0	-	east		A cave of glowing caps //   The air is warm and wet, thick with a sweet, rotten smell.  Puffballs the // size of barrels lean against each other, ready to burst.	-	+
+1797650401	cmd	DaBotTwo	53	40033	dungeon.are	standing	98	0	-	east		A slime-slick passage //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797650402	cmd	DaBotTwo	53	40034	dungeon.are	standing	98	0	-	east		A tunnel furred with mould //   Old mining timbers have rotted to sponge, bearded with grey mould.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797650403	cmd	DaBotTwo	53	40034	dungeon.are	standing	98	0	-	kill	foe	A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack. // Your stab wounds A Dwarven Miner.	-	-
