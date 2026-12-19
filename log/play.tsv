@@ -59944,3 +59944,14 @@
 1797709906	cmd	DaBotTwo	19	40009	dungeon.are	standing	74	0	-	kill	foe	Your punch scratches Sythra the Scarred. // Your punch mauls Sythra the Scarred. // Sythra the Scarred parries your attack.	-	-
 1797709910	skill	DaBotTwo	19	40009	dungeon.are	meditation	75	76	success	(char)
 1797709910	laid	-	0	0	-	1588	component	70	a dragon tooth	29125	korzath1.are	scatter
+1797709960	skill	DaBotTwo	19	40009	dungeon.are	hand to hand	81	82	success	(violence)
+1797709963	laid	-	0	0	-	1589	herb	37	a sprig of catnip	20171	prison.are	scatter
+1797709963	laid	-	0	0	-	1590	component	84	a vial of froghemoth saliva	29353	voyage.are	scatter
+1797709966	got	DaBotTwo	19	40009	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Sythra the Scarred
+1797709966	got	DaBotTwo	19	40009	dungeon.are	39828	Runeguard armguards	armor	19	387904	autoloot	corpse of Sythra the Scarred
+1797709966	coin	DaBotTwo	19	40009	dungeon.are	+2	loot	autoloot	corpse of Sythra the Scarred	7045938197
+1797709966	coin	DaBotTwo	19	40009	dungeon.are	+38	loot	(violence)	corpse of Sythra the Scarred	7045938235
+1797709966	cmd	DaBotTwo	19	40009	dungeon.are	standing	63	0	-	dungeon		Halls of the Iron Oath, floor 1 of 4 at level 19 (7/17 cleared), 238 min left. // The stair down is right here: go DOWN. // This run: +0.5 levels (cap 0), 1144 experience, 70 quest points.	-	+
+1797709966	cmd	DaBotTwo	19	40009	dungeon.are	standing	63	0	-	wear	'runeguard armguards'	You stop using Warding sleeves of Branani. // You wear Runeguard armguards on your arms.	-	-
+1797709966	cmd	DaBotTwo	19	40009	dungeon.are	standing	63	0	-	wear	'runeguard armguards'	You do not have that item.	-	-
+1797709967	cmd	DaBotTwo	19	40030	dungeon.are	standing	63	0	-	down		Found for you: Moth-eaten legguards. // Not an upgrade: -2% damage per round over leggings of Valhalla. // Found for you: a Rusted shield.	-	+
