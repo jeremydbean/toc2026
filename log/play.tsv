@@ -35410,3 +35410,10 @@
 1797737937	item	DaBotTwo	41	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=66 cond=100 inside=0	dungeon
 1797737937	cmd	DaBotTwo	41	39800	dungeon.are	standing	51	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797737937	cmd	DaBotTwo	41	39800	dungeon.are	standing	51	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797737942	cmd	DaBotTwo	41	39800	dungeon.are	standing	51	0	-	compare	'warding gauntlets'	A) Warding gauntlets -- Magic, item level 41 // B) Irongrasp gloves -- Rare, item level 15 (worn) //                        A            B	-	+
+1797737944	cmd	DaBotTwo	41	39800	dungeon.are	standing	51	0	-	compare	'keen legguards'	A) Keen legguards -- Magic, item level 41 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797737945	cmd	DaBotTwo	41	39800	dungeon.are	standing	51	0	-	compare	'sound fist wraps'	A) Sound fist wraps -- Common, item level 41 // B) Irongrasp gloves -- Rare, item level 15 (worn) //                        A            B	-	+
+1797737947	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	compare	'plain breastplate'	A) a Plain breastplate -- Common, item level 40 // B) a jerkin of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
+1797737949	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	compare	'fine cudgel'	A) a Fine cudgel -- Common, item level 40 // B) nothing -- the slot is empty //                        A            B	-	+
+1797737950	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	compare	'champions band valhalla'	A) a Champion's band of Valhalla -- Magic, item level 37 // B) a Superior signet of the Hawk -- Magic, item level 14 (worn) //                        A            B	-	+
+1797737952	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	compare	'runeguard armguards'	A) Runeguard armguards -- Rare, item level 19 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
