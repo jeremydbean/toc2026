@@ -40071,3 +40071,32 @@
 1797751323	laid	-	0	0	-	1392	herb	42	a marjoram plant	17013	ag.are	scatter
 1797751324	cmd	DaBotTwo	51	40252	dungeon.are	standing	79	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 51 (5/21 cleared), 194 min left. // Below waits Kessa Coalheart the Furnace Queen: Vampiric. // This run: +0.7 levels (cap 0), 7007 experience, 65 quest points.	-	+
 1797751324	cmd	DaBotTwo	51	40253	dungeon.are	standing	79	0	-	south		A slag-run corridor //   Slag has run and set in black glassy puddles across the floor.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.  Molten	-	+
+1797751326	cmd	DaBotTwo	51	40253	dungeon.are	standing	78	1	-	kill	foe	A Dwarven Guard parries your attack. // Your punch ^^^ DESTROYS ^^^ A Dwarven Guard! // A Dwarven Guard parries your attack.	-	-
+1797751328	cmd	DaBotTwo	51	40253	dungeon.are	fighting	78	0	fight	kick		Your kick grazes A Dwarven Guard.	-	-
+1797751331	cmd	DaBotTwo	51	40253	dungeon.are	fighting	79	0	fight	kick		Your kick scratches A Dwarven Guard.	-	-
+1797751334	cmd	DaBotTwo	51	40253	dungeon.are	fighting	79	0	fight	kick		Your kick injures A Dwarven Guard.	-	-
+1797751337	cmd	DaBotTwo	51	40253	dungeon.are	fighting	76	0	fight	kick		Your kick scratches A Dwarven Guard.	-	-
+1797751340	cmd	DaBotTwo	51	40253	dungeon.are	fighting	76	0	fight	kick		Your kick grazes A Dwarven Guard.	-	-
+1797751344	cmd	DaBotTwo	51	40253	dungeon.are	fighting	75	0	fight	kick		Your kick scratches A Dwarven Guard.	-	-
+1797751347	cmd	DaBotTwo	51	40253	dungeon.are	fighting	75	0	fight	kick		Your kick decimates A Dwarven Guard!	-	-
+1797751350	cmd	DaBotTwo	51	40253	dungeon.are	fighting	73	0	fight	kick		Your kick mauls A Dwarven Guard.	-	-
+1797751353	got	DaBotTwo	51	40253	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Dwarven Guard
+1797751353	got	DaBotTwo	51	40253	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of A Dwarven Guard
+1797751353	coin	DaBotTwo	51	40253	dungeon.are	+13790000	loot	autoloot	corpse of A Dwarven Guard	7339611888
+1797751353	coin	DaBotTwo	51	40253	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Guard	7339611890
+1797751353	coin	DaBotTwo	51	40253	dungeon.are	+96	loot	kick	corpse of A Dwarven Guard	7339611986
+1797751353	cmd	DaBotTwo	51	40253	dungeon.are	fighting	71	1	fight	kick		Your kick maims A Dwarven Guard! // A Dwarven Guard is DEAD!! // You receive 100 experience points.	-	+
+1797751356	cmd	DaBotTwo	51	40253	dungeon.are	standing	71	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 51 (6/21 cleared), 193 min left. // Below waits Kessa Coalheart the Furnace Queen: Vampiric. // This run: +0.7 levels (cap 0), 7107 experience, 65 quest points.	-	+
+1797751357	item	DaBotTwo	51	40253	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797751357	cmd	DaBotTwo	51	40253	dungeon.are	standing	71	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 179 silver coins!	-	-
+1797751357	cmd	DaBotTwo	51	40253	dungeon.are	standing	71	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797751357	cmd	DaBotTwo	51	40254	dungeon.are	standing	71	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. // A furnace-warm passage	-	+
+1797751359	cmd	DaBotTwo	51	40254	dungeon.are	standing	70	0	-	kill	foe	Your punch *** DEVASTATES *** An iron golem! // An iron golem parries your attack. // Your punch ^^^ DESTROYS ^^^ An iron golem!	-	-
+1797751362	cmd	DaBotTwo	51	40254	dungeon.are	fighting	69	0	fight	kick		Your kick hits An iron golem.	-	-
+1797751364	cmd	DaBotTwo	51	40254	dungeon.are	fighting	69	0	fight	kick		Your kick grazes An iron golem.	-	-
+1797751367	cmd	DaBotTwo	51	40254	dungeon.are	fighting	67	0	fight	kick		Your kick MUTILATES An iron golem!	-	-
+1797751370	cmd	DaBotTwo	51	40254	dungeon.are	fighting	67	0	fight	kick		Your kick decimates An iron golem!	-	-
+1797751373	cmd	DaBotTwo	51	40254	dungeon.are	fighting	65	0	fight	kick		Your kick wounds An iron golem.	-	-
+1797751376	cmd	DaBotTwo	51	40254	dungeon.are	fighting	66	0	fight	kick		Your kick scratches An iron golem.	-	-
+1797751380	cmd	DaBotTwo	51	40254	dungeon.are	fighting	61	0	fight	kick		Your kick grazes An iron golem.	-	-
+1797751383	cmd	DaBotTwo	51	40254	dungeon.are	fighting	60	0	fight	kick		Your kick grazes An iron golem.	-	-
