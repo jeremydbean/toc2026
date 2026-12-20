@@ -43461,3 +43461,36 @@
 1797763284	cmd	DaBotTwo	52	40195	dungeon.are	standing	17	0	-	east		A frost-rimed landing //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.	-	+
 1797763285	cmd	DaBotTwo	52	40194	dungeon.are	standing	17	0	-	north		A Healing Room //   Icicles as long as spears hang from the ceiling.  Your breath smokes in // the air and freezes on your collar.  This is a healing room.  Nothing is	-	+
 1797763287	cmd	DaBotTwo	52	40194	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
+1797763637	cmd	DaBotTwo	52	40194	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797763638	cmd	DaBotTwo	52	40195	dungeon.are	standing	100	0	-	south		A frost-rimed landing //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.	-	+
+1797763640	cmd	DaBotTwo	52	40196	dungeon.are	standing	100	0	-	west		A wind-scoured passage //   Old furs lie frozen stiff in a corner, their owner long gone.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797763641	cmd	DaBotTwo	52	40197	dungeon.are	standing	100	0	-	west		A hall of icicles //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797763643	cmd	DaBotTwo	52	40197	dungeon.are	fighting	97	0	fight	kick		Your kick injures A Blizzard Demon.	-	-
+1797763646	cmd	DaBotTwo	52	40197	dungeon.are	fighting	96	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1797763649	cmd	DaBotTwo	52	40197	dungeon.are	fighting	97	0	fight	kick		Your kick grazes A Blizzard Demon.	-	-
+1797763652	cmd	DaBotTwo	52	40197	dungeon.are	fighting	95	0	fight	kick		Your kick grazes A Blizzard Demon.	-	-
+1797763655	cmd	DaBotTwo	52	40197	dungeon.are	fighting	94	0	fight	kick		Your kick grazes A Blizzard Demon.	-	-
+1797763658	cmd	DaBotTwo	52	40197	dungeon.are	fighting	93	0	fight	kick		Your kick hits A Blizzard Demon.	-	-
+1797763662	cmd	DaBotTwo	52	40197	dungeon.are	fighting	93	0	fight	kick		Your kick mauls A Blizzard Demon.	-	-
+1797763665	cmd	DaBotTwo	52	40197	dungeon.are	fighting	92	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1797763666	got	DaBotTwo	52	40197	dungeon.are	39823	Miremail, a robe	armor	52	56243616	autoloot	corpse of A Blizzard Demon
+1797763666	got	DaBotTwo	52	40197	dungeon.are	39933	a clear topaz	treasure	18	367488	autoloot	corpse of A Blizzard Demon
+1797763666	got	DaBotTwo	52	40197	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of A Blizzard Demon
+1797763666	coin	DaBotTwo	52	40197	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	7671158523
+1797763666	coin	DaBotTwo	52	40197	dungeon.are	+100	loot	(violence)	corpse of A Blizzard Demon	7671158623
+1797763668	cmd	DaBotTwo	52	40197	dungeon.are	standing	91	0	-	dungeon		Rimevault of Mahn-Tor, floor 2 of 4 at level 52 (17/18 cleared), 184 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4375 experience, 16 quest points.	-	+
+1797763668	cmd	DaBotTwo	52	40197	dungeon.are	standing	91	0	-	wear	'miremail robe'	You stop using Ironmail, a robe. // You wear Miremail, a robe on your body.	-	-
+1797763669	cmd	DaBotTwo	52	40202	dungeon.are	standing	92	0	-	south		A cave of black ice //   Somewhere ice cracks with a sound like a breaking bone.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797763669	cmd	DaBotTwo	52	40202	dungeon.are	standing	92	0	-	south		Alas, you cannot go that way.	-	-
+1797763670	cmd	DaBotTwo	52	40201	dungeon.are	standing	92	0	-	west		A frost-rimed landing //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.	-	+
+1797763671	cmd	DaBotTwo	52	40200	dungeon.are	standing	92	0	-	west		A cave of packed snow //   Blue light seeps through the ice from somewhere far above.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797763673	cmd	DaBotTwo	52	40205	dungeon.are	standing	92	0	-	west		A cold vaulted hall //   Somewhere ice cracks with a sound like a breaking bone.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797763674	cmd	DaBotTwo	52	40206	dungeon.are	standing	92	0	-	west		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  Icicles as long as // spears hang from the ceiling.	-	+
+1797763675	cmd	DaBotTwo	52	40207	dungeon.are	standing	92	0	-	west		The shore of a frozen lake //   Every sound is muffled, as if the cold swallows it.  The floor is a sheet // of black ice, treacherous underfoot.	-	+
+1797763676	cmd	DaBotTwo	52	40208	dungeon.are	standing	92	0	-	west		A wind-scoured passage //   Somewhere ice cracks with a sound like a breaking bone.  Icicles as long // as spears hang from the ceiling.	-	+
+1797763678	cmd	DaBotTwo	52	40209	dungeon.are	standing	92	0	-	west		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  A low wind // moans through the passages, bitterly cold.	-	+
+1797763679	cmd	DaBotTwo	52	40210	dungeon.are	standing	92	0	-	north		A cave of black ice //   Blue light seeps through the ice from somewhere far above.  Every sound // is muffled, as if the cold swallows it.	-	+
+1797763681	cmd	DaBotTwo	52	40211	dungeon.are	standing	92	0	-	north		A cracked ice corridor //   Icicles as long as spears hang from the ceiling.  The walls are sheathed // in clear ice; dark shapes are frozen inside it.  The ice underfoot is	-	+
+1797763682	cmd	DaBotTwo	52	40212	dungeon.are	standing	92	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A cave of black ice	-	+
+1797763683	cmd	DaBotTwo	52	40213	dungeon.are	standing	92	0	-	east		A frozen stair going down //   Old furs lie frozen stiff in a corner, their owner long gone.  Somewhere // ice cracks with a sound like a breaking bone.  Steps cut into the ice	-	+
+1797763685	cmd	DaBotTwo	52	40213	dungeon.are	fighting	92	0	fight	kick		Your kick mauls Sorrel the Stonehearted.	-	-
