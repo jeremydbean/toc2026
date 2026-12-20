@@ -52219,3 +52219,23 @@
 1797792954	cmd	DaBotTwo	54	39800	dungeon.are	standing	66	0	-	compare	'ironbinding draga'	A) Ironbinding of Draga -- Epic, item level 21 // B) a Grim girdle of the Hawk -- Magic, item level 53 (worn) //                        A            B	-	+
 1797792956	cmd	DaBotTwo	54	39800	dungeon.are	standing	66	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797792956	area	DaBotTwo	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1682	walkto
+1797792973	spotted	DaBotTwo	54	4805	dresden_xmas.are	1534	herb	41	a sprig of mistletoe	1853	1	scatter	arrive
+1797792974	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	list	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792975	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               98%  	-	+
+1797792976	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	convert	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792978	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	convert	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792979	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	convert	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792980	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	polearm	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792981	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	convert	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792983	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	convert	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792984	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	convert	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792985	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	sword	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792986	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	convert	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792988	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	convert	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792989	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	convert	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792990	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	gain	convert	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1797792991	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	66	0	-	practice	sword max	But there is no one here to teach you!	-	-
+1797792993	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	67	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797792993	passed	DaBotTwo	54	4804	dresden_xmas.are	1534	herb	41	a sprig of mistletoe	1873	20	1	scatter	4805	left
+1797792995	cmd	DaBotTwo	54	4806	dresden_xmas.are	standing	67	0	-	gain	list	(Tip: GAINLIST shows all skills your class and guild can learn; GAINLIST TRAINERS shows who teaches them.  [HINTS OFF to silence tips]) // group              cost  group              cost  group              cost  // skill              cos	-	+
+1797792997	cmd	DaBotTwo	54	4806	dresden_xmas.are	standing	67	0	-	gain	convert	The Silent Master helps you apply your practice to training	-	-
