@@ -35926,3 +35926,24 @@
 1797738799	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1797738801	cmd	DaBotTwo	43	40211	dungeon.are	standing	72	0	-	dungeon	return	You step back through your portal. // A frost-rimed landing //   Old furs lie frozen stiff in a corner, their owner long gone.  The floor	-	+
 1797738804	cmd	DaBotTwo	43	40211	dungeon.are	standing	72	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797738806	cmd	DaBotTwo	43	40211	dungeon.are	fighting	70	0	fight	kick		Your kick hits a Whitish Troll.	-	-
+1797738809	cmd	DaBotTwo	43	40211	dungeon.are	fighting	71	0	fight	kick		Your kick grazes a Whitish Troll.	-	-
+1797738812	cmd	DaBotTwo	43	40211	dungeon.are	fighting	71	0	fight	kick		Your kick grazes a Whitish Troll.	-	-
+1797738815	cmd	DaBotTwo	43	40211	dungeon.are	fighting	70	0	fight	kick		Your kick scratches a Whitish Troll.	-	-
+1797738818	cmd	DaBotTwo	43	40211	dungeon.are	fighting	70	0	fight	kick		Your kick hits a Whitish Troll.	-	-
+1797738821	coin	DaBotTwo	43	40211	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7109259266
+1797738821	coin	DaBotTwo	43	40211	dungeon.are	+78	loot	(violence)	corpse of a Whitish Troll	7109259344
+1797738821	cmd	DaBotTwo	43	40211	dungeon.are	standing	70	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 42 (20/22 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3826 experience, 67 quest points.	-	+
+1797738822	got	DaBotTwo	43	40211	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797738822	cmd	DaBotTwo	43	40211	dungeon.are	standing	70	0	-	get	key	You get a tarnished vault key.	-	-
+1797738824	cmd	DaBotTwo	43	40212	dungeon.are	standing	70	0	-	west		A cold vaulted hall //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.  A faint draught stirs along	-	+
+1797738825	cmd	DaBotTwo	43	40212	dungeon.are	standing	70	0	-	kill	foe	The Great White Dragon parries your attack. // The Great White Dragon parries your attack. // The Great White Dragon dodges your attack.	-	-
+1797738828	cmd	DaBotTwo	43	40212	dungeon.are	fighting	67	0	fight	kick		Your kick hits the Great White Dragon.	-	-
+1797738830	cmd	DaBotTwo	43	40212	dungeon.are	fighting	65	0	fight	kick		Your kick scratches the Great White Dragon.	-	-
+1797738833	cmd	DaBotTwo	43	40212	dungeon.are	fighting	65	0	fight	kick		Your kick grazes the Great White Dragon.	-	-
+1797738836	cmd	DaBotTwo	43	40212	dungeon.are	fighting	65	0	fight	kick		Your kick mauls the Great White Dragon.	-	-
+1797738839	cmd	DaBotTwo	43	40212	dungeon.are	fighting	66	0	fight	kick		Your kick scratches the Great White Dragon.	-	-
+1797738842	cmd	DaBotTwo	43	40212	dungeon.are	fighting	66	0	fight	kick		Your kick grazes the Great White Dragon.	-	-
+1797738845	got	DaBotTwo	43	40212	dungeon.are	39837	a strong mana draught	potion	43	329079	autoloot	corpse of the Great White Dragon
+1797738845	coin	DaBotTwo	43	40212	dungeon.are	+2	loot	autoloot	corpse of the Great White Dragon	7109259346
+1797738845	coin	DaBotTwo	43	40212	dungeon.are	+84	loot	(violence)	corpse of the Great White Dragon	7109259430
