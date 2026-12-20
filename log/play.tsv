@@ -32302,3 +32302,8 @@
 1797725718	cmd	Ravagger	23	4216	dresden_xmas.are	standing	0	0	-	look		Death room. //   Hrm, since you're reading this, guess you died! // Please insert coin(s) to continue.	-	+
 1797725720	cmd	Ravagger	23	4208	dresden_xmas.are	standing	0	0	-	down		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
 1797725722	cmd	Ravagger	23	4208	dresden_xmas.are	standing	0	0	-	sleep		You go to sleep.	-	-
+1797725737	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1797725741	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	5	-	walkto	corpse	You set off for your corpse, about 39 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797725752	area	Ravagger	23	300	plains.are	dresden_xmas.are	plains.are	40	walkto
+1797725760	area	Ravagger	23	52	connect.are	plains.are	connect.are	8	walkto
+1797725761	area	Ravagger	23	5550	ofcol.are	connect.are	ofcol.are	1	walkto
