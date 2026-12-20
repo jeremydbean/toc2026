@@ -52582,3 +52582,18 @@
 1797794832	cmd	DaBotTwo	54	40208	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797794832	cmd	DaBotTwo	54	40208	dungeon.are	standing	100	0	-	look		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  Faint, dying stars // drift past far below, too slow to watch.  This is a healing room.  Nothing	-	+
 1797794833	cmd	DaBotTwo	54	40208	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797794984	cmd	DaBotTwo	54	40208	dungeon.are	sleeping	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797794984	cmd	DaBotTwo	54	40208	dungeon.are	sleeping	100	0	-	spells		You know no spells.	-	-
+1797794984	state	DaBotTwo	54	40208	dungeon.are	lvl=54 hp=1279/1279 mana=1351/1351 mv=560/560 align=-796 exp=177126 coin=8631270523 bank=0 qp=3765 prac=0 train=0 stash=1/50 remorts=1
+1797794984	cmd	DaBotTwo	54	40208	dungeon.are	sleeping	100	0	-	score		| Name:     DaBotTwo | Level:           54 | Class:     Monk | // | Played:   53 hours | Sex:           Male | Guild:     Monk | // | Age:      19 years | Race:         Human | Castle:    None |	-	+
+1797794985	cmd	DaBotTwo	54	40208	dungeon.are	sleeping	100	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               98%  	-	+
+1797794985	refused	DaBotTwo	54	40208	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797794986	cmd	DaBotTwo	54	40208	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797794987	cmd	DaBotTwo	54	40208	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797794988	cmd	DaBotTwo	54	40208	dungeon.are	standing	100	0	-	steel		You lost your concentration.	-	-
+1797794990	cmd	DaBotTwo	54	40210	dungeon.are	standing	100	0	-	north		A hall of upside-down pillars //   Pale lines of frost trace patterns no hand made on every surface. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797794992	cmd	DaBotTwo	54	40210	dungeon.are	standing	100	0	-	kill	foe	The guardian demon parries your attack. // Your punch ^^^ DESTROYS ^^^ the guardian demon! // Your punch ^^^ DESTROYS ^^^ the guardian demon!	-	-
+1797794994	cmd	DaBotTwo	54	40210	dungeon.are	fighting	100	0	fight	nerve		You jab the guardian demon with wedged fingers, paralyzing a nerve. // Your nerve pinch ^^^ DESTROYS ^^^ the guardian demon!	-	-
+1797794997	cmd	DaBotTwo	54	40210	dungeon.are	fighting	98	0	fight	kick		Your kick wounds the guardian demon.	-	-
+1797795000	cmd	DaBotTwo	54	40210	dungeon.are	fighting	98	0	fight	nerve		You jab the guardian demon with wedged fingers, paralyzing a nerve. // Your nerve pinch hits the guardian demon.	-	-
+1797795003	cmd	DaBotTwo	54	40210	dungeon.are	fighting	97	0	fight	kick		Your kick wounds the guardian demon.	-	-
