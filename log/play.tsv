@@ -42793,3 +42793,28 @@
 1797761387	cmd	DaBotTwo	52	40163	dungeon.are	standing	34	0	-	west		A cold vaulted hall //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
 1797761388	cmd	DaBotTwo	52	40162	dungeon.are	standing	34	0	-	north		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  Frost // feathers every surface in delicate white ferns.  This is a healing room.	-	+
 1797761389	cmd	DaBotTwo	52	40162	dungeon.are	standing	34	0	-	sleep		You go to sleep.	-	-
+1797761519	cmd	DaBotTwo	52	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797761520	cmd	DaBotTwo	52	40161	dungeon.are	standing	100	0	-	north		A frost-touched shrine //   Somewhere ice cracks with a sound like a breaking bone.  Old furs lie // frozen stiff in a corner, their owner long gone.  A shrine of pale stone	-	+
+1797761522	cmd	DaBotTwo	52	40180	dungeon.are	standing	100	0	-	west		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797761523	cmd	DaBotTwo	52	40177	dungeon.are	standing	100	0	-	north		A narrow ice crevasse //   Somewhere ice cracks with a sound like a breaking bone.  Frost feathers // every surface in delicate white ferns.	-	+
+1797761524	cmd	DaBotTwo	52	40177	dungeon.are	standing	100	0	-	kill	foe	Your punch devastates A Blizzard Demon! // Your punch ^^^ DESTROYS ^^^ A Blizzard Demon!	-	-
+1797761527	cmd	DaBotTwo	52	40177	dungeon.are	fighting	97	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1797761530	cmd	DaBotTwo	52	40177	dungeon.are	fighting	98	0	fight	kick		Your kick hits A Blizzard Demon.	-	-
+1797761533	cmd	DaBotTwo	52	40177	dungeon.are	fighting	98	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1797761536	cmd	DaBotTwo	52	40177	dungeon.are	fighting	98	0	fight	kick		Your kick DISEMBOWELS A Blizzard Demon!	-	-
+1797761539	cmd	DaBotTwo	52	40177	dungeon.are	fighting	98	0	fight	kick		Your kick wounds A Blizzard Demon.	-	-
+1797761542	cmd	DaBotTwo	52	40177	dungeon.are	fighting	99	0	fight	kick		Your kick grazes A Blizzard Demon.	-	-
+1797761545	cmd	DaBotTwo	52	40177	dungeon.are	fighting	97	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1797761548	cmd	DaBotTwo	52	40177	dungeon.are	fighting	95	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1797761552	cmd	DaBotTwo	52	40177	dungeon.are	fighting	95	0	fight	kick		Your kick hits A Blizzard Demon.	-	-
+1797761555	cmd	DaBotTwo	52	40177	dungeon.are	fighting	93	0	fight	kick		Your kick grazes A Blizzard Demon.	-	-
+1797761558	cmd	DaBotTwo	52	40177	dungeon.are	fighting	93	0	fight	time		It is 8 o'clock pm, Day of the Sun, 13th the Month of the Old Forces. // TOC started up at Sun Dec 20 05:18:51 2026 // The system time is Sun Dec 20 10:12:38 2026	-	+
+1797761558	cmd	DaBotTwo	52	40177	dungeon.are	fighting	93	0	fight	kick		Your kick injures A Blizzard Demon.	-	-
+1797761561	cmd	DaBotTwo	52	40177	dungeon.are	fighting	93	0	fight	kick		Your kick devastates A Blizzard Demon!	-	-
+1797761564	cmd	DaBotTwo	52	40177	dungeon.are	fighting	91	0	fight	kick		Your kick DISEMBOWELS A Blizzard Demon!	-	-
+1797761568	cmd	DaBotTwo	52	40177	dungeon.are	fighting	89	0	fight	kick		Your kick mauls A Blizzard Demon.	-	-
+1797761571	cmd	DaBotTwo	52	40177	dungeon.are	fighting	91	0	fight	kick		Your kick wounds A Blizzard Demon.	-	-
+1797761573	got	DaBotTwo	52	40177	dungeon.are	39834	a Grim amulet of Draga	armor	52	28121808	autoloot	corpse of A Blizzard Demon
+1797761573	got	DaBotTwo	52	40177	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of A Blizzard Demon
+1797761573	coin	DaBotTwo	52	40177	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	7622838164
+1797761573	coin	DaBotTwo	52	40177	dungeon.are	+104	loot	(violence)	corpse of A Blizzard Demon	7622838268
