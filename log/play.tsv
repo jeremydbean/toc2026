@@ -47952,3 +47952,14 @@
 1797781736	cmd	DaBotTwo	53	39800	dungeon.are	standing	86	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 4 pieces: 4p 82g 13s 90c.	-	-
 1797781737	cmd	DaBotTwo	53	39800	dungeon.are	standing	86	1	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797781737	area	DaBotTwo	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
+1797781754	cmd	DaBotTwo	53	4805	dresden_xmas.are	standing	86	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               95%  	-	+
+1797781756	cmd	DaBotTwo	53	4805	dresden_xmas.are	standing	86	0	-	practice	sword max	But there is no one here to teach you!	-	-
+1797781758	cmd	DaBotTwo	53	4805	dresden_xmas.are	standing	86	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797781761	cmd	DaBotTwo	53	4806	dresden_xmas.are	standing	86	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               95%  	-	+
+1797781762	cmd	DaBotTwo	53	4806	dresden_xmas.are	standing	86	0	-	practice	sword max	But there is no one here to teach you!	-	-
+1797781764	cmd	DaBotTwo	53	4806	dresden_xmas.are	standing	86	0	-	walkto	master movement	You set off for Master of Movement (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797781767	cmd	DaBotTwo	53	4807	dresden_xmas.are	standing	86	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               95%  	-	+
+1797781768	cmd	DaBotTwo	53	4807	dresden_xmas.are	standing	86	0	-	practice	sword max	But there is no one here to teach you!	-	-
+1797781769	laid	-	0	0	-	859	component	59	a patch of lycanthrope fur	6401	sea.are	scatter
+1797781770	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	87	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797781775	cmd	DaBotTwo	53	4202	dresden_xmas.are	standing	87	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
