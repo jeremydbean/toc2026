@@ -32084,3 +32084,34 @@
 1797725412	item	DaBotTwo	30	40105	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797725412	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797725413	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797725419	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'keen vambraces'	A) Keen vambraces -- Magic, item level 30 // B) Runeguard armguards -- Rare, item level 19 (worn) //                        A            B	-	+
+1797725421	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'sturdy armband'	A) a Sturdy armband -- Common, item level 30 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
+1797725423	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'fine legguards'	A) Fine legguards -- Common, item level 30 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797725424	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'sound belt'	A) a Sound belt -- Common, item level 30 // B) a girdle of Draga -- Magic, item level 24 (worn) //                        A            B	-	+
+1797725426	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'sturdy legguards'	A) Sturdy legguards -- Common, item level 30 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797725427	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'sturdy amulet'	A) a Sturdy amulet -- Common, item level 30 // B) a Grim amulet -- Magic, item level 5 (worn) //                        A            B	-	+
+1797725428	cmd	Ravagger	23	648	ofcol.are	fighting	32	0	fight	kick		Your kick scratches the Ofcol cityguard.	-	-
+1797725429	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'sturdy girdle'	A) a Sturdy girdle -- Common, item level 29 // B) a girdle of Draga -- Magic, item level 24 (worn) //                        A            B	-	+
+1797725431	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'warding amulet fox'	A) a Warding amulet of the Fox -- Magic, item level 29 // B) a Grim amulet -- Magic, item level 5 (worn) //                        A            B	-	+
+1797725431	cmd	Ravagger	23	648	ofcol.are	fighting	32	0	fight	trip		Your trip misses the Ofcol cityguard.	-	-
+1797725432	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'fine vambraces'	A) Fine vambraces -- Common, item level 29 // B) Runeguard armguards -- Rare, item level 19 (worn) //                        A            B	-	+
+1797725434	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'champions robe breas'	A) a Champion's robe of Breas -- Magic, item level 28 // B) a jerkin of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
+1797725435	cmd	Ravagger	23	648	ofcol.are	fighting	32	0	fight	kick		Your kick grazes the Ofcol cityguard.	-	-
+1797725435	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'fine armguards'	A) Fine armguards -- Common, item level 28 // B) Runeguard armguards -- Rare, item level 19 (worn) //                        A            B	-	+
+1797725437	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'leggings oak'	A) leggings of the Oak -- Magic, item level 28 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797725438	cmd	Ravagger	23	648	ofcol.are	fighting	32	0	fight	trip		Your trip misses the Ofcol cityguard.	-	-
+1797725439	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	compare	'sash breas'	A) a sash of Breas -- Magic, item level 28 // B) a girdle of Draga -- Magic, item level 24 (worn) //                        A            B	-	+
+1797725441	cmd	DaBotTwo	30	39800	dungeon.are	standing	57	0	-	compare	'sturdy gloves'	A) Sturdy gloves -- Common, item level 28 // B) Irongrasp gloves -- Rare, item level 15 (worn) (+1 hidden) //                        A            B	-	+
+1797725441	cmd	Ravagger	23	648	ofcol.are	fighting	35	0	fight	kick		Your kick grazes the Ofcol cityguard.	-	-
+1797725441	got	Ravagger	23	648	ofcol.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the Ofcol cityguard
+1797725441	got	Ravagger	23	648	ofcol.are	620	an Ofcol signet ring	armor	17	1000000	autoloot	corpse of the Ofcol cityguard
+1797725441	got	Ravagger	23	648	ofcol.are	621	brass plate	armor	18	1000000	autoloot	corpse of the Ofcol cityguard
+1797725441	got	Ravagger	23	648	ofcol.are	630	a claymore	weapon	17	1000000	autoloot	corpse of the Ofcol cityguard
+1797725441	got	Ravagger	23	648	ofcol.are	627	a brass shield	armor	16	1000000	autoloot	corpse of the Ofcol cityguard
+1797725441	coin	Ravagger	23	648	ofcol.are	+1900	loot	autoloot	corpse of the Ofcol cityguard	17478667
+1797725441	coin	Ravagger	23	648	ofcol.are	+58	loot	autoloot	corpse of the Ofcol cityguard	17478725
+1797725441	coin	Ravagger	23	648	ofcol.are	+140000	loot	autoloot	corpse of the Ofcol cityguard	17618725
+1797725441	coin	Ravagger	23	648	ofcol.are	+38	loot	(violence)	corpse of the Ofcol cityguard	17618763
+1797725442	cmd	DaBotTwo	30	39800	dungeon.are	standing	57	0	-	compare	'plain signet'	A) a Plain signet -- Common, item level 28 // B) a Superior signet of the Hawk -- Magic, item level 14 (worn) //                        A            B	-	+
+1797725444	cmd	DaBotTwo	30	39800	dungeon.are	standing	57	0	-	compare	'moth-eaten gauntlets'	A) Moth-eaten gauntlets -- Junk, item level 28 // B) Irongrasp gloves -- Rare, item level 15 (worn) (+1 hidden) //                        A            B	-	+
+1797725444	cmd	Ravagger	23	648	ofcol.are	standing	35	0	-	trip		But you aren't fighting anyone!	-	-
