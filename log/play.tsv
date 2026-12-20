@@ -44321,3 +44321,57 @@
 1797766201	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'stout greaves breas'	A) Stout greaves of Breas -- Magic, item level 53 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
 1797766203	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'cracked cuff'	A) a Cracked cuff -- Junk, item level 53 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
 1797766205	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'plain tower shield'	A) a Plain tower shield -- Common, item level 53 // B) a shield of Valhalla -- Magic, item level 39 (worn) //                        A            B	-	+
+1797766206	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'frayed tower shield'	A) a Frayed tower shield -- Junk, item level 53 // B) a shield of Valhalla -- Magic, item level 39 (worn) //                        A            B	-	+
+1797766208	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'fine shield'	A) a Fine shield -- Common, item level 53 // B) a shield of Valhalla -- Magic, item level 39 (worn) //                        A            B	-	+
+1797766210	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'sound jerkin'	A) a Sound jerkin -- Common, item level 53 // B) Miremail, a robe -- Rare, item level 52 (worn) //                        A            B	-	+
+1797766212	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'keen coif'	A) a Keen coif -- Magic, item level 53 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
+1797766213	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'keen greaves'	A) Keen greaves -- Magic, item level 53 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797766215	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'sturdy signet'	A) a Sturdy signet -- Common, item level 53 // B) a Superior signet of the Hawk -- Magic, item level 14 (worn) //                        A            B	-	+
+1797766217	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'plain sandals'	A) Plain sandals -- Common, item level 53 // B) Grim sandals -- Magic, item level 53 (worn) //                        A            B	-	+
+1797766219	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'fine cloak'	A) a Fine cloak -- Common, item level 53 // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797766220	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'warding torc hawk'	A) a Warding torc of the Hawk -- Magic, item level 52 // B) a torc of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797766222	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'plain armguards'	A) Plain armguards -- Common, item level 52 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797766223	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'battleworn fist wraps'	A) Battleworn fist wraps -- Junk, item level 52 // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
+1797766225	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'battleworn sabatons'	A) Battleworn sabatons -- Junk, item level 52 // B) Grim sandals -- Magic, item level 53 (worn) //                        A            B	-	+
+1797766227	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'sound vambraces'	A) Sound vambraces -- Common, item level 52 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797766228	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'signet valhalla'	A) a signet of Valhalla -- Magic, item level 52 // B) a Superior signet of the Hawk -- Magic, item level 14 (worn) //                        A            B	-	+
+1797766230	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'ironmail robe'	A) Ironmail, a robe -- Rare, item level 52 // B) Miremail, a robe -- Rare, item level 52 (worn) //                        A            B	-	+
+1797766232	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'runecinch breas'	A) Runecinch of Breas -- Epic, item level 25 // B) a Grim girdle of the Hawk -- Magic, item level 53 (worn) //                        A            B	-	+
+1797766233	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'sandals breas'	A) sandals of Breas -- Magic, item level 15 // B) Grim sandals -- Magic, item level 53 (worn) //                        A            B	-	+
+1797766235	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	5	-	wear	upgrade	You stop using a Lucky circlet. // You wear Bloodbrow of the Wastes on your head. // You stop using Oakcoil, a signet.	-	+
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39834	a Keen torc	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39830	a Fine cape	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39825	Stout greaves of Breas	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39832	a Cracked cuff	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39829	a Plain tower shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39829	a Frayed tower shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39829	a Fine shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39823	a Sound jerkin	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39827	Sound gauntlets	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39824	a Keen coif	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39825	Keen greaves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39833	a Sturdy signet	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39826	Plain sandals	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39830	a Fine cloak	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39834	a Warding torc of the Hawk	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39828	Plain armguards	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39822	Battleworn fist wraps	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39826	Battleworn sabatons	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39828	Sound vambraces	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39833	a signet of Valhalla	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39824	a Lucky circlet	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	item	DaBotTwo	53	39800	dungeon.are	39826	sandals of Breas	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797766235	coin	DaBotTwo	53	39800	dungeon.are	+19071336	other	salvage	-	7776214206
+1797766235	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 22 pieces: 19p 7g 13s 36c.	-	-
+1797766236	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	remove	'grim girdle hawk'	You stop using a Grim girdle of the Hawk.	-	-
+1797766236	item	DaBotTwo	53	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797766236	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	socket	'radiant ruby' 'grim girdle hawk'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // A Grim girdle of the Hawk has 1 socket: //   1) a radiant ruby	-	-
+1797766236	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	wear	'grim girdle hawk'	You wear a Grim girdle of the Hawk about your waist.	-	-
+1797766237	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	remove	'oakcoil signet'	You stop using Oakcoil, a signet.	-	-
+1797766238	item	DaBotTwo	53	39800	dungeon.are	39926	a radiant amethyst	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797766238	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	socket	'radiant amethyst' 'oakcoil signet'	Mirabel sets a radiant amethyst with a few quick turns of her pliers. // Oakcoil, a signet has 1 socket: //   1) a radiant amethyst	-	-
+1797766238	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	wear	'oakcoil signet'	You wear Oakcoil, a signet on your left finger.	-	-
+1797766241	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797766241	area	DaBotTwo	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	4191	walkto
+1797766246	coin	DaBotTwo	53	4208	dresden_xmas.are	-750000	spent	heal	-	7775464206
+1797766246	cmd	DaBotTwo	53	4208	dresden_xmas.are	standing	81	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-

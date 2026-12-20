@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797766178
+LogO 1797766244
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 164961
+Plyd 165027
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,10 +50,10 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 137 881 53
-MeleeRatio 1011 881
+SkillDamage 128 882 53
+MeleeRatio 991 882
 Scro 22
-Room 39800
+Room 4201
 Dungeon 160 1797761482 20807 259 786
 DRenown 1061 1061 0 20807 161 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
 DMastery drowned 2
@@ -66,11 +66,11 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  1034 1241 1334 1334 553 553
-NewGold 8614
-NewPlat 7628
-NewCopp 6166
-NewSilv 66
+HMV  1010 1243 1334 1334 553 553
+NewGold 21
+NewPlat 7776
+NewCopp 6
+NewSilv 42
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2497
+AchKills 2498
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -164,7 +164,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797766178
+LastOut  1797766244
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -176,7 +176,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3312
-Exp  139135
+Exp  139235
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -214,10 +214,10 @@ HeraldPamphlet 1
 Save  -6
 Alig  -796
 Hit   11
-Dam   40
-ACs -40 -40 -40 -40
+Dam   45
+ACs -46 -46 -46 -46
 Attr 18 13 18 18 21 8
-AMod 3 0 0 5 0 0
+AMod 7 0 0 9 3 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -246,9 +246,10 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'haste'  37  32   4   2    2097152          0
-AffD 'sanctuary'   0  32   0   0        128          0
-AffD 'sanctuary'   0  32   0   0        128          0
+AffD 'poison'  53   1   0   0          0          0
+AffD 'haste'  37  31   4   2    2097152          0
+AffD 'sanctuary'   0  31   0   0        128          0
+AffD 'sanctuary'   0  31   0   0        128          0
 End
 
 #O
@@ -520,7 +521,7 @@ Name bloodbrow wastes coif epic~
 ShD  Bloodbrow of the Wastes~
 Desc Bloodbrow of the Wastes lies here.~
 ExtF 192
-Wear -1
+Wear 6
 Lev  53
 Cost 85987836
 Cond 100
@@ -1010,27 +1011,6 @@ Cond 100
 Repd 0
 Val  15 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sandals breas magic~
-ShD  sandals of Breas~
-Desc Sandals of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  15
-Cost 153120
-Cond 100
-Repd 2
-Val  7 7 7 7 0
-Affect -1 15 -1 8 13 0 0
-Affect -1 15 -1 -3 17 0 0
-ExDe sandals breas magic provenance~ sandals of Breas, item level 15.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Where the Stars Went Out (run 147), 2026-12-19; serial 1797708683000.
-~
 End
 
 #O
@@ -1613,26 +1593,6 @@ Affect -1 32 -1 1 5 0 0
 ExDe doombrace sleeves rare provenance~ Doombrace sleeves, item level 32.
 Quality: rare; made for a monk.
 Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797733446001.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name lucky circlet magic~
-ShD  a Lucky circlet~
-Desc A Lucky circlet lies here.~
-ExtF 64
-Wear 6
-Lev  33
-Cost 1010196
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-Affect -1 33 -1 -2 24 0 0
-ExDe lucky circlet magic provenance~ a Lucky circlet, item level 33.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797734508000.
 ~
 End
 
@@ -2530,16 +2490,6 @@ ExDe doomshroud breastplate rare provenance~ Doomshroud, a breastplate, item lev
 End
 
 #O
-Vnum 39926
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2671,16 +2621,6 @@ ExDe hollowband armband rare provenance~ Hollowband, an armband, item level 52.
 End
 
 #O
-Vnum 39906
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -2708,27 +2648,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name signet valhalla magic~
-ShD  a signet of Valhalla~
-Desc A signet of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-Affect -1 52 -1 2 19 0 0
-Affect -1 52 -1 2 18 0 0
-ExDe signet valhalla magic provenance~ a signet of Valhalla, item level 52.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of The Robbers' Roost (run 159), 2026-12-20; serial 1797757009000.
-~
 End
 
 #O
@@ -2815,24 +2734,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sound vambraces common~
-ShD  Sound vambraces~
-Desc Sound vambraces lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound vambraces common provenance~ Sound vambraces, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797762248000.
-~
-End
-
-#O
 Vnum 39923
 Nest 0
 Wear -1
@@ -2854,8 +2755,9 @@ Lev  52
 Cost 56243616
 Cond 100
 Repd 0
+AffD 'socket' 136 -1 -2 24 0 0
+AffD 'socket' 36 -1 -4 17 0 0
 AffD 'socket' 317 -1 -8 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 52 -1 4 19 0 0
 Affect -1 52 -1 -8 17 0 0
 Affect -1 52 -1 2 1 0 0
@@ -2873,61 +2775,6 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name battleworn sabatons junk~
-ShD  Battleworn sabatons~
-Desc Battleworn sabatons lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe battleworn sabatons junk provenance~ Battleworn sabatons, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797762771000.
-~
-End
-
-#O
-Vnum 39822
-Nest 0
-Name battleworn fist wraps junk~
-ShD  Battleworn fist wraps~
-Desc Battleworn fist wraps lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe battleworn fist wraps junk provenance~ Battleworn fist wraps, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797762801000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain armguards common~
-ShD  Plain armguards~
-Desc Plain armguards lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain armguards common provenance~ Plain armguards, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797762586000.
-~
 End
 
 #O
@@ -3011,162 +2858,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name warding torc hawk magic~
-ShD  a Warding torc of the Hawk~
-Desc A Warding torc of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 -11 17 0 0
-Affect -1 52 -1 2 18 0 0
-Affect -1 52 -1 1 2 0 0
-ExDe warding torc hawk magic provenance~ a Warding torc of the Hawk, item level 52.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797763717000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cloak common~
-ShD  a Fine cloak~
-Desc A Fine cloak lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cloak common provenance~ a Fine cloak, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797763792000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain sandals common~
-ShD  Plain sandals~
-Desc Plain sandals lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe plain sandals common provenance~ Plain sandals, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797763834000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy signet common~
-ShD  a Sturdy signet~
-Desc A Sturdy signet lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sturdy signet common provenance~ a Sturdy signet, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797763891000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name keen greaves magic~
-ShD  Keen greaves~
-Desc Keen greaves lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 3 18 0 0
-ExDe keen greaves magic provenance~ Keen greaves, item level 53.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 3 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797763924000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name keen coif magic~
-ShD  a Keen coif~
-Desc A Keen coif lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 3 18 0 0
-ExDe keen coif magic provenance~ a Keen coif, item level 53.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 3 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797764263000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797764342000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound jerkin common~
-ShD  a Sound jerkin~
-Desc A Sound jerkin lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe sound jerkin common provenance~ a Sound jerkin, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797764402000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3182,25 +2873,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name fine shield common~
-ShD  a Fine shield~
-Desc A Fine shield lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine shield common provenance~ a Fine shield, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797764582000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3213,24 +2885,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name frayed tower shield junk~
-ShD  a Frayed tower shield~
-Desc A Frayed tower shield lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe frayed tower shield junk provenance~ a Frayed tower shield, item level 53.
-Quality: junk; made for a cleric.
-Found by DaBotTwo on floor 4 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797764714000.
-~
 End
 
 #O
@@ -3264,42 +2918,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name plain tower shield common~
-ShD  a Plain tower shield~
-Desc A Plain tower shield lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe plain tower shield common provenance~ a Plain tower shield, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797764583001.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cracked cuff junk~
-ShD  a Cracked cuff~
-Desc A Cracked cuff lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe cracked cuff junk provenance~ a Cracked cuff, item level 53.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 4 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797765185000.
-~
-End
-
-#O
 Vnum 39831
 Nest 0
 Name grim girdle hawk magic~
@@ -3312,7 +2930,8 @@ Cost 28662612
 Cond 100
 Repd 0
 Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 116 -1 2 13 0 0
+AffD 'socket' 16 -1 2 1 0 0
 Affect -1 53 -1 3 19 0 0
 Affect -1 53 -1 2 18 0 0
 Affect -1 53 -1 1 2 0 0
@@ -3373,47 +2992,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name stout greaves breas magic~
-ShD  Stout greaves of Breas~
-Desc Stout greaves of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 33 13 0 0
-Affect -1 53 -1 -8 17 0 0
-Affect -1 53 -1 24 13 0 0
-ExDe stout greaves breas magic provenance~ Stout greaves of Breas, item level 53.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797765396000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cape common~
-ShD  a Fine cape~
-Desc A Fine cape lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe fine cape common provenance~ a Fine cape, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797765543000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3426,6 +3004,21 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
