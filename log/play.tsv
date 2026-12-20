@@ -37407,3 +37407,36 @@
 1797744052	cmd	DaBotTwo	47	40000	dungeon.are	standing	68	26	-	dungeon	start	Found for you: a Sound helm. // Not an upgrade: -2% toughness over a Lucky circlet. // Hollis Vane unlocks the grille.  "Halls of the Long Winter," he says.	-	+
 1797744055	cmd	DaBotTwo	47	40000	dungeon.are	standing	68	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797744057	cmd	DaBotTwo	47	40001	dungeon.are	standing	68	0	-	north		A frost-touched shrine //   Frost feathers every surface in delicate white ferns.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.  A shrine of	-	+
+1797744058	cmd	DaBotTwo	47	40001	dungeon.are	standing	68	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797744060	cmd	DaBotTwo	47	40001	dungeon.are	standing	68	1	-	kill	foe	A Whitish Troll parries your attack. // A Whitish Troll parries your attack. // A Whitish Troll parries your attack.	-	-
+1797744063	cmd	DaBotTwo	47	40001	dungeon.are	fighting	68	0	fight	kick		Your kick grazes a Whitish Troll.	-	-
+1797744065	cmd	DaBotTwo	47	40001	dungeon.are	fighting	68	0	fight	kick		Your kick mauls a Whitish Troll.	-	-
+1797744068	cmd	DaBotTwo	47	40001	dungeon.are	fighting	66	0	fight	kick		Your kick scratches a Whitish Troll.	-	-
+1797744071	cmd	DaBotTwo	47	40001	dungeon.are	fighting	65	0	fight	kick		Your kick hits a Whitish Troll.	-	-
+1797744074	cmd	DaBotTwo	47	40001	dungeon.are	fighting	65	0	fight	kick		Your kick grazes a Whitish Troll.	-	-
+1797744077	cmd	DaBotTwo	47	40001	dungeon.are	fighting	65	0	fight	kick		Your kick mauls a Whitish Troll.	-	-
+1797744080	cmd	DaBotTwo	47	40001	dungeon.are	fighting	64	0	fight	kick		Your kick scratches a Whitish Troll.	-	-
+1797744083	cmd	DaBotTwo	47	40001	dungeon.are	fighting	64	0	fight	kick		Your kick scratches a Whitish Troll.	-	-
+1797744086	cmd	DaBotTwo	47	40001	dungeon.are	fighting	64	0	fight	kick		Your kick devastates a Whitish Troll!	-	-
+1797744089	got	DaBotTwo	47	40001	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a Whitish Troll
+1797744089	got	DaBotTwo	47	40001	dungeon.are	39837	a draught of deep healing	potion	47	359691	autoloot	corpse of a Whitish Troll
+1797744089	coin	DaBotTwo	47	40001	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7133431523
+1797744089	coin	DaBotTwo	47	40001	dungeon.are	+88	loot	kick	corpse of a Whitish Troll	7133431611
+1797744089	cmd	DaBotTwo	47	40001	dungeon.are	fighting	62	1	fight	kick		Your kick injures a Whitish Troll. // A Whitish Troll is DEAD!! // You receive 100 experience points.	-	+
+1797744092	cmd	DaBotTwo	47	40001	dungeon.are	standing	62	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 47 (1/23 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797744093	cmd	DaBotTwo	47	40002	dungeon.are	standing	62	0	-	west		A hall of icicles //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797744093	cmd	DaBotTwo	47	40003	dungeon.are	standing	62	0	-	west		A hall of icicles //   Blue light seeps through the ice from somewhere far above.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1797744094	cmd	DaBotTwo	47	40003	dungeon.are	standing	62	0	-	kill	foe	Your punch MUTILATES the Great White Dragon! // The Great White Dragon dodges your attack. // Your punch devastates the Great White Dragon!	-	-
+1797744097	cmd	DaBotTwo	47	40003	dungeon.are	fighting	62	0	fight	kick		Your kick hits the Great White Dragon.	-	-
+1797744100	cmd	DaBotTwo	47	40003	dungeon.are	fighting	59	0	fight	kick		Your kick injures the Great White Dragon.	-	-
+1797744102	cmd	DaBotTwo	47	40003	dungeon.are	fighting	59	0	fight	kick		Your kick grazes the Great White Dragon.	-	-
+1797744105	cmd	DaBotTwo	47	40003	dungeon.are	fighting	58	0	fight	kick		Your kick wounds the Great White Dragon.	-	-
+1797744108	cmd	DaBotTwo	47	40003	dungeon.are	fighting	58	0	fight	kick		Your kick mauls the Great White Dragon.	-	-
+1797744111	cmd	DaBotTwo	47	40003	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the Great White Dragon.	-	-
+1797744111	laid	-	0	0	-	888	herb	52	an asparagus shoot	20101	prison.are	scatter
+1797744111	laid	-	0	0	-	889	herb	35	a sprig of angelica	20152	prison.are	scatter
+1797744114	cmd	DaBotTwo	47	40003	dungeon.are	fighting	57	0	fight	kick		Your kick decimates the Great White Dragon!	-	-
+1797744117	level	DaBotTwo	48	40003	dungeon.are	47	48	Monk 	1	103228	-1	kick
+1797744117	coin	DaBotTwo	48	40003	dungeon.are	+2	loot	autoloot	corpse of the Great White Dragon	7133431613
+1797744117	coin	DaBotTwo	48	40003	dungeon.are	+88	loot	kick	corpse of the Great White Dragon	7133431701
+1797744117	cmd	DaBotTwo	48	40003	dungeon.are	fighting	57	54	fight	kick		Your kick injures the Great White Dragon. // The Great White Dragon is DEAD!! // You receive 100 experience points.	-	+
