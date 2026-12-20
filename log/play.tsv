@@ -33280,3 +33280,8 @@
 1797732338	cmd	Trentlin	14	40086	dungeon.are	fighting	88	0	fight	trip		You trip Cassius the Deep Warden and Cassius the Deep Warden goes down! // Your trip scratches Cassius the Deep Warden.	-	-
 1797732340	level	Trentlin	15	40086	dungeon.are	14	15	T	2	34611	387	(violence)
 1797732340	coin	Trentlin	15	40086	dungeon.are	+2	loot	autogold	corpse of Cassius the Deep Warden	24272055802
+1797732346	cmd	Trentlin	15	40086	dungeon.are	standing	85	0	-	look	in c	Corpse of Cassius the Deep Warden contains: //      Duskgrip gauntlets	-	-
+1797732350	got	Trentlin	15	40086	dungeon.are	39827	Duskgrip gauntlets	armor	15	306240	get	corpse of Cassius the Deep Warden
+1797732350	cmd	Trentlin	15	40086	dungeon.are	standing	85	0	-	get	all co	You get Duskgrip gauntlets from corpse of Cassius the Deep Warden. // Upgrade: -10% toughness over a pair of pebble-hide mitts (+1 hidden).	-	-
+1797732352	cmd	Trentlin	15	40086	dungeon.are	standing	85	0	-	compare	gaunt	A) Duskgrip gauntlets -- Rare, item level 15 (+1 hidden) // B) a pair of pebble-hide mitts, item level 14 (worn) //                        A            B	-	+
+1797732360	cmd	Trentlin	15	40086	dungeon.are	standing	85	0	-	look		A stair going down //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.  A narrow stair winds	-	+
