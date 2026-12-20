@@ -49302,3 +49302,17 @@
 1797785339	cmd	DaBotTwo	54	40165	dungeon.are	fighting	57	0	fight	kick		Your kick grazes a giant crab.	-	-
 1797785341	cmd	DaBotTwo	54	40165	dungeon.are	fighting	56	0	fight	kick		Your kick wounds a giant crab.	-	-
 1797785344	cmd	DaBotTwo	54	40165	dungeon.are	fighting	57	0	fight	kick		Your kick grazes a giant crab.	-	-
+1797785347	cmd	DaBotTwo	54	40165	dungeon.are	fighting	56	0	fight	kick		Your kick injures a giant crab.	-	-
+1797785351	cmd	DaBotTwo	54	40165	dungeon.are	fighting	56	0	fight	kick		Your kick wounds a giant crab.	-	-
+1797785354	cmd	DaBotTwo	54	40165	dungeon.are	fighting	54	0	fight	kick		Your kick wounds a giant crab.	-	-
+1797785355	got	DaBotTwo	54	40165	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a giant crab
+1797785355	coin	DaBotTwo	54	40165	dungeon.are	+1	loot	autoloot	corpse of a giant crab	8192820143
+1797785355	coin	DaBotTwo	54	40165	dungeon.are	+100	loot	(violence)	corpse of a giant crab	8192820243
+1797785357	cmd	DaBotTwo	54	40165	dungeon.are	standing	54	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (4/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 447 experience, 0 quest points.	-	+
+1797785357	item	DaBotTwo	54	40165	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797785357	cmd	DaBotTwo	54	40165	dungeon.are	standing	54	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 229 silver coins!	-	-
+1797785358	cmd	DaBotTwo	54	40164	dungeon.are	standing	54	0	-	south		A half-sunken colonnade //   Small things dart away through the water at your feet.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797785359	cmd	DaBotTwo	54	40161	dungeon.are	standing	54	0	-	west		A forgotten shrine //   Strands of black weed hang from the ceiling, dripping.  The floor is // slick with green slime.  A shrine of pale stone glows faintly above the	-	+
+1797785360	cmd	DaBotTwo	54	40162	dungeon.are	standing	54	0	-	south		A Healing Room //   The water here is very still and very black.  Cold water swirls about // your knees, smelling of salt and rot.  This is a healing room.  Nothing	-	+
+1797785362	cmd	DaBotTwo	54	40162	dungeon.are	standing	54	0	-	fill	skin spring	Your container is full.	-	-
+1797785363	cmd	DaBotTwo	54	40162	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
