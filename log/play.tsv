@@ -32782,3 +32782,38 @@
 1797731400	coin	Trentlin	12	40014	dungeon.are	+2	loot	autogold	corpse of the green bat	24271259198
 1797731400	cmd	Trentlin	12	40014	dungeon.are	standing	97	1	-	bs	b	Your backstab decimates the green bat! // Your backstab misses the green bat. // Your backstab devastates the green bat!	-	+
 1797731404	cmd	Trentlin	12	40014	dungeon.are	standing	98	0	-	look	in co	Corpse of the green bat contains: //      a pale healing draught	-	-
+1797731406	coin	Trentlin	12	40014	dungeon.are	+14	loot	sacrifice	-	24271259212
+1797731406	cmd	Trentlin	12	40014	dungeon.are	standing	98	0	-	sacrifice	co all	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797731406	cmd	Trentlin	12	40023	dungeon.are	standing	98	0	-	east		A dripping catacomb //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797731408	coin	Trentlin	12	40023	dungeon.are	+2	loot	autogold	corpse of the white bat	24271259214
+1797731408	cmd	Trentlin	12	40023	dungeon.are	standing	98	1	-	bs	b	Your backstab injures the white bat. // Your backstab devastates the white bat! // Your backstab mauls the white bat.	-	+
+1797731411	cmd	Trentlin	12	40023	dungeon.are	standing	98	0	-	look	in co	Corpse of the white bat contains: //      Nothing.	-	-
+1797731411	coin	Trentlin	12	40023	dungeon.are	+18	loot	sacrifice	-	24271259232
+1797731411	cmd	Trentlin	12	40023	dungeon.are	standing	98	0	-	sacrifice	co	The Gods give you 18 copper coins for your sacrifice.	-	-
+1797731417	cmd	Trentlin	12	40023	dungeon.are	standing	98	0	-	read	map	A tattered map of floor 1 of 4 of Vaults of the Last Vigil: //       [v]-[ ]-[ ] //   [V]         [ ]     [ ]-[@]	-	+
+1797731418	cmd	Trentlin	12	40014	dungeon.are	standing	98	0	-	west		A narrow burial passage //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1797731419	cmd	Trentlin	12	40007	dungeon.are	standing	98	0	-	south		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797731419	cmd	Trentlin	12	40003	dungeon.are	standing	98	0	-	west		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster. // Something has gnawed the edges of the burial shelves.  Old pressure	-	+
+1797731419	cmd	Trentlin	12	40000	dungeon.are	standing	98	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // The foot of the stair	-	+
+1797731420	cmd	Trentlin	12	40004	dungeon.are	standing	97	0	-	west		A Healing Room //   Something has gnawed the edges of the burial shelves.  Rusted iron rings // are set into the walls at shoulder height.  This is a healing room.	-	+
+1797731420	cmd	Trentlin	12	40008	dungeon.are	standing	97	0	-	west		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797731420	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	west		Luck is with you: you slip past the dark apparition before it can lunge. // A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Candle	-	+
+1797731420	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	west		Alas, you cannot go that way.	-	-
+1797731421	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	west		Alas, you cannot go that way.	-	-
+1797731421	cmd	Trentlin	12	40008	dungeon.are	standing	97	0	-	east		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797731422	coin	Trentlin	12	40008	dungeon.are	+2	loot	autogold	corpse of the dark apparition	24271259234
+1797731422	cmd	Trentlin	12	40008	dungeon.are	standing	97	1	-	bs	a	Your backstab devastates the dark apparition! // Your backstab decimates the dark apparition! // The dark apparition is DEAD!!	-	+
+1797731425	cmd	Trentlin	12	40008	dungeon.are	standing	97	0	-	look	in co	Corpse of the dark apparition contains: //      a signet of Breas	-	-
+1797731430	got	Trentlin	12	40008	dungeon.are	39833	a signet of Breas	armor	12	122496	get	corpse of the dark apparition
+1797731430	cmd	Trentlin	12	40008	dungeon.are	standing	97	0	-	get	all co	You get a signet of Breas from corpse of the dark apparition. // Not an upgrade: -4% damage per round over a Champion's ring of Draga.	-	-
+1797731431	coin	Trentlin	12	40008	dungeon.are	+14	loot	sacrifice	-	24271259248
+1797731431	cmd	Trentlin	12	40008	dungeon.are	standing	97	0	-	sacrifice	co	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797731432	cmd	Trentlin	12	40008	dungeon.are	standing	97	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Champion's ring of Draga	-	+
+1797731438	cmd	Trentlin	12	40008	dungeon.are	standing	97	0	-	compare	r	A) the Recorder (level 30) -- can't use: needs level 30 // B) a mud school diploma (level 0), worn // Slot: held.  Your damage comes from weapons.	-	+
+1797731444	cmd	Trentlin	12	40008	dungeon.are	standing	97	0	-	compare	ring	A) a Champion's ring of Draga -- Magic, item level 7 // B) nothing -- the slot is empty //                        A            B	-	+
+1797731447	cmd	Trentlin	12	40008	dungeon.are	standing	97	0	-	wear	ring	You do not have that item.	-	-
+1797731447	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	west		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797731448	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	west		Alas, you cannot go that way.	-	-
+1797731449	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	inventory		You are carrying: //      a signet of Breas // ( 2) a pale mana draught	-	+
+1797731453	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	compare	sig	A) a signet of Breas -- Magic, item level 12 // B) a Champion's ring of Draga -- Magic, item level 7 (worn) //                        A            B	-	+
+1797731456	cmd	Trentlin	12	40010	dungeon.are	standing	98	0	-	wear	sig	You wear a signet of Breas on your right finger.	-	-
