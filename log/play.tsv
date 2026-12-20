@@ -51684,3 +51684,27 @@
 1797791665	cmd	DaBotTwo	54	40083	dungeon.are	standing	89	0	-	south		A sealed strongroom //   Bellows the size of a house sag against the wall, their leather cracked. // Slag has run and set in black glassy puddles across the floor.  An	-	+
 1797791667	cmd	DaBotTwo	54	40083	dungeon.are	standing	89	0	-	unlock	chest	*Click*	-	-
 1797791667	cmd	DaBotTwo	54	40083	dungeon.are	standing	89	0	-	open	chest	Ok.	-	-
+1797791667	got	DaBotTwo	54	40083	dungeon.are	39827	Grim gauntlets of the Hawk	armor	54	29203416	get	an iron-bound chest
+1797791667	coin	DaBotTwo	54	40083	dungeon.are	+43800000	loot	get	an iron-bound chest	8578006872
+1797791667	cmd	DaBotTwo	54	40083	dungeon.are	standing	89	0	-	get	all chest	You get Grim gauntlets of the Hawk from an iron-bound chest. // About the same as Miregrasp fist wraps. // You get 4380 gold coins from an iron-bound chest.	-	-
+1797791668	cmd	DaBotTwo	54	40071	dungeon.are	standing	89	0	-	north		A narrow ore chute //   Slag has run and set in black glassy puddles across the floor. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797791669	cmd	DaBotTwo	54	40070	dungeon.are	standing	89	0	-	west		A forge-lit corridor //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797791671	cmd	DaBotTwo	54	40070	dungeon.are	standing	89	0	-	kill	foe	Your punch DISMEMBERS The Tidy Dwarf! // The Tidy Dwarf parries your attack. // The Tidy Dwarf dodges your attack.	-	-
+1797791673	cmd	DaBotTwo	54	40070	dungeon.are	fighting	88	0	fight	nerve		You jab The Tidy Dwarf with wedged fingers, paralyzing a nerve. // Your nerve pinch MASSACRES The Tidy Dwarf!	-	-
+1797791676	cmd	DaBotTwo	54	40070	dungeon.are	fighting	88	0	fight	nerve		You jab The Tidy Dwarf with wedged fingers, paralyzing a nerve. // Your nerve pinch maims The Tidy Dwarf!	-	-
+1797791679	cmd	DaBotTwo	54	40070	dungeon.are	fighting	89	0	fight	nerve		You jab The Tidy Dwarf with wedged fingers, paralyzing a nerve. // Your nerve pinch wounds The Tidy Dwarf.	-	-
+1797791682	cmd	DaBotTwo	54	40070	dungeon.are	fighting	88	0	fight	nerve		You jab The Tidy Dwarf with wedged fingers, paralyzing a nerve. // Your nerve pinch MASSACRES The Tidy Dwarf!	-	-
+1797791683	got	DaBotTwo	54	40070	dungeon.are	39828	Frayed armguards	armor	54	14601708	autoloot	corpse of The Tidy Dwarf
+1797791683	got	DaBotTwo	54	40070	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of The Tidy Dwarf
+1797791683	coin	DaBotTwo	54	40070	dungeon.are	+1	loot	autoloot	corpse of The Tidy Dwarf	8578006873
+1797791683	coin	DaBotTwo	54	40070	dungeon.are	+100	loot	(violence)	corpse of The Tidy Dwarf	8578006973
+1797791685	cmd	DaBotTwo	54	40070	dungeon.are	standing	88	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 54 (7/20 cleared), 205 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4660 experience, 38 quest points.	-	+
+1797791685	cmd	DaBotTwo	54	40080	dungeon.are	standing	88	0	-	north		A gallery of iron statues //   Heat breathes up through grates in the floor from fires far below. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797791685	cmd	DaBotTwo	54	40080	dungeon.are	standing	88	0	-	north		Alas, you cannot go that way.	-	-
+1797791686	cmd	DaBotTwo	54	40080	dungeon.are	standing	88	0	-	kill	foe	A Slag Demon parries your attack. // Your punch devastates A Slag Demon! // Your punch wounds A Slag Demon.	-	-
+1797791689	cmd	DaBotTwo	54	40080	dungeon.are	fighting	88	0	fight	nerve		You missed the nerve. // Your nerve pinch grazes A Slag Demon.	-	-
+1797791691	cmd	DaBotTwo	54	40080	dungeon.are	fighting	88	0	fight	nerve		You jab A Slag Demon with wedged fingers, paralyzing a nerve. // Your nerve pinch maims A Slag Demon!	-	-
+1797791694	cmd	DaBotTwo	54	40080	dungeon.are	fighting	87	0	fight	nerve		You jab A Slag Demon with wedged fingers, paralyzing a nerve. // Your nerve pinch DISEMBOWELS A Slag Demon!	-	-
+1797791697	cmd	DaBotTwo	54	40080	dungeon.are	fighting	84	0	fight	nerve		You jab A Slag Demon with wedged fingers, paralyzing a nerve. // Your nerve pinch wounds A Slag Demon.	-	-
+1797791700	cmd	DaBotTwo	54	40080	dungeon.are	fighting	83	0	fight	nerve		You jab A Slag Demon with wedged fingers, paralyzing a nerve. // Your nerve pinch mauls A Slag Demon.	-	-
+1797791703	cmd	DaBotTwo	54	40080	dungeon.are	fighting	82	0	fight	nerve		You missed the nerve. // Your nerve pinch grazes A Slag Demon.	-	-
