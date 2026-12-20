@@ -49180,3 +49180,28 @@
 1797785102	cmd	DaBotTwo	54	2471	dresden_xmas.are	standing	75	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
 1797785103	cmd	DaBotTwo	54	4319	dresden_xmas.are	standing	75	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
 1797785105	cmd	DaBotTwo	54	4319	dresden_xmas.are	standing	75	0	-	train	dex	Your dexterity is already at maximum.	-	-
+1797785106	cmd	DaBotTwo	54	4319	dresden_xmas.are	standing	75	0	-	train	wis	Your wisdom is already at maximum.	-	-
+1797785107	cmd	DaBotTwo	54	4319	dresden_xmas.are	standing	75	0	-	train	con	Your constitution is already at maximum.	-	-
+1797785108	cmd	DaBotTwo	54	4319	dresden_xmas.are	standing	75	0	-	train	str	Your strength is already at maximum.	-	-
+1797785109	cmd	DaBotTwo	54	4319	dresden_xmas.are	standing	75	0	-	train	hp	Your durability increases!	-	-
+1797785110	cmd	DaBotTwo	54	2471	dresden_xmas.are	standing	75	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797785112	cmd	DaBotTwo	54	2470	dresden_xmas.are	standing	75	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797785113	cmd	DaBotTwo	54	2415	dresden_xmas.are	standing	75	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797785115	cmd	DaBotTwo	54	2402	dresden_xmas.are	standing	75	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797785116	cmd	DaBotTwo	54	2401	dresden_xmas.are	standing	75	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797785118	cmd	DaBotTwo	54	4649	dresden_xmas.are	standing	75	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797785119	area	DaBotTwo	54	39800	dungeon.are	dresden_xmas.are	dungeon.are	24	east
+1797785119	cmd	DaBotTwo	54	39800	dungeon.are	standing	75	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797785122	cmd	DaBotTwo	54	39800	dungeon.are	standing	75	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797785122	area	DaBotTwo	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1797785140	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	75	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               97%  	-	+
+1797785141	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	75	0	-	practice	sword max	But there is no one here to teach you!	-	-
+1797785143	cmd	DaBotTwo	54	4805	dresden_xmas.are	standing	75	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797785146	cmd	DaBotTwo	54	4806	dresden_xmas.are	standing	75	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               97%  	-	+
+1797785147	cmd	DaBotTwo	54	4806	dresden_xmas.are	standing	75	0	-	practice	sword max	But there is no one here to teach you!	-	-
+1797785150	cmd	DaBotTwo	54	4806	dresden_xmas.are	standing	75	0	-	walkto	master movement	You set off for Master of Movement (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797785150	laid	-	0	0	-	1097	herb	50	a head of cabbage	2911	firenewt.are	scatter
+1797785150	laid	-	0	0	-	1098	component	72	a minotaur's ear	6401	sea.are	scatter
+1797785152	cmd	DaBotTwo	54	4807	dresden_xmas.are	standing	75	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               97%  	-	+
+1797785153	cmd	DaBotTwo	54	4807	dresden_xmas.are	standing	75	0	-	practice	sword max	But there is no one here to teach you!	-	-
+1797785155	cmd	DaBotTwo	54	4207	dresden_xmas.are	standing	75	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
