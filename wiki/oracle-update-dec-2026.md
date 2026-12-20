@@ -431,7 +431,7 @@ Dungeon XP (experience) is a share of your own level, so being carried by strong
 gains nothing extra. Most of it comes from the ordinary creatures (since Dec 3, 2026;
 before then from the guardians and the boss).
 
-- A Normal run is worth about 4.6 levels below level 50. At your own level an
+- A Normal run is worth about 3.68 levels below level 50. At your own level an
   ordinary creature is worth about 0.04 of a level, and every kill pays at
   least 100 experience (a floor's creatures together about 0.9), a guardian
   about 0.125 and the boss about 0.33.
@@ -673,7 +673,7 @@ clear (every member, at START and at JOIN). A Hard run has five floors and a
 1.4 times the hit points in a group (1.1 times when running Hard alone, on top
 of party and gear scaling, with high-level creature hit points tapered from
 level 30); the floor's level, and so your loot, gems and level band, stay your
-party's. It pays more experience than Normal (about 5.75 levels below 50 with a
+party's. It pays more experience than Normal (about 4.6 levels below 50 with a
 6.25-level cap; about 13,300 experience a full run for heroes, and up to 1.3x
 more across Nightmare tiers), 225 quest points at 50+ before daily caps, and its boss's
 roll is 7% epic and 6% legendary (Normal 5% and 4%). Your best Normal clear

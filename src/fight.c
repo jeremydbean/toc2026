@@ -4561,6 +4561,10 @@ base_exp = 200 + 50 * (level_range - 4);
     /* adjust for grouping */
     xp = (int)((double)xp * gch->level/total_levels * group_bonus);
 
+    /* 20% slower mortal levelling (1-50) across the board; Hero (51+) unchanged. */
+    if ( gch->level < LEVEL_HERO && xp > 0 )
+        xp = UMAX( 1, ( xp * 4 ) / 5 );
+
     return xp;
 }
 

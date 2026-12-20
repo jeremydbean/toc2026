@@ -434,7 +434,7 @@ TUNE_MAX_TOKENS = 40            # dungeon_rules.h DTUNE_MAX_TOKENS
 # The only fields it may move, and the absolute range each stays inside.
 AUTOTUNE_LIMITS = {
     # Hard pays 1.25x Normal's levels and 1.4x its hero XP (Dec 6, 2026).
-    ("xp.run.levels", "normal"): (3.5, 4.95), ("xp.run.levels", "hard"): (4.4, 6.2),
+    ("xp.run.levels", "normal"): (2.8, 4.95), ("xp.run.levels", "hard"): (3.5, 6.2),
     ("xp.run.hero", "normal"): (6500, 11000), ("xp.run.hero", "hard"): (9100, 15400),
     ("role.hp", "trash"): (0.35, 1.2), ("role.hp", "boss"): (4, 8),
     ("role.dmg", "trash"): (0.7, 1.3), ("role.dmg", "mini"): (0.9, 1.7),
