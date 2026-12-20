@@ -33647,3 +33647,29 @@
 1797733264	cmd	Trentlin	16	40332	dungeon.are	standing	79	0	-	scan		a wraith                           -to the North.	-	-
 1797733264	cmd	DaBotTwo	31	40174	dungeon.are	standing	100	0	-	south		A chamber of puffball heaps //   Puffballs the size of barrels lean against each other, ready to burst.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
 1797733265	cmd	Trentlin	16	40332	dungeon.are	standing	79	0	-	look		A narrow burial passage //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797733265	cmd	DaBotTwo	31	40175	dungeon.are	standing	100	0	-	west		A hall of shelf fungus //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797733267	cmd	Trentlin	16	40332	dungeon.are	standing	79	0	-	scan		a wraith                           -to the North.	-	-
+1797733267	cmd	DaBotTwo	31	40175	dungeon.are	standing	100	0	-	kill	foe	Your punch scratches A drow guard. // Your punch mauls A drow guard. // A drow guard dodges your attack.	-	-
+1797733269	cmd	Trentlin	16	40339	dungeon.are	standing	79	0	-	north		A cramped burial cell //   Candle stubs line a ledge, every one burned to the stone.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797733270	cmd	Trentlin	16	40339	dungeon.are	standing	79	0	-	bs	wr	Your backstab MASSACRES a wraith! // Your backstab devastates a wraith! // Your backstab devastates a wraith!	-	-
+1797733271	coin	Trentlin	16	40339	dungeon.are	+2	loot	autogold	corpse of a wraith	24272438646
+1797733280	got	DaBotTwo	31	40175	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	(violence)	corpse of a wraith
+1797733280	got	DaBotTwo	31	40175	dungeon.are	39837	a strong mana draught	potion	31	237243	autoloot	corpse of A drow guard
+1797733280	coin	DaBotTwo	31	40175	dungeon.are	+2	loot	autoloot	corpse of A drow guard	7081476088
+1797733280	coin	DaBotTwo	31	40175	dungeon.are	+54	loot	(violence)	corpse of A drow guard	7081476142
+1797733280	cmd	DaBotTwo	31	40175	dungeon.are	standing	96	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 30 (20/22 cleared), 112 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2057 experience, 0 quest points.	-	+
+1797733281	cmd	DaBotTwo	31	40177	dungeon.are	standing	96	0	-	south		A slime-slick passage //   A slow drip feeds a pool skinned over with a scum of yellow slime.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797733282	cmd	DaBotTwo	31	40177	dungeon.are	standing	96	0	-	kill	foe	Your punch devastates a giant snail! // A giant snail dodges your attack. // Your punch grazes a giant snail.	-	-
+1797733283	skill	DaBotTwo	31	40177	dungeon.are	hand to hand	92	93	success	(violence)
+1797733283	cmd	Trentlin	16	40339	dungeon.are	standing	79	0	-	look	in co	Corpse of a wraith contains: //      a Frayed belt	-	-
+1797733284	cmd	Trentlin	16	40332	dungeon.are	standing	79	0	-	south		A narrow burial passage //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797733287	cmd	Trentlin	16	40332	dungeon.are	standing	79	0	-	unlock	so	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1797733293	cmd	DaBotTwo	31	40177	dungeon.are	fighting	89	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797733293	cmd	DaBotTwo	31	40177	dungeon.are	fighting	89	0	fight	spells		You know no spells.	-	-
+1797733294	state	DaBotTwo	31	40177	dungeon.are	lvl=31 hp=644/720 mana=678/678 mv=379/396 align=-796 exp=68559 coin=7081476142 bank=0 qp=5826 prac=35 train=1 stash=1/50 remorts=1
+1797733294	cmd	DaBotTwo	31	40177	dungeon.are	fighting	89	0	fight	score		| Name:     DaBotTwo | Level:          31 | Class:      Monk | // | Played:   36 hours | Sex:          Male | Guild:      Monk | // | Age:      18 years | Race:        Human | Castle:     None |	-	+
+1797733294	cmd	DaBotTwo	31	40177	dungeon.are	fighting	89	0	fight	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               80%  	-	+
+1797733294	cmd	DaBotTwo	31	40177	dungeon.are	fighting	89	0	fight	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 30 (20/22 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2057 experience, 0 quest points.	-	+
+1797733296	cmd	Trentlin	16	40326	dungeon.are	standing	80	0	-	east		A bone-lined gallery //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797733297	cmd	Trentlin	16	40322	dungeon.are	standing	80	0	-	south		A trapped corridor //   Something has gnawed the edges of the burial shelves.  Names were carved // over the niches once; the damp has taken most of them.  Old pressure	-	+
+1797733298	cmd	Trentlin	16	40320	dungeon.are	standing	80	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // The foot of the stair	-	+
