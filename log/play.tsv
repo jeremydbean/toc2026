@@ -40898,3 +40898,29 @@
 1797754333	laid	-	0	0	-	1539	herb	45	a sarsaparilla vine	13299	solace.are	scatter
 1797754336	cmd	DaBotTwo	52	40018	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797754338	cmd	DaBotTwo	52	40017	dungeon.are	standing	100	0	-	west		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797754339	cmd	DaBotTwo	52	40016	dungeon.are	standing	100	0	-	south		A narrow smugglers' passage //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797754340	cmd	DaBotTwo	52	40009	dungeon.are	standing	100	0	-	west		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.	-	+
+1797754342	cmd	DaBotTwo	52	40008	dungeon.are	standing	100	0	-	north		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797754343	cmd	DaBotTwo	52	40007	dungeon.are	standing	100	0	-	north		A smugglers' stair going down //   Stolen crates are stacked to the ceiling, their markings scraped off. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
+1797754345	cmd	DaBotTwo	52	40030	dungeon.are	standing	100	0	-	down		Found for you: a Rusted robe. // Not an upgrade: -4% damage per round over Ironmail, a robe. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797754346	cmd	DaBotTwo	52	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797754348	cmd	DaBotTwo	52	40037	dungeon.are	standing	100	0	-	east		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797754349	cmd	DaBotTwo	52	40037	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797754350	cmd	DaBotTwo	52	40042	dungeon.are	standing	100	0	-	east		A torchlit tunnel //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A crude map of the trade roads is pinned up, the ambush spots	-	+
+1797754352	cmd	DaBotTwo	52	40042	dungeon.are	standing	100	0	-	kill	foe	The Hired Assassin Guard dodges your attack. // Your punch ^^^ DESTROYS ^^^ The Hired Assassin Guard! // The Hired Assassin Guard parries your attack.	-	-
+1797754354	cmd	DaBotTwo	52	40042	dungeon.are	fighting	98	0	fight	kick		Your kick decimates The Hired Assassin Guard!	-	-
+1797754357	cmd	DaBotTwo	52	40042	dungeon.are	fighting	98	0	fight	kick		Your kick grazes The Hired Assassin Guard.	-	-
+1797754360	cmd	DaBotTwo	52	40042	dungeon.are	fighting	98	0	fight	kick		Your kick scratches The Hired Assassin Guard.	-	-
+1797754363	cmd	DaBotTwo	52	40042	dungeon.are	fighting	99	0	fight	kick		Your kick wounds The Hired Assassin Guard.	-	-
+1797754366	cmd	DaBotTwo	52	40042	dungeon.are	fighting	99	0	fight	kick		Your kick scratches The Hired Assassin Guard.	-	-
+1797754369	cmd	DaBotTwo	52	40042	dungeon.are	fighting	99	0	fight	kick		Your kick wounds The Hired Assassin Guard.	-	-
+1797754372	cmd	DaBotTwo	52	40042	dungeon.are	fighting	97	0	fight	kick		Your kick scratches The Hired Assassin Guard.	-	-
+1797754375	cmd	DaBotTwo	52	40042	dungeon.are	fighting	95	0	fight	kick		Your kick grazes The Hired Assassin Guard.	-	-
+1797754377	coin	DaBotTwo	52	40042	dungeon.are	+2	loot	autoloot	corpse of The Hired Assassin Guard	7452309470
+1797754377	coin	DaBotTwo	52	40042	dungeon.are	+102	loot	(violence)	corpse of The Hired Assassin Guard	7452309572
+1797754378	cmd	DaBotTwo	52	40042	dungeon.are	standing	95	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 52 (1/19 cleared), 224 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1628 experience, 16 quest points.	-	+
+1797754379	cmd	DaBotTwo	52	40049	dungeon.are	standing	95	0	-	east		A drinking den //   A crude map of the trade roads is pinned up, the ambush spots circled. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797754379	cmd	DaBotTwo	52	40049	dungeon.are	standing	95	0	-	kill	foe	Your punch *** DEMOLISHES *** The First Mate! // The First Mate dodges your attack. // Your punch injures The First Mate.	-	-
+1797754382	cmd	DaBotTwo	52	40049	dungeon.are	fighting	96	0	fight	kick		Your kick scratches The First Mate.	-	-
+1797754382	laid	-	0	0	-	1548	component	83	a vial of thessalhydra venom	8773	kerofk.are	scatter
+1797754384	cmd	DaBotTwo	52	40049	dungeon.are	fighting	94	0	fight	kick		Your kick grazes The First Mate.	-	-
