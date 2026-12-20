@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797747795
+LogO 1797747844
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 146578
+Plyd 146627
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 129 637 50
-MeleeRatio 1035 637
+SkillDamage 135 639 50
+MeleeRatio 1021 639
 Scro 22
 Room 39800
 Dungeon 157 1797745252 20806 926 786
@@ -66,10 +66,10 @@ DMastery forge 2
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  921 1133 1283 1283 532 532
+HMV  715 1133 1283 1283 532 532
 NewGold 625
 NewPlat 7133
-NewCopp 5432
+NewCopp 5624
 NewSilv 15
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2253
+AchKills 2255
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -164,7 +164,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797747795
+LastOut  1797747844
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -246,10 +246,10 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'sanctuary'   0  44   0   0        128          0
-AffD 'haste'   0  44   4   2    2097152          0
-AffD 'sanctuary'  11  44   0   0        128          0
-AffD 'haste'   0  44   4   2    2097152          0
+AffD 'sanctuary'   0  43   0   0        128          0
+AffD 'haste'   0  43   4   2    2097152          0
+AffD 'sanctuary'  11  43   0   0        128          0
+AffD 'haste'   0  43   4   2    2097152          0
 End
 
 #O
@@ -1023,7 +1023,7 @@ ExtF 64
 Wear 8
 Lev  15
 Cost 153120
-Cond 100
+Cond 99
 Repd 1
 Val  7 7 7 7 0
 Affect -1 15 -1 8 13 0 0
@@ -2783,6 +2783,43 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sound sandals common~
+ShD  Sound sandals~
+Desc Sound sandals lie here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound sandals common provenance~ Sound sandals, item level 50.
+Quality: common; made for a monk.
+Found by DaBotTwo on floor 4 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797747805000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sturdy torc common~
+ShD  a Sturdy torc~
+Desc A Sturdy torc lies here.~
+Wear -1
+Lev  50
+Cost 13520100
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe sturdy torc common provenance~ a Sturdy torc, item level 50.
+Quality: common; made for a monk.
+Found by DaBotTwo on floor 4 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797747826000.
+~
 End
 
 #STASH
