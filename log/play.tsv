@@ -53853,3 +53853,33 @@
 1797801839	cmd	Alaric	57	19122	rome.are	standing	100	0	-	north		Common Seating //   This is where many of the common Roman citizens are seated during the games. // These are the cheapest seats in the house, as glare from the sun is usually a	-	+
 1797801840	spotted	Alaric	57	19115	rome.are	1467	herb	50	a head of cabbage	11503	1	scatter	arrive
 1797801840	cmd	Alaric	57	19115	rome.are	standing	100	0	-	west		The Nobleman's Box //   These are the "better" seats used primarily by the upper class of Rome. There // is a large seating area to the east and a staircase leading up here. The view	-	+
+1797801841	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	dolonar	You can find no way to Dolonar the blacksmith (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797801842	passed	Alaric	57	19108	rome.are	1467	herb	50	a head of cabbage	11505	2	1	scatter	19115	left
+1797801842	cmd	Alaric	57	19108	rome.are	standing	100	0	-	up		Peanut Heaven //   You are now so high up that you begin to feel lightheaded and your nose feels // like it is going to start bleeding.  There aren't even benches to sit on here;	-	+
+1797801844	cmd	Alaric	57	19115	rome.are	standing	100	0	-	down		The Nobleman's Box //   These are the "better" seats used primarily by the upper class of Rome. There // is a large seating area to the east and a staircase leading up here. The view	-	+
+1797801844	cmd	Alaric	57	19122	rome.are	standing	100	0	-	east		Common Seating //   This is where many of the common Roman citizens are seated during the games. // These are the cheapest seats in the house, as glare from the sun is usually a	-	+
+1797801845	cmd	Alaric	57	19123	rome.are	standing	100	0	-	south		Common Seating //   This is where many of the common Roman citizens are seated during the games. // Like the other commoners' areas in the coliseum, it could use extensive	-	+
+1797801846	cmd	Alaric	57	19124	rome.are	standing	100	0	-	south		East Entrance to Coliseum //   You are standing at the east entrance to the Coliseum.  There are people // everywhere, apparently in a mad rush to get in.  A statue of Tiberius, an	-	+
+1797801847	cmd	Alaric	57	19125	rome.are	standing	100	0	-	south		Ticket Booth //   People are standing in long lines here, waiting to buy tickets.  There are // 3 vendors working furiously, but hopelessly backed up.  Ticket stubs litter	-	+
+1797801847	cmd	Alaric	57	19118	rome.are	standing	100	0	-	west		South Entrance to the Coliseum //   You are standing at the south entrance to the Coliseum. There are citizens of // Rome everywhere, apparently in a mad rush to get in. A statue of Caligula the	-	+
+1797801848	cmd	Alaric	57	19119	rome.are	standing	100	0	-	south		The Main Highway //   This is a well built and heavily traveled road running from east to west, and // there is a large structure built entirely of stone to the north.	-	+
+1797801849	cmd	Alaric	57	19126	rome.are	standing	100	0	-	east		Paved Road //   You are on a paved road that runs east to west.  You can see an elaborate // looking estate to the south and to the north-west, off in the distance, you	-	+
+1797801851	cmd	Alaric	57	19119	rome.are	standing	100	0	-	west		The Main Highway //   This is a well built and heavily traveled road running from east to west, and // there is a large structure built entirely of stone to the north.	-	+
+1797801851	cmd	Alaric	57	19112	rome.are	standing	100	0	-	west		A Dirt Road //   You are on a parched and dusty rural road which runs east and west.  There is // a structure lying to the south.	-	+
+1797801852	cmd	Alaric	57	19105	rome.are	standing	100	0	-	west		The Abandoned Gate //   This used to be a gateway to and from western Rome.  There is an iron gate // blocking your way.  Judging by the amount of rust and foliage growing on the	-	+
+1797801853	cmd	Alaric	57	19112	rome.are	standing	100	0	-	east		A Dirt Road //   You are on a parched and dusty rural road which runs east and west.  There is // a structure lying to the south.	-	+
+1797801854	cmd	Alaric	57	19112	rome.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797801854	cmd	Alaric	57	19119	rome.are	standing	100	0	-	east		The Main Highway //   This is a well built and heavily traveled road running from east to west, and // there is a large structure built entirely of stone to the north.	-	+
+1797801854	cmd	Alaric	57	19118	rome.are	standing	100	0	-	north		South Entrance to the Coliseum //   You are standing at the south entrance to the Coliseum. There are citizens of // Rome everywhere, apparently in a mad rush to get in. A statue of Caligula the	-	+
+1797801855	cmd	Alaric	57	19111	rome.are	standing	100	0	-	west		The First-Aid Station //   This is the place to come to if one is overcome by the heat and gore.  (Or if // a lion gets loose.)  You see a jar of live leeches and other barbaric medical	-	+
+1797801855	cmd	Alaric	57	19104	rome.are	standing	100	0	-	west		Southern Commoner's Seats //   This is the southeastern part of the common seating areas.  The benches here // are made of stone and are probably centuries old.  A few scratches on one of	-	+
+1797801856	cmd	Alaric	57	19103	rome.are	standing	100	0	-	north		West Side Commoner's Seating Area //   This is the western side commoner's seating area.  There are row upon row of // rough wooden benches bolted to the floor.  There is stadium garbage every-	-	+
+1797801856	cmd	Alaric	57	19103	rome.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797801858	got	Alaric	57	19103	rome.are	25038	The Journal of Trinidad	trash	59	0	get	the floor
+1797801858	cmd	Alaric	57	19103	rome.are	standing	100	0	-	get	all	You get The Journal of Trinidad.	-	-
+1797801859	area	Alaric	57	2497	dresden_xmas.are	rome.are	dresden_xmas.are	64	recall
+1797801859	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797801860	coin	Alaric	57	2497	dresden_xmas.are	+92477484	quests	aquest	-	34620389754
+1797801860	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=3977->3977 offered=42 daily=4->4 coin=+92477484 kill=15412914 streak=5 level=57 target=0
+1797801860	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	37	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Journal of Trinidad to Questor Thews. // Questor Thews says 'Splendid - you've returned victorious!'	success:-	+
+1797801862	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	9	-	aquest	ga no	You safely collect 42 quest points.	-	-
