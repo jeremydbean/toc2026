@@ -1831,5 +1831,22 @@ test("auto-remort: automatically picks next unused class and skips already-lived
       "skips already-lived class and immediately tries next class (cleric)")
 end)
 
+test("curse-blocked recall: uses WALKTO oak tree square instead of stopping and going idle", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Room.Info", { num = 4807, exits = { e = 4804 } })
+  b.take()
+  b.tick(5)
+  yes(has(b.take(), "recall"), "tries recall first from guild training room")
+  b.ap:line("The Gods have forsaken you.  (A curse blocks your recall -- visit a healer with HEAL UNCURSE.)")
+  b.tick(5)
+  local sent = b.take()
+  yes(b.ap.running and has(sent, "walkto oak tree square"),
+      "stays running and walks back to Oak Tree Square via WALKTO when cursed")
+  b.ap:gmcp("Room.Info", { num = 2401, exits = { d = 4649 } })
+  b.tick(7)
+  yes(has(b.take(), "d"), "resumes normal walk from Oak Tree Square to Hollis Vane's hall")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)

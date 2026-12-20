@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-18.6"
+AP.VERSION = "2026-12-19.1"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -353,6 +353,10 @@ function AP:reset_all()
   self.run_over = false
   self.left_at = nil
   self.recall_tries = 0
+  self.recall_blocked = false
+  self.walk_hall_tried = false
+  self.walk_hall_at = 0
+  self.last_cmd_at = self:now()
   self.runs = 0
   self.need_rest = false
   self.spells = {}          -- name -> { level =, mana = } from SPELLS
@@ -595,6 +599,7 @@ local DIR_CMD = { n = true, e = true, s = true, w = true, u = true, d = true,
 
 function AP:send(cmd)
   if not self.io.send then return end
+  self.last_cmd_at = self:now()
   if type(cmd) == "string" and #cmd > 1 and not DIR_CMD[cmd] then
     if cmd == self.last_sent_cmd then
       self.last_sent_repeat = (self.last_sent_repeat or 0) + 1
@@ -1769,6 +1774,12 @@ function AP:line(text)
       and not has(text:lower(), "corpse")
       and not has(text:lower(), "pamphlet") then
     self.floor_loot_here = self.room
+  elseif has(text, "The Gods have forsaken you") or has(text, "blocks your recall")
+      or has(text, "blocks recall") then
+    self.recall_blocked = true
+    self.recall_tries = 0
+  elseif has(text, "You feel better.") then
+    self.recall_blocked = false
   elseif has(text, "It is locked.") or has(text, "You lack the key.") then
     self:move_failed(true)
   elseif has(text, "Alas, you cannot go that way.") then
@@ -2279,6 +2290,10 @@ function AP:tick()
     return
   end
   if not self.running then return end
+  -- Keepalive: prevent the server's ~35m idle-to-Limbo kick while waiting on cooldowns or curses.
+  if self.last_cmd_at and now - self.last_cmd_at >= 300 then
+    self:send("time")
+  end
   if self.waiting then
     if now < self.waiting.deadline then return end
     if self.waiting.kind == "move" then
@@ -3122,17 +3137,41 @@ function AP:decide_outside(now)
     local dir = self.room and cfg.to_hall[self.room]
     if dir then
       self.recall_tries = 0
+      self.recall_blocked = false
+      self.walk_hall_tried = false
       self:say("walking to Hollis Vane's hall.")
       self:send(dir)
       self.waiting = { kind = "move", from = self.room, dir = dir,
                        deadline = now + cfg.move_timeout }
     else
-      self.recall_tries = self.recall_tries + 1
-      if self.recall_tries > 2 then
-        self:stop("lost: RECALL does not land on the temple altar (" .. tostring(self.room)
+      local cursed = self.recall_blocked or (self.affects and self.affects["curse"])
+      if cursed and self:can_cast("remove curse") then
+        self.last_cast = "remove curse"
+        self:say("cursed: casting remove curse.")
+        self:send("cast 'remove curse'")
+        self:wait(2)
+        return
+      end
+      if cursed or self.recall_tries >= 2 then
+        if not self.walk_hall_tried or (cursed and now - (self.walk_hall_at or 0) >= 20) then
+          self.walk_hall_tried = true
+          self.walk_hall_at = now
+          self:say((cursed and "recall blocked by curse: " or "recall failed: ")
+                   .. "walking back to Oak Tree Square via WALKTO.")
+          self:send("walkto oak tree square")
+          self:wait(6)
+          return
+        end
+        if cursed then
+          -- Still cursed and couldn't WALKTO: wait safely instead of stopping & going idle.
+          self:wait(10)
+          return
+        end
+        self:stop("lost: RECALL and WALKTO could not reach Oak Tree Square (" .. tostring(self.room)
                   .. "). Walk to Hollis Vane's hall and AP START again.")
         return
       end
+      self.recall_tries = self.recall_tries + 1
       self:say("recalling, then walking to the hall.")
       self:send("recall")
       self:wait(4)
@@ -3140,6 +3179,8 @@ function AP:decide_outside(now)
     return
   end
   self.recall_tries = 0
+  self.recall_blocked = false
+  self.walk_hall_tried = false
 
   -- In the hall: identify hidden items, run WEAR UPGRADE, salvage, combine 3+ gems, socket.
   if not self.sleeping and self:tend_gear(true) then
