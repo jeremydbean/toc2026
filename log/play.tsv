@@ -35671,3 +35671,32 @@
 1797738359	cmd	DaBotTwo	42	40197	dungeon.are	standing	64	0	-	north		Alas, you cannot go that way.	-	-
 1797738360	cmd	DaBotTwo	42	40197	dungeon.are	standing	64	0	-	kill	foe	Your punch *** DEVASTATES *** a Storm Giant! // Your punch injures a Storm Giant. // Your punch *** DEVASTATES *** a Storm Giant!	-	-
 1797738363	cmd	DaBotTwo	42	40197	dungeon.are	fighting	63	0	fight	kick		Your kick maims a Storm Giant!	-	-
+1797738365	skill	DaBotTwo	42	40197	dungeon.are	kick	84	87	mistake	kick
+1797738365	cmd	DaBotTwo	42	40197	dungeon.are	fighting	62	0	fight	kick		Your kick misses a Storm Giant. // You learn from your mistakes, and your kick skill improves.	-	-
+1797738368	cmd	DaBotTwo	42	40197	dungeon.are	fighting	61	0	fight	kick		Your kick scratches a Storm Giant.	-	-
+1797738371	cmd	DaBotTwo	42	40197	dungeon.are	fighting	60	0	fight	kick		Your kick wounds a Storm Giant.	-	-
+1797738374	coin	DaBotTwo	42	40197	dungeon.are	+2	loot	autoloot	corpse of a Storm Giant	7103644690
+1797738374	coin	DaBotTwo	42	40197	dungeon.are	+76	loot	kick	corpse of a Storm Giant	7103644766
+1797738374	cmd	DaBotTwo	42	40197	dungeon.are	fighting	58	1	fight	kick		Your kick maims a Storm Giant! // A Storm Giant is DEAD!! // You receive 100 experience points.	-	+
+1797738377	cmd	DaBotTwo	42	40197	dungeon.are	standing	58	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 42 (6/22 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 2348 experience, 67 quest points.	-	+
+1797738377	cmd	DaBotTwo	42	40196	dungeon.are	standing	58	0	-	west		A chamber of frozen pillars //   Your breath smokes in the air and freezes on your collar.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797738377	cmd	DaBotTwo	42	40196	dungeon.are	standing	58	0	-	west		A Giant lunges into your path before you can get away! // You dodge a Giant's attack.	-	-
+1797738378	cmd	DaBotTwo	42	40196	dungeon.are	fighting	58	0	fight	kick		Your kick misses a Giant.	-	-
+1797738381	cmd	DaBotTwo	42	40196	dungeon.are	fighting	58	0	fight	kick		Your kick injures a Giant.	-	-
+1797738384	cmd	DaBotTwo	42	40196	dungeon.are	fighting	56	0	fight	kick		Your kick scratches a Giant.	-	-
+1797738387	cmd	DaBotTwo	42	40196	dungeon.are	fighting	54	0	fight	kick		Your kick grazes a Giant.	-	-
+1797738390	cmd	DaBotTwo	42	40196	dungeon.are	fighting	52	0	fight	kick		Your kick misses a Giant.	-	-
+1797738393	cmd	DaBotTwo	42	40196	dungeon.are	fighting	51	0	fight	kick		Your kick misses a Giant.	-	-
+1797738396	cmd	DaBotTwo	42	40196	dungeon.are	fighting	51	0	fight	kick		Your kick hits a Giant.	-	-
+1797738397	got	DaBotTwo	42	40196	dungeon.are	39838	a scroll of plain sight	scroll	42	321426	autoloot	corpse of a Giant
+1797738397	coin	DaBotTwo	42	40196	dungeon.are	+2	loot	autoloot	corpse of a Giant	7103644768
+1797738397	coin	DaBotTwo	42	40196	dungeon.are	+82	loot	(violence)	corpse of a Giant	7103644850
+1797738399	cmd	DaBotTwo	42	40196	dungeon.are	standing	51	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 42 (7/22 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2461 experience, 67 quest points.	-	+
+1797738399	cmd	DaBotTwo	42	40196	dungeon.are	standing	51	0	-	recite	sight 'miregrasp fist wraps'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 damage roll. // Miregrasp fist wraps	-	+
+1797738406	cmd	DaBotTwo	42	40196	dungeon.are	standing	52	0	-	compare	'miregrasp fist wraps'	A) Miregrasp fist wraps -- Rare, item level 35 // B) Irongrasp gloves -- Rare, item level 15 (worn) //                        A            B	-	+
+1797738406	cmd	DaBotTwo	42	40196	dungeon.are	standing	52	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797738407	cmd	DaBotTwo	42	40196	dungeon.are	standing	85	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797738407	cmd	DaBotTwo	42	40196	dungeon.are	standing	100	0	-	quaff	healing	You quaff a strong healing draught. // You feel better!	-	-
+1797738407	cmd	DaBotTwo	42	40196	dungeon.are	standing	100	0	-	quaff	healing	You quaff a strong healing draught. // You feel better!	-	-
+1797738408	cmd	DaBotTwo	42	40195	dungeon.are	standing	100	0	-	west		A cold vaulted hall //   Blue light seeps through the ice from somewhere far above.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797738409	cmd	DaBotTwo	42	40195	dungeon.are	standing	100	0	-	kill	foe	A Storm Giant parries your attack. // A Storm Giant parries your attack. // Your punch wounds a Storm Giant.	-	-
