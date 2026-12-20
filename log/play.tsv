@@ -34616,3 +34616,32 @@
 1797736816	cmd	DaBotTwo	35	40000	dungeon.are	standing	83	0	-	wear	'gravewardens sabatons'	You do not have that item.	-	-
 1797736819	cmd	DaBotTwo	35	40000	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797736820	cmd	DaBotTwo	35	40001	dungeon.are	standing	83	0	-	east		A cold embalming room //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1797736822	cmd	DaBotTwo	35	40001	dungeon.are	standing	83	0	-	kill	foe	The banshee dodges your attack. // Your punch misses the banshee. // The banshee parries your attack.	-	-
+1797736824	cmd	DaBotTwo	35	40001	dungeon.are	fighting	84	0	fight	kick		Your kick scratches the banshee.	-	-
+1797736827	cmd	DaBotTwo	35	40001	dungeon.are	fighting	84	0	fight	kick		Your kick misses the banshee.	-	-
+1797736830	cmd	DaBotTwo	35	40001	dungeon.are	fighting	84	0	fight	kick		Your kick devastates the banshee!	-	-
+1797736833	cmd	DaBotTwo	35	40001	dungeon.are	fighting	84	0	fight	kick		Your kick misses the banshee.	-	-
+1797736835	cmd	DaBotTwo	35	40001	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the banshee.	-	-
+1797736836	coin	DaBotTwo	35	40001	dungeon.are	+2	loot	autoloot	corpse of the banshee	7088367524
+1797736836	coin	DaBotTwo	35	40001	dungeon.are	+68	loot	(violence)	corpse of the banshee	7088367592
+1797736838	cmd	DaBotTwo	35	40001	dungeon.are	standing	85	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 35 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 196 experience, 0 quest points.	-	+
+1797736839	cmd	DaBotTwo	35	40002	dungeon.are	standing	85	0	-	east		A Healing Room //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.  This is a	-	+
+1797736839	cmd	DaBotTwo	35	40002	dungeon.are	standing	85	0	-	fill	skin spring	Your container is full.	-	-
+1797736840	cmd	DaBotTwo	35	40003	dungeon.are	standing	85	0	-	east		A narrow burial passage //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797736841	cmd	DaBotTwo	35	40003	dungeon.are	standing	85	0	-	kill	foe	Your punch *** DEVASTATES *** a damned soul! // Your punch === OBLITERATES === a damned soul! // Your punch ^^^ DESTROYS ^^^ a damned soul!	-	-
+1797736844	cmd	DaBotTwo	35	40003	dungeon.are	fighting	86	0	fight	kick		Your kick misses a damned soul.	-	-
+1797736847	cmd	DaBotTwo	35	40003	dungeon.are	fighting	85	0	fight	kick		Your kick hits a damned soul.	-	-
+1797736848	coin	DaBotTwo	35	40003	dungeon.are	+2	loot	autoloot	corpse of a damned soul	7088367594
+1797736848	coin	DaBotTwo	35	40003	dungeon.are	+70	loot	(violence)	corpse of a damned soul	7088367664
+1797736850	cmd	DaBotTwo	35	40003	dungeon.are	standing	86	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 35 (2/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 425 experience, 0 quest points.	-	+
+1797736850	cmd	DaBotTwo	35	40004	dungeon.are	standing	86	0	-	east		A cramped burial cell //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797736850	cmd	DaBotTwo	35	40004	dungeon.are	standing	86	0	-	east		The zombie lunges into your path before you can get away! // You dodge the zombie's attack.	-	-
+1797736851	cmd	DaBotTwo	35	40004	dungeon.are	fighting	87	0	fight	kick		Your kick scratches the zombie.	-	-
+1797736854	cmd	DaBotTwo	35	40004	dungeon.are	fighting	87	0	fight	kick		Your kick scratches the zombie.	-	-
+1797736857	cmd	DaBotTwo	35	40004	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the zombie.	-	-
+1797736860	coin	DaBotTwo	35	40004	dungeon.are	+2	loot	autoloot	corpse of the zombie	7088367666
+1797736860	coin	DaBotTwo	35	40004	dungeon.are	+68	loot	(violence)	corpse of the zombie	7088367734
+1797736860	cmd	DaBotTwo	35	40004	dungeon.are	standing	83	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 35 (3/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 621 experience, 0 quest points.	-	+
+1797736861	cmd	DaBotTwo	35	40005	dungeon.are	standing	83	0	-	east		A cold embalming room //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797736862	cmd	DaBotTwo	35	40005	dungeon.are	standing	83	0	-	kill	foe	Your punch misses the wraith. // Your punch ^^^ DESTROYS ^^^ the wraith! // The wraith parries your attack.	-	-
+1797736865	cmd	DaBotTwo	35	40005	dungeon.are	fighting	84	0	fight	kick		Your kick scratches the wraith.	-	-
