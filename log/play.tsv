@@ -51438,3 +51438,14 @@
 1797791098	cmd	DaBotTwo	54	40035	dungeon.are	standing	43	0	-	sleep		You go to sleep.	-	-
 1797791100	cmd	DaBotTwo	54	40035	dungeon.are	sleeping	43	0	-	inventory		You are carrying: // ( 5) a loaf of hearth bread //      a Fine torc	-	+
 1797791105	refused	DaBotTwo	54	40035	dungeon.are	sleeping	43	0	-	compare	sunken	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797791111	cmd	DaBotTwo	54	40035	dungeon.are	sleeping	43	0	-	wake		You wake and stand up.	-	-
+1797791111	cmd	DaBotTwo	54	40035	dungeon.are	standing	43	0	-	compare	sunken	A) Greaves of the Sunken Stair -- Legendary, item level 35 (+1 hidden) // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797791112	cmd	DaBotTwo	54	40035	dungeon.are	standing	43	0	-	sleep		You go to sleep.	-	-
+1797791120	laid	-	0	0	-	1534	herb	41	a sprig of mistletoe	4805	dresden_xmas.are	scatter
+1797791120	laid	-	0	0	-	1535	herb	38	a foxglove flower	4603	dresden_xmas.are	scatter
+1797791120	laid	-	0	0	-	1536	component	64	a manticore's spine	4165	moria.are	scatter
+1797791122	cmd	DaBotTwo	54	40035	dungeon.are	sleeping	58	0	-	wake		You wake and stand up.	-	-
+1797791122	cmd	DaBotTwo	54	40035	dungeon.are	standing	58	0	-	compare	charm	A) The Charm of Grey Hours -- Legendary, item level 54 // B) a torc of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797791122	cmd	DaBotTwo	54	40036	dungeon.are	standing	58	0	-	south		A slag-run corridor //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797791124	cmd	DaBotTwo	54	40037	dungeon.are	standing	58	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison grazes you. // A cart-track tunnel	-	+
+1797791125	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
