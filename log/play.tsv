@@ -44302,3 +44302,22 @@
 1797766183	got	DaBotTwo	53	40264	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of a Giant
 1797766183	coin	DaBotTwo	53	40264	dungeon.are	+2	loot	autoloot	corpse of a Giant	7714152768
 1797766183	coin	DaBotTwo	53	40264	dungeon.are	+102	loot	(violence)	corpse of a Giant	7714152870
+1797766184	cmd	DaBotTwo	53	40264	dungeon.are	standing	81	0	-	dungeon		Rimevault of Mahn-Tor, floor 4 of 4 at level 53 (20/20 cleared), 142 min left. // Below waits Kaldr Lord of Rime: Summoner. // This run: +0.6 levels (cap 0), 9436 experience, 65 quest points.	-	+
+1797766185	cmd	DaBotTwo	53	40265	dungeon.are	standing	81	0	-	east		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Frost feathers every // surface in delicate white ferns.	-	+
+1797766186	cmd	DaBotTwo	53	40266	dungeon.are	standing	81	0	-	north		The shore of a frozen lake //   Icicles as long as spears hang from the ceiling.  Your breath smokes in // the air and freezes on your collar.	-	+
+1797766188	cmd	DaBotTwo	53	40266	dungeon.are	standing	81	0	-	unlock	west	*Click*	-	-
+1797766188	cmd	DaBotTwo	53	40266	dungeon.are	standing	81	0	-	open	west	Ok.	-	-
+1797766188	cmd	DaBotTwo	53	40267	dungeon.are	standing	81	0	-	west		A sealed ice vault //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Your breath smokes in the air and freezes on your collar.  An iron-bound	-	+
+1797766190	cmd	DaBotTwo	53	40267	dungeon.are	standing	81	0	-	unlock	chest	*Click*	-	-
+1797766190	cmd	DaBotTwo	53	40267	dungeon.are	standing	81	0	-	open	chest	Ok.	-	-
+1797766190	got	DaBotTwo	53	40267	dungeon.are	39834	a Keen torc	armor	53	28662612	get	an iron-bound chest
+1797766190	coin	DaBotTwo	53	40267	dungeon.are	+42990000	loot	get	an iron-bound chest	7757142870
+1797766190	cmd	DaBotTwo	53	40267	dungeon.are	standing	81	0	-	get	all chest	You get a Keen torc from an iron-bound chest. // Not an upgrade: -2% damage per round over a torc of Draga. // You get 4299 gold coins from an iron-bound chest.	-	-
+1797766191	cmd	DaBotTwo	53	40266	dungeon.are	standing	81	0	-	east		The shore of a frozen lake //   Icicles as long as spears hang from the ceiling.  Your breath smokes in // the air and freezes on your collar.	-	+
+1797766193	cmd	DaBotTwo	53	40268	dungeon.are	standing	81	0	-	east		A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.  The ice underfoot is	-	+
+1797766194	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it.	-	+
+1797766198	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'keen torc'	A) a Keen torc -- Magic, item level 53 // B) a torc of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797766199	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'fine cape'	A) a Fine cape -- Common, item level 53 // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797766201	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'stout greaves breas'	A) Stout greaves of Breas -- Magic, item level 53 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797766203	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'cracked cuff'	A) a Cracked cuff -- Junk, item level 53 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
+1797766205	cmd	DaBotTwo	53	39800	dungeon.are	standing	80	0	-	compare	'plain tower shield'	A) a Plain tower shield -- Common, item level 53 // B) a shield of Valhalla -- Magic, item level 39 (worn) //                        A            B	-	+
