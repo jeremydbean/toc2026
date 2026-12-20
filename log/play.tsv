@@ -33351,3 +33351,7 @@
 1797732541	cmd	Trentlin	15	40102	dungeon.are	standing	100	0	-	scan		a Draconian zombie                 -to the East.	-	-
 1797732544	cmd	Trentlin	15	40103	dungeon.are	standing	100	0	-	east		A low vaulted crypt //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
 1797732545	cmd	Trentlin	15	40103	dungeon.are	standing	100	0	-	bs	z	Your backstab misses a Draconian zombie.	-	-
+1797732553	coin	Trentlin	15	40103	dungeon.are	+2	loot	autogold	corpse of a Draconian zombie	24272132468
+1797732554	cmd	Trentlin	15	40103	dungeon.are	standing	98	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797732560	cmd	Trentlin	15	40103	dungeon.are	standing	100	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797732563	cmd	Trentlin	15	40103	dungeon.are	standing	100	0	-	look		A low vaulted crypt //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
