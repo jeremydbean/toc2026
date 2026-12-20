@@ -46113,3 +46113,19 @@
 1797775324	cmd	DaBotTwo	53	4649	dresden_xmas.are	standing	75	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1797775325	area	DaBotTwo	53	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
 1797775325	cmd	DaBotTwo	53	39800	dungeon.are	standing	75	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797775326	cmd	DaBotTwo	53	40001	dungeon.are	standing	75	0	-	dungeon	return	You step back through your portal. // A cavern of ripe puffballs //   Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797775330	cmd	DaBotTwo	53	40001	dungeon.are	standing	75	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797775331	got	DaBotTwo	53	40001	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797775331	cmd	DaBotTwo	53	40001	dungeon.are	standing	75	0	-	get	key	You get a tarnished vault key.	-	-
+1797775333	got	DaBotTwo	53	40001	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1797775333	cmd	DaBotTwo	53	40001	dungeon.are	standing	75	0	-	get	all	You get a tattered dungeon map.	-	-
+1797775334	cmd	DaBotTwo	53	40005	dungeon.are	standing	75	0	-	west		You choke and gag on noxious fumes that fill the air. // A bend of rotting timbers //   Every step raises a puff of drifting spores that glitter in the dark.  The	-	+
+1797775335	cmd	DaBotTwo	53	40005	dungeon.are	standing	75	0	-	kill	foe	Your punch MASSACRES A Dwarven Miner! // Your punch mauls A Dwarven Miner. // Your punch ^^^ DESTROYS ^^^ A Dwarven Miner!	-	-
+1797775338	cmd	DaBotTwo	53	40005	dungeon.are	fighting	76	0	fight	kick		Your kick wounds A Dwarven Miner.	-	-
+1797775340	cmd	DaBotTwo	53	40005	dungeon.are	fighting	76	0	fight	kick		Your kick maims A Dwarven Miner!	-	-
+1797775343	cmd	DaBotTwo	53	40005	dungeon.are	fighting	76	0	fight	kick		Your kick injures A Dwarven Miner.	-	-
+1797775346	cmd	DaBotTwo	53	40005	dungeon.are	fighting	75	0	fight	kick		Your kick MUTILATES A Dwarven Miner!	-	-
+1797775349	got	DaBotTwo	53	40005	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A Dwarven Miner
+1797775349	coin	DaBotTwo	53	40005	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	7778177510
+1797775349	coin	DaBotTwo	53	40005	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	7778177610
+1797775349	cmd	DaBotTwo	53	40005	dungeon.are	standing	75	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 53 (15/20 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1776 experience, 0 quest points.	-	+

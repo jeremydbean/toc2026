@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797775277
+LogO 1797775344
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 174060
+Plyd 174127
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 143 913 53
-MeleeRatio 1053 913
+SkillDamage 143 914 53
+MeleeRatio 1057 914
 Scro 22
 Room 39800
 Dungeon 161 1797776017 20807 259 786
@@ -66,11 +66,11 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  992 1253 1334 1334 432 553
-NewGold 46
-NewPlat 7775
-NewCopp 3354
-NewSilv 202
+HMV  965 1253 1334 1334 435 553
+NewGold 17
+NewPlat 7778
+NewCopp 8
+NewSilv 75
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2530
+AchKills 2531
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -166,7 +166,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797775277
+LastOut  1797775344
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -178,7 +178,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3312
-Exp  140441
+Exp  140547
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -236,7 +236,7 @@ Sk 3 'polearm'
 Sk 7 'spear'
 Sk 3 'sword'
 Sk 15 'whip'
-Sk 94 'dodge'
+Sk 95 'dodge'
 Sk 100 'hand to hand'
 Sk 100 'kick'
 Sk 75 'trip'
@@ -247,9 +247,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'poison'  53   1   0   0          0          0
-AffD 'sanctuary'  53  52   0   0        128          0
-AffD 'haste'  53  52   4   2    2097152          0
+AffD 'sanctuary'  52  51   0   0        128          0
+AffD 'haste'  53  51   4   2    2097152          0
 End
 
 #O
@@ -3008,42 +3007,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name sturdy amulet common~
-ShD  a Sturdy amulet~
-Desc A Sturdy amulet lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy amulet common provenance~ a Sturdy amulet, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 161), 2026-12-20; serial 1797774904000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name rusted cape junk~
-ShD  a Rusted cape~
-Desc A Rusted cape lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted cape junk provenance~ a Rusted cape, item level 53.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 161), 2026-12-20; serial 1797775015000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3056,60 +3019,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name cracked gloves junk~
-ShD  Cracked gloves~
-Desc Cracked gloves lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe cracked gloves junk provenance~ Cracked gloves, item level 53.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 161), 2026-12-20; serial 1797775078000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name frayed gauntlets junk~
-ShD  Frayed gauntlets~
-Desc Frayed gauntlets lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe frayed gauntlets junk provenance~ Frayed gauntlets, item level 53.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 161), 2026-12-20; serial 1797775153000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sturdy armband common~
-ShD  a Sturdy armband~
-Desc A Sturdy armband lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sturdy armband common provenance~ a Sturdy armband, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 161), 2026-12-20; serial 1797775210000.
-~
 End
 
 #O
