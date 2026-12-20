@@ -33080,3 +33080,10 @@
 1797731818	got	Trentlin	13	40049	dungeon.are	39823	a Keen breastplate of the Hawk	armor	13	132704	get	corpse of the blue bat
 1797731818	cmd	Trentlin	13	40049	dungeon.are	standing	85	0	-	get	all co	You get a Keen breastplate of the Hawk from corpse of the blue bat. // About the same as a jerkin of the Oak.	-	-
 1797731822	cmd	Trentlin	13	40049	dungeon.are	standing	85	0	-	compare	brea	A) a Keen breastplate of the Hawk -- Magic, item level 13 // B) a jerkin of the Oak -- Magic, item level 10 (worn) //                        A            B	-	+
+1797731840	cmd	Trentlin	13	40049	dungeon.are	standing	85	0	-	wear	brea	You stop using a jerkin of the Oak. // You wear a Keen breastplate of the Hawk on your body.	-	-
+1797731842	cmd	Trentlin	13	40049	dungeon.are	standing	87	0	-	read	brea	a Keen breastplate of the Hawk, item level 13. // Quality: magic; made for a thief. // Found by Trentlin on floor 2 of Vaults of the Last Vigil, 2026-12-20.	-	+
+1797731846	cmd	Trentlin	13	40049	dungeon.are	standing	87	0	-	look		A narrow burial passage //   Rusted iron rings are set into the walls at shoulder height.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1797731847	cmd	Trentlin	13	40050	dungeon.are	standing	87	0	-	east		A row of empty niches //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797731849	cmd	Trentlin	13	40051	dungeon.are	standing	87	0	-	south		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797731850	cmd	Trentlin	13	40051	dungeon.are	standing	87	0	-	bs	b	Your backstab mauls a black bat. // Your backstab grazes a black bat. // Your backstab decimates a black bat!	-	-
+1797731850	coin	Trentlin	13	40051	dungeon.are	+2	loot	autogold	corpse of a black bat	24271611722
