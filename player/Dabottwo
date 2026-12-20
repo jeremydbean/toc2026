@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797791120
+LogO 1797791170
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 189902
+Plyd 189952
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -66,11 +66,11 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 2
-HMV  745 1279 1351 1351 560 560
-NewGold 4427
-NewPlat 8491
-NewCopp 3556
-NewSilv 252
+HMV  748 1279 1351 1351 560 560
+NewGold 43
+NewPlat 8541
+NewCopp 56
+NewSilv 64
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -166,7 +166,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797791120
+LastOut  1797791170
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -207,7 +207,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 112
 Tutorial 1 2092991
 TutSchool 1
@@ -218,7 +218,7 @@ Hit   11
 Dam   45
 ACs -53 -53 -53 -53
 Attr 18 13 18 18 21 8
-AMod 7 0 0 9 3 2
+AMod 7 0 0 9 3 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -247,9 +247,9 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'luck'  54   0   2  26          0          0
-AffD 'haste'   0  44   4   2    2097152          0
-AffD 'sanctuary'   0  44   0   0        128          0
+AffD 'poison'  54   1   0   0          0          0
+AffD 'haste'   0  43   4   2    2097152          0
+AffD 'sanctuary'   0  43   0   0        128          0
 End
 
 #O
@@ -3533,24 +3533,6 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name frayed cloak junk~
-ShD  a Frayed cloak~
-Desc A Frayed cloak lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe frayed cloak junk provenance~ a Frayed cloak, item level 54.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 1 of Halls of the Iron Oath (run 165), 2026-12-20; serial 1797789551000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3566,25 +3548,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name sturdy jerkin common~
-ShD  a Sturdy jerkin~
-Desc A Sturdy jerkin lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 54.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Halls of the Iron Oath (run 165), 2026-12-20; serial 1797789680000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3597,64 +3560,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name arcane belt hawk magic~
-ShD  an Arcane belt of the Hawk~
-Desc An Arcane belt of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 1 2 0 0
-Affect -1 54 -1 33 12 0 0
-ExDe arcane belt hawk magic provenance~ an Arcane belt of the Hawk, item level 54.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Halls of the Iron Oath (run 165), 2026-12-20; serial 1797789872000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rusted amulet junk~
-ShD  a Rusted amulet~
-Desc A Rusted amulet lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe rusted amulet junk provenance~ a Rusted amulet, item level 54.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 165), 2026-12-20; serial 1797790269000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name cracked flail junk~
-ShD  a Cracked flail~
-Desc A Cracked flail lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  6 5 5 8 0
-ExDe cracked flail junk provenance~ a Cracked flail, item level 54.
-Quality: junk; made for a cleric.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 165), 2026-12-20; serial 1797790290000.
-~
 End
 
 #O
@@ -3665,24 +3570,6 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name rusted gloves junk~
-ShD  Rusted gloves~
-Desc Rusted gloves lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe rusted gloves junk provenance~ Rusted gloves, item level 54.
-Quality: junk; made for a cleric.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 165), 2026-12-20; serial 1797790909000.
-~
 End
 
 #O
@@ -3723,45 +3610,6 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name hauberk devota magic~
-ShD  a hauberk of Devota~
-Desc A hauberk of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-Affect -1 54 -1 25 12 0 0
-Affect -1 54 -1 1 4 0 0
-ExDe hauberk devota magic provenance~ a hauberk of Devota, item level 54.
-Quality: magic; made for a mage.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 165), 2026-12-20; serial 1797790182001.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine torc common~
-ShD  a Fine torc~
-Desc A Fine torc lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine torc common provenance~ a Fine torc, item level 54.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 165), 2026-12-20; serial 1797791083000.
-~
 End
 
 #O

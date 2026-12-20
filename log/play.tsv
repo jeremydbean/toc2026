@@ -51483,3 +51483,23 @@
 1797791160	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1797791162	cmd	DaBotTwo	54	40037	dungeon.are	standing	57	0	-	dungeon	return	You step back through your portal. // A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked.	-	+
 1797791165	cmd	DaBotTwo	54	40037	dungeon.are	standing	57	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797791166	got	DaBotTwo	54	40037	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797791166	cmd	DaBotTwo	54	40037	dungeon.are	standing	57	0	-	get	key	You get a tarnished vault key.	-	-
+1797791167	cmd	DaBotTwo	54	40036	dungeon.are	standing	57	0	-	north		A slag-run corridor //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797791168	cmd	DaBotTwo	54	40035	dungeon.are	standing	57	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison hits you. // A Healing Room	-	+
+1797791170	cmd	DaBotTwo	54	40035	dungeon.are	standing	56	0	-	fill	skin spring	Your container is full.	-	-
+1797791170	laid	-	0	0	-	1538	herb	40	a clove	5646	tarin.are	scatter
+1797791170	laid	-	0	0	-	1539	herb	36	a belladonna plant	5660	tarin.are	scatter
+1797791170	laid	-	0	0	-	1540	component	77	a vial of medusa eye fluid	1609	wyvern.are	scatter
+1797791171	cmd	DaBotTwo	54	40046	dungeon.are	standing	58	0	-	west		A quenching hall //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797791172	cmd	DaBotTwo	54	40047	dungeon.are	standing	58	0	-	north		A hall of broken moulds //   Slag has run and set in black glassy puddles across the floor.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797791173	cmd	DaBotTwo	54	40048	dungeon.are	standing	58	0	-	west		A collapsed smelting room //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797791174	cmd	DaBotTwo	54	40048	dungeon.are	standing	58	0	-	unlock	south	*Click*	-	-
+1797791175	cmd	DaBotTwo	54	40048	dungeon.are	standing	58	0	-	open	south	Ok.	-	-
+1797791175	cmd	DaBotTwo	54	40049	dungeon.are	standing	58	0	-	south		A sealed strongroom //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797791176	cmd	DaBotTwo	54	40049	dungeon.are	standing	58	0	-	unlock	chest	*Click*	-	-
+1797791176	cmd	DaBotTwo	54	40049	dungeon.are	standing	58	0	-	open	chest	Ok.	-	-
+1797791177	got	DaBotTwo	54	40049	dungeon.are	39927	a brilliant amethyst	treasure	42	5142816	get	an iron-bound chest
+1797791177	got	DaBotTwo	54	40049	dungeon.are	39824	a Sound coif	armor	54	14601708	get	an iron-bound chest
+1797791177	coin	DaBotTwo	54	40049	dungeon.are	+43800000	loot	get	an iron-bound chest	8585236456
+1797791177	cmd	DaBotTwo	54	40049	dungeon.are	standing	58	0	-	get	all chest	You get a brilliant amethyst from an iron-bound chest. // You get a Sound coif from an iron-bound chest. // Not an upgrade: -4% damage per round over Bloodbrow of the Wastes.	-	+
