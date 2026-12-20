@@ -32001,3 +32001,24 @@
 1797725305	cmd	DaBotTwo	30	40105	dungeon.are	fighting	51	0	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch mauls Mother Venom High Priestess of the Fang.	-	-
 1797725308	cmd	DaBotTwo	30	40105	dungeon.are	fighting	50	0	fight	nerve		You missed the nerve. // Your nerve pinch grazes Mother Venom High Priestess of the Fang.	-	-
 1797725308	cmd	Ravagger	23	650	ofcol.are	standing	76	0	-	compare	plate	A) brass plate (level 16) // B) a silvery cloak (level 18), worn // Slot: body.  Your damage comes from weapons.	-	+
+1797725311	cmd	DaBotTwo	30	40105	dungeon.are	fighting	50	0	fight	time		It is 4 o'clock pm, Day of Deception, 23rd the Month of the Frost Giant. // TOC started up at Sat Dec 19 12:18:04 2026 // The system time is Sun Dec 20 00:08:31 2026	-	+
+1797725311	cmd	DaBotTwo	30	40105	dungeon.are	fighting	50	0	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch wounds Mother Venom High Priestess of the Fang.	-	-
+1797725314	cmd	DaBotTwo	30	40105	dungeon.are	fighting	47	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797725317	cmd	DaBotTwo	30	40105	dungeon.are	fighting	76	0	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch scratches Mother Venom High Priestess of the Fang.	-	-
+1797725320	cmd	DaBotTwo	30	40105	dungeon.are	fighting	74	0	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch hits Mother Venom High Priestess of the Fang.	-	-
+1797725321	cmd	Ravagger	23	650	ofcol.are	standing	76	0	-	wear	plate	You stop using a silvery cloak. // You wear brass plate on your body.	-	-
+1797725323	cmd	DaBotTwo	30	40105	dungeon.are	fighting	72	0	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch injures Mother Venom High Priestess of the Fang.	-	-
+1797725326	cmd	DaBotTwo	30	40105	dungeon.are	fighting	70	0	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch MUTILATES Mother Venom High Priestess of the Fang!	-	-
+1797725329	cmd	DaBotTwo	30	40105	dungeon.are	fighting	67	0	fight	nerve		You missed the nerve. // Your nerve pinch grazes Mother Venom High Priestess of the Fang.	-	-
+1797725330	skill	DaBotTwo	30	40105	dungeon.are	hand to hand	90	91	success	(violence)
+1797725332	cmd	DaBotTwo	30	40105	dungeon.are	fighting	64	0	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch hits Mother Venom High Priestess of the Fang.	-	-
+1797725333	cmd	Ravagger	23	650	ofcol.are	standing	74	0	-	look		Swiftest Way //   You are on Swiftest Way, the commoner's residential area.  Small houses // are north and south of you.  Swiftest Way continues east and west.	-	+
+1797725334	cmd	Ravagger	23	661	ofcol.are	standing	74	0	-	north		Small House //   You are in a small house, owned by a commoner of Ofcol.  There isn't much // of value here to you, but you'd bet that the owner really cherishes the pile	-	+
+1797725335	cmd	DaBotTwo	30	40105	dungeon.are	fighting	64	0	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch grazes Mother Venom High Priestess of the Fang.	-	-
+1797725338	cmd	Ravagger	23	661	ofcol.are	standing	74	0	-	consider	boy	The boy is far below your level. // The boy has a fraction of your hit points. // The boy could barely scratch you; you would need a single round to bring him down.	-	+
+1797725338	cmd	DaBotTwo	30	40105	dungeon.are	fighting	64	0	fight	nerve		You missed the nerve. // Your nerve pinch grazes Mother Venom High Priestess of the Fang.	-	-
+1797725341	cmd	DaBotTwo	30	40105	dungeon.are	fighting	61	0	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch mauls Mother Venom High Priestess of the Fang.	-	-
+1797725341	coin	Ravagger	23	661	ofcol.are	+1	loot	autoloot	corpse of the boy	17476750
+1797725341	coin	Ravagger	23	661	ofcol.are	+6	loot	kill	corpse of the boy	17476756
+1797725341	cmd	Ravagger	23	661	ofcol.are	standing	74	1	-	kill	bo	Your punch injures the boy. // Your punch MUTILATES the boy! // The boy is DEAD!!	-	+
+1797725344	cmd	DaBotTwo	30	40105	dungeon.are	fighting	59	0	fight	nerve		You missed the nerve. // Your nerve pinch grazes Mother Venom High Priestess of the Fang.	-	-
