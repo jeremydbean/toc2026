@@ -33514,3 +33514,23 @@
 1797732889	cmd	Trentlin	16	39800	dungeon.are	standing	87	0	-	bounty		Today's bounties (new ones at midnight UTC, in 21 h 45 min): //   1) Clear 4 dungeon floors.                              done, paid. //   2) Slay 2 floor guardians.                              done, paid.	-	+
 1797732896	cmd	Trentlin	16	39800	dungeon.are	standing	87	0	-	help	dungeon	DUNGEON DUNGEONS // Syntax: dungeon                 how your run stands, or whether you may start //         dungeon start [hard]    start a run, with your group in the hall	-	+
 1797732918	cmd	Trentlin	16	39800	dungeon.are	standing	88	0	-	skills		Level  1: dagger              89%      whip                20%       //           trip                78%      recall             100%       // Level  2: hide                75%      	-	+
+1797732923	cmd	Trentlin	16	39800	dungeon.are	standing	88	0	-	help	second attack	Passive.  A chance at an extra blow each round.  Even at 100% it does // not guarantee one.  The warriors' guild gives it free. // Minimum level by class (GAINLIST shows who sells it):	-	+
+1797732927	cmd	Trentlin	16	39800	dungeon.are	standing	88	0	-	walkto	ni hi	You set off for Ni Hi the ninja master (House of Thieves), about 15 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797732927	area	Trentlin	16	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1824	walkto
+1797732933	spotted	Trentlin	16	2444	dresden_xmas.are	1258	herb	42	a marjoram plant	25270	1	scatter	arrive
+1797732933	passed	Trentlin	16	2445	dresden_xmas.are	1258	herb	42	a marjoram plant	25270	0	1	scatter	2444	left
+1797732934	spotted	Trentlin	16	4501	dresden_xmas.are	1765	component	83	a vial of thessalhydra venom	21998	1	scatter	arrive
+1797732934	spotted	Trentlin	16	4501	dresden_xmas.are	1188	herb	51	a piece of kelp	25609	1	scatter	arrive
+1797732935	passed	Trentlin	16	4502	dresden_xmas.are	1765	component	83	a vial of thessalhydra venom	21999	1	1	scatter	4501	left
+1797732935	passed	Trentlin	16	4502	dresden_xmas.are	1188	herb	51	a piece of kelp	25610	1	1	scatter	4501	left
+1797732939	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	0	-	practice		second attack        1%  trip                78%  backstab            76%   // third attack        82%   // You have 56 practice sessions left.	-	-
+1797732943	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	0	-	practice	second	You practice second attack.	-	-
+1797732944	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	0	-	practice	second	You practice second attack.	-	-
+1797732944	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	0	-	practice	second	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You practice second attack.	-	-
+1797732945	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	0	-	practice	second	You are now learned at second attack.	-	-
+1797732946	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	0	-	practice	second	You are already learned at second attack.	-	-
+1797732946	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	0	-	practice	second	You are already learned at second attack.	-	-
+1797732948	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	0	-	gain	lsit	Ni Hi the ninja master tells you 'I do not know that skill.'	-	-
+1797732950	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dirt kicking       4     	-	+
+1797732953	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dirt kicking       4     	-	+
+1797732956	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	1	-	gainlist		Abilities for a level 16 thief of the thief guild: 18 learned, 28 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X haggle (3 trains):	-	+
