@@ -33289,3 +33289,23 @@
 1797732371	cmd	Trentlin	15	40090	dungeon.are	standing	85	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797732372	cmd	Trentlin	15	40091	dungeon.are	standing	86	0	-	east		A trapped corridor //   Names were carved over the niches once; the damp has taken most of them. // Bones are stacked in the walls here, skulls facing out in neat rows.  Old	-	+
 1797732374	cmd	Trentlin	15	40091	dungeon.are	standing	86	0	-	bs	w	Your backstab misses a wraith.	-	-
+1797732379	skill	Trentlin	15	40091	dungeon.are	dagger	86	87	success	(violence)
+1797732382	coin	Trentlin	15	40091	dungeon.are	+2	loot	autogold	corpse of a wraith	24272055804
+1797732383	cmd	Trentlin	15	40092	dungeon.are	standing	86	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A low vaulted crypt	-	+
+1797732386	cmd	Trentlin	15	40092	dungeon.are	standing	85	0	-	bs	e	They aren't here.	-	-
+1797732386	cmd	Trentlin	15	40092	dungeon.are	standing	85	0	-	bs	w	They aren't here.	-	-
+1797732388	refused	Trentlin	15	40092	dungeon.are	fighting	85	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797732390	cmd	Trentlin	15	40092	dungeon.are	fighting	85	0	fight	trip		Your trip misses the shadow.	-	-
+1797732394	coin	Trentlin	15	40092	dungeon.are	+2	loot	autogold	corpse of the shadow	24272055806
+1797732396	cmd	Trentlin	15	40092	dungeon.are	standing	84	0	-	look	in co	Corpse of the shadow contains: //      Nothing.	-	-
+1797732398	coin	Trentlin	15	40092	dungeon.are	+28	loot	sacrifice	-	24272055834
+1797732398	cmd	Trentlin	15	40092	dungeon.are	standing	84	0	-	sacrifice	co	The Gods give you 28 copper coins for your sacrifice.	-	-
+1797732401	cmd	Trentlin	15	40110	dungeon.are	standing	84	0	-	north		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  A // draught moves along the floor, though there is no door to let it in.  Old	-	+
+1797732403	cmd	Trentlin	15	40110	dungeon.are	standing	83	0	-	bs	b	Your backstab misses the white bat. // Your backstab misses the white bat. // Your backstab wounds the white bat.	-	-
+1797732411	cmd	Trentlin	15	40110	dungeon.are	fighting	83	0	fight	look	in co	You do not see that here.	-	-
+1797732412	coin	Trentlin	15	40110	dungeon.are	+2	loot	autogold	corpse of the white bat	24272055836
+1797732412	cmd	Trentlin	15	40110	dungeon.are	standing	83	0	-	look	in co	Corpse of the white bat contains: //      Nothing.	-	-
+1797732413	cmd	Trentlin	15	40111	dungeon.are	standing	83	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A low vaulted crypt	-	+
+1797732415	cmd	Trentlin	15	40111	dungeon.are	standing	83	0	-	bs	w	They aren't here.	-	-
+1797732417	cmd	Trentlin	15	40111	dungeon.are	standing	83	0	-	bs	c	Your backstab MUTILATES the centipede! // Your backstab devastates the centipede! // Your backstab devastates the centipede!	-	-
+1797732418	coin	Trentlin	15	40111	dungeon.are	+2	loot	autogold	corpse of the centipede	24272055838
