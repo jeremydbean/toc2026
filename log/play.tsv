@@ -39769,3 +39769,32 @@
 1797750722	cmd	DaBotTwo	51	40221	dungeon.are	standing	100	0	-	east		A Healing Room //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Heat breathes up through grates in the floor from fires far below.  This	-	+
 1797750723	cmd	DaBotTwo	51	40221	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
 1797750724	cmd	DaBotTwo	51	40222	dungeon.are	standing	100	0	-	east		A storeroom of rusted ingots //   Heat breathes up through grates in the floor from fires far below.  Coal // dust lies thick on every ledge, printed with heavy boots.	-	+
+1797750726	cmd	DaBotTwo	51	40222	dungeon.are	standing	100	0	-	kill	foe	A Scorched Giant parries your attack. // A Scorched Giant parries your attack. // Your punch injures A Scorched Giant.	-	-
+1797750729	cmd	DaBotTwo	51	40222	dungeon.are	fighting	100	0	fight	kick		Your kick scratches A Scorched Giant.	-	-
+1797750731	cmd	DaBotTwo	51	40222	dungeon.are	fighting	97	0	fight	kick		Your kick injures A Scorched Giant.	-	-
+1797750734	cmd	DaBotTwo	51	40222	dungeon.are	fighting	95	0	fight	kick		Your kick mauls A Scorched Giant.	-	-
+1797750737	cmd	DaBotTwo	51	40222	dungeon.are	fighting	94	0	fight	kick		Your kick misses A Scorched Giant.	-	-
+1797750740	cmd	DaBotTwo	51	40222	dungeon.are	fighting	92	0	fight	kick		Your kick hits A Scorched Giant.	-	-
+1797750743	cmd	DaBotTwo	51	40222	dungeon.are	fighting	91	0	fight	kick		Your kick grazes A Scorched Giant.	-	-
+1797750746	cmd	DaBotTwo	51	40222	dungeon.are	fighting	91	0	fight	kick		Your kick grazes A Scorched Giant.	-	-
+1797750750	cmd	DaBotTwo	51	40222	dungeon.are	fighting	91	0	fight	kick		Your kick mauls A Scorched Giant.	-	-
+1797750752	coin	DaBotTwo	51	40222	dungeon.are	+2	loot	autoloot	corpse of A Scorched Giant	7284450273
+1797750752	coin	DaBotTwo	51	40222	dungeon.are	+102	loot	(violence)	corpse of A Scorched Giant	7284450375
+1797750753	cmd	DaBotTwo	51	40222	dungeon.are	standing	91	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 51 (1/18 cleared), 203 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 5004 experience, 38 quest points.	-	+
+1797750753	cmd	DaBotTwo	51	40223	dungeon.are	standing	91	0	-	east		A cart-track tunnel //   The air is hot and dry and tastes of iron and old coal smoke.  Rows of // anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797750754	cmd	DaBotTwo	51	40223	dungeon.are	standing	91	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ a blacksmith! // A blacksmith dodges your attack. // A blacksmith dodges your attack.	-	-
+1797750757	cmd	DaBotTwo	51	40223	dungeon.are	fighting	91	0	fight	kick		Your kick decimates a blacksmith!	-	-
+1797750760	cmd	DaBotTwo	51	40223	dungeon.are	fighting	88	0	fight	kick		Your kick injures a blacksmith.	-	-
+1797750763	cmd	DaBotTwo	51	40223	dungeon.are	fighting	88	0	fight	kick		Your kick maims a blacksmith!	-	-
+1797750766	cmd	DaBotTwo	51	40223	dungeon.are	fighting	89	0	fight	kick		Your kick mauls a blacksmith.	-	-
+1797750769	cmd	DaBotTwo	51	40223	dungeon.are	fighting	89	0	fight	kick		Your kick hits a blacksmith.	-	-
+1797750772	cmd	DaBotTwo	51	40223	dungeon.are	fighting	89	0	fight	kick		Your kick devastates a blacksmith!	-	-
+1797750775	cmd	DaBotTwo	51	40223	dungeon.are	fighting	89	0	fight	kick		Your kick scratches a blacksmith.	-	-
+1797750778	cmd	DaBotTwo	51	40223	dungeon.are	fighting	86	0	fight	kick		Your kick scratches a blacksmith.	-	-
+1797750779	got	DaBotTwo	51	40223	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of a blacksmith
+1797750779	coin	DaBotTwo	51	40223	dungeon.are	+2	loot	autoloot	corpse of a blacksmith	7284450377
+1797750779	coin	DaBotTwo	51	40223	dungeon.are	+96	loot	(violence)	corpse of a blacksmith	7284450473
+1797750781	cmd	DaBotTwo	51	40223	dungeon.are	standing	87	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 51 (2/18 cleared), 203 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 5104 experience, 38 quest points.	-	+
+1797750781	cmd	DaBotTwo	51	40224	dungeon.are	standing	87	0	-	east		A quenching hall //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Runes of oath and warning are cut deep into the stone above the	-	+
+1797750782	cmd	DaBotTwo	51	40224	dungeon.are	standing	87	0	-	east		A Scorched Giant lunges into your path before you can get away! // You dodge A Scorched Giant's attack.	-	-
+1797750783	cmd	DaBotTwo	51	40224	dungeon.are	fighting	84	0	fight	kick		Your kick devastates A Scorched Giant!	-	-
