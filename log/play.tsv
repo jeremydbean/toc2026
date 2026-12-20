@@ -34823,3 +34823,25 @@
 1797737088	cmd	DaBotTwo	37	40049	dungeon.are	fighting	79	0	fight	kick		Your kick hits the banshee.	-	-
 1797737091	cmd	DaBotTwo	37	40049	dungeon.are	fighting	79	0	fight	kick		Your kick misses the banshee.	-	-
 1797737094	cmd	DaBotTwo	37	40049	dungeon.are	fighting	80	0	fight	kick		Your kick grazes the banshee.	-	-
+1797737097	coin	DaBotTwo	37	40049	dungeon.are	+2	loot	autoloot	corpse of the banshee	7088368966
+1797737097	coin	DaBotTwo	37	40049	dungeon.are	+66	loot	kick	corpse of the banshee	7088369032
+1797737097	cmd	DaBotTwo	37	40049	dungeon.are	fighting	78	1	fight	kick		Your kick devastates the banshee! // The banshee is DEAD!! // You receive 100 experience points.	-	+
+1797737100	cmd	DaBotTwo	37	40049	dungeon.are	standing	78	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 36 (15/22 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 3862 experience, 64 quest points.	-	+
+1797737100	cmd	DaBotTwo	37	40050	dungeon.are	standing	78	0	-	north		A row of empty niches //   The air is cold and smells of wet stone and old incense.  Candle stubs // line a ledge, every one burned to the stone.  A faint draught stirs along	-	+
+1797737100	cmd	DaBotTwo	37	40050	dungeon.are	standing	78	0	-	north		Alas, you cannot go that way.	-	-
+1797737101	cmd	DaBotTwo	37	40050	dungeon.are	standing	78	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ An ominous mummy! // Your punch *** DEVASTATES *** An ominous mummy! // Your punch MASSACRES An ominous mummy!	-	-
+1797737104	cmd	DaBotTwo	37	40050	dungeon.are	fighting	79	0	fight	kick		Your kick hits An ominous mummy.	-	-
+1797737106	got	DaBotTwo	37	40050	dungeon.are	39834	a Battleworn amulet	armor	37	566322	autoloot	corpse of An ominous mummy
+1797737106	coin	DaBotTwo	37	40050	dungeon.are	+2	loot	autoloot	corpse of An ominous mummy	7088369034
+1797737106	coin	DaBotTwo	37	40050	dungeon.are	+70	loot	(violence)	corpse of An ominous mummy	7088369104
+1797737107	cmd	DaBotTwo	37	40050	dungeon.are	standing	78	0	-	kick		You aren't fighting anyone.	-	-
+1797737107	cmd	DaBotTwo	37	40050	dungeon.are	standing	78	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 36 (16/22 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 4012 experience, 64 quest points.	-	+
+1797737107	cmd	DaBotTwo	37	40051	dungeon.are	standing	78	0	-	west		A collapsed ossuary //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797737109	cmd	DaBotTwo	37	40051	dungeon.are	standing	78	0	-	kill	foe	The skeleton parries your attack. // The skeleton parries your attack. // Your punch ^^^ DESTROYS ^^^ the skeleton!	-	-
+1797737111	cmd	DaBotTwo	37	40051	dungeon.are	fighting	77	0	fight	kick		Your kick decimates the skeleton!	-	-
+1797737112	coin	DaBotTwo	37	40051	dungeon.are	+2	loot	autoloot	corpse of the skeleton	7088369106
+1797737112	coin	DaBotTwo	37	40051	dungeon.are	+66	loot	(violence)	corpse of the skeleton	7088369172
+1797737114	cmd	DaBotTwo	37	40051	dungeon.are	standing	78	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 36 (17/22 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 4162 experience, 64 quest points.	-	+
+1797737115	cmd	DaBotTwo	37	40052	dungeon.are	standing	78	0	-	west		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797737115	cmd	DaBotTwo	37	40052	dungeon.are	standing	78	0	-	west		Alas, you cannot go that way.	-	-
+1797737116	cmd	DaBotTwo	37	40052	dungeon.are	standing	78	0	-	kill	foe	Your punch *** DEVASTATES *** the Death Knight! // The Death Knight parries your attack. // The Death Knight parries your attack.	-	-
