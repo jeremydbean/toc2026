@@ -53733,3 +53733,16 @@
 1797801661	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	dolonar	You can find no way to Dolonar the blacksmith (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
 1797801688	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	breark	You can find no way to Breark the troll (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
 1797801716	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	vladamir	You can find no way to Vladamir the veteran (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797801724	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	geko	You can find no way to Geko the gladiator (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797801751	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	dolonar	You can find no way to Dolonar the blacksmith (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797801771	area	Alaric	57	2497	dresden_xmas.are	-	dresden_xmas.are	-1	login
+1797801773	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797801776	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // Players found: 1	-	-
+1797801777	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797801777	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797801779	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	breark	You can find no way to Breark the troll (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797801779	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=244/1083 align=950 exp=252749 coin=329298436 bank=33944033585 qp=3977 prac=29 train=76 stash=93/350 remorts=3
+1797801779	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   327 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797801782	quest	Alaric	57	2497	dresden_xmas.are	ordinary	recover	25038	The Journal of Trinidad	59	rome.are	14
+1797801782	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	26	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Thank you for answering the call, brave Alaric!' // Questor Thews tells you 'Bandits have made off with The Journal of Trinidad!'	-	+
+1797801785	coin	Alaric	57	2497	dresden_xmas.are	+254580249	bank	interest	bank	34527912270
