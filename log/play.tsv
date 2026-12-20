@@ -32947,3 +32947,39 @@
 1797731583	coin	Trentlin	12	40031	dungeon.are	+22	loot	sacrifice	-	24271427688
 1797731583	cmd	Trentlin	12	40031	dungeon.are	standing	96	0	-	sacrifice	co	The Gods give you 22 copper coins for your sacrifice.	-	-
 1797731584	cmd	Trentlin	12	40032	dungeon.are	standing	96	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A Healing Room	-	+
+1797731587	cmd	Trentlin	12	40032	dungeon.are	standing	98	0	-	unlock	eas	*Click*	-	-
+1797731588	cmd	Trentlin	12	40032	dungeon.are	standing	98	0	-	open	eas	Ok.	-	-
+1797731589	cmd	Trentlin	12	40055	dungeon.are	standing	98	0	-	east		A sealed burial vault //   Roots have pushed through the ceiling and hang down like grey hair.  Faded // paintings of mourners walk in procession along the plaster.  An	-	+
+1797731591	cmd	Trentlin	12	40055	dungeon.are	standing	98	0	-	unlock	ches	*Click*	-	-
+1797731592	cmd	Trentlin	12	40055	dungeon.are	standing	98	0	-	open	ches	Ok.	-	-
+1797731593	cmd	Trentlin	12	40055	dungeon.are	standing	98	0	-	look	in ches	An iron-bound chest contains: //      a chipped gloomstone //      a Rusted helm	-	+
+1797731597	got	Trentlin	12	40055	dungeon.are	39950	a chipped gloomstone	treasure	1	1	get	an iron-bound chest
+1797731597	got	Trentlin	12	40055	dungeon.are	39824	a Rusted helm	armor	12	61248	get	an iron-bound chest
+1797731597	coin	Trentlin	12	40055	dungeon.are	+183700	loot	get	an iron-bound chest	24271611388
+1797731597	cmd	Trentlin	12	40055	dungeon.are	standing	98	0	-	get	all ches	You get a chipped gloomstone from an iron-bound chest. // You get a Rusted helm from an iron-bound chest. // Not an upgrade: -4% damage per round over Hollowbrow, a circlet.	-	+
+1797731599	cmd	Trentlin	12	40055	dungeon.are	standing	98	0	-	drop	helm	You drop a Rusted helm.	-	-
+1797731600	cmd	Trentlin	12	40032	dungeon.are	standing	98	0	-	west		A Healing Room //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.  This is a	-	+
+1797731601	cmd	Trentlin	12	40033	dungeon.are	standing	98	0	-	north		A crooked stair landing //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797731602	cmd	Trentlin	12	40033	dungeon.are	standing	98	0	-	bs	c	Your backstab hits A mummy. // Your backstab decimates A mummy! // Your backstab devastates A mummy!	-	-
+1797731604	coin	Trentlin	12	40033	dungeon.are	+2	loot	autogold	corpse of A mummy	24271611390
+1797731610	refused	Trentlin	12	40033	dungeon.are	fighting	98	0	fight	bs	b	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797731611	cmd	Trentlin	12	40033	dungeon.are	fighting	98	0	fight	trip		You trip a bat and a bat goes down! // Your trip scratches a bat.	-	-
+1797731617	cmd	Trentlin	12	40033	dungeon.are	fighting	98	0	fight	trip		You trip a bat and a bat goes down! // Your trip scratches a bat.	-	-
+1797731619	coin	Trentlin	12	40033	dungeon.are	+2	loot	autogold	corpse of a bat	24271611392
+1797731625	cmd	Trentlin	12	40033	dungeon.are	standing	98	0	-	look	in co	Corpse of a bat contains: //      Nothing.	-	-
+1797731626	coin	Trentlin	12	40033	dungeon.are	+24	loot	sacrifice	-	24271611416
+1797731626	cmd	Trentlin	12	40033	dungeon.are	standing	98	0	-	sacrifice	co	The Gods give you 24 copper coins for your sacrifice.	-	-
+1797731627	cmd	Trentlin	12	40033	dungeon.are	standing	98	0	-	look	in co	Corpse of A mummy contains: //      a pale healing draught	-	-
+1797731630	got	Trentlin	12	40033	dungeon.are	39837	a pale healing draught	potion	12	30624	get	corpse of A mummy
+1797731630	cmd	Trentlin	12	40033	dungeon.are	standing	98	0	-	get	all co	You get a pale healing draught from corpse of A mummy.	-	-
+1797731631	coin	Trentlin	12	40033	dungeon.are	+20	loot	sacrifice	-	24271611436
+1797731631	cmd	Trentlin	12	40033	dungeon.are	standing	98	0	-	sacrifice	co	The Gods give you 20 copper coins for your sacrifice.	-	-
+1797731631	cmd	Trentlin	12	40033	dungeon.are	standing	98	0	-	look		A crooked stair landing //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797731633	cmd	Trentlin	12	40034	dungeon.are	standing	98	0	-	north		A hall of stone coffins //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797731634	level	Trentlin	13	40034	dungeon.are	12	13	T	2	29964	404	bs
+1797731634	coin	Trentlin	13	40034	dungeon.are	+2	loot	autogold	corpse of a centipede	24271611438
+1797731634	cmd	Trentlin	13	40034	dungeon.are	standing	98	30	-	bs	c	Your backstab maims a centipede! // Your backstab devastates a centipede! // Your backstab devastates a centipede!	-	+
+1797731637	cmd	Trentlin	13	40034	dungeon.are	standing	95	0	-	look	in co	Corpse of a centipede contains: //      Nothing.	-	-
+1797731638	coin	Trentlin	13	40034	dungeon.are	+24	loot	sacrifice	-	24271611462
+1797731638	cmd	Trentlin	13	40034	dungeon.are	standing	95	0	-	sacrifice	co	The Gods give you 24 copper coins for your sacrifice.	-	-
+1797731639	cmd	Trentlin	13	40034	dungeon.are	standing	95	0	-	look		A hall of stone coffins //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
