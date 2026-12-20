@@ -50976,3 +50976,25 @@
 1797790104	item	DaBotTwo	54	40020	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797790104	laid	-	0	0	-	1441	herb	40	a clove	19106	rome.are	scatter
 1797790163	laid	-	0	0	-	1442	component	60	a rakshasa's claw	2003	catacomb.are	scatter
+1797790169	cmd	DaBotTwo	54	40020	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797790170	cmd	DaBotTwo	54	40002	dungeon.are	standing	100	0	-	south		A quenching hall //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797790172	cmd	DaBotTwo	54	40003	dungeon.are	standing	100	0	-	east		A furnace-warm passage //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Slag // has run and set in black glassy puddles across the floor.	-	+
+1797790173	cmd	DaBotTwo	54	40004	dungeon.are	standing	100	0	-	east		A furnace-warm passage //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797790174	cmd	DaBotTwo	54	40005	dungeon.are	standing	100	0	-	east		A furnace-warm passage //   The air is hot and dry and tastes of iron and old coal smoke.  Slag has // run and set in black glassy puddles across the floor.	-	+
+1797790175	cmd	DaBotTwo	54	40006	dungeon.are	standing	100	0	-	east		A forge-lit corridor //   Runes of oath and warning are cut deep into the stone above the doors. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797790177	cmd	DaBotTwo	54	40007	dungeon.are	standing	100	0	-	east		A soot-blackened gallery //   The air is hot and dry and tastes of iron and old coal smoke.  Rails for // ore carts run along the floor and vanish into the dark.	-	+
+1797790178	cmd	DaBotTwo	54	40008	dungeon.are	standing	100	0	-	east		A gallery of iron statues //   Heat breathes up through grates in the floor from fires far below. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797790179	cmd	DaBotTwo	54	40017	dungeon.are	standing	100	0	-	south		A quenching hall //   Slag has run and set in black glassy puddles across the floor.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1797790181	cmd	DaBotTwo	54	40018	dungeon.are	standing	100	0	-	south		A cart ramp going down //   The air is hot and dry and tastes of iron and old coal smoke.  Bellows // the size of a house sag against the wall, their leather cracked.  A steep	-	+
+1797790182	cmd	DaBotTwo	54	40030	dungeon.are	standing	100	0	-	down		Found for you: a Sound coif. // Not an upgrade: -4% damage per round over Bloodbrow of the Wastes. // Found for you: a hauberk of Devota.	-	+
+1797790183	cmd	DaBotTwo	54	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797790185	cmd	DaBotTwo	54	40031	dungeon.are	standing	100	0	-	west		A smiths' shrine //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Bellows the size of a house sag against the wall, their leather	-	+
+1797790186	cmd	DaBotTwo	54	40031	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797790187	cmd	DaBotTwo	54	40031	dungeon.are	standing	100	0	-	kill	foe	A Magma Troll parries your attack. // A Magma Troll parries your attack. // A Magma Troll parries your attack.	-	-
+1797790190	cmd	DaBotTwo	54	40031	dungeon.are	fighting	100	0	fight	kick		Your kick wounds A Magma Troll.	-	-
+1797790193	cmd	DaBotTwo	54	40031	dungeon.are	fighting	100	0	fight	kick		Your kick scratches A Magma Troll.	-	-
+1797790196	cmd	DaBotTwo	54	40031	dungeon.are	fighting	100	0	fight	kick		Your kick injures A Magma Troll.	-	-
+1797790198	cmd	DaBotTwo	54	40031	dungeon.are	fighting	100	0	fight	kick		Your kick grazes A Magma Troll.	-	-
+1797790201	cmd	DaBotTwo	54	40031	dungeon.are	fighting	100	0	fight	kick		Your kick decimates A Magma Troll!	-	-
+1797790204	cmd	DaBotTwo	54	40031	dungeon.are	fighting	100	0	fight	kick		Your kick hits A Magma Troll.	-	-
+1797790205	laid	-	0	0	-	1452	component	69	a basilisks tongue	10084	glitter.are	scatter
