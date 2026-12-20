@@ -38078,3 +38078,17 @@
 1797746136	coin	DaBotTwo	49	40040	dungeon.are	+2240000	loot	get	an iron-bound chest	7139254616
 1797746136	cmd	DaBotTwo	49	40040	dungeon.are	standing	57	0	-	get	all chest	You get Sturdy sleeves from an iron-bound chest. // Not an upgrade: -1% damage per round over armguards of Valhalla. // You get 224 gold coins from an iron-bound chest.	-	-
 1797746137	cmd	DaBotTwo	49	40039	dungeon.are	standing	57	0	-	north		A cold vaulted hall //   Snow has drifted in through cracks above and lies knee deep.  Frost // feathers every surface in delicate white ferns.	-	+
+1797746139	cmd	DaBotTwo	49	40038	dungeon.are	standing	57	0	-	west		A cave of packed snow //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Icicles as long as spears hang from the ceiling.	-	+
+1797746140	cmd	DaBotTwo	49	40041	dungeon.are	standing	57	0	-	west		A drift-choked corridor //   Old furs lie frozen stiff in a corner, their owner long gone.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1797746142	cmd	DaBotTwo	49	40052	dungeon.are	standing	57	0	-	south		A drift-choked corridor //   Frost feathers every surface in delicate white ferns.  Icicles as long as // spears hang from the ceiling.	-	+
+1797746143	cmd	DaBotTwo	49	40052	dungeon.are	standing	57	0	-	kill	foe	A Giant parries your attack. // A Giant dodges your attack. // Your punch grazes a Giant.	-	-
+1797746146	cmd	DaBotTwo	49	40052	dungeon.are	fighting	55	0	fight	kick		Your kick decimates a Giant!	-	-
+1797746149	cmd	DaBotTwo	49	40052	dungeon.are	fighting	53	0	fight	kick		Your kick hits a Giant.	-	-
+1797746151	cmd	DaBotTwo	49	40052	dungeon.are	fighting	53	0	fight	kick		Your kick scratches a Giant.	-	-
+1797746154	cmd	DaBotTwo	49	40052	dungeon.are	fighting	53	0	fight	kick		Your kick MUTILATES a Giant!	-	-
+1797746157	cmd	DaBotTwo	49	40052	dungeon.are	fighting	54	0	fight	kick		Your kick grazes a Giant.	-	-
+1797746160	cmd	DaBotTwo	49	40052	dungeon.are	fighting	52	0	fight	kick		Your kick injures a Giant.	-	-
+1797746163	coin	DaBotTwo	49	40052	dungeon.are	+2	loot	autoloot	corpse of a Giant	7139254618
+1797746163	coin	DaBotTwo	49	40052	dungeon.are	+92	loot	(violence)	corpse of a Giant	7139254710
+1797746163	cmd	DaBotTwo	49	40052	dungeon.are	standing	52	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 49 (9/20 cleared), 205 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3554 experience, 155 quest points.	-	+
+1797746164	cmd	DaBotTwo	49	40052	dungeon.are	standing	52	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
