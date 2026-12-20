@@ -36970,3 +36970,25 @@
 1797741973	cmd	DaBotTwo	46	40035	dungeon.are	standing	43	0	-	fill	skin spring	Your container is full.	-	-
 1797741974	cmd	DaBotTwo	46	40035	dungeon.are	standing	43	0	-	sleep		You go to sleep.	-	-
 1797742084	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=33 mobs_fought=20 secs=900
+1797742218	cmd	DaBotTwo	46	40035	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797742219	cmd	DaBotTwo	46	40034	dungeon.are	standing	100	0	-	east		A soot-blackened gallery //   Heat breathes up through grates in the floor from fires far below. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797742221	cmd	DaBotTwo	46	40034	dungeon.are	standing	100	0	-	kill	foe	A Magma Troll dodges your attack. // Your punch ^^^ DESTROYS ^^^ A Magma Troll! // Your punch MASSACRES A Magma Troll!	-	-
+1797742223	cmd	DaBotTwo	46	40034	dungeon.are	fighting	97	0	fight	kick		Your kick maims A Magma Troll!	-	-
+1797742226	cmd	DaBotTwo	46	40034	dungeon.are	fighting	96	0	fight	kick		Your kick grazes A Magma Troll.	-	-
+1797742229	cmd	DaBotTwo	46	40034	dungeon.are	fighting	96	0	fight	kick		Your kick scratches A Magma Troll.	-	-
+1797742232	cmd	DaBotTwo	46	40034	dungeon.are	fighting	94	0	fight	kick		Your kick scratches A Magma Troll.	-	-
+1797742235	cmd	DaBotTwo	46	40034	dungeon.are	fighting	93	0	fight	kick		Your kick scratches A Magma Troll.	-	-
+1797742238	cmd	DaBotTwo	46	40034	dungeon.are	fighting	93	0	fight	kick		Your kick misses A Magma Troll.	-	-
+1797742239	coin	DaBotTwo	46	40034	dungeon.are	+2	loot	autoloot	corpse of A Magma Troll	7127332377
+1797742239	coin	DaBotTwo	46	40034	dungeon.are	+88	loot	(violence)	corpse of A Magma Troll	7127332465
+1797742241	cmd	DaBotTwo	46	40034	dungeon.are	standing	93	0	-	dungeon		The Molten Holds, floor 2 of 4 at level 46 (3/17 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2635 experience, 135 quest points.	-	+
+1797742242	cmd	DaBotTwo	46	40037	dungeon.are	standing	93	0	-	east		A narrow ore chute //   Rails for ore carts run along the floor and vanish into the dark.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797742242	cmd	DaBotTwo	46	40037	dungeon.are	standing	93	0	-	east		Alas, you cannot go that way.	-	-
+1797742243	cmd	DaBotTwo	46	40037	dungeon.are	standing	93	0	-	kill	foe	Your punch misses a champion metalurgist. // Your punch devastates a champion metalurgist! // A champion metalurgist dodges your attack.	-	-
+1797742246	cmd	DaBotTwo	46	40037	dungeon.are	fighting	94	0	fight	kick		Your kick scratches a champion metalurgist.	-	-
+1797742249	cmd	DaBotTwo	46	40037	dungeon.are	fighting	94	0	fight	kick		Your kick scratches a champion metalurgist.	-	-
+1797742251	cmd	DaBotTwo	46	40037	dungeon.are	fighting	93	0	fight	kick		Your kick injures a champion metalurgist.	-	-
+1797742254	cmd	DaBotTwo	46	40037	dungeon.are	fighting	93	0	fight	kick		Your kick injures a champion metalurgist.	-	-
+1797742258	cmd	DaBotTwo	46	40037	dungeon.are	fighting	91	0	fight	kick		Your kick wounds a champion metalurgist.	-	-
+1797742261	cmd	DaBotTwo	46	40037	dungeon.are	fighting	90	0	fight	kick		Your kick scratches a champion metalurgist.	-	-
+1797742264	cmd	DaBotTwo	46	40037	dungeon.are	fighting	88	0	fight	kick		Your kick grazes a champion metalurgist.	-	-
