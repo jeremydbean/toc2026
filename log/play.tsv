@@ -42565,3 +42565,28 @@
 1797760188	item	DaBotTwo	52	39800	dungeon.are	39925	a perfect amethyst	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
 1797760188	got	DaBotTwo	52	39800	dungeon.are	39926	a radiant amethyst	treasure	36	3857112	combine	-
 1797760188	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	0	-	combine	all amethyst	You pay Mirabel 11p 2g 3s 20c, and she works down the tray: //   3 perfect amethysts into a radiant amethyst	-	-
+1797760189	state	DaBotTwo	52	39800	dungeon.are	lvl=52 hp=462/1235 mana=1360/1360 mv=546/546 align=-796 exp=129847 coin=7623041531 bank=0 qp=3247 prac=106 train=1 stash=1/50 remorts=1
+1797760189	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	0	-	score		| Name:     DaBotTwo | Level:           52 | Class:     Monk | // | Played:   44 hours | Sex:           Male | Guild:     Monk | // | Age:      19 years | Race:         Human | Castle:    None |	-	+
+1797760190	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               92%  	-	+
+1797760192	area	DaBotTwo	52	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1928	west
+1797760192	cmd	DaBotTwo	52	4649	dresden_xmas.are	standing	37	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797760194	cmd	DaBotTwo	52	2401	dresden_xmas.are	standing	37	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797760195	cmd	DaBotTwo	52	2402	dresden_xmas.are	standing	37	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797760196	cmd	DaBotTwo	52	2415	dresden_xmas.are	standing	37	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797760197	cmd	DaBotTwo	52	2485	dresden_xmas.are	standing	37	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797760199	cmd	DaBotTwo	52	2494	dresden_xmas.are	standing	37	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1797760200	coin	DaBotTwo	52	2494	dresden_xmas.are	-10	spent	repair	-	7623041521
+1797760200	outcome	DaBotTwo	52	2494	dresden_xmas.are	repair	success	-	-	vnum=3042 cond=53 ac=20/133/-1/-1 -> cond=100 ac=20/133/-1/-1 cost=10
+1797760200	coin	DaBotTwo	52	2494	dresden_xmas.are	-30602	spent	repair	-	7623010919
+1797760200	outcome	DaBotTwo	52	2494	dresden_xmas.are	repair	success	-	-	vnum=39833 cond=91 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=30602
+1797760200	coin	DaBotTwo	52	2494	dresden_xmas.are	-32644	spent	repair	-	7622978275
+1797760200	outcome	DaBotTwo	52	2494	dresden_xmas.are	repair	success	-	-	vnum=39826 cond=95 ac=7/7/7/7 -> cond=100 ac=7/7/7/7 cost=32644
+1797760200	coin	DaBotTwo	52	2494	dresden_xmas.are	-36727	spent	repair	-	7622941548
+1797760200	outcome	DaBotTwo	52	2494	dresden_xmas.are	repair	success	-	-	vnum=39832 cond=93 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=36727
+1797760200	coin	DaBotTwo	52	2494	dresden_xmas.are	-104100	spent	repair	-	7622837448
+1797760200	outcome	DaBotTwo	52	2494	dresden_xmas.are	repair	success	-	-	vnum=39831 cond=99 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=104100
+1797760200	cmd	DaBotTwo	52	2494	dresden_xmas.are	standing	37	0	-	repair	all	The weaponsmith repairs your a scroll of recall. // It cost you 10c to repair a scroll of recall.  It's been repaired 6 times now. // The weaponsmith repairs your a Superior signet of the Hawk.	success:-	+
+1797760200	cmd	DaBotTwo	52	2494	dresden_xmas.are	standing	37	1	-	wear	upgrade	You stop using a Keen bracer of Draga. // You wear Oakband, a bracer around your left wrist. // You stop using Oakband, a bracer.	-	+
+1797760201	cmd	DaBotTwo	52	2485	dresden_xmas.are	standing	37	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797760203	cmd	DaBotTwo	52	2415	dresden_xmas.are	standing	37	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797760204	cmd	DaBotTwo	52	2402	dresden_xmas.are	standing	37	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
