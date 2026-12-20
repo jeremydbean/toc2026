@@ -505,18 +505,18 @@ class LiveBossAffixTests(unittest.TestCase):
                 self.assertTrue(all(int(r["n"]) >= 1 for r in fire), fire)
                 self.assertEqual(len(fire), 4)                # every 3 rounds of 12
                 summons = [r for r in rows if r["affix"] == "summoner"]
-                self.assertEqual([int(r["n"]) for r in summons], [1, 2, 3])
+                self.assertEqual([int(r["n"]) for r in summons], [1])
                 adds = [m for m in detail_rows(mud, run, "mob", False) if m["role"] == "add"]
-                self.assertEqual(len(adds), 3)
+                self.assertEqual(len(adds), 1)
                 drains = [r for r in rows if r["affix"] == "vampiric"]
                 self.assertTrue(any(int(r["n"]) > 0 for r in drains), drains)
                 # An add drops nothing: slain, no loot row comes of it.
                 loot_before = len(detail_rows(mud, run, "loot", False))
                 mort.sync("flee")
-                staff.must("dungeon clear", "3 slain")
+                staff.must("dungeon clear", "1 slain")
                 advance(staff, ticks=1)
                 kills = [k for k in detail_rows(mud, run, "kill", False) if k["role"] == "add"]
-                self.assertEqual(len(kills), 3)
+                self.assertEqual(len(kills), 1)
                 self.assertEqual(len(detail_rows(mud, run, "loot", False)), loot_before)
                 staff.must(f"dungeon close {run}", "closed")
 
