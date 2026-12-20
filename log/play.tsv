@@ -33451,3 +33451,48 @@
 1797732782	item	Trentlin	16	40098	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=25 cond=100 inside=0	dungeon
 1797732782	cmd	Trentlin	16	39800	dungeon.are	standing	86	9	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
 1797732783	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	inventory		You are carrying: //      a chipped emerald //      Duskgrip gauntlets	-	+
+1797732786	got	Trentlin	16	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	salvage	-
+1797732786	item	Trentlin	16	39800	dungeon.are	39827	Duskgrip gauntlets	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797732786	coin	Trentlin	16	39800	dungeon.are	+229680	other	salvage	-	24272658174
+1797732786	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	salvage	gaunt	Mirabel breaks Duskgrip gauntlets down at her bench. // 1 piece: 22g 96s 80c and 1 gem (a flawed emerald).	-	-
+1797732790	item	Trentlin	16	39800	dungeon.are	39823	a robe of Valhalla	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797732790	coin	Trentlin	16	39800	dungeon.are	+142912	other	salvage	-	24272801086
+1797732790	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	salvage	robe	Mirabel breaks a robe of Valhalla down at her bench. // 1 piece: 14g 29s 12c.	-	-
+1797732794	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	inventory		You are carrying: // ( 2) a flawed emerald //      a chipped emerald	-	+
+1797732797	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	salvage	glo	Mirabel Ashgrove, jewel-wright tells you 'Only what the dungeons give breaks down at my bench; a chipped gloomstone is not that.'	-	-
+1797732801	item	Trentlin	16	39800	dungeon.are	39829	a shield	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797732801	coin	Trentlin	16	39800	dungeon.are	+122496	other	salvage	-	24272923582
+1797732801	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	salvage	shie	Mirabel breaks a shield down at her bench. // 1 piece: 12g 24s 96c.	-	-
+1797732803	item	Trentlin	16	39800	dungeon.are	39827	gloves of Branani	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797732803	coin	Trentlin	16	39800	dungeon.are	+122496	other	salvage	-	24273046078
+1797732803	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	salvage	bran	Mirabel breaks gloves of Branani down at her bench. // 1 piece: 12g 24s 96c.	-	-
+1797732804	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	inventory		You are carrying: // ( 2) a flawed emerald //      a chipped emerald	-	+
+1797732808	item	Trentlin	16	39800	dungeon.are	39830	a Superior mantle of the Hawk	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797732808	got	Trentlin	16	39800	dungeon.are	39910	a chipped emerald	treasure	1	1	salvage	-
+1797732808	coin	Trentlin	16	39800	dungeon.are	+112288	other	salvage	-	24273158366
+1797732808	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	salvage	mantle	Mirabel breaks a Superior mantle of the Hawk down at her bench. // A daily bounty complete: Salvage 5 dungeon pieces at Mirabel's bench. // You earn 30 Dungeon Marks (a bounty).	-	+
+1797732813	got	Trentlin	16	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	salvage	-
+1797732813	item	Trentlin	16	39800	dungeon.are	39827	Superior gloves of Valhalla	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797732813	coin	Trentlin	16	39800	dungeon.are	+1836	other	salvage	-	24273160202
+1797732813	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	salvage	gloves	Mirabel breaks Superior gloves of Valhalla down at her bench. // First the stones set in it, back whole: a flawed ruby. // 1 piece: 18s 36c.	-	-
+1797732815	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	inventory		You are carrying: //      a flawed ruby // ( 2) a chipped emerald	-	+
+1797732818	item	Trentlin	16	39800	dungeon.are	39829	a Lucky kite shield	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797732818	coin	Trentlin	16	39800	dungeon.are	+122496	other	salvage	-	24273282698
+1797732818	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	salvage	kite	Mirabel breaks a Lucky kite shield down at her bench. // 1 piece: 12g 24s 96c.	-	-
+1797732821	got	Trentlin	16	39800	dungeon.are	39910	a chipped emerald	treasure	1	1	salvage	-
+1797732821	item	Trentlin	16	39800	dungeon.are	39823	a jerkin of the Oak	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797732821	coin	Trentlin	16	39800	dungeon.are	+102080	other	salvage	-	24273384778
+1797732821	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	salvage	jerkin	Mirabel breaks a jerkin of the Oak down at her bench. // First the stones set in it, back whole: a chipped emerald. // 1 piece: 10g 20s 80c.	-	-
+1797732823	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	inventory		You are carrying: // ( 3) a chipped emerald //      a flawed ruby	-	+
+1797732827	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	combine	all	COMBINE ALL <ruby|emerald|amethyst|topaz|sapphire|gloomstone|diamond>.	-	-
+1797732832	coin	Trentlin	16	39800	dungeon.are	-246216	spent	combine	-	24273138562
+1797732832	item	Trentlin	16	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797732832	item	Trentlin	16	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797732832	item	Trentlin	16	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797732832	item	Trentlin	16	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797732832	item	Trentlin	16	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797732832	got	Trentlin	16	39800	dungeon.are	39912	a cut emerald	treasure	12	183744	combine	-
+1797732832	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	combine	all emerald	You pay Mirabel 24g 62s 16c, and she works down the tray: //   3 chipped emeralds into a flawed emerald //   3 flawed emeralds into a cut emerald	-	-
+1797732836	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	inventory		You are carrying: //      a cut emerald //      a flawed ruby	-	+
+1797732837	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	equipment		You are using: // <used as light>     (Glowing) a *twinkling* ball of light // <worn on finger>    a Champion's ring of Draga	-	+
+1797732841	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	read	ring	a Champion's ring of Draga, item level 7. // Quality: magic; made for a thief. // Found by Trentlin on floor 3 of The Rift Below, 2026-12-19.	-	+
