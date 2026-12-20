@@ -36937,3 +36937,23 @@
 1797741914	cmd	DaBotTwo	46	40030	dungeon.are	standing	55	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797741915	cmd	DaBotTwo	46	40031	dungeon.are	standing	55	0	-	east		A soot-blackened gallery //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
 1797741917	cmd	DaBotTwo	46	40031	dungeon.are	standing	55	0	-	kill	foe	Your punch *** DEVASTATES *** A Dwarven Guard! // A Dwarven Guard parries your attack. // Your punch *** DEVASTATES *** A Dwarven Guard!	-	-
+1797741919	cmd	DaBotTwo	46	40031	dungeon.are	fighting	55	0	fight	kick		Your kick hits A Dwarven Guard.	-	-
+1797741922	cmd	DaBotTwo	46	40031	dungeon.are	fighting	55	0	fight	kick		Your kick devastates A Dwarven Guard!	-	-
+1797741925	cmd	DaBotTwo	46	40031	dungeon.are	fighting	55	0	fight	kick		Your kick decimates A Dwarven Guard!	-	-
+1797741928	cmd	DaBotTwo	46	40031	dungeon.are	fighting	53	0	fight	kick		Your kick scratches A Dwarven Guard.	-	-
+1797741929	got	DaBotTwo	46	40031	dungeon.are	39834	a Sturdy amulet	armor	46	704076	autoloot	corpse of A Dwarven Guard
+1797741929	coin	DaBotTwo	46	40031	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Guard	7127332193
+1797741929	coin	DaBotTwo	46	40031	dungeon.are	+88	loot	(violence)	corpse of A Dwarven Guard	7127332281
+1797741931	cmd	DaBotTwo	46	40031	dungeon.are	standing	53	0	-	dungeon		The Molten Holds, floor 2 of 4 at level 46 (1/17 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2340 experience, 135 quest points.	-	+
+1797741931	cmd	DaBotTwo	46	40030	dungeon.are	standing	53	0	-	west		The foot of the forge stair //   The air is hot and dry and tastes of iron and old coal smoke. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797741931	cmd	DaBotTwo	46	40030	dungeon.are	standing	53	0	-	west		Alas, you cannot go that way.	-	-
+1797741932	cmd	DaBotTwo	46	40042	dungeon.are	standing	53	0	-	north		A furnace-warm passage //   Heat breathes up through grates in the floor from fires far below.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797741934	cmd	DaBotTwo	46	40042	dungeon.are	standing	53	0	-	kill	foe	Your punch decimates A Dwarven Guard! // A Dwarven Guard dodges your attack. // Your punch *** DEVASTATES *** A Dwarven Guard!	-	-
+1797741936	cmd	DaBotTwo	46	40042	dungeon.are	fighting	52	0	fight	kick		Your kick misses A Dwarven Guard.	-	-
+1797741939	cmd	DaBotTwo	46	40042	dungeon.are	fighting	50	0	fight	kick		Your kick hits A Dwarven Guard.	-	-
+1797741942	cmd	DaBotTwo	46	40042	dungeon.are	fighting	48	0	fight	kick		Your kick wounds A Dwarven Guard.	-	-
+1797741945	cmd	DaBotTwo	46	40042	dungeon.are	fighting	46	0	fight	kick		Your kick grazes A Dwarven Guard.	-	-
+1797741947	cmd	DaBotTwo	46	40042	dungeon.are	fighting	46	0	fight	kick		Your kick scratches A Dwarven Guard.	-	-
+1797741950	cmd	DaBotTwo	46	40042	dungeon.are	fighting	45	0	fight	kick		Your kick mauls A Dwarven Guard.	-	-
+1797741953	cmd	DaBotTwo	46	40042	dungeon.are	fighting	44	0	fight	kick		Your kick misses A Dwarven Guard.	-	-
+1797741956	cmd	DaBotTwo	46	40042	dungeon.are	fighting	45	0	fight	kick		Your kick wounds A Dwarven Guard.	-	-
