@@ -34358,3 +34358,43 @@
 1797736440	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'stout hood'	A) a Stout hood -- Magic, item level 33 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
 1797736441	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'frayed girdle'	A) a Frayed girdle -- Junk, item level 33 // B) a girdle of Draga -- Magic, item level 24 (worn) //                        A            B	-	+
 1797736443	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'doombrace sleeves'	A) Doombrace sleeves -- Rare, item level 32 (+1 hidden) // B) Runeguard armguards -- Rare, item level 19 (worn) //                        A            B	-	+
+1797736445	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'runecinch breas'	A) Runecinch of Breas -- Epic, item level 25 (+1 hidden) // B) a girdle of Draga -- Magic, item level 24 (worn) //                        A            B	-	+
+1797736446	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'gloomgrasp gauntlets'	A) Gloomgrasp gauntlets -- Rare, item level 10 (+1 hidden) // B) Irongrasp gloves -- Rare, item level 15 (worn) (+1 hidden) //                        A            B	-	+
+1797736448	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'ironmarch leggings'	A) Ironmarch leggings -- Rare, item level 5 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797736449	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'charm grey hours'	A) The Charm of Grey Hours -- Legendary, item level 54 // B) a Grim amulet -- Magic, item level 5 (worn) //                        A            B	-	+
+1797736451	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'bloodbrow wastes'	A) Bloodbrow of the Wastes -- Epic, item level 53 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
+1797736452	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 (+1 hidden) // B) the Blackrook cloak -- Epic, item level 8 (worn) //                        A            B	-	+
+1797736454	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 (+1 hidden) // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797736455	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'ironbinding draga'	A) Ironbinding of Draga -- Epic, item level 21 // B) a girdle of Draga -- Magic, item level 24 (worn) //                        A            B	-	+
+1797736457	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797736457	item	DaBotTwo	34	39800	dungeon.are	39823	a Rusted hauberk	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797736457	item	DaBotTwo	34	39800	dungeon.are	39827	Cracked gauntlets	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797736457	item	DaBotTwo	34	39800	dungeon.are	39824	a Stout hood	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797736457	item	DaBotTwo	34	39800	dungeon.are	39831	a Frayed girdle	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797736457	coin	DaBotTwo	34	39800	dungeon.are	+2556102	other	salvage	-	7086284912
+1797736457	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 4 pieces: 2p 55g 61s 2c.	-	-
+1797736458	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	walkto	hermie	You set off for Hermie, about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797736458	area	DaBotTwo	34	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1498	walkto
+1797736458	rare-seen	DaBotTwo	34	2401	dresden_xmas.are	hermie	98	2803	arrive
+1797736461	cmd	DaBotTwo	34	2401	dresden_xmas.are	standing	35	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You feel righteous.	-	+
+1797736463	rare-passed	DaBotTwo	34	4649	dresden_xmas.are	hermie	98	2803	5	left
+1797736463	cmd	DaBotTwo	34	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797736464	area	DaBotTwo	34	39800	dungeon.are	dresden_xmas.are	dungeon.are	6	east
+1797736464	cmd	DaBotTwo	34	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797736465	cmd	DaBotTwo	34	40274	dungeon.are	standing	100	0	-	dungeon	return	You step back through your portal. // A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797736468	cmd	DaBotTwo	34	40274	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797736470	got	DaBotTwo	34	40274	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797736470	cmd	DaBotTwo	34	40274	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797736471	cmd	DaBotTwo	34	40275	dungeon.are	standing	100	0	-	north		A sunken mushroom grove //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797736472	cmd	DaBotTwo	34	40275	dungeon.are	standing	100	0	-	kill	foe	The zombie dodges your attack. // The zombie parries your attack. // Your punch ^^^ DESTROYS ^^^ the zombie!	-	-
+1797736475	cmd	DaBotTwo	34	40275	dungeon.are	fighting	99	0	fight	kick		Your kick misses the zombie.	-	-
+1797736477	cmd	DaBotTwo	34	40275	dungeon.are	fighting	100	0	fight	kick		Your kick misses the zombie.	-	-
+1797736478	got	DaBotTwo	34	40275	dungeon.are	39837	a strong mana draught	potion	34	260202	autoloot	corpse of the zombie
+1797736478	coin	DaBotTwo	34	40275	dungeon.are	+2	loot	autoloot	corpse of the zombie	7086284914
+1797736478	coin	DaBotTwo	34	40275	dungeon.are	+62	loot	(violence)	corpse of the zombie	7086284976
+1797736480	cmd	DaBotTwo	34	40275	dungeon.are	standing	100	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 34 (3/23 cleared), 58 min left. // Below waits Old Puffcap Grandfather of the Bloom: Stoneskin. // This run: +3.2 levels (cap 0), 7020 experience, 407 quest points.	-	+
+1797736481	cmd	DaBotTwo	34	40276	dungeon.are	standing	100	0	-	east		A dripping fungal gallery //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797736482	cmd	DaBotTwo	34	40275	dungeon.are	standing	100	0	-	west		A sunken mushroom grove //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797736483	cmd	DaBotTwo	34	40274	dungeon.are	standing	100	0	-	south		A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797736485	got	DaBotTwo	34	40274	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797736485	cmd	DaBotTwo	34	40274	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
