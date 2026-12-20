@@ -33355,3 +33355,22 @@
 1797732554	cmd	Trentlin	15	40103	dungeon.are	standing	98	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
 1797732560	cmd	Trentlin	15	40103	dungeon.are	standing	100	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
 1797732563	cmd	Trentlin	15	40103	dungeon.are	standing	100	0	-	look		A low vaulted crypt //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797732564	cmd	Trentlin	15	40103	dungeon.are	standing	100	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797732569	cmd	Trentlin	15	40103	dungeon.are	standing	100	0	-	read	map	A tattered map of floor 4 of 4 of Vaults of the Last Vigil: //           [ ]             [ ] [V] //   [E]-[ ]-[ ]-[H]-[ ]-[ ]-[ ]-[ ]	-	+
+1797732573	cmd	Trentlin	15	40102	dungeon.are	standing	100	0	-	west		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797732573	cmd	Trentlin	15	40101	dungeon.are	standing	100	0	-	north		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797732574	cmd	Trentlin	15	40104	dungeon.are	standing	100	0	-	west		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797732574	cmd	Trentlin	15	40105	dungeon.are	standing	100	0	-	west		A bone-lined gallery //   Bones are stacked in the walls here, skulls facing out in neat rows. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797732577	cmd	Trentlin	15	40105	dungeon.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797732578	refused	Trentlin	15	40105	dungeon.are	fighting	100	0	fight	bs	c	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797732580	cmd	Trentlin	15	40105	dungeon.are	fighting	100	0	fight	trip		Your trip misses the centipede.	-	-
+1797732589	coin	Trentlin	15	40105	dungeon.are	+2	loot	autogold	corpse of the centipede	24272132470
+1797732590	cmd	Trentlin	15	40104	dungeon.are	standing	100	0	-	east		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797732590	cmd	Trentlin	15	40101	dungeon.are	standing	100	0	-	east		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797732591	cmd	Trentlin	15	40093	dungeon.are	standing	100	0	-	north		A Healing Room //   Bones are stacked in the walls here, skulls facing out in neat rows. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
+1797732593	cmd	Trentlin	15	40094	dungeon.are	standing	100	0	-	east		A hall of stone coffins //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797732594	cmd	Trentlin	15	40094	dungeon.are	standing	100	0	-	scan		a wraith                           -to the East.	-	-
+1797732596	cmd	Trentlin	15	40094	dungeon.are	standing	100	0	-	bs	b	Your backstab decimates the fire bat! // Your backstab wounds the fire bat. // Your backstab MUTILATES the fire bat!	-	-
+1797732598	coin	Trentlin	15	40094	dungeon.are	+2	loot	autogold	corpse of the fire bat	24272132472
+1797732603	cmd	Trentlin	15	40095	dungeon.are	standing	100	0	-	east		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797732603	cmd	Trentlin	15	40095	dungeon.are	standing	90	0	-	bs	wr	Your backstab misses a wraith.	-	-
