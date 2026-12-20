@@ -42983,3 +42983,35 @@
 1797761996	cmd	DaBotTwo	52	40172	dungeon.are	fighting	76	0	fight	kick		Your kick grazes a Whitish Troll.	-	-
 1797761999	cmd	DaBotTwo	52	40172	dungeon.are	fighting	74	0	fight	kick		Your kick scratches a Whitish Troll.	-	-
 1797762002	cmd	DaBotTwo	52	40172	dungeon.are	fighting	75	0	fight	kick		Your kick hits a Whitish Troll.	-	-
+1797762005	cmd	DaBotTwo	52	40172	dungeon.are	fighting	73	0	fight	time		It is 3 o'clock am, Day of the Moon, 14th the Month of the Old Forces. // TOC started up at Sun Dec 20 05:18:51 2026 // The system time is Sun Dec 20 10:20:05 2026	-	+
+1797762005	cmd	DaBotTwo	52	40172	dungeon.are	fighting	73	0	fight	kick		Your kick grazes a Whitish Troll.	-	-
+1797762008	coin	DaBotTwo	52	40172	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7622838882
+1797762008	coin	DaBotTwo	52	40172	dungeon.are	+100	loot	(violence)	corpse of a Whitish Troll	7622838982
+1797762008	cmd	DaBotTwo	52	40172	dungeon.are	standing	73	0	-	dungeon		Rimevault of Mahn-Tor, floor 1 of 4 at level 52 (15/17 cleared), 212 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1944 experience, 0 quest points.	-	+
+1797762009	cmd	DaBotTwo	52	40171	dungeon.are	standing	73	0	-	east		A cracked ice corridor //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.  The ice underfoot is	-	+
+1797762011	cmd	DaBotTwo	52	40170	dungeon.are	standing	73	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A wind-scoured passage	-	+
+1797762012	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1797762015	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	compare	'moth-eaten sash'	A) a Moth-eaten sash -- Junk, item level 52 // B) Runecinch of Breas -- Epic, item level 25 (worn) //                        A            B	-	+
+1797762017	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	compare	'plain belt'	A) a Plain belt -- Common, item level 52 // B) Runecinch of Breas -- Epic, item level 25 (worn) //                        A            B	-	+
+1797762019	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	compare	'rusted pendant'	A) a Rusted pendant -- Junk, item level 52 // B) a torc of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797762020	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	compare	'cracked sandals'	A) Cracked sandals -- Junk, item level 52 // B) sandals of Breas -- Magic, item level 15 (worn) //                        A            B	-	+
+1797762022	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	compare	'cloak elestair'	A) a cloak of Elestair -- Magic, item level 52 // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797762024	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	compare	'frayed ring'	A) a Frayed ring -- Junk, item level 52 // B) a Superior signet of the Hawk -- Magic, item level 14 (worn) //                        A            B	-	+
+1797762026	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	compare	'superior torc draga'	A) a Superior torc of Draga -- Magic, item level 51 // B) a torc of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797762027	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	2	-	wear	upgrade	You stop using a Keen bracer of Draga. // You wear Oakband, a bracer around your left wrist. // You stop using Oakband, a bracer.	-	+
+1797762028	item	DaBotTwo	52	39800	dungeon.are	39831	a Moth-eaten sash	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797762028	item	DaBotTwo	52	39800	dungeon.are	39831	a Plain belt	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797762028	item	DaBotTwo	52	39800	dungeon.are	39834	a Rusted pendant	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797762028	item	DaBotTwo	52	39800	dungeon.are	39826	Cracked sandals	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797762028	item	DaBotTwo	52	39800	dungeon.are	39832	a Fine cuff	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797762028	item	DaBotTwo	52	39800	dungeon.are	39830	a cloak of Elestair	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797762028	item	DaBotTwo	52	39800	dungeon.are	39833	a Frayed ring	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797762028	item	DaBotTwo	52	39800	dungeon.are	39834	a Superior torc of Draga	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797762028	coin	DaBotTwo	52	39800	dungeon.are	+6887700	other	salvage	-	7629726682
+1797762028	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 8 pieces: 6p 88g 77s.	-	-
+1797762028	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	remove	'grim amulet draga'	You stop using a Grim amulet of Draga.	-	-
+1797762028	item	DaBotTwo	52	39800	dungeon.are	39926	a radiant amethyst	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797762028	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	socket	'radiant amethyst' 'grim amulet draga'	Mirabel sets a radiant amethyst with a few quick turns of her pliers. // A Grim amulet of Draga has 1 socket: //   1) a radiant amethyst	-	-
+1797762028	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	wear	'grim amulet draga'	You wear a Grim amulet of Draga around your neck.	-	-
+1797762031	cmd	DaBotTwo	52	39800	dungeon.are	standing	75	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797762031	area	DaBotTwo	52	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1752	walkto
