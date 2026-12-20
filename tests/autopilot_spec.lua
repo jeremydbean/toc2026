@@ -1881,5 +1881,23 @@ test("poison mid-dungeon: portals out, walks to Temple Altar healer (4208), heal
   yes(has(b.take(), "dungeon return"), "returns to the active dungeon after curing poison")
 end)
 
+test("mid-floor reload: populates exits from Dungeon.Map and walks out of dead-end Healing Room", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Room.Info", { num = 40162, exits = { w = 40163 } })
+  b.ap:gmcp("Dungeon.Map", {
+    run = 10, floor = 2, floors = 4,
+    rooms = {
+      { num = 40162, kind = "healing", visited = true, exits = { w = 40163 } },
+      { num = 40163, kind = "room", visited = true, exits = { e = 40162, w = 40164 } },
+      { num = 40164, kind = "room", visited = false },
+    },
+  })
+  b.take()
+  b.tick(3)
+  b.tick(3)
+  yes(has(b.take(), "w"), "immediately walks west out of Healing Room instead of stalling")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)

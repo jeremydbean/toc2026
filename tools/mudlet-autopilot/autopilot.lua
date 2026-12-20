@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-19.5"
+AP.VERSION = "2026-12-19.6"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1179,16 +1179,40 @@ function AP:gmcp(name, data)
       if rnum and r.kind and (r.kind ~= "room" or self.kinds[rnum] == nil) then
         self.kinds[rnum] = r.kind
       end
+      if rnum and type(r.exits) == "table" and not self.rooms[rnum] then
+        local exits, doors = {}, {}
+        for d, target in pairs(r.exits) do
+          local dir = tostring(d):lower()
+          local to = tonumber(target)
+          if DIRS[dir] and to then exits[dir] = to end
+        end
+        if type(r.doors) == "table" then
+          for d, state in pairs(r.doors) do doors[tostring(d):lower()] = state end
+        end
+        if next(exits) ~= nil then self.rooms[rnum] = { exits = exits, doors = doors } end
+      end
       if rnum and r.visited == true then
         self.visited[rnum] = true
         self.run_visited = self.run_visited or {}
         self.run_visited[rnum] = true
       end
     end
-    if data.num and data.kind then
+    if data.num then
       local rnum = tonumber(data.num)
-      if rnum and (data.kind ~= "room" or self.kinds[rnum] == nil) then
+      if rnum and data.kind and (data.kind ~= "room" or self.kinds[rnum] == nil) then
         self.kinds[rnum] = data.kind
+      end
+      if rnum and type(data.exits) == "table" and not self.rooms[rnum] then
+        local exits, doors = {}, {}
+        for d, target in pairs(data.exits) do
+          local dir = tostring(d):lower()
+          local to = tonumber(target)
+          if DIRS[dir] and to then exits[dir] = to end
+        end
+        if type(data.doors) == "table" then
+          for d, state in pairs(data.doors) do doors[tostring(d):lower()] = state end
+        end
+        if next(exits) ~= nil then self.rooms[rnum] = { exits = exits, doors = doors } end
       end
     end
   elseif name == "Dungeon.End" then
@@ -2194,7 +2218,7 @@ end
 -- The nearest room not walked since the last sweep: a room never entered,
 -- or (after a sweep) one entered before. Known rooms are crossed freely.
 function AP:frontier_step()
-  return self:path(function(v) return not self.visited[v] end, true)
+  return self:path(function(v) return not self.visited[v] or not self.rooms[v] end, true)
 end
 
 function AP:find_kind(kind, allow_unvisited)
