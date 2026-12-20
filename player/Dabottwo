@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797785966
+LogO 1797786019
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 184748
+Plyd 184801
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 148 1000 54
-MeleeRatio 1105 1000
+SkillDamage 149 1000 54
+MeleeRatio 1182 1000
 Scro 22
 Room 39800
 Dungeon 164 1797786371 20807 485 786
@@ -66,10 +66,10 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 2
-HMV  1112 1279 1351 1351 560 560
+HMV  1022 1279 1351 1351 560 560
 NewGold 2981
 NewPlat 8163
-NewCopp 1801
+NewCopp 2114
 NewSilv 327
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2677
+AchKills 2680
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -166,7 +166,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797785966
+LastOut  1797786019
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -178,7 +178,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3571
-Exp  159405
+Exp  159744
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -247,8 +247,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'haste'  15  59   4   2    2097152          0
-AffD 'sanctuary'  14  59   0   0        128          0
+AffD 'haste'  14  58   4   2    2097152          0
+AffD 'sanctuary'  14  58   0   0        128          0
 End
 
 #O
@@ -3562,6 +3562,42 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name hood elestair magic~
+ShD  a hood of Elestair~
+Desc A hood of Elestair lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 33 12 0 0
+ExDe hood elestair magic provenance~ a hood of Elestair, item level 54.
+Quality: magic; made for a necromancer.
+Found by DaBotTwo on floor 2 of Halls beneath the Tide (run 164), 2026-12-20; serial 1797786013000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
