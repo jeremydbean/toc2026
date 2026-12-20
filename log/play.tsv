@@ -44894,3 +44894,5 @@
 1797769514	cmd	DaBotTwo	53	40252	dungeon.are	standing	23	0	-	north		A Healing Room //   Every sound is muffled, as if the cold swallows it.  Somewhere ice cracks // with a sound like a breaking bone.  This is a healing room.  Nothing is	-	+
 1797769515	cmd	DaBotTwo	53	40252	dungeon.are	standing	23	0	-	sleep		You go to sleep.	-	-
 1797769532	item	DaBotTwo	53	40252	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797769653	cmd	DaBotTwo	53	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797769654	cmd	DaBotTwo	53	40253	dungeon.are	standing	100	0	-	south		A frost-rimed landing //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
