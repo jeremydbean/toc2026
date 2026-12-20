@@ -36288,3 +36288,34 @@
 1797740280	cmd	DaBotTwo	44	40222	dungeon.are	standing	35	0	-	west		A Healing Room //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Somewhere ice cracks with a sound like a breaking bone.  This is a	-	+
 1797740281	cmd	DaBotTwo	44	40222	dungeon.are	standing	36	0	-	sleep		You go to sleep.	-	-
 1797740284	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=12 mobs_fought=11 secs=900
+1797740530	cmd	DaBotTwo	44	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797740531	cmd	DaBotTwo	44	40235	dungeon.are	standing	100	0	-	east		A cave of black ice //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797740532	cmd	DaBotTwo	44	40236	dungeon.are	standing	100	0	-	north		A cave of black ice //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797740533	cmd	DaBotTwo	44	40237	dungeon.are	standing	100	0	-	north		A frozen gallery //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Icicles as long as spears hang from the ceiling.	-	+
+1797740535	cmd	DaBotTwo	44	40238	dungeon.are	standing	100	0	-	east		A chamber of frozen pillars //   Frozen footprints, far too large, lead off into the dark.  Every sound is // muffled, as if the cold swallows it.  A faint draught stirs along one	-	+
+1797740536	cmd	DaBotTwo	44	40239	dungeon.are	standing	100	0	-	north		A frozen stair going down //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Somewhere ice cracks with a sound like a breaking bone.  Steps cut into	-	+
+1797740537	cmd	DaBotTwo	44	40250	dungeon.are	standing	100	1	-	down		Found for you: fist wraps of Branani. // Not an upgrade: +5% toughness over Miregrasp fist wraps. // Yrsa Heart of the Glacier waits on this floor: Fire Enchanted.	-	+
+1797740539	cmd	DaBotTwo	44	40250	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797740541	cmd	DaBotTwo	44	40258	dungeon.are	standing	100	0	-	east		A chamber of frozen pillars //   Every sound is muffled, as if the cold swallows it.  Icicles as long as // spears hang from the ceiling.	-	+
+1797740542	cmd	DaBotTwo	44	40255	dungeon.are	standing	100	0	-	north		A frozen gallery //   Frost feathers every surface in delicate white ferns.  A low wind moans // through the passages, bitterly cold.	-	+
+1797740543	cmd	DaBotTwo	44	40255	dungeon.are	standing	100	0	-	kill	foe	A Blizzard Demon dodges your attack. // A Blizzard Demon dodges your attack. // A Blizzard Demon dodges your attack.	-	-
+1797740546	cmd	DaBotTwo	44	40255	dungeon.are	fighting	99	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1797740549	cmd	DaBotTwo	44	40255	dungeon.are	fighting	99	0	fight	kick		Your kick misses A Blizzard Demon.	-	-
+1797740552	cmd	DaBotTwo	44	40255	dungeon.are	fighting	96	0	fight	kick		Your kick misses A Blizzard Demon.	-	-
+1797740555	cmd	DaBotTwo	44	40255	dungeon.are	fighting	94	0	fight	kick		Your kick maims A Blizzard Demon!	-	-
+1797740557	coin	DaBotTwo	44	40255	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	7111230880
+1797740557	coin	DaBotTwo	44	40255	dungeon.are	+88	loot	(violence)	corpse of A Blizzard Demon	7111230968
+1797740558	cmd	DaBotTwo	44	40255	dungeon.are	standing	93	0	-	dungeon		The Icebound Warrens, floor 4 of 4 at level 44 (1/23 cleared), 198 min left. // Below waits Yrsa Heart of the Glacier: Fire Enchanted. // This run: +2.8 levels (cap 0), 6547 experience, 355 quest points.	-	+
+1797740558	cmd	DaBotTwo	44	40266	dungeon.are	standing	93	0	-	north		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797740560	cmd	DaBotTwo	44	40266	dungeon.are	standing	93	0	-	kill	foe	A Giant parries your attack. // A Giant dodges your attack. // A Giant parries your attack.	-	-
+1797740563	cmd	DaBotTwo	44	40266	dungeon.are	fighting	94	0	fight	kick		Your kick misses a Giant.	-	-
+1797740565	cmd	DaBotTwo	44	40266	dungeon.are	fighting	92	0	fight	kick		Your kick injures a Giant.	-	-
+1797740568	cmd	DaBotTwo	44	40266	dungeon.are	fighting	90	0	fight	kick		Your kick scratches a Giant.	-	-
+1797740571	cmd	DaBotTwo	44	40266	dungeon.are	fighting	90	0	fight	kick		Your kick scratches a Giant.	-	-
+1797740575	cmd	DaBotTwo	44	40266	dungeon.are	fighting	88	0	fight	kick		Your kick injures a Giant.	-	-
+1797740578	cmd	DaBotTwo	44	40266	dungeon.are	fighting	89	0	fight	kick		Your kick wounds a Giant.	-	-
+1797740581	cmd	DaBotTwo	44	40266	dungeon.are	fighting	88	0	fight	kick		Your kick injures a Giant.	-	-
+1797740584	coin	DaBotTwo	44	40266	dungeon.are	+2	loot	autoloot	corpse of a Giant	7111230970
+1797740584	coin	DaBotTwo	44	40266	dungeon.are	+84	loot	(violence)	corpse of a Giant	7111231054
+1797740584	cmd	DaBotTwo	44	40266	dungeon.are	standing	86	0	-	dungeon		The Icebound Warrens, floor 4 of 4 at level 44 (2/23 cleared), 198 min left. // Below waits Yrsa Heart of the Glacier: Fire Enchanted. // This run: +2.8 levels (cap 0), 6647 experience, 355 quest points.	-	+
+1797740585	cmd	DaBotTwo	44	40266	dungeon.are	standing	86	0	-	unlock	east	*Click*	-	-
