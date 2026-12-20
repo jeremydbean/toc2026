@@ -36210,3 +36210,40 @@
 1797740158	cmd	DaBotTwo	44	40225	dungeon.are	fighting	55	0	fight	kick		Your kick hits the Great White Dragon.	-	-
 1797740161	cmd	DaBotTwo	44	40225	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the Great White Dragon.	-	-
 1797740164	cmd	DaBotTwo	44	40225	dungeon.are	fighting	51	0	fight	kick		Your kick scratches the Great White Dragon.	-	-
+1797740167	cmd	DaBotTwo	44	40225	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797740169	got	DaBotTwo	44	40225	dungeon.are	39832	a Fine armband	armor	44	673464	autoloot	corpse of the Great White Dragon
+1797740169	got	DaBotTwo	44	40225	dungeon.are	39837	a strong healing draught	potion	44	336732	autoloot	corpse of the Great White Dragon
+1797740169	coin	DaBotTwo	44	40225	dungeon.are	+2	loot	autoloot	corpse of the Great White Dragon	7109260532
+1797740169	coin	DaBotTwo	44	40225	dungeon.are	+86	loot	(violence)	corpse of the Great White Dragon	7109260618
+1797740170	cmd	DaBotTwo	44	40225	dungeon.are	standing	77	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 43 (13/16 cleared), 205 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797740171	cmd	DaBotTwo	44	40224	dungeon.are	standing	77	0	-	north		A wind-scoured passage //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.	-	+
+1797740172	cmd	DaBotTwo	44	40224	dungeon.are	standing	77	0	-	kill	foe	Your punch hits a Giant. // Your punch misses a Giant. // Your punch decimates a Giant!	-	-
+1797740175	cmd	DaBotTwo	44	40224	dungeon.are	fighting	76	0	fight	kick		Your kick MUTILATES a Giant!	-	-
+1797740178	cmd	DaBotTwo	44	40224	dungeon.are	fighting	74	0	fight	kick		Your kick scratches a Giant.	-	-
+1797740180	cmd	DaBotTwo	44	40224	dungeon.are	fighting	73	0	fight	kick		Your kick grazes a Giant.	-	-
+1797740183	cmd	DaBotTwo	44	40224	dungeon.are	fighting	70	0	fight	kick		Your kick hits a Giant.	-	-
+1797740187	cmd	DaBotTwo	44	40224	dungeon.are	fighting	69	0	fight	kick		Your kick mauls a Giant.	-	-
+1797740187	got	DaBotTwo	44	40224	dungeon.are	39830	a Fine cloak	armor	44	673464	autoloot	corpse of a Giant
+1797740187	coin	DaBotTwo	44	40224	dungeon.are	+2	loot	autoloot	corpse of a Giant	7109260620
+1797740187	coin	DaBotTwo	44	40224	dungeon.are	+82	loot	(violence)	corpse of a Giant	7109260702
+1797740190	cmd	DaBotTwo	44	40224	dungeon.are	standing	67	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 43 (14/16 cleared), 204 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797740190	cmd	DaBotTwo	44	40225	dungeon.are	standing	67	0	-	south		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1797740190	cmd	DaBotTwo	44	40225	dungeon.are	standing	67	0	-	south		Alas, you cannot go that way.	-	-
+1797740191	cmd	DaBotTwo	44	40225	dungeon.are	standing	67	0	-	unlock	west	*Click*	-	-
+1797740192	cmd	DaBotTwo	44	40225	dungeon.are	standing	67	0	-	open	west	Ok.	-	-
+1797740192	cmd	DaBotTwo	44	40240	dungeon.are	standing	67	0	-	west		A sealed ice vault //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // The floor is a sheet of black ice, treacherous underfoot.  An iron-bound	-	+
+1797740194	cmd	DaBotTwo	44	40240	dungeon.are	standing	67	0	-	unlock	chest	*Click*	-	-
+1797740194	cmd	DaBotTwo	44	40240	dungeon.are	standing	67	0	-	open	chest	Ok.	-	-
+1797740194	got	DaBotTwo	44	40240	dungeon.are	39903	a clear ruby	treasure	18	367488	get	an iron-bound chest
+1797740194	got	DaBotTwo	44	40240	dungeon.are	39826	Fine sabatons	armor	43	658158	get	an iron-bound chest
+1797740194	coin	DaBotTwo	44	40240	dungeon.are	+1970000	loot	get	an iron-bound chest	7111230702
+1797740194	cmd	DaBotTwo	44	40240	dungeon.are	standing	67	0	-	get	all chest	You get a clear ruby from an iron-bound chest. // You get Fine sabatons from an iron-bound chest. // About the same as sandals of Breas.	-	+
+1797740195	cmd	DaBotTwo	44	40225	dungeon.are	standing	67	0	-	east		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1797740197	cmd	DaBotTwo	44	40226	dungeon.are	standing	67	0	-	east		A cold vaulted hall //   The floor is a sheet of black ice, treacherous underfoot.  Frost feathers // every surface in delicate white ferns.	-	+
+1797740198	cmd	DaBotTwo	44	40227	dungeon.are	standing	67	0	-	east		A frozen gallery //   Frozen footprints, far too large, lead off into the dark.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797740200	cmd	DaBotTwo	44	40228	dungeon.are	standing	67	0	-	east		A chamber of frozen pillars //   Snow has drifted in through cracks above and lies knee deep.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797740201	cmd	DaBotTwo	44	40235	dungeon.are	standing	67	0	-	north		A cave of black ice //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797740203	cmd	DaBotTwo	44	40234	dungeon.are	standing	67	0	-	east		The shore of a frozen lake //   Icicles as long as spears hang from the ceiling.  Every sound is muffled, // as if the cold swallows it.	-	+
+1797740204	cmd	DaBotTwo	44	40233	dungeon.are	standing	67	0	-	north		A cracked ice corridor //   Frost feathers every surface in delicate white ferns.  The floor is a // sheet of black ice, treacherous underfoot.  The ice underfoot is cracked	-	+
+1797740205	cmd	DaBotTwo	44	40233	dungeon.are	standing	67	0	-	kill	foe	Your punch mauls a Giant. // A Giant parries your attack. // A Giant dodges your attack.	-	-
+1797740208	cmd	DaBotTwo	44	40233	dungeon.are	fighting	65	0	fight	kick		Your kick grazes a Giant.	-	-
