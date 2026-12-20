@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-20.6"
+AP.VERSION = "2026-12-20.7"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1692,12 +1692,26 @@ function AP:line(text)
     if self.errand and (self.errand.kind == "baker" or self.errand.kind == "grocer" or self.errand.kind == "bidom") then
       self.errand = nil
     end
-  elseif has(text, "You have arrived") or has(text, "You are already there") then
+  end
+
+  -- Parse guild from SCORE ("Guild: Cleric") so cross-guild remorts (e.g. warrior/cleric)
+  -- visit their actual guild's trainers as well as universal trainers like Rakar.
+  local g = string.match(text, "Guild:%s*(%a+)")
+  if g then
+    local gl = g:lower()
+    if gl == "none" or gl == "no" then self.guild = nil else self.guild = gl end
+  end
+
+  if has(text, "You have arrived") or has(text, "You are already there")
+      or has(text, "You are already at ") then
     if self.errand and self.errand.walkto then
       self.errand.arrived = true
     end
-  elseif (has(text, "No path") or has(text, "cannot walk") or has(text, "can't walk")
-      or has(text, "only members") or has(text, "Nobody has told you")
+  elseif (has(text, "You can find no way to") or has(text, "No path")
+      or has(text, "cannot walk") or has(text, "can't walk")
+      or has(text, "Only ") or has(text, "only members")
+      or has(text, "Nobody has told you") or has(text, "know of nowhere called")
+      or has(text, "not in the world just now")
       or has(text, "doesn't match any")) and self.errand and self.errand.walkto then
     self.errand.skip_gm = true
   elseif has(text, "That run is over") or has(text, "You are not in a dungeon.") then
@@ -2934,6 +2948,10 @@ function AP:run_errand(now)
   -- Safety timeout so no errand can ever hang the autopilot.
   if now - (e.started_at or now) > 90 then
     if e.kind == "train" then self.train_blocked_until = now + 600 end
+    if e.kind == "practice" then
+      self.pracs_visited_lv = self.level or 0
+      self.gains_visited_lv = self.level or 0
+    end
     self:say("errand (" .. tostring(e.kind) .. ") timed out: heading back to the hall.")
     self.errand = nil
     return false
@@ -3315,10 +3333,25 @@ function AP:tend_errands(now)
     return true
   end
 
-  -- 4. Gain new class skills/spell groups and practice at class guildmasters FIRST
+  -- 4. Gain new class skills/spell groups and practice at guildmasters FIRST
   -- (so class skills get priority over dumping spare trains into train hp at Dawn).
+  -- Cross-guild remorts (e.g. warrior/cleric) cannot enter their class's guild hall;
+  -- check their actual guild's trainers + Rakar (2405) first, then class trainers.
   local cls = (self.class or ""):lower()
-  local gms = CLASS_GUILDMASTERS[cls]
+  local gld = (self.guild or ""):lower()
+  local gms = nil
+  if gld ~= "" and gld ~= cls and CLASS_GUILDMASTERS[gld] then
+    gms = {}
+    local seen = {}
+    local function add_gm(entry)
+      if not seen[entry[1]] then seen[entry[1]] = true; gms[#gms + 1] = entry end
+    end
+    add_gm({ 2405, "rakar" })
+    for _, entry in ipairs(CLASS_GUILDMASTERS[gld]) do add_gm(entry) end
+    for _, entry in ipairs(CLASS_GUILDMASTERS[cls] or {}) do add_gm(entry) end
+  else
+    gms = CLASS_GUILDMASTERS[cls]
+  end
   local want_gain = gms and ((self.trains or 0) > 0 or (self.practices or 0) >= 15)
       and self.gains_visited_lv ~= (self.level or 0)
   local want_prac = gms and (self.practices or 0) >= 3 and self:has_unlearned_skill()

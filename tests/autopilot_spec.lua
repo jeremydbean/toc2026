@@ -2095,5 +2095,27 @@ test("guildmaster gain: buys skills/groups via GAIN LIST before Dawn and convert
   yes(has(b.take(), "gain convert"), "converts 10 spare practices into a train for remaining skills")
 end)
 
+test("cross-guild walkto refusal: skips unreachable guildmaster immediately and visits guild trainers", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { level = 3, class = "warrior" })
+  b.ap:line("Guild: Cleric")
+  b.ap.hall_upgraded = true
+  b.ap.hall_salvaged = true
+  b.ap.town_checked_lv = 3
+  b.ap.trains = 2
+  b.ap.practices = 5
+  b.room(39800)
+  b.take()
+  b.tick(3)
+  b.tick(2)
+  yes(has(b.take(), "walkto rakar"), "cross-guild warrior/cleric walks to Rakar first")
+  -- Even if a guildmaster is refused by WALKTO, skip immediately without waiting 25s.
+  b.ap:line("You can find no way to Geko the gladiator (Citadel of War) from here.  Only members of the warrior guild are let in.")
+  b.tick(2)
+  b.tick(2)
+  yes(has(b.take(), "walkto grill"), "immediately skips refused guildmaster to next guild trainer")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)
