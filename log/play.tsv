@@ -51723,3 +51723,24 @@
 1797791725	laid	-	0	0	-	1576	component	87	a vial of grey ooze	676	ofcol.are	scatter
 1797791727	cmd	DaBotTwo	54	40069	dungeon.are	fighting	81	0	fight	nerve		You missed the nerve. // Your nerve pinch grazes A Scorched Giant.	-	-
 1797791730	cmd	DaBotTwo	54	40069	dungeon.are	fighting	80	0	fight	nerve		You missed the nerve. // Your nerve pinch hits A Scorched Giant.	-	-
+1797791733	cmd	DaBotTwo	54	40069	dungeon.are	fighting	77	0	fight	nerve		You jab A Scorched Giant with wedged fingers, paralyzing a nerve. // Your nerve pinch decimates A Scorched Giant!	-	-
+1797791734	coin	DaBotTwo	54	40069	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	8578007079
+1797791734	coin	DaBotTwo	54	40069	dungeon.are	+106	loot	(violence)	corpse of A Scorched Giant	8578007185
+1797791736	cmd	DaBotTwo	54	40069	dungeon.are	standing	78	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 54 (9/20 cleared), 204 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4880 experience, 38 quest points.	-	+
+1797791736	cmd	DaBotTwo	54	40068	dungeon.are	standing	78	0	-	south		A furnace-warm passage //   The air is hot and dry and tastes of iron and old coal smoke.  Rails for // ore carts run along the floor and vanish into the dark.	-	+
+1797791737	cmd	DaBotTwo	54	40068	dungeon.are	standing	78	0	-	south		A Soot Gargoyle lunges into your path before you can get away! // You dodge A Soot Gargoyle's attack.	-	-
+1797791738	cmd	DaBotTwo	54	40068	dungeon.are	fighting	78	0	fight	nerve		You jab A Soot Gargoyle with wedged fingers, paralyzing a nerve. // Your nerve pinch grazes A Soot Gargoyle.	-	-
+1797791741	cmd	DaBotTwo	54	40068	dungeon.are	fighting	77	0	fight	nerve		You jab A Soot Gargoyle with wedged fingers, paralyzing a nerve. // Your nerve pinch mauls A Soot Gargoyle.	-	-
+1797791744	cmd	DaBotTwo	54	40068	dungeon.are	fighting	77	0	fight	nerve		You missed the nerve. // Your nerve pinch hits A Soot Gargoyle.	-	-
+1797791747	cmd	DaBotTwo	54	40068	dungeon.are	fighting	77	0	fight	nerve		You jab A Soot Gargoyle with wedged fingers, paralyzing a nerve. // Your nerve pinch ^^^ DESTROYS ^^^ A Soot Gargoyle!	-	-
+1797791750	skill	DaBotTwo	54	40068	dungeon.are	nerve damage	75	76	success	nerve
+1797791750	cmd	DaBotTwo	54	40068	dungeon.are	fighting	76	0	fight	nerve		You jab A Soot Gargoyle with wedged fingers, paralyzing a nerve. // Your nerve pinch === OBLITERATES === A Soot Gargoyle! // You have become better at nerve damage!	-	-
+1797791753	coin	DaBotTwo	54	40068	dungeon.are	+1	loot	autoloot	corpse of A Soot Gargoyle	8578007186
+1797791753	coin	DaBotTwo	54	40068	dungeon.are	+108	loot	nerve	corpse of A Soot Gargoyle	8578007294
+1797791753	cmd	DaBotTwo	54	40068	dungeon.are	fighting	76	1	fight	nerve		You jab A Soot Gargoyle with wedged fingers, paralyzing a nerve. // Your nerve pinch *** DEVASTATES *** A Soot Gargoyle! // A Soot Gargoyle is DEAD!!	-	+
+1797791756	cmd	DaBotTwo	54	40068	dungeon.are	standing	76	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 54 (10/20 cleared), 203 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 5019 experience, 38 quest points.	-	+
+1797791756	cmd	DaBotTwo	54	40067	dungeon.are	standing	76	0	-	south		A cart ramp going down //   Statues of bearded smiths stand guard in alcoves, hammers raised.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797791756	cmd	DaBotTwo	54	40067	dungeon.are	standing	76	0	-	south		Alas, you cannot go that way.	-	-
+1797791757	cmd	DaBotTwo	54	40067	dungeon.are	standing	76	0	-	kill	foe	Your punch DISEMBOWELS Sabeth the Scarred! // Your punch *** DEVASTATES *** Sabeth the Scarred! // Your punch ^^^ DESTROYS ^^^ Sabeth the Scarred!	-	-
+1797791760	cmd	DaBotTwo	54	40067	dungeon.are	fighting	77	0	fight	nerve		You jab Sabeth the Scarred with wedged fingers, paralyzing a nerve. // Your nerve pinch *** DEVASTATES *** Sabeth the Scarred!	-	-
+1797791763	cmd	DaBotTwo	54	40067	dungeon.are	fighting	77	0	fight	nerve		You jab Sabeth the Scarred with wedged fingers, paralyzing a nerve. // Your nerve pinch devastates Sabeth the Scarred!	-	-
