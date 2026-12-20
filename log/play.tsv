@@ -33087,3 +33087,20 @@
 1797731849	cmd	Trentlin	13	40051	dungeon.are	standing	87	0	-	south		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  Candle // stubs line a ledge, every one burned to the stone.	-	+
 1797731850	cmd	Trentlin	13	40051	dungeon.are	standing	87	0	-	bs	b	Your backstab mauls a black bat. // Your backstab grazes a black bat. // Your backstab decimates a black bat!	-	-
 1797731850	coin	Trentlin	13	40051	dungeon.are	+2	loot	autogold	corpse of a black bat	24271611722
+1797731858	cmd	Trentlin	13	40052	dungeon.are	standing	88	0	-	south		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797731859	coin	Trentlin	13	40052	dungeon.are	+2	loot	autogold	corpse of an animated skeleton	24271611724
+1797731859	cmd	Trentlin	13	40052	dungeon.are	standing	88	1	-	bs	s	Your backstab hits an animated skeleton. // Your backstab maims an animated skeleton! // Your backstab mauls an animated skeleton.	-	+
+1797731863	cmd	Trentlin	13	40052	dungeon.are	standing	88	0	-	look	in co	Corpse of an animated skeleton contains: //      Nothing.	-	-
+1797731864	coin	Trentlin	13	40052	dungeon.are	+18	loot	sacrifice	-	24271611742
+1797731864	cmd	Trentlin	13	40052	dungeon.are	standing	88	0	-	sacrifice	co	The Gods give you 18 copper coins for your sacrifice.	-	-
+1797731864	cmd	Trentlin	13	40053	dungeon.are	standing	88	0	-	west		A row of empty niches //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.  A faint	-	+
+1797731868	coin	Trentlin	13	40053	dungeon.are	+2	loot	autogold	corpse of the zombie gnome	24271611744
+1797731868	cmd	Trentlin	13	40053	dungeon.are	standing	88	1	-	bs	g	Your backstab decimates the zombie gnome! // Your backstab maims the zombie gnome! // The zombie gnome is DEAD!!	-	+
+1797731871	cmd	Trentlin	13	40053	dungeon.are	standing	88	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797731875	cmd	Trentlin	13	40053	dungeon.are	standing	88	0	-	search		You find a hidden way west!	-	-
+1797731878	cmd	Trentlin	13	40056	dungeon.are	standing	88	0	-	west		A forgotten shrine //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.  A shrine	-	+
+1797731879	cmd	Trentlin	13	40056	dungeon.are	standing	88	0	-	unlock	ches	I see no ches here.	-	-
+1797731879	cmd	Trentlin	13	40056	dungeon.are	standing	88	0	-	open	ches	I see no ches here.	-	-
+1797731883	cmd	Trentlin	13	40056	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797731883	cmd	Trentlin	13	40053	dungeon.are	standing	88	0	-	east		A row of empty niches //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.  A faint	-	+
+1797731884	cmd	Trentlin	13	40054	dungeon.are	standing	88	0	-	north		A stair going down //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.  A narrow	-	+
