@@ -33166,3 +33166,37 @@
 1797732057	cmd	Trentlin	14	40068	dungeon.are	standing	87	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
 1797732060	cmd	Trentlin	14	40069	dungeon.are	standing	87	0	-	west		A forgotten shrine //   Candle stubs line a ledge, every one burned to the stone.  Names were // carved over the niches once; the damp has taken most of them.  A shrine	-	+
 1797732064	refused	Trentlin	14	40069	dungeon.are	standing	88	1	-	(unknown)		Huh? Did you mean DUNGEON?	refusal:unknown-command	-
+1797732067	cmd	Trentlin	14	40069	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797732069	cmd	Trentlin	14	40068	dungeon.are	standing	88	0	-	east		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797732075	cmd	Trentlin	14	40068	dungeon.are	standing	88	0	-	unlock	so	*Click*	-	-
+1797732076	cmd	Trentlin	14	40068	dungeon.are	standing	88	0	-	open	so	Ok.	-	-
+1797732076	cmd	Trentlin	14	40070	dungeon.are	standing	88	0	-	south		A sealed burial vault //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.  An iron-bound chest	-	+
+1797732079	cmd	Trentlin	14	40070	dungeon.are	standing	88	0	-	unlock	ches	*Click*	-	-
+1797732080	cmd	Trentlin	14	40070	dungeon.are	standing	88	0	-	open	ches	Ok.	-	-
+1797732081	cmd	Trentlin	14	40070	dungeon.are	standing	88	0	-	look	in ches	An iron-bound chest contains: //      a chipped diamond //      a Moth-eaten signet	-	+
+1797732084	got	Trentlin	14	40070	dungeon.are	39960	a chipped diamond	treasure	1	1	get	an iron-bound chest
+1797732084	got	Trentlin	14	40070	dungeon.are	39833	a Moth-eaten signet	armor	13	66352	get	an iron-bound chest
+1797732084	coin	Trentlin	14	40070	dungeon.are	+199000	loot	get	an iron-bound chest	24271872008
+1797732084	cmd	Trentlin	14	40070	dungeon.are	standing	88	0	-	get	all ches	You get a chipped diamond from an iron-bound chest. // You get a Moth-eaten signet from an iron-bound chest. // About the same as a signet of Breas.	-	+
+1797732087	cmd	Trentlin	14	40070	dungeon.are	standing	88	0	-	drop	sig	You drop a Moth-eaten signet.	-	-
+1797732088	cmd	Trentlin	14	40068	dungeon.are	standing	88	0	-	north		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797732088	cmd	Trentlin	14	40067	dungeon.are	standing	88	0	-	north		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  A draught moves // along the floor, though there is no door to let it in.	-	+
+1797732089	cmd	Trentlin	14	40066	dungeon.are	standing	88	0	-	west		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797732089	cmd	Trentlin	14	40065	dungeon.are	standing	88	0	-	west		A dripping catacomb //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797732090	cmd	Trentlin	14	40071	dungeon.are	standing	88	0	-	west		A cold embalming room //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797732091	cmd	Trentlin	14	40071	dungeon.are	standing	88	0	-	bs	b	Your backstab misses a bat.	-	-
+1797732097	coin	Trentlin	14	40071	dungeon.are	+2	loot	autogold	corpse of a bat	24271872010
+1797732098	cmd	Trentlin	14	40071	dungeon.are	standing	88	0	-	bs	mim	They aren't here.	-	-
+1797732100	cmd	Trentlin	14	40071	dungeon.are	standing	88	0	-	open	ches	Ok.	-	-
+1797732102	cmd	Trentlin	14	40071	dungeon.are	standing	88	0	-	look	in ches	An old chest contains: //      1327 silver coins	-	-
+1797732104	coin	Trentlin	14	40071	dungeon.are	+132700	loot	get	an old chest	24272004710
+1797732104	cmd	Trentlin	14	40071	dungeon.are	standing	88	0	-	get	all ches	You get 1327 silver coins from an old chest.	-	-
+1797732105	cmd	Trentlin	14	40071	dungeon.are	standing	88	0	-	look		A cold embalming room //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797732107	cmd	Trentlin	14	40072	dungeon.are	standing	88	0	-	west		A low vaulted crypt //   Bones are stacked in the walls here, skulls facing out in neat rows. // Something has gnawed the edges of the burial shelves.	-	+
+1797732109	cmd	Trentlin	14	40073	dungeon.are	standing	88	0	-	west		A trapped corridor //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.  Old pressure	-	+
+1797732111	coin	Trentlin	14	40073	dungeon.are	+2	loot	autogold	corpse of an evil wight	24272004712
+1797732111	cmd	Trentlin	14	40073	dungeon.are	standing	88	1	-	bs	w	Your backstab DISEMBOWELS an evil wight! // Your backstab decimates an evil wight! // An evil wight is DEAD!!	-	+
+1797732113	cmd	Trentlin	14	40074	dungeon.are	standing	88	0	-	west		You choke and gag on noxious fumes that fill the air. // A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron	-	+
+1797732116	cmd	Trentlin	14	40074	dungeon.are	standing	88	0	-	bs	wr	Your backstab misses a wraith.	-	-
+1797732121	cmd	Trentlin	14	40074	dungeon.are	fighting	87	0	fight	trip		You trip a wraith and a wraith goes down! // Your trip scratches a wraith.	-	-
+1797732124	coin	Trentlin	14	40074	dungeon.are	+2	loot	autogold	corpse of a wraith	24272004714
