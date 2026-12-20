@@ -39182,3 +39182,21 @@
 1797748921	cmd	DaBotTwo	51	40178	dungeon.are	standing	55	0	-	west		A soot-blackened gallery //   Slag has run and set in black glassy puddles across the floor.  Runes of // oath and warning are cut deep into the stone above the doors.	-	+
 1797748922	cmd	DaBotTwo	51	40178	dungeon.are	standing	55	0	-	kill	foe	Your punch wounds A Dwarven Miner. // A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack.	-	-
 1797748924	cmd	DaBotTwo	51	40178	dungeon.are	fighting	54	0	fight	kick		Your kick wounds A Dwarven Miner.	-	-
+1797748927	cmd	DaBotTwo	51	40178	dungeon.are	fighting	54	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1797748930	cmd	DaBotTwo	51	40178	dungeon.are	fighting	54	0	fight	kick		Your kick maims A Dwarven Miner!	-	-
+1797748933	cmd	DaBotTwo	51	40178	dungeon.are	fighting	54	0	fight	kick		Your kick MUTILATES A Dwarven Miner!	-	-
+1797748936	cmd	DaBotTwo	51	40178	dungeon.are	fighting	54	0	fight	kick		Your kick maims A Dwarven Miner!	-	-
+1797748939	cmd	DaBotTwo	51	40178	dungeon.are	fighting	52	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1797748941	got	DaBotTwo	51	40178	dungeon.are	39838	a scroll of plain sight	scroll	51	6895251	autoloot	corpse of A Dwarven Miner
+1797748941	coin	DaBotTwo	51	40178	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	7201707683
+1797748941	coin	DaBotTwo	51	40178	dungeon.are	+96	loot	(violence)	corpse of A Dwarven Miner	7201707779
+1797748942	cmd	DaBotTwo	51	40178	dungeon.are	standing	49	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 51 (15/20 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 1678 experience, 0 quest points.	-	+
+1797748942	cmd	DaBotTwo	51	40178	dungeon.are	standing	49	0	-	recite	sight 'ravenmantle cloak'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 hit roll. // Ravenmantle, a cloak	-	+
+1797748950	cmd	DaBotTwo	51	40178	dungeon.are	standing	49	0	-	compare	'ravenmantle cloak'	A) Ravenmantle, a cloak -- Rare, item level 47 // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797748950	cmd	DaBotTwo	51	40178	dungeon.are	standing	49	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797748950	cmd	DaBotTwo	51	40178	dungeon.are	standing	87	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797748950	cmd	DaBotTwo	51	40178	dungeon.are	standing	100	0	-	quaff	healing	You quaff a draught of deep healing. // A warm feeling fills your body.	-	-
+1797748951	laid	-	0	0	-	1228	component	54	eye of newt	5368	mirror.are	scatter
+1797748951	cmd	DaBotTwo	51	40179	dungeon.are	standing	100	0	-	north		A gallery of iron statues //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797748952	cmd	DaBotTwo	51	40179	dungeon.are	standing	100	0	-	kill	foe	A Cinder Stalker parries your attack. // A Cinder Stalker dodges your attack. // Your punch misses A Cinder Stalker.	-	-
+1797748955	cmd	DaBotTwo	51	40179	dungeon.are	fighting	100	0	fight	kick		Your kick wounds A Cinder Stalker.	-	-
