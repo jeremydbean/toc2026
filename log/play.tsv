@@ -38050,3 +38050,31 @@
 1797746099	cmd	DaBotTwo	49	40038	dungeon.are	fighting	67	0	fight	kick		Your kick devastates A Blizzard Demon!	-	-
 1797746102	cmd	DaBotTwo	49	40038	dungeon.are	fighting	67	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
 1797746105	cmd	DaBotTwo	49	40038	dungeon.are	fighting	67	0	fight	kick		Your kick hits A Blizzard Demon.	-	-
+1797746108	cmd	DaBotTwo	49	40038	dungeon.are	fighting	65	0	fight	kick		Your kick mauls A Blizzard Demon.	-	-
+1797746111	got	DaBotTwo	49	40038	dungeon.are	39834	a torc of the Hawk	armor	49	1499988	autoloot	corpse of A Blizzard Demon
+1797746111	coin	DaBotTwo	49	40038	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	7137014424
+1797746111	coin	DaBotTwo	49	40038	dungeon.are	+94	loot	kick	corpse of A Blizzard Demon	7137014518
+1797746111	cmd	DaBotTwo	49	40038	dungeon.are	fighting	63	2	fight	kick		Your kick devastates A Blizzard Demon! // A Blizzard Demon is DEAD!! // You receive 104 experience points.	-	+
+1797746114	cmd	DaBotTwo	49	40038	dungeon.are	standing	63	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 49 (7/20 cleared), 206 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3330 experience, 155 quest points.	-	+
+1797746114	cmd	DaBotTwo	49	40039	dungeon.are	standing	63	0	-	east		A cold vaulted hall //   Snow has drifted in through cracks above and lies knee deep.  Frost // feathers every surface in delicate white ferns.	-	+
+1797746115	cmd	DaBotTwo	49	40039	dungeon.are	standing	63	0	-	east		Alas, you cannot go that way.	-	-
+1797746116	cmd	DaBotTwo	49	40039	dungeon.are	standing	63	0	-	kill	foe	A Giant dodges your attack. // A Giant dodges your attack. // A Giant parries your attack.	-	-
+1797746119	cmd	DaBotTwo	49	40039	dungeon.are	fighting	61	0	fight	kick		Your kick mauls a Giant.	-	-
+1797746121	cmd	DaBotTwo	49	40039	dungeon.are	fighting	61	0	fight	kick		Your kick misses a Giant.	-	-
+1797746124	cmd	DaBotTwo	49	40039	dungeon.are	fighting	59	0	fight	kick		Your kick MUTILATES a Giant!	-	-
+1797746127	cmd	DaBotTwo	49	40039	dungeon.are	fighting	56	0	fight	kick		Your kick devastates a Giant!	-	-
+1797746131	cmd	DaBotTwo	49	40039	dungeon.are	fighting	56	0	fight	kick		Your kick injures a Giant.	-	-
+1797746133	coin	DaBotTwo	49	40039	dungeon.are	+2	loot	autoloot	corpse of a Giant	7137014520
+1797746133	coin	DaBotTwo	49	40039	dungeon.are	+96	loot	(violence)	corpse of a Giant	7137014616
+1797746133	laid	-	0	0	-	1007	herb	46	a juniper berry	5314	mirror.are	scatter
+1797746133	laid	-	0	0	-	1008	herb	53	a huckleberry	5315	mirror.are	scatter
+1797746134	cmd	DaBotTwo	49	40039	dungeon.are	standing	57	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 49 (8/20 cleared), 206 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3454 experience, 155 quest points.	-	+
+1797746134	cmd	DaBotTwo	49	40039	dungeon.are	standing	57	0	-	unlock	south	*Click*	-	-
+1797746134	cmd	DaBotTwo	49	40039	dungeon.are	standing	57	0	-	open	south	Ok.	-	-
+1797746134	cmd	DaBotTwo	49	40040	dungeon.are	standing	57	0	-	south		A sealed ice vault //   Every sound is muffled, as if the cold swallows it.  The floor is a sheet // of black ice, treacherous underfoot.  An iron-bound chest sits frozen	-	+
+1797746136	cmd	DaBotTwo	49	40040	dungeon.are	standing	57	0	-	unlock	chest	*Click*	-	-
+1797746136	cmd	DaBotTwo	49	40040	dungeon.are	standing	57	0	-	open	chest	Ok.	-	-
+1797746136	got	DaBotTwo	49	40040	dungeon.are	39828	Sturdy sleeves	armor	49	749994	get	an iron-bound chest
+1797746136	coin	DaBotTwo	49	40040	dungeon.are	+2240000	loot	get	an iron-bound chest	7139254616
+1797746136	cmd	DaBotTwo	49	40040	dungeon.are	standing	57	0	-	get	all chest	You get Sturdy sleeves from an iron-bound chest. // Not an upgrade: -1% damage per round over armguards of Valhalla. // You get 224 gold coins from an iron-bound chest.	-	-
+1797746137	cmd	DaBotTwo	49	40039	dungeon.are	standing	57	0	-	north		A cold vaulted hall //   Snow has drifted in through cracks above and lies knee deep.  Frost // feathers every surface in delicate white ferns.	-	+
