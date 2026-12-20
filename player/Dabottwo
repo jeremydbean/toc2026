@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797795654
+LogO 1797795733
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 194436
+Plyd 194515
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 193 1000 55
-MeleeRatio 1155 1000
+SkillDamage 174 1000 55
+MeleeRatio 1303 1000
 Scro 22
 Room 39800
 Dungeon 166 1797794240 20807 701 786
@@ -66,10 +66,10 @@ DMastery forge 4
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 2
-HMV  1199 1295 671 1368 350 567
+HMV  1052 1295 661 1368 364 567
 NewGold 4406
 NewPlat 8631
-NewCopp 4551
+NewCopp 4969
 NewSilv 86
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2833
+AchKills 2837
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -168,7 +168,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797795654
+LastOut  1797795733
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -254,12 +254,12 @@ Sk 25 'still mind'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'luck'  55   5   2  26          0          0
-AffD 'steel fist'  54   4  16  19          0          0
-AffD 'bless'  53   6   4  19          0          0
-AffD 'bless'  54   6   7  18          0          0
-AffD 'haste'  42  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'luck'  55   4   2  26          0          0
+AffD 'steel fist'  54   3  16  19          0          0
+AffD 'bless'  53   5   4  19          0          0
+AffD 'bless'  53   5   7  18          0          0
+AffD 'haste'  41  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -374,7 +374,7 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 10000
-Cond 34
+Cond 27
 Repd 6
 Spell 1 'word of recall'
 End
@@ -4154,6 +4154,51 @@ ExDe fine pendant common provenance~ a Fine pendant, item level 54.
 Quality: common; made for a monk.
 Found by DaBotTwo on floor 3 of The Unlit Expanse (run 166), 2026-12-20; serial 1797795352000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
