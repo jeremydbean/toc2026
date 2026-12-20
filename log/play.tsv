@@ -31825,3 +31825,43 @@
 1797724910	skill	DaBotTwo	30	40097	dungeon.are	hand to hand	89	90	success	(violence)
 1797724912	cmd	Ravagger	23	306	plains.are	standing	100	0	-	north		Path in the foothills //   You are on the path leading through the small foothills. // The wind blow through your hair as you study the beautiful	-	+
 1797724914	cmd	Ravagger	23	306	plains.are	standing	100	0	-	psionic		You lost your concentration.	-	-
+1797724916	cmd	Ravagger	23	306	plains.are	standing	100	0	-	psionic		You lost your concentration.	-	-
+1797724917	cmd	Ravagger	23	306	plains.are	standing	100	0	-	psionic		You lost your concentration.	-	-
+1797724918	cmd	Ravagger	23	306	plains.are	standing	100	0	-	psionic		You lost your concentration.	-	-
+1797724919	cmd	Ravagger	23	306	plains.are	standing	100	0	-	psionic		You lost your concentration.	-	-
+1797724920	cmd	Ravagger	23	326	plains.are	standing	100	0	-	north		The pool in the foothills //   You are standing by a pool in the small foothills. It is clear and cold. // Next to the pool grows an enormous oak tree.  It must stand over a hundred	-	+
+1797724922	cmd	DaBotTwo	30	40097	dungeon.are	fighting	46	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797724929	cmd	Ravagger	23	326	plains.are	standing	100	0	-	drink	pool	You drink your fill from a pool.  You are no longer thirsty.	-	-
+1797724931	coin	DaBotTwo	30	40097	dungeon.are	+2	loot	autoloot	corpse of a champion roc	7073830110
+1797724931	coin	DaBotTwo	30	40097	dungeon.are	+58	loot	(violence)	corpse of a champion roc	7073830168
+1797724931	cmd	DaBotTwo	30	40097	dungeon.are	standing	65	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 29 (7/20 cleared), 219 min left. // Below waits Mother Venom High Priestess of the Fang: Stoneskin. // This run: +2.8 levels (cap 0), 5976 experience, 316 quest points.	-	+
+1797724932	cmd	DaBotTwo	30	40097	dungeon.are	standing	65	0	-	kill	foe	Your punch misses a champion roc. // Your punch decimates a champion roc! // A champion roc parries your attack.	-	-
+1797724933	cmd	Ravagger	23	326	plains.are	standing	100	0	-	fill	sk	Your container is full.	-	-
+1797724934	cmd	Ravagger	23	326	plains.are	standing	100	0	-	look		The pool in the foothills //   You are standing by a pool in the small foothills. It is clear and cold. // Next to the pool grows an enormous oak tree.  It must stand over a hundred	-	+
+1797724936	cmd	Ravagger	23	326	plains.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797724938	cmd	Ravagger	23	309	plains.are	standing	100	0	-	east		Path in the foothills //   You are walking on a path situated in the foothills. // From the west you sense a certain freshness and the path	-	+
+1797724941	cmd	Ravagger	23	310	plains.are	standing	100	0	-	east		Path in the foothills //   You are walking on a long path in the east-west direction. // The surroundings are green, vegetated foothills.	-	+
+1797724943	cmd	Ravagger	23	327	plains.are	standing	100	0	-	north		The foothills //   You are walking in some foothills. It is rather hard to move here. // Further to the north you can see the mountains towering over you.	-	+
+1797724945	cmd	Ravagger	23	313	plains.are	standing	100	0	-	east		Road to Ofcol //   You are walking on a wide road with trail marks on it.  To the north // you see the village of Ofcol and to the south there is the T intersection.	-	+
+1797724946	cmd	Ravagger	23	314	plains.are	standing	100	0	-	north		Road to Ofcol //   You are walking on a wide road with trail marks on it.  From the north // you hear the villagers of Ofcol go about their daily business. To the south	-	+
+1797724948	area	Ravagger	23	52	connect.are	plains.are	connect.are	61	north
+1797724948	cmd	Ravagger	23	52	connect.are	standing	100	0	-	north		Outside Ofcol //   You are standing outside the village of Ofcol. // The village looks very small, but still a nice and safe place to stay.	-	+
+1797724951	area	Ravagger	23	5550	ofcol.are	connect.are	ofcol.are	3	north
+1797724951	cmd	Ravagger	23	5550	ofcol.are	standing	100	0	-	north		Village street //   You stand at the small village street in Ofcol. // From here you see small houses and only few people.	-	+
+1797724953	cmd	DaBotTwo	30	40097	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797724953	cmd	Ravagger	23	5550	ofcol.are	standing	100	0	-	consider	cit	The citizen is far below your level. // The citizen has about a third of your hit points. // The citizen could barely scratch you; you would need about 2 rounds to bring him down.	-	+
+1797724957	cmd	Ravagger	23	5550	ofcol.are	standing	100	0	-	kill	cit	Your punch maims the citizen! // Your punch mauls the citizen.	-	-
+1797724958	coin	Ravagger	23	5550	ofcol.are	+200	loot	autoloot	corpse of the citizen	17334700
+1797724958	coin	Ravagger	23	5550	ofcol.are	+7	loot	autoloot	corpse of the citizen	17334707
+1797724958	coin	Ravagger	23	5550	ofcol.are	+10	loot	(violence)	corpse of the citizen	17334717
+1797724962	cmd	Ravagger	23	5551	ofcol.are	standing	100	0	-	north		Village street //   You are standing on the village street of Ofcol. // East from here is a small alley and north you enter the village	-	+
+1797724966	cmd	Ravagger	23	5552	ofcol.are	standing	100	0	-	north		Village square //   The village square is a place where inhabitants of Ofcol gather // to talk, trade and sell items and just have a good time.	-	+
+1797724969	cmd	Ravagger	23	5556	ofcol.are	standing	100	0	-	north		The Local Inn //   You are in the local inn, where the peaceful citizens of Ofcol // gather to have a drink or 5 if they have dry throats.	-	+
+1797724977	cmd	Ravagger	23	5556	ofcol.are	standing	100	0	-	consider	inn	Don't even think about it.	-	-
+1797724981	refused	Ravagger	23	5556	ofcol.are	standing	100	0	-	(unknown)		Huh? Did you mean HIT, LIST or SIT?	refusal:unknown-command	-
+1797724983	cmd	Ravagger	23	5556	ofcol.are	standing	100	0	-	list		[Lv Price] Item // [ 0        35c] a bottle of beer. // [ 0     5s 28c] a barrel of beer.	-	+
+1797724984	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=2	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=70 mobs_fought=29 secs=900
+1797724985	got	DaBotTwo	30	40097	dungeon.are	39825	Sturdy legguards	armor	30	459180	autoloot	corpse of a champion roc
+1797724985	coin	DaBotTwo	30	40097	dungeon.are	+2	loot	autoloot	corpse of a champion roc	7073830170
+1797724985	coin	DaBotTwo	30	40097	dungeon.are	+58	loot	(violence)	corpse of a champion roc	7073830228
+1797724985	cmd	DaBotTwo	30	40097	dungeon.are	standing	65	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 29 (8/20 cleared), 218 min left. // Below waits Mother Venom High Priestess of the Fang: Stoneskin. // This run: +2.8 levels (cap 0), 6100 experience, 316 quest points.	-	+
