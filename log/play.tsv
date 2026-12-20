@@ -53688,3 +53688,12 @@
 1797800832	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	dolonar	You can find no way to Dolonar the blacksmith (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
 1797800858	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	breark	You can find no way to Breark the troll (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
 1797800885	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	vladamir	You can find no way to Vladamir the veteran (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797800896	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	hermie	You set off for Hermie, about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797800896	area	DaBotTwo	3	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	4278	walkto
+1797800896	rare-seen	DaBotTwo	3	2401	dresden_xmas.are	hermie	98	1866	arrive
+1797800899	cmd	DaBotTwo	3	2401	dresden_xmas.are	standing	100	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You feel righteous.	-	+
+1797800901	rare-passed	DaBotTwo	3	4649	dresden_xmas.are	hermie	98	1866	5	left
+1797800901	cmd	DaBotTwo	3	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797800902	area	DaBotTwo	3	39800	dungeon.are	dresden_xmas.are	dungeon.are	6	east
+1797800902	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797800905	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	geko	You can find no way to Geko the gladiator (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
