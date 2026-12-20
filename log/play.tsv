@@ -49439,3 +49439,24 @@
 1797785700	item	DaBotTwo	54	40176	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797785700	laid	-	0	0	-	1151	component	73	a roper's tentacle	1372	htower.are	scatter
 1797785703	cmd	DaBotTwo	54	40176	dungeon.are	fighting	69	0	fight	kick		Your kick grazes the carnivorous whale.	-	-
+1797785706	cmd	DaBotTwo	54	40176	dungeon.are	fighting	69	0	fight	kick		Your kick maims the carnivorous whale!	-	-
+1797785709	cmd	DaBotTwo	54	40176	dungeon.are	fighting	67	0	fight	kick		Your kick wounds the carnivorous whale.	-	-
+1797785713	cmd	DaBotTwo	54	40176	dungeon.are	fighting	68	0	fight	kick		Your kick devastates the carnivorous whale!	-	-
+1797785716	cmd	DaBotTwo	54	40176	dungeon.are	fighting	68	0	fight	time		It is 2 o'clock pm, Day of Deception, 30th the Month of the Old Forces. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Sun Dec 20 16:55:16 2026	-	+
+1797785716	cmd	DaBotTwo	54	40176	dungeon.are	fighting	68	0	fight	kick		Your kick injures the carnivorous whale.	-	-
+1797785719	cmd	DaBotTwo	54	40176	dungeon.are	fighting	68	0	fight	kick		Your kick misses the carnivorous whale.	-	-
+1797785722	cmd	DaBotTwo	54	40176	dungeon.are	fighting	66	0	fight	kick		Your kick maims the carnivorous whale!	-	-
+1797785725	cmd	DaBotTwo	54	40176	dungeon.are	fighting	64	0	fight	kick		Your kick wounds the carnivorous whale.	-	-
+1797785728	cmd	DaBotTwo	54	40176	dungeon.are	fighting	62	0	fight	kick		Your kick DISMEMBERS the carnivorous whale!	-	-
+1797785731	coin	DaBotTwo	54	40176	dungeon.are	+1	loot	autoloot	corpse of the carnivorous whale	8192843972
+1797785731	coin	DaBotTwo	54	40176	dungeon.are	+104	loot	(violence)	corpse of the carnivorous whale	8192844076
+1797785731	cmd	DaBotTwo	54	40176	dungeon.are	standing	62	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (13/19 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1430 experience, 0 quest points.	-	+
+1797785732	cmd	DaBotTwo	54	40177	dungeon.are	standing	62	0	-	south		A collapsed sea cave //   A tide line runs along the wall well above your head.  The air is damp // and heavy, and every sound echoes.  A faint draught stirs along one wall.	-	+
+1797785734	cmd	DaBotTwo	54	40177	dungeon.are	standing	62	0	-	kill	foe	Your punch mauls a giant crab. // A giant crab parries your attack. // Your punch ^^^ DESTROYS ^^^ a giant crab!	-	-
+1797785736	cmd	DaBotTwo	54	40177	dungeon.are	fighting	60	0	fight	kick		Your kick maims a giant crab!	-	-
+1797785739	cmd	DaBotTwo	54	40177	dungeon.are	fighting	58	0	fight	kick		Your kick hits a giant crab.	-	-
+1797785742	cmd	DaBotTwo	54	40177	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a giant crab.	-	-
+1797785743	laid	-	0	0	-	1154	herb	34	an amaranth plant	7111	sewer.are	scatter
+1797785743	laid	-	0	0	-	1155	herb	40	a clove	7224	sewer.are	scatter
+1797785745	cmd	DaBotTwo	54	40177	dungeon.are	fighting	57	0	fight	kick		Your kick devastates a giant crab!	-	-
+1797785748	cmd	DaBotTwo	54	40177	dungeon.are	fighting	55	0	fight	kick		Your kick scratches a giant crab.	-	-
