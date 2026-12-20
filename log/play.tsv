@@ -37325,3 +37325,55 @@
 1797743941	area	DaBotTwo	47	4207	dresden_xmas.are	dungeon.are	dresden_xmas.are	9	recall
 1797743941	cmd	DaBotTwo	47	4207	dresden_xmas.are	standing	66	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
 1797743946	cmd	DaBotTwo	47	4202	dresden_xmas.are	standing	66	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797743947	cmd	DaBotTwo	47	4201	dresden_xmas.are	standing	66	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797743949	cmd	DaBotTwo	47	2427	dresden_xmas.are	standing	66	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797743950	cmd	DaBotTwo	47	2404	dresden_xmas.are	standing	66	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797743951	rare-seen	DaBotTwo	47	2401	dresden_xmas.are	hermie	98	853	arrive
+1797743951	cmd	DaBotTwo	47	2401	dresden_xmas.are	standing	66	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797743953	rare-passed	DaBotTwo	47	4649	dresden_xmas.are	hermie	98	853	2	left
+1797743953	cmd	DaBotTwo	47	4649	dresden_xmas.are	standing	66	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797743954	area	DaBotTwo	47	39800	dungeon.are	dresden_xmas.are	dungeon.are	13	east
+1797743954	cmd	DaBotTwo	47	39800	dungeon.are	standing	66	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797743955	cmd	DaBotTwo	47	39800	dungeon.are	standing	66	6	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797743956	item	DaBotTwo	47	39800	dungeon.are	39834	a Plain pendant	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797743956	item	DaBotTwo	47	39800	dungeon.are	39826	Rusted sandals	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797743956	item	DaBotTwo	47	39800	dungeon.are	39834	a Sturdy amulet	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797743956	item	DaBotTwo	47	39800	dungeon.are	39831	a Fine girdle	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797743956	item	DaBotTwo	47	39800	dungeon.are	39828	Plain vambraces	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797743956	item	DaBotTwo	47	39800	dungeon.are	39828	Moth-eaten sleeves	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797743956	item	DaBotTwo	47	39800	dungeon.are	39827	Fine gauntlets	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797743956	item	DaBotTwo	47	39800	dungeon.are	39823	a Grim jerkin of Breas	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797743956	coin	DaBotTwo	47	39800	dungeon.are	+6076482	other	salvage	-	7133431521
+1797743956	cmd	DaBotTwo	47	39800	dungeon.are	standing	66	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 8 pieces: 6p 7g 64s 82c.	-	-
+1797743957	area	DaBotTwo	47	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	west
+1797743957	cmd	DaBotTwo	47	4649	dresden_xmas.are	standing	66	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797743958	cmd	DaBotTwo	47	2401	dresden_xmas.are	standing	66	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797743959	cmd	DaBotTwo	47	2402	dresden_xmas.are	standing	66	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797743961	cmd	DaBotTwo	47	2415	dresden_xmas.are	standing	66	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797743962	cmd	DaBotTwo	47	2470	dresden_xmas.are	standing	66	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797743963	cmd	DaBotTwo	47	2471	dresden_xmas.are	standing	66	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797743965	cmd	DaBotTwo	47	4319	dresden_xmas.are	standing	66	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797743966	cmd	DaBotTwo	47	4319	dresden_xmas.are	standing	66	0	-	train	dex	Your dexterity is already at maximum.	-	-
+1797743967	cmd	DaBotTwo	47	4319	dresden_xmas.are	standing	66	0	-	train	wis	Your wisdom is already at maximum.	-	-
+1797743968	cmd	DaBotTwo	47	4319	dresden_xmas.are	standing	66	0	-	train	con	Your constitution is already at maximum.	-	-
+1797743970	cmd	DaBotTwo	47	4319	dresden_xmas.are	standing	66	0	-	train	str	Your strength is already at maximum.	-	-
+1797743971	cmd	DaBotTwo	47	4319	dresden_xmas.are	standing	66	0	-	train	hp	Your durability increases!	-	-
+1797743972	cmd	DaBotTwo	47	4319	dresden_xmas.are	standing	66	0	-	train	hp	Your durability increases!	-	-
+1797743973	cmd	DaBotTwo	47	2471	dresden_xmas.are	standing	67	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797743974	cmd	DaBotTwo	47	2470	dresden_xmas.are	standing	67	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797743975	cmd	DaBotTwo	47	2415	dresden_xmas.are	standing	67	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797743977	cmd	DaBotTwo	47	2402	dresden_xmas.are	standing	67	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797743978	cmd	DaBotTwo	47	2401	dresden_xmas.are	standing	67	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797743979	cmd	DaBotTwo	47	4649	dresden_xmas.are	standing	67	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797743981	area	DaBotTwo	47	39800	dungeon.are	dresden_xmas.are	dungeon.are	24	east
+1797743981	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797743982	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'ravenmantle cloak'	A) Ravenmantle, a cloak -- Rare, item level 47 (+1 hidden) // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797743984	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'doombrace sleeves'	A) Doombrace sleeves -- Rare, item level 32 (+1 hidden) // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797743985	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'runeguard armguards'	A) Runeguard armguards -- Rare, item level 19 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797743987	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'irongrasp gloves'	A) Irongrasp gloves -- Rare, item level 15 // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
+1797743989	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'gloomgrasp gauntlets'	A) Gloomgrasp gauntlets -- Rare, item level 10 (+1 hidden) // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
+1797743990	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'ironmarch leggings'	A) Ironmarch leggings -- Rare, item level 5 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797743991	laid	-	0	0	-	863	component	68	a gorgon's horn	7536	astral.are	scatter
+1797743992	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'charm grey hours'	A) The Charm of Grey Hours -- Legendary, item level 54 // B) Gravecharm, a torc -- Rare, item level 39 (worn) //                        A            B	-	+
+1797743994	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'bloodbrow wastes'	A) Bloodbrow of the Wastes -- Epic, item level 53 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
+1797743995	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 (+1 hidden) // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
