@@ -54151,3 +54151,77 @@
 1797804603	area	Alaric	57	7030	sewer.are	dresden_xmas.are	sewer.are	10	down
 1797804603	cmd	Alaric	57	7030	sewer.are	standing	100	0	-	down		The Quadruple Junction Under the Garbage //   You are standing in something that reminds you of an entry to an ant hive. // There are enormous concrete pipes leading north, south, east and west. 	-	+
 1797804605	cmd	Alaric	57	7036	sewer.are	standing	100	0	-	east		The pit //   You stand in a section of a pipe that leads to a dead end. In the floor // there's a pit leading down. There are bars set in the side of the pit wall	-	+
+1797804605	cmd	Alaric	57	7036	sewer.are	standing	100	0	-	scan		the maggot                         -right below you.	-	-
+1797804606	cmd	Alaric	57	7036	sewer.are	standing	100	0	-	exits		Obvious exits: // West  - The Quadruple Junction Under the Garbage // Down  - Under the pit	-	-
+1797804607	cmd	Alaric	57	7122	sewer.are	standing	100	0	-	down		Under the pit //   You stand in a completely dark cavern leading west. The wall looks weird here. // [Exits: west]	-	+
+1797804608	cmd	Alaric	57	7122	sewer.are	standing	100	0	-	scan		the maggot                         -to the West. // the maggot                         -to the West. // the slithering snake               -to the far West.	-	+
+1797804610	cmd	Alaric	57	7122	sewer.are	standing	100	0	-	up		Alas, you cannot go that way.	-	-
+1797804611	cmd	Alaric	57	7122	sewer.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797804612	cmd	Alaric	57	7112	sewer.are	standing	100	0	-	west		An odd intersection //   You stand in a rather odd intersection of pipes. The pipes actually don't // resemble pipes anymore. They look more like a real stone tunnel, or a	-	+
+1797804613	cmd	Alaric	57	7111	sewer.are	standing	100	0	-	north		The southwestern corner of the ledge //   This seems like a ledge that is a little broader than the one just to the  // north of here. The ledge seems to lead around some sort of Abyss of total 	-	+
+1797804613	cmd	Alaric	57	7115	sewer.are	standing	100	0	-	east		The Broad ledge //   You are standing on a ledge that seems quite a lot larger than the rest  // of the ledges. This one leads to the west and the east, plus it has an exit	-	+
+1797804614	cmd	Alaric	57	7121	sewer.are	standing	100	0	-	east		The southeastern corner of the ledge //   This seems like a ledge that is a little broader than the one just to the // north of here. The ledge seems to lead around some sort of abyss of total	-	+
+1797804614	cmd	Alaric	57	7120	sewer.are	standing	100	0	-	north		The narrow eastern ledge //   You are in the progress of walking all the way around the ledge since there's // no way of turning around on this all too narrow path. There IS another exit	-	+
+1797804615	cmd	Alaric	57	7120	sewer.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797804616	cmd	Alaric	57	7120	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797804617	cmd	Alaric	57	7120	sewer.are	standing	100	0	-	exits		Obvious exits: // East  - Under The Shaft // South - The southeastern corner of the ledge	-	+
+1797804619	cmd	Alaric	57	7123	sewer.are	standing	100	0	-	east		Under The Shaft //   A ladder leads up from here to the Shaft. // A small opening leads west from here.	-	+
+1797804620	cmd	Alaric	57	7041	sewer.are	standing	100	0	-	up		The Shaft //   You are standing by the edge of a deep, dark shaft leading down. A single // ladder is your tool to work your way down if you so wish. The sewer pipe	-	+
+1797804621	cmd	Alaric	57	7041	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797804621	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	vladamir	You can find no way to Vladamir the veteran (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797804622	cmd	Alaric	57	7043	sewer.are	standing	100	0	-	south		The Sewer Entrance //   You stand in the middle of a pipe that leads from north to south. Above you // an air shaft leads up into sunlight. It seems totally impossible to go up	-	+
+1797804622	cmd	Alaric	57	7043	sewer.are	standing	100	0	-	scan		the small bat                      -to the North.	-	-
+1797804623	cmd	Alaric	57	7044	sewer.are	standing	100	0	-	south		The junction going three ways //   You are in a passageway in the pipes of the sewer system leading north, east // and west.	-	+
+1797804624	cmd	Alaric	57	7044	sewer.are	standing	100	0	-	scan		the small bat                      -to the far North. // the great sewer rat                -to the East. // the great sewer rat                -to the West.	-	-
+1797804626	cmd	Alaric	57	7049	sewer.are	standing	100	0	-	east		The junction //   You stand in a junction leading north, west and east. // [Exits: north east west]	-	+
+1797804626	cmd	Alaric	57	7049	sewer.are	standing	100	0	-	scan		the great sewer rat                -to the far West.	-	-
+1797804627	cmd	Alaric	57	7060	sewer.are	standing	100	0	-	east		The dark passageway //   You can't see anything but the ground where you put your feet. The // passageway seems to continue west and north. To the east there's water	-	+
+1797804628	cmd	Alaric	57	7060	sewer.are	standing	100	0	-	scan		the great sewer rat                -to the West.	-	-
+1797804628	cmd	Alaric	57	7059	sewer.are	standing	100	0	-	north		The dark passageway //   You can't see anything but the ground where you put your feet. The // passageway seems to continue south and north.	-	+
+1797804629	cmd	Alaric	57	7059	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797804630	cmd	Alaric	57	7058	sewer.are	standing	100	0	-	north		The dark passageway //   You can't see anything but the ground where you put your feet. The // passageway seems to continue south and north.	-	+
+1797804630	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	geko	You can find no way to Geko the gladiator (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797804631	cmd	Alaric	57	7058	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797804631	cmd	Alaric	57	7059	sewer.are	standing	100	0	-	south		The dark passageway //   You can't see anything but the ground where you put your feet. The // passageway seems to continue south and north.	-	+
+1797804632	cmd	Alaric	57	7060	sewer.are	standing	100	0	-	south		The dark passageway //   You can't see anything but the ground where you put your feet. The // passageway seems to continue west and north. To the east there's water	-	+
+1797804632	cmd	Alaric	57	7049	sewer.are	standing	100	0	-	west		The junction //   You stand in a junction leading north, west and east. // [Exits: north east west]	-	+
+1797804633	cmd	Alaric	57	7048	sewer.are	standing	100	0	-	north		The Sewers //   You stand in a dead end of the sewer. The only way out is south. // You can see a shaft leading up but it looks too difficult to go up	-	+
+1797804634	cmd	Alaric	57	7048	sewer.are	standing	100	0	-	scan		the great sewer rat                -to the South.	-	-
+1797804634	cmd	Alaric	57	7049	sewer.are	standing	100	0	-	south		The junction //   You stand in a junction leading north, west and east. // [Exits: north east west]	-	+
+1797804634	cmd	Alaric	57	7060	sewer.are	standing	100	0	-	east		The dark passageway //   You can't see anything but the ground where you put your feet. The // passageway seems to continue west and north. To the east there's water	-	+
+1797804635	cmd	Alaric	57	7068	sewer.are	standing	100	0	-	east		The Watery sewer bend //   You can't see anything but the water you're in up to your hips. The sewer // seems to bend and lead west and north.	-	+
+1797804636	cmd	Alaric	57	7068	sewer.are	standing	100	0	-	scan		the great sewer rat                -to the far West.	-	-
+1797804637	cmd	Alaric	57	7067	sewer.are	standing	100	0	-	north		The Watery sewer //   You can't see anything but the water you're in up to your hips. The sewer // seems to lead south and north.	-	+
+1797804638	cmd	Alaric	57	7067	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797804639	cmd	Alaric	57	7066	sewer.are	standing	100	0	-	north		The Watery sewer junction //   You can't see anything but the water you're in up to your hips. The sewer // seems to lead into a junction that goes north, south and east.	-	+
+1797804639	cmd	Alaric	57	7066	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797804641	cmd	Alaric	57	7070	sewer.are	standing	100	0	-	east		A ledge by the dark pool //   You can't see much here but the echo tells you that there's quite a drop // down. You can just make out a huge dark pool out there in the darkness,	-	+
+1797804642	cmd	Alaric	57	7070	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797804642	cmd	Alaric	57	7070	sewer.are	standing	100	0	-	exits		Obvious exits: // North - A ledge by the dark pool // West  - The Watery sewer junction	-	+
+1797804643	cmd	Alaric	57	7069	sewer.are	standing	100	0	-	north		A ledge by the dark pool //   You can't see much here but the echo tells you that there's quite a drop // down. You can just make out a huge dark pool out there in the darkness, 	-	+
+1797804644	cmd	Alaric	57	7069	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797804645	cmd	Alaric	57	7064	sewer.are	standing	100	0	-	west		The Watery Sewer Junction //   You can't see anything but the water you're in up to your hips. The sewer // seems to lead into a junction going south, north and east.	-	+
+1797804645	cmd	Alaric	57	7064	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797804646	cmd	Alaric	57	7063	sewer.are	standing	100	0	-	north		The Watery sewer //   You can't see anything but the water you're in up to your hips. The sewer // seems to lead south and north.	-	+
+1797804647	cmd	Alaric	57	7063	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797804648	cmd	Alaric	57	7062	sewer.are	standing	100	0	-	north		The Watery sewer //   You can't see anything but the water you're in up to your hips. The sewer // seems to lead south and north.	-	+
+1797804649	cmd	Alaric	57	7062	sewer.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1797804650	cmd	Alaric	57	7061	sewer.are	standing	100	0	-	north		The Watery Sewer Bend //   You can't see anything but the water you're in up to your hips. The sewer // seems to bend and lead south and west.	-	+
+1797804650	cmd	Alaric	57	7061	sewer.are	standing	100	0	-	scan		the small spider                   -to the far West.	-	-
+1797804651	cmd	Alaric	57	7055	sewer.are	standing	100	0	-	west		The Edge of The Water Sewer //   You stand in a room where half of the floor is covered in water. The water // leads east and a doorway leads west.	-	+
+1797804652	cmd	Alaric	57	7055	sewer.are	standing	100	0	-	scan		the small spider                   -to the West.	-	-
+1797804652	cmd	Alaric	57	7050	sewer.are	standing	100	0	-	west		The small room //   The only thing in this room of interest is a chair, and that's tight to the  // rock floor. A doorway leads south and another leads east into darkness.	-	+
+1797804652	laid	-	0	0	-	1937	component	73	a roper's tentacle	19141	rome.are	scatter
+1797804653	cmd	Alaric	57	7055	sewer.are	standing	100	0	-	east		The Edge of The Water Sewer //   You stand in a room where half of the floor is covered in water. The water // leads east and a doorway leads west.	-	+
+1797804653	cmd	Alaric	57	7061	sewer.are	standing	100	0	-	east		The Watery Sewer Bend //   You can't see anything but the water you're in up to your hips. The sewer // seems to bend and lead south and west.	-	+
+1797804654	cmd	Alaric	57	7055	sewer.are	standing	100	0	-	west		The Edge of The Water Sewer //   You stand in a room where half of the floor is covered in water. The water // leads east and a doorway leads west.	-	+
+1797804654	cmd	Alaric	57	7050	sewer.are	standing	100	0	-	west		The small room //   The only thing in this room of interest is a chair, and that's tight to the  // rock floor. A doorway leads south and another leads east into darkness.	-	+
+1797804655	cmd	Alaric	57	7051	sewer.are	standing	100	0	-	south		The Sewer pipe //   You are in what reminds you of a foul sewer, as if you liked being here!  // You can see two exits leading either north or south.	-	+
+1797804655	cmd	Alaric	57	7052	sewer.are	standing	100	0	-	south		The Grand Sewer //   You are in a Grand Sewer Pipe. This stretches toward the south. It's large  // indeed! A doorway leads to the east from here.	-	+
+1797804656	cmd	Alaric	57	7051	sewer.are	standing	100	0	-	north		The Sewer pipe //   You are in what reminds you of a foul sewer, as if you liked being here!  // You can see two exits leading either north or south.	-	+
+1797804656	cmd	Alaric	57	7050	sewer.are	standing	100	0	-	north		The small room //   The only thing in this room of interest is a chair, and that's tight to the  // rock floor. A doorway leads south and another leads east into darkness.	-	+
+1797804657	cmd	Alaric	57	7055	sewer.are	standing	100	0	-	east		The Edge of The Water Sewer //   You stand in a room where half of the floor is covered in water. The water // leads east and a doorway leads west.	-	+
+1797804657	cmd	Alaric	57	7061	sewer.are	standing	100	0	-	east		The Watery Sewer Bend //   You can't see anything but the water you're in up to your hips. The sewer // seems to bend and lead south and west.	-	+
+1797804657	cmd	Alaric	57	7062	sewer.are	standing	100	0	-	south		The Watery sewer //   You can't see anything but the water you're in up to your hips. The sewer // seems to lead south and north.	-	+
+1797804657	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	dolonar	You can find no way to Dolonar the blacksmith (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797804658	cmd	Alaric	57	7063	sewer.are	standing	100	0	-	south		The Watery sewer //   You can't see anything but the water you're in up to your hips. The sewer // seems to lead south and north.	-	+
