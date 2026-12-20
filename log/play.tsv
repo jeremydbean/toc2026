@@ -33750,3 +33750,13 @@
 1797733481	got	Trentlin	16	40338	dungeon.are	39910	a chipped emerald	treasure	1	1	get	corpse of Krull the Ashen
 1797733481	cmd	Trentlin	16	40338	dungeon.are	standing	59	0	-	get	em co	You get a chipped emerald from corpse of Krull the Ashen.	-	-
 1797733482	cmd	Trentlin	16	40338	dungeon.are	standing	59	0	-	compare	sand	A) Warding sandals of Valhalla -- Magic, item level 16 // B) nothing -- the slot is empty //                        A            B	-	+
+1797733485	cmd	Trentlin	16	40338	dungeon.are	standing	59	0	-	wear	sand	You wear Warding sandals of Valhalla on your feet.	-	-
+1797733488	cmd	DaBotTwo	32	40192	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797733502	coin	DaBotTwo	32	40192	dungeon.are	+2	loot	autoloot	corpse of the giant zombie	7081476328
+1797733502	coin	DaBotTwo	32	40192	dungeon.are	+62	loot	(violence)	corpse of the giant zombie	7081476390
+1797733502	cmd	DaBotTwo	32	40192	dungeon.are	standing	76	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 32 (2/20 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2668 experience, 149 quest points.	-	+
+1797733503	item	Trentlin	16	40338	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797733503	cmd	Trentlin	16	39800	dungeon.are	standing	59	9	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
+1797733503	cmd	DaBotTwo	32	40193	dungeon.are	standing	76	0	-	west		A Healing Room //   Old mining timbers have rotted to sponge, bearded with grey mould.  Every // step raises a puff of drifting spores that glitter in the dark.  This is	-	+
+1797733505	cmd	Trentlin	16	39800	dungeon.are	standing	59	0	-	inventory		You are carrying: //      a chipped emerald //      a flawed ruby	-	+
+1797733505	cmd	DaBotTwo	32	40193	dungeon.are	standing	76	0	-	fill	skin spring	Your container is full.	-	-
