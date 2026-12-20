@@ -36106,3 +36106,26 @@
 1797739444	cmd	DaBotTwo	44	40222	dungeon.are	standing	40	0	-	west		A Healing Room //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Somewhere ice cracks with a sound like a breaking bone.  This is a	-	+
 1797739445	cmd	DaBotTwo	44	40222	dungeon.are	standing	40	0	-	sleep		You go to sleep.	-	-
 1797739643	cmd	DaBotTwo	44	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797739644	cmd	DaBotTwo	44	40235	dungeon.are	standing	100	0	-	east		A cave of black ice //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797739645	cmd	DaBotTwo	44	40236	dungeon.are	standing	100	0	-	north		A cave of black ice //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797739647	cmd	DaBotTwo	44	40236	dungeon.are	standing	100	0	-	kill	foe	Your punch *** DEVASTATES *** the Great White Dragon! // Your punch *** DEVASTATES *** the Great White Dragon! // Your punch *** DEVASTATES *** the Great White Dragon!	-	-
+1797739649	cmd	DaBotTwo	44	40236	dungeon.are	fighting	100	0	fight	kick		Your kick scratches the Great White Dragon.	-	-
+1797739652	cmd	DaBotTwo	44	40236	dungeon.are	fighting	99	0	fight	kick		Your kick decimates the Great White Dragon!	-	-
+1797739653	coin	DaBotTwo	44	40236	dungeon.are	+2	loot	autoloot	corpse of the Great White Dragon	7109260104
+1797739653	coin	DaBotTwo	44	40236	dungeon.are	+82	loot	(violence)	corpse of the Great White Dragon	7109260186
+1797739655	cmd	DaBotTwo	44	40236	dungeon.are	standing	98	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 43 (8/16 cleared), 213 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797739655	cmd	DaBotTwo	44	40237	dungeon.are	standing	98	0	-	north		A frozen gallery //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Icicles as long as spears hang from the ceiling.	-	+
+1797739656	cmd	DaBotTwo	44	40237	dungeon.are	standing	98	0	-	north		Alas, you cannot go that way.	-	-
+1797739657	cmd	DaBotTwo	44	40237	dungeon.are	standing	98	0	-	kill	foe	Your punch mauls a Giant. // A Giant parries your attack. // A Giant dodges your attack.	-	-
+1797739659	cmd	DaBotTwo	44	40237	dungeon.are	fighting	95	0	fight	kick		Your kick scratches a Giant.	-	-
+1797739662	cmd	DaBotTwo	44	40237	dungeon.are	fighting	95	0	fight	kick		Your kick misses a Giant.	-	-
+1797739665	cmd	DaBotTwo	44	40237	dungeon.are	fighting	95	0	fight	kick		Your kick hits a Giant.	-	-
+1797739668	cmd	DaBotTwo	44	40237	dungeon.are	fighting	92	0	fight	kick		Your kick mauls a Giant.	-	-
+1797739670	cmd	DaBotTwo	44	40237	dungeon.are	fighting	92	0	fight	kick		Your kick scratches a Giant.	-	-
+1797739673	cmd	DaBotTwo	44	40237	dungeon.are	fighting	90	0	fight	kick		Your kick scratches a Giant.	-	-
+1797739676	cmd	DaBotTwo	44	40237	dungeon.are	fighting	88	0	fight	kick		Your kick hits a Giant.	-	-
+1797739679	cmd	DaBotTwo	44	40237	dungeon.are	fighting	89	0	fight	kick		Your kick scratches a Giant.	-	-
+1797739682	got	DaBotTwo	44	40237	dungeon.are	39837	a strong mana draught	potion	44	336732	autoloot	corpse of a Giant
+1797739682	coin	DaBotTwo	44	40237	dungeon.are	+2	loot	autoloot	corpse of a Giant	7109260188
+1797739682	coin	DaBotTwo	44	40237	dungeon.are	+84	loot	kick	corpse of a Giant	7109260272
+1797739682	cmd	DaBotTwo	44	40237	dungeon.are	fighting	87	1	fight	kick		Your kick decimates a Giant! // A Giant is DEAD!! // You receive 131 experience points.	-	+
