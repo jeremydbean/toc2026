@@ -54013,3 +54013,22 @@
 1797804505	cmd	Alaric	57	2485	dresden_xmas.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
 1797804505	cmd	Alaric	57	2486	dresden_xmas.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
 1797804505	cmd	Alaric	57	2487	dresden_xmas.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797804505	cmd	Alaric	57	2509	dresden_xmas.are	standing	100	0	-	east		Dark Alley. //   When you enter the alleyway you are submerged in darkness until your eyes // adjust to the faint light that penetrates from behind and up above.  As you	-	+
+1797804506	cmd	Alaric	57	2508	dresden_xmas.are	standing	100	0	-	north		Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1797804506	cmd	Alaric	57	2507	dresden_xmas.are	standing	100	0	-	east		Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1797804506	cmd	Alaric	57	2505	dresden_xmas.are	standing	100	0	-	north		Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1797804506	cmd	Alaric	57	2506	dresden_xmas.are	standing	100	0	-	north		Dead End. //   As you proceed this way down the alley you suddenly come to a dead end! // Scanning your surroundings you see the buildings on all the sides rise at	-	+
+1797804507	cmd	Alaric	57	2506	dresden_xmas.are	standing	100	0	-	open	down	Ok.	-	-
+1797804507	area	Alaric	57	7030	sewer.are	dresden_xmas.are	sewer.are	2648	down
+1797804507	spotted	Alaric	57	7030	sewer.are	1527	herb	43	a sprig of hyssop	13555	1	scatter	arrive
+1797804507	cmd	Alaric	57	7030	sewer.are	standing	100	0	-	down		The Quadruple Junction Under the Garbage //   You are standing in something that reminds you of an entry to an ant hive. // There are enormous concrete pipes leading north, south, east and west. 	-	+
+1797804510	passed	Alaric	57	7031	sewer.are	1527	herb	43	a sprig of hyssop	13558	3	1	scatter	7030	left
+1797804510	cmd	Alaric	57	7031	sewer.are	standing	100	0	-	south		A triple junction //   You stand in a junction with pipes leading west, north and east. // [Exits: north east west]	-	+
+1797804511	cmd	Alaric	57	7018	sewer.are	standing	100	0	-	west		The ordinary junction //   This looks like an ordinary junction, actually it seems very quiet // here. The pipelines lead west, east and north.	-	+
+1797804512	cmd	Alaric	57	7018	sewer.are	standing	100	0	-	scan		the great sewer rat                -to the East.	-	-
+1797804513	cmd	Alaric	57	7010	sewer.are	standing	100	0	-	west		A bend in sewer pipe //   You are in a bend in the sewer pipe. A strong smell seeps in from the north. // The sewer goes north and east.	-	+
+1797804514	cmd	Alaric	57	7010	sewer.are	standing	100	0	-	scan		the great sewer rat                -to the far East.	-	-
+1797804515	cmd	Alaric	57	7009	sewer.are	standing	100	0	-	north		The Sewer Junction //   You stand in the middle of a huge junction of sewer pipes right under // what you'd think was an air shaft. The sewer pipes lead to the north,	-	+
+1797804515	cmd	Alaric	57	7009	sewer.are	standing	100	0	-	scan		the small bat                      -to the West. // the small bat                      -to the West.	-	-
+1797804517	cmd	Alaric	57	7004	sewer.are	standing	100	0	-	west		The Dark Pit //   You are standing by the edge of a dark pit that leads down into even // deeper darkness. >BWWAAADDRR< - The smell from down there is unbearable.	-	+
+1797804518	cmd	Alaric	57	7102	sewer.are	standing	100	0	-	down		Under the Dark Pit //   Nice place you found yourself. You stand in the middle of a room with only // two exits, Up and East. A tall ladder is left here so that you can climb	-	+
