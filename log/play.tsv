@@ -33534,3 +33534,16 @@
 1797732950	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dirt kicking       4     	-	+
 1797732953	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dirt kicking       4     	-	+
 1797732956	cmd	Trentlin	16	4507	dresden_xmas.are	standing	88	1	-	gainlist		Abilities for a level 16 thief of the thief guild: 18 learned, 28 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X haggle (3 trains):	-	+
+1797732977	cmd	Trentlin	16	4507	dresden_xmas.are	standing	89	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797732985	state	Trentlin	16	4532	dresden_xmas.are	lvl=16 hp=598/668 mana=731/897 mv=248/529 align=554 exp=37407 coin=7893195078 bank=16379943484 qp=2413 prac=52 train=8 stash=63/150 remorts=2
+1797732985	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	score		| Name:     Trentlin | Level:         16 | Class:      Thief | // | Played:   49 hours | Sex:         Male | Guild:      Thief | // | Age:      19 years | Race:         Elf | Castle:      None |	-	+
+1797732986	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // fatality           5     stealth            5     dual wield         3     	-	+
+1797732992	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	gain	dual wield	Mizry the assassin trains you in the art of dual wield.	-	-
+1797732995	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	help	stealth	STEALTH // Syntax: stealth // A full thief's art: nobody without holylight or the Triforce can see you	-	+
+1797733009	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	help	fatality	Passive.  Each BACKSTAB has a small chance to kill outright.  Full // thieves (thief class in the thieves' guild) only. //   - One percent for every 20% of skill, one more for dexterity above 22	-	+
+1797733016	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	gain	fatality	Mizry the assassin trains you in the art of fatality.	-	-
+1797733018	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	practice		third attack        82%   // You have 52 practice sessions left.	-	-
+1797733023	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	gain	convert	Mizry the assassin helps you apply your practice to training	-	-
+1797733023	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	gain	convert	Mizry the assassin helps you apply your practice to training	-	-
+1797733023	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	gain	convert	Mizry the assassin helps you apply your practice to training	-	-
+1797733025	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // stealth            5     track              1     	-	+
