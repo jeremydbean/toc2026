@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261219remortdungeon 2026-12-19
+Remorted characters can now enter dungeons starting at level 3 (right after
+remorting) instead of waiting until level 5. New 0-remort characters still
+start dungeons at level 5.
+
 @ 20261218dungeonbalance 2026-12-18
 Dungeon balance tuning: trimmed regular creature and guardian hit points by
 ~13% to smooth out the level 25-45 midgame slog, capped Hero-level (46+)

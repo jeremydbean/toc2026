@@ -3962,11 +3962,15 @@ static const char *dungeon_refusal( CHAR_DATA *ch, bool test, char *buf, size_t 
     }
     if ( test )
         return NULL;
-    if ( ch->level < tune_now.band_min_level || ch->level > LEVEL_HERO + 8 )
     {
-        snprintf( buf, size, "%s must be level %d to %d.", ch->name, tune_now.band_min_level,
-                  LEVEL_HERO + 8 );
-        return buf;
+        int min_lv = ( !IS_NPC( ch ) && ch->pcdata != NULL && ch->pcdata->num_remorts > 0 )
+                     ? UMIN( tune_now.band_min_level, 3 ) : tune_now.band_min_level;
+        if ( ch->level < min_lv || ch->level > LEVEL_HERO + 8 )
+        {
+            snprintf( buf, size, "%s must be level %d to %d.", ch->name, min_lv,
+                      LEVEL_HERO + 8 );
+            return buf;
+        }
     }
     if ( IS_QUESTOR( ch ) )
     {

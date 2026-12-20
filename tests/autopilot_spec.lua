@@ -1980,5 +1980,20 @@ test("Hermie arrival: portals out of dungeon, walks to Oak Tree Square, gets HEA
   yes(has(b.take(), "dungeon return"), "returns to active dungeon after Hermie spellup")
 end)
 
+test("remort transition: clears old class skills/state and refreshes score and practice", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { level = 55, class = "monk" })
+  b.ap:line("fists of fury        85%  kick                 90%")
+  b.ap.return_to_dungeon = true
+  b.take()
+  b.ap:gmcp("Char.Status", { level = 3, class = "warrior" })
+  local sent = b.take()
+  yes(next(b.ap.skill_pct) == nil, "clears old class skills on remort")
+  yes(b.ap.remort_used["monk"] == true and not b.ap.remort_used["warrior"], "records previous class (monk), not new class")
+  yes(not b.ap.return_to_dungeon, "clears stale return_to_dungeon flag on remort")
+  yes(has(sent, "score") and has(sent, "practice"), "refreshes score and practice for new class")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)

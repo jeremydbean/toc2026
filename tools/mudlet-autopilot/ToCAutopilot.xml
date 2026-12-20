@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-19.8"
+AP.VERSION = "2026-12-19.9"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -474,6 +474,7 @@ function AP:reset_all()
   self.return_pending = false
   self.return_tries = 0
   self.run_over = false
+  self.return_to_dungeon = false
   self.left_at = nil
   self.recall_tries = 0
   self.recall_blocked = false
@@ -1008,14 +1009,15 @@ function AP:gmcp(name, data)
         self:finish_relogin()
       end
     end
+    local prev_cls = self.class
     if type(data.class) == "string" then self.class = data.class:lower() end
     if tonumber(data.level) then
       local prev_lv = self.level
       local lv = tonumber(data.level)
       self.level = lv
       if prev_lv and prev_lv &gt;= 50 and lv &lt; 10 then
-        -- Remorted back to level 3: record previous class &amp; reset climb ladder / hero state.
-        if self.class then self.remort_used[self.class] = true end
+        -- Remorted back to level 3: record previous class &amp; reset climb ladder, skills, and hero state.
+        if prev_cls then self.remort_used[prev_cls] = true end
         self.cfg.remort_cmd = nil
         self.climb_idx = 1
         self.best_beaten = 1
@@ -1031,7 +1033,18 @@ function AP:gmcp(name, data)
         self.qp_checked_at = 0
         self.remort_at_level = math.min(58, (self.remort_at_level or 54) + 1)
         self.spells = {}
+        self.skill_pct = {}
+        self.skill_cd = {}
+        self.last_skill_cmd = nil
+        self.pracs_visited_lv = nil
+        self.town_checked_lv = nil
+        self.return_to_dungeon = false
+        self.bag_full = false
+        self.needs_repair = false
         if self.cfg.cast then self:read_spells() end
+        self.reading_practice_until = self:now() + 3
+        self:send("score")
+        self:send("practice")
         self.last_said = nil
         self:say("remorted to level " .. lv .. " (next remort at level " .. self.remort_at_level .. ").")
       end
@@ -2166,6 +2179,13 @@ function AP:line(text)
     self.qp = nil
     self:say("Hero unlocked! Heading back to the hall.")
     self:send("recall")
+  elseif has(text, "Finish or abort your active automatic quest before remorting")
+      or has(text, "has an AQUEST contract out") then
+    self:say("aborting active automatic quest so we can remort/enter dungeon.")
+    self:send("aquest quit")
+    self.remort_tried_at = 0
+  elseif string.match(text, "must be level (%d+) to (%d+)%.") then
+    self:wait(30)
   elseif string.match(text, "You have already lived as a (%a+)%.") then
     local prev_cls = string.match(text, "You have already lived as a (%a+)%.")
     if prev_cls then
