@@ -43250,3 +43250,33 @@
 1797762832	cmd	DaBotTwo	52	40203	dungeon.are	fighting	82	0	fight	kick		Your kick scratches a Whitish Troll.	-	-
 1797762836	cmd	DaBotTwo	52	40203	dungeon.are	fighting	81	0	fight	time		It is 6 o'clock pm, Day of the Moon, 14th the Month of the Old Forces. // TOC started up at Sun Dec 20 05:18:51 2026 // The system time is Sun Dec 20 10:33:56 2026	-	+
 1797762836	cmd	DaBotTwo	52	40203	dungeon.are	fighting	81	0	fight	kick		Your kick MUTILATES a Whitish Troll!	-	-
+1797762837	coin	DaBotTwo	52	40203	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7628977697
+1797762837	coin	DaBotTwo	52	40203	dungeon.are	+100	loot	(violence)	corpse of a Whitish Troll	7628977797
+1797762839	cmd	DaBotTwo	52	40203	dungeon.are	standing	80	0	-	dungeon		Rimevault of Mahn-Tor, floor 2 of 4 at level 52 (9/18 cleared), 198 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3362 experience, 16 quest points.	-	+
+1797762839	cmd	DaBotTwo	52	40204	dungeon.are	standing	80	0	-	east		A sealed ice vault //   Your breath smokes in the air and freezes on your collar.  Somewhere ice // cracks with a sound like a breaking bone.  An iron-bound chest sits	-	+
+1797762839	cmd	DaBotTwo	52	40204	dungeon.are	standing	80	0	-	east		Alas, you cannot go that way.	-	-
+1797762840	cmd	DaBotTwo	52	40204	dungeon.are	standing	80	0	-	unlock	chest	*Click*	-	-
+1797762841	cmd	DaBotTwo	52	40204	dungeon.are	standing	80	0	-	open	chest	Ok.	-	-
+1797762841	got	DaBotTwo	52	40204	dungeon.are	39828	Plain armguards	armor	52	14060904	get	an iron-bound chest
+1797762841	coin	DaBotTwo	52	40204	dungeon.are	+42180000	loot	get	an iron-bound chest	7671157797
+1797762841	cmd	DaBotTwo	52	40204	dungeon.are	standing	80	0	-	get	all chest	You get Plain armguards from an iron-bound chest. // Not an upgrade: -1% damage per round over armguards of Valhalla. // You get 4218 gold coins from an iron-bound chest.	-	-
+1797762842	cmd	DaBotTwo	52	40203	dungeon.are	standing	80	0	-	west		A cold vaulted hall //   Icicles as long as spears hang from the ceiling.  The walls are sheathed // in clear ice; dark shapes are frozen inside it.	-	+
+1797762843	cmd	DaBotTwo	52	40202	dungeon.are	standing	80	0	-	west		A cave of black ice //   Somewhere ice cracks with a sound like a breaking bone.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797762845	cmd	DaBotTwo	52	40201	dungeon.are	standing	80	0	-	west		A frost-rimed landing //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.	-	+
+1797762846	cmd	DaBotTwo	52	40200	dungeon.are	standing	80	0	-	west		A cave of packed snow //   Blue light seeps through the ice from somewhere far above.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797762848	cmd	DaBotTwo	52	40205	dungeon.are	standing	80	0	-	west		A cold vaulted hall //   Somewhere ice cracks with a sound like a breaking bone.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797762849	cmd	DaBotTwo	52	40205	dungeon.are	standing	80	0	-	kill	foe	A Blizzard Demon parries your attack. // A Blizzard Demon parries your attack. // A Blizzard Demon parries your attack.	-	-
+1797762852	cmd	DaBotTwo	52	40205	dungeon.are	fighting	79	0	fight	kick		Your kick grazes A Blizzard Demon.	-	-
+1797762855	cmd	DaBotTwo	52	40205	dungeon.are	fighting	79	0	fight	kick		Your kick injures A Blizzard Demon.	-	-
+1797762858	cmd	DaBotTwo	52	40205	dungeon.are	fighting	79	0	fight	kick		Your kick hits A Blizzard Demon.	-	-
+1797762861	cmd	DaBotTwo	52	40205	dungeon.are	fighting	76	0	fight	kick		Your kick grazes A Blizzard Demon.	-	-
+1797762864	cmd	DaBotTwo	52	40205	dungeon.are	fighting	72	0	fight	kick		Your kick wounds A Blizzard Demon.	-	-
+1797762867	cmd	DaBotTwo	52	40205	dungeon.are	fighting	71	0	fight	kick		Your kick devastates A Blizzard Demon!	-	-
+1797762871	cmd	DaBotTwo	52	40205	dungeon.are	fighting	68	0	fight	kick		Your kick decimates A Blizzard Demon!	-	-
+1797762874	cmd	DaBotTwo	52	40205	dungeon.are	fighting	67	0	fight	kick		Your kick wounds A Blizzard Demon.	-	-
+1797762877	cmd	DaBotTwo	52	40205	dungeon.are	fighting	67	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1797762880	cmd	DaBotTwo	52	40205	dungeon.are	fighting	65	0	fight	kick		Your kick MASSACRES A Blizzard Demon!	-	-
+1797762883	cmd	DaBotTwo	52	40205	dungeon.are	fighting	63	0	fight	time		It is 6 o'clock pm, Day of the Moon, 14th the Month of the Old Forces. // TOC started up at Sun Dec 20 05:18:51 2026 // The system time is Sun Dec 20 10:34:43 2026	-	+
+1797762884	cmd	DaBotTwo	52	40205	dungeon.are	fighting	63	0	fight	kick		Your kick devastates A Blizzard Demon!	-	-
+1797762886	cmd	DaBotTwo	52	40205	dungeon.are	fighting	62	0	fight	kick		Your kick maims A Blizzard Demon!	-	-
+1797762889	cmd	DaBotTwo	52	40205	dungeon.are	fighting	60	0	fight	kick		Your kick mauls A Blizzard Demon.	-	-
