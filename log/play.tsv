@@ -44385,3 +44385,24 @@
 1797766261	area	DaBotTwo	53	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
 1797766261	cmd	DaBotTwo	53	39800	dungeon.are	standing	81	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1797766262	cmd	DaBotTwo	53	40268	dungeon.are	standing	81	0	-	dungeon	return	You step back through your portal. // A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  Somewhere	-	+
+1797766266	cmd	DaBotTwo	53	40268	dungeon.are	standing	81	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797766267	got	DaBotTwo	53	40268	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797766267	cmd	DaBotTwo	53	40268	dungeon.are	standing	81	0	-	get	key	You get a tarnished vault key.	-	-
+1797766268	got	DaBotTwo	53	40268	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1797766268	got	DaBotTwo	53	40268	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797766268	got	DaBotTwo	53	40268	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797766268	got	DaBotTwo	53	40268	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797766268	cmd	DaBotTwo	53	40268	dungeon.are	standing	81	0	-	get	all	You get a tattered dungeon map. // You get a tarnished vault key. // You get a tarnished vault key.	-	+
+1797766270	cmd	DaBotTwo	53	40269	dungeon.are	standing	81	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison grazes you. // An antechamber of black ice	-	+
+1797766271	cmd	DaBotTwo	53	40269	dungeon.are	standing	80	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1797766274	cmd	DaBotTwo	53	40270	dungeon.are	standing	80	0	-	east		The hall of the frozen throne //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.  A throne carved from a	-	+
+1797766276	cmd	DaBotTwo	53	40270	dungeon.are	standing	80	0	-	kill	foe	Kaldr Lord of Rime parries your attack. // Kaldr Lord of Rime parries your attack. // Kaldr Lord of Rime parries your attack.	-	-
+1797766278	cmd	DaBotTwo	53	40270	dungeon.are	fighting	79	0	fight	kick		Your kick scratches Kaldr Lord of Rime.	-	-
+1797766281	cmd	DaBotTwo	53	40270	dungeon.are	fighting	76	0	fight	kick		Your kick hits Kaldr Lord of Rime.	-	-
+1797766284	cmd	DaBotTwo	53	40270	dungeon.are	fighting	76	0	fight	kick		Your kick mauls Kaldr Lord of Rime.	-	-
+1797766287	cmd	DaBotTwo	53	40270	dungeon.are	fighting	74	0	fight	kick		Your kick mauls Kaldr Lord of Rime.	-	-
+1797766290	cmd	DaBotTwo	53	40270	dungeon.are	fighting	75	0	fight	kick		Your kick wounds Kaldr Lord of Rime.	-	-
+1797766294	cmd	DaBotTwo	53	40270	dungeon.are	fighting	75	0	fight	kick		Your kick hits Kaldr Lord of Rime.	-	-
+1797766297	cmd	DaBotTwo	53	40270	dungeon.are	fighting	59	0	fight	kick		Your kick hits Kaldr Lord of Rime.	-	-
+1797766300	cmd	DaBotTwo	53	40270	dungeon.are	fighting	54	0	fight	kick		Your kick grazes Kaldr Lord of Rime.	-	-
+1797766303	cmd	DaBotTwo	53	40270	dungeon.are	fighting	50	0	fight	kick		Your kick scratches Kaldr Lord of Rime.	-	-
