@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797748393
+LogO 1797748441
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 50
+Levl 51
 Tru  70
-Plyd 147176
+Plyd 147224
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -53,7 +53,7 @@ NoteSeq 79
 SkillDamage 119 655 50
 MeleeRatio 1068 655
 Scro 22
-Room 39800
+Room 2497
 Dungeon 0 1797745252 20806 926 786
 DRenown 1001 1001 0 20807 101 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
 DMastery drowned 2
@@ -66,11 +66,11 @@ DMastery forge 2
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  722 1133 1283 1283 532 532
-NewGold 4681
-NewPlat 7133
-NewCopp 7197
-NewSilv 15
+HMV  722 1143 1283 1300 519 539
+NewGold 70
+NewPlat 7201
+NewCopp 77
+NewSilv 62
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -164,7 +164,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797748393
+LastOut  1797748441
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -175,8 +175,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 8021
-Exp  107529
+QuestPnts 3021
+Exp  109650
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -206,8 +206,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 100
-Trai 3
+Prac 103
+Trai 4
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
@@ -224,7 +224,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 1122 1281 532
+HMVP 1132 1298 539
 Cond 0 -1 -1
 Alias / who~
 Sk 8 'axe'
@@ -1883,27 +1883,6 @@ ExDe gravecharm torc rare provenance~ Gravecharm, a torc, item level 39.
 End
 
 #O
-Vnum 39833
-Nest 0
-Name band valhalla magic~
-ShD  a band of Valhalla~
-Desc A band of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  40
-Cost 1224480
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 40 -1 2 19 0 0
-AffD 'socket' 13 -1 1 1 0 0
-ExDe band valhalla magic provenance~ a band of Valhalla, item level 40.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of Vaults of the Last Vigil (run 154), 2026-12-20; serial 1797737650000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2322,21 +2301,18 @@ ExDe ravenmantle cloak rare provenance~ Ravenmantle, a cloak, item level 47.
 End
 
 #O
-Vnum 39824
+Vnum 39837
 Nest 0
-Name cracked helm junk~
-ShD  a Cracked helm~
-Desc A Cracked helm lies here.~
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
 Wear -1
 Lev  48
-Cost 734688
+Cost 367344
 Cond 100
 Repd 0
-Val  9 9 9 9 0
-ExDe cracked helm junk provenance~ a Cracked helm, item level 48.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 1 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797744168000.
-~
+Val  48 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
@@ -2355,43 +2331,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name sturdy leggings common~
-ShD  Sturdy leggings~
-Desc Sturdy leggings lie here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy leggings common provenance~ Sturdy leggings, item level 48.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797744184000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sturdy legguards common~
-ShD  Sturdy legguards~
-Desc Sturdy legguards lie here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy legguards common provenance~ Sturdy legguards, item level 48.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797744769000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2404,135 +2343,6 @@ Cond 100
 Repd 0
 Val  48 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name flail hawk magic~
-ShD  a flail of the Hawk~
-Desc A flail of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  48
-Cost 1469376
-Cond 100
-Repd 0
-Val  6 5 7 8 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 48 -1 2 18 0 0
-Affect -1 48 -1 1 2 0 0
-ExDe flail hawk magic provenance~ a flail of the Hawk, item level 48.
-Quality: magic; made for a cleric.
-Found by DaBotTwo on floor 1 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797745172000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy sleeves common~
-ShD  Sturdy sleeves~
-Desc Sturdy sleeves lie here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 48.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797745259000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name moth-eaten hood junk~
-ShD  a Moth-eaten hood~
-Desc A Moth-eaten hood lies here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe moth-eaten hood junk provenance~ a Moth-eaten hood, item level 48.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 1 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797745328000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sturdy boots common~
-ShD  Sturdy boots~
-Desc Sturdy boots lie here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy boots common provenance~ Sturdy boots, item level 48.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797745346000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  48
-Cost 367344
-Cond 100
-Repd 0
-Val  48 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound helm common~
-ShD  a Sound helm~
-Desc A Sound helm lies here.~
-Wear -1
-Lev  47
-Cost 719382
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound helm common provenance~ a Sound helm, item level 47.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797744052000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name rusted gloves junk~
-ShD  Rusted gloves~
-Desc Rusted gloves lie here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe rusted gloves junk provenance~ Rusted gloves, item level 49.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 1 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797745694000.
-~
 End
 
 #O
@@ -2543,123 +2353,6 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name frayed boots junk~
-ShD  Frayed boots~
-Desc Frayed boots lie here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe frayed boots junk provenance~ Frayed boots, item level 49.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797745997000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine bracer common~
-ShD  a Fine bracer~
-Desc A Fine bracer lies here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine bracer common provenance~ a Fine bracer, item level 49.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797746067000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name torc hawk magic~
-ShD  a torc of the Hawk~
-Desc A torc of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  49
-Cost 1499988
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-Affect -1 49 -1 2 18 0 0
-Affect -1 49 -1 1 2 0 0
-ExDe torc hawk magic provenance~ a torc of the Hawk, item level 49.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797746111000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy sleeves common~
-ShD  Sturdy sleeves~
-Desc Sturdy sleeves lie here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 49.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797745923000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name stout boots magic~
-ShD  Stout boots~
-Desc Stout boots lie here.~
-ExtF 64
-Wear -1
-Lev  49
-Cost 1499988
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 49 -1 30 13 0 0
-ExDe stout boots magic provenance~ Stout boots, item level 49.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797746232000.
-~
-End
-
-#O
-Vnum 39822
-Nest 0
-Name keen fist wraps bear magic~
-ShD  Keen fist wraps of the Bear~
-Desc Keen fist wraps of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  49
-Cost 1499988
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 49 -1 2 1 0 0
-Affect -1 49 -1 3 18 0 0
-ExDe keen fist wraps bear magic provenance~ Keen fist wraps of the Bear, item level 49.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797746427000.
-~
 End
 
 #O
@@ -2680,63 +2373,6 @@ Affect -1 50 -1 2 1 0 0
 ExDe grim signet bear magic provenance~ a Grim signet of the Bear, item level 50.
 Quality: magic; made for a monk.
 Found by DaBotTwo on floor 3 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797746640000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name frayed kite shield junk~
-ShD  a Frayed kite shield~
-Desc A Frayed kite shield lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe frayed kite shield junk provenance~ a Frayed kite shield, item level 50.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 3 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797746820000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name keen hood oak magic~
-ShD  a Keen hood of the Oak~
-Desc A Keen hood of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 50 -1 3 18 0 0
-Affect -1 50 -1 31 13 0 0
-ExDe keen hood oak magic provenance~ a Keen hood of the Oak, item level 50.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797746871000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name frayed greaves junk~
-ShD  Frayed greaves~
-Desc Frayed greaves lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe frayed greaves junk provenance~ Frayed greaves, item level 50.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797746907000.
 ~
 End
 
@@ -2786,61 +2422,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name sound sandals common~
-ShD  Sound sandals~
-Desc Sound sandals lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound sandals common provenance~ Sound sandals, item level 50.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797747805000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy torc common~
-ShD  a Sturdy torc~
-Desc A Sturdy torc lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sturdy torc common provenance~ a Sturdy torc, item level 50.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797747826000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name frayed girdle junk~
-ShD  a Frayed girdle~
-Desc A Frayed girdle lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe frayed girdle junk provenance~ a Frayed girdle, item level 50.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797747851000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2853,45 +2434,6 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sleeves oak magic~
-ShD  sleeves of the Oak~
-Desc Sleeves of the Oak lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 50 -1 31 13 0 0
-ExDe sleeves oak magic provenance~ sleeves of the Oak, item level 50.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797748169000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name vambraces breas magic~
-ShD  vambraces of Breas~
-Desc Vambraces of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Affect -1 50 -1 -7 17 0 0
-ExDe vambraces breas magic provenance~ vambraces of Breas, item level 50.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797746822000.
-~
 End
 
 #O
@@ -2920,6 +2462,16 @@ Nest 0
 Wear -1
 Lev  30
 Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
 Cond 100
 Repd 0
 End

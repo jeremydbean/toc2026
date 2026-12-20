@@ -38861,3 +38861,63 @@
 1797748395	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'sound sandals'	A) Sound sandals -- Common, item level 50 // B) sandals of Breas -- Magic, item level 15 (worn) //                        A            B	-	+
 1797748397	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'frayed greaves'	A) Frayed greaves -- Junk, item level 50 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
 1797748398	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'keen hood oak'	A) a Keen hood of the Oak -- Magic, item level 50 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
+1797748400	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'frayed kite shield'	A) a Frayed kite shield -- Junk, item level 50 // B) a shield of Valhalla -- Magic, item level 39 (worn) //                        A            B	-	+
+1797748402	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'keen fist wraps bear'	A) Keen fist wraps of the Bear -- Magic, item level 49 // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
+1797748404	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'stout boots'	A) Stout boots -- Magic, item level 49 // B) sandals of Breas -- Magic, item level 15 (worn) //                        A            B	-	+
+1797748405	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'sturdy sleeves'	A) Sturdy sleeves -- Common, item level 49 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797748407	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'torc hawk'	A) a torc of the Hawk -- Magic, item level 49 // B) Gravecharm, a torc -- Rare, item level 39 (worn) //                        A            B	-	+
+1797748409	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'fine bracer'	A) a Fine bracer -- Common, item level 49 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
+1797748411	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'frayed boots'	A) Frayed boots -- Junk, item level 49 // B) sandals of Breas -- Magic, item level 15 (worn) //                        A            B	-	+
+1797748412	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'rusted gloves'	A) Rusted gloves -- Junk, item level 49 // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
+1797748414	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'sound helm'	A) a Sound helm -- Common, item level 47 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
+1797748416	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'sturdy boots'	A) Sturdy boots -- Common, item level 48 // B) sandals of Breas -- Magic, item level 15 (worn) //                        A            B	-	+
+1797748418	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'moth-eaten hood'	A) a Moth-eaten hood -- Junk, item level 48 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
+1797748419	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'flail hawk'	A) a flail of the Hawk -- Magic, item level 48 // B) nothing -- the slot is empty //                        A            B	-	+
+1797748421	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'sturdy legguards'	A) Sturdy legguards -- Common, item level 48 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797748423	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'sturdy leggings'	A) Sturdy leggings -- Common, item level 48 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797748424	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'cracked helm'	A) a Cracked helm -- Junk, item level 48 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
+1797748426	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'band valhalla'	A) a band of Valhalla -- Magic, item level 40 // B) a Superior signet of the Hawk -- Magic, item level 14 (worn) //                        A            B	-	+
+1797748428	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'oakband bracer'	A) Oakband, a bracer -- Rare, item level 27 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
+1797748429	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	2	-	wear	upgrade	You stop using a Grim signet of the Bear. // You wear a band of Valhalla on your left finger. // You stop using a band of Valhalla.	-	+
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39828	vambraces of Breas	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39828	sleeves of the Oak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39831	a Frayed girdle	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39834	a Sturdy torc	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39826	Sound sandals	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39825	Frayed greaves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39824	a Keen hood of the Oak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39829	a Frayed kite shield	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39822	Keen fist wraps of the Bear	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39826	Stout boots	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39828	Sturdy sleeves	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39834	a torc of the Hawk	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39832	a Fine bracer	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39826	Frayed boots	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39827	Rusted gloves	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39824	a Sound helm	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39826	Sturdy boots	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39824	a Moth-eaten hood	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39828	Sturdy sleeves	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39820	a flail of the Hawk	type=weapon level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39825	Sturdy legguards	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39825	Sturdy leggings	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39824	a Cracked helm	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	got	DaBotTwo	50	39800	dungeon.are	39903	a clear ruby	treasure	18	367488	salvage	-
+1797748430	item	DaBotTwo	50	39800	dungeon.are	39833	a band of Valhalla	type=armor level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797748430	coin	DaBotTwo	50	39800	dungeon.are	+21887580	other	salvage	-	7201706277
+1797748430	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a clear ruby. // 24 pieces: 21p 88g 75s 80c.	-	-
+1797748430	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	aquest	points	Quest Points: 8021	-	-
+1797748431	census	-	0	0	-	herbs=58/150 components=29/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=16 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=20 mobs_fought=20 secs=900
+1797748432	area	DaBotTwo	50	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	4383	west
+1797748432	cmd	DaBotTwo	50	4649	dresden_xmas.are	standing	63	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797748434	cmd	DaBotTwo	50	2401	dresden_xmas.are	standing	63	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797748435	cmd	DaBotTwo	50	2410	dresden_xmas.are	standing	63	0	-	up		Climbing the Christmas Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1797748437	cmd	DaBotTwo	50	2411	dresden_xmas.are	standing	63	0	-	up		It is pitch black ... 	-	-
+1797748438	cmd	DaBotTwo	50	2414	dresden_xmas.are	standing	63	0	-	up		Top of the tree. //   The branches begin to get smaller and the leaf cover thinner as you climb // higher.  When you look up you are almost blinded by a brilliant light	-	+
+1797748439	cmd	DaBotTwo	50	2497	dresden_xmas.are	standing	63	0	-	up		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797748441	level	DaBotTwo	51	2497	dresden_xmas.are	50	51	Monk 	1	109650	1942	aquest
+1797748441	cmd	DaBotTwo	51	2497	dresden_xmas.are	standing	63	36	-	aquest	buy hero	You raise a level!  Your gain is: 10/1143 hp, 17/1300 m, 7/539 end 3/103 prac. // [INFO] DaBotTwo is now a hero!	-	-
+1797748441	cmd	DaBotTwo	51	2497	dresden_xmas.are	standing	63	0	-	spells		You know no spells.	-	-
+1797748441	cmd	DaBotTwo	51	2497	dresden_xmas.are	standing	63	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               88%  	-	+
+1797748442	cmd	DaBotTwo	51	4207	dresden_xmas.are	standing	63	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797748444	cmd	DaBotTwo	51	4202	dresden_xmas.are	standing	63	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
