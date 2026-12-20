@@ -48609,3 +48609,35 @@
 1797783662	cmd	DaBotTwo	53	40078	dungeon.are	fighting	71	0	fight	kick		Your kick injures The Demi-Lich.	-	-
 1797783665	cmd	DaBotTwo	53	40078	dungeon.are	fighting	71	0	fight	time		It is 3 o'clock am, Day of the Bull, 29th the Month of the Old Forces. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Sun Dec 20 16:21:05 2026	-	+
 1797783665	cmd	DaBotTwo	53	40078	dungeon.are	fighting	71	0	fight	kick		Your kick hits The Demi-Lich.	-	-
+1797783668	got	DaBotTwo	53	40078	dungeon.are	39824	a Fine helm	armor	53	14331306	autoloot	corpse of The Demi-Lich
+1797783668	coin	DaBotTwo	53	40078	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	8065623200
+1797783668	coin	DaBotTwo	53	40078	dungeon.are	+106	loot	kick	corpse of The Demi-Lich	8065623306
+1797783668	cmd	DaBotTwo	53	40078	dungeon.are	fighting	69	2	fight	kick		Your kick scratches The Demi-Lich. // The Demi-Lich is DEAD!! // You receive 132 experience points.	-	+
+1797783671	cmd	DaBotTwo	53	40078	dungeon.are	standing	69	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 53 (2/21 cleared), 210 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797783671	cmd	DaBotTwo	53	40078	dungeon.are	standing	69	0	-	unlock	east	*Click*	-	-
+1797783672	cmd	DaBotTwo	53	40078	dungeon.are	standing	69	0	-	open	east	Ok.	-	-
+1797783672	cmd	DaBotTwo	53	40079	dungeon.are	standing	69	0	-	east		A sealed burial vault //   The air is cold and smells of wet stone and old incense.  Candle stubs // line a ledge, every one burned to the stone.  An iron-bound chest sits in	-	+
+1797783672	cmd	DaBotTwo	53	40079	dungeon.are	standing	69	0	-	east		Alas, you cannot go that way.	-	-
+1797783673	cmd	DaBotTwo	53	40079	dungeon.are	standing	69	0	-	unlock	chest	*Click*	-	-
+1797783674	cmd	DaBotTwo	53	40079	dungeon.are	standing	69	0	-	open	chest	Ok.	-	-
+1797783674	got	DaBotTwo	53	40079	dungeon.are	39956	a radiant gloomstone	treasure	36	3857112	get	an iron-bound chest
+1797783674	got	DaBotTwo	53	40079	dungeon.are	39829	a Fine buckler	armor	53	14331306	get	an iron-bound chest
+1797783674	coin	DaBotTwo	53	40079	dungeon.are	+42990000	loot	get	an iron-bound chest	8108613306
+1797783674	cmd	DaBotTwo	53	40079	dungeon.are	standing	69	0	-	get	all chest	You get a radiant gloomstone from an iron-bound chest. // You get a Fine buckler from an iron-bound chest. // Not an upgrade: -1% damage per round over a shield of Valhalla.	-	+
+1797783675	cmd	DaBotTwo	53	40078	dungeon.are	standing	69	0	-	west		A crooked stair landing //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797783677	cmd	DaBotTwo	53	40069	dungeon.are	standing	69	0	-	south		A stair going down //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.  A narrow stair	-	+
+1797783678	cmd	DaBotTwo	53	40069	dungeon.are	standing	69	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ Kolbra the Faithful! // Kolbra the Faithful parries your attack. // Your punch ^^^ DESTROYS ^^^ Kolbra the Faithful!	-	-
+1797783681	cmd	DaBotTwo	53	40069	dungeon.are	fighting	71	0	fight	kick		Your kick maims Kolbra the Faithful!	-	-
+1797783684	cmd	DaBotTwo	53	40069	dungeon.are	fighting	68	0	fight	kick		Your kick scratches Kolbra the Faithful.	-	-
+1797783687	cmd	DaBotTwo	53	40069	dungeon.are	fighting	67	0	fight	kick		Your kick injures Kolbra the Faithful.	-	-
+1797783689	cmd	DaBotTwo	53	40069	dungeon.are	fighting	65	0	fight	kick		Your kick grazes Kolbra the Faithful.	-	-
+1797783693	cmd	DaBotTwo	53	40069	dungeon.are	fighting	62	0	fight	kick		Your kick hits Kolbra the Faithful.	-	-
+1797783696	cmd	DaBotTwo	53	40069	dungeon.are	fighting	60	0	fight	kick		Your kick grazes Kolbra the Faithful.	-	-
+1797783699	cmd	DaBotTwo	53	40069	dungeon.are	fighting	57	0	fight	kick		Your kick mauls Kolbra the Faithful.	-	-
+1797783702	cmd	DaBotTwo	53	40069	dungeon.are	fighting	55	0	fight	kick		Your kick devastates Kolbra the Faithful!	-	-
+1797783706	cmd	DaBotTwo	53	40069	dungeon.are	fighting	54	0	fight	kick		Your kick mauls Kolbra the Faithful.	-	-
+1797783709	cmd	DaBotTwo	53	40069	dungeon.are	fighting	52	0	fight	kick		Your kick scratches Kolbra the Faithful.	-	-
+1797783712	cmd	DaBotTwo	53	40069	dungeon.are	fighting	51	0	fight	time		It is 3 o'clock am, Day of the Bull, 29th the Month of the Old Forces. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Sun Dec 20 16:21:52 2026	-	+
+1797783712	cmd	DaBotTwo	53	40069	dungeon.are	fighting	51	0	fight	kick		Your kick mauls Kolbra the Faithful.	-	-
+1797783713	laid	-	0	0	-	997	component	73	a roper's tentacle	29532	lud.are	scatter
+1797783715	cmd	DaBotTwo	53	40069	dungeon.are	fighting	50	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
