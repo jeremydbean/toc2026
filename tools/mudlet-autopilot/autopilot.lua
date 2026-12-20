@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-19.6"
+AP.VERSION = "2026-12-19.7"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -425,6 +425,9 @@ function AP:reset_all()
   self.gold = nil
   self.platinum = nil
   self.skill_pct = {}
+  self.skill_cd = {}        -- cmd -> epoch when combat/buff skill may be used again
+  self.last_skill_cmd = nil
+  self.last_skill_at = 0
   self.gm_skills = nil
   self.reading_practice_until = 0
   self.stat_maxed = {}
@@ -780,9 +783,9 @@ function AP:start(mode)
   self:read_spells()
   if self.cfg.town_errands then
     self:send("score")
-    self.reading_practice_until = self:now() + 3
-    self:send("practice")
   end
+  self.reading_practice_until = self:now() + 3
+  self:send("practice")
   self:send("dungeon")
   self:wait(2)
 end
@@ -1538,11 +1541,13 @@ function AP:line(text)
   -- one "You raise a level!" a level, sent SPELLS nineteen times).
   if has(text, "You raise a level!") and self.running and self:now() > self.spells_until then
     self:read_spells()
+    self.reading_practice_until = self:now() + 3
+    self:send("practice")
   end
   -- Hunger and thirst can appear together on one line (update.c hunger_thirst_tick).
   -- Reading PRACTICE output (either global list or a guildmaster's teachable list).
   if self:now() <= (self.reading_practice_until or 0) then
-    for sk, pct_s in string.gmatch(text, "([%a][%a%s%-]-)%s+(%d+)%%") do
+    for sk, pct_s in string.gmatch(text, "([%a][%a%s%-']-)%s+(%d+)%%") do
       local clean = sk:gsub("^%s+", ""):gsub("%s+$", ""):lower()
       local pct = tonumber(pct_s)
       if clean ~= "" and pct then
@@ -1807,6 +1812,15 @@ function AP:line(text)
       and not has(text:lower(), "corpse")
       and not has(text:lower(), "pamphlet") then
     self.floor_loot_here = self.room
+  elseif self.last_skill_cmd and self:now() - (self.last_skill_at or 0) <= 4
+      and (has(text, "aren't ready") or has(text, "cooling down") or has(text, "must wait")
+           or has(text, "already affected") or has(text, "already in a")
+           or has(text, "You need a") or has(text, "You don't know")
+           or has(text, "not trained") or has(text, "can only use")
+           or has(text, "aren't skilled enough") or has(text, "You fail to")) then
+    local long_cd = has(text, "You need a") or has(text, "You don't know")
+        or has(text, "not trained") or has(text, "can only use")
+    self.skill_cd[self.last_skill_cmd] = self:now() + (long_cd and 300 or 25)
   elseif has(text, "You don't have enough gold") then
     if self.errand and self.errand.kind == "healer" then
       self.healer_blocked_until = self:now() + 300
@@ -2564,6 +2578,82 @@ function AP:quaff_draught(want_hp, want_mana)
   return false
 end
 
+local CLASS_COMBAT_SKILLS = {
+  monk = {
+    { skill = "seven-sided strike", cmd = "sevenstrike", cd = 60 },
+    { skill = "fists of fury",      cmd = "fists",       cd = 12 },
+    { skill = "blinding fists",     cmd = "blinding",    cd = 18 },
+    { skill = "kick",               cmd = "kick",        cd = 3 },
+    { skill = "bash",               cmd = "bash",        cd = 6 },
+    { skill = "trip",               cmd = "trip",        cd = 6 },
+    { skill = "dirt kicking",       cmd = "dirt",        cd = 15 },
+  },
+  warrior = {
+    { skill = "bladestorm",         cmd = "bladestorm",  cd = 60 },
+    { skill = "headsman's blow",    cmd = "headsman",    cd = 12 },
+    { skill = "sweeping strike",    cmd = "sweep",       cd = 12 },
+    { skill = "war cry",            cmd = "warcry",      cd = 30, affect = "war cry" },
+    { skill = "berserk",            cmd = "berserk",     cd = 30, affect = "berserk", min_hp = 65 },
+    { skill = "bash",               cmd = "bash",        cd = 6 },
+    { skill = "kick",               cmd = "kick",        cd = 3 },
+    { skill = "dirt kicking",       cmd = "dirt",        cd = 15 },
+  },
+  thief = {
+    { skill = "shadow dance",       cmd = "shadowdance", cd = 60 },
+    { skill = "circle",             cmd = "circle",      cd = 10 },
+    { skill = "throat jab",         cmd = "jab",         cd = 15 },
+    { skill = "hamstring",          cmd = "hamstring",   cd = 15 },
+    { skill = "trip",               cmd = "trip",        cd = 6 },
+    { skill = "dirt kicking",       cmd = "dirt",        cd = 15 },
+    { skill = "kick",               cmd = "kick",        cd = 3 },
+  },
+}
+
+local FALLBACK_COMBAT_SKILLS = {
+  { skill = "kick",         cmd = "kick", cd = 3 },
+  { skill = "bash",         cmd = "bash", cd = 6 },
+  { skill = "trip",         cmd = "trip", cd = 6 },
+  { skill = "dirt kicking", cmd = "dirt", cd = 15 },
+}
+
+local CLASS_BUFF_SKILLS = {
+  monk = {
+    { skill = "iron skin",   cmd = "iron",  affect = "iron skin",   cd = 30 },
+    { skill = "crane dance", cmd = "crane", affect = "crane dance", cd = 30 },
+  },
+}
+
+function AP:combat_skill(now)
+  if next(self.skill_pct or {}) == nil then return nil end
+  local list = CLASS_COMBAT_SKILLS[(self.class or ""):lower()] or FALLBACK_COMBAT_SKILLS
+  local aff = self.affects or {}
+  for _, sk in ipairs(list) do
+    local pct = self.skill_pct[sk.skill] or 0
+    if pct > 0 and now >= (self.skill_cd[sk.cmd] or 0) then
+      if (not sk.affect or not aff[sk.affect])
+          and (not sk.min_hp or self:hp_pct() >= sk.min_hp) then
+        return sk
+      end
+    end
+  end
+  return nil
+end
+
+function AP:buff_skill(now)
+  if next(self.skill_pct or {}) == nil then return nil end
+  local list = CLASS_BUFF_SKILLS[(self.class or ""):lower()]
+  if not list then return nil end
+  local aff = self.affects or {}
+  for _, sk in ipairs(list) do
+    if (self.skill_pct[sk.skill] or 0) > 0
+        and not aff[sk.affect]
+        and now >= (self.skill_cd[sk.cmd] or 0) then
+      return sk
+    end
+  end
+  return nil
+end
+
 function AP:decide(now)
   -- 1. In a fight.
   if self.fighting then
@@ -2601,6 +2691,13 @@ function AP:decide(now)
       self:wait(self.cfg.combat_every)
     elseif self.cfg.combat_cmd and self.cfg.combat_cmd ~= "" then
       self:send(self.cfg.combat_cmd)
+      self:wait(self.cfg.combat_every)
+    elseif self:combat_skill(now) then
+      local sk = self:combat_skill(now)
+      self.skill_cd[sk.cmd] = now + sk.cd
+      self.last_skill_cmd = sk.cmd
+      self.last_skill_at = now
+      self:send(sk.cmd)
       self:wait(self.cfg.combat_every)
     else
       self:wait(1)
@@ -3792,12 +3889,22 @@ function AP:decide_dungeon(now)
     return
   end
 
-  -- Buffs worn off, between fights.
+  -- Buffs worn off, between fights (spells and class skill stances like Monk iron skin / crane dance).
   local buff = self:buff_spell()
   if buff then
     self.buff_tried[buff] = now
     self:say("casting " .. buff .. ".")
     self:send("cast '" .. buff .. "'")
+    self:wait(2)
+    return
+  end
+  local bsk = self:buff_skill(now)
+  if bsk then
+    self.skill_cd[bsk.cmd] = now + bsk.cd
+    self.last_skill_cmd = bsk.cmd
+    self.last_skill_at = now
+    self:say("using " .. bsk.skill .. ".")
+    self:send(bsk.cmd)
     self:wait(2)
     return
   end
