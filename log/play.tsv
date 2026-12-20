@@ -51802,3 +51802,20 @@
 1797791877	cmd	DaBotTwo	54	40094	dungeon.are	fighting	63	0	fight	kick		Your kick MUTILATES A Dwarven Miner!	-	-
 1797791880	cmd	DaBotTwo	54	40094	dungeon.are	fighting	63	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch *** DEVASTATES *** A Dwarven Miner!	-	-
 1797791883	cmd	DaBotTwo	54	40094	dungeon.are	fighting	63	0	fight	nerve		You missed the nerve. // Your nerve pinch scratches A Dwarven Miner.	-	-
+1797791886	cmd	DaBotTwo	54	40094	dungeon.are	fighting	61	0	fight	nerve		You missed the nerve. // Your nerve pinch grazes A Dwarven Miner.	-	-
+1797791889	cmd	DaBotTwo	54	40094	dungeon.are	fighting	60	0	fight	nerve		You jab A Dwarven Miner with wedged fingers, paralyzing a nerve. // Your nerve pinch wounds A Dwarven Miner.	-	-
+1797791892	cmd	DaBotTwo	54	40094	dungeon.are	fighting	60	0	fight	nerve		You can't focus enough energy.	-	-
+1797791895	cmd	DaBotTwo	54	40094	dungeon.are	fighting	58	0	fight	kick		Your kick wounds A Dwarven Miner.	-	-
+1797791898	cmd	DaBotTwo	54	40094	dungeon.are	fighting	55	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797791898	cmd	DaBotTwo	54	40094	dungeon.are	fighting	55	0	fight	spells		You know no spells.	-	-
+1797791898	state	DaBotTwo	54	40094	dungeon.are	lvl=54 hp=713/1279 mana=368/1351 mv=3/560 align=-796 exp=171799 coin=8578007509 bank=0 qp=3717 prac=112 train=0 stash=1/50 remorts=1
+1797791898	cmd	DaBotTwo	54	40094	dungeon.are	fighting	55	0	fight	score		| Name:     DaBotTwo | Level:          54 | Class:      Monk | // | Played:   52 hours | Sex:          Male | Guild:      Monk | // | Age:      19 years | Race:        Human | Castle:     None |	-	+
+1797791898	cmd	DaBotTwo	54	40094	dungeon.are	fighting	55	0	fight	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               98%  	-	+
+1797791899	cmd	DaBotTwo	54	40094	dungeon.are	fighting	55	0	fight	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 54 (1/19 cleared), 201 min left. // Below waits Ulfgar the Forge-Thane: Vampiric. // This run: +0.2 levels (cap 0), 5441 experience, 65 quest points.	-	+
+1797791900	coin	DaBotTwo	54	40094	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	8578007510
+1797791900	coin	DaBotTwo	54	40094	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	8578007616
+1797791900	cmd	DaBotTwo	54	40094	dungeon.are	standing	55	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 54 (2/19 cleared), 201 min left. // Below waits Ulfgar the Forge-Thane: Vampiric. // This run: +0.2 levels (cap 0), 5567 experience, 65 quest points.	-	+
+1797791901	cmd	DaBotTwo	54	40094	dungeon.are	standing	55	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797791902	cmd	DaBotTwo	54	40097	dungeon.are	standing	55	0	-	north		A gallery of iron statues //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797791904	cmd	DaBotTwo	54	40097	dungeon.are	standing	55	0	-	kill	foe	An iron golem parries your attack. // Your punch *** DEVASTATES *** An iron golem! // Your punch wounds An iron golem.	-	-
+1797791906	laid	-	0	0	-	1600	component	55	a unicorn horn	635	ofcol.are	scatter
