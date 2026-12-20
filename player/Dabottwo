@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797750417
+LogO 1797750489
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 149200
+Plyd 149272
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,12 +50,12 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 130 694 51
-MeleeRatio 1215 694
+SkillDamage 132 695 51
+MeleeRatio 1197 695
 Scro 22
 Room 39800
-Dungeon 158 1797749731 20807 16 786
-DRenown 1005 1005 0 20807 105 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
+Dungeon 158 1797749731 20807 38 786
+DRenown 1009 1009 0 20807 109 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
 DMastery drowned 2
 DMastery bandit 3
 DMastery frost 3
@@ -66,10 +66,10 @@ DMastery forge 2
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  775 1183 1300 1300 539 539
+HMV  497 1183 1300 1300 539 539
 NewGold 8344
 NewPlat 7201
-NewCopp 3968
+NewCopp 4071
 NewSilv 62
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2310
+AchKills 2311
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -154,7 +154,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 29
 AchCount dungeon-runs 28
-AchCount dungeon-floors 80
+AchCount dungeon-floors 81
 AchCount dungeon-bosses 28
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 2
@@ -164,7 +164,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797750417
+LastOut  1797750489
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -175,8 +175,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3069
-Exp  114141
+QuestPnts 3091
+Exp  114458
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -212,9 +212,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -8
 Alig  -796
-Hit   10
-Dam   22
-ACs -9 -9 -9 -9
+Hit   7
+Dam   23
+ACs -13 -13 -13 -13
 Attr 18 13 18 18 21 8
 AMod 7 0 0 9 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -245,10 +245,10 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'sanctuary'   0  48   0   0        128          0
-AffD 'haste'   0  48   4   2    2097152          0
-AffD 'sanctuary'   0  48   0   0        128          0
-AffD 'haste'   0  48   4   2    2097152          0
+AffD 'sanctuary'   0  47   0   0        128          0
+AffD 'haste'   0  47   4   2    2097152          0
+AffD 'sanctuary'   0  47   0   0        128          0
+AffD 'haste'   0  47   4   2    2097152          0
 End
 
 #O
@@ -2412,7 +2412,7 @@ Name keen bracer draga magic~
 ShD  a Keen bracer of Draga~
 Desc A Keen bracer of Draga lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  50
 Cost 27040200
 Cond 100
@@ -2760,6 +2760,27 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name grim armband breas magic~
+ShD  a Grim armband of Breas~
+Desc A Grim armband of Breas lies here.~
+ExtF 64
+Wear 14
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 51 -1 -4 17 0 0
+Affect -1 51 -1 3 19 0 0
+ExDe grim armband breas magic provenance~ a Grim armband of Breas, item level 51.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 2 of The Deepforge of Khazrun (run 158), 2026-12-20; serial 1797750481000.
+~
 End
 
 #STASH
