@@ -51254,3 +51254,24 @@
 1797790763	laid	-	0	0	-	1508	component	59	a patch of lycanthrope fur	13	connect.are	scatter
 1797790764	cmd	DaBotTwo	54	40048	dungeon.are	fighting	92	0	fight	kick		Your kick grazes A Scorched Giant.	-	-
 1797790767	cmd	DaBotTwo	54	40048	dungeon.are	fighting	90	0	fight	kick		Your kick maims A Scorched Giant!	-	-
+1797790770	cmd	DaBotTwo	54	40048	dungeon.are	fighting	91	0	fight	kick		Your kick decimates A Scorched Giant!	-	-
+1797790770	got	DaBotTwo	54	40048	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Scorched Giant
+1797790770	coin	DaBotTwo	54	40048	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	8491498027
+1797790770	coin	DaBotTwo	54	40048	dungeon.are	+100	loot	(violence)	corpse of A Scorched Giant	8491498127
+1797790773	cmd	DaBotTwo	54	40048	dungeon.are	standing	91	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 54 (16/22 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3076 experience, 16 quest points.	-	+
+1797790773	item	DaBotTwo	54	40048	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797790773	cmd	DaBotTwo	54	40048	dungeon.are	standing	91	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
+1797790773	cmd	DaBotTwo	54	40048	dungeon.are	standing	91	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797790774	cmd	DaBotTwo	54	40047	dungeon.are	standing	91	0	-	east		A hall of broken moulds //   Slag has run and set in black glassy puddles across the floor.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797790775	cmd	DaBotTwo	54	40046	dungeon.are	standing	91	0	-	south		A quenching hall //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797790776	cmd	DaBotTwo	54	40045	dungeon.are	standing	91	0	-	south		A forge-lit corridor //   Heat breathes up through grates in the floor from fires far below. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797790778	cmd	DaBotTwo	54	40045	dungeon.are	standing	91	0	-	kill	foe	The Tidy Dwarf parries your attack. // Your punch ^^^ DESTROYS ^^^ The Tidy Dwarf! // The Tidy Dwarf dodges your attack.	-	-
+1797790780	cmd	DaBotTwo	54	40045	dungeon.are	fighting	88	0	fight	kick		Your kick scratches The Tidy Dwarf.	-	-
+1797790783	cmd	DaBotTwo	54	40045	dungeon.are	fighting	88	0	fight	kick		Your kick grazes The Tidy Dwarf.	-	-
+1797790786	cmd	DaBotTwo	54	40045	dungeon.are	fighting	87	0	fight	kick		Your kick grazes The Tidy Dwarf.	-	-
+1797790789	cmd	DaBotTwo	54	40045	dungeon.are	fighting	87	0	fight	kick		Your kick scratches The Tidy Dwarf.	-	-
+1797790792	cmd	DaBotTwo	54	40045	dungeon.are	fighting	88	0	fight	kick		Your kick wounds The Tidy Dwarf.	-	-
+1797790795	cmd	DaBotTwo	54	40045	dungeon.are	fighting	88	0	fight	kick		Your kick hits The Tidy Dwarf.	-	-
+1797790798	cmd	DaBotTwo	54	40045	dungeon.are	fighting	85	0	fight	kick		Your kick wounds The Tidy Dwarf.	-	-
+1797790802	cmd	DaBotTwo	54	40045	dungeon.are	fighting	86	0	fight	kick		Your kick grazes The Tidy Dwarf.	-	-
+1797790805	cmd	DaBotTwo	54	40045	dungeon.are	fighting	86	0	fight	kick		Your kick grazes The Tidy Dwarf.	-	-
