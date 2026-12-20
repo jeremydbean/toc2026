@@ -40636,3 +40636,20 @@
 1797753411	cmd	DaBotTwo	51	40000	dungeon.are	standing	47	26	-	dungeon	start	Found for you: a Champion's robe of Breas. // Not an upgrade: +4% toughness over a Grim robe of Branani. // Hollis Vane unlocks the grille.  "The Robbers' Roost," he says.	-	+
 1797753414	cmd	DaBotTwo	51	40000	dungeon.are	standing	47	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797753416	cmd	DaBotTwo	51	40001	dungeon.are	standing	47	0	-	east		A forgotten shrine //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A crude map of the trade roads is pinned up, the ambush spots	-	+
+1797753417	cmd	DaBotTwo	51	40001	dungeon.are	standing	47	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797753419	cmd	DaBotTwo	51	40001	dungeon.are	standing	47	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ The drunk pirate! // The drunk pirate dodges your attack. // Your punch MASSACRES The drunk pirate!	-	-
+1797753422	cmd	DaBotTwo	51	40001	dungeon.are	fighting	45	0	fight	kick		Your kick scratches The drunk pirate.	-	-
+1797753425	cmd	DaBotTwo	51	40001	dungeon.are	fighting	45	0	fight	kick		Your kick MUTILATES The drunk pirate!	-	-
+1797753427	cmd	DaBotTwo	51	40001	dungeon.are	fighting	45	0	fight	kick		Your kick injures The drunk pirate.	-	-
+1797753430	cmd	DaBotTwo	51	40001	dungeon.are	fighting	46	0	fight	kick		Your kick scratches The drunk pirate.	-	-
+1797753434	cmd	DaBotTwo	51	40001	dungeon.are	fighting	46	0	fight	kick		Your kick scratches The drunk pirate.	-	-
+1797753437	coin	DaBotTwo	51	40001	dungeon.are	+2	loot	autoloot	corpse of The drunk pirate	7452308273
+1797753437	coin	DaBotTwo	51	40001	dungeon.are	+94	loot	(violence)	corpse of The drunk pirate	7452308367
+1797753437	cmd	DaBotTwo	51	40001	dungeon.are	standing	44	0	-	kick		You aren't fighting anyone.	-	-
+1797753437	cmd	DaBotTwo	51	40001	dungeon.are	standing	44	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 51 (1/16 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797753438	cmd	DaBotTwo	51	40002	dungeon.are	standing	44	0	-	north		A torchlit tunnel //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797753439	laid	-	0	0	-	1483	component	77	a vial of medusa eye fluid	1465	htower.are	scatter
+1797753440	cmd	DaBotTwo	51	40001	dungeon.are	standing	45	0	-	south		A forgotten shrine //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A crude map of the trade roads is pinned up, the ambush spots	-	+
+1797753441	cmd	DaBotTwo	51	40018	dungeon.are	standing	45	0	-	south		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797753442	cmd	DaBotTwo	51	40018	dungeon.are	standing	45	0	-	fill	skin spring	Your container is full.	-	-
+1797753444	cmd	DaBotTwo	51	40018	dungeon.are	standing	45	0	-	sleep		You go to sleep.	-	-
