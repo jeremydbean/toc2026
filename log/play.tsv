@@ -33238,3 +33238,31 @@
 1797732223	cmd	Trentlin	14	40081	dungeon.are	standing	99	0	-	scan		an evil wight                      -to the South.	-	-
 1797732225	cmd	Trentlin	14	40081	dungeon.are	standing	99	0	-	compare	m	A) a robe of Valhalla -- Magic, item level 14 // B) a Keen breastplate of the Hawk -- Magic, item level 13 (worn) //                        A            B	-	+
 1797732233	cmd	Trentlin	14	40081	dungeon.are	standing	100	0	-	compare	mitt	A) a pair of pebble-hide mitts, item level 14 // B) Superior gloves of Valhalla -- Magic, item level 9 (worn) //                        A            B	-	+
+1797732241	cmd	Trentlin	14	40081	dungeon.are	standing	100	0	-	wear	mitt	You stop using Superior gloves of Valhalla. // You wear a pair of pebble-hide mitts on your hands.	-	-
+1797732242	cmd	Trentlin	14	40081	dungeon.are	standing	90	0	-	look		A collapsed ossuary //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797732243	cmd	Trentlin	14	40082	dungeon.are	standing	90	0	-	south		A sunken mourning chapel //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1797732245	coin	Trentlin	14	40082	dungeon.are	+1000	loot	autogold	corpse of an evil wight	24272005752
+1797732245	coin	Trentlin	14	40082	dungeon.are	+42	loot	autogold	corpse of an evil wight	24272005794
+1797732245	coin	Trentlin	14	40082	dungeon.are	+50000	loot	autogold	corpse of an evil wight	24272055794
+1797732245	cmd	Trentlin	14	40082	dungeon.are	standing	90	1	-	bs	w	Your backstab decimates an evil wight! // Your backstab maims an evil wight! // Your backstab decimates an evil wight!	-	+
+1797732248	cmd	Trentlin	14	40082	dungeon.are	standing	90	0	-	look	in co	Corpse of an evil wight contains: //      Nothing.	-	-
+1797732250	cmd	Trentlin	14	40083	dungeon.are	standing	90	0	-	east		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.  A faint	-	+
+1797732252	cmd	Trentlin	14	40083	dungeon.are	standing	90	0	-	bs	c	Your backstab misses the carrion crawler.	-	-
+1797732253	skill	Trentlin	14	40083	dungeon.are	dodge	76	77	success	(violence)
+1797732262	coin	Trentlin	14	40083	dungeon.are	+2	loot	autogold	corpse of the carrion crawler	24272055796
+1797732263	cmd	Trentlin	14	40083	dungeon.are	standing	89	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797732269	cmd	Trentlin	14	40083	dungeon.are	standing	89	0	-	search		You find a hidden way south!	-	-
+1797732273	cmd	Trentlin	14	40087	dungeon.are	standing	89	0	-	south		A forgotten shrine //   A lid lies broken beside an open coffin, and the coffin is empty.  The // air is cold and smells of wet stone and old incense.  A shrine of pale	-	+
+1797732273	cmd	Trentlin	14	40087	dungeon.are	standing	89	0	-	unlock	ches	I see no ches here.	-	-
+1797732278	cmd	Trentlin	14	40087	dungeon.are	standing	89	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797732278	cmd	Trentlin	14	40083	dungeon.are	standing	89	0	-	north		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.  A faint	-	+
+1797732279	cmd	Trentlin	14	40084	dungeon.are	standing	89	0	-	east		A crooked stair landing //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797732280	cmd	Trentlin	14	40084	dungeon.are	standing	89	0	-	bs	w	They aren't here.	-	-
+1797732282	cmd	Trentlin	14	40084	dungeon.are	standing	89	0	-	bs	a	Your backstab hits the dark apparition. // Your backstab wounds the dark apparition. // Your backstab decimates the dark apparition!	-	-
+1797732286	coin	Trentlin	14	40084	dungeon.are	+2	loot	autogold	corpse of the dark apparition	24272055798
+1797732289	cmd	Trentlin	14	40084	dungeon.are	standing	89	0	-	look	in co	Corpse of the dark apparition contains: //      a pale mana draught	-	-
+1797732291	cmd	Trentlin	14	40085	dungeon.are	standing	89	0	-	east		A collapsed ossuary //   Something has gnawed the edges of the burial shelves.  Roots have pushed // through the ceiling and hang down like grey hair.	-	+
+1797732293	cmd	Trentlin	14	40085	dungeon.are	standing	89	0	-	west		The putrid zombie lunges into your path before you can get away! // The putrid zombie's claw misses you.	-	-
+1797732293	cmd	Trentlin	14	40085	dungeon.are	fighting	89	0	fight	scan		Cassius the Deep Warden            -to the South.	-	-
+1797732295	cmd	Trentlin	14	40085	dungeon.are	fighting	89	0	fight	trip		You trip the putrid zombie and the putrid zombie goes down! // Your trip grazes the putrid zombie.	-	-
+1797732302	cmd	Trentlin	14	40085	dungeon.are	fighting	90	0	fight	trip		You trip the putrid zombie and the putrid zombie goes down! // Your trip scratches the putrid zombie.	-	-
