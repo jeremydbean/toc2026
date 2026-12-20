@@ -35073,3 +35073,25 @@
 1797737428	cmd	DaBotTwo	39	40081	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
 1797737429	cmd	DaBotTwo	39	40081	dungeon.are	standing	73	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 38 (16/22 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 7569 experience, 207 quest points.	-	+
 1797737429	cmd	DaBotTwo	39	40082	dungeon.are	standing	73	0	-	south		A dripping catacomb //   Water drips from the ceiling and pools between the flagstones.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797737430	cmd	DaBotTwo	39	40082	dungeon.are	standing	73	0	-	kill	foe	Your punch MANGLES a champion ghost! // Your punch *** DEVASTATES *** a champion ghost! // A champion ghost dodges your attack.	-	-
+1797737433	cmd	DaBotTwo	39	40082	dungeon.are	fighting	73	0	fight	kick		Your kick grazes a champion ghost.	-	-
+1797737436	cmd	DaBotTwo	39	40082	dungeon.are	fighting	73	0	fight	kick		Your kick hits a champion ghost.	-	-
+1797737439	cmd	DaBotTwo	39	40082	dungeon.are	fighting	70	0	fight	kick		Your kick misses a champion ghost.	-	-
+1797737442	cmd	DaBotTwo	39	40082	dungeon.are	fighting	67	0	fight	kick		Your kick scratches a champion ghost.	-	-
+1797737442	got	DaBotTwo	39	40082	dungeon.are	39829	a shield of Valhalla	armor	39	1193868	autoloot	corpse of a champion ghost
+1797737442	coin	DaBotTwo	39	40082	dungeon.are	+2	loot	autoloot	corpse of a champion ghost	7090110636
+1797737442	coin	DaBotTwo	39	40082	dungeon.are	+74	loot	(violence)	corpse of a champion ghost	7090110710
+1797737445	cmd	DaBotTwo	39	40082	dungeon.are	fighting	65	0	fight	wear	'shield valhalla'	You stop using a Stout shield. // You wear a shield of Valhalla as a shield.	-	-
+1797737445	cmd	DaBotTwo	39	40082	dungeon.are	fighting	66	0	fight	wear	'shield valhalla'	You do not have that item.	-	-
+1797737445	cmd	DaBotTwo	39	40082	dungeon.are	fighting	66	0	fight	kick		Your kick grazes A Smokey Wraith.	-	-
+1797737448	cmd	DaBotTwo	39	40082	dungeon.are	fighting	66	0	fight	kick		Your kick hits A Smokey Wraith.	-	-
+1797737448	coin	DaBotTwo	39	40082	dungeon.are	+2	loot	autoloot	corpse of A Smokey Wraith	7090110712
+1797737448	coin	DaBotTwo	39	40082	dungeon.are	+74	loot	(violence)	corpse of A Smokey Wraith	7090110786
+1797737451	cmd	DaBotTwo	39	40082	dungeon.are	standing	65	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 38 (18/22 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 7869 experience, 207 quest points.	-	+
+1797737452	cmd	DaBotTwo	39	40083	dungeon.are	standing	65	0	-	east		A stair going down //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.  A narrow	-	+
+1797737452	cmd	DaBotTwo	39	40083	dungeon.are	standing	65	0	-	east		Alas, you cannot go that way.	-	-
+1797737453	cmd	DaBotTwo	39	40083	dungeon.are	standing	65	0	-	kill	foe	Durnak Warden of the Dark parries your attack. // Your punch MANGLES Durnak Warden of the Dark! // Your punch === OBLITERATES === Durnak Warden of the Dark!	-	-
+1797737456	cmd	DaBotTwo	39	40083	dungeon.are	fighting	66	0	fight	kick		Your kick misses Durnak Warden of the Dark.	-	-
+1797737459	cmd	DaBotTwo	39	40083	dungeon.are	fighting	66	0	fight	kick		Your kick misses Durnak Warden of the Dark.	-	-
+1797737461	cmd	DaBotTwo	39	40083	dungeon.are	fighting	64	0	fight	kick		Your kick hits Durnak Warden of the Dark.	-	-
+1797737464	cmd	DaBotTwo	39	40083	dungeon.are	fighting	64	0	fight	kick		Your kick injures Durnak Warden of the Dark.	-	-
