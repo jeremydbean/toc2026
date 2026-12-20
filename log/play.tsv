@@ -33547,3 +33547,9 @@
 1797733023	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	gain	convert	Mizry the assassin helps you apply your practice to training	-	-
 1797733023	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	gain	convert	Mizry the assassin helps you apply your practice to training	-	-
 1797733025	cmd	Trentlin	16	4532	dresden_xmas.are	standing	89	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // stealth            5     track              1     	-	+
+1797733027	cmd	Trentlin	16	4532	dresden_xmas.are	standing	90	0	-	north		Complete Darkness! //   You are enveloped by complete darkness as you enter this room!  As you stop an // look for the exit you can tell you are not alone...	-	+
+1797733029	cmd	Trentlin	16	4532	dresden_xmas.are	standing	90	0	-	gain		group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // stealth            5     track              1     	-	+
+1797733031	cmd	Trentlin	16	4207	dresden_xmas.are	standing	90	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797733033	cmd	Trentlin	16	4208	dresden_xmas.are	standing	90	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1797733034	coin	Trentlin	16	4208	dresden_xmas.are	-700000	spent	heal	-	24272438562
+1797733034	cmd	Trentlin	16	4208	dresden_xmas.are	standing	90	0	-	heal	refre	Santa Claus utters the words 'candusima'. // You feel fully refreshed! (7 castings, 70 gold.)	-	-
