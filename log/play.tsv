@@ -48842,3 +48842,8 @@
 1797784129	laid	-	0	0	-	1038	herb	51	a piece of kelp	2170	hood.are	scatter
 1797784208	laid	-	0	0	-	1039	herb	53	a huckleberry	8837	kerofk.are	scatter
 1797784208	laid	-	0	0	-	1040	component	80	a glass encased wing of a fairy	5253	oldthalo.are	scatter
+1797784251	laid	-	0	0	-	1041	component	82	a vial of purple worm stinger poison	1315	htower.are	scatter
+1797784251	cmd	DaBotTwo	54	40091	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1797784253	cmd	DaBotTwo	54	40090	dungeon.are	standing	99	0	-	south		The foot of the stair //   Water drips from the ceiling and pools between the flagstones.  Roots // have pushed through the ceiling and hang down like grey hair.  The stair	-	+
+1797784254	cmd	DaBotTwo	54	40093	dungeon.are	standing	99	0	-	south		A cold embalming room //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797784255	cmd	DaBotTwo	54	40093	dungeon.are	standing	99	0	-	kill	foe	Your punch *** DEVASTATES *** The Demi-Lich! // Your punch misses The Demi-Lich. // The Demi-Lich dodges your attack.	-	-
