@@ -45098,3 +45098,33 @@
 1797770771	cmd	DaBotTwo	53	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797770773	cmd	DaBotTwo	53	40253	dungeon.are	standing	100	0	-	south		A frost-rimed landing //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
 1797770774	cmd	DaBotTwo	53	40254	dungeon.are	standing	100	0	-	west		A cave of packed snow //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // The floor is a sheet of black ice, treacherous underfoot.	-	+
+1797770775	cmd	DaBotTwo	53	40255	dungeon.are	standing	100	0	-	north		A frozen gallery //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797770777	cmd	DaBotTwo	53	40260	dungeon.are	standing	100	0	-	north		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Your breath smokes // in the air and freezes on your collar.	-	+
+1797770778	cmd	DaBotTwo	53	40261	dungeon.are	standing	100	0	-	north		A wind-scoured passage //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797770779	cmd	DaBotTwo	53	40262	dungeon.are	standing	100	0	-	west		A cave of black ice //   Icicles as long as spears hang from the ceiling.  Old furs lie frozen // stiff in a corner, their owner long gone.	-	+
+1797770781	cmd	DaBotTwo	53	40265	dungeon.are	standing	100	0	-	north		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Frost feathers every // surface in delicate white ferns.	-	+
+1797770782	cmd	DaBotTwo	53	40266	dungeon.are	standing	100	0	-	north		The shore of a frozen lake //   Icicles as long as spears hang from the ceiling.  Your breath smokes in // the air and freezes on your collar.	-	+
+1797770783	cmd	DaBotTwo	53	40268	dungeon.are	standing	100	0	-	east		A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.  The ice underfoot is	-	+
+1797770785	cmd	DaBotTwo	53	40269	dungeon.are	standing	100	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison wounds you. // An antechamber of black ice	-	+
+1797770786	cmd	DaBotTwo	53	40269	dungeon.are	standing	98	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1797770789	cmd	DaBotTwo	53	40270	dungeon.are	standing	98	0	-	east		The hall of the frozen throne //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.  A throne carved from a	-	+
+1797770791	cmd	DaBotTwo	53	40270	dungeon.are	fighting	89	0	fight	kick		Your kick injures a Giant.	-	-
+1797770794	cmd	DaBotTwo	53	40270	dungeon.are	fighting	83	0	fight	kick		Your kick mauls a Giant.	-	-
+1797770797	coin	DaBotTwo	53	40270	dungeon.are	+2	loot	autoloot	corpse of a Giant	7775465664
+1797770797	coin	DaBotTwo	53	40270	dungeon.are	+102	loot	kick	corpse of a Giant	7775465766
+1797770797	cmd	DaBotTwo	53	40270	dungeon.are	fighting	48	1	fight	kick		Your kick MASSACRES a Giant! // A Giant is DEAD!! // A Giant spills its guts all over the floor.	-	+
+1797770800	cmd	DaBotTwo	53	40270	dungeon.are	fighting	34	0	fight	dungeon		Rimevault of Mahn-Tor, floor 4 of 4 at level 53 (20/20 cleared), 65 min left. // Below waits Kaldr Lord of Rime: Summoner. // This run: +0.6 levels (cap 0), 9436 experience, 65 quest points.	-	+
+1797770800	cmd	DaBotTwo	53	40270	dungeon.are	fighting	34	0	fight	kill	foe	You do the best you can!	-	-
+1797770801	cmd	DaBotTwo	53	40269	dungeon.are	fighting	34	0	fight	flee		An antechamber of black ice //   Frozen footprints, far too large, lead off into the dark.  Frost feathers // every surface in delicate white ferns.  A great arch of ice opens on a	-	+
+1797770801	cmd	DaBotTwo	53	40269	dungeon.are	standing	34	0	-	dungeon		Rimevault of Mahn-Tor, floor 4 of 4 at level 53 (20/20 cleared), 65 min left. // Below waits Kaldr Lord of Rime: Summoner. // This run: +0.6 levels (cap 0), 9436 experience, 65 quest points.	-	+
+1797770802	cmd	DaBotTwo	53	40268	dungeon.are	standing	34	0	-	west		A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.  The ice underfoot is	-	+
+1797770804	cmd	DaBotTwo	53	40266	dungeon.are	standing	34	0	-	west		You choke and gag on noxious fumes that fill the air. // The shore of a frozen lake //   Icicles as long as spears hang from the ceiling.  Your breath smokes in	-	+
+1797770805	cmd	DaBotTwo	53	40265	dungeon.are	standing	34	0	-	south		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Frost feathers every // surface in delicate white ferns.	-	+
+1797770806	cmd	DaBotTwo	53	40262	dungeon.are	standing	34	0	-	south		A cave of black ice //   Icicles as long as spears hang from the ceiling.  Old furs lie frozen // stiff in a corner, their owner long gone.	-	+
+1797770807	cmd	DaBotTwo	53	40261	dungeon.are	standing	34	0	-	east		A wind-scoured passage //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797770809	cmd	DaBotTwo	53	40260	dungeon.are	standing	34	0	-	south		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Your breath smokes // in the air and freezes on your collar.	-	+
+1797770810	cmd	DaBotTwo	53	40255	dungeon.are	standing	34	0	-	south		A frozen gallery //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797770811	cmd	DaBotTwo	53	40254	dungeon.are	standing	34	0	-	south		A cave of packed snow //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // The floor is a sheet of black ice, treacherous underfoot.	-	+
+1797770812	cmd	DaBotTwo	53	40253	dungeon.are	standing	34	0	-	east		A frost-rimed landing //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797770814	cmd	DaBotTwo	53	40252	dungeon.are	standing	34	0	-	north		A Healing Room //   Every sound is muffled, as if the cold swallows it.  Somewhere ice cracks // with a sound like a breaking bone.  This is a healing room.  Nothing is	-	+
+1797770815	cmd	DaBotTwo	53	40252	dungeon.are	standing	34	0	-	sleep		You go to sleep.	-	-
