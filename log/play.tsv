@@ -32740,3 +32740,45 @@
 1797731341	cmd	Trentlin	12	40003	dungeon.are	standing	97	0	-	east		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster. // Something has gnawed the edges of the burial shelves.  Old pressure	-	+
 1797731343	coin	Trentlin	12	40003	dungeon.are	+2	loot	autogold	corpse of a shadow	24271258284
 1797731343	cmd	Trentlin	12	40003	dungeon.are	standing	97	1	-	bs	s	Your backstab decimates a shadow! // Your backstab maims a shadow! // A shadow is DEAD!!	-	+
+1797731346	cmd	Trentlin	12	40003	dungeon.are	standing	97	0	-	look	in co	Corpse of a shadow contains: //      Nothing.	-	-
+1797731346	coin	Trentlin	12	40003	dungeon.are	+14	loot	sacrifice	-	24271258298
+1797731346	cmd	Trentlin	12	40003	dungeon.are	standing	97	0	-	sacrifice	co	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797731347	cmd	Trentlin	12	40007	dungeon.are	standing	97	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A narrow burial passage	-	+
+1797731348	coin	Trentlin	12	40007	dungeon.are	+800	loot	autogold	corpse of A mummy	24271259098
+1797731348	coin	Trentlin	12	40007	dungeon.are	+18	loot	autogold	corpse of A mummy	24271259116
+1797731348	cmd	Trentlin	12	40007	dungeon.are	standing	97	1	-	bs	m	Your backstab MUTILATES A mummy! // Your backstab injures A mummy. // Your backstab DISEMBOWELS A mummy!	-	+
+1797731351	cmd	Trentlin	12	40007	dungeon.are	standing	97	0	-	look	in co	Corpse of A mummy contains: //      gloves of Branani //      a pale mana draught	-	-
+1797731355	got	Trentlin	12	40007	dungeon.are	39827	gloves of Branani	armor	12	122496	get	corpse of A mummy
+1797731355	got	Trentlin	12	40007	dungeon.are	39837	a pale mana draught	potion	12	30624	get	corpse of A mummy
+1797731355	cmd	Trentlin	12	40007	dungeon.are	standing	97	0	-	get	all co	You get gloves of Branani from corpse of A mummy. // Not an upgrade: -12% damage per round over Superior gloves of Valhalla. // You get a pale mana draught from corpse of A mummy.	-	-
+1797731356	coin	Trentlin	12	40007	dungeon.are	+16	loot	sacrifice	-	24271259132
+1797731356	cmd	Trentlin	12	40007	dungeon.are	standing	97	0	-	sacrifice	co	The Gods give you 16 copper coins for your sacrifice.	-	-
+1797731357	cmd	Trentlin	12	40007	dungeon.are	standing	97	0	-	compare	glo	A) gloves of Branani -- Magic, item level 12 // B) Superior gloves of Valhalla -- Magic, item level 9 (worn) //                        A            B	-	+
+1797731363	cmd	Trentlin	12	40007	dungeon.are	standing	97	0	-	look		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797731365	cmd	Trentlin	12	40013	dungeon.are	standing	97	0	-	south		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797731366	skill	Trentlin	12	40013	dungeon.are	backstab	75	76	success	bs
+1797731366	cmd	Trentlin	12	40013	dungeon.are	standing	97	0	-	bs	c	You have become better at backstab! // Your backstab injures the centipede. // Your backstab hits the centipede.	-	+
+1797731367	coin	Trentlin	12	40013	dungeon.are	+2	loot	autogold	corpse of the centipede	24271259134
+1797731374	cmd	Trentlin	12	40013	dungeon.are	standing	97	0	-	look	in c	Corpse of the centipede contains: //      Nothing.	-	-
+1797731374	coin	Trentlin	12	40013	dungeon.are	+22	loot	sacrifice	-	24271259156
+1797731374	cmd	Trentlin	12	40013	dungeon.are	standing	97	0	-	sacrifice	co	The Gods give you 22 copper coins for your sacrifice.	-	-
+1797731375	cmd	Trentlin	12	40021	dungeon.are	standing	97	0	-	west		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797731376	cmd	Trentlin	12	40021	dungeon.are	standing	97	0	-	bs	b	Your backstab misses a black bat.	-	-
+1797731382	coin	Trentlin	12	40021	dungeon.are	+2	loot	autogold	corpse of a black bat	24271259158
+1797731382	cmd	Trentlin	12	40021	dungeon.are	standing	97	0	-	look	in co	Corpse of a black bat contains: //      Plain vambraces //      a pale mana draught	-	-
+1797731385	coin	Trentlin	12	40021	dungeon.are	+18	loot	sacrifice	-	24271259176
+1797731385	cmd	Trentlin	12	40021	dungeon.are	standing	97	0	-	sacrifice	co all	The Gods give you 18 copper coins for your sacrifice.	-	-
+1797731385	cmd	Trentlin	12	40013	dungeon.are	standing	97	0	-	east		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797731385	cmd	Trentlin	12	40022	dungeon.are	standing	97	0	-	east		A crooked stair landing //   Roots have pushed through the ceiling and hang down like grey hair.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1797731387	cmd	Trentlin	12	40022	dungeon.are	standing	97	0	-	bs	g	Your backstab misses the Ghost.	-	-
+1797731391	coin	Trentlin	12	40022	dungeon.are	+2	loot	autogold	corpse of the Ghost	24271259178
+1797731392	cmd	Trentlin	12	40022	dungeon.are	standing	97	0	-	trip		But you aren't fighting anyone!	-	-
+1797731395	cmd	Trentlin	12	40022	dungeon.are	standing	97	0	-	look	in co	Corpse of the Ghost contains: //      Nothing.	-	-
+1797731396	coin	Trentlin	12	40022	dungeon.are	+18	loot	sacrifice	-	24271259196
+1797731396	cmd	Trentlin	12	40022	dungeon.are	standing	97	0	-	sacrifice	co	The Gods give you 18 copper coins for your sacrifice.	-	-
+1797731396	cmd	Trentlin	12	40013	dungeon.are	standing	97	0	-	west		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797731397	cmd	Trentlin	12	40007	dungeon.are	standing	97	0	-	north		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797731398	cmd	Trentlin	12	40014	dungeon.are	standing	97	0	-	north		A narrow burial passage //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1797731400	coin	Trentlin	12	40014	dungeon.are	+2	loot	autogold	corpse of the green bat	24271259198
+1797731400	cmd	Trentlin	12	40014	dungeon.are	standing	97	1	-	bs	b	Your backstab decimates the green bat! // Your backstab misses the green bat. // Your backstab devastates the green bat!	-	+
+1797731404	cmd	Trentlin	12	40014	dungeon.are	standing	98	0	-	look	in co	Corpse of the green bat contains: //      a pale healing draught	-	-
