@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-20.1"
+AP.VERSION = "2026-12-20.2"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1833,9 +1833,11 @@ function AP:line(text)
            or has(text, "already affected") or has(text, "already in a")
            or has(text, "You need a") or has(text, "You don't know")
            or has(text, "not trained") or has(text, "can only use")
+           or has(text, "cannot hold a weapon") or has(text, "can't focus enough energy")
            or has(text, "aren't skilled enough") or has(text, "You fail to")) then
     local long_cd = has(text, "You need a") or has(text, "You don't know")
         or has(text, "not trained") or has(text, "can only use")
+        or has(text, "cannot hold a weapon")
     self.skill_cd[self.last_skill_cmd] = self:now() + (long_cd and 300 or 25)
   elseif has(text, "Hermie glides down") or has(text, "WALKTO HERMIE")
       or has(text, "visiting Oak Tree Square") then
@@ -2613,6 +2615,7 @@ local CLASS_COMBAT_SKILLS = {
     { skill = "seven-sided strike", cmd = "sevenstrike", cd = 60 },
     { skill = "fists of fury",      cmd = "fists",       cd = 12 },
     { skill = "blinding fists",     cmd = "blinding",    cd = 18 },
+    { skill = "nerve damage",       cmd = "nerve",       cd = 3, min_mana = 20 },
     { skill = "kick",               cmd = "kick",        cd = 3 },
     { skill = "bash",               cmd = "bash",        cd = 6 },
     { skill = "trip",               cmd = "trip",        cd = 6 },
@@ -2650,6 +2653,7 @@ local CLASS_BUFF_SKILLS = {
   monk = {
     { skill = "iron skin",   cmd = "iron",  affect = "iron skin",   cd = 30 },
     { skill = "crane dance", cmd = "crane", affect = "crane dance", cd = 30 },
+    { skill = "steel fist",  cmd = "steel", affect = "steel fist",  cd = 30 },
   },
 }
 
@@ -2661,7 +2665,8 @@ function AP:combat_skill(now)
     local pct = self.skill_pct[sk.skill] or 0
     if pct > 0 and now >= (self.skill_cd[sk.cmd] or 0) then
       if (not sk.affect or not aff[sk.affect])
-          and (not sk.min_hp or self:hp_pct() >= sk.min_hp) then
+          and (not sk.min_hp or self:hp_pct() >= sk.min_hp)
+          and (not sk.min_mana or (self.mana or 0) >= sk.min_mana) then
         return sk
       end
     end
