@@ -49142,3 +49142,41 @@
 1797785081	cmd	DaBotTwo	54	39800	dungeon.are	standing	75	0	-	compare	'hood valhalla'	A) a hood of Valhalla -- Magic, item level 53 // B) Bloodbrow of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
 1797785083	cmd	DaBotTwo	54	39800	dungeon.are	standing	75	0	-	compare	'sound gloves'	A) Sound gloves -- Common, item level 53 // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
 1797785085	cmd	DaBotTwo	54	39800	dungeon.are	standing	75	0	-	compare	'stout sleeves'	A) Stout sleeves -- Magic, item level 53 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797785086	cmd	DaBotTwo	54	39800	dungeon.are	standing	75	6	-	wear	upgrade	You stop using Oakcoil, a signet. // You wear Grimcoil of Valhalla on your left finger. // You stop using Grimcoil of Valhalla.	-	+
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39826	Warding sandals of Draga	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39823	a Plain robe	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39832	a Plain bracer	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39825	Battleworn greaves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39820	a Plain morning star	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39826	Plain sandals	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39828	Cracked sleeves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39825	leggings of Breas	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39829	a Fine buckler	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39824	a Fine helm	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39834	a Lucky amulet of the Fox	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39826	Moth-eaten sandals	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39832	a Rusted cuff	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39824	a hood of Valhalla	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39827	Sound gloves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39828	Stout sleeves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797785087	coin	DaBotTwo	54	39800	dungeon.are	+14464170	other	salvage	-	8166069747
+1797785087	cmd	DaBotTwo	54	39800	dungeon.are	standing	75	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 16 pieces: 14p 46g 41s 70c.	-	-
+1797785087	coin	DaBotTwo	54	39800	dungeon.are	-2449920	spent	combine	-	8163619827
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797785087	item	DaBotTwo	54	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797785087	got	DaBotTwo	54	39800	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	combine	-
+1797785087	cmd	DaBotTwo	54	39800	dungeon.are	standing	75	0	-	combine	all amethyst	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear amethysts into a flawless amethyst	-	-
+1797785088	cmd	DaBotTwo	54	39800	dungeon.are	standing	75	3	-	remort		(withheld)	-	-
+1797785092	state	DaBotTwo	54	39800	dungeon.are	lvl=54 hp=952/1269 mana=1351/1351 mv=560/560 align=-796 exp=157311 coin=8163619827 bank=0 qp=3522 prac=112 train=1 stash=1/50 remorts=1
+1797785092	cmd	DaBotTwo	54	39800	dungeon.are	standing	75	0	-	score		| Name:     DaBotTwo | Level:           54 | Class:     Monk | // | Played:   51 hours | Sex:           Male | Guild:     Monk | // | Age:      19 years | Race:         Human | Castle:    None |	-	+
+1797785092	cmd	DaBotTwo	54	39800	dungeon.are	standing	75	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               97%  	-	+
+1797785095	area	DaBotTwo	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3312	west
+1797785095	cmd	DaBotTwo	54	4649	dresden_xmas.are	standing	75	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797785096	cmd	DaBotTwo	54	2401	dresden_xmas.are	standing	75	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797785098	cmd	DaBotTwo	54	2402	dresden_xmas.are	standing	75	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797785099	cmd	DaBotTwo	54	2415	dresden_xmas.are	standing	75	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797785100	cmd	DaBotTwo	54	2470	dresden_xmas.are	standing	75	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797785102	cmd	DaBotTwo	54	2471	dresden_xmas.are	standing	75	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797785103	cmd	DaBotTwo	54	4319	dresden_xmas.are	standing	75	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797785105	cmd	DaBotTwo	54	4319	dresden_xmas.are	standing	75	0	-	train	dex	Your dexterity is already at maximum.	-	-
