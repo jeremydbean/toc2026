@@ -46420,3 +46420,21 @@
 1797776398	cmd	DaBotTwo	53	40038	dungeon.are	fighting	98	0	fight	kick		Your kick hits The nasty, old troll.	-	-
 1797776401	cmd	DaBotTwo	53	40038	dungeon.are	fighting	98	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
 1797776404	cmd	DaBotTwo	53	40038	dungeon.are	fighting	98	0	fight	kick		Your kick wounds The nasty, old troll.	-	-
+1797776408	cmd	DaBotTwo	53	40038	dungeon.are	fighting	99	0	fight	kick		Your kick injures The nasty, old troll.	-	-
+1797776409	coin	DaBotTwo	53	40038	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	7868229949
+1797776409	coin	DaBotTwo	53	40038	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	7868230049
+1797776411	cmd	DaBotTwo	53	40038	dungeon.are	standing	99	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 53 (5/21 cleared), 214 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797776411	cmd	DaBotTwo	53	40038	dungeon.are	standing	99	0	-	unlock	chest	*Click*	-	-
+1797776411	cmd	DaBotTwo	53	40038	dungeon.are	standing	99	0	-	open	chest	Ok.	-	-
+1797776411	got	DaBotTwo	53	40038	dungeon.are	39837	a draught of deep mana	potion	53	7165653	get	an iron-bound chest
+1797776411	coin	DaBotTwo	53	40038	dungeon.are	+28660000	loot	get	an iron-bound chest	7896890049
+1797776411	cmd	DaBotTwo	53	40038	dungeon.are	standing	99	0	-	get	all chest	You get a draught of deep mana from an iron-bound chest. // You get 2866 gold coins from an iron-bound chest.	-	-
+1797776412	cmd	DaBotTwo	53	40039	dungeon.are	standing	99	0	-	south		A damp, spore-filled cavern //   A slow drip feeds a pool skinned over with a scum of yellow slime.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797776413	cmd	DaBotTwo	53	40039	dungeon.are	standing	99	0	-	kill	foe	A Dwarven Miner dodges your attack. // Your punch *** DEVASTATES *** A Dwarven Miner! // Your punch DISEMBOWELS A Dwarven Miner!	-	-
+1797776416	cmd	DaBotTwo	53	40039	dungeon.are	fighting	97	0	fight	kick		Your kick misses A Dwarven Miner.	-	-
+1797776418	cmd	DaBotTwo	53	40039	dungeon.are	fighting	95	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1797776421	cmd	DaBotTwo	53	40039	dungeon.are	fighting	94	0	fight	kick		Your kick wounds A Dwarven Miner.	-	-
+1797776424	cmd	DaBotTwo	53	40039	dungeon.are	fighting	93	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1797776427	cmd	DaBotTwo	53	40039	dungeon.are	fighting	93	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1797776431	cmd	DaBotTwo	53	40039	dungeon.are	fighting	94	0	fight	kick		Your kick wounds A Dwarven Miner.	-	-
+1797776434	cmd	DaBotTwo	53	40039	dungeon.are	fighting	94	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
