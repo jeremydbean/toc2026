@@ -37835,3 +37835,37 @@
 1797745563	cmd	DaBotTwo	48	40014	dungeon.are	standing	100	0	-	south		The shore of a frozen lake //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
 1797745565	cmd	DaBotTwo	48	40014	dungeon.are	standing	100	0	-	unlock	west	*Click*	-	-
 1797745565	cmd	DaBotTwo	48	40014	dungeon.are	standing	100	0	-	open	west	Ok.	-	-
+1797745565	cmd	DaBotTwo	48	40025	dungeon.are	standing	100	0	-	west		A sealed ice vault //   A low wind moans through the passages, bitterly cold.  Old furs lie // frozen stiff in a corner, their owner long gone.  An iron-bound chest	-	+
+1797745567	cmd	DaBotTwo	48	40025	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797745567	cmd	DaBotTwo	48	40025	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797745567	got	DaBotTwo	48	40025	dungeon.are	39824	a Sound helm	armor	47	719382	get	an iron-bound chest
+1797745567	coin	DaBotTwo	48	40025	dungeon.are	+2150000	loot	get	an iron-bound chest	7137013661
+1797745567	cmd	DaBotTwo	48	40025	dungeon.are	standing	100	0	-	get	all chest	You get a Sound helm from an iron-bound chest. // About the same as a Lucky circlet. // You get 215 gold coins from an iron-bound chest.	-	-
+1797745568	cmd	DaBotTwo	48	40014	dungeon.are	standing	100	0	-	east		The shore of a frozen lake //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797745570	cmd	DaBotTwo	48	40015	dungeon.are	standing	100	0	-	south		A narrow ice crevasse //   Icicles as long as spears hang from the ceiling.  The walls are sheathed // in clear ice; dark shapes are frozen inside it.	-	+
+1797745571	cmd	DaBotTwo	48	40016	dungeon.are	standing	100	0	-	south		A cold vaulted hall //   Blue light seeps through the ice from somewhere far above.  Every sound // is muffled, as if the cold swallows it.	-	+
+1797745572	cmd	DaBotTwo	48	40017	dungeon.are	standing	100	0	-	west		A cave of black ice //   Your breath smokes in the air and freezes on your collar.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797745574	cmd	DaBotTwo	48	40018	dungeon.are	standing	100	0	-	west		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  Icicles as long as // spears hang from the ceiling.	-	+
+1797745575	cmd	DaBotTwo	48	40019	dungeon.are	standing	100	0	-	west		A chamber of frozen pillars //   Frozen footprints, far too large, lead off into the dark.  Frost feathers // every surface in delicate white ferns.	-	+
+1797745576	cmd	DaBotTwo	48	40020	dungeon.are	standing	100	0	-	west		A narrow ice crevasse //   Your breath smokes in the air and freezes on your collar.  The floor is a // sheet of black ice, treacherous underfoot.  A faint draught stirs along	-	+
+1797745577	cmd	DaBotTwo	48	40021	dungeon.are	standing	100	0	-	west		A cold vaulted hall //   Frozen footprints, far too large, lead off into the dark.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797745579	cmd	DaBotTwo	48	40022	dungeon.are	standing	100	0	-	west		A cold vaulted hall //   Every sound is muffled, as if the cold swallows it.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797745580	cmd	DaBotTwo	48	40022	dungeon.are	standing	100	0	-	kill	foe	A Whitish Troll parries your attack. // A Whitish Troll dodges your attack. // Your punch *** DEVASTATES *** a Whitish Troll!	-	-
+1797745583	cmd	DaBotTwo	48	40022	dungeon.are	fighting	98	0	fight	kick		Your kick injures a Whitish Troll.	-	-
+1797745585	skill	DaBotTwo	48	40022	dungeon.are	kick	91	92	success	kick
+1797745585	cmd	DaBotTwo	48	40022	dungeon.are	fighting	99	0	fight	kick		Your kick grazes a Whitish Troll. // You have become better at kick!	-	-
+1797745588	cmd	DaBotTwo	48	40022	dungeon.are	fighting	97	0	fight	kick		Your kick grazes a Whitish Troll.	-	-
+1797745591	cmd	DaBotTwo	48	40022	dungeon.are	fighting	96	0	fight	kick		Your kick injures a Whitish Troll.	-	-
+1797745592	coin	DaBotTwo	48	40022	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7137013663
+1797745592	coin	DaBotTwo	48	40022	dungeon.are	+90	loot	(violence)	corpse of a Whitish Troll	7137013753
+1797745594	cmd	DaBotTwo	48	40022	dungeon.are	standing	96	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 47 (22/23 cleared), 215 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2249 experience, 0 quest points.	-	+
+1797745595	cmd	DaBotTwo	48	40023	dungeon.are	standing	96	0	-	north		A cracked ice corridor //   Every sound is muffled, as if the cold swallows it.  Your breath smokes // in the air and freezes on your collar.  The ice underfoot is cracked and	-	+
+1797745595	cmd	DaBotTwo	48	40024	dungeon.are	standing	96	0	-	north		You choke and gag on noxious fumes that fill the air. // A frozen stair going down //   Old furs lie frozen stiff in a corner, their owner long gone.  A low wind	-	+
+1797745596	cmd	DaBotTwo	48	40024	dungeon.are	standing	96	0	-	kill	foe	Roderick the Unyielding dodges your attack. // Your punch MUTILATES Roderick the Unyielding! // Roderick the Unyielding dodges your attack.	-	-
+1797745599	cmd	DaBotTwo	48	40024	dungeon.are	fighting	94	0	fight	kick		Your kick grazes Roderick the Unyielding.	-	-
+1797745601	cmd	DaBotTwo	48	40024	dungeon.are	fighting	94	0	fight	kick		Your kick grazes Roderick the Unyielding.	-	-
+1797745604	cmd	DaBotTwo	48	40024	dungeon.are	fighting	94	0	fight	kick		Your kick devastates Roderick the Unyielding!	-	-
+1797745607	cmd	DaBotTwo	48	40024	dungeon.are	fighting	94	0	fight	kick		Your kick mauls Roderick the Unyielding.	-	-
+1797745610	cmd	DaBotTwo	48	40024	dungeon.are	fighting	91	0	fight	kick		Your kick decimates Roderick the Unyielding!	-	-
+1797745614	cmd	DaBotTwo	48	40024	dungeon.are	fighting	89	0	fight	kick		Your kick hits Roderick the Unyielding.	-	-
+1797745617	cmd	DaBotTwo	48	40024	dungeon.are	fighting	90	0	fight	kick		Your kick devastates Roderick the Unyielding!	-	-
