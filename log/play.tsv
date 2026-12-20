@@ -31762,3 +31762,19 @@
 1797724789	cmd	DaBotTwo	30	40093	dungeon.are	standing	55	0	-	kill	foe	The Queen Wasp dodges your attack. // Your punch MUTILATES the Queen Wasp! // The Queen Wasp dodges your attack.	-	-
 1797724789	cmd	Ravagger	23	7901	redfern.are	standing	100	0	-	north		The Southern end of the hall //   You are standing in a vast hall that is dimly lit, but wherefrom the // light comes, is a mystery. The walls seem to radiate warmth and give	-	+
 1797724793	cmd	Ravagger	23	7901	redfern.are	standing	100	0	-	consider	red	Redferne is far above your level. // Redferne has many times your hit points. // Blow for blow, you would need over a hundred rounds to bring Redferne down; he would need about 3 rounds for you.	-	+
+1797724806	cmd	DaBotTwo	30	40093	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797724811	coin	DaBotTwo	30	40093	dungeon.are	+2	loot	autoloot	corpse of the Queen Wasp	7073829884
+1797724811	coin	DaBotTwo	30	40093	dungeon.are	+58	loot	(violence)	corpse of the Queen Wasp	7073829942
+1797724811	cmd	DaBotTwo	30	40093	dungeon.are	standing	77	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 29 (3/20 cleared), 221 min left. // Below waits Mother Venom High Priestess of the Fang: Stoneskin. // This run: +2.6 levels (cap 0), 5528 experience, 316 quest points.	-	+
+1797724812	cmd	DaBotTwo	30	40094	dungeon.are	standing	77	0	-	east		A corridor of loose flagstones //   Faded paintings show priests feeding something in a pit.  Flowers the // size of shields open slowly, breathing out a heavy perfume.  Some of the	-	+
+1797724813	area	Ravagger	23	4207	dresden_xmas.are	redfern.are	dresden_xmas.are	104	recall
+1797724813	cmd	Ravagger	23	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797724813	cmd	DaBotTwo	30	40094	dungeon.are	standing	77	0	-	kill	foe	The giant lizard parries your attack. // Your punch grazes the giant lizard. // Your punch grazes the giant lizard.	-	-
+1797724824	cmd	Ravagger	23	4207	dresden_xmas.are	standing	100	0	-	heal		You can't do that here -- there is no healer.	-	-
+1797724829	cmd	Ravagger	23	4207	dresden_xmas.are	standing	100	0	-	consider	gr	The Grinch is far above your level. // The Grinch has many times your hit points. // Blow for blow, you would need over a hundred rounds to bring The Grinch down; he would need about 2 rounds for you.	-	+
+1797724829	got	DaBotTwo	30	40094	dungeon.are	39834	a Sturdy amulet	armor	30	459180	autoloot	corpse of the giant lizard
+1797724829	coin	DaBotTwo	30	40094	dungeon.are	+2	loot	autoloot	corpse of the giant lizard	7073829944
+1797724829	coin	DaBotTwo	30	40094	dungeon.are	+50	loot	(violence)	corpse of the giant lizard	7073829994
+1797724829	cmd	DaBotTwo	30	40094	dungeon.are	standing	72	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 29 (4/20 cleared), 220 min left. // Below waits Mother Venom High Priestess of the Fang: Stoneskin. // This run: +2.6 levels (cap 0), 5628 experience, 316 quest points.	-	+
+1797724830	cmd	DaBotTwo	30	40095	dungeon.are	standing	72	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A courtyard swallowed by trees	-	+
+1797724831	cmd	DaBotTwo	30	40095	dungeon.are	standing	71	0	-	kill	foe	Your punch hits a black cat. // Your punch misses a black cat. // A black cat parries your attack.	-	-
