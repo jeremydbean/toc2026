@@ -33965,3 +33965,14 @@
 1797734548	cmd	DaBotTwo	33	40235	dungeon.are	standing	51	0	-	fill	skin spring	Your container is full.	-	-
 1797734549	cmd	DaBotTwo	33	40235	dungeon.are	standing	53	0	-	sleep		You go to sleep.	-	-
 1797734740	cmd	DaBotTwo	33	40235	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797734741	cmd	DaBotTwo	33	40234	dungeon.are	standing	100	0	-	east		A sunken mushroom grove //   Pale threads of fungus web the walls and creak softly when touched. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797734743	cmd	DaBotTwo	33	40233	dungeon.are	standing	100	0	-	east		A cave of glowing caps //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797734744	cmd	DaBotTwo	33	40233	dungeon.are	standing	100	0	-	kill	foe	The troll parries your attack. // The troll parries your attack. // The troll dodges your attack.	-	-
+1797734747	cmd	DaBotTwo	33	40233	dungeon.are	fighting	97	0	fight	kick		Your kick misses the troll.	-	-
+1797734750	cmd	DaBotTwo	33	40233	dungeon.are	fighting	95	0	fight	kick		Your kick misses the troll.	-	-
+1797734753	cmd	DaBotTwo	33	40233	dungeon.are	fighting	94	0	fight	kick		Your kick scratches the troll.	-	-
+1797734755	cmd	DaBotTwo	33	40233	dungeon.are	fighting	93	0	fight	kick		Your kick scratches the troll.	-	-
+1797734758	cmd	DaBotTwo	33	40233	dungeon.are	fighting	92	0	fight	kick		Your kick misses the troll.	-	-
+1797734761	cmd	DaBotTwo	33	40233	dungeon.are	fighting	90	0	fight	kick		Your kick scratches the troll.	-	-
+1797734764	skill	DaBotTwo	33	40233	dungeon.are	hand to hand	95	96	success	(violence)
+1797734764	cmd	DaBotTwo	33	40233	dungeon.are	fighting	90	0	fight	kick		Your kick scratches the troll.	-	-
