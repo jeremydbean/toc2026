@@ -35868,3 +35868,48 @@
 1797738731	cmd	DaBotTwo	43	40210	dungeon.are	standing	78	0	-	kill	foe	Your punch misses the giant. // The giant parries your attack. // The giant parries your attack.	-	-
 1797738734	cmd	DaBotTwo	43	40210	dungeon.are	fighting	75	0	fight	kick		Your kick scratches the giant.	-	-
 1797738736	cmd	DaBotTwo	43	40210	dungeon.are	fighting	74	0	fight	kick		Your kick misses the giant.	-	-
+1797738739	cmd	DaBotTwo	43	40210	dungeon.are	fighting	72	0	fight	kick		Your kick grazes the giant.	-	-
+1797738742	cmd	DaBotTwo	43	40210	dungeon.are	fighting	70	0	fight	kick		Your kick scratches the giant.	-	-
+1797738745	cmd	DaBotTwo	43	40210	dungeon.are	fighting	71	0	fight	kick		Your kick injures the giant.	-	-
+1797738748	cmd	DaBotTwo	43	40210	dungeon.are	fighting	71	0	fight	kick		Your kick grazes the giant.	-	-
+1797738752	cmd	DaBotTwo	43	40210	dungeon.are	fighting	71	0	fight	kick		Your kick misses the giant.	-	-
+1797738752	coin	DaBotTwo	43	40210	dungeon.are	+2	loot	autoloot	corpse of the giant	7103645764
+1797738752	coin	DaBotTwo	43	40210	dungeon.are	+78	loot	(violence)	corpse of the giant	7103645842
+1797738755	cmd	DaBotTwo	43	40210	dungeon.are	standing	71	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 42 (19/22 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3726 experience, 67 quest points.	-	+
+1797738755	got	DaBotTwo	43	40210	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797738755	cmd	DaBotTwo	43	40210	dungeon.are	standing	71	0	-	get	key	You get a tarnished vault key.	-	-
+1797738755	cmd	DaBotTwo	43	40211	dungeon.are	standing	71	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A frost-rimed landing	-	+
+1797738755	cmd	DaBotTwo	43	40211	dungeon.are	standing	71	0	-	north		Alas, you cannot go that way.	-	-
+1797738756	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1797738759	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	compare	'leggings branani'	A) leggings of Branani -- Magic, item level 43 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797738761	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	compare	'fine tower shield'	A) a Fine tower shield -- Common, item level 43 // B) a shield of Valhalla -- Magic, item level 39 (worn) //                        A            B	-	+
+1797738763	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	compare	'sound coif'	A) a Sound coif -- Common, item level 42 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
+1797738765	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	compare	'girdle elestair'	A) a girdle of Elestair -- Magic, item level 42 // B) Runecinch of Breas -- Epic, item level 25 (worn) //                        A            B	-	+
+1797738766	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	compare	'plain pendant'	A) a Plain pendant -- Common, item level 42 // B) a Grim amulet -- Magic, item level 5 (worn) //                        A            B	-	+
+1797738768	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	compare	'fine gloves'	A) Fine gloves -- Common, item level 42 // B) Irongrasp gloves -- Rare, item level 15 (worn) //                        A            B	-	+
+1797738770	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	compare	'jerkin bear'	A) a jerkin of the Bear -- Magic, item level 26 // B) a Grim jerkin of Breas -- Magic, item level 41 (worn) //                        A            B	-	+
+1797738771	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797738773	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	1	-	wear	upgrade	You stop using a Grim amulet. // You wear Gravecharm, a torc around your neck. // You stop using Irongrasp gloves.	-	+
+1797738773	item	DaBotTwo	43	39800	dungeon.are	39825	leggings of Branani	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797738773	item	DaBotTwo	43	39800	dungeon.are	39829	a Fine tower shield	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797738773	item	DaBotTwo	43	39800	dungeon.are	39824	a Sound coif	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797738773	item	DaBotTwo	43	39800	dungeon.are	39822	Sound fist wraps	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797738773	item	DaBotTwo	43	39800	dungeon.are	39831	a girdle of Elestair	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797738773	item	DaBotTwo	43	39800	dungeon.are	39834	a Plain pendant	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797738773	item	DaBotTwo	43	39800	dungeon.are	39827	Fine gloves	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797738773	item	DaBotTwo	43	39800	dungeon.are	39823	a jerkin of the Bear	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797738773	got	DaBotTwo	43	39800	dungeon.are	39900	a chipped ruby	treasure	1	1	salvage	-
+1797738773	item	DaBotTwo	43	39800	dungeon.are	39834	a Grim amulet	type=armor level=5 worn=0 nested=0 timer=0 cond=92 inside=0	salvage
+1797738773	coin	DaBotTwo	43	39800	dungeon.are	+6363422	other	salvage	-	7110009264
+1797738773	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a chipped ruby. // 9 pieces: 6p 36g 34s 22c.	-	-
+1797738774	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	remove	'grim mantle'	You stop using a Grim mantle.	-	-
+1797738774	item	DaBotTwo	43	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797738774	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	socket	'clear ruby' 'grim mantle'	Mirabel sets a clear ruby with a few quick turns of her pliers. // A Grim mantle has 1 socket: //   1) a clear ruby	-	-
+1797738774	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	wear	'grim mantle'	You wear a Grim mantle about your body.	-	-
+1797738775	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	compare	'irongrasp gloves'	A) Irongrasp gloves -- Rare, item level 15 // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
+1797738777	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	remove	'miregrasp fist wraps'	You stop using Miregrasp fist wraps.	-	-
+1797738777	item	DaBotTwo	43	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797738777	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	socket	'clear emerald' 'miregrasp fist wraps'	Mirabel sets a clear emerald with a few quick turns of her pliers. // Miregrasp fist wraps has 1 socket: //   1) a clear emerald	-	-
+1797738777	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	wear	'miregrasp fist wraps'	You wear Miregrasp fist wraps on your hands.	-	-
+1797738780	cmd	DaBotTwo	43	39800	dungeon.are	standing	71	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797738780	area	DaBotTwo	43	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	755	walkto
