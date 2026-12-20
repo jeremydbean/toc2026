@@ -38854,3 +38854,10 @@
 1797748383	item	DaBotTwo	50	40112	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797748383	cmd	DaBotTwo	50	39800	dungeon.are	standing	62	9	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797748383	cmd	DaBotTwo	50	39800	dungeon.are	standing	62	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797748388	cmd	DaBotTwo	50	39800	dungeon.are	standing	62	0	-	compare	'vambraces breas'	A) vambraces of Breas -- Magic, item level 50 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797748390	cmd	DaBotTwo	50	39800	dungeon.are	standing	62	0	-	compare	'sleeves oak'	A) sleeves of the Oak -- Magic, item level 50 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797748391	cmd	DaBotTwo	50	39800	dungeon.are	standing	62	0	-	compare	'frayed girdle'	A) a Frayed girdle -- Junk, item level 50 // B) Runecinch of Breas -- Epic, item level 25 (worn) //                        A            B	-	+
+1797748393	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'sturdy torc'	A) a Sturdy torc -- Common, item level 50 // B) Gravecharm, a torc -- Rare, item level 39 (worn) //                        A            B	-	+
+1797748395	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'sound sandals'	A) Sound sandals -- Common, item level 50 // B) sandals of Breas -- Magic, item level 15 (worn) //                        A            B	-	+
+1797748397	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'frayed greaves'	A) Frayed greaves -- Junk, item level 50 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797748398	cmd	DaBotTwo	50	39800	dungeon.are	standing	63	0	-	compare	'keen hood oak'	A) a Keen hood of the Oak -- Magic, item level 50 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
