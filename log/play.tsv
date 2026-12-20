@@ -32609,3 +32609,26 @@
 1797731104	coin	Trentlin	11	39800	dungeon.are	+40847739	bank	interest	bank	24271089690
 1797731106	cmd	Trentlin	11	39800	dungeon.are	standing	99	0	-	enter	dungeon	You can not enter the dungeon.	-	-
 1797731113	cmd	Trentlin	11	40000	dungeon.are	standing	99	9	-	dungeon	enter	Found for you: a Fine kite shield. // About the same as a sub issue shield. // Found for you: a Superior mantle of the Hawk.	-	+
+1797731118	cmd	Trentlin	11	40000	dungeon.are	standing	99	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797731121	cmd	Trentlin	11	40001	dungeon.are	standing	99	0	-	north		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair. // Something has gnawed the edges of the burial shelves.	-	+
+1797731122	cmd	Trentlin	11	40001	dungeon.are	standing	99	0	-	look		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair. // Something has gnawed the edges of the burial shelves.	-	+
+1797731123	cmd	Trentlin	11	40001	dungeon.are	standing	99	0	-	south		The bat lunges into your path before you can get away! // The bat's bite scratches you.	-	-
+1797731124	cmd	Trentlin	11	40001	dungeon.are	fighting	99	0	fight	scan		the wraith knight                  -to the North.	-	-
+1797731127	cmd	Trentlin	11	40001	dungeon.are	fighting	99	0	fight	trip		Your trip misses the bat.	-	-
+1797731133	coin	Trentlin	11	40001	dungeon.are	+2	loot	autogold	corpse of the bat	24271089692
+1797731135	cmd	Trentlin	11	40001	dungeon.are	standing	99	0	-	look	in co	Corpse of the bat contains: //      Nothing.	-	-
+1797731136	coin	Trentlin	11	40001	dungeon.are	+18	loot	sacrifice	-	24271089710
+1797731136	cmd	Trentlin	11	40001	dungeon.are	standing	99	0	-	sacrifice	co	The Gods give you 18 copper coins for your sacrifice.	-	-
+1797731138	cmd	Trentlin	11	40001	dungeon.are	standing	99	0	-	scan		the wraith knight                  -to the North.	-	-
+1797731140	cmd	Trentlin	11	40005	dungeon.are	standing	99	0	-	north		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  Something has // gnawed the edges of the burial shelves.	-	+
+1797731140	cmd	Trentlin	11	40005	dungeon.are	standing	99	0	-	bs	kn	Your backstab misses the wraith knight.	-	-
+1797731146	cmd	Trentlin	11	40005	dungeon.are	fighting	99	0	fight	trip		You trip the wraith knight and the wraith knight goes down! // Your trip scratches the wraith knight.	-	-
+1797731148	coin	Trentlin	11	40005	dungeon.are	+2	loot	autogold	corpse of the wraith knight	24271089712
+1797731152	cmd	Trentlin	11	40005	dungeon.are	standing	99	0	-	trip		But you aren't fighting anyone!	-	-
+1797731152	cmd	Trentlin	11	40005	dungeon.are	standing	99	0	-	look	in co	Corpse of the wraith knight contains: //      Nothing.	-	-
+1797731153	coin	Trentlin	11	40005	dungeon.are	+20	loot	sacrifice	-	24271089732
+1797731153	cmd	Trentlin	11	40005	dungeon.are	standing	99	0	-	sacrifice	co	The Gods give you 20 copper coins for your sacrifice.	-	-
+1797731153	cmd	Trentlin	11	40005	dungeon.are	standing	99	0	-	look		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  Something has // gnawed the edges of the burial shelves.	-	+
+1797731154	cmd	Trentlin	11	40005	dungeon.are	standing	100	0	-	scan		the ghoul                          -to the North.	-	-
+1797731155	cmd	Trentlin	11	40009	dungeon.are	standing	100	0	-	north		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797731156	cmd	Trentlin	11	40009	dungeon.are	standing	100	0	-	bs	g	Your backstab misses the ghoul.	-	-
