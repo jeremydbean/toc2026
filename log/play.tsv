@@ -42540,3 +42540,28 @@
 1797760176	got	DaBotTwo	52	40111	dungeon.are	39925	a perfect amethyst	treasure	30	2755080	autoloot	corpse of Ironjaw Brask the Ransom-Taker
 1797760176	coin	DaBotTwo	52	40111	dungeon.are	+1	loot	autoloot	corpse of Ironjaw Brask the Ransom-Taker	7628551587
 1797760176	coin	DaBotTwo	52	40111	dungeon.are	+104	loot	(violence)	corpse of Ironjaw Brask the Ransom-Taker	7628551691
+1797760177	cmd	DaBotTwo	52	40111	dungeon.are	standing	37	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 52 (27/27 cleared), 128 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This run: +0.7 levels (cap 0), 10504 experience, 97 quest points.	-	+
+1797760177	item	DaBotTwo	52	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=53 cond=100 inside=0	dungeon
+1797760177	item	DaBotTwo	52	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797760177	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	14	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797760177	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	0	-	compare	'buckler oak'	A) a buckler of the Oak -- Magic, item level 52 // B) a shield of Valhalla -- Magic, item level 39 (worn) //                        A            B	-	+
+1797760179	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	0	-	compare	'fine coif'	A) a Fine coif -- Common, item level 52 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
+1797760181	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	0	-	compare	'moth-eaten mantle'	A) a Moth-eaten mantle -- Junk, item level 52 // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797760182	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	0	-	compare	'plain hauberk'	A) a Plain hauberk -- Common, item level 52 // B) Ironmail, a robe -- Rare, item level 52 (worn) //                        A            B	-	+
+1797760184	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	0	-	compare	'plain legguards'	A) Plain legguards -- Common, item level 52 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797760186	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	0	-	compare	'grim signet bear'	A) a Grim signet of the Bear -- Magic, item level 50 // B) a Superior signet of the Hawk -- Magic, item level 14 (worn) //                        A            B	-	+
+1797760188	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	2	-	wear	upgrade	You stop using a signet of Valhalla. // You wear a Grim signet of the Bear on your left finger. // You stop using a Grim signet of the Bear.	-	+
+1797760188	item	DaBotTwo	52	39800	dungeon.are	39829	a buckler of the Oak	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797760188	item	DaBotTwo	52	39800	dungeon.are	39824	a Fine coif	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797760188	item	DaBotTwo	52	39800	dungeon.are	39830	a Moth-eaten mantle	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797760188	item	DaBotTwo	52	39800	dungeon.are	39823	a Plain hauberk	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797760188	item	DaBotTwo	52	39800	dungeon.are	39825	Plain legguards	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797760188	item	DaBotTwo	52	39800	dungeon.are	39833	a Grim signet of the Bear	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797760188	coin	DaBotTwo	52	39800	dungeon.are	+5510160	other	salvage	-	7634061851
+1797760188	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 6 pieces: 5p 51g 1s 60c.	-	-
+1797760188	coin	DaBotTwo	52	39800	dungeon.are	-11020320	spent	combine	-	7623041531
+1797760188	item	DaBotTwo	52	39800	dungeon.are	39925	a perfect amethyst	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797760188	item	DaBotTwo	52	39800	dungeon.are	39925	a perfect amethyst	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797760188	item	DaBotTwo	52	39800	dungeon.are	39925	a perfect amethyst	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797760188	got	DaBotTwo	52	39800	dungeon.are	39926	a radiant amethyst	treasure	36	3857112	combine	-
+1797760188	cmd	DaBotTwo	52	39800	dungeon.are	standing	37	0	-	combine	all amethyst	You pay Mirabel 11p 2g 3s 20c, and she works down the tray: //   3 perfect amethysts into a radiant amethyst	-	-
