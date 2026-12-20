@@ -2028,20 +2028,41 @@ test("monk nerve pinch: uses nerve only with enough mana & movement, then falls 
   local b = bot()
   b.ap:start()
   b.ap:gmcp("Char.Status", { level = 53, class = "monk" })
-  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 60, maxmana = 500, mv = 350, maxmv = 400 })
+  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 60, maxmana = 500, move = 350, maxmove = 400 })
   b.ap:gmcp("Char.Target", { fighting = true })
   b.ap:line("nerve damage         90%  kick                 95%")
   b.take()
   b.tick(4)
-  yes(has(b.take(), "nerve"), "uses nerve pinch while mana >= 20 and mv >= 60%")
-  -- Drop movement below 60% (mana still high): should switch to kick to conserve movement.
-  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 60, maxmana = 500, mv = 200, maxmv = 400 })
+  yes(has(b.take(), "nerve"), "uses nerve pinch while mana >= 20 and move >= 60%")
+  -- Drop movement below 60% using live server GMCP keys (move/maxmove): should switch to kick.
+  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 60, maxmana = 500, move = 200, maxmove = 400 })
   b.tick(7)
-  yes(has(b.take(), "kick"), "falls back to kick once mv < 60% even with mana available")
+  yes(has(b.take(), "kick"), "falls back to kick once move < 60% even with mana available")
   -- Restore movement, drop mana below 20: should also fall back to kick.
-  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 10, maxmana = 500, mv = 350, maxmv = 400 })
+  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 10, maxmana = 500, move = 350, maxmove = 400 })
   b.tick(7)
   yes(has(b.take(), "kick"), "falls back to kick once mana < 20")
+end)
+
+test("exhausted sleep in dungeon: wakes up once server GMCP move/maxmove recovers", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { level = 53, class = "monk" })
+  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 500, maxmana = 500, move = 10, maxmove = 400 })
+  b.ap:gmcp("Dungeon.Map", { run = 9, floor = 2, floors = 4, rooms = {} })
+  b.room(40208, { e = 40190 })
+  b.ap.kinds[40208] = "healing"
+  b.ap.shrine_done = true
+  b.ap.has_snack = true
+  b.ap.has_jug = true
+  b.ap:line("You are too exhausted.")
+  b.take()
+  b.tick(3)
+  yes(has(b.take(), "sleep"), "sleeps in healing room when exhausted")
+  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 500, maxmana = 500, move = 300, maxmove = 400 })
+  b.tick(3)
+  yes(has(b.take(), "wake"), "wakes up once move/maxmove >= 60%")
+  yes(not b.ap.tired, "clears tired flag after waking")
 end)
 
 test("guildmaster gain: buys skills/groups via GAIN LIST before Dawn and converts spare practices", function()

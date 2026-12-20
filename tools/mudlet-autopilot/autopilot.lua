@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-20.5"
+AP.VERSION = "2026-12-20.6"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1160,8 +1160,11 @@ function AP:gmcp(name, data)
     self.maxhp = tonumber(data.maxhp) or self.maxhp
     self.mana = tonumber(data.mana) or self.mana
     self.maxmana = tonumber(data.maxmana) or self.maxmana
-    self.mv = tonumber(data.mv) or self.mv
-    self.maxmv = tonumber(data.maxmv) or self.maxmv
+    self.mv = tonumber(data.mv or data.move or data.moves) or self.mv
+    self.maxmv = tonumber(data.maxmv or data.maxmove or data.maxmoves) or self.maxmv
+    if self.tired and self.maxmv and self.maxmv > 0 and self:mv_pct() >= 60 then
+      self.tired = false
+    end
   elseif name == "Char.Target" then
     local was = self.fighting
     self.fighting = data.fighting == true
@@ -3638,6 +3641,7 @@ function AP:decide_outside(now)
   if self.cooldown_until and now < self.cooldown_until then
     if cfg.sleep_in_hall and not self.sleeping and now >= (self.sleep_blocked_until or 0) then
       self:tend_needs(false)
+      self.slept_at = now
       self:send("sleep")
       self.sleeping = true
     end
@@ -4079,6 +4083,7 @@ function AP:decide_dungeon(now)
     self:tend_needs(self.room == heal)
     if low and now >= (self.sleep_blocked_until or 0) then
       self:say("resting until mended.")
+      self.slept_at = now
       self:send("sleep")
       self.sleeping = true
     end
