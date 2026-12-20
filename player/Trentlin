@@ -2,7 +2,7 @@
 Name Trentlin~
 Id   18408
 Serial 16564030
-LogO 1797732782
+LogO 1797732851
 Vers 4
 Prom < %h/%H hp %m/%M mana %v/%V mv>%c~
 Race elf~
@@ -25,7 +25,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 16
-Plyd 176655
+Plyd 176724
 ListRemorts 3  3  4 ~
 NumRemorts 2
 LegacyLife 1 2 0
@@ -98,14 +98,14 @@ HyruleSecrets 67108864
 Scro 22
 Room 39800
 Dungeon 0 1797732313 20805 48 680
-DRenown 209 209 0 20807 16 20806 5 0 0 20807 2972 3 1 4 4 3 2 2 7 5 0 10 1 0 cave
+DRenown 239 239 0 20807 16 20806 6 0 0 20807 2972 7 1 4 4 3 2 2 7 5 5 10 1 0 cave
 DMastery void 1
 DMastery ember 1
-HMV  577 668 722 897 243 529
-NewGold 38
-NewPlat 7891
-NewCopp 1210
-NewSilv 11038
+HMV  584 668 725 897 255 529
+NewGold 19
+NewPlat 7893
+NewCopp 78
+NewSilv 50
 BankCP 16379943484
 IntTime 1797706812
 IntTotal 1634943484
@@ -302,8 +302,8 @@ AchCount dungeon-runs 2
 AchCount dungeon-floors 6
 AchCount dungeon-bosses 2
 AchCount dungeon-epics 1
-AchCount gems-combined 6
-AchCount dungeon-bounties 5
+AchCount gems-combined 8
+AchCount dungeon-bounties 6
 AchSet recipes 100032-100033 100035 100045 100071 100074 100081 100100 ~
 AchSet quest-areas 125046133 197071549 223624429 317789980 503489925 538652305 600199550 620279468 623501479 628237444 631466099 635051498 651765748 654548789 704841375 731920456 816483883 825591343 839733202 861664355 902794149 1028131563 1098047782 1103516333 1130896536 1257795624 1265975894 1266480763 1356737987 1388553224 1424519770 1435100112 1436405335 1510063686 1513888595 1587436180 1593743447 1639689130 1643902207 1695585845 1760701179 1766366292 1778494593 1807702998 1819706833 1838852532 1879768965 1882159043 1924732122 1934232032 1937018084 2003934276 2020212717 2027901078 2114682085 2137261876 ~
 AchSet areas 29602230 125046133 149697727 197071549 223624429 246530360 284148374 317789980 409848601 496313020 503489925 538652305 539595008 600199550 620279468 623501479 628237444 631466099 635051498 651765748 654548789 675805239 704841375 714490472 731920456 816483883 825591343 839733202 861664355 902794149 1028131563 1096903517 1098047782 1103516333 1130896536 1141578967 1255184829 1257795624 1265975894 1266480763 1356737987 1368665472 1371892513 1388553224 1424519770 1435100112 1436405335 1449149052 1510063686 1513888595 1587436180 1593743447 1639689130 1643773448 1643837571 1643902207 1674073230 1695585845 1721251547 1760701179 1766366292 1778494593 1807702998 1819706833 1838852532 1848883707 1879269688 1879768965 1881845325 1882159043 1924732122 1934232032 1937018084 2003934276 2020212717 2027901078 2058648201 2101590810 2114682085 2137261876 2140509578 ~
@@ -314,7 +314,7 @@ AchSet bestiary-slain 600 616 618 704 706-707 709 712 721 726 730 749 917-918 10
 AchSet bestiary-seen 600 616 618 704 706-707 709 712 721 726 730 749 911 917-919 1014-1020 1110-1112 1121 1126 1303-1304 1326 1503 1710 2005 2008 2101-2102 2107 2201 2223 2226 2242 2319 2324-2325 2430-2435 2442 2806 2910 3501 3505 3700-3703 3705-3706 3709-3710 3712-3713 3720 3738 4102 4151 4444 4448 4451 4456-4459 4468 4470-4471 4801 5009 5106-5109 5201 5303 5321 5324 5602 5606-5607 5609-5610 5619-5621 5623-5628 5701-5702 5711 5720-5721 5726 6100-6103 6112 6116 6301-6302 6305 6308 6310 6517 6601-6605 7002 7200 7505 7507 7518 8301 8700 8906 9101 9103-9104 9201 9302 9401 9405 9533 9542 9545 9548 9592 10000-10001 10005-10006 10012 10017 10028 10035 10038 11000-11005 11008-11015 12009 13011 13204 13206 13212 13215 13238 13241 14012 14016 14018 15005-15007 15014 15022 16000 16003 16006-16011 16013 17000-17001 17003 17005 17008 17100 17105 17109 17112 17702 17705 17713 18008 18011 18210 19106 20100 20115 20501 20503 20508-20509 20511 20519 20537 20540 20543 20554 20558-20560 20563 20568-20569 20573-20576 20578-20579 20581 20584 20590-20591 24101 24103 24112 24114-24115 24300 24302 24309 24318 25008 25108 25200-25201 25208-25209 25213-25214 28004 28008 28015 28103 28112 28114 29012-29013 29015 29017 29019-29029 29031-29032 29201-29212 29214-29216 29218-29219 29232 29350 29355 29407 29502 29910 30218 30222-30223 30305 30309 30314 30316 31032 31035 31088 31110 31112 31114-31116 31118 31120 31126 31132 31134-31135 31140-31141 31146 31155 31158 31184 31194 31202 31215 31218 32000-32001 32008 32010 32016 32021 32026 32065 32068 32084 32096 32105 32108 32121 32126 32157 32178 32188 32212-32213 32222 32275 32353 32355 32364 32366 ~
 AchSet bestiary-holiday 102435 102442 104470-104471 129910 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204448 204451 204456-204459 204468 ~
-LastOut  1797732782
+LastOut  1797732851
 Rested 0 0
 Daily 18 20767 0 2 20754
 SesLogin 1797686209
@@ -325,7 +325,7 @@ SesKill  27
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2403
+QuestPnts 2413
 CasinoLost 4
 Exp  37407
 Act  204
@@ -403,10 +403,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  15   7   2  19          0          0
-AffD 'bless'  14   7   3  18          0          0
-AffD 'haste'  12  52   1   2    2097152          0
-AffD 'sanctuary'  13  52   0   0        128          0
+AffD 'bless'  15   6   2  19          0          0
+AffD 'bless'  14   6   3  18          0          0
+AffD 'haste'  12  51   1   2    2097152          0
+AffD 'sanctuary'  13  51   0   0        128          0
 End
 
 #O
@@ -701,7 +701,7 @@ Lev  14
 Cost 100000
 Cond 93
 Repd 0
-Val  0 0 9159 0 0
+Val  0 0 9158 0 0
 End
 
 #O
@@ -903,27 +903,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name superior gloves valhalla magic~
-ShD  Superior gloves of Valhalla~
-Desc Superior gloves of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  9
-Cost 1836
-Cond 100
-Repd 0
-Affect -1 9 -1 1 18 0 0
-Affect -1 9 -1 1 19 0 0
-AffD 'socket' 11 -1 1 1 0 0
-ExDe superior gloves valhalla magic provenance~ Superior gloves of Valhalla, item level 9.
-Quality: magic; made for a thief.
-Found by Trentlin on floor 1 of The Burning Below (run 145), 2026-12-19; serial 1797686507000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -939,27 +918,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name jerkin oak magic~
-ShD  a jerkin of the Oak~
-Desc A jerkin of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  10
-Cost 102080
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 10 -1 8 13 0 0
-AffD 'socket' 20 -1 1 2 0 0
-ExDe jerkin oak magic provenance~ a jerkin of the Oak, item level 10.
-Quality: magic; made for a thief.
-Found by Trentlin on floor 2 of The Burning Below (run 145), 2026-12-19; serial 1797686648000.
-~
-End
-
-#O
 Vnum 39921
 Nest 0
 Wear -1
@@ -970,26 +928,6 @@ Repd 0
 End
 
 #O
-Vnum 39829
-Nest 0
-Name lucky kite shield magic~
-ShD  a Lucky kite shield~
-Desc A Lucky kite shield lies here.~
-ExtF 64
-Wear -1
-Lev  12
-Cost 122496
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 12 -1 -1 24 0 0
-ExDe lucky kite shield magic provenance~ a Lucky kite shield, item level 12.
-Quality: magic; made for a mage.
-Found by Trentlin on floor 1 of Vaults of the Last Vigil (run 152), 2026-12-20; serial 1797731259000.
-~
-End
-
-#O
 Vnum 39920
 Nest 0
 Wear -1
@@ -997,66 +935,6 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name superior mantle hawk magic~
-ShD  a Superior mantle of the Hawk~
-Desc A Superior mantle of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Affect -1 11 -1 1 18 0 0
-Affect -1 11 -1 1 2 0 0
-ExDe superior mantle hawk magic provenance~ a Superior mantle of the Hawk, item level 11.
-Quality: magic; made for a thief.
-Found by Trentlin on floor 1 of Vaults of the Last Vigil (run 152), 2026-12-20; serial 1797731113001.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name shield magic~
-ShD  a shield~
-Desc A shield lies here.~
-ExtF 64
-Wear -1
-Lev  12
-Cost 122496
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe shield magic provenance~ a shield, item level 12.
-Quality: magic; made for a thief.
-Found by Trentlin on floor 1 of Vaults of the Last Vigil (run 152), 2026-12-20; serial 1797731319000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name gloves branani magic~
-ShD  gloves of Branani~
-Desc Gloves of Branani lie here.~
-ExtF 64
-Wear -1
-Lev  12
-Cost 122496
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 12 -1 -1 24 0 0
-ExDe gloves branani magic provenance~ gloves of Branani, item level 12.
-Quality: magic; made for a thief.
-Found by Trentlin on floor 1 of Vaults of the Last Vigil (run 152), 2026-12-20; serial 1797731348000.
-~
 End
 
 #O
@@ -1127,16 +1005,6 @@ ExDe keen breastplate hawk magic provenance~ a Keen breastplate of the Hawk, ite
 End
 
 #O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39829
 Nest 0
 Name ironwall buckler rare~
@@ -1158,28 +1026,6 @@ ExDe ironwall buckler rare provenance~ Ironwall, a buckler, item level 13.
 End
 
 #O
-Vnum 39823
-Nest 0
-Name robe valhalla magic~
-ShD  a robe of Valhalla~
-Desc A robe of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  14
-Cost 142912
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 14 -1 1 19 0 0
-Affect -1 14 -1 1 18 0 0
-ExDe robe valhalla magic provenance~ a robe of Valhalla, item level 14.
-Quality: magic; made for a thief.
-Found by Trentlin on floor 3 of Vaults of the Last Vigil (run 152), 2026-12-20; serial 1797731983000.
-~
-End
-
-#O
 Vnum 39960
 Nest 0
 Wear -1
@@ -1190,34 +1036,21 @@ Repd 0
 End
 
 #O
-Vnum 39827
+Vnum 39901
 Nest 0
-Name duskgrip gauntlets rare~
-ShD  Duskgrip gauntlets~
-Desc Duskgrip gauntlets lie here.~
-ExtF 64
 Wear -1
-Lev  15
-Cost 306240
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 318 -1 1 0 0 0
-Affect -1 15 -1 1 18 0 0
-Affect -1 15 -1 1 18 0 0
-Affect -1 15 -1 2 19 0 0
-ExDe duskgrip gauntlets rare provenance~ Duskgrip gauntlets, item level 15.
-Quality: rare; made for a thief.
-Found by Trentlin on floor 3 of Vaults of the Last Vigil (run 152), 2026-12-20; serial 1797732340000.
-~
 End
 
 #O
-Vnum 39910
+Vnum 39912
 Nest 0
 Wear -1
-Lev  1
-Cost 1
+Lev  12
+Cost 183744
 Cond 100
 Repd 0
 End
