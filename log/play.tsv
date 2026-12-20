@@ -32668,3 +32668,28 @@
 1797731230	cmd	Trentlin	12	40002	dungeon.are	standing	99	28	-	bs	b	Your backstab MUTILATES the black bat! // Your backstab devastates the black bat! // The black bat is DEAD!!	-	+
 1797731234	cmd	Trentlin	12	40002	dungeon.are	standing	96	0	-	look	in co	Corpse of the black bat contains: //      a pale mana draught	-	-
 1797731236	cmd	Trentlin	12	40002	dungeon.are	standing	96	0	-	sacrifice	co	Corpse of the black bat still holds 1 thing, which would go with it.  GET ALL from it first, or SACRIFICE co ALL to give the Gods the lot.	-	-
+1797731237	coin	Trentlin	12	40002	dungeon.are	+14	loot	sacrifice	-	24271089794
+1797731237	cmd	Trentlin	12	40002	dungeon.are	standing	96	0	-	sacrifice	co all	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797731238	cmd	Trentlin	12	40006	dungeon.are	standing	96	0	-	south		A crooked stair landing //   Roots have pushed through the ceiling and hang down like grey hair.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797731239	cmd	Trentlin	12	40012	dungeon.are	standing	96	0	-	east		A cold embalming room //   Candle stubs line a ledge, every one burned to the stone.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797731241	cmd	Trentlin	12	40012	dungeon.are	standing	96	0	-	west		The carrion crawler lunges into your path before you can get away! // You dodge the carrion crawler's attack.	-	-
+1797731241	cmd	Trentlin	12	40012	dungeon.are	fighting	96	0	fight	scan		a Draconian zombie                 -to the South.	-	-
+1797731243	cmd	Trentlin	12	40012	dungeon.are	fighting	96	0	fight	trip		You trip the carrion crawler and the carrion crawler goes down! // Your trip scratches the carrion crawler.	-	-
+1797731249	cmd	Trentlin	12	40012	dungeon.are	fighting	96	0	fight	trip		Your trip misses the carrion crawler.	-	-
+1797731250	coin	Trentlin	12	40012	dungeon.are	+2	loot	autogold	corpse of the carrion crawler	24271089796
+1797731252	cmd	Trentlin	12	40012	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1797731253	cmd	Trentlin	12	40012	dungeon.are	standing	95	0	-	look	in co	Corpse of the carrion crawler contains: //      (Glowing) a small wrapped gift //      a tattered dungeon map	-	-
+1797731254	got	Trentlin	12	40012	dungeon.are	39804	a tattered dungeon map	map	1	0	get	corpse of the carrion crawler
+1797731254	cmd	Trentlin	12	40012	dungeon.are	standing	95	0	-	get	map co	You get a tattered dungeon map from corpse of the carrion crawler.	-	-
+1797731255	coin	Trentlin	12	40012	dungeon.are	+20	loot	sacrifice	-	24271089816
+1797731255	cmd	Trentlin	12	40012	dungeon.are	standing	95	0	-	sacrifice	co all	The Gods give you 20 copper coins for your sacrifice.	-	-
+1797731256	cmd	Trentlin	12	40020	dungeon.are	standing	95	0	-	south		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797731256	cmd	Trentlin	12	40020	dungeon.are	standing	95	0	-	bs	x	They aren't here.	-	-
+1797731258	cmd	Trentlin	12	40020	dungeon.are	standing	95	0	-	bs	z	Your backstab devastates a Draconian zombie! // Your backstab decimates a Draconian zombie! // Your backstab injures a Draconian zombie.	-	-
+1797731259	coin	Trentlin	12	40020	dungeon.are	+2	loot	autogold	corpse of a Draconian zombie	24271089818
+1797731264	cmd	Trentlin	12	40020	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1797731264	cmd	Trentlin	12	40020	dungeon.are	standing	95	0	-	look	in co	Corpse of a Draconian zombie contains: //      a Lucky kite shield	-	-
+1797731270	got	Trentlin	12	40020	dungeon.are	39829	a Lucky kite shield	armor	12	122496	get	corpse of a Draconian zombie
+1797731270	cmd	Trentlin	12	40020	dungeon.are	standing	97	0	-	get	all co	You get a Lucky kite shield from corpse of a Draconian zombie. // Upgrade: +2% toughness over a sub issue shield.	-	-
+1797731271	coin	Trentlin	12	40020	dungeon.are	+20	loot	sacrifice	-	24271089838
+1797731271	cmd	Trentlin	12	40020	dungeon.are	standing	97	0	-	sacrifice	co	The Gods give you 20 copper coins for your sacrifice.	-	-
