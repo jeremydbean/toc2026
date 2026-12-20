@@ -35022,3 +35022,33 @@
 1797737358	item	DaBotTwo	38	40077	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=68 cond=100 inside=0	obj_update
 1797737359	cmd	DaBotTwo	38	40077	dungeon.are	standing	82	0	-	kill	foe	The lich-queen parries your attack. // Your punch *** DEVASTATES *** The lich-queen! // Your punch *** DEVASTATES *** The lich-queen!	-	-
 1797737361	cmd	DaBotTwo	38	40077	dungeon.are	fighting	82	0	fight	kick		Your kick misses The lich-queen.	-	-
+1797737364	cmd	DaBotTwo	38	40077	dungeon.are	fighting	81	0	fight	kick		Your kick mauls The lich-queen.	-	-
+1797737367	cmd	DaBotTwo	38	40077	dungeon.are	fighting	81	0	fight	kick		Your kick grazes The lich-queen.	-	-
+1797737370	cmd	DaBotTwo	38	40077	dungeon.are	fighting	80	0	fight	kick		Your kick misses The lich-queen.	-	-
+1797737373	cmd	DaBotTwo	38	40077	dungeon.are	fighting	80	0	fight	kick		Your kick grazes The lich-queen.	-	-
+1797737376	got	DaBotTwo	38	40077	dungeon.are	39838	a scroll of plain sight	scroll	38	290814	autoloot	corpse of The lich-queen
+1797737376	coin	DaBotTwo	38	40077	dungeon.are	+2	loot	autoloot	corpse of The lich-queen	7090110268
+1797737376	coin	DaBotTwo	38	40077	dungeon.are	+74	loot	(violence)	corpse of The lich-queen	7090110342
+1797737377	cmd	DaBotTwo	38	40077	dungeon.are	standing	79	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 38 (12/22 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 6950 experience, 207 quest points.	-	+
+1797737378	cmd	DaBotTwo	38	40077	dungeon.are	standing	79	0	-	recite	sight 'irongrasp gloves'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 hit roll. // Irongrasp gloves	-	+
+1797737385	cmd	DaBotTwo	38	40078	dungeon.are	standing	79	0	-	west		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty. // Something has gnawed the edges of the burial shelves.  A faint draught	-	+
+1797737387	cmd	DaBotTwo	38	40078	dungeon.are	standing	79	0	-	kill	foe	A damned soul parries your attack. // Your punch ^^^ DESTROYS ^^^ a damned soul! // Your punch ^^^ DESTROYS ^^^ a damned soul!	-	-
+1797737389	cmd	DaBotTwo	38	40078	dungeon.are	fighting	80	0	fight	kick		Your kick mauls a damned soul.	-	-
+1797737392	cmd	DaBotTwo	38	40078	dungeon.are	fighting	80	0	fight	kick		Your kick scratches a damned soul.	-	-
+1797737394	coin	DaBotTwo	38	40078	dungeon.are	+2	loot	autoloot	corpse of a damned soul	7090110344
+1797737394	coin	DaBotTwo	38	40078	dungeon.are	+70	loot	(violence)	corpse of a damned soul	7090110414
+1797737395	cmd	DaBotTwo	38	40078	dungeon.are	standing	81	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 38 (13/22 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 7100 experience, 207 quest points.	-	+
+1797737396	cmd	DaBotTwo	38	40079	dungeon.are	standing	81	0	-	south		A trapped corridor //   A draught moves along the floor, though there is no door to let it in. // The air is cold and smells of wet stone and old incense.  Old pressure	-	+
+1797737397	cmd	DaBotTwo	38	40079	dungeon.are	standing	80	0	-	kill	foe	Your punch === OBLITERATES === the wraith! // The wraith dodges your attack. // Your punch === OBLITERATES === the wraith!	-	-
+1797737400	cmd	DaBotTwo	38	40079	dungeon.are	fighting	82	0	fight	kick		Your kick hits the wraith.	-	-
+1797737400	level	DaBotTwo	39	40079	dungeon.are	38	39	Monk 	1	83911	198	(violence)
+1797737400	got	DaBotTwo	39	40079	dungeon.are	39833	a Battleworn band	armor	39	596934	autoloot	corpse of the wraith
+1797737400	got	DaBotTwo	39	40079	dungeon.are	39837	a strong mana draught	potion	39	298467	autoloot	corpse of the wraith
+1797737400	coin	DaBotTwo	39	40079	dungeon.are	+2	loot	autoloot	corpse of the wraith	7090110416
+1797737400	coin	DaBotTwo	39	40079	dungeon.are	+74	loot	(violence)	corpse of the wraith	7090110490
+1797737403	cmd	DaBotTwo	39	40079	dungeon.are	standing	80	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 38 (14/22 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 7269 experience, 207 quest points.	-	+
+1797737403	cmd	DaBotTwo	39	40079	dungeon.are	standing	80	0	-	spells		You know no spells.	-	-
+1797737403	cmd	DaBotTwo	39	40079	dungeon.are	standing	80	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               84%  	-	+
+1797737403	cmd	DaBotTwo	39	40080	dungeon.are	standing	80	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A low vaulted crypt	-	+
+1797737404	cmd	DaBotTwo	39	40080	dungeon.are	standing	70	0	-	west		Alas, you cannot go that way.	-	-
+1797737405	cmd	DaBotTwo	39	40080	dungeon.are	standing	70	0	-	kill	foe	The wraith dodges your attack. // The wraith parries your attack. // Your punch ^^^ DESTROYS ^^^ the wraith!	-	-
