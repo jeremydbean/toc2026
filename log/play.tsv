@@ -35052,3 +35052,24 @@
 1797737403	cmd	DaBotTwo	39	40080	dungeon.are	standing	80	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A low vaulted crypt	-	+
 1797737404	cmd	DaBotTwo	39	40080	dungeon.are	standing	70	0	-	west		Alas, you cannot go that way.	-	-
 1797737405	cmd	DaBotTwo	39	40080	dungeon.are	standing	70	0	-	kill	foe	The wraith dodges your attack. // The wraith parries your attack. // Your punch ^^^ DESTROYS ^^^ the wraith!	-	-
+1797737408	cmd	DaBotTwo	39	40080	dungeon.are	fighting	70	0	fight	kick		Your kick injures the wraith.	-	-
+1797737410	cmd	DaBotTwo	39	40080	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the wraith.	-	-
+1797737413	cmd	DaBotTwo	39	40080	dungeon.are	fighting	71	0	fight	kick		Your kick grazes the wraith.	-	-
+1797737416	cmd	DaBotTwo	39	40080	dungeon.are	fighting	71	0	fight	kick		Your kick grazes the wraith.	-	-
+1797737418	got	DaBotTwo	39	40080	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the wraith
+1797737418	got	DaBotTwo	39	40080	dungeon.are	39837	a strong mana draught	potion	39	298467	autoloot	corpse of the wraith
+1797737418	coin	DaBotTwo	39	40080	dungeon.are	+2	loot	autoloot	corpse of the wraith	7090110492
+1797737418	coin	DaBotTwo	39	40080	dungeon.are	+70	loot	(violence)	corpse of the wraith	7090110562
+1797737419	cmd	DaBotTwo	39	40080	dungeon.are	standing	71	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 38 (15/22 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 7419 experience, 207 quest points.	-	+
+1797737420	item	DaBotTwo	39	40080	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797737420	got	DaBotTwo	39	40080	dungeon.are	29929	a jaunty felt elf hat	armor	0	1000000	open	-
+1797737420	cmd	DaBotTwo	39	40080	dungeon.are	standing	71	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a jaunty felt elf hat!	-	-
+1797737421	cmd	DaBotTwo	39	40081	dungeon.are	standing	71	0	-	south		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797737423	cmd	DaBotTwo	39	40081	dungeon.are	standing	71	0	-	kill	foe	The Death Knight parries your attack. // Your punch === OBLITERATES === the Death Knight! // The Death Knight parries your attack.	-	-
+1797737424	skill	DaBotTwo	39	40081	dungeon.are	hand to hand	99	100	success	(violence)
+1797737425	cmd	DaBotTwo	39	40081	dungeon.are	fighting	73	0	fight	kick		Your kick scratches the Death Knight.	-	-
+1797737427	coin	DaBotTwo	39	40081	dungeon.are	+2	loot	autoloot	corpse of the Death Knight	7090110564
+1797737427	coin	DaBotTwo	39	40081	dungeon.are	+70	loot	(violence)	corpse of the Death Knight	7090110634
+1797737428	cmd	DaBotTwo	39	40081	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1797737429	cmd	DaBotTwo	39	40081	dungeon.are	standing	73	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 38 (16/22 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 7569 experience, 207 quest points.	-	+
+1797737429	cmd	DaBotTwo	39	40082	dungeon.are	standing	73	0	-	south		A dripping catacomb //   Water drips from the ceiling and pools between the flagstones.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
