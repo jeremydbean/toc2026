@@ -47744,3 +47744,15 @@
 1797780504	cmd	DaBotTwo	53	39800	dungeon.are	standing	34	11	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797780504	cmd	DaBotTwo	53	39800	dungeon.are	standing	34	0	-	compare	'oakgrasp fist wraps'	A) Oakgrasp fist wraps -- Rare, item level 53 (+1 hidden) // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
 1797780506	cmd	DaBotTwo	53	39800	dungeon.are	standing	34	0	-	compare	'sound shield'	A) a Sound shield -- Common, item level 53 // B) a shield of Valhalla -- Magic, item level 39 (worn) //                        A            B	-	+
+1797780507	cmd	DaBotTwo	53	39800	dungeon.are	standing	34	0	-	compare	'fine vambraces'	A) Fine vambraces -- Common, item level 53 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797780509	cmd	DaBotTwo	53	39800	dungeon.are	standing	34	2	-	wear	upgrade	You stop using a Keen bracer of Draga. // You wear Oakband, a bracer around your left wrist. // You stop using Oakband, a bracer.	-	+
+1797780509	item	DaBotTwo	53	39800	dungeon.are	39829	a Sound shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797780509	item	DaBotTwo	53	39800	dungeon.are	39828	Fine vambraces	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797780509	coin	DaBotTwo	53	39800	dungeon.are	+1377540	other	salvage	-	8060797887
+1797780509	cmd	DaBotTwo	53	39800	dungeon.are	standing	34	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 2 pieces: 1p 37g 75s 40c.	-	-
+1797780510	cmd	DaBotTwo	53	39800	dungeon.are	standing	34	0	-	dungeon	return	You are not in a dungeon.	-	-
+1797780514	cmd	DaBotTwo	53	39800	dungeon.are	standing	34	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797780514	area	DaBotTwo	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1728	walkto
+1797780531	cmd	DaBotTwo	53	4805	dresden_xmas.are	standing	34	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               95%  	-	+
+1797780532	cmd	DaBotTwo	53	4805	dresden_xmas.are	standing	34	0	-	practice	sword max	But there is no one here to teach you!	-	-
+1797780535	cmd	DaBotTwo	53	4805	dresden_xmas.are	standing	34	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
