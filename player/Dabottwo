@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797735392
+LogO 1797735445
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 134176
+Plyd 134229
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -66,7 +66,7 @@ DMastery forge 2
 DMastery jungle 3
 DMastery crypt 3
 DMastery void 2
-HMV  610 745 712 712 410 410
+HMV  484 745 712 712 410 410
 NewGold 72
 NewPlat 7083
 NewCopp 412
@@ -161,7 +161,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797735392
+LastOut  1797735445
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -173,7 +173,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6136
-Exp  72862
+Exp  72866
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -233,7 +233,7 @@ Sk 7 'spear'
 Sk 3 'sword'
 Sk 15 'whip'
 Sk 80 'dodge'
-Sk 96 'hand to hand'
+Sk 97 'hand to hand'
 Sk 78 'kick'
 Sk 75 'trip'
 Sk 75 'nerve damage'
@@ -243,8 +243,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'haste'  28  46   4   2    2097152          0
-AffD 'sanctuary'  23  46   0   0        128          0
+AffD 'haste'  27  45   4   2    2097152          0
+AffD 'sanctuary'  23  45   0   0        128          0
 End
 
 #O
