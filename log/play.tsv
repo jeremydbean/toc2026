@@ -46505,3 +46505,23 @@
 1797776538	cmd	DaBotTwo	53	40044	dungeon.are	standing	87	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 53 (11/21 cleared), 212 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797776539	cmd	DaBotTwo	53	40045	dungeon.are	standing	87	0	-	south		A slime-slick passage //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
 1797776541	cmd	DaBotTwo	53	40046	dungeon.are	standing	87	0	-	west		A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797776542	cmd	DaBotTwo	53	40046	dungeon.are	standing	87	0	-	kill	foe	Your punch mauls A Dwarven Miner. // Your punch ^^^ DESTROYS ^^^ A Dwarven Miner! // Your punch devastates A Dwarven Miner!	-	-
+1797776545	cmd	DaBotTwo	53	40046	dungeon.are	fighting	87	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1797776547	cmd	DaBotTwo	53	40046	dungeon.are	fighting	88	0	fight	kick		Your kick decimates A Dwarven Miner!	-	-
+1797776550	cmd	DaBotTwo	53	40046	dungeon.are	fighting	88	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1797776553	cmd	DaBotTwo	53	40046	dungeon.are	fighting	88	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1797776557	cmd	DaBotTwo	53	40046	dungeon.are	fighting	88	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1797776560	cmd	DaBotTwo	53	40046	dungeon.are	fighting	86	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1797776563	cmd	DaBotTwo	53	40046	dungeon.are	fighting	86	0	fight	kick		Your kick wounds A Dwarven Miner.	-	-
+1797776565	got	DaBotTwo	53	40046	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A Dwarven Miner
+1797776565	coin	DaBotTwo	53	40046	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	7925550669
+1797776565	coin	DaBotTwo	53	40046	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	7925550771
+1797776566	cmd	DaBotTwo	53	40046	dungeon.are	standing	86	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 53 (12/21 cleared), 211 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797776566	cmd	DaBotTwo	53	40055	dungeon.are	standing	86	0	-	north		A bend of rotting timbers //   The floor is soft and gives underfoot, like walking on a wet sponge.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797776567	cmd	DaBotTwo	53	40055	dungeon.are	standing	86	0	-	kill	foe	A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack.	-	-
+1797776569	cmd	DaBotTwo	53	40055	dungeon.are	fighting	83	0	fight	kick		Your kick DISMEMBERS A Dwarven Miner!	-	-
+1797776572	cmd	DaBotTwo	53	40055	dungeon.are	fighting	81	0	fight	kick		Your kick devastates A Dwarven Miner!	-	-
+1797776575	cmd	DaBotTwo	53	40055	dungeon.are	fighting	79	0	fight	kick		Your kick injures A Dwarven Miner.	-	-
+1797776578	cmd	DaBotTwo	53	40055	dungeon.are	fighting	80	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1797776581	cmd	DaBotTwo	53	40055	dungeon.are	fighting	80	0	fight	kick		Your kick mauls A Dwarven Miner.	-	-
+1797776584	cmd	DaBotTwo	53	40055	dungeon.are	fighting	81	0	fight	kick		Your kick mauls A Dwarven Miner.	-	-
