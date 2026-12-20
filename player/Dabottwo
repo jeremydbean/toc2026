@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797792700
+LogO 1797792769
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 191482
+Plyd 191551
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,12 +50,12 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 212 1000 54
-MeleeRatio 1188 1000
+SkillDamage 208 1000 54
+MeleeRatio 1222 1000
 Scro 22
 Room 39800
 Dungeon 165 1797790727 20807 631 786
-DRenown 1127 1127 0 20807 227 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
+DRenown 1131 1131 0 20807 231 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
 DMastery drowned 3
 DMastery bandit 4
 DMastery frost 3
@@ -66,10 +66,10 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 2
-HMV  751 1279 1027 1351 407 560
+HMV  1025 1279 909 1351 354 560
 NewGold 4400
 NewPlat 8534
-NewCopp 2573
+NewCopp 2783
 NewSilv 63
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2784
+AchKills 2786
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -156,7 +156,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 34
 AchCount dungeon-runs 33
-AchCount dungeon-floors 98
+AchCount dungeon-floors 99
 AchCount dungeon-bosses 33
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 2
@@ -166,7 +166,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797792700
+LastOut  1797792769
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -178,7 +178,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3717
-Exp  173451
+Exp  173698
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -247,8 +247,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'haste'  50  44   3   2    2097152          0
-AffD 'sanctuary'   0  44   0   0        128          0
+AffD 'haste'  50  43   3   2    2097152          0
+AffD 'sanctuary'   0  43   0   0        128          0
 End
 
 #O
@@ -1061,7 +1061,7 @@ ExtF 64
 Wear 15
 Lev  17
 Cost 347072
-Cond 21
+Cond 20
 Repd 2
 Val  1 1 1 1 0
 Affect -1 17 -1 1 19 0 0
@@ -3737,21 +3737,6 @@ ExDe breastplate fox magic provenance~ a breastplate of the Fox, item level 54.
 Quality: magic; made for a monk.
 Found by DaBotTwo on floor 4 of Halls of the Iron Oath (run 165), 2026-12-20; serial 1797792194000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #O
