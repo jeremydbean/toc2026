@@ -33396,3 +33396,14 @@
 1797732655	coin	Trentlin	15	40096	dungeon.are	+2	loot	autogold	corpse of the green crystal spider	24272198828
 1797732663	cmd	Trentlin	15	40096	dungeon.are	standing	91	0	-	look	in c	Corpse of the green crystal spider contains: //      a Sound circlet	-	-
 1797732664	cmd	Trentlin	15	40096	dungeon.are	standing	91	0	-	sacrifice	co	Corpse of the green crystal spider still holds 1 thing, which would go with it.  GET ALL from it first, or SACRIFICE co ALL to give the Gods the lot.	-	-
+1797732668	coin	Trentlin	15	40096	dungeon.are	+28	loot	sacrifice	-	24272198856
+1797732668	cmd	Trentlin	15	40096	dungeon.are	standing	91	0	-	sacrifice	co all	The Gods give you 28 copper coins for your sacrifice.	-	-
+1797732668	cmd	Trentlin	15	40096	dungeon.are	standing	91	0	-	scan		the putrid zombie                  -to the North. // An insubstantial ghost             -to the East.	-	-
+1797732670	cmd	Trentlin	15	40106	dungeon.are	standing	91	0	-	north		A crooked stair landing //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1797732671	cmd	Trentlin	15	40106	dungeon.are	standing	91	0	-	bs	z	Your backstab maims the putrid zombie! // Your backstab mauls the putrid zombie. // Your backstab decimates the putrid zombie!	-	-
+1797732677	cmd	Trentlin	15	40106	dungeon.are	fighting	91	0	fight	scan		a Lost Soul                        -to the North.	-	-
+1797732679	coin	Trentlin	15	40106	dungeon.are	+2	loot	autogold	corpse of the putrid zombie	24272198858
+1797732681	cmd	Trentlin	15	40107	dungeon.are	standing	90	0	-	north		A low vaulted crypt //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797732682	cmd	Trentlin	15	40107	dungeon.are	standing	90	0	-	bs	s	Your backstab MASSACRES a Lost Soul! // Your backstab mauls a Lost Soul. // Your backstab hits a Lost Soul.	-	-
+1797732682	level	Trentlin	16	40107	dungeon.are	15	16	T	2	36860	342	(violence)
+1797732682	coin	Trentlin	16	40107	dungeon.are	+2	loot	autogold	corpse of a Lost Soul	24272198860
