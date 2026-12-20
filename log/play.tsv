@@ -34645,3 +34645,18 @@
 1797736861	cmd	DaBotTwo	35	40005	dungeon.are	standing	83	0	-	east		A cold embalming room //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
 1797736862	cmd	DaBotTwo	35	40005	dungeon.are	standing	83	0	-	kill	foe	Your punch misses the wraith. // Your punch ^^^ DESTROYS ^^^ the wraith! // The wraith parries your attack.	-	-
 1797736865	cmd	DaBotTwo	35	40005	dungeon.are	fighting	84	0	fight	kick		Your kick scratches the wraith.	-	-
+1797736868	cmd	DaBotTwo	35	40005	dungeon.are	fighting	85	0	fight	kick		Your kick injures the wraith.	-	-
+1797736869	level	DaBotTwo	36	40005	dungeon.are	35	36	Monk 	1	77456	237	(violence)
+1797736869	coin	DaBotTwo	36	40005	dungeon.are	+2	loot	autoloot	corpse of the wraith	7088367736
+1797736869	coin	DaBotTwo	36	40005	dungeon.are	+70	loot	(violence)	corpse of the wraith	7088367806
+1797736871	cmd	DaBotTwo	36	40005	dungeon.are	standing	83	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 35 (4/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 850 experience, 0 quest points.	-	+
+1797736871	cmd	DaBotTwo	36	40005	dungeon.are	standing	83	0	-	spells		You know no spells.	-	-
+1797736871	cmd	DaBotTwo	36	40005	dungeon.are	standing	83	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               81%  	-	+
+1797736872	cmd	DaBotTwo	36	40006	dungeon.are	standing	83	0	-	east		A row of empty niches //   Bones are stacked in the walls here, skulls facing out in neat rows. // Something has gnawed the edges of the burial shelves.	-	+
+1797736872	cmd	DaBotTwo	36	40007	dungeon.are	standing	83	0	-	east		A bone-lined gallery //   Roots have pushed through the ceiling and hang down like grey hair.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797736873	cmd	DaBotTwo	36	40007	dungeon.are	standing	83	0	-	kill	foe	Your punch === OBLITERATES === the Death knight! // Your punch ^^^ DESTROYS ^^^ the Death knight! // The Death knight dodges your attack.	-	-
+1797736875	coin	DaBotTwo	36	40007	dungeon.are	+2	loot	autoloot	corpse of the Death knight	7088367808
+1797736875	coin	DaBotTwo	36	40007	dungeon.are	+62	loot	(violence)	corpse of the Death knight	7088367870
+1797736876	cmd	DaBotTwo	36	40007	dungeon.are	standing	85	0	-	kick		You aren't fighting anyone.	-	-
+1797736876	cmd	DaBotTwo	36	40007	dungeon.are	standing	85	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 35 (5/19 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 1000 experience, 0 quest points.	-	+
+1797736876	cmd	DaBotTwo	36	40012	dungeon.are	standing	85	0	-	south		A cramped burial cell //   The air is cold and smells of wet stone and old incense.  Faded paintings // of mourners walk in procession along the plaster.	-	+
