@@ -51950,3 +51950,9 @@
 1797792328	cmd	DaBotTwo	54	40106	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1797792345	laid	-	0	0	-	1628	herb	35	a sprig of angelica	25165	underdrk.are	scatter
 1797792345	laid	-	0	0	-	1629	herb	39	a chervil leaf	25183	underdrk.are	scatter
+1797792353	cmd	DaBotTwo	54	40106	dungeon.are	sleeping	23	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797792353	cmd	DaBotTwo	54	40106	dungeon.are	sleeping	23	0	-	spells		You know no spells.	-	-
+1797792353	state	DaBotTwo	54	40106	dungeon.are	lvl=54 hp=298/1279 mana=142/1351 mv=46/560 align=-796 exp=172784 coin=8578008247 bank=0 qp=3717 prac=112 train=0 stash=1/50 remorts=1
+1797792353	cmd	DaBotTwo	54	40106	dungeon.are	sleeping	23	0	-	score		| Name:     DaBotTwo | Level:          54 | Class:      Monk | // | Played:   53 hours | Sex:          Male | Guild:      Monk | // | Age:      19 years | Race:        Human | Castle:     None |	-	+
+1797792353	cmd	DaBotTwo	54	40106	dungeon.are	sleeping	23	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               98%  	-	+
+1797792354	refused	DaBotTwo	54	40106	dungeon.are	sleeping	23	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
