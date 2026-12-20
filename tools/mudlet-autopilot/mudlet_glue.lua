@@ -150,6 +150,7 @@ M.ids.alias = tempAlias("^ap(?:\\s+(.*))?$", function()
   local arg = matches[2] or ""
   local low = arg:lower()
   local reload_arg = arg:match("^%s*[Rr][Ee][Ll][Oo][Aa][Dd]%s*(.-)%s*$")
+      or arg:match("^%s*[Uu][Pp][Dd][Aa][Tt][Ee]%s*(.-)%s*$")
   if reload_arg ~= nil then
     local pkg = reload_arg ~= "" and reload_arg or load_pkg_path()
     if not pkg or pkg == "" then
