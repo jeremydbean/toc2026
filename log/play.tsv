@@ -51668,3 +51668,19 @@
 1797791639	cmd	DaBotTwo	54	40081	dungeon.are	standing	92	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
 1797791640	cmd	DaBotTwo	54	40081	dungeon.are	standing	92	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ A Dwarven Guard! // A Dwarven Guard parries your attack. // Your punch === OBLITERATES === A Dwarven Guard!	-	-
 1797791643	cmd	DaBotTwo	54	40081	dungeon.are	fighting	91	0	fight	nerve		You jab A Dwarven Guard with wedged fingers, paralyzing a nerve. // Your nerve pinch grazes A Dwarven Guard.	-	-
+1797791646	cmd	DaBotTwo	54	40081	dungeon.are	fighting	91	0	fight	nerve		You jab A Dwarven Guard with wedged fingers, paralyzing a nerve. // Your nerve pinch injures A Dwarven Guard.	-	-
+1797791648	cmd	DaBotTwo	54	40081	dungeon.are	fighting	90	0	fight	nerve		You jab A Dwarven Guard with wedged fingers, paralyzing a nerve. // Your nerve pinch MUTILATES A Dwarven Guard!	-	-
+1797791651	cmd	DaBotTwo	54	40081	dungeon.are	fighting	89	0	fight	nerve		You jab A Dwarven Guard with wedged fingers, paralyzing a nerve. // Your nerve pinch *** DEVASTATES *** A Dwarven Guard!	-	-
+1797791654	cmd	DaBotTwo	54	40081	dungeon.are	fighting	89	0	fight	nerve		You jab A Dwarven Guard with wedged fingers, paralyzing a nerve. // Your nerve pinch ^^^ DESTROYS ^^^ A Dwarven Guard!	-	-
+1797791657	cmd	DaBotTwo	54	40081	dungeon.are	fighting	89	0	fight	nerve		You missed the nerve. // Your nerve pinch hits A Dwarven Guard.	-	-
+1797791660	cmd	DaBotTwo	54	40081	dungeon.are	fighting	89	0	fight	nerve		You jab A Dwarven Guard with wedged fingers, paralyzing a nerve. // Your nerve pinch scratches A Dwarven Guard.	-	-
+1797791661	laid	-	0	0	-	1568	herb	45	a sarsaparilla vine	24562	abyss.are	scatter
+1797791662	coin	DaBotTwo	54	40081	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Guard	8534206772
+1797791662	coin	DaBotTwo	54	40081	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Guard	8534206872
+1797791663	cmd	DaBotTwo	54	40081	dungeon.are	standing	89	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 54 (6/20 cleared), 205 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4560 experience, 38 quest points.	-	+
+1797791664	cmd	DaBotTwo	54	40071	dungeon.are	standing	89	0	-	south		A narrow ore chute //   Slag has run and set in black glassy puddles across the floor. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797791665	cmd	DaBotTwo	54	40071	dungeon.are	standing	89	0	-	unlock	south	*Click*	-	-
+1797791665	cmd	DaBotTwo	54	40071	dungeon.are	standing	89	0	-	open	south	Ok.	-	-
+1797791665	cmd	DaBotTwo	54	40083	dungeon.are	standing	89	0	-	south		A sealed strongroom //   Bellows the size of a house sag against the wall, their leather cracked. // Slag has run and set in black glassy puddles across the floor.  An	-	+
+1797791667	cmd	DaBotTwo	54	40083	dungeon.are	standing	89	0	-	unlock	chest	*Click*	-	-
+1797791667	cmd	DaBotTwo	54	40083	dungeon.are	standing	89	0	-	open	chest	Ok.	-	-
