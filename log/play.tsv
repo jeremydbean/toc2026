@@ -33127,3 +33127,22 @@
 1797731957	cmd	Trentlin	14	40062	dungeon.are	standing	87	0	-	north		A cold embalming room //   Roots have pushed through the ceiling and hang down like grey hair.  Faded // paintings of mourners walk in procession along the plaster.	-	+
 1797731959	coin	Trentlin	14	40062	dungeon.are	+2	loot	autogold	corpse of the red bat	24271611750
 1797731959	cmd	Trentlin	14	40062	dungeon.are	standing	87	1	-	bs	b	Your backstab mauls the red bat. // Your backstab decimates the red bat! // Your backstab mauls the red bat.	-	+
+1797731961	cmd	Trentlin	14	40063	dungeon.are	standing	87	0	-	west		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797731963	coin	Trentlin	14	40063	dungeon.are	+2	loot	autogold	corpse of the zombie gnome	24271611752
+1797731963	cmd	Trentlin	14	40063	dungeon.are	standing	87	1	-	bs	g	Your backstab decimates the zombie gnome! // Your backstab wounds the zombie gnome. // Your backstab mauls the zombie gnome.	-	+
+1797731965	cmd	Trentlin	14	40064	dungeon.are	standing	87	0	-	north		A Healing Room //   The air is cold and smells of wet stone and old incense.  Rusted iron // rings are set into the walls at shoulder height.  This is a healing room.	-	+
+1797731969	cmd	Trentlin	14	40065	dungeon.are	standing	87	0	-	north		A dripping catacomb //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797731970	skill	Trentlin	14	40065	dungeon.are	dagger	84	85	success	bs
+1797731970	cmd	Trentlin	14	40065	dungeon.are	standing	87	0	-	bs	s	Your backstab decimates a skeleton! // Your backstab mauls a skeleton. // You have become better at dagger!	-	+
+1797731970	coin	Trentlin	14	40065	dungeon.are	+2	loot	autogold	corpse of a skeleton	24271611754
+1797731977	cmd	Trentlin	14	40066	dungeon.are	standing	86	0	-	east		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797731978	cmd	Trentlin	14	40066	dungeon.are	standing	86	0	-	bs	s	Your backstab devastates a shadow! // Your backstab devastates a shadow! // Your backstab hits a shadow.	-	-
+1797731983	coin	Trentlin	14	40066	dungeon.are	+1200	loot	autogold	corpse of a shadow	24271612954
+1797731983	coin	Trentlin	14	40066	dungeon.are	+50	loot	autogold	corpse of a shadow	24271613004
+1797731983	coin	Trentlin	14	40066	dungeon.are	+60000	loot	autogold	corpse of a shadow	24271673004
+1797731986	cmd	Trentlin	14	40066	dungeon.are	standing	86	0	-	look	in c	Corpse of a shadow contains: //      a robe of Valhalla	-	-
+1797731990	got	Trentlin	14	40066	dungeon.are	39823	a robe of Valhalla	armor	14	142912	get	corpse of a shadow
+1797731990	cmd	Trentlin	14	40066	dungeon.are	standing	86	0	-	get	all co	You get a robe of Valhalla from corpse of a shadow. // Upgrade: +4% damage per round over a Keen breastplate of the Hawk.	-	-
+1797731991	cmd	Trentlin	14	40066	dungeon.are	standing	86	0	-	compare	ro	A) a robe of Valhalla -- Magic, item level 14 // B) a Keen breastplate of the Hawk -- Magic, item level 13 (worn) //                        A            B	-	+
+1797731998	cmd	Trentlin	14	40066	dungeon.are	standing	86	0	-	read	rob	a robe of Valhalla, item level 14. // Quality: magic; made for a thief. // Found by Trentlin on floor 3 of Vaults of the Last Vigil, 2026-12-20.	-	+
+1797732002	cmd	Trentlin	14	40066	dungeon.are	standing	86	0	-	read	breas	a Keen breastplate of the Hawk, item level 13. // Quality: magic; made for a thief. // Found by Trentlin on floor 2 of Vaults of the Last Vigil, 2026-12-20.	-	+
