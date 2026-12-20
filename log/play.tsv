@@ -33889,3 +33889,16 @@
 1797734385	coin	DaBotTwo	33	40198	dungeon.are	+62	loot	(violence)	corpse of The nasty, old troll	7081477382
 1797734385	cmd	DaBotTwo	33	40198	dungeon.are	standing	84	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 32 (18/20 cleared), 93 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4507 experience, 149 quest points.	-	+
 1797734386	cmd	DaBotTwo	33	40198	dungeon.are	standing	84	0	-	spells		You know no spells.	-	-
+1797734387	cmd	DaBotTwo	33	40198	dungeon.are	standing	84	0	-	unlock	east	*Click*	-	-
+1797734387	cmd	DaBotTwo	33	40198	dungeon.are	standing	84	0	-	open	east	Ok.	-	-
+1797734387	cmd	DaBotTwo	33	40199	dungeon.are	standing	84	0	-	east		A sealed spore cellar //   The air is warm and wet, thick with a sweet, rotten smell.  Mushrooms as // tall as a man crowd the cavern, their caps glowing a faint blue.  An	-	+
+1797734388	cmd	DaBotTwo	33	40199	dungeon.are	standing	84	0	-	unlock	chest	*Click*	-	-
+1797734389	cmd	DaBotTwo	33	40199	dungeon.are	standing	84	0	-	open	chest	Ok.	-	-
+1797734389	got	DaBotTwo	33	40199	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	get	an iron-bound chest
+1797734389	got	DaBotTwo	33	40199	dungeon.are	39823	a Plain hauberk	armor	32	489792	get	an iron-bound chest
+1797734389	coin	DaBotTwo	33	40199	dungeon.are	+1460000	loot	get	an iron-bound chest	7082937382
+1797734389	cmd	DaBotTwo	33	40199	dungeon.are	standing	84	0	-	get	all chest	You get a flawless amethyst from an iron-bound chest. // You get a Plain hauberk from an iron-bound chest. // Not an upgrade: -1% damage per round over a jerkin of the Bear.	-	+
+1797734390	cmd	DaBotTwo	33	40198	dungeon.are	standing	84	0	-	west		A grotto of giant toadstools //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797734391	cmd	DaBotTwo	33	40197	dungeon.are	standing	84	0	-	south		A tunnel furred with mould //   Pale threads of fungus web the walls and creak softly when touched.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797734392	cmd	DaBotTwo	33	40200	dungeon.are	standing	84	0	-	south		A grotto of giant toadstools //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797734394	cmd	DaBotTwo	33	40200	dungeon.are	standing	84	0	-	kill	foe	Your punch injures the giant zombie. // Your punch DISMEMBERS the giant zombie! // Your punch misses the giant zombie.	-	-
