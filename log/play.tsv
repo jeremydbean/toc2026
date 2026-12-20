@@ -34870,3 +34870,25 @@
 1797737147	cmd	DaBotTwo	37	40054	dungeon.are	fighting	77	0	fight	kick		Your kick mauls the zombie.	-	-
 1797737150	cmd	DaBotTwo	37	40054	dungeon.are	fighting	78	0	fight	kick		Your kick scratches the zombie.	-	-
 1797737153	cmd	DaBotTwo	37	40054	dungeon.are	fighting	79	0	fight	kick		Your kick hits the zombie.	-	-
+1797737156	cmd	DaBotTwo	37	40054	dungeon.are	fighting	79	0	fight	kick		Your kick scratches the zombie.	-	-
+1797737158	coin	DaBotTwo	37	40054	dungeon.are	+2	loot	autoloot	corpse of the zombie	7088369314
+1797737158	coin	DaBotTwo	37	40054	dungeon.are	+72	loot	kick	corpse of the zombie	7088369386
+1797737158	cmd	DaBotTwo	37	40054	dungeon.are	fighting	78	1	fight	kick		Your kick maims the zombie! // The zombie is DEAD!! // You receive 113 experience points.	-	+
+1797737161	cmd	DaBotTwo	37	40054	dungeon.are	standing	78	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 36 (20/22 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 4650 experience, 64 quest points.	-	+
+1797737162	cmd	DaBotTwo	37	40055	dungeon.are	standing	78	0	-	north		A stair going down //   Faded paintings of mourners walk in procession along the plaster. // Something has gnawed the edges of the burial shelves.  A narrow stair	-	+
+1797737162	cmd	DaBotTwo	37	40055	dungeon.are	standing	78	0	-	north		Alas, you cannot go that way.	-	-
+1797737163	cmd	DaBotTwo	37	40055	dungeon.are	standing	78	0	-	kill	foe	Wystan the Last Guard dodges your attack. // Wystan the Last Guard parries your attack. // Your punch === OBLITERATES === Wystan the Last Guard!	-	-
+1797737163	skill	DaBotTwo	37	40055	dungeon.are	dodge	83	84	success	(violence)
+1797737166	cmd	DaBotTwo	37	40055	dungeon.are	fighting	79	0	fight	kick		Your kick scratches Wystan the Last Guard.	-	-
+1797737168	cmd	DaBotTwo	37	40055	dungeon.are	fighting	78	0	fight	kick		Your kick scratches Wystan the Last Guard.	-	-
+1797737171	cmd	DaBotTwo	37	40055	dungeon.are	fighting	77	0	fight	kick		Your kick mauls Wystan the Last Guard.	-	-
+1797737174	cmd	DaBotTwo	37	40055	dungeon.are	fighting	77	0	fight	kick		Your kick grazes Wystan the Last Guard.	-	-
+1797737177	cmd	DaBotTwo	37	40055	dungeon.are	fighting	78	0	fight	kick		Your kick grazes Wystan the Last Guard.	-	-
+1797737180	cmd	DaBotTwo	37	40055	dungeon.are	fighting	78	0	fight	kick		Your kick hits Wystan the Last Guard.	-	-
+1797737183	cmd	DaBotTwo	37	40055	dungeon.are	fighting	76	0	fight	kick		Your kick misses Wystan the Last Guard.	-	-
+1797737186	cmd	DaBotTwo	37	40055	dungeon.are	fighting	76	0	fight	kick		Your kick decimates Wystan the Last Guard!	-	-
+1797737189	cmd	DaBotTwo	37	40055	dungeon.are	fighting	77	0	fight	kick		Your kick scratches Wystan the Last Guard.	-	-
+1797737192	cmd	DaBotTwo	37	40055	dungeon.are	fighting	77	0	fight	kick		Your kick wounds Wystan the Last Guard.	-	-
+1797737195	cmd	DaBotTwo	37	40055	dungeon.are	fighting	76	0	fight	time		It is 12 o'clock am, Day of Freedom, 32nd the Month of the Frost Giant. // TOC started up at Sat Dec 19 12:18:04 2026 // The system time is Sun Dec 20 03:26:35 2026	-	+
+1797737195	cmd	DaBotTwo	37	40055	dungeon.are	fighting	76	0	fight	kick		Your kick grazes Wystan the Last Guard.	-	-
+1797737198	cmd	DaBotTwo	37	40055	dungeon.are	fighting	77	0	fight	kick		Your kick scratches Wystan the Last Guard.	-	-
