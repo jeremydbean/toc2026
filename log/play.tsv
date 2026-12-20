@@ -32817,3 +32817,63 @@
 1797731449	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	inventory		You are carrying: //      a signet of Breas // ( 2) a pale mana draught	-	+
 1797731453	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	compare	sig	A) a signet of Breas -- Magic, item level 12 // B) a Champion's ring of Draga -- Magic, item level 7 (worn) //                        A            B	-	+
 1797731456	cmd	Trentlin	12	40010	dungeon.are	standing	98	0	-	wear	sig	You wear a signet of Breas on your right finger.	-	-
+1797731459	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	look		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797731461	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	unlock	north	*Click*	-	-
+1797731462	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	open	north	Ok.	-	-
+1797731463	cmd	Trentlin	12	40017	dungeon.are	standing	97	0	-	north		A sealed burial vault //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.  An	-	+
+1797731466	cmd	Trentlin	12	40017	dungeon.are	standing	97	0	-	unlock	ches	*Click*	-	-
+1797731467	cmd	Trentlin	12	40017	dungeon.are	standing	97	0	-	open	ches	Ok.	-	-
+1797731469	cmd	Trentlin	12	40017	dungeon.are	standing	97	0	-	look	in ches	An iron-bound chest contains: //      a Fine kite shield //      1684 silver coins	-	-
+1797731471	coin	Trentlin	12	40017	dungeon.are	+168400	loot	get	an iron-bound chest	24271427648
+1797731471	cmd	Trentlin	12	40017	dungeon.are	standing	97	0	-	get	coin ches	You get 1684 silver coins from an iron-bound chest.	-	-
+1797731472	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	south		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797731472	cmd	Trentlin	12	40018	dungeon.are	standing	97	0	-	south		A sunken mourning chapel //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.  A faint	-	+
+1797731472	cmd	Trentlin	12	40018	dungeon.are	standing	97	0	-	south		Alas, you cannot go that way.	-	-
+1797731474	cmd	Trentlin	12	40018	dungeon.are	standing	97	0	-	bs	bs	They aren't here.	-	-
+1797731476	coin	Trentlin	12	40018	dungeon.are	+2	loot	autogold	corpse of the green bat	24271427650
+1797731476	cmd	Trentlin	12	40018	dungeon.are	standing	97	1	-	bs	ba	Your backstab MUTILATES the green bat! // Your backstab decimates the green bat! // The green bat is DEAD!!	-	+
+1797731478	cmd	Trentlin	12	40018	dungeon.are	standing	97	0	-	look	in co	Corpse of the green bat contains: //      a Sturdy jerkin //      a pale healing draught	-	-
+1797731481	coin	Trentlin	12	40018	dungeon.are	+14	loot	sacrifice	-	24271427664
+1797731481	cmd	Trentlin	12	40018	dungeon.are	standing	97	0	-	sacrifice	co all	The Gods give you 14 copper coins for your sacrifice.	-	-
+1797731482	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	north		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797731482	cmd	Trentlin	12	40008	dungeon.are	standing	97	0	-	east		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797731483	cmd	Trentlin	12	40004	dungeon.are	standing	97	0	-	east		A Healing Room //   Something has gnawed the edges of the burial shelves.  Rusted iron rings // are set into the walls at shoulder height.  This is a healing room.	-	+
+1797731484	cmd	Trentlin	12	40000	dungeon.are	standing	97	0	-	east		The foot of the stair //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.  The stair you	-	+
+1797731484	cmd	Trentlin	12	40002	dungeon.are	standing	97	0	-	south		A bone-lined gallery //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
+1797731487	cmd	Trentlin	12	40002	dungeon.are	standing	97	0	-	read	map	A tattered map of floor 1 of 4 of Vaults of the Last Vigil: //       [v]-[ ]-[ ] //   [V]         [ ]     [ ]-[ ]	-	+
+1797731493	cmd	Trentlin	12	40006	dungeon.are	standing	97	0	-	south		A crooked stair landing //   Roots have pushed through the ceiling and hang down like grey hair.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797731493	cmd	Trentlin	12	40012	dungeon.are	standing	97	0	-	east		A cold embalming room //   Candle stubs line a ledge, every one burned to the stone.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797731494	cmd	Trentlin	12	40020	dungeon.are	standing	97	0	-	south		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797731495	cmd	Trentlin	12	40012	dungeon.are	standing	97	0	-	north		A cold embalming room //   Candle stubs line a ledge, every one burned to the stone.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797731495	cmd	Trentlin	12	40006	dungeon.are	standing	97	0	-	west		A crooked stair landing //   Roots have pushed through the ceiling and hang down like grey hair.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797731495	cmd	Trentlin	12	40011	dungeon.are	standing	97	0	-	west		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.  A faint draught	-	+
+1797731496	cmd	Trentlin	12	40025	dungeon.are	standing	97	0	-	south		A sealed burial vault //   The air is cold and smells of wet stone and old incense.  Candle stubs // line a ledge, every one burned to the stone.  An iron-bound chest sits in	-	+
+1797731497	cmd	Trentlin	12	40011	dungeon.are	standing	97	0	-	north		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.  A faint draught	-	+
+1797731497	cmd	Trentlin	12	40006	dungeon.are	standing	97	0	-	east		A crooked stair landing //   Roots have pushed through the ceiling and hang down like grey hair.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797731498	cmd	Trentlin	12	40002	dungeon.are	standing	97	0	-	north		A bone-lined gallery //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
+1797731499	cmd	Trentlin	12	40000	dungeon.are	standing	97	0	-	north		The foot of the stair //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.  The stair you	-	+
+1797731499	cmd	Trentlin	12	40003	dungeon.are	standing	97	0	-	east		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster. // Something has gnawed the edges of the burial shelves.  Old pressure	-	+
+1797731499	cmd	Trentlin	12	40007	dungeon.are	standing	97	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A narrow burial passage	-	+
+1797731500	cmd	Trentlin	12	40013	dungeon.are	standing	97	0	-	south		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797731500	cmd	Trentlin	12	40022	dungeon.are	standing	97	0	-	east		A crooked stair landing //   Roots have pushed through the ceiling and hang down like grey hair.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1797731501	cmd	Trentlin	12	40013	dungeon.are	standing	97	0	-	west		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797731502	cmd	Trentlin	12	40007	dungeon.are	standing	97	0	-	north		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797731502	cmd	Trentlin	12	40014	dungeon.are	standing	97	0	-	north		A narrow burial passage //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1797731502	cmd	Trentlin	12	40023	dungeon.are	standing	97	0	-	east		A dripping catacomb //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797731503	cmd	Trentlin	12	40014	dungeon.are	standing	97	0	-	west		A narrow burial passage //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1797731504	cmd	Trentlin	12	40014	dungeon.are	standing	97	0	-	west		Alas, you cannot go that way.	-	-
+1797731504	cmd	Trentlin	12	40007	dungeon.are	standing	97	0	-	south		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797731505	cmd	Trentlin	12	40013	dungeon.are	standing	97	0	-	south		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797731506	cmd	Trentlin	12	40021	dungeon.are	standing	97	1	-	west		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797731507	cmd	Trentlin	12	40013	dungeon.are	standing	98	0	-	east		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797731508	cmd	Trentlin	12	40007	dungeon.are	standing	98	0	-	north		A narrow burial passage //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797731508	cmd	Trentlin	12	40003	dungeon.are	standing	98	0	-	west		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster. // Something has gnawed the edges of the burial shelves.  Old pressure	-	+
+1797731508	cmd	Trentlin	12	40000	dungeon.are	standing	98	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // The foot of the stair	-	+
+1797731509	cmd	Trentlin	12	40004	dungeon.are	standing	97	0	-	west		A Healing Room //   Something has gnawed the edges of the burial shelves.  Rusted iron rings // are set into the walls at shoulder height.  This is a healing room.	-	+
+1797731509	cmd	Trentlin	12	40008	dungeon.are	standing	97	0	-	west		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797731510	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	west		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797731510	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	west		Alas, you cannot go that way.	-	-
+1797731510	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	west		Alas, you cannot go that way.	-	-
+1797731511	cmd	Trentlin	12	40018	dungeon.are	standing	97	0	-	south		A sunken mourning chapel //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.  A faint	-	+
+1797731511	cmd	Trentlin	12	40018	dungeon.are	standing	97	0	-	south		Alas, you cannot go that way.	-	-
+1797731512	cmd	Trentlin	12	40010	dungeon.are	standing	97	0	-	north		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
