@@ -33067,3 +33067,16 @@
 1797731787	cmd	Trentlin	13	40047	dungeon.are	standing	86	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A cramped burial cell	-	+
 1797731788	cmd	Trentlin	13	40047	dungeon.are	standing	85	0	-	bs	g	Your backstab maims the zombie gnome! // Your backstab maims the zombie gnome! // Your backstab wounds the zombie gnome.	-	-
 1797731790	coin	Trentlin	13	40047	dungeon.are	+2	loot	autogold	corpse of the zombie gnome	24271611716
+1797731795	cmd	Trentlin	13	40047	dungeon.are	standing	85	0	-	look	in co	Corpse of the zombie gnome contains: //      Nothing.	-	-
+1797731796	cmd	Trentlin	13	40048	dungeon.are	standing	85	0	-	west		A choked tomb corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  The // air is cold and smells of wet stone and old incense.	-	+
+1797731797	coin	Trentlin	13	40048	dungeon.are	+2	loot	autogold	corpse of the centipede	24271611718
+1797731797	cmd	Trentlin	13	40048	dungeon.are	standing	85	1	-	bs	c	Your backstab devastates the centipede! // Your backstab mauls the centipede. // Your backstab MUTILATES the centipede!	-	+
+1797731799	cmd	Trentlin	13	40049	dungeon.are	standing	85	0	-	south		A narrow burial passage //   Rusted iron rings are set into the walls at shoulder height.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1797731800	cmd	Trentlin	13	40049	dungeon.are	standing	85	0	-	bs	b	Your backstab misses the blue bat.	-	-
+1797731806	cmd	Trentlin	13	40049	dungeon.are	fighting	85	0	fight	trip		Your trip misses the blue bat.	-	-
+1797731811	coin	Trentlin	13	40049	dungeon.are	+2	loot	autogold	corpse of the blue bat	24271611720
+1797731812	cmd	Trentlin	13	40049	dungeon.are	standing	85	0	-	look	in co	Corpse of the blue bat contains: //      a Keen breastplate of the Hawk	-	-
+1797731814	cmd	Trentlin	13	40049	dungeon.are	standing	85	0	-	read	map	A tattered map of floor 2 of 4 of Vaults of the Last Vigil: //           [H]+[V] [v] [ ] //       [E]-[ ] [?] [ ]-[ ]	-	+
+1797731818	got	Trentlin	13	40049	dungeon.are	39823	a Keen breastplate of the Hawk	armor	13	132704	get	corpse of the blue bat
+1797731818	cmd	Trentlin	13	40049	dungeon.are	standing	85	0	-	get	all co	You get a Keen breastplate of the Hawk from corpse of the blue bat. // About the same as a jerkin of the Oak.	-	-
+1797731822	cmd	Trentlin	13	40049	dungeon.are	standing	85	0	-	compare	brea	A) a Keen breastplate of the Hawk -- Magic, item level 13 // B) a jerkin of the Oak -- Magic, item level 10 (worn) //                        A            B	-	+
