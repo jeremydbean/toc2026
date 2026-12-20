@@ -32723,3 +32723,20 @@
 1797731317	cmd	Trentlin	12	40016	dungeon.are	fighting	96	0	fight	trip		You trip the black bat and the black bat goes down! // Your trip scratches the black bat.	-	-
 1797731319	coin	Trentlin	12	40016	dungeon.are	+2	loot	autogold	corpse of the black bat	24271258262
 1797731323	cmd	Trentlin	12	40016	dungeon.are	standing	97	0	-	look	in co	A stinking corpse contains: //      a shield	-	-
+1797731329	got	Trentlin	12	40016	dungeon.are	39829	a shield	armor	12	122496	get	a stinking corpse
+1797731329	cmd	Trentlin	12	40016	dungeon.are	standing	97	0	-	get	all co	You get a shield from a stinking corpse. // About the same as a Lucky kite shield.	-	-
+1797731330	coin	Trentlin	12	40016	dungeon.are	+20	loot	sacrifice	-	24271258282
+1797731330	cmd	Trentlin	12	40016	dungeon.are	standing	97	0	-	sacrifice	co	The Gods give you 20 copper coins for your sacrifice.	-	-
+1797731330	cmd	Trentlin	12	40016	dungeon.are	standing	97	0	-	look		A forgotten shrine //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.  A shrine of	-	+
+1797731333	cmd	Trentlin	12	40016	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797731334	cmd	Trentlin	12	40016	dungeon.are	standing	97	0	-	sneak		You attempt to move silently.	-	-
+1797731336	cmd	Trentlin	12	40016	dungeon.are	standing	97	0	-	affect		You are affected by: // Skill: 'sneak'. // Spell: 'stone skin'.	-	+
+1797731337	cmd	Trentlin	12	40011	dungeon.are	standing	97	0	-	east		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.  A faint draught	-	+
+1797731338	cmd	Trentlin	12	40006	dungeon.are	standing	97	0	-	east		A crooked stair landing //   Roots have pushed through the ceiling and hang down like grey hair.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797731338	cmd	Trentlin	12	40012	dungeon.are	standing	97	0	-	east		A cold embalming room //   Candle stubs line a ledge, every one burned to the stone.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797731339	cmd	Trentlin	12	40006	dungeon.are	standing	97	0	-	west		A crooked stair landing //   Roots have pushed through the ceiling and hang down like grey hair.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797731340	cmd	Trentlin	12	40002	dungeon.are	standing	97	0	-	north		A bone-lined gallery //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
+1797731340	cmd	Trentlin	12	40000	dungeon.are	standing	97	0	-	north		The foot of the stair //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.  The stair you	-	+
+1797731341	cmd	Trentlin	12	40003	dungeon.are	standing	97	0	-	east		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster. // Something has gnawed the edges of the burial shelves.  Old pressure	-	+
+1797731343	coin	Trentlin	12	40003	dungeon.are	+2	loot	autogold	corpse of a shadow	24271258284
+1797731343	cmd	Trentlin	12	40003	dungeon.are	standing	97	1	-	bs	s	Your backstab decimates a shadow! // Your backstab maims a shadow! // A shadow is DEAD!!	-	+
