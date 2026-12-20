@@ -34071,3 +34071,60 @@
 1797734935	cmd	DaBotTwo	33	39800	dungeon.are	standing	43	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 (+1 hidden) // B) the Blackrook cloak -- Epic, item level 8 (worn) //                        A            B	-	+
 1797734937	cmd	DaBotTwo	33	39800	dungeon.are	standing	43	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 (+1 hidden) // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
 1797734939	cmd	DaBotTwo	33	39800	dungeon.are	standing	43	0	-	compare	'ironbinding draga'	A) Ironbinding of Draga -- Epic, item level 21 // B) a girdle of Draga -- Magic, item level 24 (worn) //                        A            B	-	+
+1797734940	cmd	DaBotTwo	33	39800	dungeon.are	standing	43	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39833	a Fine ring	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39823	a Plain hauberk	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39830	a Fine cloak	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39826	Moth-eaten sabatons	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39828	Sound sleeves	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39833	a Sturdy ring	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39832	a cuff of the Hawk	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39822	Frayed fist wraps	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39828	Cracked vambraces	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39825	Grim legguards	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39833	a Plain band	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39824	a Moth-eaten helm	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39833	a Sound signet	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39834	a Moth-eaten pendant	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39827	Keen gauntlets of the Owl	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39834	a Grim torc	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797734940	got	DaBotTwo	33	39800	dungeon.are	39921	a flawed amethyst	treasure	6	1224	salvage	-
+1797734940	item	DaBotTwo	33	39800	dungeon.are	39824	a Keen helm of the Ox	type=armor level=11 worn=0 nested=0 timer=0 cond=99 inside=0	salvage
+1797734940	coin	DaBotTwo	33	39800	dungeon.are	+10306084	other	salvage	-	7094703994
+1797734940	cmd	DaBotTwo	33	39800	dungeon.are	standing	43	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawed amethyst. // 18 pieces: 10p 30g 60s 84c.	-	-
+1797734941	cmd	DaBotTwo	33	39800	dungeon.are	standing	43	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797734941	area	DaBotTwo	33	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	9400	walkto
+1797734947	coin	DaBotTwo	33	4208	dresden_xmas.are	-750000	spent	heal	-	7093953994
+1797734947	cmd	DaBotTwo	33	4208	dresden_xmas.are	standing	43	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797734951	cmd	DaBotTwo	33	4207	dresden_xmas.are	standing	43	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797734953	cmd	DaBotTwo	33	4202	dresden_xmas.are	standing	43	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797734954	cmd	DaBotTwo	33	4201	dresden_xmas.are	standing	43	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797734955	cmd	DaBotTwo	33	2427	dresden_xmas.are	standing	43	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797734956	cmd	DaBotTwo	33	2404	dresden_xmas.are	standing	43	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797734958	cmd	DaBotTwo	33	2401	dresden_xmas.are	standing	43	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797734959	cmd	DaBotTwo	33	4649	dresden_xmas.are	standing	43	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797734960	area	DaBotTwo	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1797734960	cmd	DaBotTwo	33	39800	dungeon.are	standing	43	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797734961	coin	DaBotTwo	33	39800	dungeon.are	-10225716	spent	combine	-	7083728278
+1797734961	item	DaBotTwo	33	39800	dungeon.are	39921	a flawed amethyst	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797734961	item	DaBotTwo	33	39800	dungeon.are	39921	a flawed amethyst	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797734961	item	DaBotTwo	33	39800	dungeon.are	39921	a flawed amethyst	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797734961	item	DaBotTwo	33	39800	dungeon.are	39922	a cut amethyst	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797734961	item	DaBotTwo	33	39800	dungeon.are	39922	a cut amethyst	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797734961	item	DaBotTwo	33	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797734961	item	DaBotTwo	33	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797734961	item	DaBotTwo	33	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797734961	item	DaBotTwo	33	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797734961	got	DaBotTwo	33	39800	dungeon.are	39925	a perfect amethyst	treasure	30	2755080	combine	-
+1797734961	cmd	DaBotTwo	33	39800	dungeon.are	standing	43	0	-	combine	all amethyst	You pay Mirabel 10p 22g 57s 16c, and she works down the tray: //   3 flawed amethysts into a cut amethyst //   3 cut amethysts into a clear amethyst	-	+
+1797734963	cmd	DaBotTwo	33	40231	dungeon.are	standing	43	0	-	dungeon	return	You step back through your portal. // A damp, spore-filled cavern //   Pale threads of fungus web the walls and creak softly when touched.  The	-	+
+1797734966	cmd	DaBotTwo	33	40231	dungeon.are	standing	43	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797734968	got	DaBotTwo	33	40231	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797734968	cmd	DaBotTwo	33	40231	dungeon.are	standing	43	0	-	get	key	You get a tarnished vault key.	-	-
+1797734969	cmd	DaBotTwo	33	40232	dungeon.are	standing	43	0	-	south		A grotto of giant toadstools //   Puffballs the size of barrels lean against each other, ready to burst. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797734970	cmd	DaBotTwo	33	40233	dungeon.are	standing	43	0	-	west		A cave of glowing caps //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797734971	cmd	DaBotTwo	33	40234	dungeon.are	standing	43	0	-	west		A sunken mushroom grove //   Pale threads of fungus web the walls and creak softly when touched. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797734973	cmd	DaBotTwo	33	40235	dungeon.are	standing	43	0	-	west		A Healing Room //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // floor is soft and gives underfoot, like walking on a wet sponge.  This is	-	+
+1797734974	cmd	DaBotTwo	33	40235	dungeon.are	standing	43	0	-	fill	skin spring	Your container is full.	-	-
+1797734975	cmd	DaBotTwo	33	40235	dungeon.are	standing	43	0	-	sleep		You go to sleep.	-	-
