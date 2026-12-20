@@ -37208,3 +37208,30 @@
 1797742683	cmd	DaBotTwo	47	40073	dungeon.are	standing	15	0	-	sleep		You go to sleep.	-	-
 1797742984	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=16 mobs_fought=14 secs=900
 1797743635	cmd	DaBotTwo	47	40073	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1797743637	cmd	DaBotTwo	47	40072	dungeon.are	standing	98	0	-	north		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797743638	cmd	DaBotTwo	47	40072	dungeon.are	standing	98	0	-	kill	foe	The Tidy Dwarf parries your attack. // Your punch devastates The Tidy Dwarf! // The Tidy Dwarf parries your attack.	-	-
+1797743641	cmd	DaBotTwo	47	40072	dungeon.are	fighting	96	0	fight	kick		Your kick grazes The Tidy Dwarf.	-	-
+1797743643	cmd	DaBotTwo	47	40072	dungeon.are	fighting	96	0	fight	kick		Your kick mauls The Tidy Dwarf.	-	-
+1797743646	cmd	DaBotTwo	47	40072	dungeon.are	fighting	94	0	fight	kick		Your kick MUTILATES The Tidy Dwarf!	-	-
+1797743649	cmd	DaBotTwo	47	40072	dungeon.are	fighting	93	0	fight	kick		Your kick grazes The Tidy Dwarf.	-	-
+1797743652	cmd	DaBotTwo	47	40072	dungeon.are	fighting	91	0	fight	kick		Your kick wounds The Tidy Dwarf.	-	-
+1797743655	cmd	DaBotTwo	47	40072	dungeon.are	fighting	91	0	fight	kick		Your kick misses The Tidy Dwarf.	-	-
+1797743658	cmd	DaBotTwo	47	40072	dungeon.are	fighting	91	0	fight	kick		Your kick hits The Tidy Dwarf.	-	-
+1797743659	got	DaBotTwo	47	40072	dungeon.are	39837	a draught of deep healing	potion	47	359691	autoloot	corpse of The Tidy Dwarf
+1797743659	coin	DaBotTwo	47	40072	dungeon.are	+2	loot	autoloot	corpse of The Tidy Dwarf	7127354577
+1797743659	coin	DaBotTwo	47	40072	dungeon.are	+86	loot	(violence)	corpse of The Tidy Dwarf	7127354663
+1797743661	cmd	DaBotTwo	47	40072	dungeon.are	standing	91	0	-	dungeon		The Molten Holds, floor 3 of 4 at level 47 (5/16 cleared), 202 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 4166 experience, 214 quest points.	-	+
+1797743661	cmd	DaBotTwo	47	40071	dungeon.are	standing	91	0	-	north		A furnace-warm passage //   Slag has run and set in black glassy puddles across the floor.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1797743662	cmd	DaBotTwo	47	40070	dungeon.are	standing	91	0	-	north		A storeroom of rusted ingots //   Bellows the size of a house sag against the wall, their leather cracked. // A great chain hangs from the ceiling, its hook big enough to lift a	-	+
+1797743663	cmd	DaBotTwo	47	40070	dungeon.are	standing	91	0	-	kill	foe	Your punch DISEMBOWELS A Soot Gargoyle! // Your punch ^^^ DESTROYS ^^^ A Soot Gargoyle! // Your punch mauls A Soot Gargoyle.	-	-
+1797743666	cmd	DaBotTwo	47	40070	dungeon.are	fighting	90	0	fight	kick		Your kick mauls A Soot Gargoyle.	-	-
+1797743668	cmd	DaBotTwo	47	40070	dungeon.are	fighting	88	0	fight	kick		Your kick scratches A Soot Gargoyle.	-	-
+1797743672	cmd	DaBotTwo	47	40070	dungeon.are	fighting	88	0	fight	kick		Your kick wounds A Soot Gargoyle.	-	-
+1797743675	cmd	DaBotTwo	47	40070	dungeon.are	fighting	88	0	fight	kick		Your kick mauls A Soot Gargoyle.	-	-
+1797743677	coin	DaBotTwo	47	40070	dungeon.are	+2	loot	autoloot	corpse of A Soot Gargoyle	7127354665
+1797743677	coin	DaBotTwo	47	40070	dungeon.are	+86	loot	(violence)	corpse of A Soot Gargoyle	7127354751
+1797743678	cmd	DaBotTwo	47	40070	dungeon.are	standing	87	0	-	dungeon		The Molten Holds, floor 3 of 4 at level 47 (6/16 cleared), 202 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4266 experience, 214 quest points.	-	+
+1797743679	cmd	DaBotTwo	47	40069	dungeon.are	standing	87	0	-	west		A cart ramp going down //   Bellows the size of a house sag against the wall, their leather cracked. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797743680	cmd	DaBotTwo	47	40069	dungeon.are	standing	87	0	-	kill	foe	Your punch *** DEVASTATES *** Ulreth the Unyielding! // Your punch MASSACRES Ulreth the Unyielding! // Ulreth the Unyielding parries your attack.	-	-
+1797743683	cmd	DaBotTwo	47	40069	dungeon.are	fighting	88	0	fight	kick		Your kick grazes Ulreth the Unyielding.	-	-
+1797743685	cmd	DaBotTwo	47	40069	dungeon.are	fighting	84	0	fight	kick		Your kick hits Ulreth the Unyielding.	-	-
