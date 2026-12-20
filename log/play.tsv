@@ -35130,3 +35130,22 @@
 1797737524	cmd	DaBotTwo	39	40092	dungeon.are	standing	62	0	-	kick		You aren't fighting anyone.	-	-
 1797737524	cmd	DaBotTwo	39	40092	dungeon.are	standing	62	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 39 (2/23 cleared), 229 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Fire Enchanted. // This run: +2.7 levels (cap 0), 8630 experience, 338 quest points.	-	+
 1797737525	cmd	DaBotTwo	39	40093	dungeon.are	standing	62	0	-	north		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.  This is	-	+
+1797737526	cmd	DaBotTwo	39	40093	dungeon.are	standing	62	0	-	fill	skin spring	Your container is full.	-	-
+1797737528	cmd	DaBotTwo	39	40094	dungeon.are	standing	62	0	-	west		A bone-lined gallery //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797737529	cmd	DaBotTwo	39	40094	dungeon.are	standing	62	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ the Death Knight! // Your punch misses the Death Knight. // Your punch ^^^ DESTROYS ^^^ the Death Knight!	-	-
+1797737532	cmd	DaBotTwo	39	40094	dungeon.are	fighting	62	0	fight	kick		Your kick scratches the Death Knight.	-	-
+1797737535	cmd	DaBotTwo	39	40094	dungeon.are	fighting	61	0	fight	kick		Your kick hits the Death Knight.	-	-
+1797737536	coin	DaBotTwo	39	40094	dungeon.are	+2	loot	autoloot	corpse of the Death Knight	7090111020
+1797737536	coin	DaBotTwo	39	40094	dungeon.are	+72	loot	(violence)	corpse of the Death Knight	7090111092
+1797737538	cmd	DaBotTwo	39	40094	dungeon.are	standing	61	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 39 (3/23 cleared), 228 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Fire Enchanted. // This run: +2.7 levels (cap 0), 8780 experience, 338 quest points.	-	+
+1797737538	cmd	DaBotTwo	39	40095	dungeon.are	standing	61	0	-	west		A trapped corridor //   The air is cold and smells of wet stone and old incense.  Something has // gnawed the edges of the burial shelves.  Old pressure plates are set into	-	+
+1797737539	cmd	DaBotTwo	39	40095	dungeon.are	standing	61	0	-	kill	foe	The wight dodges your attack. // The wight dodges your attack. // Your punch *** DEVASTATES *** the wight!	-	-
+1797737542	cmd	DaBotTwo	39	40095	dungeon.are	fighting	62	0	fight	kick		Your kick injures the wight.	-	-
+1797737545	cmd	DaBotTwo	39	40095	dungeon.are	fighting	62	0	fight	kick		Your kick scratches the wight.	-	-
+1797737545	got	DaBotTwo	39	40095	dungeon.are	39823	a Sound jerkin	armor	39	596934	autoloot	corpse of the wight
+1797737545	coin	DaBotTwo	39	40095	dungeon.are	+2	loot	autoloot	corpse of the wight	7090111094
+1797737545	coin	DaBotTwo	39	40095	dungeon.are	+78	loot	(violence)	corpse of the wight	7090111172
+1797737548	cmd	DaBotTwo	39	40095	dungeon.are	standing	63	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 39 (4/23 cleared), 228 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Fire Enchanted. // This run: +2.8 levels (cap 0), 8967 experience, 338 quest points.	-	+
+1797737548	cmd	DaBotTwo	39	40096	dungeon.are	standing	63	0	-	north		You choke and gag on noxious fumes that fill the air. // A dripping catacomb //   The air is cold and smells of wet stone and old incense.  A draught moves	-	+
+1797737549	cmd	DaBotTwo	39	39800	dungeon.are	standing	63	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797737553	cmd	DaBotTwo	39	39800	dungeon.are	standing	63	0	-	compare	'sound jerkin'	A) a Sound jerkin -- Common, item level 39 // B) a jerkin of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
