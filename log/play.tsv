@@ -37377,3 +37377,21 @@
 1797743992	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'charm grey hours'	A) The Charm of Grey Hours -- Legendary, item level 54 // B) Gravecharm, a torc -- Rare, item level 39 (worn) //                        A            B	-	+
 1797743994	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'bloodbrow wastes'	A) Bloodbrow of the Wastes -- Epic, item level 53 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
 1797743995	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 (+1 hidden) // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797743997	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 (+1 hidden) // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797743999	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'ironbinding draga'	A) Ironbinding of Draga -- Epic, item level 21 // B) Runecinch of Breas -- Epic, item level 25 (worn) //                        A            B	-	+
+1797744000	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797744002	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	remove	'grim robe branani'	You stop using a Grim robe of Branani.	-	-
+1797744002	item	DaBotTwo	47	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797744002	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	socket	'radiant ruby' 'grim robe branani'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // A Grim robe of Branani has 1 socket: //   1) a radiant ruby	-	-
+1797744003	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	0	-	wear	'grim robe branani'	You wear a Grim robe of Branani on your body.	-	-
+1797744005	cmd	DaBotTwo	47	39800	dungeon.are	standing	67	1	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797744005	area	DaBotTwo	47	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	24	walkto
+1797744023	cmd	DaBotTwo	47	4805	dresden_xmas.are	standing	67	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               88%  	-	+
+1797744025	cmd	DaBotTwo	47	4805	dresden_xmas.are	standing	67	0	-	practice	sword max	But there is no one here to teach you!	-	-
+1797744027	cmd	DaBotTwo	47	4805	dresden_xmas.are	standing	67	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797744030	cmd	DaBotTwo	47	4806	dresden_xmas.are	standing	67	0	-	practice		nerve damage        75%  hand to hand       100%  kick                90%   // dodge               88%  trip                75%  stealth             75%   // You have 91 practice sessions left.	-	-
+1797744032	cmd	DaBotTwo	47	4806	dresden_xmas.are	standing	67	0	-	walkto	master movement	You set off for Master of Movement (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797744035	cmd	DaBotTwo	47	4807	dresden_xmas.are	standing	67	0	-	practice		meditation          79%  stealth             75%   // You have 91 practice sessions left.	-	-
+1797744035	laid	-	0	0	-	873	herb	51	a piece of kelp	29268	korzath2.are	scatter
+1797744035	laid	-	0	0	-	874	component	77	a vial of medusa eye fluid	3201	school.are	scatter
+1797744037	cmd	DaBotTwo	47	4207	dresden_xmas.are	standing	68	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
