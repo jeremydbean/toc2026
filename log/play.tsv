@@ -37552,3 +37552,34 @@
 1797744551	laid	-	0	0	-	913	herb	40	a clove	17282	highland.are	scatter
 1797744656	laid	-	0	0	-	914	herb	49	a pomegranate	12001	froboz.are	scatter
 1797744662	cmd	DaBotTwo	48	40006	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797744663	cmd	DaBotTwo	48	40005	dungeon.are	standing	100	0	-	west		A hall of icicles //   The floor is a sheet of black ice, treacherous underfoot.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1797744664	cmd	DaBotTwo	48	40005	dungeon.are	standing	100	0	-	kill	foe	Your punch *** DEVASTATES *** the Great White Dragon! // Your punch MASSACRES the Great White Dragon! // The Great White Dragon parries your attack.	-	-
+1797744667	cmd	DaBotTwo	48	40005	dungeon.are	fighting	99	0	fight	kick		Your kick wounds the Great White Dragon.	-	-
+1797744669	cmd	DaBotTwo	48	40005	dungeon.are	fighting	97	0	fight	kick		Your kick injures the Great White Dragon.	-	-
+1797744672	cmd	DaBotTwo	48	40005	dungeon.are	fighting	96	0	fight	kick		Your kick hits the Great White Dragon.	-	-
+1797744675	cmd	DaBotTwo	48	40005	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the Great White Dragon.	-	-
+1797744676	coin	DaBotTwo	48	40005	dungeon.are	+2	loot	autoloot	corpse of the Great White Dragon	7133432079
+1797744676	coin	DaBotTwo	48	40005	dungeon.are	+88	loot	(violence)	corpse of the Great White Dragon	7133432167
+1797744678	cmd	DaBotTwo	48	40005	dungeon.are	standing	95	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 47 (7/23 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 714 experience, 0 quest points.	-	+
+1797744678	cmd	DaBotTwo	48	40004	dungeon.are	standing	95	0	-	south		A hall of icicles //   Somewhere ice cracks with a sound like a breaking bone.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797744678	cmd	DaBotTwo	48	40004	dungeon.are	standing	95	0	-	south		Alas, you cannot go that way.	-	-
+1797744679	cmd	DaBotTwo	48	40004	dungeon.are	standing	95	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ a Storm Giant! // Your punch *** DEVASTATES *** a Storm Giant! // Your punch hits a Storm Giant.	-	-
+1797744682	cmd	DaBotTwo	48	40004	dungeon.are	fighting	96	0	fight	kick		Your kick maims a Storm Giant!	-	-
+1797744685	cmd	DaBotTwo	48	40004	dungeon.are	fighting	96	0	fight	kick		Your kick scratches a Storm Giant.	-	-
+1797744688	cmd	DaBotTwo	48	40004	dungeon.are	fighting	93	0	fight	kick		Your kick scratches a Storm Giant.	-	-
+1797744690	cmd	DaBotTwo	48	40004	dungeon.are	fighting	93	0	fight	kick		Your kick devastates a Storm Giant!	-	-
+1797744693	cmd	DaBotTwo	48	40004	dungeon.are	fighting	94	0	fight	kick		Your kick misses a Storm Giant.	-	-
+1797744696	cmd	DaBotTwo	48	40004	dungeon.are	fighting	94	0	fight	kick		Your kick DISMEMBERS a Storm Giant!	-	-
+1797744699	cmd	DaBotTwo	48	40004	dungeon.are	fighting	91	0	fight	kick		Your kick devastates a Storm Giant!	-	-
+1797744700	coin	DaBotTwo	48	40004	dungeon.are	+2	loot	autoloot	corpse of a Storm Giant	7133432169
+1797744700	coin	DaBotTwo	48	40004	dungeon.are	+88	loot	(violence)	corpse of a Storm Giant	7133432257
+1797744702	cmd	DaBotTwo	48	40004	dungeon.are	standing	90	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 47 (8/23 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 814 experience, 0 quest points.	-	+
+1797744702	cmd	DaBotTwo	48	40003	dungeon.are	standing	90	0	-	east		A hall of icicles //   Blue light seeps through the ice from somewhere far above.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1797744703	cmd	DaBotTwo	48	40002	dungeon.are	standing	90	0	-	east		A hall of icicles //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797744704	cmd	DaBotTwo	48	40002	dungeon.are	standing	90	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ A Blizzard Demon! // Your punch devastates A Blizzard Demon! // A Blizzard Demon parries your attack.	-	-
+1797744706	cmd	DaBotTwo	48	40002	dungeon.are	fighting	91	0	fight	kick		Your kick grazes A Blizzard Demon.	-	-
+1797744709	cmd	DaBotTwo	48	40002	dungeon.are	fighting	91	0	fight	kick		Your kick misses A Blizzard Demon.	-	-
+1797744712	skill	DaBotTwo	48	40002	dungeon.are	kick	90	91	mistake	kick
+1797744712	cmd	DaBotTwo	48	40002	dungeon.are	fighting	91	0	fight	kick		Your kick misses A Blizzard Demon. // You learn from your mistakes, and your kick skill improves.	-	-
+1797744715	cmd	DaBotTwo	48	40002	dungeon.are	fighting	91	0	fight	kick		Your kick wounds A Blizzard Demon.	-	-
+1797744717	cmd	DaBotTwo	48	40002	dungeon.are	fighting	88	0	fight	kick		Your kick DISEMBOWELS A Blizzard Demon!	-	-
