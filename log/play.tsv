@@ -33673,3 +33673,19 @@
 1797733296	cmd	Trentlin	16	40326	dungeon.are	standing	80	0	-	east		A bone-lined gallery //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
 1797733297	cmd	Trentlin	16	40322	dungeon.are	standing	80	0	-	south		A trapped corridor //   Something has gnawed the edges of the burial shelves.  Names were carved // over the niches once; the damp has taken most of them.  Old pressure	-	+
 1797733298	cmd	Trentlin	16	40320	dungeon.are	standing	80	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // The foot of the stair	-	+
+1797733299	cmd	Trentlin	16	40320	dungeon.are	standing	79	0	-	scan		the dark apparition                -to the South. // the carrion crawler                -to the West.	-	-
+1797733301	coin	DaBotTwo	31	40177	dungeon.are	+2	loot	autoloot	corpse of a giant snail	7081476144
+1797733301	coin	DaBotTwo	31	40177	dungeon.are	+58	loot	(violence)	corpse of a giant snail	7081476202
+1797733301	cmd	DaBotTwo	31	40177	dungeon.are	standing	90	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 30 (21/22 cleared), 111 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2157 experience, 0 quest points.	-	+
+1797733302	cmd	DaBotTwo	31	40177	dungeon.are	standing	90	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797733303	cmd	Trentlin	16	40321	dungeon.are	standing	79	0	-	west		A cold embalming room //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797733304	cmd	Trentlin	16	40321	dungeon.are	standing	79	0	-	bs	c	Your backstab misses the carrion crawler.	-	-
+1797733304	cmd	DaBotTwo	31	40178	dungeon.are	standing	90	0	-	east		A spore-choked shaft going down //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Puffballs the size of barrels lean against each other, ready to burst.  A	-	+
+1797733305	cmd	DaBotTwo	31	40178	dungeon.are	standing	90	0	-	kill	foe	Mirka the Unyielding parries your attack. // Your punch scratches Mirka the Unyielding. // Your punch maims Mirka the Unyielding!	-	-
+1797733313	coin	Trentlin	16	40321	dungeon.are	+2	loot	autogold	corpse of the carrion crawler	24272438648
+1797733313	cmd	Trentlin	16	40321	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1797733315	cmd	Trentlin	16	40321	dungeon.are	standing	79	0	-	scan		the ghoul                          -to the West.	-	-
+1797733317	cmd	Trentlin	16	40321	dungeon.are	standing	79	0	-	look	in co	Corpse of the carrion crawler contains: //      Superior leggings of the Bear	-	-
+1797733320	got	Trentlin	16	40321	dungeon.are	39825	Superior leggings of the Bear	armor	16	163328	get	corpse of the carrion crawler
+1797733320	cmd	Trentlin	16	40321	dungeon.are	standing	79	0	-	get	all co	You get Superior leggings of the Bear from corpse of the carrion crawler. // Upgrade: +4% damage per round over some soldier leggings.	-	-
+1797733322	cmd	Trentlin	16	40321	dungeon.are	standing	79	0	-	compare	leg	A) Superior leggings of the Bear -- Magic, item level 16 // B) some soldier leggings, item level 3 (worn) //                        A            B	-	+
