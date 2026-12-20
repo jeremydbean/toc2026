@@ -46531,3 +46531,32 @@
 1797776597	cmd	DaBotTwo	53	40055	dungeon.are	fighting	77	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
 1797776598	coin	DaBotTwo	53	40055	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	7925550773
 1797776598	coin	DaBotTwo	53	40055	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	7925550879
+1797776600	cmd	DaBotTwo	53	40055	dungeon.are	standing	75	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 53 (13/21 cleared), 211 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797776600	cmd	DaBotTwo	53	40055	dungeon.are	standing	75	0	-	unlock	north	*Click*	-	-
+1797776601	cmd	DaBotTwo	53	40055	dungeon.are	standing	75	0	-	open	north	Ok.	-	-
+1797776601	cmd	DaBotTwo	53	40056	dungeon.are	standing	75	0	-	north		A sealed spore cellar //   The floor is soft and gives underfoot, like walking on a wet sponge.  Old // mining timbers have rotted to sponge, bearded with grey mould.  An	-	+
+1797776601	cmd	DaBotTwo	53	40056	dungeon.are	standing	75	0	-	open	north	I see no door north here.	-	-
+1797776601	cmd	DaBotTwo	53	40056	dungeon.are	standing	75	0	-	north		Alas, you cannot go that way.	-	-
+1797776602	cmd	DaBotTwo	53	40056	dungeon.are	standing	75	0	-	unlock	chest	*Click*	-	-
+1797776602	cmd	DaBotTwo	53	40056	dungeon.are	standing	75	0	-	open	chest	Ok.	-	-
+1797776603	got	DaBotTwo	53	40056	dungeon.are	39925	a perfect amethyst	treasure	30	2755080	get	an iron-bound chest
+1797776603	got	DaBotTwo	53	40056	dungeon.are	39824	a Rusted helm	armor	53	14331306	get	an iron-bound chest
+1797776603	coin	DaBotTwo	53	40056	dungeon.are	+42990000	loot	get	an iron-bound chest	7968540879
+1797776603	cmd	DaBotTwo	53	40056	dungeon.are	standing	75	0	-	get	all chest	You get a perfect amethyst from an iron-bound chest. // You get a Rusted helm from an iron-bound chest. // Not an upgrade: -4% damage per round over Bloodbrow of the Wastes.	-	+
+1797776604	cmd	DaBotTwo	53	40055	dungeon.are	standing	75	0	-	south		A bend of rotting timbers //   The floor is soft and gives underfoot, like walking on a wet sponge.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797776605	cmd	DaBotTwo	53	40046	dungeon.are	standing	75	0	-	south		A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797776607	cmd	DaBotTwo	53	40047	dungeon.are	standing	75	0	-	south		A bend of rotting timbers //   The floor is soft and gives underfoot, like walking on a wet sponge. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797776608	cmd	DaBotTwo	53	40047	dungeon.are	standing	75	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ a champion Dwarven Miner! // A champion Dwarven Miner dodges your attack. // Your punch ^^^ DESTROYS ^^^ a champion Dwarven Miner!	-	-
+1797776611	cmd	DaBotTwo	53	40047	dungeon.are	fighting	73	0	fight	kick		Your kick DISMEMBERS a champion Dwarven Miner!	-	-
+1797776614	cmd	DaBotTwo	53	40047	dungeon.are	fighting	72	0	fight	kick		Your kick devastates a champion Dwarven Miner!	-	-
+1797776617	cmd	DaBotTwo	53	40047	dungeon.are	fighting	72	0	fight	kick		Your kick mauls a champion Dwarven Miner.	-	-
+1797776620	cmd	DaBotTwo	53	40047	dungeon.are	fighting	70	0	fight	kick		Your kick devastates a champion Dwarven Miner!	-	-
+1797776623	cmd	DaBotTwo	53	40047	dungeon.are	fighting	69	0	fight	kick		Your kick hits a champion Dwarven Miner.	-	-
+1797776626	cmd	DaBotTwo	53	40047	dungeon.are	fighting	69	0	fight	kick		Your kick wounds a champion Dwarven Miner.	-	-
+1797776629	cmd	DaBotTwo	53	40047	dungeon.are	fighting	69	0	fight	kick		Your kick maims a champion Dwarven Miner!	-	-
+1797776632	cmd	DaBotTwo	53	40047	dungeon.are	fighting	68	0	fight	kick		Your kick wounds a champion Dwarven Miner.	-	-
+1797776635	cmd	DaBotTwo	53	40047	dungeon.are	fighting	68	0	fight	kick		Your kick misses a champion Dwarven Miner.	-	-
+1797776638	cmd	DaBotTwo	53	40047	dungeon.are	fighting	68	0	fight	kick		Your kick grazes a champion Dwarven Miner.	-	-
+1797776642	cmd	DaBotTwo	53	40047	dungeon.are	fighting	68	0	fight	time		It is 6 o'clock am, Day of Thunder, 24th the Month of the Old Forces. // TOC started up at Sun Dec 20 05:18:51 2026 // The system time is Sun Dec 20 14:24:02 2026	-	+
+1797776642	cmd	DaBotTwo	53	40047	dungeon.are	fighting	68	0	fight	kick		Your kick devastates a champion Dwarven Miner!	-	-
+1797776645	cmd	DaBotTwo	53	40047	dungeon.are	fighting	68	0	fight	kick		Your kick scratches a champion Dwarven Miner.	-	-
