@@ -33220,3 +33220,21 @@
 1797732164	cmd	Trentlin	14	40078	dungeon.are	standing	98	0	-	east		A narrow burial passage //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
 1797732166	cmd	Trentlin	14	40078	dungeon.are	standing	98	0	-	bs	b	Your backstab misses the bat.	-	-
 1797732172	coin	Trentlin	14	40078	dungeon.are	+2	loot	autogold	corpse of the bat	24272004748
+1797732182	cmd	Trentlin	14	40079	dungeon.are	standing	99	0	-	south		A collapsed ossuary //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797732183	cmd	Trentlin	14	40079	dungeon.are	standing	99	0	-	bs	w	Your backstab misses the wraith knight.	-	-
+1797732184	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=2	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=48 mobs_fought=49 secs=900
+1797732187	coin	Trentlin	14	40079	dungeon.are	+2	loot	autogold	corpse of the wraith knight	24272004750
+1797732190	cmd	Trentlin	14	40080	dungeon.are	standing	99	0	-	west		A bone-lined gallery //   Candle stubs line a ledge, every one burned to the stone.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1797732192	cmd	Trentlin	14	40080	dungeon.are	standing	99	0	-	look		A bone-lined gallery //   Candle stubs line a ledge, every one burned to the stone.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1797732193	cmd	Trentlin	14	40081	dungeon.are	standing	99	0	-	west		A collapsed ossuary //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797732194	cmd	Trentlin	14	40081	dungeon.are	standing	99	0	-	bs	b	Your backstab misses the fire bat.	-	-
+1797732200	cmd	Trentlin	14	40081	dungeon.are	fighting	99	0	fight	trip		Your trip misses the fire bat.	-	-
+1797732205	cmd	Trentlin	14	40081	dungeon.are	fighting	99	0	fight	trip		Your trip misses the fire bat.	-	-
+1797732209	cmd	Trentlin	14	40081	dungeon.are	fighting	99	0	fight	trip		You trip the fire bat and the fire bat goes down! // Your trip scratches the fire bat.	-	-
+1797732211	coin	Trentlin	14	40081	dungeon.are	+2	loot	autogold	corpse of the fire bat	24272004752
+1797732216	cmd	Trentlin	14	40081	dungeon.are	standing	99	0	-	wear	bal	You stop using a war banner. // You light a *twinkling* ball of light and hold it.	-	-
+1797732216	cmd	Trentlin	14	40081	dungeon.are	standing	99	0	-	drop	war	You drop a war banner.	-	-
+1797732218	cmd	Trentlin	14	40081	dungeon.are	standing	99	0	-	inventory		You are carrying: //      a chipped diamond //      a robe of Valhalla	-	+
+1797732223	cmd	Trentlin	14	40081	dungeon.are	standing	99	0	-	scan		an evil wight                      -to the South.	-	-
+1797732225	cmd	Trentlin	14	40081	dungeon.are	standing	99	0	-	compare	m	A) a robe of Valhalla -- Magic, item level 14 // B) a Keen breastplate of the Hawk -- Magic, item level 13 (worn) //                        A            B	-	+
+1797732233	cmd	Trentlin	14	40081	dungeon.are	standing	100	0	-	compare	mitt	A) a pair of pebble-hide mitts, item level 14 // B) Superior gloves of Valhalla -- Magic, item level 9 (worn) //                        A            B	-	+
