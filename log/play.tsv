@@ -49823,3 +49823,20 @@
 1797786506	cmd	DaBotTwo	54	40230	dungeon.are	standing	88	0	-	south		A drowned chapel //   The air is damp and heavy, and every sound echoes.  The walls are crusted // with barnacles and pale coral.	-	+
 1797786507	cmd	DaBotTwo	54	40230	dungeon.are	standing	88	0	-	kill	foe	Your punch misses a giant squid. // A giant squid parries your attack. // A giant squid dodges your attack.	-	-
 1797786510	cmd	DaBotTwo	54	40230	dungeon.are	fighting	86	0	fight	kick		Your kick decimates a giant squid!	-	-
+1797786513	cmd	DaBotTwo	54	40230	dungeon.are	fighting	85	0	fight	kick		Your kick maims a giant squid!	-	-
+1797786516	cmd	DaBotTwo	54	40230	dungeon.are	fighting	85	0	fight	kick		Your kick MUTILATES a giant squid!	-	-
+1797786519	cmd	DaBotTwo	54	40230	dungeon.are	fighting	84	0	fight	kick		Your kick MUTILATES a giant squid!	-	-
+1797786522	cmd	DaBotTwo	54	40230	dungeon.are	fighting	83	0	fight	kick		Your kick wounds a giant squid.	-	-
+1797786525	cmd	DaBotTwo	54	40230	dungeon.are	fighting	84	0	fight	kick		Your kick wounds a giant squid.	-	-
+1797786528	cmd	DaBotTwo	54	40230	dungeon.are	fighting	84	0	fight	kick		Your kick maims a giant squid!	-	-
+1797786532	got	DaBotTwo	54	40230	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of a giant squid
+1797786532	coin	DaBotTwo	54	40230	dungeon.are	+1	loot	autoloot	corpse of a giant squid	8192846080
+1797786532	coin	DaBotTwo	54	40230	dungeon.are	+102	loot	kick	corpse of a giant squid	8192846182
+1797786532	cmd	DaBotTwo	54	40230	dungeon.are	fighting	84	1	fight	kick		Your kick devastates a giant squid! // A giant squid is DEAD!! // You receive 100 experience points.	-	+
+1797786535	cmd	DaBotTwo	54	40230	dungeon.are	standing	84	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 54 (7/22 cleared), 218 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4062 experience, 38 quest points.	-	+
+1797786535	cmd	DaBotTwo	54	40231	dungeon.are	standing	84	0	-	south		A tidal cistern //   Cold water swirls about your knees, smelling of salt and rot.  Somewhere // the tide booms against stone, far off and deep.	-	+
+1797786535	cmd	DaBotTwo	54	40232	dungeon.are	standing	84	0	-	south		A flooded passage //   A broken statue lies on its side, half sunk in silt.  A tide line runs // along the wall well above your head.	-	+
+1797786536	cmd	DaBotTwo	54	40233	dungeon.are	standing	84	0	-	south		A half-sunken colonnade //   A tide line runs along the wall well above your head.  Small things dart // away through the water at your feet.	-	+
+1797786538	cmd	DaBotTwo	54	40233	dungeon.are	standing	84	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ the undead captain! // The undead captain dodges your attack. // Your punch *** DEVASTATES *** the undead captain!	-	-
+1797786540	cmd	DaBotTwo	54	40233	dungeon.are	fighting	85	0	fight	kick		Your kick mauls the undead captain.	-	-
+1797786543	cmd	DaBotTwo	54	40233	dungeon.are	fighting	85	0	fight	kick		Your kick injures the undead captain.	-	-
