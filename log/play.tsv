@@ -49944,3 +49944,24 @@
 1797786738	cmd	DaBotTwo	54	40242	dungeon.are	standing	56	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 54 (15/22 cleared), 214 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4938 experience, 38 quest points.	-	+
 1797786738	cmd	DaBotTwo	54	40243	dungeon.are	standing	56	0	-	west		A pool-filled chamber //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The walls are crusted with barnacles and pale coral.	-	+
 1797786738	cmd	DaBotTwo	54	40243	dungeon.are	standing	56	1	-	kill	foe	The carnivorous whale parries your attack. // Your punch === OBLITERATES === the carnivorous whale! // The carnivorous whale dodges your attack.	-	-
+1797786741	cmd	DaBotTwo	54	40243	dungeon.are	fighting	58	0	fight	kick		Your kick decimates the carnivorous whale!	-	-
+1797786744	cmd	DaBotTwo	54	40243	dungeon.are	fighting	57	0	fight	kick		Your kick decimates the carnivorous whale!	-	-
+1797786747	cmd	DaBotTwo	54	40243	dungeon.are	fighting	57	0	fight	kick		Your kick MUTILATES the carnivorous whale!	-	-
+1797786750	cmd	DaBotTwo	54	40243	dungeon.are	fighting	55	0	fight	kick		Your kick hits the carnivorous whale.	-	-
+1797786753	cmd	DaBotTwo	54	40243	dungeon.are	fighting	53	0	fight	kick		Your kick injures the carnivorous whale.	-	-
+1797786757	got	DaBotTwo	54	40243	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of the carnivorous whale
+1797786757	coin	DaBotTwo	54	40243	dungeon.are	+1	loot	autoloot	corpse of the carnivorous whale	8192847035
+1797786757	coin	DaBotTwo	54	40243	dungeon.are	+106	loot	kick	corpse of the carnivorous whale	8192847141
+1797786757	cmd	DaBotTwo	54	40243	dungeon.are	fighting	52	2	fight	kick		Your kick maims the carnivorous whale! // The carnivorous whale is DEAD!! // You receive 108 experience points.	-	+
+1797786760	cmd	DaBotTwo	54	40243	dungeon.are	standing	52	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 54 (16/22 cleared), 214 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 5046 experience, 38 quest points.	-	+
+1797786760	cmd	DaBotTwo	54	40243	dungeon.are	standing	52	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797786760	cmd	DaBotTwo	54	40243	dungeon.are	standing	90	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797786761	cmd	DaBotTwo	54	40244	dungeon.are	standing	100	0	-	north		A stair going down //   The air is damp and heavy, and every sound echoes.  Somewhere the tide // booms against stone, far off and deep.  Worn steps lead down into deeper,	-	+
+1797786763	cmd	DaBotTwo	54	40244	dungeon.are	standing	100	0	-	kill	foe	Your punch maims Morvane the Faithful! // Morvane the Faithful parries your attack. // Your punch misses Morvane the Faithful.	-	-
+1797786765	cmd	DaBotTwo	54	40244	dungeon.are	fighting	100	0	fight	kick		Your kick mauls Morvane the Faithful.	-	-
+1797786768	cmd	DaBotTwo	54	40244	dungeon.are	fighting	98	0	fight	kick		Your kick hits Morvane the Faithful.	-	-
+1797786771	cmd	DaBotTwo	54	40244	dungeon.are	fighting	98	0	fight	kick		Your kick scratches Morvane the Faithful.	-	-
+1797786774	cmd	DaBotTwo	54	40244	dungeon.are	fighting	99	0	fight	kick		Your kick grazes Morvane the Faithful.	-	-
+1797786777	cmd	DaBotTwo	54	40244	dungeon.are	fighting	96	0	fight	kick		Your kick DISEMBOWELS Morvane the Faithful!	-	-
+1797786780	cmd	DaBotTwo	54	40244	dungeon.are	fighting	97	0	fight	kick		Your kick scratches Morvane the Faithful.	-	-
+1797786783	cmd	DaBotTwo	54	40244	dungeon.are	fighting	97	0	fight	kick		Your kick grazes Morvane the Faithful.	-	-
