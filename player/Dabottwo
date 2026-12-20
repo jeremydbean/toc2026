@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797746367
+LogO 1797746443
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 49
 Tru  70
-Plyd 145150
+Plyd 145226
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 116 618 49
-MeleeRatio 1089 618
+SkillDamage 116 619 49
+MeleeRatio 1068 619
 Scro 22
 Room 39800
 Dungeon 157 1797745252 20806 926 786
@@ -66,10 +66,10 @@ DMastery forge 2
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  842 1123 1266 1266 525 525
+HMV  619 1123 1266 1266 525 525
 NewGold 625
 NewPlat 7133
-NewCopp 3594
+NewCopp 3693
 NewSilv 15
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2234
+AchKills 2235
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -164,7 +164,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797746367
+LastOut  1797746443
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -175,8 +175,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 7792
-Exp  106999
+QuestPnts 7903
+Exp  107329
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -246,12 +246,12 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'bless'  45  34  -6  24          0          0
-AffD 'bless'  46  34   6  18          0          0
-AffD 'sanctuary'   0  51   0   0        128          0
-AffD 'haste'   0  51   4   2    2097152          0
-AffD 'sanctuary'  14  51   0   0        128          0
-AffD 'haste'   0  51   4   2    2097152          0
+AffD 'bless'  45  33  -6  24          0          0
+AffD 'bless'  46  33   6  18          0          0
+AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'haste'   0  50   4   2    2097152          0
+AffD 'sanctuary'  14  50   0   0        128          0
+AffD 'haste'   0  50   4   2    2097152          0
 End
 
 #O
@@ -966,7 +966,7 @@ ExtF 64
 Wear 2
 Lev  14
 Cost 142912
-Cond 97
+Cond 96
 Repd 1
 Affect -1 14 -1 1 18 0 0
 ExDe superior signet hawk magic provenance~ a Superior signet of the Hawk, item level 14.
@@ -2640,6 +2640,27 @@ Affect -1 49 -1 30 13 0 0
 ExDe stout boots magic provenance~ Stout boots, item level 49.
 Quality: magic; made for a monk.
 Found by DaBotTwo on floor 2 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797746232000.
+~
+End
+
+#O
+Vnum 39822
+Nest 0
+Name keen fist wraps bear magic~
+ShD  Keen fist wraps of the Bear~
+Desc Keen fist wraps of the Bear lie here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 1499988
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+Affect -1 49 -1 2 1 0 0
+Affect -1 49 -1 3 18 0 0
+ExDe keen fist wraps bear magic provenance~ Keen fist wraps of the Bear, item level 49.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 2 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797746427000.
 ~
 End
 
