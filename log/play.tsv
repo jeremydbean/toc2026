@@ -40448,3 +40448,35 @@
 1797752573	laid	-	0	0	-	1460	herb	51	a piece of kelp	7101	sewer.are	scatter
 1797752644	laid	-	0	0	-	1461	herb	51	a piece of kelp	1411	htower.are	scatter
 1797752644	laid	-	0	0	-	1462	herb	45	a sarsaparilla vine	1464	htower.are	scatter
+1797752708	cmd	DaBotTwo	51	40269	dungeon.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
+1797752710	cmd	DaBotTwo	51	40251	dungeon.are	standing	96	0	-	west		A quenching hall //   Runes of oath and warning are cut deep into the stone above the doors. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797752711	cmd	DaBotTwo	51	40252	dungeon.are	standing	96	0	-	south		A storeroom of rusted ingots //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797752712	cmd	DaBotTwo	51	40253	dungeon.are	standing	96	0	-	south		A slag-run corridor //   Slag has run and set in black glassy puddles across the floor.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.  Molten	-	+
+1797752713	cmd	DaBotTwo	51	40254	dungeon.are	standing	96	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. // A furnace-warm passage	-	+
+1797752715	cmd	DaBotTwo	51	40255	dungeon.are	standing	95	0	-	west		A storeroom of rusted ingots //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797752716	cmd	DaBotTwo	51	40256	dungeon.are	standing	95	0	-	west		A narrow ore chute //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797752718	cmd	DaBotTwo	51	40257	dungeon.are	standing	95	0	-	west		A great foundry hall //   Rails for ore carts run along the floor and vanish into the dark.  The // air is hot and dry and tastes of iron and old coal smoke.  Past the	-	+
+1797752719	cmd	DaBotTwo	51	40257	dungeon.are	standing	95	0	-	unlock	south	*Click*	-	-
+1797752719	cmd	DaBotTwo	51	40257	dungeon.are	standing	95	0	-	open	south	Ok.	-	-
+1797752720	cmd	DaBotTwo	51	40270	dungeon.are	standing	95	0	-	south		A sealed strongroom //   Heat breathes up through grates in the floor from fires far below.  Rails // for ore carts run along the floor and vanish into the dark.  An	-	+
+1797752721	cmd	DaBotTwo	51	40270	dungeon.are	standing	95	0	-	unlock	chest	*Click*	-	-
+1797752721	cmd	DaBotTwo	51	40270	dungeon.are	standing	95	0	-	open	chest	Ok.	-	-
+1797752722	got	DaBotTwo	51	40270	dungeon.are	39833	a signet of Devota	armor	51	27581004	get	an iron-bound chest
+1797752722	coin	DaBotTwo	51	40270	dungeon.are	+41370000	loot	get	an iron-bound chest	7436161298
+1797752722	cmd	DaBotTwo	51	40270	dungeon.are	standing	95	0	-	get	all chest	You get a signet of Devota from an iron-bound chest. // About the same as a Superior signet of the Hawk. // You get 4137 gold coins from an iron-bound chest.	-	-
+1797752723	cmd	DaBotTwo	51	40257	dungeon.are	standing	95	0	-	north		A great foundry hall //   Rails for ore carts run along the floor and vanish into the dark.  The // air is hot and dry and tastes of iron and old coal smoke.  Past the	-	+
+1797752725	cmd	DaBotTwo	51	40258	dungeon.are	standing	95	0	-	west		The great forge //   Slag has run and set in black glassy puddles across the floor.  Heat // breathes up through grates in the floor from fires far below.  A furnace	-	+
+1797752726	cmd	DaBotTwo	51	40258	dungeon.are	standing	95	0	-	kill	foe	Kessa Coalheart the Furnace Queen dodges your attack. // Your punch ^^^ DESTROYS ^^^ Kessa Coalheart the Furnace Queen! // Your punch *** DEVASTATES *** Kessa Coalheart the Furnace Queen!	-	-
+1797752729	cmd	DaBotTwo	51	40258	dungeon.are	fighting	92	0	fight	kick		Your kick decimates Kessa Coalheart the Furnace Queen!	-	-
+1797752732	cmd	DaBotTwo	51	40258	dungeon.are	fighting	89	0	fight	kick		Your kick decimates Kessa Coalheart the Furnace Queen!	-	-
+1797752734	cmd	DaBotTwo	51	40258	dungeon.are	fighting	88	0	fight	kick		Your kick mauls Kessa Coalheart the Furnace Queen.	-	-
+1797752737	cmd	DaBotTwo	51	40258	dungeon.are	fighting	86	0	fight	kick		Your kick injures Kessa Coalheart the Furnace Queen.	-	-
+1797752741	cmd	DaBotTwo	51	40258	dungeon.are	fighting	84	0	fight	kick		Your kick scratches Kessa Coalheart the Furnace Queen.	-	-
+1797752744	cmd	DaBotTwo	51	40258	dungeon.are	fighting	81	0	fight	kick		Your kick scratches Kessa Coalheart the Furnace Queen.	-	-
+1797752747	cmd	DaBotTwo	51	40258	dungeon.are	fighting	78	0	fight	kick		Your kick scratches Kessa Coalheart the Furnace Queen.	-	-
+1797752750	cmd	DaBotTwo	51	40258	dungeon.are	fighting	75	0	fight	kick		Your kick hits Kessa Coalheart the Furnace Queen.	-	-
+1797752753	cmd	DaBotTwo	51	40258	dungeon.are	fighting	73	0	fight	kick		Your kick decimates Kessa Coalheart the Furnace Queen!	-	-
+1797752756	cmd	DaBotTwo	51	40258	dungeon.are	fighting	70	0	fight	kick		Your kick injures Kessa Coalheart the Furnace Queen.	-	-
+1797752759	cmd	DaBotTwo	51	40258	dungeon.are	fighting	70	0	fight	time		It is 3 o'clock pm, Day of the Moon, 7th the Month of the Old Forces. // TOC started up at Sun Dec 20 05:18:51 2026 // The system time is Sun Dec 20 07:45:59 2026	-	+
+1797752759	cmd	DaBotTwo	51	40258	dungeon.are	fighting	70	0	fight	kick		Your kick maims Kessa Coalheart the Furnace Queen!	-	-
+1797752762	cmd	DaBotTwo	51	40258	dungeon.are	fighting	67	0	fight	kick		Your kick scratches Kessa Coalheart the Furnace Queen.	-	-
