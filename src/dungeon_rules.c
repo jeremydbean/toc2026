@@ -1297,9 +1297,9 @@ static const DTUNE_FIELD dtune_fields[] =
     TI( "affix.vampiric", "every", 0, 1, 20, 2, affix_vamp_every ),
     TD( "affix.vampiric", "drain", 0, 0, 5, 0.5, affix_vamp_drain ),
     TD( "affix.vampiric", "heal", 0, 0, 5, 1, affix_vamp_heal ),
-    TI( "affix.summoner", "every", 0, 1, 20, 4, affix_summon_every ),
-    TI( "affix.summoner", "max", 0, 0, 6, 3, affix_summon_max ),
-    TD( "affix.summoner", "hp", 0, 0.05, 5, 0.5, affix_summon_hp ),
+    TI( "affix.summoner", "every", 0, 1, 20, 8, affix_summon_every ),
+    TI( "affix.summoner", "max", 0, 0, 6, 2, affix_summon_max ),
+    TD( "affix.summoner", "hp", 0, 0.05, 5, 0.35, affix_summon_hp ),
     TI( "affix.frenzied", "blows", 0, 0, 3, 1, affix_frenzy_blows ),
     TI( "affix.frenzied", "below", 0, 0, 100, 30, affix_frenzy_below ),
     /* Five more themes: the chance in a hundred that a floor holds a

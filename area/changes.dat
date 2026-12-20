@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261220summonerbalance 2026-12-20
+Tuned the Summoner dungeon boss affix: slower summons (every 8 rounds instead
+of 4), at most 2 adds at once with 35% HP (was 3 at 50%), and a lifetime cap
+of 4 total summons per boss so solo fights cannot stalemate endlessly.
+
 @ 20261219remortdungeon 2026-12-19
 Remorted characters can now enter dungeons starting at level 3 (right after
 remorting) instead of waiting until level 5. New 0-remort characters still

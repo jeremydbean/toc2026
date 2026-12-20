@@ -1995,5 +1995,33 @@ test("remort transition: clears old class skills/state and refreshes score and p
   yes(has(sent, "score") and has(sent, "practice"), "refreshes score and practice for new class")
 end)
 
+test("boss room: focuses named boss instead of adds and ignores early pack_flee_hp", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { level = 52, class = "monk" })
+  b.ap:gmcp("Dungeon.Map", {
+    run = 15, floor = 4, floors = 4,
+    rooms = { { num = 40270, kind = "boss", visited = true } },
+  })
+  b.room(40270, { s = 40269 })
+  b.ap.shrine_done = true
+  b.ap:gmcp("Room.Chars", {
+    chars = {
+      { name = "a Giant", npc = true },
+      { name = "A Blizzard Demon", npc = true },
+      { name = "Malakor the Frozen", npc = true },
+    },
+  })
+  b.take()
+  b.tick(3)
+  yes(has(b.take(), "kill malakor"), "targets named boss instead of generic add")
+  -- Fighting at 45% HP (< pack_flee_hp 55%, > flee_below_hp 25%): should NOT flee early.
+  b.ap:gmcp("Char.Vitals", { hp = 450, maxhp = 1000 })
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.take()
+  b.tick(3)
+  yes(not has(b.take(), "flee"), "does not trigger early pack_flee_hp in boss room")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)

@@ -172,6 +172,7 @@ typedef struct dungeon_run
     bool   hard;
     int    affix[DAFFIX_N], naffix;
     int    boss_rounds;                     /* rounds the boss has fought */
+    int    boss_summons;                    /* total adds summoned by this boss */
     int    boss_hp_before;                  /* what Farslay found before it set one, or 0 */
     int    mobs;                            /* creatures made, for the mob rows */
     /* Five more themes: the boss's #BOSSES entry (-1: an older theme's
@@ -5659,7 +5660,8 @@ static void dungeon_affixes_act( DUNGEON_RUN *run, CHAR_DATA *ch, const int *aff
     }
 
     if ( dungeon_affix_in( affix, naffix, DAFFIX_SUMMONER ) && round % tu->affix_summon_every == 0
-    &&   tu->affix_summon_max > 0 && ( victim = ch->fighting ) != NULL && victim->in_room == room )
+    &&   tu->affix_summon_max > 0 && run->boss_summons < tu->affix_summon_max * 2
+    &&   ( victim = ch->fighting ) != NULL && victim->in_room == room )
     {
         CHAR_DATA *rch;
         int adds = 0;
@@ -5680,6 +5682,7 @@ static void dungeon_affixes_act( DUNGEON_RUN *run, CHAR_DATA *ch, const int *aff
                                    dungeon_party_size( run ), 0.0 );
             if ( add != NULL )
             {
+                run->boss_summons++;
                 act( "{0B$n calls out, and $N answers from the dark!{00", ch, NULL, add, TO_ROOM );
                 dungeon_affix_row( run, "summoner", round, adds + 1, add->max_hit );
                 multi_hit( add, victim, TYPE_UNDEFINED );

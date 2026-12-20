@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-19.9"
+AP.VERSION = "2026-12-20.1"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -2828,7 +2828,8 @@ function AP:decide(now)
     elseif self.blinded and self.blind_potion_word then
       self:send("quaff " .. self.blind_potion_word)
       self:wait(self.cfg.combat_every)
-    elseif self:pack() &gt;= self.cfg.pack_size and self:hp_pct() &lt; self.cfg.pack_flee_hp then
+    elseif self:pack() &gt;= self.cfg.pack_size and self:hp_pct() &lt; self.cfg.pack_flee_hp
+        and not (self.room and self.kinds[self.room] == "boss") then
       self:say(self:pack() .. " foes at once: fleeing to rest.")
       if self.room then self.visited[self.room] = nil end
       self:send("flee")
@@ -3873,8 +3874,9 @@ function AP:decide_dungeon(now)
   -- open with the opener (a thief's backstab) or plain attacks.
   if self:foes_here() then
     if self.room then self.unfinished_rooms[self.room] = true end
+    local in_boss_room = self.room and self.kinds[self.room] == "boss"
     local foes = self:foe_count()
-    if cfg.split and foes &gt;= (cfg.crowd_size or 2) then
+    if cfg.split and not in_boss_room and foes &gt;= (cfg.crowd_size or 2) then
       if self:can_pull() and not self.pull_failed[self.room] then
         local back_dir, safe_room = self:split_exit(true)
         if back_dir and safe_room and REV_DIR[back_dir] then
@@ -3900,11 +3902,28 @@ function AP:decide_dungeon(now)
     end
     local sig = self:sig()
     if self.kill_sent ~= sig or now - (self.kill_at or 0) &gt; 4 then
+      local target = "foe"
+      if in_boss_room then
+        for _, c in ipairs(self.chars or {}) do
+          if type(c) == "table" and c.npc and type(c.name) == "string" then
+            local nm = c.name
+            local low = nm:lower()
+            if string.find(low, " the ", 1, true)
+                or (not low:match("^a%s+") and not low:match("^an%s+") and not low:match("^the%s+")) then
+              local word = low:match("^([%a][%a%-']+)")
+              if word and #word &gt;= 3 and word ~= "the" then
+                target = word
+                break
+              end
+            end
+          end
+        end
+      end
       local opener = self:opener()
-      local cmd = "kill foe"
+      local cmd = "kill " .. target
       if opener and not self.opened[sig] then
         self.opened[sig] = true
-        cmd = opener .. " foe"
+        cmd = opener .. " " .. target
         local sp = string.match(opener, "^cast '([^']+)'$")
         if sp then self.last_cast = sp end
       end
