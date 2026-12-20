@@ -32632,3 +32632,28 @@
 1797731154	cmd	Trentlin	11	40005	dungeon.are	standing	100	0	-	scan		the ghoul                          -to the North.	-	-
 1797731155	cmd	Trentlin	11	40009	dungeon.are	standing	100	0	-	north		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
 1797731156	cmd	Trentlin	11	40009	dungeon.are	standing	100	0	-	bs	g	Your backstab misses the ghoul.	-	-
+1797731162	cmd	Trentlin	11	40009	dungeon.are	fighting	100	0	fight	trip		You trip the ghoul and the ghoul goes down! // Your trip scratches the ghoul.	-	-
+1797731163	coin	Trentlin	11	40009	dungeon.are	+2	loot	autogold	corpse of the ghoul	24271089734
+1797731170	cmd	Trentlin	11	40009	dungeon.are	standing	100	0	-	look	in co	Corpse of the ghoul contains: //      a pale healing draught	-	-
+1797731175	got	Trentlin	11	40009	dungeon.are	39837	a pale healing draught	potion	11	28072	get	corpse of the ghoul
+1797731175	cmd	Trentlin	11	40009	dungeon.are	standing	100	0	-	get	all co	You get a pale healing draught from corpse of the ghoul.	-	-
+1797731177	coin	Trentlin	11	40009	dungeon.are	+18	loot	sacrifice	-	24271089752
+1797731177	cmd	Trentlin	11	40009	dungeon.are	standing	100	0	-	sacrifice	co	The Gods give you 18 copper coins for your sacrifice.	-	-
+1797731178	cmd	Trentlin	11	40009	dungeon.are	standing	100	0	-	look		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797731179	cmd	Trentlin	11	40009	dungeon.are	standing	100	0	-	scan		the blue bat                       -to the West.	-	-
+1797731180	cmd	Trentlin	11	40015	dungeon.are	standing	100	0	-	west		A choked tomb corridor //   Rusted iron rings are set into the walls at shoulder height.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797731181	cmd	Trentlin	11	40015	dungeon.are	standing	100	0	-	bs	b	Your backstab MUTILATES the blue bat! // Your backstab MUTILATES the blue bat! // Your backstab scratches the blue bat.	-	-
+1797731184	coin	Trentlin	11	40015	dungeon.are	+2	loot	autogold	corpse of the blue bat	24271089754
+1797731188	cmd	Trentlin	11	40015	dungeon.are	standing	100	0	-	look	in co	Corpse of the blue bat contains: //      Nothing.	-	-
+1797731188	coin	Trentlin	11	40015	dungeon.are	+22	loot	sacrifice	-	24271089776
+1797731188	cmd	Trentlin	11	40015	dungeon.are	standing	100	0	-	sacrifice	co	The Gods give you 22 copper coins for your sacrifice.	-	-
+1797731195	cmd	Trentlin	11	40019	dungeon.are	standing	100	0	-	west		A stair going down //   Roots have pushed through the ceiling and hang down like grey hair.  The // floor slopes gently downward, worn smooth by a thousand funerals.  A	-	+
+1797731197	cmd	Trentlin	11	40019	dungeon.are	standing	100	0	-	bs	os	Your backstab decimates Ostrava Keeper of Keys! // Your backstab hits Ostrava Keeper of Keys. // Your backstab hits Ostrava Keeper of Keys.	-	-
+1797731203	cmd	Trentlin	11	40019	dungeon.are	fighting	99	0	fight	trip		You trip Ostrava Keeper of Keys and Ostrava Keeper of Keys goes down! // Your trip scratches Ostrava Keeper of Keys.	-	-
+1797731209	cmd	Trentlin	11	40019	dungeon.are	fighting	98	0	fight	trip		You trip Ostrava Keeper of Keys and Ostrava Keeper of Keys goes down! // Your trip scratches Ostrava Keeper of Keys.	-	-
+1797731214	cmd	Trentlin	11	40019	dungeon.are	fighting	98	0	fight	trip		You trip Ostrava Keeper of Keys and Ostrava Keeper of Keys goes down! // Your trip scratches Ostrava Keeper of Keys.	-	-
+1797731220	coin	Trentlin	11	40019	dungeon.are	+2	loot	autogold	corpse of Ostrava Keeper of Keys	24271089778
+1797731221	cmd	Trentlin	11	40019	dungeon.are	standing	98	0	-	look	in cor	Corpse of Ostrava Keeper of Keys contains: //      a tarnished vault key //      Fine legguards	-	-
+1797731224	got	Trentlin	11	40019	dungeon.are	39800	a tarnished vault key	key	1	0	get	corpse of Ostrava Keeper of Keys
+1797731224	cmd	Trentlin	11	40019	dungeon.are	standing	99	0	-	get	key co	You get a tarnished vault key from corpse of Ostrava Keeper of Keys.	-	-
+1797731225	cmd	Trentlin	11	40019	dungeon.are	standing	99	0	-	look		A stair going down //   Roots have pushed through the ceiling and hang down like grey hair.  The // floor slopes gently downward, worn smooth by a thousand funerals.  A	-	+
