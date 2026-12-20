@@ -39578,3 +39578,20 @@
 1797750144	laid	-	0	0	-	1293	herb	49	a pomegranate	29202	korzath2.are	scatter
 1797750144	laid	-	0	0	-	1294	herb	41	a sprig of mistletoe	29209	korzath2.are	scatter
 1797750144	laid	-	0	0	-	1295	component	54	eye of newt	9517	newthalo.are	scatter
+1797750151	cmd	DaBotTwo	51	40191	dungeon.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
+1797750152	cmd	DaBotTwo	51	40199	dungeon.are	standing	96	0	-	west		A cart-track tunnel //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Slag has run and set in black glassy puddles across the floor.	-	+
+1797750154	cmd	DaBotTwo	51	40200	dungeon.are	standing	96	0	-	west		A narrow ore chute //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797750155	cmd	DaBotTwo	51	40200	dungeon.are	standing	96	0	-	kill	foe	Your punch injures An iron golem. // An iron golem parries your attack. // An iron golem dodges your attack.	-	-
+1797750158	cmd	DaBotTwo	51	40200	dungeon.are	fighting	97	0	fight	kick		Your kick grazes An iron golem.	-	-
+1797750161	cmd	DaBotTwo	51	40200	dungeon.are	fighting	97	0	fight	kick		Your kick decimates An iron golem!	-	-
+1797750163	cmd	DaBotTwo	51	40200	dungeon.are	fighting	95	0	fight	kick		Your kick mauls An iron golem.	-	-
+1797750167	cmd	DaBotTwo	51	40200	dungeon.are	fighting	96	0	fight	kick		Your kick DISMEMBERS An iron golem!	-	-
+1797750170	cmd	DaBotTwo	51	40200	dungeon.are	fighting	96	0	fight	kick		Your kick scratches An iron golem.	-	-
+1797750173	cmd	DaBotTwo	51	40200	dungeon.are	fighting	96	0	fight	kick		Your kick scratches An iron golem.	-	-
+1797750175	coin	DaBotTwo	51	40200	dungeon.are	+2	loot	autoloot	corpse of An iron golem	7284449572
+1797750175	coin	DaBotTwo	51	40200	dungeon.are	+96	loot	(violence)	corpse of An iron golem	7284449668
+1797750176	cmd	DaBotTwo	51	40200	dungeon.are	standing	96	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 51 (14/20 cleared), 213 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 3972 experience, 16 quest points.	-	+
+1797750176	cmd	DaBotTwo	51	40209	dungeon.are	standing	96	0	-	south		A quenching hall //   Slag has run and set in black glassy puddles across the floor.  Runes of // oath and warning are cut deep into the stone above the doors.	-	+
+1797750178	cmd	DaBotTwo	51	40209	dungeon.are	standing	96	0	-	kill	foe	Your punch grazes An iron golem. // Your punch injures An iron golem. // Your punch maims An iron golem!	-	-
+1797750181	cmd	DaBotTwo	51	40209	dungeon.are	fighting	93	0	fight	kick		Your kick wounds An iron golem.	-	-
+1797750183	cmd	DaBotTwo	51	40209	dungeon.are	fighting	94	0	fight	kick		Your kick grazes An iron golem.	-	-
