@@ -31789,3 +31789,39 @@
 1797724863	cmd	Ravagger	23	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
 1797724864	cmd	Ravagger	23	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
 1797724865	cmd	Ravagger	23	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797724867	cmd	Ravagger	23	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797724868	cmd	Ravagger	23	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797724869	cmd	Ravagger	23	2405	dresden_xmas.are	standing	100	0	-	west		Western Christmas Tree Square. //   This is the western side of Christmas Tree Square.  To the west you see // Temple Blvd which leads to the western gates of the city.	-	+
+1797724870	cmd	Ravagger	23	2433	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1797724870	cmd	Ravagger	23	2434	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797724870	cmd	Ravagger	23	2435	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797724871	cmd	Ravagger	23	2436	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797724871	cmd	Ravagger	23	2437	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797724871	cmd	Ravagger	23	2438	dresden_xmas.are	standing	100	0	-	west		Inside the Western Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1797724871	cmd	Ravagger	23	2438	dresden_xmas.are	standing	100	0	-	west		The gate is closed.	-	-
+1797724872	cmd	Ravagger	23	2438	dresden_xmas.are	standing	100	0	-	west		The gate is closed.	-	-
+1797724874	got	DaBotTwo	30	40096	dungeon.are	39837	a strong healing draught	potion	30	229590	autoloot	corpse of a roc
+1797724874	coin	DaBotTwo	30	40096	dungeon.are	+2	loot	autoloot	corpse of a roc	7073830050
+1797724874	coin	DaBotTwo	30	40096	dungeon.are	+58	loot	(violence)	corpse of a roc	7073830108
+1797724874	cmd	DaBotTwo	30	40096	dungeon.are	standing	65	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 29 (6/20 cleared), 220 min left. // Below waits Mother Venom High Priestess of the Fang: Stoneskin. // This run: +2.7 levels (cap 0), 5852 experience, 316 quest points.	-	+
+1797724875	cmd	DaBotTwo	30	40097	dungeon.are	standing	65	0	-	east		A collapsed step-court //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Light falls in green shafts through holes in the broken roof.	-	+
+1797724877	cmd	DaBotTwo	30	40097	dungeon.are	standing	65	0	-	kill	foe	Your punch grazes a champion roc. // A champion roc parries your attack. // Your punch MANGLES a champion roc!	-	-
+1797724877	cmd	Ravagger	23	2438	dresden_xmas.are	standing	100	0	-	open	w	Ok.	-	-
+1797724879	cmd	Ravagger	23	2438	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797724881	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	west		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1797724882	cmd	Ravagger	23	3900	dresden_xmas.are	standing	100	0	-	north		West trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the east the wall towers over you and to the west you see the	-	+
+1797724883	cmd	Ravagger	23	3901	dresden_xmas.are	standing	100	0	-	north		West trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the east the wall towers over you and to the west you see the	-	+
+1797724884	cmd	Ravagger	23	3902	dresden_xmas.are	standing	100	0	-	north		Northwest corner of dusty trail. //   You are standing outside the northwestern corner of the city wall. // The trail leads east following the north wall and south towards the gate.	-	+
+1797724885	cmd	Ravagger	23	3903	dresden_xmas.are	standing	100	0	-	east		Dusty trail along north wall. //   You are walking on the trail following the outside of Dresden's // northern wall.	-	+
+1797724886	cmd	Ravagger	23	3904	dresden_xmas.are	standing	100	0	-	east		The long dusty trail following the north wall. //   You are along the northern wall of Dresden.  You can continue along // the trail to the east or west, or head onwards to the plains of the north	-	+
+1797724887	area	Ravagger	23	300	plains.are	dresden_xmas.are	plains.are	74	north
+1797724887	cmd	Ravagger	23	300	plains.are	standing	100	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1797724889	cmd	DaBotTwo	30	40097	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797724895	cmd	Ravagger	23	301	plains.are	standing	100	0	-	east		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1797724898	cmd	Ravagger	23	302	plains.are	standing	100	0	-	east		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1797724902	cmd	Ravagger	23	303	plains.are	standing	100	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1797724907	cmd	Ravagger	23	304	plains.are	standing	100	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1797724909	cmd	Ravagger	23	305	plains.are	standing	100	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you watch the	-	+
+1797724910	skill	DaBotTwo	30	40097	dungeon.are	hand to hand	89	90	success	(violence)
+1797724912	cmd	Ravagger	23	306	plains.are	standing	100	0	-	north		Path in the foothills //   You are on the path leading through the small foothills. // The wind blow through your hair as you study the beautiful	-	+
+1797724914	cmd	Ravagger	23	306	plains.are	standing	100	0	-	psionic		You lost your concentration.	-	-
