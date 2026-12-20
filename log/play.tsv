@@ -43701,3 +43701,26 @@
 1797764092	cmd	DaBotTwo	53	40237	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
 1797764235	cmd	DaBotTwo	53	40237	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
 1797764236	cmd	DaBotTwo	53	40236	dungeon.are	standing	98	0	-	east		A wind-scoured passage //   The floor is a sheet of black ice, treacherous underfoot.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797764237	cmd	DaBotTwo	53	40236	dungeon.are	standing	98	0	-	kill	foe	Your punch DISMEMBERS a Giant! // A Giant parries your attack. // Your punch injures a Giant.	-	-
+1797764240	cmd	DaBotTwo	53	40236	dungeon.are	fighting	98	0	fight	kick		Your kick scratches a Giant.	-	-
+1797764243	cmd	DaBotTwo	53	40236	dungeon.are	fighting	97	0	fight	kick		Your kick hits a Giant.	-	-
+1797764245	cmd	DaBotTwo	53	40236	dungeon.are	fighting	97	0	fight	kick		Your kick maims a Giant!	-	-
+1797764248	cmd	DaBotTwo	53	40236	dungeon.are	fighting	96	0	fight	kick		Your kick injures a Giant.	-	-
+1797764251	cmd	DaBotTwo	53	40236	dungeon.are	fighting	96	0	fight	kick		Your kick mauls a Giant.	-	-
+1797764255	cmd	DaBotTwo	53	40236	dungeon.are	fighting	95	0	fight	kick		Your kick injures a Giant.	-	-
+1797764258	cmd	DaBotTwo	53	40236	dungeon.are	fighting	94	0	fight	kick		Your kick scratches a Giant.	-	-
+1797764261	cmd	DaBotTwo	53	40236	dungeon.are	fighting	94	0	fight	kick		Your kick maims a Giant!	-	-
+1797764263	got	DaBotTwo	53	40236	dungeon.are	39824	a Keen coif	armor	53	28662612	autoloot	corpse of a Giant
+1797764263	coin	DaBotTwo	53	40236	dungeon.are	+2	loot	autoloot	corpse of a Giant	7671159966
+1797764263	coin	DaBotTwo	53	40236	dungeon.are	+102	loot	(violence)	corpse of a Giant	7671160068
+1797764264	cmd	DaBotTwo	53	40236	dungeon.are	standing	93	0	-	dungeon		Rimevault of Mahn-Tor, floor 3 of 4 at level 52 (13/20 cleared), 174 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 6111 experience, 38 quest points.	-	+
+1797764265	got	DaBotTwo	53	40236	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797764265	cmd	DaBotTwo	53	40236	dungeon.are	standing	93	0	-	get	key	You get a tarnished vault key.	-	-
+1797764266	cmd	DaBotTwo	53	40235	dungeon.are	standing	93	0	-	east		A tunnel of blue ice //   Frost feathers every surface in delicate white ferns.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797764267	cmd	DaBotTwo	53	40234	dungeon.are	standing	93	0	-	north		A cave of packed snow //   Every sound is muffled, as if the cold swallows it.  Frost feathers every // surface in delicate white ferns.	-	+
+1797764268	cmd	DaBotTwo	53	40233	dungeon.are	standing	93	0	-	north		A hall of icicles //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frost feathers every surface in delicate white ferns.	-	+
+1797764270	cmd	DaBotTwo	53	40224	dungeon.are	standing	93	0	-	west		A chamber of frozen pillars //   Every sound is muffled, as if the cold swallows it.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1797764271	cmd	DaBotTwo	53	40225	dungeon.are	standing	93	0	-	west		A cave of packed snow //   Snow has drifted in through cracks above and lies knee deep.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797764272	cmd	DaBotTwo	53	40226	dungeon.are	standing	93	0	-	north		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Every sound is muffled, // as if the cold swallows it.	-	+
+1797764273	cmd	DaBotTwo	53	40226	dungeon.are	standing	94	0	-	kill	foe	Your punch DISEMBOWELS A Blizzard Demon! // Your punch ^^^ DESTROYS ^^^ A Blizzard Demon! // Your punch ^^^ DESTROYS ^^^ A Blizzard Demon!	-	-
+1797764276	cmd	DaBotTwo	53	40226	dungeon.are	fighting	93	0	fight	kick		Your kick injures A Blizzard Demon.	-	-
