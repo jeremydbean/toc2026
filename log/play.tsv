@@ -35276,3 +35276,17 @@
 1797737717	cmd	DaBotTwo	40	40102	dungeon.are	standing	60	0	-	kick		You aren't fighting anyone.	-	-
 1797737717	cmd	DaBotTwo	40	40102	dungeon.are	standing	60	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 39 (13/23 cleared), 225 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Fire Enchanted. // This run: +3.2 levels (cap 0), 10337 experience, 338 quest points.	-	+
 1797737717	cmd	DaBotTwo	40	40103	dungeon.are	standing	60	0	-	west		A crooked stair landing //   Something has gnawed the edges of the burial shelves.  A draught moves // along the floor, though there is no door to let it in.	-	+
+1797737719	cmd	DaBotTwo	40	40103	dungeon.are	standing	60	0	-	kill	foe	Your punch *** DEVASTATES *** the banshee! // The banshee parries your attack. // Your punch === OBLITERATES === the banshee!	-	-
+1797737721	cmd	DaBotTwo	40	40103	dungeon.are	fighting	60	0	fight	kick		Your kick injures the banshee.	-	-
+1797737722	got	DaBotTwo	40	40103	dungeon.are	39820	a Fine cudgel	weapon	40	612240	autoloot	corpse of the banshee
+1797737722	got	DaBotTwo	40	40103	dungeon.are	39838	a scroll of plain sight	scroll	40	306120	autoloot	corpse of the banshee
+1797737722	coin	DaBotTwo	40	40103	dungeon.are	+2	loot	autoloot	corpse of the banshee	7096857920
+1797737722	coin	DaBotTwo	40	40103	dungeon.are	+74	loot	(violence)	corpse of the banshee	7096857994
+1797737724	cmd	DaBotTwo	40	40103	dungeon.are	standing	60	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 39 (14/23 cleared), 225 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Fire Enchanted. // This run: +3.3 levels (cap 0), 10487 experience, 338 quest points.	-	+
+1797737725	cmd	DaBotTwo	40	40103	dungeon.are	standing	60	0	-	recite	sight 'gravecharm torc'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 strength. // Gravecharm, a torc	-	+
+1797737731	cmd	DaBotTwo	40	40103	dungeon.are	standing	60	0	-	compare	'gravecharm torc'	A) Gravecharm, a torc -- Rare, item level 39 // B) a Grim amulet -- Magic, item level 5 (worn) //                        A            B	-	+
+1797737731	cmd	DaBotTwo	40	40104	dungeon.are	standing	60	0	-	west		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1797737732	cmd	DaBotTwo	40	40104	dungeon.are	standing	60	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ the skeleton! // Your punch === OBLITERATES === the skeleton! // The skeleton dodges your attack.	-	-
+1797737735	cmd	DaBotTwo	40	40104	dungeon.are	fighting	59	0	fight	kick		Your kick decimates the skeleton!	-	-
+1797737738	cmd	DaBotTwo	40	40104	dungeon.are	fighting	60	0	fight	kick		Your kick misses the skeleton.	-	-
+1797737741	cmd	DaBotTwo	40	40104	dungeon.are	fighting	58	0	fight	kick		Your kick injures the skeleton.	-	-
