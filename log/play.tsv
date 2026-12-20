@@ -33880,3 +33880,12 @@
 1797734333	cmd	DaBotTwo	32	40193	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797734334	cmd	DaBotTwo	32	40194	dungeon.are	standing	100	0	-	west		A cavern of ripe puffballs //   Pale threads of fungus web the walls and creak softly when touched.  The // floor is soft and gives underfoot, like walking on a wet sponge.  The	-	+
 1797734336	cmd	DaBotTwo	32	40195	dungeon.are	standing	99	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A damp, spore-filled cavern	-	+
+1797734337	cmd	DaBotTwo	32	40196	dungeon.are	standing	98	0	-	west		A chamber of puffball heaps //   Every step raises a puff of drifting spores that glitter in the dark.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797734338	cmd	DaBotTwo	32	40197	dungeon.are	standing	98	0	-	west		A tunnel furred with mould //   Pale threads of fungus web the walls and creak softly when touched.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797734340	cmd	DaBotTwo	32	40198	dungeon.are	standing	98	0	-	north		A grotto of giant toadstools //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797734341	cmd	DaBotTwo	32	40198	dungeon.are	standing	98	0	-	kill	foe	The nasty, old troll dodges your attack. // The nasty, old troll dodges your attack. // The nasty, old troll parries your attack.	-	-
+1797734385	level	DaBotTwo	33	40198	dungeon.are	32	33	Monk 	1	71007	940	(violence)
+1797734385	coin	DaBotTwo	33	40198	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	7081477320
+1797734385	coin	DaBotTwo	33	40198	dungeon.are	+62	loot	(violence)	corpse of The nasty, old troll	7081477382
+1797734385	cmd	DaBotTwo	33	40198	dungeon.are	standing	84	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 32 (18/20 cleared), 93 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4507 experience, 149 quest points.	-	+
+1797734386	cmd	DaBotTwo	33	40198	dungeon.are	standing	84	0	-	spells		You know no spells.	-	-
