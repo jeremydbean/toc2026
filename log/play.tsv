@@ -50067,3 +50067,31 @@
 1797787068	laid	-	0	0	-	1298	herb	43	a sprig of hyssop	20159	prison.are	scatter
 1797787113	census	-	0	0	-	herbs=74/150 components=44/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=23 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=25 mobs_fought=20 secs=900
 1797787121	laid	-	0	0	-	1299	component	69	a basilisks tongue	3732	school.are	scatter
+1797787197	cmd	DaBotTwo	54	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797787198	cmd	DaBotTwo	54	40257	dungeon.are	standing	100	0	-	north		A weed-choked corridor //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The air is damp and heavy, and every sound echoes.	-	+
+1797787200	cmd	DaBotTwo	54	40257	dungeon.are	standing	100	0	-	kill	foe	Your punch mauls a koalinth. // Your punch ^^^ DESTROYS ^^^ a koalinth! // A koalinth dodges your attack.	-	-
+1797787202	cmd	DaBotTwo	54	40257	dungeon.are	fighting	97	0	fight	kick		Your kick mauls a koalinth.	-	-
+1797787205	cmd	DaBotTwo	54	40257	dungeon.are	fighting	98	0	fight	kick		Your kick mauls a koalinth.	-	-
+1797787208	cmd	DaBotTwo	54	40257	dungeon.are	fighting	98	0	fight	kick		Your kick maims a koalinth!	-	-
+1797787211	cmd	DaBotTwo	54	40257	dungeon.are	fighting	97	0	fight	kick		Your kick devastates a koalinth!	-	-
+1797787213	cmd	DaBotTwo	54	40257	dungeon.are	fighting	96	0	fight	kick		Your kick devastates a koalinth!	-	-
+1797787215	got	DaBotTwo	54	40257	dungeon.are	39823	a Cracked robe	armor	54	14601708	autoloot	corpse of a koalinth
+1797787215	coin	DaBotTwo	54	40257	dungeon.are	+14600000	loot	autoloot	corpse of a koalinth	8251247566
+1797787215	coin	DaBotTwo	54	40257	dungeon.are	+1	loot	autoloot	corpse of a koalinth	8251247567
+1797787215	coin	DaBotTwo	54	40257	dungeon.are	+100	loot	(violence)	corpse of a koalinth	8251247667
+1797787216	cmd	DaBotTwo	54	40257	dungeon.are	standing	94	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 54 (4/19 cleared), 206 min left. // Below waits Corlagh the Pale Leviathan: Vampiric. // This run: +0.2 levels (cap 0), 5815 experience, 65 quest points.	-	+
+1797787217	cmd	DaBotTwo	54	40256	dungeon.are	standing	94	0	-	east		A drowned chapel //   Somewhere the tide booms against stone, far off and deep.  The walls are // crusted with barnacles and pale coral.	-	+
+1797787218	cmd	DaBotTwo	54	40256	dungeon.are	standing	94	0	-	kill	foe	Your punch === OBLITERATES === a koalinth! // Your punch ^^^ DESTROYS ^^^ a koalinth! // Your punch MUTILATES a koalinth!	-	-
+1797787221	cmd	DaBotTwo	54	40256	dungeon.are	fighting	95	0	fight	kick		Your kick hits a koalinth.	-	-
+1797787223	cmd	DaBotTwo	54	40256	dungeon.are	fighting	96	0	fight	kick		Your kick wounds a koalinth.	-	-
+1797787226	cmd	DaBotTwo	54	40256	dungeon.are	fighting	96	0	fight	kick		Your kick mauls a koalinth.	-	-
+1797787229	cmd	DaBotTwo	54	40256	dungeon.are	fighting	96	0	fight	kick		Your kick injures a koalinth.	-	-
+1797787230	coin	DaBotTwo	54	40256	dungeon.are	+14600000	loot	autoloot	corpse of a koalinth	8265847667
+1797787230	coin	DaBotTwo	54	40256	dungeon.are	+1	loot	autoloot	corpse of a koalinth	8265847668
+1797787230	coin	DaBotTwo	54	40256	dungeon.are	+100	loot	(violence)	corpse of a koalinth	8265847768
+1797787232	cmd	DaBotTwo	54	40256	dungeon.are	standing	96	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 54 (5/19 cleared), 206 min left. // Below waits Corlagh the Pale Leviathan: Vampiric. // This run: +0.2 levels (cap 0), 5915 experience, 65 quest points.	-	+
+1797787232	cmd	DaBotTwo	54	40255	dungeon.are	standing	96	0	-	east		A barnacled stair landing //   The floor is slick with green slime.  Strands of black weed hang from the // ceiling, dripping.	-	+
+1797787234	cmd	DaBotTwo	54	40255	dungeon.are	standing	96	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ the kraken! // Your punch *** DEVASTATES *** the kraken! // Your punch grazes the kraken.	-	-
+1797787236	cmd	DaBotTwo	54	40255	dungeon.are	fighting	97	0	fight	kick		Your kick mauls the kraken.	-	-
+1797787236	laid	-	0	0	-	1307	component	56	a dragons claw	937	olympus.are	scatter
+1797787239	cmd	DaBotTwo	54	40255	dungeon.are	fighting	96	0	fight	kick		Your kick injures the kraken.	-	-
