@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797761334
+LogO 1797761402
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 160117
+Plyd 160185
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 134 813 52
-MeleeRatio 949 813
+SkillDamage 139 814 52
+MeleeRatio 935 814
 Scro 22
 Room 39800
 Dungeon 160 1797761482 20807 194 786
@@ -66,10 +66,10 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  656 1245 1360 1360 546 546
+HMV  789 1245 1360 1360 546 546
 NewGold 83
 NewPlat 7622
-NewCopp 658
+NewCopp 762
 NewSilv 74
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2429
+AchKills 2430
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -164,7 +164,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797761334
+LastOut  1797761402
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -176,7 +176,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3247
-Exp  130621
+Exp  130763
 Act  65788
 AfBy 128
 Comm 24576
@@ -205,7 +205,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 106
 Tutorial 1 2092991
 TutSchool 1
@@ -245,8 +245,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'sanctuary'   0  43   0   0        128          0
-AffD 'sanctuary'   0  43   0   0        128          0
+AffD 'sanctuary'   0  42   0   0        128          0
+AffD 'sanctuary'   0  42   0   0        128          0
 End
 
 #O
@@ -2790,6 +2790,42 @@ ExDe frayed ring junk provenance~ a Frayed ring, item level 52.
 Quality: junk; made for a monk.
 Found by DaBotTwo on floor 1 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797761325000.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name cloak elestair magic~
+ShD  a cloak of Elestair~
+Desc A cloak of Elestair lies here.~
+ExtF 64
+Wear -1
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 52 -1 32 12 0 0
+ExDe cloak elestair magic provenance~ a cloak of Elestair, item level 52.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 1 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797761380000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
