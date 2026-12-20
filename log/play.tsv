@@ -41245,3 +41245,23 @@
 1797755518	cmd	DaBotTwo	52	40036	dungeon.are	fighting	99	0	fight	kick		Your kick hits The First Mate.	-	-
 1797755522	cmd	DaBotTwo	52	40036	dungeon.are	fighting	99	0	fight	kick		Your kick mauls The First Mate.	-	-
 1797755525	cmd	DaBotTwo	52	40036	dungeon.are	fighting	97	0	fight	kick		Your kick scratches The First Mate.	-	-
+1797755527	coin	DaBotTwo	52	40036	dungeon.are	+2	loot	autoloot	corpse of The First Mate	7452311216
+1797755527	coin	DaBotTwo	52	40036	dungeon.are	+100	loot	(violence)	corpse of The First Mate	7452311316
+1797755528	cmd	DaBotTwo	52	40036	dungeon.are	standing	97	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 52 (18/19 cleared), 205 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3645 experience, 16 quest points.	-	+
+1797755528	cmd	DaBotTwo	52	40036	dungeon.are	standing	97	0	-	unlock	south	*Click*	-	-
+1797755528	cmd	DaBotTwo	52	40036	dungeon.are	standing	97	0	-	open	south	Ok.	-	-
+1797755529	cmd	DaBotTwo	52	40048	dungeon.are	standing	97	0	-	south		A locked strongroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.  An	-	+
+1797755529	cmd	DaBotTwo	52	40048	dungeon.are	standing	97	0	-	open	south	I see no door south here.	-	-
+1797755529	cmd	DaBotTwo	52	40048	dungeon.are	standing	97	0	-	south		Alas, you cannot go that way.	-	-
+1797755530	cmd	DaBotTwo	52	40048	dungeon.are	standing	97	0	-	unlock	chest	*Click*	-	-
+1797755530	cmd	DaBotTwo	52	40048	dungeon.are	standing	97	0	-	open	chest	Ok.	-	-
+1797755530	got	DaBotTwo	52	40048	dungeon.are	39823	a Rusted robe	armor	52	14060904	get	an iron-bound chest
+1797755530	coin	DaBotTwo	52	40048	dungeon.are	+42180000	loot	get	an iron-bound chest	7494491316
+1797755530	cmd	DaBotTwo	52	40048	dungeon.are	standing	97	0	-	get	all chest	You get a Rusted robe from an iron-bound chest. // Not an upgrade: -3% toughness over Ironmail, a robe. // You get 4218 gold coins from an iron-bound chest.	-	-
+1797755532	cmd	DaBotTwo	52	40036	dungeon.are	standing	97	0	-	north		A narrow smugglers' passage //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1797755533	cmd	DaBotTwo	52	40051	dungeon.are	standing	97	0	-	west		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.  A narrow	-	+
+1797755535	cmd	DaBotTwo	52	40052	dungeon.are	standing	97	0	-	west		A smugglers' stair going down //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.  A narrow	-	+
+1797755536	cmd	DaBotTwo	52	40052	dungeon.are	standing	97	0	-	kill	foe	Bastok the Scarred parries your attack. // Bastok the Scarred parries your attack. // Bastok the Scarred parries your attack.	-	-
+1797755539	cmd	DaBotTwo	52	40052	dungeon.are	fighting	98	0	fight	kick		Your kick hits Bastok the Scarred.	-	-
+1797755542	cmd	DaBotTwo	52	40052	dungeon.are	fighting	98	0	fight	kick		Your kick devastates Bastok the Scarred!	-	-
+1797755545	cmd	DaBotTwo	52	40052	dungeon.are	fighting	96	0	fight	kick		Your kick scratches Bastok the Scarred.	-	-
