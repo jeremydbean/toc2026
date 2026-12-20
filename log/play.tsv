@@ -32278,3 +32278,13 @@
 1797725594	cmd	DaBotTwo	30	40162	dungeon.are	standing	51	0	-	sleep		You go to sleep.	-	-
 1797725601	cmd	Ravagger	23	672	ofcol.are	resting	100	0	-	practice		ego whip            43%  psionic armor       43%  pyrotechnics        44%   // axe                  8%  dagger              33%  flail                6%   // mace                80%  spear                7%  sword                3%  	-	+
 1797725657	cmd	Ravagger	23	672	ofcol.are	resting	100	0	-	look		The Anteroom to the Temple of Ofcol //   You are in an anteroom to the Temple of Ofcol.  Gold tiles cover the // floor, and servants in golden livery pass you by peaceably.  The temple is to	-	+
+1797725663	refused	Ravagger	23	672	ofcol.are	resting	100	0	-	cast	iron skin	Nah... You feel too relaxed...	refusal:position	-
+1797725665	cmd	Ravagger	23	672	ofcol.are	resting	100	0	-	stand		You stand up.	-	-
+1797725669	cmd	Ravagger	23	672	ofcol.are	standing	100	0	-	cast	iron	Cast a skill? What a novel idea!	-	-
+1797725684	cmd	Ravagger	23	672	ofcol.are	standing	100	0	-	kill	der	Your punch misses Captain Derrick. // Captain Derrick blocks your attack with his shield.	-	-
+1797725688	cmd	Ravagger	23	672	ofcol.are	fighting	72	0	fight	kick		Your kick scratches Captain Derrick.	-	-
+1797725691	cmd	Ravagger	23	672	ofcol.are	fighting	72	0	fight	trip		Your trip misses Captain Derrick.	-	-
+1797725695	cmd	Ravagger	23	672	ofcol.are	fighting	45	0	fight	kick		Your kick scratches Captain Derrick.	-	-
+1797725698	cmd	Ravagger	23	672	ofcol.are	fighting	45	0	fight	trip		Your trip misses Captain Derrick.	-	-
+1797725701	cmd	Ravagger	23	672	ofcol.are	fighting	33	0	fight	kick		Your kick grazes Captain Derrick.	-	-
+1797725704	cmd	Ravagger	23	672	ofcol.are	fighting	33	0	fight	trip		Your trip misses Captain Derrick.	-	-
