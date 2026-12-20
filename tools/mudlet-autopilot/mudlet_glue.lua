@@ -45,6 +45,32 @@ local function save_relogin_pw(pw)
   end
 end
 
+local function pkg_path_file()
+  if type(getMudletHomeDir) ~= "function" then return nil end
+  return getMudletHomeDir() .. "/toc_autopilot_pkg.txt"
+end
+
+local function load_pkg_path()
+  local p = pkg_path_file()
+  if not p then return nil end
+  local f = io.open(p, "r")
+  if not f then return nil end
+  local line = f:read("*l")
+  f:close()
+  if type(line) == "string" and line ~= "" then return line end
+  return nil
+end
+
+local function save_pkg_path(path)
+  local p = pkg_path_file()
+  if not p or not path or path == "" then return end
+  local f = io.open(p, "w")
+  if f then
+    f:write(path .. "\n")
+    f:close()
+  end
+end
+
 local function subscribe_dungeon()
   if type(sendGMCP) == "function" then
     pcall(sendGMCP, 'Core.Supports.Add ["Dungeon 1"]')
@@ -123,6 +149,20 @@ end
 M.ids.alias = tempAlias("^ap(?:\\s+(.*))?$", function()
   local arg = matches[2] or ""
   local low = arg:lower()
+  local reload_arg = arg:match("^%s*[Rr][Ee][Ll][Oo][Aa][Dd]%s*(.-)%s*$")
+  if reload_arg ~= nil then
+    local pkg = reload_arg ~= "" and reload_arg or load_pkg_path()
+    if not pkg or pkg == "" then
+      cecho("\n<orange>[autopilot]<reset> set the package path once with: AP RELOAD /path/to/ToCAutopilot.xml\n")
+      return
+    end
+    save_pkg_path(pkg)
+    M._resume_after_reload = (M.brain and M.brain.running) and (M.brain.relogin_resume_mode or "") or nil
+    cecho("\n<orange>[autopilot]<reset> reloading " .. pkg .. "...\n")
+    uninstallPackage("ToCAutopilot")
+    tempTimer(0.3, function() installPackage(pkg) end)
+    return
+  end
   if low:match("^%s*gear") or low:match("^%s*start") or low:match("^%s*on") then
     subscribe_dungeon()
   end
@@ -132,3 +172,10 @@ M.ids.alias = tempAlias("^ap(?:\\s+(.*))?$", function()
 end)
 
 cecho("\n<orange>[autopilot]<reset> loaded v" .. tostring(AP.VERSION or "?") .. ". AP START runs this character through the dungeons; AP for the rest.\n")
+
+if M._resume_after_reload ~= nil then
+  local mode = M._resume_after_reload
+  M._resume_after_reload = nil
+  prime()
+  M.brain:start(mode)
+end
