@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797791242
+LogO 1797791301
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 190024
+Plyd 190083
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -66,11 +66,11 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 2
-HMV  820 1279 1351 1351 560 560
-NewGold 4423
-NewPlat 8541
-NewCopp 159
-NewSilv 64
+HMV  802 1279 1351 1351 560 560
+NewGold 20
+NewPlat 8534
+NewCopp 49
+NewSilv 63
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -160,13 +160,13 @@ AchCount dungeon-floors 98
 AchCount dungeon-bosses 33
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 2
-AchCount gems-combined 22
+AchCount gems-combined 24
 AchCount dungeon-bounties 9
 AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797791242
+LastOut  1797791301
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -207,7 +207,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 112
 Tutorial 1 2092991
 TutSchool 1
@@ -247,10 +247,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'poison'  54   1   0   0          0          0
-AffD 'poison'  53   0   0   0          0          0
-AffD 'haste'   0  59   4   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'   0  58   4   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2683,29 +2681,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name grim amulet draga magic~
-ShD  a Grim amulet of Draga~
-Desc A Grim amulet of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 95
-Repd 0
-Val  12 12 12 12 0
-Affect -1 52 -1 3 19 0 0
-Affect -1 52 -1 3 19 0 0
-AffD 'socket' 36 -1 -4 17 0 0
-AffD 'socket' 136 -1 -2 24 0 0
-ExDe grim amulet draga magic provenance~ a Grim amulet of Draga, item level 52.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Rimevault of Mahn-Tor (run 160), 2026-12-20; serial 1797761573000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3259,16 +3234,6 @@ ExDe oakgrasp fist wraps rare provenance~ Oakgrasp fist wraps, item level 53.
 End
 
 #O
-Vnum 39926
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3489,16 +3454,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39926
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39925
 Nest 0
 Wear -1
@@ -3521,16 +3476,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39927
-Nest 0
-Wear -1
-Lev  42
-Cost 5142816
-Cond 100
-Repd 0
 End
 
 #O
@@ -3634,31 +3579,13 @@ Repd 0
 End
 
 #O
-Vnum 39927
+Vnum 39928
 Nest 0
 Wear -1
-Lev  42
-Cost 5142816
+Lev  48
+Cost 6612192
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound coif common~
-ShD  a Sound coif~
-Desc A Sound coif lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  19 19 19 19 0
-ExDe sound coif common provenance~ a Sound coif, item level 54.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 165), 2026-12-20; serial 1797790182000.
-~
 End
 
 #STASH
