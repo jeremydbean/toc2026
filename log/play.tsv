@@ -50710,3 +50710,16 @@
 1797789476	cmd	DaBotTwo	54	40269	dungeon.are	fighting	85	0	fight	kick		Your kick scratches Corlagh the Pale Leviathan.	-	-
 1797789479	cmd	DaBotTwo	54	40269	dungeon.are	fighting	83	0	fight	kick		Your kick DISMEMBERS Corlagh the Pale Leviathan!	-	-
 1797789482	cmd	DaBotTwo	54	40269	dungeon.are	fighting	81	0	fight	kick		Your kick scratches Corlagh the Pale Leviathan.	-	-
+1797789485	cmd	DaBotTwo	54	40269	dungeon.are	fighting	78	0	fight	kick		Your kick scratches Corlagh the Pale Leviathan.	-	-
+1797789488	cmd	DaBotTwo	54	40269	dungeon.are	fighting	75	0	fight	kick		Your kick mauls Corlagh the Pale Leviathan.	-	-
+1797789491	got	DaBotTwo	54	40269	dungeon.are	39831	a sash of the Hawk	armor	54	29203416	autoloot	corpse of Corlagh the Pale Leviathan
+1797789491	got	DaBotTwo	54	40269	dungeon.are	39927	a brilliant amethyst	treasure	42	5142816	autoloot	corpse of Corlagh the Pale Leviathan
+1797789491	coin	DaBotTwo	54	40269	dungeon.are	+2	loot	autoloot	corpse of Corlagh the Pale Leviathan	8487407597
+1797789491	coin	DaBotTwo	54	40269	dungeon.are	+108	loot	(violence)	corpse of Corlagh the Pale Leviathan	8487407705
+1797789491	cmd	DaBotTwo	54	40269	dungeon.are	standing	71	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 54 (21/21 cleared), 168 min left. // This run: +0.4 levels (cap 0), 9055 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797789492	item	DaBotTwo	54	40269	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797789492	item	DaBotTwo	54	40269	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=19 cond=100 inside=0	dungeon
+1797789492	cmd	DaBotTwo	54	39800	dungeon.are	standing	71	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797789492	cmd	DaBotTwo	54	39800	dungeon.are	standing	71	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797789497	laid	-	0	0	-	1397	component	56	a dragons claw	7630	ultima.are	scatter
+1797789497	cmd	DaBotTwo	54	39800	dungeon.are	standing	72	0	-	compare	'sash hawk'	A) a sash of the Hawk -- Magic, item level 54 // B) a Grim girdle of the Hawk -- Magic, item level 53 (worn) //                        A            B	-	+
