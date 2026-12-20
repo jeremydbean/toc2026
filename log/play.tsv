@@ -54310,3 +54310,14 @@
 1797804722	cmd	Alaric	57	7115	sewer.are	standing	100	0	-	east		The Broad ledge //   You are standing on a ledge that seems quite a lot larger than the rest  // of the ledges. This one leads to the west and the east, plus it has an exit	-	+
 1797804722	cmd	Alaric	57	7129	sewer.are	standing	100	0	-	south		The sewer line. //   You are in a narrow part of the sewer. Down the sewer continues and to the // north is the ledge.	-	+
 1797804723	cmd	Alaric	57	7221	sewer.are	standing	100	0	-	down		The sewer drain. //   You are in a sewer drain, there is nothing special inhere, except for a  // loud echo.	-	+
+1797804725	cmd	Alaric	57	7221	sewer.are	standing	100	17	-	kill	we	Your punch <<< ERADICATES >>> the ugly wererat! [-154] // The ugly wererat is DEAD!! // You have almost finished your QUEST!	-	+
+1797804730	area	Alaric	57	2497	dresden_xmas.are	sewer.are	dresden_xmas.are	36	recall
+1797804730	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797804730	coin	Alaric	57	2497	dresden_xmas.are	+154129140	quests	aquest	-	34772818894
+1797804730	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	rush qp=4019->4019 offered=78 daily=4->4 coin=+154129140 kill=15412914 streak=6 level=57 target=-1
+1797804730	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	43	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Well done! I knew you were right for the job.' // Questor Thews says 'Rush contract fulfilled - your double reward is well earned!'	success:-	+
+1797804730	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	9	-	aquest	ga no	You safely collect 78 quest points.	-	-
+1797804731	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=528/1083 align=975 exp=252749 coin=574205060 bank=34198613834 qp=4097 prac=29 train=76 stash=93/350 remorts=3
+1797804731	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   328 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797804733	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [ 3 Human   W/C   ] [*AFK*] DaBotTwo is da' dungeon testing bot. [*AFK*] // Players found: 2	-	-
+1797804746	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	dolonar	You can find no way to Dolonar the blacksmith (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
