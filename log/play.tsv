@@ -32069,3 +32069,18 @@
 1797725397	cmd	Ravagger	23	648	ofcol.are	fighting	70	0	fight	trip		You trip the Ofcol cityguard and the Ofcol cityguard goes down! // Your trip scratches the Ofcol cityguard.	-	-
 1797725399	cmd	DaBotTwo	30	40105	dungeon.are	fighting	66	0	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch decimates Mother Venom High Priestess of the Fang!	-	-
 1797725403	cmd	DaBotTwo	30	40105	dungeon.are	fighting	60	0	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch mauls Mother Venom High Priestess of the Fang.	-	-
+1797725406	cmd	DaBotTwo	30	40105	dungeon.are	fighting	58	0	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch scratches Mother Venom High Priestess of the Fang.	-	-
+1797725409	got	DaBotTwo	30	40105	dungeon.are	39922	a cut amethyst	treasure	12	183744	nerve	-
+1797725409	got	DaBotTwo	30	40105	dungeon.are	39828	Keen vambraces	armor	30	918360	autoloot	corpse of Mother Venom High Priestess of the Fang
+1797725409	got	DaBotTwo	30	40105	dungeon.are	39922	a cut amethyst	treasure	12	183744	autoloot	corpse of Mother Venom High Priestess of the Fang
+1797725409	coin	DaBotTwo	30	40105	dungeon.are	+2	loot	autoloot	corpse of Mother Venom High Priestess of the Fang	7073830410
+1797725409	coin	DaBotTwo	30	40105	dungeon.are	+58	loot	nerve	corpse of Mother Venom High Priestess of the Fang	7073830468
+1797725409	cmd	DaBotTwo	30	40105	dungeon.are	fighting	56	13	fight	nerve		You jab Mother Venom High Priestess of the Fang with wedged fingers, paralyzing a nerve. // Your nerve pinch DISEMBOWELS Mother Venom High Priestess of the Fang! // Mother Venom High Priestess of the Fang is DEAD!!	-	+
+1797725412	cmd	DaBotTwo	30	40105	dungeon.are	standing	56	0	-	dungeon		The Overgrown Ziggurat, floor 4 of 4 at level 29 (11/20 cleared), 211 min left. // This run: +3.4 levels (cap 0), 7385 experience, 451 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797725412	item	DaBotTwo	30	40105	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=38 cond=100 inside=0	dungeon
+1797725412	item	DaBotTwo	30	40105	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=66 cond=100 inside=0	dungeon
+1797725412	item	DaBotTwo	30	40105	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=45 cond=100 inside=0	dungeon
+1797725412	item	DaBotTwo	30	40105	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=45 cond=100 inside=0	dungeon
+1797725412	item	DaBotTwo	30	40105	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797725412	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797725413	cmd	DaBotTwo	30	39800	dungeon.are	standing	56	0	-	dungeon	leave	You are not in a dungeon.	-	-
