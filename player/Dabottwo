@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797789497
+LogO 1797789527
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 188279
+Plyd 188309
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -54,7 +54,7 @@ SkillDamage 141 1000 54
 MeleeRatio 1035 1000
 Scro 22
 Room 39800
-Dungeon 0 1797786371 20807 566 786
+Dungeon 165 1797790727 20807 566 786
 DRenown 1123 1123 0 20807 223 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
 DMastery drowned 3
 DMastery bandit 4
@@ -66,11 +66,11 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 2
-HMV  924 1279 1351 1351 560 560
-NewGold 40
-NewPlat 8487
-NewCopp 1105
-NewSilv 66
+HMV  924 1279 1351 1351 538 560
+NewGold 47
+NewPlat 8491
+NewCopp 95
+NewSilv 90
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -166,7 +166,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797789497
+LastOut  1797789527
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -247,7 +247,6 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'poison'  54   1   0   0          0          0
 AffD 'haste'   5  17   4   2    2097152          0
 AffD 'sanctuary'   3  17   0   0        128          0
 End
@@ -3508,64 +3507,6 @@ Repd 0
 End
 
 #O
-Vnum 39833
-Nest 0
-Name frayed band junk~
-ShD  a Frayed band~
-Desc A Frayed band lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe frayed band junk provenance~ a Frayed band, item level 54.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 4 of Halls beneath the Tide (run 164), 2026-12-20; serial 1797788043000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 54.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Halls beneath the Tide (run 164), 2026-12-20; serial 1797788386000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name keen buckler owl magic~
-ShD  a Keen buckler of the Owl~
-Desc A Keen buckler of the Owl lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 2 4 0 0
-ExDe keen buckler owl magic provenance~ a Keen buckler of the Owl, item level 54.
-Quality: magic; made for a cleric.
-Found by DaBotTwo on floor 4 of Halls beneath the Tide (run 164), 2026-12-20; serial 1797788414000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3578,45 +3519,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe fine sash common provenance~ a Fine sash, item level 54.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Halls beneath the Tide (run 164), 2026-12-20; serial 1797788566000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sash hawk magic~
-ShD  a sash of the Hawk~
-Desc A sash of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 1 2 0 0
-ExDe sash hawk magic provenance~ a sash of the Hawk, item level 54.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of Halls beneath the Tide (run 164), 2026-12-20; serial 1797789491000.
-~
 End
 
 #O
