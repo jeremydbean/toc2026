@@ -40594,3 +40594,45 @@
 1797753386	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'doomshroud breastplate'	A) Doomshroud, a breastplate -- Rare, item level 51 (+1 hidden) // B) a Grim robe of Branani -- Magic, item level 46 (worn) //                        A            B	-	+
 1797753388	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'sound hauberk'	A) a Sound hauberk -- Common, item level 51 // B) a Grim robe of Branani -- Magic, item level 46 (worn) //                        A            B	-	+
 1797753390	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'sound legguards'	A) Sound legguards -- Common, item level 51 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797753391	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'moth-eaten girdle'	A) a Moth-eaten girdle -- Junk, item level 51 // B) Runecinch of Breas -- Epic, item level 25 (worn) //                        A            B	-	+
+1797753393	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'warding signet'	A) a Warding signet -- Magic, item level 51 // B) a Superior signet of the Hawk -- Magic, item level 14 (worn) //                        A            B	-	+
+1797753395	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'fist wraps bear'	A) fist wraps of the Bear -- Magic, item level 51 // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
+1797753397	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'sound buckler'	A) a Sound buckler -- Common, item level 51 // B) a shield of Valhalla -- Magic, item level 39 (worn) //                        A            B	-	+
+1797753398	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'breastplate owl'	A) a breastplate of the Owl -- Magic, item level 51 // B) a Grim robe of Branani -- Magic, item level 46 (worn) //                        A            B	-	+
+1797753400	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'sturdy cape'	A) a Sturdy cape -- Common, item level 51 // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797753402	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'plain gloves'	A) Plain gloves -- Common, item level 51 // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
+1797753404	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'plain jerkin'	A) a Plain jerkin -- Common, item level 51 // B) a Grim robe of Branani -- Magic, item level 46 (worn) //                        A            B	-	+
+1797753405	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'keen bracer draga'	A) a Keen bracer of Draga -- Magic, item level 50 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
+1797753407	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	compare	'gravecharm torc'	A) Gravecharm, a torc -- Rare, item level 39 // B) a torc of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797753409	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	2	-	wear	upgrade	You stop using a Grim armband of Breas. // You wear Oakband, a bracer around your left wrist. // You stop using Oakband, a bracer.	-	+
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39834	a torc of the Oak	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39833	a signet of Devota	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39825	Frayed leggings	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39833	a Plain signet	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39830	a Plain cloak	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39833	a signet	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39834	a Sturdy torc	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39829	a Stout shield	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39823	a Sound hauberk	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39832	a Grim armband of Breas	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39825	Sound legguards	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39831	a Moth-eaten girdle	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39833	a Warding signet	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39822	fist wraps of the Bear	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39829	a Sound buckler	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39823	a breastplate of the Owl	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39830	a Sturdy cape	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39827	Plain gloves	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39823	a Plain jerkin	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797753409	coin	DaBotTwo	51	39800	dungeon.are	+18596790	other	salvage	-	7454758191
+1797753409	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 18p 59g 67s 90c.	-	-
+1797753409	coin	DaBotTwo	51	39800	dungeon.are	-2449920	spent	combine	-	7452308271
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797753409	item	DaBotTwo	51	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797753409	got	DaBotTwo	51	39800	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	combine	-
+1797753409	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	combine	all amethyst	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear amethysts into a flawless amethyst	-	-
+1797753410	cmd	DaBotTwo	51	39800	dungeon.are	standing	47	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1023 (123 of the 300 a day allows earned today).  Bou	-	+
+1797753411	cmd	DaBotTwo	51	40000	dungeon.are	standing	47	26	-	dungeon	start	Found for you: a Champion's robe of Breas. // Not an upgrade: +4% toughness over a Grim robe of Branani. // Hollis Vane unlocks the grille.  "The Robbers' Roost," he says.	-	+
+1797753414	cmd	DaBotTwo	51	40000	dungeon.are	standing	47	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797753416	cmd	DaBotTwo	51	40001	dungeon.are	standing	47	0	-	east		A forgotten shrine //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A crude map of the trade roads is pinned up, the ambush spots	-	+
