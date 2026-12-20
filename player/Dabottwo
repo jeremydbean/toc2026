@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797734934
+LogO 1797735006
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 133718
+Plyd 133790
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -66,11 +66,11 @@ DMastery forge 2
 DMastery jungle 3
 DMastery crypt 3
 DMastery void 2
-HMV  321 745 712 712 410 410
-NewGold 339
-NewPlat 7081
-NewCopp 2910
-NewSilv 50
+HMV  471 745 712 712 410 410
+NewGold 72
+NewPlat 7083
+NewCopp 78
+NewSilv 82
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -155,13 +155,13 @@ AchCount dungeon-floors 72
 AchCount dungeon-bosses 24
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 2
-AchCount gems-combined 14
+AchCount gems-combined 18
 AchCount dungeon-bounties 9
 AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797734934
+LastOut  1797735006
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -202,7 +202,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 41
 Trai 3
 Tutorial 1 2092991
@@ -243,9 +243,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'poison'  33   1   0   0          0          0
-AffD 'haste'  28  53   4   2    2097152          0
-AffD 'sanctuary'  23  53   0   0        128          0
+AffD 'haste'  28  52   4   2    2097152          0
+AffD 'sanctuary'  23  52   0   0        128          0
 End
 
 #O
@@ -912,28 +911,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name keen helm ox magic~
-ShD  a Keen helm of the Ox~
-Desc A Keen helm of the Ox lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 99
-Repd 0
-Affect -1 11 -1 1 5 0 0
-Affect -1 11 -1 1 18 0 0
-AffD 'socket' 31 -1 -2 17 0 0
-AffD 'socket' 131 -1 -1 24 0 0
-ExDe keen helm ox magic provenance~ a Keen helm of the Ox, item level 11.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of Charnel Deep (run 142), 2026-12-19; serial 1797679037000.
-~
-End
-
-#O
 Vnum 39920
 Nest 0
 Wear -1
@@ -1243,16 +1220,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39922
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39828
 Nest 0
 Name runeguard armguards rare~
@@ -1315,16 +1282,6 @@ Cond 100
 Repd 0
 Val  20 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39921
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
 End
 
 #O
@@ -1395,16 +1352,6 @@ Cond 100
 Repd 0
 Val  23 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39922
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
 End
 
 #O
@@ -1613,16 +1560,6 @@ ExDe oakband bracer rare provenance~ Oakband, a bracer, item level 27.
 End
 
 #O
-Vnum 39921
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39910
 Nest 0
 Wear -1
@@ -1723,130 +1660,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39923
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name grim torc magic~
-ShD  a Grim torc~
-Desc A Grim torc lies here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 31 -1 2 19 0 0
-ExDe grim torc magic provenance~ a Grim torc, item level 31.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797725804000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name keen gauntlets owl magic~
-ShD  Keen gauntlets of the Owl~
-Desc Keen gauntlets of the Owl lie here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 31 -1 2 18 0 0
-Affect -1 31 -1 1 4 0 0
-ExDe keen gauntlets owl magic provenance~ Keen gauntlets of the Owl, item level 31.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797725826000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name moth-eaten pendant junk~
-ShD  a Moth-eaten pendant~
-Desc A Moth-eaten pendant lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 31.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797725841000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound signet common~
-ShD  a Sound signet~
-Desc A Sound signet lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound signet common provenance~ a Sound signet, item level 31.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797726054000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name moth-eaten helm junk~
-ShD  a Moth-eaten helm~
-Desc A Moth-eaten helm lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe moth-eaten helm junk provenance~ a Moth-eaten helm, item level 31.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797726072000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain band common~
-ShD  a Plain band~
-Desc A Plain band lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain band common provenance~ a Plain band, item level 31.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797726111000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1877,16 +1690,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39924
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1899,213 +1702,6 @@ Cond 100
 Repd 0
 Val  31 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name grim legguards magic~
-ShD  Grim legguards~
-Desc Grim legguards lie here.~
-ExtF 64
-Wear -1
-Lev  32
-Cost 979584
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 32 -1 2 19 0 0
-ExDe grim legguards magic provenance~ Grim legguards, item level 32.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797733445000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name cracked vambraces junk~
-ShD  Cracked vambraces~
-Desc Cracked vambraces lie here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe cracked vambraces junk provenance~ Cracked vambraces, item level 32.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797733535000.
-~
-End
-
-#O
-Vnum 39822
-Nest 0
-Name frayed fist wraps junk~
-ShD  Frayed fist wraps~
-Desc Frayed fist wraps lie here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe frayed fist wraps junk provenance~ Frayed fist wraps, item level 32.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797733607000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cuff hawk magic~
-ShD  a cuff of the Hawk~
-Desc A cuff of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  32
-Cost 979584
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 32 -1 1 18 0 0
-ExDe cuff hawk magic provenance~ a cuff of the Hawk, item level 32.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797733625000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy ring common~
-ShD  a Sturdy ring~
-Desc A Sturdy ring lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy ring common provenance~ a Sturdy ring, item level 32.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797733715000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sound sleeves common~
-ShD  Sound sleeves~
-Desc Sound sleeves lie here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound sleeves common provenance~ Sound sleeves, item level 32.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797733775000.
-~
-End
-
-#O
-Vnum 39923
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name moth-eaten sabatons junk~
-ShD  Moth-eaten sabatons~
-Desc Moth-eaten sabatons lie here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe moth-eaten sabatons junk provenance~ Moth-eaten sabatons, item level 32.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797733869000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cloak common~
-ShD  a Fine cloak~
-Desc A Fine cloak lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cloak common provenance~ a Fine cloak, item level 32.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797733959000.
-~
-End
-
-#O
-Vnum 39924
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name plain hauberk common~
-ShD  a Plain hauberk~
-Desc A Plain hauberk lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain hauberk common provenance~ a Plain hauberk, item level 32.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797733446000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name fine ring common~
-ShD  a Fine ring~
-Desc A Fine ring lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine ring common provenance~ a Fine ring, item level 33.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797734421000.
-~
 End
 
 #O
@@ -2150,22 +1746,13 @@ ExDe lucky circlet magic provenance~ a Lucky circlet, item level 33.
 End
 
 #O
-Vnum 39826
+Vnum 39925
 Nest 0
-Name sturdy sabatons common~
-ShD  Sturdy sabatons~
-Desc Sturdy sabatons lie here.~
 Wear -1
-Lev  33
-Cost 505098
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 33.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797734776000.
-~
 End
 
 #STASH
