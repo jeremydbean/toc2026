@@ -35001,3 +35001,24 @@
 1797737340	cmd	DaBotTwo	38	40075	dungeon.are	standing	78	0	-	east		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
 1797737341	cmd	DaBotTwo	38	40075	dungeon.are	standing	78	0	-	kill	foe	Your punch === OBLITERATES === the skeleton! // Your punch === OBLITERATES === the skeleton! // The skeleton dodges your attack.	-	-
 1797737344	cmd	DaBotTwo	38	40075	dungeon.are	fighting	79	0	fight	kick		Your kick hits the skeleton.	-	-
+1797737347	cmd	DaBotTwo	38	40075	dungeon.are	fighting	80	0	fight	kick		Your kick misses the skeleton.	-	-
+1797737349	coin	DaBotTwo	38	40075	dungeon.are	+2	loot	autoloot	corpse of the skeleton	7088370194
+1797737349	coin	DaBotTwo	38	40075	dungeon.are	+72	loot	(violence)	corpse of the skeleton	7088370266
+1797737350	cmd	DaBotTwo	38	40075	dungeon.are	standing	81	0	-	kick		You aren't fighting anyone.	-	-
+1797737350	cmd	DaBotTwo	38	40075	dungeon.are	standing	81	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 38 (11/22 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 6781 experience, 207 quest points.	-	+
+1797737351	cmd	DaBotTwo	38	40076	dungeon.are	standing	81	0	-	east		A collapsed ossuary //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1797737352	cmd	DaBotTwo	38	40076	dungeon.are	standing	81	0	-	unlock	north	*Click*	-	-
+1797737352	cmd	DaBotTwo	38	40076	dungeon.are	standing	81	0	-	open	north	Ok.	-	-
+1797737353	cmd	DaBotTwo	38	40085	dungeon.are	standing	81	0	-	north		A sealed burial vault //   Faded paintings of mourners walk in procession along the plaster.  A // draught moves along the floor, though there is no door to let it in.  An	-	+
+1797737354	cmd	DaBotTwo	38	40085	dungeon.are	standing	81	0	-	unlock	chest	*Click*	-	-
+1797737354	cmd	DaBotTwo	38	40085	dungeon.are	standing	81	0	-	open	chest	Ok.	-	-
+1797737355	got	DaBotTwo	38	40085	dungeon.are	39834	a Fine pendant	armor	38	581628	get	an iron-bound chest
+1797737355	coin	DaBotTwo	38	40085	dungeon.are	+1740000	loot	get	an iron-bound chest	7090110266
+1797737355	cmd	DaBotTwo	38	40085	dungeon.are	standing	81	0	-	get	all chest	You get a Fine pendant from an iron-bound chest. // About the same as a Grim amulet. // You get 174 gold coins from an iron-bound chest.	-	-
+1797737356	cmd	DaBotTwo	38	40076	dungeon.are	standing	81	0	-	south		A collapsed ossuary //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1797737357	cmd	DaBotTwo	38	40077	dungeon.are	standing	81	0	-	south		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // A draught moves along the floor, though there is no door to let it in.	-	+
+1797737358	item	DaBotTwo	38	40077	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797737358	item	DaBotTwo	38	40077	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=74 cond=100 inside=0	obj_update
+1797737358	item	DaBotTwo	38	40077	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=68 cond=100 inside=0	obj_update
+1797737359	cmd	DaBotTwo	38	40077	dungeon.are	standing	82	0	-	kill	foe	The lich-queen parries your attack. // Your punch *** DEVASTATES *** The lich-queen! // Your punch *** DEVASTATES *** The lich-queen!	-	-
+1797737361	cmd	DaBotTwo	38	40077	dungeon.are	fighting	82	0	fight	kick		Your kick misses The lich-queen.	-	-
