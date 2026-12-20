@@ -1,7 +1,7 @@
 {
  "checks": {
   "disk": {
-   "free_mb": 40442,
+   "free_mb": 40421,
    "inodes_free_pct": 96,
    "ok": true
   },
@@ -13,33 +13,33 @@
   "game_archives": {
    "characters": 43,
    "count": 281,
-   "newest_min": 48,
+   "newest_min": 53,
    "ok": true,
    "total_mb": 1377,
    "verified": true
   },
   "mirror": {
-   "commit": "725b2389efc3",
+   "commit": "48e7bd82ca68",
    "configured": true,
-   "last_min": 0,
+   "last_min": 1,
    "ok": true,
-   "public_commit": "725b2389efc3",
-   "reason": "mirror holds 725b2389efc3",
-   "status": "ok"
+   "public_commit": "e939f691b570",
+   "reason": "mirror holds 48e7bd82ca68",
+   "status": "catching up"
   },
   "public_sync": {
    "kind": "pushed",
    "last_attempt": "ok",
-   "last_attempt_min": 0,
+   "last_attempt_min": 1,
    "last_success_min": 0,
    "ok": true,
-   "reason": "pushed 6 files (1 characters)",
-   "remote_commit": "725b2389efc3"
+   "reason": "pushed 3 files (1 characters)",
+   "remote_commit": "e939f691b570"
   },
   "recovery": {
    "exit": "0",
    "failed_restarts": 0,
-   "last_run_min": 2,
+   "last_run_min": 0,
    "ok": true,
    "said": "started"
   },
@@ -47,7 +47,7 @@
    "ok": true,
    "units": {
     "toc-auto-deploy.service": {
-     "active": "activating",
+     "active": "inactive",
      "enabled": "static",
      "from_shipped_file": true,
      "load": "loaded",
@@ -61,7 +61,7 @@
      "needs_daemon_reload": false
     },
     "toc-game-recovery.service": {
-     "active": "activating",
+     "active": "inactive",
      "enabled": "static",
      "from_shipped_file": true,
      "load": "loaded",
@@ -131,7 +131,7 @@
      "needs_daemon_reload": false
     },
     "toc-state-sync.service": {
-     "active": "inactive",
+     "active": "activating",
      "enabled": "static",
      "from_shipped_file": true,
      "load": "loaded",
@@ -157,8 +157,8 @@
    "ok": true
   }
  },
- "generated": 1797761280,
- "generated_utc": "2026-12-20T10:08:00Z",
+ "generated": 1797761580,
+ "generated_utc": "2026-12-20T10:13:00Z",
  "heartbeat": {
   "heartbeat": "not-configured"
  },
