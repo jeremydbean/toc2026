@@ -48379,3 +48379,30 @@
 1797783180	cmd	DaBotTwo	53	40002	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797783181	cmd	DaBotTwo	53	40003	dungeon.are	standing	100	0	-	east		A low vaulted crypt //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
 1797783182	cmd	DaBotTwo	53	40004	dungeon.are	standing	100	0	-	east		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797783184	cmd	DaBotTwo	53	40005	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797783185	cmd	DaBotTwo	53	40006	dungeon.are	standing	100	0	-	east		A low vaulted crypt //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1797783187	cmd	DaBotTwo	53	40007	dungeon.are	standing	100	0	-	east		A cold embalming room //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797783188	cmd	DaBotTwo	53	40008	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797783189	cmd	DaBotTwo	53	40018	dungeon.are	standing	100	0	-	north		A sunken mourning chapel //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797783190	cmd	DaBotTwo	53	40019	dungeon.are	standing	100	0	-	west		A stair going down //   A draught moves along the floor, though there is no door to let it in. // Faded paintings of mourners walk in procession along the plaster.  A	-	+
+1797783192	cmd	DaBotTwo	53	40030	dungeon.are	standing	100	1	-	down		Found for you: a Moth-eaten band. // About the same as a Superior signet of the Hawk. // Found for you: a Lucky armband of the Hawk.	-	+
+1797783192	cmd	DaBotTwo	53	40030	dungeon.are	standing	100	0	-	wear	'lucky armband hawk'	You do not have that item.	-	-
+1797783193	cmd	DaBotTwo	53	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797783195	cmd	DaBotTwo	53	40031	dungeon.are	standing	100	0	-	west		A forgotten shrine //   Something has gnawed the edges of the burial shelves.  The floor slopes // gently downward, worn smooth by a thousand funerals.  A shrine of pale	-	+
+1797783196	cmd	DaBotTwo	53	40031	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797783197	cmd	DaBotTwo	53	40031	dungeon.are	standing	100	0	-	kill	foe	A Skeletal Warrior dodges your attack. // Your punch ^^^ DESTROYS ^^^ A Skeletal Warrior! // A Skeletal Warrior parries your attack.	-	-
+1797783200	cmd	DaBotTwo	53	40031	dungeon.are	fighting	100	0	fight	kick		Your kick MUTILATES A Skeletal Warrior!	-	-
+1797783203	cmd	DaBotTwo	53	40031	dungeon.are	fighting	100	0	fight	kick		Your kick injures A Skeletal Warrior.	-	-
+1797783206	cmd	DaBotTwo	53	40031	dungeon.are	fighting	100	0	fight	kick		Your kick devastates A Skeletal Warrior!	-	-
+1797783209	cmd	DaBotTwo	53	40031	dungeon.are	fighting	100	0	fight	kick		Your kick scratches A Skeletal Warrior.	-	-
+1797783211	got	DaBotTwo	53	40031	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A Skeletal Warrior
+1797783211	coin	DaBotTwo	53	40031	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	8065621975
+1797783211	coin	DaBotTwo	53	40031	dungeon.are	+98	loot	(violence)	corpse of A Skeletal Warrior	8065622073
+1797783212	cmd	DaBotTwo	53	40031	dungeon.are	standing	99	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 53 (1/21 cleared), 217 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2535 experience, 16 quest points.	-	+
+1797783212	cmd	DaBotTwo	53	40032	dungeon.are	standing	99	0	-	west		A choked tomb corridor //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797783214	cmd	DaBotTwo	53	40032	dungeon.are	standing	99	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ the lost soul! // The lost soul dodges your attack. // The lost soul parries your attack.	-	-
+1797783216	cmd	DaBotTwo	53	40032	dungeon.are	fighting	97	0	fight	kick		Your kick scratches the lost soul.	-	-
+1797783219	cmd	DaBotTwo	53	40032	dungeon.are	fighting	95	0	fight	kick		Your kick hits the lost soul.	-	-
+1797783220	laid	-	0	0	-	952	component	65	a dragon's scale	6151	haon.are	scatter
+1797783222	cmd	DaBotTwo	53	40032	dungeon.are	fighting	96	0	fight	kick		Your kick wounds the lost soul.	-	-
+1797783225	cmd	DaBotTwo	53	40032	dungeon.are	fighting	95	0	fight	kick		Your kick mauls the lost soul.	-	-
