@@ -34845,3 +34845,28 @@
 1797737115	cmd	DaBotTwo	37	40052	dungeon.are	standing	78	0	-	west		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
 1797737115	cmd	DaBotTwo	37	40052	dungeon.are	standing	78	0	-	west		Alas, you cannot go that way.	-	-
 1797737116	cmd	DaBotTwo	37	40052	dungeon.are	standing	78	0	-	kill	foe	Your punch *** DEVASTATES *** the Death Knight! // The Death Knight parries your attack. // The Death Knight parries your attack.	-	-
+1797737119	cmd	DaBotTwo	37	40052	dungeon.are	fighting	78	0	fight	kick		Your kick misses the Death Knight.	-	-
+1797737121	cmd	DaBotTwo	37	40052	dungeon.are	fighting	79	0	fight	kick		Your kick misses the Death Knight.	-	-
+1797737124	cmd	DaBotTwo	37	40052	dungeon.are	fighting	79	0	fight	kick		Your kick grazes the Death Knight.	-	-
+1797737124	got	DaBotTwo	37	40052	dungeon.are	39837	a strong healing draught	potion	37	283161	autoloot	corpse of the Death Knight
+1797737124	coin	DaBotTwo	37	40052	dungeon.are	+2	loot	autoloot	corpse of the Death Knight	7088369174
+1797737124	coin	DaBotTwo	37	40052	dungeon.are	+64	loot	(violence)	corpse of the Death Knight	7088369238
+1797737127	cmd	DaBotTwo	37	40052	dungeon.are	standing	77	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 36 (18/22 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 4312 experience, 64 quest points.	-	+
+1797737127	cmd	DaBotTwo	37	40053	dungeon.are	standing	77	0	-	north		A cold embalming room //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797737128	cmd	DaBotTwo	37	40053	dungeon.are	standing	77	0	-	north		Alas, you cannot go that way.	-	-
+1797737129	cmd	DaBotTwo	37	40053	dungeon.are	standing	77	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ the lost soul! // Your punch === OBLITERATES === the lost soul! // The lost soul parries your attack.	-	-
+1797737131	cmd	DaBotTwo	37	40053	dungeon.are	fighting	79	0	fight	kick		Your kick grazes the lost soul.	-	-
+1797737134	cmd	DaBotTwo	37	40053	dungeon.are	fighting	79	0	fight	kick		Your kick misses the lost soul.	-	-
+1797737137	cmd	DaBotTwo	37	40053	dungeon.are	fighting	78	0	fight	kick		Your kick scratches the lost soul.	-	-
+1797737140	cmd	DaBotTwo	37	40053	dungeon.are	fighting	76	0	fight	kick		Your kick scratches the lost soul.	-	-
+1797737142	got	DaBotTwo	37	40053	dungeon.are	39833	a Champion's band of Valhalla	armor	37	1132644	autoloot	corpse of the lost soul
+1797737142	coin	DaBotTwo	37	40053	dungeon.are	+2	loot	autoloot	corpse of the lost soul	7088369240
+1797737142	coin	DaBotTwo	37	40053	dungeon.are	+72	loot	(violence)	corpse of the lost soul	7088369312
+1797737143	cmd	DaBotTwo	37	40053	dungeon.are	standing	76	0	-	kick		You aren't fighting anyone.	-	-
+1797737143	cmd	DaBotTwo	37	40053	dungeon.are	standing	76	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 36 (19/22 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 4481 experience, 64 quest points.	-	+
+1797737143	cmd	DaBotTwo	37	40053	dungeon.are	standing	76	0	-	wear	'champions band valhalla'	You stop using a Stout band of the Hawk. // You wear a Champion's band of Valhalla on your left finger.	-	-
+1797737143	cmd	DaBotTwo	37	40054	dungeon.are	standing	76	0	-	east		A cramped burial cell //   Roots have pushed through the ceiling and hang down like grey hair.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1797737145	cmd	DaBotTwo	37	40054	dungeon.are	standing	76	0	-	kill	foe	The zombie dodges your attack. // Your punch ^^^ DESTROYS ^^^ the zombie! // Your punch *** DEVASTATES *** the zombie!	-	-
+1797737147	cmd	DaBotTwo	37	40054	dungeon.are	fighting	77	0	fight	kick		Your kick mauls the zombie.	-	-
+1797737150	cmd	DaBotTwo	37	40054	dungeon.are	fighting	78	0	fight	kick		Your kick scratches the zombie.	-	-
+1797737153	cmd	DaBotTwo	37	40054	dungeon.are	fighting	79	0	fight	kick		Your kick hits the zombie.	-	-

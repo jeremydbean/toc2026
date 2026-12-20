@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797737091
+LogO 1797737148
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 135875
+Plyd 135932
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 62 437 37
-MeleeRatio 1143 437
+SkillDamage 66 442 37
+MeleeRatio 1172 442
 Scro 22
 Room 39800
 Dungeon 154 1797738016 20806 926 786
@@ -66,10 +66,10 @@ DMastery forge 2
 DMastery jungle 3
 DMastery crypt 3
 DMastery void 2
-HMV  683 847 775 886 256 440
+HMV  659 845 780 886 269 440
 NewGold 36
 NewPlat 7088
-NewCopp 1464
+NewCopp 1812
 NewSilv 75
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2053
+AchKills 2058
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -163,7 +163,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797737091
+LastOut  1797737148
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -175,7 +175,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6450
-Exp  80336
+Exp  81105
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -213,11 +213,11 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -4
 Alig  -796
-Hit   43
-Dam   79
-ACs -57 -57 -57 -57
+Hit   42
+Dam   81
+ACs -59 -59 -59 -59
 Attr 18 13 18 18 21 8
-AMod 21 15 15 20 16 0
+AMod 21 15 15 19 16 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -246,46 +246,46 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'bless'  35   7   3  19          0          0
-AffD 'bless'  35   7   5  18          0          0
-AffD 'empower'  29  19  50  16          0          0
-AffD 'empower'  29  19 -100  17          0          0
-AffD 'empower'  32  19  20  19          0          0
-AffD 'empower'  27  19  20  18          0          0
-AffD 'empower'  32  19  15   5          0          0
-AffD 'empower'  32  19  11   2          0          0
-AffD 'empower'  31  19  15   4          0          0
-AffD 'empower'  33  19  15   3          0          0
-AffD 'giant strength'  31  19  15   1          0          0
-AffD 'divine protection'  31  19   0   0          0       4096
-AffD 'fire shield'  30  19   0   0          0          8
-AffD 'protection evil'  33  19   0   0       8192          0
-AffD 'pass door'  31  19   0   0    1048576          0
-AffD 'fly'  32  19   0   0     524288          0
-AffD 'haste'  34  57   4   2    2097152          0
-AffD 'sanctuary'  32  57   0   0        128          0
-AffD 'empower'  32  19   0   0          0          0
-AffD 'shroud'  67  19 -35  17          0          0
-AffD 'power gloves'  70  19  35  19          0          0
-AffD 'detect evil'  67  19   0   0          4          0
-AffD 'detect good'  67  19   0   0          0          2
-AffD 'detect magic'  67  19   0   0         16          0
-AffD 'detect hidden'  68  19   0   0         32          0
-AffD 'detect invis'  68  19   0   0          8          0
-AffD 'infravision'  68  19   0   0        512          0
-AffD 'frenzy'  68  19 110  17          0          0
-AffD 'frenzy'  69  19  11  19          0          0
-AffD 'frenzy'  67  19  11  18          0          0
-AffD 'giant strength'  69  19   4   1          0          0
-AffD 'divine protection'  70  19   0   0          0       4096
-AffD 'fire shield'  70  19   0   0          0          8
-AffD 'protection evil'  70  19   0   0       8192          0
-AffD 'pass door'  68  19   0   0    1048576          0
-AffD 'fly'  67  19   0   0     524288          0
-AffD 'shield'  68  19 -20  17          0          0
-AffD 'armor'  69  19 -20  17          0          0
-AffD 'haste'  22  57   4   2    2097152          0
-AffD 'sanctuary'  18  57   0   0        128          0
+AffD 'bless'  35   6   3  19          0          0
+AffD 'bless'  35   6   5  18          0          0
+AffD 'empower'  29  18  50  16          0          0
+AffD 'empower'  29  18 -100  17          0          0
+AffD 'empower'  32  18  20  19          0          0
+AffD 'empower'  27  18  20  18          0          0
+AffD 'empower'  32  18  15   5          0          0
+AffD 'empower'  31  18  11   2          0          0
+AffD 'empower'  31  18  15   4          0          0
+AffD 'empower'  33  18  15   3          0          0
+AffD 'giant strength'  31  18  15   1          0          0
+AffD 'divine protection'  31  18   0   0          0       4096
+AffD 'fire shield'  30  18   0   0          0          8
+AffD 'protection evil'  32  18   0   0       8192          0
+AffD 'pass door'  30  18   0   0    1048576          0
+AffD 'fly'  32  18   0   0     524288          0
+AffD 'haste'  34  56   4   2    2097152          0
+AffD 'sanctuary'  31  56   0   0        128          0
+AffD 'empower'  32  18   0   0          0          0
+AffD 'shroud'  67  18 -35  17          0          0
+AffD 'power gloves'  70  18  35  19          0          0
+AffD 'detect evil'  67  18   0   0          4          0
+AffD 'detect good'  67  18   0   0          0          2
+AffD 'detect magic'  67  18   0   0         16          0
+AffD 'detect hidden'  68  18   0   0         32          0
+AffD 'detect invis'  68  18   0   0          8          0
+AffD 'infravision'  68  18   0   0        512          0
+AffD 'frenzy'  67  18 110  17          0          0
+AffD 'frenzy'  69  18  11  19          0          0
+AffD 'frenzy'  67  18  11  18          0          0
+AffD 'giant strength'  69  18   4   1          0          0
+AffD 'divine protection'  70  18   0   0          0       4096
+AffD 'fire shield'  69  18   0   0          0          8
+AffD 'protection evil'  70  18   0   0       8192          0
+AffD 'pass door'  67  18   0   0    1048576          0
+AffD 'fly'  66  18   0   0     524288          0
+AffD 'shield'  68  18 -20  17          0          0
+AffD 'armor'  69  18 -20  17          0          0
+AffD 'haste'  21  56   4   2    2097152          0
+AffD 'sanctuary'  18  56   0   0        128          0
 End
 
 #O
@@ -1514,7 +1514,7 @@ Name stout band hawk magic~
 ShD  a Stout band of the Hawk~
 Desc A Stout band of the Hawk lies here.~
 ExtF 64
-Wear 1
+Wear -1
 Lev  26
 Cost 530816
 Cond 100
@@ -1969,6 +1969,59 @@ Cond 100
 Repd 0
 Val  37 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name battleworn amulet junk~
+ShD  a Battleworn amulet~
+Desc A Battleworn amulet lies here.~
+Wear -1
+Lev  37
+Cost 566322
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe battleworn amulet junk provenance~ a Battleworn amulet, item level 37.
+Quality: junk; made for a monk.
+Found by DaBotTwo on floor 2 of Vaults of the Last Vigil (run 154), 2026-12-20; serial 1797737106000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  37
+Cost 283161
+Cond 100
+Repd 0
+Val  37 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name champions band valhalla magic~
+ShD  a Champion's band of Valhalla~
+Desc A Champion's band of Valhalla lies here.~
+ExtF 64
+Wear 1
+Lev  37
+Cost 1132644
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 37 -1 2 19 0 0
+ExDe champions band valhalla magic provenance~ a Champion's band of Valhalla, item level 37.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 2 of Vaults of the Last Vigil (run 154), 2026-12-20; serial 1797737142000.
+~
 End
 
 #STASH
