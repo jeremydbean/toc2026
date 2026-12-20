@@ -39358,3 +39358,24 @@
 1797749595	cmd	DaBotTwo	51	40180	dungeon.are	standing	67	0	-	north		A chamber of silent bellows //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
 1797749595	cmd	DaBotTwo	51	40181	dungeon.are	standing	67	0	-	north		A gallery of iron statues //   The air is hot and dry and tastes of iron and old coal smoke.  Runes of // oath and warning are cut deep into the stone above the doors.	-	+
 1797749596	cmd	DaBotTwo	51	40182	dungeon.are	standing	67	0	-	north		A chamber of silent bellows //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797749598	cmd	DaBotTwo	51	40183	dungeon.are	standing	67	0	-	west		A cart ramp going down //   Bellows the size of a house sag against the wall, their leather cracked. // A great chain hangs from the ceiling, its hook big enough to lift a	-	+
+1797749599	cmd	DaBotTwo	51	40183	dungeon.are	fighting	67	0	fight	kick		Your kick wounds Oriel the Last Guard.	-	-
+1797749602	cmd	DaBotTwo	51	40183	dungeon.are	fighting	65	0	fight	kick		Your kick MUTILATES Oriel the Last Guard!	-	-
+1797749605	cmd	DaBotTwo	51	40183	dungeon.are	fighting	63	0	fight	kick		Your kick grazes Oriel the Last Guard.	-	-
+1797749608	cmd	DaBotTwo	51	40183	dungeon.are	fighting	63	0	fight	kick		Your kick wounds Oriel the Last Guard.	-	-
+1797749612	cmd	DaBotTwo	51	40183	dungeon.are	fighting	62	0	fight	kick		Your kick devastates Oriel the Last Guard!	-	-
+1797749615	cmd	DaBotTwo	51	40183	dungeon.are	fighting	62	0	fight	kick		Your kick scratches Oriel the Last Guard.	-	-
+1797749618	cmd	DaBotTwo	51	40183	dungeon.are	fighting	62	0	fight	kick		Your kick scratches Oriel the Last Guard.	-	-
+1797749622	cmd	DaBotTwo	51	40183	dungeon.are	fighting	60	0	fight	kick		Your kick decimates Oriel the Last Guard!	-	-
+1797749625	cmd	DaBotTwo	51	40183	dungeon.are	fighting	57	0	fight	kick		Your kick grazes Oriel the Last Guard.	-	-
+1797749628	cmd	DaBotTwo	51	40183	dungeon.are	fighting	54	0	fight	kick		Your kick wounds Oriel the Last Guard.	-	-
+1797749628	got	DaBotTwo	51	40183	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Oriel the Last Guard
+1797749628	got	DaBotTwo	51	40183	dungeon.are	39823	a breastplate of the Owl	armor	51	27581004	autoloot	corpse of Oriel the Last Guard
+1797749628	got	DaBotTwo	51	40183	dungeon.are	39916	a radiant emerald	treasure	36	3857112	autoloot	corpse of Oriel the Last Guard
+1797749628	coin	DaBotTwo	51	40183	dungeon.are	+1	loot	autoloot	corpse of Oriel the Last Guard	7201708188
+1797749628	coin	DaBotTwo	51	40183	dungeon.are	+102	loot	(violence)	corpse of Oriel the Last Guard	7201708290
+1797749629	laid	-	0	0	-	1247	component	67	a beholder's eye	29501	lud.are	scatter
+1797749631	cmd	DaBotTwo	51	40183	dungeon.are	standing	52	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 51 (20/20 cleared), 222 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 2493 experience, 16 quest points.	-	+
+1797749631	cmd	DaBotTwo	51	40183	dungeon.are	standing	52	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797749632	cmd	DaBotTwo	51	40190	dungeon.are	standing	91	0	-	down		Found for you: a Sound buckler. // Not an upgrade: -2% damage per round over a shield of Valhalla. // Found for you: fist wraps of the Bear.	-	+
+1797749633	cmd	DaBotTwo	51	40190	dungeon.are	standing	91	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
