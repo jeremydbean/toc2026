@@ -35480,3 +35480,16 @@
 1797738028	cmd	DaBotTwo	41	40160	dungeon.are	standing	56	13	-	dungeon	start	Found for you: a Warding shield of the Boar. // Not an upgrade: -1% damage per round over a shield of Valhalla. // Found for you: Fine gloves.	-	+
 1797738031	cmd	DaBotTwo	41	40160	dungeon.are	standing	56	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797738032	cmd	DaBotTwo	41	40161	dungeon.are	standing	56	0	-	east		A cave of black ice //   Frozen footprints, far too large, lead off into the dark.  Icicles as // long as spears hang from the ceiling.	-	+
+1797738033	cmd	DaBotTwo	41	40161	dungeon.are	standing	56	0	-	kill	foe	Your punch === OBLITERATES === a champion Storm Giant! // Your punch DISMEMBERS a champion Storm Giant! // Your punch === OBLITERATES === a champion Storm Giant!	-	-
+1797738036	cmd	DaBotTwo	41	40161	dungeon.are	fighting	57	0	fight	kick		Your kick decimates a champion Storm Giant!	-	-
+1797738039	cmd	DaBotTwo	41	40161	dungeon.are	fighting	55	0	fight	kick		Your kick misses a champion Storm Giant.	-	-
+1797738042	cmd	DaBotTwo	41	40161	dungeon.are	fighting	53	0	fight	kick		Your kick scratches a champion Storm Giant.	-	-
+1797738044	cmd	DaBotTwo	41	40161	dungeon.are	fighting	52	0	fight	kick		Your kick misses a champion Storm Giant.	-	-
+1797738047	cmd	DaBotTwo	41	40161	dungeon.are	fighting	53	0	fight	kick		Your kick misses a champion Storm Giant.	-	-
+1797738050	cmd	DaBotTwo	41	40161	dungeon.are	fighting	52	0	fight	kick		Your kick grazes a champion Storm Giant.	-	-
+1797738053	cmd	DaBotTwo	41	40161	dungeon.are	fighting	53	0	fight	kick		Your kick misses a champion Storm Giant.	-	-
+1797738056	cmd	DaBotTwo	41	40161	dungeon.are	fighting	52	0	fight	kick		Your kick scratches a champion Storm Giant.	-	-
+1797738058	got	DaBotTwo	41	40161	dungeon.are	39823	a Grim jerkin of Breas	armor	41	1255092	autoloot	corpse of a champion Storm Giant
+1797738058	coin	DaBotTwo	41	40161	dungeon.are	+2	loot	autoloot	corpse of a champion Storm Giant	7102353624
+1797738058	coin	DaBotTwo	41	40161	dungeon.are	+80	loot	(violence)	corpse of a champion Storm Giant	7102353704
+1797738059	cmd	DaBotTwo	41	40161	dungeon.are	fighting	52	0	fight	wear	'grim jerkin breas'	You stop using a jerkin of the Bear. // You wear a Grim jerkin of Breas on your body.	-	-
