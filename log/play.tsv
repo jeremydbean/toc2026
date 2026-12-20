@@ -33779,3 +33779,9 @@
 1797733566	cmd	DaBotTwo	32	40195	dungeon.are	standing	51	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797733568	cmd	DaBotTwo	32	40196	dungeon.are	standing	84	0	-	west		A chamber of puffball heaps //   Every step raises a puff of drifting spores that glitter in the dark.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
 1797733569	cmd	DaBotTwo	32	40196	dungeon.are	standing	84	0	-	kill	foe	Your punch maims the giant zombie! // The giant zombie dodges your attack. // The giant zombie parries your attack.	-	-
+1797733607	got	DaBotTwo	32	40196	dungeon.are	39822	Frayed fist wraps	armor	32	489792	autoloot	corpse of the giant zombie
+1797733607	coin	DaBotTwo	32	40196	dungeon.are	+2	loot	autoloot	corpse of the giant zombie	7081476520
+1797733607	coin	DaBotTwo	32	40196	dungeon.are	+64	loot	(violence)	corpse of the giant zombie	7081476584
+1797733608	cmd	DaBotTwo	32	40196	dungeon.are	standing	71	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 32 (5/20 cleared), 106 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3062 experience, 149 quest points.	-	+
+1797733609	cmd	DaBotTwo	32	40201	dungeon.are	standing	71	0	-	south		A cave of glowing caps //   Pale threads of fungus web the walls and creak softly when touched. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797733610	cmd	DaBotTwo	32	40201	dungeon.are	standing	71	0	-	kill	foe	The giant zombie parries your attack. // Your punch wounds the giant zombie. // The giant zombie dodges your attack.	-	-
