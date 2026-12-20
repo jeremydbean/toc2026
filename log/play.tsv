@@ -33570,3 +33570,22 @@
 1797733060	cmd	Trentlin	16	40322	dungeon.are	standing	90	0	-	north		A trapped corridor //   Something has gnawed the edges of the burial shelves.  Names were carved // over the niches once; the damp has taken most of them.  Old pressure	-	+
 1797733061	cmd	Trentlin	16	40322	dungeon.are	standing	90	0	-	bs	z	Your backstab decimates the putrid zombie! // Your backstab misses the putrid zombie. // Your backstab mauls the putrid zombie.	-	-
 1797733068	cmd	Trentlin	16	40322	dungeon.are	fighting	88	0	fight	trip		Your trip misses the putrid zombie.	-	-
+1797733077	cmd	Trentlin	16	40322	dungeon.are	fighting	86	0	fight	trip		You trip the putrid zombie and the putrid zombie goes down! // Your trip scratches the putrid zombie.	-	-
+1797733082	coin	Trentlin	16	40322	dungeon.are	+2	loot	autogold	corpse of the putrid zombie	24272438564
+1797733084	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=2	laid=0 spotted=3 picked=0 passed=3 cleared=0 rare=0 mobs_seen=44 mobs_fought=28 secs=900
+1797733084	cmd	Trentlin	16	40322	dungeon.are	fighting	84	0	fight	trip		You trip a skeleton and a skeleton goes down! // Your trip scratches a skeleton.	-	-
+1797733090	cmd	Trentlin	16	40322	dungeon.are	fighting	82	0	fight	trip		You trip a skeleton and a skeleton goes down! // Your trip scratches a skeleton.	-	-
+1797733100	coin	Trentlin	16	40322	dungeon.are	+2	loot	autogold	corpse of a skeleton	24272438566
+1797733101	cmd	DaBotTwo	31	40162	dungeon.are	sleeping	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797733101	cmd	DaBotTwo	31	40162	dungeon.are	sleeping	100	0	-	spells		You know no spells.	-	-
+1797733102	state	DaBotTwo	31	40162	dungeon.are	lvl=31 hp=720/720 mana=678/678 mv=396/396 align=-796 exp=68455 coin=7081476086 bank=0 qp=5816 prac=35 train=1 stash=1/50 remorts=1
+1797733102	cmd	DaBotTwo	31	40162	dungeon.are	sleeping	100	0	-	score		| Name:     DaBotTwo | Level:          31 | Class:      Monk | // | Played:   36 hours | Sex:          Male | Guild:      Monk | // | Age:      18 years | Race:        Human | Castle:     None |	-	+
+1797733102	cmd	DaBotTwo	31	40162	dungeon.are	sleeping	100	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               80%  	-	+
+1797733102	refused	DaBotTwo	31	40162	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797733103	cmd	DaBotTwo	31	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797733104	cmd	DaBotTwo	31	40162	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797733106	cmd	DaBotTwo	31	40162	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797733113	cmd	Trentlin	16	40322	dungeon.are	fighting	80	0	fight	trip		You trip a skeleton and a skeleton goes down! // Your trip scratches a skeleton.	-	-
+1797733118	coin	Trentlin	16	40322	dungeon.are	+2	loot	autogold	corpse of a skeleton	24272438568
+1797733118	cmd	Trentlin	16	40322	dungeon.are	standing	80	0	-	trip		But you aren't fighting anyone!	-	-
+1797733120	cmd	Trentlin	16	40322	dungeon.are	standing	80	0	-	look	in co	Corpse of a skeleton contains: //      a Fine cloak //      a mana draught	-	-
