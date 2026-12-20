@@ -35493,3 +35493,40 @@
 1797738058	coin	DaBotTwo	41	40161	dungeon.are	+2	loot	autoloot	corpse of a champion Storm Giant	7102353624
 1797738058	coin	DaBotTwo	41	40161	dungeon.are	+80	loot	(violence)	corpse of a champion Storm Giant	7102353704
 1797738059	cmd	DaBotTwo	41	40161	dungeon.are	fighting	52	0	fight	wear	'grim jerkin breas'	You stop using a jerkin of the Bear. // You wear a Grim jerkin of Breas on your body.	-	-
+1797738059	cmd	DaBotTwo	41	40161	dungeon.are	fighting	51	0	fight	wear	'grim jerkin breas'	You do not have that item.	-	-
+1797738059	cmd	DaBotTwo	41	40161	dungeon.are	fighting	51	0	fight	kick		Your kick devastates the giant!	-	-
+1797738062	cmd	DaBotTwo	41	40161	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797738065	cmd	DaBotTwo	41	40161	dungeon.are	fighting	83	0	fight	kick		Your kick grazes the giant.	-	-
+1797738068	cmd	DaBotTwo	41	40161	dungeon.are	fighting	83	0	fight	kick		Your kick grazes the giant.	-	-
+1797738071	cmd	DaBotTwo	41	40161	dungeon.are	fighting	81	0	fight	kick		Your kick wounds the giant.	-	-
+1797738073	got	DaBotTwo	41	40161	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the giant
+1797738073	coin	DaBotTwo	41	40161	dungeon.are	+2	loot	autoloot	corpse of the giant	7102353706
+1797738073	coin	DaBotTwo	41	40161	dungeon.are	+74	loot	(violence)	corpse of the giant	7102353780
+1797738074	cmd	DaBotTwo	41	40161	dungeon.are	standing	82	0	-	dungeon		The Icebound Warrens, floor 1 of 4 at level 41 (2/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 327 experience, 0 quest points.	-	+
+1797738075	item	DaBotTwo	41	40161	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797738075	cmd	DaBotTwo	41	40161	dungeon.are	standing	82	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 100 silver coins!	-	-
+1797738076	cmd	DaBotTwo	41	40162	dungeon.are	standing	82	0	-	east		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797738077	cmd	DaBotTwo	41	40162	dungeon.are	standing	82	0	-	kill	foe	Your punch === OBLITERATES === a Whitish Troll! // A Whitish Troll dodges your attack. // Your punch === OBLITERATES === a Whitish Troll!	-	-
+1797738080	cmd	DaBotTwo	41	40162	dungeon.are	fighting	81	0	fight	kick		Your kick devastates a Whitish Troll!	-	-
+1797738082	cmd	DaBotTwo	41	40162	dungeon.are	fighting	82	0	fight	kick		Your kick wounds a Whitish Troll.	-	-
+1797738085	cmd	DaBotTwo	41	40162	dungeon.are	fighting	82	0	fight	kick		Your kick decimates a Whitish Troll!	-	-
+1797738085	coin	DaBotTwo	41	40162	dungeon.are	+2	loot	autoloot	corpse of a Whitish Troll	7102363782
+1797738085	coin	DaBotTwo	41	40162	dungeon.are	+82	loot	(violence)	corpse of a Whitish Troll	7102363864
+1797738088	cmd	DaBotTwo	41	40162	dungeon.are	standing	82	0	-	dungeon		The Icebound Warrens, floor 1 of 4 at level 41 (3/21 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 534 experience, 0 quest points.	-	+
+1797738088	cmd	DaBotTwo	41	40163	dungeon.are	standing	82	0	-	east		The shore of a frozen lake //   Icicles as long as spears hang from the ceiling.  Blue light seeps // through the ice from somewhere far above.	-	+
+1797738089	cmd	DaBotTwo	41	40163	dungeon.are	standing	82	0	-	east		A Giant lunges into your path before you can get away! // You dodge a Giant's attack.	-	-
+1797738090	cmd	DaBotTwo	41	40163	dungeon.are	fighting	82	0	fight	kick		Your kick hits a Giant.	-	-
+1797738093	cmd	DaBotTwo	41	40163	dungeon.are	fighting	83	0	fight	kick		Your kick hits a Giant.	-	-
+1797738096	cmd	DaBotTwo	41	40163	dungeon.are	fighting	83	0	fight	kick		Your kick misses a Giant.	-	-
+1797738099	cmd	DaBotTwo	41	40163	dungeon.are	fighting	83	0	fight	kick		Your kick hits a Giant.	-	-
+1797738100	level	DaBotTwo	42	40163	dungeon.are	41	42	Monk 	1	90367	276	(violence)
+1797738100	got	DaBotTwo	42	40163	dungeon.are	39827	Fine gloves	armor	42	642852	autoloot	corpse of a Giant
+1797738100	got	DaBotTwo	42	40163	dungeon.are	39837	a strong mana draught	potion	42	321426	autoloot	corpse of a Giant
+1797738100	coin	DaBotTwo	42	40163	dungeon.are	+2	loot	autoloot	corpse of a Giant	7102363866
+1797738100	coin	DaBotTwo	42	40163	dungeon.are	+74	loot	(violence)	corpse of a Giant	7102363940
+1797738102	cmd	DaBotTwo	42	40163	dungeon.are	standing	82	0	-	dungeon		The Icebound Warrens, floor 1 of 4 at level 41 (4/21 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 684 experience, 0 quest points.	-	+
+1797738102	cmd	DaBotTwo	42	40163	dungeon.are	standing	82	0	-	spells		You know no spells.	-	-
+1797738102	cmd	DaBotTwo	42	40163	dungeon.are	standing	82	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               84%  	-	+
+1797738102	cmd	DaBotTwo	42	40164	dungeon.are	standing	82	0	-	east		A frost-rimed landing //   Somewhere ice cracks with a sound like a breaking bone.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797738103	cmd	DaBotTwo	42	40165	dungeon.are	standing	82	0	-	east		A cave of packed snow //   Your breath smokes in the air and freezes on your collar.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797738104	cmd	DaBotTwo	42	40165	dungeon.are	standing	82	0	-	kill	foe	Your punch === OBLITERATES === a Whitish Troll! // A Whitish Troll parries your attack. // A Whitish Troll dodges your attack.	-	-
