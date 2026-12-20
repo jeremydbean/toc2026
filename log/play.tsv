@@ -49408,3 +49408,34 @@
 1797785640	cmd	DaBotTwo	54	40172	dungeon.are	standing	83	0	-	west		A drowned chapel //   A tide line runs along the wall well above your head.  The water here is // very still and very black.	-	+
 1797785641	cmd	DaBotTwo	54	40172	dungeon.are	standing	83	0	-	kill	foe	A morkoth dodges your attack. // Your punch *** DEMOLISHES *** a morkoth! // Your punch ^^^ DESTROYS ^^^ a morkoth!	-	-
 1797785644	cmd	DaBotTwo	54	40172	dungeon.are	fighting	83	0	fight	kick		Your kick mauls a morkoth.	-	-
+1797785647	cmd	DaBotTwo	54	40172	dungeon.are	fighting	83	0	fight	kick		Your kick wounds a morkoth.	-	-
+1797785649	cmd	DaBotTwo	54	40172	dungeon.are	fighting	82	0	fight	kick		Your kick mauls a morkoth.	-	-
+1797785652	cmd	DaBotTwo	54	40172	dungeon.are	fighting	82	0	fight	kick		Your kick scratches a morkoth.	-	-
+1797785656	cmd	DaBotTwo	54	40172	dungeon.are	fighting	82	0	fight	kick		Your kick grazes a morkoth.	-	-
+1797785659	got	DaBotTwo	54	40172	dungeon.are	39829	a Cracked kite shield	armor	54	14601708	autoloot	corpse of a morkoth
+1797785659	got	DaBotTwo	54	40172	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a morkoth
+1797785659	coin	DaBotTwo	54	40172	dungeon.are	+1	loot	autoloot	corpse of a morkoth	8192843764
+1797785659	coin	DaBotTwo	54	40172	dungeon.are	+100	loot	(violence)	corpse of a morkoth	8192843864
+1797785659	cmd	DaBotTwo	54	40172	dungeon.are	standing	81	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (11/19 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 1199 experience, 0 quest points.	-	+
+1797785660	cmd	DaBotTwo	54	40173	dungeon.are	standing	81	0	-	west		A pool-filled chamber //   The air is damp and heavy, and every sound echoes.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1797785661	cmd	DaBotTwo	54	40173	dungeon.are	standing	81	0	-	kill	foe	Your punch DISMEMBERS a morkoth! // Your punch === OBLITERATES === a morkoth! // Your punch === OBLITERATES === a morkoth!	-	-
+1797785664	cmd	DaBotTwo	54	40173	dungeon.are	fighting	79	0	fight	kick		Your kick mauls a morkoth.	-	-
+1797785667	cmd	DaBotTwo	54	40173	dungeon.are	fighting	78	0	fight	kick		Your kick scratches a morkoth.	-	-
+1797785670	cmd	DaBotTwo	54	40173	dungeon.are	fighting	76	0	fight	kick		Your kick maims a morkoth!	-	-
+1797785673	cmd	DaBotTwo	54	40173	dungeon.are	fighting	74	0	fight	kick		Your kick decimates a morkoth!	-	-
+1797785676	cmd	DaBotTwo	54	40173	dungeon.are	fighting	72	0	fight	kick		Your kick scratches a morkoth.	-	-
+1797785679	cmd	DaBotTwo	54	40173	dungeon.are	fighting	72	0	fight	kick		Your kick injures a morkoth.	-	-
+1797785680	coin	DaBotTwo	54	40173	dungeon.are	+1	loot	autoloot	corpse of a morkoth	8192843865
+1797785680	coin	DaBotTwo	54	40173	dungeon.are	+106	loot	(violence)	corpse of a morkoth	8192843971
+1797785682	cmd	DaBotTwo	54	40173	dungeon.are	standing	73	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (12/19 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1325 experience, 0 quest points.	-	+
+1797785682	cmd	DaBotTwo	54	40176	dungeon.are	standing	73	0	-	south		A half-sunken colonnade //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A broken statue lies on its side, half sunk in silt.	-	+
+1797785683	cmd	DaBotTwo	54	40176	dungeon.are	standing	73	0	-	south		The carnivorous whale lunges into your path before you can get away! // You dodge the carnivorous whale's attack.	-	-
+1797785684	cmd	DaBotTwo	54	40176	dungeon.are	fighting	70	0	fight	kick		Your kick misses the carnivorous whale.	-	-
+1797785687	cmd	DaBotTwo	54	40176	dungeon.are	fighting	70	0	fight	kick		Your kick wounds the carnivorous whale.	-	-
+1797785690	cmd	DaBotTwo	54	40176	dungeon.are	fighting	70	0	fight	kick		Your kick scratches the carnivorous whale.	-	-
+1797785693	cmd	DaBotTwo	54	40176	dungeon.are	fighting	68	0	fight	kick		Your kick hits the carnivorous whale.	-	-
+1797785697	cmd	DaBotTwo	54	40176	dungeon.are	fighting	68	0	fight	kick		Your kick hits the carnivorous whale.	-	-
+1797785700	cmd	DaBotTwo	54	40176	dungeon.are	fighting	68	0	fight	kick		Your kick injures the carnivorous whale.	-	-
+1797785700	item	DaBotTwo	54	40176	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797785700	laid	-	0	0	-	1151	component	73	a roper's tentacle	1372	htower.are	scatter
+1797785703	cmd	DaBotTwo	54	40176	dungeon.are	fighting	69	0	fight	kick		Your kick grazes the carnivorous whale.	-	-
