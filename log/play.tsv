@@ -51217,3 +51217,10 @@
 1797790697	laid	-	0	0	-	1498	herb	53	a huckleberry	1119	shire.are	scatter
 1797790697	laid	-	0	0	-	1499	component	56	a dragons claw	5132	drow1.are	scatter
 1797790702	cmd	DaBotTwo	54	40035	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1797790703	cmd	DaBotTwo	54	40046	dungeon.are	standing	98	0	-	west		A quenching hall //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797790704	cmd	DaBotTwo	54	40046	dungeon.are	standing	98	0	-	kill	foe	An iron golem parries your attack. // Your punch *** DEVASTATES *** An iron golem! // Your punch ^^^ DESTROYS ^^^ An iron golem!	-	-
+1797790707	cmd	DaBotTwo	54	40046	dungeon.are	fighting	97	0	fight	kick		Your kick scratches An iron golem.	-	-
+1797790710	cmd	DaBotTwo	54	40046	dungeon.are	fighting	98	0	fight	kick		Your kick scratches An iron golem.	-	-
+1797790713	cmd	DaBotTwo	54	40046	dungeon.are	fighting	98	0	fight	kick		Your kick injures An iron golem.	-	-
+1797790713	census	-	0	0	-	herbs=120/150 components=77/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=23 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=16 mobs_fought=15 secs=900
+1797790715	cmd	DaBotTwo	54	40046	dungeon.are	fighting	99	0	fight	kick		Your kick hits An iron golem.	-	-
