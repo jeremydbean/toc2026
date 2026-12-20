@@ -46079,3 +46079,37 @@
 1797775274	cmd	DaBotTwo	53	40001	dungeon.are	fighting	81	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
 1797775277	cmd	DaBotTwo	53	40001	dungeon.are	fighting	79	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
 1797775281	cmd	DaBotTwo	53	40001	dungeon.are	fighting	77	0	fight	kick		Your kick maims A Dwarven Miner!	-	-
+1797775284	cmd	DaBotTwo	53	40001	dungeon.are	fighting	76	0	fight	kick		Your kick MUTILATES A Dwarven Miner!	-	-
+1797775285	skill	DaBotTwo	53	40001	dungeon.are	dodge	94	95	success	(violence)
+1797775287	cmd	DaBotTwo	53	40001	dungeon.are	fighting	76	0	fight	kick		Your kick injures A Dwarven Miner.	-	-
+1797775290	cmd	DaBotTwo	53	40001	dungeon.are	fighting	77	0	fight	kick		Your kick injures A Dwarven Miner.	-	-
+1797775291	coin	DaBotTwo	53	40001	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	7775483556
+1797775291	coin	DaBotTwo	53	40001	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	7775483658
+1797775293	cmd	DaBotTwo	53	40001	dungeon.are	standing	75	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 53 (14/20 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1676 experience, 0 quest points.	-	+
+1797775294	cmd	DaBotTwo	53	39800	dungeon.are	standing	75	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1797775296	cmd	DaBotTwo	53	39800	dungeon.are	standing	75	0	-	compare	'sturdy armband'	A) a Sturdy armband -- Common, item level 53 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
+1797775298	cmd	DaBotTwo	53	39800	dungeon.are	standing	75	0	-	compare	'frayed gauntlets'	A) Frayed gauntlets -- Junk, item level 53 // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
+1797775300	cmd	DaBotTwo	53	39800	dungeon.are	standing	75	0	-	compare	'cracked gloves'	A) Cracked gloves -- Junk, item level 53 // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
+1797775301	cmd	DaBotTwo	53	39800	dungeon.are	standing	75	0	-	compare	'rusted cape'	A) a Rusted cape -- Junk, item level 53 // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797775303	cmd	DaBotTwo	53	39800	dungeon.are	standing	75	0	-	compare	'sturdy amulet'	A) a Sturdy amulet -- Common, item level 53 // B) a torc of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797775305	cmd	DaBotTwo	53	39800	dungeon.are	standing	75	1	-	wear	upgrade	You stop using a Keen bracer of Draga. // You wear Oakband, a bracer around your left wrist. // You stop using Oakband, a bracer.	-	+
+1797775305	item	DaBotTwo	53	39800	dungeon.are	39832	a Sturdy armband	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797775305	item	DaBotTwo	53	39800	dungeon.are	39827	Frayed gauntlets	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797775305	item	DaBotTwo	53	39800	dungeon.are	39827	Cracked gloves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797775305	item	DaBotTwo	53	39800	dungeon.are	39830	a Rusted cape	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797775305	item	DaBotTwo	53	39800	dungeon.are	39834	a Sturdy amulet	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797775305	coin	DaBotTwo	53	39800	dungeon.are	+3443850	other	salvage	-	7778927508
+1797775305	cmd	DaBotTwo	53	39800	dungeon.are	standing	75	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 5 pieces: 3p 44g 38s 50c.	-	-
+1797775306	cmd	DaBotTwo	53	39800	dungeon.are	standing	75	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797775306	area	DaBotTwo	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	492	walkto
+1797775312	coin	DaBotTwo	53	4208	dresden_xmas.are	-750000	spent	heal	-	7778177508
+1797775312	cmd	DaBotTwo	53	4208	dresden_xmas.are	standing	75	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797775316	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	75	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797775317	cmd	DaBotTwo	53	4202	dresden_xmas.are	standing	75	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797775319	cmd	DaBotTwo	53	4201	dresden_xmas.are	standing	75	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797775320	cmd	DaBotTwo	53	2427	dresden_xmas.are	standing	75	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797775321	cmd	DaBotTwo	53	2404	dresden_xmas.are	standing	75	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797775322	cmd	DaBotTwo	53	2401	dresden_xmas.are	standing	75	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797775324	cmd	DaBotTwo	53	4649	dresden_xmas.are	standing	75	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797775325	area	DaBotTwo	53	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1797775325	cmd	DaBotTwo	53	39800	dungeon.are	standing	75	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
