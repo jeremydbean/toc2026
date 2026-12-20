@@ -53375,3 +53375,16 @@
 1797796516	cmd	DaBotTwo	55	40257	dungeon.are	fighting	70	0	fight	kick		Your kick hits Xoth Hunger at the Edge.	-	-
 1797796519	cmd	DaBotTwo	55	40257	dungeon.are	fighting	70	0	fight	nerve		You jab Xoth Hunger at the Edge with wedged fingers, paralyzing a nerve. // Your nerve pinch grazes Xoth Hunger at the Edge.	-	-
 1797796523	cmd	DaBotTwo	55	40257	dungeon.are	fighting	70	0	fight	kick		Your kick grazes Xoth Hunger at the Edge.	-	-
+1797796525	got	DaBotTwo	55	40257	dungeon.are	39823	Gloommail of Devota	armor	55	89232660	autoloot	corpse of Xoth Hunger at the Edge
+1797796525	got	DaBotTwo	55	40257	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	autoloot	corpse of Xoth Hunger at the Edge
+1797796525	coin	DaBotTwo	55	40257	dungeon.are	+2	loot	autoloot	corpse of Xoth Hunger at the Edge	8719685493
+1797796525	coin	DaBotTwo	55	40257	dungeon.are	+110	loot	(violence)	corpse of Xoth Hunger at the Edge	8719685603
+1797796526	cmd	DaBotTwo	55	40257	dungeon.are	standing	71	0	-	dungeon		The Unlit Expanse, floor 4 of 4 at level 55 (15/18 cleared), 182 min left. // This run: +0.2 levels (cap 0), 4749 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797796526	item	DaBotTwo	55	40257	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797796526	item	DaBotTwo	55	40257	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797796526	item	DaBotTwo	55	40257	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=30 cond=100 inside=0	dungeon
+1797796526	cmd	DaBotTwo	55	39800	dungeon.are	standing	71	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797796526	cmd	DaBotTwo	55	39800	dungeon.are	standing	71	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797796531	cmd	DaBotTwo	55	39800	dungeon.are	standing	71	0	-	compare	'gloommail devota'	A) Gloommail of Devota -- Epic, item level 55 (+1 hidden) // B) Miremail, a robe -- Rare, item level 52 (worn) //                        A            B	-	+
+1797796533	cmd	DaBotTwo	55	39800	dungeon.are	standing	71	0	-	compare	'sound legguards'	A) Sound legguards -- Common, item level 55 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
+1797796535	cmd	DaBotTwo	55	39800	dungeon.are	standing	71	0	-	compare	'cracked sleeves'	A) Cracked sleeves -- Junk, item level 55 // B) Champion's vambraces of Draga -- Magic, item level 54 (worn) //                        A            B	-	+
