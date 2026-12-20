@@ -46216,3 +46216,20 @@
 1797775660	cmd	DaBotTwo	53	40002	dungeon.are	sleeping	62	0	-	equipment		You are using: // <worn on finger>    Oakcoil, a signet // <worn on finger>    a Superior signet of the Hawk	-	+
 1797775848	cmd	DaBotTwo	53	40002	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797775849	cmd	DaBotTwo	53	40006	dungeon.are	standing	100	0	-	east		A narrow root-choked crawl //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797775851	cmd	DaBotTwo	53	40010	dungeon.are	standing	100	0	-	east		A dripping fungal gallery //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797775852	cmd	DaBotTwo	53	40015	dungeon.are	standing	100	0	-	south		A chamber of puffball heaps //   Every step raises a puff of drifting spores that glitter in the dark. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797775853	cmd	DaBotTwo	53	40015	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1797775853	cmd	DaBotTwo	53	40015	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
+1797775854	cmd	DaBotTwo	53	40022	dungeon.are	standing	100	0	-	south		A sealed spore cellar //   Something has been dragged through here, leaving a trail of crushed caps. // A slow drip feeds a pool skinned over with a scum of yellow slime.  An	-	+
+1797775855	cmd	DaBotTwo	53	40022	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797775855	cmd	DaBotTwo	53	40022	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797775855	got	DaBotTwo	53	40022	dungeon.are	39828	Champion's armguards of Valhalla	armor	53	28662612	get	an iron-bound chest
+1797775855	coin	DaBotTwo	53	40022	dungeon.are	+42990000	loot	get	an iron-bound chest	7821167914
+1797775855	cmd	DaBotTwo	53	40022	dungeon.are	standing	100	0	-	get	all chest	You get Champion's armguards of Valhalla from an iron-bound chest. // About the same as armguards of Valhalla. // You get 4299 gold coins from an iron-bound chest.	-	-
+1797775856	cmd	DaBotTwo	53	40015	dungeon.are	standing	100	0	-	north		A chamber of puffball heaps //   Every step raises a puff of drifting spores that glitter in the dark. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797775858	cmd	DaBotTwo	53	40010	dungeon.are	standing	100	0	-	north		A dripping fungal gallery //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797775859	cmd	DaBotTwo	53	40006	dungeon.are	standing	100	0	-	west		A narrow root-choked crawl //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797775860	cmd	DaBotTwo	53	40002	dungeon.are	standing	100	0	-	west		A Healing Room //   Pale threads of fungus web the walls and creak softly when touched.  The // floor is soft and gives underfoot, like walking on a wet sponge.  This is	-	+
+1797775861	cmd	DaBotTwo	53	40000	dungeon.are	standing	100	0	-	west		The foot of the root stair //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Old mining timbers have rotted to sponge, bearded with grey mould.  The	-	+
+1797775863	cmd	DaBotTwo	53	40001	dungeon.are	standing	100	0	-	west		A cavern of ripe puffballs //   Something has been dragged through here, leaving a trail of crushed caps. // Every step raises a puff of drifting spores that glitter in the dark.  The	-	+
+1797775864	cmd	DaBotTwo	53	40001	dungeon.are	standing	99	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
