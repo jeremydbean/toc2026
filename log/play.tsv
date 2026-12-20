@@ -34536,3 +34536,17 @@
 1797736719	cmd	DaBotTwo	35	40267	dungeon.are	fighting	79	0	fight	kick		Your kick misses Old Puffcap Grandfather of the Bloom.	-	-
 1797736722	cmd	DaBotTwo	35	40267	dungeon.are	fighting	80	0	fight	kick		Your kick grazes Old Puffcap Grandfather of the Bloom.	-	-
 1797736725	cmd	DaBotTwo	35	40267	dungeon.are	fighting	80	0	fight	kick		Your kick misses Old Puffcap Grandfather of the Bloom.	-	-
+1797736728	cmd	DaBotTwo	35	40267	dungeon.are	fighting	80	0	fight	kick		Your kick mauls Old Puffcap Grandfather of the Bloom.	-	-
+1797736731	achieved	DaBotTwo	35	40267	dungeon.are	boss-25	20	815	(violence)
+1797736731	achieved	DaBotTwo	35	40267	dungeon.are	grew-down	15	830	(violence)
+1797736731	got	DaBotTwo	35	40267	dungeon.are	39820	a Keen dagger of the Wastes	weapon	35	1071420	autoloot	corpse of Old Puffcap Grandfather of the Bloom
+1797736731	got	DaBotTwo	35	40267	dungeon.are	39922	a cut amethyst	treasure	12	183744	autoloot	corpse of Old Puffcap Grandfather of the Bloom
+1797736731	coin	DaBotTwo	35	40267	dungeon.are	+2	loot	autoloot	corpse of Old Puffcap Grandfather of the Bloom	7086285646
+1797736731	coin	DaBotTwo	35	40267	dungeon.are	+68	loot	(violence)	corpse of Old Puffcap Grandfather of the Bloom	7086285714
+1797736731	cmd	DaBotTwo	35	40267	dungeon.are	standing	81	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 34 (13/23 cleared), 54 min left. // This run: +4.2 levels (cap 0), 10083 experience, 550 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797736732	item	DaBotTwo	35	40267	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=39 cond=100 inside=0	dungeon
+1797736732	item	DaBotTwo	35	40267	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=20 cond=100 inside=0	dungeon
+1797736732	cmd	DaBotTwo	35	39800	dungeon.are	standing	81	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797736732	cmd	DaBotTwo	35	39800	dungeon.are	standing	81	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797736737	cmd	DaBotTwo	35	39800	dungeon.are	standing	81	0	-	compare	'keen dagger wastes'	A) a Keen dagger of the Wastes -- Magic, item level 35 // B) nothing -- the slot is empty //                        A            B	-	+
+1797736738	cmd	DaBotTwo	35	39800	dungeon.are	standing	81	0	-	compare	'miregrasp fist wraps'	A) Miregrasp fist wraps -- Rare, item level 35 (+1 hidden) // B) Irongrasp gloves -- Rare, item level 15 (worn) (+1 hidden) //                        A            B	-	+
