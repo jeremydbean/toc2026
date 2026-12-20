@@ -33155,3 +33155,14 @@
 1797732017	cmd	Trentlin	14	40067	dungeon.are	standing	86	0	-	north		Luck is with you: you slip past an animated skeleton before it can lunge. // A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  A draught moves	-	+
 1797732019	cmd	Trentlin	14	40067	dungeon.are	standing	86	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
 1797732024	cmd	Trentlin	14	40067	dungeon.are	standing	87	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797732029	cmd	Trentlin	14	40067	dungeon.are	standing	87	0	-	read	map	A tattered map of floor 3 of 4 of Vaults of the Last Vigil: //   [ ]-[ ]-[ ]         [H] [S]-[ ] //   [ ]-[ ]-[ ]         [ ]-[ ] [V]	-	+
+1797732032	cmd	Trentlin	14	40068	dungeon.are	standing	87	0	-	south		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797732033	cmd	Trentlin	14	40068	dungeon.are	standing	87	0	-	bs	sk	Your backstab misses an animated skeleton.	-	-
+1797732042	cmd	Trentlin	14	40068	dungeon.are	fighting	87	0	fight	trip		You trip an animated skeleton and an animated skeleton goes down! // Your trip scratches an animated skeleton.	-	-
+1797732043	coin	Trentlin	14	40068	dungeon.are	+2	loot	autogold	corpse of an animated skeleton	24271673008
+1797732048	cmd	Trentlin	14	40068	dungeon.are	standing	87	0	-	look	in co	Corpse of an animated skeleton contains: //      a Cracked belt	-	-
+1797732049	cmd	Trentlin	14	40068	dungeon.are	standing	87	0	-	read	map	A tattered map of floor 3 of 4 of Vaults of the Last Vigil: //   [ ]-[ ]-[ ]         [H] [S]-[@] //   [ ]-[ ]-[ ]         [ ]-[ ] [V]	-	+
+1797732053	cmd	Trentlin	14	40068	dungeon.are	standing	87	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797732057	cmd	Trentlin	14	40068	dungeon.are	standing	87	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797732060	cmd	Trentlin	14	40069	dungeon.are	standing	87	0	-	west		A forgotten shrine //   Candle stubs line a ledge, every one burned to the stone.  Names were // carved over the niches once; the damp has taken most of them.  A shrine	-	+
+1797732064	refused	Trentlin	14	40069	dungeon.are	standing	88	1	-	(unknown)		Huh? Did you mean DUNGEON?	refusal:unknown-command	-
