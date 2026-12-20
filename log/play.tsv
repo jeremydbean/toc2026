@@ -31964,3 +31964,19 @@
 1797725207	cmd	Ravagger	23	650	ofcol.are	standing	61	0	-	compare	ring	A) an Ofcol signet ring, item level 17 // B) a Fine band -- Common, item level 11 (worn) //                        A            B	-	+
 1797725213	cmd	Ravagger	23	650	ofcol.are	standing	61	0	-	wear	ring	You stop using a Fine band. // You wear an Ofcol signet ring on your left finger.	-	-
 1797725216	cmd	Ravagger	23	650	ofcol.are	standing	65	0	-	drop	ring	You are wearing an Ofcol signet ring; REMOVE it first.	-	-
+1797725225	cmd	Ravagger	23	650	ofcol.are	standing	65	0	-	drop	band	You drop a Fine band. // (Tip: You can SALVAGE unwanted dungeon gear for materials instead of dropping or sacrificing it (HELP SALVAGE).  [HINTS OFF to silence tips])	-	-
+1797725238	cmd	DaBotTwo	30	40105	dungeon.are	fighting	67	0	fight	'	pinch'	You say 'nerve pinch''	-	-
+1797725241	cmd	DaBotTwo	30	40105	dungeon.are	fighting	65	0	fight	'	pinch'	You say 'nerve pinch''	-	-
+1797725244	got	Ravagger	23	650	ofcol.are	39833	a Fine band	armor	11	56144	get	the floor
+1797725244	cmd	Ravagger	23	650	ofcol.are	standing	65	0	-	get	all	You get a Fine band. // About the same as a ring.	-	-
+1797725244	cmd	DaBotTwo	30	40105	dungeon.are	fighting	63	0	fight	'	pinch'	You say 'nerve pinch''	-	-
+1797725247	cmd	DaBotTwo	30	40105	dungeon.are	fighting	63	0	fight	'	pinch'	You say 'nerve pinch''	-	-
+1797725250	cmd	DaBotTwo	30	40105	dungeon.are	fighting	62	0	fight	'	pinch'	You say 'nerve pinch''	-	-
+1797725253	cmd	Ravagger	23	650	ofcol.are	standing	65	0	-	help	salvage	SALVAGE // Syntax: salvage <item>             break one dungeon piece down //         salvage <item> confirm     the same, for an epic or a legendary	-	+
+1797725253	cmd	DaBotTwo	30	40105	dungeon.are	fighting	62	0	fight	'	pinch'	You say 'nerve pinch''	-	-
+1797725256	cmd	DaBotTwo	30	40105	dungeon.are	fighting	62	0	fight	'	pinch'	You say 'nerve pinch''	-	-
+1797725259	cmd	DaBotTwo	30	40105	dungeon.are	fighting	60	0	fight	'	pinch'	You say 'nerve pinch''	-	-
+1797725262	cmd	DaBotTwo	30	40105	dungeon.are	fighting	60	0	fight	'	pinch'	You say 'nerve pinch''	-	-
+1797725265	cmd	DaBotTwo	30	40105	dungeon.are	fighting	61	0	fight	'	pinch'	You say 'nerve pinch''	-	-
+1797725268	cmd	DaBotTwo	30	40105	dungeon.are	fighting	61	0	fight	time		It is 3 o'clock pm, Day of Deception, 23rd the Month of the Frost Giant. // TOC started up at Sat Dec 19 12:18:04 2026 // The system time is Sun Dec 20 00:07:48 2026	-	+
+1797725269	cmd	DaBotTwo	30	40105	dungeon.are	fighting	61	0	fight	'	pinch'	You say 'nerve pinch''	-	-
