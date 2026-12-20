@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797795345
+LogO 1797795394
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 194127
+Plyd 194176
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,12 +50,12 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 250 1000 54
-MeleeRatio 1271 1000
+SkillDamage 241 1000 54
+MeleeRatio 1226 1000
 Scro 22
 Room 39800
-Dungeon 166 1797794240 20807 679 786
-DRenown 1141 1141 0 20807 241 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
+Dungeon 166 1797794240 20807 701 786
+DRenown 1145 1145 0 20807 245 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
 DMastery drowned 3
 DMastery bandit 4
 DMastery frost 3
@@ -66,10 +66,10 @@ DMastery forge 4
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 2
-HMV  728 1279 832 1351 360 560
+HMV  1116 1279 791 1351 354 560
 NewGold 26
 NewPlat 8631
-NewCopp 3270
+NewCopp 3485
 NewSilv 86
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2821
+AchKills 2823
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -123,6 +123,7 @@ Achv funny-flee-nothing 1797607167
 Achv dungeon-first 1797563143
 Achv dungeon-10 1797644517
 Achv floors-25 1797614578
+Achv floors-100 1797795350
 Achv boss-first 1797563143
 Achv boss-25 1797736731
 Achv theme-crypt 1797662714
@@ -156,7 +157,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 34
 AchCount dungeon-runs 34
-AchCount dungeon-floors 99
+AchCount dungeon-floors 100
 AchCount dungeon-bosses 34
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 2
@@ -166,7 +167,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797795345
+LastOut  1797795394
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -177,8 +178,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3765
-Exp  178442
+QuestPnts 3787
+Exp  178859
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -250,9 +251,9 @@ Sk 25 'still mind'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'steel fist'  53   1  15  19          0          0
-AffD 'haste'  43  32   3   2    2097152          0
-AffD 'sanctuary'   0  32   0   0        128          0
+AffD 'steel fist'  53   0  15  19          0          0
+AffD 'haste'  43  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -3995,21 +3996,6 @@ ExDe sturdy coif common provenance~ a Sturdy coif, item level 54.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39825
 Nest 0
 Name rusted leggings junk~
@@ -4042,6 +4028,24 @@ Val  11 11 11 11 0
 ExDe rusted leggings junk provenance~ Rusted leggings, item level 54.
 Quality: junk; made for a monk.
 Found by DaBotTwo on floor 2 of The Unlit Expanse (run 166), 2026-12-20; serial 1797795254000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name plain bracer common~
+ShD  a Plain bracer~
+Desc A Plain bracer lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe plain bracer common provenance~ a Plain bracer, item level 54.
+Quality: common; made for a monk.
+Found by DaBotTwo on floor 2 of The Unlit Expanse (run 166), 2026-12-20; serial 1797795350000.
 ~
 End
 
