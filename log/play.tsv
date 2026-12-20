@@ -51449,3 +51449,37 @@
 1797791122	cmd	DaBotTwo	54	40036	dungeon.are	standing	58	0	-	south		A slag-run corridor //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Rails for ore carts run along the floor and vanish into the dark.	-	+
 1797791124	cmd	DaBotTwo	54	40037	dungeon.are	standing	58	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison grazes you. // A cart-track tunnel	-	+
 1797791125	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1797791128	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	compare	'fine torc'	A) a Fine torc -- Common, item level 54 // B) a torc of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797791129	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	compare	'hauberk devota'	A) a hauberk of Devota -- Magic, item level 54 // B) Miremail, a robe -- Rare, item level 52 (worn) //                        A            B	-	+
+1797791131	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	compare	'rusted gloves'	A) Rusted gloves -- Junk, item level 54 // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
+1797791132	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	compare	'cracked flail'	A) a Cracked flail -- Junk, item level 54 // B) nothing -- the slot is empty //                        A            B	-	+
+1797791134	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	compare	'rusted amulet'	A) a Rusted amulet -- Junk, item level 54 // B) a torc of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797791135	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	compare	'arcane belt hawk'	A) an Arcane belt of the Hawk -- Magic, item level 54 // B) a Grim girdle of the Hawk -- Magic, item level 53 (worn) //                        A            B	-	+
+1797791137	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	compare	'sturdy jerkin'	A) a Sturdy jerkin -- Common, item level 54 // B) Miremail, a robe -- Rare, item level 52 (worn) //                        A            B	-	+
+1797791138	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	compare	'frayed cloak'	A) a Frayed cloak -- Junk, item level 54 // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797791140	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	6	-	wear	upgrade	You stop using Oakcoil, a signet. // You wear Grimcoil of Valhalla on your left finger. // You stop using Grimcoil of Valhalla.	-	+
+1797791140	item	DaBotTwo	54	39800	dungeon.are	39834	a Fine torc	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797791140	item	DaBotTwo	54	39800	dungeon.are	39823	a hauberk of Devota	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797791140	item	DaBotTwo	54	39800	dungeon.are	39827	Rusted gloves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797791140	item	DaBotTwo	54	39800	dungeon.are	39820	a Cracked flail	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797791140	item	DaBotTwo	54	39800	dungeon.are	39834	a Rusted amulet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797791140	item	DaBotTwo	54	39800	dungeon.are	39831	an Arcane belt of the Hawk	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797791140	item	DaBotTwo	54	39800	dungeon.are	39823	a Sturdy jerkin	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797791140	item	DaBotTwo	54	39800	dungeon.are	39830	a Frayed cloak	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797791140	coin	DaBotTwo	54	39800	dungeon.are	+6887700	other	salvage	-	8542186456
+1797791140	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 8 pieces: 6p 88g 77s.	-	-
+1797791141	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797791141	area	DaBotTwo	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1616	walkto
+1797791147	coin	DaBotTwo	54	4208	dresden_xmas.are	-750000	spent	heal	-	8541436456
+1797791147	cmd	DaBotTwo	54	4208	dresden_xmas.are	standing	57	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797791151	cmd	DaBotTwo	54	4207	dresden_xmas.are	standing	57	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797791152	cmd	DaBotTwo	54	4202	dresden_xmas.are	standing	57	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797791154	cmd	DaBotTwo	54	4201	dresden_xmas.are	standing	57	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797791155	cmd	DaBotTwo	54	2427	dresden_xmas.are	standing	57	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797791156	cmd	DaBotTwo	54	2404	dresden_xmas.are	standing	57	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797791157	cmd	DaBotTwo	54	2401	dresden_xmas.are	standing	57	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797791159	cmd	DaBotTwo	54	4649	dresden_xmas.are	standing	57	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797791160	area	DaBotTwo	54	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1797791160	cmd	DaBotTwo	54	39800	dungeon.are	standing	57	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797791162	cmd	DaBotTwo	54	40037	dungeon.are	standing	57	0	-	dungeon	return	You step back through your portal. // A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797791165	cmd	DaBotTwo	54	40037	dungeon.are	standing	57	0	-	dungeon	shrine	There is no shrine here.	-	-
