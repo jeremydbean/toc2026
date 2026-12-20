@@ -34129,3 +34129,25 @@
 1797734974	cmd	DaBotTwo	33	40235	dungeon.are	standing	43	0	-	fill	skin spring	Your container is full.	-	-
 1797734975	cmd	DaBotTwo	33	40235	dungeon.are	standing	43	0	-	sleep		You go to sleep.	-	-
 1797735142	cmd	DaBotTwo	33	40235	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797735143	cmd	DaBotTwo	33	40220	dungeon.are	standing	100	0	-	west		The foot of the root stair //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797735145	cmd	DaBotTwo	33	40221	dungeon.are	standing	100	0	-	north		A slime-slick passage //   A slow drip feeds a pool skinned over with a scum of yellow slime.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797735146	cmd	DaBotTwo	33	40222	dungeon.are	standing	100	0	-	north		A bend of rotting timbers //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
+1797735147	cmd	DaBotTwo	33	40222	dungeon.are	standing	100	0	-	kill	foe	Your punch injures The nasty, old troll. // The nasty, old troll parries your attack. // The nasty, old troll dodges your attack.	-	-
+1797735150	cmd	DaBotTwo	33	40222	dungeon.are	fighting	98	0	fight	kick		Your kick wounds The nasty, old troll.	-	-
+1797735153	cmd	DaBotTwo	33	40222	dungeon.are	fighting	98	0	fight	kick		Your kick mauls The nasty, old troll.	-	-
+1797735155	cmd	DaBotTwo	33	40222	dungeon.are	fighting	98	0	fight	kick		Your kick grazes The nasty, old troll.	-	-
+1797735158	cmd	DaBotTwo	33	40222	dungeon.are	fighting	98	0	fight	kick		Your kick grazes The nasty, old troll.	-	-
+1797735161	cmd	DaBotTwo	33	40222	dungeon.are	fighting	98	0	fight	kick		Your kick mauls The nasty, old troll.	-	-
+1797735164	cmd	DaBotTwo	33	40222	dungeon.are	fighting	98	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
+1797735167	cmd	DaBotTwo	33	40222	dungeon.are	fighting	97	0	fight	kick		Your kick misses The nasty, old troll.	-	-
+1797735170	cmd	DaBotTwo	33	40222	dungeon.are	fighting	97	0	fight	kick		Your kick hits The nasty, old troll.	-	-
+1797735173	cmd	DaBotTwo	33	40222	dungeon.are	fighting	95	0	fight	kick		Your kick devastates The nasty, old troll!	-	-
+1797735175	got	DaBotTwo	33	40222	dungeon.are	39831	a Frayed girdle	armor	33	505098	autoloot	corpse of The nasty, old troll
+1797735175	coin	DaBotTwo	33	40222	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	7083728280
+1797735175	coin	DaBotTwo	33	40222	dungeon.are	+66	loot	(violence)	corpse of The nasty, old troll	7083728346
+1797735176	cmd	DaBotTwo	33	40222	dungeon.are	standing	95	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 33 (7/20 cleared), 80 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.7 levels (cap 0), 5805 experience, 300 quest points.	-	+
+1797735176	cmd	DaBotTwo	33	40246	dungeon.are	standing	95	0	-	east		A tunnel furred with mould //   Shelf fungus juts from the rock in tiers like the steps of a stair.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797735177	cmd	DaBotTwo	33	40222	dungeon.are	standing	95	0	-	west		A bend of rotting timbers //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
+1797735179	cmd	DaBotTwo	33	40223	dungeon.are	standing	95	0	-	north		A tunnel furred with mould //   Old mining timbers have rotted to sponge, bearded with grey mould. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797735180	cmd	DaBotTwo	33	40223	dungeon.are	standing	95	0	-	kill	foe	Your punch grazes the troll. // The troll parries your attack. // The troll parries your attack.	-	-
+1797735183	cmd	DaBotTwo	33	40223	dungeon.are	fighting	96	0	fight	kick		Your kick scratches the troll.	-	-
