@@ -32370,3 +32370,9 @@
 1797725807	cmd	DaBotTwo	31	40164	dungeon.are	standing	94	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 30 (2/22 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 231 experience, 0 quest points.	-	+
 1797725807	cmd	DaBotTwo	31	40164	dungeon.are	standing	94	0	-	spells		You know no spells.	-	-
 1797725807	cmd	DaBotTwo	31	40165	dungeon.are	standing	94	0	-	north		A sunken mushroom grove //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797725813	refused	DaBotTwo	31	40165	dungeon.are	fighting	83	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797725814	cmd	DaBotTwo	31	40165	dungeon.are	fighting	83	0	fight	kill	foe	You do the best you can!	-	-
+1797725814	cmd	DaBotTwo	31	40165	dungeon.are	fighting	83	0	fight	nerve		You jab a giant snail with wedged fingers, paralyzing a nerve. // Your nerve pinch mauls a giant snail.	-	-
+1797725817	cmd	DaBotTwo	31	40165	dungeon.are	fighting	82	0	fight	nerve		You missed the nerve. // Your nerve pinch grazes a giant snail.	-	-
+1797725820	cmd	DaBotTwo	31	40165	dungeon.are	fighting	82	0	fight	nerve		You jab a giant snail with wedged fingers, paralyzing a nerve. // Your nerve pinch devastates a giant snail!	-	-
+1797725823	cmd	DaBotTwo	31	40165	dungeon.are	fighting	80	0	fight	nerve		You missed the nerve. // Your nerve pinch scratches a giant snail.	-	-
