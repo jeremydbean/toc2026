@@ -39379,3 +39379,53 @@
 1797749631	cmd	DaBotTwo	51	40183	dungeon.are	standing	52	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1797749632	cmd	DaBotTwo	51	40190	dungeon.are	standing	91	0	-	down		Found for you: a Sound buckler. // Not an upgrade: -2% damage per round over a shield of Valhalla. // Found for you: fist wraps of the Bear.	-	+
 1797749633	cmd	DaBotTwo	51	40190	dungeon.are	standing	91	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797749635	cmd	DaBotTwo	51	40192	dungeon.are	standing	91	0	-	east		A collapsed smelting room //   Rails for ore carts run along the floor and vanish into the dark.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797749636	cmd	DaBotTwo	51	40192	dungeon.are	standing	91	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ A Magma Troll! // Your punch *** DEVASTATES *** A Magma Troll! // Your punch ^^^ DESTROYS ^^^ A Magma Troll!	-	-
+1797749639	cmd	DaBotTwo	51	40192	dungeon.are	fighting	89	0	fight	kick		Your kick scratches A Magma Troll.	-	-
+1797749642	cmd	DaBotTwo	51	40192	dungeon.are	fighting	89	0	fight	kick		Your kick hits A Magma Troll.	-	-
+1797749644	cmd	DaBotTwo	51	40192	dungeon.are	fighting	89	0	fight	kick		Your kick hits A Magma Troll.	-	-
+1797749647	cmd	DaBotTwo	51	40192	dungeon.are	fighting	89	0	fight	kick		Your kick mauls A Magma Troll.	-	-
+1797749650	cmd	DaBotTwo	51	40192	dungeon.are	fighting	87	0	fight	kick		Your kick hits A Magma Troll.	-	-
+1797749652	coin	DaBotTwo	51	40192	dungeon.are	+2	loot	autoloot	corpse of A Magma Troll	7201708292
+1797749652	coin	DaBotTwo	51	40192	dungeon.are	+94	loot	(violence)	corpse of A Magma Troll	7201708386
+1797749653	cmd	DaBotTwo	51	40192	dungeon.are	standing	85	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 51 (1/20 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 2593 experience, 16 quest points.	-	+
+1797749654	cmd	DaBotTwo	51	40192	dungeon.are	standing	85	0	-	unlock	east	*Click*	-	-
+1797749654	cmd	DaBotTwo	51	40192	dungeon.are	standing	85	0	-	open	east	Ok.	-	-
+1797749654	cmd	DaBotTwo	51	40203	dungeon.are	standing	85	0	-	east		A sealed strongroom //   Slag has run and set in black glassy puddles across the floor.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.  An	-	+
+1797749656	cmd	DaBotTwo	51	40203	dungeon.are	standing	85	0	-	unlock	chest	*Click*	-	-
+1797749656	cmd	DaBotTwo	51	40203	dungeon.are	standing	85	0	-	open	chest	Ok.	-	-
+1797749656	got	DaBotTwo	51	40203	dungeon.are	39829	a Sound buckler	armor	51	13790502	get	an iron-bound chest
+1797749656	coin	DaBotTwo	51	40203	dungeon.are	+41370000	loot	get	an iron-bound chest	7243078386
+1797749656	cmd	DaBotTwo	51	40203	dungeon.are	standing	85	0	-	get	all chest	You get a Sound buckler from an iron-bound chest. // Not an upgrade: -2% damage per round over a shield of Valhalla. // You get 4137 gold coins from an iron-bound chest.	-	-
+1797749658	cmd	DaBotTwo	51	40192	dungeon.are	standing	85	0	-	west		A collapsed smelting room //   Rails for ore carts run along the floor and vanish into the dark.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797749659	cmd	DaBotTwo	51	40198	dungeon.are	standing	85	0	-	north		A hall of cold anvils //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1797749661	cmd	DaBotTwo	51	40198	dungeon.are	standing	85	0	-	kill	foe	Your punch MASSACRES A Slag Demon! // Your punch *** DEVASTATES *** A Slag Demon! // Your punch *** DEVASTATES *** A Slag Demon!	-	-
+1797749664	cmd	DaBotTwo	51	40198	dungeon.are	fighting	83	0	fight	kick		Your kick scratches A Slag Demon.	-	-
+1797749666	cmd	DaBotTwo	51	40198	dungeon.are	fighting	83	0	fight	kick		Your kick hits A Slag Demon.	-	-
+1797749669	cmd	DaBotTwo	51	40198	dungeon.are	fighting	83	0	fight	kick		Your kick mauls A Slag Demon.	-	-
+1797749672	cmd	DaBotTwo	51	40198	dungeon.are	fighting	83	0	fight	kick		Your kick scratches A Slag Demon.	-	-
+1797749676	cmd	DaBotTwo	51	40198	dungeon.are	fighting	84	0	fight	kick		Your kick decimates A Slag Demon!	-	-
+1797749679	cmd	DaBotTwo	51	40198	dungeon.are	fighting	84	0	fight	kick		Your kick scratches A Slag Demon.	-	-
+1797749682	cmd	DaBotTwo	51	40198	dungeon.are	fighting	84	0	fight	kick		Your kick scratches A Slag Demon.	-	-
+1797749683	got	DaBotTwo	51	40198	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of A Slag Demon
+1797749683	coin	DaBotTwo	51	40198	dungeon.are	+2	loot	autoloot	corpse of A Slag Demon	7243078388
+1797749683	coin	DaBotTwo	51	40198	dungeon.are	+94	loot	(violence)	corpse of A Slag Demon	7243078482
+1797749685	cmd	DaBotTwo	51	40198	dungeon.are	standing	84	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 51 (2/20 cleared), 221 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 2693 experience, 16 quest points.	-	+
+1797749685	cmd	DaBotTwo	51	40198	dungeon.are	standing	84	0	-	unlock	north	*Click*	-	-
+1797749686	cmd	DaBotTwo	51	40198	dungeon.are	standing	84	0	-	open	north	Ok.	-	-
+1797749686	cmd	DaBotTwo	51	40213	dungeon.are	standing	84	0	-	north		A sealed strongroom //   Rails for ore carts run along the floor and vanish into the dark.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.  An	-	+
+1797749686	cmd	DaBotTwo	51	40213	dungeon.are	standing	84	0	-	north		Alas, you cannot go that way.	-	-
+1797749687	cmd	DaBotTwo	51	40213	dungeon.are	standing	84	0	-	unlock	chest	*Click*	-	-
+1797749687	cmd	DaBotTwo	51	40213	dungeon.are	standing	84	0	-	open	chest	Ok.	-	-
+1797749688	got	DaBotTwo	51	40213	dungeon.are	39822	fist wraps of the Bear	armor	51	27581004	get	an iron-bound chest
+1797749688	coin	DaBotTwo	51	40213	dungeon.are	+41370000	loot	get	an iron-bound chest	7284448482
+1797749688	cmd	DaBotTwo	51	40213	dungeon.are	standing	84	0	-	get	all chest	You get fist wraps of the Bear from an iron-bound chest. // Not an upgrade: -3% damage per round over Miregrasp fist wraps. // You get 4137 gold coins from an iron-bound chest.	-	-
+1797749689	cmd	DaBotTwo	51	40198	dungeon.are	standing	84	0	-	south		A hall of cold anvils //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1797749690	cmd	DaBotTwo	51	40191	dungeon.are	standing	84	0	-	west		A Healing Room //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1797749692	cmd	DaBotTwo	51	40191	dungeon.are	standing	84	0	-	fill	skin spring	Your container is full.	-	-
+1797749693	cmd	DaBotTwo	51	40208	dungeon.are	standing	84	0	-	north		A gallery of iron statues //   Bellows the size of a house sag against the wall, their leather cracked. // Heat breathes up through grates in the floor from fires far below.	-	+
+1797749694	cmd	DaBotTwo	51	40208	dungeon.are	standing	84	0	-	kill	foe	The Tidy Dwarf dodges your attack. // Your punch hits The Tidy Dwarf. // Your punch grazes The Tidy Dwarf.	-	-
+1797749697	cmd	DaBotTwo	51	40208	dungeon.are	fighting	84	0	fight	kick		Your kick scratches The Tidy Dwarf.	-	-
+1797749700	cmd	DaBotTwo	51	40208	dungeon.are	fighting	83	0	fight	kick		Your kick mauls The Tidy Dwarf.	-	-
+1797749702	cmd	DaBotTwo	51	40208	dungeon.are	fighting	83	0	fight	kick		Your kick hits The Tidy Dwarf.	-	-
+1797749705	cmd	DaBotTwo	51	40208	dungeon.are	fighting	80	0	fight	kick		Your kick scratches The Tidy Dwarf.	-	-
