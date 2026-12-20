@@ -36539,3 +36539,62 @@
 1797741244	item	DaBotTwo	45	40271	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797741244	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797741244	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797741249	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	compare	'armguards hawk'	A) armguards of the Hawk -- Magic, item level 45 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797741250	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	compare	'superior jerkin'	A) a Superior jerkin -- Magic, item level 45 // B) a Grim jerkin of Breas -- Magic, item level 41 (worn) //                        A            B	-	+
+1797741252	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	compare	'superior armband breas'	A) a Superior armband of Breas -- Magic, item level 45 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
+1797741254	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	compare	'helm ox'	A) a helm of the Ox -- Magic, item level 44 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
+1797741255	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	compare	'champions helm hawk'	A) a Champion's helm of the Hawk -- Magic, item level 44 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
+1797741257	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	compare	'fist wraps branani'	A) fist wraps of Branani -- Magic, item level 44 // B) Miregrasp fist wraps -- Rare, item level 35 (worn) //                        A            B	-	+
+1797741258	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	compare	'fine armguards'	A) Fine armguards -- Common, item level 44 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797741260	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	compare	'fine sabatons'	A) Fine sabatons -- Common, item level 43 // B) sandals of Breas -- Magic, item level 15 (worn) //                        A            B	-	+
+1797741261	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	compare	'fine cloak'	A) a Fine cloak -- Common, item level 44 // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797741263	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	compare	'fine armband'	A) a Fine armband -- Common, item level 44 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
+1797741264	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	compare	'fine cuff'	A) a Fine cuff -- Common, item level 44 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
+1797741266	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	compare	'keen vambraces'	A) Keen vambraces -- Magic, item level 43 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797741267	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797741267	item	DaBotTwo	45	39800	dungeon.are	39828	armguards of the Hawk	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797741267	item	DaBotTwo	45	39800	dungeon.are	39823	a Superior jerkin	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797741267	item	DaBotTwo	45	39800	dungeon.are	39832	a Superior armband of Breas	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797741267	item	DaBotTwo	45	39800	dungeon.are	39824	a helm of the Ox	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797741267	item	DaBotTwo	45	39800	dungeon.are	39824	a Champion's helm of the Hawk	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797741267	item	DaBotTwo	45	39800	dungeon.are	39822	fist wraps of Branani	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797741267	item	DaBotTwo	45	39800	dungeon.are	39828	Fine armguards	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797741267	item	DaBotTwo	45	39800	dungeon.are	39826	Fine sabatons	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797741267	item	DaBotTwo	45	39800	dungeon.are	39830	a Fine cloak	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797741267	item	DaBotTwo	45	39800	dungeon.are	39832	a Fine armband	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797741267	item	DaBotTwo	45	39800	dungeon.are	39832	a Fine cuff	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797741267	item	DaBotTwo	45	39800	dungeon.are	39828	Keen vambraces	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797741267	coin	DaBotTwo	45	39800	dungeon.are	+12841734	other	salvage	-	7126093580
+1797741267	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 12 pieces: 12p 84g 17s 34c.	-	-
+1797741268	state	DaBotTwo	45	39800	dungeon.are	lvl=45 hp=819/1030 mana=1198/1198 mv=497/497 align=-796 exp=98176 coin=7126093580 bank=0 qp=7357 prac=85 train=4 stash=1/50 remorts=1
+1797741268	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	score		| Name:     DaBotTwo | Level:           45 | Class:     Monk | // | Played:   38 hours | Sex:           Male | Guild:     Monk | // | Age:      18 years | Race:         Human | Castle:    None |	-	+
+1797741268	cmd	DaBotTwo	45	39800	dungeon.are	standing	79	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               87%  	-	+
+1797741270	area	DaBotTwo	45	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2471	west
+1797741270	cmd	DaBotTwo	45	4649	dresden_xmas.are	standing	79	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797741271	cmd	DaBotTwo	45	2401	dresden_xmas.are	standing	79	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797741272	cmd	DaBotTwo	45	2402	dresden_xmas.are	standing	79	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797741273	cmd	DaBotTwo	45	2415	dresden_xmas.are	standing	79	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797741275	cmd	DaBotTwo	45	2485	dresden_xmas.are	standing	79	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797741276	cmd	DaBotTwo	45	2494	dresden_xmas.are	standing	79	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1797741277	coin	DaBotTwo	45	2494	dresden_xmas.are	-10	spent	repair	-	7126093570
+1797741277	outcome	DaBotTwo	45	2494	dresden_xmas.are	repair	success	-	-	vnum=3042 cond=78 ac=20/133/-1/-1 -> cond=100 ac=20/133/-1/-1 cost=10
+1797741277	coin	DaBotTwo	45	2494	dresden_xmas.are	-346	spent	repair	-	7126093224
+1797741277	achieved	DaBotTwo	45	2494	dresden_xmas.are	repairs-25	15	845	repair
+1797741277	outcome	DaBotTwo	45	2494	dresden_xmas.are	repair	success	-	-	vnum=39830 cond=93 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=346
+1797741277	coin	DaBotTwo	45	2494	dresden_xmas.are	-30602	spent	repair	-	7126062622
+1797741277	outcome	DaBotTwo	45	2494	dresden_xmas.are	repair	success	-	-	vnum=39833 cond=99 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=30602
+1797741277	coin	DaBotTwo	45	2494	dresden_xmas.are	-32644	spent	repair	-	7126029978
+1797741277	outcome	DaBotTwo	45	2494	dresden_xmas.are	repair	success	-	-	vnum=39827 cond=99 ac=3/3/3/3 -> cond=100 ac=3/3/3/3 cost=32644
+1797741277	coin	DaBotTwo	45	2494	dresden_xmas.are	-32644	spent	repair	-	7125997334
+1797741277	outcome	DaBotTwo	45	2494	dresden_xmas.are	repair	success	-	-	vnum=39826 cond=99 ac=7/7/7/7 -> cond=100 ac=7/7/7/7 cost=32644
+1797741277	coin	DaBotTwo	45	2494	dresden_xmas.are	-36727	spent	repair	-	7125960607
+1797741277	outcome	DaBotTwo	45	2494	dresden_xmas.are	repair	success	-	-	vnum=39832 cond=98 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=36727
+1797741277	cmd	DaBotTwo	45	2494	dresden_xmas.are	standing	79	0	-	repair	all	The weaponsmith repairs your a scroll of recall. // It cost you 10c to repair a scroll of recall.  It's been repaired 5 times now. //                     ACHIEVEMENT EARNED	success:-	+
+1797741277	cmd	DaBotTwo	45	2494	dresden_xmas.are	standing	79	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797741279	cmd	DaBotTwo	45	2485	dresden_xmas.are	standing	79	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797741280	cmd	DaBotTwo	45	2415	dresden_xmas.are	standing	79	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797741281	cmd	DaBotTwo	45	2402	dresden_xmas.are	standing	80	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797741282	cmd	DaBotTwo	45	2401	dresden_xmas.are	standing	80	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797741284	cmd	DaBotTwo	45	4649	dresden_xmas.are	standing	80	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797741285	area	DaBotTwo	45	39800	dungeon.are	dresden_xmas.are	dungeon.are	15	east
+1797741285	cmd	DaBotTwo	45	39800	dungeon.are	standing	80	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
