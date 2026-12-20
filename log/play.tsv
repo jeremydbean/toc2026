@@ -39890,3 +39890,33 @@
 1797750959	cmd	DaBotTwo	51	40227	dungeon.are	standing	78	0	-	south		Alas, you cannot go that way.	-	-
 1797750960	cmd	DaBotTwo	51	40226	dungeon.are	standing	78	0	-	west		A collapsed smelting room //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Runes of oath and warning are cut deep into the stone above the doors.	-	+
 1797750961	cmd	DaBotTwo	51	40232	dungeon.are	standing	78	0	-	north		A slag-run corridor //   Coal dust lies thick on every ledge, printed with heavy boots.  Rails for // ore carts run along the floor and vanish into the dark.  Molten slag	-	+
+1797750962	cmd	DaBotTwo	51	40232	dungeon.are	standing	78	0	-	kill	foe	An iron golem dodges your attack. // An iron golem parries your attack. // An iron golem parries your attack.	-	-
+1797750965	cmd	DaBotTwo	51	40232	dungeon.are	fighting	78	0	fight	kick		Your kick scratches An iron golem.	-	-
+1797750968	cmd	DaBotTwo	51	40232	dungeon.are	fighting	78	0	fight	kick		Your kick mauls An iron golem.	-	-
+1797750971	cmd	DaBotTwo	51	40232	dungeon.are	fighting	78	0	fight	kick		Your kick wounds An iron golem.	-	-
+1797750974	cmd	DaBotTwo	51	40232	dungeon.are	fighting	78	0	fight	kick		Your kick grazes An iron golem.	-	-
+1797750977	cmd	DaBotTwo	51	40232	dungeon.are	fighting	79	0	fight	kick		Your kick scratches An iron golem.	-	-
+1797750980	cmd	DaBotTwo	51	40232	dungeon.are	fighting	79	0	fight	kick		Your kick scratches An iron golem.	-	-
+1797750983	cmd	DaBotTwo	51	40232	dungeon.are	fighting	77	0	fight	kick		Your kick grazes An iron golem.	-	-
+1797750986	cmd	DaBotTwo	51	40232	dungeon.are	fighting	77	0	fight	kick		Your kick mauls An iron golem.	-	-
+1797750989	got	DaBotTwo	51	40232	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of An iron golem
+1797750989	coin	DaBotTwo	51	40232	dungeon.are	+2	loot	autoloot	corpse of An iron golem	7284451089
+1797750989	coin	DaBotTwo	51	40232	dungeon.are	+94	loot	(violence)	corpse of An iron golem	7284451183
+1797750989	cmd	DaBotTwo	51	40232	dungeon.are	standing	77	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 51 (9/18 cleared), 200 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 6030 experience, 38 quest points.	-	+
+1797750990	cmd	DaBotTwo	51	40233	dungeon.are	standing	77	0	-	north		You choke and gag on noxious fumes that fill the air. // A chamber of silent bellows //   The air is hot and dry and tastes of iron and old coal smoke.  Statues of	-	+
+1797750992	cmd	DaBotTwo	51	40233	dungeon.are	standing	77	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ A Magma Troll! // Your punch hits A Magma Troll. // A Magma Troll dodges your attack.	-	-
+1797750994	cmd	DaBotTwo	51	40233	dungeon.are	fighting	78	0	fight	kick		Your kick scratches A Magma Troll.	-	-
+1797750997	cmd	DaBotTwo	51	40233	dungeon.are	fighting	76	0	fight	kick		Your kick hits A Magma Troll.	-	-
+1797751000	cmd	DaBotTwo	51	40233	dungeon.are	fighting	76	0	fight	kick		Your kick hits A Magma Troll.	-	-
+1797751003	cmd	DaBotTwo	51	40233	dungeon.are	fighting	75	0	fight	kick		Your kick devastates A Magma Troll!	-	-
+1797751006	cmd	DaBotTwo	51	40233	dungeon.are	fighting	73	0	fight	kick		Your kick mauls A Magma Troll.	-	-
+1797751010	cmd	DaBotTwo	51	40233	dungeon.are	fighting	70	0	fight	kick		Your kick grazes A Magma Troll.	-	-
+1797751010	coin	DaBotTwo	51	40233	dungeon.are	+2	loot	autoloot	corpse of A Magma Troll	7284451185
+1797751010	coin	DaBotTwo	51	40233	dungeon.are	+96	loot	(violence)	corpse of A Magma Troll	7284451281
+1797751013	cmd	DaBotTwo	51	40233	dungeon.are	standing	68	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 51 (10/18 cleared), 199 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 6130 experience, 38 quest points.	-	+
+1797751013	cmd	DaBotTwo	51	40234	dungeon.are	standing	68	0	-	west		A cart ramp going down //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  A great chain hangs from the ceiling, its hook big enough to lift	-	+
+1797751013	cmd	DaBotTwo	51	40234	dungeon.are	standing	68	0	-	kill	foe	Bregor the Oathbound parries your attack. // Your punch ^^^ DESTROYS ^^^ Bregor the Oathbound! // Your punch DISEMBOWELS Bregor the Oathbound!	-	-
+1797751016	cmd	DaBotTwo	51	40234	dungeon.are	fighting	66	0	fight	kick		Your kick scratches Bregor the Oathbound.	-	-
+1797751019	cmd	DaBotTwo	51	40234	dungeon.are	fighting	66	0	fight	kick		Your kick decimates Bregor the Oathbound!	-	-
+1797751022	cmd	DaBotTwo	51	40234	dungeon.are	fighting	66	0	fight	kick		Your kick maims Bregor the Oathbound!	-	-
+1797751024	cmd	DaBotTwo	51	40234	dungeon.are	fighting	66	0	fight	kick		Your kick scratches Bregor the Oathbound.	-	-
