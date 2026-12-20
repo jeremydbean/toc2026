@@ -32657,3 +32657,14 @@
 1797731224	got	Trentlin	11	40019	dungeon.are	39800	a tarnished vault key	key	1	0	get	corpse of Ostrava Keeper of Keys
 1797731224	cmd	Trentlin	11	40019	dungeon.are	standing	99	0	-	get	key co	You get a tarnished vault key from corpse of Ostrava Keeper of Keys.	-	-
 1797731225	cmd	Trentlin	11	40019	dungeon.are	standing	99	0	-	look		A stair going down //   Roots have pushed through the ceiling and hang down like grey hair.  The // floor slopes gently downward, worn smooth by a thousand funerals.  A	-	+
+1797731226	cmd	Trentlin	11	40015	dungeon.are	standing	99	0	-	east		A choked tomb corridor //   Rusted iron rings are set into the walls at shoulder height.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797731226	cmd	Trentlin	11	40009	dungeon.are	standing	99	0	-	east		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797731227	cmd	Trentlin	11	40005	dungeon.are	standing	99	0	-	south		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  Something has // gnawed the edges of the burial shelves.	-	+
+1797731227	cmd	Trentlin	11	40001	dungeon.are	standing	99	0	-	south		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair. // Something has gnawed the edges of the burial shelves.	-	+
+1797731228	cmd	Trentlin	11	40000	dungeon.are	standing	99	0	-	south		The foot of the stair //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.  The stair you	-	+
+1797731228	cmd	Trentlin	11	40002	dungeon.are	standing	99	0	-	south		A bone-lined gallery //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
+1797731230	level	Trentlin	12	40002	dungeon.are	11	12	T	2	27656	-1	bs
+1797731230	coin	Trentlin	12	40002	dungeon.are	+2	loot	autogold	corpse of the black bat	24271089780
+1797731230	cmd	Trentlin	12	40002	dungeon.are	standing	99	28	-	bs	b	Your backstab MUTILATES the black bat! // Your backstab devastates the black bat! // The black bat is DEAD!!	-	+
+1797731234	cmd	Trentlin	12	40002	dungeon.are	standing	96	0	-	look	in co	Corpse of the black bat contains: //      a pale mana draught	-	-
+1797731236	cmd	Trentlin	12	40002	dungeon.are	standing	96	0	-	sacrifice	co	Corpse of the black bat still holds 1 thing, which would go with it.  GET ALL from it first, or SACRIFICE co ALL to give the Gods the lot.	-	-
