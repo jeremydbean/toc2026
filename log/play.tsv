@@ -33309,3 +33309,16 @@
 1797732415	cmd	Trentlin	15	40111	dungeon.are	standing	83	0	-	bs	w	They aren't here.	-	-
 1797732417	cmd	Trentlin	15	40111	dungeon.are	standing	83	0	-	bs	c	Your backstab MUTILATES the centipede! // Your backstab devastates the centipede! // Your backstab devastates the centipede!	-	-
 1797732418	coin	Trentlin	15	40111	dungeon.are	+2	loot	autogold	corpse of the centipede	24272055838
+1797732426	cmd	Trentlin	15	40111	dungeon.are	standing	82	0	-	look	in co	Corpse of the centipede contains: //      Nothing.	-	-
+1797732427	cmd	Trentlin	15	40110	dungeon.are	standing	82	0	-	south		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  A // draught moves along the floor, though there is no door to let it in.  Old	-	+
+1797732428	cmd	Trentlin	15	40092	dungeon.are	standing	82	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A low vaulted crypt	-	+
+1797732428	cmd	Trentlin	15	40104	dungeon.are	standing	82	0	-	south		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797732431	cmd	Trentlin	15	40104	dungeon.are	standing	82	0	-	look		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797732433	refused	Trentlin	15	40104	dungeon.are	fighting	82	0	fight	bs	z	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797732436	cmd	Trentlin	15	40104	dungeon.are	fighting	82	0	fight	trip		You trip the ghoul and the ghoul goes down! // Your trip scratches the ghoul.	-	-
+1797732442	cmd	Trentlin	15	40104	dungeon.are	fighting	82	0	fight	trip		You trip the ghoul and the ghoul goes down! // Your trip scratches the ghoul.	-	-
+1797732442	coin	Trentlin	15	40104	dungeon.are	+2	loot	autogold	corpse of the ghoul	24272055840
+1797732451	cmd	Trentlin	15	40104	dungeon.are	standing	83	0	-	look	in co	Corpse of the ghoul contains: //      a mana draught	-	-
+1797732452	cmd	Trentlin	15	40104	dungeon.are	standing	83	0	-	scan		a shadow                           -to the East. // the centipede                      -to the West.	-	-
+1797732455	cmd	Trentlin	15	40101	dungeon.are	standing	83	0	-	east		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797732455	cmd	Trentlin	15	40101	dungeon.are	standing	83	0	-	bs	s	Your backstab grazes a shadow. // Your backstab wounds a shadow. // Your backstab mauls a shadow.	-	-
