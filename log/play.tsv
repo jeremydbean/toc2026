@@ -44831,3 +44831,6 @@
 1797769125	cmd	DaBotTwo	53	40252	dungeon.are	standing	23	0	-	north		A Healing Room //   Every sound is muffled, as if the cold swallows it.  Somewhere ice cracks // with a sound like a breaking bone.  This is a healing room.  Nothing is	-	+
 1797769126	cmd	DaBotTwo	53	40252	dungeon.are	standing	23	0	-	sleep		You go to sleep.	-	-
 1797769131	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=3 mobs_fought=3 secs=900
+1797769173	cmd	DaBotTwo	53	40252	dungeon.are	sleeping	54	0	-	wake		You wake and stand up.	-	-
+1797769174	cmd	DaBotTwo	53	40252	dungeon.are	standing	54	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1797769177	cmd	DaBotTwo	53	40252	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
