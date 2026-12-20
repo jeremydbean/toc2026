@@ -52821,3 +52821,17 @@
 1797795393	cmd	DaBotTwo	54	40225	dungeon.are	fighting	86	0	fight	kick		Your kick scratches The Guardian.	-	-
 1797795395	cmd	DaBotTwo	54	40225	dungeon.are	fighting	87	0	fight	kick		Your kick hits The Guardian.	-	-
 1797795398	cmd	DaBotTwo	54	40225	dungeon.are	fighting	87	0	fight	nerve		You missed the nerve. // Your nerve pinch scratches The Guardian.	-	-
+1797795401	cmd	DaBotTwo	54	40225	dungeon.are	fighting	88	0	fight	kick		Your kick maims The Guardian!	-	-
+1797795404	skill	DaBotTwo	54	40225	dungeon.are	nerve damage	78	81	mistake	nerve
+1797795404	cmd	DaBotTwo	54	40225	dungeon.are	fighting	87	0	fight	nerve		You missed the nerve. // Your nerve pinch scratches The Guardian. // You learn from your mistakes, and your nerve damage skill improves.	-	-
+1797795407	cmd	DaBotTwo	54	40225	dungeon.are	fighting	84	0	fight	kick		Your kick injures The Guardian.	-	-
+1797795407	coin	DaBotTwo	54	40225	dungeon.are	+1	loot	autoloot	corpse of The Guardian	8631272086
+1797795407	coin	DaBotTwo	54	40225	dungeon.are	+104	loot	(violence)	corpse of The Guardian	8631272190
+1797795410	cmd	DaBotTwo	54	40225	dungeon.are	standing	84	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 54 (2/20 cleared), 201 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4032 experience, 38 quest points.	-	+
+1797795410	cmd	DaBotTwo	54	40231	dungeon.are	standing	84	0	-	north		A narrow bridge over nothing //   A whisper repeats your last words back to you, slightly wrong.  Gravity // leans a little to one side, then rights itself.	-	+
+1797795411	cmd	DaBotTwo	54	40231	dungeon.are	standing	84	0	-	north		Alas, you cannot go that way.	-	-
+1797795412	cmd	DaBotTwo	54	40231	dungeon.are	standing	84	0	-	kill	foe	The guardian demon parries your attack. // Your punch ^^^ DESTROYS ^^^ the guardian demon! // The guardian demon parries your attack.	-	-
+1797795414	cmd	DaBotTwo	54	40231	dungeon.are	fighting	84	0	fight	nerve		You jab the guardian demon with wedged fingers, paralyzing a nerve. // Your nerve pinch *** DEVASTATES *** the guardian demon!	-	-
+1797795417	cmd	DaBotTwo	54	40231	dungeon.are	fighting	82	0	fight	kick		Your kick grazes the guardian demon.	-	-
+1797795420	cmd	DaBotTwo	54	40231	dungeon.are	fighting	83	0	fight	kick		Your kick devastates the guardian demon!	-	-
+1797795423	cmd	DaBotTwo	54	40231	dungeon.are	fighting	83	0	fight	kick		Your kick mauls the guardian demon.	-	-
