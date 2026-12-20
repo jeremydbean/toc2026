@@ -52,12 +52,29 @@ end
 
 local function load_pkg_path()
   local p = pkg_path_file()
-  if not p then return nil end
-  local f = io.open(p, "r")
-  if not f then return nil end
-  local line = f:read("*l")
-  f:close()
-  if type(line) == "string" and line ~= "" then return line end
+  if p then
+    local f = io.open(p, "r")
+    if f then
+      local line = f:read("*l")
+      f:close()
+      if type(line) == "string" and line ~= "" then return line end
+    end
+  end
+  local home = (type(os) == "table" and type(os.getenv) == "function" and os.getenv("HOME"))
+      or (type(getMudletHomeDir) == "function" and getMudletHomeDir():match("^(/[^/]+/[^/]+)"))
+  if home then
+    for _, rel in ipairs({
+      "/toc2026-live/tools/mudlet-autopilot/ToCAutopilot.xml",
+      "/toc2026/tools/mudlet-autopilot/ToCAutopilot.xml",
+    }) do
+      local cand = home .. rel
+      local f = io.open(cand, "r")
+      if f then
+        f:close()
+        return cand
+      end
+    end
+  end
   return nil
 end
 
