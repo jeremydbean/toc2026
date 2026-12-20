@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797780504
+LogO 1797780561
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 179287
+Plyd 179344
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -54,7 +54,7 @@ SkillDamage 115 982 53
 MeleeRatio 940 982
 Scro 22
 Room 39800
-Dungeon 0 1797776017 20807 356 786
+Dungeon 162 1797781761 20807 356 786
 DRenown 1083 1083 0 20807 183 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
 DMastery drowned 2
 DMastery bandit 4
@@ -66,11 +66,11 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  431 1253 1334 1334 553 553
-NewGold 41
-NewPlat 8059
-NewCopp 847
-NewSilv 95
+HMV  431 1253 1334 1334 243 553
+NewGold 79
+NewPlat 8060
+NewCopp 87
+NewSilv 78
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -166,7 +166,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797780504
+LastOut  1797780561
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -3251,43 +3251,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name fine vambraces common~
-ShD  Fine vambraces~
-Desc Fine vambraces lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine vambraces common provenance~ Fine vambraces, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Caverns of the Pale Bloom (run 161), 2026-12-20; serial 1797778862000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound shield common~
-ShD  a Sound shield~
-Desc A Sound shield lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound shield common provenance~ a Sound shield, item level 53.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Caverns of the Pale Bloom (run 161), 2026-12-20; serial 1797779163000.
-~
 End
 
 #O
