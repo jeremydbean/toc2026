@@ -874,3 +874,8 @@
 874	1797723823	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	level	-	Dabottwo.20261219_234343.level fnv e17dfff8 96956 bytes	6abafff1
 875	1797724228	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	level	-	Dabottwo.20261219_235028.level fnv 11b97f06 100313 bytes	02173dfb
 876	1797724787	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	level	-	Dabottwo.20261219_235947.level fnv 705692b7 101532 bytes	412aeec4
+877	1797725712	snapshot	committed	P6affbced01c2afdc	Ravagger	-	prepenalty	-	Ravagger.20261220_001512.prepenalty fnv 2c63b2cd 11411 bytes	d66667b2
+878	1797725712	snapshot	committed	P6affbced01c2afdc	Ravagger	-	death	-	Ravagger.20261220_001512.death fnv 5d059337 11411 bytes	6364aabc
+879	1797725712	request	pending	P6affbced01c2afdc	Ravagger	death:c6b271e100119ea	death	(violence_update)	corpse c6b271e100119ea in room 672	33b8254f
+880	1797725712	corpse	created	P6affbced01c2afdc	Ravagger	c6b271e100119ea	death	-	made in room 672 holding 37 objects; death snapshot Ravagger.20261220_001512.death	d8ae308b
+881	1797725712	request	committed	P6affbced01c2afdc	Ravagger	death:c6b271e100119ea	death	-	their save reached the disk	5cae86a0
