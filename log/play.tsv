@@ -33200,3 +33200,23 @@
 1797732116	cmd	Trentlin	14	40074	dungeon.are	standing	88	0	-	bs	wr	Your backstab misses a wraith.	-	-
 1797732121	cmd	Trentlin	14	40074	dungeon.are	fighting	87	0	fight	trip		You trip a wraith and a wraith goes down! // Your trip scratches a wraith.	-	-
 1797732124	coin	Trentlin	14	40074	dungeon.are	+2	loot	autogold	corpse of a wraith	24272004714
+1797732130	cmd	Trentlin	14	40074	dungeon.are	standing	88	0	-	look	in co	A stinking corpse contains: //      Nothing.	-	-
+1797732132	coin	Trentlin	14	40074	dungeon.are	+26	loot	sacrifice	-	24272004740
+1797732132	cmd	Trentlin	14	40074	dungeon.are	standing	88	0	-	sacrifice	co	The Gods give you 26 copper coins for your sacrifice.	-	-
+1797732133	cmd	Trentlin	14	40074	dungeon.are	standing	88	0	-	read	map	A tattered map of floor 3 of 4 of Vaults of the Last Vigil: //   [ ]-[ ]-[ ]         [H] [S]-[ ] //   [ ]-[ ]-[ ]         [ ]-[ ] [V]	-	+
+1797732136	cmd	Trentlin	14	40075	dungeon.are	standing	88	0	-	west		A choked tomb corridor //   The air is cold and smells of wet stone and old incense.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1797732143	refused	Trentlin	14	40075	dungeon.are	fighting	78	0	fight	bs	s	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797732144	cmd	Trentlin	14	40075	dungeon.are	fighting	78	0	fight	quaff	heal	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797732147	cmd	Trentlin	14	40075	dungeon.are	fighting	100	0	fight	trip		Your trip misses a skeleton.	-	-
+1797732148	coin	Trentlin	14	40075	dungeon.are	+2	loot	autogold	corpse of a skeleton	24272004742
+1797732152	cmd	Trentlin	14	40074	dungeon.are	standing	98	0	-	east		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1797732152	cmd	Trentlin	14	40077	dungeon.are	standing	98	0	-	south		A row of empty niches //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797732154	coin	Trentlin	14	40077	dungeon.are	+2	loot	autogold	corpse of A mummy	24272004744
+1797732154	cmd	Trentlin	14	40077	dungeon.are	standing	98	1	-	bs	m	Your backstab decimates A mummy! // Your backstab decimates A mummy! // Your backstab maims A mummy!	-	+
+1797732155	cmd	Trentlin	14	40076	dungeon.are	standing	98	0	-	west		A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797732157	cmd	Trentlin	14	40076	dungeon.are	standing	98	0	-	bs	b	Your backstab mauls the fire bat. // Your backstab mauls the fire bat. // Your backstab injures the fire bat.	-	-
+1797732163	coin	Trentlin	14	40076	dungeon.are	+2	loot	autogold	corpse of the fire bat	24272004746
+1797732164	cmd	Trentlin	14	40077	dungeon.are	standing	98	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A row of empty niches	-	+
+1797732164	cmd	Trentlin	14	40078	dungeon.are	standing	98	0	-	east		A narrow burial passage //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797732166	cmd	Trentlin	14	40078	dungeon.are	standing	98	0	-	bs	b	Your backstab misses the bat.	-	-
+1797732172	coin	Trentlin	14	40078	dungeon.are	+2	loot	autogold	corpse of the bat	24272004748
