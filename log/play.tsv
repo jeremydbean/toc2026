@@ -39217,3 +39217,23 @@
 1797748983	cmd	DaBotTwo	51	40180	dungeon.are	standing	85	0	-	east		Alas, you cannot go that way.	-	-
 1797748984	cmd	DaBotTwo	51	40181	dungeon.are	standing	85	0	-	north		A gallery of iron statues //   The air is hot and dry and tastes of iron and old coal smoke.  Runes of // oath and warning are cut deep into the stone above the doors.	-	+
 1797748985	cmd	DaBotTwo	51	40181	dungeon.are	standing	85	0	-	kill	foe	Your punch mauls An iron golem. // An iron golem parries your attack. // Your punch ^^^ DESTROYS ^^^ An iron golem!	-	-
+1797748988	cmd	DaBotTwo	51	40181	dungeon.are	fighting	85	0	fight	kick		Your kick grazes An iron golem.	-	-
+1797748991	cmd	DaBotTwo	51	40181	dungeon.are	fighting	85	0	fight	kick		Your kick scratches An iron golem.	-	-
+1797748994	cmd	DaBotTwo	51	40181	dungeon.are	fighting	86	0	fight	kick		Your kick wounds An iron golem.	-	-
+1797748997	cmd	DaBotTwo	51	40181	dungeon.are	fighting	83	0	fight	kick		Your kick grazes An iron golem.	-	-
+1797749000	cmd	DaBotTwo	51	40181	dungeon.are	fighting	81	0	fight	kick		Your kick MUTILATES An iron golem!	-	-
+1797749003	cmd	DaBotTwo	51	40181	dungeon.are	fighting	79	0	fight	kick		Your kick injures An iron golem.	-	-
+1797749007	cmd	DaBotTwo	51	40181	dungeon.are	fighting	77	0	fight	kick		Your kick injures An iron golem.	-	-
+1797749010	cmd	DaBotTwo	51	40181	dungeon.are	fighting	76	0	fight	kick		Your kick mauls An iron golem.	-	-
+1797749013	coin	DaBotTwo	51	40181	dungeon.are	+2	loot	autoloot	corpse of An iron golem	7201707883
+1797749013	coin	DaBotTwo	51	40181	dungeon.are	+102	loot	(violence)	corpse of An iron golem	7201707985
+1797749013	cmd	DaBotTwo	51	40181	dungeon.are	standing	75	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 51 (17/20 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 1937 experience, 0 quest points.	-	+
+1797749014	cmd	DaBotTwo	51	40182	dungeon.are	standing	75	0	-	north		A chamber of silent bellows //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797749015	cmd	DaBotTwo	51	40183	dungeon.are	standing	75	0	-	west		A cart ramp going down //   Bellows the size of a house sag against the wall, their leather cracked. // A great chain hangs from the ceiling, its hook big enough to lift a	-	+
+1797749017	cmd	DaBotTwo	51	40183	dungeon.are	standing	75	0	-	kill	foe	Your punch maims Oriel the Last Guard! // Oriel the Last Guard parries your attack. // Your punch DISEMBOWELS Oriel the Last Guard!	-	-
+1797749019	cmd	DaBotTwo	51	40183	dungeon.are	fighting	75	0	fight	kick		Your kick wounds Oriel the Last Guard.	-	-
+1797749022	cmd	DaBotTwo	51	40183	dungeon.are	fighting	75	0	fight	kick		Your kick grazes Oriel the Last Guard.	-	-
+1797749025	cmd	DaBotTwo	51	40183	dungeon.are	fighting	75	0	fight	kick		Your kick hits Oriel the Last Guard.	-	-
+1797749027	item	DaBotTwo	51	40183	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797749028	cmd	DaBotTwo	51	40183	dungeon.are	fighting	73	0	fight	kick		Your kick grazes Oriel the Last Guard.	-	-
+1797749031	cmd	DaBotTwo	51	40183	dungeon.are	fighting	71	0	fight	kick		Your kick wounds Oriel the Last Guard.	-	-
