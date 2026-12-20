@@ -49112,3 +49112,20 @@
 1797785039	cmd	DaBotTwo	54	40110	dungeon.are	standing	95	0	-	west		The burial throne //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.  A throne of fused	-	+
 1797785041	cmd	DaBotTwo	54	40110	dungeon.are	standing	95	0	-	kill	dunmarrow	Dunmarrow the Unburied parries your attack. // Your punch grazes Dunmarrow the Unburied. // Dunmarrow the Unburied dodges your attack.	-	-
 1797785043	cmd	DaBotTwo	54	40110	dungeon.are	fighting	93	0	fight	kick		Your kick wounds Dunmarrow the Unburied.	-	-
+1797785046	cmd	DaBotTwo	54	40110	dungeon.are	fighting	93	0	fight	kick		Your kick devastates Dunmarrow the Unburied!	-	-
+1797785049	cmd	DaBotTwo	54	40110	dungeon.are	fighting	90	0	fight	kick		Your kick hits Dunmarrow the Unburied.	-	-
+1797785053	cmd	DaBotTwo	54	40110	dungeon.are	fighting	78	0	fight	kick		Your kick MASSACRES Dunmarrow the Unburied!	-	-
+1797785056	cmd	DaBotTwo	54	40110	dungeon.are	fighting	78	0	fight	kick		Your kick scratches Dunmarrow the Unburied.	-	-
+1797785058	got	DaBotTwo	54	40110	dungeon.are	39826	Warding sandals of Draga	armor	54	29203416	autoloot	corpse of Dunmarrow the Unburied
+1797785058	got	DaBotTwo	54	40110	dungeon.are	39923	a clear amethyst	treasure	18	367488	autoloot	corpse of Dunmarrow the Unburied
+1797785058	coin	DaBotTwo	54	40110	dungeon.are	+2	loot	autoloot	corpse of Dunmarrow the Unburied	8151605471
+1797785058	coin	DaBotTwo	54	40110	dungeon.are	+106	loot	(violence)	corpse of Dunmarrow the Unburied	8151605577
+1797785059	cmd	DaBotTwo	54	40110	dungeon.are	standing	74	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 53 (20/20 cleared), 187 min left. // This run: +0.3 levels (cap 0), 7320 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797785059	item	DaBotTwo	54	40110	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797785059	item	DaBotTwo	54	40110	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=29 cond=100 inside=0	dungeon
+1797785059	item	DaBotTwo	54	40110	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=15 cond=100 inside=0	dungeon
+1797785059	item	DaBotTwo	54	40110	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797785059	cmd	DaBotTwo	54	39800	dungeon.are	standing	74	11	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797785059	cmd	DaBotTwo	54	39800	dungeon.are	standing	74	0	-	compare	'warding sandals draga'	A) Warding sandals of Draga -- Magic, item level 54 // B) Grim sandals -- Magic, item level 53 (worn) //                        A            B	-	+
+1797785061	cmd	DaBotTwo	54	39800	dungeon.are	standing	74	0	-	compare	'plain robe'	A) a Plain robe -- Common, item level 53 // B) Miremail, a robe -- Rare, item level 52 (worn) //                        A            B	-	+
+1797785063	cmd	DaBotTwo	54	39800	dungeon.are	standing	74	0	-	compare	'plain bracer'	A) a Plain bracer -- Common, item level 54 // B) Hollowcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
