@@ -36042,3 +36042,26 @@
 1797739045	cmd	DaBotTwo	43	40235	dungeon.are	standing	25	0	-	east		A cave of black ice //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
 1797739046	cmd	DaBotTwo	43	40222	dungeon.are	standing	25	0	-	west		A Healing Room //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Somewhere ice cracks with a sound like a breaking bone.  This is a	-	+
 1797739048	cmd	DaBotTwo	43	40222	dungeon.are	standing	25	0	-	sleep		You go to sleep.	-	-
+1797739342	cmd	DaBotTwo	43	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797739343	cmd	DaBotTwo	43	40235	dungeon.are	standing	100	0	-	east		A cave of black ice //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797739344	cmd	DaBotTwo	43	40234	dungeon.are	standing	100	0	-	east		The shore of a frozen lake //   Icicles as long as spears hang from the ceiling.  Every sound is muffled, // as if the cold swallows it.	-	+
+1797739345	cmd	DaBotTwo	43	40234	dungeon.are	standing	100	0	-	kill	foe	Your punch wounds a Storm Giant. // A Storm Giant dodges your attack. // A Storm Giant dodges your attack.	-	-
+1797739348	cmd	DaBotTwo	43	40234	dungeon.are	fighting	97	0	fight	kick		Your kick injures a Storm Giant.	-	-
+1797739351	cmd	DaBotTwo	43	40234	dungeon.are	fighting	95	0	fight	kick		Your kick scratches a Storm Giant.	-	-
+1797739353	cmd	DaBotTwo	43	40234	dungeon.are	fighting	91	0	fight	kick		Your kick scratches a Storm Giant.	-	-
+1797739356	cmd	DaBotTwo	43	40234	dungeon.are	fighting	89	0	fight	kick		Your kick MUTILATES a Storm Giant!	-	-
+1797739359	cmd	DaBotTwo	43	40234	dungeon.are	fighting	86	0	fight	kick		Your kick injures a Storm Giant.	-	-
+1797739362	cmd	DaBotTwo	43	40234	dungeon.are	fighting	86	0	fight	kick		Your kick grazes a Storm Giant.	-	-
+1797739365	coin	DaBotTwo	43	40234	dungeon.are	+2	loot	autoloot	corpse of a Storm Giant	7109259766
+1797739365	coin	DaBotTwo	43	40234	dungeon.are	+82	loot	kick	corpse of a Storm Giant	7109259848
+1797739365	cmd	DaBotTwo	43	40234	dungeon.are	fighting	86	1	fight	kick		Your kick wounds a Storm Giant. // A Storm Giant is DEAD!! // You receive 131 experience points.	-	+
+1797739368	cmd	DaBotTwo	43	40234	dungeon.are	standing	86	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 43 (4/16 cleared), 218 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797739368	cmd	DaBotTwo	43	40231	dungeon.are	standing	86	0	-	east		A frost-rimed landing //   Your breath smokes in the air and freezes on your collar.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797739368	cmd	DaBotTwo	43	40231	dungeon.are	standing	86	0	-	east		Alas, you cannot go that way.	-	-
+1797739369	cmd	DaBotTwo	43	40231	dungeon.are	standing	86	0	-	kill	foe	The Great White Dragon dodges your attack. // The Great White Dragon parries your attack. // The Great White Dragon parries your attack.	-	-
+1797739372	cmd	DaBotTwo	43	40231	dungeon.are	fighting	85	0	fight	kick		Your kick grazes the Great White Dragon.	-	-
+1797739375	cmd	DaBotTwo	43	40231	dungeon.are	fighting	82	0	fight	kick		Your kick grazes the Great White Dragon.	-	-
+1797739377	cmd	DaBotTwo	43	40231	dungeon.are	fighting	80	0	fight	kick		Your kick grazes the Great White Dragon.	-	-
+1797739380	cmd	DaBotTwo	43	40231	dungeon.are	fighting	78	0	fight	kick		Your kick grazes the Great White Dragon.	-	-
+1797739383	cmd	DaBotTwo	43	40231	dungeon.are	fighting	76	0	fight	kick		Your kick grazes the Great White Dragon.	-	-
+1797739384	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=18 mobs_fought=16 secs=900
