@@ -33437,3 +33437,17 @@
 1797732734	cmd	Trentlin	16	40097	dungeon.are	standing	88	0	-	scan		Ingrith the Hollow-Eyed            -to the South.	-	-
 1797732736	cmd	Trentlin	16	40098	dungeon.are	standing	88	0	-	south		An antechamber of black stone //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.  A great	-	+
 1797732737	cmd	Trentlin	16	40098	dungeon.are	standing	88	0	-	bs	ing	Your backstab misses Ingrith the Hollow-Eyed.	-	-
+1797732742	skill	Trentlin	16	40098	dungeon.are	dagger	88	89	success	(violence)
+1797732743	cmd	Trentlin	16	40098	dungeon.are	fighting	88	0	fight	trip		You trip Ingrith the Hollow-Eyed and Ingrith the Hollow-Eyed goes down! // Your trip scratches Ingrith the Hollow-Eyed.	-	-
+1797732748	cmd	Trentlin	16	40098	dungeon.are	fighting	88	0	fight	trip		You trip Ingrith the Hollow-Eyed and Ingrith the Hollow-Eyed goes down! // Your trip scratches Ingrith the Hollow-Eyed.	-	-
+1797732755	cmd	Trentlin	16	40098	dungeon.are	fighting	86	0	fight	trip		You trip Ingrith the Hollow-Eyed and Ingrith the Hollow-Eyed goes down! // Your trip scratches Ingrith the Hollow-Eyed.	-	-
+1797732761	cmd	Trentlin	16	40098	dungeon.are	fighting	86	0	fight	trip		You trip Ingrith the Hollow-Eyed and Ingrith the Hollow-Eyed goes down! // Your trip scratches Ingrith the Hollow-Eyed.	-	-
+1797732767	cmd	Trentlin	16	40098	dungeon.are	fighting	86	0	fight	trip		You trip Ingrith the Hollow-Eyed and Ingrith the Hollow-Eyed goes down! // Your trip grazes Ingrith the Hollow-Eyed.	-	-
+1797732769	got	Trentlin	16	40098	dungeon.are	39910	a chipped emerald	treasure	1	1	(violence)	-
+1797732769	coin	Trentlin	16	40098	dungeon.are	+2	loot	autogold	corpse of Ingrith the Hollow-Eyed	24272428494
+1797732776	cmd	Trentlin	16	40098	dungeon.are	standing	85	0	-	look	in co	Corpse of Ingrith the Hollow-Eyed contains: //      a tarnished vault key //      a Sound ring	-	-
+1797732779	cmd	Trentlin	16	40098	dungeon.are	standing	85	0	-	look		An antechamber of black stone //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.  A great	-	+
+1797732782	item	Trentlin	16	40098	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797732782	item	Trentlin	16	40098	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=25 cond=100 inside=0	dungeon
+1797732782	cmd	Trentlin	16	39800	dungeon.are	standing	86	9	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You find your way back up to the warden's hall. // The Dungeon Warden's Hall	-	+
+1797732783	cmd	Trentlin	16	39800	dungeon.are	standing	86	0	-	inventory		You are carrying: //      a chipped emerald //      Duskgrip gauntlets	-	+
