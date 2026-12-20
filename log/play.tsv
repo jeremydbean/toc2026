@@ -42386,3 +42386,29 @@
 1797759479	cmd	DaBotTwo	52	40103	dungeon.are	standing	82	0	-	kill	foe	A Journeyman Assassin dodges your attack. // Your punch misses A Journeyman Assassin. // A Journeyman Assassin parries your attack.	-	-
 1797759481	cmd	DaBotTwo	52	40103	dungeon.are	fighting	81	0	fight	kick		Your kick DISEMBOWELS A Journeyman Assassin!	-	-
 1797759484	cmd	DaBotTwo	52	40103	dungeon.are	fighting	80	0	fight	kick		Your kick scratches A Journeyman Assassin.	-	-
+1797759487	cmd	DaBotTwo	52	40103	dungeon.are	fighting	78	0	fight	kick		Your kick hits A Journeyman Assassin.	-	-
+1797759490	cmd	DaBotTwo	52	40103	dungeon.are	fighting	79	0	fight	kick		Your kick mauls A Journeyman Assassin.	-	-
+1797759493	cmd	DaBotTwo	52	40103	dungeon.are	fighting	77	0	fight	kick		Your kick grazes A Journeyman Assassin.	-	-
+1797759496	cmd	DaBotTwo	52	40103	dungeon.are	fighting	75	0	fight	kick		Your kick injures A Journeyman Assassin.	-	-
+1797759500	cmd	DaBotTwo	52	40103	dungeon.are	fighting	76	0	fight	kick		Your kick grazes A Journeyman Assassin.	-	-
+1797759500	coin	DaBotTwo	52	40103	dungeon.are	+2	loot	autoloot	corpse of A Journeyman Assassin	7586371383
+1797759500	coin	DaBotTwo	52	40103	dungeon.are	+98	loot	(violence)	corpse of A Journeyman Assassin	7586371481
+1797759503	cmd	DaBotTwo	52	40103	dungeon.are	standing	74	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 52 (26/27 cleared), 139 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Ironjaw Brask the Ransom-Taker: Fire Enchanted.	-	+
+1797759503	cmd	DaBotTwo	52	40102	dungeon.are	standing	74	0	-	east		A watch post //   Stolen crates are stacked to the ceiling, their markings scraped off. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797759504	cmd	DaBotTwo	52	40101	dungeon.are	standing	74	0	-	north		A watch post //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Torches gutter in iron brackets, filling the passage with greasy	-	+
+1797759506	cmd	DaBotTwo	52	40096	dungeon.are	standing	74	0	-	north		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797759507	cmd	DaBotTwo	52	40097	dungeon.are	standing	74	0	-	east		A cellar of stolen crates //   Stolen crates are stacked to the ceiling, their markings scraped off. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797759508	cmd	DaBotTwo	52	40097	dungeon.are	standing	74	0	-	unlock	north	*Click*	-	-
+1797759508	cmd	DaBotTwo	52	40097	dungeon.are	standing	74	0	-	open	north	Ok.	-	-
+1797759509	cmd	DaBotTwo	52	40112	dungeon.are	standing	74	0	-	north		A locked strongroom //   Somewhere a dog barks, and somebody curses it into silence.  Stolen // crates are stacked to the ceiling, their markings scraped off.  An	-	+
+1797759510	cmd	DaBotTwo	52	40112	dungeon.are	standing	74	0	-	unlock	chest	*Click*	-	-
+1797759510	cmd	DaBotTwo	52	40112	dungeon.are	standing	74	0	-	open	chest	Ok.	-	-
+1797759510	got	DaBotTwo	52	40112	dungeon.are	39833	a signet of Valhalla	armor	52	28121808	get	an iron-bound chest
+1797759510	coin	DaBotTwo	52	40112	dungeon.are	+42180000	loot	get	an iron-bound chest	7628551481
+1797759510	cmd	DaBotTwo	52	40112	dungeon.are	standing	74	0	-	get	all chest	You get a signet of Valhalla from an iron-bound chest. // Upgrade: +2% damage per round over a Superior signet of the Hawk. // You get 4218 gold coins from an iron-bound chest.	-	-
+1797759511	cmd	DaBotTwo	52	40112	dungeon.are	standing	74	0	-	wear	'signet valhalla'	You stop using a Grim signet of the Bear. // You wear a signet of Valhalla on your left finger.	-	-
+1797759512	cmd	DaBotTwo	52	40097	dungeon.are	standing	74	0	-	south		A cellar of stolen crates //   Stolen crates are stacked to the ceiling, their markings scraped off. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797759513	cmd	DaBotTwo	52	40098	dungeon.are	standing	74	0	-	east		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797759515	cmd	DaBotTwo	52	40110	dungeon.are	standing	74	0	-	south		A fortified gate //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.  A heavy	-	+
+1797759516	cmd	DaBotTwo	52	40110	dungeon.are	fighting	72	0	fight	kick		Your kick decimates Nerys Shield of the Deep!	-	-
+1797759519	cmd	DaBotTwo	52	40110	dungeon.are	fighting	70	0	fight	kick		Your kick injures Nerys Shield of the Deep.	-	-
