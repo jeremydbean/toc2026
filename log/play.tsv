@@ -52307,3 +52307,18 @@
 1797793093	cmd	DaBotTwo	54	40165	dungeon.are	standing	58	0	-	kill	foe	The Demi-Lich parries your attack. // Your punch maims The Demi-Lich! // The Demi-Lich parries your attack.	-	-
 1797793096	cmd	DaBotTwo	54	40165	dungeon.are	fighting	56	0	fight	nerve		You jab The Demi-Lich with wedged fingers, paralyzing a nerve. // Your nerve pinch grazes The Demi-Lich.	-	-
 1797793099	cmd	DaBotTwo	54	40165	dungeon.are	fighting	56	0	fight	kick		Your kick scratches The Demi-Lich.	-	-
+1797793101	cmd	DaBotTwo	54	40165	dungeon.are	fighting	56	0	fight	nerve		You jab The Demi-Lich with wedged fingers, paralyzing a nerve. // Your nerve pinch *** DEVASTATES *** The Demi-Lich!	-	-
+1797793104	cmd	DaBotTwo	54	40165	dungeon.are	fighting	55	0	fight	kick		Your kick scratches The Demi-Lich.	-	-
+1797793107	cmd	DaBotTwo	54	40165	dungeon.are	fighting	55	0	fight	nerve		You jab The Demi-Lich with wedged fingers, paralyzing a nerve. // Your nerve pinch MANGLES The Demi-Lich!	-	-
+1797793110	cmd	DaBotTwo	54	40165	dungeon.are	fighting	53	0	fight	kick		Your kick mauls The Demi-Lich.	-	-
+1797793113	skill	DaBotTwo	54	40165	dungeon.are	nerve damage	77	78	success	nerve
+1797793113	cmd	DaBotTwo	54	40165	dungeon.are	fighting	53	0	fight	nerve		You jab The Demi-Lich with wedged fingers, paralyzing a nerve. // Your nerve pinch ^^^ DESTROYS ^^^ The Demi-Lich! // You have become better at nerve damage!	-	-
+1797793116	cmd	DaBotTwo	54	40165	dungeon.are	fighting	54	0	fight	kick		Your kick injures The Demi-Lich.	-	-
+1797793116	got	DaBotTwo	54	40165	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of The Demi-Lich
+1797793116	coin	DaBotTwo	54	40165	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	8631268831
+1797793116	coin	DaBotTwo	54	40165	dungeon.are	+102	loot	(violence)	corpse of The Demi-Lich	8631268933
+1797793119	cmd	DaBotTwo	54	40165	dungeon.are	standing	54	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 54 (3/21 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 332 experience, 0 quest points.	-	+
+1797793119	cmd	DaBotTwo	54	40164	dungeon.are	standing	54	0	-	west		You choke and gag on noxious fumes that fill the air. // A chamber of silent bells //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a	-	+
+1797793119	cmd	DaBotTwo	54	40164	dungeon.are	standing	54	0	-	west		Alas, you cannot go that way.	-	-
+1797793120	cmd	DaBotTwo	54	40163	dungeon.are	standing	54	0	-	north		A Healing Room //   Your shadow stretches the wrong way, toward nothing.  Beyond the edge of // the floor there is nothing at all, not even darkness.  This is a healing	-	+
+1797793122	cmd	DaBotTwo	54	40163	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
