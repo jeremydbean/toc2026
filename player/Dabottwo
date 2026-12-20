@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797754082
+LogO 1797754149
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 152865
+Plyd 152932
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,11 +50,11 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 126 738 52
-MeleeRatio 1097 738
+SkillDamage 129 739 52
+MeleeRatio 1093 739
 Scro 22
 Room 39800
-Dungeon 159 1797754611 20807 97 786
+Dungeon 159 1797754611 20807 113 786
 DRenown 1023 1023 0 20807 123 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
 DMastery drowned 2
 DMastery bandit 3
@@ -66,10 +66,10 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  529 1194 1317 1317 546 546
+HMV  700 1235 1360 1360 546 546
 NewGold 30
 NewPlat 7452
-NewCopp 1165
+NewCopp 1268
 NewSilv 82
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2354
+AchKills 2355
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -164,7 +164,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797754082
+LastOut  1797754149
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -175,8 +175,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3150
-Exp  120758
+QuestPnts 3166
+Exp  121029
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -205,17 +205,17 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 106
 Trai 1
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -14
+Save  -11
 Alig  -796
 Hit   13
-Dam   25
-ACs -21 -21 -21 -21
+Dam   26
+ACs -33 -33 -33 -33
 Attr 18 13 18 18 21 8
 AMod 5 0 0 9 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -246,12 +246,12 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'bless'  44   9  -6  24          0          0
-AffD 'bless'  39   9   6  18          0          0
-AffD 'sanctuary'   0  48   0   0        128          0
-AffD 'haste'   0  48   4   2    2097152          0
-AffD 'sanctuary'   0  48   0   0        128          0
-AffD 'haste'   0  48   4   2    2097152          0
+AffD 'bless'  44   8  -6  24          0          0
+AffD 'bless'  38   8   6  18          0          0
+AffD 'sanctuary'   0  47   0   0        128          0
+AffD 'haste'   0  47   4   2    2097152          0
+AffD 'sanctuary'   0  47   0   0        128          0
+AffD 'haste'   0  47   4   2    2097152          0
 End
 
 #O
@@ -2215,7 +2215,7 @@ Name grim robe branani magic~
 ShD  a Grim robe of Branani~
 Desc A Grim robe of Branani lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  46
 Cost 1408152
 Cond 100
@@ -2773,6 +2773,30 @@ Val  14 14 14 14 0
 ExDe plain gauntlets common provenance~ Plain gauntlets, item level 52.
 Quality: common; made for a thief.
 Found by DaBotTwo on floor 1 of The Robbers' Roost (run 159), 2026-12-20; serial 1797753932000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name ironmail robe rare~
+ShD  Ironmail, a robe~
+Desc Ironmail, a robe lies here.~
+ExtF 64
+Wear 5
+Lev  52
+Cost 56243616
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+AffD 'socket' 319 -1 2 0 0 0
+Affect -1 52 -1 2 1 0 0
+Affect -1 52 -1 4 19 0 0
+Affect -1 52 -1 43 13 0 0
+Affect -1 52 -1 43 12 0 0
+ExDe ironmail robe rare provenance~ Ironmail, a robe, item level 52.
+Quality: rare; made for a monk.
+Found by DaBotTwo on floor 1 of The Robbers' Roost (run 159), 2026-12-20; serial 1797754091000.
 ~
 End
 
