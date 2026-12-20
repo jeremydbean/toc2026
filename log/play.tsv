@@ -45850,3 +45850,14 @@
 1797774817	cmd	DaBotTwo	53	40000	dungeon.are	standing	100	10	-	dungeon	start	Found for you: a Plain pendant. // Not an upgrade: -1% damage per round over a torc of Draga. // Found for you: Champion's armguards of Valhalla.	-	+
 1797774820	cmd	DaBotTwo	53	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1797774822	cmd	DaBotTwo	53	40002	dungeon.are	standing	100	0	-	east		A Healing Room //   Pale threads of fungus web the walls and creak softly when touched.  The // floor is soft and gives underfoot, like walking on a wet sponge.  This is	-	+
+1797774823	cmd	DaBotTwo	53	40002	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797774824	cmd	DaBotTwo	53	40006	dungeon.are	standing	100	0	-	east		A narrow root-choked crawl //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797774826	cmd	DaBotTwo	53	40006	dungeon.are	standing	100	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ A Dwarven Miner! // Your punch *** DEVASTATES *** A Dwarven Miner! // A Dwarven Miner dodges your attack.	-	-
+1797774828	cmd	DaBotTwo	53	40006	dungeon.are	fighting	100	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1797774831	cmd	DaBotTwo	53	40006	dungeon.are	fighting	98	0	fight	kick		Your kick maims A Dwarven Miner!	-	-
+1797774834	cmd	DaBotTwo	53	40006	dungeon.are	fighting	97	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1797774837	cmd	DaBotTwo	53	40006	dungeon.are	fighting	96	0	fight	kick		Your kick maims A Dwarven Miner!	-	-
+1797774840	cmd	DaBotTwo	53	40006	dungeon.are	fighting	97	0	fight	kick		Your kick maims A Dwarven Miner!	-	-
+1797774844	cmd	DaBotTwo	53	40006	dungeon.are	fighting	95	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1797774844	coin	DaBotTwo	53	40006	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	7775482184
+1797774844	coin	DaBotTwo	53	40006	dungeon.are	+104	loot	(violence)	corpse of A Dwarven Miner	7775482288
