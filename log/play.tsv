@@ -45797,3 +45797,13 @@
 1797774670	cmd	DaBotTwo	53	40252	dungeon.are	sleeping	46	0	-	wake		You wake and stand up.	-	-
 1797774671	cmd	DaBotTwo	53	40252	dungeon.are	standing	46	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
 1797774674	cmd	DaBotTwo	53	40252	dungeon.are	standing	46	0	-	sleep		You go to sleep.	-	-
+1797774731	cmd	DaBotTwo	53	40252	dungeon.are	sleeping	76	0	-	wake		You wake and stand up.	-	-
+1797774732	cmd	DaBotTwo	53	40252	dungeon.are	standing	76	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1797774735	cmd	DaBotTwo	53	40252	dungeon.are	standing	76	0	-	sleep		You go to sleep.	-	-
+1797774736	item	DaBotTwo	53	40252	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797774736	item	DaBotTwo	53	40252	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797774736	item	DaBotTwo	53	40252	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797774738	cmd	DaBotTwo	53	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797774739	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	1	-	wear	upgrade	You stop using a Keen bracer of Draga. // You wear Oakband, a bracer around your left wrist. // You stop using Oakband, a bracer.	-	+
+1797774739	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797774739	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	0	-	dungeon	return	You are not in a dungeon.	-	-
