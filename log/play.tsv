@@ -52324,3 +52324,36 @@
 1797793122	cmd	DaBotTwo	54	40163	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
 1797793313	cmd	DaBotTwo	54	40163	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
 1797793314	cmd	DaBotTwo	54	40164	dungeon.are	standing	99	0	-	south		A chamber of silent bells //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a // little to one side, then rights itself.	-	+
+1797793315	cmd	DaBotTwo	54	40167	dungeon.are	standing	99	0	-	south		A room that folds in on itself //   Light bends around the corners of the room and pools on the ceiling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797793317	cmd	DaBotTwo	54	40167	dungeon.are	standing	99	0	-	kill	foe	The Guardian parries your attack. // The Guardian dodges your attack. // Your punch *** DEMOLISHES *** The Guardian!	-	-
+1797793319	cmd	DaBotTwo	54	40167	dungeon.are	fighting	98	0	fight	nerve		You jab The Guardian with wedged fingers, paralyzing a nerve. // Your nerve pinch scratches The Guardian.	-	-
+1797793322	cmd	DaBotTwo	54	40167	dungeon.are	fighting	99	0	fight	kick		Your kick grazes The Guardian.	-	-
+1797793325	cmd	DaBotTwo	54	40167	dungeon.are	fighting	97	0	fight	nerve		You missed the nerve. // Your nerve pinch scratches The Guardian.	-	-
+1797793327	cmd	DaBotTwo	54	40167	dungeon.are	fighting	97	0	fight	kick		Your kick scratches The Guardian.	-	-
+1797793330	got	DaBotTwo	54	40167	dungeon.are	39824	a Grim circlet of the Oak	armor	54	29203416	autoloot	corpse of The Guardian
+1797793330	coin	DaBotTwo	54	40167	dungeon.are	+1	loot	autoloot	corpse of The Guardian	8631268934
+1797793330	coin	DaBotTwo	54	40167	dungeon.are	+100	loot	nerve	corpse of The Guardian	8631269034
+1797793330	cmd	DaBotTwo	54	40167	dungeon.are	fighting	98	1	fight	nerve		You jab The Guardian with wedged fingers, paralyzing a nerve. // Your nerve pinch ^^^ DESTROYS ^^^ The Guardian! // The Guardian is DEAD!!	-	+
+1797793333	cmd	DaBotTwo	54	40167	dungeon.are	standing	98	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 54 (4/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 432 experience, 0 quest points.	-	+
+1797793334	cmd	DaBotTwo	54	40166	dungeon.are	standing	98	0	-	east		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1797793334	cmd	DaBotTwo	54	40166	dungeon.are	standing	98	0	-	kill	foe	The lost soul parries your attack. // Your punch === OBLITERATES === the lost soul! // The lost soul parries your attack.	-	-
+1797793337	cmd	DaBotTwo	54	40166	dungeon.are	fighting	99	0	fight	kick		Your kick MUTILATES the lost soul!	-	-
+1797793339	cmd	DaBotTwo	54	40166	dungeon.are	fighting	99	0	fight	nerve		You jab the lost soul with wedged fingers, paralyzing a nerve. // Your nerve pinch *** DEMOLISHES *** the lost soul!	-	-
+1797793342	cmd	DaBotTwo	54	40166	dungeon.are	fighting	99	0	fight	kick		Your kick grazes the lost soul.	-	-
+1797793345	cmd	DaBotTwo	54	40166	dungeon.are	fighting	100	0	fight	nerve		You jab the lost soul with wedged fingers, paralyzing a nerve. // Your nerve pinch *** DEVASTATES *** the lost soul!	-	-
+1797793348	cmd	DaBotTwo	54	40166	dungeon.are	fighting	100	0	fight	kick		Your kick scratches the lost soul.	-	-
+1797793350	cmd	DaBotTwo	54	40166	dungeon.are	fighting	100	0	fight	nerve		You jab the lost soul with wedged fingers, paralyzing a nerve. // Your nerve pinch ^^^ DESTROYS ^^^ the lost soul!	-	-
+1797793353	cmd	DaBotTwo	54	40166	dungeon.are	fighting	100	0	fight	kick		Your kick DISEMBOWELS the lost soul!	-	-
+1797793356	got	DaBotTwo	54	40166	dungeon.are	39828	Moth-eaten vambraces	armor	54	14601708	autoloot	corpse of the lost soul
+1797793356	coin	DaBotTwo	54	40166	dungeon.are	+1	loot	autoloot	corpse of the lost soul	8631269035
+1797793356	coin	DaBotTwo	54	40166	dungeon.are	+104	loot	(violence)	corpse of the lost soul	8631269139
+1797793356	cmd	DaBotTwo	54	40166	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 54 (5/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 532 experience, 0 quest points.	-	+
+1797793357	cmd	DaBotTwo	54	40167	dungeon.are	standing	100	0	-	west		A room that folds in on itself //   Light bends around the corners of the room and pools on the ceiling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797793359	cmd	DaBotTwo	54	40168	dungeon.are	standing	100	0	-	south		A spiral of hanging stones //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797793360	cmd	DaBotTwo	54	40168	dungeon.are	standing	100	0	-	kill	foe	Your punch MASSACRES A Night Gaunt! // A Night Gaunt parries your attack. // Your punch decimates A Night Gaunt!	-	-
+1797793363	cmd	DaBotTwo	54	40168	dungeon.are	fighting	97	0	fight	nerve		You jab A Night Gaunt with wedged fingers, paralyzing a nerve. // Your nerve pinch *** DEVASTATES *** A Night Gaunt!	-	-
+1797793366	cmd	DaBotTwo	54	40168	dungeon.are	fighting	96	0	fight	kick		Your kick wounds A Night Gaunt.	-	-
+1797793368	cmd	DaBotTwo	54	40168	dungeon.are	fighting	97	0	fight	nerve		You missed the nerve. // Your nerve pinch hits A Night Gaunt.	-	-
+1797793371	cmd	DaBotTwo	54	40168	dungeon.are	fighting	97	0	fight	kick		Your kick wounds A Night Gaunt.	-	-
+1797793374	cmd	DaBotTwo	54	40168	dungeon.are	fighting	97	0	fight	nerve		You jab A Night Gaunt with wedged fingers, paralyzing a nerve. // Your nerve pinch ^^^ DESTROYS ^^^ A Night Gaunt!	-	-
+1797793377	cmd	DaBotTwo	54	40168	dungeon.are	fighting	98	0	fight	kick		Your kick grazes A Night Gaunt.	-	-
