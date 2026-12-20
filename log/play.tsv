@@ -46326,3 +46326,15 @@
 1797776039	cmd	DaBotTwo	53	40035	dungeon.are	fighting	62	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
 1797776042	cmd	DaBotTwo	53	40035	dungeon.are	fighting	60	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
 1797776045	cmd	DaBotTwo	53	40035	dungeon.are	fighting	60	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1797776047	cmd	DaBotTwo	53	40035	dungeon.are	fighting	60	0	fight	kick		Your kick wounds A Dwarven Miner.	-	-
+1797776050	cmd	DaBotTwo	53	40035	dungeon.are	fighting	60	0	fight	kick		Your kick DISMEMBERS A Dwarven Miner!	-	-
+1797776053	cmd	DaBotTwo	53	40035	dungeon.are	fighting	61	0	fight	kick		Your kick maims A Dwarven Miner!	-	-
+1797776056	cmd	DaBotTwo	53	40035	dungeon.are	fighting	60	0	fight	kick		Your kick decimates A Dwarven Miner!	-	-
+1797776059	got	DaBotTwo	53	40035	dungeon.are	39830	a Sturdy mantle	armor	53	14331306	autoloot	corpse of A Dwarven Miner
+1797776059	coin	DaBotTwo	53	40035	dungeon.are	+2	loot	autoloot	corpse of A Dwarven Miner	7864158237
+1797776059	coin	DaBotTwo	53	40035	dungeon.are	+106	loot	kick	corpse of A Dwarven Miner	7864158343
+1797776059	cmd	DaBotTwo	53	40035	dungeon.are	fighting	61	2	fight	kick		Your kick decimates A Dwarven Miner! // A Dwarven Miner is DEAD!! // You receive 132 experience points.	-	+
+1797776062	cmd	DaBotTwo	53	40035	dungeon.are	standing	62	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 53 (2/21 cleared), 220 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797776062	cmd	DaBotTwo	53	39800	dungeon.are	standing	62	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1797776063	cmd	DaBotTwo	53	39800	dungeon.are	standing	62	0	-	compare	'sturdy mantle'	A) a Sturdy mantle -- Common, item level 53 // B) a Grim mantle -- Magic, item level 43 (worn) //                        A            B	-	+
+1797776065	cmd	DaBotTwo	53	39800	dungeon.are	standing	62	0	-	compare	'sound leggings'	A) Sound leggings -- Common, item level 53 // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
