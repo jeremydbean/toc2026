@@ -37953,3 +37953,13 @@
 1797745921	cmd	DaBotTwo	49	40024	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A frozen stair going down //   Old furs lie frozen stiff in a corner, their owner long gone.  A low wind	-	+
 1797745923	cmd	DaBotTwo	49	40030	dungeon.are	standing	100	1	-	down		Found for you: Sturdy sleeves. // Not an upgrade: -1% damage per round over armguards of Valhalla. // Found for you: a Sound hauberk.	-	+
 1797745925	cmd	DaBotTwo	49	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797745926	cmd	DaBotTwo	49	40031	dungeon.are	standing	100	0	-	north		The shore of a frozen lake //   Your breath smokes in the air and freezes on your collar.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797745927	cmd	DaBotTwo	49	40031	dungeon.are	standing	100	0	-	kill	foe	The Great White Dragon parries your attack. // The Great White Dragon parries your attack. // Your punch misses the Great White Dragon.	-	-
+1797745930	cmd	DaBotTwo	49	40031	dungeon.are	fighting	98	0	fight	kick		Your kick hits the Great White Dragon.	-	-
+1797745933	cmd	DaBotTwo	49	40031	dungeon.are	fighting	98	0	fight	kick		Your kick misses the Great White Dragon.	-	-
+1797745936	cmd	DaBotTwo	49	40031	dungeon.are	fighting	96	0	fight	kick		Your kick injures the Great White Dragon.	-	-
+1797745937	laid	-	0	0	-	982	herb	43	a sprig of hyssop	4806	dresden_xmas.are	scatter
+1797745937	laid	-	0	0	-	983	herb	52	an asparagus shoot	4410	dresden_xmas.are	scatter
+1797745937	laid	-	0	0	-	984	component	78	a vial of demons blood	5345	mirror.are	scatter
+1797745939	cmd	DaBotTwo	49	40031	dungeon.are	fighting	96	0	fight	kick		Your kick MUTILATES the Great White Dragon!	-	-
+1797745942	cmd	DaBotTwo	49	40031	dungeon.are	fighting	96	0	fight	kick		Your kick wounds the Great White Dragon.	-	-
