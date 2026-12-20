@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-20.2"
+AP.VERSION = "2026-12-20.3"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -438,6 +438,10 @@ function AP:reset_all()
   self.last_train_stat = nil
   self.last_prac_skill = nil
   self.pracs_visited_lv = nil
+  self.gains_visited_lv = nil
+  self.reading_gain_until = 0
+  self.gm_gains = nil
+  self.gained_any = false
   self.town_checked_lv = nil
   self.broke_until = 0
   self.train_blocked_until = 0
@@ -914,6 +918,7 @@ function AP:gmcp(name, data)
         self.skill_cd = {}
         self.last_skill_cmd = nil
         self.pracs_visited_lv = nil
+        self.gains_visited_lv = nil
         self.town_checked_lv = nil
         self.return_to_dungeon = false
         self.bag_full = false
@@ -1561,6 +1566,23 @@ function AP:line(text)
     self:send("practice")
   end
   -- Hunger and thirst can appear together on one line (update.c hunger_thirst_tick).
+  -- Reading GAIN LIST output at a guildmaster.
+  local gtr, gpr = string.match(text, "You have (%d+) training sessions? and (%d+) practices")
+  if gtr and gpr then
+    self.trains = tonumber(gtr)
+    self.practices = tonumber(gpr)
+  elseif self:now() <= (self.reading_gain_until or 0)
+      and not has(text, "group") and not has(text, "skill")
+      and not has(text, "cost") and not has(text, "GAIN CONVERT") then
+    self.gm_gains = self.gm_gains or {}
+    for nm, cost_s in string.gmatch(text, "([%a][%a%s%-']-)%s+(%d+)") do
+      local clean = nm:gsub("^%s+", ""):gsub("%s+$", ""):lower()
+      local cost = tonumber(cost_s)
+      if clean ~= "" and cost and cost > 0 and cost <= 50 then
+        self.gm_gains[#self.gm_gains + 1] = { name = clean, cost = cost, bought = false }
+      end
+    end
+  end
   -- Reading PRACTICE output (either global list or a guildmaster's teachable list).
   if self:now() <= (self.reading_practice_until or 0) then
     for sk, pct_s in string.gmatch(text, "([%a][%a%s%-']-)%s+(%d+)%%") do
@@ -2965,9 +2987,16 @@ function AP:run_errand(now)
   -- Practice errand: visit class guildmasters via WALKTO <name>.
   if e.kind == "practice" then
     local gm = e.gms and e.gms[e.gm_idx]
-    if not gm or (self.practices or 0) <= 0 then
+    if not gm or ((self.practices or 0) <= 0 and (self.trains or 0) <= 0) then
       self.pracs_visited_lv = self.level or 0
+      self.gains_visited_lv = self.level or 0
       self.errand = nil
+      if self.gained_any then
+        self.gained_any = false
+        if self.cfg.cast then self:read_spells() end
+        self.reading_practice_until = now + 3
+        self:send("practice")
+      end
       return false
     end
     if e.skip_gm then
@@ -2975,7 +3004,9 @@ function AP:run_errand(now)
       e.gm_idx = e.gm_idx + 1
       e.walkto_sent = false
       e.arrived = false
+      e.checked_gain = false
       e.checked_gm = false
+      self.gm_gains = nil
       self.gm_skills = nil
       self:wait(0.5)
       return true
@@ -2987,7 +3018,7 @@ function AP:run_errand(now)
         e.walkto_sent = true
         e.walkto = gm_name
         e.walkto_at = now
-        self:say("walking to " .. gm_name .. " to practice skills.")
+        self:say("walking to " .. gm_name .. " to gain and practice skills.")
         self:send("walkto " .. gm_name)
         self:wait(2)
         return true
@@ -2999,7 +3030,43 @@ function AP:run_errand(now)
       end
       return true
     end
-    -- Arrived at guildmaster: read what they teach, then practice lowest < 75%.
+    -- Phase 1: check GAIN LIST at this guildmaster and learn every skill/group we can afford.
+    if not e.checked_gain then
+      e.checked_gain = true
+      if (self.trains or 0) > 0 or (self.practices or 0) >= 15 then
+        self.gm_gains = {}
+        self.reading_gain_until = now + 3
+        self:send("gain list")
+        self:wait(1.5)
+        return true
+      end
+    end
+    local cheap_idx, cheap_cost = nil, 999
+    for idx, entry in ipairs(self.gm_gains or {}) do
+      if not entry.bought and entry.cost < cheap_cost then
+        cheap_idx, cheap_cost = idx, entry.cost
+      end
+    end
+    if cheap_idx then
+      local entry = self.gm_gains[cheap_idx]
+      if (self.trains or 0) >= entry.cost then
+        entry.bought = true
+        self.trains = (self.trains or 0) - entry.cost
+        self.gained_any = true
+        self:say("gaining " .. entry.name .. " (" .. entry.cost .. " train(s)).")
+        self:send("gain " .. entry.name)
+        self:wait(1.2)
+        return true
+      elseif (self.practices or 0) >= 15 then
+        self.practices = (self.practices or 0) - 10
+        self.trains = (self.trains or 0) + 1
+        self:say("converting 10 practices into 1 train to gain " .. entry.name .. ".")
+        self:send("gain convert")
+        self:wait(1.2)
+        return true
+      end
+    end
+    -- Phase 2: read PRACTICE at this guildmaster and practice lowest < 75% to adept.
     if not e.checked_gm then
       e.checked_gm = true
       self.gm_skills = {}
@@ -3026,7 +3093,9 @@ function AP:run_errand(now)
     e.gm_idx = e.gm_idx + 1
     e.walkto_sent = false
     e.arrived = false
+    e.checked_gain = false
     e.checked_gm = false
+    self.gm_gains = nil
     self.gm_skills = nil
     self:wait(0.5)
     return true
@@ -3231,22 +3300,27 @@ function AP:tend_errands(now)
     return true
   end
 
-  -- 4. Train stats at Dawn the Wand Maker (4319, public mortal-accessible trainer).
-  if (self.trains or 0) > 0 and now >= (self.train_blocked_until or 0) then
-    local p = ERRAND_PATHS.dawn
-    self:say("have " .. self.trains .. " train(s): walking to Dawn the Wand Maker.")
-    self:start_errand("train", { room = p.room, steps = p.steps })
+  -- 4. Gain new class skills/spell groups and practice at class guildmasters FIRST
+  -- (so class skills get priority over dumping spare trains into train hp at Dawn).
+  local cls = (self.class or ""):lower()
+  local gms = CLASS_GUILDMASTERS[cls]
+  local want_gain = gms and ((self.trains or 0) > 0 or (self.practices or 0) >= 15)
+      and self.gains_visited_lv ~= (self.level or 0)
+  local want_prac = gms and (self.practices or 0) >= 3 and self:has_unlearned_skill()
+      and self.pracs_visited_lv ~= (self.level or 0)
+  if want_gain or want_prac then
+    self:say("visiting " .. cls .. " guildmasters to gain and practice skills ("
+             .. tostring(self.trains or 0) .. " train(s), " .. tostring(self.practices or 0) .. " prac(s)).")
+    self:start_errand("practice", { gms = gms, gm_idx = 1 })
     self:wait(1)
     return true
   end
 
-  -- 5. Practice skills at class guildmasters when holding >= 3 practices and skills < 75%.
-  local cls = (self.class or ""):lower()
-  local gms = CLASS_GUILDMASTERS[cls]
-  if gms and (self.practices or 0) >= 3 and self:has_unlearned_skill()
-      and self.pracs_visited_lv ~= (self.level or 0) then
-    self:say("have " .. self.practices .. " practice(s): visiting " .. cls .. " guildmasters.")
-    self:start_errand("practice", { gms = gms, gm_idx = 1 })
+  -- 5. Train leftover stats / HP at Dawn the Wand Maker (4319) after checking guildmasters.
+  if (self.trains or 0) > 0 and now >= (self.train_blocked_until or 0) then
+    local p = ERRAND_PATHS.dawn
+    self:say("have " .. self.trains .. " train(s): walking to Dawn the Wand Maker.")
+    self:start_errand("train", { room = p.room, steps = p.steps })
     self:wait(1)
     return true
   end

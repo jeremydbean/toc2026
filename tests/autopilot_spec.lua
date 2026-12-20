@@ -1526,6 +1526,7 @@ test("town errands: trains stats at Dawn the Wand Maker when holding trains", fu
   local b = bot()
   b.ap:start()
   b.ap:gmcp("Char.Status", { level = 5, class = "warrior" })
+  b.ap.gains_visited_lv = 5
   b.ap:line("| To Level: 1200  | Trains: 2  | Recvd Pks: 0 |")
   b.room(39800)
   b.take()
@@ -2036,6 +2037,36 @@ test("monk nerve pinch: uses nerve until mana < 20, then falls back to kick", fu
   b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 10, maxmana = 500 })
   b.tick(4)
   yes(has(b.take(), "kick"), "falls back to kick once mana < 20")
+end)
+
+test("guildmaster gain: buys skills/groups via GAIN LIST before Dawn and converts spare practices", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { level = 20, class = "monk" })
+  b.ap.hall_upgraded = true
+  b.ap.hall_salvaged = true
+  b.ap.town_checked_lv = 20
+  b.ap.trains = 3
+  b.ap.practices = 16
+  b.room(39800)
+  b.take()
+  b.tick(3)
+  b.tick(2)
+  local walked = false
+  for _, c in ipairs(b.take()) do if string.find(c, "^walkto ") then walked = true end end
+  yes(walked, "visits class guildmaster before Dawn when holding trains")
+  -- Arrives at first monk guildmaster (4805).
+  b.room(4805)
+  b.take()
+  b.tick(3)
+  yes(has(b.take(), "gain list"), "checks GAIN LIST on arrival at guildmaster")
+  b.ap:line("skill              cost  skill              cost  skill              cost")
+  b.ap:line("nerve damage       3     fists of fury      4     ")
+  b.ap:line("You have 3 training sessions and 16 practices (GAIN CONVERT: 10 practices for one session).")
+  b.tick(2)
+  yes(has(b.take(), "gain nerve damage"), "gains affordable skill (nerve damage, 3 trains)")
+  b.tick(2)
+  yes(has(b.take(), "gain convert"), "converts 10 spare practices into a train for remaining skills")
 end)
 
 print(string.format("%d tests, %d failures", count, failures))
