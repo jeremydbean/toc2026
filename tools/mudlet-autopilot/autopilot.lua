@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-19.3"
+AP.VERSION = "2026-12-19.4"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -402,7 +402,10 @@ function AP:reset_all()
   self.heal_potion_word = nil -- fallback non-draught healing potion noun
   self.mana_potion_word = nil -- fallback non-draught mana potion noun
   self.blind_potion_word = nil -- carried cure-blindness potion target
+  self.poison_potion_word = nil -- carried cure-poison / antidote potion target
   self.infra_potion_word = nil -- carried infravision potion target
+  self.healer_blocked_until = 0
+  self.healer_trip_at = 0
   self.has_light = false    -- true when a light is equipped (slot 0)
   self.light_item = nil     -- carried light item target (lantern/torch/ball)
   self.blinded = false
@@ -950,7 +953,7 @@ function AP:gmcp(name, data)
       local snack, jug = false, false
       local food_word, drink_word = nil, nil
       local hd, md = 0, 0
-      local hp_pot, mp_pot, blind_pot, infra_pot = nil, nil, nil, nil
+      local hp_pot, mp_pot, blind_pot, poison_pot, infra_pot = nil, nil, nil, nil, nil
       local light_item = nil
       local vkey = false
       local sights = 0
@@ -1020,6 +1023,11 @@ function AP:gmcp(name, data)
             local w = string.match(low, "([%a%-]+)%W*$")
             if not blind_pot and string.find(low, "blind", 1, true) then
               blind_pot = item_target(it.name) or w or "potion"
+            elseif not poison_pot and (string.find(low, "poison", 1, true)
+                or string.find(low, "antidote", 1, true)
+                or string.find(low, "sea green", 1, true)
+                or string.find(low, "murky violet", 1, true)) then
+              poison_pot = item_target(it.name) or w or "potion"
             elseif not infra_pot and string.find(low, "infra", 1, true) then
               infra_pot = item_target(it.name) or w or "potion"
             elseif not hp_pot and (string.find(low, "heal", 1, true)
@@ -1069,6 +1077,7 @@ function AP:gmcp(name, data)
       self.heal_potion_word = hp_pot
       self.mana_potion_word = mp_pot
       self.blind_potion_word = blind_pot
+      self.poison_potion_word = poison_pot
       self.infra_potion_word = infra_pot
       self.light_item = light_item
     end
@@ -1774,6 +1783,12 @@ function AP:line(text)
       and not has(text:lower(), "corpse")
       and not has(text:lower(), "pamphlet") then
     self.floor_loot_here = self.room
+  elseif has(text, "You don't have enough gold") then
+    if self.errand and self.errand.kind == "healer" then
+      self.healer_blocked_until = self:now() + 300
+      self.errand = nil
+      self:say("not enough gold for the healer; skipping healer trips for 5m.")
+    end
   elseif has(text, "The Gods have forsaken you") or has(text, "blocks your recall")
       or has(text, "blocks recall") then
     self.recall_blocked = true
@@ -2601,6 +2616,17 @@ function AP:decide(now)
       self:wait(1.5)
       return
     end
+    local poisoned = self.affects and (self.affects["poison"] or self.affects["plague"])
+    if poisoned and (self:can_cast("cure poison") or self:can_cast("cure disease")
+        or self.poison_potion_word
+        or (self.cfg.town_errands and now >= (self.healer_blocked_until or 0)
+            and now - (self.healer_trip_at or 0) >= 60)) then
+      self:say("waking to cure poison/disease.")
+      self:send("wake")
+      self.sleeping = false
+      self:wait(1)
+      return
+    end
     local want = self.cfg.rest_until
     local mv_ok = not self.tired
         or (self.maxmv and self.maxmv > 0 and (100 * (self.mv or 0) / self.maxmv) >= 60)
@@ -2709,6 +2735,38 @@ function AP:run_errand(now)
     self:say("errand (" .. tostring(e.kind) .. ") timed out: heading back to the hall.")
     self.errand = nil
     return false
+  end
+
+  -- Healer errand: walk to the Temple Altar healer (4208) via WALKTO altar and cure afflictions.
+  if e.kind == "healer" then
+    if self.room == 4208 then
+      local aff = self.affects or {}
+      if aff["poison"] then self:send("heal poison") end
+      if aff["plague"] then self:send("heal disease") end
+      if aff["curse"] or self.recall_blocked then
+        self:send("heal uncurse")
+        self.recall_blocked = false
+      end
+      if self.blinded or aff["blindness"] then self:send("heal blind") end
+      self.errand = nil
+      self:wait(1.5)
+      return true
+    end
+    if not e.walkto_sent then
+      e.walkto_sent = true
+      e.walkto_at = now
+      self:say("walking to the Temple Altar healer (4208).")
+      self:send("walkto altar")
+      self:wait(3)
+      return true
+    end
+    if now - (e.walkto_at or now) > 25 then
+      self.healer_blocked_until = now + 120
+      self.errand = nil
+      return false
+    end
+    self:wait(1)
+    return true
   end
 
   -- Practice errand: visit class guildmasters via WALKTO <name>.
@@ -2906,6 +2964,42 @@ function AP:tend_errands(now)
     end
     self.bag_full = false
     self.hall_salvaged_rare = false
+  end
+
+  -- 1b. Cure poison, plague, or curse before returning to a dungeon or starting a new run.
+  local aff = self.affects or {}
+  local has_poison = aff["poison"]
+  local has_plague = aff["plague"]
+  local has_curse = aff["curse"] or self.recall_blocked
+  if has_poison and self:can_cast("cure poison") then
+    self.last_cast = "cure poison"
+    self:say("poisoned: casting cure poison.")
+    self:send("cast 'cure poison'")
+    self:wait(2)
+    return true
+  elseif has_plague and self:can_cast("cure disease") then
+    self.last_cast = "cure disease"
+    self:say("diseased: casting cure disease.")
+    self:send("cast 'cure disease'")
+    self:wait(2)
+    return true
+  elseif has_curse and self:can_cast("remove curse") then
+    self.last_cast = "remove curse"
+    self:say("cursed: casting remove curse.")
+    self:send("cast 'remove curse'")
+    self:wait(2)
+    return true
+  elseif has_poison and self.poison_potion_word then
+    self:say("poisoned: quaffing " .. self.poison_potion_word .. ".")
+    self:send("quaff " .. self.poison_potion_word)
+    self:wait(1.5)
+    return true
+  elseif (has_poison or has_plague or has_curse) and now >= (self.healer_blocked_until or 0) then
+    self:say("afflicted (" .. (has_poison and "poison" or (has_plague and "disease" or "curse"))
+             .. "): visiting the Temple Altar healer.")
+    self:start_errand("healer", { room = 4208 })
+    self:wait(1)
+    return true
   end
 
   -- 2. If we left an active dungeon to clear bags, return to it right away.
@@ -3344,6 +3438,39 @@ function AP:decide_dungeon(now)
       return
     else
       self:say("blinded: waiting for vision to return.")
+      self:wait(3)
+      return
+    end
+  end
+
+  -- Poisoned or diseased mid-dungeon: cast cure, quaff antidote, or portal out to the healer.
+  local d_aff = self.affects or {}
+  if d_aff["poison"] or d_aff["plague"] then
+    if d_aff["poison"] and self:can_cast("cure poison") then
+      self.last_cast = "cure poison"
+      self:say("poisoned: casting cure poison.")
+      self:send("cast 'cure poison'")
+      self:wait(2)
+      return
+    elseif d_aff["plague"] and self:can_cast("cure disease") then
+      self.last_cast = "cure disease"
+      self:say("diseased: casting cure disease.")
+      self:send("cast 'cure disease'")
+      self:wait(2)
+      return
+    elseif d_aff["poison"] and self.poison_potion_word then
+      self:say("poisoned: quaffing " .. self.poison_potion_word .. ".")
+      self:send("quaff " .. self.poison_potion_word)
+      self:wait(1.5)
+      return
+    elseif cfg.town_errands and now >= (self.healer_blocked_until or 0)
+        and now - (self.healer_trip_at or 0) >= 60
+        and now - (self.portal_tried_at or 0) >= 30 then
+      self.healer_trip_at = now
+      self.portal_tried_at = now
+      self.return_to_dungeon = true
+      self:say("poisoned/diseased: opening dungeon portal to visit the healer.")
+      self:send("dungeon portal")
       self:wait(3)
       return
     end

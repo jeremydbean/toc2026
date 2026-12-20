@@ -1848,5 +1848,38 @@ test("curse-blocked recall: uses WALKTO oak tree square instead of stopping and 
   yes(has(b.take(), "d"), "resumes normal walk from Oak Tree Square to Hollis Vane's hall")
 end)
 
+test("poison mid-dungeon: portals out, walks to Temple Altar healer (4208), heals poison, and returns", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { level = 25, class = "monk" })
+  b.ap:gmcp("Dungeon.Map", { run = 9, floor = 1, floors = 4, rooms = {} })
+  b.room(40001, { e = 40002 })
+  b.ap:gmcp("Char.Affects", { affects = { { name = "poison" } } })
+  b.take()
+  b.tick(65)
+  yes(has(b.take(), "dungeon portal"), "opens dungeon portal when poisoned without cure spell/potion")
+  yes(b.ap.return_to_dungeon, "marks return_to_dungeon for post-healer return")
+  -- Arrives in the hall (39800) still poisoned.
+  b.ap.hall_upgraded = true
+  b.ap.hall_salvaged = true
+  b.ap.town_checked_lv = 25
+  b.room(39800)
+  b.take()
+  b.tick(4)
+  b.tick(2)
+  yes(has(b.take(), "walkto altar"), "walks to Temple Altar healer via WALKTO altar")
+  -- Arrives at Temple Altar (4208).
+  b.room(4208)
+  b.take()
+  b.tick(4)
+  yes(has(b.take(), "heal poison"), "buys heal poison from the Temple Altar healer")
+  -- Poison cleared, back in hall -> returns to dungeon.
+  b.ap:gmcp("Char.Affects", { affects = {} })
+  b.room(39800)
+  b.take()
+  b.tick(4)
+  yes(has(b.take(), "dungeon return"), "returns to the active dungeon after curing poison")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)
