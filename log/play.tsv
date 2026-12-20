@@ -33428,3 +33428,12 @@
 1797732722	cmd	Trentlin	16	40097	dungeon.are	standing	87	0	-	unlock	nor	*Click*	-	-
 1797732724	cmd	Trentlin	16	40097	dungeon.are	standing	87	0	-	open	nor	Ok.	-	-
 1797732724	cmd	Trentlin	16	40100	dungeon.are	standing	87	0	-	north		A sealed burial vault //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.  An iron-bound	-	+
+1797732726	cmd	Trentlin	16	40100	dungeon.are	standing	87	0	-	unlock	ches	*Click*	-	-
+1797732727	cmd	Trentlin	16	40100	dungeon.are	standing	87	0	-	open	ches	Ok.	-	-
+1797732728	cmd	Trentlin	16	40100	dungeon.are	standing	88	0	-	look	in ches	An iron-bound chest contains: //      Sound gloves //      2296 silver coins	-	-
+1797732732	coin	Trentlin	16	40100	dungeon.are	+229600	loot	get	an iron-bound chest	24272428492
+1797732732	cmd	Trentlin	16	40100	dungeon.are	standing	88	0	-	get	coin ches	You get 2296 silver coins from an iron-bound chest.	-	-
+1797732732	cmd	Trentlin	16	40097	dungeon.are	standing	88	0	-	south		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1797732734	cmd	Trentlin	16	40097	dungeon.are	standing	88	0	-	scan		Ingrith the Hollow-Eyed            -to the South.	-	-
+1797732736	cmd	Trentlin	16	40098	dungeon.are	standing	88	0	-	south		An antechamber of black stone //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.  A great	-	+
+1797732737	cmd	Trentlin	16	40098	dungeon.are	standing	88	0	-	bs	ing	Your backstab misses Ingrith the Hollow-Eyed.	-	-
