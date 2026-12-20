@@ -40665,3 +40665,22 @@
 1797753671	cmd	DaBotTwo	51	40018	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797753672	cmd	DaBotTwo	51	40019	dungeon.are	standing	100	0	-	east		A drinking den //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
 1797753674	cmd	DaBotTwo	51	40019	dungeon.are	standing	100	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ The angry pirate! // Your punch *** DEVASTATES *** The angry pirate! // The angry pirate dodges your attack.	-	-
+1797753676	cmd	DaBotTwo	51	40019	dungeon.are	fighting	97	0	fight	kick		Your kick scratches The angry pirate.	-	-
+1797753679	cmd	DaBotTwo	51	40019	dungeon.are	fighting	97	0	fight	kick		Your kick injures The angry pirate.	-	-
+1797753682	cmd	DaBotTwo	51	40019	dungeon.are	fighting	96	0	fight	kick		Your kick wounds The angry pirate.	-	-
+1797753685	cmd	DaBotTwo	51	40019	dungeon.are	fighting	95	0	fight	kick		Your kick scratches The angry pirate.	-	-
+1797753688	cmd	DaBotTwo	51	40019	dungeon.are	fighting	96	0	fight	kick		Your kick scratches The angry pirate.	-	-
+1797753691	cmd	DaBotTwo	51	40019	dungeon.are	fighting	96	0	fight	kick		Your kick grazes The angry pirate.	-	-
+1797753694	cmd	DaBotTwo	51	40019	dungeon.are	fighting	94	0	fight	kick		Your kick hits The angry pirate.	-	-
+1797753698	cmd	DaBotTwo	51	40019	dungeon.are	fighting	92	0	fight	kick		Your kick scratches The angry pirate.	-	-
+1797753698	level	DaBotTwo	52	40019	dungeon.are	51	52	Monk 	1	119753	5257	(violence)
+1797753698	got	DaBotTwo	52	40019	dungeon.are	39827	Sound gauntlets	armor	52	14060904	autoloot	corpse of The angry pirate
+1797753698	got	DaBotTwo	52	40019	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of The angry pirate
+1797753698	coin	DaBotTwo	52	40019	dungeon.are	+2	loot	autoloot	corpse of The angry pirate	7452308369
+1797753698	coin	DaBotTwo	52	40019	dungeon.are	+98	loot	(violence)	corpse of The angry pirate	7452308467
+1797753701	cmd	DaBotTwo	52	40019	dungeon.are	standing	89	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 51 (2/16 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 226 experience, 0 quest points.	-	+
+1797753701	cmd	DaBotTwo	52	40019	dungeon.are	standing	89	0	-	spells		You know no spells.	-	-
+1797753701	cmd	DaBotTwo	52	40019	dungeon.are	standing	89	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               91%  	-	+
+1797753701	cmd	DaBotTwo	52	40020	dungeon.are	standing	89	0	-	east		A kennel of iron cages //   Bedrolls and dirty blankets lie in heaps along the walls.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1797753702	cmd	DaBotTwo	52	40020	dungeon.are	standing	89	0	-	east		Alas, you cannot go that way.	-	-
+1797753703	cmd	DaBotTwo	52	40020	dungeon.are	standing	89	0	-	kill	foe	Your punch grazes The angry pirate. // The angry pirate dodges your attack. // The angry pirate parries your attack.	-	-

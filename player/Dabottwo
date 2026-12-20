@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797753667
+LogO 1797753698
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 51
+Levl 52
 Tru  70
-Plyd 152450
+Plyd 152481
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 125 728 51
-MeleeRatio 1101 728
+SkillDamage 120 729 51
+MeleeRatio 1087 729
 Scro 22
 Room 39800
 Dungeon 159 1797754611 20807 97 786
@@ -66,7 +66,7 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  1183 1183 1300 1300 539 539
+HMV  1071 1194 1300 1317 538 546
 NewGold 30
 NewPlat 7452
 NewCopp 167
@@ -164,7 +164,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797753667
+LastOut  1797753698
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -176,7 +176,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3150
-Exp  119627
+Exp  119753
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -205,8 +205,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
-Prac 103
+Pos  8
+Prac 106
+Trai 1
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
@@ -223,7 +224,7 @@ TitleSet 1
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 1172 1298 539
+HMVP 1183 1315 546
 Cond 0 -1 -1
 Alias / who~
 Sk 8 'axe'
