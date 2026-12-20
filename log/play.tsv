@@ -39314,3 +39314,36 @@
 1797749450	laid	-	0	0	-	1239	herb	38	a foxglove flower	17233	highland.are	scatter
 1797749450	laid	-	0	0	-	1240	component	70	a dragon tooth	10136	glitter.are	scatter
 1797749514	cmd	DaBotTwo	51	40163	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797749515	cmd	DaBotTwo	51	40164	dungeon.are	standing	100	0	-	east		A soot-blackened gallery //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797749517	cmd	DaBotTwo	51	40165	dungeon.are	standing	100	0	-	south		A gallery of iron statues //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Coal // dust lies thick on every ledge, printed with heavy boots.	-	+
+1797749518	cmd	DaBotTwo	51	40166	dungeon.are	standing	100	0	-	south		A forge-lit corridor //   The air is hot and dry and tastes of iron and old coal smoke.  Slag has // run and set in black glassy puddles across the floor.	-	+
+1797749519	cmd	DaBotTwo	51	40166	dungeon.are	fighting	97	0	fight	kick		Your kick grazes A Cinder Stalker.	-	-
+1797749522	cmd	DaBotTwo	51	40166	dungeon.are	fighting	95	0	fight	kick		Your kick scratches A Cinder Stalker.	-	-
+1797749525	cmd	DaBotTwo	51	40166	dungeon.are	fighting	92	0	fight	kick		Your kick scratches A Cinder Stalker.	-	-
+1797749529	cmd	DaBotTwo	51	40166	dungeon.are	fighting	90	0	fight	kick		Your kick hits A Cinder Stalker.	-	-
+1797749532	cmd	DaBotTwo	51	40166	dungeon.are	fighting	88	0	fight	kick		Your kick scratches A Cinder Stalker.	-	-
+1797749535	cmd	DaBotTwo	51	40166	dungeon.are	fighting	85	0	fight	kick		Your kick mauls A Cinder Stalker.	-	-
+1797749535	coin	DaBotTwo	51	40166	dungeon.are	+2	loot	autoloot	corpse of A Cinder Stalker	7201707987
+1797749535	coin	DaBotTwo	51	40166	dungeon.are	+96	loot	(violence)	corpse of A Cinder Stalker	7201708083
+1797749538	cmd	DaBotTwo	51	40166	dungeon.are	standing	86	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 51 (18/20 cleared), 224 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2037 experience, 0 quest points.	-	+
+1797749538	cmd	DaBotTwo	51	40169	dungeon.are	standing	86	0	-	west		A furnace-warm passage //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797749538	cmd	DaBotTwo	51	40170	dungeon.are	standing	86	0	-	west		A quenching hall //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797749540	cmd	DaBotTwo	51	40173	dungeon.are	standing	86	0	-	west		A furnace-warm passage //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797749541	cmd	DaBotTwo	51	40174	dungeon.are	standing	86	0	-	west		A quenching hall //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797749543	cmd	DaBotTwo	51	40175	dungeon.are	standing	86	0	-	west		A hall of cold anvils //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  A great chain hangs from the ceiling, its hook big enough to lift	-	+
+1797749544	cmd	DaBotTwo	51	40176	dungeon.are	standing	86	0	-	north		A cart-track tunnel //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Bellows the size of a house sag against the wall, their leather	-	+
+1797749545	cmd	DaBotTwo	51	40177	dungeon.are	standing	86	0	-	west		A forge-lit corridor //   Slag has run and set in black glassy puddles across the floor.  Rails for // ore carts run along the floor and vanish into the dark.	-	+
+1797749546	cmd	DaBotTwo	51	40177	dungeon.are	fighting	86	0	fight	kick		Your kick injures A Soot Gargoyle.	-	-
+1797749550	cmd	DaBotTwo	51	40177	dungeon.are	fighting	86	0	fight	kick		Your kick devastates A Soot Gargoyle!	-	-
+1797749553	cmd	DaBotTwo	51	40177	dungeon.are	fighting	83	0	fight	kick		Your kick scratches A Soot Gargoyle.	-	-
+1797749556	cmd	DaBotTwo	51	40177	dungeon.are	fighting	81	0	fight	kick		Your kick scratches A Soot Gargoyle.	-	-
+1797749559	cmd	DaBotTwo	51	40177	dungeon.are	fighting	82	0	fight	kick		Your kick wounds A Soot Gargoyle.	-	-
+1797749563	cmd	DaBotTwo	51	40177	dungeon.are	fighting	80	0	fight	kick		Your kick mauls A Soot Gargoyle.	-	-
+1797749566	cmd	DaBotTwo	51	40177	dungeon.are	fighting	78	0	fight	kick		Your kick mauls A Soot Gargoyle.	-	-
+1797749569	cmd	DaBotTwo	51	40177	dungeon.are	fighting	76	0	fight	kick		Your kick decimates A Soot Gargoyle!	-	-
+1797749572	cmd	DaBotTwo	51	40177	dungeon.are	fighting	76	0	fight	kick		Your kick devastates A Soot Gargoyle!	-	-
+1797749575	cmd	DaBotTwo	51	40177	dungeon.are	fighting	76	0	fight	kick		Your kick decimates A Soot Gargoyle!	-	-
+1797749579	cmd	DaBotTwo	51	40177	dungeon.are	fighting	75	0	fight	time		It is 11 o'clock am, Day of the Great Gods, 5th the Month of the Old Forces. // TOC started up at Sun Dec 20 05:18:51 2026 // The system time is Sun Dec 20 06:52:59 2026	-	+
+1797749579	cmd	DaBotTwo	51	40177	dungeon.are	fighting	75	0	fight	kick		Your kick scratches A Soot Gargoyle.	-	-
+1797749582	cmd	DaBotTwo	51	40177	dungeon.are	fighting	75	0	fight	kick		Your kick hits A Soot Gargoyle.	-	-
+1797749585	cmd	DaBotTwo	51	40177	dungeon.are	fighting	73	0	fight	kick		Your kick scratches A Soot Gargoyle.	-	-
