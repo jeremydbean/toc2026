@@ -40573,3 +40573,15 @@
 1797753359	cmd	DaBotTwo	51	40258	dungeon.are	fighting	49	0	fight	kick		Your kick decimates Kessa Coalheart the Furnace Queen!	-	-
 1797753362	cmd	DaBotTwo	51	40258	dungeon.are	fighting	48	0	fight	kick		Your kick scratches Kessa Coalheart the Furnace Queen.	-	-
 1797753365	cmd	DaBotTwo	51	40258	dungeon.are	fighting	46	0	fight	kick		Your kick grazes Kessa Coalheart the Furnace Queen.	-	-
+1797753368	got	DaBotTwo	51	40258	dungeon.are	39834	a torc of the Oak	armor	51	27581004	autoloot	corpse of Kessa Coalheart the Furnace Queen
+1797753368	got	DaBotTwo	51	40258	dungeon.are	39923	a clear amethyst	treasure	18	367488	autoloot	corpse of Kessa Coalheart the Furnace Queen
+1797753368	coin	DaBotTwo	51	40258	dungeon.are	+1	loot	autoloot	corpse of Kessa Coalheart the Furnace Queen	7436161299
+1797753368	coin	DaBotTwo	51	40258	dungeon.are	+102	loot	(violence)	corpse of Kessa Coalheart the Furnace Queen	7436161401
+1797753368	cmd	DaBotTwo	51	40258	dungeon.are	standing	46	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 51 (19/21 cleared), 160 min left. // This run: +1.0 levels (cap 0), 9909 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797753368	item	DaBotTwo	51	40258	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797753368	item	DaBotTwo	51	40258	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=38 cond=100 inside=0	dungeon
+1797753368	item	DaBotTwo	51	40258	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=1 cond=100 inside=0	dungeon
+1797753368	cmd	DaBotTwo	51	39800	dungeon.are	standing	46	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797753369	cmd	DaBotTwo	51	39800	dungeon.are	standing	46	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797753374	cmd	DaBotTwo	51	39800	dungeon.are	standing	46	0	-	compare	'torc oak'	A) a torc of the Oak -- Magic, item level 51 // B) a torc of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797753376	cmd	DaBotTwo	51	39800	dungeon.are	standing	46	0	-	compare	'signet devota'	A) a signet of Devota -- Magic, item level 51 // B) a Superior signet of the Hawk -- Magic, item level 14 (worn) //                        A            B	-	+
