@@ -33931,3 +33931,21 @@
 1797734449	cmd	DaBotTwo	33	40212	dungeon.are	standing	75	0	-	east		A hall of shelf fungus //   Something has been dragged through here, leaving a trail of crushed caps. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
 1797734450	cmd	DaBotTwo	33	40213	dungeon.are	standing	75	0	-	north		A spore-choked shaft going down //   Puffballs the size of barrels lean against each other, ready to burst. // Shelf fungus juts from the rock in tiers like the steps of a stair.  A	-	+
 1797734451	cmd	DaBotTwo	33	40213	dungeon.are	standing	75	0	-	kill	foe	Your punch injures Tamsin the Old Sentinel. // Your punch MASSACRES Tamsin the Old Sentinel! // Tamsin the Old Sentinel dodges your attack.	-	-
+1797734508	got	DaBotTwo	33	40213	dungeon.are	39824	a Lucky circlet	armor	33	1010196	autoloot	corpse of Tamsin the Old Sentinel
+1797734508	coin	DaBotTwo	33	40213	dungeon.are	+2	loot	autoloot	corpse of Tamsin the Old Sentinel	7084397450
+1797734508	coin	DaBotTwo	33	40213	dungeon.are	+64	loot	(violence)	corpse of Tamsin the Old Sentinel	7084397514
+1797734509	cmd	DaBotTwo	33	40213	dungeon.are	standing	58	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 32 (20/20 cleared), 91 min left. // The stair down is right here: go DOWN. // This run: +2.3 levels (cap 0), 4914 experience, 300 quest points.	-	+
+1797734509	cmd	DaBotTwo	33	40213	dungeon.are	standing	58	0	-	wear	'lucky circlet'	You stop using a Keen helm of the Ox. // You wear a Lucky circlet on your head.	-	-
+1797734509	cmd	DaBotTwo	33	40213	dungeon.are	standing	58	0	-	wear	'lucky circlet'	You do not have that item.	-	-
+1797734510	cmd	DaBotTwo	33	40220	dungeon.are	standing	58	0	-	down		Found for you: Sturdy gauntlets. // Not an upgrade: -3% damage per round over Irongrasp gloves. // Found for you: Fine gauntlets.	-	+
+1797734511	cmd	DaBotTwo	33	40220	dungeon.are	standing	58	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797734512	cmd	DaBotTwo	33	40235	dungeon.are	standing	58	0	-	east		A Healing Room //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // floor is soft and gives underfoot, like walking on a wet sponge.  This is	-	+
+1797734514	cmd	DaBotTwo	33	40235	dungeon.are	standing	58	0	-	fill	skin spring	Your container is full.	-	-
+1797734515	cmd	DaBotTwo	33	40234	dungeon.are	standing	58	0	-	east		A sunken mushroom grove //   Pale threads of fungus web the walls and creak softly when touched. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797734516	cmd	DaBotTwo	33	40234	dungeon.are	standing	58	0	-	kill	foe	Your punch devastates the giant zombie! // The giant zombie dodges your attack. // The giant zombie parries your attack.	-	-
+1797734524	cmd	DaBotTwo	33	40234	dungeon.are	fighting	54	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797734524	cmd	DaBotTwo	33	40234	dungeon.are	fighting	54	0	fight	spells		You know no spells.	-	-
+1797734524	state	DaBotTwo	33	40234	dungeon.are	lvl=33 hp=408/745 mana=707/712 mv=407/410 align=-796 exp=71414 coin=7084397514 bank=0 qp=6136 prac=41 train=3 stash=1/50 remorts=1
+1797734524	cmd	DaBotTwo	33	40234	dungeon.are	fighting	54	0	fight	score		| Name:     DaBotTwo | Level:          33 | Class:      Monk | // | Played:   37 hours | Sex:          Male | Guild:      Monk | // | Age:      18 years | Race:        Human | Castle:     None |	-	+
+1797734525	cmd	DaBotTwo	33	40234	dungeon.are	fighting	54	0	fight	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               80%  	-	+
+1797734525	cmd	DaBotTwo	33	40234	dungeon.are	fighting	54	0	fight	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 33 (0/20 cleared), 91 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4914 experience, 300 quest points.	-	+
