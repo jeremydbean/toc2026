@@ -52357,3 +52357,30 @@
 1797793371	cmd	DaBotTwo	54	40168	dungeon.are	fighting	97	0	fight	kick		Your kick wounds A Night Gaunt.	-	-
 1797793374	cmd	DaBotTwo	54	40168	dungeon.are	fighting	97	0	fight	nerve		You jab A Night Gaunt with wedged fingers, paralyzing a nerve. // Your nerve pinch ^^^ DESTROYS ^^^ A Night Gaunt!	-	-
 1797793377	cmd	DaBotTwo	54	40168	dungeon.are	fighting	98	0	fight	kick		Your kick grazes A Night Gaunt.	-	-
+1797793380	cmd	DaBotTwo	54	40168	dungeon.are	fighting	98	0	fight	nerve		You jab A Night Gaunt with wedged fingers, paralyzing a nerve. // Your nerve pinch DISMEMBERS A Night Gaunt!	-	-
+1797793383	cmd	DaBotTwo	54	40168	dungeon.are	fighting	98	0	fight	kick		Your kick grazes A Night Gaunt.	-	-
+1797793383	got	DaBotTwo	54	40168	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of A Night Gaunt
+1797793383	coin	DaBotTwo	54	40168	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	8631269140
+1797793383	coin	DaBotTwo	54	40168	dungeon.are	+104	loot	(violence)	corpse of A Night Gaunt	8631269244
+1797793386	cmd	DaBotTwo	54	40168	dungeon.are	standing	99	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 54 (6/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 632 experience, 0 quest points.	-	+
+1797793386	got	DaBotTwo	54	40168	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797793386	cmd	DaBotTwo	54	40168	dungeon.are	standing	99	0	-	get	key	You get a tarnished vault key.	-	-
+1797793386	cmd	DaBotTwo	54	40170	dungeon.are	standing	99	0	-	west		A pocket of whispering dark //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.	-	+
+1797793392	refused	DaBotTwo	54	40170	dungeon.are	fighting	88	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797793393	cmd	DaBotTwo	54	40170	dungeon.are	fighting	86	0	fight	kill	foe	You do the best you can!	-	-
+1797793393	cmd	DaBotTwo	54	40170	dungeon.are	fighting	86	0	fight	nerve		You jab The Demi-Lich with wedged fingers, paralyzing a nerve. // Your nerve pinch hits The Demi-Lich.	-	-
+1797793396	cmd	DaBotTwo	54	40170	dungeon.are	fighting	87	0	fight	kick		Your kick MUTILATES The Demi-Lich!	-	-
+1797793398	cmd	DaBotTwo	54	40170	dungeon.are	fighting	87	0	fight	nerve		You jab The Demi-Lich with wedged fingers, paralyzing a nerve. // Your nerve pinch scratches The Demi-Lich.	-	-
+1797793401	cmd	DaBotTwo	54	40170	dungeon.are	fighting	86	0	fight	kick		Your kick hits The Demi-Lich.	-	-
+1797793404	cmd	DaBotTwo	54	40170	dungeon.are	fighting	87	0	fight	nerve		You jab The Demi-Lich with wedged fingers, paralyzing a nerve. // Your nerve pinch ^^^ DESTROYS ^^^ The Demi-Lich!	-	-
+1797793407	cmd	DaBotTwo	54	40170	dungeon.are	fighting	88	0	fight	kick		Your kick grazes The Demi-Lich.	-	-
+1797793409	cmd	DaBotTwo	54	40170	dungeon.are	fighting	86	0	fight	nerve		You missed the nerve. // Your nerve pinch scratches The Demi-Lich.	-	-
+1797793410	coin	DaBotTwo	54	40170	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	8631269245
+1797793410	coin	DaBotTwo	54	40170	dungeon.are	+102	loot	(violence)	corpse of The Demi-Lich	8631269347
+1797793411	cmd	DaBotTwo	54	40170	dungeon.are	standing	85	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 54 (7/21 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 732 experience, 0 quest points.	-	+
+1797793412	cmd	DaBotTwo	54	40171	dungeon.are	standing	85	0	-	north		A shard of drifting rock //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797793413	cmd	DaBotTwo	54	40172	dungeon.are	standing	85	0	-	west		A spiral of hanging stones //   Beyond the edge of the floor there is nothing at all, not even darkness. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797793413	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=3 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=27 mobs_fought=18 secs=900
+1797793414	cmd	DaBotTwo	54	40172	dungeon.are	standing	85	0	-	kill	foe	Your punch *** DEVASTATES *** A Night Gaunt! // A Night Gaunt parries your attack. // Your punch === OBLITERATES === A Night Gaunt!	-	-
+1797793417	cmd	DaBotTwo	54	40172	dungeon.are	fighting	83	0	fight	nerve		You missed the nerve. // Your nerve pinch scratches A Night Gaunt.	-	-
+1797793419	cmd	DaBotTwo	54	40172	dungeon.are	fighting	83	0	fight	kick		Your kick scratches A Night Gaunt.	-	-
