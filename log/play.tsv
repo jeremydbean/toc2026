@@ -33851,3 +33851,11 @@
 1797733923	cmd	DaBotTwo	32	40210	dungeon.are	standing	69	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 32 (16/20 cleared), 101 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4259 experience, 149 quest points.	-	+
 1797733924	cmd	DaBotTwo	32	40211	dungeon.are	standing	69	0	-	south		A forest of pale stalks //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
 1797733925	cmd	DaBotTwo	32	40211	dungeon.are	standing	69	0	-	kill	foe	A Black Troll parries your attack. // Your punch DISEMBOWELS a Black Troll! // Your punch *** DEVASTATES *** a Black Troll!	-	-
+1797733959	got	DaBotTwo	32	40211	dungeon.are	39830	a Fine cloak	armor	32	489792	autoloot	corpse of a Black Troll
+1797733959	coin	DaBotTwo	32	40211	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	7081477256
+1797733959	coin	DaBotTwo	32	40211	dungeon.are	+62	loot	(violence)	corpse of a Black Troll	7081477318
+1797733959	cmd	DaBotTwo	32	40211	dungeon.are	standing	62	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 32 (17/20 cleared), 100 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4383 experience, 149 quest points.	-	+
+1797733960	cmd	DaBotTwo	32	40212	dungeon.are	standing	62	0	-	east		A hall of shelf fungus //   Something has been dragged through here, leaving a trail of crushed caps. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797733961	cmd	DaBotTwo	32	40213	dungeon.are	standing	62	0	-	north		A spore-choked shaft going down //   Puffballs the size of barrels lean against each other, ready to burst. // Shelf fungus juts from the rock in tiers like the steps of a stair.  A	-	+
+1797733963	cmd	DaBotTwo	32	40213	dungeon.are	standing	62	0	-	kill	foe	Your punch grazes Tamsin the Old Sentinel. // Your punch grazes Tamsin the Old Sentinel. // Tamsin the Old Sentinel dodges your attack.	-	-
+1797733984	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=29 mobs_fought=27 secs=900
