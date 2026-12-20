@@ -33146,3 +33146,12 @@
 1797731991	cmd	Trentlin	14	40066	dungeon.are	standing	86	0	-	compare	ro	A) a robe of Valhalla -- Magic, item level 14 // B) a Keen breastplate of the Hawk -- Magic, item level 13 (worn) //                        A            B	-	+
 1797731998	cmd	Trentlin	14	40066	dungeon.are	standing	86	0	-	read	rob	a robe of Valhalla, item level 14. // Quality: magic; made for a thief. // Found by Trentlin on floor 3 of Vaults of the Last Vigil, 2026-12-20.	-	+
 1797732002	cmd	Trentlin	14	40066	dungeon.are	standing	86	0	-	read	breas	a Keen breastplate of the Hawk, item level 13. // Quality: magic; made for a thief. // Found by Trentlin on floor 2 of Vaults of the Last Vigil, 2026-12-20.	-	+
+1797732007	cmd	Trentlin	14	40066	dungeon.are	standing	86	0	-	look		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797732009	cmd	Trentlin	14	40066	dungeon.are	standing	86	0	-	read	map	A tattered map of floor 3 of 4 of Vaults of the Last Vigil: //   [ ]-[ ]-[ ]         [H] [S]-[ ] //   [ ]-[ ]-[ ]         [ ]-[ ] [V]	-	+
+1797732012	cmd	Trentlin	14	40067	dungeon.are	standing	86	0	-	east		A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  A draught moves // along the floor, though there is no door to let it in.	-	+
+1797732014	coin	Trentlin	14	40067	dungeon.are	+2	loot	autogold	corpse of the putrid zombie	24271673006
+1797732014	cmd	Trentlin	14	40067	dungeon.are	standing	86	1	-	bs	z	Your backstab DISEMBOWELS the putrid zombie! // Your backstab devastates the putrid zombie! // Your backstab MUTILATES the putrid zombie!	-	+
+1797732016	cmd	Trentlin	14	40068	dungeon.are	standing	86	0	-	south		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797732017	cmd	Trentlin	14	40067	dungeon.are	standing	86	0	-	north		Luck is with you: you slip past an animated skeleton before it can lunge. // A choked tomb corridor //   Something has gnawed the edges of the burial shelves.  A draught moves	-	+
+1797732019	cmd	Trentlin	14	40067	dungeon.are	standing	86	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
+1797732024	cmd	Trentlin	14	40067	dungeon.are	standing	87	0	-	search		You search the walls carefully, but find nothing hidden here.	-	-
