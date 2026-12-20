@@ -33705,3 +33705,9 @@
 1797733364	cmd	Trentlin	16	40331	dungeon.are	standing	79	0	-	south		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.  Old pressure	-	+
 1797733364	cmd	Trentlin	16	40334	dungeon.are	standing	79	0	-	south		You choke and gag on noxious fumes that fill the air. // A bone-lined gallery //   Something has gnawed the edges of the burial shelves.  A draught moves	-	+
 1797733364	cmd	Trentlin	16	40338	dungeon.are	standing	79	0	-	south		Luck is with you: you slip past A mummy before it can lunge. // A stair going down //   Water drips from the ceiling and pools between the flagstones.  Faded	-	+
+1797733367	cmd	Trentlin	16	40338	dungeon.are	standing	79	0	-	look		A stair going down //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.  A narrow	-	+
+1797733368	cmd	Trentlin	16	40338	dungeon.are	standing	79	0	-	scan		A mummy                            -to the North.	-	-
+1797733370	refused	Trentlin	16	40338	dungeon.are	fighting	79	0	fight	bs	k	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797733371	cmd	Trentlin	16	40338	dungeon.are	fighting	79	0	fight	trip		You trip Krull the Ashen and Krull the Ashen goes down! // Your trip scratches Krull the Ashen.	-	-
+1797733377	cmd	Trentlin	16	40338	dungeon.are	fighting	77	0	fight	trip		You trip Krull the Ashen and Krull the Ashen goes down! // Your trip scratches Krull the Ashen.	-	-
+1797733384	cmd	Trentlin	16	40338	dungeon.are	fighting	77	0	fight	trip		You trip Krull the Ashen and Krull the Ashen goes down! // Your trip grazes Krull the Ashen.	-	-
