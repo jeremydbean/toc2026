@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-19.7"
+AP.VERSION = "2026-12-19.8"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -529,6 +529,9 @@ function AP:reset_all()
   self.infra_potion_word = nil -- carried infravision potion target
   self.healer_blocked_until = 0
   self.healer_trip_at = 0
+  self.hermie_available = false
+  self.hermie_buffed_at = nil
+  self.hermie_trip_at = nil
   self.has_light = false    -- true when a light is equipped (slot 0)
   self.light_item = nil     -- carried light item target (lantern/torch/ball)
   self.blinded = false
@@ -1944,6 +1947,13 @@ function AP:line(text)
     local long_cd = has(text, "You need a") or has(text, "You don't know")
         or has(text, "not trained") or has(text, "can only use")
     self.skill_cd[self.last_skill_cmd] = self:now() + (long_cd and 300 or 25)
+  elseif has(text, "Hermie glides down") or has(text, "WALKTO HERMIE")
+      or has(text, "visiting Oak Tree Square") then
+    self.hermie_available = true
+    self.hermie_buffed_at = nil
+    self:say("Hermie arrived in Oak Tree Square: will go get full spellup.")
+  elseif has(text, "Hermie closes her notebook") or has(text, "flies away from Oak Tree Square") then
+    self.hermie_available = false
   elseif has(text, "You don't have enough gold") then
     if self.errand and self.errand.kind == "healer" then
       self.healer_blocked_until = self:now() + 300
@@ -2860,6 +2870,14 @@ function AP:decide(now)
       self:wait(1.5)
       return
     end
+    if self.hermie_available and (not self.hermie_buffed_at or now - self.hermie_buffed_at &gt;= 1800)
+        and (not self.hermie_trip_at or now - self.hermie_trip_at &gt;= 60) then
+      self:say("waking for Hermie's full spellup.")
+      self:send("wake")
+      self.sleeping = false
+      self:wait(1)
+      return
+    end
     local poisoned = self.affects and (self.affects["poison"] or self.affects["plague"])
     if poisoned and (self:can_cast("cure poison") or self:can_cast("cure disease")
         or self.poison_potion_word
@@ -2979,6 +2997,34 @@ function AP:run_errand(now)
     self:say("errand (" .. tostring(e.kind) .. ") timed out: heading back to the hall.")
     self.errand = nil
     return false
+  end
+
+  -- Hermie errand: walk to Oak Tree Square (2401) and get a full spellup (HEAL ALL).
+  if e.kind == "hermie" then
+    if self.room == 2401 then
+      self:say("at Oak Tree Square: getting full spellup from Hermie.")
+      self:send("heal all")
+      self.hermie_buffed_at = now
+      self.hermie_available = false
+      self.errand = nil
+      self:wait(2)
+      return true
+    end
+    if not e.walkto_sent then
+      e.walkto_sent = true
+      e.walkto_at = now
+      self:say("walking to Hermie in Oak Tree Square.")
+      self:send("walkto hermie")
+      self:wait(3)
+      return true
+    end
+    if now - (e.walkto_at or now) &gt; 25 then
+      self.hermie_available = false
+      self.errand = nil
+      return false
+    end
+    self:wait(1)
+    return true
   end
 
   -- Healer errand: walk to the Temple Altar healer (4208) via WALKTO altar and cure afflictions.
@@ -3242,6 +3288,13 @@ function AP:tend_errands(now)
     self:say("afflicted (" .. (has_poison and "poison" or (has_plague and "disease" or "curse"))
              .. "): visiting the Temple Altar healer.")
     self:start_errand("healer", { room = 4208 })
+    self:wait(1)
+    return true
+  end
+
+  -- 1c. Hermie is in Oak Tree Square (2401): go grab a full spellup (HEAL ALL).
+  if self.hermie_available and (not self.hermie_buffed_at or now - self.hermie_buffed_at &gt;= 1800) then
+    self:start_errand("hermie", { room = 2401 })
     self:wait(1)
     return true
   end
@@ -3685,6 +3738,20 @@ function AP:decide_dungeon(now)
       self:wait(3)
       return
     end
+  end
+
+  -- Hermie arrived in Oak Tree Square: portal out for full spellup (HEAL ALL), then return.
+  if self.hermie_available and cfg.town_errands
+      and (not self.hermie_buffed_at or now - self.hermie_buffed_at &gt;= 1800)
+      and (not self.hermie_trip_at or now - self.hermie_trip_at &gt;= 60)
+      and (not self.portal_tried_at or now - self.portal_tried_at &gt;= 30) then
+    self.hermie_trip_at = now
+    self.portal_tried_at = now
+    self.return_to_dungeon = true
+    self:say("Hermie is in Oak Tree Square: opening dungeon portal for full spellup.")
+    self:send("dungeon portal")
+    self:wait(3)
+    return
   end
 
   -- Poisoned or diseased mid-dungeon: cast cure, quaff antidote, or portal out to the healer.

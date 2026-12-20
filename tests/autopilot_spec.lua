@@ -1948,5 +1948,37 @@ test("class combat skills: warrior and thief rotate learned skills", function()
   yes(has(t.take(), "trip"), "thief rotates to trip")
 end)
 
+test("Hermie arrival: portals out of dungeon, walks to Oak Tree Square, gets HEAL ALL, and returns", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { level = 31, class = "monk" })
+  b.ap:gmcp("Dungeon.Map", { run = 12, floor = 2, floors = 4, rooms = {} })
+  b.room(40001, { e = 40002 })
+  b.ap:line("A warm golden breeze sweeps through the realm as Hermie glides down into the center of Oak Tree Square!  (WALKTO HERMIE -- staying 1 hour)")
+  b.take()
+  b.tick(4)
+  yes(has(b.take(), "dungeon portal"), "opens dungeon portal when Hermie arrives")
+  yes(b.ap.return_to_dungeon, "marks return_to_dungeon for post-Hermie return")
+  -- Arrives in hall -> walks to Hermie.
+  b.ap.hall_upgraded = true
+  b.ap.hall_salvaged = true
+  b.ap.town_checked_lv = 31
+  b.room(39800)
+  b.take()
+  b.tick(4)
+  b.tick(2)
+  yes(has(b.take(), "walkto hermie"), "walks to Hermie via WALKTO hermie")
+  -- Arrives at Oak Tree Square (2401) -> gets full spellup.
+  b.room(2401)
+  b.take()
+  b.tick(4)
+  yes(has(b.take(), "heal all"), "requests full spellup (heal all) from Hermie")
+  -- Back in hall -> returns to dungeon.
+  b.room(39800)
+  b.take()
+  b.tick(4)
+  yes(has(b.take(), "dungeon return"), "returns to active dungeon after Hermie spellup")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)
