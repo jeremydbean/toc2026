@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-20.3"
+AP.VERSION = "2026-12-20.4"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -434,6 +434,7 @@ function AP:reset_all()
   self.last_skill_at = 0
   self.gm_skills = nil
   self.reading_practice_until = 0
+  self.practice_req_at = 0
   self.stat_maxed = {}
   self.last_train_stat = nil
   self.last_prac_skill = nil
@@ -792,7 +793,8 @@ function AP:start(mode)
   if self.cfg.town_errands then
     self:send("score")
   end
-  self.reading_practice_until = self:now() + 3
+  self.reading_practice_until = self:now() + 20
+  self.practice_req_at = self:now()
   self:send("practice")
   self:send("dungeon")
   self:wait(2)
@@ -1167,6 +1169,12 @@ function AP:gmcp(name, data)
       if not was then self.fight_started = self:now() end
     elseif was then
       self:after_fight()
+      if self.running and next(self.skill_pct or {}) == nil
+          and self:now() - (self.practice_req_at or 0) >= 15 then
+        self.reading_practice_until = self:now() + 20
+        self.practice_req_at = self:now()
+        self:send("practice")
+      end
     end
   elseif name == "Room.Chars" then
     self.chars = type(data.chars) == "table" and data.chars or {}
@@ -1562,7 +1570,8 @@ function AP:line(text)
   -- one "You raise a level!" a level, sent SPELLS nineteen times).
   if has(text, "You raise a level!") and self.running and self:now() > self.spells_until then
     self:read_spells()
-    self.reading_practice_until = self:now() + 3
+    self.reading_practice_until = self:now() + 20
+    self.practice_req_at = self:now()
     self:send("practice")
   end
   -- Hunger and thirst can appear together on one line (update.c hunger_thirst_tick).
