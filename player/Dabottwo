@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797733445
+LogO 1797733479
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 132229
+Plyd 132263
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,12 +50,12 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 20 372 31
-MeleeRatio 1169 372
+SkillDamage 18 373 32
+MeleeRatio 1186 373
 Scro 22
 Room 39800
 Dungeon 151 1797726744 20806 926 786
-DRenown 895 895 0 20807 25 20807 8 0 0 20807 2972 13 2 30 30 9 4 3 6 1 1 1 15 15 -
+DRenown 899 899 0 20807 29 20807 8 0 0 20807 2972 13 2 30 30 9 4 3 6 1 1 1 15 15 -
 DMastery drowned 2
 DMastery bandit 3
 DMastery frost 1
@@ -66,10 +66,10 @@ DMastery forge 2
 DMastery jungle 3
 DMastery crypt 3
 DMastery void 2
-HMV  546 731 678 695 396 403
+HMV  462 731 685 695 403 403
 NewGold 47
 NewPlat 7081
-NewCopp 1202
+NewCopp 1326
 NewSilv 50
 BankCP 0
 IntTime 1797648058
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1985
+AchKills 1987
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -151,7 +151,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 23
 AchCount dungeon-runs 24
-AchCount dungeon-floors 70
+AchCount dungeon-floors 71
 AchCount dungeon-bosses 24
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 2
@@ -161,7 +161,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797733445
+LastOut  1797733479
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -172,8 +172,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5826
-Exp  68942
+QuestPnts 5975
+Exp  69054
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -214,7 +214,7 @@ Hit   7
 Dam   9
 ACs 40 40 40 40
 Attr 18 13 18 18 21 8
-AMod 2 0 0 4 2 0
+AMod 2 0 0 3 2 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -233,7 +233,7 @@ Sk 7 'spear'
 Sk 3 'sword'
 Sk 15 'whip'
 Sk 80 'dodge'
-Sk 93 'hand to hand'
+Sk 95 'hand to hand'
 Sk 75 'kick'
 Sk 75 'trip'
 Sk 75 'nerve damage'
@@ -243,8 +243,8 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'sanctuary'  28   2   0   0        128          0
-AffD 'haste'  30   4   3   2    2097152          0
+AffD 'haste'  31   9   2   2    2097152          0
+AffD 'sanctuary'  28  59   0   0        128          0
 End
 
 #O
@@ -1898,6 +1898,41 @@ Cond 100
 Repd 0
 Val  31 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name grim legguards magic~
+ShD  Grim legguards~
+Desc Grim legguards lie here.~
+ExtF 64
+Wear -1
+Lev  32
+Cost 979584
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 32 -1 2 19 0 0
+ExDe grim legguards magic provenance~ Grim legguards, item level 32.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 151), 2026-12-20; serial 1797733445000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  32
+Cost 244896
+Cond 100
+Repd 0
+Val  32 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #STASH

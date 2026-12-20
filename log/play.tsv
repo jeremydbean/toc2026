@@ -33734,3 +33734,19 @@
 1797733449	cmd	DaBotTwo	32	40191	dungeon.are	standing	74	0	-	east		A forgotten shrine //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Every // step raises a puff of drifting spores that glitter in the dark.  A shrine	-	+
 1797733451	cmd	DaBotTwo	32	40191	dungeon.are	standing	74	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
 1797733452	cmd	DaBotTwo	32	40191	dungeon.are	standing	74	0	-	kill	foe	Your punch mauls a drow mage. // A drow mage parries your attack. // Your punch decimates a drow mage!	-	-
+1797733458	cmd	Trentlin	16	40338	dungeon.are	fighting	59	0	fight	trip		You trip Krull the Ashen and Krull the Ashen goes down! // Your trip scratches Krull the Ashen.	-	-
+1797733460	coin	Trentlin	16	40338	dungeon.are	+2	loot	autogold	corpse of Krull the Ashen	24272438684
+1797733472	skill	DaBotTwo	32	40191	dungeon.are	hand to hand	93	94	success	(violence)
+1797733475	skill	DaBotTwo	32	40191	dungeon.are	hand to hand	94	95	success	(violence)
+1797733476	cmd	Trentlin	16	40338	dungeon.are	standing	58	0	-	look	in co	Corpse of Krull the Ashen contains: //      a tarnished vault key //      a Fine knife	-	+
+1797733478	got	DaBotTwo	32	40191	dungeon.are	39837	a strong healing draught	potion	32	244896	autoloot	corpse of a drow mage
+1797733478	coin	DaBotTwo	32	40191	dungeon.are	+2	loot	autoloot	corpse of a drow mage	7081476266
+1797733478	coin	DaBotTwo	32	40191	dungeon.are	+60	loot	(violence)	corpse of a drow mage	7081476326
+1797733478	cmd	DaBotTwo	32	40191	dungeon.are	standing	62	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 32 (1/20 cleared), 108 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2544 experience, 149 quest points.	-	+
+1797733479	cmd	DaBotTwo	32	40192	dungeon.are	standing	63	0	-	north		A dripping fungal gallery //   The air is warm and wet, thick with a sweet, rotten smell.  A slow drip // feeds a pool skinned over with a scum of yellow slime.	-	+
+1797733480	got	Trentlin	16	40338	dungeon.are	39826	Warding sandals of Valhalla	armor	16	163328	get	corpse of Krull the Ashen
+1797733480	cmd	Trentlin	16	40338	dungeon.are	standing	59	0	-	get	sand cor	You get Warding sandals of Valhalla from corpse of Krull the Ashen. // Upgrade: +11% toughness over an empty slot.	-	-
+1797733481	cmd	DaBotTwo	32	40192	dungeon.are	standing	53	0	-	kill	foe	The giant zombie parries your attack. // The giant zombie dodges your attack. // Your punch MUTILATES the giant zombie!	-	-
+1797733481	got	Trentlin	16	40338	dungeon.are	39910	a chipped emerald	treasure	1	1	get	corpse of Krull the Ashen
+1797733481	cmd	Trentlin	16	40338	dungeon.are	standing	59	0	-	get	em co	You get a chipped emerald from corpse of Krull the Ashen.	-	-
+1797733482	cmd	Trentlin	16	40338	dungeon.are	standing	59	0	-	compare	sand	A) Warding sandals of Valhalla -- Magic, item level 16 // B) nothing -- the slot is empty //                        A            B	-	+
