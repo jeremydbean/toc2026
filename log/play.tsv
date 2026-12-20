@@ -35417,3 +35417,49 @@
 1797737949	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	compare	'fine cudgel'	A) a Fine cudgel -- Common, item level 40 // B) nothing -- the slot is empty //                        A            B	-	+
 1797737950	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	compare	'champions band valhalla'	A) a Champion's band of Valhalla -- Magic, item level 37 // B) a Superior signet of the Hawk -- Magic, item level 14 (worn) //                        A            B	-	+
 1797737952	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	compare	'runeguard armguards'	A) Runeguard armguards -- Rare, item level 19 // B) armguards of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797737953	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	1	-	wear	upgrade	You stop using a band of Valhalla. // You wear a Champion's band of Valhalla on your left finger. // You stop using a Champion's band of Valhalla.	-	+
+1797737953	item	DaBotTwo	41	39800	dungeon.are	39827	Warding gauntlets	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797737953	item	DaBotTwo	41	39800	dungeon.are	39825	Keen legguards	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797737953	item	DaBotTwo	41	39800	dungeon.are	39822	Sound fist wraps	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797737953	item	DaBotTwo	41	39800	dungeon.are	39823	a Plain breastplate	type=armor level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797737953	item	DaBotTwo	41	39800	dungeon.are	39820	a Fine cudgel	type=weapon level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797737953	item	DaBotTwo	41	39800	dungeon.are	39833	a Champion's band of Valhalla	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797737953	coin	DaBotTwo	41	39800	dungeon.are	+5494854	other	salvage	-	7102353622
+1797737953	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 6 pieces: 5p 49g 48s 54c.	-	-
+1797737954	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	remove	'armguards valhalla'	You stop using armguards of Valhalla.	-	-
+1797737954	item	DaBotTwo	41	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797737954	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	socket	'flawless amethyst' 'armguards valhalla'	Mirabel sets a flawless amethyst with a few quick turns of her pliers. // Armguards of Valhalla has 1 socket: //   1) a flawless amethyst	-	-
+1797737954	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	wear	'armguards valhalla'	You wear armguards of Valhalla on your arms.	-	-
+1797737955	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	remove	'band valhalla'	You stop using a band of Valhalla.	-	-
+1797737955	item	DaBotTwo	41	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797737955	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	socket	'clear ruby' 'band valhalla'	Mirabel sets a clear ruby with a few quick turns of her pliers. // A band of Valhalla has 1 socket: //   1) a clear ruby	-	-
+1797737956	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	wear	'band valhalla'	You wear a band of Valhalla on your left finger.	-	-
+1797737957	state	DaBotTwo	41	39800	dungeon.are	lvl=41 hp=469/898 mana=869/1096 mv=469/469 align=-796 exp=89683 coin=7102353622 bank=0 qp=6878 prac=72 train=6 stash=1/50 remorts=1
+1797737957	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	score		| Name:     DaBotTwo | Level:          41 | Class:      Monk | // | Played:   37 hours | Sex:          Male | Guild:      Monk | // | Age:      18 years | Race:        Human | Castle:     None |	-	+
+1797737957	cmd	DaBotTwo	41	39800	dungeon.are	standing	52	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               84%  	-	+
+1797737960	area	DaBotTwo	41	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	360	west
+1797737960	cmd	DaBotTwo	41	4649	dresden_xmas.are	standing	52	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797737961	cmd	DaBotTwo	41	2401	dresden_xmas.are	standing	52	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797737962	cmd	DaBotTwo	41	2402	dresden_xmas.are	standing	52	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797737963	cmd	DaBotTwo	41	2415	dresden_xmas.are	standing	52	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797737965	cmd	DaBotTwo	41	2470	dresden_xmas.are	standing	52	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797737966	cmd	DaBotTwo	41	2471	dresden_xmas.are	standing	52	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797737967	cmd	DaBotTwo	41	4319	dresden_xmas.are	standing	52	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797737968	cmd	DaBotTwo	41	4319	dresden_xmas.are	standing	52	0	-	train	hp	Your durability increases!	-	-
+1797737969	cmd	DaBotTwo	41	4319	dresden_xmas.are	standing	52	0	-	train	hp	Your durability increases!	-	-
+1797737970	cmd	DaBotTwo	41	4319	dresden_xmas.are	standing	53	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1797737971	cmd	DaBotTwo	41	4319	dresden_xmas.are	standing	53	0	-	train	hp	Your durability increases!	-	-
+1797737972	cmd	DaBotTwo	41	4319	dresden_xmas.are	standing	54	0	-	train	hp	Your durability increases!	-	-
+1797737973	cmd	DaBotTwo	41	4319	dresden_xmas.are	standing	54	0	-	train	hp	Your durability increases!	-	-
+1797737974	cmd	DaBotTwo	41	2471	dresden_xmas.are	standing	55	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797737976	cmd	DaBotTwo	41	2470	dresden_xmas.are	standing	55	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797737977	cmd	DaBotTwo	41	2415	dresden_xmas.are	standing	55	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797737978	cmd	DaBotTwo	41	2402	dresden_xmas.are	standing	55	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797737979	cmd	DaBotTwo	41	2401	dresden_xmas.are	standing	55	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797737981	cmd	DaBotTwo	41	4649	dresden_xmas.are	standing	55	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797737982	area	DaBotTwo	41	39800	dungeon.are	dresden_xmas.are	dungeon.are	22	east
+1797737982	cmd	DaBotTwo	41	39800	dungeon.are	standing	55	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797737985	cmd	DaBotTwo	41	39800	dungeon.are	standing	55	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797737985	area	DaBotTwo	41	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1797738002	cmd	DaBotTwo	41	4805	dresden_xmas.are	standing	56	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               84%  	-	+
+1797738003	cmd	DaBotTwo	41	4805	dresden_xmas.are	standing	56	0	-	practice	sword max	But there is no one here to teach you!	-	-
