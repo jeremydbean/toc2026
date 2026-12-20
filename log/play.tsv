@@ -32198,3 +32198,27 @@
 1797725494	cmd	Ravagger	23	632	ofcol.are	standing	40	0	-	east		The door is closed.	-	-
 1797725494	area	DaBotTwo	30	39800	dungeon.are	dresden_xmas.are	dungeon.are	25	east
 1797725494	cmd	DaBotTwo	30	39800	dungeon.are	standing	60	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797725495	cmd	Ravagger	23	632	ofcol.are	standing	40	0	-	open		Open what?	-	-
+1797725496	cmd	Ravagger	23	632	ofcol.are	standing	40	0	-	east		The door is closed.	-	-
+1797725497	cmd	DaBotTwo	30	39800	dungeon.are	standing	60	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797725497	area	DaBotTwo	30	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1797725499	cmd	Ravagger	23	632	ofcol.are	standing	40	0	-	open	e	Ok.	-	-
+1797725500	cmd	Ravagger	23	633	ofcol.are	standing	40	0	-	east		House //   You are in a house.  The living room and kitchen are all bundled into // this room.  There is a bedroom south of here.  The exit is west.	-	+
+1797725502	cmd	Ravagger	23	634	ofcol.are	standing	40	0	-	south		Bedroom //   You are in a bedroom.  There isn't much of interest here except for a bed // and a dresser.  The main room of the house is north of here.	-	+
+1797725504	cmd	Ravagger	23	633	ofcol.are	standing	40	0	-	north		House //   You are in a house.  The living room and kitchen are all bundled into // this room.  There is a bedroom south of here.  The exit is west.	-	+
+1797725505	cmd	Ravagger	23	632	ofcol.are	standing	40	0	-	west		Impy Way //   You are on Impy Way.  Houses are to the east and west of here.  Impy Way // continues north and south.  There are many people walking along the streets.	-	+
+1797725506	cmd	Ravagger	23	625	ofcol.are	standing	40	0	-	south		Impy Way //   You are on Impy Way.  East and west of you are big houses.  Impy Way // continues north and reaches a big intersection south.  Children are running to	-	+
+1797725507	cmd	Ravagger	23	601	ofcol.are	standing	40	0	-	south		The Big Intersection //   You are in the big intersection between Raff Way and Impy Way.  Crowds  // of people walk past you as they go on their daily tasks.  Raff Way continues	-	+
+1797725510	cmd	Ravagger	23	666	ofcol.are	standing	40	0	-	east		Raff Way //   You are on Raff Way.  To the west, you can see a big intersection.  To  // the east, you see Raff Way continue toward the Golden Citadel.  There are 	-	+
+1797725510	cmd	Ravagger	23	667	ofcol.are	standing	40	0	-	east		Raff Way //   You are on Raff Way.  Raff Way continues west to the city of Ofcol.  To  // the east, you see Raff Way continue toward the Golden Citadel.  There are 	-	+
+1797725511	cmd	Ravagger	23	699	ofcol.are	standing	40	0	-	east		It is pitch black ...  // You see glowing red eyes watching YOU! // You see glowing red eyes watching YOU!	-	+
+1797725513	cmd	Ravagger	23	667	ofcol.are	standing	40	0	-	west		Raff Way //   You are on Raff Way.  Raff Way continues west to the city of Ofcol.  To  // the east, you see Raff Way continue toward the Golden Citadel.  There are 	-	+
+1797725514	cmd	DaBotTwo	30	4805	dresden_xmas.are	standing	60	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               80%  	-	+
+1797725515	cmd	DaBotTwo	30	4805	dresden_xmas.are	standing	60	0	-	practice	sword max	But there is no one here to teach you!	-	-
+1797725517	cmd	Ravagger	23	699	ofcol.are	standing	40	0	-	east		It is pitch black ...  // You see glowing red eyes watching YOU! // You see glowing red eyes watching YOU!	-	+
+1797725517	cmd	DaBotTwo	30	4805	dresden_xmas.are	standing	60	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797725518	cmd	Ravagger	23	698	ofcol.are	standing	40	0	-	east		Inside the Entrance to the Golden Citadel //   You are inside the entrance to the Golden Citadel.  Rich golden tapestries // line the walls, and golden tiles cover the floors.  The exit to this citadel is	-	+
+1797725520	cmd	DaBotTwo	30	4806	dresden_xmas.are	standing	60	0	-	practice		axe                  8%  dagger              20%  flail                6%   // mace                80%  polearm              3%  spear                7%   // sword                3%  whip                15%  dodge               80%  	-	+
+1797725521	cmd	DaBotTwo	30	4806	dresden_xmas.are	standing	60	0	-	practice	sword max	But there is no one here to teach you!	-	-
+1797725522	cmd	Ravagger	23	679	ofcol.are	standing	40	0	-	east		A Hallway of the Golden Citadel //   You are in a hallway of the Golden Citadel.  Gold tiles cover the floors, // and rich golden tapestries drape the walls.  Servants in golden livery pass you	-	+
+1797725523	cmd	DaBotTwo	30	4806	dresden_xmas.are	standing	60	0	-	walkto	master movement	You set off for Master of Movement (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
