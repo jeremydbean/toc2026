@@ -40873,3 +40873,18 @@
 1797754082	laid	-	0	0	-	1528	herb	41	a sprig of mistletoe	20544	emerald.are	scatter
 1797754082	laid	-	0	0	-	1529	component	68	a gorgon's horn	29015	korzath1.are	scatter
 1797754085	cmd	DaBotTwo	52	40007	dungeon.are	fighting	42	0	fight	kick		Your kick wounds Ulfric the Watchful.	-	-
+1797754088	cmd	DaBotTwo	52	40007	dungeon.are	fighting	42	0	fight	kick		Your kick decimates Ulfric the Watchful!	-	-
+1797754091	got	DaBotTwo	52	40007	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Ulfric the Watchful
+1797754091	got	DaBotTwo	52	40007	dungeon.are	39823	Ironmail, a robe	armor	52	56243616	autoloot	corpse of Ulfric the Watchful
+1797754091	coin	DaBotTwo	52	40007	dungeon.are	+1	loot	autoloot	corpse of Ulfric the Watchful	7452309366
+1797754091	coin	DaBotTwo	52	40007	dungeon.are	+102	loot	kick	corpse of Ulfric the Watchful	7452309468
+1797754091	cmd	DaBotTwo	52	40007	dungeon.are	fighting	43	2	fight	kick		Your kick mauls Ulfric the Watchful. // Ulfric the Watchful is DEAD!! // You receive 271 experience points.	-	+
+1797754094	cmd	DaBotTwo	52	40007	dungeon.are	standing	43	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 51 (12/16 cleared), 229 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 1502 experience, 16 quest points.	-	+
+1797754095	cmd	DaBotTwo	52	40007	dungeon.are	standing	43	0	-	wear	'ironmail robe'	You stop using a Grim robe of Branani. // You wear Ironmail, a robe on your body.	-	-
+1797754095	cmd	DaBotTwo	52	40007	dungeon.are	standing	42	0	-	wear	'ironmail robe'	You do not have that item.	-	-
+1797754095	cmd	DaBotTwo	52	40008	dungeon.are	standing	42	0	-	south		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797754096	cmd	DaBotTwo	52	40009	dungeon.are	standing	42	0	-	south		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.	-	+
+1797754098	cmd	DaBotTwo	52	40016	dungeon.are	standing	42	0	-	east		A narrow smugglers' passage //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797754099	cmd	DaBotTwo	52	40017	dungeon.are	standing	42	0	-	north		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797754100	cmd	DaBotTwo	52	40018	dungeon.are	standing	42	0	-	east		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797754101	cmd	DaBotTwo	52	40018	dungeon.are	standing	42	0	-	sleep		You go to sleep.	-	-
