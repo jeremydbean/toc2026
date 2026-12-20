@@ -35391,3 +35391,22 @@
 1797737901	cmd	DaBotTwo	41	40114	dungeon.are	fighting	59	0	fight	kick		Your kick hits Corran Ashfell Lord of the Low Vaults.	-	-
 1797737904	cmd	DaBotTwo	41	40114	dungeon.are	fighting	57	0	fight	kick		Your kick devastates Corran Ashfell Lord of the Low Vaults!	-	-
 1797737907	cmd	DaBotTwo	41	40114	dungeon.are	fighting	57	0	fight	time		It is 12 o'clock pm, Day of Freedom, 32nd the Month of the Frost Giant. // TOC started up at Sat Dec 19 12:18:04 2026 // The system time is Sun Dec 20 03:38:27 2026	-	+
+1797737907	cmd	DaBotTwo	41	40114	dungeon.are	fighting	57	0	fight	kick		Your kick devastates Corran Ashfell Lord of the Low Vaults!	-	-
+1797737910	cmd	DaBotTwo	41	40114	dungeon.are	fighting	56	0	fight	kick		Your kick grazes Corran Ashfell Lord of the Low Vaults.	-	-
+1797737913	cmd	DaBotTwo	41	40114	dungeon.are	fighting	55	0	fight	kick		Your kick misses Corran Ashfell Lord of the Low Vaults.	-	-
+1797737916	cmd	DaBotTwo	41	40114	dungeon.are	fighting	55	0	fight	kick		Your kick injures Corran Ashfell Lord of the Low Vaults.	-	-
+1797737919	skill	DaBotTwo	41	40114	dungeon.are	kick	83	84	success	kick
+1797737919	cmd	DaBotTwo	41	40114	dungeon.are	fighting	55	0	fight	kick		Your kick scratches Corran Ashfell Lord of the Low Vaults. // You have become better at kick!	-	-
+1797737922	cmd	DaBotTwo	41	40114	dungeon.are	fighting	54	0	fight	kick		Your kick misses Corran Ashfell Lord of the Low Vaults.	-	-
+1797737925	cmd	DaBotTwo	41	40114	dungeon.are	fighting	52	0	fight	kick		Your kick hits Corran Ashfell Lord of the Low Vaults.	-	-
+1797737928	cmd	DaBotTwo	41	40114	dungeon.are	fighting	52	0	fight	kick		Your kick scratches Corran Ashfell Lord of the Low Vaults.	-	-
+1797737931	cmd	DaBotTwo	41	40114	dungeon.are	fighting	52	0	fight	kick		Your kick hits Corran Ashfell Lord of the Low Vaults.	-	-
+1797737934	cmd	DaBotTwo	41	40114	dungeon.are	fighting	51	0	fight	kick		Your kick grazes Corran Ashfell Lord of the Low Vaults.	-	-
+1797737935	got	DaBotTwo	41	40114	dungeon.are	39827	Warding gauntlets	armor	41	1255092	autoloot	corpse of Corran Ashfell Lord of the Low Vaults
+1797737935	got	DaBotTwo	41	40114	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	autoloot	corpse of Corran Ashfell Lord of the Low Vaults
+1797737935	coin	DaBotTwo	41	40114	dungeon.are	+2	loot	autoloot	corpse of Corran Ashfell Lord of the Low Vaults	7096858690
+1797737935	coin	DaBotTwo	41	40114	dungeon.are	+78	loot	(violence)	corpse of Corran Ashfell Lord of the Low Vaults	7096858768
+1797737937	cmd	DaBotTwo	41	40114	dungeon.are	standing	51	0	-	dungeon		Vaults of the Last Vigil, floor 4 of 4 at level 39 (23/23 cleared), 222 min left. // This run: +4.0 levels (cap 0), 13011 experience, 492 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797737937	item	DaBotTwo	41	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=66 cond=100 inside=0	dungeon
+1797737937	cmd	DaBotTwo	41	39800	dungeon.are	standing	51	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797737937	cmd	DaBotTwo	41	39800	dungeon.are	standing	51	0	-	dungeon	leave	You are not in a dungeon.	-	-

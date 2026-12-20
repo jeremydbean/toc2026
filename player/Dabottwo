@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797737902
+LogO 1797737937
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 136686
+Plyd 136721
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,12 +50,12 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 65 486 41
-MeleeRatio 1051 486
+SkillDamage 68 487 41
+MeleeRatio 1038 487
 Scro 22
 Room 39800
-Dungeon 154 1797738016 20806 926 786
-DRenown 955 955 0 20807 55 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
+Dungeon 0 1797738016 20806 926 786
+DRenown 965 965 0 20807 65 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
 DMastery drowned 2
 DMastery bandit 3
 DMastery frost 1
@@ -64,12 +64,12 @@ DMastery cave 3
 DMastery ember 2
 DMastery forge 2
 DMastery jungle 3
-DMastery crypt 3
+DMastery crypt 4
 DMastery void 2
-HMV  542 898 859 1096 454 469
+HMV  460 898 859 1096 454 469
 NewGold 85
 NewPlat 7096
-NewCopp 1488
+NewCopp 1568
 NewSilv 72
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2102
+AchKills 2103
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -152,9 +152,9 @@ Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 23
-AchCount dungeon-runs 25
+AchCount dungeon-runs 26
 AchCount dungeon-floors 75
-AchCount dungeon-bosses 25
+AchCount dungeon-bosses 26
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 2
 AchCount gems-combined 18
@@ -163,7 +163,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797737902
+LastOut  1797737937
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -175,7 +175,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6878
-Exp  88732
+Exp  89683
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -237,7 +237,7 @@ Sk 3 'sword'
 Sk 15 'whip'
 Sk 84 'dodge'
 Sk 100 'hand to hand'
-Sk 83 'kick'
+Sk 84 'kick'
 Sk 75 'trip'
 Sk 75 'nerve damage'
 Sk 77 'meditation'
@@ -2257,6 +2257,36 @@ ExDe keen legguards magic provenance~ Keen legguards, item level 41.
 Quality: magic; made for a monk.
 Found by DaBotTwo on floor 4 of Vaults of the Last Vigil (run 154), 2026-12-20; serial 1797737872000.
 ~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name warding gauntlets magic~
+ShD  Warding gauntlets~
+Desc Warding gauntlets lie here.~
+ExtF 64
+Wear -1
+Lev  41
+Cost 1255092
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 41 -1 -7 17 0 0
+ExDe warding gauntlets magic provenance~ Warding gauntlets, item level 41.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 4 of Vaults of the Last Vigil (run 154), 2026-12-20; serial 1797737935000.
+~
+End
+
+#O
+Vnum 39924
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #STASH
