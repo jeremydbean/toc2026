@@ -41955,3 +41955,23 @@
 1797757793	cmd	DaBotTwo	52	40093	dungeon.are	standing	40	0	-	west		A Healing Room //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.  This is a	-	+
 1797757794	cmd	DaBotTwo	52	40093	dungeon.are	standing	40	0	-	sleep		You go to sleep.	-	-
 1797757984	cmd	DaBotTwo	52	40093	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1797757985	cmd	DaBotTwo	52	40092	dungeon.are	standing	98	0	-	west		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797757987	cmd	DaBotTwo	52	40099	dungeon.are	standing	98	0	-	north		A rigged corridor //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797757988	cmd	DaBotTwo	52	40099	dungeon.are	standing	98	0	-	kill	foe	Your punch *** DEVASTATES *** An Assassin! // An Assassin parries your attack. // An Assassin parries your attack.	-	-
+1797757991	cmd	DaBotTwo	52	40099	dungeon.are	fighting	97	0	fight	kick		Your kick injures An Assassin.	-	-
+1797757994	cmd	DaBotTwo	52	40099	dungeon.are	fighting	96	0	fight	kick		Your kick injures An Assassin.	-	-
+1797757996	cmd	DaBotTwo	52	40099	dungeon.are	fighting	95	0	fight	kick		Your kick scratches An Assassin.	-	-
+1797757999	cmd	DaBotTwo	52	40099	dungeon.are	fighting	94	0	fight	kick		Your kick grazes An Assassin.	-	-
+1797758002	cmd	DaBotTwo	52	40099	dungeon.are	fighting	94	0	fight	kick		Your kick wounds An Assassin.	-	-
+1797758005	cmd	DaBotTwo	52	40099	dungeon.are	fighting	94	0	fight	kick		Your kick maims An Assassin!	-	-
+1797758008	cmd	DaBotTwo	52	40099	dungeon.are	fighting	93	0	fight	kick		Your kick scratches An Assassin.	-	-
+1797758011	cmd	DaBotTwo	52	40099	dungeon.are	fighting	93	0	fight	kick		Your kick decimates An Assassin!	-	-
+1797758014	coin	DaBotTwo	52	40099	dungeon.are	+2	loot	autoloot	corpse of An Assassin	7536674814
+1797758014	coin	DaBotTwo	52	40099	dungeon.are	+100	loot	(violence)	corpse of An Assassin	7536674914
+1797758014	cmd	DaBotTwo	52	40099	dungeon.are	standing	91	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 52 (14/27 cleared), 164 min left. // Floor 4 is Haunted: This floor is haunted: the restless dead walk among its creatures. // Below waits Ironjaw Brask the Ransom-Taker: Fire Enchanted.	-	+
+1797758015	cmd	DaBotTwo	52	40100	dungeon.are	standing	91	0	-	north		You sweat profusely, and your skin burns. // You injure yourself. // A forgotten shrine	-	+
+1797758016	cmd	DaBotTwo	52	40100	dungeon.are	standing	90	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797758018	cmd	DaBotTwo	52	40100	dungeon.are	standing	90	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ a stealthy thief! // A stealthy thief parries your attack. // Your punch DISEMBOWELS a stealthy thief!	-	-
+1797758021	cmd	DaBotTwo	52	40100	dungeon.are	fighting	91	0	fight	kick		Your kick grazes a stealthy thief.	-	-
+1797758023	skill	DaBotTwo	52	40100	dungeon.are	dodge	91	92	success	(violence)
+1797758023	cmd	DaBotTwo	52	40100	dungeon.are	fighting	91	0	fight	kick		Your kick DISEMBOWELS a stealthy thief!	-	-
