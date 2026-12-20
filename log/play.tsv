@@ -41395,3 +41395,37 @@
 1797755999	cmd	DaBotTwo	52	40066	dungeon.are	standing	59	0	-	kill	foe	Your punch wounds The First Mate. // The First Mate parries your attack. // Your punch mauls The First Mate.	-	-
 1797756001	cmd	DaBotTwo	52	40066	dungeon.are	fighting	59	0	fight	kick		Your kick wounds The First Mate.	-	-
 1797756004	cmd	DaBotTwo	52	40066	dungeon.are	fighting	58	0	fight	kick		Your kick mauls The First Mate.	-	-
+1797756007	cmd	DaBotTwo	52	40066	dungeon.are	fighting	55	0	fight	kick		Your kick scratches The First Mate.	-	-
+1797756010	cmd	DaBotTwo	52	40066	dungeon.are	fighting	55	0	fight	kick		Your kick scratches The First Mate.	-	-
+1797756013	cmd	DaBotTwo	52	40066	dungeon.are	fighting	56	0	fight	kick		Your kick mauls The First Mate.	-	-
+1797756016	cmd	DaBotTwo	52	40066	dungeon.are	fighting	54	0	fight	kick		Your kick devastates The First Mate!	-	-
+1797756016	coin	DaBotTwo	52	40066	dungeon.are	+2	loot	autoloot	corpse of The First Mate	7494491935
+1797756016	coin	DaBotTwo	52	40066	dungeon.are	+100	loot	(violence)	corpse of The First Mate	7494492035
+1797756019	cmd	DaBotTwo	52	40066	dungeon.are	standing	54	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 52 (6/20 cleared), 197 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4640 experience, 38 quest points.	-	+
+1797756020	cmd	DaBotTwo	52	40066	dungeon.are	standing	54	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797756020	cmd	DaBotTwo	52	40066	dungeon.are	standing	92	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797756021	cmd	DaBotTwo	52	40067	dungeon.are	standing	100	0	-	west		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
+1797756023	cmd	DaBotTwo	52	40067	dungeon.are	standing	100	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ The pirate! // The pirate parries your attack. // Your punch ^^^ DESTROYS ^^^ The pirate!	-	-
+1797756025	cmd	DaBotTwo	52	40067	dungeon.are	fighting	100	0	fight	kick		Your kick wounds The pirate.	-	-
+1797756028	cmd	DaBotTwo	52	40067	dungeon.are	fighting	100	0	fight	kick		Your kick scratches The pirate.	-	-
+1797756031	cmd	DaBotTwo	52	40067	dungeon.are	fighting	100	0	fight	kick		Your kick decimates The pirate!	-	-
+1797756034	cmd	DaBotTwo	52	40067	dungeon.are	fighting	100	0	fight	kick		Your kick devastates The pirate!	-	-
+1797756038	cmd	DaBotTwo	52	40067	dungeon.are	fighting	98	0	fight	kick		Your kick mauls The pirate.	-	-
+1797756040	got	DaBotTwo	52	40067	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of The pirate
+1797756040	coin	DaBotTwo	52	40067	dungeon.are	+2	loot	autoloot	corpse of The pirate	7494492037
+1797756040	coin	DaBotTwo	52	40067	dungeon.are	+100	loot	(violence)	corpse of The pirate	7494492137
+1797756041	cmd	DaBotTwo	52	40067	dungeon.are	standing	98	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 52 (7/20 cleared), 197 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4740 experience, 38 quest points.	-	+
+1797756042	cmd	DaBotTwo	52	40067	dungeon.are	standing	98	0	-	unlock	north	*Click*	-	-
+1797756042	cmd	DaBotTwo	52	40067	dungeon.are	standing	98	0	-	open	north	Ok.	-	-
+1797756042	cmd	DaBotTwo	52	40068	dungeon.are	standing	98	0	-	north		A locked strongroom //   Arrow slits look out onto nothing but rock and darkness.  The smell of // stale ale and old sweat hangs heavy in the air.  An iron-bound chest sits	-	+
+1797756044	cmd	DaBotTwo	52	40068	dungeon.are	standing	98	0	-	unlock	chest	*Click*	-	-
+1797756044	cmd	DaBotTwo	52	40068	dungeon.are	standing	98	0	-	open	chest	Ok.	-	-
+1797756044	got	DaBotTwo	52	40068	dungeon.are	39832	Hollowband, an armband	armor	52	56243616	get	an iron-bound chest
+1797756044	coin	DaBotTwo	52	40068	dungeon.are	+42180000	loot	get	an iron-bound chest	7536672137
+1797756044	cmd	DaBotTwo	52	40068	dungeon.are	standing	98	0	-	get	all chest	You get Hollowband, an armband from an iron-bound chest. // Not an upgrade: +1% toughness over Hollowcuff, a cuff (+1 hidden). // You get 4218 gold coins from an iron-bound chest.	-	-
+1797756046	cmd	DaBotTwo	52	40067	dungeon.are	standing	98	0	-	south		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
+1797756047	cmd	DaBotTwo	52	40069	dungeon.are	standing	98	0	-	south		A drinking den //   Somewhere a dog barks, and somebody curses it into silence.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1797756049	cmd	DaBotTwo	52	40069	dungeon.are	standing	98	0	-	kill	foe	The Hired Assassin Guard dodges your attack. // Your punch MUTILATES The Hired Assassin Guard! // Your punch *** DEVASTATES *** The Hired Assassin Guard!	-	-
+1797756050	laid	-	0	0	-	1650	component	58	some pixie dust	7520	astral.are	scatter
+1797756052	cmd	DaBotTwo	52	40069	dungeon.are	fighting	97	0	fight	kick		Your kick decimates The Hired Assassin Guard!	-	-
+1797756054	cmd	DaBotTwo	52	40069	dungeon.are	fighting	97	0	fight	kick		Your kick hits The Hired Assassin Guard.	-	-
