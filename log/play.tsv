@@ -49217,3 +49217,25 @@
 1797785171	cmd	DaBotTwo	54	40160	dungeon.are	standing	75	11	-	dungeon	start	Found for you: Moth-eaten vambraces. // Not an upgrade: -1% damage per round over armguards of Valhalla. // Found for you: Stout sandals of the Hawk.	-	+
 1797785174	cmd	DaBotTwo	54	40160	dungeon.are	standing	75	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797785176	cmd	DaBotTwo	54	40161	dungeon.are	standing	75	0	-	south		A forgotten shrine //   Strands of black weed hang from the ceiling, dripping.  The floor is // slick with green slime.  A shrine of pale stone glows faintly above the	-	+
+1797785177	cmd	DaBotTwo	54	40161	dungeon.are	standing	75	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797785179	cmd	DaBotTwo	54	40161	dungeon.are	standing	75	0	-	kill	foe	A giant eel dodges your attack. // Your punch <<< ERADICATES >>> a giant eel! // A giant eel dodges your attack.	-	-
+1797785182	cmd	DaBotTwo	54	40161	dungeon.are	fighting	76	0	fight	kick		Your kick grazes a giant eel.	-	-
+1797785184	cmd	DaBotTwo	54	40161	dungeon.are	fighting	76	0	fight	kick		Your kick injures a giant eel.	-	-
+1797785187	cmd	DaBotTwo	54	40161	dungeon.are	fighting	76	0	fight	kick		Your kick hits a giant eel.	-	-
+1797785190	cmd	DaBotTwo	54	40161	dungeon.are	fighting	73	0	fight	kick		Your kick injures a giant eel.	-	-
+1797785194	cmd	DaBotTwo	54	40161	dungeon.are	fighting	72	0	fight	kick		Your kick injures a giant eel.	-	-
+1797785197	cmd	DaBotTwo	54	40161	dungeon.are	fighting	73	0	fight	kick		Your kick grazes a giant eel.	-	-
+1797785200	cmd	DaBotTwo	54	40161	dungeon.are	fighting	73	0	fight	kick		Your kick decimates a giant eel!	-	-
+1797785203	cmd	DaBotTwo	54	40161	dungeon.are	fighting	73	0	fight	kick		Your kick scratches a giant eel.	-	-
+1797785206	cmd	DaBotTwo	54	40161	dungeon.are	fighting	74	0	fight	kick		Your kick wounds a giant eel.	-	-
+1797785209	cmd	DaBotTwo	54	40161	dungeon.are	fighting	72	0	fight	kick		Your kick hits a giant eel.	-	-
+1797785211	got	DaBotTwo	54	40161	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a giant eel
+1797785211	coin	DaBotTwo	54	40161	dungeon.are	+1	loot	autoloot	corpse of a giant eel	8163619828
+1797785211	coin	DaBotTwo	54	40161	dungeon.are	+102	loot	(violence)	corpse of a giant eel	8163619930
+1797785212	laid	-	0	0	-	1109	herb	51	a piece of kelp	1711	wyvern.are	scatter
+1797785212	laid	-	0	0	-	1110	herb	45	a sarsaparilla vine	1624	wyvern.are	scatter
+1797785212	laid	-	0	0	-	1111	component	61	a mummy's wrapping	13211	solace.are	scatter
+1797785212	cmd	DaBotTwo	54	40161	dungeon.are	standing	72	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 54 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797785213	cmd	DaBotTwo	54	40164	dungeon.are	standing	72	0	-	east		A half-sunken colonnade //   Small things dart away through the water at your feet.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1797785214	cmd	DaBotTwo	54	40164	dungeon.are	standing	72	0	-	kill	foe	Your punch === OBLITERATES === Thessaly the Hungering! // Thessaly the Hungering parries your attack. // Your punch hits Thessaly the Hungering.	-	-
+1797785217	cmd	DaBotTwo	54	40164	dungeon.are	fighting	69	0	fight	kick		Your kick scratches Thessaly the Hungering.	-	-
