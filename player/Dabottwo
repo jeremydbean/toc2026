@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797756093
+LogO 1797756147
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 154876
+Plyd 154930
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 128 766 52
-MeleeRatio 1185 766
+SkillDamage 127 768 52
+MeleeRatio 1173 768
 Scro 22
 Room 39800
 Dungeon 159 1797754611 20807 135 786
@@ -66,10 +66,10 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  1063 1235 1360 1360 546 546
+HMV  945 1235 1360 1360 546 546
 NewGold 8466
 NewPlat 7452
-NewCopp 4039
+NewCopp 4243
 NewSilv 82
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2382
+AchKills 2384
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -164,7 +164,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797756093
+LastOut  1797756147
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -176,7 +176,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3188
-Exp  124347
+Exp  124586
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -246,10 +246,10 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'sanctuary'   0  51   0   0        128          0
-AffD 'haste'   0  51   4   2    2097152          0
-AffD 'sanctuary'   0  51   0   0        128          0
-AffD 'haste'   0  51   4   2    2097152          0
+AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'haste'   0  50   4   2    2097152          0
+AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'haste'   0  50   4   2    2097152          0
 End
 
 #O
@@ -2963,6 +2963,24 @@ Affect -1 52 -1 2 1 0 0
 ExDe hollowband armband rare provenance~ Hollowband, an armband, item level 52.
 Quality: rare; made for a monk.
 Found by DaBotTwo on floor 3 of The Robbers' Roost (run 159), 2026-12-20; serial 1797755612000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sound pendant common~
+ShD  a Sound pendant~
+Desc A Sound pendant lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe sound pendant common provenance~ a Sound pendant, item level 52.
+Quality: common; made for a monk.
+Found by DaBotTwo on floor 3 of The Robbers' Roost (run 159), 2026-12-20; serial 1797756140000.
 ~
 End
 
