@@ -34346,3 +34346,15 @@
 1797736396	cmd	DaBotTwo	34	40274	dungeon.are	fighting	36	0	fight	kick		Your kick misses The nasty, old troll.	-	-
 1797736399	cmd	DaBotTwo	34	40274	dungeon.are	fighting	35	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
 1797736402	cmd	DaBotTwo	34	40274	dungeon.are	fighting	33	0	fight	kick		Your kick misses The nasty, old troll.	-	-
+1797736403	got	DaBotTwo	34	40274	dungeon.are	39823	a Rusted hauberk	armor	34	520404	autoloot	corpse of The nasty, old troll
+1797736403	coin	DaBotTwo	34	40274	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	7083728746
+1797736403	coin	DaBotTwo	34	40274	dungeon.are	+64	loot	(violence)	corpse of The nasty, old troll	7083728810
+1797736405	cmd	DaBotTwo	34	40274	dungeon.are	standing	33	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 34 (2/23 cleared), 59 min left. // Below waits Old Puffcap Grandfather of the Bloom: Stoneskin. // This run: +3.2 levels (cap 0), 6870 experience, 407 quest points.	-	+
+1797736405	cmd	DaBotTwo	34	40274	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
+1797736433	cmd	DaBotTwo	34	40274	dungeon.are	sleeping	33	0	-	wake		You wake and stand up.	-	-
+1797736434	cmd	DaBotTwo	34	39800	dungeon.are	standing	33	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1797736437	cmd	DaBotTwo	34	39800	dungeon.are	standing	33	0	-	compare	'rusted hauberk'	A) a Rusted hauberk -- Junk, item level 34 // B) a jerkin of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
+1797736438	cmd	DaBotTwo	34	39800	dungeon.are	standing	33	0	-	compare	'cracked gauntlets'	A) Cracked gauntlets -- Junk, item level 34 // B) Irongrasp gloves -- Rare, item level 15 (worn) (+1 hidden) //                        A            B	-	+
+1797736440	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'stout hood'	A) a Stout hood -- Magic, item level 33 // B) a Lucky circlet -- Magic, item level 33 (worn) //                        A            B	-	+
+1797736441	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'frayed girdle'	A) a Frayed girdle -- Junk, item level 33 // B) a girdle of Draga -- Magic, item level 24 (worn) //                        A            B	-	+
+1797736443	cmd	DaBotTwo	34	39800	dungeon.are	standing	35	0	-	compare	'doombrace sleeves'	A) Doombrace sleeves -- Rare, item level 32 (+1 hidden) // B) Runeguard armguards -- Rare, item level 19 (worn) //                        A            B	-	+
