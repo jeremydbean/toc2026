@@ -33110,3 +33110,9 @@
 1797731904	cmd	Trentlin	13	40054	dungeon.are	fighting	88	0	fight	trip		Your trip misses Vashti the Barred Way.	-	-
 1797731916	got	Trentlin	13	40054	dungeon.are	39911	a flawed emerald	treasure	6	1224	(violence)	-
 1797731916	coin	Trentlin	13	40054	dungeon.are	+2	loot	autogold	corpse of Vashti the Barred Way	24271611746
+1797731920	cmd	Trentlin	13	40054	dungeon.are	standing	88	0	-	look	in co	Corpse of Vashti the Barred Way contains: //      Ironwall, a buckler	-	-
+1797731922	got	Trentlin	13	40054	dungeon.are	39829	Ironwall, a buckler	armor	13	265408	get	corpse of Vashti the Barred Way
+1797731922	cmd	Trentlin	13	40054	dungeon.are	standing	88	0	-	get	all co	You get Ironwall, a buckler from corpse of Vashti the Barred Way. // About the same as a Lucky kite shield (+1 hidden).	-	-
+1797731925	cmd	Trentlin	13	40054	dungeon.are	standing	88	0	-	compare	iron	A) Ironwall, a buckler -- Rare, item level 13 (+1 hidden) // B) a Lucky kite shield -- Magic, item level 12 (worn) //                        A            B	-	+
+1797731932	cmd	Trentlin	13	40054	dungeon.are	standing	88	0	-	recite	scroll iron	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 hit roll. // Ironwall, a buckler	-	+
+1797731943	cmd	Trentlin	13	40054	dungeon.are	standing	88	0	-	compare	iron	A) Ironwall, a buckler -- Rare, item level 13 // B) a Lucky kite shield -- Magic, item level 12 (worn) //                        A            B	-	+
