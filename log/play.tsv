@@ -44689,3 +44689,32 @@
 1797768351	cmd	DaBotTwo	53	40252	dungeon.are	standing	60	0	-	sleep		You go to sleep.	-	-
 1797768421	cmd	DaBotTwo	53	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797768423	cmd	DaBotTwo	53	40253	dungeon.are	standing	100	0	-	south		A frost-rimed landing //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797768424	cmd	DaBotTwo	53	40254	dungeon.are	standing	100	0	-	west		A cave of packed snow //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // The floor is a sheet of black ice, treacherous underfoot.	-	+
+1797768425	cmd	DaBotTwo	53	40255	dungeon.are	standing	100	0	-	north		A frozen gallery //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797768427	cmd	DaBotTwo	53	40260	dungeon.are	standing	100	0	-	north		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Your breath smokes // in the air and freezes on your collar.	-	+
+1797768428	cmd	DaBotTwo	53	40261	dungeon.are	standing	100	0	-	north		A wind-scoured passage //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797768429	cmd	DaBotTwo	53	40262	dungeon.are	standing	100	0	-	west		A cave of black ice //   Icicles as long as spears hang from the ceiling.  Old furs lie frozen // stiff in a corner, their owner long gone.	-	+
+1797768431	cmd	DaBotTwo	53	40265	dungeon.are	standing	100	0	-	north		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Frost feathers every // surface in delicate white ferns.	-	+
+1797768432	cmd	DaBotTwo	53	40266	dungeon.are	standing	100	0	-	north		The shore of a frozen lake //   Icicles as long as spears hang from the ceiling.  Your breath smokes in // the air and freezes on your collar.	-	+
+1797768434	cmd	DaBotTwo	53	40268	dungeon.are	standing	100	0	-	east		A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.  The ice underfoot is	-	+
+1797768435	cmd	DaBotTwo	53	40269	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // An antechamber of black ice //   Frozen footprints, far too large, lead off into the dark.  Frost feathers	-	+
+1797768436	cmd	DaBotTwo	53	40270	dungeon.are	standing	100	0	-	east		The hall of the frozen throne //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.  A throne carved from a	-	+
+1797768438	cmd	DaBotTwo	53	40270	dungeon.are	standing	100	0	-	kill	foe	Your punch DISMEMBERS A Blizzard Demon! // Your punch ^^^ DESTROYS ^^^ A Blizzard Demon!	-	-
+1797768440	cmd	DaBotTwo	53	40270	dungeon.are	fighting	100	0	fight	kick		Your kick grazes A Blizzard Demon.	-	-
+1797768443	cmd	DaBotTwo	53	40270	dungeon.are	fighting	100	0	fight	kick		Your kick grazes A Blizzard Demon.	-	-
+1797768446	cmd	DaBotTwo	53	40270	dungeon.are	fighting	76	0	fight	kick		Your kick decimates A Blizzard Demon!	-	-
+1797768449	cmd	DaBotTwo	53	40270	dungeon.are	fighting	51	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1797768450	coin	DaBotTwo	53	40270	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	7775465248
+1797768450	coin	DaBotTwo	53	40270	dungeon.are	+102	loot	(violence)	corpse of A Blizzard Demon	7775465350
+1797768452	cmd	DaBotTwo	53	40270	dungeon.are	standing	52	0	-	dungeon		Rimevault of Mahn-Tor, floor 4 of 4 at level 53 (20/20 cleared), 104 min left. // Below waits Kaldr Lord of Rime: Summoner. // This run: +0.6 levels (cap 0), 9436 experience, 65 quest points.	-	+
+1797768452	cmd	DaBotTwo	53	40270	dungeon.are	standing	52	0	-	kill	foe	A Whitish Troll parries your attack. // A Whitish Troll dodges your attack.	-	-
+1797768455	cmd	DaBotTwo	53	40270	dungeon.are	fighting	40	0	fight	kick		Your kick injures a Whitish Troll.	-	-
+1797768458	cmd	DaBotTwo	53	40269	dungeon.are	fighting	25	0	fight	flee		An antechamber of black ice //   Frozen footprints, far too large, lead off into the dark.  Frost feathers // every surface in delicate white ferns.  A great arch of ice opens on a	-	+
+1797768458	cmd	DaBotTwo	53	40269	dungeon.are	standing	25	0	-	dungeon		Rimevault of Mahn-Tor, floor 4 of 4 at level 53 (20/20 cleared), 104 min left. // Below waits Kaldr Lord of Rime: Summoner. // This run: +0.6 levels (cap 0), 9436 experience, 65 quest points.	-	+
+1797768459	cmd	DaBotTwo	53	40268	dungeon.are	standing	25	0	-	west		A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.  The ice underfoot is	-	+
+1797768461	cmd	DaBotTwo	53	40266	dungeon.are	standing	25	0	-	west		Poison gas! <cough> <cough> <choke> // Your poison wounds you. // You sure are BLEEDING!	-	+
+1797768462	cmd	DaBotTwo	53	40266	dungeon.are	standing	24	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1797768466	cmd	DaBotTwo	53	40265	dungeon.are	standing	26	0	-	south		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Frost feathers every // surface in delicate white ferns.	-	+
+1797768467	cmd	DaBotTwo	53	40262	dungeon.are	standing	26	0	-	south		A cave of black ice //   Icicles as long as spears hang from the ceiling.  Old furs lie frozen // stiff in a corner, their owner long gone.	-	+
+1797768468	cmd	DaBotTwo	53	40261	dungeon.are	standing	26	0	-	east		A wind-scoured passage //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797768470	cmd	DaBotTwo	53	40260	dungeon.are	standing	26	0	-	south		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Your breath smokes // in the air and freezes on your collar.	-	+

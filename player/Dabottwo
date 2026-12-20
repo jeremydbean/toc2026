@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797768418
+LogO 1797768465
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 167201
+Plyd 167248
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 105 892 53
-MeleeRatio 951 892
+SkillDamage 104 893 53
+MeleeRatio 982 893
 Scro 22
 Room 39800
 Dungeon 160 1797761482 20807 259 786
@@ -66,10 +66,10 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  1243 1243 1334 1334 553 553
+HMV  327 1243 1334 1334 553 553
 NewGold 46
 NewPlat 7775
-NewCopp 1046
+NewCopp 1150
 NewSilv 42
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2508
+AchKills 2509
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -165,7 +165,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797768418
+LastOut  1797768465
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -177,7 +177,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3312
-Exp  139175
+Exp  139165
 Act  65788
 Comm 24576
 Mounted 0
@@ -205,7 +205,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 109
 Trai 1
 Tutorial 1 2092991
@@ -246,6 +246,7 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
+AffD 'poison'  53   1   0   0          0          0
 End
 
 #O
@@ -1852,7 +1853,7 @@ ExtF 64
 Wear 10
 Lev  40
 Cost 1224480
-Cond 100
+Cond 91
 Repd 0
 Val  1 1 1 1 0
 Affect -1 40 -1 1 19 0 0
@@ -2297,7 +2298,7 @@ ExtF 64
 Wear 14
 Lev  50
 Cost 27040200
-Cond 100
+Cond 94
 Repd 0
 Affect -1 50 -1 3 18 0 0
 Affect -1 50 -1 2 19 0 0
