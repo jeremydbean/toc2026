@@ -32132,3 +32132,69 @@
 1797725463	cmd	DaBotTwo	30	39800	dungeon.are	standing	57	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 (+1 hidden) // B) Superior leggings of Draga -- Magic, item level 29 (worn) //                        A            B	-	+
 1797725464	cmd	Ravagger	23	648	ofcol.are	standing	35	0	-	inventory		You are carrying: //      a brass shield // ( 2) a claymore	-	+
 1797725464	cmd	DaBotTwo	30	39800	dungeon.are	standing	57	0	-	compare	'ironbinding draga'	A) Ironbinding of Draga -- Epic, item level 21 // B) a girdle of Draga -- Magic, item level 24 (worn) //                        A            B	-	+
+1797725466	cmd	DaBotTwo	30	39800	dungeon.are	standing	57	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39828	Keen vambraces	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39832	a Sturdy armband	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39825	Fine legguards	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39831	a Sound belt	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39825	Sturdy legguards	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39834	a Sturdy amulet	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39834	a Warding amulet of the Fox	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39828	Fine vambraces	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39823	a Champion's robe of Breas	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39828	Fine armguards	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39825	leggings of the Oak	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39831	a sash of Breas	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39827	Sturdy gloves	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39833	a Plain signet	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39827	Moth-eaten gauntlets	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39827	Battleworn gauntlets	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39833	a Cracked ring	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39830	a Rusted cloak	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	item	DaBotTwo	30	39800	dungeon.are	39825	leggings of Valhalla	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797725466	coin	DaBotTwo	30	39800	dungeon.are	+8287636	other	salvage	-	7082118104
+1797725466	cmd	DaBotTwo	30	39800	dungeon.are	standing	57	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 20 pieces: 8p 28g 76s 36c.	-	-
+1797725467	coin	DaBotTwo	30	39800	dungeon.are	-643104	spent	combine	-	7081475000
+1797725467	item	DaBotTwo	30	39800	dungeon.are	39922	a cut amethyst	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797725467	item	DaBotTwo	30	39800	dungeon.are	39922	a cut amethyst	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797725467	item	DaBotTwo	30	39800	dungeon.are	39922	a cut amethyst	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797725467	got	DaBotTwo	30	39800	dungeon.are	39923	a clear amethyst	treasure	18	367488	combine	-
+1797725467	cmd	DaBotTwo	30	39800	dungeon.are	standing	57	0	-	combine	all amethyst	You pay Mirabel 64g 31s 4c, and she works down the tray: //   3 cut amethysts into a clear amethyst	-	-
+1797725469	area	DaBotTwo	30	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1862	west
+1797725469	cmd	DaBotTwo	30	4649	dresden_xmas.are	standing	57	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797725470	cmd	DaBotTwo	30	2401	dresden_xmas.are	standing	57	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797725471	cmd	DaBotTwo	30	2402	dresden_xmas.are	standing	57	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797725473	cmd	DaBotTwo	30	2415	dresden_xmas.are	standing	57	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797725474	cmd	DaBotTwo	30	2470	dresden_xmas.are	standing	57	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797725475	cmd	DaBotTwo	30	2471	dresden_xmas.are	standing	57	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797725476	cmd	DaBotTwo	30	4319	dresden_xmas.are	standing	57	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1797725478	cmd	DaBotTwo	30	4319	dresden_xmas.are	standing	57	0	-	train	dex	Your dexterity is already at maximum.	-	-
+1797725479	cmd	Ravagger	23	658	ofcol.are	standing	35	0	-	south		Small House //   You are in a small house, owned by a commoner of Ofcol.  There isn't much // of value here to you, but you'd bet that the owner really cherishes the pile	-	+
+1797725479	cmd	DaBotTwo	30	4319	dresden_xmas.are	standing	57	0	-	train	wis	Your wisdom is already at maximum.	-	-
+1797725480	cmd	DaBotTwo	30	4319	dresden_xmas.are	standing	57	0	-	train	con	Your constitution is already at maximum.	-	-
+1797725480	cmd	Ravagger	23	648	ofcol.are	standing	35	0	-	north		End of Swiftest Way //   You are on Swiftest Way, the commoner's residential area.  Small houses // are north, south, and east of you.  Swiftest Way continues west.	-	+
+1797725481	cmd	DaBotTwo	30	4319	dresden_xmas.are	standing	57	0	-	train	str	Your strength is already at maximum.	-	-
+1797725482	cmd	Ravagger	23	657	ofcol.are	standing	35	0	-	east		Small House //   You are in a small house, owned by a commoner of Ofcol.  There isn't much // of value here to you, but you'd bet that the owner really cherishes the pile	-	+
+1797725483	cmd	DaBotTwo	30	4319	dresden_xmas.are	standing	57	0	-	train	hp	Your durability increases!	-	-
+1797725484	cmd	Ravagger	23	648	ofcol.are	standing	35	0	-	west		End of Swiftest Way //   You are on Swiftest Way, the commoner's residential area.  Small houses // are north, south, and east of you.  Swiftest Way continues west.	-	+
+1797725484	cmd	DaBotTwo	30	4319	dresden_xmas.are	standing	58	0	-	train	hp	Your durability increases!	-	-
+1797725484	cmd	Ravagger	23	656	ofcol.are	standing	35	0	-	north		Small House //   You are in a small house, owned by a commoner of Ofcol.  There isn't much // of value here to you, but you'd bet that the owner really cherishes the pile	-	+
+1797725485	cmd	DaBotTwo	30	4319	dresden_xmas.are	standing	58	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1797725485	cmd	Ravagger	23	656	ofcol.are	standing	35	0	-	west		Alas, you cannot go that way.	-	-
+1797725486	cmd	Ravagger	23	648	ofcol.are	standing	35	0	-	south		End of Swiftest Way //   You are on Swiftest Way, the commoner's residential area.  Small houses // are north, south, and east of you.  Swiftest Way continues west.	-	+
+1797725486	cmd	DaBotTwo	30	2471	dresden_xmas.are	standing	59	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1797725488	cmd	Ravagger	23	647	ofcol.are	standing	35	0	-	west		Swiftest Way //   You are on Swiftest Way, the commoner's residential area.  Small houses // are north and south of you.  Swiftest Way continues east and west.	-	+
+1797725488	cmd	DaBotTwo	30	2470	dresden_xmas.are	standing	59	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1797725488	cmd	Ravagger	23	646	ofcol.are	standing	35	0	-	west		Swiftest Way //   You are on Swiftest Way, the commoner's residential area.  Small houses // are north and south of you.  Swiftest Way continues east, and west is a big	-	+
+1797725488	cmd	Ravagger	23	642	ofcol.are	standing	35	0	-	west		The Big Intersection //   You are on the intersection of Impy Way and Swiftest Way.  To the north of // you is a big house.  Swiftest Way runs east and west, and Impy way continues	-	+
+1797725489	cmd	DaBotTwo	30	2415	dresden_xmas.are	standing	59	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797725490	cmd	Ravagger	23	642	ofcol.are	standing	40	0	-	north		The door is closed.	-	-
+1797725490	cmd	DaBotTwo	30	2402	dresden_xmas.are	standing	60	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797725491	cmd	Ravagger	23	637	ofcol.are	standing	40	0	-	south		Impy Way //   You are on Impy Way.  Houses are to the east and west of here.  Impy Way // continues south.  To the north is a big intersection.  There are many people	-	+
+1797725492	cmd	DaBotTwo	30	2401	dresden_xmas.are	standing	60	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797725492	cmd	Ravagger	23	632	ofcol.are	standing	40	0	-	south		Impy Way //   You are on Impy Way.  Houses are to the east and west of here.  Impy Way // continues north and south.  There are many people walking along the streets.	-	+
+1797725493	cmd	DaBotTwo	30	4649	dresden_xmas.are	standing	60	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797725494	cmd	Ravagger	23	632	ofcol.are	standing	40	0	-	east		The door is closed.	-	-
+1797725494	area	DaBotTwo	30	39800	dungeon.are	dresden_xmas.are	dungeon.are	25	east
+1797725494	cmd	DaBotTwo	30	39800	dungeon.are	standing	60	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
