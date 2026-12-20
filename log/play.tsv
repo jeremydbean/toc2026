@@ -51344,3 +51344,30 @@
 1797790918	cmd	DaBotTwo	54	40054	dungeon.are	fighting	70	0	fight	kick		Your kick injures A Dwarven Guard.	-	-
 1797790921	cmd	DaBotTwo	54	40054	dungeon.are	fighting	69	0	fight	kick		Your kick scratches A Dwarven Guard.	-	-
 1797790924	cmd	DaBotTwo	54	40054	dungeon.are	fighting	69	0	fight	kick		Your kick wounds A Dwarven Guard.	-	-
+1797790927	cmd	DaBotTwo	54	40054	dungeon.are	fighting	69	0	fight	kick		Your kick grazes A Dwarven Guard.	-	-
+1797790930	cmd	DaBotTwo	54	40054	dungeon.are	fighting	69	0	fight	kick		Your kick hits A Dwarven Guard.	-	-
+1797790934	cmd	DaBotTwo	54	40054	dungeon.are	fighting	69	0	fight	kick		Your kick injures A Dwarven Guard.	-	-
+1797790936	got	DaBotTwo	54	40054	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of A Dwarven Guard
+1797790936	coin	DaBotTwo	54	40054	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Guard	8491498546
+1797790936	coin	DaBotTwo	54	40054	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Guard	8491498646
+1797790937	cmd	DaBotTwo	54	40054	dungeon.are	standing	67	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 54 (21/22 cleared), 217 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3584 experience, 16 quest points.	-	+
+1797790937	cmd	DaBotTwo	54	40055	dungeon.are	standing	67	0	-	east		A quenching hall //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797790938	cmd	DaBotTwo	54	40055	dungeon.are	standing	67	0	-	unlock	east	*Click*	-	-
+1797790938	cmd	DaBotTwo	54	40055	dungeon.are	standing	67	0	-	open	east	Ok.	-	-
+1797790939	cmd	DaBotTwo	54	40057	dungeon.are	standing	67	0	-	east		A sealed strongroom //   Rails for ore carts run along the floor and vanish into the dark.  Coal // dust lies thick on every ledge, printed with heavy boots.  An iron-bound	-	+
+1797790940	cmd	DaBotTwo	54	40057	dungeon.are	standing	67	0	-	unlock	chest	*Click*	-	-
+1797790940	cmd	DaBotTwo	54	40057	dungeon.are	standing	67	0	-	open	chest	Ok.	-	-
+1797790941	got	DaBotTwo	54	40057	dungeon.are	39965	a perfect diamond	treasure	30	2755080	get	an iron-bound chest
+1797790941	got	DaBotTwo	54	40057	dungeon.are	39823	a hauberk of Devota	armor	54	29203416	get	an iron-bound chest
+1797790941	coin	DaBotTwo	54	40057	dungeon.are	+43800000	loot	get	an iron-bound chest	8535298646
+1797790941	cmd	DaBotTwo	54	40057	dungeon.are	standing	67	0	-	get	all chest	You get a perfect diamond from an iron-bound chest. // You get a hauberk of Devota from an iron-bound chest. // Not an upgrade: -6% damage per round over Miremail, a robe.	-	+
+1797790942	cmd	DaBotTwo	54	40055	dungeon.are	standing	67	0	-	west		A quenching hall //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797790943	cmd	DaBotTwo	54	40056	dungeon.are	standing	67	0	-	north		A cart ramp going down //   Coal dust lies thick on every ledge, printed with heavy boots.  Rails for // ore carts run along the floor and vanish into the dark.  A steep cart	-	+
+1797790945	cmd	DaBotTwo	54	40056	dungeon.are	standing	67	0	-	kill	foe	Lorcan the Watchful parries your attack. // Your punch scratches Lorcan the Watchful. // Your punch ^^^ DESTROYS ^^^ Lorcan the Watchful!	-	-
+1797790947	cmd	DaBotTwo	54	40056	dungeon.are	fighting	65	0	fight	kick		Your kick scratches Lorcan the Watchful.	-	-
+1797790950	cmd	DaBotTwo	54	40056	dungeon.are	fighting	63	0	fight	kick		Your kick maims Lorcan the Watchful!	-	-
+1797790952	laid	-	0	0	-	1527	herb	43	a sprig of hyssop	7030	sewer.are	scatter
+1797790952	laid	-	0	0	-	1528	herb	49	a pomegranate	7437	sewer.are	scatter
+1797790952	laid	-	0	0	-	1529	component	64	a manticore's spine	20528	emerald.are	scatter
+1797790953	cmd	DaBotTwo	54	40056	dungeon.are	fighting	63	0	fight	kick		Your kick hits Lorcan the Watchful.	-	-
+1797790956	cmd	DaBotTwo	54	40056	dungeon.are	fighting	63	0	fight	kick		Your kick DISEMBOWELS Lorcan the Watchful!	-	-
