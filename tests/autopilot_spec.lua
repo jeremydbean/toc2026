@@ -2024,18 +2024,23 @@ test("boss room: focuses named boss instead of adds and ignores early pack_flee_
   yes(not has(b.take(), "flee"), "does not trigger early pack_flee_hp in boss room")
 end)
 
-test("monk nerve pinch: uses nerve until mana < 20, then falls back to kick", function()
+test("monk nerve pinch: uses nerve only with enough mana & movement, then falls back to kick", function()
   local b = bot()
   b.ap:start()
   b.ap:gmcp("Char.Status", { level = 53, class = "monk" })
-  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 60, maxmana = 500 })
+  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 60, maxmana = 500, mv = 350, maxmv = 400 })
   b.ap:gmcp("Char.Target", { fighting = true })
   b.ap:line("nerve damage         90%  kick                 95%")
   b.take()
   b.tick(4)
-  yes(has(b.take(), "nerve"), "uses nerve pinch while mana >= 20")
-  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 10, maxmana = 500 })
-  b.tick(4)
+  yes(has(b.take(), "nerve"), "uses nerve pinch while mana >= 20 and mv >= 60%")
+  -- Drop movement below 60% (mana still high): should switch to kick to conserve movement.
+  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 60, maxmana = 500, mv = 200, maxmv = 400 })
+  b.tick(7)
+  yes(has(b.take(), "kick"), "falls back to kick once mv < 60% even with mana available")
+  -- Restore movement, drop mana below 20: should also fall back to kick.
+  b.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000, mana = 10, maxmana = 500, mv = 350, maxmv = 400 })
+  b.tick(7)
   yes(has(b.take(), "kick"), "falls back to kick once mana < 20")
 end)
 

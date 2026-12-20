@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-20.4"
+AP.VERSION = "2026-12-20.5"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -653,6 +653,7 @@ local NON_MANA_CLASSES = { warrior = true, thief = true, monk = true }
 
 function AP:hp_pct() return self:pct(self.hp, self.maxhp) end
 function AP:mana_pct() return self:pct(self.mana, self.maxmana) end
+function AP:mv_pct() return self:pct(self.mv, self.maxmv) end
 
 function AP:uses_mana()
   if not self.maxmana or self.maxmana <= 0 then return false end
@@ -2644,9 +2645,9 @@ end
 local CLASS_COMBAT_SKILLS = {
   monk = {
     { skill = "seven-sided strike", cmd = "sevenstrike", cd = 60 },
-    { skill = "fists of fury",      cmd = "fists",       cd = 12 },
-    { skill = "blinding fists",     cmd = "blinding",    cd = 18 },
-    { skill = "nerve damage",       cmd = "nerve",       cd = 3, min_mana = 20 },
+    { skill = "fists of fury",      cmd = "fists",       cd = 12, min_mana = 30, min_mv_pct = 40, min_mv = 40 },
+    { skill = "blinding fists",     cmd = "blinding",    cd = 18, min_mana = 20, min_mv_pct = 40, min_mv = 40 },
+    { skill = "nerve damage",       cmd = "nerve",       cd = 6,  min_mana = 20, min_mv_pct = 60, min_mv = 50 },
     { skill = "kick",               cmd = "kick",        cd = 3 },
     { skill = "bash",               cmd = "bash",        cd = 6 },
     { skill = "trip",               cmd = "trip",        cd = 6 },
@@ -2697,7 +2698,9 @@ function AP:combat_skill(now)
     if pct > 0 and now >= (self.skill_cd[sk.cmd] or 0) then
       if (not sk.affect or not aff[sk.affect])
           and (not sk.min_hp or self:hp_pct() >= sk.min_hp)
-          and (not sk.min_mana or (self.mana or 0) >= sk.min_mana) then
+          and (not sk.min_mana or (self.mana or 0) >= sk.min_mana)
+          and (not sk.min_mv or not self.mv or self.mv >= sk.min_mv)
+          and (not sk.min_mv_pct or self:mv_pct() >= sk.min_mv_pct) then
         return sk
       end
     end
