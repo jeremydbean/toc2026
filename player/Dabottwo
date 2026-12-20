@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797746611
+LogO 1797746652
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 145394
+Plyd 145435
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -50,8 +50,8 @@ Legacy 1 'stealth'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 131 626 50
-MeleeRatio 1162 626
+SkillDamage 132 627 50
+MeleeRatio 1127 627
 Scro 22
 Room 39800
 Dungeon 157 1797745252 20806 926 786
@@ -66,10 +66,10 @@ DMastery forge 2
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  846 1133 1280 1283 532 532
+HMV  780 1133 1283 1283 532 532
 NewGold 625
 NewPlat 7133
-NewCopp 4355
+NewCopp 4455
 NewSilv 15
 BankCP 0
 IntTime 1797734458
@@ -78,7 +78,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2242
+AchKills 2243
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -164,7 +164,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797746611
+LastOut  1797746652
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -214,10 +214,10 @@ HeraldPamphlet 1
 Save  -8
 Alig  -796
 Hit   14
-Dam   25
-ACs -7 -7 -7 -7
+Dam   26
+ACs -10 -10 -10 -10
 Attr 18 13 18 18 21 8
-AMod 6 0 0 9 0 0
+AMod 7 0 0 9 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -246,12 +246,12 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'bless'  49   7   4  19          0          0
-AffD 'bless'  49   7   6  18          0          0
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'haste'   0  57   4   2    2097152          0
-AffD 'sanctuary'  14  57   0   0        128          0
-AffD 'haste'   0  57   4   2    2097152          0
+AffD 'bless'  49   6   4  19          0          0
+AffD 'bless'  49   6   6  18          0          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'   0  56   4   2    2097152          0
+AffD 'sanctuary'  14  56   0   0        128          0
+AffD 'haste'   0  56   4   2    2097152          0
 End
 
 #O
@@ -1891,7 +1891,7 @@ Name band valhalla magic~
 ShD  a band of Valhalla~
 Desc A band of Valhalla lies here.~
 ExtF 64
-Wear 1
+Wear -1
 Lev  40
 Cost 1224480
 Cond 100
@@ -2677,6 +2677,27 @@ Cond 100
 Repd 0
 Val  50 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name grim signet bear magic~
+ShD  a Grim signet of the Bear~
+Desc A Grim signet of the Bear lies here.~
+ExtF 64
+Wear 1
+Lev  50
+Cost 27040200
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+Affect -1 50 -1 3 19 0 0
+Affect -1 50 -1 2 1 0 0
+ExDe grim signet bear magic provenance~ a Grim signet of the Bear, item level 50.
+Quality: magic; made for a monk.
+Found by DaBotTwo on floor 3 of Halls of the Long Winter (run 157), 2026-12-20; serial 1797746640000.
+~
 End
 
 #STASH
