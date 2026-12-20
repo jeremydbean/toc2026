@@ -39073,3 +39073,13 @@
 1797748722	laid	-	0	0	-	1203	herb	34	an amaranth plant	5614	tarin.are	scatter
 1797748722	laid	-	0	0	-	1204	component	55	a unicorn horn	4106	moria.are	scatter
 1797748725	cmd	DaBotTwo	51	40169	dungeon.are	fighting	84	0	fight	kick		Your kick grazes a blacksmith.	-	-
+1797748728	cmd	DaBotTwo	51	40169	dungeon.are	fighting	84	0	fight	kick		Your kick scratches a blacksmith.	-	-
+1797748731	cmd	DaBotTwo	51	40169	dungeon.are	fighting	82	0	fight	kick		Your kick scratches a blacksmith.	-	-
+1797748733	got	DaBotTwo	51	40169	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a blacksmith
+1797748733	coin	DaBotTwo	51	40169	dungeon.are	+2	loot	autoloot	corpse of a blacksmith	7201706881
+1797748733	coin	DaBotTwo	51	40169	dungeon.are	+100	loot	(violence)	corpse of a blacksmith	7201706981
+1797748734	cmd	DaBotTwo	51	40169	dungeon.are	standing	80	0	-	dungeon		The Deepforge of Khazrun, floor 1 of 4 at level 51 (7/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 780 experience, 0 quest points.	-	+
+1797748735	item	DaBotTwo	51	40169	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797748735	cmd	DaBotTwo	51	40169	dungeon.are	standing	80	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 32 quest points!	-	-
+1797748736	cmd	DaBotTwo	51	40169	dungeon.are	standing	80	0	-	kill	foe	Your punch DISMEMBERS A Dwarven Miner! // Your punch MUTILATES A Dwarven Miner! // A Dwarven Miner dodges your attack.	-	-
+1797748739	cmd	DaBotTwo	51	40169	dungeon.are	fighting	78	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
