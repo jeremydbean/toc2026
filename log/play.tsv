@@ -52425,3 +52425,34 @@
 1797793500	cmd	DaBotTwo	54	40184	dungeon.are	standing	70	0	-	west		A floating causeway of black stone //   The air tastes of metal and of nothing, both at once.  Light bends around // the corners of the room and pools on the ceiling.	-	+
 1797793501	cmd	DaBotTwo	54	40184	dungeon.are	standing	70	0	-	kill	foe	A Night Gaunt parries your attack. // A Night Gaunt parries your attack. // Your punch === OBLITERATES === A Night Gaunt!	-	-
 1797793504	cmd	DaBotTwo	54	40184	dungeon.are	fighting	68	0	fight	nerve		You missed the nerve. // Your nerve pinch grazes A Night Gaunt.	-	-
+1797793506	cmd	DaBotTwo	54	40184	dungeon.are	fighting	68	0	fight	kick		Your kick wounds A Night Gaunt.	-	-
+1797793509	cmd	DaBotTwo	54	40184	dungeon.are	fighting	67	0	fight	nerve		You jab A Night Gaunt with wedged fingers, paralyzing a nerve. // Your nerve pinch MANGLES A Night Gaunt!	-	-
+1797793512	cmd	DaBotTwo	54	40184	dungeon.are	fighting	65	0	fight	kick		Your kick scratches A Night Gaunt.	-	-
+1797793516	cmd	DaBotTwo	54	40184	dungeon.are	fighting	64	0	fight	nerve		You jab A Night Gaunt with wedged fingers, paralyzing a nerve. // Your nerve pinch injures A Night Gaunt.	-	-
+1797793519	cmd	DaBotTwo	54	40184	dungeon.are	fighting	65	0	fight	kick		Your kick grazes A Night Gaunt.	-	-
+1797793522	cmd	DaBotTwo	54	40184	dungeon.are	fighting	65	0	fight	nerve		You can't focus enough energy.	-	-
+1797793525	cmd	DaBotTwo	54	40184	dungeon.are	fighting	65	0	fight	kick		Your kick maims A Night Gaunt!	-	-
+1797793528	cmd	DaBotTwo	54	40184	dungeon.are	fighting	64	0	fight	kick		Your kick misses A Night Gaunt.	-	-
+1797793530	coin	DaBotTwo	54	40184	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	8631269667
+1797793530	coin	DaBotTwo	54	40184	dungeon.are	+106	loot	(violence)	corpse of A Night Gaunt	8631269773
+1797793531	cmd	DaBotTwo	54	40184	dungeon.are	standing	62	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 54 (11/21 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 1210 experience, 0 quest points.	-	+
+1797793532	cmd	DaBotTwo	54	40183	dungeon.are	standing	62	0	-	north		A gallery of frozen light //   Sound comes a moment late, as if the air must think about carrying it. // Shards of rock hang in the air, turning slowly, never falling.	-	+
+1797793533	cmd	DaBotTwo	54	40182	dungeon.are	standing	62	0	-	west		A cavern lit by dead stars //   Faint, dying stars drift past far below, too slow to watch.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797793535	cmd	DaBotTwo	54	40182	dungeon.are	standing	62	0	-	kill	foe	Your punch hits the lost soul. // The lost soul parries your attack. // The lost soul parries your attack.	-	-
+1797793537	cmd	DaBotTwo	54	40182	dungeon.are	fighting	62	0	fight	kick		Your kick injures the lost soul.	-	-
+1797793540	cmd	DaBotTwo	54	40182	dungeon.are	fighting	61	0	fight	kick		Your kick scratches the lost soul.	-	-
+1797793543	cmd	DaBotTwo	54	40182	dungeon.are	fighting	60	0	fight	kick		Your kick hits the lost soul.	-	-
+1797793546	cmd	DaBotTwo	54	40182	dungeon.are	fighting	61	0	fight	kick		Your kick injures the lost soul.	-	-
+1797793549	cmd	DaBotTwo	54	40182	dungeon.are	fighting	59	0	fight	nerve		You can't focus enough energy.	-	-
+1797793552	cmd	DaBotTwo	54	40182	dungeon.are	fighting	57	0	fight	kick		Your kick hits the lost soul.	-	-
+1797793555	cmd	DaBotTwo	54	40182	dungeon.are	fighting	58	0	fight	kick		Your kick grazes the lost soul.	-	-
+1797793559	cmd	DaBotTwo	54	40182	dungeon.are	fighting	58	0	fight	kick		Your kick wounds the lost soul.	-	-
+1797793560	got	DaBotTwo	54	40182	dungeon.are	39828	Bloodbrace vambraces	armor	54	58406832	autoloot	corpse of the lost soul
+1797793560	got	DaBotTwo	54	40182	dungeon.are	39837	a draught of second wind	potion	54	7300854	autoloot	corpse of the lost soul
+1797793560	coin	DaBotTwo	54	40182	dungeon.are	+1	loot	autoloot	corpse of the lost soul	8631269774
+1797793560	coin	DaBotTwo	54	40182	dungeon.are	+106	loot	(violence)	corpse of the lost soul	8631269880
+1797793562	cmd	DaBotTwo	54	40182	dungeon.are	standing	58	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 54 (12/21 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1324 experience, 0 quest points.	-	+
+1797793562	cmd	DaBotTwo	54	40181	dungeon.are	standing	58	0	-	west		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  The air // tastes of metal and of nothing, both at once.  The stones here crumble	-	+
+1797793563	cmd	DaBotTwo	54	40181	dungeon.are	standing	57	0	-	kill	foe	A Black Guardian parries your attack. // Your punch *** DEVASTATES *** A Black Guardian! // A Black Guardian dodges your attack.	-	-
+1797793564	item	DaBotTwo	54	40181	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797793564	item	DaBotTwo	54	40181	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
