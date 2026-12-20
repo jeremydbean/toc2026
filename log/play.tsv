@@ -33693,3 +33693,15 @@
 1797733332	cmd	Trentlin	16	40321	dungeon.are	standing	79	0	-	read	leg	Superior leggings of the Bear, item level 16. // Quality: magic; made for a thief. // Found by Trentlin on floor 1 of Ossuary of the Drowned Kings, 2026-12-20.	-	+
 1797733335	cmd	Trentlin	16	40321	dungeon.are	standing	79	7	-	stash	put leg	You put some soldier leggings away for safe keeping.	-	-
 1797733340	cmd	Trentlin	16	40321	dungeon.are	standing	79	0	-	scan		the ghoul                          -to the West.	-	-
+1797733342	cmd	Trentlin	16	40325	dungeon.are	standing	79	0	-	west		A crooked stair landing //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797733343	cmd	Trentlin	16	40325	dungeon.are	standing	79	0	-	bs	g	Your backstab injures the ghoul. // Your backstab wounds the ghoul. // Your backstab injures the ghoul.	-	-
+1797733351	cmd	Trentlin	16	40325	dungeon.are	fighting	78	0	fight	trip		Your trip misses the ghoul.	-	-
+1797733352	coin	Trentlin	16	40325	dungeon.are	+2	loot	autogold	corpse of the ghoul	24272438650
+1797733357	cmd	Trentlin	16	40325	dungeon.are	standing	78	0	-	look	in co	Corpse of the ghoul contains: //      a Sturdy band	-	-
+1797733359	coin	Trentlin	16	40325	dungeon.are	+32	loot	sacrifice	-	24272438682
+1797733359	cmd	Trentlin	16	40325	dungeon.are	standing	78	0	-	sacrifice	co all	The Gods give you 32 copper coins for your sacrifice.	-	-
+1797733360	cmd	Trentlin	16	40325	dungeon.are	standing	78	0	-	scan		the fire bat                       -to the North. // the zombie gnome                   -to the South.	-	-
+1797733361	cmd	Trentlin	16	40325	dungeon.are	standing	78	0	-	read	map	A tattered map of floor 1 of 5 of Ossuary of the Drowned Kings: //   [ ]-[ ] [V] [ ]         [ ] //       [@]-[ ]-[E]-[H]-[ ]-[ ]	-	+
+1797733364	cmd	Trentlin	16	40331	dungeon.are	standing	79	0	-	south		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.  Old pressure	-	+
+1797733364	cmd	Trentlin	16	40334	dungeon.are	standing	79	0	-	south		You choke and gag on noxious fumes that fill the air. // A bone-lined gallery //   Something has gnawed the edges of the burial shelves.  A draught moves	-	+
+1797733364	cmd	Trentlin	16	40338	dungeon.are	standing	79	0	-	south		Luck is with you: you slip past A mummy before it can lunge. // A stair going down //   Water drips from the ceiling and pools between the flagstones.  Faded	-	+
