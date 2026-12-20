@@ -49316,3 +49316,8 @@
 1797785360	cmd	DaBotTwo	54	40162	dungeon.are	standing	54	0	-	south		A Healing Room //   The water here is very still and very black.  Cold water swirls about // your knees, smelling of salt and rot.  This is a healing room.  Nothing	-	+
 1797785362	cmd	DaBotTwo	54	40162	dungeon.are	standing	54	0	-	fill	skin spring	Your container is full.	-	-
 1797785363	cmd	DaBotTwo	54	40162	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
+1797785489	laid	-	0	0	-	1123	herb	44	a sprig of aconite	45	connect.are	scatter
+1797785489	laid	-	0	0	-	1124	herb	50	a head of cabbage	50	connect.are	scatter
+1797785489	laid	-	0	0	-	1125	component	60	a rakshasa's claw	29547	lud.are	scatter
+1797785493	cmd	DaBotTwo	54	40162	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1797785494	cmd	DaBotTwo	54	40163	dungeon.are	standing	99	0	-	east		A narrow water tunnel //   Small things dart away through the water at your feet.  The floor is // slick with green slime.	-	+
