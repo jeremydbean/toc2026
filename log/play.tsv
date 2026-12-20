@@ -32475,3 +32475,36 @@
 1797725996	cmd	DaBotTwo	31	40182	dungeon.are	fighting	67	0	fight	nerve		You can't focus enough energy.	-	-
 1797726000	cmd	DaBotTwo	31	40182	dungeon.are	fighting	66	0	fight	nerve		You can't focus enough energy.	-	-
 1797726003	cmd	DaBotTwo	31	40182	dungeon.are	fighting	66	0	fight	nerve		You can't focus enough energy.	-	-
+1797726006	cmd	DaBotTwo	31	40182	dungeon.are	fighting	66	0	fight	nerve		You can't focus enough energy.	-	-
+1797726009	cmd	DaBotTwo	31	40182	dungeon.are	fighting	64	0	fight	nerve		You can't focus enough energy.	-	-
+1797726013	cmd	DaBotTwo	31	40182	dungeon.are	fighting	64	0	fight	nerve		You can't focus enough energy.	-	-
+1797726016	cmd	DaBotTwo	31	40182	dungeon.are	fighting	63	0	fight	nerve		You can't focus enough energy.	-	-
+1797726019	cmd	DaBotTwo	31	40182	dungeon.are	fighting	63	0	fight	nerve		You can't focus enough energy.	-	-
+1797726021	skill	DaBotTwo	31	40182	dungeon.are	hand to hand	91	92	success	(violence)
+1797726022	cmd	DaBotTwo	31	40182	dungeon.are	fighting	62	0	fight	time		It is 3 o'clock am, Day of Thunder, 24th the Month of the Frost Giant. // TOC started up at Sat Dec 19 12:18:04 2026 // The system time is Sun Dec 20 00:20:22 2026	-	+
+1797726022	cmd	DaBotTwo	31	40182	dungeon.are	fighting	62	0	fight	nerve		You can't focus enough energy.	-	-
+1797726024	got	DaBotTwo	31	40182	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a champion drow mage
+1797726024	coin	DaBotTwo	31	40182	dungeon.are	+2	loot	autoloot	corpse of a champion drow mage	7081475530
+1797726024	coin	DaBotTwo	31	40182	dungeon.are	+56	loot	(violence)	corpse of a champion drow mage	7081475586
+1797726025	cmd	DaBotTwo	31	40182	dungeon.are	fighting	62	0	fight	nerve		You can't focus enough energy.	-	-
+1797726028	cmd	DaBotTwo	31	40182	dungeon.are	fighting	63	0	fight	nerve		You can't focus enough energy.	-	-
+1797726032	cmd	DaBotTwo	31	40182	dungeon.are	fighting	63	0	fight	nerve		You can't focus enough energy.	-	-
+1797726035	cmd	DaBotTwo	31	40182	dungeon.are	fighting	63	0	fight	nerve		You can't focus enough energy.	-	-
+1797726038	cmd	DaBotTwo	31	40182	dungeon.are	fighting	63	0	fight	nerve		You can't focus enough energy.	-	-
+1797726039	coin	DaBotTwo	31	40182	dungeon.are	+2	loot	autoloot	corpse of A drow guard	7081475588
+1797726039	coin	DaBotTwo	31	40182	dungeon.are	+54	loot	(violence)	corpse of A drow guard	7081475642
+1797726039	cmd	DaBotTwo	31	40182	dungeon.are	standing	62	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 30 (11/22 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1157 experience, 0 quest points.	-	+
+1797726041	cmd	DaBotTwo	31	40181	dungeon.are	standing	62	0	-	south		A damp, spore-filled cavern //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797726042	cmd	DaBotTwo	31	40181	dungeon.are	standing	62	0	-	kill	foe	Your punch MUTILATES the zombie! // Your punch maims the zombie! // Your punch mauls the zombie.	-	-
+1797726045	cmd	DaBotTwo	31	40181	dungeon.are	fighting	60	0	fight	nerve		You can't focus enough energy.	-	-
+1797726047	cmd	DaBotTwo	31	40181	dungeon.are	fighting	61	0	fight	nerve		You can't focus enough energy.	-	-
+1797726050	cmd	DaBotTwo	31	40181	dungeon.are	fighting	60	0	fight	nerve		You can't focus enough energy.	-	-
+1797726053	cmd	DaBotTwo	31	40181	dungeon.are	fighting	58	0	fight	nerve		You can't focus enough energy.	-	-
+1797726053	item	DaBotTwo	31	40181	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797726054	got	DaBotTwo	31	40181	dungeon.are	39833	a Sound signet	armor	31	474486	autoloot	corpse of the zombie
+1797726054	coin	DaBotTwo	31	40181	dungeon.are	+2	loot	autoloot	corpse of the zombie	7081475644
+1797726054	coin	DaBotTwo	31	40181	dungeon.are	+56	loot	(violence)	corpse of the zombie	7081475700
+1797726054	cmd	DaBotTwo	31	40181	dungeon.are	standing	59	0	-	dungeon		Caverns of the Pale Bloom, floor 1 of 4 at level 30 (12/22 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1257 experience, 0 quest points.	-	+
+1797726055	cmd	DaBotTwo	31	40186	dungeon.are	standing	59	0	-	south		A damp, spore-filled cavern //   Every step raises a puff of drifting spores that glitter in the dark. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797726057	cmd	DaBotTwo	31	40187	dungeon.are	standing	59	0	-	east		A grotto of giant toadstools //   Every step raises a puff of drifting spores that glitter in the dark. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797726058	cmd	DaBotTwo	31	40187	dungeon.are	standing	59	0	-	kill	foe	Your punch MUTILATES a drow taskmaster! // Your punch devastates a drow taskmaster! // Your punch DISMEMBERS a drow taskmaster!	-	-
