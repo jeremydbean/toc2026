@@ -42908,3 +42908,26 @@
 1797761763	cmd	DaBotTwo	52	40161	dungeon.are	standing	44	0	-	east		A frost-touched shrine //   Somewhere ice cracks with a sound like a breaking bone.  Old furs lie // frozen stiff in a corner, their owner long gone.  A shrine of pale stone	-	+
 1797761765	cmd	DaBotTwo	52	40162	dungeon.are	standing	44	0	-	south		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  Frost // feathers every surface in delicate white ferns.  This is a healing room.	-	+
 1797761766	cmd	DaBotTwo	52	40162	dungeon.are	standing	44	0	-	sleep		You go to sleep.	-	-
+1797761843	cmd	DaBotTwo	52	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797761844	cmd	DaBotTwo	52	40161	dungeon.are	standing	100	0	-	north		A frost-touched shrine //   Somewhere ice cracks with a sound like a breaking bone.  Old furs lie // frozen stiff in a corner, their owner long gone.  A shrine of pale stone	-	+
+1797761846	cmd	DaBotTwo	52	40180	dungeon.are	standing	100	0	-	west		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797761847	cmd	DaBotTwo	52	40177	dungeon.are	standing	100	0	-	north		A narrow ice crevasse //   Somewhere ice cracks with a sound like a breaking bone.  Frost feathers // every surface in delicate white ferns.	-	+
+1797761848	cmd	DaBotTwo	52	40176	dungeon.are	standing	100	0	-	north		A wind-scoured passage //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797761849	cmd	DaBotTwo	52	40176	dungeon.are	standing	100	0	-	kill	foe	A Blizzard Demon dodges your attack. // A Blizzard Demon dodges your attack.	-	-
+1797761852	cmd	DaBotTwo	52	40176	dungeon.are	fighting	100	0	fight	kick		Your kick devastates A Blizzard Demon!	-	-
+1797761855	cmd	DaBotTwo	52	40176	dungeon.are	fighting	100	0	fight	kick		Your kick DISEMBOWELS A Blizzard Demon!	-	-
+1797761858	cmd	DaBotTwo	52	40176	dungeon.are	fighting	98	0	fight	kick		Your kick grazes A Blizzard Demon.	-	-
+1797761860	cmd	DaBotTwo	52	40176	dungeon.are	fighting	98	0	fight	kick		Your kick devastates A Blizzard Demon!	-	-
+1797761863	cmd	DaBotTwo	52	40176	dungeon.are	fighting	98	0	fight	kick		Your kick wounds A Blizzard Demon.	-	-
+1797761867	cmd	DaBotTwo	52	40176	dungeon.are	fighting	98	0	fight	kick		Your kick devastates A Blizzard Demon!	-	-
+1797761870	cmd	DaBotTwo	52	40176	dungeon.are	fighting	96	0	fight	kick		Your kick wounds A Blizzard Demon.	-	-
+1797761873	cmd	DaBotTwo	52	40176	dungeon.are	fighting	92	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1797761876	got	DaBotTwo	52	40176	dungeon.are	39831	a Plain belt	armor	52	14060904	autoloot	corpse of A Blizzard Demon
+1797761876	coin	DaBotTwo	52	40176	dungeon.are	+2	loot	autoloot	corpse of A Blizzard Demon	7622838580
+1797761876	coin	DaBotTwo	52	40176	dungeon.are	+96	loot	(violence)	corpse of A Blizzard Demon	7622838676
+1797761876	cmd	DaBotTwo	52	40176	dungeon.are	standing	92	0	-	kick		You aren't fighting anyone.	-	-
+1797761876	cmd	DaBotTwo	52	40176	dungeon.are	standing	92	0	-	dungeon		Rimevault of Mahn-Tor, floor 1 of 4 at level 52 (12/17 cleared), 214 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1584 experience, 0 quest points.	-	+
+1797761877	cmd	DaBotTwo	52	40175	dungeon.are	standing	92	0	-	east		A drift-choked corridor //   Blue light seeps through the ice from somewhere far above.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797761878	cmd	DaBotTwo	52	40174	dungeon.are	standing	92	0	-	north		A tunnel of blue ice //   Somewhere ice cracks with a sound like a breaking bone.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797761880	cmd	DaBotTwo	52	40174	dungeon.are	standing	92	0	-	kill	foe	A Blizzard Demon dodges your attack. // A Blizzard Demon parries your attack.	-	-
+1797761883	cmd	DaBotTwo	52	40174	dungeon.are	fighting	92	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
