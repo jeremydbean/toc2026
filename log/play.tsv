@@ -52981,3 +52981,44 @@
 1797795654	cmd	DaBotTwo	55	40221	dungeon.are	standing	91	0	-	west		A spiral of hanging stones //   Your shadow stretches the wrong way, toward nothing.  The air tastes of // metal and of nothing, both at once.	-	+
 1797795655	cmd	DaBotTwo	55	40221	dungeon.are	standing	92	0	-	kill	foe	Your punch <<< ERADICATES >>> The Guardian! // The Guardian parries your attack. // The Guardian dodges your attack.	-	-
 1797795658	cmd	DaBotTwo	55	40221	dungeon.are	fighting	93	0	fight	nerve		You jab The Guardian with wedged fingers, paralyzing a nerve. // Your nerve pinch DISMEMBERS The Guardian!	-	-
+1797795661	cmd	DaBotTwo	55	40221	dungeon.are	fighting	92	0	fight	kick		Your kick grazes The Guardian.	-	-
+1797795664	cmd	DaBotTwo	55	40221	dungeon.are	fighting	92	0	fight	kick		Your kick hits The Guardian.	-	-
+1797795666	got	DaBotTwo	55	40221	dungeon.are	39837	a draught of second wind	potion	55	7436055	autoloot	corpse of The Guardian
+1797795666	coin	DaBotTwo	55	40221	dungeon.are	+1	loot	autoloot	corpse of The Guardian	8675073152
+1797795666	coin	DaBotTwo	55	40221	dungeon.are	+100	loot	(violence)	corpse of The Guardian	8675073252
+1797795667	cmd	DaBotTwo	55	40221	dungeon.are	standing	92	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 54 (12/20 cleared), 197 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4749 experience, 38 quest points.	-	+
+1797795667	cmd	DaBotTwo	55	40224	dungeon.are	standing	92	0	-	west		A hall of upside-down pillars //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.	-	+
+1797795668	cmd	DaBotTwo	55	40224	dungeon.are	standing	92	0	-	kill	foe	Your punch === OBLITERATES === A Black Guardian! // A Black Guardian dodges your attack. // A Black Guardian parries your attack.	-	-
+1797795671	cmd	DaBotTwo	55	40224	dungeon.are	fighting	91	0	fight	kick		Your kick injures A Black Guardian.	-	-
+1797795674	cmd	DaBotTwo	55	40224	dungeon.are	fighting	89	0	fight	kick		Your kick wounds A Black Guardian.	-	-
+1797795677	cmd	DaBotTwo	55	40224	dungeon.are	fighting	90	0	fight	kick		Your kick grazes A Black Guardian.	-	-
+1797795680	cmd	DaBotTwo	55	40224	dungeon.are	fighting	90	0	fight	kick		Your kick DISMEMBERS A Black Guardian!	-	-
+1797795681	got	DaBotTwo	55	40224	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of A Black Guardian
+1797795681	coin	DaBotTwo	55	40224	dungeon.are	+1	loot	autoloot	corpse of A Black Guardian	8675073253
+1797795681	coin	DaBotTwo	55	40224	dungeon.are	+108	loot	(violence)	corpse of A Black Guardian	8675073361
+1797795683	cmd	DaBotTwo	55	40224	dungeon.are	standing	88	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 54 (13/20 cleared), 196 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4749 experience, 38 quest points.	-	+
+1797795683	cmd	DaBotTwo	55	40224	dungeon.are	fighting	88	0	fight	kill	foe	You do the best you can!	-	-
+1797795684	cmd	DaBotTwo	55	40224	dungeon.are	fighting	88	0	fight	kick		Your kick misses A Night Gaunt.	-	-
+1797795687	cmd	DaBotTwo	55	40224	dungeon.are	fighting	87	0	fight	kick		Your kick devastates A Night Gaunt!	-	-
+1797795690	cmd	DaBotTwo	55	40224	dungeon.are	fighting	88	0	fight	kick		Your kick grazes A Night Gaunt.	-	-
+1797795693	cmd	DaBotTwo	55	40224	dungeon.are	fighting	86	0	fight	kick		Your kick DISMEMBERS A Night Gaunt!	-	-
+1797795697	cmd	DaBotTwo	55	40224	dungeon.are	fighting	86	0	fight	kick		Your kick injures A Night Gaunt.	-	-
+1797795700	cmd	DaBotTwo	55	40224	dungeon.are	fighting	84	0	fight	kick		Your kick MASSACRES A Night Gaunt!	-	-
+1797795703	cmd	DaBotTwo	55	40224	dungeon.are	fighting	84	0	fight	kick		Your kick scratches A Night Gaunt.	-	-
+1797795706	cmd	DaBotTwo	55	40224	dungeon.are	fighting	83	0	fight	kick		Your kick grazes A Night Gaunt.	-	-
+1797795709	cmd	DaBotTwo	55	40224	dungeon.are	fighting	83	0	fight	kick		Your kick injures A Night Gaunt.	-	-
+1797795711	got	DaBotTwo	55	40224	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of A Night Gaunt
+1797795711	coin	DaBotTwo	55	40224	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	8675073362
+1797795711	coin	DaBotTwo	55	40224	dungeon.are	+106	loot	(violence)	corpse of A Night Gaunt	8675073468
+1797795712	cmd	DaBotTwo	55	40224	dungeon.are	standing	81	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 54 (14/20 cleared), 196 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4749 experience, 38 quest points.	-	+
+1797795712	got	DaBotTwo	55	40224	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797795712	cmd	DaBotTwo	55	40224	dungeon.are	standing	81	0	-	get	key	You get a tarnished vault key.	-	-
+1797795714	cmd	DaBotTwo	55	40228	dungeon.are	standing	81	0	-	north		A floating causeway of black stone //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.	-	+
+1797795715	cmd	DaBotTwo	55	40228	dungeon.are	standing	81	0	-	kill	foe	Your punch <<< ERADICATES >>> the lost soul! // The lost soul dodges your attack. // Your punch ^^^ DESTROYS ^^^ the lost soul!	-	-
+1797795718	cmd	DaBotTwo	55	40228	dungeon.are	fighting	83	0	fight	kick		Your kick injures the lost soul.	-	-
+1797795720	coin	DaBotTwo	55	40228	dungeon.are	+1	loot	autoloot	corpse of the lost soul	8675073469
+1797795720	coin	DaBotTwo	55	40228	dungeon.are	+100	loot	(violence)	corpse of the lost soul	8675073569
+1797795721	cmd	DaBotTwo	55	40228	dungeon.are	standing	83	0	-	kick		You aren't fighting anyone.	-	-
+1797795721	cmd	DaBotTwo	55	40228	dungeon.are	standing	83	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 54 (15/20 cleared), 196 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4749 experience, 38 quest points.	-	+
+1797795721	cmd	DaBotTwo	55	40232	dungeon.are	standing	83	0	-	north		A crumbling causeway //   The stone underfoot is cold and smooth, and holds no reflection.  Faint, // dying stars drift past far below, too slow to watch.  The stones here	-	+
+1797795723	cmd	DaBotTwo	55	40232	dungeon.are	standing	83	0	-	kill	foe	Your punch === OBLITERATES === The Demi-Lich! // Your punch ^^^ DESTROYS ^^^ The Demi-Lich! // The Demi-Lich parries your attack.	-	-
