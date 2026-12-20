@@ -33116,3 +33116,14 @@
 1797731925	cmd	Trentlin	13	40054	dungeon.are	standing	88	0	-	compare	iron	A) Ironwall, a buckler -- Rare, item level 13 (+1 hidden) // B) a Lucky kite shield -- Magic, item level 12 (worn) //                        A            B	-	+
 1797731932	cmd	Trentlin	13	40054	dungeon.are	standing	88	0	-	recite	scroll iron	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 hit roll. // Ironwall, a buckler	-	+
 1797731943	cmd	Trentlin	13	40054	dungeon.are	standing	88	0	-	compare	iron	A) Ironwall, a buckler -- Rare, item level 13 // B) a Lucky kite shield -- Magic, item level 12 (worn) //                        A            B	-	+
+1797731947	cmd	Trentlin	13	40054	dungeon.are	standing	88	0	-	wear	iron	You stop using a Lucky kite shield. // You wear Ironwall, a buckler as a shield.	-	-
+1797731948	cmd	Trentlin	13	40054	dungeon.are	standing	88	0	-	look		A stair going down //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.  A narrow	-	+
+1797731950	cmd	Trentlin	13	40060	dungeon.are	standing	88	0	-	down		Found for you: a Moth-eaten signet. // About the same as a signet of Breas. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797731951	cmd	Trentlin	13	40060	dungeon.are	standing	88	0	-	east		Alas, you cannot go that way.	-	-
+1797731952	cmd	Trentlin	13	40061	dungeon.are	standing	88	0	-	west		A sunken mourning chapel //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797731953	level	Trentlin	14	40061	dungeon.are	13	14	T	2	32256	319	bs
+1797731953	coin	Trentlin	14	40061	dungeon.are	+2	loot	autogold	corpse of the black bat	24271611748
+1797731953	cmd	Trentlin	14	40061	dungeon.are	standing	88	32	-	bs	b	Your backstab mauls the black bat. // Your backstab misses the black bat. // Your backstab MASSACRES the black bat!	-	+
+1797731957	cmd	Trentlin	14	40062	dungeon.are	standing	87	0	-	north		A cold embalming room //   Roots have pushed through the ceiling and hang down like grey hair.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797731959	coin	Trentlin	14	40062	dungeon.are	+2	loot	autogold	corpse of the red bat	24271611750
+1797731959	cmd	Trentlin	14	40062	dungeon.are	standing	87	1	-	bs	b	Your backstab mauls the red bat. // Your backstab decimates the red bat! // Your backstab mauls the red bat.	-	+
