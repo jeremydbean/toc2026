@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797758199
+LogO 1797758256
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 156982
+Plyd 157039
 ListRemorts 2  2 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -53,7 +53,7 @@ NoteSeq 79
 SkillDamage 139 794 52
 MeleeRatio 1076 794
 Scro 22
-Room 39800
+Room 4202
 Dungeon 159 1797754611 20807 162 786
 DRenown 1031 1031 0 20807 131 20807 9 0 0 20807 2972 15 2 30 30 9 4 4 6 1 1 1 15 15 -
 DMastery drowned 2
@@ -66,11 +66,11 @@ DMastery forge 3
 DMastery jungle 3
 DMastery crypt 4
 DMastery void 2
-HMV  474 1235 1360 1360 546 546
-NewGold 8466
-NewPlat 7452
-NewCopp 6912
-NewSilv 82
+HMV  437 1235 1360 1360 546 546
+NewGold 19
+NewPlat 7544
+NewCopp 52
+NewSilv 3
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -158,13 +158,13 @@ AchCount dungeon-floors 84
 AchCount dungeon-bosses 29
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 2
-AchCount gems-combined 19
+AchCount gems-combined 20
 AchCount dungeon-bounties 9
 AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797758199
+LastOut  1797758256
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797720076
@@ -176,9 +176,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3215
-Exp  127417
+Exp  127407
 Act  65788
-AfBy 2101376
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -217,7 +217,7 @@ Hit   7
 Dam   33
 ACs -33 -33 -33 -33
 Attr 18 13 18 18 21 8
-AMod -4 0 0 9 0 0
+AMod 8 0 0 9 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -246,13 +246,12 @@ Sk 100 'recall'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'poison'  52 309 -12   1       4096          0
-AffD 'giant strength'  51   6   5  19          0          0
-AffD 'giant strength'  52   6   3   1          0          0
-AffD 'sanctuary'   0  40   0   0        128          0
-AffD 'haste'   0  40   4   2    2097152          0
-AffD 'sanctuary'   0  40   0   0        128          0
-AffD 'haste'   0  40   4   2    2097152          0
+AffD 'giant strength'  50   5   5  19          0          0
+AffD 'giant strength'  52   5   3   1          0          0
+AffD 'sanctuary'   0  39   0   0        128          0
+AffD 'haste'   0  39   4   2    2097152          0
+AffD 'sanctuary'   0  39   0   0        128          0
+AffD 'haste'   0  39   4   2    2097152          0
 End
 
 #O
@@ -2145,16 +2144,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39924
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39953
 Nest 0
 Wear -1
@@ -2207,29 +2196,6 @@ Cond 100
 Repd 0
 Val  46 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name grim robe branani magic~
-ShD  a Grim robe of Branani~
-Desc A Grim robe of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  46
-Cost 1408152
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 116 -1 2 13 0 0
-AffD 'socket' 16 -1 2 1 0 0
-Affect -1 46 -1 -3 24 0 0
-Affect -1 46 -1 3 19 0 0
-ExDe grim robe branani magic provenance~ a Grim robe of Branani, item level 46.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of The Molten Holds (run 156), 2026-12-20; serial 1797741716000.
-~
 End
 
 #O
@@ -2643,52 +2609,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39924
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of The Robbers' Roost (run 159), 2026-12-20; serial 1797753698000.
-~
-End
-
-#O
-Vnum 39822
-Nest 0
-Name sound fist wraps common~
-ShD  Sound fist wraps~
-Desc Sound fist wraps lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sound fist wraps common provenance~ Sound fist wraps, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of The Robbers' Roost (run 159), 2026-12-20; serial 1797753728000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2701,24 +2621,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine girdle common~
-ShD  a Fine girdle~
-Desc A Fine girdle lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe fine girdle common provenance~ a Fine girdle, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of The Robbers' Roost (run 159), 2026-12-20; serial 1797753767000.
-~
 End
 
 #O
@@ -2760,24 +2662,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 52.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 1 of The Robbers' Roost (run 159), 2026-12-20; serial 1797753932000.
-~
-End
-
-#O
 Vnum 39823
 Nest 0
 Name ironmail robe rare~
@@ -2798,135 +2682,6 @@ Affect -1 52 -1 43 12 0 0
 ExDe ironmail robe rare provenance~ Ironmail, a robe, item level 52.
 Quality: rare; made for a monk.
 Found by DaBotTwo on floor 1 of The Robbers' Roost (run 159), 2026-12-20; serial 1797754091000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name moth-eaten legguards junk~
-ShD  Moth-eaten legguards~
-Desc Moth-eaten legguards lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe moth-eaten legguards junk provenance~ Moth-eaten legguards, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 159), 2026-12-20; serial 1797754557000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name cracked boots junk~
-ShD  Cracked boots~
-Desc Cracked boots lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe cracked boots junk provenance~ Cracked boots, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 159), 2026-12-20; serial 1797754683000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name battleworn cuff junk~
-ShD  a Battleworn cuff~
-Desc A Battleworn cuff lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe battleworn cuff junk provenance~ a Battleworn cuff, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 159), 2026-12-20; serial 1797754968000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine sandals common~
-ShD  Fine sandals~
-Desc Fine sandals lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine sandals common provenance~ Fine sandals, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 159), 2026-12-20; serial 1797755037000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name rusted robe junk~
-ShD  a Rusted robe~
-Desc A Rusted robe lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe rusted robe junk provenance~ a Rusted robe, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 159), 2026-12-20; serial 1797754345000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name torc valhalla magic~
-ShD  a torc of Valhalla~
-Desc A torc of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 52 -1 2 19 0 0
-Affect -1 52 -1 2 18 0 0
-ExDe torc valhalla magic provenance~ a torc of Valhalla, item level 52.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 159), 2026-12-20; serial 1797755609000.
-~
-End
-
-#O
-Vnum 39822
-Nest 0
-Name rusted fist wraps junk~
-ShD  Rusted fist wraps~
-Desc Rusted fist wraps lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe rusted fist wraps junk provenance~ Rusted fist wraps, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 3 of The Robbers' Roost (run 159), 2026-12-20; serial 1797755958000.
 ~
 End
 
@@ -2970,159 +2725,23 @@ ExDe hollowband armband rare provenance~ Hollowband, an armband, item level 52.
 End
 
 #O
-Vnum 39834
-Nest 0
-Name sound pendant common~
-ShD  a Sound pendant~
-Desc A Sound pendant lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound pendant common provenance~ a Sound pendant, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of The Robbers' Roost (run 159), 2026-12-20; serial 1797756140000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name frayed armguards junk~
-ShD  Frayed armguards~
-Desc Frayed armguards lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe frayed armguards junk provenance~ Frayed armguards, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 3 of The Robbers' Roost (run 159), 2026-12-20; serial 1797757008000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name plain cloak common~
-ShD  a Plain cloak~
-Desc A Plain cloak lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain cloak common provenance~ a Plain cloak, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of The Robbers' Roost (run 159), 2026-12-20; serial 1797757065000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine armband common~
-ShD  a Fine armband~
-Desc A Fine armband lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe fine armband common provenance~ a Fine armband, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of The Robbers' Roost (run 159), 2026-12-20; serial 1797757164000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy jerkin common~
-ShD  a Sturdy jerkin~
-Desc A Sturdy jerkin lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of The Robbers' Roost (run 159), 2026-12-20; serial 1797757191000.
-~
-End
-
-#O
-Vnum 39924
+Vnum 39906
 Nest 0
 Wear -1
-Lev  24
-Cost 1224960
+Lev  36
+Cost 3857112
 Cond 100
 Repd 0
 End
 
 #O
-Vnum 39825
+Vnum 39925
 Nest 0
-Name frayed greaves junk~
-ShD  Frayed greaves~
-Desc Frayed greaves lie here.~
 Wear -1
-Lev  52
-Cost 14060904
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
-Val  7 7 7 7 0
-ExDe frayed greaves junk provenance~ Frayed greaves, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 4 of The Robbers' Roost (run 159), 2026-12-20; serial 1797757725000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name frayed sash junk~
-ShD  a Frayed sash~
-Desc A Frayed sash lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe frayed sash junk provenance~ a Frayed sash, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 4 of The Robbers' Roost (run 159), 2026-12-20; serial 1797757788000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine cuff common~
-ShD  a Fine cuff~
-Desc A Fine cuff lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe fine cuff common provenance~ a Fine cuff, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of The Robbers' Roost (run 159), 2026-12-20; serial 1797758144000.
-~
 End
 
 #STASH
