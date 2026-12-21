@@ -59892,3 +59892,41 @@
 1797821154	cmd	DaBotTwo	21	40243	dungeon.are	standing	71	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
 1797821156	cmd	DaBotTwo	21	40243	dungeon.are	standing	71	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797821158	cmd	DaBotTwo	21	40250	dungeon.are	standing	71	0	-	down		Found for you: Frayed legguards. // Not an upgrade: -7% damage per round over Grim greaves of Draga. // Found for you: Ashstride boots.	-	+
+1797821160	cmd	DaBotTwo	21	40250	dungeon.are	standing	71	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797821162	cmd	DaBotTwo	21	40251	dungeon.are	standing	71	0	-	north		A forgotten shrine //   Water drips everywhere and runs down the steps in little green streams. // Flowers the size of shields open slowly, breathing out a heavy perfume.  A	-	+
+1797821163	cmd	DaBotTwo	21	40251	dungeon.are	standing	71	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797821164	cmd	DaBotTwo	21	40251	dungeon.are	standing	71	0	-	kill	foe	Your slash scratches the winged serpent. // Your slash scratches the winged serpent. // The winged serpent parries your attack.	-	-
+1797821167	cmd	DaBotTwo	21	40251	dungeon.are	fighting	70	0	fight	kick		Your kick grazes the winged serpent.	-	-
+1797821170	cmd	DaBotTwo	21	40251	dungeon.are	fighting	70	0	fight	kick		Your kick scratches the winged serpent.	-	-
+1797821173	cmd	DaBotTwo	21	40251	dungeon.are	fighting	70	0	fight	kick		Your kick grazes the winged serpent.	-	-
+1797821176	cmd	DaBotTwo	21	40251	dungeon.are	fighting	70	0	fight	kick		Your kick grazes the winged serpent.	-	-
+1797821179	cmd	DaBotTwo	21	40251	dungeon.are	fighting	70	0	fight	kick		Your kick scratches the winged serpent.	-	-
+1797821182	got	DaBotTwo	21	40251	dungeon.are	39837	a healing draught	potion	21	107184	autoloot	corpse of the winged serpent
+1797821182	coin	DaBotTwo	21	40251	dungeon.are	+1	loot	autoloot	corpse of the winged serpent	8731371074
+1797821182	coin	DaBotTwo	21	40251	dungeon.are	+38	loot	(violence)	corpse of the winged serpent	8731371112
+1797821182	cmd	DaBotTwo	21	40251	dungeon.are	standing	68	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (1/27 cleared), 221 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kaaxtun the Jaguar King: Summoner.	-	+
+1797821183	cmd	DaBotTwo	21	40251	dungeon.are	standing	68	0	-	kill	foe	A baby Roc parries your attack. // Your slash mauls a baby Roc. // Your slash injures a baby Roc.	-	-
+1797821186	cmd	DaBotTwo	21	40251	dungeon.are	fighting	67	0	fight	kick		Your kick grazes a baby Roc.	-	-
+1797821188	cmd	DaBotTwo	21	40251	dungeon.are	fighting	67	0	fight	kick		Your kick hits a baby Roc.	-	-
+1797821191	cmd	DaBotTwo	21	40251	dungeon.are	fighting	67	0	fight	kick		Your kick wounds a baby Roc.	-	-
+1797821194	cmd	DaBotTwo	21	40251	dungeon.are	fighting	67	0	fight	kick		Your kick grazes a baby Roc.	-	-
+1797821197	cmd	DaBotTwo	21	40251	dungeon.are	fighting	67	0	fight	kick		Your kick scratches a baby Roc.	-	-
+1797821201	cmd	DaBotTwo	21	40251	dungeon.are	fighting	66	0	fight	kick		Your kick scratches a baby Roc.	-	-
+1797821203	got	DaBotTwo	21	40251	dungeon.are	39826	sandals of Valhalla	armor	21	428736	autoloot	corpse of a baby Roc
+1797821203	got	DaBotTwo	21	40251	dungeon.are	39837	a healing draught	potion	21	107184	autoloot	corpse of a baby Roc
+1797821203	coin	DaBotTwo	21	40251	dungeon.are	+1	loot	autoloot	corpse of a baby Roc	8731371113
+1797821203	coin	DaBotTwo	21	40251	dungeon.are	+42	loot	(violence)	corpse of a baby Roc	8731371155
+1797821204	cmd	DaBotTwo	21	40251	dungeon.are	standing	66	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (2/27 cleared), 221 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kaaxtun the Jaguar King: Summoner.	-	+
+1797821204	cmd	DaBotTwo	21	40251	dungeon.are	standing	66	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797821206	cmd	DaBotTwo	21	40252	dungeon.are	standing	66	0	-	east		A corridor of loose flagstones //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Thick // vines hang from the ceiling, and some of them are moving.  Some of the	-	+
+1797821207	cmd	DaBotTwo	21	40252	dungeon.are	standing	66	0	-	kill	foe	The fanatic priest dodges your attack. // Your slash hits the fanatic priest. // Your slash mauls the fanatic priest.	-	-
+1797821210	cmd	DaBotTwo	21	40252	dungeon.are	fighting	66	0	fight	kick		Your kick hits the fanatic priest.	-	-
+1797821213	cmd	DaBotTwo	21	40252	dungeon.are	fighting	65	0	fight	kick		Your kick grazes the fanatic priest.	-	-
+1797821215	cmd	DaBotTwo	21	40252	dungeon.are	fighting	64	0	fight	kick		Your kick grazes the fanatic priest.	-	-
+1797821218	cmd	DaBotTwo	21	40252	dungeon.are	fighting	65	0	fight	kick		Your kick grazes the fanatic priest.	-	-
+1797821221	got	DaBotTwo	21	40252	dungeon.are	39823	a Frayed breastplate	armor	21	214368	autoloot	corpse of the fanatic priest
+1797821221	got	DaBotTwo	21	40252	dungeon.are	39837	a mana draught	potion	21	107184	autoloot	corpse of the fanatic priest
+1797821221	coin	DaBotTwo	21	40252	dungeon.are	+1	loot	autoloot	corpse of the fanatic priest	8731371156
+1797821221	coin	DaBotTwo	21	40252	dungeon.are	+34	loot	(violence)	corpse of the fanatic priest	8731371190
+1797821221	cmd	DaBotTwo	21	40252	dungeon.are	standing	64	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (3/27 cleared), 220 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kaaxtun the Jaguar King: Summoner.	-	+
+1797821222	cmd	DaBotTwo	21	40253	dungeon.are	standing	64	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A courtyard swallowed by trees	-	+
