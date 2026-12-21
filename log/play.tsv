@@ -39421,3 +39421,49 @@
 1797855554	cmd	DaBotTwo	51	40049	dungeon.are	standing	66	0	-	kill	foe	Your slash *** DEVASTATES *** a Black Troll! // A Black Troll dodges your attack. // Your slash scratches a Black Troll.	-	-
 1797855554	cmd	Alaric	57	7507	astral.are	standing	100	0	-	north		Into the Astral Plane //   You step through the gate, and into another reality... //    You find yourself floating in a field of blackness, filled with tiny	-	+
 1797855557	cmd	DaBotTwo	51	40049	dungeon.are	fighting	67	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain grazes a Black Troll.	-	-
+1797855559	cmd	DaBotTwo	51	40049	dungeon.are	fighting	66	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain MUTILATES a Black Troll!	-	-
+1797855561	cmd	Alaric	57	7507	astral.are	standing	100	0	-	exits		Obvious exits: // North - Exploring the Astral Plane // East  - Exploring the Astral Plane	-	+
+1797855562	cmd	DaBotTwo	51	40049	dungeon.are	fighting	68	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain devastates a Black Troll!	-	-
+1797855564	spotted	Alaric	57	7508	astral.are	1086	component	65	a dragon's scale	70617	1	scatter	arrive
+1797855564	cmd	Alaric	57	7508	astral.are	standing	100	0	-	north		Exploring the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1797855565	cmd	Alaric	57	7508	astral.are	standing	100	0	-	exits		Obvious exits: // North - Into the Astral Plane // East  - Exploring the Astral Plane	-	+
+1797855565	cmd	DaBotTwo	51	40049	dungeon.are	fighting	64	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain injures a Black Troll.	-	-
+1797855566	passed	Alaric	57	7513	astral.are	1086	component	65	a dragon's scale	70619	2	1	scatter	7508	left
+1797855566	cmd	Alaric	57	7513	astral.are	standing	100	0	-	south		Roaming the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1797855567	cmd	Alaric	57	7513	astral.are	standing	100	0	-	exits		Obvious exits: // North - Roaming the Astral Plane // East  - Exploring the Astral Plane	-	+
+1797855568	cmd	DaBotTwo	51	40049	dungeon.are	fighting	65	0	fight	cast	'energy drain'		-	-
+1797855569	cmd	Alaric	57	7520	astral.are	standing	100	0	-	west		Wandering the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1797855571	cmd	DaBotTwo	51	40049	dungeon.are	fighting	66	0	fight	cast	'energy drain'		-	-
+1797855573	cmd	Alaric	57	7520	astral.are	standing	100	0	-	exits		Obvious exits: // North - Walking the Silvery Strand // East  - Roaming the Astral Plane	-	+
+1797855574	cmd	DaBotTwo	51	40049	dungeon.are	fighting	63	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain scratches a Black Troll.	-	-
+1797855575	cmd	Alaric	57	7535	astral.are	standing	100	0	-	down		Lost in the Astral Plane //   You find yourself in a field of blackness, filled with tiny tendrils // of silvery light and insubstantial shining motes of dust.  The weightlessness	-	+
+1797855576	cmd	Alaric	57	7535	astral.are	standing	100	0	-	exits		Obvious exits: // North - Travelling the Astral Plane // South - Wandering the Astral Plane	-	+
+1797855577	cmd	DaBotTwo	51	40049	dungeon.are	fighting	64	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain mauls a Black Troll.	-	-
+1797855577	cmd	Alaric	57	7526	astral.are	standing	100	0	-	west		Travelling the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1797855578	cmd	Alaric	57	7526	astral.are	standing	100	0	-	exits		Obvious exits: // North - Traversing the Astral Plane // East  - Travelling the Astral Plane	-	+
+1797855580	cmd	DaBotTwo	51	40049	dungeon.are	fighting	62	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain grazes a Black Troll.	-	-
+1797855581	coin	DaBotTwo	51	40049	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	8897570501
+1797855581	coin	DaBotTwo	51	40049	dungeon.are	+94	loot	(violence)	corpse of a Black Troll	8897570595
+1797855582	cmd	Alaric	57	7523	astral.are	standing	100	0	-	east		Travelling the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1797855582	cmd	Alaric	57	7523	astral.are	standing	100	0	-	exits		Obvious exits: // North - Travelling the Astral Plane // East  - Travelling the Astral Plane	-	+
+1797855583	cmd	DaBotTwo	51	40049	dungeon.are	standing	61	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 51 (15/19 cleared), 192 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797855584	cmd	DaBotTwo	51	40050	dungeon.are	standing	61	0	-	east		A cavern of broken columns //   The rock sweats, and the air tastes of iron and earth.  The floor is // slick with mud and the droppings of bats.	-	+
+1797855584	cmd	DaBotTwo	51	40050	dungeon.are	standing	61	0	-	cast	'energy drain' foe	Wow....what a rush! // Your energy drain grazes Kestrin the Pale.	-	-
+1797855586	cmd	Alaric	57	7532	astral.are	standing	100	0	-	down		Traversing the Astral Plane //   You find yourself deep within in a dark field filled with tiny tendrils // of silvery light and insubstantial shining motes of dust.  The weightlessness	-	+
+1797855587	cmd	DaBotTwo	51	40050	dungeon.are	fighting	59	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain injures Kestrin the Pale.	-	-
+1797855587	cmd	Alaric	57	7532	astral.are	standing	100	0	-	exits		Obvious exits: // North - Travelling the Astral Plane // East  - Lost in the Astral Plane	-	+
+1797855589	cmd	DaBotTwo	51	40050	dungeon.are	fighting	60	0	fight	cast	'energy drain'		-	-
+1797855590	cmd	Alaric	57	7549	astral.are	standing	100	0	-	west		Deep Within the Astral Plane //   You have travelled deep inside the astral field.  Here the fabric of the // field has become twisted and warped due to the proximity of another plane of	-	+
+1797855592	cmd	Alaric	57	7549	astral.are	standing	100	0	-	exits		Obvious exits: // North - Deep Within the Astral Plane // East  - Deep Within the Astral Plane	-	+
+1797855592	cmd	DaBotTwo	51	40050	dungeon.are	fighting	60	0	fight	cast	'energy drain'	You lost your concentration.	-	-
+1797855593	cmd	Alaric	57	7545	astral.are	standing	100	0	-	east		Deep Within the Astral Plane //   You have travelled deep inside the astral field.  Here the fabric of the // field has become twisted and warped due to the proximity of another plane of	-	+
+1797855595	cmd	DaBotTwo	51	40050	dungeon.are	fighting	60	0	fight	cast	'energy drain'	You lost your concentration.	-	-
+1797855595	got	Alaric	57	7545	astral.are	25042	The Heart of Tifarah	trash	59	0	get	the floor
+1797855595	cmd	Alaric	57	7545	astral.are	standing	100	0	-	get	all	You get The Heart of Tifarah.	-	-
+1797855596	area	Alaric	57	2497	dresden_xmas.are	astral.are	dresden_xmas.are	58	recall
+1797855596	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797855597	coin	Alaric	57	2497	dresden_xmas.are	+92477484	quests	aquest	-	35244261760
+1797855597	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=4328->4328 offered=36 daily=4->4 coin=+92477484 kill=15412914 streak=11 level=57 target=0
+1797855597	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	37	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Heart of Tifarah to Questor Thews. // Questor Thews says 'Excellent work! The realm is in your debt!'	success:-	+
+1797855598	cmd	DaBotTwo	51	40050	dungeon.are	fighting	60	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain hits Kestrin the Pale.	-	-
+1797855601	cmd	DaBotTwo	51	40050	dungeon.are	fighting	62	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain scratches Kestrin the Pale.	-	-
