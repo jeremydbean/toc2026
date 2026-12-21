@@ -33497,3 +33497,14 @@
 1797828463	cmd	DaBotTwo	36	40038	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the gangster.	-	-
 1797828466	cmd	DaBotTwo	36	40038	dungeon.are	fighting	84	0	fight	kick		Your kick injures the gangster.	-	-
 1797828469	cmd	DaBotTwo	36	40038	dungeon.are	fighting	84	0	fight	sweep		You sweep your weapon round at every foe! // Your slash mauls the gangster.	-	-
+1797828475	cmd	DaBotTwo	36	40038	dungeon.are	fighting	84	0	fight	kick		Your kick hits the gangster.	-	-
+1797828477	cmd	DaBotTwo	36	40038	dungeon.are	fighting	84	0	fight	kick		Your kick grazes the gangster.	-	-
+1797828480	got	DaBotTwo	36	40038	dungeon.are	39837	a strong healing draught	potion	36	275508	autoloot	corpse of the gangster
+1797828480	coin	DaBotTwo	36	40038	dungeon.are	+1	loot	autoloot	corpse of the gangster	8771638244
+1797828480	coin	DaBotTwo	36	40038	dungeon.are	+66	loot	(violence)	corpse of the gangster	8771638310
+1797828480	cmd	DaBotTwo	36	40038	dungeon.are	standing	84	0	-	kick		You aren't fighting anyone.	-	-
+1797828480	cmd	DaBotTwo	36	40038	dungeon.are	standing	84	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797828481	cmd	DaBotTwo	36	40038	dungeon.are	standing	84	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 35 (5/20 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2045 experience, 101 quest points.	-	+
+1797828481	cmd	DaBotTwo	36	40041	dungeon.are	standing	84	0	-	south		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.	-	+
+1797828482	cmd	DaBotTwo	36	40041	dungeon.are	standing	84	0	-	kill	foe	Your slash misses the captain. // Your slash MUTILATES the captain! // Your slash mauls the captain.	-	-
+1797828485	cmd	DaBotTwo	36	40041	dungeon.are	fighting	84	0	fight	kick		Your kick misses the captain.	-	-
