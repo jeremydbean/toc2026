@@ -53540,3 +53540,17 @@
 1797890279	cmd	DaBotTwo	31	40049	dungeon.are	fighting	72	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797890281	cmd	DaBotTwo	31	40049	dungeon.are	fighting	72	0	fight	kick		Your kick grazes the giant zombie.	-	-
 1797890284	cmd	DaBotTwo	31	40049	dungeon.are	fighting	72	0	fight	kick		Your kick scratches the giant zombie.	-	-
+1797890287	cmd	DaBotTwo	31	40049	dungeon.are	fighting	74	0	fight	kick		Your kick wounds the giant zombie.	-	-
+1797890290	cmd	DaBotTwo	31	40049	dungeon.are	fighting	74	0	fight	sweep		You sweep your weapon round at every foe! // Your slash mauls the giant zombie.	-	-
+1797890296	got	DaBotTwo	31	40049	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of the giant zombie
+1797890296	coin	DaBotTwo	31	40049	dungeon.are	+1	loot	autoloot	corpse of the giant zombie	9424941165
+1797890296	coin	DaBotTwo	31	40049	dungeon.are	+58	loot	kick	corpse of the giant zombie	9424941223
+1797890296	cmd	DaBotTwo	31	40049	dungeon.are	fighting	74	1	fight	kick		Your kick scratches the giant zombie. // The giant zombie is DEAD!! // You receive 100 experience points.	-	+
+1797890299	cmd	DaBotTwo	31	40049	dungeon.are	fighting	74	0	fight	dungeon		Gardens of Rot, floor 2 of 4 at level 31 (2/18 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2510 experience, 152 quest points.	-	+
+1797890299	cmd	DaBotTwo	31	40049	dungeon.are	fighting	74	0	fight	kill	foe	You do the best you can!	-	-
+1797890299	cmd	DaBotTwo	31	40049	dungeon.are	fighting	74	0	fight	kick		Your kick scratches a drow taskmaster.	-	-
+1797890302	cmd	DaBotTwo	31	40049	dungeon.are	fighting	74	0	fight	kick		Your kick grazes a drow taskmaster.	-	-
+1797890305	cmd	DaBotTwo	31	40049	dungeon.are	fighting	74	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797890308	cmd	DaBotTwo	31	40049	dungeon.are	fighting	74	0	fight	kick		Your kick scratches a drow taskmaster.	-	-
+1797890311	cmd	DaBotTwo	31	40049	dungeon.are	fighting	75	0	fight	kick		Your kick scratches a drow taskmaster.	-	-
+1797890314	cmd	DaBotTwo	31	40049	dungeon.are	fighting	76	0	fight	kick		Your kick scratches a drow taskmaster.	-	-
