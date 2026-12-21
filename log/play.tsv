@@ -59183,3 +59183,27 @@
 1797820011	cmd	DaBotTwo	19	39800	dungeon.are	standing	63	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1466 (93 of the 300 a day allows earned today).  Boun	-	+
 1797820012	cmd	DaBotTwo	19	40160	dungeon.are	standing	63	29	-	dungeon	start	Found for you: a Stout circlet of the Sage. // Not an upgrade: -7% damage per round over a Grim hood of Branani. // Hollis Vane unlocks the grille.  "The Sunken Sanctum of Itzal," he says.	-	+
 1797820015	cmd	DaBotTwo	19	40160	dungeon.are	standing	63	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1797820020	cmd	DaBotTwo	19	40160	dungeon.are	standing	63	0	-	look		The foot of the vine stair //   Water drips everywhere and runs down the steps in little green streams. // The stones here are carved with a calendar that ends in a picture of	-	+
+1797820020	cmd	DaBotTwo	19	40160	dungeon.are	standing	63	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797820020	cmd	DaBotTwo	19	40160	dungeon.are	standing	63	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797820021	cmd	DaBotTwo	19	40161	dungeon.are	standing	63	0	-	west		A moss-slick tunnel //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Thick vines hang from the ceiling, and some of them are moving.	-	+
+1797820022	cmd	DaBotTwo	19	40161	dungeon.are	standing	63	0	-	cast	'cause critical' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797820022	cmd	DaBotTwo	19	40161	dungeon.are	standing	63	0	-	kill	foe	Your slash grazes the Weeping Willow. // Your slash injures the Weeping Willow. // Your slash injures the Weeping Willow.	-	-
+1797820025	cmd	DaBotTwo	19	40161	dungeon.are	fighting	63	0	fight	cast	'cause serious'	Your not skilled enough yet, best go practice some more.	-	-
+1797820025	cmd	DaBotTwo	19	40161	dungeon.are	fighting	63	0	fight	cast	'cause light'	Your not skilled enough yet, best go practice some more.	-	-
+1797820025	cmd	DaBotTwo	19	40161	dungeon.are	fighting	63	0	fight	kick		Your kick grazes the Weeping Willow.	-	-
+1797820028	coin	DaBotTwo	19	40161	dungeon.are	+1	loot	autoloot	corpse of the Weeping Willow	8729775197
+1797820028	coin	DaBotTwo	19	40161	dungeon.are	+32	loot	(violence)	corpse of the Weeping Willow	8729775229
+1797820029	cmd	DaBotTwo	19	40161	dungeon.are	standing	62	0	-	kick		You aren't fighting anyone.	-	-
+1797820029	cmd	DaBotTwo	19	40161	dungeon.are	standing	62	0	-	dungeon		The Sunken Sanctum of Itzal, floor 1 of 4 at level 19 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797820030	cmd	DaBotTwo	19	40162	dungeon.are	standing	62	0	-	west		A vine-choked corridor //   The stones here are carved with a calendar that ends in a picture of // fangs.  Thick vines hang from the ceiling, and some of them are moving.	-	+
+1797820031	got	DaBotTwo	19	40162	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797820031	cmd	DaBotTwo	19	40162	dungeon.are	standing	62	0	-	get	key	You get a tarnished vault key.	-	-
+1797820032	cmd	DaBotTwo	19	40163	dungeon.are	standing	62	0	-	west		A Healing Room //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Water // drips everywhere and runs down the steps in little green streams.  This	-	+
+1797820033	cmd	DaBotTwo	19	40163	dungeon.are	standing	62	0	-	fill	skin spring	Your container is full.	-	-
+1797820034	cmd	DaBotTwo	19	40164	dungeon.are	standing	62	0	-	west		A corridor of loose flagstones //   Thick vines hang from the ceiling, and some of them are moving.  The air // is hot, wet and loud with the drone of insects.  Some of the flagstones	-	+
+1797820035	cmd	DaBotTwo	19	39800	dungeon.are	standing	62	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1797820038	cmd	DaBotTwo	19	39800	dungeon.are	standing	63	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797820039	cmd	DaBotTwo	19	39800	dungeon.are	standing	63	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797820039	cmd	DaBotTwo	19	39800	dungeon.are	standing	63	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797820039	area	DaBotTwo	19	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	29	walkto
