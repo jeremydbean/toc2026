@@ -55139,3 +55139,49 @@
 1797892684	rare-passed	DaBotTwo	11	2404	dresden_xmas.are	hermie	98	945	1	left
 1797892684	cmd	DaBotTwo	11	2404	dresden_xmas.are	standing	100	0	-	south		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
 1797892685	cmd	DaBotTwo	11	2427	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797892686	cmd	DaBotTwo	11	4201	dresden_xmas.are	standing	100	0	-	west		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797892687	cmd	DaBotTwo	11	4202	dresden_xmas.are	standing	100	0	-	west		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797892689	cmd	DaBotTwo	11	4207	dresden_xmas.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797892690	area	DaBotTwo	11	3700	school.are	dresden_xmas.are	school.are	7	up
+1797892690	cmd	DaBotTwo	11	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797892691	cmd	DaBotTwo	11	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1797892692	cmd	DaBotTwo	11	3795	school.are	standing	100	0	-	up		Strange Blending of Time //   You stand in a room that seems to be some sort of spatial rift in time. You // see old tomes, scripts and ancient quills mixed in with encyclopedias, 2 ring	-	+
+1797892693	area	DaBotTwo	11	15000	campus.are	school.are	campus.are	3	enter
+1797892693	cmd	DaBotTwo	11	15000	campus.are	standing	100	0	-	enter	portal	You enter A Portal // Your stomach flip flops. Everything goes black for a moment. // The Eastern Campus Entrance	-	+
+1797892694	cmd	DaBotTwo	11	15001	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797892695	cmd	DaBotTwo	11	15002	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797892696	cmd	DaBotTwo	11	15003	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797892697	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'acid blast'	You don't know any spells of that name.	-	-
+1797892697	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'vortex'	You don't know any spells of that name.	-	-
+1797892697	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'geyser'	You don't know any spells of that name.	-	-
+1797892697	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'shocking grasp'	You don't know any spells of that name.	-	-
+1797892698	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'burning hands'	Your not skilled enough yet, best go practice some more.	-	-
+1797892698	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'harm'	You don't know any spells of that name.	-	-
+1797892698	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'dust devil'	You don't know any spells of that name.	-	-
+1797892698	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'sunray'	You don't know any spells of that name.	-	-
+1797892699	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'lightning bolt'	You don't know any spells of that name.	-	-
+1797892699	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'flamestrike'	You don't know any spells of that name.	-	-
+1797892699	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'water burst'	You don't know any spells of that name.	-	-
+1797892699	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'chill touch'	Your not skilled enough yet, best go practice some more.	-	-
+1797892700	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'cause critical'	You don't know any spells of that name.	-	-
+1797892700	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'spiritual hammer'	You don't know any spells of that name.	-	-
+1797892700	cmd	DaBotTwo	11	15003	campus.are	fighting	100	0	fight	cast	'cause serious'	Your spell hits Security.	-	-
+1797892703	cmd	DaBotTwo	11	15003	campus.are	fighting	79	0	fight	cast	'cause serious'	Your spell scratches Security.	-	-
+1797892706	cmd	DaBotTwo	11	15003	campus.are	fighting	83	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797892709	cmd	DaBotTwo	11	15003	campus.are	fighting	64	0	fight	cast	'cause serious'	Your spell hits Security.	-	-
+1797892712	cmd	DaBotTwo	11	15003	campus.are	fighting	64	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797892715	cmd	DaBotTwo	11	15003	campus.are	fighting	45	0	fight	cast	'heal'	You don't know any spells of that name.	-	-
+1797892715	cmd	DaBotTwo	11	15003	campus.are	fighting	45	0	fight	cast	'heal'	You don't know any spells of that name.	-	-
+1797892716	cmd	DaBotTwo	11	15003	campus.are	fighting	45	0	fight	cast	'heal'	You don't know any spells of that name.	-	-
+1797892716	cmd	DaBotTwo	11	15003	campus.are	fighting	45	0	fight	cast	'heal'	You don't know any spells of that name.	-	-
+1797892716	cmd	DaBotTwo	11	15003	campus.are	fighting	45	0	fight	cast	'heal'	You don't know any spells of that name.	-	-
+1797892716	cmd	DaBotTwo	11	15003	campus.are	fighting	45	0	fight	cast	'heal'	You don't know any spells of that name.	-	-
+1797892717	cmd	DaBotTwo	11	15003	campus.are	fighting	45	0	fight	cast	'heal'	You don't know any spells of that name.	-	-
+1797892717	cmd	DaBotTwo	11	15003	campus.are	fighting	9	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797892719	cmd	DaBotTwo	11	15004	campus.are	fighting	9	0	fight	flee		The Crossroads //   Campus Crescent meets University Avenue at this very point... Right // here. (Thus the name Crossroads.)  University runs north-south whilst	-	+
+1797892720	cmd	DaBotTwo	11	15004	campus.are	standing	9	0	-	cast	'heal'	You don't know any spells of that name.	-	-
+1797892721	death	DaBotTwo	11	15004	campus.are	mob 15005 Security	killer_lvl=25 last=35 pound hp_before=-9 from=15005 age=0s big=35 pound from=15005 age=0s max_hp=155 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=144 burst_secs=7 cause=(aggr)
+1797892721	area	DaBotTwo	11	4216	dresden_xmas.are	campus.are	dresden_xmas.are	28	death
+1797892724	cmd	DaBotTwo	11	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1797892724	laid	-	0	0	-	951	herb	38	a foxglove flower	6508	dwarves.are	scatter
+1797892725	cmd	DaBotTwo	11	4216	dresden_xmas.are	standing	8	0	-	restore	dabottwo	DaBotTwo restored.	-	-
