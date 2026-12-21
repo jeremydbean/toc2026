@@ -50451,3 +50451,22 @@
 1797882944	item	DaBotTwo	21	40114	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797882944	item	DaBotTwo	21	40114	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=43 cond=100 inside=0	dungeon
 1797882944	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	29	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797882944	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797882949	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	compare	'sound gauntlets'	A) Sound gauntlets -- Common, item level 21 // B) Thorngrip gauntlets -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797882950	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	compare	'sturdy cape'	A) a Sturdy cape -- Common, item level 20 // B) Thornmantle, a cape -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797882952	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	compare	'doomcrown coif'	A) Doomcrown, a coif -- Rare, item level 17 (+1 hidden) // B) Runebrow of Elestair -- Epic, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1797882953	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	compare	'ironward buckler'	A) Ironward, a buckler -- Rare, item level 17 (+1 hidden) // B) a shield of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
+1797882955	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	wear	upgrade	You stop using Thornbinding, a belt. // You wear Ironbinding of Draga about your waist.	-	-
+1797882955	item	DaBotTwo	21	39800	dungeon.are	39827	Sound gauntlets	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797882955	item	DaBotTwo	21	39800	dungeon.are	39830	a Sturdy cape	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797882955	coin	DaBotTwo	21	39800	dungeon.are	+418528	other	salvage	-	9408431029
+1797882955	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 2 pieces: 41g 85s 28c.	-	-
+1797882956	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	remove	'runebrow elestair'	You stop using Runebrow of Elestair.	-	-
+1797882956	item	DaBotTwo	21	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797882956	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	socket	'cut ruby' 'runebrow elestair'	Mirabel sets a cut ruby with a few quick turns of her pliers. // Runebrow of Elestair has 2 sockets: //   1) a cut ruby	-	+
+1797882956	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	wear	'runebrow elestair'	You wear Runebrow of Elestair on your head.	-	-
+1797882957	state	DaBotTwo	21	39800	dungeon.are	lvl=21 hp=194/306 mana=4/698 mv=227/260 align=-989 exp=42774 coin=9408431029 bank=0 qp=5617 prac=21 train=4 stash=2/50 remorts=2
+1797882957	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	score		| Name:     DaBotTwo | Level:         21 | Class:     Warrior | // | Played:   78 hours | Sex:         Male | Guild:      Cleric | // | Age:      20 years | Race:       Human | Castle:       None |	-	+
+1797882957	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	practice		aid                 78%  armor               78%  bless               78%   // blindness           78%  cancellation        78%  cause critical      78%   // cause light         78%  cause serious       78%  continual light     78%  	-	+
+1797882960	cmd	DaBotTwo	21	39800	dungeon.are	standing	63	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797882960	area	DaBotTwo	21	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	296	walkto
