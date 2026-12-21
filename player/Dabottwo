@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797813275
+LogO 1797813324
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 3
 Tru  70
-Plyd 212055
+Plyd 212104
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,12 +69,12 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 186 1000 55
-MeleeRatio 1176 1000
+SkillDamage 0 2 3
+MeleeRatio 1489 2
 Scro 22
 Room 39800
 Dungeon 167 1797814417 20807 760 786
-DRenown 1163 1163 0 20808 0 20807 9 0 0 20808 2973 0 6 1 0 3 3 0 1 6 0 10 1 0 forge
+DRenown 1163 1163 0 20808 0 20807 9 0 0 20808 2973 0 6 1 0 3 3 1 1 6 0 10 1 0 forge
 DMastery drowned 3
 DMastery bandit 4
 DMastery frost 3
@@ -85,10 +85,10 @@ DMastery forge 4
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  397 400 400 400 360 400
+HMV  358 400 400 400 358 400
 NewGold 4
 NewPlat 8725
-NewCopp 24
+NewCopp 54
 NewSilv 27
 BankCP 0
 IntTime 1797734458
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2861
+AchKills 2868
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797813275
+LastOut  1797813324
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -199,8 +199,8 @@ SesKill  250
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3846
-Exp  6554
+QuestPnts 3899
+Exp  7413
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -237,7 +237,7 @@ HeraldPamphlet 1
 Alig  -796
 Hit   2
 Dam   3
-ACs 96 96 96 99
+ACs 94 94 94 97
 Attr 13 13 13 13 13 8
 AMod 1 10 10 3 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -301,9 +301,9 @@ Gr 'cleric guild'
 Gr 'guild benedictions'
 Gr 'guild healing'
 Gr 'guild maladictions'
-AffD 'giant strength'   3   9   1  19          0          0
-AffD 'giant strength'   3   9   1   1          0          0
-AffD 'sanctuary'  30  59   0   0        128          0
+AffD 'giant strength'   3   8   1  19          0          0
+AffD 'giant strength'   3   8   1   1          0          0
+AffD 'sanctuary'  29  59   0   0        128          0
 AffD 'haste'  30  59   3   2    2097152          0
 End
 
@@ -817,6 +817,91 @@ Cond 100
 Repd 0
 Val  3 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name champions cuff magic~
+ShD  a Champion's cuff~
+Desc A Champion's cuff lies here.~
+ExtF 64
+Wear 14
+Lev  3
+Cost 6
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe champions cuff magic provenance~ a Champion's cuff, item level 3.
+Quality: magic; made for a warrior.
+Found by DaBotTwo on floor 1 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813280000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  3
+Cost 1
+Cond 100
+Repd 0
+Val  3 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine sabatons common~
+ShD  Fine sabatons~
+Desc Fine sabatons lie here.~
+Wear 8
+Lev  3
+Cost 3
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe fine sabatons common provenance~ Fine sabatons, item level 3.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 2 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813298000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name battleworn knife junk~
+ShD  a Battleworn knife~
+Desc A Battleworn knife lies here.~
+Wear -1
+Lev  3
+Cost 3
+Cond 100
+Repd 0
+Val  2 1 5 2 0
+ExDe battleworn knife junk provenance~ a Battleworn knife, item level 3.
+Quality: junk; made for a necromancer.
+Found by DaBotTwo on floor 2 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813313000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  3
+Cost 1
+Cond 100
+Repd 0
+Val  3 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #STASH
