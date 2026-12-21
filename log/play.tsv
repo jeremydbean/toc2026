@@ -49846,3 +49846,49 @@
 1797882064	cmd	DaBotTwo	18	40039	dungeon.are	standing	93	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 18 (8/21 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2316 experience, 99 quest points.	-	+
 1797882064	cmd	DaBotTwo	18	40040	dungeon.are	standing	93	0	-	south		A frost-rimed landing //   Frost feathers every surface in delicate white ferns.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
 1797882064	cmd	DaBotTwo	18	40040	dungeon.are	standing	93	0	-	cast	'cause light' foe	Your spell injures a bear.	-	-
+1797882067	cmd	DaBotTwo	18	40040	dungeon.are	fighting	93	0	fight	kick		Your kick scratches a bear.	-	-
+1797882070	cmd	DaBotTwo	18	40040	dungeon.are	fighting	93	0	fight	kick		Your kick scratches a bear.	-	-
+1797882072	cmd	DaBotTwo	18	40040	dungeon.are	fighting	94	0	fight	kick		Your kick scratches a bear.	-	-
+1797882073	coin	DaBotTwo	18	40040	dungeon.are	+1	loot	autoloot	corpse of a bear	9406050778
+1797882073	coin	DaBotTwo	18	40040	dungeon.are	+30	loot	(violence)	corpse of a bear	9406050808
+1797882075	cmd	DaBotTwo	18	40040	dungeon.are	standing	94	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 18 (9/21 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2416 experience, 99 quest points.	-	+
+1797882076	cmd	DaBotTwo	18	40041	dungeon.are	standing	94	0	-	west		A tunnel of blue ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Your // breath smokes in the air and freezes on your collar.	-	+
+1797882076	cmd	DaBotTwo	18	40044	dungeon.are	standing	94	0	-	west		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797882077	cmd	DaBotTwo	18	40043	dungeon.are	standing	94	0	-	north		A frost-rimed landing //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797882078	cmd	DaBotTwo	18	40043	dungeon.are	standing	94	0	-	kill	foe	An ice viper parries your attack. // Your slash MUTILATES an ice viper! // Your slash decimates an ice viper!	-	-
+1797882081	cmd	DaBotTwo	18	40043	dungeon.are	fighting	91	0	fight	kick		Your kick scratches an ice viper.	-	-
+1797882084	cmd	DaBotTwo	18	40043	dungeon.are	fighting	91	0	fight	kick		Your kick scratches an ice viper.	-	-
+1797882087	cmd	DaBotTwo	18	40043	dungeon.are	fighting	89	0	fight	kick		Your kick misses an ice viper.	-	-
+1797882088	got	DaBotTwo	18	40043	dungeon.are	39837	a healing draught	potion	18	45936	autoloot	corpse of an ice viper
+1797882088	coin	DaBotTwo	18	40043	dungeon.are	+1	loot	autoloot	corpse of an ice viper	9406050809
+1797882088	coin	DaBotTwo	18	40043	dungeon.are	+36	loot	(violence)	corpse of an ice viper	9406050845
+1797882090	cmd	DaBotTwo	18	40043	dungeon.are	standing	89	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 18 (10/21 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2519 experience, 99 quest points.	-	+
+1797882090	cmd	DaBotTwo	18	40042	dungeon.are	standing	89	0	-	east		A hall of icicles //   Somewhere ice cracks with a sound like a breaking bone.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797882090	cmd	DaBotTwo	18	40042	dungeon.are	standing	89	0	-	kill	foe	The giant troll parries your attack. // The giant troll parries your attack. // Your slash mauls the giant troll.	-	-
+1797882093	cmd	DaBotTwo	18	40042	dungeon.are	fighting	90	0	fight	kick		Your kick grazes the giant troll.	-	-
+1797882096	cmd	DaBotTwo	18	40042	dungeon.are	fighting	92	0	fight	kick		Your kick grazes the giant troll.	-	-
+1797882097	skill	DaBotTwo	18	40042	dungeon.are	axe	80	81	success	(violence)
+1797882097	coin	DaBotTwo	18	40042	dungeon.are	+1	loot	autoloot	corpse of the giant troll	9406050846
+1797882097	coin	DaBotTwo	18	40042	dungeon.are	+36	loot	(violence)	corpse of the giant troll	9406050882
+1797882099	cmd	DaBotTwo	18	40042	dungeon.are	standing	92	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 18 (11/21 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2622 experience, 99 quest points.	-	+
+1797882099	cmd	DaBotTwo	18	40041	dungeon.are	standing	92	0	-	south		A tunnel of blue ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Your // breath smokes in the air and freezes on your collar.	-	+
+1797882099	cmd	DaBotTwo	18	40041	dungeon.are	standing	92	0	-	south		Alas, you cannot go that way.	-	-
+1797882100	cmd	DaBotTwo	18	40044	dungeon.are	standing	92	0	-	west		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797882102	cmd	DaBotTwo	18	40045	dungeon.are	standing	92	0	-	west		The shore of a frozen lake //   Old furs lie frozen stiff in a corner, their owner long gone.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797882103	cmd	DaBotTwo	18	40045	dungeon.are	standing	92	0	-	kill	foe	The giant troll dodges your attack. // Your slash wounds the giant troll. // The giant troll parries your attack.	-	+
+1797882106	cmd	DaBotTwo	18	40045	dungeon.are	fighting	93	0	fight	kick		Your kick grazes the giant troll.	-	-
+1797882106	coin	DaBotTwo	18	40045	dungeon.are	+1	loot	autoloot	corpse of the giant troll	9406050883
+1797882106	coin	DaBotTwo	18	40045	dungeon.are	+28	loot	(violence)	corpse of the giant troll	9406050911
+1797882109	cmd	DaBotTwo	18	40045	dungeon.are	standing	91	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 18 (12/21 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2722 experience, 99 quest points.	-	+
+1797882109	cmd	DaBotTwo	18	40046	dungeon.are	standing	91	0	-	north		A cave of packed snow //   Somewhere ice cracks with a sound like a breaking bone.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797882110	cmd	DaBotTwo	18	40046	dungeon.are	standing	91	0	-	north		The giant polar bear lunges into your path before you can get away! // You block the giant polar bear's attack with your shield.	-	-
+1797882111	cmd	DaBotTwo	18	40046	dungeon.are	fighting	91	0	fight	kick		Your kick scratches the giant polar bear.	-	-
+1797882114	cmd	DaBotTwo	18	40046	dungeon.are	fighting	92	1	fight	kick		Your kick grazes the giant polar bear.	-	-
+1797882117	cmd	DaBotTwo	18	40046	dungeon.are	fighting	92	0	fight	kick		Your kick hits the giant polar bear.	-	-
+1797882118	got	DaBotTwo	18	40046	dungeon.are	39837	a draught of second wind	potion	18	45936	autoloot	corpse of the giant polar bear
+1797882118	coin	DaBotTwo	18	40046	dungeon.are	+1	loot	autoloot	corpse of the giant polar bear	9406050912
+1797882118	coin	DaBotTwo	18	40046	dungeon.are	+32	loot	(violence)	corpse of the giant polar bear	9406050944
+1797882120	cmd	DaBotTwo	18	40046	dungeon.are	standing	92	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 18 (13/21 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2822 experience, 99 quest points.	-	+
+1797882120	cmd	DaBotTwo	18	40047	dungeon.are	standing	92	0	-	north		A frozen gallery //   Frozen footprints, far too large, lead off into the dark.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797882121	cmd	DaBotTwo	18	40047	dungeon.are	standing	92	0	-	kill	foe	Your slash hits a bear. // Your slash scratches a bear. // Your slash injures a bear.	-	+
+1797882123	cmd	DaBotTwo	18	40047	dungeon.are	fighting	92	0	fight	kick		Your kick misses a bear.	-	-
