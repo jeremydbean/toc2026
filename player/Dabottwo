@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797831107
+LogO 1797831157
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 229887
+Plyd 229937
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 61 508 38
 MeleeRatio 1469 508
 Scro 22
-Room 39800
+Room 2490
 Dungeon 0 1797829021 20807 760 577
 DRenown 1548 1548 0 20808 175 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -85,11 +85,11 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 6
 DMastery void 4
-HMV  948 948 324 2253 425 680
-NewGold 232
-NewPlat 8771
-NewCopp 3814
-NewSilv 70
+HMV  949 949 331 2253 429 680
+NewGold 48
+NewPlat 8781
+NewCopp 52
+NewSilv 79
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -182,13 +182,13 @@ AchCount dungeon-floors 117
 AchCount dungeon-bosses 45
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 2
-AchCount gems-combined 36
+AchCount gems-combined 37
 AchCount dungeon-bounties 13
 AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797831107
+LastOut  1797831157
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 8274
-Exp  76773
+Exp  76779
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -229,19 +229,19 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 21
 Trai 3
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -1
+Save  -2
 Alig  -796
-Hit   9
-Dam   16
-ACs 48 48 48 48
+Hit   5
+Dam   19
+ACs 54 54 54 54
 Attr 18 13 13 13 13 8
-AMod 2 10 10 3 11 0
+AMod 6 10 10 4 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -300,7 +300,7 @@ Sk 83 'parry'
 Sk 75 'rescue'
 Sk 87 'second attack'
 Sk 75 'stealth'
-Sk 2 'scrolls'
+Sk 3 'scrolls'
 Sk 75 'staves'
 Sk 1 'wands'
 Sk 100 'recall'
@@ -321,10 +321,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'haste'  28  35   2   2    2097152          0
-AffD 'infravision'  27  17   0   0        512          0
-AffD 'sanctuary'   0  35   0   0        128          0
-AffD 'sanctuary'   0  35   0   0        128          0
+AffD 'haste'  28  34   2   2    2097152          0
+AffD 'infravision'  27  16   0   0        512          0
+AffD 'sanctuary'   0  34   0   0        128          0
+AffD 'sanctuary'   0  34   0   0        128          0
 End
 
 #O
@@ -372,7 +372,7 @@ Name blackrook cloak set epic~
 ShD  the Blackrook cloak~
 Desc The Blackrook cloak lies here.~
 ExtF 192
-Wear 12
+Wear -1
 Lev  8
 Cost 4896
 Cond 100
@@ -1450,7 +1450,7 @@ Name grim hood branani magic~
 ShD  a Grim hood of Branani~
 Desc A Grim hood of Branani lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  12
 Cost 122496
 Cond 100
@@ -2012,21 +2012,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  23
-Cost 117392
-Cond 100
-Repd 0
-Val  23 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2397,16 +2382,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39923
 Nest 0
 Wear -1
@@ -2537,7 +2512,7 @@ Name cuff hawk magic~
 ShD  a cuff of the Hawk~
 Desc A cuff of the Hawk lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  35
 Cost 1071420
 Cond 100
@@ -2552,71 +2527,13 @@ ExDe cuff hawk magic provenance~ a cuff of the Hawk, item level 35.
 End
 
 #O
-Vnum 39823
-Nest 0
-Name keen robe magic~
-ShD  a Keen robe~
-Desc A Keen robe lies here.~
-ExtF 64
-Wear -1
-Lev  35
-Cost 1071420
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 35 -1 2 18 0 0
-ExDe keen robe magic provenance~ a Keen robe, item level 35.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 1 of Blackrook Hold (run 176), 2026-12-21; serial 1797827966000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sturdy sabatons common~
-ShD  Sturdy sabatons~
-Desc Sturdy sabatons lie here.~
-Wear -1
-Lev  35
-Cost 535710
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 35.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 1 of Blackrook Hold (run 176), 2026-12-21; serial 1797827999000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound sabatons common~
-ShD  Sound sabatons~
-Desc Sound sabatons lie here.~
-Wear -1
-Lev  35
-Cost 535710
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sound sabatons common provenance~ Sound sabatons, item level 35.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 1 of Blackrook Hold (run 176), 2026-12-21; serial 1797828131000.
-~
-End
-
-#O
 Vnum 39824
 Nest 0
 Name ravenbrow circlet rare~
 ShD  Ravenbrow, a circlet~
 Desc Ravenbrow, a circlet lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  35
 Cost 2142840
 Cond 100
@@ -2643,25 +2560,6 @@ Repd 0
 End
 
 #O
-Vnum 39823
-Nest 0
-Name sturdy jerkin common~
-ShD  a Sturdy jerkin~
-Desc A Sturdy jerkin lies here.~
-Wear -1
-Lev  36
-Cost 551016
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 36.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Blackrook Hold (run 176), 2026-12-21; serial 1797828498000.
-~
-End
-
-#O
 Vnum 39829
 Nest 0
 Name grim kite shield draga magic~
@@ -2684,61 +2582,6 @@ ExDe grim kite shield draga magic provenance~ a Grim kite shield of Draga, item 
 End
 
 #O
-Vnum 39826
-Nest 0
-Name moth-eaten sabatons junk~
-ShD  Moth-eaten sabatons~
-Desc Moth-eaten sabatons lie here.~
-Wear -1
-Lev  36
-Cost 551016
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe moth-eaten sabatons junk provenance~ Moth-eaten sabatons, item level 36.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of Blackrook Hold (run 176), 2026-12-21; serial 1797828696000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name battleworn breastplate junk~
-ShD  a Battleworn breastplate~
-Desc A Battleworn breastplate lies here.~
-Wear -1
-Lev  36
-Cost 551016
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe battleworn breastplate junk provenance~ a Battleworn breastplate, item level 36.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of Blackrook Hold (run 176), 2026-12-21; serial 1797828996000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cloak common~
-ShD  a Fine cloak~
-Desc A Fine cloak lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cloak common provenance~ a Fine cloak, item level 37.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of Blackrook Hold (run 176), 2026-12-21; serial 1797829134000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2754,53 +2597,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name sturdy gloves common~
-ShD  Sturdy gloves~
-Desc Sturdy gloves lie here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy gloves common provenance~ Sturdy gloves, item level 37.
-Quality: common; made for a necromancer.
-Found by DaBotTwo on floor 3 of Blackrook Hold (run 176), 2026-12-21; serial 1797829173000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound jerkin common~
-ShD  a Sound jerkin~
-Desc A Sound jerkin lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound jerkin common provenance~ a Sound jerkin, item level 37.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of Blackrook Hold (run 176), 2026-12-21; serial 1797829215000.
-~
-End
-
-#O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2813,24 +2609,6 @@ Cond 100
 Repd 0
 Val  37 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name rusted sabatons junk~
-ShD  Rusted sabatons~
-Desc Rusted sabatons lie here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe rusted sabatons junk provenance~ Rusted sabatons, item level 37.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of Blackrook Hold (run 176), 2026-12-21; serial 1797829333000.
-~
 End
 
 #O
@@ -2840,14 +2618,15 @@ Name blackrook cloak set epic~
 ShD  the Blackrook cloak~
 Desc The Blackrook cloak lies here.~
 ExtF 192
-Wear -1
+Wear 12
 Lev  37
 Cost 3397932
 Cond 100
 Repd 0
+AffD 'socket' 114 -1 1 13 0 0
+AffD 'socket' 14 -1 1 1 0 0
 AffD 'set bonus' 17 -1 0 0 0 0
 Affect -1 37 -1 2 1 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 37 -1 4 19 0 0
 ExDe blackrook cloak set epic provenance~ the Blackrook cloak, item level 37.
 Quality: epic; made for a warrior.
@@ -2859,148 +2638,23 @@ End
 #O
 Vnum 39832
 Nest 0
-Name champions bracer hawk magic~
-ShD  a Champion's bracer of the Hawk~
-Desc A Champion's bracer of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  37
-Cost 1132644
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 37 -1 2 18 0 0
-Affect -1 37 -1 1 2 0 0
-ExDe champions bracer hawk magic provenance~ a Champion's bracer of the Hawk, item level 37.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 3 of Blackrook Hold (run 176), 2026-12-21; serial 1797829609000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name warding breastplate draga magic~
-ShD  a Warding breastplate of Draga~
-Desc A Warding breastplate of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  37
-Cost 1132644
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-Affect -1 37 -1 2 19 0 0
-Affect -1 37 -1 -8 17 0 0
-ExDe warding breastplate draga magic provenance~ a Warding breastplate of Draga, item level 37.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 4 of Blackrook Hold (run 176), 2026-12-21; serial 1797829657000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sound shortsword common~
-ShD  a Sound shortsword~
-Desc A Sound shortsword lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  1 4 4 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound shortsword common provenance~ a Sound shortsword, item level 37.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Blackrook Hold (run 176), 2026-12-21; serial 1797829615000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name cracked legguards junk~
-ShD  Cracked legguards~
-Desc Cracked legguards lie here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked legguards junk provenance~ Cracked legguards, item level 37.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 4 of Blackrook Hold (run 176), 2026-12-21; serial 1797829732000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name frayed coif junk~
-ShD  a Frayed coif~
-Desc A Frayed coif lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe frayed coif junk provenance~ a Frayed coif, item level 37.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 4 of Blackrook Hold (run 176), 2026-12-21; serial 1797829801000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name cracked girdle junk~
-ShD  a Cracked girdle~
-Desc A Cracked girdle lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked girdle junk provenance~ a Cracked girdle, item level 38.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 4 of Blackrook Hold (run 176), 2026-12-21; serial 1797830014000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
 Name ashband armband rare~
 ShD  Ashband, an armband~
 Desc Ashband, an armband lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  38
 Cost 2326512
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 305 -1 1 0 0 0
+Affect -1 38 -1 1 5 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 38 -1 1 19 0 0
 ExDe ashband armband rare provenance~ Ashband, an armband, item level 38.
 Quality: rare; made for a warrior.
 Found by DaBotTwo on floor 4 of Blackrook Hold (run 176), 2026-12-21; serial 1797830273000.
 ~
-End
-
-#O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
 End
 
 #STASH

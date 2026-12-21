@@ -34175,3 +34175,54 @@
 1797831115	skill	DaBotTwo	38	39800	dungeon.are	scrolls	2	3	success	recite
 1797831115	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	recite	sight 'ashband armband'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 constitution. // Ashband, an armband	-	+
 1797831125	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'sound shortsword'	A) a Sound shortsword -- Common, item level 37 // B) a Plain broadsword -- Common, item level 25 (worn) //                        A            B	-	+
+1797831125	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'warding breastplate draga'	A) a Warding breastplate of Draga -- Magic, item level 37 // B) Oakhide, a jerkin -- Rare, item level 18 (worn) (+1 hidden) //                        A            B	-	+
+1797831126	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'champions bracer hawk'	A) a Champion's bracer of the Hawk -- Magic, item level 37 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
+1797831126	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'rusted sabatons'	A) Rusted sabatons -- Junk, item level 37 // B) Ashstride boots -- Rare, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1797831126	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'sound jerkin'	A) a Sound jerkin -- Common, item level 37 // B) Oakhide, a jerkin -- Rare, item level 18 (worn) (+1 hidden) //                        A            B	-	+
+1797831127	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'fine cloak'	A) a Fine cloak -- Common, item level 37 // B) the Blackrook cloak -- Epic, item level 8 (worn) //                        A            B	-	+
+1797831129	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'battleworn breastplate'	A) a Battleworn breastplate -- Junk, item level 36 // B) Oakhide, a jerkin -- Rare, item level 18 (worn) (+1 hidden) //                        A            B	-	+
+1797831130	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'moth-eaten sabatons'	A) Moth-eaten sabatons -- Junk, item level 36 // B) Ashstride boots -- Rare, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1797831132	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'sturdy jerkin'	A) a Sturdy jerkin -- Common, item level 36 // B) Oakhide, a jerkin -- Rare, item level 18 (worn) (+1 hidden) //                        A            B	-	+
+1797831134	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'sound sabatons'	A) Sound sabatons -- Common, item level 35 // B) Ashstride boots -- Rare, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1797831135	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'keen robe'	A) a Keen robe -- Magic, item level 35 // B) Oakhide, a jerkin -- Rare, item level 18 (worn) (+1 hidden) //                        A            B	-	+
+1797831137	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'cuff hawk'	A) a cuff of the Hawk -- Magic, item level 35 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
+1797831139	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'bonemantle cloak'	A) Bonemantle, a cloak -- Rare, item level 24 // B) the Blackrook cloak -- Epic, item level 8 (worn) //                        A            B	-	+
+1797831140	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	4	-	wear	upgrade	You stop using the Blackrook cloak. // You wear the Blackrook cloak about your body. // You stop using Ravenbrow, a circlet.	-	+
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39831	a Cracked girdle	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39824	a Frayed coif	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39825	Cracked legguards	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39820	a Sound shortsword	type=weapon level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39823	a Warding breastplate of Draga	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39832	a Champion's bracer of the Hawk	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39826	Rusted sabatons	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39823	a Sound jerkin	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39827	Sturdy gloves	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39830	a Fine cloak	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39823	a Battleworn breastplate	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39826	Moth-eaten sabatons	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39823	a Sturdy jerkin	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39826	Sound sabatons	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	item	DaBotTwo	38	39800	dungeon.are	39823	a Keen robe	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797831140	coin	DaBotTwo	38	39800	dungeon.are	+10607058	other	salvage	-	8783937872
+1797831140	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 16 pieces: 10p 60g 70s 58c.	-	-
+1797831141	coin	DaBotTwo	38	39800	dungeon.are	-2449920	spent	combine	-	8781487952
+1797831141	item	DaBotTwo	38	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797831141	item	DaBotTwo	38	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797831141	item	DaBotTwo	38	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797831141	got	DaBotTwo	38	39800	dungeon.are	39904	a flawless ruby	treasure	24	1224960	combine	-
+1797831141	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	combine	all ruby	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear rubies into a flawless ruby	-	-
+1797831142	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	compare	'ashband armband'	A) Ashband, an armband -- Rare, item level 38 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
+1797831144	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	remove	'blackrook cloak'	You stop using the Blackrook cloak.	-	-
+1797831144	item	DaBotTwo	38	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797831144	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	socket	'flawless ruby' 'blackrook cloak'	Mirabel sets a flawless ruby with a few quick turns of her pliers. // The Blackrook cloak has 1 socket: //   1) a flawless ruby	-	-
+1797831144	cmd	DaBotTwo	38	39800	dungeon.are	standing	100	0	-	wear	'blackrook cloak'	You wear the Blackrook cloak about your body.	-	-
+1797831146	state	DaBotTwo	38	39800	dungeon.are	lvl=38 hp=948/949 mana=324/2253 mv=425/680 align=-796 exp=76779 coin=8781487952 bank=0 qp=8274 prac=21 train=3 stash=2/50 remorts=2
+1797831146	cmd	DaBotTwo	38	39800	dungeon.are	standing	99	0	-	score		| Name:     DaBotTwo | Level:          38 | Class:     Warrior | // | Played:   63 hours | Sex:          Male | Guild:      Cleric | // | Age:      20 years | Race:        Human | Castle:       None |	-	+
+1797831146	cmd	DaBotTwo	38	39800	dungeon.are	standing	99	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      78%   // cause light         79%  cause serious       75%  cure critical       75%  	-	+
+1797831149	cmd	DaBotTwo	38	39800	dungeon.are	standing	99	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797831149	area	DaBotTwo	38	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3330	walkto
+1797831156	cmd	DaBotTwo	38	2490	dresden_xmas.are	standing	99	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 21 practices (GAIN CONVERT: 10 practices for one s	-	+
+1797831158	cmd	DaBotTwo	38	2490	dresden_xmas.are	standing	100	0	-	practice		shield block        80%  parry               83%  kick                97%   // rescue              75%  disarm              75%  infravision         75%   // provoke             75%  hamstring           75%  sweeping strike     76%  	-	+
+1797831160	cmd	DaBotTwo	38	2490	dresden_xmas.are	standing	100	0	-	practice	throat jab max	You are now learned at throat jab.	-	-
+1797831162	cmd	DaBotTwo	38	2490	dresden_xmas.are	standing	100	0	-	walkto	grill	You set off for Grill the missionary of breas (Temple of Breas), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
