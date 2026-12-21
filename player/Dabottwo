@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797891348
+LogO 1797891467
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 290126
+Plyd 290245
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  608 614 16 1280 32 348
+HMV  503 614 12 1280 17 348
 NewGold 235
 NewPlat 9424
 NewCopp 2683
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797891348
+LastOut  1797891467
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -382,13 +382,13 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  30  28  -3  24          0          0
-AffD 'bless'  29  28   3  18          0          0
-AffD 'stone skin'  31  22 -40  17          0          0
-AffD 'shield'  28  30 -20  17          0          0
-AffD 'armor'  31  15 -20  17          0          0
-AffD 'haste'   0  56   1   2    2097152          0
-AffD 'sanctuary'   3  56   0   0        128          0
+AffD 'bless'  29  27  -3  24          0          0
+AffD 'bless'  29  27   3  18          0          0
+AffD 'stone skin'  30  21 -40  17          0          0
+AffD 'shield'  28  29 -20  17          0          0
+AffD 'armor'  31  14 -20  17          0          0
+AffD 'haste'   0  55   1   2    2097152          0
+AffD 'sanctuary'   3  55   0   0        128          0
 End
 
 #O
