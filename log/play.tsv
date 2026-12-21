@@ -51833,3 +51833,43 @@
 1797885119	cmd	DaBotTwo	26	40069	dungeon.are	standing	71	0	-	east		A torchlit tunnel //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
 1797885119	cmd	DaBotTwo	26	40068	dungeon.are	standing	71	0	-	west		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Rusty manacles hang from a ring in the wall above a pile of	-	+
 1797885120	cmd	DaBotTwo	26	40068	dungeon.are	standing	71	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797885123	cmd	DaBotTwo	26	40069	dungeon.are	standing	71	0	-	east		A torchlit tunnel //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1797885124	cmd	DaBotTwo	26	40069	dungeon.are	standing	71	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797885126	cmd	DaBotTwo	26	40069	dungeon.are	standing	71	0	-	cast	'cause light' foe	Your spell grazes a champion scout.	-	-
+1797885128	cmd	DaBotTwo	26	40069	dungeon.are	fighting	71	0	fight	kick		Your kick wounds a champion scout.	-	-
+1797885131	cmd	DaBotTwo	26	40069	dungeon.are	fighting	71	0	fight	kick		Your kick hits a champion scout.	-	-
+1797885134	cmd	DaBotTwo	26	40069	dungeon.are	fighting	72	0	fight	kick		Your kick grazes a champion scout.	-	-
+1797885137	cmd	DaBotTwo	26	40069	dungeon.are	fighting	72	0	fight	kick		Your kick scratches a champion scout.	-	-
+1797885140	cmd	DaBotTwo	26	40069	dungeon.are	fighting	73	0	fight	kick		Your kick scratches a champion scout.	-	-
+1797885143	coin	DaBotTwo	26	40069	dungeon.are	+1	loot	autoloot	corpse of a champion scout	9414692740
+1797885143	coin	DaBotTwo	26	40069	dungeon.are	+48	loot	(violence)	corpse of a champion scout	9414692788
+1797885143	cmd	DaBotTwo	26	40069	dungeon.are	fighting	71	0	fight	kick		Your kick injures the gangster.	-	-
+1797885146	cmd	DaBotTwo	26	40069	dungeon.are	fighting	71	0	fight	kick		Your kick misses the gangster.	-	-
+1797885149	cmd	DaBotTwo	26	40069	dungeon.are	fighting	72	0	fight	kick		Your kick grazes the gangster.	-	-
+1797885152	cmd	DaBotTwo	26	40069	dungeon.are	fighting	72	0	fight	kick		Your kick scratches the gangster.	-	-
+1797885155	cmd	DaBotTwo	26	40069	dungeon.are	fighting	69	0	fight	kick		Your kick wounds the gangster.	-	-
+1797885158	got	DaBotTwo	26	40069	dungeon.are	39837	a healing draught	potion	26	132704	autoloot	corpse of the gangster
+1797885158	coin	DaBotTwo	26	40069	dungeon.are	+1	loot	autoloot	corpse of the gangster	9414692789
+1797885158	coin	DaBotTwo	26	40069	dungeon.are	+44	loot	(violence)	corpse of the gangster	9414692833
+1797885158	cmd	DaBotTwo	26	40069	dungeon.are	standing	69	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 26 (5/18 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3381 experience, 187 quest points.	-	+
+1797885159	cmd	DaBotTwo	26	40076	dungeon.are	standing	69	0	-	east		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797885160	cmd	DaBotTwo	26	40076	dungeon.are	standing	69	0	-	kill	foe	Your slash hits the warrior. // Your slash mauls the warrior. // Your slash DISEMBOWELS the warrior!	-	-
+1797885163	cmd	DaBotTwo	26	40076	dungeon.are	fighting	70	0	fight	kick		Your kick scratches the warrior.	-	-
+1797885166	skill	DaBotTwo	26	40076	dungeon.are	kick	89	90	success	kick
+1797885166	cmd	DaBotTwo	26	40076	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the warrior. // You have become better at kick!	-	-
+1797885167	got	DaBotTwo	26	40076	dungeon.are	39833	a Frayed signet	armor	26	265408	autoloot	corpse of the warrior
+1797885167	coin	DaBotTwo	26	40076	dungeon.are	+1	loot	autoloot	corpse of the warrior	9414692834
+1797885167	coin	DaBotTwo	26	40076	dungeon.are	+44	loot	(violence)	corpse of the warrior	9414692878
+1797885169	cmd	DaBotTwo	26	40076	dungeon.are	standing	71	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 26 (6/18 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3481 experience, 187 quest points.	-	+
+1797885169	cmd	DaBotTwo	26	40077	dungeon.are	standing	71	0	-	east		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797885169	cmd	DaBotTwo	26	40077	dungeon.are	standing	71	0	-	east		Alas, you cannot go that way.	-	-
+1797885170	cmd	DaBotTwo	26	40077	dungeon.are	standing	71	0	-	kill	foe	A hunter dodges your attack. // Your slash maims a hunter! // A hunter dodges your attack.	-	-
+1797885173	cmd	DaBotTwo	26	40077	dungeon.are	fighting	72	0	fight	kick		Your kick injures a hunter.	-	-
+1797885176	cmd	DaBotTwo	26	40077	dungeon.are	fighting	72	0	fight	kick		Your kick misses a hunter.	-	-
+1797885179	cmd	DaBotTwo	26	40077	dungeon.are	fighting	73	0	fight	kick		Your kick scratches a hunter.	-	-
+1797885179	coin	DaBotTwo	26	40077	dungeon.are	+1	loot	autoloot	corpse of a hunter	9414692879
+1797885179	coin	DaBotTwo	26	40077	dungeon.are	+44	loot	(violence)	corpse of a hunter	9414692923
+1797885182	cmd	DaBotTwo	26	40077	dungeon.are	standing	73	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 26 (7/18 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3581 experience, 187 quest points.	-	+
+1797885182	cmd	DaBotTwo	26	40078	dungeon.are	standing	73	0	-	north		A rough-cut stair landing //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.	-	+
+1797885182	cmd	DaBotTwo	26	40078	dungeon.are	standing	73	0	-	kill	foe	Your slash wounds the thief. // Your slash devastates the thief! // Your slash hits the thief.	-	+
+1797885185	cmd	DaBotTwo	26	40078	dungeon.are	fighting	74	0	fight	kick		Your kick wounds the thief.	-	-
