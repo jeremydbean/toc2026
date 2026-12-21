@@ -36843,3 +36843,24 @@
 1797846298	cmd	DaBotTwo	45	40044	dungeon.are	fighting	97	0	fight	cast	'cause critical'	Your spell scratches The Guardian.	-	-
 1797846301	cmd	DaBotTwo	45	40044	dungeon.are	fighting	97	0	fight	cast	'cause critical'	You lost your concentration.	-	-
 1797846303	cmd	DaBotTwo	45	40044	dungeon.are	fighting	97	0	fight	cast	'cause critical'	Your spell hits The Guardian.	-	-
+1797846307	cmd	DaBotTwo	45	40044	dungeon.are	fighting	98	0	fight	cast	'cause critical'	Your spell decimates The Guardian!	-	-
+1797846310	cmd	DaBotTwo	45	40044	dungeon.are	fighting	99	0	fight	cast	'cause critical'	Your spell MANGLES The Guardian!	-	-
+1797846310	coin	DaBotTwo	45	40044	dungeon.are	+1	loot	autoloot	corpse of The Guardian	8816568067
+1797846310	coin	DaBotTwo	45	40044	dungeon.are	+82	loot	(violence)	corpse of The Guardian	8816568149
+1797846313	cmd	DaBotTwo	45	40044	dungeon.are	standing	99	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 44 (13/19 cleared), 212 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797846313	cmd	DaBotTwo	45	40044	dungeon.are	standing	99	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797846314	cmd	DaBotTwo	45	40039	dungeon.are	standing	99	0	-	west		A room that folds in on itself //   Something vast moves in the black beyond the edge, and is gone.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797846315	cmd	DaBotTwo	45	40043	dungeon.are	standing	99	0	-	west		A chamber with no walls //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a // little to one side, then rights itself.  A faint draught stirs along one	-	+
+1797846317	cmd	DaBotTwo	45	40043	dungeon.are	standing	99	0	-	kill	foe	The Guardian parries your attack. // Your slash *** DEMOLISHES *** The Guardian! // Your slash MANGLES The Guardian!	-	+
+1797846319	cmd	DaBotTwo	45	40043	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell scratches The Guardian.	-	-
+1797846322	cmd	DaBotTwo	45	40043	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell scratches The Guardian.	-	-
+1797846325	cmd	DaBotTwo	45	40043	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell grazes The Guardian.	-	-
+1797846328	cmd	DaBotTwo	45	40043	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell grazes The Guardian.	-	-
+1797846328	skill	DaBotTwo	45	40043	dungeon.are	dodge	75	76	success	(violence)
+1797846331	cmd	DaBotTwo	45	40043	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell hits The Guardian.	-	-
+1797846334	cmd	DaBotTwo	45	40043	dungeon.are	fighting	100	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797846337	got	DaBotTwo	45	40043	dungeon.are	39828	Plain sleeves	armor	45	688770	autoloot	corpse of The Guardian
+1797846337	got	DaBotTwo	45	40043	dungeon.are	39837	a draught of deep mana	potion	45	344385	autoloot	corpse of The Guardian
+1797846337	coin	DaBotTwo	45	40043	dungeon.are	+1	loot	autoloot	corpse of The Guardian	8816568150
+1797846337	coin	DaBotTwo	45	40043	dungeon.are	+86	loot	(violence)	corpse of The Guardian	8816568236
+1797846337	cmd	DaBotTwo	45	40043	dungeon.are	standing	95	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 44 (14/19 cleared), 212 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
