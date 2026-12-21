@@ -50274,3 +50274,12 @@
 1797882663	cmd	DaBotTwo	20	4649	dresden_xmas.are	standing	70	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1797882664	area	DaBotTwo	20	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
 1797882664	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797882666	cmd	DaBotTwo	20	40106	dungeon.are	standing	70	0	-	dungeon	return	You step back through your portal. // A cracked ice corridor //   Blue light seeps through the ice from somewhere far above.  The walls are	-	+
+1797882669	cmd	DaBotTwo	20	40106	dungeon.are	standing	70	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797882671	cmd	DaBotTwo	20	40106	dungeon.are	standing	70	0	-	kill	foe	The giant dodges your attack. // Your slash injures the giant. // Your slash scratches the giant.	-	-
+1797882674	cmd	DaBotTwo	20	40106	dungeon.are	fighting	71	0	fight	kick		Your kick injures the giant.	-	-
+1797882674	got	DaBotTwo	20	40106	dungeon.are	39837	a mana draught	potion	20	102080	autoloot	corpse of the giant
+1797882674	coin	DaBotTwo	20	40106	dungeon.are	+1	loot	autoloot	corpse of the giant	9407399687
+1797882674	coin	DaBotTwo	20	40106	dungeon.are	+38	loot	(violence)	corpse of the giant	9407399725
+1797882677	cmd	DaBotTwo	20	40106	dungeon.are	standing	74	0	-	dungeon		The Icebound Warrens, floor 4 of 4 at level 20 (10/21 cleared), 220 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Hrimvald the Frozen Jarl: Extra Strong.	-	+
+1797882677	cmd	DaBotTwo	20	40106	dungeon.are	standing	74	0	-	cast	'cure poison'	Spell failed.	-	-
