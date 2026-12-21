@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797820143
+LogO 1797820210
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 218923
+Plyd 218990
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 39 219 19
-MeleeRatio 1313 219
+SkillDamage 38 222 19
+MeleeRatio 1253 222
 Scro 22
 Room 39800
 Dungeon 172 1797821212 20807 760 577
@@ -85,11 +85,11 @@ DMastery forge 5
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  522 647 969 1255 439 528
+HMV  446 647 975 1255 449 528
 NewGold 2
 NewPlat 8729
-NewCopp 130
-NewSilv 52
+NewCopp 282
+NewSilv 1991
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3127
+AchKills 3131
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797820143
+LastOut  1797820210
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6021
-Exp  39137
+Exp  39479
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -312,13 +312,12 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'poison'  19   1   0   0          0          0
-AffD 'poison'  17   0   0   0          0          0
-AffD 'infravision'  18  35   0   0        512          0
-AffD 'bless'  15  11  -2  24          0          0
-AffD 'bless'  17  11   2  18          0          0
-AffD 'haste'  12  57   1   2    2097152          0
-AffD 'sanctuary'   4  57   0   0        128          0
+AffD 'poison'  19   0   0   0          0          0
+AffD 'infravision'  17  34   0   0        512          0
+AffD 'bless'  15  10  -2  24          0          0
+AffD 'bless'  17  10   2  18          0          0
+AffD 'haste'  12  56   1   2    2097152          0
+AffD 'sanctuary'   3  56   0   0        128          0
 End
 
 #O
@@ -842,7 +841,7 @@ ExtF 64
 Wear 1
 Lev  4
 Cost 8
-Cond 100
+Cond 99
 Repd 0
 Val  2 2 2 2 0
 AffD 'socket' 131 -1 -1 24 0 0
@@ -1923,6 +1922,78 @@ Affect -1 18 -1 2 18 0 0
 ExDe oakhide jerkin rare provenance~ Oakhide, a jerkin, item level 18.
 Quality: rare; made for a warrior.
 Found by DaBotTwo on floor 4 of Halls of the Long Winter (run 171), 2026-12-21; serial 1797819596001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  19
+Cost 48488
+Cond 100
+Repd 0
+Val  19 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name grim cudgel magic~
+ShD  a Grim cudgel~
+Desc A Grim cudgel lies here.~
+ExtF 64
+Wear -1
+Lev  19
+Cost 193952
+Cond 100
+Repd 0
+Val  4 2 13 7 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 19 -1 2 19 0 0
+ExDe grim cudgel magic provenance~ a Grim cudgel, item level 19.
+Quality: magic; made for a warrior.
+Found by DaBotTwo on floor 1 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797820164000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name rusted kite shield junk~
+ShD  a Rusted kite shield~
+Desc A Rusted kite shield lies here.~
+Wear -1
+Lev  19
+Cost 96976
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe rusted kite shield junk provenance~ a Rusted kite shield, item level 19.
+Quality: junk; made for a thief.
+Found by DaBotTwo on floor 1 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797820188000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name moth-eaten greaves junk~
+ShD  Moth-eaten greaves~
+Desc Moth-eaten greaves lie here.~
+Wear -1
+Lev  19
+Cost 96976
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe moth-eaten greaves junk provenance~ Moth-eaten greaves, item level 19.
+Quality: junk; made for a warrior.
+Found by DaBotTwo on floor 1 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797820209000.
 ~
 End
 
