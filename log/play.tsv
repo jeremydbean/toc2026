@@ -56163,3 +56163,33 @@
 1797815222	cmd	DaBotTwo	8	40098	dungeon.are	standing	73	0	-	fill	skin spring	Your container is full.	-	-
 1797815223	cmd	DaBotTwo	8	40110	dungeon.are	standing	73	0	-	east		A chamber of puffball heaps //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Puffballs the size of barrels lean against each other, ready to burst.  A	-	+
 1797815224	cmd	DaBotTwo	8	40110	dungeon.are	standing	64	0	-	kill	foe	Your slash scratches the vicious spider. // Your slash grazes the vicious spider. // Your slash grazes the vicious spider.	-	-
+1797815227	cmd	DaBotTwo	8	40110	dungeon.are	fighting	64	0	fight	kick		Your kick misses the vicious spider.	-	-
+1797815229	coin	DaBotTwo	8	40110	dungeon.are	+1	loot	autoloot	corpse of the vicious spider	8723306876
+1797815229	coin	DaBotTwo	8	40110	dungeon.are	+8	loot	(violence)	corpse of the vicious spider	8723306884
+1797815230	cmd	DaBotTwo	8	40110	dungeon.are	standing	64	0	-	kick		You aren't fighting anyone.	-	-
+1797815230	cmd	DaBotTwo	8	40110	dungeon.are	standing	64	0	-	dungeon		Gardens of Rot, floor 4 of 4 at level 8 (2/20 cleared), 230 min left. // Below waits Lichenmaw Eater of the Fallen. // This run: +2.5 levels (cap 0), 5002 experience, 315 quest points.	-	+
+1797815230	cmd	DaBotTwo	8	40098	dungeon.are	standing	64	0	-	west		A Healing Room //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Old // mining timbers have rotted to sponge, bearded with grey mould.  This is a	-	+
+1797815232	cmd	DaBotTwo	8	40097	dungeon.are	standing	64	0	-	north		A dripping fungal gallery //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Shelf // fungus juts from the rock in tiers like the steps of a stair.  A faint	-	+
+1797815233	cmd	DaBotTwo	8	40097	dungeon.are	standing	64	0	-	kill	foe	Your slash scratches a green troll. // A green troll dodges your attack. // Your slash grazes a green troll.	-	+
+1797815235	skill	DaBotTwo	8	40097	dungeon.are	second attack	75	76	success	(violence)
+1797815236	cmd	DaBotTwo	8	40097	dungeon.are	fighting	64	0	fight	kick		Your kick misses a green troll.	-	-
+1797815238	coin	DaBotTwo	8	40097	dungeon.are	+1	loot	autoloot	corpse of a green troll	8723306885
+1797815238	coin	DaBotTwo	8	40097	dungeon.are	+10	loot	(violence)	corpse of a green troll	8723306895
+1797815239	cmd	DaBotTwo	8	40097	dungeon.are	standing	64	0	-	kick		You aren't fighting anyone.	-	-
+1797815239	cmd	DaBotTwo	8	40097	dungeon.are	standing	64	0	-	dungeon		Gardens of Rot, floor 4 of 4 at level 8 (3/20 cleared), 229 min left. // Below waits Lichenmaw Eater of the Fallen. // This run: +2.6 levels (cap 0), 5102 experience, 315 quest points.	-	+
+1797815239	cmd	DaBotTwo	8	40103	dungeon.are	standing	64	0	-	north		A forest of pale stalks //   A slow drip feeds a pool skinned over with a scum of yellow slime.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797815241	cmd	DaBotTwo	8	40103	dungeon.are	standing	64	0	-	kill	foe	Your slash grazes the dwarven miner. // Your slash scratches the dwarven miner. // Your slash grazes the dwarven miner.	-	+
+1797815243	cmd	DaBotTwo	8	40103	dungeon.are	fighting	64	0	fight	kick		Your kick misses the dwarven miner.	-	-
+1797815246	cmd	DaBotTwo	8	40103	dungeon.are	fighting	64	0	fight	kick		Your kick misses the dwarven miner.	-	-
+1797815249	cmd	DaBotTwo	8	40103	dungeon.are	fighting	64	0	fight	kick		Your kick misses the dwarven miner.	-	-
+1797815250	got	DaBotTwo	8	40103	dungeon.are	39830	a Moth-eaten cape	armor	8	816	autoloot	corpse of the dwarven miner
+1797815250	coin	DaBotTwo	8	40103	dungeon.are	+1	loot	autoloot	corpse of the dwarven miner	8723306896
+1797815250	coin	DaBotTwo	8	40103	dungeon.are	+14	loot	(violence)	corpse of the dwarven miner	8723306910
+1797815252	cmd	DaBotTwo	8	40103	dungeon.are	standing	64	0	-	dungeon		Gardens of Rot, floor 4 of 4 at level 8 (4/20 cleared), 229 min left. // Below waits Lichenmaw Eater of the Fallen. // This run: +2.6 levels (cap 0), 5202 experience, 315 quest points.	-	+
+1797815252	cmd	DaBotTwo	8	40104	dungeon.are	standing	64	0	-	north		A cavern of giant caps //   Every step raises a puff of drifting spores that glitter in the dark. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797815253	cmd	DaBotTwo	8	40104	dungeon.are	standing	64	0	-	kill	foe	Your slash grazes Eamon the Stair-Bound. // Your slash scratches Eamon the Stair-Bound. // Eamon the Stair-Bound dodges your attack.	-	-
+1797815256	cmd	DaBotTwo	8	40104	dungeon.are	fighting	64	0	fight	kick		Your kick misses Eamon the Stair-Bound.	-	-
+1797815259	cmd	DaBotTwo	8	40104	dungeon.are	fighting	64	0	fight	kick		Your kick misses Eamon the Stair-Bound.	-	-
+1797815262	cmd	DaBotTwo	8	40104	dungeon.are	fighting	64	0	fight	kick		Your kick misses Eamon the Stair-Bound.	-	-
+1797815264	cmd	DaBotTwo	8	40104	dungeon.are	fighting	64	0	fight	kick		Your kick misses Eamon the Stair-Bound.	-	-
+1797815267	cmd	DaBotTwo	8	40104	dungeon.are	fighting	64	0	fight	kick		Your kick misses Eamon the Stair-Bound.	-	-
