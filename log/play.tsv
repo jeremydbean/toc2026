@@ -34881,3 +34881,31 @@
 1797833396	cmd	DaBotTwo	40	40063	dungeon.are	fighting	69	0	fight	cast	'flamestrike'	Your flamestrike decimates a Black Troll!	-	-
 1797833399	cmd	DaBotTwo	40	40063	dungeon.are	fighting	69	0	fight	cast	'flamestrike'	Your flamestrike maims a Black Troll!	-	-
 1797833402	cmd	DaBotTwo	40	40063	dungeon.are	fighting	69	0	fight	cast	'flamestrike'	Your flamestrike scratches a Black Troll.	-	-
+1797833406	cmd	DaBotTwo	40	40063	dungeon.are	fighting	69	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797833409	cmd	DaBotTwo	40	40063	dungeon.are	fighting	69	0	fight	time		It is 11 o'clock am, Day of the Moon, 28th the Month of the Grand Struggle. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 06:10:09 2026	-	+
+1797833409	cmd	DaBotTwo	40	40063	dungeon.are	fighting	69	0	fight	cast	'flamestrike'	Your flamestrike decimates a Black Troll!	-	-
+1797833411	skill	DaBotTwo	40	40063	dungeon.are	second attack	89	90	success	(violence)
+1797833412	cmd	DaBotTwo	40	40063	dungeon.are	fighting	70	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a Black Troll!	-	-
+1797833415	cmd	DaBotTwo	40	40063	dungeon.are	fighting	67	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a Black Troll!	-	-
+1797833418	cmd	DaBotTwo	40	40063	dungeon.are	fighting	67	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES a Black Troll!	-	-
+1797833420	coin	DaBotTwo	40	40063	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	8781490319
+1797833420	coin	DaBotTwo	40	40063	dungeon.are	+80	loot	(violence)	corpse of a Black Troll	8781490399
+1797833421	cmd	DaBotTwo	40	40063	dungeon.are	standing	67	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 40 (2/24 cleared), 205 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797833422	cmd	DaBotTwo	40	40063	dungeon.are	standing	67	0	-	unlock	east	*Click*	-	-
+1797833422	cmd	DaBotTwo	40	40063	dungeon.are	standing	67	0	-	open	east	Ok.	-	-
+1797833422	cmd	DaBotTwo	40	40066	dungeon.are	standing	67	0	-	east		A sealed spore cellar //   Something has been dragged through here, leaving a trail of crushed caps. // Old mining timbers have rotted to sponge, bearded with grey mould.  An	-	+
+1797833422	cmd	DaBotTwo	40	40066	dungeon.are	standing	67	0	-	open	east	I see no door east here.	-	-
+1797833423	cmd	DaBotTwo	40	40066	dungeon.are	standing	67	0	-	east		Alas, you cannot go that way.	-	-
+1797833423	cmd	DaBotTwo	40	40066	dungeon.are	standing	67	0	-	unlock	chest	*Click*	-	-
+1797833424	cmd	DaBotTwo	40	40066	dungeon.are	standing	67	0	-	open	chest	Ok.	-	-
+1797833424	got	DaBotTwo	40	40066	dungeon.are	39902	a cut ruby	treasure	12	183744	get	an iron-bound chest
+1797833424	got	DaBotTwo	40	40066	dungeon.are	39820	a Superior spear of Draga	weapon	40	1224480	get	an iron-bound chest
+1797833424	coin	DaBotTwo	40	40066	dungeon.are	+1830000	loot	get	an iron-bound chest	8783320399
+1797833424	cmd	DaBotTwo	40	40066	dungeon.are	standing	67	0	-	get	all chest	You get a cut ruby from an iron-bound chest. // You get a Superior spear of Draga from an iron-bound chest. // Not an upgrade: -57% damage per round over a Plain broadsword.	-	+
+1797833425	cmd	DaBotTwo	40	40063	dungeon.are	standing	67	0	-	west		A grotto of giant toadstools //   Puffballs the size of barrels lean against each other, ready to burst.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797833426	cmd	DaBotTwo	40	40060	dungeon.are	standing	67	0	-	west		The foot of the root stair //   Puffballs the size of barrels lean against each other, ready to burst. // Pale threads of fungus web the walls and creak softly when touched.  The	-	+
+1797833428	cmd	DaBotTwo	40	40062	dungeon.are	standing	67	0	-	north		A Healing Room //   Every step raises a puff of drifting spores that glitter in the dark. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797833429	cmd	DaBotTwo	40	40062	dungeon.are	standing	67	0	-	fill	skin spring	Your container is full.	-	-
+1797833430	cmd	DaBotTwo	40	40065	dungeon.are	standing	69	0	-	north		A cavern of ripe puffballs //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.  The	-	+
+1797833431	cmd	DaBotTwo	40	40065	dungeon.are	standing	68	0	-	cast	'flamestrike' foe	Your flamestrike wounds The nasty, old troll.	-	-
+1797833434	cmd	DaBotTwo	40	40065	dungeon.are	fighting	68	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
