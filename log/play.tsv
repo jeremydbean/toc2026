@@ -59663,3 +59663,22 @@
 1797820754	cmd	DaBotTwo	21	40208	dungeon.are	standing	86	0	-	south		A corridor of loose flagstones //   The air is hot, wet and loud with the drone of insects.  Water drips // everywhere and runs down the steps in little green streams.  Some of the	-	+
 1797820755	cmd	DaBotTwo	21	40208	dungeon.are	standing	86	0	-	cast	'cause critical' foe	Your not skilled enough yet, best go practice some more.	-	-
 1797820756	cmd	DaBotTwo	21	40208	dungeon.are	standing	86	0	-	kill	foe	Your slash grazes the african pit adder. // Your slash wounds the african pit adder. // The african pit adder parries your attack.	-	+
+1797820759	cmd	DaBotTwo	21	40208	dungeon.are	fighting	86	0	fight	cast	'cause serious'	Your not skilled enough yet, best go practice some more.	-	-
+1797820759	cmd	DaBotTwo	21	40208	dungeon.are	fighting	86	0	fight	cast	'cause light'	Your not skilled enough yet, best go practice some more.	-	-
+1797820759	cmd	DaBotTwo	21	40208	dungeon.are	fighting	86	0	fight	kick		Your kick scratches the african pit adder.	-	-
+1797820761	skill	DaBotTwo	21	40208	dungeon.are	sword	91	92	success	(violence)
+1797820763	cmd	DaBotTwo	21	40208	dungeon.are	fighting	85	0	fight	kick		Your kick misses the african pit adder.	-	-
+1797820766	cmd	DaBotTwo	21	40208	dungeon.are	fighting	85	0	fight	kick		Your kick grazes the african pit adder.	-	-
+1797820767	got	DaBotTwo	21	40208	dungeon.are	39837	a mana draught	potion	21	107184	autoloot	corpse of the african pit adder
+1797820767	coin	DaBotTwo	21	40208	dungeon.are	+1	loot	autoloot	corpse of the african pit adder	8729771770
+1797820767	coin	DaBotTwo	21	40208	dungeon.are	+34	loot	(violence)	corpse of the african pit adder	8729771804
+1797820769	cmd	DaBotTwo	21	40208	dungeon.are	standing	85	0	-	dungeon		The Sunken Sanctum of Itzal, floor 2 of 4 at level 20 (15/22 cleared), 228 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) s	-	+
+1797820769	cmd	DaBotTwo	21	40208	dungeon.are	standing	85	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797820771	cmd	DaBotTwo	21	40209	dungeon.are	standing	85	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A priests' stair going down	-	+
+1797820772	cmd	DaBotTwo	21	40209	dungeon.are	standing	84	0	-	kill	foe	Your slash injures Jago the Last Door. // Jago the Last Door dodges your attack. // Your slash decimates Jago the Last Door!	-	-
+1797820775	cmd	DaBotTwo	21	40209	dungeon.are	fighting	84	0	fight	kick		Your kick injures Jago the Last Door.	-	-
+1797820778	cmd	DaBotTwo	21	40209	dungeon.are	fighting	84	0	fight	kick		Your kick injures Jago the Last Door.	-	-
+1797820781	cmd	DaBotTwo	21	40209	dungeon.are	fighting	82	0	fight	kick		Your kick misses Jago the Last Door.	-	-
+1797820784	cmd	DaBotTwo	21	40209	dungeon.are	fighting	83	0	fight	kick		Your kick grazes Jago the Last Door.	-	-
+1797820787	cmd	DaBotTwo	21	40209	dungeon.are	fighting	81	0	fight	kick		Your kick hits Jago the Last Door.	-	-
+1797820788	skill	DaBotTwo	21	40209	dungeon.are	sword	92	93	success	(violence)
