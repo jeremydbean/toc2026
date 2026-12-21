@@ -35584,3 +35584,27 @@
 1797841765	cmd	DaBotTwo	41	40014	dungeon.are	fighting	58	0	fight	cast	'cause light'	Your spell grazes Askel Lord of the Landing.	-	-
 1797841768	cmd	DaBotTwo	41	40014	dungeon.are	fighting	59	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES Askel Lord of the Landing!	-	-
 1797841771	cmd	DaBotTwo	41	40014	dungeon.are	fighting	59	0	fight	cast	'flamestrike'	Your flamestrike injures Askel Lord of the Landing.	-	-
+1797841774	skill	DaBotTwo	41	40014	dungeon.are	flamestrike	85	86	success	cast
+1797841774	cmd	DaBotTwo	41	40014	dungeon.are	fighting	59	0	fight	cast	'flamestrike'	Your flamestrike hits Askel Lord of the Landing. // You have become better at flamestrike!	-	-
+1797841777	cmd	DaBotTwo	41	40014	dungeon.are	fighting	56	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797841780	cmd	DaBotTwo	41	40014	dungeon.are	fighting	53	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797841781	got	DaBotTwo	41	40014	dungeon.are	39833	a Plain ring	armor	41	627546	autoloot	corpse of Askel Lord of the Landing
+1797841781	coin	DaBotTwo	41	40014	dungeon.are	+2	loot	autoloot	corpse of Askel Lord of the Landing	8796825850
+1797841781	coin	DaBotTwo	41	40014	dungeon.are	+82	loot	(violence)	corpse of Askel Lord of the Landing	8796825932
+1797841783	cmd	DaBotTwo	41	40014	dungeon.are	standing	50	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 41 (10/21 cleared), 234 min left. // The stair down is right here: go DOWN. // This run: +0.6 levels (cap 0), 1154 experience, 76 quest points.	-	+
+1797841783	cmd	DaBotTwo	41	40014	dungeon.are	standing	50	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797841784	cmd	DaBotTwo	41	40030	dungeon.are	standing	83	0	-	down		Found for you: Cracked leggings. // Not an upgrade: -7% damage per round over Bonemarch of Dresden. // Found for you: a Moth-eaten torc.	-	+
+1797841785	cmd	DaBotTwo	41	40030	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797841787	cmd	DaBotTwo	41	40041	dungeon.are	standing	83	0	-	east		A bone-lined gallery //   The floor slopes gently downward, worn smooth by a thousand funerals. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797841788	cmd	DaBotTwo	41	40041	dungeon.are	standing	83	0	-	cast	'flamestrike' foe	You lost your concentration. // You dodge the skeleton's attack.	-	-
+1797841791	cmd	DaBotTwo	41	40041	dungeon.are	fighting	81	0	fight	cast	'flamestrike'	Your flamestrike mauls the skeleton.	-	-
+1797841793	cmd	DaBotTwo	41	40041	dungeon.are	fighting	81	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES the skeleton!	-	-
+1797841796	cmd	DaBotTwo	41	40041	dungeon.are	fighting	81	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ the skeleton!	-	-
+1797841799	cmd	DaBotTwo	41	40041	dungeon.are	fighting	82	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS the skeleton!	-	-
+1797841799	coin	DaBotTwo	41	40041	dungeon.are	+1	loot	autoloot	corpse of the skeleton	8796825933
+1797841799	coin	DaBotTwo	41	40041	dungeon.are	+78	loot	(violence)	corpse of the skeleton	8796826011
+1797841802	cmd	DaBotTwo	41	40041	dungeon.are	standing	83	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 41 (1/18 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1254 experience, 76 quest points.	-	+
+1797841802	cmd	DaBotTwo	41	40030	dungeon.are	standing	83	0	-	west		The foot of the stair //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.  The stair you	-	+
+1797841802	cmd	DaBotTwo	41	40031	dungeon.are	standing	83	0	-	west		A Healing Room //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.  This	-	+
+1797841803	cmd	DaBotTwo	41	40031	dungeon.are	standing	83	0	-	fill	skin spring	Your container is full.	-	-
+1797841804	cmd	DaBotTwo	41	40050	dungeon.are	standing	83	0	-	north		A sunken mourning chapel //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
