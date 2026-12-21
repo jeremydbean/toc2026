@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797892724
+LogO 1797892737
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 291501
+Plyd 291514
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 18 7 6
 MeleeRatio 999 7
 Scro 22
-Room 4216
+Room 39800
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  13 155 151 340 180 180
+HMV  20 154 100 340 100 180
 NewGold 5000
 NewPlat 9424
 NewCopp 2783
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15013 15015-15016 15018 15020-15021 15029 15045 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797892724
+LastOut  1797892737
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -218,7 +218,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  21990
+Exp  22000
 Act  65788
 Comm 24576
 Mounted 0
@@ -248,7 +248,7 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 22
-Trai 14
+Trai 11
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
@@ -262,8 +262,8 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 155 340 180
-Cond 0 -1 -1
+HMVP 154 340 180
+Cond 0 48 100
 Alias / who~
 Sk 75 'aid'
 Sk 75 'armor'
@@ -371,6 +371,320 @@ Sk 75 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name broadsword wastes magic~
+ShD  a broadsword of the Wastes~
+Desc A broadsword of the Wastes lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  1 1 21 3 1
+ExDe broadsword wastes magic provenance~ a broadsword of the Wastes, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892730000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name shield hawk magic~
+ShD  a shield of the Hawk~
+Desc A shield of the Hawk lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Affect -1 11 -1 1 18 0 0
+ExDe shield hawk magic provenance~ a shield of the Hawk, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892730001.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name superior circlet magic~
+ShD  a Superior circlet~
+Desc A Superior circlet lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe superior circlet magic provenance~ a Superior circlet, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892731000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name champions breastplate draga magic~
+ShD  a Champion's breastplate of Draga~
+Desc A Champion's breastplate of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 11 -1 1 19 0 0
+ExDe champions breastplate draga magic provenance~ a Champion's breastplate of Draga, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892731001.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name leggings valhalla magic~
+ShD  leggings of Valhalla~
+Desc Leggings of Valhalla lie here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Affect -1 11 -1 1 19 0 0
+ExDe leggings valhalla magic provenance~ leggings of Valhalla, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892731002.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sandals magic~
+ShD  sandals~
+Desc Sandals lie here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sandals magic provenance~ sandals, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892731003.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name stout gauntlets bear magic~
+ShD  Stout gauntlets of the Bear~
+Desc Stout gauntlets of the Bear lie here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 11 -1 9 13 0 0
+Affect -1 11 -1 1 1 0 0
+ExDe stout gauntlets bear magic provenance~ Stout gauntlets of the Bear, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892732000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name stout vambraces magic~
+ShD  Stout vambraces~
+Desc Stout vambraces lie here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Affect -1 11 -1 9 13 0 0
+ExDe stout vambraces magic provenance~ Stout vambraces, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892732001.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name grim mantle magic~
+ShD  a Grim mantle~
+Desc A Grim mantle lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 11 -1 1 19 0 0
+ExDe grim mantle magic provenance~ a Grim mantle, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892732002.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name girdle magic~
+ShD  a girdle~
+Desc A girdle lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe girdle magic provenance~ a girdle, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892732003.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name stout armband magic~
+ShD  a Stout armband~
+Desc A Stout armband lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 11 -1 9 13 0 0
+ExDe stout armband magic provenance~ a Stout armband, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892733000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name warding bracer breas magic~
+ShD  a Warding bracer of Breas~
+Desc A Warding bracer of Breas lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Affect -1 11 -1 -2 17 0 0
+Affect -1 11 -1 -3 17 0 0
+ExDe warding bracer breas magic provenance~ a Warding bracer of Breas, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892733001.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name signet magic~
+ShD  a signet~
+Desc A signet lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe signet magic provenance~ a signet, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892733002.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name superior ring magic~
+ShD  a Superior ring~
+Desc A Superior ring lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe superior ring magic provenance~ a Superior ring, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892733003.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name pendant magic~
+ShD  a pendant~
+Desc A pendant lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+ExDe pendant magic provenance~ a pendant, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892734000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name torc magic~
+ShD  a torc~
+Desc A torc lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+ExDe torc magic provenance~ a torc, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797892734001.
+~
 End
 
 #STASH
