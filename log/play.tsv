@@ -52998,3 +52998,17 @@
 1797889057	cmd	DaBotTwo	30	40270	dungeon.are	fighting	85	0	fight	kick		Your kick scratches Ulgo King under the Stone.	-	-
 1797889060	cmd	DaBotTwo	30	40270	dungeon.are	fighting	81	0	fight	kick		Your kick scratches Ulgo King under the Stone.	-	-
 1797889063	cmd	DaBotTwo	30	40270	dungeon.are	fighting	83	0	fight	kick		Your kick grazes Ulgo King under the Stone.	-	-
+1797889065	cmd	DaBotTwo	30	40270	dungeon.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // Your slash DISEMBOWELS Ulgo King under the Stone!	-	-
+1797889071	cmd	DaBotTwo	30	40270	dungeon.are	fighting	84	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1797889074	cmd	DaBotTwo	30	40270	dungeon.are	fighting	81	0	fight	cast	'cause light'	You don't have enough mana.	-	-
+1797889074	cmd	DaBotTwo	30	40270	dungeon.are	fighting	81	0	fight	cast	'cause light'	You don't have enough mana.	-	-
+1797889074	cmd	DaBotTwo	30	40270	dungeon.are	fighting	81	0	fight	cast	'cause light'	You don't have enough mana.	-	-
+1797889075	cmd	DaBotTwo	30	40270	dungeon.are	fighting	81	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797889077	got	DaBotTwo	30	40270	dungeon.are	39830	a Fine cape	armor	30	459180	autoloot	corpse of Ulgo King under the Stone
+1797889077	got	DaBotTwo	30	40270	dungeon.are	39902	a cut ruby	treasure	12	183744	autoloot	corpse of Ulgo King under the Stone
+1797889077	coin	DaBotTwo	30	40270	dungeon.are	+2	loot	autoloot	corpse of Ulgo King under the Stone	9424480606
+1797889077	coin	DaBotTwo	30	40270	dungeon.are	+58	loot	(violence)	corpse of Ulgo King under the Stone	9424480664
+1797889077	cmd	DaBotTwo	30	40270	dungeon.are	standing	81	0	-	dungeon		The Hollow Deeps, floor 4 of 4 at level 29 (7/19 cleared), 203 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This run: +2.7 levels (cap 0), 5442 e	-	+
+1797889078	item	DaBotTwo	30	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=42 cond=100 inside=0	dungeon
+1797889078	cmd	DaBotTwo	30	39800	dungeon.are	standing	81	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797889078	cmd	DaBotTwo	30	39800	dungeon.are	standing	81	0	-	dungeon	leave	You are not in a dungeon.	-	-

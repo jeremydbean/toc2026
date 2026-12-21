@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797889058
+LogO 1797889078
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 287836
+Plyd 287856
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,26 +70,26 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 125 217 30
-MeleeRatio 1278 217
+SkillDamage 115 218 30
+MeleeRatio 1320 218
 Scro 22
 Room 39800
-Dungeon 190 1797888056 20808 491 577
+Dungeon 0 1797888056 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
 DMastery bandit 9
 DMastery frost 5
 DMastery fungal 7
-DMastery cave 3
+DMastery cave 4
 DMastery ember 4
 DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  467 543 14 1174 56 332
+HMV  443 543 8 1174 26 332
 NewGold 48
 NewPlat 9424
-NewCopp 104
+NewCopp 164
 NewSilv 5
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4176
+AchKills 4177
 AchQuests 0
 AchDeaths 1
 AchExplore 7
@@ -194,9 +194,9 @@ Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 53
-AchCount dungeon-runs 55
+AchCount dungeon-runs 56
 AchCount dungeon-floors 140
-AchCount dungeon-bosses 55
+AchCount dungeon-bosses 56
 AchCount dungeon-epics 11
 AchCount dungeon-legendaries 3
 AchCount gems-combined 44
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797889058
+LastOut  1797889078
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -217,8 +217,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6733
-Exp  60433
+QuestPnts 6824
+Exp  60994
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -2436,6 +2436,34 @@ Nest 0
 Wear -1
 Lev  6
 Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39830
+Nest 0
+Name fine cape common~
+ShD  a Fine cape~
+Desc A Fine cape lies here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe fine cape common provenance~ a Fine cape, item level 30.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 4 of The Hollow Deeps (run 190), 2026-12-21; serial 1797889077000.
+~
+End
+
+#O
+Vnum 39902
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
 Cond 100
 Repd 0
 End
