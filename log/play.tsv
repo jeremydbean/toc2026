@@ -57770,3 +57770,48 @@
 1797817804	cmd	DaBotTwo	13	40224	dungeon.are	standing	57	0	-	unlock	east	*Click*	-	-
 1797817804	cmd	DaBotTwo	13	40224	dungeon.are	standing	57	0	-	open	east	Ok.	-	-
 1797817805	cmd	DaBotTwo	13	40245	dungeon.are	standing	57	0	-	east		A sealed spore cellar //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.  An	-	+
+1797817806	cmd	DaBotTwo	13	40245	dungeon.are	standing	57	0	-	unlock	chest	*Click*	-	-
+1797817806	cmd	DaBotTwo	13	40245	dungeon.are	standing	57	0	-	open	chest	Ok.	-	-
+1797817806	got	DaBotTwo	13	40245	dungeon.are	39825	Grim greaves of Draga	armor	13	132704	get	an iron-bound chest
+1797817806	coin	DaBotTwo	13	40245	dungeon.are	+199000	loot	get	an iron-bound chest	8725021562
+1797817806	cmd	DaBotTwo	13	40245	dungeon.are	standing	57	0	-	get	all chest	You get Grim greaves of Draga from an iron-bound chest. // Upgrade: +6% damage per round over greaves. // You get 1990 silver coins from an iron-bound chest.	-	-
+1797817807	cmd	DaBotTwo	13	40245	dungeon.are	standing	57	0	-	wear	'grim greaves draga'	You stop using greaves. // You wear Grim greaves of Draga on your legs.	-	-
+1797817807	cmd	DaBotTwo	13	40224	dungeon.are	standing	57	0	-	west		A damp, spore-filled cavern //   Old mining timbers have rotted to sponge, bearded with grey mould. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797817809	cmd	DaBotTwo	13	40223	dungeon.are	standing	57	0	-	north		A Healing Room //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  This	-	+
+1797817810	cmd	DaBotTwo	13	40223	dungeon.are	standing	57	0	-	fill	skin spring	Your container is full.	-	-
+1797817811	cmd	DaBotTwo	13	40222	dungeon.are	standing	57	0	-	west		A sunken mushroom grove //   Pale threads of fungus web the walls and creak softly when touched. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797817812	cmd	DaBotTwo	13	40222	dungeon.are	standing	57	0	-	kill	foe	Your slash hits the zombie. // The zombie parries your attack. // Your slash hits the zombie.	-	-
+1797817815	cmd	DaBotTwo	13	40222	dungeon.are	fighting	57	0	fight	kick		Your kick scratches the zombie.	-	-
+1797817818	cmd	DaBotTwo	13	40222	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the zombie.	-	-
+1797817820	cmd	DaBotTwo	13	40222	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the zombie.	-	-
+1797817823	cmd	DaBotTwo	13	40222	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the zombie.	-	-
+1797817824	coin	DaBotTwo	13	40222	dungeon.are	+1	loot	autoloot	corpse of the zombie	8725021563
+1797817824	coin	DaBotTwo	13	40222	dungeon.are	+24	loot	(violence)	corpse of the zombie	8725021587
+1797817826	cmd	DaBotTwo	13	40222	dungeon.are	standing	56	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 13 (2/19 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2548 experience, 155 quest points.	-	+
+1797817826	cmd	DaBotTwo	13	40222	dungeon.are	standing	56	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797817827	cmd	DaBotTwo	13	40223	dungeon.are	standing	56	0	-	east		A Healing Room //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  This	-	+
+1797817828	cmd	DaBotTwo	13	40224	dungeon.are	standing	56	0	-	south		A damp, spore-filled cavern //   Old mining timbers have rotted to sponge, bearded with grey mould. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797817830	cmd	DaBotTwo	13	40225	dungeon.are	standing	56	0	-	south		A sunken mushroom grove //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797817831	cmd	DaBotTwo	13	40225	dungeon.are	standing	56	0	-	kill	foe	Your slash grazes a centipede. // Your slash grazes a centipede. // Your slash grazes a centipede.	-	+
+1797817834	cmd	DaBotTwo	13	40225	dungeon.are	fighting	56	0	fight	kick		Your kick scratches a centipede.	-	-
+1797817836	cmd	DaBotTwo	13	40225	dungeon.are	fighting	56	0	fight	kick		Your kick grazes a centipede.	-	-
+1797817839	got	DaBotTwo	13	40225	dungeon.are	39820	a Battleworn flail	weapon	13	66352	autoloot	corpse of a centipede
+1797817839	coin	DaBotTwo	13	40225	dungeon.are	+1	loot	autoloot	corpse of a centipede	8725021588
+1797817839	coin	DaBotTwo	13	40225	dungeon.are	+22	loot	(violence)	corpse of a centipede	8725021610
+1797817839	cmd	DaBotTwo	13	40225	dungeon.are	standing	56	0	-	kick		You aren't fighting anyone.	-	-
+1797817840	cmd	DaBotTwo	13	40225	dungeon.are	standing	56	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 13 (3/20 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2648 experience, 155 quest points.	-	+
+1797817840	cmd	DaBotTwo	13	40226	dungeon.are	standing	56	0	-	east		A damp, spore-filled cavern //   Something has been dragged through here, leaving a trail of crushed caps. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797817842	cmd	DaBotTwo	13	40226	dungeon.are	standing	56	0	-	kill	foe	A killer frog parries your attack. // Your slash grazes a killer frog. // A killer frog dodges your attack.	-	+
+1797817844	cmd	DaBotTwo	13	40226	dungeon.are	fighting	56	0	fight	kick		Your kick grazes a killer frog.	-	-
+1797817845	got	DaBotTwo	13	40226	dungeon.are	39837	a pale healing draught	potion	13	33176	autoloot	corpse of a killer frog
+1797817845	coin	DaBotTwo	13	40226	dungeon.are	+1	loot	autoloot	corpse of a killer frog	8725021611
+1797817845	coin	DaBotTwo	13	40226	dungeon.are	+20	loot	(violence)	corpse of a killer frog	8725021631
+1797817846	item	DaBotTwo	13	40226	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797817846	item	DaBotTwo	13	40226	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=64 cond=100 inside=0	obj_update
+1797817847	cmd	DaBotTwo	13	40226	dungeon.are	standing	57	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 13 (4/20 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2748 experience, 155 quest points.	-	+
+1797817848	cmd	DaBotTwo	13	40227	dungeon.are	standing	57	0	-	east		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797817848	cmd	DaBotTwo	13	40227	dungeon.are	standing	57	0	-	east		The kobold lunges into your path before you can get away! // You parry the kobold's attack.	-	-
+1797817849	cmd	DaBotTwo	13	40227	dungeon.are	fighting	57	0	fight	kick		Your kick grazes the kobold.	-	-
+1797817851	level	DaBotTwo	14	40227	dungeon.are	13	14	W	2	28074	306	(violence)
+1797817851	coin	DaBotTwo	14	40227	dungeon.are	+1	loot	autoloot	corpse of the kobold	8725021632
+1797817851	coin	DaBotTwo	14	40227	dungeon.are	+18	loot	(violence)	corpse of the kobold	8725021650

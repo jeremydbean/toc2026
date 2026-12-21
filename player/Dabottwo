@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797817777
+LogO 1797817851
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 13
+Levl 14
 Tru  70
-Plyd 216557
+Plyd 216631
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 37 128 13
-MeleeRatio 1111 128
+SkillDamage 34 134 13
+MeleeRatio 1155 134
 Scro 22
 Room 39800
 Dungeon 170 1797818593 20807 760 577
@@ -85,11 +85,11 @@ DMastery forge 5
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  328 548 804 931 390 480
+HMV  314 563 809 985 390 488
 NewGold 82
 NewPlat 8724
-NewCopp 511
-NewSilv 20
+NewCopp 631
+NewSilv 2010
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3030
+AchKills 3035
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797817777
+LastOut  1797817851
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -199,8 +199,8 @@ SesKill  250
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5178
-Exp  27329
+QuestPnts 5281
+Exp  28074
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -230,25 +230,25 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 4
-Trai 1
+Prac 8
+Trai 2
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  -796
 Hit   7
-Dam   7
+Dam   9
 ACs 69 69 69 69
 Attr 14 13 13 13 13 8
-AMod 5 10 10 3 10 0
+AMod 4 10 10 1 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 548 931 480
+HMVP 563 985 488
 Cond 0 -1 -1
 Alias / who~
 Sk 1 'aid'
@@ -311,10 +311,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  11   4   1  19          0          0
-AffD 'bless'  12   4   3  18          0          0
-AffD 'sanctuary'  13  55   0   0        128          0
-AffD 'haste'  18  55   3   2    2097152          0
+AffD 'haste'  13   9   1   2    2097152          0
+AffD 'bless'  11   3   1  19          0          0
+AffD 'bless'  12   3   3  18          0          0
+AffD 'sanctuary'  13  59   0   0        128          0
 End
 
 #O
@@ -800,7 +800,7 @@ Name greaves magic~
 ShD  greaves~
 Desc Greaves lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  3
 Cost 6
 Cond 100
@@ -1722,6 +1722,78 @@ Cond 100
 Repd 0
 Val  13 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name moth-eaten leggings junk~
+ShD  Moth-eaten leggings~
+Desc Moth-eaten leggings lie here.~
+Wear -1
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe moth-eaten leggings junk provenance~ Moth-eaten leggings, item level 13.
+Quality: junk; made for a warrior.
+Found by DaBotTwo on floor 2 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817782000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name grim greaves draga magic~
+ShD  Grim greaves of Draga~
+Desc Grim greaves of Draga lie here.~
+ExtF 64
+Wear 7
+Lev  13
+Cost 132704
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 13 -1 1 19 0 0
+Affect -1 13 -1 1 19 0 0
+ExDe grim greaves draga magic provenance~ Grim greaves of Draga, item level 13.
+Quality: magic; made for a cleric.
+Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817785001.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name battleworn flail junk~
+ShD  a Battleworn flail~
+Desc A Battleworn flail lies here.~
+Wear -1
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  6 2 6 8 0
+ExDe battleworn flail junk provenance~ a Battleworn flail, item level 13.
+Quality: junk; made for a warrior.
+Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817839000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #STASH
