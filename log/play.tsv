@@ -31618,3 +31618,32 @@
 1797823815	cmd	DaBotTwo	27	40213	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the chief gnome.	-	-
 1797823818	skill	DaBotTwo	27	40213	dungeon.are	kick	93	94	success	kick
 1797823818	cmd	DaBotTwo	27	40213	dungeon.are	fighting	84	0	fight	kick		Your kick wounds the chief gnome. // You have become better at kick!	-	-
+1797823819	got	DaBotTwo	27	40213	dungeon.are	39826	Rusted boots	armor	27	275616	autoloot	corpse of the chief gnome
+1797823819	got	DaBotTwo	27	40213	dungeon.are	39837	a healing draught	potion	27	137808	autoloot	corpse of the chief gnome
+1797823819	coin	DaBotTwo	27	40213	dungeon.are	+1	loot	autoloot	corpse of the chief gnome	8746005159
+1797823819	coin	DaBotTwo	27	40213	dungeon.are	+50	loot	(violence)	corpse of the chief gnome	8746005209
+1797823821	cmd	DaBotTwo	27	40213	dungeon.are	standing	84	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 26 (19/21 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2568 experience, 44 quest points.	-	+
+1797823821	cmd	DaBotTwo	27	40214	dungeon.are	standing	84	0	-	west		A storeroom of rusted ingots //   The air is hot and dry and tastes of iron and old coal smoke. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797823821	cmd	DaBotTwo	27	40214	dungeon.are	standing	84	0	-	west		The elemental guardian lunges into your path before you can get away! // The elemental guardian's pound hits you.	-	-
+1797823822	cmd	DaBotTwo	27	40214	dungeon.are	fighting	83	0	fight	kick		Your kick injures the elemental guardian.	-	-
+1797823826	cmd	DaBotTwo	27	40214	dungeon.are	fighting	83	0	fight	kick		Your kick injures the elemental guardian.	-	-
+1797823829	cmd	DaBotTwo	27	40214	dungeon.are	fighting	83	0	fight	kick		Your kick wounds the elemental guardian.	-	-
+1797823832	cmd	DaBotTwo	27	40214	dungeon.are	fighting	83	0	fight	kick		Your kick hits the elemental guardian.	-	-
+1797823834	got	DaBotTwo	27	40214	dungeon.are	39834	a Fine pendant	armor	27	275616	autoloot	corpse of the elemental guardian
+1797823834	coin	DaBotTwo	27	40214	dungeon.are	+1	loot	autoloot	corpse of the elemental guardian	8746005210
+1797823834	coin	DaBotTwo	27	40214	dungeon.are	+48	loot	(violence)	corpse of the elemental guardian	8746005258
+1797823835	cmd	DaBotTwo	27	40214	dungeon.are	standing	82	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 26 (20/21 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2668 experience, 44 quest points.	-	+
+1797823836	cmd	DaBotTwo	27	40215	dungeon.are	standing	82	0	-	west		A cart ramp going down //   Runes of oath and warning are cut deep into the stone above the doors. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797823836	cmd	DaBotTwo	27	40215	dungeon.are	standing	82	0	-	west		Alas, you cannot go that way.	-	-
+1797823837	cmd	DaBotTwo	27	40215	dungeon.are	standing	82	0	-	kill	foe	Lorcan the Cruel dodges your attack. // Lorcan the Cruel parries your attack. // Your slash scratches Lorcan the Cruel.	-	-
+1797823840	cmd	DaBotTwo	27	40215	dungeon.are	fighting	82	0	fight	kick		Your kick misses Lorcan the Cruel.	-	-
+1797823843	cmd	DaBotTwo	27	40215	dungeon.are	fighting	82	0	fight	kick		Your kick scratches Lorcan the Cruel.	-	-
+1797823845	cmd	DaBotTwo	27	40215	dungeon.are	fighting	82	0	fight	kick		Your kick mauls Lorcan the Cruel.	-	-
+1797823848	cmd	DaBotTwo	27	40215	dungeon.are	fighting	82	0	fight	kick		Your kick grazes Lorcan the Cruel.	-	-
+1797823851	cmd	DaBotTwo	27	40215	dungeon.are	fighting	80	0	fight	kick		Your kick scratches Lorcan the Cruel.	-	-
+1797823855	cmd	DaBotTwo	27	40215	dungeon.are	fighting	80	0	fight	kick		Your kick grazes Lorcan the Cruel.	-	-
+1797823858	cmd	DaBotTwo	27	40215	dungeon.are	fighting	81	0	fight	kick		Your kick wounds Lorcan the Cruel.	-	-
+1797823861	cmd	DaBotTwo	27	40215	dungeon.are	fighting	81	0	fight	kick		Your kick mauls Lorcan the Cruel.	-	-
+1797823864	cmd	DaBotTwo	27	40215	dungeon.are	fighting	81	0	fight	kick		Your kick scratches Lorcan the Cruel.	-	-
+1797823864	item	DaBotTwo	27	40215	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797823864	item	DaBotTwo	27	40215	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=40 cond=100 inside=0	obj_update
