@@ -294111,3 +294111,7 @@ Mon Dec 21 07:22:03 2026 :: Connection guard: 35.210.181.94 closed before a pass
 Mon Dec 21 07:22:03 2026 :: Connection guard: 35.210.181.94 paused for 12 hours (pause 2 in 30 days; kept connecting without logging in; no player has logged in from it in 90 days). Its connections are refused until then. DNS ALLOW 35.210.181.94 lifts it.
 Mon Dec 21 07:22:04 2026 :: Connection guard: refused 1 connection from 35.210.181.94 (paused; 26 refused in all, pause 2 in 30 days, 720 minutes left).
 Mon Dec 21 07:23:04 2026 :: Connection guard: refused 9 connections from 35.210.181.94 (since the last line; 35 refused in all, pause 2 in 30 days, 719 minutes left).
+Mon Dec 21 07:23:06 2026 :: Log DaBotTwo [2]: arrived (Limbo) from 40082
+Mon Dec 21 07:23:12 2026 :: Sock.sinaddr:  172.105.128.11 (tls)
+Mon Dec 21 07:23:12 2026 :: EOF encountered on read.
+Mon Dec 21 07:23:13 2026 :: Connection guard: 172.105.128.11 closed before a password prompt (strike 1 of 6 in 6 hours).
