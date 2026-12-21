@@ -58606,3 +58606,16 @@
 1797819180	cmd	DaBotTwo	17	40041	dungeon.are	standing	61	0	-	south		A frozen gallery //   Frost feathers every surface in delicate white ferns.  A low wind moans // through the passages, bitterly cold.	-	+
 1797819181	cmd	DaBotTwo	17	40041	dungeon.are	standing	61	0	-	kill	foe	Your slash wounds a wolf. // Your slash scratches a wolf. // A wolf dodges your attack.	-	-
 1797819184	cmd	DaBotTwo	17	40041	dungeon.are	fighting	61	0	fight	kick		Your kick scratches a wolf.	-	-
+1797819186	cmd	DaBotTwo	17	40041	dungeon.are	fighting	61	0	fight	kick		Your kick scratches a wolf.	-	-
+1797819187	got	DaBotTwo	17	40041	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a wolf
+1797819187	coin	DaBotTwo	17	40041	dungeon.are	+1	loot	autoloot	corpse of a wolf	8726458393
+1797819187	coin	DaBotTwo	17	40041	dungeon.are	+26	loot	(violence)	corpse of a wolf	8726458419
+1797819189	cmd	DaBotTwo	17	40041	dungeon.are	standing	61	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 16 (11/21 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3313 experience, 145 quest points.	-	+
+1797819190	item	DaBotTwo	17	40041	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797819190	cmd	DaBotTwo	17	40041	dungeon.are	standing	61	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 77 silver coins!	-	-
+1797819190	cmd	DaBotTwo	17	40041	dungeon.are	standing	61	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797819192	cmd	DaBotTwo	17	40042	dungeon.are	standing	61	0	-	south		A hall of icicles //   Your breath smokes in the air and freezes on your collar.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1797819193	cmd	DaBotTwo	17	40043	dungeon.are	standing	61	0	-	south		A drift-choked corridor //   A low wind moans through the passages, bitterly cold.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797819194	cmd	DaBotTwo	17	40043	dungeon.are	standing	61	0	-	kill	foe	Your slash scratches the brown bear. // Your slash scratches the brown bear. // Your slash scratches the brown bear.	-	-
+1797819197	cmd	DaBotTwo	17	40043	dungeon.are	fighting	61	0	fight	kick		Your kick grazes the brown bear.	-	-
+1797819200	cmd	DaBotTwo	17	40043	dungeon.are	fighting	61	0	fight	kick		Your kick scratches the brown bear.	-	-
