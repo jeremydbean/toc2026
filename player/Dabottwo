@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797879332
+LogO 1797879378
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 6
+Levl 70
 Tru  70
-Plyd 278110
+Plyd 278156
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,10 +70,10 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 11 14 6
-MeleeRatio 1032 14
+SkillDamage 10 15 6
+MeleeRatio 1047 15
 Scro 22
-Room 30411
+Room 4649
 Dungeon 0 1797874270 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  80 84 210 210 140 140
-NewGold 5001
+HMV  69 926 210 1618 140 652
+NewGold 5006
 NewPlat 9355
-NewCopp 7244
-NewSilv 58
+NewCopp 7330
+NewSilv 71
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -98,13 +98,13 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3948
+AchKills 3949
 AchQuests 0
 AchDeaths 1
 AchExplore 1
 AchMaps 0
 AchCompass 0
-AchTriforce 0
+AchTriforce 1
 Achv level-5 1797561710
 Achv level-10 1797564224
 Achv level-15 1797566104
@@ -129,6 +129,8 @@ Achv first-death 1797581716
 Achv carry-one-platinum 1797565676
 Achv carry-hundred-platinum 1797623026
 Achv four-denominations 1797565676
+Achv first-triforce-shard 1797879372
+Achv hyrule-eagle 1797879364
 Achv level-35 1797602276
 Achv level-45 1797620773
 Achv two-remorts 1797796606
@@ -138,6 +140,8 @@ Achv mastered-1 1797578009
 Achv weapons-1 1797578009
 Achv hyrule-bomb-wall 1797878504
 Achv hyrule-push-block 1797878968
+Achv hyrule-chest-1 1797879371
+Achv hyrule-band-1 1797879364
 Achv repairs-1 1797644565
 Achv repairs-25 1797741277
 Achv wings-of-mercy 1797659167
@@ -193,11 +197,11 @@ AchCount dungeon-legendaries 3
 AchCount gems-combined 44
 AchCount dungeon-bounties 13
 AchSet areas 1098047782 1103516333 1368665472 1674073230 1838852532 ~
-AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3772 3795 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 15000-15004 15010-15013 15038 15068 30200 30223-30224 30240 30256 30271-30272 30400-30403 30405-30406 30409-30413 30415-30417 ~
-AchSet bestiary-slain 31110 31120 31140 32010 ~
+AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3772 3795 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 15000-15004 15010-15013 15038 15068 30200 30223-30224 30240 30256 30271-30272 30400-30403 30405-30406 30409-30417 ~
+AchSet bestiary-slain 30222 31110 31120 31140 32010 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15012 15015 15018 15029 30222 31000 31002 31010 31060 31110 31120 31140 32000 32010 32210 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797879332
+LastOut  1797879378
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -209,7 +213,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5155
-Exp  13043
+Exp  1147000
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -238,16 +242,15 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
-Prac 11
-Trai 5
+Pos  8
+Prac 141
+Trai 69
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
 Save  -6
-Alig  -1000
-Hit   8
-Dam   2
+Alig  -996
+Hit   6
 ACs 100 100 100 100
 Attr 18 15 15 15 18 8
 AMod 0 0 0 4 0 0
@@ -257,119 +260,566 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 84 210 140
+HMVP 926 1618 652
 Cond 0 -1 -1
 Alias / who~
-Sk 73 'aid'
-Sk 73 'armor'
-Sk 73 'bless'
-Sk 73 'blindness'
-Sk 73 'water burst'
-Sk 73 'call lightning'
-Sk 73 'calm'
-Sk 73 'cancellation'
-Sk 73 'cause critical'
-Sk 73 'cause light'
-Sk 73 'cause serious'
-Sk 73 'continual light'
-Sk 73 'control weather'
-Sk 73 'create food'
-Sk 73 'create spring'
-Sk 73 'create water'
-Sk 73 'cure blindness'
-Sk 73 'cure critical'
-Sk 73 'cure disease'
-Sk 73 'cure light'
-Sk 73 'cure nightmare'
-Sk 73 'cure poison'
-Sk 73 'cure serious'
-Sk 73 'curse'
-Sk 73 'demonfire'
-Sk 73 'detect evil'
-Sk 73 'detect good'
-Sk 73 'detect hidden'
-Sk 73 'detect invis'
-Sk 73 'detect magic'
-Sk 73 'detect poison'
-Sk 73 'dispel evil'
-Sk 73 'dispel good'
-Sk 73 'dispel magic'
-Sk 73 'dust devil'
-Sk 73 'energy drain'
-Sk 73 'faerie fire'
-Sk 73 'faerie fog'
-Sk 73 'flamestrike'
-Sk 73 'fly'
-Sk 73 'gate'
-Sk 73 'heal'
-Sk 73 'holy word'
-Sk 73 'icicle'
-Sk 73 'identify'
-Sk 73 'infravision'
-Sk 73 'know alignment'
-Sk 73 'lightning bolt'
-Sk 73 'locate object'
-Sk 73 'mana convert'
-Sk 73 'pass door'
-Sk 73 'poison'
-Sk 73 'protection evil'
-Sk 73 'resurrection'
-Sk 73 'refresh'
-Sk 73 'remove curse'
-Sk 73 'sanctuary'
-Sk 73 'shield'
-Sk 73 'spiritual hammer'
-Sk 73 'stone skin'
-Sk 73 'summon'
-Sk 73 'sunray'
-Sk 73 'teleport'
-Sk 73 'ventriloquate'
-Sk 73 'weaken'
-Sk 73 'axe'
-Sk 73 'dagger'
-Sk 73 'flail'
-Sk 73 'mace'
-Sk 73 'polearm'
-Sk 73 'shield block'
-Sk 73 'spear'
-Sk 76 'sword'
-Sk 73 'whip'
-Sk 73 'archery'
-Sk 73 'disarm'
-Sk 73 'dodge'
-Sk 73 'kick'
-Sk 73 'parry'
-Sk 73 'rescue'
-Sk 73 'second attack'
-Sk 73 'despair'
-Sk 73 'meditation'
-Sk 73 'ride'
-Sk 73 'shove'
-Sk 73 'scrolls'
-Sk 73 'staves'
-Sk 73 'wands'
-Sk 73 'recall'
-Sk 73 'provoke'
-Sk 73 'hamstring'
-Sk 73 'sweeping strike'
-Sk 73 'bulwark'
-Sk 73 'headsman's blow'
-Sk 73 'war cry'
-Sk 73 'throat jab'
-Sk 73 'intimidating roar'
-Sk 73 'last stand'
-Sk 73 'bladestorm'
-Sk 73 'heroism'
-Sk 73 'lure'
-Sk 73 'disguise'
-Sk 73 'smoke cloud'
+Sk 100 'aid'
+Sk 100 'acid blast'
+Sk 100 'animate parts'
+Sk 100 'armor'
+Sk 100 'bless'
+Sk 100 'blindness'
+Sk 100 'blizzard'
+Sk 100 'burning hands'
+Sk 100 'water burst'
+Sk 100 'call lightning'
+Sk 100 'calm'
+Sk 100 'cancellation'
+Sk 100 'cause critical'
+Sk 100 'cause light'
+Sk 100 'cause serious'
+Sk 100 'chain lightning'
+Sk 100 'change sex'
+Sk 100 'charm person'
+Sk 100 'chill touch'
+Sk 100 'colour spray'
+Sk 100 'cone of cold'
+Sk 100 'continual light'
+Sk 100 'control weather'
+Sk 100 'create food'
+Sk 100 'create spring'
+Sk 100 'create water'
+Sk 100 'create skeleton'
+Sk 100 'create wraith'
+Sk 100 'create vampire'
+Sk 100 'butcher'
+Sk 100 'bewitch weapon'
+Sk 100 'cure blindness'
+Sk 100 'cure critical'
+Sk 100 'cure disease'
+Sk 100 'cure light'
+Sk 100 'cure nightmare'
+Sk 100 'cure poison'
+Sk 100 'cure serious'
+Sk 100 'curse'
+Sk 100 'death shroud'
+Sk 100 'demonfire'
+Sk 100 'detect evil'
+Sk 100 'detect good'
+Sk 100 'detect hidden'
+Sk 100 'detect invis'
+Sk 100 'detect magic'
+Sk 100 'detect poison'
+Sk 100 'detect traps'
+Sk 100 'dispel evil'
+Sk 100 'dispel good'
+Sk 100 'dispel magic'
+Sk 100 'divine protection'
+Sk 100 'dust devil'
+Sk 100 'earthquake'
+Sk 100 'earth travel'
+Sk 100 'embalm'
+Sk 100 'enchant armor'
+Sk 100 'enchant weapon'
+Sk 100 'energy drain'
+Sk 100 'evil eye'
+Sk 100 'faerie fire'
+Sk 100 'faerie fog'
+Sk 100 'fireball'
+Sk 100 'fire shield'
+Sk 100 'flamestrike'
+Sk 100 'fly'
+Sk 100 'force sword'
+Sk 100 'frenzy'
+Sk 100 'frost shield'
+Sk 100 'gate'
+Sk 100 'giant strength'
+Sk 100 'geyser'
+Sk 100 'harm'
+Sk 100 'haste'
+Sk 100 'haven'
+Sk 100 'heat metal'
+Sk 100 'heal'
+Sk 100 'holy word'
+Sk 100 'icicle'
+Sk 100 'identify'
+Sk 100 'infravision'
+Sk 100 'invis'
+Sk 100 'know alignment'
+Sk 100 'lightning bolt'
+Sk 100 'locate object'
+Sk 100 'magic missile'
+Sk 100 'major globe'
+Sk 100 'mana convert'
+Sk 100 'mass healing'
+Sk 100 'mass invis'
+Sk 100 'mass sanctuary'
+Sk 100 'maze'
+Sk 100 'meteor swarm'
+Sk 100 'moonbeam'
+Sk 100 'pass door'
+Sk 100 'plague'
+Sk 100 'poison'
+Sk 100 'portal'
+Sk 100 'power gloves'
+Sk 100 'protection evil'
+Sk 100 'raise dead'
+Sk 100 'resurrection'
+Sk 100 'divine intervention'
+Sk 100 'refresh'
+Sk 100 'remove align'
+Sk 100 'remove curse'
+Sk 100 'restore mana'
+Sk 100 'rope trick'
+Sk 100 'sanctuary'
+Sk 100 'shield'
+Sk 100 'shroud'
+Sk 100 'ghostly presence'
+Sk 100 'shock sphere'
+Sk 100 'shocking grasp'
+Sk 100 'skeletal hands'
+Sk 100 'sleep'
+Sk 100 'slow'
+Sk 100 'spiritual hammer'
+Sk 100 'stinking cloud'
+Sk 100 'stone skin'
+Sk 100 'summon'
+Sk 100 'sunray'
+Sk 100 'teleport'
+Sk 100 'tentacles'
+Sk 100 'trap the soul'
+Sk 100 'vampiric touch'
+Sk 100 'vengence'
+Sk 100 'death ray'
+Sk 100 'vortex'
+Sk 100 'ventriloquate'
+Sk 100 'waterfall'
+Sk 100 'weaken'
+Sk 100 'word of recall'
+Sk 100 'acid breath'
+Sk 100 'dispel breath'
+Sk 100 'neutrality field'
+Sk 100 'fire breath'
+Sk 100 'frost breath'
+Sk 100 'gas breath'
+Sk 100 'lightning breath'
+Sk 100 'general purpose'
+Sk 100 'high explosive'
+Sk 100 'cause madness'
+Sk 100 'astral walk'
+Sk 100 'clairvoyance'
+Sk 100 'confuse'
+Sk 100 'ego whip'
+Sk 100 'mindbar'
+Sk 100 'mindblast'
+Sk 100 'mind leech'
+Sk 100 'nightmare'
+Sk 100 'project'
+Sk 100 'psionic armor'
+Sk 100 'psychic shield'
+Sk 100 'pyrotechnics'
+Sk 100 'enervate'
+Sk 100 'shift'
+Sk 100 'telekinesis'
+Sk 100 'torment'
+Sk 100 'transfusion'
+Sk 100 'axe'
+Sk 100 'dagger'
+Sk 100 'flail'
+Sk 100 'mace'
+Sk 100 'polearm'
+Sk 100 'shield block'
+Sk 100 'spear'
+Sk 100 'sword'
+Sk 100 'whip'
+Sk 100 'aggrostab'
+Sk 100 'archery'
+Sk 100 'backstab'
+Sk 100 'bash'
+Sk 100 'berserk'
+Sk 100 'danger sense'
+Sk 100 'destruction'
+Sk 100 'dirt kicking'
+Sk 100 'disarm'
+Sk 100 'heroic grip'
+Sk 100 'dodge'
+Sk 100 'dual wield'
+Sk 100 'enhanced damage'
+Sk 100 'fatality'
+Sk 100 'hand to hand'
+Sk 100 'kick'
+Sk 100 'parry'
+Sk 100 'rescue'
+Sk 100 'trip'
+Sk 100 'second attack'
+Sk 100 'third attack'
+Sk 100 'blinding fists'
+Sk 100 'crane dance'
+Sk 100 'fists of fury'
+Sk 100 'herbal brewing'
+Sk 100 'iron skin'
+Sk 100 'dshield'
+Sk 100 'baura'
+Sk 100 'levitate'
+Sk 100 'nerve damage'
+Sk 100 'steel fist'
+Sk 100 'stunning blow'
+Sk 100 'concoct'
+Sk 100 'despair'
+Sk 100 'fast healing'
+Sk 100 'haggle'
+Sk 100 'hide'
+Sk 100 'lore'
+Sk 100 'listen at door'
+Sk 100 'meditation'
+Sk 100 'peek'
+Sk 100 'phase'
+Sk 100 'pick lock'
+Sk 100 'door bash'
+Sk 100 'ride'
+Sk 100 'scribe'
+Sk 100 'shove'
+Sk 100 'sneak'
+Sk 100 'search'
+Sk 100 'sleight of hand'
+Sk 100 'steal'
+Sk 100 'shadowmeld'
+Sk 100 'stealth'
+Sk 100 'scrolls'
+Sk 100 'staves'
+Sk 100 'track'
+Sk 100 'wands'
+Sk 100 'recall'
+Sk 100 'enchant item'
+Sk 100 'smite'
+Sk 100 'empower'
+Sk 100 'titanic'
+Sk 100 'luck'
+Sk 100 'provoke'
+Sk 100 'hamstring'
+Sk 100 'sweeping strike'
+Sk 100 'bulwark'
+Sk 100 'headsman's blow'
+Sk 100 'war cry'
+Sk 100 'circle'
+Sk 100 'throat jab'
+Sk 100 'tumble'
+Sk 100 'renewal'
+Sk 100 'aegis'
+Sk 100 'guardian angel'
+Sk 100 'still mind'
+Sk 100 'mana ward'
+Sk 100 'corpse burst'
+Sk 100 'silence'
+Sk 100 'frozen tomb'
+Sk 100 'vanish'
+Sk 100 'divine refuge'
+Sk 100 'feign death'
+Sk 100 'soul exchange'
+Sk 100 'intimidating roar'
+Sk 100 'last stand'
+Sk 100 'spellsurge'
+Sk 100 'hymn of renewal'
+Sk 100 'shadow dance'
+Sk 100 'bladestorm'
+Sk 100 'touch of karma'
+Sk 100 'seven-sided strike'
+Sk 100 'army of the dead'
+Sk 100 'heroism'
+Sk 100 'escape grace'
+Sk 100 'cowering'
+Sk 100 'heroism spent'
+Sk 100 'lure'
+Sk 100 'disguise'
+Sk 100 'smoke cloud'
+Sk 100 'sneezing'
+Sk 100 'pranks'
+Sk 100 'psychic scream'
+Sk 100 'dominate mind'
+Sk 100 'psionic storm'
+Sk 100 'ascendance'
+KitSk 73 'aid'
+KitSk 0 'acid blast'
+KitSk 0 'animate parts'
+KitSk 73 'armor'
+KitSk 73 'bless'
+KitSk 73 'blindness'
+KitSk 0 'blizzard'
+KitSk 0 'burning hands'
+KitSk 73 'water burst'
+KitSk 73 'call lightning'
+KitSk 73 'calm'
+KitSk 73 'cancellation'
+KitSk 73 'cause critical'
+KitSk 73 'cause light'
+KitSk 73 'cause serious'
+KitSk 0 'chain lightning'
+KitSk 0 'change sex'
+KitSk 0 'charm person'
+KitSk 0 'chill touch'
+KitSk 0 'colour spray'
+KitSk 0 'cone of cold'
+KitSk 73 'continual light'
+KitSk 73 'control weather'
+KitSk 73 'create food'
+KitSk 73 'create spring'
+KitSk 73 'create water'
+KitSk 0 'create skeleton'
+KitSk 0 'create wraith'
+KitSk 0 'create vampire'
+KitSk 0 'butcher'
+KitSk 0 'bewitch weapon'
+KitSk 73 'cure blindness'
+KitSk 73 'cure critical'
+KitSk 73 'cure disease'
+KitSk 73 'cure light'
+KitSk 73 'cure nightmare'
+KitSk 73 'cure poison'
+KitSk 73 'cure serious'
+KitSk 73 'curse'
+KitSk 0 'death shroud'
+KitSk 73 'demonfire'
+KitSk 73 'detect evil'
+KitSk 73 'detect good'
+KitSk 73 'detect hidden'
+KitSk 73 'detect invis'
+KitSk 73 'detect magic'
+KitSk 73 'detect poison'
+KitSk 0 'detect traps'
+KitSk 73 'dispel evil'
+KitSk 73 'dispel good'
+KitSk 73 'dispel magic'
+KitSk 0 'divine protection'
+KitSk 73 'dust devil'
+KitSk 0 'earthquake'
+KitSk 0 'earth travel'
+KitSk 0 'embalm'
+KitSk 0 'enchant armor'
+KitSk 0 'enchant weapon'
+KitSk 73 'energy drain'
+KitSk 0 'evil eye'
+KitSk 73 'faerie fire'
+KitSk 73 'faerie fog'
+KitSk 0 'fireball'
+KitSk 0 'fire shield'
+KitSk 73 'flamestrike'
+KitSk 73 'fly'
+KitSk 0 'force sword'
+KitSk 0 'frenzy'
+KitSk 0 'frost shield'
+KitSk 73 'gate'
+KitSk 0 'giant strength'
+KitSk 0 'geyser'
+KitSk 0 'harm'
+KitSk 0 'haste'
+KitSk 0 'haven'
+KitSk 0 'heat metal'
+KitSk 73 'heal'
+KitSk 73 'holy word'
+KitSk 73 'icicle'
+KitSk 73 'identify'
+KitSk 73 'infravision'
+KitSk 0 'invis'
+KitSk 73 'know alignment'
+KitSk 73 'lightning bolt'
+KitSk 73 'locate object'
+KitSk 0 'magic missile'
+KitSk 0 'major globe'
+KitSk 73 'mana convert'
+KitSk 0 'mass healing'
+KitSk 0 'mass invis'
+KitSk 0 'mass sanctuary'
+KitSk 0 'maze'
+KitSk 0 'meteor swarm'
+KitSk 0 'moonbeam'
+KitSk 73 'pass door'
+KitSk 0 'plague'
+KitSk 73 'poison'
+KitSk 0 'portal'
+KitSk 0 'power gloves'
+KitSk 73 'protection evil'
+KitSk 0 'raise dead'
+KitSk 73 'resurrection'
+KitSk 0 'divine intervention'
+KitSk 73 'refresh'
+KitSk 0 'remove align'
+KitSk 73 'remove curse'
+KitSk 0 'restore mana'
+KitSk 0 'rope trick'
+KitSk 73 'sanctuary'
+KitSk 73 'shield'
+KitSk 0 'shroud'
+KitSk 0 'ghostly presence'
+KitSk 0 'shock sphere'
+KitSk 0 'shocking grasp'
+KitSk 0 'skeletal hands'
+KitSk 0 'sleep'
+KitSk 0 'slow'
+KitSk 73 'spiritual hammer'
+KitSk 0 'stinking cloud'
+KitSk 73 'stone skin'
+KitSk 73 'summon'
+KitSk 73 'sunray'
+KitSk 73 'teleport'
+KitSk 0 'tentacles'
+KitSk 0 'trap the soul'
+KitSk 0 'vampiric touch'
+KitSk 0 'vengence'
+KitSk 0 'death ray'
+KitSk 0 'vortex'
+KitSk 73 'ventriloquate'
+KitSk 0 'waterfall'
+KitSk 73 'weaken'
+KitSk 0 'word of recall'
+KitSk 0 'acid breath'
+KitSk 0 'dispel breath'
+KitSk 0 'neutrality field'
+KitSk 0 'fire breath'
+KitSk 0 'frost breath'
+KitSk 0 'gas breath'
+KitSk 0 'lightning breath'
+KitSk 0 'general purpose'
+KitSk 0 'high explosive'
+KitSk 0 'cause madness'
+KitSk 0 'astral walk'
+KitSk 0 'clairvoyance'
+KitSk 0 'confuse'
+KitSk 0 'ego whip'
+KitSk 0 'mindbar'
+KitSk 0 'mindblast'
+KitSk 0 'mind leech'
+KitSk 0 'nightmare'
+KitSk 0 'project'
+KitSk 0 'psionic armor'
+KitSk 0 'psychic shield'
+KitSk 0 'pyrotechnics'
+KitSk 0 'enervate'
+KitSk 0 'shift'
+KitSk 0 'telekinesis'
+KitSk 0 'torment'
+KitSk 0 'transfusion'
+KitSk 73 'axe'
+KitSk 73 'dagger'
+KitSk 73 'flail'
+KitSk 73 'mace'
+KitSk 73 'polearm'
+KitSk 73 'shield block'
+KitSk 73 'spear'
+KitSk 76 'sword'
+KitSk 73 'whip'
+KitSk 0 'aggrostab'
+KitSk 73 'archery'
+KitSk 0 'backstab'
+KitSk 0 'bash'
+KitSk 0 'berserk'
+KitSk 0 'danger sense'
+KitSk 0 'destruction'
+KitSk 0 'dirt kicking'
+KitSk 73 'disarm'
+KitSk 0 'heroic grip'
+KitSk 73 'dodge'
+KitSk 0 'dual wield'
+KitSk 0 'enhanced damage'
+KitSk 0 'fatality'
+KitSk 0 'hand to hand'
+KitSk 73 'kick'
+KitSk 73 'parry'
+KitSk 73 'rescue'
+KitSk 0 'trip'
+KitSk 73 'second attack'
+KitSk 0 'third attack'
+KitSk 0 'blinding fists'
+KitSk 0 'crane dance'
+KitSk 0 'fists of fury'
+KitSk 0 'herbal brewing'
+KitSk 0 'iron skin'
+KitSk 0 'dshield'
+KitSk 0 'baura'
+KitSk 0 'levitate'
+KitSk 0 'nerve damage'
+KitSk 0 'steel fist'
+KitSk 0 'stunning blow'
+KitSk 0 'concoct'
+KitSk 73 'despair'
+KitSk 0 'fast healing'
+KitSk 0 'haggle'
+KitSk 0 'hide'
+KitSk 0 'lore'
+KitSk 0 'listen at door'
+KitSk 73 'meditation'
+KitSk 0 'peek'
+KitSk 0 'phase'
+KitSk 0 'pick lock'
+KitSk 0 'door bash'
+KitSk 73 'ride'
+KitSk 0 'scribe'
+KitSk 73 'shove'
+KitSk 0 'sneak'
+KitSk 0 'search'
+KitSk 0 'sleight of hand'
+KitSk 0 'steal'
+KitSk 0 'shadowmeld'
+KitSk 0 'stealth'
+KitSk 73 'scrolls'
+KitSk 73 'staves'
+KitSk 0 'track'
+KitSk 73 'wands'
+KitSk 73 'recall'
+KitSk 0 'enchant item'
+KitSk 0 'smite'
+KitSk 0 'empower'
+KitSk 0 'titanic'
+KitSk 0 'luck'
+KitSk 73 'provoke'
+KitSk 73 'hamstring'
+KitSk 73 'sweeping strike'
+KitSk 73 'bulwark'
+KitSk 73 'headsman's blow'
+KitSk 73 'war cry'
+KitSk 0 'circle'
+KitSk 73 'throat jab'
+KitSk 0 'tumble'
+KitSk 0 'renewal'
+KitSk 0 'aegis'
+KitSk 0 'guardian angel'
+KitSk 0 'still mind'
+KitSk 0 'mana ward'
+KitSk 0 'corpse burst'
+KitSk 0 'silence'
+KitSk 0 'frozen tomb'
+KitSk 0 'vanish'
+KitSk 0 'divine refuge'
+KitSk 0 'feign death'
+KitSk 0 'soul exchange'
+KitSk 73 'intimidating roar'
+KitSk 73 'last stand'
+KitSk 0 'spellsurge'
+KitSk 0 'hymn of renewal'
+KitSk 0 'shadow dance'
+KitSk 73 'bladestorm'
+KitSk 0 'touch of karma'
+KitSk 0 'seven-sided strike'
+KitSk 0 'army of the dead'
+KitSk 73 'heroism'
+KitSk 0 'escape grace'
+KitSk 0 'cowering'
+KitSk 0 'heroism spent'
+KitSk 73 'lure'
+KitSk 73 'disguise'
+KitSk 73 'smoke cloud'
+KitSk 0 'sneezing'
+KitSk 0 'pranks'
+KitSk 0 'psychic scream'
+KitSk 0 'dominate mind'
+KitSk 0 'psionic storm'
+KitSk 0 'ascendance'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  50  12  -6  24          0          0
-AffD 'bless'  41  12   6  18          0          0
-AffD 'haste'  42  22   4   2    2097152          0
-AffD 'sanctuary'   0  22   0   0        128          0
+AffD 'bless'  50  11  -6  24          0          0
+AffD 'bless'  41  11   6  18          0          0
+AffD 'haste'  42  21   4   2    2097152          0
+AffD 'sanctuary'   0  21   0   0        128          0
 End
 
 #O
@@ -680,189 +1130,11 @@ End
 #O
 Vnum 3042
 Nest 0
-Wear 17
+Wear -1
 Cost 10000
 Cond 99
 Repd 0
 Spell 1 'word of recall'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name runecinch breas sash epic~
-ShD  Runecinch of Breas~
-Desc Runecinch of Breas lies here.~
-ExtF 192
-Wear -1
-Lev  25
-Cost 1531200
-Cond 100
-Repd 1
-Affect -1 25 -1 -9 17 0 0
-Affect -1 25 -1 1 2 0 0
-AffD 'socket' 35 -1 -2 17 0 0
-AffD 'socket' 135 -1 -1 24 0 0
-ExDe runecinch breas sash epic provenance~ Runecinch of Breas, item level 25.
-Quality: epic; made for a monk.
-Found by DaBotTwo on floor 2 of The Overgrown Ziggurat (run 149), 2026-12-19; serial 1797711765000.
-~
-End
-
-#O
-Vnum 29929
-Nest 0
-Wear 6
-Cost 1000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39808
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39808
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name gloommail devota robe epic~
-ShD  Gloommail of Devota~
-Desc Gloommail of Devota lies here.~
-ExtF 192
-Wear -1
-Lev  55
-Cost 89232660
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 55 -1 51 12 0 0
-Affect -1 55 -1 2 2 0 0
-Affect -1 55 -1 4 18 0 0
-Affect -1 55 -1 51 13 0 0
-Affect -1 55 -1 5 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 4 18 0 0
-ExDe gloommail devota robe epic provenance~ Gloommail of Devota, item level 55.
-Quality: epic; made for a monk.
-Found by DaBotTwo on floor 4 of The Unlit Expanse (run 166), 2026-12-20; serial 1797796525000.
-~
-End
-
-#O
-Vnum 3702
-Nest 0
-Wear 16
-Cost 0
-Cond 100
-Repd 1
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  3
-Cost 1
-Cond 100
-Repd 0
-Val  3 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 30695
-Nest 0
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30695
-Nest 0
-ShD  four bombs~
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30543
-Nest 0
-ExtF 0
-Wear -1
-Lev  8
-Cost 800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30227
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30600
-Nest 0
-Wear -1
-Lev  2
-Cost 20000
-Cond 100
-Repd 0
-Spell 1 'cure light'
-End
-
-#O
-Vnum 30222
-Nest 0
-Wear -1
-Lev  6
-Cost 25000000
-Cond 100
-Repd 0
-Affect -1 6 -1 -4 5 0 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
 End
 
 #STASH
