@@ -57529,3 +57529,34 @@
 1797817599	cmd	DaBotTwo	13	40195	dungeon.are	fighting	69	0	fight	kick		Your kick misses a kobold slave.	-	-
 1797817601	cmd	Alaric	57	2230	draconia.are	standing	96	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Ancient Green Dragon. // Your tentacle MUTILATES the Ancient Green Dragon! [-37]	-	+
 1797817602	cmd	DaBotTwo	13	40195	dungeon.are	fighting	69	0	fight	kick		Your kick scratches a kobold slave.	-	-
+1797817604	cmd	Alaric	57	2230	draconia.are	fighting	94	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Ancient Green Dragon. // Your tentacle wounds the Ancient Green Dragon. [-20]	-	+
+1797817604	cmd	DaBotTwo	13	40195	dungeon.are	fighting	69	0	fight	kick		Your kick scratches a kobold slave.	-	-
+1797817607	cmd	Alaric	57	2230	draconia.are	fighting	94	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Ancient Green Dragon. // Your tentacle DISMEMBERS the Ancient Green Dragon! [-45]	-	+
+1797817607	cmd	DaBotTwo	13	40195	dungeon.are	fighting	69	0	fight	kick		Your kick scratches a kobold slave.	-	-
+1797817609	coin	Alaric	57	2230	draconia.are	+3000000	loot	autogold	corpse of the Ancient Green Dragon	35057109427
+1797817609	coin	Alaric	57	2230	draconia.are	+5200	loot	autogold	corpse of the Ancient Green Dragon	35057114627
+1797817609	coin	Alaric	57	2230	draconia.are	+76	loot	autogold	corpse of the Ancient Green Dragon	35057114703
+1797817609	coin	Alaric	57	2230	draconia.are	+760000	loot	autogold	corpse of the Ancient Green Dragon	35057874703
+1797817609	cmd	Alaric	57	2230	draconia.are	fighting	92	2	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Ancient Green Dragon. // Your tentacle devastates the Ancient Green Dragon! [-31]	-	+
+1797817610	cmd	DaBotTwo	13	40195	dungeon.are	fighting	69	0	fight	kick		Your kick grazes a kobold slave.	-	-
+1797817611	got	DaBotTwo	13	40195	dungeon.are	39837	a pale healing draught	potion	13	33176	autoloot	corpse of a kobold slave
+1797817611	coin	DaBotTwo	13	40195	dungeon.are	+1	loot	autoloot	corpse of a kobold slave	8724822282
+1797817611	coin	DaBotTwo	13	40195	dungeon.are	+24	loot	(violence)	corpse of a kobold slave	8724822306
+1797817613	cmd	DaBotTwo	13	40195	dungeon.are	standing	69	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 13 (4/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1187 experience, 52 quest points.	-	+
+1797817614	cmd	DaBotTwo	13	40196	dungeon.are	standing	69	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // A damp, spore-filled cavern	-	+
+1797817614	cmd	DaBotTwo	13	40196	dungeon.are	standing	68	0	-	west		Alas, you cannot go that way.	-	-
+1797817615	cmd	Alaric	57	2230	draconia.are	standing	92	0	-	look	i cor	Corpse of the Ancient Green Dragon contains: //      a platinum key //      (Humming) a dragon tailed whip	-	+
+1797817615	cmd	DaBotTwo	13	40196	dungeon.are	standing	68	0	-	kill	foe	The troll parries your attack. // The troll dodges your attack. // The troll parries your attack.	-	+
+1797817617	got	Alaric	57	2230	draconia.are	2241	a platinum key	key	41	35000000	get	corpse of the Ancient Green Dragon
+1797817617	cmd	Alaric	57	2230	draconia.are	standing	92	0	-	get	key cor	You get a platinum key from corpse of the Ancient Green Dragon.	-	-
+1797817618	cmd	Alaric	57	2229	draconia.are	standing	92	0	-	west		The Great Hall Ends. //   You have come to the end of the great hall.  You see before you a huge // golden door, it must be at least twenty feet tall!  It has beautiful etchings	-	+
+1797817618	cmd	DaBotTwo	13	40196	dungeon.are	fighting	68	0	fight	kick		Your kick hits the troll.	-	-
+1797817618	cmd	Alaric	57	2224	draconia.are	standing	92	0	-	west		The Great Hall //   You are working your way down the Hall.  To the north, you notice a smaller // passageway, while the main hall continues to the east.	-	+
+1797817619	cmd	Alaric	57	2223	draconia.are	standing	92	0	-	west		Entrance to the Great Hall //   You have entered a huge hall.  It has been carefully decorated with // beautiful tapestries depicting a great battle between dragons and men.  The	-	+
+1797817620	cmd	Alaric	57	2205	draconia.are	standing	92	0	-	west		Nursery //   It looks like a tornado has been through here.  Toys are scattered everywhere, // and a small group of dragon hatchlings are fighting over a bone. 	-	+
+1797817620	cmd	DaBotTwo	13	40196	dungeon.are	fighting	67	0	fight	kick		Your kick misses the troll.	-	-
+1797817621	cmd	Alaric	57	2204	draconia.are	standing	92	0	-	west		Hallway //   You trudge down the hallway.  You notice doors to the east and west.  // [Exits: north east south west]	-	+
+1797817623	cmd	DaBotTwo	13	40196	dungeon.are	fighting	67	0	fight	kick		Your kick grazes the troll.	-	-
+1797817624	cmd	Alaric	57	2203	draconia.are	standing	92	0	-	south		Hallway //   This hallway seems to stretch on forever.  You notice a stairway in   // the distance. 	-	+
+1797817625	cmd	Alaric	57	2202	draconia.are	standing	92	0	-	south		The Foyer //   This is the entrance to the Tower.  The hallway continues to the north, // leading towards a staircase.  You notice a grim painting on the wall,  and 	-	+
+1797817625	cmd	Alaric	57	2201	draconia.are	standing	92	0	-	south		The Tower Gates //   You are at the entrance to a tall tower.  Lightning flashes periodically and // it is raining.  You think it might be a good idea to turn back into the grove.	-	+
