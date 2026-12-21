@@ -36803,3 +36803,10 @@
 1797845613	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=17 mobs_fought=14 secs=900
 1797846223	cmd	DaBotTwo	45	40031	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797846224	cmd	DaBotTwo	45	40031	dungeon.are	standing	100	0	-	cast	'identify' 'emberbrow hood'	Identifying it awakens a hidden power: +2 damage roll. // Emberbrow, a hood // Rare Armor                              Head	-	+
+1797846232	cmd	DaBotTwo	45	40031	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797846232	cmd	DaBotTwo	45	40031	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1797846235	cmd	DaBotTwo	45	40030	dungeon.are	standing	100	0	-	south		The edge of the rift //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.  The way you came	-	+
+1797846236	cmd	DaBotTwo	45	40033	dungeon.are	standing	100	0	-	west		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1797846238	cmd	DaBotTwo	45	40033	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike ^^^ DESTROYS ^^^ a tortured soul!	-	-
+1797846240	cmd	DaBotTwo	45	40033	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797846243	cmd	DaBotTwo	45	40033	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS a tortured soul!	-	-
