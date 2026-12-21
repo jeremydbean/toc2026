@@ -42246,3 +42246,34 @@
 1797866143	cmd	DaBotTwo	52	40036	dungeon.are	fighting	94	0	fight	headsman		An Assassin is not weak enough yet for the headsman's blow.	-	-
 1797866146	cmd	DaBotTwo	52	40036	dungeon.are	fighting	95	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797866150	cmd	DaBotTwo	52	40036	dungeon.are	fighting	95	0	fight	warcry		You can use war cry again in 3m 51s.	-	-
+1797866156	cmd	DaBotTwo	52	40036	dungeon.are	fighting	95	0	fight	headsman		An Assassin is not weak enough yet for the headsman's blow.	-	-
+1797866159	cmd	DaBotTwo	52	40036	dungeon.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEMOLISHES *** An Assassin!	-	-
+1797866162	got	DaBotTwo	52	40036	dungeon.are	39837	a draught of second wind	potion	52	7030452	autoloot	corpse of An Assassin
+1797866162	coin	DaBotTwo	52	40036	dungeon.are	+1	loot	autoloot	corpse of An Assassin	9023758620
+1797866162	coin	DaBotTwo	52	40036	dungeon.are	+96	loot	(violence)	corpse of An Assassin	9023758716
+1797866165	cmd	DaBotTwo	52	40036	dungeon.are	standing	96	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 52 (4/17 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1517 experience, 16 quest points.	-	+
+1797866166	cmd	DaBotTwo	52	40037	dungeon.are	standing	96	0	-	west		You sweat profusely, and your skin burns. // You hit yourself. // A cellar of stolen crates	-	+
+1797866166	cmd	DaBotTwo	52	40037	dungeon.are	standing	95	0	-	west		The pirate lunges into your path before you can get away! // The pirate's slash decimates you!	-	-
+1797866169	cmd	DaBotTwo	52	40037	dungeon.are	fighting	93	0	fight	headsman		The pirate is not weak enough yet for the headsman's blow.	-	-
+1797866173	cmd	DaBotTwo	52	40037	dungeon.are	fighting	93	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797866181	cmd	DaBotTwo	52	40037	dungeon.are	fighting	94	0	fight	warcry		You can use war cry again in 3m 20s.	-	-
+1797866184	cmd	DaBotTwo	52	40037	dungeon.are	fighting	95	0	fight	headsman		The pirate is not weak enough yet for the headsman's blow.	-	-
+1797866187	cmd	DaBotTwo	52	40037	dungeon.are	fighting	95	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797866196	coin	DaBotTwo	52	40037	dungeon.are	+1	loot	autoloot	corpse of The pirate	9023758717
+1797866196	coin	DaBotTwo	52	40037	dungeon.are	+96	loot	headsman	corpse of The pirate	9023758813
+1797866196	cmd	DaBotTwo	52	40037	dungeon.are	fighting	95	1	fight	headsman		You raise your weapon high over The pirate... // Your headsman's blow === OBLITERATES === The pirate! // The pirate is DEAD!!	-	+
+1797866199	cmd	DaBotTwo	52	40037	dungeon.are	standing	95	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 52 (5/17 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1617 experience, 16 quest points.	-	+
+1797866199	cmd	DaBotTwo	52	40037	dungeon.are	standing	95	0	-	unlock	south	*Click*	-	-
+1797866199	cmd	DaBotTwo	52	40037	dungeon.are	standing	95	0	-	open	south	Ok.	-	-
+1797866200	cmd	DaBotTwo	52	40049	dungeon.are	standing	95	0	-	south		A locked strongroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797866200	cmd	DaBotTwo	52	40049	dungeon.are	standing	95	0	-	open	south	I see no door south here.	-	-
+1797866200	cmd	DaBotTwo	52	40049	dungeon.are	standing	95	0	-	south		Alas, you cannot go that way.	-	-
+1797866201	cmd	DaBotTwo	52	40049	dungeon.are	standing	95	0	-	unlock	chest	*Click*	-	-
+1797866201	cmd	DaBotTwo	52	40049	dungeon.are	standing	95	0	-	open	chest	Ok.	-	-
+1797866201	got	DaBotTwo	52	40049	dungeon.are	39823	a Keen jerkin of Breas	armor	52	28121808	get	an iron-bound chest
+1797866201	coin	DaBotTwo	52	40049	dungeon.are	+42180000	loot	get	an iron-bound chest	9065938813
+1797866201	cmd	DaBotTwo	52	40049	dungeon.are	standing	95	0	-	get	all chest	You get a Keen jerkin of Breas from an iron-bound chest. // Not an upgrade: -6% damage per round over a Grim robe of Valhalla. // You get 4218 gold coins from an iron-bound chest.	-	-
+1797866202	cmd	DaBotTwo	52	40037	dungeon.are	standing	95	0	-	north		A cellar of stolen crates //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1797866204	cmd	DaBotTwo	52	40038	dungeon.are	standing	96	0	-	west		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797866205	cmd	DaBotTwo	52	40038	dungeon.are	standing	96	0	-	cast	'spiritual hammer' foe	You need a hammer to fuel this spell. // A goblin captain's claw maims you!	-	-
+1797866208	cmd	DaBotTwo	52	40038	dungeon.are	fighting	91	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
