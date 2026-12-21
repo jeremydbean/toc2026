@@ -37620,3 +37620,27 @@
 1797848652	cmd	DaBotTwo	47	40008	dungeon.are	fighting	83	0	fight	kick		Your kick hits the hellhound.	-	-
 1797848655	cmd	DaBotTwo	47	40008	dungeon.are	fighting	84	0	fight	headsman		The hellhound is not weak enough yet for the headsman's blow.	-	-
 1797848657	cmd	DaBotTwo	47	40008	dungeon.are	fighting	84	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797848663	cmd	DaBotTwo	47	40008	dungeon.are	fighting	85	0	fight	kick		Your kick wounds the hellhound.	-	-
+1797848666	cmd	DaBotTwo	47	40008	dungeon.are	fighting	85	0	fight	kick		Your kick hits the hellhound.	-	-
+1797848669	cmd	DaBotTwo	47	40008	dungeon.are	fighting	86	0	fight	headsman		Your headsman's blow misses the hellhound.	-	-
+1797848671	coin	DaBotTwo	47	40008	dungeon.are	+1	loot	autoloot	corpse of the hellhound	8835315077
+1797848671	coin	DaBotTwo	47	40008	dungeon.are	+90	loot	(violence)	corpse of the hellhound	8835315167
+1797848675	cmd	DaBotTwo	47	40008	dungeon.are	standing	83	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797848675	cmd	DaBotTwo	47	40008	dungeon.are	standing	83	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 47 (7/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 709 experience, 0 quest points.	-	+
+1797848675	cmd	DaBotTwo	47	40020	dungeon.are	standing	83	0	-	north		A smoking fissure //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.	-	+
+1797848675	cmd	DaBotTwo	47	40020	dungeon.are	standing	83	0	-	north		Alas, you cannot go that way.	-	-
+1797848676	cmd	DaBotTwo	47	40020	dungeon.are	standing	83	0	-	kill	foe	Your slash injures the hellhound. // The hellhound dodges your attack. // The hellhound dodges your attack.	-	-
+1797848679	cmd	DaBotTwo	47	40020	dungeon.are	fighting	83	0	fight	kick		Your kick mauls the hellhound.	-	-
+1797848682	cmd	DaBotTwo	47	40020	dungeon.are	fighting	84	0	fight	headsman		The hellhound is not weak enough yet for the headsman's blow.	-	-
+1797848685	cmd	DaBotTwo	47	40020	dungeon.are	fighting	84	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** the hellhound!	-	-
+1797848690	cmd	DaBotTwo	47	40020	dungeon.are	fighting	82	0	fight	kick		Your kick scratches the hellhound.	-	-
+1797848693	cmd	DaBotTwo	47	40020	dungeon.are	fighting	82	0	fight	kick		Your kick scratches the hellhound.	-	-
+1797848696	got	DaBotTwo	47	40020	dungeon.are	39837	a draught of deep healing	potion	47	359691	autoloot	corpse of the hellhound
+1797848696	coin	DaBotTwo	47	40020	dungeon.are	+1	loot	autoloot	corpse of the hellhound	8835315168
+1797848696	coin	DaBotTwo	47	40020	dungeon.are	+86	loot	headsman	corpse of the hellhound	8835315254
+1797848696	cmd	DaBotTwo	47	40020	dungeon.are	fighting	82	1	fight	headsman		You raise your weapon high over the hellhound... // Your headsman's blow <<< ERADICATES >>> the hellhound! // The hellhound is DEAD!!	-	+
+1797848699	cmd	DaBotTwo	47	40020	dungeon.are	standing	82	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 47 (8/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 809 experience, 0 quest points.	-	+
+1797848699	cmd	DaBotTwo	47	40008	dungeon.are	standing	82	0	-	south		A chamber of cracked basalt //   The air shimmers with heat, and every breath burns.  The stink of sulphur // hangs heavy here.	-	+
+1797848699	cmd	DaBotTwo	47	40009	dungeon.are	standing	82	0	-	south		A furnace-hot vault //   Every so often the floor trembles, and dust sifts down.  The walls are // streaked with soot in the shape of reaching hands.  A faint draught stirs	-	+
+1797848701	cmd	DaBotTwo	47	40009	dungeon.are	standing	83	0	-	kill	foe	Your slash DISMEMBERS the hellhound! // The hellhound dodges your attack. // The hellhound parries your attack.	-	-
+1797848703	cmd	DaBotTwo	47	40009	dungeon.are	fighting	84	0	fight	cast	'cause light'	Your spell grazes the hellhound.	-	-
