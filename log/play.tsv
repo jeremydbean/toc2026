@@ -56339,3 +56339,20 @@
 1797816068	cmd	DaBotTwo	9	40001	dungeon.are	standing	96	0	-	fill	skin spring	Your container is full.	-	-
 1797816070	cmd	DaBotTwo	9	40002	dungeon.are	standing	96	0	-	east		A cooling lava tube //   A channel of molten rock glows sullen red along one wall.  Old chains // hang from the walls, their links fused together by heat.	-	+
 1797816071	cmd	DaBotTwo	9	40002	dungeon.are	standing	96	0	-	kill	foe	Your slash scratches a fire newt worker. // Your slash scratches a fire newt worker. // Your slash scratches a fire newt worker.	-	-
+1797816073	skill	DaBotTwo	9	40002	dungeon.are	second attack	76	77	success	(violence)
+1797816074	cmd	DaBotTwo	9	40002	dungeon.are	fighting	96	0	fight	kick		Your kick scratches a fire newt worker.	-	-
+1797816077	cmd	DaBotTwo	9	40002	dungeon.are	fighting	96	0	fight	kick		Your kick scratches a fire newt worker.	-	-
+1797816079	cmd	DaBotTwo	9	40002	dungeon.are	fighting	96	0	fight	kick		Your kick scratches a fire newt worker.	-	-
+1797816082	cmd	DaBotTwo	9	40002	dungeon.are	fighting	96	0	fight	kick		Your kick scratches a fire newt worker.	-	-
+1797816085	cmd	DaBotTwo	9	40002	dungeon.are	fighting	96	0	fight	kick		Your kick misses a fire newt worker.	-	-
+1797816085	got	DaBotTwo	9	40002	dungeon.are	39837	a pale mana draught	potion	9	459	autoloot	corpse of a fire newt worker
+1797816085	coin	DaBotTwo	9	40002	dungeon.are	+1	loot	autoloot	corpse of a fire newt worker	8723315926
+1797816085	coin	DaBotTwo	9	40002	dungeon.are	+18	loot	(violence)	corpse of a fire newt worker	8723315944
+1797816088	cmd	DaBotTwo	9	40002	dungeon.are	standing	96	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 9 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 114 experience, 0 quest points.	-	+
+1797816088	cmd	DaBotTwo	9	40003	dungeon.are	standing	96	0	-	east		A smoking fissure //   Red light pulses dimly through cracks in the rock.  The air shimmers with // heat, and every breath burns.	-	+
+1797816089	cmd	DaBotTwo	9	40003	dungeon.are	standing	96	0	-	east		Alas, you cannot go that way.	-	-
+1797816090	cmd	DaBotTwo	9	40003	dungeon.are	standing	96	0	-	kill	foe	Your slash grazes a fire newt worker. // Your slash scratches a fire newt worker. // Your slash grazes a fire newt worker.	-	-
+1797816093	cmd	DaBotTwo	9	40003	dungeon.are	fighting	96	0	fight	kick		Your kick misses a fire newt worker.	-	-
+1797816095	item	Alaric	57	2497	dresden_xmas.are	19152	a double sided key	type=key level=3 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797816095	cmd	DaBotTwo	9	40003	dungeon.are	fighting	96	0	fight	kick		Your kick scratches a fire newt worker.	-	-
+1797816098	cmd	DaBotTwo	9	40003	dungeon.are	fighting	96	0	fight	kick		Your kick scratches a fire newt worker.	-	-
