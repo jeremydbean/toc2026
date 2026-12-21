@@ -37932,3 +37932,24 @@
 1797850162	cmd	DaBotTwo	48	40039	dungeon.are	standing	87	0	-	cast	'flamestrike' foe	Your flamestrike *** DEMOLISHES *** the hellhound!	-	-
 1797850165	cmd	DaBotTwo	48	40039	dungeon.are	fighting	87	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES the hellhound!	-	-
 1797850168	cmd	DaBotTwo	48	40039	dungeon.are	fighting	88	0	fight	headsman		The hellhound is not weak enough yet for the headsman's blow.	-	-
+1797850170	cmd	DaBotTwo	48	40039	dungeon.are	fighting	88	0	fight	sweep		You sweep your weapon round at every foe! // Your slash DISEMBOWELS the hellhound!	-	-
+1797850175	got	DaBotTwo	48	40039	dungeon.are	39825	Sturdy greaves	armor	48	734688	autoloot	corpse of the hellhound
+1797850175	coin	DaBotTwo	48	40039	dungeon.are	+1	loot	autoloot	corpse of the hellhound	8836746718
+1797850175	coin	DaBotTwo	48	40039	dungeon.are	+86	loot	(violence)	corpse of the hellhound	8836746804
+1797850176	cmd	DaBotTwo	48	40039	dungeon.are	standing	87	0	-	kick		You aren't fighting anyone.	-	-
+1797850176	cmd	DaBotTwo	48	40039	dungeon.are	standing	87	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 47 (15/26 cleared), 212 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797850177	cmd	DaBotTwo	48	40038	dungeon.are	standing	87	0	-	north		A cavern of ash //   The air shimmers with heat, and every breath burns.  Ash drifts down from // cracks in the ceiling like grey snow.  A faint draught stirs along one	-	+
+1797850179	cmd	DaBotTwo	48	40038	dungeon.are	standing	87	0	-	kill	foe	Your slash hits a hellhound. // Your slash *** DEMOLISHES *** a hellhound! // Your slash MUTILATES a hellhound!	-	+
+1797850181	cmd	DaBotTwo	48	40038	dungeon.are	fighting	88	0	fight	headsman		A hellhound is not weak enough yet for the headsman's blow.	-	-
+1797850184	cmd	DaBotTwo	48	40038	dungeon.are	fighting	88	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEMOLISHES *** a hellhound!	-	-
+1797850189	cmd	DaBotTwo	48	40038	dungeon.are	fighting	89	0	fight	kick		Your kick DISEMBOWELS a hellhound!	-	-
+1797850192	cmd	DaBotTwo	48	40038	dungeon.are	fighting	89	0	fight	kick		Your kick misses a hellhound.	-	-
+1797850195	cmd	DaBotTwo	48	40038	dungeon.are	fighting	89	0	fight	headsman		You raise your weapon high over a hellhound... // Your headsman's blow MASSACRES a hellhound!	-	-
+1797850199	coin	DaBotTwo	48	40038	dungeon.are	+1	loot	autoloot	corpse of a hellhound	8836746805
+1797850199	coin	DaBotTwo	48	40038	dungeon.are	+94	loot	(violence)	corpse of a hellhound	8836746899
+1797850201	cmd	DaBotTwo	48	40038	dungeon.are	standing	90	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797850201	cmd	DaBotTwo	48	40038	dungeon.are	standing	90	0	-	kick		You aren't fighting anyone.	-	-
+1797850201	cmd	DaBotTwo	48	40038	dungeon.are	standing	90	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 47 (16/26 cleared), 212 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797850201	cmd	DaBotTwo	48	40049	dungeon.are	standing	90	0	-	west		A ruined forge //   The stone underfoot is warm, and in places hot to the touch.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797850202	cmd	DaBotTwo	48	40049	dungeon.are	standing	90	0	-	west		An Ember Drake lunges into your path before you can get away! // You parry An Ember Drake's attack.	-	-
+1797850203	cmd	DaBotTwo	48	40049	dungeon.are	fighting	90	0	fight	kick		Your kick hits An Ember Drake.	-	-
