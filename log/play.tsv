@@ -44000,3 +44000,28 @@
 1797871847	cmd	DaBotTwo	53	40076	dungeon.are	fighting	62	0	fight	headsman		Your headsman's blow misses Zoltan the Merciless.	-	-
 1797871854	cmd	DaBotTwo	53	40076	dungeon.are	fighting	64	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797871860	cmd	DaBotTwo	53	40076	dungeon.are	fighting	65	0	fight	headsman		Your headsman's blow misses Zoltan the Merciless.	-	-
+1797871867	cmd	DaBotTwo	53	40076	dungeon.are	fighting	66	0	fight	sweep		You sweep your weapon round at every foe! // Zoltan the Merciless parries your attack.	-	-
+1797871868	got	DaBotTwo	53	40076	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Zoltan the Merciless
+1797871868	got	DaBotTwo	53	40076	dungeon.are	39825	Fine greaves	armor	53	14331306	autoloot	corpse of Zoltan the Merciless
+1797871868	coin	DaBotTwo	53	40076	dungeon.are	+2	loot	autoloot	corpse of Zoltan the Merciless	9258056179
+1797871868	coin	DaBotTwo	53	40076	dungeon.are	+106	loot	(violence)	corpse of Zoltan the Merciless	9258056285
+1797871873	cmd	DaBotTwo	53	40076	dungeon.are	standing	66	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 53 (14/22 cleared), 185 min left. // The stair down is right here: go DOWN. // This run: +0.3 levels (cap 0), 5397 experience, 65 quest points.	-	+
+1797871873	cmd	DaBotTwo	53	40090	dungeon.are	standing	66	0	-	down		Found for you: a Sturdy tower shield. // Not an upgrade: -4% damage per round over a Grim kite shield of Draga. // Found for you: a mantle of Draga.	-	+
+1797871875	cmd	DaBotTwo	53	40090	dungeon.are	standing	66	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797871876	cmd	DaBotTwo	53	40091	dungeon.are	standing	66	0	-	west		A gallery of jade masks //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797871878	cmd	DaBotTwo	53	40092	dungeon.are	standing	66	0	-	north		A root-split chamber //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Roots as thick as a man have split the floor stones apart.	-	+
+1797871879	cmd	DaBotTwo	53	40092	dungeon.are	standing	66	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the guardian demon! // Your slash *** DEMOLISHES *** the guardian demon! // The guardian demon dodges your attack.	-	-
+1797871882	cmd	DaBotTwo	53	40092	dungeon.are	fighting	67	0	fight	headsman		The guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797871884	cmd	DaBotTwo	53	40092	dungeon.are	fighting	67	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797871887	cmd	DaBotTwo	53	40092	dungeon.are	fighting	67	0	fight	warcry		You can use war cry again in 2m 48s.	-	-
+1797871893	cmd	DaBotTwo	53	40092	dungeon.are	fighting	68	0	fight	headsman		The guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797871897	cmd	DaBotTwo	53	40092	dungeon.are	fighting	69	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797871904	got	DaBotTwo	53	40092	dungeon.are	39823	a Plain hauberk	armor	53	14331306	autoloot	corpse of the guardian demon
+1797871904	coin	DaBotTwo	53	40092	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	9258056286
+1797871904	coin	DaBotTwo	53	40092	dungeon.are	+98	loot	(violence)	corpse of the guardian demon	9258056384
+1797871904	cmd	DaBotTwo	53	40092	dungeon.are	standing	69	0	-	dungeon		Vault of the Jade Serpent, floor 4 of 4 at level 53 (1/19 cleared), 184 min left. // Below waits Mother Venom High Priestess of the Fang: Summoner. // This run: +0.3 levels (cap 0), 5497 experience, 65 quest points.	-	+
+1797871905	moved	-	0	0	-	1125	component	60	a rakshasa's claw	86416	0	29547	lud.are	5952	mid_ruin.are
+1797871905	moved	-	0	0	-	1124	herb	50	a head of cabbage	86416	0	50	connect.are	710	camelot.are
+1797871906	cmd	DaBotTwo	53	40093	dungeon.are	standing	70	0	-	north		A courtyard swallowed by trees //   A snake's shed skin, longer than a rope, lies coiled in the corner. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797871907	cmd	DaBotTwo	53	40093	dungeon.are	standing	70	0	-	cast	'flamestrike' foe	Your flamestrike maims A towering, black scaled demon!	-	-
+1797871910	cmd	DaBotTwo	53	40093	dungeon.are	fighting	70	0	fight	headsman		A towering, black scaled demon is not weak enough yet for the headsman's blow.	-	-
