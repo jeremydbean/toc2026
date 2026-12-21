@@ -32889,3 +32889,50 @@
 1797826441	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'sturdy cloak'	A) a Sturdy cloak -- Common, item level 34 // B) Bonemantle, a cloak -- Rare, item level 24 (worn) //                        A            B	-	+
 1797826443	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'sturdy band'	A) a Sturdy band -- Common, item level 34 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
 1797826445	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'fine amulet'	A) a Fine amulet -- Common, item level 34 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797826447	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'cracked boots'	A) Cracked boots -- Junk, item level 33 // B) Ashstride boots -- Rare, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1797826448	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'superior poleaxe wastes'	A) a Superior poleaxe of the Wastes -- Magic, item level 33 // B) a Plain broadsword -- Common, item level 25 (worn) //                        A            B	-	+
+1797826450	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'sound amulet'	A) a Sound amulet -- Common, item level 32 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797826452	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'plain girdle'	A) a Plain girdle -- Common, item level 32 // B) a Grim belt -- Magic, item level 25 (worn) //                        A            B	-	+
+1797826453	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'fine bracer'	A) a Fine bracer -- Common, item level 31 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
+1797826455	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'rusted hauberk'	A) a Rusted hauberk -- Junk, item level 32 // B) Oakhide, a jerkin -- Rare, item level 18 (worn) (+1 hidden) //                        A            B	-	+
+1797826456	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'sturdy breastplate'	A) a Sturdy breastplate -- Common, item level 31 // B) Oakhide, a jerkin -- Rare, item level 18 (worn) (+1 hidden) //                        A            B	-	+
+1797826458	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'fine shield'	A) a Fine shield -- Common, item level 31 // B) Mirewall, a kite shield -- Rare, item level 10 (worn) //                        A            B	-	+
+1797826460	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'grim cloak hawk'	A) a Grim cloak of the Hawk -- Magic, item level 31 // B) Bonemantle, a cloak -- Rare, item level 24 (worn) //                        A            B	-	+
+1797826461	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	compare	'rusted signet'	A) a Rusted signet -- Junk, item level 31 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1797826463	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39831	a Sound girdle	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39833	a Battleworn ring	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39832	a Frayed armband	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39830	a Sturdy cloak	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39833	a Sturdy band	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39834	a Fine amulet	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39826	Cracked boots	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39829	a Sound kite shield	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39821	a Superior poleaxe of the Wastes	type=weapon level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39834	a Sound amulet	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39831	a Plain girdle	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39832	a Fine bracer	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39823	a Rusted hauberk	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39823	a Sturdy breastplate	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39829	a Fine shield	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39830	a Grim cloak of the Hawk	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	item	DaBotTwo	34	39800	dungeon.are	39833	a Rusted signet	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797826463	coin	DaBotTwo	34	39800	dungeon.are	+9459108	other	salvage	-	8770312601
+1797826463	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 17 pieces: 9p 45g 91s 8c.	-	-
+1797826464	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797826464	area	DaBotTwo	34	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1525	walkto
+1797826470	coin	DaBotTwo	34	4208	dresden_xmas.are	-750000	spent	heal	-	8769562601
+1797826470	cmd	DaBotTwo	34	4208	dresden_xmas.are	standing	86	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797826474	cmd	DaBotTwo	34	4207	dresden_xmas.are	standing	86	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797826475	cmd	DaBotTwo	34	4202	dresden_xmas.are	standing	86	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797826477	cmd	DaBotTwo	34	4201	dresden_xmas.are	standing	86	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797826478	cmd	DaBotTwo	34	2427	dresden_xmas.are	standing	86	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797826480	cmd	DaBotTwo	34	2404	dresden_xmas.are	standing	86	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797826481	cmd	DaBotTwo	34	2401	dresden_xmas.are	standing	86	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797826482	cmd	DaBotTwo	34	4649	dresden_xmas.are	standing	86	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797826483	area	DaBotTwo	34	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1797826483	cmd	DaBotTwo	34	39800	dungeon.are	standing	86	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797826485	cmd	DaBotTwo	34	40109	dungeon.are	standing	86	0	-	dungeon	return	You step back through your portal. // A trapped corridor //   Faded paintings of mourners walk in procession along the plaster.  Water	-	+
+1797826488	cmd	DaBotTwo	34	40109	dungeon.are	standing	86	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797826490	cmd	DaBotTwo	34	40109	dungeon.are	standing	86	0	-	kill	foe	A damned soul dodges your attack. // Your slash DISMEMBERS a damned soul! // A damned soul dodges your attack.	-	-
+1797826493	cmd	DaBotTwo	34	40109	dungeon.are	fighting	87	0	fight	sweep		You overreach, and your sweep goes wide.	-	-

@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797826424
+LogO 1797826491
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 34
 Tru  70
-Plyd 225204
+Plyd 225271
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 62 448 34
-MeleeRatio 1536 448
+SkillDamage 58 449 34
+MeleeRatio 1538 449
 Scro 22
 Room 39800
 Dungeon 175 1797825987 20807 760 577
@@ -85,11 +85,11 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 5
 DMastery void 4
-HMV  771 886 1869 2039 314 648
-NewGold 185
-NewPlat 8759
-NewCopp 2832
-NewSilv 6
+HMV  772 886 1873 2039 284 648
+NewGold 56
+NewPlat 8769
+NewCopp 1
+NewSilv 26
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3364
+AchKills 3365
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797826424
+LastOut  1797826491
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,10 +200,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7711
-Exp  69112
+Exp  69262
 Act  65788
-AfBy 3678908
-AfBy2 4106
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -238,11 +237,11 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  -796
-Hit   36
-Dam   61
-ACs -6 -6 -6 -6
+Hit   5
+Dam   16
+ACs 59 59 59 59
 Attr 17 13 13 13 13 8
-AMod 4 25 25 21 25 0
+AMod 4 10 10 10 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -318,42 +317,11 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'empower'  25   0  50  16          0          0
-AffD 'empower'  24   0 -100  17          0          0
-AffD 'empower'  25   0  20  19          0          0
-AffD 'empower'  27   0  20  18          0          0
-AffD 'empower'  23   0  15   5          0          0
-AffD 'empower'  22   0  11   2          0          0
-AffD 'empower'  23   0  15   4          0          0
-AffD 'empower'  21   0  15   3          0          0
-AffD 'divine protection'  27   0   0   0          0       4096
-AffD 'fire shield'  22   0   0   0          0          8
-AffD 'protection evil'  26   0   0   0       8192          0
-AffD 'pass door'  22   0   0   0    1048576          0
-AffD 'fly'  23   0   0   0     524288          0
-AffD 'haste'  25  41   4   2    2097152          0
-AffD 'sanctuary'  23  41   0   0        128          0
-AffD 'empower'  24   0   0   0          0          0
-AffD 'shroud'  63   0 -35  17          0          0
-AffD 'power gloves'  66   0  14  19          0          0
-AffD 'detect evil'  63   0   0   0          4          0
-AffD 'detect good'  62   0   0   0          0          2
-AffD 'detect magic'  67   0   0   0         16          0
-AffD 'detect hidden'  62   0   0   0         32          0
-AffD 'detect invis'  64   0   0   0          8          0
-AffD 'frenzy'  70   0 110  17          0          0
-AffD 'frenzy'  61   0  11  19          0          0
-AffD 'frenzy'  63   0  11  18          0          0
-AffD 'divine protection'  65   0   0   0          0       4096
-AffD 'fire shield'  64   0   0   0          0          8
-AffD 'protection evil'  63   0   0   0       8192          0
-AffD 'pass door'  62   0   0   0    1048576          0
-AffD 'fly'  64   0   0   0     524288          0
-AffD 'shield'  66   0 -20  17          0          0
-AffD 'armor'  60   0 -20  17          0          0
-AffD 'haste'  18  41   2   2    2097152          0
-AffD 'infravision'  10   0   0   0        512          0
-AffD 'sanctuary'   0  41   0   0        128          0
+AffD 'poison'  33   1   0   0          0          0
+AffD 'haste'  25  40   4   2    2097152          0
+AffD 'sanctuary'  22  40   0   0        128          0
+AffD 'haste'  18  40   2   2    2097152          0
+AffD 'sanctuary'   0  40   0   0        128          0
 End
 
 #O
@@ -2466,82 +2434,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name rusted signet junk~
-ShD  a Rusted signet~
-Desc A Rusted signet lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe rusted signet junk provenance~ a Rusted signet, item level 31.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 1 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825000000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name grim cloak hawk magic~
-ShD  a Grim cloak of the Hawk~
-Desc A Grim cloak of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 31 -1 2 18 0 0
-Affect -1 31 -1 1 2 0 0
-Affect -1 31 -1 2 19 0 0
-ExDe grim cloak hawk magic provenance~ a Grim cloak of the Hawk, item level 31.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 1 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825023000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name fine shield common~
-ShD  a Fine shield~
-Desc A Fine shield lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine shield common provenance~ a Fine shield, item level 31.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825038000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy breastplate common~
-ShD  a Sturdy breastplate~
-Desc A Sturdy breastplate lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sturdy breastplate common provenance~ a Sturdy breastplate, item level 31.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825101000.
-~
-End
-
-#O
 Vnum 39923
 Nest 0
 Wear -1
@@ -2567,42 +2459,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name rusted hauberk junk~
-ShD  a Rusted hauberk~
-Desc A Rusted hauberk lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe rusted hauberk junk provenance~ a Rusted hauberk, item level 32.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825140000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine bracer common~
-ShD  a Fine bracer~
-Desc A Fine bracer lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe fine bracer common provenance~ a Fine bracer, item level 31.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825026000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2615,24 +2471,6 @@ Cond 100
 Repd 0
 Val  32 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name plain girdle common~
-ShD  a Plain girdle~
-Desc A Plain girdle lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe plain girdle common provenance~ a Plain girdle, item level 32.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825212000.
-~
 End
 
 #O
@@ -2660,43 +2498,6 @@ ExDe grimmantle mantle rare provenance~ Grimmantle, a mantle, item level 32.
 End
 
 #O
-Vnum 39834
-Nest 0
-Name sound amulet common~
-ShD  a Sound amulet~
-Desc A Sound amulet lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sound amulet common provenance~ a Sound amulet, item level 32.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825239000.
-~
-End
-
-#O
-Vnum 39821
-Nest 0
-Name superior poleaxe wastes magic~
-ShD  a Superior poleaxe of the Wastes~
-Desc A Superior poleaxe of the Wastes lies here.~
-ExtF 64
-Wear -1
-Lev  33
-Cost 1010196
-Cond 100
-Repd 0
-Val  8 3 13 3 33
-ExDe superior poleaxe wastes magic provenance~ a Superior poleaxe of the Wastes, item level 33.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 3 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825365000.
-~
-End
-
-#O
 Vnum 39923
 Nest 0
 Wear -1
@@ -2719,25 +2520,6 @@ Cond 100
 Repd 0
 Val  33 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound kite shield common~
-ShD  a Sound kite shield~
-Desc A Sound kite shield lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound kite shield common provenance~ a Sound kite shield, item level 33.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825404000.
-~
 End
 
 #O
@@ -2771,57 +2553,18 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39826
+Vnum 39837
 Nest 0
-Name cracked boots junk~
-ShD  Cracked boots~
-Desc Cracked boots lie here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe cracked boots junk provenance~ Cracked boots, item level 33.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825473000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine amulet common~
-ShD  a Fine amulet~
-Desc A Fine amulet lies here.~
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
 Wear -1
 Lev  34
-Cost 520404
+Cost 260202
 Cond 100
 Repd 0
-Val  10 10 10 10 0
-ExDe fine amulet common provenance~ a Fine amulet, item level 34.
-Quality: common; made for a cleric.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825485000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy band common~
-ShD  a Sturdy band~
-Desc A Sturdy band lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sturdy band common provenance~ a Sturdy band, item level 34.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825500000.
-~
+Val  34 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #O
@@ -2840,91 +2583,18 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sturdy cloak common~
-ShD  a Sturdy cloak~
-Desc A Sturdy cloak lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy cloak common provenance~ a Sturdy cloak, item level 34.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825527000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name frayed armband junk~
-ShD  a Frayed armband~
-Desc A Frayed armband lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe frayed armband junk provenance~ a Frayed armband, item level 34.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797826383000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
 Wear -1
 Lev  34
 Cost 260202
 Cond 100
 Repd 0
-Val  34 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name battleworn ring junk~
-ShD  a Battleworn ring~
-Desc A Battleworn ring lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe battleworn ring junk provenance~ a Battleworn ring, item level 34.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797826398000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sound girdle common~
-ShD  a Sound girdle~
-Desc A Sound girdle lies here.~
-Wear -1
-Lev  34
-Cost 520404
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sound girdle common provenance~ a Sound girdle, item level 34.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797826419000.
-~
+Val  34 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
