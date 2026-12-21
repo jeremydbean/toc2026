@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797882207
+LogO 1797882270
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 280985
+Plyd 281048
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 29 38 19
-MeleeRatio 1381 38
+SkillDamage 30 39 19
+MeleeRatio 1330 39
 Scro 22
 Room 39800
 Dungeon 187 1797882652 20808 491 577
@@ -86,10 +86,10 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  257 271 13 592 159 244
+HMV  250 271 7 592 168 244
 NewGold 77
 NewPlat 9405
-NewCopp 981
+NewCopp 1019
 NewSilv 5558
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3995
+AchKills 3996
 AchQuests 0
 AchDeaths 1
 AchExplore 7
@@ -195,7 +195,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 53
 AchCount dungeon-runs 52
-AchCount dungeon-floors 134
+AchCount dungeon-floors 135
 AchCount dungeon-bosses 52
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 3
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797882207
+LastOut  1797882270
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -217,8 +217,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5254
-Exp  38648
+QuestPnts 5400
+Exp  38864
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -345,7 +345,7 @@ Sk 78 'whip'
 Sk 78 'archery'
 Sk 78 'disarm'
 Sk 78 'dodge'
-Sk 79 'kick'
+Sk 80 'kick'
 Sk 78 'parry'
 Sk 78 'rescue'
 Sk 78 'second attack'
@@ -379,8 +379,8 @@ Gr 'guild benedictions'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'haste'  18   6   1   2    2097152          0
-AffD 'sanctuary'  28  56   0   0        128          0
+AffD 'haste'  18  59   1   2    2097152          0
+AffD 'sanctuary'  28  59   0   0        128          0
 End
 
 #O
@@ -1411,6 +1411,28 @@ Cond 100
 Repd 0
 Val  19 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sabre valhalla magic~
+ShD  a sabre of Valhalla~
+Desc A sabre of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  19
+Cost 193952
+Cond 100
+Repd 0
+Val  1 2 12 3 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 19 -1 1 19 0 0
+Affect -1 19 -1 1 18 0 0
+ExDe sabre valhalla magic provenance~ a sabre of Valhalla, item level 19.
+Quality: magic; made for a warrior.
+Found by DaBotTwo on floor 2 of The Icebound Warrens (run 187), 2026-12-21; serial 1797882263000.
+~
 End
 
 #STASH
