@@ -52152,3 +52152,11 @@
 1797886700	item	DaBotTwo	27	40103	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=26 cond=100 inside=0	dungeon
 1797886700	cmd	DaBotTwo	27	39800	dungeon.are	standing	89	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797886700	cmd	DaBotTwo	27	39800	dungeon.are	standing	89	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797886705	cmd	DaBotTwo	27	39800	dungeon.are	standing	89	0	-	compare	'plain breastplate'	A) a Plain breastplate -- Common, item level 27 // B) Ashmail, a breastplate -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797886706	cmd	DaBotTwo	27	39800	dungeon.are	standing	89	0	-	compare	'rusted helm'	A) a Rusted helm -- Junk, item level 27 // B) Runebrow of Elestair -- Epic, item level 21 (worn) //                        A            B	-	+
+1797886708	cmd	DaBotTwo	27	39800	dungeon.are	standing	89	0	-	compare	'keen buckler'	A) a Keen buckler -- Magic, item level 26 // B) Ironward, a buckler -- Rare, item level 17 (worn) //                        A            B	-	+
+1797886710	cmd	DaBotTwo	27	39800	dungeon.are	standing	89	0	-	compare	'fine amulet'	A) a Fine amulet -- Common, item level 27 // B) Ironcharm, an amulet -- Rare, item level 17 (worn) //                        A            B	-	+
+1797886712	cmd	DaBotTwo	27	39800	dungeon.are	standing	89	0	-	compare	'rusted boots'	A) Rusted boots -- Junk, item level 27 // B) Ashtread sandals -- Rare, item level 17 (worn) //                        A            B	-	+
+1797886713	cmd	DaBotTwo	27	39800	dungeon.are	standing	89	0	-	compare	'fine jerkin'	A) a Fine jerkin -- Common, item level 26 // B) Ashmail, a breastplate -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797886715	cmd	DaBotTwo	27	39800	dungeon.are	standing	89	0	-	compare	'frayed signet'	A) a Frayed signet -- Junk, item level 26 // B) Gloomloop, a ring -- Rare, item level 17 (worn) //                        A            B	-	+
+1797886717	cmd	DaBotTwo	27	39800	dungeon.are	standing	89	0	-	compare	'fine vambraces'	A) Fine vambraces -- Common, item level 26 // B) Runebrace of Mahn-Tor -- Epic, item level 23 (worn) //                        A            B	-	+
