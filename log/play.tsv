@@ -32936,3 +32936,35 @@
 1797826488	cmd	DaBotTwo	34	40109	dungeon.are	standing	86	0	-	dungeon	shrine	There is no shrine here.	-	-
 1797826490	cmd	DaBotTwo	34	40109	dungeon.are	standing	86	0	-	kill	foe	A damned soul dodges your attack. // Your slash DISMEMBERS a damned soul! // A damned soul dodges your attack.	-	-
 1797826493	cmd	DaBotTwo	34	40109	dungeon.are	fighting	87	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797826499	coin	DaBotTwo	34	40109	dungeon.are	+1	loot	autoloot	corpse of a damned soul	8769562602
+1797826499	coin	DaBotTwo	34	40109	dungeon.are	+62	loot	kick	corpse of a damned soul	8769562664
+1797826499	cmd	DaBotTwo	34	40109	dungeon.are	fighting	87	1	fight	kick		Your kick wounds a damned soul. // A damned soul is DEAD!! // You receive 100 experience points.	-	+
+1797826502	cmd	DaBotTwo	34	40109	dungeon.are	standing	87	0	-	kick		You aren't fighting anyone.	-	-
+1797826502	cmd	DaBotTwo	34	40109	dungeon.are	standing	87	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 33 (18/21 cleared), 212 min left. // Below waits Dunmarrow the Unburied: Stoneskin. // This run: +3.2 levels (cap 0), 9608 experience, 304 quest points.	-	+
+1797826502	cmd	DaBotTwo	34	40109	dungeon.are	standing	87	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1797826503	cmd	DaBotTwo	34	40110	dungeon.are	standing	87	0	-	south		You choke and gag on noxious fumes that fill the air. // A dripping catacomb //   Roots have pushed through the ceiling and hang down like grey hair.  The	-	+
+1797826504	cmd	DaBotTwo	34	40110	dungeon.are	standing	87	0	-	kill	foe	Your slash devastates The lich-queen! // Your slash scratches The lich-queen. // The lich-queen parries your attack.	-	+
+1797826507	cmd	DaBotTwo	34	40110	dungeon.are	fighting	88	0	fight	sweep		You sweep your weapon round at every foe! // The lich-queen parries your attack.	-	-
+1797826513	cmd	DaBotTwo	34	40110	dungeon.are	fighting	86	0	fight	kick		Your kick grazes The lich-queen.	-	-
+1797826516	cmd	DaBotTwo	34	40110	dungeon.are	fighting	84	0	fight	kick		Your kick scratches The lich-queen.	-	-
+1797826519	cmd	DaBotTwo	34	40110	dungeon.are	fighting	84	0	fight	kick		Your kick devastates The lich-queen!	-	-
+1797826521	cmd	DaBotTwo	34	40110	dungeon.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // The lich-queen dodges your attack.	-	-
+1797826522	skill	DaBotTwo	34	40110	dungeon.are	sword	97	98	success	(violence)
+1797826527	cmd	DaBotTwo	34	40110	dungeon.are	fighting	80	0	fight	kick		Your kick decimates The lich-queen!	-	-
+1797826528	got	DaBotTwo	34	40110	dungeon.are	39821	a halberd of Draga	weapon	34	1040808	autoloot	corpse of The lich-queen
+1797826528	coin	DaBotTwo	34	40110	dungeon.are	+1	loot	autoloot	corpse of The lich-queen	8769562665
+1797826528	coin	DaBotTwo	34	40110	dungeon.are	+64	loot	(violence)	corpse of The lich-queen	8769562729
+1797826530	cmd	DaBotTwo	34	40110	dungeon.are	standing	80	0	-	kick		You aren't fighting anyone.	-	-
+1797826530	cmd	DaBotTwo	34	40110	dungeon.are	standing	80	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 33 (19/21 cleared), 211 min left. // Below waits Dunmarrow the Unburied: Stoneskin. // This run: +3.3 levels (cap 0), 9708 experience, 304 quest points.	-	+
+1797826530	cmd	DaBotTwo	34	40113	dungeon.are	standing	80	0	-	east		An antechamber of black stone //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797826532	cmd	DaBotTwo	34	40113	dungeon.are	standing	80	0	-	kill	foe	Your slash mauls Tamsin the Stubborn. // Tamsin the Stubborn parries your attack. // Your slash injures Tamsin the Stubborn.	-	-
+1797826534	cmd	DaBotTwo	34	40113	dungeon.are	fighting	80	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797826540	cmd	DaBotTwo	34	40113	dungeon.are	fighting	78	0	fight	kick		Your kick scratches Tamsin the Stubborn.	-	-
+1797826543	cmd	DaBotTwo	34	40113	dungeon.are	fighting	78	0	fight	kick		Your kick grazes Tamsin the Stubborn.	-	-
+1797826546	skill	DaBotTwo	34	40113	dungeon.are	kick	96	97	mistake	kick
+1797826546	cmd	DaBotTwo	34	40113	dungeon.are	fighting	78	0	fight	kick		Your kick misses Tamsin the Stubborn. // You learn from your mistakes, and your kick skill improves.	-	-
+1797826548	cmd	DaBotTwo	34	40113	dungeon.are	fighting	78	0	fight	sweep		You sweep your weapon round at every foe! // Your slash MANGLES Tamsin the Stubborn!	-	-
+1797826554	cmd	DaBotTwo	34	40113	dungeon.are	fighting	77	0	fight	kick		Your kick scratches Tamsin the Stubborn.	-	-
+1797826557	cmd	DaBotTwo	34	40113	dungeon.are	fighting	77	0	fight	kick		Your kick scratches Tamsin the Stubborn.	-	-
+1797826560	cmd	DaBotTwo	34	40113	dungeon.are	fighting	75	0	fight	kick		Your kick wounds Tamsin the Stubborn.	-	-
+1797826562	cmd	DaBotTwo	34	40113	dungeon.are	fighting	75	0	fight	sweep		You sweep your weapon round at every foe! // Tamsin the Stubborn dodges your attack.	-	-
