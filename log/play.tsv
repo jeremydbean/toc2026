@@ -51522,3 +51522,15 @@
 1797884628	coin	DaBotTwo	25	40011	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	9413926002
 1797884628	coin	DaBotTwo	25	40011	dungeon.are	+40	loot	cast	corpse of A dog faced warrior	9413926042
 1797884628	cmd	DaBotTwo	25	40011	dungeon.are	fighting	72	2	fight	cast	'cause light'	Your spell injures A dog faced warrior. // A dog faced warrior is DEAD!! // You receive 100 experience points.	-	+
+1797884631	cmd	DaBotTwo	25	40011	dungeon.are	standing	72	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 24 (6/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 608 experience, 0 quest points.	-	+
+1797884632	item	DaBotTwo	25	40011	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797884632	cmd	DaBotTwo	25	40011	dungeon.are	standing	72	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 22 quest points!	-	-
+1797884632	cmd	DaBotTwo	25	40011	dungeon.are	standing	72	0	-	open	gift	I see no gift here.	-	-
+1797884632	cmd	DaBotTwo	25	40014	dungeon.are	standing	72	0	-	east		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797884634	cmd	DaBotTwo	25	40014	dungeon.are	standing	72	0	-	kill	foe	A hunter dodges your attack. // Your slash DISEMBOWELS a hunter! // Your slash MUTILATES a hunter!	-	-
+1797884636	cmd	DaBotTwo	25	40014	dungeon.are	fighting	73	0	fight	kick		Your kick scratches a hunter.	-	-
+1797884639	cmd	DaBotTwo	25	40014	dungeon.are	fighting	72	0	fight	kick		Your kick grazes a hunter.	-	-
+1797884642	cmd	DaBotTwo	25	40014	dungeon.are	fighting	72	0	fight	kick		Your kick decimates a hunter!	-	-
+1797884644	coin	DaBotTwo	25	40014	dungeon.are	+1	loot	autoloot	corpse of a hunter	9413926043
+1797884644	coin	DaBotTwo	25	40014	dungeon.are	+48	loot	(violence)	corpse of a hunter	9413926091
+1797884645	cmd	DaBotTwo	25	40014	dungeon.are	standing	69	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 24 (7/18 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 712 experience, 0 quest points.	-	+
