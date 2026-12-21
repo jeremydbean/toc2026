@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797820975
+LogO 1797821041
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 219755
+Plyd 219821
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 45 253 21
-MeleeRatio 1176 253
+SkillDamage 43 255 21
+MeleeRatio 1294 255
 Scro 22
 Room 39800
 Dungeon 172 1797821212 20807 760 577
@@ -85,11 +85,11 @@ DMastery forge 5
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  598 690 1018 1360 544 544
-NewGold 77
-NewPlat 8729
-NewCopp 645
-NewSilv 4301
+HMV  590 690 1024 1360 533 544
+NewGold 37
+NewPlat 8731
+NewCopp 145
+NewSilv 8
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3162
+AchKills 3164
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797820975
+LastOut  1797821041
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6272
-Exp  42853
+Exp  43053
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -314,12 +314,12 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'poison'  21   1   0   0          0          0
-AffD 'bless'  21  25  -2  24          0          0
-AffD 'bless'  21  25   2  18          0          0
-AffD 'infravision'  15  21   0   0        512          0
-AffD 'haste'   9  57   1   2    2097152          0
-AffD 'sanctuary'   2  57   0   0        128          0
+AffD 'poison'  20   1   0   0          0          0
+AffD 'bless'  21  24  -2  24          0          0
+AffD 'bless'  21  24   2  18          0          0
+AffD 'infravision'  14  20   0   0        512          0
+AffD 'haste'   9  56   1   2    2097152          0
+AffD 'sanctuary'   1  56   0   0        128          0
 End
 
 #O
@@ -868,25 +868,6 @@ Cond 100
 Repd 0
 Val  4 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name vambraces magic~
-ShD  vambraces~
-Desc Vambraces lie here.~
-ExtF 64
-Wear -1
-Lev  5
-Cost 1020
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe vambraces magic provenance~ vambraces, item level 5.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 3 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813580000.
-~
 End
 
 #O
@@ -1463,25 +1444,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name sturdy boots common~
-ShD  Sturdy boots~
-Desc Sturdy boots lie here.~
-Wear -1
-Lev  12
-Cost 61248
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 10 -1 1 1 0 0
-ExDe sturdy boots common provenance~ Sturdy boots, item level 12.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797817013000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1921,80 +1883,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name signet magic~
-ShD  a signet~
-Desc A signet lies here.~
-ExtF 64
-Wear -1
-Lev  20
-Cost 408320
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe signet magic provenance~ a signet, item level 20.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 2 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797820596000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name moth-eaten bracer junk~
-ShD  a Moth-eaten bracer~
-Desc A Moth-eaten bracer lies here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe moth-eaten bracer junk provenance~ a Moth-eaten bracer, item level 20.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797820614000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name rusted helm junk~
-ShD  a Rusted helm~
-Desc A Rusted helm lies here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted helm junk provenance~ a Rusted helm, item level 20.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797820635000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound kite shield common~
-ShD  a Sound kite shield~
-Desc A Sound kite shield lies here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sound kite shield common provenance~ a Sound kite shield, item level 20.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797820653000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2030,27 +1918,6 @@ ExDe sleeves oak magic provenance~ sleeves of the Oak, item level 20.
 End
 
 #O
-Vnum 39823
-Nest 0
-Name robe fox magic~
-ShD  a robe of the Fox~
-Desc A robe of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  20
-Cost 408320
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 20 -1 1 2 0 0
-ExDe robe fox magic provenance~ a robe of the Fox, item level 20.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 2 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797820716000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2063,24 +1930,6 @@ Cond 100
 Repd 0
 Val  21 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name frayed sleeves junk~
-ShD  Frayed sleeves~
-Desc Frayed sleeves lie here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed sleeves junk provenance~ Frayed sleeves, item level 21.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797820833000.
-~
 End
 
 #O
@@ -2104,21 +1953,13 @@ ExDe sandals valhalla magic provenance~ sandals of Valhalla, item level 21.
 End
 
 #O
-Vnum 39832
+Vnum 39900
 Nest 0
-Name battleworn cuff junk~
-ShD  a Battleworn cuff~
-Desc A Battleworn cuff lies here.~
 Wear -1
-Lev  21
-Cost 214368
+Lev  1
+Cost 1
 Cond 100
 Repd 0
-Val  4 4 4 4 0
-ExDe battleworn cuff junk provenance~ a Battleworn cuff, item level 21.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797820956000.
-~
 End
 
 #STASH

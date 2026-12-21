@@ -59782,3 +59782,54 @@
 1797820976	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
 1797820979	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	compare	'battleworn cuff'	A) a Battleworn cuff -- Junk, item level 21 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
 1797820980	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	compare	'frayed sleeves'	A) Frayed sleeves -- Junk, item level 21 // B) sleeves of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797820982	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	compare	'robe fox'	A) a robe of the Fox -- Magic, item level 20 // B) Oakhide, a jerkin -- Rare, item level 18 (worn) (+1 hidden) //                        A            B	-	+
+1797820984	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	compare	'rusted helm'	A) a Rusted helm -- Junk, item level 20 // B) a Grim hood of Branani -- Magic, item level 12 (worn) //                        A            B	-	+
+1797820985	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	compare	vambraces	A) vambraces -- Magic, item level 5 // B) sleeves of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797820987	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797820987	item	DaBotTwo	21	39800	dungeon.are	39832	a Battleworn cuff	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820987	item	DaBotTwo	21	39800	dungeon.are	39828	Frayed sleeves	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820987	item	DaBotTwo	21	39800	dungeon.are	39823	a robe of the Fox	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820987	item	DaBotTwo	21	39800	dungeon.are	39829	a Sound kite shield	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820987	item	DaBotTwo	21	39800	dungeon.are	39824	a Rusted helm	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820987	item	DaBotTwo	21	39800	dungeon.are	39832	a Moth-eaten bracer	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820987	item	DaBotTwo	21	39800	dungeon.are	39833	a signet	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820987	got	DaBotTwo	21	39800	dungeon.are	39900	a chipped ruby	treasure	1	1	salvage	-
+1797820987	item	DaBotTwo	21	39800	dungeon.are	39826	Sturdy boots	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820987	item	DaBotTwo	21	39800	dungeon.are	39828	vambraces	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820987	coin	DaBotTwo	21	39800	dungeon.are	+1920124	other	salvage	-	8732120869
+1797820987	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a chipped ruby. // 9 pieces: 1p 92g 1s 24c.	-	-
+1797820988	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797820988	area	DaBotTwo	21	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	440	walkto
+1797820994	coin	DaBotTwo	21	4208	dresden_xmas.are	-750000	spent	heal	-	8731370869
+1797820994	cmd	DaBotTwo	21	4208	dresden_xmas.are	standing	86	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797820999	cmd	DaBotTwo	21	4207	dresden_xmas.are	standing	86	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797821000	cmd	DaBotTwo	21	4202	dresden_xmas.are	standing	86	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797821001	cmd	DaBotTwo	21	4201	dresden_xmas.are	standing	86	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797821003	cmd	DaBotTwo	21	2427	dresden_xmas.are	standing	86	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797821004	cmd	DaBotTwo	21	2404	dresden_xmas.are	standing	86	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797821006	cmd	DaBotTwo	21	2401	dresden_xmas.are	standing	86	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797821007	cmd	DaBotTwo	21	4649	dresden_xmas.are	standing	86	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797821008	area	DaBotTwo	21	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1797821008	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797821010	cmd	DaBotTwo	21	40226	dungeon.are	standing	86	0	-	dungeon	return	You step back through your portal. // A corridor of loose flagstones //   Thick vines hang from the ceiling, and some of them are moving.  A	-	+
+1797821013	cmd	DaBotTwo	21	40226	dungeon.are	standing	86	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797821015	cmd	DaBotTwo	21	40226	dungeon.are	standing	86	0	-	kill	foe	Your slash grazes The acolyte. // Your slash scratches The acolyte. // Your slash grazes The acolyte.	-	-
+1797821018	cmd	DaBotTwo	21	40226	dungeon.are	fighting	86	0	fight	kick		Your kick grazes The acolyte.	-	-
+1797821020	cmd	DaBotTwo	21	40226	dungeon.are	fighting	85	0	fight	kick		Your kick scratches The acolyte.	-	-
+1797821022	coin	DaBotTwo	21	40226	dungeon.are	+1	loot	autoloot	corpse of The acolyte	8731370870
+1797821022	coin	DaBotTwo	21	40226	dungeon.are	+38	loot	(violence)	corpse of The acolyte	8731370908
+1797821023	cmd	DaBotTwo	21	40226	dungeon.are	standing	85	0	-	dungeon		The Sunken Sanctum of Itzal, floor 3 of 4 at level 21 (6/25 cleared), 224 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797821024	got	DaBotTwo	21	40226	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797821024	cmd	DaBotTwo	21	40226	dungeon.are	standing	85	0	-	get	key	You get a tarnished vault key.	-	-
+1797821025	cmd	DaBotTwo	21	40226	dungeon.are	standing	85	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797821027	cmd	DaBotTwo	21	40227	dungeon.are	standing	85	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A collapsed step-court	-	+
+1797821029	cmd	DaBotTwo	21	40227	dungeon.are	standing	85	0	-	kill	foe	A large hydra dodges your attack. // Your slash mauls a large hydra. // Your slash decimates a large hydra!	-	+
+1797821031	cmd	DaBotTwo	21	40227	dungeon.are	fighting	85	0	fight	kick		Your kick scratches a large hydra.	-	-
+1797821034	cmd	DaBotTwo	21	40227	dungeon.are	fighting	84	0	fight	kick		Your kick misses a large hydra.	-	-
+1797821037	cmd	DaBotTwo	21	40227	dungeon.are	fighting	84	0	fight	kick		Your kick grazes a large hydra.	-	-
+1797821037	coin	DaBotTwo	21	40227	dungeon.are	+1	loot	autoloot	corpse of a large hydra	8731370909
+1797821037	coin	DaBotTwo	21	40227	dungeon.are	+36	loot	(violence)	corpse of a large hydra	8731370945
+1797821040	cmd	DaBotTwo	21	40227	dungeon.are	standing	84	0	-	dungeon		The Sunken Sanctum of Itzal, floor 3 of 4 at level 21 (7/25 cleared), 223 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797821040	cmd	DaBotTwo	21	40227	dungeon.are	standing	84	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1797821043	cmd	DaBotTwo	21	40228	dungeon.are	standing	85	0	-	east		A corridor of loose flagstones //   Light falls in green shafts through holes in the broken roof.  The air is // hot, wet and loud with the drone of insects.  Some of the flagstones here	-	+
+1797821044	cmd	DaBotTwo	21	40228	dungeon.are	standing	85	0	-	kill	foe	The winged serpent dodges your attack. // Your slash mauls the winged serpent. // Your slash scratches the winged serpent.	-	-
