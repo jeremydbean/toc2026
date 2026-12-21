@@ -40044,3 +40044,17 @@
 1797857581	cmd	DaBotTwo	51	40031	dungeon.are	standing	88	0	-	fill	skin spring	Your container is full.	-	-
 1797857583	cmd	DaBotTwo	51	40032	dungeon.are	standing	88	0	-	east		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
 1797857584	cmd	DaBotTwo	51	40032	dungeon.are	standing	88	0	-	kill	foe	Your slash grazes The pirate. // The pirate parries your attack. // The pirate dodges your attack.	-	+
+1797857587	cmd	DaBotTwo	51	40032	dungeon.are	fighting	89	0	fight	headsman		The pirate is not weak enough yet for the headsman's blow.	-	-
+1797857589	cmd	DaBotTwo	51	40032	dungeon.are	fighting	89	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857592	cmd	DaBotTwo	51	40032	dungeon.are	fighting	87	0	fight	kick		Your kick grazes The pirate.	-	-
+1797857595	cmd	DaBotTwo	51	40032	dungeon.are	fighting	88	0	fight	kick		Your kick MASSACRES The pirate!	-	-
+1797857598	cmd	DaBotTwo	51	40032	dungeon.are	fighting	88	0	fight	headsman		The pirate is not weak enough yet for the headsman's blow.	-	-
+1797857600	skill	DaBotTwo	51	40032	dungeon.are	dodge	80	81	success	(violence)
+1797857602	cmd	DaBotTwo	51	40032	dungeon.are	fighting	88	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857605	cmd	DaBotTwo	51	40032	dungeon.are	fighting	89	0	fight	kick		Your kick grazes The pirate.	-	-
+1797857606	coin	DaBotTwo	51	40032	dungeon.are	+1	loot	autoloot	corpse of The pirate	8973104469
+1797857606	coin	DaBotTwo	51	40032	dungeon.are	+96	loot	(violence)	corpse of The pirate	8973104565
+1797857608	cmd	DaBotTwo	51	40032	dungeon.are	standing	90	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 51 (1/19 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2313 experience, 16 quest points.	-	+
+1797857608	cmd	DaBotTwo	51	40033	dungeon.are	standing	90	0	-	east		A kennel of iron cages //   Stolen crates are stacked to the ceiling, their markings scraped off. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797857609	cmd	DaBotTwo	51	40033	dungeon.are	standing	90	0	-	east		Alas, you cannot go that way.	-	-
+1797857610	cmd	DaBotTwo	51	40033	dungeon.are	standing	90	0	-	cast	'flamestrike' foe	Your flamestrike === OBLITERATES === The First Mate!	-	-
