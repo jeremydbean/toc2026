@@ -38544,3 +38544,49 @@
 1797852512	cmd	DaBotTwo	50	39800	dungeon.are	standing	100	0	-	compare	'moth-eaten bracer'	A) a Moth-eaten bracer -- Junk, item level 48 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
 1797852514	cmd	DaBotTwo	50	39800	dungeon.are	standing	100	0	-	compare	'stout pendant'	A) a Stout pendant -- Magic, item level 47 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
 1797852515	cmd	DaBotTwo	50	39800	dungeon.are	standing	100	0	-	compare	'sound cuff'	A) a Sound cuff -- Common, item level 47 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
+1797852517	cmd	DaBotTwo	50	39800	dungeon.are	standing	100	0	-	compare	'sound kite shield'	A) a Sound kite shield -- Common, item level 47 // B) a Grim kite shield of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797852519	cmd	DaBotTwo	50	39800	dungeon.are	standing	100	0	-	compare	'sturdy band'	A) a Sturdy band -- Common, item level 47 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1797852521	cmd	DaBotTwo	50	39800	dungeon.are	standing	100	0	-	compare	'gloves draga'	A) gloves of Draga -- Magic, item level 26 // B) Stout gauntlets of Draga -- Magic, item level 48 (worn) //                        A            B	-	+
+1797852522	cmd	DaBotTwo	50	39800	dungeon.are	standing	100	4	-	wear	upgrade	You stop using Gloomcuff, an armband. // You wear Oakcuff, a bracer around your left wrist. // You stop using Oakcuff, a bracer.	-	+
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39823	a Sound breastplate	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39828	Moth-eaten armguards	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39824	a Sturdy hood	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39823	a Plain robe	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39823	a hauberk of Breas	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39831	a sash of Breas	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39834	a Plain pendant	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39831	a Fine sash	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39834	a Plain pendant	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39825	Sturdy greaves	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39832	a Moth-eaten bracer	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39834	a Stout pendant	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39832	a Sound cuff	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39829	a Sound kite shield	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39833	a Sturdy band	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39827	gloves of Draga	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797852523	coin	DaBotTwo	50	39800	dungeon.are	+12928676	other	salvage	-	8851878875
+1797852523	cmd	DaBotTwo	50	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 16 pieces: 12p 92g 86s 76c.	-	-
+1797852523	coin	DaBotTwo	50	39800	dungeon.are	-2449920	spent	combine	-	8849428955
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797852523	item	DaBotTwo	50	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797852523	got	DaBotTwo	50	39800	dungeon.are	39904	a flawless ruby	treasure	24	1224960	combine	-
+1797852523	cmd	DaBotTwo	50	39800	dungeon.are	standing	100	0	-	combine	all ruby	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear rubies into a flawless ruby	-	-
+1797852524	cmd	DaBotTwo	50	39800	dungeon.are	standing	100	0	-	compare	'gloomcuff armband'	A) Gloomcuff, an armband -- Rare, item level 50 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
+1797852526	cmd	DaBotTwo	50	39800	dungeon.are	standing	100	0	-	aquest	points	Quest Points: 9664	-	-
+1797852528	area	DaBotTwo	50	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	4062	west
+1797852528	cmd	DaBotTwo	50	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797852530	cmd	DaBotTwo	50	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797852531	cmd	DaBotTwo	50	2410	dresden_xmas.are	standing	100	0	-	up		Climbing the Christmas Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1797852532	cmd	DaBotTwo	50	2411	dresden_xmas.are	standing	100	0	-	up		Up in the Christmas Tree. //   You must be at the heart of the tree now. The surrounding leaves are blocking // any light from penetrating. You hold tightly to the nearest branch as a breeze	-	+
+1797852534	cmd	DaBotTwo	50	2414	dresden_xmas.are	standing	100	0	-	up		Top of the tree. //   The branches begin to get smaller and the leaf cover thinner as you climb // higher.  When you look up you are almost blinded by a brilliant light	-	+
+1797852535	cmd	DaBotTwo	50	2497	dresden_xmas.are	standing	100	0	-	up		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797852537	level	DaBotTwo	51	2497	dresden_xmas.are	50	51	W	2	102000	1443	aquest
+1797852537	cmd	DaBotTwo	51	2497	dresden_xmas.are	standing	100	42	-	aquest	buy hero	You raise a level!  Your gain is: 15/1208 hp, 52/2940 m, 8/784 end 4/39 prac. // [INFO] DaBotTwo is now a hero!	-	-
+1797852537	cmd	DaBotTwo	51	2497	dresden_xmas.are	standing	98	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797852537	cmd	DaBotTwo	51	2497	dresden_xmas.are	standing	98	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      79%   // cause light         79%  cause serious       80%  cure critical       75%  	-	+
+1797852538	spotted	DaBotTwo	51	4207	dresden_xmas.are	1350	herb	51	a piece of kelp	64493	9	scatter	arrive
+1797852538	cmd	DaBotTwo	51	4207	dresden_xmas.are	standing	98	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797852540	passed	DaBotTwo	51	4202	dresden_xmas.are	1350	herb	51	a piece of kelp	64495	2	9	scatter	4207	left
+1797852540	cmd	DaBotTwo	51	4202	dresden_xmas.are	standing	98	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797852542	cmd	DaBotTwo	51	4201	dresden_xmas.are	standing	98	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
