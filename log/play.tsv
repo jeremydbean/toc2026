@@ -36341,3 +36341,19 @@
 1797843637	cmd	DaBotTwo	43	40112	dungeon.are	fighting	78	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797843650	cmd	DaBotTwo	43	40112	dungeon.are	fighting	76	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797843662	cmd	DaBotTwo	43	40112	dungeon.are	fighting	71	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797843675	cmd	DaBotTwo	43	40112	dungeon.are	fighting	69	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797843688	cmd	DaBotTwo	43	40112	dungeon.are	fighting	69	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797843700	cmd	DaBotTwo	43	40112	dungeon.are	fighting	70	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797843712	level	DaBotTwo	44	40112	dungeon.are	43	44	W	2	88494	961	(violence)
+1797843712	got	DaBotTwo	44	40112	dungeon.are	39828	Lucky armguards of the Bear	armor	44	1346928	autoloot	corpse of Corran Ashfell Lord of the Low Vaults
+1797843712	got	DaBotTwo	44	40112	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Corran Ashfell Lord of the Low Vaults
+1797843712	coin	DaBotTwo	44	40112	dungeon.are	+2	loot	autoloot	corpse of Corran Ashfell Lord of the Low Vaults	8800629406
+1797843712	coin	DaBotTwo	44	40112	dungeon.are	+84	loot	(violence)	corpse of Corran Ashfell Lord of the Low Vaults	8800629490
+1797843713	cmd	DaBotTwo	44	40112	dungeon.are	standing	62	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 42 (21/21 cleared), 202 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This run: +3.2 levels (cap 0), 6412 experience, 38	-	+
+1797843713	cmd	DaBotTwo	44	40112	dungeon.are	standing	62	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797843713	cmd	DaBotTwo	44	40112	dungeon.are	standing	62	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      79%   // cause light         79%  cause serious       79%  cure critical       75%  	-	+
+1797843713	item	DaBotTwo	44	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797843713	item	DaBotTwo	44	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=50 cond=100 inside=0	dungeon
+1797843713	item	DaBotTwo	44	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797843713	item	DaBotTwo	44	40112	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797843713	cmd	DaBotTwo	44	39800	dungeon.are	standing	62	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
