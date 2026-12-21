@@ -36864,3 +36864,28 @@
 1797846337	coin	DaBotTwo	45	40043	dungeon.are	+1	loot	autoloot	corpse of The Guardian	8816568150
 1797846337	coin	DaBotTwo	45	40043	dungeon.are	+86	loot	(violence)	corpse of The Guardian	8816568236
 1797846337	cmd	DaBotTwo	45	40043	dungeon.are	standing	95	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 44 (14/19 cleared), 212 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797846338	cmd	DaBotTwo	45	40043	dungeon.are	standing	95	0	-	unlock	chest	*Click*	-	-
+1797846339	cmd	DaBotTwo	45	40043	dungeon.are	standing	95	0	-	open	chest	Ok.	-	-
+1797846339	coin	DaBotTwo	45	40043	dungeon.are	+1340000	loot	get	an iron-bound chest	8817908236
+1797846339	cmd	DaBotTwo	45	40043	dungeon.are	standing	95	0	-	get	all chest	You get 134 gold coins from an iron-bound chest.	-	-
+1797846340	cmd	DaBotTwo	45	40043	dungeon.are	standing	95	0	-	unlock	west	*Click*	-	-
+1797846340	cmd	DaBotTwo	45	40043	dungeon.are	standing	95	0	-	open	west	Ok.	-	-
+1797846341	cmd	DaBotTwo	45	40046	dungeon.are	standing	95	0	-	west		A sealed starvault //   Something vast moves in the black beyond the edge, and is gone.  Light // bends around the corners of the room and pools on the ceiling.  An	-	+
+1797846342	cmd	DaBotTwo	45	40046	dungeon.are	standing	95	0	-	unlock	chest	*Click*	-	-
+1797846342	cmd	DaBotTwo	45	40046	dungeon.are	standing	95	0	-	open	chest	Ok.	-	-
+1797846342	got	DaBotTwo	45	40046	dungeon.are	39824	a Sound hood	armor	44	673464	get	an iron-bound chest
+1797846342	coin	DaBotTwo	45	40046	dungeon.are	+2020000	loot	get	an iron-bound chest	8819928236
+1797846342	cmd	DaBotTwo	45	40046	dungeon.are	standing	95	0	-	get	all chest	You get a Sound hood from an iron-bound chest. // Not an upgrade: -9% damage per round over Emberbrow, a hood. // You get 202 gold coins from an iron-bound chest.	-	-
+1797846344	cmd	DaBotTwo	45	40046	dungeon.are	standing	95	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797846346	cmd	DaBotTwo	45	40043	dungeon.are	standing	95	0	-	east		A chamber with no walls //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a // little to one side, then rights itself.  A faint draught stirs along one	-	+
+1797846347	cmd	DaBotTwo	45	40039	dungeon.are	standing	95	0	-	east		A room that folds in on itself //   Something vast moves in the black beyond the edge, and is gone.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797846349	cmd	DaBotTwo	45	40036	dungeon.are	standing	95	0	-	north		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797846350	cmd	DaBotTwo	45	40033	dungeon.are	standing	95	0	-	east		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // Sound comes a moment late, as if the air must think about carrying it.	-	+
+1797846351	cmd	DaBotTwo	45	40030	dungeon.are	standing	95	0	-	east		The edge of the rift //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.  The way you came	-	+
+1797846353	cmd	DaBotTwo	45	40032	dungeon.are	standing	95	0	-	south		A crumbling causeway //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.  The stones here crumble	-	+
+1797846354	cmd	DaBotTwo	45	40035	dungeon.are	standing	95	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A corridor that goes on too long	-	+
+1797846356	cmd	DaBotTwo	45	40038	dungeon.are	standing	94	0	-	east		A hall of upside-down pillars //   Faint, dying stars drift past far below, too slow to watch.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1797846357	cmd	DaBotTwo	45	40038	dungeon.are	standing	94	0	-	kill	foe	A tortured soul dodges your attack. // A tortured soul parries your attack. // A tortured soul dodges your attack.	-	-
+1797846360	cmd	DaBotTwo	45	40038	dungeon.are	fighting	94	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain grazes a tortured soul.	-	-
+1797846362	cmd	DaBotTwo	45	40038	dungeon.are	fighting	93	0	fight	cast	'energy drain'		-	-
+1797846365	cmd	DaBotTwo	45	40038	dungeon.are	fighting	94	0	fight	cast	'energy drain'		-	-
