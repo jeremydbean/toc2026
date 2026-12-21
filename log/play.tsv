@@ -38602,3 +38602,37 @@
 1797852553	area	DaBotTwo	51	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	4	west
 1797852553	cmd	DaBotTwo	51	4649	dresden_xmas.are	standing	99	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1797852555	cmd	DaBotTwo	51	2401	dresden_xmas.are	standing	99	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797852556	cmd	DaBotTwo	51	2402	dresden_xmas.are	standing	99	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797852557	cmd	DaBotTwo	51	2415	dresden_xmas.are	standing	99	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797852559	cmd	DaBotTwo	51	2485	dresden_xmas.are	standing	99	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797852560	cmd	DaBotTwo	51	2494	dresden_xmas.are	standing	99	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1797852562	coin	DaBotTwo	51	2494	dresden_xmas.are	-10	spent	repair	-	8849428945
+1797852562	outcome	DaBotTwo	51	2494	dresden_xmas.are	repair	success	-	-	vnum=39833 cond=94 ac=2/2/2/2 -> cond=100 ac=2/2/2/2 cost=10
+1797852562	coin	DaBotTwo	51	2494	dresden_xmas.are	-10	spent	repair	-	8849428935
+1797852562	outcome	DaBotTwo	51	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=92 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1797852562	coin	DaBotTwo	51	2494	dresden_xmas.are	-305	spent	repair	-	8849428630
+1797852562	outcome	DaBotTwo	51	2494	dresden_xmas.are	repair	success	-	-	vnum=39832 cond=94 ac=3/3/3/3 -> cond=100 ac=3/3/3/3 cost=305
+1797852562	coin	DaBotTwo	51	2494	dresden_xmas.are	-642	spent	repair	-	8849427988
+1797852562	outcome	DaBotTwo	51	2494	dresden_xmas.are	repair	success	-	-	vnum=39834 cond=79 ac=2/2/2/2 -> cond=100 ac=2/2/2/2 cost=642
+1797852562	coin	DaBotTwo	51	2494	dresden_xmas.are	-889706	spent	repair	-	8848538282
+1797852562	outcome	DaBotTwo	51	2494	dresden_xmas.are	repair	success	-	-	vnum=39829 cond=60 ac=4/4/4/4 -> cond=100 ac=8/8/8/8 cost=889706
+1797852562	cmd	DaBotTwo	51	2494	dresden_xmas.are	standing	99	0	-	repair	all	The weaponsmith repairs your a Superior ring. // It cost you 10c to repair a Superior ring.  It's been repaired 2 times now. // The weaponsmith repairs your a mud school diploma.	success:-	+
+1797852562	cmd	DaBotTwo	51	2494	dresden_xmas.are	standing	99	2	-	wear	upgrade	You stop using a cuff of the Hawk. // You wear Gloomcuff, an armband around your left wrist. // You stop using Gloomcuff, an armband.	-	+
+1797852563	cmd	DaBotTwo	51	2485	dresden_xmas.are	standing	99	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797852565	cmd	DaBotTwo	51	2415	dresden_xmas.are	standing	99	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797852566	cmd	DaBotTwo	51	2402	dresden_xmas.are	standing	99	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797852567	cmd	DaBotTwo	51	2401	dresden_xmas.are	standing	99	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797852569	cmd	DaBotTwo	51	4649	dresden_xmas.are	standing	99	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797852570	area	DaBotTwo	51	39800	dungeon.are	dresden_xmas.are	dungeon.are	17	east
+1797852570	cmd	DaBotTwo	51	39800	dungeon.are	standing	99	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797852573	cmd	DaBotTwo	51	39800	dungeon.are	standing	99	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797852573	area	DaBotTwo	51	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1797852580	cmd	DaBotTwo	51	2490	dresden_xmas.are	standing	99	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 39 practices (GAIN CONVERT: 10 practices for one s	-	+
+1797852581	cmd	DaBotTwo	51	2490	dresden_xmas.are	standing	99	0	-	practice		shield block        88%  parry               91%  kick                99%   // rescue              75%  disarm              75%  infravision         75%   // provoke             75%  hamstring           75%  sweeping strike     79%  	-	+
+1797852584	cmd	DaBotTwo	51	2490	dresden_xmas.are	standing	99	0	-	walkto	grill	You set off for Grill the missionary of breas (Temple of Breas), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797852593	rare-seen	DaBotTwo	51	-	-	goblin	29941	4478	arrive
+1797852594	rare-passed	DaBotTwo	51	-	-	goblin	29941	4478	1	left
+1797852598	cmd	DaBotTwo	51	4605	dresden_xmas.are	standing	99	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 39 practices (GAIN CONVERT: 10 practices for one s	-	+
+1797852599	cmd	DaBotTwo	51	4605	dresden_xmas.are	standing	99	0	-	practice		cure light          75%  cure serious        75%  cure critical       75%   // heal                75%  bless               75%  calm                75%   // mana convert        75%  remove curse        75%  aid                 75%  	-	+
+1797852602	cmd	DaBotTwo	51	4605	dresden_xmas.are	standing	99	0	-	walkto	fredar	You set off for Fredar the hero of breas (Temple of Breas), about 1 room away. // WALKTO STOP, or any other command, stops you.	-	-
+1797852604	cmd	DaBotTwo	51	4642	dresden_xmas.are	standing	99	0	-	gain	list	group              cost  group              cost  group              cost  // guild transportation 6      // skill              cost  skill              cost  skill              cost 	-	+
