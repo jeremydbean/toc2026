@@ -54746,3 +54746,30 @@
 1797813129	cmd	DaBotTwo	3	4642	dresden_xmas.are	standing	100	0	-	walkto	eriak	You set off for Eriak the crypt thing (Temple of Breas), about 6 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797813135	cmd	DaBotTwo	3	4648	dresden_xmas.are	standing	100	0	-	practice		You are the wrong class to train with this guildmaster.	-	-
 1797813136	cmd	DaBotTwo	3	4648	dresden_xmas.are	standing	100	0	-	walkto	qualo	You set off for Qualo the healer (Temple of Breas), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813142	spotted	DaBotTwo	3	4635	dresden_xmas.are	1440	component	88	a vial of green slime	23167	1	scatter	arrive
+1797813143	cmd	DaBotTwo	3	4635	dresden_xmas.are	standing	100	0	-	practice		You have 6 practice sessions left.	-	-
+1797813145	cmd	DaBotTwo	3	4635	dresden_xmas.are	standing	100	0	-	walkto	tempora	You set off for Tempora the high priestess (Temple of Breas), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813145	passed	DaBotTwo	3	4634	dresden_xmas.are	1440	component	88	a vial of green slime	23170	3	1	scatter	4635	left
+1797813147	cmd	DaBotTwo	3	4639	dresden_xmas.are	standing	100	0	-	practice		You are the wrong class to train with this guildmaster.	-	-
+1797813149	cmd	DaBotTwo	3	4639	dresden_xmas.are	standing	100	0	-	walkto	dominic	You set off for Dominic the master of ceremonies (Temple of Breas), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813151	cmd	DaBotTwo	3	4640	dresden_xmas.are	standing	100	0	-	practice		You are the wrong class to train with this guildmaster.	-	-
+1797813153	cmd	DaBotTwo	3	4640	dresden_xmas.are	standing	100	0	-	walkto	lunk	You set off for Lunk the gardener (Temple of Breas), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813161	cmd	DaBotTwo	3	4629	dresden_xmas.are	standing	100	0	-	practice		cause light          1%  cure light          75%  axe                 30%   // dagger              30%  flail               25%  mace                25%   // shield block        75%  spear               30%  sword               80%  	-	+
+1797813163	cmd	DaBotTwo	3	4629	dresden_xmas.are	standing	100	0	-	practice	cause light max	But there is no one here to teach you!	-	-
+1797813164	cmd	DaBotTwo	3	4629	dresden_xmas.are	standing	100	0	-	walkto	silius	You set off for Silius the convert magician (Temple of Breas), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813168	cmd	DaBotTwo	3	4630	dresden_xmas.are	standing	100	0	-	practice		You have 6 practice sessions left.	-	-
+1797813170	cmd	DaBotTwo	3	4630	dresden_xmas.are	standing	100	0	-	walkto	geko	You can find no way to Geko the gladiator (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797813172	cmd	DaBotTwo	3	4630	dresden_xmas.are	standing	100	0	-	walkto	dolonar	You can find no way to Dolonar the blacksmith (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797813175	cmd	DaBotTwo	3	4630	dresden_xmas.are	standing	100	0	-	walkto	breark	You can find no way to Breark the troll (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797813177	cmd	DaBotTwo	3	4630	dresden_xmas.are	standing	100	0	-	walkto	vladamir	You can find no way to Vladamir the veteran (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
+1797813178	cmd	DaBotTwo	3	4630	dresden_xmas.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797813178	cmd	DaBotTwo	3	4630	dresden_xmas.are	standing	100	0	-	spells		Level  3: cause light          50 mana  cure light           50 mana   // Level  7: armor               n/a      refresh             n/a       // Level 10: cure serious        n/a      	-	+
+1797813178	state	DaBotTwo	3	4630	dresden_xmas.are	lvl=3 hp=400/400 mana=400/400 mv=363/400 align=-796 exp=6000 coin=8725042703 bank=0 qp=3846 prac=6 train=0 stash=2/50 remorts=2
+1797813178	cmd	DaBotTwo	3	4630	dresden_xmas.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:          3 | Class:     Warrior | // | Played:   58 hours | Sex:         Male | Guild:      Cleric | // | Age:      19 years | Race:       Human | Castle:       None |	-	+
+1797813178	cmd	DaBotTwo	3	4630	dresden_xmas.are	standing	100	0	-	practice		You have 6 practice sessions left.	-	-
+1797813179	cmd	DaBotTwo	3	4630	dresden_xmas.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1163 (0 of the 300 a day allows earned today).  Bount	-	+
+1797813179	cmd	DaBotTwo	3	4615	dresden_xmas.are	standing	100	0	-	east		Fruit Orchard. //   You have just left the main path and have entered the fruit orchard of the // temple.  There are numerous fruit trees all about.  There are fruit ladden	-	+
+1797813181	cmd	DaBotTwo	3	4624	dresden_xmas.are	standing	100	0	-	south		Temple Garden. //   You are traveling upon a well packed dirt path winding its way among the // various plants of the garden.  You are amazed at all of the colors and shapes	-	+
+1797813182	cmd	DaBotTwo	3	4623	dresden_xmas.are	standing	100	0	-	south		Temple Garden. //   You are traveling upon a well packed dirt path winding its way among the // various plants of the garden.  You are amazed at all of the colors and shapes	-	+
+1797813183	cmd	DaBotTwo	3	4622	dresden_xmas.are	standing	100	0	-	south		Temple Garden. //   You are traveling upon a well packed dirt path winding its way among the // various plants of the garden.  You are amazed at all of the colors and shapes	-	+
+1797813185	cmd	DaBotTwo	3	4619	dresden_xmas.are	standing	100	0	-	south		Garden Entrance. //   The path you are on is made of well packed dirt.  You now approach what looks // like an archway made up entirely of entwined vines. It looks very impressive.	-	+
