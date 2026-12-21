@@ -58547,3 +58547,17 @@
 1797819120	cmd	DaBotTwo	16	40034	dungeon.are	standing	76	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797819122	cmd	DaBotTwo	16	40035	dungeon.are	standing	76	0	-	west		A cave of black ice //   Somewhere ice cracks with a sound like a breaking bone.  Your breath // smokes in the air and freezes on your collar.	-	+
 1797819123	cmd	DaBotTwo	16	40035	dungeon.are	standing	76	0	-	kill	foe	Your slash injures the large, black wolf. // Your slash hits the large, black wolf. // Your slash scratches the large, black wolf.	-	-
+1797819126	cmd	DaBotTwo	16	40035	dungeon.are	fighting	75	0	fight	kick		Your kick scratches the large, black wolf.	-	-
+1797819127	level	DaBotTwo	17	40035	dungeon.are	16	17	W	2	34047	243	(violence)
+1797819127	coin	DaBotTwo	17	40035	dungeon.are	+1	loot	autoloot	corpse of the large, black wolf	8726213327
+1797819127	coin	DaBotTwo	17	40035	dungeon.are	+26	loot	(violence)	corpse of the large, black wolf	8726213353
+1797819128	cmd	DaBotTwo	17	40035	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1797819129	cmd	DaBotTwo	17	40035	dungeon.are	standing	73	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 16 (5/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2713 experience, 145 quest points.	-	+
+1797819129	cmd	DaBotTwo	17	40035	dungeon.are	standing	73	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797819129	cmd	DaBotTwo	17	40035	dungeon.are	standing	73	0	-	practice		armor                1%  bless               75%  blindness           75%   // cause light          1%  cause serious        1%  cure critical       75%   // cure light          75%  cure serious        75%  detect evil         71%  	-	+
+1797819129	cmd	DaBotTwo	17	40036	dungeon.are	standing	73	0	-	west		A cave of packed snow //   Blue light seeps through the ice from somewhere far above.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797819135	refused	DaBotTwo	17	40036	dungeon.are	fighting	62	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797819136	cmd	DaBotTwo	17	40036	dungeon.are	fighting	62	0	fight	cast	'cause serious' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797819136	cmd	DaBotTwo	17	40036	dungeon.are	fighting	62	0	fight	cast	'cause serious'	Your not skilled enough yet, best go practice some more.	-	-
+1797819136	cmd	DaBotTwo	17	40036	dungeon.are	fighting	62	0	fight	cast	'cause light'	Your not skilled enough yet, best go practice some more.	-	-
+1797819136	cmd	DaBotTwo	17	40036	dungeon.are	fighting	62	0	fight	kick		Your kick scratches the cryohydra.	-	-
