@@ -42992,3 +42992,20 @@
 1797868582	cmd	DaBotTwo	53	40024	dungeon.are	standing	100	0	-	north		A Healing Room //   A snake's shed skin, longer than a rope, lies coiled in the corner. // Carved serpents coil along the walls, their eyes set with dull green	-	+
 1797868582	cmd	DaBotTwo	53	40023	dungeon.are	standing	100	0	-	north		A vine-choked corridor //   The air is hot, wet and loud with the drone of insects.  Thick vines hang // from the ceiling, and some of them are moving.	-	+
 1797868583	cmd	DaBotTwo	53	40023	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike *** DEVASTATES *** A towering, black scaled demon!	-	-
+1797868586	cmd	DaBotTwo	53	40023	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES A towering, black scaled demon!	-	-
+1797868589	cmd	DaBotTwo	53	40023	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** A towering, black scaled demon!	-	-
+1797868592	cmd	DaBotTwo	53	40023	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike devastates A towering, black scaled demon!	-	-
+1797868594	cmd	DaBotTwo	53	40023	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike wounds A towering, black scaled demon.	-	-
+1797868597	cmd	DaBotTwo	53	40023	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** A towering, black scaled demon!	-	-
+1797868600	cmd	DaBotTwo	53	40023	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike decimates A towering, black scaled demon!	-	-
+1797868604	cmd	DaBotTwo	53	40023	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike mauls A towering, black scaled demon.	-	-
+1797868607	cmd	DaBotTwo	53	40023	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS A towering, black scaled demon!	-	-
+1797868610	coin	DaBotTwo	53	40023	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	9180202953
+1797868610	coin	DaBotTwo	53	40023	dungeon.are	+106	loot	cast	corpse of A towering, black scaled demon	9180203059
+1797868610	cmd	DaBotTwo	53	40023	dungeon.are	fighting	94	1	fight	cast	'flamestrike'	Your flamestrike devastates A towering, black scaled demon! // A towering, black scaled demon is DEAD!! // You receive 126 experience points.	-	+
+1797868613	cmd	DaBotTwo	53	40023	dungeon.are	standing	94	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 53 (2/22 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 226 experience, 0 quest points.	-	+
+1797868613	cmd	DaBotTwo	53	40022	dungeon.are	standing	94	0	-	north		A hall of painted pillars //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1797868613	cmd	DaBotTwo	53	40022	dungeon.are	standing	94	0	-	north		The guardian demon lunges into your path before you can get away! // You dodge the guardian demon's attack.	-	-
+1797868614	cmd	DaBotTwo	53	40022	dungeon.are	fighting	94	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ the guardian demon!	-	-
+1797868618	cmd	DaBotTwo	53	40022	dungeon.are	fighting	94	0	fight	headsman		The guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797868621	cmd	DaBotTwo	53	40022	dungeon.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // The guardian demon parries your attack.	-	-
