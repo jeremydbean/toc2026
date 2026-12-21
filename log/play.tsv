@@ -55021,3 +55021,26 @@
 1797813457	cmd	DaBotTwo	4	40086	dungeon.are	standing	87	0	-	west		A smiths' shrine //   Bellows the size of a house sag against the wall, their leather cracked. // Slag has run and set in black glassy puddles across the floor.  A shrine	-	+
 1797813458	cmd	DaBotTwo	4	40086	dungeon.are	standing	87	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
 1797813460	cmd	DaBotTwo	4	40068	dungeon.are	standing	87	0	-	east		A collapsed smelting room //   Statues of bearded smiths stand guard in alcoves, hammers raised.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797813461	cmd	DaBotTwo	4	40066	dungeon.are	standing	87	0	-	south		A cart-track tunnel //   Coal dust lies thick on every ledge, printed with heavy boots.  The air // is hot and dry and tastes of iron and old coal smoke.	-	+
+1797813462	cmd	DaBotTwo	4	40065	dungeon.are	standing	87	0	-	south		A furnace-warm passage //   Slag has run and set in black glassy puddles across the floor.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797813464	cmd	DaBotTwo	4	40060	dungeon.are	standing	87	0	-	south		The foot of the forge stair //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Slag has run and set in black glassy puddles across the floor.	-	+
+1797813465	cmd	DaBotTwo	4	40062	dungeon.are	standing	87	0	-	south		A quenching hall //   Rails for ore carts run along the floor and vanish into the dark. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797813466	cmd	DaBotTwo	4	40064	dungeon.are	standing	87	0	-	west		A quenching hall //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797813467	got	DaBotTwo	4	40064	dungeon.are	39826	Plain sandals	armor	4	4	autoloot	corpse of the dwarven miner
+1797813467	coin	DaBotTwo	4	40064	dungeon.are	+1	loot	autoloot	corpse of the dwarven miner	8725045327
+1797813467	coin	DaBotTwo	4	40064	dungeon.are	+2	loot	kill	corpse of the dwarven miner	8725045329
+1797813467	cmd	DaBotTwo	4	40064	dungeon.are	standing	78	1	-	kill	foe	Your slash grazes the dwarven miner. // Your slash grazes the dwarven miner. // The dwarven miner is DEAD!!	-	+
+1797813472	cmd	DaBotTwo	4	40067	dungeon.are	standing	78	0	-	west		A collapsed smelting room //   Half-finished armour hangs on racks, waiting for hands that never came // back.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797813473	cmd	DaBotTwo	4	40067	dungeon.are	standing	78	0	-	kill	foe	Your slash misses the dwarven miner. // Your slash grazes the dwarven miner. // Your slash misses the dwarven miner.	-	-
+1797813475	got	DaBotTwo	4	40067	dungeon.are	39833	a Superior ring	armor	4	8	autoloot	corpse of the dwarven miner
+1797813475	coin	DaBotTwo	4	40067	dungeon.are	+1	loot	autoloot	corpse of the dwarven miner	8725045330
+1797813475	coin	DaBotTwo	4	40067	dungeon.are	+4	loot	(violence)	corpse of the dwarven miner	8725045334
+1797813476	cmd	DaBotTwo	4	40067	dungeon.are	standing	78	0	-	kick		You aren't fighting anyone.	-	-
+1797813476	cmd	DaBotTwo	4	40067	dungeon.are	standing	78	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 3 (13/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3272 experience, 130 quest points.	-	+
+1797813476	cmd	DaBotTwo	4	40067	dungeon.are	standing	78	0	-	wear	'superior ring'	You wear a Superior ring on your left finger.	-	-
+1797813476	cmd	DaBotTwo	4	40081	dungeon.are	standing	78	0	-	north		A slag-run corridor //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Runes of oath and warning are cut deep into the stone above the	-	+
+1797813478	coin	DaBotTwo	4	40081	dungeon.are	+1	loot	autoloot	corpse of the dwarven peon	8725045335
+1797813478	coin	DaBotTwo	4	40081	dungeon.are	+2	loot	kill	corpse of the dwarven peon	8725045337
+1797813478	cmd	DaBotTwo	4	40081	dungeon.are	standing	78	1	-	kill	foe	Your slash scratches the dwarven peon. // Your slash scratches the dwarven peon. // Your slash grazes the dwarven peon.	-	+
+1797813482	cmd	DaBotTwo	4	40082	dungeon.are	standing	78	0	-	west		Poison gas! <cough> <cough> <choke> // Your poison misses you. // A gallery of iron statues	-	+
+1797813483	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
