@@ -38119,3 +38119,28 @@
 1797850563	coin	DaBotTwo	49	40065	dungeon.are	+94	loot	(violence)	corpse of a hellhound	8836747840
 1797850565	cmd	DaBotTwo	49	40065	dungeon.are	standing	75	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 48 (3/22 cleared), 206 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1797850565	cmd	DaBotTwo	49	40065	dungeon.are	standing	75	0	-	kill	foe	The hellhound dodges your attack. // The hellhound dodges your attack. // The hellhound dodges your attack.	-	+
+1797850568	skill	DaBotTwo	49	40065	dungeon.are	kick	98	99	success	kick
+1797850568	cmd	DaBotTwo	49	40065	dungeon.are	fighting	76	0	fight	kick		Your kick hits the hellhound. // You have become better at kick!	-	-
+1797850570	cmd	DaBotTwo	49	40065	dungeon.are	fighting	76	0	fight	headsman		The hellhound is not weak enough yet for the headsman's blow.	-	-
+1797850572	cmd	DaBotTwo	49	40065	dungeon.are	fighting	76	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797850575	cmd	DaBotTwo	49	40065	dungeon.are	fighting	77	0	fight	kick		Your kick mauls the hellhound.	-	-
+1797850579	cmd	DaBotTwo	49	40065	dungeon.are	fighting	78	0	fight	kick		Your kick wounds the hellhound.	-	-
+1797850582	coin	DaBotTwo	49	40065	dungeon.are	+1	loot	autoloot	corpse of the hellhound	8836747841
+1797850582	coin	DaBotTwo	49	40065	dungeon.are	+92	loot	headsman	corpse of the hellhound	8836747933
+1797850582	cmd	DaBotTwo	49	40065	dungeon.are	fighting	76	1	fight	headsman		You raise your weapon high over the hellhound... // Your headsman's blow ^^^ DESTROYS ^^^ the hellhound! // The hellhound is DEAD!!	-	+
+1797850585	cmd	DaBotTwo	49	40065	dungeon.are	standing	76	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 48 (4/22 cleared), 205 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797850585	cmd	DaBotTwo	49	40066	dungeon.are	standing	76	0	-	east		A hall of black glass //   Old chains hang from the walls, their links fused together by heat.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797850585	cmd	DaBotTwo	49	40066	dungeon.are	standing	76	0	-	kill	foe	Your slash decimates the Great Red Dragon! // The Great Red Dragon parries your attack. // Your slash DISEMBOWELS the Great Red Dragon!	-	-
+1797850588	cmd	DaBotTwo	49	40066	dungeon.are	fighting	77	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797850590	cmd	DaBotTwo	49	40066	dungeon.are	fighting	77	0	fight	kick		Your kick devastates the Great Red Dragon!	-	-
+1797850593	cmd	DaBotTwo	49	40066	dungeon.are	fighting	78	0	fight	kick		Your kick scratches the Great Red Dragon.	-	-
+1797850596	cmd	DaBotTwo	49	40066	dungeon.are	fighting	78	0	fight	headsman		Your headsman's blow misses the Great Red Dragon.	-	-
+1797850602	got	DaBotTwo	49	40066	dungeon.are	39837	a draught of deep healing	potion	49	374997	autoloot	corpse of the Great Red Dragon
+1797850602	coin	DaBotTwo	49	40066	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	8836747934
+1797850602	coin	DaBotTwo	49	40066	dungeon.are	+88	loot	(violence)	corpse of the Great Red Dragon	8836748022
+1797850602	cmd	DaBotTwo	49	40066	dungeon.are	standing	76	0	-	sweep		You are too tired to sweep your weapon round.	-	-
+1797850602	cmd	DaBotTwo	49	40066	dungeon.are	standing	76	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 48 (5/22 cleared), 205 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797850603	cmd	DaBotTwo	49	40067	dungeon.are	standing	76	0	-	north		A chamber of cracked basalt //   Every so often the floor trembles, and dust sifts down.  The stone // underfoot is warm, and in places hot to the touch.	-	+
+1797850605	cmd	DaBotTwo	49	40067	dungeon.are	standing	76	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Scorched Giant! // A Scorched Giant dodges your attack. // Your slash grazes A Scorched Giant.	-	-
+1797850607	cmd	DaBotTwo	49	40067	dungeon.are	fighting	74	0	fight	kick		Your kick decimates A Scorched Giant!	-	-
+1797850610	cmd	DaBotTwo	49	40067	dungeon.are	fighting	76	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
