@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797820855
+LogO 1797820926
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 219635
+Plyd 219706
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 41 249 21
-MeleeRatio 1144 249
+SkillDamage 45 250 21
+MeleeRatio 1144 250
 Scro 22
 Room 39800
 Dungeon 172 1797821212 20807 760 577
@@ -85,19 +85,19 @@ DMastery forge 5
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  492 690 1017 1360 525 544
+HMV  433 690 1012 1360 535 544
 NewGold 77
 NewPlat 8729
-NewCopp 487
+NewCopp 524
 NewSilv 14
 BankCP 0
-IntTime 1797734458
+IntTime 1797820858
 IntTotal 0
 Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3158
+AchKills 3159
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797820855
+LastOut  1797820926
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6272
-Exp  42447
+Exp  42553
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -235,9 +235,9 @@ Trai 2
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -2
+Save  -4
 Alig  -796
-Hit   4
+Hit   6
 Dam   11
 ACs 44 44 44 44
 Attr 15 13 13 13 13 8
@@ -297,7 +297,7 @@ Sk 76 'parry'
 Sk 75 'rescue'
 Sk 80 'second attack'
 Sk 75 'stealth'
-Sk 1 'scrolls'
+Sk 2 'scrolls'
 Sk 75 'staves'
 Sk 100 'recall'
 Sk 1 'provoke'
@@ -314,9 +314,11 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'infravision'  15  23   0   0        512          0
-AffD 'haste'  10  59   1   2    2097152          0
-AffD 'sanctuary'   2  59   0   0        128          0
+AffD 'bless'  21  26  -2  24          0          0
+AffD 'bless'  21  26   2  18          0          0
+AffD 'infravision'  15  22   0   0        512          0
+AffD 'haste'  10  58   1   2    2097152          0
+AffD 'sanctuary'   2  58   0   0        128          0
 End
 
 #O
@@ -481,7 +483,7 @@ Cost 3214260
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 318 -1 4 0 0 0
+Affect -1 35 -1 4 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 35 -1 0 0 32 0
