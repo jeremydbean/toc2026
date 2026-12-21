@@ -40482,3 +40482,17 @@
 1797860377	cmd	DaBotTwo	51	40061	dungeon.are	standing	100	0	-	south		A forgotten shrine //   The smell of stale ale and old sweat hangs heavy in the air.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.  A	-	+
 1797860378	cmd	DaBotTwo	51	40061	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
 1797860379	cmd	DaBotTwo	51	40071	dungeon.are	standing	100	0	-	south		A guardroom //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797860381	cmd	DaBotTwo	51	40071	dungeon.are	standing	100	0	-	cast	'energy drain' foe	You lost your concentration. // You dodge The Lookout's attack.	-	-
+1797860383	cmd	DaBotTwo	51	40071	dungeon.are	fighting	98	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain mauls The Lookout.	-	-
+1797860386	cmd	DaBotTwo	51	40071	dungeon.are	fighting	99	0	fight	cast	'energy drain'		-	-
+1797860389	cmd	DaBotTwo	51	40071	dungeon.are	fighting	99	0	fight	cast	'energy drain'		-	-
+1797860392	cmd	DaBotTwo	51	40071	dungeon.are	fighting	100	0	fight	cast	'energy drain'		-	-
+1797860395	cmd	DaBotTwo	51	40071	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ The Lookout!	-	-
+1797860398	coin	DaBotTwo	51	40071	dungeon.are	+1	loot	autoloot	corpse of The Lookout	9014476343
+1797860398	coin	DaBotTwo	51	40071	dungeon.are	+100	loot	cast	corpse of The Lookout	9014476443
+1797860398	cmd	DaBotTwo	51	40071	dungeon.are	fighting	99	1	fight	cast	'flamestrike'	Your flamestrike wounds The Lookout. // The Lookout is DEAD!! // You receive 126 experience points.	-	+
+1797860401	cmd	DaBotTwo	51	40071	dungeon.are	standing	99	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 51 (1/19 cleared), 183 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 4690 experience, 38 quest points.	-	+
+1797860402	cmd	DaBotTwo	51	40072	dungeon.are	standing	99	0	-	east		A Healing Room //   Rusty manacles hang from a ring in the wall above a pile of straw.  The // smell of stale ale and old sweat hangs heavy in the air.  This is a	-	+
+1797860402	cmd	DaBotTwo	51	40072	dungeon.are	standing	99	0	-	fill	skin spring	Your container is full.	-	-
+1797860403	cmd	DaBotTwo	51	40073	dungeon.are	standing	99	0	-	east		A rigged corridor //   Arrow slits look out onto nothing but rock and darkness.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  Tripwires	-	+
+1797860404	cmd	DaBotTwo	51	40073	dungeon.are	standing	98	0	-	cast	'flamestrike' foe	Your flamestrike mauls the warrior-woman.	-	-
