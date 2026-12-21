@@ -42398,3 +42398,26 @@
 1797866538	cmd	DaBotTwo	52	40068	dungeon.are	standing	97	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 52 (5/16 cleared), 227 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
 1797866539	cmd	DaBotTwo	52	40068	dungeon.are	standing	97	0	-	kill	foe	Your slash DISMEMBERS The angry pirate! // The angry pirate dodges your attack. // The angry pirate parries your attack.	-	+
 1797866541	cmd	DaBotTwo	52	40068	dungeon.are	fighting	98	0	fight	kick		Your kick decimates The angry pirate!	-	-
+1797866544	cmd	DaBotTwo	52	40068	dungeon.are	fighting	99	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797866546	got	DaBotTwo	52	40068	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of The angry pirate
+1797866546	coin	DaBotTwo	52	40068	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	9065939518
+1797866546	coin	DaBotTwo	52	40068	dungeon.are	+96	loot	(violence)	corpse of The angry pirate	9065939614
+1797866550	cmd	DaBotTwo	52	40068	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 52 (6/16 cleared), 226 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797866550	cmd	DaBotTwo	52	40069	dungeon.are	standing	100	0	-	east		A barracks of filthy cots //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797866551	cmd	DaBotTwo	52	40070	dungeon.are	standing	100	0	-	east		A watch post //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797866552	cmd	DaBotTwo	52	40070	dungeon.are	standing	100	0	-	kill	foe	Your slash === OBLITERATES === the warrior-woman! // The warrior-woman parries your attack. // The warrior-woman parries your attack.	-	-
+1797866555	cmd	DaBotTwo	52	40070	dungeon.are	fighting	100	0	fight	headsman		The warrior-woman is not weak enough yet for the headsman's blow.	-	-
+1797866557	cmd	DaBotTwo	52	40070	dungeon.are	fighting	99	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797866560	cmd	DaBotTwo	52	40070	dungeon.are	fighting	98	0	fight	kick		Your kick decimates the warrior-woman!	-	-
+1797866561	got	DaBotTwo	52	40070	dungeon.are	39831	a Rusted sash	armor	52	14060904	autoloot	corpse of the warrior-woman
+1797866561	coin	DaBotTwo	52	40070	dungeon.are	+1	loot	autoloot	corpse of the warrior-woman	9065939615
+1797866561	coin	DaBotTwo	52	40070	dungeon.are	+98	loot	(violence)	corpse of the warrior-woman	9065939713
+1797866563	cmd	DaBotTwo	52	40070	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 52 (7/16 cleared), 226 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797866563	cmd	DaBotTwo	52	40070	dungeon.are	standing	98	0	-	kill	foe	Your slash MUTILATES the warrior-woman! // The warrior-woman dodges your attack. // Your slash *** DEMOLISHES *** the warrior-woman!	-	+
+1797866566	cmd	DaBotTwo	52	40070	dungeon.are	fighting	99	0	fight	kick		Your kick maims the warrior-woman!	-	-
+1797866568	cmd	DaBotTwo	52	40070	dungeon.are	fighting	99	0	fight	headsman		The warrior-woman is not weak enough yet for the headsman's blow.	-	-
+1797866571	cmd	DaBotTwo	52	40070	dungeon.are	fighting	100	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797866574	cmd	DaBotTwo	52	40070	dungeon.are	fighting	100	0	fight	kick		Your kick injures the warrior-woman.	-	-
+1797866577	cmd	DaBotTwo	52	40070	dungeon.are	fighting	100	0	fight	kick		Your kick MUTILATES the warrior-woman!	-	-
+1797866580	cmd	DaBotTwo	52	40070	dungeon.are	fighting	100	0	fight	headsman		The warrior-woman is not weak enough yet for the headsman's blow.	-	-
+1797866583	cmd	DaBotTwo	52	40070	dungeon.are	fighting	100	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
