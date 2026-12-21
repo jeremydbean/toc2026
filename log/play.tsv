@@ -40079,3 +40079,26 @@
 1797857656	cmd	DaBotTwo	51	40034	dungeon.are	fighting	87	0	fight	sweep		You sweep your weapon round at every foe! // Your slash injures The sleepy pirate.	-	-
 1797857657	coin	DaBotTwo	51	40034	dungeon.are	+1	loot	autoloot	corpse of The sleepy pirate	8973104661
 1797857657	coin	DaBotTwo	51	40034	dungeon.are	+94	loot	(violence)	corpse of The sleepy pirate	8973104755
+1797857661	cmd	DaBotTwo	51	40034	dungeon.are	standing	88	0	-	kick		You aren't fighting anyone.	-	-
+1797857662	cmd	DaBotTwo	51	40034	dungeon.are	standing	88	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 51 (3/19 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 2513 experience, 16 quest points.	-	+
+1797857662	cmd	DaBotTwo	51	40035	dungeon.are	standing	88	0	-	west		A guardroom //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Rusty manacles hang from a ring in the wall above a pile of	-	+
+1797857662	cmd	DaBotTwo	51	40035	dungeon.are	standing	88	0	-	kill	foe	The bucaneer dodges your attack. // The bucaneer parries your attack. // The bucaneer parries your attack.	-	-
+1797857665	cmd	DaBotTwo	51	40035	dungeon.are	fighting	88	0	fight	headsman		The bucaneer is not weak enough yet for the headsman's blow.	-	-
+1797857667	cmd	DaBotTwo	51	40035	dungeon.are	fighting	89	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857670	cmd	DaBotTwo	51	40035	dungeon.are	fighting	89	0	fight	kick		Your kick scratches The bucaneer.	-	-
+1797857673	cmd	DaBotTwo	51	40035	dungeon.are	fighting	90	0	fight	kick		Your kick hits The bucaneer.	-	-
+1797857677	cmd	DaBotTwo	51	40035	dungeon.are	fighting	88	0	fight	headsman		The bucaneer is not weak enough yet for the headsman's blow.	-	-
+1797857680	cmd	DaBotTwo	51	40035	dungeon.are	fighting	88	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857683	cmd	DaBotTwo	51	40035	dungeon.are	fighting	86	0	fight	kick		Your kick hits The bucaneer.	-	-
+1797857686	cmd	DaBotTwo	51	40035	dungeon.are	fighting	86	0	fight	kick		Your kick wounds The bucaneer.	-	-
+1797857689	cmd	DaBotTwo	51	40035	dungeon.are	fighting	84	0	fight	headsman		Your headsman's blow misses The bucaneer.	-	-
+1797857695	cmd	DaBotTwo	51	40035	dungeon.are	fighting	79	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857696	coin	DaBotTwo	51	40035	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	8973104756
+1797857696	coin	DaBotTwo	51	40035	dungeon.are	+102	loot	(violence)	corpse of The bucaneer	8973104858
+1797857696	cmd	DaBotTwo	51	40035	dungeon.are	standing	77	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 51 (4/19 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 2660 experience, 16 quest points.	-	+
+1797857697	got	DaBotTwo	51	40035	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797857697	cmd	DaBotTwo	51	40035	dungeon.are	standing	77	0	-	get	key	You get a tarnished vault key.	-	-
+1797857698	cmd	DaBotTwo	51	40040	dungeon.are	standing	77	0	-	south		A rough-cut stair landing //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797857699	cmd	DaBotTwo	51	40040	dungeon.are	standing	77	0	-	kill	foe	A champion insane lieutenant parries your attack. // A champion insane lieutenant parries your attack. // Your slash DISEMBOWELS a champion insane lieutenant!	-	+
+1797857702	cmd	DaBotTwo	51	40040	dungeon.are	fighting	78	0	fight	kick		Your kick MASSACRES a champion insane lieutenant!	-	-
+1797857705	cmd	DaBotTwo	51	40040	dungeon.are	fighting	78	0	fight	headsman		A champion insane lieutenant is not weak enough yet for the headsman's blow.	-	-
