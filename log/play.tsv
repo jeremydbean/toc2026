@@ -32586,3 +32586,35 @@
 1797825181	skill	DaBotTwo	32	40052	dungeon.are	flamestrike	79	80	mistake	cast
 1797825181	cmd	DaBotTwo	32	40052	dungeon.are	fighting	91	0	fight	cast	'flamestrike'	You lost your concentration. // You learn from your mistakes, and your flamestrike skill improves.	-	-
 1797825184	cmd	DaBotTwo	32	40052	dungeon.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike decimates Gorrim the Ever-Watching!	-	-
+1797825187	cmd	DaBotTwo	32	40052	dungeon.are	fighting	88	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES Gorrim the Ever-Watching!	-	-
+1797825190	cmd	DaBotTwo	32	40052	dungeon.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike injures Gorrim the Ever-Watching.	-	-
+1797825193	cmd	DaBotTwo	32	40052	dungeon.are	fighting	89	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797825196	skill	DaBotTwo	32	40052	dungeon.are	flamestrike	80	81	mistake	cast
+1797825196	cmd	DaBotTwo	32	40052	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	You lost your concentration. // You learn from your mistakes, and your flamestrike skill improves.	-	-
+1797825199	cmd	DaBotTwo	32	40052	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike decimates Gorrim the Ever-Watching!	-	-
+1797825203	cmd	DaBotTwo	32	40052	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES Gorrim the Ever-Watching!	-	-
+1797825206	cmd	DaBotTwo	32	40052	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** Gorrim the Ever-Watching!	-	-
+1797825209	cmd	DaBotTwo	32	40052	dungeon.are	fighting	89	0	fight	time		It is 11 o'clock pm, Day of the Bull, 22nd the Month of the Grand Struggle. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 03:53:29 2026	-	+
+1797825209	cmd	DaBotTwo	32	40052	dungeon.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike injures Gorrim the Ever-Watching.	-	-
+1797825212	cmd	DaBotTwo	32	40052	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES Gorrim the Ever-Watching!	-	-
+1797825212	got	DaBotTwo	32	40052	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Gorrim the Ever-Watching
+1797825212	got	DaBotTwo	32	40052	dungeon.are	39831	a Plain girdle	armor	32	489792	autoloot	corpse of Gorrim the Ever-Watching
+1797825212	coin	DaBotTwo	32	40052	dungeon.are	+2	loot	autoloot	corpse of Gorrim the Ever-Watching	8760851853
+1797825212	coin	DaBotTwo	32	40052	dungeon.are	+62	loot	(violence)	corpse of Gorrim the Ever-Watching	8760851915
+1797825215	cmd	DaBotTwo	32	40052	dungeon.are	standing	90	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 31 (14/19 cleared), 233 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // The stair down is right here: go DOWN.	-	+
+1797825215	cmd	DaBotTwo	32	40060	dungeon.are	standing	90	0	-	down		Found for you: Grimbrace vambraces. // Upgrade: -2% toughness over sleeves of the Oak (+1 hidden). // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797825215	cmd	DaBotTwo	32	40060	dungeon.are	standing	90	0	-	wear	'grimbrace vambraces'	You do not have that item.	-	-
+1797825217	cmd	DaBotTwo	32	40060	dungeon.are	standing	90	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797825218	cmd	DaBotTwo	32	40061	dungeon.are	standing	90	0	-	east		A low vaulted crypt //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797825220	cmd	DaBotTwo	32	40061	dungeon.are	standing	90	0	-	cast	'cause serious' foe	Your spell grazes a Shadow Daemon.	-	-
+1797825223	cmd	DaBotTwo	32	40061	dungeon.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // A Shadow Daemon parries your attack.	-	-
+1797825224	got	DaBotTwo	32	40061	dungeon.are	39830	Grimmantle, a mantle	armor	32	1959168	autoloot	corpse of a Shadow Daemon
+1797825224	coin	DaBotTwo	32	40061	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	8760851916
+1797825224	coin	DaBotTwo	32	40061	dungeon.are	+58	loot	(violence)	corpse of a Shadow Daemon	8760851974
+1797825229	cmd	DaBotTwo	32	40061	dungeon.are	standing	89	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 32 (1/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 5601 experience, 238 quest points.	-	+
+1797825229	got	DaBotTwo	32	40061	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797825229	cmd	DaBotTwo	32	40061	dungeon.are	standing	89	0	-	get	key	You get a tarnished vault key.	-	-
+1797825229	cmd	DaBotTwo	32	40061	dungeon.are	standing	89	0	-	recite	sight 'grimmantle mantle'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 strength. // Grimmantle, a mantle	-	+
+1797825235	cmd	DaBotTwo	32	40061	dungeon.are	standing	90	0	-	compare	'grimmantle mantle'	A) Grimmantle, a mantle -- Rare, item level 32 // B) Bonemantle, a cloak -- Rare, item level 24 (worn) //                        A            B	-	+
+1797825235	cmd	DaBotTwo	32	40062	dungeon.are	standing	90	0	-	east		A narrow burial passage //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797825237	cmd	DaBotTwo	32	40062	dungeon.are	standing	90	0	-	kill	foe	The banshee parries your attack. // Your slash *** DEMOLISHES *** the banshee! // Your slash ^^^ DESTROYS ^^^ the banshee!	-	+

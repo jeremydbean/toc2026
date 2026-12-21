@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797825153
+LogO 1797825232
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 223933
+Plyd 224012
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 221 421 32
-MeleeRatio 1219 421
+SkillDamage 210 426 32
+MeleeRatio 1442 426
 Scro 22
 Room 39800
 Dungeon 175 1797825987 20807 760 577
@@ -85,10 +85,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 5
 DMastery void 4
-HMV  771 857 316 1934 552 632
+HMV  778 857 7 1934 531 632
 NewGold 185
 NewPlat 8759
-NewCopp 1066
+NewCopp 1374
 NewSilv 6
 BankCP 0
 IntTime 1797820858
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3336
+AchKills 3341
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797825153
+LastOut  1797825232
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -199,8 +199,8 @@ SesKill  250
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 7543
-Exp  64410
+QuestPnts 7645
+Exp  65337
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -267,7 +267,7 @@ Sk 75 'curse'
 Sk 75 'detect evil'
 Sk 75 'detect good'
 Sk 1 'energy drain'
-Sk 79 'flamestrike'
+Sk 81 'flamestrike'
 Sk 1 'heal'
 Sk 1 'holy word'
 Sk 75 'identify'
@@ -318,47 +318,47 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'giant strength'  30   7   3  19          0          0
-AffD 'giant strength'  31   7   2   1          0          0
-AffD 'stone skin'  29   3 -39  17          0          0
-AffD 'empower'  26  21  50  16          0          0
-AffD 'empower'  27  21 -100  17          0          0
-AffD 'empower'  28  21  20  19          0          0
-AffD 'empower'  27  21  20  18          0          0
-AffD 'empower'  26  21  15   5          0          0
-AffD 'empower'  27  21  11   2          0          0
-AffD 'empower'  26  21  15   4          0          0
-AffD 'empower'  25  21  15   3          0          0
-AffD 'divine protection'  28  21   0   0          0       4096
-AffD 'fire shield'  27  21   0   0          0          8
-AffD 'protection evil'  27  21   0   0       8192          0
-AffD 'pass door'  27  21   0   0    1048576          0
-AffD 'fly'  26  21   0   0     524288          0
-AffD 'haste'  28  57   4   2    2097152          0
-AffD 'sanctuary'  28  57   0   0        128          0
-AffD 'empower'  27  21   0   0          0          0
-AffD 'shroud'  66  21 -35  17          0          0
-AffD 'power gloves'  68  21  14  19          0          0
-AffD 'detect evil'  69  21   0   0          4          0
-AffD 'detect good'  68  21   0   0          0          2
-AffD 'detect magic'  68  21   0   0         16          0
-AffD 'detect hidden'  67  21   0   0         32          0
-AffD 'detect invis'  69  21   0   0          8          0
-AffD 'frenzy'  70  21 110  17          0          0
-AffD 'frenzy'  68  21  11  19          0          0
-AffD 'frenzy'  66  21  11  18          0          0
-AffD 'divine protection'  67  21   0   0          0       4096
-AffD 'fire shield'  69  21   0   0          0          8
-AffD 'protection evil'  67  21   0   0       8192          0
-AffD 'pass door'  66  21   0   0    1048576          0
-AffD 'fly'  67  21   0   0     524288          0
-AffD 'shield'  69  21 -20  17          0          0
-AffD 'bless'  69  21  -8  24          0          0
-AffD 'bless'  69  21   8  18          0          0
-AffD 'armor'  67  21 -20  17          0          0
-AffD 'haste'  22  57   2   2    2097152          0
-AffD 'infravision'  15  21   0   0        512          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'giant strength'  30   6   3  19          0          0
+AffD 'giant strength'  31   6   2   1          0          0
+AffD 'stone skin'  29   2 -39  17          0          0
+AffD 'empower'  26  20  50  16          0          0
+AffD 'empower'  27  20 -100  17          0          0
+AffD 'empower'  28  20  20  19          0          0
+AffD 'empower'  27  20  20  18          0          0
+AffD 'empower'  26  20  15   5          0          0
+AffD 'empower'  27  20  11   2          0          0
+AffD 'empower'  26  20  15   4          0          0
+AffD 'empower'  25  20  15   3          0          0
+AffD 'divine protection'  28  20   0   0          0       4096
+AffD 'fire shield'  27  20   0   0          0          8
+AffD 'protection evil'  27  20   0   0       8192          0
+AffD 'pass door'  27  20   0   0    1048576          0
+AffD 'fly'  26  20   0   0     524288          0
+AffD 'haste'  28  59   4   2    2097152          0
+AffD 'sanctuary'  28  59   0   0        128          0
+AffD 'empower'  27  20   0   0          0          0
+AffD 'shroud'  66  20 -35  17          0          0
+AffD 'power gloves'  68  20  14  19          0          0
+AffD 'detect evil'  68  20   0   0          4          0
+AffD 'detect good'  68  20   0   0          0          2
+AffD 'detect magic'  68  20   0   0         16          0
+AffD 'detect hidden'  67  20   0   0         32          0
+AffD 'detect invis'  69  20   0   0          8          0
+AffD 'frenzy'  70  20 110  17          0          0
+AffD 'frenzy'  68  20  11  19          0          0
+AffD 'frenzy'  66  20  11  18          0          0
+AffD 'divine protection'  67  20   0   0          0       4096
+AffD 'fire shield'  68  20   0   0          0          8
+AffD 'protection evil'  67  20   0   0       8192          0
+AffD 'pass door'  66  20   0   0    1048576          0
+AffD 'fly'  67  20   0   0     524288          0
+AffD 'shield'  69  20 -20  17          0          0
+AffD 'bless'  68  20  -8  24          0          0
+AffD 'bless'  69  20   8  18          0          0
+AffD 'armor'  67  20 -20  17          0          0
+AffD 'haste'  22  59   2   2    2097152          0
+AffD 'infravision'  15  20   0   0        512          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -2326,21 +2326,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  27
-Cost 137808
-Cond 100
-Repd 0
-Val  27 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2619,6 +2604,63 @@ Val  4 4 4 4 0
 ExDe fine bracer common provenance~ a Fine bracer, item level 31.
 Quality: common; made for a warrior.
 Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825026000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  32
+Cost 244896
+Cond 100
+Repd 0
+Val  32 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name plain girdle common~
+ShD  a Plain girdle~
+Desc A Plain girdle lies here.~
+Wear -1
+Lev  32
+Cost 489792
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe plain girdle common provenance~ a Plain girdle, item level 32.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825212000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name grimmantle mantle rare~
+ShD  Grimmantle, a mantle~
+Desc Grimmantle, a mantle lies here.~
+ExtF 64
+Wear -1
+Lev  32
+Cost 1959168
+Cond 100
+Repd 0
+Affect -1 32 -1 1 1 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 32 -1 2 1 0 0
+Affect -1 32 -1 -7 17 0 0
+Affect -1 32 -1 1 2 0 0
+Affect -1 32 -1 2 18 0 0
+ExDe grimmantle mantle rare provenance~ Grimmantle, a mantle, item level 32.
+Quality: rare; made for a warrior.
+Found by DaBotTwo on floor 3 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825224000.
 ~
 End
 
