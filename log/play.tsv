@@ -42336,3 +42336,22 @@
 1797866420	cmd	DaBotTwo	52	40061	dungeon.are	fighting	83	0	fight	headsman		The warrior-woman is not weak enough yet for the headsman's blow.	-	-
 1797866422	cmd	DaBotTwo	52	40061	dungeon.are	fighting	84	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797866425	cmd	DaBotTwo	52	40061	dungeon.are	fighting	84	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1797866428	cmd	DaBotTwo	52	40061	dungeon.are	fighting	85	0	fight	kick		Your kick mauls the warrior-woman.	-	-
+1797866431	cmd	DaBotTwo	52	40061	dungeon.are	fighting	85	0	fight	headsman		The warrior-woman is not weak enough yet for the headsman's blow.	-	-
+1797866434	cmd	DaBotTwo	52	40061	dungeon.are	fighting	85	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797866435	got	DaBotTwo	52	40061	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of the warrior-woman
+1797866435	coin	DaBotTwo	52	40061	dungeon.are	+1	loot	autoloot	corpse of the warrior-woman	9065939017
+1797866435	coin	DaBotTwo	52	40061	dungeon.are	+100	loot	(violence)	corpse of the warrior-woman	9065939117
+1797866440	cmd	DaBotTwo	52	40061	dungeon.are	standing	86	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 52 (1/16 cleared), 228 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797866440	cmd	DaBotTwo	52	40062	dungeon.are	standing	86	0	-	east		A Healing Room //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Rusty manacles hang from a ring in the wall above a pile of straw.  This	-	+
+1797866441	cmd	DaBotTwo	52	40062	dungeon.are	standing	86	0	-	east		Alas, you cannot go that way.	-	-
+1797866442	cmd	DaBotTwo	52	40062	dungeon.are	standing	86	0	-	fill	skin spring	Your container is full.	-	-
+1797866443	cmd	DaBotTwo	52	40063	dungeon.are	standing	86	0	-	south		A torchlit tunnel //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.	-	+
+1797866444	cmd	DaBotTwo	52	40066	dungeon.are	standing	86	0	-	east		A guardroom //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797866445	cmd	DaBotTwo	52	40066	dungeon.are	standing	86	0	-	kill	foe	The angry pirate parries your attack. // Your slash *** DEVASTATES *** The angry pirate! // The angry pirate parries your attack.	-	-
+1797866448	cmd	DaBotTwo	52	40066	dungeon.are	fighting	87	0	fight	headsman		The angry pirate is not weak enough yet for the headsman's blow.	-	-
+1797866450	cmd	DaBotTwo	52	40066	dungeon.are	fighting	87	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797866453	cmd	DaBotTwo	52	40066	dungeon.are	fighting	87	0	fight	kick		Your kick grazes The angry pirate.	-	-
+1797866456	cmd	DaBotTwo	52	40066	dungeon.are	fighting	87	0	fight	kick		Your kick devastates The angry pirate!	-	-
+1797866459	cmd	DaBotTwo	52	40066	dungeon.are	fighting	86	0	fight	headsman		The angry pirate is not weak enough yet for the headsman's blow.	-	-
+1797866463	cmd	DaBotTwo	52	40066	dungeon.are	fighting	86	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
