@@ -31255,3 +31255,50 @@
 1797823285	cmd	DaBotTwo	26	39800	dungeon.are	standing	85	0	-	compare	'moth-eaten scourge'	A) a Moth-eaten scourge -- Junk, item level 24 // B) a Plain broadsword -- Common, item level 25 (worn) //                        A            B	-	+
 1797823287	cmd	DaBotTwo	26	39800	dungeon.are	standing	85	0	-	compare	'fine armguards'	A) Fine armguards -- Common, item level 24 // B) sleeves of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
 1797823288	cmd	DaBotTwo	26	39800	dungeon.are	standing	85	0	-	compare	'keen cloak draga'	A) a Keen cloak of Draga -- Magic, item level 24 // B) Bonemantle, a cloak -- Rare, item level 24 (worn) //                        A            B	-	+
+1797823290	cmd	DaBotTwo	26	39800	dungeon.are	standing	85	0	-	compare	'cracked cloak'	A) a Cracked cloak -- Junk, item level 23 // B) Bonemantle, a cloak -- Rare, item level 24 (worn) //                        A            B	-	+
+1797823291	cmd	DaBotTwo	26	39800	dungeon.are	standing	85	0	-	compare	'grim cloak'	A) a Grim cloak -- Magic, item level 14 // B) Bonemantle, a cloak -- Rare, item level 24 (worn) //                        A            B	-	+
+1797823293	cmd	DaBotTwo	26	39800	dungeon.are	standing	85	0	-	compare	'belt draga'	A) a belt of Draga -- Magic, item level 4 // B) a Grim belt -- Magic, item level 25 (worn) //                        A            B	-	+
+1797823294	cmd	DaBotTwo	26	39800	dungeon.are	standing	85	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39834	a pendant of Draga	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39827	Sturdy gloves	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39833	a Lucky band	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39834	a Plain amulet	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39827	Plain gloves	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39829	a Keen kite shield of Valhalla	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39834	a Sound pendant	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39825	Stout greaves of Valhalla	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39832	a Plain cuff	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39820	a Plain sabre	type=weapon level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39826	Rusted boots	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39825	Cracked legguards	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39830	a cloak of the Bear	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39820	a Moth-eaten scourge	type=weapon level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39828	Fine armguards	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39830	a Keen cloak of Draga	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39830	a Cracked cloak	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	got	DaBotTwo	26	39800	dungeon.are	39902	a cut ruby	treasure	12	183744	salvage	-
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39829	a Sound shield	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	got	DaBotTwo	26	39800	dungeon.are	39951	a flawed gloomstone	treasure	6	1224	salvage	-
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39820	a shortsword of Valhalla	type=weapon level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39830	a Grim cloak	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39831	a belt of Draga	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797823295	coin	DaBotTwo	26	39800	dungeon.are	+6328968	other	salvage	-	8746883028
+1797823295	cmd	DaBotTwo	26	39800	dungeon.are	standing	85	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a cut ruby, a flawed gloomstone. // 21 pieces: 6p 32g 89s 68c.	-	-
+1797823295	coin	DaBotTwo	26	39800	dungeon.are	-888096	spent	combine	-	8745994932
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797823295	item	DaBotTwo	26	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797823295	got	DaBotTwo	26	39800	dungeon.are	39903	a clear ruby	treasure	18	367488	combine	-
+1797823295	cmd	DaBotTwo	26	39800	dungeon.are	standing	85	0	-	combine	all ruby	You pay Mirabel 88g 80s 96c, and she works down the tray: //   3 flawed rubies into a cut ruby //   3 cut rubies into a clear ruby	-	-
+1797823296	state	DaBotTwo	26	39800	dungeon.are	lvl=26 hp=652/765 mana=1187/1618 mv=584/584 align=-796 exp=52808 coin=8745994932 bank=0 qp=6885 prac=12 train=3 stash=2/50 remorts=2
+1797823296	cmd	DaBotTwo	26	39800	dungeon.are	standing	85	0	-	score		| Name:     DaBotTwo | Level:           26 | Class:     Warrior | // | Played:   61 hours | Sex:           Male | Guild:      Cleric | // | Age:      20 years | Race:         Human | Castle:       None |	-	+
+1797823296	cmd	DaBotTwo	26	39800	dungeon.are	standing	85	0	-	practice		aid                 36%  armor                1%  bless               75%   // blindness           75%  cause critical       1%  cause light          1%   // cause serious        1%  cure critical       75%  cure light          75%  	-	+
+1797823298	cmd	DaBotTwo	26	39800	dungeon.are	standing	85	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797823298	area	DaBotTwo	26	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1287	walkto
+1797823307	cmd	DaBotTwo	26	2490	dresden_xmas.are	standing	85	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // war cry            3     	-	+
+1797823308	cmd	DaBotTwo	26	2490	dresden_xmas.are	standing	85	0	-	gain	war cry	The dwarven blacksmith trains you in the art of war cry.	-	-
+1797823309	cmd	DaBotTwo	26	2490	dresden_xmas.are	standing	85	0	-	practice		shield block        80%  parry               78%  kick                93%   // rescue              75%  disarm              75%  infravision         75%   // provoke             75%  hamstring           75%  stealth             75%  	-	+
+1797823311	cmd	DaBotTwo	26	2490	dresden_xmas.are	standing	85	0	-	walkto	grill	You set off for Grill the missionary of breas (Temple of Breas), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797823324	cmd	DaBotTwo	26	4605	dresden_xmas.are	standing	85	0	-	practice		cure light          75%  cure serious        75%  cure critical       75%   // bless               75%  mana convert        75%  remove curse        75%   // aid                 36%  blindness           75%  curse               75%  	-	+
