@@ -34801,3 +34801,16 @@
 1797833218	cmd	DaBotTwo	39	40044	dungeon.are	fighting	76	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
 1797833222	skill	DaBotTwo	39	40044	dungeon.are	second attack	88	89	success	(violence)
 1797833223	cmd	DaBotTwo	39	40044	dungeon.are	fighting	76	0	fight	kick		Your kick grazes the giant zombie.	-	-
+1797833226	cmd	DaBotTwo	39	40044	dungeon.are	fighting	76	0	fight	kick		Your kick misses the giant zombie.	-	-
+1797833229	cmd	DaBotTwo	39	40044	dungeon.are	fighting	74	0	fight	kick		Your kick mauls the giant zombie.	-	-
+1797833232	cmd	DaBotTwo	39	40044	dungeon.are	fighting	74	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEMOLISHES *** the giant zombie!	-	-
+1797833237	skill	DaBotTwo	39	40044	dungeon.are	parry	85	86	success	(violence)
+1797833237	coin	DaBotTwo	39	40044	dungeon.are	+1	loot	autoloot	corpse of the giant zombie	8781490087
+1797833237	coin	DaBotTwo	39	40044	dungeon.are	+70	loot	(violence)	corpse of the giant zombie	8781490157
+1797833237	cmd	DaBotTwo	39	40044	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1797833238	cmd	DaBotTwo	39	40044	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1797833238	cmd	DaBotTwo	39	40044	dungeon.are	standing	73	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 39 (13/19 cleared), 208 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3124 experience, 119 quest points.	-	+
+1797833238	cmd	DaBotTwo	39	40044	dungeon.are	standing	73	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797833241	cmd	DaBotTwo	39	40047	dungeon.are	standing	73	0	-	east		A spore-choked shaft going down //   Pale threads of fungus web the walls and creak softly when touched.  The // floor is soft and gives underfoot, like walking on a wet sponge.  A shaft	-	+
+1797833242	cmd	DaBotTwo	39	40047	dungeon.are	standing	73	0	-	kill	foe	Vorgath Keeper of Keys parries your attack. // Your slash hits Vorgath Keeper of Keys. // Your slash scratches Vorgath Keeper of Keys.	-	-
+1797833245	cmd	DaBotTwo	39	40047	dungeon.are	fighting	71	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses Vorgath Keeper of Keys.	-	-
