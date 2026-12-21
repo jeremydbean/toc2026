@@ -51234,3 +51234,27 @@
 1797884100	coin	DaBotTwo	24	4208	dresden_xmas.are	-750000	spent	heal	-	9413930320
 1797884100	cmd	DaBotTwo	24	4208	dresden_xmas.are	standing	80	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
 1797884104	cmd	DaBotTwo	24	4207	dresden_xmas.are	standing	80	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797884105	cmd	DaBotTwo	24	4202	dresden_xmas.are	standing	80	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797884107	cmd	DaBotTwo	24	4201	dresden_xmas.are	standing	80	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797884108	cmd	DaBotTwo	24	2427	dresden_xmas.are	standing	80	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797884109	cmd	DaBotTwo	24	2404	dresden_xmas.are	standing	80	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797884110	cmd	DaBotTwo	24	2401	dresden_xmas.are	standing	80	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797884112	cmd	DaBotTwo	24	4649	dresden_xmas.are	standing	80	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797884113	area	DaBotTwo	24	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1797884113	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797884114	cmd	DaBotTwo	24	40270	dungeon.are	standing	80	0	-	dungeon	return	You step back through your portal. // A rigged corridor //   The smell of stale ale and old sweat hangs heavy in the air.  Wagon	-	+
+1797884118	cmd	DaBotTwo	24	40270	dungeon.are	standing	80	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797884119	cmd	DaBotTwo	24	40270	dungeon.are	fighting	80	0	fight	kick		Your kick hits the gang leader.	-	-
+1797884122	cmd	DaBotTwo	24	40270	dungeon.are	fighting	81	0	fight	kick		Your kick grazes the gang leader.	-	-
+1797884126	cmd	DaBotTwo	24	40270	dungeon.are	fighting	81	0	fight	kick		Your kick misses the gang leader.	-	-
+1797884129	cmd	DaBotTwo	24	40270	dungeon.are	fighting	82	0	fight	kick		Your kick misses the gang leader.	-	-
+1797884131	coin	DaBotTwo	24	40270	dungeon.are	+1	loot	autoloot	corpse of the gang leader	9413930321
+1797884131	coin	DaBotTwo	24	40270	dungeon.are	+44	loot	(violence)	corpse of the gang leader	9413930365
+1797884132	cmd	DaBotTwo	24	40270	dungeon.are	standing	82	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 23 (7/21 cleared), 223 min left. // Below waits Mag Redhand Queen of Thieves: Summoner. // This run: +2.8 levels (cap 0), 5689 experience, 328 quest points.	-	+
+1797884132	got	DaBotTwo	24	40270	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797884132	cmd	DaBotTwo	24	40270	dungeon.are	standing	82	0	-	get	key	You get a tarnished vault key.	-	-
+1797884133	cmd	DaBotTwo	24	40269	dungeon.are	standing	82	0	-	north		You choke and gag on noxious fumes that fill the air. // A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen	-	+
+1797884135	cmd	DaBotTwo	24	40268	dungeon.are	standing	82	0	-	north		A rough-cut stair landing //   Stolen crates are stacked to the ceiling, their markings scraped off. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797884136	cmd	DaBotTwo	24	40268	dungeon.are	standing	82	0	-	kill	foe	Your slash hits a hunter. // Your slash grazes a hunter. // A hunter parries your attack.	-	-
+1797884139	cmd	DaBotTwo	24	40268	dungeon.are	fighting	84	0	fight	kick		Your kick wounds a hunter.	-	-
+1797884141	cmd	DaBotTwo	24	40268	dungeon.are	fighting	83	0	fight	kick		Your kick hits a hunter.	-	-

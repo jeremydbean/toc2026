@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797884063
+LogO 1797884136
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 24
 Tru  70
-Plyd 282841
+Plyd 282914
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 43 120 24
-MeleeRatio 1432 120
+SkillDamage 43 121 24
+MeleeRatio 1422 121
 Scro 22
 Room 39800
 Dungeon 188 1797884300 20808 491 577
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  316 393 17 856 228 284
-NewGold 43
-NewPlat 9408
-NewCopp 2148
-NewSilv 18179
+HMV  328 393 7 856 216 284
+NewGold 93
+NewPlat 9413
+NewCopp 65
+NewSilv 3
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4079
+AchKills 4080
 AchQuests 0
 AchDeaths 1
 AchExplore 7
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797884063
+LastOut  1797884136
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -218,7 +218,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5945
-Exp  48441
+Exp  48541
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -254,9 +254,9 @@ Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
 Alig  -989
-Hit   7
+Hit   9
 Dam   17
-ACs 51 51 51 51
+ACs 54 54 54 54
 Attr 21 16 16 18 18 8
 AMod 4 10 12 7 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -380,11 +380,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'poison'  22   1   0   0          0          0
-AffD 'giant strength'  22   7   2  19          0          0
-AffD 'giant strength'  22   7   2   1          0          0
-AffD 'haste'  12  57   1   2    2097152          0
-AffD 'sanctuary'  25  57   0   0        128          0
+AffD 'giant strength'  22   6   2  19          0          0
+AffD 'giant strength'  21   6   2   1          0          0
+AffD 'haste'  11  56   1   2    2097152          0
+AffD 'sanctuary'  25  56   0   0        128          0
 End
 
 #O
@@ -675,27 +674,6 @@ End
 #O
 Vnum 39820
 Nest 0
-Name grim war axe wastes magic~
-ShD  a Grim war axe of the Wastes~
-Desc A Grim war axe of the Wastes lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Val  5 1 21 3 1
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 11 -1 1 19 0 0
-ExDe grim war axe wastes magic provenance~ a Grim war axe of the Wastes, item level 11.
-Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879719000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
 Name stormfang mace rare~
 ShD  Stormfang, a mace~
 Desc Stormfang, a mace lies here.~
@@ -723,7 +701,7 @@ Name ironward buckler rare~
 ShD  Ironward, a buckler~
 Desc Ironward, a buckler lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  17
 Cost 347072
 Cond 100
@@ -1375,27 +1353,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name shield fox magic~
-ShD  a shield of the Fox~
-Desc A shield of the Fox lies here.~
-ExtF 64
-Wear 11
-Lev  20
-Cost 408320
-Cond 90
-Repd 0
-ArmorLost 1 1 1 1
-Val  4 4 4 4 0
-Affect -1 20 -1 1 2 0 0
-ExDe shield fox magic provenance~ a shield of the Fox, item level 20.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 4 of The Icebound Warrens (run 187), 2026-12-21; serial 1797882466000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1523,25 +1480,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sturdy armguards common~
-ShD  Sturdy armguards~
-Desc Sturdy armguards lie here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy armguards common provenance~ Sturdy armguards, item level 21.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 1 of Redhand Stockade (run 188), 2026-12-21; serial 1797883200000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1602,24 +1540,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name rusted cuff junk~
-ShD  a Rusted cuff~
-Desc A Rusted cuff lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe rusted cuff junk provenance~ a Rusted cuff, item level 22.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 1 of Redhand Stockade (run 188), 2026-12-21; serial 1797883320000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1647,25 +1567,6 @@ Cond 100
 Repd 0
 Val  22 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name fine kite shield common~
-ShD  a Fine kite shield~
-Desc A Fine kite shield lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine kite shield common provenance~ a Fine kite shield, item level 22.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 1 of Redhand Stockade (run 188), 2026-12-21; serial 1797883431000.
-~
 End
 
 #O
@@ -1684,64 +1585,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name sound girdle common~
-ShD  a Sound girdle~
-Desc A Sound girdle lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sound girdle common provenance~ a Sound girdle, item level 22.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Redhand Stockade (run 188), 2026-12-21; serial 1797883467000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name keen gauntlets boar magic~
-ShD  Keen gauntlets of the Boar~
-Desc Keen gauntlets of the Boar lie here.~
-ExtF 64
-Wear -1
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 22 -1 2 18 0 0
-Affect -1 22 -1 1 5 0 0
-Affect -1 22 -1 1 1 0 0
-ExDe keen gauntlets boar magic provenance~ Keen gauntlets of the Boar, item level 22.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 2 of Redhand Stockade (run 188), 2026-12-21; serial 1797883494000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound ring common~
-ShD  a Sound ring~
-Desc A Sound ring lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sound ring common provenance~ a Sound ring, item level 22.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Redhand Stockade (run 188), 2026-12-21; serial 1797883528000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1769,25 +1612,6 @@ Cond 100
 Repd 0
 Val  22 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound cuff common~
-ShD  a Sound cuff~
-Desc A Sound cuff lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound cuff common provenance~ a Sound cuff, item level 22.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Redhand Stockade (run 188), 2026-12-21; serial 1797883631000.
-~
 End
 
 #O
@@ -1803,43 +1627,6 @@ Cond 100
 Repd 0
 Val  23 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine legguards common~
-ShD  Fine legguards~
-Desc Fine legguards lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine legguards common provenance~ Fine legguards, item level 23.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of Redhand Stockade (run 188), 2026-12-21; serial 1797883704000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name battleworn gauntlets junk~
-ShD  Battleworn gauntlets~
-Desc Battleworn gauntlets lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe battleworn gauntlets junk provenance~ Battleworn gauntlets, item level 23.
-Quality: junk; made for a necromancer.
-Found by DaBotTwo on floor 3 of Redhand Stockade (run 188), 2026-12-21; serial 1797883719000.
-~
 End
 
 #O
@@ -1861,24 +1648,6 @@ Affect -1 22 -1 2 19 0 0
 ExDe gloomguard legguards rare provenance~ Gloomguard legguards, item level 22.
 Quality: rare; made for a warrior.
 Found by DaBotTwo on floor 3 of Redhand Stockade (run 188), 2026-12-21; serial 1797883634001.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine amulet common~
-ShD  a Fine amulet~
-Desc A Fine amulet lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe fine amulet common provenance~ a Fine amulet, item level 23.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of Redhand Stockade (run 188), 2026-12-21; serial 1797883746000.
 ~
 End
 
@@ -1916,8 +1685,8 @@ Cost 1408704
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 318 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 21 -1 1 2 0 0
+Affect -1 23 -1 2 18 0 0
 Affect -1 23 -1 23 13 0 0
 Affect -1 23 -1 -6 17 0 0
 Affect -1 23 -1 17 13 0 0
@@ -1959,24 +1728,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name frayed gauntlets junk~
-ShD  Frayed gauntlets~
-Desc Frayed gauntlets lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe frayed gauntlets junk provenance~ Frayed gauntlets, item level 23.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of Redhand Stockade (run 188), 2026-12-21; serial 1797883830000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2010,56 +1761,6 @@ ExDe rusted hatchet junk provenance~ a Rusted hatchet, item level 23.
 End
 
 #O
-Vnum 39826
-Nest 0
-Name sturdy sabatons common~
-ShD  Sturdy sabatons~
-Desc Sturdy sabatons lie here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 22.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of Redhand Stockade (run 188), 2026-12-21; serial 1797883634000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name gauntlets hawk magic~
-ShD  gauntlets of the Hawk~
-Desc Gauntlets of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  23
-Cost 469568
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 23 -1 1 18 0 0
-Affect -1 23 -1 1 2 0 0
-ExDe gauntlets hawk magic provenance~ gauntlets of the Hawk, item level 23.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 3 of Redhand Stockade (run 188), 2026-12-21; serial 1797883911000.
-~
-End
-
-#O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2072,43 +1773,6 @@ Cond 100
 Repd 0
 Val  23 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name plain circlet common~
-ShD  a Plain circlet~
-Desc A Plain circlet lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain circlet common provenance~ a Plain circlet, item level 24.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Redhand Stockade (run 188), 2026-12-21; serial 1797884007000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name moth-eaten gauntlets junk~
-ShD  Moth-eaten gauntlets~
-Desc Moth-eaten gauntlets lie here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe moth-eaten gauntlets junk provenance~ Moth-eaten gauntlets, item level 24.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 4 of Redhand Stockade (run 188), 2026-12-21; serial 1797884027000.
-~
 End
 
 #O
