@@ -35839,3 +35839,38 @@
 1797842266	cmd	DaBotTwo	42	40043	dungeon.are	fighting	62	0	fight	kick		Your kick hits a damned soul.	-	-
 1797842268	cmd	DaBotTwo	42	40043	dungeon.are	fighting	62	0	fight	kick		Your kick scratches a damned soul.	-	-
 1797842271	cmd	DaBotTwo	42	40043	dungeon.are	fighting	63	0	fight	sweep		You sweep your weapon round at every foe! // Your slash decimates a damned soul!	-	-
+1797842277	cmd	DaBotTwo	42	40043	dungeon.are	fighting	61	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
+1797842280	cmd	DaBotTwo	42	40043	dungeon.are	fighting	61	0	fight	cast	'spiritual hammer'	You don't have enough mana.	-	-
+1797842280	got	DaBotTwo	42	40043	dungeon.are	39826	Superior sabatons of the Hawk	armor	42	1285704	autoloot	corpse of a damned soul
+1797842280	coin	DaBotTwo	42	40043	dungeon.are	+1	loot	autoloot	corpse of a damned soul	8796827041
+1797842280	coin	DaBotTwo	42	40043	dungeon.are	+78	loot	(violence)	corpse of a damned soul	8796827119
+1797842280	cmd	DaBotTwo	42	40043	dungeon.are	standing	62	0	-	kick		You aren't fighting anyone.	-	-
+1797842280	cmd	DaBotTwo	42	40043	dungeon.are	standing	62	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 41 (15/18 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2666 experience, 76 quest points.	-	+
+1797842281	cmd	DaBotTwo	42	40043	dungeon.are	standing	62	0	-	unlock	south	*Click*	-	-
+1797842281	cmd	DaBotTwo	42	40043	dungeon.are	standing	62	0	-	open	south	Ok.	-	-
+1797842281	cmd	DaBotTwo	42	40049	dungeon.are	standing	62	0	-	south		A sealed burial vault //   Roots have pushed through the ceiling and hang down like grey hair. // Something has gnawed the edges of the burial shelves.  An iron-bound	-	+
+1797842283	cmd	DaBotTwo	42	40049	dungeon.are	standing	62	0	-	unlock	chest	*Click*	-	-
+1797842283	cmd	DaBotTwo	42	40049	dungeon.are	standing	62	0	-	open	chest	Ok.	-	-
+1797842283	got	DaBotTwo	42	40049	dungeon.are	39922	a cut amethyst	treasure	12	183744	get	an iron-bound chest
+1797842283	got	DaBotTwo	42	40049	dungeon.are	39825	Cracked leggings	armor	41	627546	get	an iron-bound chest
+1797842283	coin	DaBotTwo	42	40049	dungeon.are	+1880000	loot	get	an iron-bound chest	8798707119
+1797842283	cmd	DaBotTwo	42	40049	dungeon.are	standing	62	0	-	get	all chest	You get a cut amethyst from an iron-bound chest. // You get Cracked leggings from an iron-bound chest. // Not an upgrade: -6% damage per round over Bonemarch of Dresden.	-	+
+1797842285	cmd	DaBotTwo	42	40043	dungeon.are	standing	62	0	-	north		A low vaulted crypt //   Candle stubs line a ledge, every one burned to the stone.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797842286	cmd	DaBotTwo	42	40047	dungeon.are	standing	62	0	-	west		A cramped burial cell //   Roots have pushed through the ceiling and hang down like grey hair.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797842288	cmd	DaBotTwo	42	40047	dungeon.are	standing	62	0	-	kill	foe	Your slash devastates the wight! // The wight parries your attack. // Your slash devastates the wight!	-	-
+1797842290	cmd	DaBotTwo	42	40047	dungeon.are	fighting	62	0	fight	sweep		You sweep your weapon round at every foe! // The wight parries your attack.	-	-
+1797842296	cmd	DaBotTwo	42	40047	dungeon.are	fighting	61	0	fight	kick		Your kick decimates the wight!	-	-
+1797842299	cmd	DaBotTwo	42	40047	dungeon.are	fighting	59	0	fight	kick		Your kick scratches the wight.	-	-
+1797842302	cmd	DaBotTwo	42	40047	dungeon.are	fighting	60	0	fight	kick		Your kick injures the wight.	-	-
+1797842304	cmd	DaBotTwo	42	40047	dungeon.are	fighting	60	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797842310	got	DaBotTwo	42	40047	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of the wight
+1797842310	coin	DaBotTwo	42	40047	dungeon.are	+1	loot	autoloot	corpse of the wight	8798707120
+1797842310	coin	DaBotTwo	42	40047	dungeon.are	+74	loot	(violence)	corpse of the wight	8798707194
+1797842310	cmd	DaBotTwo	42	40047	dungeon.are	standing	60	0	-	kick		You aren't fighting anyone.	-	-
+1797842310	cmd	DaBotTwo	42	40047	dungeon.are	standing	60	0	-	kick		You aren't fighting anyone.	-	-
+1797842311	cmd	DaBotTwo	42	40047	dungeon.are	standing	60	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 41 (16/18 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2766 experience, 76 quest points.	-	+
+1797842311	cmd	DaBotTwo	42	40043	dungeon.are	standing	60	0	-	east		A low vaulted crypt //   Candle stubs line a ledge, every one burned to the stone.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797842313	cmd	DaBotTwo	42	40032	dungeon.are	standing	60	0	-	east		A row of empty niches //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797842314	cmd	DaBotTwo	42	40033	dungeon.are	standing	60	0	-	north		A collapsed ossuary //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797842315	cmd	DaBotTwo	42	40034	dungeon.are	standing	60	0	-	north		A choked tomb corridor //   A draught moves along the floor, though there is no door to let it in. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1797842317	cmd	DaBotTwo	42	40034	dungeon.are	standing	60	0	-	kill	foe	An ominous mummy dodges your attack. // Your slash injures An ominous mummy. // An ominous mummy parries your attack.	-	-
