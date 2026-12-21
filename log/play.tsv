@@ -44732,3 +44732,24 @@
 1797873355	cmd	DaBotTwo	53	40179	dungeon.are	fighting	86	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
 1797873358	cmd	DaBotTwo	53	40179	dungeon.are	fighting	85	0	fight	sweep		You sweep your weapon round at every foe! // The nasty, old troll parries your attack.	-	-
 1797873364	cmd	DaBotTwo	53	40179	dungeon.are	fighting	86	0	fight	kick		Your kick grazes The nasty, old troll.	-	-
+1797873367	cmd	DaBotTwo	53	40179	dungeon.are	fighting	86	0	fight	warcry		Your war cry comes out as a croak.	-	-
+1797873370	cmd	DaBotTwo	53	40179	dungeon.are	fighting	86	0	fight	kick		Your kick wounds The nasty, old troll.	-	-
+1797873370	got	DaBotTwo	53	40179	dungeon.are	39825	Sturdy greaves	armor	53	14331306	autoloot	corpse of The nasty, old troll
+1797873370	coin	DaBotTwo	53	40179	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	9355314769
+1797873370	coin	DaBotTwo	53	40179	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	9355314869
+1797873373	cmd	DaBotTwo	53	40179	dungeon.are	standing	87	0	-	dungeon		The Grey Warrens, floor 1 of 4 at level 53 (10/19 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1234 experience, 0 quest points.	-	+
+1797873373	cmd	DaBotTwo	53	40178	dungeon.are	standing	87	0	-	north		A glittering crystal pocket //   The floor is slick with mud and the droppings of bats.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797873373	cmd	DaBotTwo	53	40173	dungeon.are	standing	87	0	-	north		A muddy stream bank //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797873375	cmd	DaBotTwo	53	40171	dungeon.are	standing	87	0	-	west		A cavern of broken columns //   Old bones lie in a heap, cracked open for the marrow.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797873376	cmd	DaBotTwo	53	40171	dungeon.are	standing	87	0	-	kill	foe	Your slash injures An iron golem. // Your slash *** DEVASTATES *** An iron golem! // Your slash ^^^ DESTROYS ^^^ An iron golem!	-	+
+1797873379	skill	DaBotTwo	53	40171	dungeon.are	sweeping strike	84	87	mistake	sweep
+1797873379	cmd	DaBotTwo	53	40171	dungeon.are	fighting	88	0	fight	sweep		You overreach, and your sweep goes wide. // You learn from your mistakes, and your sweeping strike skill improves.	-	-
+1797873384	cmd	DaBotTwo	53	40171	dungeon.are	fighting	88	0	fight	kick		Your kick scratches An iron golem.	-	-
+1797873387	cmd	DaBotTwo	53	40171	dungeon.are	fighting	89	0	fight	kick		Your kick scratches An iron golem.	-	-
+1797873390	cmd	DaBotTwo	53	40171	dungeon.are	fighting	89	0	fight	kick		Your kick grazes An iron golem.	-	-
+1797873393	cmd	DaBotTwo	53	40171	dungeon.are	fighting	90	0	fight	sweep		You sweep your weapon round at every foe! // An iron golem dodges your attack.	-	-
+1797873395	moved	-	0	0	-	1296	component	55	a unicorn horn	86405	0	6202	arac.are	25177	underdrk.are
+1797873395	moved	-	0	0	-	1295	herb	46	a juniper berry	86405	0	18214	gelidia.are	6472	sea.are
+1797873395	moved	-	0	0	-	1294	herb	48	an alfalfa sprout	86405	0	18203	gelidia.are	24151	coven.are
+1797873395	moved	-	0	0	-	1288	herb	36	a belladonna plant	86463	0	17227	highland.are	18109	icekeep.are
+1797873398	cmd	DaBotTwo	53	40171	dungeon.are	fighting	92	0	fight	kick		Your kick grazes An iron golem.	-	-
