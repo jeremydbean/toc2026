@@ -50795,3 +50795,16 @@
 1797883476	cmd	DaBotTwo	22	40199	dungeon.are	fighting	79	0	fight	kick		Your kick grazes the warrior.	-	-
 1797883479	cmd	DaBotTwo	22	40199	dungeon.are	fighting	79	0	fight	kick		Your kick grazes the warrior.	-	-
 1797883482	cmd	DaBotTwo	22	40199	dungeon.are	fighting	80	0	fight	kick		Your kick grazes the warrior.	-	-
+1797883485	cmd	DaBotTwo	22	40199	dungeon.are	fighting	80	0	fight	kick		Your kick grazes the warrior.	-	-
+1797883488	skill	DaBotTwo	22	40199	dungeon.are	parry	78	79	success	(violence)
+1797883488	cmd	DaBotTwo	22	40199	dungeon.are	fighting	80	0	fight	kick		Your kick grazes the warrior.	-	-
+1797883492	skill	DaBotTwo	22	40199	dungeon.are	kick	83	84	success	kick
+1797883492	cmd	DaBotTwo	22	40199	dungeon.are	fighting	80	0	fight	kick		Your kick grazes the warrior. // You have become better at kick!	-	-
+1797883494	got	DaBotTwo	22	40199	dungeon.are	39827	Keen gauntlets of the Boar	armor	22	449152	autoloot	corpse of the warrior
+1797883494	coin	DaBotTwo	22	40199	dungeon.are	+1	loot	autoloot	corpse of the warrior	9408431895
+1797883494	coin	DaBotTwo	22	40199	dungeon.are	+42	loot	(violence)	corpse of the warrior	9408431937
+1797883495	cmd	DaBotTwo	22	40199	dungeon.are	standing	80	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 22 (3/20 cleared), 234 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797883495	cmd	DaBotTwo	22	40199	dungeon.are	standing	80	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797883497	cmd	DaBotTwo	22	40199	dungeon.are	standing	80	0	-	kill	foe	Your slash injures a rogue noble. // Your slash hits a rogue noble. // Your slash injures a rogue noble.	-	-
+1797883500	cmd	DaBotTwo	22	40199	dungeon.are	fighting	80	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797883502	cmd	DaBotTwo	22	40199	dungeon.are	fighting	81	0	fight	kick		Your kick misses a rogue noble.	-	-
