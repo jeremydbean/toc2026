@@ -33275,3 +33275,18 @@
 1797828002	cmd	DaBotTwo	35	40013	dungeon.are	standing	98	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
 1797828002	cmd	DaBotTwo	35	40013	dungeon.are	standing	100	0	-	open	gift	I see no gift here.	-	-
 1797828003	cmd	DaBotTwo	35	40013	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797828005	cmd	DaBotTwo	35	40014	dungeon.are	standing	100	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A narrow smugglers' passage	-	+
+1797828007	cmd	DaBotTwo	35	40014	dungeon.are	standing	99	0	-	kill	foe	The captain dodges your attack. // The captain dodges your attack. // Your slash injures the captain.	-	-
+1797828009	cmd	DaBotTwo	35	40014	dungeon.are	fighting	99	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797828015	cmd	DaBotTwo	35	40014	dungeon.are	fighting	98	0	fight	kick		Your kick hits the captain.	-	-
+1797828018	cmd	DaBotTwo	35	40014	dungeon.are	fighting	98	0	fight	kick		Your kick injures the captain.	-	-
+1797828021	cmd	DaBotTwo	35	40014	dungeon.are	fighting	98	0	fight	kick		Your kick grazes the captain.	-	-
+1797828023	cmd	DaBotTwo	35	40014	dungeon.are	fighting	98	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797828029	cmd	DaBotTwo	35	40014	dungeon.are	fighting	98	0	fight	kick		Your kick injures the captain.	-	-
+1797828032	cmd	DaBotTwo	35	40014	dungeon.are	fighting	98	0	fight	kick		Your kick grazes the captain.	-	-
+1797828035	cmd	DaBotTwo	35	40014	dungeon.are	fighting	99	0	fight	kick		Your kick mauls the captain.	-	-
+1797828035	coin	DaBotTwo	35	40014	dungeon.are	+1	loot	autoloot	corpse of the captain	8771637425
+1797828035	coin	DaBotTwo	35	40014	dungeon.are	+66	loot	(violence)	corpse of the captain	8771637491
+1797828037	cmd	DaBotTwo	35	40014	dungeon.are	standing	99	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797828038	cmd	DaBotTwo	35	40014	dungeon.are	standing	99	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 35 (7/22 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 700 experience, 0 quest points.	-	+
+1797828038	cmd	DaBotTwo	35	40014	dungeon.are	standing	99	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
