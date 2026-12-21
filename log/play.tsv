@@ -54278,3 +54278,37 @@
 1797891798	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	get	short	Short: you can't carry that many items.	-	-
 1797891798	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
 1797891798	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	wear	all	You must be level 8 to use a quiver of arrows. // Not gonna happen. Find a smaller weapon. // You must be level 18 to use a clear topaz.	-	+
+1797891799	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	up		Level 1: Chamber of Blade Traps //   Deep grooves run across the floor of this chamber from its corners, // polished smooth by spiked blades that rest against the walls and shoot	-	+
+1797891800	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	unlock	east	It's not closed.	-	-
+1797891801	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	open	east	It's already open.	-	-
+1797891801	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	east		Level 1: Northern Guardroom //   Curved scuff marks and dents pock the walls of this high northern chamber, // and the floor is littered with chips of broken stone and the splinters of a	-	+
+1797891801	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	south	It's not closed.	-	-
+1797891802	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	south	It's already open.	-	-
+1797891802	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	south		Level 1: Ossuary Hall //   Old bones lie heaped in drifts against the walls of this dim chamber, and a // pair of stone blocks squats near its center beside a rusted sword stuck	-	+
+1797891803	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	south		Level 1: Chamber of Pillars //   Square stone blocks march across this large chamber in a rigid grid, // leaving narrow lanes between them, and gelatinous smears gleam on the tiles	-	+
+1797891804	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	unlock	east	It's not closed.	-	-
+1797891804	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	open	east	It's already open.	-	-
+1797891804	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	east		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
+1797891805	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	kill	goriya	A red goriya dodges your attack. // Your slash scratches a red goriya. // Your slash scratches a red goriya.	-	+
+1797891808	skill	DaBotTwo	6	30410	hyrule.are	kick	73	74	success	kick
+1797891808	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya. // You have become better at kick!	-	-
+1797891810	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a red goriya.	-	-
+1797891813	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1797891816	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick misses a red goriya.	-	-
+1797891819	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick misses a red goriya.	-	-
+1797891823	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1797891825	coin	DaBotTwo	6	30410	hyrule.are	+1	loot	autoloot	corpse of a red goriya	9480292568
+1797891825	coin	DaBotTwo	6	30410	hyrule.are	+8	loot	(violence)	corpse of a red goriya	9480292576
+1797891826	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	get	all	Small: you can't carry that many items.	-	-
+1797891826	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	get	small	Small: you can't carry that many items.	-	-
+1797891826	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797891826	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	wear	all	You must be level 8 to use a quiver of arrows. // Not gonna happen. Find a smaller weapon. // You must be level 18 to use a clear topaz.	-	+
+1797891827	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1797891828	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797891829	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1797891829	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1797891830	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	kill	aquamentus	Your slash scratches Aquamentus. // Your slash grazes Aquamentus. // Your slash scratches Aquamentus.	-	+
+1797891836	cmd	DaBotTwo	6	30413	hyrule.are	fighting	93	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797891839	cmd	DaBotTwo	6	30413	hyrule.are	fighting	93	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797891842	cmd	DaBotTwo	6	30413	hyrule.are	fighting	92	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797891845	cmd	DaBotTwo	6	30413	hyrule.are	fighting	89	0	fight	kick		Your kick scratches Aquamentus.	-	-
