@@ -56411,3 +56411,13 @@
 1797895461	laid	-	0	0	-	1139	herb	34	an amaranth plant	9581	newthalo.are	scatter
 1797895461	laid	-	0	0	-	1140	herb	47	a sprig of saffron	9625	newthalo.are	scatter
 1797895473	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	1	-	changes		What is new, newest first: // 1.  2026-12-21  (new) //   Forageable spell component and herb scatter notices are no longer broadcast	-	+
+1797895525	cmd	DaBotTwo	18	30449	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1797895526	cmd	DaBotTwo	18	30449	hyrule.are	standing	100	0	-	cast	'cause serious' manhandla	Your spell injures Manhandla.	-	-
+1797895528	cmd	DaBotTwo	18	30449	hyrule.are	fighting	95	0	fight	cast	'cause serious'	Your spell grazes Manhandla.	-	-
+1797895529	laid	-	0	0	-	1142	herb	44	a sprig of aconite	11028	ancala.are	scatter
+1797895529	laid	-	0	0	-	1143	component	59	a patch of lycanthrope fur	15036	campus.are	scatter
+1797895531	cmd	DaBotTwo	18	30449	hyrule.are	fighting	98	0	fight	cast	'cause serious'	Your spell hits Manhandla.	-	-
+1797895534	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=1815/2825 mv=337/1083 align=977 exp=252749 coin=424445870 bank=34885610368 qp=4394 prac=29 train=76 stash=93/350 remorts=3
+1797895534	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   333 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797895534	cmd	DaBotTwo	18	30449	hyrule.are	fighting	94	0	fight	cast	'cause serious'	Your spell hits Manhandla.	-	-
+1797895534	skill	DaBotTwo	18	30449	hyrule.are	shield block	78	79	success	(violence)
