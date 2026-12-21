@@ -59650,3 +59650,16 @@
 1797820738	cmd	DaBotTwo	20	40207	dungeon.are	standing	89	0	-	kill	foe	Your slash wounds the giant lizard. // The giant lizard parries your attack. // The giant lizard parries your attack.	-	-
 1797820741	cmd	DaBotTwo	20	40207	dungeon.are	fighting	89	0	fight	kick		Your kick grazes the giant lizard.	-	-
 1797820743	cmd	DaBotTwo	20	40207	dungeon.are	fighting	89	0	fight	kick		Your kick misses the giant lizard.	-	-
+1797820746	cmd	DaBotTwo	20	40207	dungeon.are	fighting	88	0	fight	kick		Your kick scratches the giant lizard.	-	-
+1797820749	level	DaBotTwo	21	40207	dungeon.are	20	21	W	2	42029	441	(violence)
+1797820749	coin	DaBotTwo	21	40207	dungeon.are	+1	loot	autoloot	corpse of the giant lizard	8729771737
+1797820749	coin	DaBotTwo	21	40207	dungeon.are	+32	loot	(violence)	corpse of the giant lizard	8729771769
+1797820749	cmd	DaBotTwo	21	40207	dungeon.are	standing	86	0	-	kick		You aren't fighting anyone.	-	-
+1797820750	cmd	DaBotTwo	21	40207	dungeon.are	standing	86	0	-	dungeon		The Sunken Sanctum of Itzal, floor 2 of 4 at level 20 (14/22 cleared), 228 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) s	-	+
+1797820750	cmd	DaBotTwo	21	40207	dungeon.are	standing	86	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797820750	cmd	DaBotTwo	21	40207	dungeon.are	standing	86	0	-	practice		aid                  1%  armor                1%  bless               75%   // blindness           75%  cause critical       1%  cause light          1%   // cause serious        1%  cure critical       75%  cure light          75%  	-	+
+1797820751	cmd	DaBotTwo	21	40207	dungeon.are	standing	86	0	-	cast	'identify' 'gravemantle wastes'	Your not skilled enough yet, best go practice some more.	-	-
+1797820752	cmd	DaBotTwo	21	40207	dungeon.are	standing	86	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 (+1 hidden) // B) a Grim cloak -- Magic, item level 14 (worn) //                        A            B	-	+
+1797820754	cmd	DaBotTwo	21	40208	dungeon.are	standing	86	0	-	south		A corridor of loose flagstones //   The air is hot, wet and loud with the drone of insects.  Water drips // everywhere and runs down the steps in little green streams.  Some of the	-	+
+1797820755	cmd	DaBotTwo	21	40208	dungeon.are	standing	86	0	-	cast	'cause critical' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797820756	cmd	DaBotTwo	21	40208	dungeon.are	standing	86	0	-	kill	foe	Your slash grazes the african pit adder. // Your slash wounds the african pit adder. // The african pit adder parries your attack.	-	+
