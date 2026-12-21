@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797895529
+LogO 1797895593
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 294306
+Plyd 294370
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  291 296 608 631 236 236
+HMV  93 296 268 631 236 236
 NewGold 5206
 NewPlat 9425
 NewCopp 3643
@@ -208,7 +208,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 30305 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222 30305 31000-31002 31004 31010-31012 31024 31031-31032 31034 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32350 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797895529
+LastOut  1797895593
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -220,7 +220,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  36467
+Exp  36471
 Act  65788
 Comm 24576
 Mounted 0
@@ -340,7 +340,7 @@ Sk 78 'dagger'
 Sk 78 'flail'
 Sk 78 'mace'
 Sk 78 'polearm'
-Sk 78 'shield block'
+Sk 79 'shield block'
 Sk 80 'spear'
 Sk 78 'sword'
 Sk 78 'whip'
@@ -376,9 +376,9 @@ Sk 78 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  17  20  -2  24          0          0
-AffD 'bless'  16  20   2  18          0          0
-AffD 'armor'  17  20 -20  17          0          0
+AffD 'bless'  16  19  -2  24          0          0
+AffD 'bless'  16  19   2  18          0          0
+AffD 'armor'  16  19 -20  17          0          0
 End
 
 #O
