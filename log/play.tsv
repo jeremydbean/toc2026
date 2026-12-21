@@ -55509,3 +55509,106 @@
 1797893059	cmd	DaBotTwo	11	30424	hyrule.are	fighting	82	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
 1797893060	state	DaBotTwo	11	30424	hyrule.are	lvl=11 hp=150/181 mana=271/340 mv=180/180 align=-985 exp=21980 coin=9480273983 bank=0 qp=7097 prac=22 train=11 stash=2/50 remorts=2
 1797893060	cmd	DaBotTwo	11	30424	hyrule.are	fighting	82	0	fight	score		| Name:     DaBotTwo | Level:         11 | Class:     Warrior | // | Played:   81 hours | Sex:         Male | Guild:      Cleric | // | Age:      21 years | Race:       Human | Castle:       None |	-	+
+1797893063	cmd	DaBotTwo	11	30424	hyrule.are	fighting	82	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797893064	state	DaBotTwo	11	30424	hyrule.are	lvl=11 hp=150/181 mana=271/340 mv=180/180 align=-985 exp=21980 coin=9480273983 bank=0 qp=7097 prac=22 train=11 stash=2/50 remorts=2
+1797893064	cmd	DaBotTwo	11	30424	hyrule.are	fighting	82	0	fight	score		| Name:     DaBotTwo | Level:         11 | Class:     Warrior | // | Played:   81 hours | Sex:         Male | Guild:      Cleric | // | Age:      21 years | Race:       Human | Castle:       None |	-	+
+1797893072	cmd	DaBotTwo	11	30424	hyrule.are	fighting	76	0	fight	peace		All is peaceful.	-	-
+1797893072	cmd	DaBotTwo	11	30424	hyrule.are	standing	76	0	-	practice		armor               75%  bless               75%  cause light         75%   // cause serious       75%  continual light     75%  create food         75%   // cure blindness      75%  cure light          75%  cure serious        75%  	-	+
+1797893073	area	DaBotTwo	11	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	233	goto
+1797893073	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	76	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797893074	level	DaBotTwo	12	2	limbo_xmas.are	11	12	W	2	21980	339	advance
+1797893074	level	DaBotTwo	13	2	limbo_xmas.are	12	13	W	2	21980	0	advance
+1797893074	level	DaBotTwo	14	2	limbo_xmas.are	13	14	W	2	21980	0	advance
+1797893074	level	DaBotTwo	15	2	limbo_xmas.are	14	15	W	2	21980	0	advance
+1797893074	level	DaBotTwo	16	2	limbo_xmas.are	15	16	W	2	21980	0	advance
+1797893074	level	DaBotTwo	17	2	limbo_xmas.are	16	17	W	2	21980	0	advance
+1797893074	level	DaBotTwo	18	2	limbo_xmas.are	17	18	W	2	21980	0	advance
+1797893074	level	DaBotTwo	19	2	limbo_xmas.are	18	19	W	2	21980	0	advance
+1797893074	level	DaBotTwo	20	2	limbo_xmas.are	19	20	W	2	21980	0	advance
+1797893074	level	DaBotTwo	21	2	limbo_xmas.are	20	21	W	2	21980	0	advance
+1797893074	level	DaBotTwo	22	2	limbo_xmas.are	21	22	W	2	21980	0	advance
+1797893074	level	DaBotTwo	23	2	limbo_xmas.are	22	23	W	2	21980	0	advance
+1797893074	level	DaBotTwo	24	2	limbo_xmas.are	23	24	W	2	21980	0	advance
+1797893074	level	DaBotTwo	25	2	limbo_xmas.are	24	25	W	2	21980	0	advance
+1797893074	level	DaBotTwo	26	2	limbo_xmas.are	25	26	W	2	21980	0	advance
+1797893074	level	DaBotTwo	27	2	limbo_xmas.are	26	27	W	2	21980	0	advance
+1797893074	level	DaBotTwo	28	2	limbo_xmas.are	27	28	W	2	21980	0	advance
+1797893074	level	DaBotTwo	29	2	limbo_xmas.are	28	29	W	2	21980	0	advance
+1797893074	level	DaBotTwo	30	2	limbo_xmas.are	29	30	W	2	21980	0	advance
+1797893074	level	DaBotTwo	31	2	limbo_xmas.are	30	31	W	2	21980	0	advance
+1797893074	level	DaBotTwo	32	2	limbo_xmas.are	31	32	W	2	21980	0	advance
+1797893074	level	DaBotTwo	33	2	limbo_xmas.are	32	33	W	2	21980	0	advance
+1797893074	level	DaBotTwo	34	2	limbo_xmas.are	33	34	W	2	21980	0	advance
+1797893074	level	DaBotTwo	35	2	limbo_xmas.are	34	35	W	2	21980	0	advance
+1797893074	level	DaBotTwo	36	2	limbo_xmas.are	35	36	W	2	21980	0	advance
+1797893074	level	DaBotTwo	37	2	limbo_xmas.are	36	37	W	2	21980	0	advance
+1797893074	level	DaBotTwo	38	2	limbo_xmas.are	37	38	W	2	21980	0	advance
+1797893074	level	DaBotTwo	39	2	limbo_xmas.are	38	39	W	2	21980	0	advance
+1797893074	level	DaBotTwo	40	2	limbo_xmas.are	39	40	W	2	21980	0	advance
+1797893074	level	DaBotTwo	41	2	limbo_xmas.are	40	41	W	2	21980	0	advance
+1797893074	level	DaBotTwo	42	2	limbo_xmas.are	41	42	W	2	21980	0	advance
+1797893074	level	DaBotTwo	43	2	limbo_xmas.are	42	43	W	2	21980	0	advance
+1797893074	level	DaBotTwo	44	2	limbo_xmas.are	43	44	W	2	21980	0	advance
+1797893074	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	21980	0	advance
+1797893074	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	21980	0	advance
+1797893074	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	21980	0	advance
+1797893074	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	21980	0	advance
+1797893074	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	21980	0	advance
+1797893074	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	21980	0	advance
+1797893074	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	21980	0	advance
+1797893074	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	21980	0	advance
+1797893074	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	21980	0	advance
+1797893074	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	21980	0	advance
+1797893074	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	21980	0	advance
+1797893074	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	21980	0	advance
+1797893074	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	21980	0	advance
+1797893074	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	21980	0	advance
+1797893074	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	21980	0	advance
+1797893074	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	21980	0	advance
+1797893074	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	21980	0	advance
+1797893074	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	21980	0	advance
+1797893074	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	21980	0	advance
+1797893074	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	21980	0	advance
+1797893074	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	21980	0	advance
+1797893074	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	21980	0	advance
+1797893074	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	21980	0	advance
+1797893074	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	21980	0	advance
+1797893074	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	21980	0	advance
+1797893074	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	21980	0	advance
+1797893074	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	76	57	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/194 hp, 24/364 m, 8/188 end 2/24 prac.	-	+
+1797893075	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	remove	all	You stop using a quiver of arrows. // You stop using a torc. // You stop using a pendant.	-	+
+1797893075	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	drop	all	You drop a quiver of arrows. // You drop four bombs. // You drop four bombs.	-	+
+1797893075	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	purge		Room purged.	-	-
+1797893075	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	27	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797893076	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	26	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797893076	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	27	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797893076	got	DaBotTwo	70	2	limbo_xmas.are	39820	a war axe of Valhalla	weapon	11	112288	dungeon	-
+1797893076	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic weapon warrior	You make a war axe of Valhalla (magic, level 11, for a warrior, 1 socket).	-	-
+1797893076	got	DaBotTwo	70	2	limbo_xmas.are	39829	a Keen tower shield	armor	11	112288	dungeon	-
+1797893076	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic shield warrior	You make a Keen tower shield (magic, level 11, for a warrior, 0 sockets).	-	-
+1797893077	got	DaBotTwo	70	2	limbo_xmas.are	39824	a circlet of the Oak	armor	11	112288	dungeon	-
+1797893077	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic head warrior	You make a circlet of the Oak (magic, level 11, for a warrior, 1 socket).	-	-
+1797893077	got	DaBotTwo	70	2	limbo_xmas.are	39823	a Lucky breastplate of the Boar	armor	11	112288	dungeon	-
+1797893077	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic body warrior	You make a Lucky breastplate of the Boar (magic, level 11, for a warrior, 1 socket).	-	-
+1797893077	got	DaBotTwo	70	2	limbo_xmas.are	39825	legguards of the Boar	armor	11	112288	dungeon	-
+1797893077	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic legs warrior	You make legguards of the Boar (magic, level 11, for a warrior, 1 socket).	-	-
+1797893077	got	DaBotTwo	70	2	limbo_xmas.are	39826	sabatons of the Bear	armor	11	112288	dungeon	-
+1797893077	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic feet warrior	You make sabatons of the Bear (magic, level 11, for a warrior, 0 sockets).	-	-
+1797893078	got	DaBotTwo	70	2	limbo_xmas.are	39827	Grim gloves of Breas	armor	11	112288	dungeon	-
+1797893078	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic hands warrior	You make Grim gloves of Breas (magic, level 11, for a warrior, 1 socket).	-	-
+1797893078	got	DaBotTwo	70	2	limbo_xmas.are	39828	sleeves	armor	11	112288	dungeon	-
+1797893078	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic arms warrior	You make sleeves (magic, level 11, for a warrior, 0 sockets).	-	-
+1797893078	got	DaBotTwo	70	2	limbo_xmas.are	39830	a Grim cape of Breas	armor	11	112288	dungeon	-
+1797893078	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic about warrior	You make a Grim cape of Breas (magic, level 11, for a warrior, 1 socket).	-	-
+1797893078	got	DaBotTwo	70	2	limbo_xmas.are	39831	a sash	armor	11	112288	dungeon	-
+1797893078	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic waist warrior	You make a sash (magic, level 11, for a warrior, 0 sockets).	-	-
+1797893079	got	DaBotTwo	70	2	limbo_xmas.are	39832	a Superior cuff of Draga	armor	11	112288	dungeon	-
+1797893079	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic wrist warrior	You make a Superior cuff of Draga (magic, level 11, for a warrior, 0 sockets).	-	-
+1797893079	got	DaBotTwo	70	2	limbo_xmas.are	39832	a cuff of the Ox	armor	11	112288	dungeon	-
+1797893079	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic wrist warrior	You make a cuff of the Ox (magic, level 11, for a warrior, 1 socket).	-	-
+1797893079	got	DaBotTwo	70	2	limbo_xmas.are	39833	a Stout signet	armor	11	112288	dungeon	-
+1797893079	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic finger warrior	You make a Stout signet (magic, level 11, for a warrior, 1 socket).	-	-
+1797893079	got	DaBotTwo	70	2	limbo_xmas.are	39833	a Warding signet of the Bear	armor	11	112288	dungeon	-
+1797893079	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic finger warrior	You make a Warding signet of the Bear (magic, level 11, for a warrior, 0 sockets).	-	-
+1797893080	got	DaBotTwo	70	2	limbo_xmas.are	39834	a pendant	armor	11	112288	dungeon	-
+1797893080	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	14	0	-	dungeon	loot 11 magic neck warrior	You make a pendant (magic, level 11, for a warrior, 0 sockets).	-	-
