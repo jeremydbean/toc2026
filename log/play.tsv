@@ -34909,3 +34909,21 @@
 1797833430	cmd	DaBotTwo	40	40065	dungeon.are	standing	69	0	-	north		A cavern of ripe puffballs //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.  The	-	+
 1797833431	cmd	DaBotTwo	40	40065	dungeon.are	standing	68	0	-	cast	'flamestrike' foe	Your flamestrike wounds The nasty, old troll.	-	-
 1797833434	cmd	DaBotTwo	40	40065	dungeon.are	fighting	68	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797833437	cmd	DaBotTwo	40	40065	dungeon.are	fighting	68	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ The nasty, old troll!	-	-
+1797833440	cmd	DaBotTwo	40	40065	dungeon.are	fighting	66	0	fight	cast	'flamestrike'	Your flamestrike scratches The nasty, old troll.	-	-
+1797833443	cmd	DaBotTwo	40	40065	dungeon.are	fighting	66	0	fight	cast	'flamestrike'	Your flamestrike hits The nasty, old troll.	-	-
+1797833446	cmd	DaBotTwo	40	40065	dungeon.are	fighting	67	0	fight	cast	'flamestrike'	Your flamestrike wounds The nasty, old troll.	-	-
+1797833449	cmd	DaBotTwo	40	40065	dungeon.are	fighting	65	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797833450	coin	DaBotTwo	40	40065	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	8783320400
+1797833450	coin	DaBotTwo	40	40065	dungeon.are	+76	loot	(violence)	corpse of The nasty, old troll	8783320476
+1797833452	cmd	DaBotTwo	40	40065	dungeon.are	standing	65	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 40 (3/24 cleared), 204 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797833453	got	DaBotTwo	40	40065	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797833453	cmd	DaBotTwo	40	40065	dungeon.are	standing	65	0	-	get	key	You get a tarnished vault key.	-	-
+1797833453	cmd	DaBotTwo	40	40068	dungeon.are	standing	65	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A chamber of puffball heaps	-	+
+1797833453	cmd	DaBotTwo	40	40068	dungeon.are	standing	64	0	-	north		Alas, you cannot go that way.	-	-
+1797833454	skill	DaBotTwo	40	40068	dungeon.are	flamestrike	83	85	mistake	cast
+1797833454	cmd	DaBotTwo	40	40068	dungeon.are	standing	64	0	-	cast	'flamestrike' foe	You lost your concentration. // You learn from your mistakes, and your flamestrike skill improves. // You parry a giant spider's attack.	-	-
+1797833457	cmd	DaBotTwo	40	40068	dungeon.are	fighting	62	0	fight	cast	'flamestrike'	Your flamestrike decimates a giant spider!	-	-
+1797833459	skill	DaBotTwo	40	40068	dungeon.are	second attack	90	91	success	(violence)
+1797833460	cmd	DaBotTwo	40	40068	dungeon.are	fighting	62	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES a giant spider!	-	-
+1797833462	cmd	DaBotTwo	40	40068	dungeon.are	fighting	60	0	fight	cast	'flamestrike'	Your flamestrike wounds a giant spider.	-	-
