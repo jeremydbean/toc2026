@@ -37404,3 +37404,5 @@
 1797847450	cmd	DaBotTwo	47	39800	dungeon.are	standing	60	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797847451	cmd	DaBotTwo	47	39800	dungeon.are	standing	60	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1797847455	cmd	DaBotTwo	47	39800	dungeon.are	standing	60	0	-	sleep		You go to sleep.	-	-
+1797848279	cmd	DaBotTwo	47	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797848280	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	cast	'identify' 'ring second dawn'	You lost your concentration.	-	-
