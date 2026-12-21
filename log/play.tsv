@@ -52027,3 +52027,40 @@
 1797886476	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'thornmantle cape'	Identifying it awakens a hidden power: +1 damage roll. // Thornmantle, a cape // Rare Armor                        About body	-	+
 1797886482	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'thorngrip gauntlets'	Identifying it awakens a hidden power: +1 damage roll. // Thorngrip gauntlets // Rare Armor                             Hands	-	+
 1797886488	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'ashtread sandals'	Identifying it awakens a hidden power: -1 save vs spell. // Ashtread sandals // Rare Armor                              Feet	-	+
+1797886494	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'ashmail breastplate'	You lost your concentration.	-	-
+1797886500	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'ironward buckler'	Identifying it awakens a hidden power: +1 hit roll. // Ironward, a buckler // Rare Armor                          Off hand	-	+
+1797886506	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'boneguard armguards'	Identifying it awakens a hidden power: +12 mana. // Boneguard armguards // Rare Armor                              Arms	-	+
+1797886512	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'rimestride sabatons'	You don't have enough mana.	-	-
+1797886512	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'bloodhide robe'	You don't have enough mana.	-	-
+1797886512	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'grimcuff armband'	You don't have enough mana.	-	-
+1797886513	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'thornbinding belt'	You don't have enough mana.	-	-
+1797886513	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'hollowguard vambraces'	You don't have enough mana.	-	-
+1797886513	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'bloodmarch leggings'	You don't have enough mana.	-	-
+1797886513	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'doomcrown coif'	You don't have enough mana.	-	-
+1797886514	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	cast	'identify' 'stormfang mace'	You don't have enough mana.	-	-
+1797886514	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	compare	'hollowguard vambraces'	A) Hollowguard vambraces -- Rare, item level 17 (+1 hidden) // B) Runebrace of Mahn-Tor -- Epic, item level 23 (worn) //                        A            B	-	+
+1797886514	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	compare	'bloodhide robe'	A) Bloodhide, a robe -- Rare, item level 21 (+1 hidden) // B) Ashmail, a breastplate -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797886514	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	compare	'rimestride sabatons'	A) Rimestride sabatons -- Rare, item level 23 (+1 hidden) // B) Ashtread sandals -- Rare, item level 17 (worn) //                        A            B	-	+
+1797886515	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	compare	'bloodmarch leggings'	A) Bloodmarch leggings -- Rare, item level 17 (+1 hidden) // B) Gloomguard legguards -- Rare, item level 22 (worn) //                        A            B	-	+
+1797886515	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	compare	'grimcuff armband'	A) Grimcuff, an armband -- Rare, item level 17 (+1 hidden) // B) Ashcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
+1797886515	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	compare	'boneguard armguards'	A) Boneguard armguards -- Rare, item level 24 // B) Runebrace of Mahn-Tor -- Epic, item level 23 (worn) //                        A            B	-	+
+1797886515	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	compare	'stormfang mace'	A) Stormfang, a mace -- Rare, item level 17 (+1 hidden) // B) a Rusted hatchet -- Junk, item level 23 (worn) //                        A            B	-	+
+1797886516	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	compare	'thornbinding belt'	A) Thornbinding, a belt -- Rare, item level 17 (+1 hidden) // B) a girdle of Branani -- Magic, item level 25 (worn) //                        A            B	-	+
+1797886516	cmd	DaBotTwo	27	40093	dungeon.are	standing	100	0	-	compare	'doomcrown coif'	A) Doomcrown, a coif -- Rare, item level 17 (+1 hidden) // B) Runebrow of Elestair -- Epic, item level 21 (worn) //                        A            B	-	+
+1797886516	cmd	DaBotTwo	27	40094	dungeon.are	standing	100	0	-	south		A watch post //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797886516	cmd	DaBotTwo	27	40094	dungeon.are	standing	100	0	-	cast	'identify' 'stormfang mace'	You don't have enough mana.	-	-
+1797886517	cmd	DaBotTwo	27	40094	dungeon.are	standing	100	0	-	compare	'stormfang mace'	A) Stormfang, a mace -- Rare, item level 17 (+1 hidden) // B) a Rusted hatchet -- Junk, item level 23 (worn) //                        A            B	-	+
+1797886517	cmd	DaBotTwo	27	40095	dungeon.are	standing	100	0	-	south		A guardroom //   Rusty manacles hang from a ring in the wall above a pile of straw.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797886517	cmd	DaBotTwo	27	40095	dungeon.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797886517	cmd	DaBotTwo	27	40096	dungeon.are	standing	100	0	-	west		A fortified gate //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.  A	-	+
+1797886518	cmd	DaBotTwo	27	40096	dungeon.are	standing	100	0	-	kill	foe	Your slash grazes Yrsa Keeper of Keys. // Yrsa Keeper of Keys parries your attack. // Your slash devastates Yrsa Keeper of Keys!	-	-
+1797886520	cmd	DaBotTwo	27	40096	dungeon.are	fighting	98	0	fight	kick		Your kick scratches Yrsa Keeper of Keys.	-	-
+1797886523	cmd	DaBotTwo	27	40096	dungeon.are	fighting	98	0	fight	kick		Your kick wounds Yrsa Keeper of Keys.	-	-
+1797886524	skill	DaBotTwo	27	40096	dungeon.are	axe	93	94	success	(violence)
+1797886526	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick scratches Yrsa Keeper of Keys.	-	-
+1797886529	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1797886532	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick wounds Yrsa Keeper of Keys.	-	-
+1797886535	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick misses Yrsa Keeper of Keys.	-	-
+1797886538	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick misses Yrsa Keeper of Keys.	-	-
+1797886541	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick scratches Yrsa Keeper of Keys.	-	-
+1797886545	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick mauls Yrsa Keeper of Keys.	-	-

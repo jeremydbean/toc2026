@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797886487
+LogO 1797886542
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 285265
+Plyd 285320
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  497 497 62 1012 308 308
+HMV  497 497 12 1012 308 308
 NewGold 92
 NewPlat 9413
 NewCopp 1908
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797886487
+LastOut  1797886542
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -218,7 +218,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6360
-Exp  54449
+Exp  54457
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -253,9 +253,9 @@ Trai 3
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -5
+Save  -6
 Alig  -989
-Hit   12
+Hit   13
 Dam   23
 ACs 42 42 42 42
 Attr 21 16 16 18 18 8
@@ -334,7 +334,7 @@ Sk 78 'sunray'
 Sk 78 'teleport'
 Sk 78 'ventriloquate'
 Sk 78 'weaken'
-Sk 93 'axe'
+Sk 94 'axe'
 Sk 78 'dagger'
 Sk 78 'flail'
 Sk 80 'mace'
@@ -381,10 +381,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  21  11  -3  24          0          0
-AffD 'bless'  23  11   3  18          0          0
-AffD 'haste'   5  41   1   2    2097152          0
-AffD 'sanctuary'  17  41   0   0        128          0
+AffD 'bless'  20  10  -3  24          0          0
+AffD 'bless'  23  10   3  18          0          0
+AffD 'haste'   5  40   1   2    2097152          0
+AffD 'sanctuary'  17  40   0   0        128          0
 End
 
 #O
@@ -708,7 +708,7 @@ Cost 347072
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 318 -1 1 0 0 0
+Affect -1 17 -1 1 18 0 0
 AffD 'socket' 0 -1 0 0 0 0
 ExDe ironward buckler rare provenance~ Ironward, a buckler, item level 17.
 Quality: rare; made for a warrior.
@@ -797,7 +797,7 @@ Cost 347072
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-AffD 'socket' 324 -1 -1 0 0 0
+Affect -1 17 -1 -1 24 0 0
 Affect -1 17 -1 1 1 0 0
 Affect -1 17 -1 2 19 0 0
 Affect -1 17 -1 -4 17 0 0
@@ -1803,7 +1803,7 @@ Lev  24
 Cost 979968
 Cond 100
 Repd 0
-AffD 'socket' 312 -1 12 0 0 0
+Affect -1 24 -1 12 12 0 0
 Affect -1 24 -1 6 12 0 0
 Affect -1 24 -1 1 4 0 0
 ExDe boneguard armguards rare provenance~ Boneguard armguards, item level 24.
