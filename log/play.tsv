@@ -37724,3 +37724,11 @@
 1797848893	cmd	DaBotTwo	47	40032	dungeon.are	standing	57	0	-	fill	skin spring	Your container is full.	-	-
 1797848894	cmd	DaBotTwo	47	40032	dungeon.are	standing	57	0	-	sleep		You go to sleep.	-	-
 1797849213	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=53 mobs_fought=10 secs=900
+1797849766	cmd	DaBotTwo	47	40032	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797849767	cmd	DaBotTwo	47	40032	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797849769	cmd	DaBotTwo	47	40032	dungeon.are	standing	100	0	-	cast	'bless'	You lost your concentration.	-	-
+1797849774	cmd	DaBotTwo	47	40040	dungeon.are	standing	100	0	-	east		A hall of fused stone pillars //   Red light pulses dimly through cracks in the rock.  Old chains hang from // the walls, their links fused together by heat.  A faint draught stirs	-	+
+1797849776	cmd	DaBotTwo	47	40040	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike devastates a hellhound!	-	-
+1797849778	cmd	DaBotTwo	47	40040	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS a hellhound!	-	-
+1797849781	cmd	DaBotTwo	47	40040	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS a hellhound!	-	-
+1797849784	cmd	DaBotTwo	47	40040	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES a hellhound!	-	-
