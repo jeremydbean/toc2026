@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797865673
+LogO 1797865702
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 264451
+Plyd 264480
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -74,7 +74,7 @@ SkillDamage 77 849 52
 MeleeRatio 1277 849
 Scro 22
 Room 39800
-Dungeon 0 1797863933 20808 232 577
+Dungeon 184 1797866902 20808 232 577
 DRenown 1642 1642 0 20808 269 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
 DMastery bandit 6
@@ -87,10 +87,10 @@ DMastery jungle 4
 DMastery crypt 7
 DMastery void 5
 HMV  1247 1247 381 2993 506 792
-NewGold 58
-NewPlat 9027
-NewCopp 3244
-NewSilv 18
+NewGold 75
+NewPlat 9023
+NewCopp 92
+NewSilv 75
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -184,13 +184,13 @@ AchCount dungeon-floors 128
 AchCount dungeon-bosses 50
 AchCount dungeon-epics 8
 AchCount dungeon-legendaries 3
-AchCount gems-combined 41
+AchCount gems-combined 43
 AchCount dungeon-bounties 13
 AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797865673
+LastOut  1797865702
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -202,7 +202,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4896
-Exp  120689
+Exp  120695
 Act  65788
 AfBy 2621568
 Comm 24576
@@ -231,18 +231,18 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 1
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -3
+Save  -5
 Alig  -1000
-Hit   12
+Hit   14
 Dam   46
-ACs 15 15 15 15
+ACs 9 9 9 9
 Attr 21 13 13 15 18 8
-AMod 9 10 10 4 10 0
+AMod 10 10 10 5 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -307,7 +307,7 @@ Sk 95 'parry'
 Sk 75 'rescue'
 Sk 99 'second attack'
 Sk 75 'stealth'
-Sk 3 'scrolls'
+Sk 4 'scrolls'
 Sk 75 'staves'
 Sk 75 'wands'
 Sk 100 'recall'
@@ -823,27 +823,6 @@ Cond 100
 Repd 0
 Val  4 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name superior ring magic~
-ShD  a Superior ring~
-Desc A Superior ring lies here.~
-ExtF 64
-Wear 1
-Lev  4
-Cost 8
-Cond 91
-Repd 2
-Val  2 2 2 2 0
-AffD 'socket' 131 -1 -1 24 0 0
-AffD 'socket' 31 -1 -2 17 0 0
-ExDe superior ring magic provenance~ a Superior ring, item level 4.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 3 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813475000.
-~
 End
 
 #O
@@ -1926,16 +1905,6 @@ Repd 0
 End
 
 #O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2979,16 +2948,6 @@ ExDe gloomcuff armband rare provenance~ Gloomcuff, an armband, item level 50.
 End
 
 #O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -3368,139 +3327,25 @@ ExDe pendant valhalla magic provenance~ a pendant of Valhalla, item level 52.
 End
 
 #O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39833
 Nest 0
 Name lucky signet hawk magic~
 ShD  a Lucky signet of the Hawk~
 Desc A Lucky signet of the Hawk lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  52
 Cost 28121808
 Cond 100
 Repd 0
 Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 15 -1 1 1 0 0
 Affect -1 52 -1 2 18 0 0
 Affect -1 52 -1 1 2 0 0
 Affect -1 52 -1 -3 24 0 0
 ExDe lucky signet hawk magic provenance~ a Lucky signet of the Hawk, item level 52.
 Quality: magic; made for a warrior.
 Found by DaBotTwo on floor 1 of The Anvil Deeps (run 183), 2026-12-21; serial 1797862954000.
-~
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sound torc common~
-ShD  a Sound torc~
-Desc A Sound torc lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound torc common provenance~ a Sound torc, item level 52.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 1 of The Anvil Deeps (run 183), 2026-12-21; serial 1797863195000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name circlet valhalla magic~
-ShD  a circlet of Valhalla~
-Desc A circlet of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-Affect -1 52 -1 2 19 0 0
-Affect -1 52 -1 2 18 0 0
-ExDe circlet valhalla magic provenance~ a circlet of Valhalla, item level 52.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 1 of The Anvil Deeps (run 183), 2026-12-21; serial 1797863345000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name grim sash bear magic~
-ShD  a Grim sash of the Bear~
-Desc A Grim sash of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 3 19 0 0
-Affect -1 52 -1 2 1 0 0
-ExDe grim sash bear magic provenance~ a Grim sash of the Bear, item level 52.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 1 of The Anvil Deeps (run 183), 2026-12-21; serial 1797863522000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound band common~
-ShD  a Sound band~
-Desc A Sound band lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe sound band common provenance~ a Sound band, item level 52.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of The Anvil Deeps (run 183), 2026-12-21; serial 1797863918000.
 ~
 End
 
@@ -3517,27 +3362,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name amulet breas magic~
-ShD  an amulet of Breas~
-Desc An amulet of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 52 -1 -8 17 0 0
-Affect -1 52 -1 24 13 0 0
-ExDe amulet breas magic provenance~ an amulet of Breas, item level 52.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 3 of The Anvil Deeps (run 183), 2026-12-21; serial 1797864186000.
-~
 End
 
 #O
@@ -3584,7 +3408,7 @@ Cost 56243616
 Cond 100
 Repd 0
 Val  16 16 16 16 0
-AffD 'socket' 319 -1 2 0 0 0
+Affect -1 52 -1 2 19 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 52 -1 2 5 0 0
 Affect -1 52 -1 4 18 0 0
@@ -3598,11 +3422,11 @@ ExDe thornshroud breastplate rare provenance~ Thornshroud, a breastplate, item l
 End
 
 #O
-Vnum 39903
+Vnum 39921
 Nest 0
 Wear -1
-Lev  18
-Cost 367488
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
 End

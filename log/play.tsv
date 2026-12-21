@@ -42007,3 +42007,39 @@
 1797864798	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	sleep		You go to sleep.	-	-
 1797865413	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
 1797865678	cmd	DaBotTwo	52	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797865679	skill	DaBotTwo	52	39800	dungeon.are	scrolls	3	4	success	recite
+1797865679	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	recite	sight 'thornshroud breastplate'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 damage roll. // Thornshroud, a breastplate	-	+
+1797865689	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	compare	'thornshroud breastplate'	A) Thornshroud, a breastplate -- Rare, item level 52 // B) a Grim robe of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797865689	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	compare	'amulet breas'	A) an amulet of Breas -- Magic, item level 52 // B) a pendant of Valhalla -- Magic, item level 52 (worn) //                        A            B	-	+
+1797865690	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	compare	'sound band'	A) a Sound band -- Common, item level 52 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1797865690	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	compare	'grim sash bear'	A) a Grim sash of the Bear -- Magic, item level 52 // B) Ironbinding, a belt -- Rare, item level 51 (worn) //                        A            B	-	+
+1797865690	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	compare	'circlet valhalla'	A) a circlet of Valhalla -- Magic, item level 52 // B) Emberbrow, a hood -- Rare, item level 44 (worn) //                        A            B	-	+
+1797865691	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	compare	'sound torc'	A) a Sound torc -- Common, item level 52 // B) a pendant of Valhalla -- Magic, item level 52 (worn) //                        A            B	-	+
+1797865693	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	compare	'lucky signet hawk'	A) a Lucky signet of the Hawk -- Magic, item level 52 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1797865695	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	compare	'ashstride boots'	A) Ashstride boots -- Rare, item level 21 // B) Keen boots of Draga -- Magic, item level 52 (worn) //                        A            B	-	+
+1797865696	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	4	-	wear	upgrade	You stop using an armband of the Bear. // You wear Gloomcuff, an armband around your left wrist. // You stop using Gloomcuff, an armband.	-	+
+1797865697	item	DaBotTwo	52	39800	dungeon.are	39834	an amulet of Breas	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797865697	item	DaBotTwo	52	39800	dungeon.are	39833	a Sound band	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797865697	item	DaBotTwo	52	39800	dungeon.are	39831	a Grim sash of the Bear	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797865697	item	DaBotTwo	52	39800	dungeon.are	39824	a circlet of Valhalla	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797865697	item	DaBotTwo	52	39800	dungeon.are	39834	a Sound torc	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797865697	got	DaBotTwo	52	39800	dungeon.are	39921	a flawed amethyst	treasure	6	1224	salvage	-
+1797865697	item	DaBotTwo	52	39800	dungeon.are	39833	a Superior ring	type=armor level=4 worn=0 nested=0 timer=0 cond=91 inside=0	salvage
+1797865697	coin	DaBotTwo	52	39800	dungeon.are	+5510168	other	salvage	-	9033095212
+1797865697	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawed amethyst. // 6 pieces: 5p 51g 1s 68c.	-	-
+1797865697	coin	DaBotTwo	52	39800	dungeon.are	-9337620	spent	combine	-	9023757592
+1797865697	item	DaBotTwo	52	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797865697	item	DaBotTwo	52	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797865697	item	DaBotTwo	52	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797865697	item	DaBotTwo	52	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797865697	item	DaBotTwo	52	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797865697	got	DaBotTwo	52	39800	dungeon.are	39905	a perfect ruby	treasure	30	2755080	combine	-
+1797865697	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	combine	all ruby	You pay Mirabel 9p 33g 76s 20c, and she works down the tray: //   3 clear rubies into a flawless ruby //   3 flawless rubies into a perfect ruby	-	-
+1797865698	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	remove	'lucky signet hawk'	You stop using a Lucky signet of the Hawk.	-	-
+1797865699	item	DaBotTwo	52	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797865699	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	socket	'perfect ruby' 'lucky signet hawk'	Mirabel sets a perfect ruby with a few quick turns of her pliers. // A Lucky signet of the Hawk has 1 socket: //   1) a perfect ruby	-	-
+1797865699	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	wear	'lucky signet hawk'	You wear a Lucky signet of the Hawk on your left finger.	-	-
+1797865700	cmd	DaBotTwo	52	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1642 (269 of the 300 a day allows earned today).  Bou	-	+
+1797865702	cmd	DaBotTwo	52	40000	dungeon.are	standing	100	10	-	dungeon	start	Found for you: a pendant of Valhalla. // About the same as a pendant of Valhalla. // Found for you: a Fine buckler.	-	+
+1797865705	cmd	DaBotTwo	52	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797865706	cmd	DaBotTwo	52	40001	dungeon.are	standing	100	0	-	east		A narrow smugglers' passage //   Rusty manacles hang from a ring in the wall above a pile of straw.  Arrow // slits look out onto nothing but rock and darkness.	-	+
