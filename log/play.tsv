@@ -36678,3 +36678,31 @@
 1797845100	coin	DaBotTwo	44	40040	dungeon.are	+1	loot	autoloot	corpse of a tortured soul	8813207017
 1797845100	coin	DaBotTwo	44	40040	dungeon.are	+86	loot	(violence)	corpse of a tortured soul	8813207103
 1797845102	cmd	DaBotTwo	44	40040	dungeon.are	fighting	74	0	fight	cast	'cause light'	Your spell wounds the lost soul.	-	-
+1797845105	cmd	DaBotTwo	44	40040	dungeon.are	fighting	71	0	fight	headsman		The lost soul is not weak enough yet for the headsman's blow.	-	-
+1797845108	cmd	DaBotTwo	44	40040	dungeon.are	fighting	69	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797845114	cmd	DaBotTwo	44	40040	dungeon.are	fighting	68	0	fight	kick		Your kick scratches the lost soul.	-	-
+1797845116	cmd	DaBotTwo	44	40040	dungeon.are	fighting	68	0	fight	kick		Your kick misses the lost soul.	-	-
+1797845119	cmd	DaBotTwo	44	40040	dungeon.are	fighting	68	0	fight	headsman		You raise your weapon high over the lost soul... // Your headsman's blow *** DEMOLISHES *** the lost soul!	-	-
+1797845125	cmd	DaBotTwo	44	40040	dungeon.are	fighting	66	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797845125	got	DaBotTwo	44	40040	dungeon.are	39830	a Plain cloak	armor	44	673464	autoloot	corpse of the lost soul
+1797845125	got	DaBotTwo	44	40040	dungeon.are	39837	a draught of second wind	potion	44	336732	autoloot	corpse of the lost soul
+1797845125	coin	DaBotTwo	44	40040	dungeon.are	+1	loot	autoloot	corpse of the lost soul	8813207104
+1797845125	coin	DaBotTwo	44	40040	dungeon.are	+82	loot	kick	corpse of the lost soul	8813207186
+1797845125	cmd	DaBotTwo	44	40040	dungeon.are	fighting	66	2	fight	kick		Your kick mauls the lost soul. // The lost soul is DEAD!! // You receive 100 experience points.	-	+
+1797845128	cmd	DaBotTwo	44	40040	dungeon.are	standing	66	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 44 (4/18 cleared), 232 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797845128	cmd	DaBotTwo	44	40045	dungeon.are	standing	66	0	-	south		A corridor that goes on too long //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.	-	+
+1797845129	cmd	DaBotTwo	44	40045	dungeon.are	standing	66	0	-	kill	foe	The guardian demon dodges your attack. // Your slash mauls the guardian demon. // Your slash MUTILATES the guardian demon!	-	-
+1797845131	cmd	DaBotTwo	44	40045	dungeon.are	fighting	66	0	fight	headsman		The guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797845134	cmd	DaBotTwo	44	40045	dungeon.are	fighting	67	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797845137	cmd	DaBotTwo	44	40045	dungeon.are	fighting	67	0	fight	kick		Your kick grazes the guardian demon.	-	-
+1797845140	cmd	DaBotTwo	44	40045	dungeon.are	fighting	67	0	fight	kick		Your kick scratches the guardian demon.	-	-
+1797845143	cmd	DaBotTwo	44	40045	dungeon.are	fighting	68	0	fight	headsman		The guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797845147	cmd	DaBotTwo	44	40045	dungeon.are	fighting	68	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797845150	cmd	DaBotTwo	44	40045	dungeon.are	fighting	68	0	fight	kick		Your kick hits the guardian demon.	-	-
+1797845153	cmd	DaBotTwo	44	40045	dungeon.are	fighting	68	0	fight	kick		Your kick decimates the guardian demon!	-	-
+1797845154	level	DaBotTwo	45	40045	dungeon.are	44	45	W	2	90083	1442	(violence)
+1797845154	coin	DaBotTwo	45	40045	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	8813207187
+1797845154	coin	DaBotTwo	45	40045	dungeon.are	+86	loot	(violence)	corpse of the guardian demon	8813207273
+1797845156	cmd	DaBotTwo	45	40045	dungeon.are	fighting	66	0	fight	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797845156	cmd	DaBotTwo	45	40045	dungeon.are	fighting	66	0	fight	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      79%   // cause light         79%  cause serious       79%  cure critical       75%  	-	+
+1797845157	cmd	DaBotTwo	45	40045	dungeon.are	fighting	66	0	fight	headsman		An Orgeem Imp is not weak enough yet for the headsman's blow.	-	-
