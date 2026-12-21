@@ -2184,5 +2184,108 @@ test("unpracticed combat skills: skips 1% kick instead of spamming misses", func
   yes(has(s, "bash"), "uses practiced bash (75%) instead")
 end)
 
+test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handles boss mechanics & 3-death skip", function()
+  local b = bot()
+  b.ap:gmcp("Char.Status", { name = "HyruleBot", level = 1, class = "warrior" })
+  b.ap:gmcp("Char.Vitals", { hp = 200, maxhp = 200, mana = 100, maxmana = 100, move = 200, maxmove = 200 })
+  b.room(4207)
+  b.ap:command("hyrule")
+  b.take()
+  -- Stage 1: class/guild/advance/stats/skills
+  b.tick(3)
+  local s1 = b.take()
+  yes(has(s1, "advance HyruleBot 6"), "advances HyruleBot to L1 band target lv 6")
+  yes(has(s1, "set char HyruleBot guild cleric"), "sets warrior/cleric combo guild")
+  -- Stage 2: level-matched dungeon loot gear
+  b.tick(3)
+  local s2 = b.take()
+  yes(has(s2, "dungeon loot 6 magic weapon warrior"), "spawns lv6 magic dungeon weapon for warrior")
+  yes(has(s2, "wear all"), "equips spawned dungeon gear")
+  -- Stage 3: consumables & vitals restore
+  b.tick(3)
+  local s3 = b.take()
+  yes(has(s3, "oload 30695"), "stocks bombs")
+  yes(has(s3, "oload 30543"), "stocks quiver of arrows")
+  yes(has(s3, "restore HyruleBot"), "restores vitals before entering Hyrule")
+
+  -- At Games Room (15068), enters the arcade cabinet into Hyrule (30200).
+  b.room(15068)
+  b.take()
+  b.tick(3)
+  yes(has(b.take(), "enter cabinet"), "enters Hyrule arcade cabinet from 15068")
+
+  -- Friendly NPCs and invincible traps in Hyrule are ignored, real foes are attacked.
+  b.room(30401)
+  b.ap:gmcp("Room.Chars", {
+    chars = {
+      { name = "a weathered old man", npc = true },
+      { name = "a bubble", npc = true },
+      { name = "a blade trap", npc = true },
+    },
+  })
+  local kw_none, _, cnt_none = b.ap:hyrule_foe_info()
+  eq(cnt_none, 0, "ignores old men, bubbles, and blade traps")
+  yes(kw_none == nil, "no target keyword for non-combatants")
+
+  -- Jump to L1 goal room (30414) at final stop to verify Triforce chest -> L2 progression.
+  b.ap.hy_stop_idx = 10
+  b.room(30414)
+  b.ap:gmcp("Room.Chars", { chars = {} })
+  b.take()
+  b.tick(3)
+  local sg = b.take()
+  yes(has(sg, "unlock chest") and has(sg, "get all chest"), "unlocks and loots L1 Triforce chest")
+  b.tick(3)
+  local sx = b.take()
+  yes(has(sx, "enter light"), "exits L1 via returning light")
+  eq(b.ap.hy_level, 2, "advances automatically to Hyrule Level 2")
+  eq(#b.ap.hy_results, 1, "records L1 balance result")
+  eq(b.ap.hy_results[1].outcome, "CLEAR", "marks L1 as CLEAR")
+
+  -- Boss mechanics: Dodongo (bombs), Digdogger (Recorder), Gohma (short bow), Ganon (Silver Arrow + next combo).
+  b.ap:command("hyrule monk 5")
+  b.ap.hy_kit_stage = nil
+  b.room(30489)
+  b.ap:gmcp("Room.Chars", { chars = { { name = "Digdogger", npc = true } } })
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.ap:line("Your blows bounce off Digdogger's great rolling bulk: it is far too big to hurt.")
+  b.take()
+  b.tick(4)
+  yes(has(b.take(), "play recorder"), "plays Recorder to shrink Digdogger")
+
+  b.ap:command("hyrule monk 6")
+  b.ap.hy_kit_stage = nil
+  b.room(30519)
+  b.ap:gmcp("Room.Chars", { chars = { { name = "Gohma", npc = true } } })
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.ap:line("Gohma's armored eye closes; only an arrow can finish the blow.  SHOOT GOHMA.")
+  b.take()
+  b.tick(4)
+  local sgoh = b.take()
+  yes(has(sgoh, "wield 'short bow'") and has(sgoh, "shoot gohma"), "finishes Gohma with short bow")
+
+  b.ap:command("hyrule warrior/cleric 9")
+  b.ap.hy_kit_stage = nil
+  b.room(30607)
+  b.ap:gmcp("Room.Chars", { chars = { { name = "Ganon", npc = true } } })
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.ap:line("Ganon flashes bright red as the darkness around him shatters! Wield the Silver Arrow and type SHOOT GANON!")
+  b.take()
+  b.tick(3)
+  local sgan = b.take()
+  yes(has(sgan, "wield 'silver arrow'") and has(sgan, "shoot ganon"), "finishes staggered Ganon with Silver Arrow")
+
+  -- 3 deaths on a dungeon logs FAIL (3 deaths) and fails forward to the next combo/level.
+  b.ap.hy_d_deaths = 2
+  b.ap:line("You have been KILLED!!")
+  b.room(4216)
+  b.take()
+  b.tick(4)
+  b.tick(2)
+  eq(b.ap.hy_results[#b.ap.hy_results].outcome, "FAIL (3 deaths)", "logs FAIL after 3 deaths")
+  eq(b.ap.hy_combo_idx, 2, "rotates from warrior/cleric L9 to cleric/warrior L1")
+  eq(b.ap.hy_level, 1, "resets to L1 for next class/guild combo")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)

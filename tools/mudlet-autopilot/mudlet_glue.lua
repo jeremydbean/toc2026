@@ -181,12 +181,12 @@ M.ids.alias = tempAlias("^ap(?:\\s+(.*))?$", function()
     tempTimer(0.3, function() installPackage(pkg) end)
     return
   end
-  if low:match("^%s*gear") or low:match("^%s*start") or low:match("^%s*on") then
+  if low:match("^%s*gear") or low:match("^%s*start") or low:match("^%s*on") or low:match("^%s*hyrule") then
     subscribe_dungeon()
   end
   if low:match("^%s*gear") then prime() end
   M.brain:command(arg)
-  if low:match("^%s*start") or low:match("^%s*on") then prime() end
+  if low:match("^%s*start") or low:match("^%s*on") or low:match("^%s*hyrule") then prime() end
 end)
 
 cecho("\n<orange>[autopilot]<reset> loaded v" .. tostring(AP.VERSION or "?") .. ". AP START runs this character through the dungeons; AP for the rest.\n")

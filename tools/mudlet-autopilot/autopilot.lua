@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-20.11"
+AP.VERSION = "2026-12-21.1"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -23,6 +23,12 @@ local HALL_PATHS = AP_HALL_PATHS
 if type(HALL_PATHS) ~= "table" and type(require) == "function" then
   local ok, t = pcall(require, "hall_paths")
   if ok and type(t) == "table" then HALL_PATHS = t end
+end
+
+local HYRULE_DATA = AP_HYRULE
+if type(HYRULE_DATA) ~= "table" and type(require) == "function" then
+  local ok, t = pcall(require, "hyrule_data")
+  if ok and type(t) == "table" then HYRULE_DATA = t end
 end
 
 AP.defaults = {
@@ -750,6 +756,10 @@ end
 
 function AP:start(mode)
   mode = type(mode) == "string" and mode:gsub("^%s+", ""):gsub("%s+$", "") or ""
+  if mode:lower():find("^hyrule") then
+    return self:start_hyrule(mode:gsub("^[Hh][Yy][Rr][Uu][Ll][Ee]%s*", ""))
+  end
+  self.hyrule_mode = false
   self.relogin_resume_mode = mode
   local nm = tonumber(string.match(mode, "^nightmare%s+(%d+)$"))
 
@@ -880,7 +890,15 @@ function AP:status()
     end
   end
 
-  if self:in_dungeon() then
+  if self.hyrule_mode then
+    local combo = self:hyrule_combo()
+    local d = HYRULE_DATA and HYRULE_DATA.dungeons and HYRULE_DATA.dungeons[self.hy_level or 1]
+    s[#s + 1] = string.format("hyrule L%d (%s) as %s/%s lv%s [%d runs logged]",
+      self.hy_level or 1, d and d.title or "?",
+      combo and combo.cls or "?", combo and combo.guild or "?",
+      tostring(self.level or (d and d.target_lv) or "?"),
+      #(self.hy_results or {}))
+  elseif self:in_dungeon() then
     s[#s + 1] = string.format("floor %s of %s", tostring(self.floor or "?"),
                               tostring(self.floors or "?"))
     local walked = 0
@@ -1184,6 +1202,10 @@ function AP:gmcp(name, data)
     self.maxmv = tonumber(data.maxmv or data.maxmove or data.maxmoves) or self.maxmv
     if self.tired and self.maxmv and self.maxmv > 0 and self:mv_pct() >= 60 then
       self.tired = false
+    end
+    if self.hyrule_mode and self.maxhp and self.maxhp > 0 then
+      local p = self:hp_pct()
+      if p < (self.hy_d_min_hp or 100) then self.hy_d_min_hp = p end
     end
   elseif name == "Char.Target" then
     local was = self.fighting
@@ -1671,8 +1693,36 @@ function AP:line(text)
   if has(text, "You have been KILLED!!") or has(text, "You have died") then
     self.stats.deaths = (self.stats.deaths or 0) + 1
   end
+  if self.hyrule_mode then
+    if has(text, "far too big to hurt") then
+      self.hy_need_recorder = true
+    elseif has(text, "SHOOT GOHMA") or has(text, "only an arrow can finish") then
+      self.hy_gohma_shoot = true
+    elseif has(text, "SHOOT GANON") or has(text, "flashes bright red as the darkness") then
+      self.hy_ganon_shoot = true
+      self.fighting = false
+      self.next_at = 0
+    elseif has(text, "You have no bombs") then
+      self.hy_extra_bombs = (self.hy_extra_bombs or 0) + 1
+      self:send("oload 30695")
+    elseif has(text, "You lack the key") and not self:in_hyrule_boss_room() then
+      self.hy_extra_keys = (self.hy_extra_keys or 0) + 1
+      self:send("oload 30227")
+    elseif has(text, "As the last enemy falls,") then
+      self:send("get all")
+    elseif has(text, "is DEAD!!") then
+      self.hy_d_kills = (self.hy_d_kills or 0) + 1
+      if self.hy_restore_weapon then
+        self.hy_restore_weapon = false
+        self:send("remove bow")
+        self:send("remove arrow")
+        self:send("wear all")
+      end
+    end
+  end
   if has(text, "You flee from combat!") then
     self.stats.flees = (self.stats.flees or 0) + 1
+    if self.hyrule_mode then self.hy_d_flees = (self.hy_d_flees or 0) + 1 end
   end
   if has(text, "You go to sleep.") then
     self.stats.sleeps = (self.stats.sleeps or 0) + 1
@@ -1785,6 +1835,15 @@ function AP:line(text)
     self.dead = true
     self.fighting = false
     self.sleeping = false
+    if self.hyrule_mode then
+      self.hy_d_deaths = (self.hy_d_deaths or 0) + 1
+      self.hy_recover_death = true
+      self.waiting = nil
+      self:say("died in Hyrule L" .. tostring(self.hy_level or 1)
+               .. " (death " .. self.hy_d_deaths .. " of 3).")
+      self:wait(3)
+      return
+    end
     self.tk_needed = true
     self.tk_tries = 0
     self.run_deaths = (self.run_deaths or 0) + 1
@@ -2836,12 +2895,15 @@ function AP:decide(now)
       self:send("quaff " .. self.blind_potion_word)
       self:wait(self.cfg.combat_every)
     elseif self:pack() >= self.cfg.pack_size and self:hp_pct() < self.cfg.pack_flee_hp
-        and not (self.room and self.kinds[self.room] == "boss") then
+        and not (self.room and self.kinds[self.room] == "boss")
+        and not self:in_hyrule_boss_room() then
       self:say(self:pack() .. " foes at once: fleeing to rest.")
       if self.room then self.visited[self.room] = nil end
       self:send("flee")
       self.need_rest = true
       self:wait(2)
+    elseif self.hyrule_mode and self:hyrule_combat_action(now) then
+      return
     elseif self:uses_mana() and self:mana_pct() < self.cfg.rest_below_mana
         and self:quaff_draught(false, true) then
       self:wait(self.cfg.combat_every)
@@ -2876,6 +2938,10 @@ function AP:decide(now)
     self.return_pending = self.corpse_room ~= nil
     self.return_tries = 0
     self:send("stand")
+    if self.hyrule_mode then
+      self:wait(1)
+      return
+    end
     local can_tk = self.tk_needed and (self.skill_pct["telekinesis"] or 0) > 0
         and (self.level or 0) >= 21
     if can_tk then
@@ -2986,6 +3052,9 @@ function AP:decide(now)
     return
   end
 
+  if self.hyrule_mode then
+    return self:decide_hyrule(now)
+  end
   if self:in_dungeon() then
     return self:decide_dungeon(now)
   end
@@ -4343,6 +4412,691 @@ function AP:decide_dungeon(now)
   self:wait(2)
 end
 
+-- ---------------------------------------------------------------- hyrule campaign
+
+local HYRULE_COMBOS = {
+  { cls = "warrior",     guild = "cleric"  },
+  { cls = "cleric",      guild = "warrior" },
+  { cls = "thief",       guild = "warrior" },
+  { cls = "mage",        guild = "cleric"  },
+  { cls = "monk",        guild = "none"    },
+  { cls = "necromancer", guild = "none"    },
+}
+
+-- Prerequisite progression tool object vnums by the dungeon level that awards them.
+local HYRULE_PREREQ_TOOLS = {
+  [1] = { 30232, 30222 }, -- small boomerang, short bow
+  [2] = { 30410 },        -- Magical Boomerang
+  [3] = { 30411 },        -- dungeon raft
+  [4] = { 30412 },        -- stepladder
+  [5] = { 30413 },        -- Recorder
+  [6] = { 30245 },        -- Magical Rod
+  [7] = { 30414 },        -- Red Candle
+  [8] = { 30416, 30415 }, -- Magical Key, Magic Book
+  [9] = { 30218, 30579 }, -- Silver Arrow, Red Ring
+}
+
+local HYRULE_MONK_SLOTS = {
+  "fist", "head", "body", "legs", "feet", "arms", "about", "waist",
+  "wrist", "wrist", "finger", "finger", "neck", "neck",
+}
+local HYRULE_STD_SLOTS = {
+  "weapon", "shield", "head", "body", "legs", "feet", "hands", "arms",
+  "about", "waist", "wrist", "wrist", "finger", "finger", "neck", "neck",
+}
+
+local HYRULE_PURGE_WORDS = {
+  "triforce", "shard", "shard", "shard", "shard", "shard", "shard", "shard", "shard",
+  "piece", "boomerang", "boomerang", "bow", "raft", "stepladder", "recorder",
+  "candle", "candle", "key", "key", "key", "arrow", "quiver", "bait", "bombs",
+  "bombs", "wand", "book", "master", "ring",
+}
+
+function AP:hyrule_combo()
+  return HYRULE_COMBOS[self.hy_combo_idx or 1] or HYRULE_COMBOS[1]
+end
+
+function AP:in_hyrule_boss_room()
+  if not self.hyrule_mode or not HYRULE_DATA then return false end
+  local d = HYRULE_DATA.dungeons[self.hy_level or 1]
+  return d ~= nil and self.room == d.boss_room
+end
+
+function AP:in_hyrule_dungeon_rooms(d)
+  if not self.room or not d then return false end
+  return (self.room >= d.first_vnum and self.room <= d.last_vnum)
+      or self.room == d.goal_room
+      or (self.hy_level == 9 and self.room == HYRULE_DATA.zelda_room)
+end
+
+-- Identify attackable Hyrule enemies in self.chars (ignoring old men, merchants,
+-- gamblers, fairies, Zelda, friendly secret-cave moblins, hungry Goriya, bubbles, blade traps).
+local HYRULE_FRIENDLY_PATTERNS = {
+  "old man", "old woman", "merchant", "gambler", "fairy", "princess zelda",
+  "hungry goriya", "a bubble", "a blade trap",
+  "bashful moblin", "giggling moblin", "grinning moblin", "grizzled moblin",
+  "jowly moblin", "battered helmet", "gold earring", "nervous moblin",
+  "one%-tusked moblin", "pot%-bellied moblin", "skinny moblin", "sleepy moblin",
+  "twitchy%-eared moblin", "young moblin",
+}
+
+function AP:hyrule_foe_info()
+  local d = HYRULE_DATA and HYRULE_DATA.dungeons[self.hy_level or 1]
+  local best_kw, best_kind, count = nil, nil, 0
+  for _, c in ipairs(self.chars or {}) do
+    if c.npc and type(c.name) == "string" then
+      local low = c.name:lower()
+      local skip = false
+      for _, pat in ipairs(HYRULE_FRIENDLY_PATTERNS) do
+        if low:find(pat) then skip = true; break end
+      end
+      if not skip then
+        count = count + 1
+        local words = {}
+        for w in low:gmatch("[a-z]+") do
+          if w ~= "a" and w ~= "an" and w ~= "the" and w ~= "of" then
+            words[#words + 1] = w
+          end
+        end
+        local kw = words[#words]
+        local kind = "normal"
+        if low:find("ganon") then kw = "ganon"; kind = "ganon"
+        elseif low:find("gohma") then kw = "gohma"; kind = "gohma"
+        elseif low:find("digdogger") then kw = "digdogger"; kind = "digdogger"
+        elseif low:find("dodongo") then kw = "dodongo"; kind = "dodongo"
+        elseif low:find("pols voice") then kw = "voice"; kind = "pols" end
+        -- Prioritize the dungeon guardian or special mechanic enemy first.
+        if not best_kw or (d and kw == d.boss_kw) or kind ~= "normal" then
+          best_kw, best_kind = kw, kind
+        end
+      end
+    end
+  end
+  return best_kw, best_kind, count
+end
+
+function AP:hyrule_combat_action(now)
+  local kw, kind = self:hyrule_foe_info()
+  if self.hy_need_recorder or (kind == "digdogger" and self.hy_shrunk_room ~= self.room) then
+    self.hy_need_recorder = false
+    self.hy_shrunk_room = self.room
+    self:say("shrinking Digdogger with the Recorder.")
+    self:send("play recorder")
+    self:wait(3)
+    return true
+  end
+  if self.hy_gohma_shoot then
+    self.hy_gohma_shoot = false
+    self.hy_restore_weapon = true
+    self:say("finishing Gohma with a short bow arrow!")
+    self:send("remove weapon")
+    self:send("wield 'short bow'")
+    self:send("shoot gohma")
+    self:wait(3)
+    return true
+  end
+  if kind == "dodongo" then
+    self:say("feeding Dodongo a bomb!")
+    self:send("bomb dodongo")
+    self:wait(3)
+    return true
+  end
+  return false
+end
+
+function AP:hyrule_sync_resume_tag()
+  local c = self:hyrule_combo()
+  self.relogin_resume_mode = string.format("hyrule %s/%s %d", c.cls, c.guild, self.hy_level or 1)
+end
+
+function AP:start_hyrule(rest)
+  if type(HYRULE_DATA) ~= "table" or not HYRULE_DATA.dungeons then
+    self:say("Hyrule data table missing (rebuild with gen_hyrule.py & build.py).")
+    return
+  end
+  rest = (rest or ""):lower():gsub("^%s+", ""):gsub("%s+$", "")
+  if rest == "start" or rest == "on" then rest = "" end
+
+  -- Parse optional "[class[/guild]] [1-9]" arguments.
+  local req_combo, req_lv = nil, nil
+  for tok in rest:gmatch("%S+") do
+    local n = tonumber(tok)
+    if n and n >= 1 and n <= 9 then
+      req_lv = n
+    else
+      local c_part, g_part = tok:match("^([a-z]+)/([a-z]+)$")
+      if not c_part then c_part = tok end
+      for idx, cb in ipairs(HYRULE_COMBOS) do
+        if cb.cls == c_part and (not g_part or cb.guild == g_part) then
+          req_combo = idx
+          break
+        end
+      end
+    end
+  end
+
+  local keep_results = self.hy_results or {}
+  local prev_room, prev_name = self.room, self.char_name
+  local p_hp, p_mhp, p_mn, p_mmn, p_mv, p_mmv = self.hp, self.maxhp, self.mana, self.maxmana, self.mv, self.maxmv
+  if not self.running or not self.hyrule_mode then
+    self:reset_all()
+    self.room = prev_room
+    self.char_name = prev_name
+    self.hp, self.maxhp, self.mana, self.maxmana, self.mv, self.maxmv = p_hp, p_mhp, p_mn, p_mmn, p_mv, p_mmv
+  end
+  self.running = true
+  self.hyrule_mode = true
+  self.hy_results = keep_results
+  self.hy_combo_idx = req_combo or self.hy_combo_idx or 1
+  self.hy_level = req_lv or self.hy_level or 1
+  self.hy_kit_stage = 1
+  self.hy_purged_combo = (self.hy_level > 1)
+  self.hy_stop_idx = 1
+  self.hy_opened = {}
+  self.started_at = self.started_at or self:now()
+  self:hyrule_sync_resume_tag()
+
+  local c = self:hyrule_combo()
+  local d = HYRULE_DATA.dungeons[self.hy_level]
+  self.last_said = nil
+  self:say(string.format(
+    "Hyrule campaign autopilot ON: starting at %s/%s -> Level %d (%s, target lv %d, %s dungeon gear). AP HYRULE REPORT shows metrics; AP STOP stops.",
+    c.cls, c.guild, self.hy_level, d.title, d.target_lv, d.gear_quality))
+  self:send("autolist")
+  self:send("score")
+  self:wait(1.5)
+end
+
+function AP:hyrule_print_report()
+  local res = self.hy_results or {}
+  self.last_said = nil
+  if #res == 0 then
+    self:say("Hyrule report: no dungeons completed yet in this session.")
+    return
+  end
+  self:say(string.format("Hyrule balance report (%d dungeon run(s)):", #res))
+  for _, r in ipairs(res) do
+    self.last_said = nil
+    self:say(string.format(
+      "  %-15s | L%d %-14s (lv%2d %-5s) | %4ds | kills=%2d deaths=%d flees=%d minHP=%3d%% | %s",
+      r.combo, r.dungeon, r.title, r.target_lv, r.gear, r.secs,
+      r.kills, r.deaths, r.flees, r.min_hp, r.outcome))
+  end
+end
+
+function AP:hyrule_record_result(now, outcome)
+  local c = self:hyrule_combo()
+  local d = HYRULE_DATA.dungeons[self.hy_level or 1]
+  self.hy_results = self.hy_results or {}
+  local rec = {
+    combo = c.cls .. "/" .. c.guild,
+    dungeon = self.hy_level or 1,
+    title = d and d.title or "?",
+    target_lv = d and d.target_lv or (self.level or 0),
+    gear = d and d.gear_quality or "?",
+    secs = math.max(1, math.floor(now - (self.hy_d_start or now))),
+    kills = self.hy_d_kills or 0,
+    deaths = self.hy_d_deaths or 0,
+    flees = self.hy_d_flees or 0,
+    min_hp = self.hy_d_min_hp or 100,
+    outcome = outcome,
+  }
+  self.hy_results[#self.hy_results + 1] = rec
+  self.last_said = nil
+  self:say(string.format(
+    "[HYRULE RESULT] %s L%d (%s, lv%d %s): %s in %ds (kills=%d, deaths=%d, flees=%d, minHP=%d%%)",
+    rec.combo, rec.dungeon, rec.title, rec.target_lv, rec.gear,
+    rec.outcome, rec.secs, rec.kills, rec.deaths, rec.flees, rec.min_hp))
+end
+
+function AP:hyrule_advance_next(now)
+  if (self.hy_level or 1) < 9 then
+    self.hy_level = (self.hy_level or 1) + 1
+    self.hy_kit_stage = 1
+  else
+    self:hyrule_print_report()
+    if (self.hy_combo_idx or 1) < #HYRULE_COMBOS then
+      self.hy_combo_idx = (self.hy_combo_idx or 1) + 1
+      self.hy_level = 1
+      self.hy_purged_combo = false
+      self.hy_kit_stage = 1
+      local nxt = self:hyrule_combo()
+      self:say("completed Level 9! Advancing to next class/guild combo: " .. nxt.cls .. "/" .. nxt.guild .. ".")
+    else
+      self:stop("completed full Hyrule L1-L9 sweep across all " .. #HYRULE_COMBOS .. " class/guild combinations!")
+      return
+    end
+  end
+  self:hyrule_sync_resume_tag()
+  self:wait(2)
+end
+
+-- Multi-stage trust-70 mortal setup calibrated to realistic dungeon stats/gear at d.target_lv.
+function AP:hyrule_kit_step(now)
+  local who = self.char_name
+  if not who or who == "" then
+    self:send("score")
+    self:wait(2)
+    return
+  end
+  local c = self:hyrule_combo()
+  local lv = self.hy_level or 1
+  local d = HYRULE_DATA.dungeons[lv]
+
+  -- Always kit up at Temple Altar (4207) outside Hyrule dungeons so equipment/skills settle cleanly.
+  if self:in_hyrule_dungeon_rooms(d) or (self.room and self.room >= 30400 and self.room <= 30645) then
+    self:send("goto 4207")
+    self:wait(1.5)
+    return
+  end
+
+  if self.hy_kit_stage == 1 then
+    self:say(string.format("configuring %s as lv%d %s/%s (%s dungeon gear) for Hyrule L%d (%s).",
+      who, d.target_lv, c.cls, c.guild, d.gear_quality, lv, d.title))
+    if lv == 1 and not self.hy_purged_combo then
+      self.hy_purged_combo = true
+      self:send("remove all")
+      self:send("salvage legendary all")
+      for _, kw in ipairs(HYRULE_PURGE_WORDS) do
+        self:send("purge " .. kw)
+      end
+    end
+    -- Safely switch class & guild (set class away from monk first so act_wiz allows guild change).
+    self:send("set char " .. who .. " class warrior")
+    self:send("set char " .. who .. " guild " .. c.guild)
+    self:send("set char " .. who .. " class " .. c.cls)
+    self:send("advance " .. who .. " " .. tostring(d.target_lv))
+    local pri = math.min(25, 18 + math.floor(d.target_lv / 8))
+    local sec = math.min(23, 15 + math.floor(d.target_lv / 10))
+    for _, st in ipairs({ "str", "int", "wis", "dex", "con" }) do
+      local v = (st == "con" or st == (CLASS_TRAIN_STATS[c.cls] and CLASS_TRAIN_STATS[c.cls][1])) and pri or sec
+      self:send("set char " .. who .. " " .. st .. " " .. tostring(v))
+    end
+    local sk_pct = math.min(95, 70 + math.floor(d.target_lv / 2))
+    self:send("set skill " .. who .. " reset")
+    self:send("set skill " .. who .. " class " .. tostring(sk_pct))
+    self:send("set char " .. who .. " gold 5000")
+    self:send("set char " .. who .. " hunger 48")
+    self:send("set char " .. who .. " thirst 48")
+    self.class = c.cls
+    self.guild = c.guild ~= "none" and c.guild or nil
+    self.level = d.target_lv
+    self.spells = {}
+    self.skill_pct = {}
+    self.skill_cd = {}
+    self.hy_kit_stage = 2
+    self:wait(2.5)
+    return
+  elseif self.hy_kit_stage == 2 then
+    -- Replace previous level band's dungeon gear with level-matched DUNGEON LOOT pieces.
+    self:send("remove all")
+    self:send("salvage legendary all")
+    local slots = (c.cls == "monk") and HYRULE_MONK_SLOTS or HYRULE_STD_SLOTS
+    for _, slot in ipairs(slots) do
+      self:send(string.format("dungeon loot %d %s %s %s", d.target_lv, d.gear_quality, slot, c.cls))
+    end
+    self:send("wear all")
+    self.hy_kit_stage = 3
+    self:wait(2.5)
+    return
+  elseif self.hy_kit_stage == 3 then
+    -- Ensure prerequisite shards & tools from earlier dungeons (if jumping in mid-chain or after a 3-death skip)
+    -- and stock consumables (bombs, quiver, bait, Blue Candle if L8 without Red Candle).
+    if self.hy_ensure_prereqs or lv > 1 then
+      for prev = 1, lv - 1 do
+        if not (self.hy_shards_earned and self.hy_shards_earned[prev]) then
+          self:send("oload " .. tostring(30399 + prev))
+          for _, tv in ipairs(HYRULE_PREREQ_TOOLS[prev] or {}) do
+            self:send("oload " .. tostring(tv))
+          end
+          self.hy_shards_earned = self.hy_shards_earned or {}
+          self.hy_shards_earned[prev] = true
+        end
+      end
+      self.hy_ensure_prereqs = false
+    end
+    self:send("oload 30695")
+    self:send("oload 30695")
+    self:send("oload 30543")
+    if lv == 7 then self:send("oload 30548") end
+    self:send("wear all")
+    self:send("restore " .. who)
+    self:read_spells()
+    self.reading_practice_until = now + 20
+    self.practice_req_at = now
+    self:send("practice")
+    self:send("inventory")
+    self:send("equipment")
+    self.hy_kit_stage = nil
+    self.hy_stop_idx = 1
+    self.hy_opened = {}
+    self.hy_seal_done = false
+    self.hy_goal_looted = false
+    self.hy_ganon_shoot = false
+    self.hy_gohma_shoot = false
+    self.hy_need_recorder = false
+    self.hy_shrunk_room = nil
+    self.hy_d_start = now
+    self.hy_d_deaths = 0
+    self.hy_d_flees = 0
+    self.hy_d_kills = 0
+    self.hy_d_min_hp = 100
+    self:wait(2.5)
+    return
+  end
+end
+
+-- Weighted shortest-path step across HYRULE_DATA.graph from self.room to goal.
+function AP:hyrule_edge_to(goal)
+  local src = self.room
+  if not src or src == goal or not HYRULE_DATA or not HYRULE_DATA.graph then return nil end
+  local g = HYRULE_DATA.graph
+  if not g[src] then return nil end
+  local has_mkey = (self.hy_level or 1) >= 9
+  local opened = self.hy_opened or {}
+  local dist, first_edge = { [src] = 0 }, {}
+  local q = { src }
+  while #q > 0 do
+    local bi = 1
+    for i = 2, #q do
+      if dist[q[i]] < dist[q[bi]] then bi = i end
+    end
+    local u = table.remove(q, bi)
+    if u == goal then return first_edge[goal] end
+    for _, e in ipairs(g[u] or {}) do
+      local v, cmd, act, need = e[1], e[2], e[3], e[4]
+      local ekey = u .. ">" .. v
+      local cost = 1
+      if not opened[ekey] then
+        if need == "the room's enemies dead" then cost = 2
+        elseif need == "a small key or the Magical Key" then cost = has_mkey and 1 or 6
+        elseif need == "a bomb" then cost = 12
+        elseif need == "the guardian's key" and v ~= goal then cost = 999 end
+      end
+      local nd = dist[u] + cost
+      if nd < (dist[v] or 1e9) then
+        dist[v] = nd
+        first_edge[v] = (u == src) and { to = v, cmd = cmd, act = act, need = need, key = ekey, rkey = v .. ">" .. u }
+                        or first_edge[u]
+        q[#q + 1] = v
+      end
+    end
+  end
+  return nil
+end
+
+function AP:hyrule_engage_foe(now, kw, kind)
+  if kind == "dodongo" then
+    self:say("engaging Dodongo with bombs.")
+    self:send("bomb dodongo")
+    self:wait(2.5)
+    return
+  end
+  if kind == "digdogger" and self.hy_shrunk_room ~= self.room then
+    self.hy_shrunk_room = self.room
+    self:say("playing Recorder to shrink Digdogger before attacking.")
+    self:send("play recorder")
+    self:send("kill " .. kw)
+    self:wait(2.5)
+    return
+  end
+  if kind == "pols" then
+    self.hy_restore_weapon = true
+    self:send("remove weapon")
+    self:send("wield 'short bow'")
+    self:send("shoot voice")
+    self:wait(2)
+    return
+  end
+  local sp = self:attack_spell()
+  if sp then
+    self.last_cast = sp
+    self:send("cast '" .. sp .. "' " .. kw)
+  else
+    self:send("kill " .. kw)
+  end
+  self:wait(2)
+end
+
+function AP:hyrule_walk_to(now, goal)
+  if self.room == goal then return true end
+  local edge = self:hyrule_edge_to(goal)
+  if not edge then
+    -- Outside our precomputed Dresden/Hyrule subgraph: recall to 4207 (in subgraph!).
+    if self.room and (self.room < 30200 or self.room > 30799) then
+      self:send("recall")
+      self:wait(2)
+      return false
+    end
+    self:say("no graph route from " .. tostring(self.room) .. " to " .. tostring(goal) .. "; recalling.")
+    self:send("recall")
+    self:wait(2)
+    return false
+  end
+
+  -- Shutter doors & push blocks require the room's enemies to be slain first.
+  local kw, kind, nfoes = self:hyrule_foe_info()
+  if nfoes > 0 and (edge.need == "the room's enemies dead" or edge.act:find("^push ")) then
+    self:hyrule_engage_foe(now, kw, kind)
+    return false
+  end
+
+  self.hy_opened = self.hy_opened or {}
+  if edge.act ~= "" and not self.hy_opened[edge.key] then
+    self.hy_opened[edge.key] = true
+    self.hy_opened[edge.rkey] = true
+    if edge.act:find("^unlock ") then
+      local dir = edge.act:gsub("^unlock%s+", "")
+      self:send("unlock " .. dir)
+      self:send("open " .. dir)
+    elseif edge.act == "burn bush" then
+      self:send("hold 'red candle'")
+      self:send("hold 'blue candle'")
+      self:send("burn bush")
+      self:send("wear all")
+    else
+      self:send(edge.act)
+    end
+  elseif edge.act:find("^unlock ") then
+    -- Door may have shut on area tick even after unlocking.
+    local dir = edge.act:gsub("^unlock%s+", "")
+    self:send("open " .. dir)
+  end
+  self:send(edge.cmd)
+  self:wait(math.max(0.8, self.cfg.step_delay or 1.0))
+  return false
+end
+
+function AP:decide_hyrule(now)
+  if not self.room then
+    self:send("look")
+    self:wait(2)
+    return
+  end
+
+  -- 1. Post-death recovery or 3-death skip so the multi-class sweep never stalls.
+  if self.hy_recover_death then
+    self.hy_recover_death = false
+    local who = (self.char_name and self.char_name ~= "") and self.char_name:lower() or "self"
+    if (self.hy_d_deaths or 0) >= 3 then
+      self:hyrule_record_result(now, "FAIL (3 deaths)")
+      self.hy_ensure_prereqs = true
+      self:hyrule_advance_next(now)
+      return
+    end
+    -- Re-equip our dungeon gear (from corpse if TK known, or re-kit worn gear cleanly) & restore vitals.
+    self:send("restore " .. who)
+    self.hy_kit_stage = 2
+    self:wait(2)
+    return
+  end
+
+  -- 2. Kit calibration before entering the target dungeon.
+  if self.hy_kit_stage then
+    return self:hyrule_kit_step(now)
+  end
+
+  local lv = self.hy_level or 1
+  local d = HYRULE_DATA.dungeons[lv]
+
+  -- 3. Ganon 1-HP Silver Arrow finisher (combat breaks off automatically at 1 HP!).
+  if self.hy_ganon_shoot and self.room == d.boss_room then
+    self.hy_ganon_shoot = false
+    self.hy_restore_weapon = true
+    self:say("Ganon staggered at 1 HP: wielding Silver Arrow and shooting Ganon!")
+    self:send("remove weapon")
+    self:send("wield 'silver arrow'")
+    self:send("shoot ganon")
+    self:wait(2.5)
+    return
+  end
+
+  -- 4. Rest between fights if hurt or low on mana/movement.
+  local low = self:hp_pct() < self.cfg.rest_below_hp or self.tired or self.need_rest
+      or (self:uses_mana() and self:mana_pct() < self.cfg.rest_below_mana)
+  if low and not self.fighting then
+    if self:hp_pct() < self.cfg.rest_below_hp and self:heal_spell() then
+      self:send("cast '" .. self:heal_spell() .. "'")
+      self:wait(1.5)
+      return
+    end
+    if now >= (self.sleep_blocked_until or 0) then
+      self:say("resting in Hyrule to recover vitals.")
+      self.slept_at = now
+      self:send("sleep")
+      self.sleeping = true
+      self:wait(2)
+      return
+    end
+  end
+
+  -- 5. Maintain buffs between fights.
+  local buff = self:buff_spell()
+  if buff then
+    self.buff_tried[buff] = now
+    self:send("cast '" .. buff .. "'")
+    self:wait(1.5)
+    return
+  end
+  local bsk = self:buff_skill(now)
+  if bsk then
+    self.skill_cd[bsk.cmd] = now + bsk.cd
+    self:send(bsk.cmd)
+    self:wait(1.5)
+    return
+  end
+
+  -- 6. Not inside dungeon `lv` yet: travel across Dresden -> Cabinet -> Overworld -> Entrance!
+  if not self:in_hyrule_dungeon_rooms(d) then
+    -- Fast travel via Recorder once we hold it (L6+) and are on the Hyrule overworld!
+    if lv >= 6 and self.room >= 30200 and self.room <= 30399
+        and self.room ~= d.screen and not self.hy_whirlwind_tried then
+      self.hy_whirlwind_tried = true
+      self:say("playing Recorder to ride the whirlwind to Level " .. lv .. "!")
+      self:send("play recorder " .. tostring(lv))
+      self:wait(3.5)
+      return
+    end
+    if self.room ~= d.screen then
+      self:hyrule_walk_to(now, d.screen)
+      return
+    end
+    -- Standing at `d.screen`: perform entrance seal (if any) and enter!
+    self.hy_whirlwind_tried = false
+    if d.seal_act ~= "" and not self.hy_seal_done then
+      self.hy_seal_done = true
+      self:say("opening Level " .. lv .. " entrance seal: " .. d.seal_act)
+      if d.seal_act == "burn bush" then
+        self:send("hold 'red candle'")
+        self:send("hold 'blue candle'")
+        self:send("burn bush")
+        self:send("wear all")
+      else
+        self:send(d.seal_act)
+      end
+      self:wait(2)
+      return
+    end
+    self:say("entering Hyrule Level " .. lv .. ": " .. d.title .. ".")
+    self:send(d.enter_cmd)
+    self:wait(2)
+    return
+  end
+
+  -- 7. Inside Hyrule dungeon `lv`: execute ordered stops in `d.plan`.
+  local st = d.plan[self.hy_stop_idx or 1]
+  if not st then
+    -- Safety fallback if past last stop.
+    self:send("enter light")
+    self:send("enter portal")
+    self:wait(2)
+    return
+  end
+
+  -- Special transition from boss_room -> goal_room (guardian's locked door).
+  if st.kind == "goal" and self.room == d.boss_room then
+    local kw, kind, nfoes = self:hyrule_foe_info()
+    if nfoes > 0 then
+      self:hyrule_engage_foe(now, kw, kind)
+      return
+    end
+    self:send("get all corpse")
+    self:send("get key")
+    self:send("unlock " .. d.goal_dir)
+    self:send("open " .. d.goal_dir)
+    self:send(d.goal_dir)
+    self:wait(2)
+    return
+  end
+
+  if self.room ~= st.room then
+    self:hyrule_walk_to(now, st.room)
+    return
+  end
+
+  -- Arrived at stop `st.room`! Clear foes if required.
+  local kw, kind, nfoes = self:hyrule_foe_info()
+  if (st.clear or st.kind == "boss") and nfoes > 0 then
+    self:hyrule_engage_foe(now, kw, kind)
+    return
+  end
+
+  if st.kind == "key" or st.kind == "tool" then
+    if st.item ~= "" then self:send("get " .. st.item) end
+    self:send("get key")
+    self:send("wear all")
+    self.hy_stop_idx = (self.hy_stop_idx or 1) + 1
+    self:wait(1.2)
+    return
+  elseif st.kind == "boss" then
+    self:send("get all corpse")
+    self:send("get key")
+    self.hy_stop_idx = (self.hy_stop_idx or 1) + 1
+    self:wait(1.5)
+    return
+  elseif st.kind == "goal" then
+    if not self.hy_goal_looted then
+      self.hy_goal_looted = true
+      self:say("claiming Level " .. lv .. " Triforce chest!")
+      self:send("unlock chest")
+      self:send("open chest")
+      self:send("get all chest")
+      if lv == 9 then
+        self:send("combine triforce")
+      end
+      self.hy_shards_earned = self.hy_shards_earned or {}
+      self.hy_shards_earned[lv] = true
+      self:wait(2)
+      return
+    end
+    self:hyrule_record_result(now, "CLEAR")
+    self:send("enter light")
+    self:send("enter portal")
+    self:hyrule_advance_next(now)
+    return
+  end
+end
+
 -- ---------------------------------------------------------------- commands
 
 function AP:command(arg)
@@ -4531,15 +5285,24 @@ function AP:command(arg)
     end
     self.last_said = nil
     self:say("town errands (train/practice/supplies/sell): " .. (self.cfg.town_errands and "on" or "off"))
+  elseif verb == "hyrule" then
+    local sub = rest:lower()
+    if sub == "report" or sub == "results" then
+      self:hyrule_print_report()
+    elseif sub == "stop" or sub == "off" then
+      self:stop()
+    else
+      self:start_hyrule(rest)
+    end
   elseif verb == "stats" then
     self:print_stats()
   elseif verb == "status" or verb == "" then
     self:status()
   else
     self.last_said = nil
-    self:say("AP START [NORMAL|HARD|NIGHTMARE <N>], AP STOP, AP STATUS, AP CLIMB ON|OFF, "
-             .. "AP SPLIT ON|OFF, AP GEAR, AP SALVAGE ON|OFF|MAGIC|RARE, AP OPENER <command>|NONE, AP CAST ON|OFF, "
-             .. "AP SPELLS, AP COMBAT <command>, AP STEP <seconds>, AP REST <hp%>, AP FLEE <hp%>")
+    self:say("AP START [NORMAL|HARD|NIGHTMARE <N>], AP HYRULE [CLASS[/GUILD] [1-9]|REPORT], AP STOP, AP STATUS, "
+             .. "AP CLIMB ON|OFF, AP SPLIT ON|OFF, AP GEAR, AP SALVAGE ON|OFF|MAGIC|RARE, AP OPENER <command>|NONE, "
+             .. "AP CAST ON|OFF, AP SPELLS, AP COMBAT <command>, AP STEP <seconds>, AP REST <hp%>, AP FLEE <hp%>")
   end
 end
 

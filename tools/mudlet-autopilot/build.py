@@ -19,8 +19,10 @@ def script_text() -> str:
     brain = brain[: -len(tail)].replace("local AP = {}", "AP = {}", 1) + "\n"
     paths = (HERE / "hall_paths.lua").read_text(encoding="utf-8")
     paths = paths.replace("\nreturn AP_HALL_PATHS\n", "\n")
+    hyrule = (HERE / "hyrule_data.lua").read_text(encoding="utf-8")
+    hyrule = hyrule.replace("\nreturn AP_HYRULE\n", "\n")
     glue = (HERE / "mudlet_glue.lua").read_text(encoding="utf-8")
-    return paths + "\n" + brain + "\n" + glue
+    return paths + "\n" + hyrule + "\n" + brain + "\n" + glue
 
 
 def package_xml() -> str:
