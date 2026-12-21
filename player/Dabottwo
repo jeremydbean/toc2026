@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797885021
+LogO 1797885063
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 283799
+Plyd 283841
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 55 151 26
-MeleeRatio 1541 151
+SkillDamage 58 153 26
+MeleeRatio 1475 153
 Scro 22
 Room 39800
 Dungeon 189 1797885716 20808 491 577
@@ -86,10 +86,10 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  327 463 6 960 202 300
+HMV  322 463 17 960 213 300
 NewGold 92
 NewPlat 9413
-NewCopp 1036
+NewCopp 1139
 NewSilv 7715
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4110
+AchKills 4112
 AchQuests 0
 AchDeaths 1
 AchExplore 7
@@ -195,7 +195,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 53
 AchCount dungeon-runs 54
-AchCount dungeon-floors 138
+AchCount dungeon-floors 139
 AchCount dungeon-bosses 54
 AchCount dungeon-epics 11
 AchCount dungeon-legendaries 3
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797885021
+LastOut  1797885063
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -217,8 +217,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6143
-Exp  52292
+QuestPnts 6270
+Exp  52606
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -257,7 +257,7 @@ Save  -2
 Alig  -989
 Hit   9
 Dam   17
-ACs 49 49 49 49
+ACs 13 13 13 13
 Attr 21 16 16 18 18 8
 AMod 4 10 12 5 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -381,8 +381,9 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'haste'   7  54   1   2    2097152          0
-AffD 'sanctuary'  22  54   0   0        128          0
+AffD 'stone skin'  26   9 -36  17          0          0
+AffD 'haste'   7  59   1   2    2097152          0
+AffD 'sanctuary'  21  59   0   0        128          0
 End
 
 #O
@@ -2088,6 +2089,28 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe plain bracer common provenance~ a Plain bracer, item level 25.
 Quality: common; made for a warrior.
 Found by DaBotTwo on floor 2 of The Robbers' Roost (run 189), 2026-12-21; serial 1797884700000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name belt breas magic~
+ShD  a belt of Breas~
+Desc A belt of Breas lies here.~
+ExtF 64
+Wear -1
+Lev  26
+Cost 530816
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 26 -1 -4 17 0 0
+Affect -1 26 -1 13 13 0 0
+ExDe belt breas magic provenance~ a belt of Breas, item level 26.
+Quality: magic; made for a mage.
+Found by DaBotTwo on floor 2 of The Robbers' Roost (run 189), 2026-12-21; serial 1797885038000.
 ~
 End
 
