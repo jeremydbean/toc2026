@@ -50056,3 +50056,43 @@
 1797882346	cmd	DaBotTwo	19	40078	dungeon.are	standing	93	0	-	kill	foe	Your slash scratches a glaze wolf. // Your slash scratches a glaze wolf. // A glaze wolf parries your attack.	-	+
 1797882349	cmd	DaBotTwo	19	40078	dungeon.are	fighting	95	0	fight	kick		Your kick grazes a glaze wolf.	-	-
 1797882352	cmd	DaBotTwo	19	40078	dungeon.are	fighting	92	0	fight	kick		Your kick misses a glaze wolf.	-	-
+1797882354	cmd	DaBotTwo	19	40078	dungeon.are	fighting	92	0	fight	kick		Your kick grazes a glaze wolf.	-	-
+1797882357	skill	DaBotTwo	19	40078	dungeon.are	kick	80	81	success	kick
+1797882357	cmd	DaBotTwo	19	40078	dungeon.are	fighting	92	0	fight	kick		Your kick scratches a glaze wolf. // You have become better at kick!	-	-
+1797882359	coin	DaBotTwo	19	40078	dungeon.are	+1	loot	autoloot	corpse of a glaze wolf	9406326989
+1797882359	coin	DaBotTwo	19	40078	dungeon.are	+38	loot	(violence)	corpse of a glaze wolf	9406327027
+1797882360	cmd	DaBotTwo	19	40078	dungeon.are	standing	89	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 19 (6/18 cleared), 225 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797882360	cmd	DaBotTwo	19	40077	dungeon.are	standing	89	0	-	east		The shore of a frozen lake //   Your breath smokes in the air and freezes on your collar.  Frost feathers // every surface in delicate white ferns.	-	+
+1797882361	cmd	DaBotTwo	19	40077	dungeon.are	standing	89	0	-	east		Alas, you cannot go that way.	-	-
+1797882362	cmd	DaBotTwo	19	40077	dungeon.are	standing	89	0	-	kill	foe	The giant polar bear parries your attack. // The giant polar bear dodges your attack. // Your slash hits the giant polar bear.	-	-
+1797882364	cmd	DaBotTwo	19	40077	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the giant polar bear.	-	-
+1797882367	cmd	DaBotTwo	19	40077	dungeon.are	fighting	85	0	fight	kick		Your kick misses the giant polar bear.	-	-
+1797882370	cmd	DaBotTwo	19	40077	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the giant polar bear.	-	-
+1797882373	cmd	DaBotTwo	19	40077	dungeon.are	fighting	83	0	fight	kick		Your kick grazes the giant polar bear.	-	-
+1797882374	got	DaBotTwo	19	40077	dungeon.are	39833	a Fine ring	armor	19	96976	autoloot	corpse of the giant polar bear
+1797882374	got	DaBotTwo	19	40077	dungeon.are	39837	a mana draught	potion	19	48488	autoloot	corpse of the giant polar bear
+1797882374	coin	DaBotTwo	19	40077	dungeon.are	+1	loot	autoloot	corpse of the giant polar bear	9406327028
+1797882374	coin	DaBotTwo	19	40077	dungeon.are	+36	loot	(violence)	corpse of the giant polar bear	9406327064
+1797882376	cmd	DaBotTwo	19	40077	dungeon.are	standing	84	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 19 (7/18 cleared), 225 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797882376	cmd	DaBotTwo	19	40076	dungeon.are	standing	84	0	-	north		A frozen gallery //   A low wind moans through the passages, bitterly cold.  Snow has drifted // in through cracks above and lies knee deep.	-	+
+1797882376	cmd	DaBotTwo	19	40076	dungeon.are	standing	84	0	-	kill	foe	Your slash injures the white dragon. // Your slash scratches the white dragon. // Your slash hits the white dragon.	-	+
+1797882379	cmd	DaBotTwo	19	40076	dungeon.are	fighting	84	0	fight	kick		Your kick hits the white dragon.	-	-
+1797882382	cmd	DaBotTwo	19	40076	dungeon.are	fighting	83	0	fight	kick		Your kick injures the white dragon.	-	-
+1797882384	cmd	DaBotTwo	19	40076	dungeon.are	fighting	83	0	fight	kick		Your kick hits the white dragon.	-	-
+1797882386	got	DaBotTwo	19	40076	dungeon.are	39826	Sturdy sandals	armor	19	96976	autoloot	corpse of the white dragon
+1797882386	coin	DaBotTwo	19	40076	dungeon.are	+1	loot	autoloot	corpse of the white dragon	9406327065
+1797882386	coin	DaBotTwo	19	40076	dungeon.are	+36	loot	(violence)	corpse of the white dragon	9406327101
+1797882387	cmd	DaBotTwo	19	40076	dungeon.are	standing	83	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 19 (8/18 cleared), 225 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797882388	cmd	DaBotTwo	19	40075	dungeon.are	standing	83	0	-	north		A cave of packed snow //   Snow has drifted in through cracks above and lies knee deep.  Icicles as // long as spears hang from the ceiling.	-	+
+1797882388	cmd	DaBotTwo	19	40075	dungeon.are	standing	83	0	-	north		Alas, you cannot go that way.	-	-
+1797882389	cmd	DaBotTwo	19	40075	dungeon.are	standing	83	0	-	kill	foe	Your slash wounds the cryohydra. // Your slash wounds the cryohydra. // Your slash hits the cryohydra.	-	-
+1797882392	cmd	DaBotTwo	19	40075	dungeon.are	fighting	83	0	fight	kick		Your kick hits the cryohydra.	-	-
+1797882394	cmd	DaBotTwo	19	40075	dungeon.are	fighting	84	0	fight	kick		Your kick grazes the cryohydra.	-	-
+1797882397	cmd	DaBotTwo	19	40075	dungeon.are	fighting	80	0	fight	kick		Your kick misses the cryohydra.	-	-
+1797882400	cmd	DaBotTwo	19	40075	dungeon.are	fighting	81	0	fight	kick		Your kick scratches the cryohydra.	-	-
+1797882401	got	DaBotTwo	19	40075	dungeon.are	39837	a mana draught	potion	19	48488	autoloot	corpse of the cryohydra
+1797882401	coin	DaBotTwo	19	40075	dungeon.are	+1	loot	autoloot	corpse of the cryohydra	9406327102
+1797882401	coin	DaBotTwo	19	40075	dungeon.are	+36	loot	(violence)	corpse of the cryohydra	9406327138
+1797882403	cmd	DaBotTwo	19	40075	dungeon.are	standing	82	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 19 (9/18 cleared), 225 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797882403	cmd	DaBotTwo	19	40074	dungeon.are	standing	82	0	-	west		A frost-rimed landing //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797882403	cmd	DaBotTwo	19	40074	dungeon.are	standing	82	0	-	kill	foe	Your slash hits the ferocious warg. // Your slash misses the ferocious warg. // Your slash wounds the ferocious warg.	-	-
