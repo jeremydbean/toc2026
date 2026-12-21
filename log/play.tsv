@@ -40321,3 +40321,25 @@
 1797859194	cmd	DaBotTwo	51	40031	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797859198	cmd	DaBotTwo	51	40031	dungeon.are	standing	100	0	-	recall		The Gods have forsaken you.  (You cannot recall from inside a dungeon -- use the entrance portal or DUNGEON LEAVE.)	-	-
 1797860013	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1797860054	cmd	DaBotTwo	51	40031	dungeon.are	standing	100	0	-	look		A Healing Room //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Bedrolls and dirty blankets lie in heaps along the walls.  This is a	-	+
+1797860056	cmd	DaBotTwo	51	40031	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797860057	cmd	DaBotTwo	51	40031	dungeon.are	standing	100	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797860057	state	DaBotTwo	51	40031	dungeon.are	lvl=51 hp=1232/1232 mana=2940/2940 mv=784/784 align=-1000 exp=110976 coin=8973105937 bank=0 qp=4718 prac=1 train=0 stash=2/50 remorts=2
+1797860057	cmd	DaBotTwo	51	40031	dungeon.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:           51 | Class:     Warrior | // | Played:   71 hours | Sex:           Male | Guild:      Cleric | // | Age:      20 years | Race:         Human | Castle:       None |	-	+
+1797860057	cmd	DaBotTwo	51	40031	dungeon.are	standing	100	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      80%   // cause light         79%  cause serious       81%  cure critical       75%  	-	+
+1797860057	cmd	DaBotTwo	51	40031	dungeon.are	standing	100	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 51 (15/19 cleared), 188 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 3874 experience, 16 quest points.	-	+
+1797860058	cmd	DaBotTwo	51	40031	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797860060	cmd	DaBotTwo	51	40031	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797860061	cmd	DaBotTwo	51	40031	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797860063	cmd	DaBotTwo	51	40032	dungeon.are	standing	100	0	-	east		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797860064	cmd	DaBotTwo	51	40033	dungeon.are	standing	100	0	-	east		A kennel of iron cages //   Stolen crates are stacked to the ceiling, their markings scraped off. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1797860065	cmd	DaBotTwo	51	40034	dungeon.are	standing	100	0	-	south		A watch post //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1797860067	cmd	DaBotTwo	51	40035	dungeon.are	standing	100	0	-	west		A guardroom //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Rusty manacles hang from a ring in the wall above a pile of	-	+
+1797860068	cmd	DaBotTwo	51	40036	dungeon.are	standing	100	0	-	west		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797860069	cmd	DaBotTwo	51	40036	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike MANGLES a stealthy thief!	-	-
+1797860072	cmd	DaBotTwo	51	40036	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike wounds a stealthy thief.	-	-
+1797860075	cmd	DaBotTwo	51	40036	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a stealthy thief!	-	-
+1797860077	cmd	DaBotTwo	51	40036	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike grazes a stealthy thief.	-	-
+1797860080	cmd	DaBotTwo	51	40036	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a stealthy thief!	-	-
+1797860083	cmd	DaBotTwo	51	40036	dungeon.are	fighting	94	0	fight	cast	'flamestrike'	Your flamestrike injures a stealthy thief.	-	-
+1797860086	cmd	DaBotTwo	51	40036	dungeon.are	fighting	92	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a stealthy thief!	-	-
