@@ -39278,3 +39278,31 @@
 1797854659	cmd	DaBotTwo	51	40031	dungeon.are	standing	94	0	-	sleep		You go to sleep.	-	-
 1797855356	cmd	DaBotTwo	51	40031	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797855358	cmd	DaBotTwo	51	40031	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797855360	cmd	DaBotTwo	51	40032	dungeon.are	standing	100	0	-	south		A cave of dripping stone //   Loose stones shift underfoot, and the sound echoes away.  Veins of pale // quartz catch what little light there is.	-	+
+1797855361	cmd	DaBotTwo	51	40033	dungeon.are	standing	100	0	-	south		A narrow crawlway //   Stalactites hang from the ceiling like teeth, dripping slowly.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1797855363	cmd	DaBotTwo	51	40034	dungeon.are	standing	100	0	-	south		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  Loose stones // shift underfoot, and the sound echoes away.  The ledge here is undercut	-	+
+1797855364	cmd	DaBotTwo	51	40035	dungeon.are	standing	99	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A low winding tunnel	-	+
+1797855366	cmd	DaBotTwo	51	40036	dungeon.are	standing	99	0	-	west		A low winding tunnel //   Stalactites hang from the ceiling like teeth, dripping slowly.  A crude // fire pit holds ashes that are not quite cold.	-	+
+1797855367	cmd	DaBotTwo	51	40037	dungeon.are	standing	99	0	-	north		A treacherous passage //   The ceiling drops so low here that you must stoop.  Pale fungus glows // faintly in the seams of the rock.  The ledge here is undercut and the	-	+
+1797855368	cmd	DaBotTwo	51	40038	dungeon.are	standing	99	0	-	north		You choke and gag on noxious fumes that fill the air. // A cave of dripping stone //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes	-	+
+1797855370	cmd	DaBotTwo	51	40039	dungeon.are	standing	99	0	-	north		A low winding tunnel //   Veins of pale quartz catch what little light there is.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797855371	cmd	DaBotTwo	51	40040	dungeon.are	standing	99	0	-	west		A narrow crawlway //   Stalactites hang from the ceiling like teeth, dripping slowly.  Loose // stones shift underfoot, and the sound echoes away.	-	+
+1797855373	cmd	DaBotTwo	51	40053	dungeon.are	standing	99	0	-	north		A sealed hoard-hole //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.  A chest sits on a ledge, half buried	-	+
+1797855374	cmd	DaBotTwo	51	40053	dungeon.are	standing	99	0	-	unlock	chest	*Click*	-	-
+1797855374	cmd	DaBotTwo	51	40053	dungeon.are	standing	99	0	-	open	chest	Ok.	-	-
+1797855375	got	DaBotTwo	51	40053	dungeon.are	39826	Keen sabatons	armor	51	27581004	get	an iron-bound chest
+1797855375	coin	DaBotTwo	51	40053	dungeon.are	+41370000	loot	get	an iron-bound chest	8897569999
+1797855375	cmd	DaBotTwo	51	40053	dungeon.are	standing	99	0	-	get	all chest	You get Keen sabatons from an iron-bound chest. // Not an upgrade: -1% damage per round over Ashstride boots. // You get 4137 gold coins from an iron-bound chest.	-	-
+1797855376	cmd	DaBotTwo	51	40040	dungeon.are	standing	99	0	-	south		A narrow crawlway //   Stalactites hang from the ceiling like teeth, dripping slowly.  Loose // stones shift underfoot, and the sound echoes away.	-	+
+1797855377	cmd	DaBotTwo	51	40041	dungeon.are	standing	99	0	-	west		A cramped side passage //   A crude fire pit holds ashes that are not quite cold.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1797855379	cmd	DaBotTwo	51	40042	dungeon.are	standing	99	0	-	west		A sloping shaft of loose scree //   Somewhere water runs, loud in the dark and never seen.  Veins of pale // quartz catch what little light there is.	-	+
+1797855380	cmd	DaBotTwo	51	40042	dungeon.are	standing	99	0	-	cast	'flamestrike' foe	Your flamestrike *** DEVASTATES *** a Giant!	-	-
+1797855383	cmd	DaBotTwo	51	40042	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === a Giant!	-	-
+1797855386	cmd	DaBotTwo	51	40042	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a Giant!	-	-
+1797855389	cmd	DaBotTwo	51	40042	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES a Giant!	-	-
+1797855392	cmd	DaBotTwo	51	40042	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike hits a Giant.	-	-
+1797855395	cmd	DaBotTwo	51	40042	dungeon.are	fighting	94	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** a Giant!	-	-
+1797855398	cmd	DaBotTwo	51	40042	dungeon.are	fighting	93	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS a Giant!	-	-
+1797855398	got	DaBotTwo	51	40042	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of a Giant
+1797855398	coin	DaBotTwo	51	40042	dungeon.are	+1	loot	autoloot	corpse of a Giant	8897570000
+1797855398	coin	DaBotTwo	51	40042	dungeon.are	+98	loot	(violence)	corpse of a Giant	8897570098
