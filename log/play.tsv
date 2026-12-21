@@ -39934,3 +39934,9 @@
 1797857301	cmd	DaBotTwo	51	40018	dungeon.are	standing	75	0	-	east		A narrow smugglers' passage //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.	-	+
 1797857301	cmd	DaBotTwo	51	40018	dungeon.are	standing	75	0	-	east		Alas, you cannot go that way.	-	-
 1797857302	cmd	DaBotTwo	51	40018	dungeon.are	standing	75	0	-	kill	foe	The First Mate parries your attack. // The First Mate dodges your attack. // Your slash grazes The First Mate.	-	+
+1797857305	cmd	DaBotTwo	51	40018	dungeon.are	fighting	75	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
+1797857308	cmd	DaBotTwo	51	40018	dungeon.are	fighting	75	0	fight	headsman		The First Mate is not weak enough yet for the headsman's blow.	-	-
+1797857309	cmd	DaBotTwo	51	40018	dungeon.are	fighting	73	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857312	cmd	DaBotTwo	51	40018	dungeon.are	fighting	74	0	fight	kick		Your kick scratches The First Mate.	-	-
+1797857313	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=15 mobs_fought=14 secs=900
+1797857315	cmd	DaBotTwo	51	40018	dungeon.are	fighting	74	0	fight	kick		Your kick decimates The First Mate!	-	-
