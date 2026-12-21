@@ -38372,3 +38372,24 @@
 1797851182	cmd	DaBotTwo	50	40087	dungeon.are	fighting	61	0	fight	kick		Your kick grazes Prydd the Hungry.	-	-
 1797851185	cmd	DaBotTwo	50	40087	dungeon.are	fighting	62	0	fight	kick		Your kick scratches Prydd the Hungry.	-	-
 1797851188	cmd	DaBotTwo	50	40087	dungeon.are	fighting	63	0	fight	cast	'spiritual hammer'	You lost your concentration.	-	-
+1797851191	cmd	DaBotTwo	50	40087	dungeon.are	fighting	63	0	fight	headsman		Prydd the Hungry is not weak enough yet for the headsman's blow.	-	-
+1797851194	cmd	DaBotTwo	50	40087	dungeon.are	fighting	60	0	fight	sweep		You sweep your weapon round at every foe! // Your slash scratches Prydd the Hungry.	-	-
+1797851200	cmd	DaBotTwo	50	40087	dungeon.are	fighting	61	0	fight	kick		Your kick injures Prydd the Hungry.	-	-
+1797851203	cmd	DaBotTwo	50	40087	dungeon.are	fighting	61	0	fight	kick		Your kick grazes Prydd the Hungry.	-	-
+1797851205	cmd	DaBotTwo	50	40087	dungeon.are	fighting	61	0	fight	headsman		You raise your weapon high over Prydd the Hungry... // Your headsman's blow === OBLITERATES === Prydd the Hungry!	-	-
+1797851211	cmd	DaBotTwo	50	40087	dungeon.are	fighting	62	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797851211	cmd	DaBotTwo	50	40087	dungeon.are	fighting	62	0	fight	kick		Your kick hits Prydd the Hungry.	-	-
+1797851214	got	DaBotTwo	50	40087	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of Prydd the Hungry
+1797851214	got	DaBotTwo	50	40087	dungeon.are	39828	Moth-eaten armguards	armor	50	13520100	autoloot	corpse of Prydd the Hungry
+1797851214	coin	DaBotTwo	50	40087	dungeon.are	+2	loot	autoloot	corpse of Prydd the Hungry	8838949509
+1797851214	coin	DaBotTwo	50	40087	dungeon.are	+96	loot	kick	corpse of Prydd the Hungry	8838949605
+1797851214	cmd	DaBotTwo	50	40087	dungeon.are	fighting	59	2	fight	kick		Your kick decimates Prydd the Hungry! // Prydd the Hungry is DEAD!! // Found for you: Moth-eaten armguards.	-	+
+1797851217	cmd	DaBotTwo	50	40087	dungeon.are	standing	59	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 48 (21/22 cleared), 195 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is right here: go DOWN.	-	+
+1797851217	item	DaBotTwo	50	40087	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797851217	cmd	DaBotTwo	50	40087	dungeon.are	standing	59	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
+1797851218	cmd	DaBotTwo	50	40087	dungeon.are	standing	61	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797851218	cmd	DaBotTwo	50	40087	dungeon.are	standing	61	0	-	compare	'mirereaver devota'	A) Mirereaver of Devota -- Epic, item level 49 (+1 hidden) // B) a Plain broadsword -- Common, item level 25 (worn) //                        A            B	-	+
+1797851219	cmd	DaBotTwo	50	40090	dungeon.are	standing	61	0	-	down		Found for you: boots of the Oak. // Not an upgrade: +2% toughness over Ashstride boots. // Vulcar the Ashen King waits on this floor: Summoner.	-	+
+1797851221	cmd	DaBotTwo	50	40090	dungeon.are	standing	61	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797851222	cmd	DaBotTwo	50	40093	dungeon.are	standing	61	0	-	east		A smoking fissure //   A channel of molten rock glows sullen red along one wall.  The air // shimmers with heat, and every breath burns.	-	+
+1797851224	cmd	DaBotTwo	50	40093	dungeon.are	standing	61	0	-	kill	foe	A hellhound parries your attack. // Your slash DISMEMBERS a hellhound! // Your slash wounds a hellhound.	-	+
