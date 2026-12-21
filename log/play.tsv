@@ -44517,3 +44517,64 @@
 1797873029	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	0	-	compare	'rusted hauberk'	A) a Rusted hauberk -- Junk, item level 53 // B) a Grim robe of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
 1797873031	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	0	-	compare	'cracked cape'	A) a Cracked cape -- Junk, item level 53 // B) the Blackrook cloak -- Epic, item level 37 (worn) //                        A            B	-	+
 1797873033	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	0	-	compare	'frayed bracer'	A) a Frayed bracer -- Junk, item level 53 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
+1797873034	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	0	-	compare	'frayed vambraces'	A) Frayed vambraces -- Junk, item level 53 // B) Keen vambraces of Draga -- Magic, item level 51 (worn) //                        A            B	-	+
+1797873036	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	0	-	compare	'champions shield hawk'	A) a Champion's shield of the Hawk -- Magic, item level 53 // B) a Grim kite shield of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797873038	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	0	-	compare	'ironbinding belt'	A) Ironbinding, a belt -- Rare, item level 51 // B) Nightcinch, a sash -- Rare, item level 53 (worn) //                        A            B	-	+
+1797873040	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	0	-	compare	'plain broadsword'	A) a Plain broadsword -- Common, item level 25 // B) a Cracked longsword -- Junk, item level 53 (worn) //                        A            B	-	+
+1797873041	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	7	-	wear	upgrade	You stop using an armband of the Bear. // You wear Gloomcuff, an armband around your left wrist. // You stop using Gloomcuff, an armband.	-	+
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39833	a signet of the Bear	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39829	a Sound kite shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39829	a Sturdy tower shield	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39828	Sturdy vambraces	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39823	a Plain breastplate	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39827	Rusted gauntlets	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39833	a Plain ring	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39830	a mantle of Draga	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39831	a Cracked girdle	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39825	Moth-eaten greaves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39831	a Sturdy sash	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39826	Plain sandals	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39823	a Plain hauberk	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39825	Fine greaves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39832	a Fine armband	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39823	a Rusted hauberk	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39830	a Cracked cape	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39834	a Cracked torc	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39832	a Frayed bracer	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39828	Frayed vambraces	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39829	a Champion's shield of the Hawk	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	got	DaBotTwo	53	39800	dungeon.are	39905	a perfect ruby	treasure	30	2755080	salvage	-
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39833	a Lucky signet of the Hawk	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	item	DaBotTwo	53	39800	dungeon.are	39820	a Plain broadsword	type=weapon level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797873041	coin	DaBotTwo	53	39800	dungeon.are	+18163220	other	salvage	-	9362201595
+1797873041	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect ruby. // 23 pieces: 18p 16g 32s 20c.	-	-
+1797873042	coin	DaBotTwo	53	39800	dungeon.are	-6887700	spent	combine	-	9355313895
+1797873042	item	DaBotTwo	53	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797873042	item	DaBotTwo	53	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797873042	item	DaBotTwo	53	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797873042	got	DaBotTwo	53	39800	dungeon.are	39905	a perfect ruby	treasure	30	2755080	combine	-
+1797873042	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	0	-	combine	all ruby	You pay Mirabel 6p 88g 77s, and she works down the tray: //   3 flawless rubies into a perfect ruby	-	-
+1797873043	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	0	-	remove	'nightcoil abyss'	You stop using Nightcoil of the Abyss.	-	-
+1797873043	item	DaBotTwo	53	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797873043	cmd	DaBotTwo	53	39800	dungeon.are	standing	45	0	-	socket	'perfect ruby' 'nightcoil abyss'	Mirabel sets a perfect ruby with a few quick turns of her pliers. // Nightcoil of the Abyss has 1 socket: //   1) a perfect ruby	-	-
+1797873043	cmd	DaBotTwo	53	39800	dungeon.are	standing	45	0	-	wear	'nightcoil abyss'	You wear Nightcoil of the Abyss on your left finger.	-	-
+1797873045	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	0	-	remove	'nightcinch sash'	You stop using Nightcinch, a sash.	-	-
+1797873045	item	DaBotTwo	53	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797873045	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	0	-	socket	'perfect ruby' 'nightcinch sash'	Mirabel sets a perfect ruby with a few quick turns of her pliers. // Nightcinch, a sash has 1 socket: //   1) a perfect ruby	-	-
+1797873045	cmd	DaBotTwo	53	39800	dungeon.are	standing	44	0	-	wear	'nightcinch sash'	You wear Nightcinch, a sash about your waist.	-	-
+1797873048	area	DaBotTwo	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	4507	west
+1797873048	cmd	DaBotTwo	53	4649	dresden_xmas.are	standing	44	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797873050	cmd	DaBotTwo	53	2401	dresden_xmas.are	standing	44	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797873051	cmd	DaBotTwo	53	2402	dresden_xmas.are	standing	44	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797873052	cmd	DaBotTwo	53	2415	dresden_xmas.are	standing	44	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797873054	cmd	DaBotTwo	53	2485	dresden_xmas.are	standing	44	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797873055	cmd	DaBotTwo	53	2486	dresden_xmas.are	standing	44	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797873056	cmd	DaBotTwo	53	2493	dresden_xmas.are	standing	44	0	-	south		Adventurers Supply Shop. //   This orderly shop has neatly stacked supplies on tables and shelves about the // room.  The man who runs the shop looks like he is very tidy.	-	+
+1797873058	coin	DaBotTwo	53	2493	dresden_xmas.are	-72	spent	buy	the grocer	9355313823
+1797873058	got	DaBotTwo	53	2493	dresden_xmas.are	3138	a buffalo water skin	drink container	0	48	buy	the grocer
+1797873058	cmd	DaBotTwo	53	2493	dresden_xmas.are	standing	44	0	-	buy	skin	You buy a buffalo water skin.	-	-
+1797873059	cmd	DaBotTwo	53	2486	dresden_xmas.are	standing	44	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797873060	cmd	DaBotTwo	53	2485	dresden_xmas.are	standing	44	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797873062	cmd	DaBotTwo	53	2415	dresden_xmas.are	standing	44	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797873063	cmd	DaBotTwo	53	2402	dresden_xmas.are	standing	44	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797873064	cmd	DaBotTwo	53	2401	dresden_xmas.are	standing	44	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
