@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797879271
+LogO 1797879332
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 278049
+Plyd 278110
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  63 84 210 210 140 140
+HMV  80 84 210 210 140 140
 NewGold 5001
 NewPlat 9355
 NewCopp 7244
@@ -197,7 +197,7 @@ AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 
 AchSet bestiary-slain 31110 31120 31140 32010 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15012 15015 15018 15029 30222 31000 31002 31010 31060 31110 31120 31140 32000 32010 32210 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797879271
+LastOut  1797879332
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -366,10 +366,10 @@ Sk 73 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  50  13  -6  24          0          0
-AffD 'bless'  41  13   6  18          0          0
-AffD 'haste'  42  23   4   2    2097152          0
-AffD 'sanctuary'   0  23   0   0        128          0
+AffD 'bless'  50  12  -6  24          0          0
+AffD 'bless'  41  12   6  18          0          0
+AffD 'haste'  42  22   4   2    2097152          0
+AffD 'sanctuary'   0  22   0   0        128          0
 End
 
 #O
