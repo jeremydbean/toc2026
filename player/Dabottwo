@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797822920
+LogO 1797822968
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 221700
+Plyd 221748
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 52 324 25
-MeleeRatio 1220 324
+SkillDamage 46 327 25
+MeleeRatio 1241 327
 Scro 22
 Room 39800
 Dungeon 173 1797823214 20807 760 577
@@ -85,10 +85,10 @@ DMastery forge 5
 DMastery jungle 4
 DMastery crypt 5
 DMastery void 3
-HMV  636 752 1159 1569 576 576
+HMV  612 752 1162 1564 576 576
 NewGold 97
 NewPlat 8736
-NewCopp 1654
+NewCopp 1783
 NewSilv 89
 BankCP 0
 IntTime 1797820858
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3233
+AchKills 3236
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797822920
+LastOut  1797822968
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6680
-Exp  50780
+Exp  51080
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -237,8 +237,8 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -5
 Alig  -796
-Hit   9
-Dam   17
+Hit   8
+Dam   16
 ACs 55 55 55 55
 Attr 17 13 13 13 13 8
 AMod 6 10 10 7 10 0
@@ -315,12 +315,12 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  23  24  -3  24          0          0
-AffD 'bless'  23  24   3  18          0          0
-AffD 'giant strength'  20   2   3  19          0          0
-AffD 'giant strength'  22   2   2   1          0          0
-AffD 'haste'  28  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'bless'  23  23  -3  24          0          0
+AffD 'bless'  23  23   3  18          0          0
+AffD 'giant strength'  19   1   3  19          0          0
+AffD 'giant strength'  22   1   2   1          0          0
+AffD 'haste'  28  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -1668,7 +1668,7 @@ Name shortsword valhalla magic~
 ShD  a shortsword of Valhalla~
 Desc A shortsword of Valhalla lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  15
 Cost 153120
 Cond 100
@@ -2351,6 +2351,57 @@ ExDe rusted boots junk provenance~ Rusted boots, item level 25.
 Quality: junk; made for a warrior.
 Found by DaBotTwo on floor 3 of Where the Stars Went Out (run 173), 2026-12-21; serial 1797822888000.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name plain sabre common~
+ShD  a Plain sabre~
+Desc A Plain sabre lies here.~
+Wear 16
+Lev  25
+Cost 255200
+Cond 100
+Repd 0
+Val  1 3 10 3 0
+ExDe plain sabre common provenance~ a Plain sabre, item level 25.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 3 of Where the Stars Went Out (run 173), 2026-12-21; serial 1797822930000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name plain cuff common~
+ShD  a Plain cuff~
+Desc A Plain cuff lies here.~
+Wear -1
+Lev  25
+Cost 255200
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe plain cuff common provenance~ a Plain cuff, item level 25.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 3 of Where the Stars Went Out (run 173), 2026-12-21; serial 1797822957000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  25
+Cost 127600
+Cond 100
+Repd 0
+Val  25 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
