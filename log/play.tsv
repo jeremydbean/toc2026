@@ -31613,3 +31613,8 @@
 1797823804	cmd	DaBotTwo	27	40213	dungeon.are	standing	85	0	-	west		A soot-blackened gallery //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Coal // dust lies thick on every ledge, printed with heavy boots.	-	+
 1797823804	cmd	DaBotTwo	27	40213	dungeon.are	standing	85	0	-	west		The chief gnome lunges into your path before you can get away! // You block the chief gnome's attack with your shield.	-	-
 1797823805	cmd	DaBotTwo	27	40213	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the chief gnome.	-	-
+1797823808	cmd	DaBotTwo	27	40213	dungeon.are	fighting	86	0	fight	kick		Your kick wounds the chief gnome.	-	-
+1797823812	cmd	DaBotTwo	27	40213	dungeon.are	fighting	85	0	fight	kick		Your kick injures the chief gnome.	-	-
+1797823815	cmd	DaBotTwo	27	40213	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the chief gnome.	-	-
+1797823818	skill	DaBotTwo	27	40213	dungeon.are	kick	93	94	success	kick
+1797823818	cmd	DaBotTwo	27	40213	dungeon.are	fighting	84	0	fight	kick		Your kick wounds the chief gnome. // You have become better at kick!	-	-
