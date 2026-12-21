@@ -36000,3 +36000,26 @@
 1797842613	cmd	DaBotTwo	42	40076	dungeon.are	fighting	78	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797842616	cmd	DaBotTwo	42	40076	dungeon.are	fighting	76	0	fight	cast	'cause light'	Your spell grazes Morwen the Bloodsworn.	-	-
 1797842620	cmd	DaBotTwo	42	40076	dungeon.are	fighting	76	0	fight	kick		Your kick wounds Morwen the Bloodsworn.	-	-
+1797842623	cmd	DaBotTwo	42	40076	dungeon.are	fighting	76	0	fight	kick		Your kick scratches Morwen the Bloodsworn.	-	-
+1797842626	cmd	DaBotTwo	42	40076	dungeon.are	fighting	77	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842629	cmd	DaBotTwo	42	40076	dungeon.are	fighting	77	0	fight	kick		Your kick MUTILATES Morwen the Bloodsworn!	-	-
+1797842632	cmd	DaBotTwo	42	40076	dungeon.are	fighting	78	0	fight	kick		Your kick scratches Morwen the Bloodsworn.	-	-
+1797842634	got	DaBotTwo	42	40076	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Morwen the Bloodsworn
+1797842634	got	DaBotTwo	42	40076	dungeon.are	39829	a Sound tower shield	armor	42	642852	autoloot	corpse of Morwen the Bloodsworn
+1797842634	coin	DaBotTwo	42	40076	dungeon.are	+2	loot	autoloot	corpse of Morwen the Bloodsworn	8798707598
+1797842634	coin	DaBotTwo	42	40076	dungeon.are	+84	loot	(violence)	corpse of Morwen the Bloodsworn	8798707682
+1797842635	cmd	DaBotTwo	42	40076	dungeon.are	standing	74	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 42 (4/16 cleared), 220 min left. // The stair down is right here: go DOWN. // This run: +1.8 levels (cap 0), 3638 experience, 239 quest points.	-	+
+1797842636	cmd	DaBotTwo	42	40090	dungeon.are	standing	74	0	-	down		Found for you: Sound gauntlets. // Not an upgrade: -3% damage per round over gloves of Draga. // Corran Ashfell Lord of the Low Vaults waits on this floor: Stoneskin.	-	+
+1797842637	cmd	DaBotTwo	42	40090	dungeon.are	standing	74	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797842639	cmd	DaBotTwo	42	40091	dungeon.are	standing	74	0	-	west		A Healing Room //   A draught moves along the floor, though there is no door to let it in. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797842640	cmd	DaBotTwo	42	40091	dungeon.are	standing	74	0	-	fill	skin spring	Your container is full.	-	-
+1797842641	cmd	DaBotTwo	42	40091	dungeon.are	standing	74	0	-	unlock	south	*Click*	-	-
+1797842641	cmd	DaBotTwo	42	40091	dungeon.are	standing	74	0	-	open	south	Ok.	-	-
+1797842641	cmd	DaBotTwo	42	40113	dungeon.are	standing	74	0	-	south		A sealed burial vault //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.  An	-	+
+1797842643	cmd	DaBotTwo	42	40113	dungeon.are	standing	74	0	-	unlock	chest	*Click*	-	-
+1797842643	cmd	DaBotTwo	42	40113	dungeon.are	standing	74	0	-	open	chest	Ok.	-	-
+1797842643	got	DaBotTwo	42	40113	dungeon.are	39913	a clear emerald	treasure	18	367488	get	an iron-bound chest
+1797842643	got	DaBotTwo	42	40113	dungeon.are	39827	Sound gauntlets	armor	42	642852	get	an iron-bound chest
+1797842643	coin	DaBotTwo	42	40113	dungeon.are	+1920000	loot	get	an iron-bound chest	8800627682
+1797842643	cmd	DaBotTwo	42	40113	dungeon.are	standing	74	0	-	get	all chest	You get a clear emerald from an iron-bound chest. // You get Sound gauntlets from an iron-bound chest. // Not an upgrade: -3% damage per round over gloves of Draga.	-	+
+1797842645	cmd	DaBotTwo	42	40091	dungeon.are	standing	74	0	-	north		A Healing Room //   A draught moves along the floor, though there is no door to let it in. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
