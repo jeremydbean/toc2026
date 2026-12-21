@@ -59451,3 +59451,22 @@
 1797820443	got	DaBotTwo	20	40191	dungeon.are	39828	Frayed armguards	armor	20	204160	autoloot	corpse of a large snake
 1797820443	coin	DaBotTwo	20	40191	dungeon.are	+1	loot	autoloot	corpse of a large snake	8729219726
 1797820443	coin	DaBotTwo	20	40191	dungeon.are	+34	loot	(violence)	corpse of a large snake	8729219760
+1797820446	cmd	DaBotTwo	20	40191	dungeon.are	standing	77	0	-	dungeon		The Sunken Sanctum of Itzal, floor 2 of 4 at level 20 (1/22 cleared), 233 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) st	-	+
+1797820446	cmd	DaBotTwo	20	40192	dungeon.are	standing	77	0	-	north		A Healing Room //   Flowers the size of shields open slowly, breathing out a heavy perfume.  A // snake's shed skin, longer than a rope, lies coiled in the corner.  This	-	+
+1797820446	cmd	DaBotTwo	20	40192	dungeon.are	standing	77	0	-	north		Alas, you cannot go that way.	-	-
+1797820447	cmd	DaBotTwo	20	40192	dungeon.are	standing	77	0	-	fill	skin spring	Your container is full.	-	-
+1797820449	cmd	DaBotTwo	20	40194	dungeon.are	standing	77	0	-	east		A steaming, overgrown passage //   Thick vines hang from the ceiling, and some of them are moving.  Carved // serpents coil along the walls, their eyes set with dull green stone.	-	+
+1797820450	cmd	DaBotTwo	20	40194	dungeon.are	standing	77	1	-	kill	foe	Your slash injures the giant pygmy rattlesnake. // The giant pygmy rattlesnake parries your attack. // Your slash misses the giant pygmy rattlesnake.	-	-
+1797820453	cmd	DaBotTwo	20	40194	dungeon.are	fighting	77	0	fight	kick		Your kick scratches the giant pygmy rattlesnake.	-	-
+1797820455	cmd	DaBotTwo	20	40194	dungeon.are	fighting	76	0	fight	kick		Your kick misses the giant pygmy rattlesnake.	-	-
+1797820458	cmd	DaBotTwo	20	40194	dungeon.are	fighting	75	0	fight	kick		Your kick scratches the giant pygmy rattlesnake.	-	-
+1797820461	got	DaBotTwo	20	40194	dungeon.are	39838	a scroll of plain sight	scroll	20	102080	autoloot	corpse of the giant pygmy rattlesnake
+1797820461	coin	DaBotTwo	20	40194	dungeon.are	+1	loot	autoloot	corpse of the giant pygmy rattlesnake	8729219761
+1797820461	coin	DaBotTwo	20	40194	dungeon.are	+34	loot	(violence)	corpse of the giant pygmy rattlesnake	8729219795
+1797820461	cmd	DaBotTwo	20	40194	dungeon.are	standing	75	0	-	dungeon		The Sunken Sanctum of Itzal, floor 2 of 4 at level 20 (2/22 cleared), 233 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) st	-	+
+1797820462	cmd	DaBotTwo	20	40194	dungeon.are	standing	75	0	-	recite	sight 'ravenreaver lance'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +5 hp. // Ravenreaver, a lance	-	+
+1797820465	item	DaBotTwo	20	40194	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797820465	item	DaBotTwo	20	40194	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797820470	cmd	DaBotTwo	20	40194	dungeon.are	standing	76	0	-	compare	'ravenreaver lance'	A) Ravenreaver, a lance -- Rare, item level 8 // B) a shortsword of Valhalla -- Magic, item level 15 (worn) //                        A            B	-	+
+1797820470	cmd	DaBotTwo	20	40194	dungeon.are	standing	76	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797820470	cmd	DaBotTwo	20	40195	dungeon.are	standing	76	0	-	south		A narrow priests' stair //   Flowers the size of shields open slowly, breathing out a heavy perfume. // The stones here are carved with a calendar that ends in a picture of	-	+
