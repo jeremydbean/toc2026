@@ -51578,3 +51578,22 @@
 1797884725	cmd	DaBotTwo	25	40033	dungeon.are	standing	68	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
 1797884727	cmd	DaBotTwo	25	40033	dungeon.are	standing	70	0	-	kill	foe	Your slash grazes a champion captain. // Your slash hits a champion captain. // A champion captain parries your attack.	-	+
 1797884729	cmd	DaBotTwo	25	40033	dungeon.are	fighting	71	0	fight	kick		Your kick hits a champion captain.	-	-
+1797884732	cmd	DaBotTwo	25	40033	dungeon.are	fighting	70	0	fight	kick		Your kick misses a champion captain.	-	-
+1797884735	cmd	DaBotTwo	25	40033	dungeon.are	fighting	70	0	fight	kick		Your kick hits a champion captain.	-	-
+1797884737	coin	DaBotTwo	25	40033	dungeon.are	+1	loot	autoloot	corpse of a champion captain	9413926193
+1797884737	coin	DaBotTwo	25	40033	dungeon.are	+48	loot	(violence)	corpse of a champion captain	9413926241
+1797884738	cmd	DaBotTwo	25	40033	dungeon.are	fighting	71	0	fight	kick		Your kick grazes a rogue noble.	-	-
+1797884741	cmd	DaBotTwo	25	40033	dungeon.are	fighting	70	0	fight	kick		Your kick wounds a rogue noble.	-	-
+1797884744	cmd	DaBotTwo	25	40033	dungeon.are	fighting	68	0	fight	kick		Your kick wounds a rogue noble.	-	-
+1797884748	cmd	DaBotTwo	25	40033	dungeon.are	fighting	68	0	fight	kick		Your kick grazes a rogue noble.	-	-
+1797884751	cmd	DaBotTwo	25	40033	dungeon.are	fighting	69	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797884754	got	DaBotTwo	25	40033	dungeon.are	39837	a healing draught	potion	25	127600	autoloot	corpse of a rogue noble
+1797884754	coin	DaBotTwo	25	40033	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	9413926242
+1797884754	coin	DaBotTwo	25	40033	dungeon.are	+44	loot	kick	corpse of a rogue noble	9413926286
+1797884754	cmd	DaBotTwo	25	40033	dungeon.are	fighting	69	1	fight	kick		Your kick hits a rogue noble. // A rogue noble is DEAD!! // You receive 100 experience points.	-	+
+1797884757	cmd	DaBotTwo	25	40033	dungeon.are	standing	69	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (3/20 cleared), 236 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds	-	+
+1797884757	cmd	DaBotTwo	25	40034	dungeon.are	standing	69	0	-	south		A torchlit tunnel //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797884758	cmd	DaBotTwo	25	40035	dungeon.are	standing	69	0	-	south		A drinking den //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797884759	cmd	DaBotTwo	25	40035	dungeon.are	standing	69	0	-	kill	foe	A rogue noble dodges your attack. // Your slash scratches a rogue noble. // Your slash devastates a rogue noble!	-	-
+1797884762	cmd	DaBotTwo	25	40035	dungeon.are	fighting	70	0	fight	kick		Your kick injures a rogue noble.	-	-
+1797884764	cmd	DaBotTwo	25	40035	dungeon.are	fighting	70	0	fight	kick		Your kick grazes a rogue noble.	-	-
