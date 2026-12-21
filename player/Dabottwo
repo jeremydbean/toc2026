@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797824196
+LogO 1797824247
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 222976
+Plyd 223027
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,12 +69,12 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 69 379 28
-MeleeRatio 1398 379
+SkillDamage 71 382 28
+MeleeRatio 1719 382
 Scro 22
-Room 39800
+Room 4649
 Dungeon 174 1797824607 20807 760 577
-DRenown 1502 1502 0 20808 129 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
+DRenown 1506 1506 0 20808 133 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
 DMastery bandit 4
 DMastery frost 4
@@ -85,11 +85,11 @@ DMastery forge 5
 DMastery jungle 4
 DMastery crypt 5
 DMastery void 4
-HMV  653 793 19 1724 588 600
-NewGold 99
-NewPlat 8745
-NewCopp 2028
-NewSilv 38724
+HMV  659 793 25 1724 597 600
+NewGold 29
+NewPlat 8755
+NewCopp 80
+NewSilv 51
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3288
+AchKills 3291
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -178,7 +178,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 43
 AchCount dungeon-runs 42
-AchCount dungeon-floors 113
+AchCount dungeon-floors 114
 AchCount dungeon-bosses 42
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 2
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797824196
+LastOut  1797824247
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -199,8 +199,8 @@ SesKill  250
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 7147
-Exp  57197
+QuestPnts 7258
+Exp  57607
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -239,7 +239,7 @@ Save  -5
 Alig  -796
 Hit   8
 Dam   16
-ACs 59 59 59 59
+ACs 21 21 21 21
 Attr 17 13 13 13 13 8
 AMod 4 10 10 6 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -316,11 +316,13 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'haste'  23  55   2   2    2097152          0
-AffD 'infravision'  20  38   0   0        512          0
-AffD 'bless'  18   3  -3  24          0          0
-AffD 'bless'  19   3   3  18          0          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'poison'  28   1   0   0          0          0
+AffD 'stone skin'  28   9 -38  17          0          0
+AffD 'haste'  23  59   2   2    2097152          0
+AffD 'infravision'  20  37   0   0        512          0
+AffD 'bless'  18   2  -3  24          0          0
+AffD 'bless'  19   2   3  18          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -1647,25 +1649,6 @@ Repd 0
 End
 
 #O
-Vnum 39827
-Nest 0
-Name champions gloves magic~
-ShD  Champion's gloves~
-Desc Champion's gloves lie here.~
-ExtF 64
-Wear -1
-Lev  16
-Cost 163328
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe champions gloves magic provenance~ Champion's gloves, item level 16.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 1 of Halls of the Long Winter (run 171), 2026-12-21; serial 1797819064000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2222,27 +2205,6 @@ Repd 0
 End
 
 #O
-Vnum 39830
-Nest 0
-Name mantle devota magic~
-ShD  a mantle of Devota~
-Desc A mantle of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  26
-Cost 530816
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 26 -1 5 12 0 0
-Affect -1 26 -1 1 4 0 0
-ExDe mantle devota magic provenance~ a mantle of Devota, item level 26.
-Quality: magic; made for a mage.
-Found by DaBotTwo on floor 1 of Halls of the Iron Oath (run 174), 2026-12-21; serial 1797823425000.
-~
-End
-
-#O
 Vnum 39902
 Nest 0
 Wear -1
@@ -2250,25 +2212,6 @@ Lev  12
 Cost 183744
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39833
-Nest 0
-Name warding ring magic~
-ShD  a Warding ring~
-Desc A Warding ring lies here.~
-ExtF 64
-Wear -1
-Lev  26
-Cost 530816
-Cond 100
-Repd 0
-Affect -1 26 -1 -6 17 0 0
-ExDe warding ring magic provenance~ a Warding ring, item level 26.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 1 of Halls of the Iron Oath (run 174), 2026-12-21; serial 1797823509000.
-~
 End
 
 #O
@@ -2322,24 +2265,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name cracked legguards junk~
-ShD  Cracked legguards~
-Desc Cracked legguards lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe cracked legguards junk provenance~ Cracked legguards, item level 27.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 174), 2026-12-21; serial 1797823614000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2352,24 +2277,6 @@ Cond 100
 Repd 0
 Val  27 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sound cape common~
-ShD  a Sound cape~
-Desc A Sound cape lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sound cape common provenance~ a Sound cape, item level 27.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 174), 2026-12-21; serial 1797823671000.
-~
 End
 
 #O
@@ -2403,97 +2310,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name battleworn sleeves junk~
-ShD  Battleworn sleeves~
-Desc Battleworn sleeves lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn sleeves junk provenance~ Battleworn sleeves, item level 27.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 174), 2026-12-21; serial 1797823801000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name rusted boots junk~
-ShD  Rusted boots~
-Desc Rusted boots lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted boots junk provenance~ Rusted boots, item level 27.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 174), 2026-12-21; serial 1797823819000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine pendant common~
-ShD  a Fine pendant~
-Desc A Fine pendant lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine pendant common provenance~ a Fine pendant, item level 27.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 174), 2026-12-21; serial 1797823834000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name cracked sabatons junk~
-ShD  Cracked sabatons~
-Desc Cracked sabatons lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked sabatons junk provenance~ Cracked sabatons, item level 27.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of Halls of the Iron Oath (run 174), 2026-12-21; serial 1797823892000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name fine gauntlets common~
-ShD  Fine gauntlets~
-Desc Fine gauntlets lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine gauntlets common provenance~ Fine gauntlets, item level 27.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of Halls of the Iron Oath (run 174), 2026-12-21; serial 1797823918000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -2524,42 +2340,18 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
+Vnum 39837
 Nest 0
-Name warding sleeves oak magic~
-ShD  Warding sleeves of the Oak~
-Desc Warding sleeves of the Oak lie here.~
-ExtF 64
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
 Wear -1
 Lev  28
-Cost 571648
+Cost 142912
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 28 -1 -6 17 0 0
-Affect -1 28 -1 4 13 0 0
-ExDe warding sleeves oak magic provenance~ Warding sleeves of the Oak, item level 28.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 3 of Halls of the Iron Oath (run 174), 2026-12-21; serial 1797823996000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name rusted boots junk~
-ShD  Rusted boots~
-Desc Rusted boots lie here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted boots junk provenance~ Rusted boots, item level 28.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of Halls of the Iron Oath (run 174), 2026-12-21; serial 1797824008000.
-~
+Val  28 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #O
@@ -2578,36 +2370,18 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name battleworn axe junk~
-ShD  a Battleworn axe~
-Desc A Battleworn axe lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  5 3 5 3 0
-ExDe battleworn axe junk provenance~ a Battleworn axe, item level 28.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of Halls of the Iron Oath (run 174), 2026-12-21; serial 1797824128000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
 Wear -1
 Lev  28
 Cost 142912
 Cond 100
 Repd 0
-Val  28 38 -1 -1 1
-Spell 1 'cure serious'
+Val  28 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
