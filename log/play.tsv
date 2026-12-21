@@ -45457,3 +45457,26 @@
 1797875630	cmd	DaBotTwo	53	40225	dungeon.are	fighting	89	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797875633	cmd	DaBotTwo	53	40225	dungeon.are	fighting	89	0	fight	headsman		An iron golem is not weak enough yet for the headsman's blow.	-	-
 1797875642	cmd	DaBotTwo	53	40225	dungeon.are	fighting	89	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797875646	cmd	DaBotTwo	53	40225	dungeon.are	fighting	89	0	fight	headsman		You raise your weapon high over An iron golem... // Your headsman's blow ^^^ DESTROYS ^^^ An iron golem!	-	-
+1797875646	coin	DaBotTwo	53	40225	dungeon.are	+1	loot	autoloot	corpse of An iron golem	9383977788
+1797875646	coin	DaBotTwo	53	40225	dungeon.are	+104	loot	(violence)	corpse of An iron golem	9383977892
+1797875652	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	dungeon		The Grey Warrens, floor 3 of 4 at level 53 (4/24 cleared), 197 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797875652	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	east		You are too exhausted.	-	-
+1797875652	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	east		You are too exhausted.	-	-
+1797875653	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	west		You are too exhausted.	-	-
+1797875654	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	west		You are too exhausted.	-	-
+1797875656	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	west		You are too exhausted.	-	-
+1797875657	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	west		You are too exhausted.	-	-
+1797875658	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	west		You are too exhausted.	-	-
+1797875660	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	west		You are too exhausted.	-	-
+1797875661	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	west		You are too exhausted.	-	-
+1797875662	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	west		You are too exhausted.	-	-
+1797875663	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	west		You are too exhausted.	-	-
+1797875665	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	west		You are too exhausted.	-	-
+1797875666	cmd	DaBotTwo	53	40225	dungeon.are	standing	89	0	-	west		You are too exhausted.	-	-
+1797875667	moved	-	0	0	-	1391	herb	48	an alfalfa sprout	86404	0	3816	ratslair.are	12038	froboz.are
+1797875667	cmd	DaBotTwo	53	40224	dungeon.are	standing	99	0	-	west		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  The rock // sweats, and the air tastes of iron and earth.  The ledge here is undercut	-	+
+1797875668	cmd	DaBotTwo	53	40223	dungeon.are	standing	99	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // A chamber of fallen rock	-	+
+1797875670	cmd	DaBotTwo	53	40222	dungeon.are	standing	98	0	-	north		A Healing Room //   A cold wind breathes out of a crack too narrow to follow.  Veins of pale // quartz catch what little light there is.  This is a healing room.  Nothing	-	+
+1797875671	cmd	DaBotTwo	53	40222	dungeon.are	standing	98	0	-	fill	skin spring	Your container is full.	-	-
+1797875672	cmd	DaBotTwo	53	40222	dungeon.are	standing	98	0	-	sleep		You go to sleep.	-	-
