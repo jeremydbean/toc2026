@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.7"
+AP.VERSION = "2026-12-21.8"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1718,6 +1718,9 @@ function AP:line(text)
       self:send("load obj 30227")
     elseif has(text, "As the last enemy falls,") then
       self:send("get all")
+    elseif has(text, "DISARMS you") or has(text, "sends your weapon flying") then
+      self:send("get all")
+      self:send("wear all")
     elseif has(text, "is DEAD!!") then
       self.hy_d_kills = (self.hy_d_kills or 0) + 1
       if self.hy_restore_weapon then
@@ -1730,7 +1733,8 @@ function AP:line(text)
   end
   if has(text, "You are not yet ready") or has(text, "don't know how to")
       or has(text, "aren't skilled enough") or has(text, "not skilled enough")
-      or has(text, "have not learned") or has(text, "can't do that") then
+      or has(text, "have not learned") or has(text, "can't do that")
+      or has(text, "Bashing? What's that?") then
     if self.last_skill_cmd and (self:now() - (self.last_skill_at or 0)) <= 4 then
       self.skill_blocked = self.skill_blocked or {}
       self.skill_blocked[self.last_skill_cmd] = true
@@ -4910,17 +4914,18 @@ end
 
 function AP:hyrule_walk_to(now, goal)
   if self.room == goal then return true end
+  -- When outside Hyrule (e.g. Limbo after kitting up, or Dresden after respawn),
+  -- jump straight to the Games Room (15068) so campus.are aggro mobs can't disarm or kill us.
+  if self.room and (self.room < 30200 or self.room > 30799) and self.room ~= 15068 then
+    self:send("goto 15068")
+    self:wait(1.5)
+    return false
+  end
   local edge = self:hyrule_edge_to(goal)
   if not edge then
-    -- Outside our precomputed Dresden/Hyrule subgraph: recall to 4207 (in subgraph!).
-    if self.room and (self.room < 30200 or self.room > 30799) then
-      self:send("recall")
-      self:wait(2)
-      return false
-    end
-    self:say("no graph route from " .. tostring(self.room) .. " to " .. tostring(goal) .. "; recalling.")
-    self:send("recall")
-    self:wait(2)
+    self:say("no graph route from " .. tostring(self.room) .. " to " .. tostring(goal) .. "; jumping to Games Room.")
+    self:send("goto 15068")
+    self:wait(1.5)
     return false
   end
 

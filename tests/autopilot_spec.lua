@@ -2234,6 +2234,12 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   local edge_l2 = b.ap:hyrule_edge_to(30276)
   yes(edge_l2 and edge_l2.need ~= "the Power Bracelet", "avoids Power Bracelet warp-stone shortcuts")
 
+  -- Outside Hyrule (e.g. Limbo room 2 after kitting), jumps straight to Games Room (15068), skipping campus.are aggro/disarm.
+  b.room(2)
+  b.take()
+  b.tick(3)
+  yes(has(b.take(), "goto 15068"), "teleports directly to Games Room (15068) from Limbo")
+
   -- At Games Room (15068), enters the arcade cabinet into Hyrule (30200).
   b.room(15068)
   b.take()
