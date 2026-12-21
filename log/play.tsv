@@ -33467,3 +33467,33 @@
 1797828410	cmd	DaBotTwo	36	40035	dungeon.are	standing	91	0	-	north		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Stolen crates are stacked to the ceiling, their markings scraped	-	+
 1797828411	cmd	DaBotTwo	36	40036	dungeon.are	standing	91	0	-	north		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
 1797828412	cmd	DaBotTwo	36	40036	dungeon.are	standing	91	0	-	kill	foe	Your slash scratches The drunk pirate. // Your slash MANGLES The drunk pirate! // Your slash devastates The drunk pirate!	-	-
+1797828414	skill	DaBotTwo	36	40036	dungeon.are	parry	79	80	success	(violence)
+1797828414	cmd	DaBotTwo	36	40036	dungeon.are	fighting	91	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ The drunk pirate!	-	-
+1797828417	cmd	DaBotTwo	36	40036	dungeon.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ The drunk pirate!	-	-
+1797828420	cmd	DaBotTwo	36	40036	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike mauls The drunk pirate.	-	-
+1797828423	coin	DaBotTwo	36	40036	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	8771638106
+1797828423	coin	DaBotTwo	36	40036	dungeon.are	+66	loot	cast	corpse of The drunk pirate	8771638172
+1797828423	cmd	DaBotTwo	36	40036	dungeon.are	fighting	90	2	fight	cast	'flamestrike'	Your flamestrike MASSACRES The drunk pirate! // The drunk pirate is DEAD!! // You receive 100 experience points.	-	+
+1797828426	cmd	DaBotTwo	36	40036	dungeon.are	standing	90	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 35 (3/20 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1845 experience, 101 quest points.	-	+
+1797828426	cmd	DaBotTwo	36	40037	dungeon.are	standing	90	0	-	west		A watch post //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797828426	cmd	DaBotTwo	36	40037	dungeon.are	standing	90	0	-	west		Alas, you cannot go that way.	-	-
+1797828427	cmd	DaBotTwo	36	40037	dungeon.are	standing	90	0	-	kill	foe	Your slash wounds the captain. // Your slash grazes the captain. // The captain dodges your attack.	-	+
+1797828430	skill	DaBotTwo	36	40037	dungeon.are	flamestrike	81	82	success	cast
+1797828430	cmd	DaBotTwo	36	40037	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the captain! // You have become better at flamestrike!	-	-
+1797828433	cmd	DaBotTwo	36	40037	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797828436	cmd	DaBotTwo	36	40037	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797828439	cmd	DaBotTwo	36	40037	dungeon.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike decimates the captain!	-	-
+1797828442	cmd	DaBotTwo	36	40037	dungeon.are	fighting	87	0	fight	cast	'flamestrike'	Your flamestrike hits the captain.	-	-
+1797828445	cmd	DaBotTwo	36	40037	dungeon.are	fighting	87	0	fight	cast	'flamestrike'	Your flamestrike devastates the captain!	-	-
+1797828449	got	DaBotTwo	36	40037	dungeon.are	39837	a strong healing draught	potion	36	275508	autoloot	corpse of the captain
+1797828449	coin	DaBotTwo	36	40037	dungeon.are	+1	loot	autoloot	corpse of the captain	8771638173
+1797828449	coin	DaBotTwo	36	40037	dungeon.are	+70	loot	cast	corpse of the captain	8771638243
+1797828449	cmd	DaBotTwo	36	40037	dungeon.are	fighting	86	1	fight	cast	'flamestrike'	Your flamestrike grazes the captain. // The captain is DEAD!! // You receive 100 experience points.	-	+
+1797828452	cmd	DaBotTwo	36	40037	dungeon.are	standing	86	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 35 (4/20 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1945 experience, 101 quest points.	-	+
+1797828452	cmd	DaBotTwo	36	40038	dungeon.are	standing	86	0	-	south		A watch post //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797828452	cmd	DaBotTwo	36	40038	dungeon.are	standing	86	0	-	cast	'flamestrike' foe	Your flamestrike DISMEMBERS the gangster!	-	-
+1797828455	cmd	DaBotTwo	36	40038	dungeon.are	fighting	86	0	fight	sweep		You sweep your weapon round at every foe! // Your slash injures the gangster.	-	-
+1797828461	cmd	DaBotTwo	36	40038	dungeon.are	fighting	85	0	fight	kick		Your kick grazes the gangster.	-	-
+1797828463	cmd	DaBotTwo	36	40038	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the gangster.	-	-
+1797828466	cmd	DaBotTwo	36	40038	dungeon.are	fighting	84	0	fight	kick		Your kick injures the gangster.	-	-
+1797828469	cmd	DaBotTwo	36	40038	dungeon.are	fighting	84	0	fight	sweep		You sweep your weapon round at every foe! // Your slash mauls the gangster.	-	-
