@@ -36373,3 +36373,44 @@
 1797844501	cmd	DaBotTwo	44	39800	dungeon.are	standing	99	0	-	compare	'frayed greaves'	A) Frayed greaves -- Junk, item level 42 // B) Bonemarch of Dresden -- Epic, item level 40 (worn) //                        A            B	-	+
 1797844503	cmd	DaBotTwo	44	39800	dungeon.are	standing	99	0	-	compare	'moth-eaten sash'	A) a Moth-eaten sash -- Junk, item level 42 // B) a Grim belt -- Magic, item level 25 (worn) //                        A            B	-	+
 1797844505	cmd	DaBotTwo	44	39800	dungeon.are	standing	99	0	-	compare	'stout armguards bear'	A) Stout armguards of the Bear -- Magic, item level 42 // B) sleeves of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
+1797844507	cmd	DaBotTwo	44	39800	dungeon.are	standing	99	0	-	compare	'cracked leggings'	A) Cracked leggings -- Junk, item level 41 // B) Bonemarch of Dresden -- Epic, item level 40 (worn) //                        A            B	-	+
+1797844508	cmd	DaBotTwo	44	39800	dungeon.are	standing	99	0	-	compare	'superior sabatons hawk'	A) Superior sabatons of the Hawk -- Magic, item level 42 // B) Ashstride boots -- Rare, item level 21 (worn) //                        A            B	-	+
+1797844510	cmd	DaBotTwo	44	39800	dungeon.are	standing	99	0	-	compare	'sturdy girdle'	A) a Sturdy girdle -- Common, item level 41 // B) a Grim belt -- Magic, item level 25 (worn) //                        A            B	-	+
+1797844512	cmd	DaBotTwo	44	39800	dungeon.are	standing	99	0	-	compare	'plain ring'	A) a Plain ring -- Common, item level 41 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1797844514	cmd	DaBotTwo	44	39800	dungeon.are	standing	99	0	-	compare	'moth-eaten greaves'	A) Moth-eaten greaves -- Junk, item level 41 // B) Bonemarch of Dresden -- Epic, item level 40 (worn) //                        A            B	-	+
+1797844516	cmd	DaBotTwo	44	39800	dungeon.are	standing	99	3	-	wear	upgrade	You stop using a cuff of the Hawk. // You wear Oakcuff, a bracer around your left wrist. // You stop using Oakcuff, a bracer.	-	+
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39820	a Sturdy sabre	type=weapon level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39829	a Moth-eaten tower shield	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39830	a Sound cape	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39825	Fine greaves	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39823	a Moth-eaten jerkin	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39828	Warding armguards	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39832	a Moth-eaten cuff	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39827	Sound gauntlets	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39829	a Sound tower shield	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39825	Frayed greaves	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39831	a Moth-eaten sash	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39828	Stout armguards of the Bear	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39825	Cracked leggings	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39826	Superior sabatons of the Hawk	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39833	a Plain ring	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39825	Moth-eaten greaves	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	item	DaBotTwo	44	39800	dungeon.are	39828	sleeves of the Oak	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797844516	coin	DaBotTwo	44	39800	dungeon.are	+13326584	other	salvage	-	8813956074
+1797844516	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 18 pieces: 13p 32g 65s 84c.	-	-
+1797844516	state	DaBotTwo	44	39800	dungeon.are	lvl=44 hp=1029/1023 mana=344/2569 mv=451/728 align=-1000 exp=88494 coin=8813956074 bank=0 qp=8934 prac=29 train=3 stash=2/50 remorts=2
+1797844516	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:           44 | Class:     Warrior | // | Played:   67 hours | Sex:           Male | Guild:      Cleric | // | Age:      20 years | Race:         Human | Castle:       None |	-	+
+1797844516	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      79%   // cause light         79%  cause serious       79%  cure critical       75%  	-	+
+1797844517	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	remove	'lucky armguards bear'	You stop using Lucky armguards of the Bear.	-	-
+1797844518	item	DaBotTwo	44	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797844518	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	socket	'flawless ruby' 'lucky armguards bear'	Mirabel sets a flawless ruby with a few quick turns of her pliers. // Lucky armguards of the Bear has 1 socket: //   1) a flawless ruby	-	-
+1797844518	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	wear	'lucky armguards bear'	You wear Lucky armguards of the Bear on your arms.	-	-
+1797844521	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797844521	area	DaBotTwo	44	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3107	walkto
+1797844528	cmd	DaBotTwo	44	2490	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 29 practices (GAIN CONVERT: 10 practices for one s	-	+
+1797844530	cmd	DaBotTwo	44	2490	dresden_xmas.are	standing	100	0	-	practice		shield block        85%  parry               89%  kick                98%   // rescue              75%  disarm              75%  infravision         75%   // provoke             75%  hamstring           75%  sweeping strike     76%  	-	+
+1797844531	cmd	DaBotTwo	44	2490	dresden_xmas.are	standing	100	0	-	practice	headsman's blow max	You are now learned at headsman's blow.	-	-
+1797844534	cmd	DaBotTwo	44	2490	dresden_xmas.are	standing	100	0	-	walkto	grill	You set off for Grill the missionary of breas (Temple of Breas), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797844546	cmd	DaBotTwo	44	4605	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 26 practices (GAIN CONVERT: 10 practices for one s	-	+
+1797844548	cmd	DaBotTwo	44	4605	dresden_xmas.are	standing	100	0	-	practice		cure light          75%  cure serious        75%  cure critical       75%   // heal                75%  bless               75%  calm                75%   // mana convert        75%  remove curse        75%  aid                 75%  	-	+

@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797844475
+LogO 1797844544
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 243253
+Plyd 243322
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 47 611 43
 MeleeRatio 1562 611
 Scro 22
-Room 39800
+Room 2437
 Dungeon 0 1797842616 20807 760 577
 DRenown 1566 1566 0 20808 193 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 7
 DMastery void 4
-HMV  1029 1037 344 2569 451 728
-NewGold 462
-NewPlat 8796
-NewCopp 4390
-NewSilv 51
+HMV  1024 1024 352 2569 433 728
+NewGold 95
+NewPlat 8813
+NewCopp 74
+NewSilv 60
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -189,7 +189,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797844475
+LastOut  1797844544
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -230,19 +230,19 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
-Prac 29
+Pos  8
+Prac 26
 Trai 3
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -3
+Save  -6
 Alig  -1000
 Hit   13
 Dam   24
-ACs 58 58 58 58
+ACs 59 59 59 59
 Attr 21 13 13 13 16 8
-AMod 4 10 10 5 11 0
+AMod 6 10 10 5 11 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -309,7 +309,7 @@ Sk 75 'provoke'
 Sk 75 'hamstring'
 Sk 76 'sweeping strike'
 Sk 75 'bulwark'
-Sk 1 'headsman's blow'
+Sk 75 'headsman's blow'
 Sk 1 'war cry'
 Sk 75 'throat jab'
 Gr 'rom basics'
@@ -322,9 +322,9 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'sanctuary'  29  29   0   0        128          0
-AffD 'haste'  31  29   4   2    2097152          0
-AffD 'infravision'  28  30   0   0        512          0
+AffD 'sanctuary'  29  28   0   0        128          0
+AffD 'haste'  31  28   4   2    2097152          0
+AffD 'infravision'  28  29   0   0        512          0
 End
 
 #O
@@ -1690,26 +1690,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sleeves oak magic~
-ShD  sleeves of the Oak~
-Desc Sleeves of the Oak lie here.~
-ExtF 64
-Wear 10
-Lev  20
-Cost 408320
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 20 -1 14 13 0 0
-ExDe sleeves oak magic provenance~ sleeves of the Oak, item level 20.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 2 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797820695000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2564,24 +2544,6 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name moth-eaten greaves junk~
-ShD  Moth-eaten greaves~
-Desc Moth-eaten greaves lie here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe moth-eaten greaves junk provenance~ Moth-eaten greaves, item level 41.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 1 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797841466000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2609,24 +2571,6 @@ Cond 100
 Repd 0
 Val  41 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain ring common~
-ShD  a Plain ring~
-Desc A Plain ring lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain ring common provenance~ a Plain ring, item level 41.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 1 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797841781000.
-~
 End
 
 #O
@@ -2648,25 +2592,6 @@ Affect -1 41 -1 -12 17 0 0
 ExDe ironshroud robe rare provenance~ Ironshroud, a robe, item level 41.
 Quality: rare; made for a warrior.
 Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797841868000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy girdle common~
-ShD  a Sturdy girdle~
-Desc A Sturdy girdle lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy girdle common provenance~ a Sturdy girdle, item level 41.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797841895000.
 ~
 End
 
@@ -2701,28 +2626,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name superior sabatons hawk magic~
-ShD  Superior sabatons of the Hawk~
-Desc Superior sabatons of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  42
-Cost 1285704
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 42 -1 2 18 0 0
-Affect -1 42 -1 1 2 0 0
-ExDe superior sabatons hawk magic provenance~ Superior sabatons of the Hawk, item level 42.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797842280000.
-~
-End
-
-#O
 Vnum 39922
 Nest 0
 Wear -1
@@ -2730,91 +2633,6 @@ Lev  12
 Cost 183744
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name cracked leggings junk~
-ShD  Cracked leggings~
-Desc Cracked leggings lie here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe cracked leggings junk provenance~ Cracked leggings, item level 41.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797841784000.
-~
-End
-
-#O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name stout armguards bear magic~
-ShD  Stout armguards of the Bear~
-Desc Stout armguards of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  42
-Cost 1285704
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 42 -1 1 1 0 0
-Affect -1 42 -1 1 13 0 0
-ExDe stout armguards bear magic provenance~ Stout armguards of the Bear, item level 42.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797842343000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name moth-eaten sash junk~
-ShD  a Moth-eaten sash~
-Desc A Moth-eaten sash lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten sash junk provenance~ a Moth-eaten sash, item level 42.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797842448000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name frayed greaves junk~
-ShD  Frayed greaves~
-Desc Frayed greaves lie here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe frayed greaves junk provenance~ Frayed greaves, item level 42.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797842499000.
-~
 End
 
 #O
@@ -2833,24 +2651,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name sound tower shield common~
-ShD  a Sound tower shield~
-Desc A Sound tower shield lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sound tower shield common provenance~ a Sound tower shield, item level 42.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797842634000.
-~
-End
-
-#O
 Vnum 39913
 Nest 0
 Wear -1
@@ -2858,63 +2658,6 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 42.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797842636000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name moth-eaten cuff junk~
-ShD  a Moth-eaten cuff~
-Desc A Moth-eaten cuff lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten cuff junk provenance~ a Moth-eaten cuff, item level 43.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797842892000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name warding armguards magic~
-ShD  Warding armguards~
-Desc Warding armguards lie here.~
-ExtF 64
-Wear -1
-Lev  43
-Cost 1316316
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 -7 17 0 0
-ExDe warding armguards magic provenance~ Warding armguards, item level 43.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797842992000.
-~
 End
 
 #O
@@ -2933,109 +2676,20 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name moth-eaten jerkin junk~
-ShD  a Moth-eaten jerkin~
-Desc A Moth-eaten jerkin lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten jerkin junk provenance~ a Moth-eaten jerkin, item level 43.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797843106000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine greaves common~
-ShD  Fine greaves~
-Desc Fine greaves lie here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine greaves common provenance~ Fine greaves, item level 43.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797843253000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sound cape common~
-ShD  a Sound cape~
-Desc A Sound cape lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe sound cape common provenance~ a Sound cape, item level 43.
-Quality: common; made for a mage.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797843343000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name moth-eaten tower shield junk~
-ShD  a Moth-eaten tower shield~
-Desc A Moth-eaten tower shield lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe moth-eaten tower shield junk provenance~ a Moth-eaten tower shield, item level 43.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797843373000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sturdy sabre common~
-ShD  a Sturdy sabre~
-Desc A Sturdy sabre lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  1 4 8 3 0
-ExDe sturdy sabre common provenance~ a Sturdy sabre, item level 43.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797843490000.
-~
-End
-
-#O
 Vnum 39828
 Nest 0
 Name lucky armguards bear magic~
 ShD  Lucky armguards of the Bear~
 Desc Lucky armguards of the Bear lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  44
 Cost 1346928
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 114 -1 1 13 0 0
+AffD 'socket' 14 -1 1 1 0 0
 Affect -1 44 -1 -3 24 0 0
 Affect -1 44 -1 1 1 0 0
 ExDe lucky armguards bear magic provenance~ Lucky armguards of the Bear, item level 44.
