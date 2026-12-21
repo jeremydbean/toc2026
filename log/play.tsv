@@ -59716,3 +59716,33 @@
 1797820853	cmd	DaBotTwo	21	40221	dungeon.are	standing	70	0	-	kill	foe	Your slash scratches the giant pygmy rattlesnake. // The giant pygmy rattlesnake parries your attack. // Your slash grazes the giant pygmy rattlesnake.	-	+
 1797820856	cmd	DaBotTwo	21	40221	dungeon.are	fighting	71	0	fight	kick		Your kick injures the giant pygmy rattlesnake.	-	-
 1797820858	cmd	DaBotTwo	21	40221	dungeon.are	fighting	71	0	fight	kick		Your kick hits the giant pygmy rattlesnake.	-	-
+1797820861	cmd	DaBotTwo	21	40221	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the giant pygmy rattlesnake.	-	-
+1797820864	got	DaBotTwo	21	40221	dungeon.are	39838	a scroll of plain sight	scroll	21	107184	autoloot	corpse of the giant pygmy rattlesnake
+1797820864	coin	DaBotTwo	21	40221	dungeon.are	+1	loot	autoloot	corpse of the giant pygmy rattlesnake	8729771888
+1797820864	coin	DaBotTwo	21	40221	dungeon.are	+36	loot	kick	corpse of the giant pygmy rattlesnake	8729771924
+1797820864	cmd	DaBotTwo	21	40221	dungeon.are	fighting	71	2	fight	kick		Your kick injures the giant pygmy rattlesnake. // The giant pygmy rattlesnake is DEAD!! // You receive 100 experience points.	-	+
+1797820867	cmd	DaBotTwo	21	40221	dungeon.are	standing	71	0	-	dungeon		The Sunken Sanctum of Itzal, floor 3 of 4 at level 21 (2/25 cleared), 226 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797820867	skill	DaBotTwo	21	40221	dungeon.are	scrolls	1	2	success	recite
+1797820867	cmd	DaBotTwo	21	40221	dungeon.are	standing	71	0	-	recite	sight 'greaves sunken stair'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +4 hit roll. // Greaves of the Sunken Stair	-	+
+1797820873	cmd	DaBotTwo	21	40221	dungeon.are	standing	71	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
+1797820874	cmd	DaBotTwo	21	40221	dungeon.are	standing	71	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797820874	cmd	DaBotTwo	21	40221	dungeon.are	standing	71	0	-	cast	'bless'	You feel righteous.	-	-
+1797820877	cmd	DaBotTwo	21	40222	dungeon.are	standing	71	0	-	east		A Healing Room //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Old offering bowls are stacked by the wall, stained dark at the	-	+
+1797820879	cmd	DaBotTwo	21	40222	dungeon.are	standing	71	0	-	fill	skin spring	Your container is full.	-	-
+1797820880	cmd	DaBotTwo	21	40223	dungeon.are	standing	71	0	-	east		A hall of carved serpents //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Water drips everywhere and runs down the steps in little green	-	+
+1797820882	cmd	DaBotTwo	21	40223	dungeon.are	standing	71	0	-	kill	foe	Your slash wounds Quillon the Venomous. // Your slash misses Quillon the Venomous. // Your slash decimates Quillon the Venomous!	-	-
+1797820884	cmd	DaBotTwo	21	40223	dungeon.are	fighting	71	0	fight	kick		Your kick injures Quillon the Venomous.	-	-
+1797820887	cmd	DaBotTwo	21	40223	dungeon.are	fighting	70	0	fight	kick		Your kick misses Quillon the Venomous.	-	-
+1797820890	cmd	DaBotTwo	21	40223	dungeon.are	fighting	70	0	fight	kick		Your kick hits Quillon the Venomous.	-	-
+1797820893	cmd	DaBotTwo	21	40223	dungeon.are	fighting	69	0	fight	kick		Your kick misses Quillon the Venomous.	-	-
+1797820896	cmd	DaBotTwo	21	40223	dungeon.are	fighting	67	0	fight	kick		Your kick injures Quillon the Venomous.	-	-
+1797820900	cmd	DaBotTwo	21	40223	dungeon.are	fighting	67	0	fight	kick		Your kick scratches Quillon the Venomous.	-	-
+1797820903	cmd	DaBotTwo	21	40223	dungeon.are	fighting	66	0	fight	kick		Your kick misses Quillon the Venomous.	-	-
+1797820906	cmd	DaBotTwo	21	40223	dungeon.are	fighting	65	0	fight	kick		Your kick scratches Quillon the Venomous.	-	-
+1797820909	cmd	DaBotTwo	21	40223	dungeon.are	fighting	65	0	fight	kick		Your kick grazes Quillon the Venomous.	-	-
+1797820912	cmd	DaBotTwo	21	40223	dungeon.are	fighting	63	0	fight	kick		Your kick scratches Quillon the Venomous.	-	-
+1797820915	cmd	DaBotTwo	21	40223	dungeon.are	fighting	63	0	fight	time		It is 12 o'clock am, Day of the Sun, 20th the Month of the Grand Struggle. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 02:41:55 2026	-	+
+1797820915	cmd	DaBotTwo	21	40223	dungeon.are	fighting	63	0	fight	kick		Your kick scratches Quillon the Venomous.	-	-
+1797820918	cmd	DaBotTwo	21	40223	dungeon.are	fighting	63	0	fight	kick		Your kick misses Quillon the Venomous.	-	-
+1797820921	cmd	DaBotTwo	21	40223	dungeon.are	fighting	62	0	fight	kick		Your kick misses Quillon the Venomous.	-	-
+1797820924	cmd	DaBotTwo	21	40223	dungeon.are	fighting	62	0	fight	kick		Your kick scratches Quillon the Venomous.	-	-
