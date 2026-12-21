@@ -41809,3 +41809,25 @@
 1797864201	cmd	DaBotTwo	52	40252	dungeon.are	fighting	69	0	fight	headsman		A Dwarven Guard is not weak enough yet for the headsman's blow.	-	-
 1797864203	cmd	DaBotTwo	52	40252	dungeon.are	fighting	76	0	fight	warcry		You can use war cry again in 6m 25s.	-	-
 1797864206	cmd	DaBotTwo	52	40252	dungeon.are	fighting	76	0	fight	kick		Your kick grazes A Dwarven Guard.	-	-
+1797864209	cmd	DaBotTwo	52	40252	dungeon.are	fighting	77	0	fight	kick		Your kick mauls A Dwarven Guard.	-	-
+1797864212	skill	DaBotTwo	52	40252	dungeon.are	headsman's blow	75	76	success	headsman
+1797864212	cmd	DaBotTwo	52	40252	dungeon.are	fighting	78	0	fight	headsman		You have become better at headsman's blow! // You raise your weapon high over A Dwarven Guard... // Your headsman's blow === OBLITERATES === A Dwarven Guard!	-	-
+1797864213	coin	DaBotTwo	52	40252	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Guard	9027584330
+1797864213	coin	DaBotTwo	52	40252	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Guard	9027584428
+1797864219	cmd	DaBotTwo	52	40252	dungeon.are	standing	78	0	-	dungeon		The Anvil Deeps, floor 4 of 4 at level 52 (1/21 cleared), 216 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Kessa Coalheart the Furnace Queen: Summoner.	-	+
+1797864219	cmd	DaBotTwo	52	40253	dungeon.are	standing	78	0	-	east		A cart-track tunnel //   Heat breathes up through grates in the floor from fires far below. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797864220	cmd	DaBotTwo	52	40263	dungeon.are	standing	78	0	-	east		A storeroom of rusted ingots //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797864221	cmd	DaBotTwo	52	40263	dungeon.are	standing	78	0	-	kill	foe	Your slash *** DEMOLISHES *** A Slag Demon! // Your slash MANGLES A Slag Demon! // A Slag Demon dodges your attack.	-	-
+1797864224	cmd	DaBotTwo	52	40263	dungeon.are	fighting	78	0	fight	kick		Your kick hits A Slag Demon.	-	-
+1797864227	cmd	DaBotTwo	52	40263	dungeon.are	fighting	78	0	fight	headsman		A Slag Demon is not weak enough yet for the headsman's blow.	-	-
+1797864229	cmd	DaBotTwo	52	40263	dungeon.are	fighting	79	0	fight	kick		Your kick maims A Slag Demon!	-	-
+1797864232	cmd	DaBotTwo	52	40263	dungeon.are	fighting	80	0	fight	kick		Your kick scratches A Slag Demon.	-	-
+1797864236	cmd	DaBotTwo	52	40263	dungeon.are	fighting	80	0	fight	warcry		You can use war cry again in 5m 52s.	-	-
+1797864239	got	DaBotTwo	52	40263	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of A Slag Demon
+1797864239	coin	DaBotTwo	52	40263	dungeon.are	+1	loot	autoloot	corpse of A Slag Demon	9027584429
+1797864239	coin	DaBotTwo	52	40263	dungeon.are	+98	loot	headsman	corpse of A Slag Demon	9027584527
+1797864239	cmd	DaBotTwo	52	40263	dungeon.are	fighting	81	2	fight	headsman		You raise your weapon high over A Slag Demon... // Your headsman's blow >>> ANNIHILATES <<< A Slag Demon! // A Slag Demon is DEAD!!	-	+
+1797864242	cmd	DaBotTwo	52	40263	dungeon.are	standing	81	0	-	dungeon		The Anvil Deeps, floor 4 of 4 at level 52 (2/21 cleared), 215 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Kessa Coalheart the Furnace Queen: Summoner.	-	+
+1797864242	cmd	DaBotTwo	52	40253	dungeon.are	standing	81	0	-	west		A cart-track tunnel //   Heat breathes up through grates in the floor from fires far below. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797864243	cmd	DaBotTwo	52	40254	dungeon.are	standing	81	0	-	south		A narrow ore chute //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Half-finished armour hangs on racks, waiting for hands that never	-	+
+1797864244	cmd	DaBotTwo	52	40254	dungeon.are	standing	81	0	-	kill	foe	A Dwarven Guard parries your attack. // Your slash misses A Dwarven Guard. // A Dwarven Guard parries your attack.	-	-
