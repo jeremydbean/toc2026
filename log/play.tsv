@@ -46061,3 +46061,34 @@
 1797878020	moved	-	0	0	-	1564	component	68	a gorgon's horn	86412	0	5913	mid_ruin.are	9930	valhalla.are
 1797878020	moved	-	0	0	-	1563	herb	37	a sprig of catnip	86412	1	6001	haon.are	14006	whouse.are
 1797878075	moved	-	0	0	-	1568	herb	45	a sarsaparilla vine	86414	0	24562	abyss.are	24241	crypt.are
+1797878143	cmd	DaBotTwo	53	40252	dungeon.are	sleeping	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797878144	cmd	DaBotTwo	53	40252	dungeon.are	sleeping	100	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797878144	state	DaBotTwo	53	40252	dungeon.are	lvl=53 hp=1279/1279 mana=1796/3046 mv=442/800 align=-1000 exp=144075 coin=9426970868 bank=0 qp=5155 prac=5 train=0 stash=2/50 remorts=2
+1797878144	cmd	DaBotTwo	53	40252	dungeon.are	sleeping	100	0	-	score		| Name:     DaBotTwo | Level:           53 | Class:     Warrior | // | Played:   76 hours | Sex:           Male | Guild:      Cleric | // | Age:      20 years | Race:         Human | Castle:       None |	-	+
+1797878144	cmd	DaBotTwo	53	40252	dungeon.are	sleeping	100	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      85%   // cause light         83%  cause serious       81%  cure critical       75%  	-	+
+1797878144	refused	DaBotTwo	53	40252	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797878145	cmd	DaBotTwo	53	40252	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797878146	cmd	DaBotTwo	53	40252	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797878148	cmd	DaBotTwo	53	40252	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797878148	state	DaBotTwo	53	40252	dungeon.are	lvl=53 hp=1279/1279 mana=1796/3046 mv=442/800 align=-1000 exp=144075 coin=9426970868 bank=0 qp=5155 prac=5 train=0 stash=2/50 remorts=2
+1797878148	cmd	DaBotTwo	53	40252	dungeon.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:           53 | Class:     Warrior | // | Played:   76 hours | Sex:           Male | Guild:      Cleric | // | Age:      20 years | Race:         Human | Castle:       None |	-	+
+1797878149	item	DaBotTwo	53	40252	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=25 cond=100 inside=0	dungeon
+1797878149	item	DaBotTwo	53	40252	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=29 cond=100 inside=0	dungeon
+1797878149	item	DaBotTwo	53	40252	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=6 cond=100 inside=0	dungeon
+1797878149	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	10	-	dungeon	leave	You find your way back up to the warden's hall. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797878150	area	DaBotTwo	53	4207	dresden_xmas.are	dungeon.are	dresden_xmas.are	5083	goto
+1797878150	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	100	0	-	goto	4207	Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797878151	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	100	0	-	remove	all	You stop using a Cracked longsword. // You stop using Nightcoil of the Abyss. // You stop using Nightcinch, a sash.	-	+
+1797878152	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	0	-	salvage	legendary all	Only a jeweler breaks pieces down: Mirabel Ashgrove, in the Dungeon Warden's hall.	-	-
+1797878152	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	triforce	Nothing here or in the world answers to that.	-	-
+1797878152	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	shard	Nothing here or in the world answers to that.	-	-
+1797878152	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	shard	Nothing here or in the world answers to that.	-	-
+1797878153	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	shard	Nothing here or in the world answers to that.	-	-
+1797878153	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	shard	Nothing here or in the world answers to that.	-	-
+1797878153	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	shard	Nothing here or in the world answers to that.	-	-
+1797878153	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	shard	Nothing here or in the world answers to that.	-	-
+1797878154	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	shard	Nothing here or in the world answers to that.	-	-
+1797878154	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	shard	Nothing here or in the world answers to that.	-	-
+1797878154	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	piece	Nothing here or in the world answers to that.	-	-
+1797878154	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	boomerang	Nothing here or in the world answers to that.	-	-
+1797878155	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	boomerang	Nothing here or in the world answers to that.	-	-
