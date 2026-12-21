@@ -44063,3 +44063,18 @@
 1797872012	moved	-	0	0	-	1138	herb	35	a sprig of angelica	86429	0	5653	tarin.are	5136	drow1.are
 1797872012	moved	-	0	0	-	1137	herb	47	a sprig of saffron	86429	0	5639	tarin.are	7780	ultima.are
 1797872013	cmd	DaBotTwo	53	40095	dungeon.are	fighting	73	0	fight	warcry		You can use war cry again in 42s.	-	-
+1797872019	cmd	DaBotTwo	53	40095	dungeon.are	fighting	73	0	fight	sweep		You sweep your weapon round at every foe! // A Prism Cat parries your attack.	-	-
+1797872025	coin	DaBotTwo	53	40095	dungeon.are	+1	loot	autoloot	corpse of A Prism Cat	9258056591
+1797872025	coin	DaBotTwo	53	40095	dungeon.are	+104	loot	headsman	corpse of A Prism Cat	9258056695
+1797872025	cmd	DaBotTwo	53	40095	dungeon.are	fighting	74	1	fight	headsman		You raise your weapon high over A Prism Cat... // Your headsman's blow <<< ERADICATES >>> A Prism Cat! // A Prism Cat is DEAD!!	-	+
+1797872028	cmd	DaBotTwo	53	40095	dungeon.are	standing	74	0	-	dungeon		Vault of the Jade Serpent, floor 4 of 4 at level 53 (4/19 cleared), 182 min left. // Below waits Mother Venom High Priestess of the Fang: Summoner. // This run: +0.3 levels (cap 0), 5833 experience, 65 quest points.	-	+
+1797872028	cmd	DaBotTwo	53	40096	dungeon.are	standing	74	0	-	south		A Healing Room //   Bright birds scatter from the shadows, shrieking, and settle again.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
+1797872030	got	DaBotTwo	53	40096	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1797872030	cmd	DaBotTwo	53	40096	dungeon.are	standing	74	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1797872030	got	DaBotTwo	53	40096	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1797872030	cmd	DaBotTwo	53	40096	dungeon.are	standing	74	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1797872031	cmd	DaBotTwo	53	40097	dungeon.are	standing	74	0	-	south		A courtyard swallowed by trees //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797872032	cmd	DaBotTwo	53	40097	dungeon.are	standing	74	0	-	kill	foe	A Prism Cat dodges your attack. // A Prism Cat parries your attack. // A Prism Cat dodges your attack.	-	-
+1797872035	cmd	DaBotTwo	53	40097	dungeon.are	fighting	75	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797872037	cmd	DaBotTwo	53	40097	dungeon.are	fighting	76	0	fight	headsman		A Prism Cat is not weak enough yet for the headsman's blow.	-	-
+1797872044	cmd	DaBotTwo	53	40097	dungeon.are	fighting	76	0	fight	warcry		You can use war cry again in 11s.	-	-
