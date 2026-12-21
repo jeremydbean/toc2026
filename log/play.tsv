@@ -59063,3 +59063,68 @@
 1797819867	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'superior bracer'	A) a Superior bracer -- Magic, item level 18 // B) a Champion's cuff -- Magic, item level 3 (worn) //                        A            B	-	+
 1797819869	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	pendant	A) a Sound pendant -- Common, item level 19 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
 1797819870	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'cloak fox'	A) a cloak of the Fox -- Magic, item level 18 // B) a Grim cloak -- Magic, item level 14 (worn) //                        A            B	-	+
+1797819872	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	amulet	A) an amulet -- Magic, item level 18 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797819873	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'battleworn hood'	A) a Battleworn hood -- Junk, item level 18 // B) a Grim hood of Branani -- Magic, item level 12 (worn) //                        A            B	-	+
+1797819875	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'sound sleeves'	A) Sound sleeves -- Common, item level 17 // B) vambraces -- Magic, item level 5 (worn) //                        A            B	-	+
+1797819876	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'cracked greaves'	A) Cracked greaves -- Junk, item level 17 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
+1797819878	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'battleworn gauntlets'	A) Battleworn gauntlets -- Junk, item level 17 // B) Champion's gloves -- Magic, item level 16 (worn) //                        A            B	-	+
+1797819879	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'moth-eaten bracer'	A) a Moth-eaten bracer -- Junk, item level 17 // B) a Champion's cuff -- Magic, item level 3 (worn) //                        A            B	-	+
+1797819881	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'battleworn coif'	A) a Battleworn coif -- Junk, item level 17 // B) a Grim hood of Branani -- Magic, item level 12 (worn) //                        A            B	-	+
+1797819882	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'shield branani'	A) a shield of Branani -- Magic, item level 16 // B) Mirewall, a kite shield -- Rare, item level 10 (worn) //                        A            B	-	+
+1797819884	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'battleworn pendant'	A) a Battleworn pendant -- Junk, item level 17 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797819885	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	ring	A) a ring -- Magic, item level 16 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1797819887	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'battleworn belt'	A) a Battleworn belt -- Junk, item level 16 // B) a belt of Draga -- Magic, item level 4 (worn) //                        A            B	-	+
+1797819888	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'moth-eaten lance'	A) a Moth-eaten lance -- Junk, item level 16 // B) a shortsword of Valhalla -- Magic, item level 15 (worn) //                        A            B	-	+
+1797819890	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'fine gloves'	A) Fine gloves -- Common, item level 16 // B) Champion's gloves -- Magic, item level 16 (worn) //                        A            B	-	+
+1797819891	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'sturdy gauntlets'	A) Sturdy gauntlets -- Common, item level 16 // B) Champion's gloves -- Magic, item level 16 (worn) //                        A            B	-	+
+1797819893	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'sound tower shield'	A) a Sound tower shield -- Common, item level 16 // B) Mirewall, a kite shield -- Rare, item level 10 (worn) //                        A            B	-	+
+1797819894	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'keen hauberk'	A) a Keen hauberk -- Magic, item level 6 // B) Oakhide, a jerkin -- Rare, item level 18 (worn) (+1 hidden) //                        A            B	-	+
+1797819896	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39834	a Sound pendant	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39829	a Champion's kite shield	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39824	a Grim coif of the Bear	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39824	a Plain coif	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39832	a Superior bracer	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39834	a pendant	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39830	a cloak of the Fox	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39834	a Sound pendant	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39834	an amulet	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39824	a Battleworn hood	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39828	Sound sleeves	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39825	Cracked greaves	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39827	Battleworn gauntlets	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39832	a Moth-eaten bracer	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39824	a Battleworn coif	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39829	a shield of Branani	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39834	a Battleworn pendant	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39833	a ring	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39831	a Battleworn belt	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39820	a Moth-eaten lance	type=weapon level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39827	Fine gloves	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39829	a Sound tower shield	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39827	Fine gloves	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39823	a Keen hauberk	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797819896	coin	DaBotTwo	19	39800	dungeon.are	+2742786	other	salvage	-	8730021412
+1797819896	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 25 pieces: 2p 74g 27s 86c.	-	-
+1797819896	coin	DaBotTwo	19	39800	dungeon.are	-246216	spent	combine	-	8729775196
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797819896	item	DaBotTwo	19	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797819896	got	DaBotTwo	19	39800	dungeon.are	39902	a cut ruby	treasure	12	183744	combine	-
+1797819896	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	combine	all ruby	You pay Mirabel 24g 62s 16c, and she works down the tray: //   3 chipped rubies into a flawed ruby //   3 flawed rubies into a cut ruby	-	-
+1797819897	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	remove	'oakhide jerkin'	You stop using Oakhide, a jerkin.	-	-
+1797819898	item	DaBotTwo	19	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797819898	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	socket	'cut ruby' 'oakhide jerkin'	Mirabel sets a cut ruby with a few quick turns of her pliers. // Oakhide, a jerkin has 1 socket: //   1) a cut ruby	-	-
+1797819898	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	wear	'oakhide jerkin'	You wear Oakhide, a jerkin on your body.	-	-
+1797819899	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	remove	'shortsword valhalla'	You stop using a shortsword of Valhalla.	-	-
+1797819900	item	DaBotTwo	19	39800	dungeon.are	39951	a flawed gloomstone	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797819900	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	socket	'flawed gloomstone' 'shortsword valhalla'	Mirabel sets a flawed gloomstone with a few quick turns of her pliers. // A shortsword of Valhalla has 1 socket: //   1) a flawed gloomstone	-	-
+1797819900	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	wear	'shortsword valhalla'	You wield a shortsword of Valhalla. // You feel quite confident with a shortsword of Valhalla.	-	-
+1797819901	state	DaBotTwo	19	39800	dungeon.are	lvl=19 hp=397/647 mana=965/1255 mv=528/528 align=-796 exp=38733 coin=8729775196 bank=0 qp=6021 prac=16 train=4 stash=2/50 remorts=2
+1797819901	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	score		| Name:     DaBotTwo | Level:          19 | Class:     Warrior | // | Played:   60 hours | Sex:          Male | Guild:      Cleric | // | Age:      20 years | Race:        Human | Castle:       None |	-	+
+1797819902	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	practice		armor                1%  bless               75%  blindness           75%   // cause critical       1%  cause light          1%  cause serious        1%   // cure critical       75%  cure light          75%  cure serious        75%  	-	+
+1797819904	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797819904	area	DaBotTwo	19	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1332	walkto
