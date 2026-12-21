@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797885283
+LogO 1797885323
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 26
+Levl 27
 Tru  70
-Plyd 284061
+Plyd 284101
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 64 163 26
-MeleeRatio 1567 163
+SkillDamage 64 165 26
+MeleeRatio 1502 165
 Scro 22
 Room 39800
 Dungeon 189 1797885716 20808 491 577
@@ -86,10 +86,10 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  369 463 16 960 278 300
+HMV  372 479 1 1012 276 308
 NewGold 92
 NewPlat 9413
-NewCopp 1613
+NewCopp 1667
 NewSilv 7715
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4122
+AchKills 4123
 AchQuests 0
 AchDeaths 1
 AchExplore 7
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797885283
+LastOut  1797885323
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -217,8 +217,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6270
-Exp  53667
+QuestPnts 6360
+Exp  54049
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -248,25 +248,25 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 21
-Trai 2
+Prac 25
+Trai 3
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
 Save  -5
 Alig  -989
-Hit   12
-Dam   18
-ACs 13 13 13 13
+Hit   11
+Dam   21
+ACs 14 14 14 14
 Attr 21 16 16 18 18 8
-AMod 4 10 12 5 10 0
+AMod 4 10 11 5 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 410 956 300
+HMVP 426 1010 308
 Cond 0 -1 -1
 Alias / who~
 Sk 78 'aid'
@@ -384,8 +384,8 @@ Gr 'night vision'
 AffD 'bless'  26  30  -3  24          0          0
 AffD 'bless'  25  30   3  18          0          0
 AffD 'stone skin'  26   5 -36  17          0          0
-AffD 'haste'   7  55   1   2    2097152          0
-AffD 'sanctuary'  21  55   0   0        128          0
+AffD 'haste'   7  60   1   2    2097152          0
+AffD 'sanctuary'  21  60   0   0        128          0
 End
 
 #O
@@ -1003,7 +1003,7 @@ Name mirecharm pendant rare~
 ShD  Mirecharm, a pendant~
 Desc Mirecharm, a pendant lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  17
 Cost 347072
 Cond 100
@@ -2215,6 +2215,36 @@ ExDe fine jerkin common provenance~ a Fine jerkin, item level 26.
 Quality: common; made for a warrior.
 Found by DaBotTwo on floor 3 of The Robbers' Roost (run 189), 2026-12-21; serial 1797885233000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name bonecharm torc rare~
+ShD  Bonecharm, a torc~
+Desc Bonecharm, a torc lies here.~
+ExtF 64
+Wear 3
+Lev  26
+Cost 1061632
+Cond 100
+Repd 0
+AffD 'socket' 301 -1 1 0 0 0
+Affect -1 26 -1 3 19 0 0
+ExDe bonecharm torc rare provenance~ Bonecharm, a torc, item level 26.
+Quality: rare; made for a warrior.
+Found by DaBotTwo on floor 3 of The Robbers' Roost (run 189), 2026-12-21; serial 1797885302000.
+~
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #STASH
