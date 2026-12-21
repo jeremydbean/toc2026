@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.3"
+AP.VERSION = "2026-12-21.4"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1501,6 +1501,11 @@ function AP:on_room(data)
   if not num then return end
   local prev = self.room
   local moved = num ~= prev
+  if moved and self.hyrule_mode and prev and num then
+    self.hy_opened = self.hy_opened or {}
+    self.hy_opened[prev .. ">" .. num] = true
+    self.hy_opened[num .. ">" .. prev] = true
+  end
   local in_d = num >= self.cfg.dungeon_lo and num <= self.cfg.dungeon_hi
   local prev_in_d = prev ~= nil and prev >= self.cfg.dungeon_lo and prev <= self.cfg.dungeon_hi
   -- Stepping down a stair to a new floor lands in a room not connected to
@@ -4918,14 +4923,13 @@ function AP:hyrule_walk_to(now, goal)
   end
 
   self.hy_opened = self.hy_opened or {}
-  if edge.act ~= "" and not self.hy_opened[edge.key] then
-    self.hy_opened[edge.key] = true
-    self.hy_opened[edge.rkey] = true
-    if edge.act:find("^unlock ") then
-      local dir = edge.act:gsub("^unlock%s+", "")
-      self:send("unlock " .. dir)
-      self:send("open " .. dir)
-    elseif edge.act == "burn bush" then
+  if edge.act:find("^unlock ") then
+    -- Always send both unlock + open (harmless when already unlocked, prevents getting stuck if relocked or first try missed).
+    local dir = edge.act:gsub("^unlock%s+", "")
+    self:send("unlock " .. dir)
+    self:send("open " .. dir)
+  elseif edge.act ~= "" and not self.hy_opened[edge.key] then
+    if edge.act == "burn bush" then
       self:send("hold 'red candle'")
       self:send("hold 'blue candle'")
       self:send("burn bush")
@@ -4933,10 +4937,6 @@ function AP:hyrule_walk_to(now, goal)
     else
       self:send(edge.act)
     end
-  elseif edge.act:find("^unlock ") then
-    -- Door may have shut on area tick even after unlocking.
-    local dir = edge.act:gsub("^unlock%s+", "")
-    self:send("open " .. dir)
   end
   self:send(edge.cmd)
   self:wait(math.max(0.8, self.cfg.step_delay or 1.0))
