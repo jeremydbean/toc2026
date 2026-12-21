@@ -31702,3 +31702,18 @@
 1797823947	cmd	DaBotTwo	27	40224	dungeon.are	standing	65	0	-	west		Alas, you cannot go that way.	-	-
 1797823948	cmd	DaBotTwo	27	40224	dungeon.are	standing	65	0	-	fill	skin spring	Your container is full.	-	-
 1797823949	cmd	DaBotTwo	27	40225	dungeon.are	standing	65	0	-	south		A slag-run corridor //   Slag has run and set in black glassy puddles across the floor.  Bellows // the size of a house sag against the wall, their leather cracked.  Molten	-	+
+1797823950	cmd	DaBotTwo	27	40225	dungeon.are	standing	65	0	-	cast	'cause critical' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797823950	cmd	DaBotTwo	27	40225	dungeon.are	standing	65	0	-	kill	foe	The dark dwarf dodges your attack. // Your slash MASSACRES The dark dwarf! // Your slash DISMEMBERS The dark dwarf!	-	-
+1797823953	cmd	DaBotTwo	27	40225	dungeon.are	fighting	65	0	fight	kick		Your kick misses The dark dwarf.	-	-
+1797823956	cmd	DaBotTwo	27	40225	dungeon.are	fighting	66	0	fight	kick		Your kick hits The dark dwarf.	-	-
+1797823957	level	DaBotTwo	28	40225	dungeon.are	27	28	W	2	56019	343	(violence)
+1797823957	got	DaBotTwo	28	40225	dungeon.are	39837	a mana draught	potion	28	142912	autoloot	corpse of The dark dwarf
+1797823957	coin	DaBotTwo	28	40225	dungeon.are	+275600	loot	autoloot	corpse of The dark dwarf	8746832216
+1797823957	coin	DaBotTwo	28	40225	dungeon.are	+1	loot	autoloot	corpse of The dark dwarf	8746832217
+1797823957	coin	DaBotTwo	28	40225	dungeon.are	+48	loot	(violence)	corpse of The dark dwarf	8746832265
+1797823959	cmd	DaBotTwo	28	40225	dungeon.are	standing	65	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 27 (3/16 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3195 experience, 189 quest points.	-	+
+1797823959	cmd	DaBotTwo	28	40225	dungeon.are	standing	65	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797823959	cmd	DaBotTwo	28	40225	dungeon.are	standing	65	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  cause critical       1%  cause light          1%   // cause serious        1%  cure critical       75%  cure light          75%  	-	+
+1797823960	cmd	DaBotTwo	28	40226	dungeon.are	standing	65	0	-	west		You choke and gag on noxious fumes that fill the air. // A narrow ore chute //   Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797823960	cmd	DaBotTwo	28	40226	dungeon.are	standing	65	0	-	west		Alas, you cannot go that way.	-	-
+1797823961	cmd	DaBotTwo	28	40226	dungeon.are	standing	65	0	-	cast	'flamestrike' foe	You lost your concentration. // You parry a duergar mercenary's attack.	-	-
