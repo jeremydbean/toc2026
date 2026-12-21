@@ -46092,3 +46092,61 @@
 1797878154	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	piece	Nothing here or in the world answers to that.	-	-
 1797878154	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	boomerang	Nothing here or in the world answers to that.	-	-
 1797878155	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	boomerang	Nothing here or in the world answers to that.	-	-
+1797878155	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	1	-	purge	bow	a bow-legged old man (mobile 30414) purged from elsewhere: room 30706.	-	-
+1797878155	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	10	-	purge	raft	Nothing here or in the world answers to that.	-	-
+1797878155	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	stepladder	Nothing here or in the world answers to that.	-	-
+1797878156	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	recorder	Nothing here or in the world answers to that.	-	-
+1797878156	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	candle	Nothing here or in the world answers to that.	-	-
+1797878156	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	candle	Nothing here or in the world answers to that.	-	-
+1797878156	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	key	Nothing here or in the world answers to that.	-	-
+1797878157	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	key	Nothing here or in the world answers to that.	-	-
+1797878157	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	key	Nothing here or in the world answers to that.	-	-
+1797878157	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	arrow	Nothing here or in the world answers to that.	-	-
+1797878157	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	quiver	Nothing here or in the world answers to that.	-	-
+1797878158	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	bait	Nothing here or in the world answers to that.	-	-
+1797878158	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	bombs	Nothing here or in the world answers to that.	-	-
+1797878158	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	8	-	purge	bombs	Nothing here or in the world answers to that.	-	-
+1797878158	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	6	-	purge	wand	Dawn the Wand Maker (mobile 40) purged from elsewhere: room 4319.	-	-
+1797878159	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	6	-	purge	book	the Bookstore Owner (mobile 8703) purged from elsewhere: room 8747.	-	-
+1797878159	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	3	-	purge	master	the warrior's guildmaster (mobile 5708) purged from elsewhere: room 5721.	-	-
+1797878159	item	DaBotTwo	53	4207	dresden_xmas.are	39833	a Fine ring	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	purge
+1797878159	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	0	-	purge	ring	a Fine ring (object 39833) purged from your inventory.	-	-
+1797878159	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797878160	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	32	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797878160	cmd	DaBotTwo	53	4207	dresden_xmas.are	standing	110	32	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797878160	level	DaBotTwo	2	4207	dresden_xmas.are	1	2	W	2	2000	10572	advance
+1797878160	level	DaBotTwo	3	4207	dresden_xmas.are	2	3	W	2	2000	0	advance
+1797878160	level	DaBotTwo	4	4207	dresden_xmas.are	3	4	W	2	2000	0	advance
+1797878160	level	DaBotTwo	5	4207	dresden_xmas.are	4	5	W	2	2000	0	advance
+1797878160	level	DaBotTwo	6	4207	dresden_xmas.are	5	6	W	2	2000	0	advance
+1797878160	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	110	44	-	advance	DaBotTwo 6	DaBotTwo is now level 6. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 13/33 hp, 18/118 m, 8/108 end 1/1 prac.	-	+
+1797878160	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	32	-	set	char DaBotTwo str 18	Your Strength is now 18.	-	-
+1797878161	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	33	-	set	char DaBotTwo int 15	Your Inteligence is now 15.	-	-
+1797878161	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	31	-	set	char DaBotTwo wis 15	Your Wisdom is now 15.	-	-
+1797878161	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	30	-	set	char DaBotTwo dex 15	Your Dexterity is now 15.	-	-
+1797878161	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	30	-	set	char DaBotTwo con 18	Your Constitution is now 18.	-	-
+1797878162	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (66 cleared).	-	-
+1797878162	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	set	skill DaBotTwo class 73	DaBotTwo class skills set to 73 (103 skills).	-	-
+1797878162	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	31	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1797878162	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	32	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1797878163	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	31	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1797878163	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	remove	all		-	-
+1797878163	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	salvage	legendary all	Only a jeweler breaks pieces down: Mirabel Ashgrove, in the Dungeon Warden's hall.	-	-
+1797878163	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic weapon warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878164	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic shield warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878164	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic head warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878164	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic body warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878164	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic legs warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878165	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic feet warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878165	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic hands warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878165	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic arms warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878165	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic about warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878166	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic waist warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878166	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic wrist warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878166	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic wrist warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878166	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic finger warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878167	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic finger warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878167	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic neck warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878167	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic neck warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878167	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	wear	all	You must be level 53 to use a draught of deep healing. // You must be level 53 to use Plain sleeves. // You must be level 53 to use a draught of deep mana.	-	+
+1797878168	refused	DaBotTwo	6	4207	dresden_xmas.are	standing	23	1	-	(unknown)		Huh? Did you mean LOAD?	refusal:unknown-command	-

@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797878149
+LogO 1797878163
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 53
+Levl 6
 Tru  70
-Plyd 276927
+Plyd 276941
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 97 1000 53
 MeleeRatio 1297 1000
 Scro 22
-Room 39800
+Room 4207
 Dungeon 0 1797874270 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,8 +86,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  1279 1279 1796 3046 442 800
-NewGold 7196
+HMV  20 85 100 190 100 140
+NewGold 5000
 NewPlat 9355
 NewCopp 7068
 NewSilv 38
@@ -190,7 +190,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797878149
+LastOut  1797878163
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -202,9 +202,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5155
-Exp  144075
+Exp  12000
 Act  65788
-AfBy 2621568
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -233,102 +233,131 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 5
+Trai 5
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -8
+Save  -6
 Alig  -1000
-Hit   24
-Dam   54
-ACs -1 -1 -1 -1
-Attr 21 13 13 16 18 8
-AMod 13 10 10 8 15 0
+Hit   6
+ACs 100 100 100 100
+Attr 18 15 15 15 18 8
+AMod 0 0 0 4 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 1160 3046 800
-Cond 0 -1 -1
+HMVP 85 190 140
+Cond 0 48 -1
 Alias / who~
-Sk 75 'aid'
-Sk 1 'armor'
-Sk 75 'bless'
-Sk 75 'blindness'
-Sk 75 'calm'
-Sk 85 'cause critical'
-Sk 83 'cause light'
-Sk 81 'cause serious'
-Sk 75 'cure critical'
-Sk 75 'cure light'
-Sk 75 'cure serious'
-Sk 75 'curse'
-Sk 75 'demonfire'
-Sk 75 'detect evil'
-Sk 75 'detect good'
-Sk 75 'dispel evil'
-Sk 75 'dispel good'
-Sk 82 'energy drain'
-Sk 96 'flamestrike'
-Sk 75 'fly'
-Sk 75 'gate'
-Sk 75 'heal'
-Sk 75 'holy word'
-Sk 77 'identify'
-Sk 75 'infravision'
-Sk 75 'mana convert'
-Sk 75 'pass door'
-Sk 75 'poison'
-Sk 75 'resurrection'
-Sk 1 'refresh'
-Sk 75 'remove curse'
-Sk 76 'spiritual hammer'
-Sk 75 'summon'
-Sk 75 'teleport'
-Sk 75 'weaken'
-Sk 1 'confuse'
-Sk 1 'mindbar'
-Sk 1 'telekinesis'
-Sk 1 'torment'
-Sk 30 'axe'
-Sk 30 'dagger'
-Sk 25 'flail'
-Sk 25 'mace'
-Sk 35 'polearm'
-Sk 94 'shield block'
-Sk 30 'spear'
-Sk 100 'sword'
-Sk 30 'whip'
-Sk 75 'disarm'
-Sk 89 'dodge'
-Sk 100 'kick'
-Sk 97 'parry'
-Sk 75 'rescue'
-Sk 100 'second attack'
-Sk 75 'stealth'
-Sk 4 'scrolls'
-Sk 75 'staves'
-Sk 75 'wands'
-Sk 100 'recall'
-Sk 75 'provoke'
-Sk 75 'hamstring'
-Sk 88 'sweeping strike'
-Sk 75 'bulwark'
-Sk 79 'headsman's blow'
-Sk 75 'war cry'
-Sk 75 'throat jab'
+Sk 73 'aid'
+Sk 73 'armor'
+Sk 73 'bless'
+Sk 73 'blindness'
+Sk 73 'water burst'
+Sk 73 'call lightning'
+Sk 73 'calm'
+Sk 73 'cancellation'
+Sk 73 'cause critical'
+Sk 73 'cause light'
+Sk 73 'cause serious'
+Sk 73 'continual light'
+Sk 73 'control weather'
+Sk 73 'create food'
+Sk 73 'create spring'
+Sk 73 'create water'
+Sk 73 'cure blindness'
+Sk 73 'cure critical'
+Sk 73 'cure disease'
+Sk 73 'cure light'
+Sk 73 'cure nightmare'
+Sk 73 'cure poison'
+Sk 73 'cure serious'
+Sk 73 'curse'
+Sk 73 'demonfire'
+Sk 73 'detect evil'
+Sk 73 'detect good'
+Sk 73 'detect hidden'
+Sk 73 'detect invis'
+Sk 73 'detect magic'
+Sk 73 'detect poison'
+Sk 73 'dispel evil'
+Sk 73 'dispel good'
+Sk 73 'dispel magic'
+Sk 73 'dust devil'
+Sk 73 'energy drain'
+Sk 73 'faerie fire'
+Sk 73 'faerie fog'
+Sk 73 'flamestrike'
+Sk 73 'fly'
+Sk 73 'gate'
+Sk 73 'heal'
+Sk 73 'holy word'
+Sk 73 'icicle'
+Sk 73 'identify'
+Sk 73 'infravision'
+Sk 73 'know alignment'
+Sk 73 'lightning bolt'
+Sk 73 'locate object'
+Sk 73 'mana convert'
+Sk 73 'pass door'
+Sk 73 'poison'
+Sk 73 'protection evil'
+Sk 73 'resurrection'
+Sk 73 'refresh'
+Sk 73 'remove curse'
+Sk 73 'sanctuary'
+Sk 73 'shield'
+Sk 73 'spiritual hammer'
+Sk 73 'stone skin'
+Sk 73 'summon'
+Sk 73 'sunray'
+Sk 73 'teleport'
+Sk 73 'ventriloquate'
+Sk 73 'weaken'
+Sk 73 'axe'
+Sk 73 'dagger'
+Sk 73 'flail'
+Sk 73 'mace'
+Sk 73 'polearm'
+Sk 73 'shield block'
+Sk 73 'spear'
+Sk 73 'sword'
+Sk 73 'whip'
+Sk 73 'archery'
+Sk 73 'disarm'
+Sk 73 'dodge'
+Sk 73 'kick'
+Sk 73 'parry'
+Sk 73 'rescue'
+Sk 73 'second attack'
+Sk 73 'despair'
+Sk 73 'meditation'
+Sk 73 'ride'
+Sk 73 'shove'
+Sk 73 'scrolls'
+Sk 73 'staves'
+Sk 73 'wands'
+Sk 73 'recall'
+Sk 73 'provoke'
+Sk 73 'hamstring'
+Sk 73 'sweeping strike'
+Sk 73 'bulwark'
+Sk 73 'headsman's blow'
+Sk 73 'war cry'
+Sk 73 'throat jab'
+Sk 73 'intimidating roar'
+Sk 73 'last stand'
+Sk 73 'bladestorm'
+Sk 73 'heroism'
+Sk 73 'lure'
+Sk 73 'disguise'
+Sk 73 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-Gr 'cleric guild'
-Gr 'guild attack'
-Gr 'guild benedictions'
-Gr 'guild harmful'
-Gr 'guild healing'
-Gr 'guild maladictions'
-Gr 'guild transportation'
-Gr 'night vision'
 AffD 'bless'  51  32  -6  24          0          0
 AffD 'bless'  44  32   6  18          0          0
 AffD 'haste'  45  42   4   2    2097152          0
@@ -358,7 +387,7 @@ End
 #O
 Vnum 3715
 Nest 0
-Wear 17
+Wear -1
 Cost 0
 Cond 94
 Repd 6
@@ -577,7 +606,7 @@ Name bloodbrow wastes coif epic~
 ShD  Bloodbrow of the Wastes~
 Desc Bloodbrow of the Wastes lies here.~
 ExtF 192
-Wear 6
+Wear -1
 Lev  53
 Cost 85987836
 Cond 100
@@ -1013,7 +1042,7 @@ Nest 0
 Name plain cuff common~
 ShD  a Plain cuff~
 Desc A Plain cuff lies here.~
-Wear 15
+Wear -1
 Lev  7
 Cost 714
 Cond 93
@@ -2157,7 +2186,7 @@ Name grim kite shield draga magic~
 ShD  a Grim kite shield of Draga~
 Desc A Grim kite shield of Draga lies here.~
 ExtF 64
-Wear 11
+Wear -1
 Lev  36
 Cost 1102032
 Cond 100
@@ -2208,7 +2237,7 @@ Name blackrook cloak set epic~
 ShD  the Blackrook cloak~
 Desc The Blackrook cloak lies here.~
 ExtF 192
-Wear 12
+Wear -1
 Lev  37
 Cost 3397932
 Cond 100
@@ -2269,7 +2298,7 @@ Name grim robe valhalla magic~
 ShD  a Grim robe of Valhalla~
 Desc A Grim robe of Valhalla lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  40
 Cost 1224480
 Cond 100
@@ -2692,7 +2721,7 @@ Name ring second dawn signet legendary~
 ShD  Ring of the Second Dawn~
 Desc Ring of the Second Dawn lies here.~
 ExtF 192
-Wear 2
+Wear -1
 Lev  47
 Cost 4316292
 Cond 100
@@ -2806,7 +2835,7 @@ Name ravenmarch legguards rare~
 ShD  Ravenmarch legguards~
 Desc Ravenmarch legguards lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  48
 Cost 2938752
 Cond 100
@@ -2827,7 +2856,7 @@ Name stout gauntlets draga magic~
 ShD  Stout gauntlets of Draga~
 Desc Stout gauntlets of Draga lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  48
 Cost 1469376
 Cond 100
@@ -3032,7 +3061,7 @@ Name armband bear magic~
 ShD  an armband of the Bear~
 Desc An armband of the Bear lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  51
 Cost 27581004
 Cond 100
@@ -3152,7 +3181,7 @@ Name keen vambraces draga magic~
 ShD  Keen vambraces of Draga~
 Desc Keen vambraces of Draga lie here.~
 ExtF 64
-Wear 10
+Wear -1
 Lev  51
 Cost 27581004
 Cond 100
@@ -3203,7 +3232,7 @@ Name grim pendant magic~
 ShD  a Grim pendant~
 Desc A Grim pendant lies here.~
 ExtF 64
-Wear 4
+Wear -1
 Lev  52
 Cost 28121808
 Cond 100
@@ -3250,7 +3279,7 @@ Name pendant valhalla magic~
 ShD  a pendant of Valhalla~
 Desc A pendant of Valhalla lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  52
 Cost 28121808
 Cond 100
@@ -3287,7 +3316,7 @@ Name keen boots draga magic~
 ShD  Keen boots of Draga~
 Desc Keen boots of Draga lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  52
 Cost 28121808
 Cond 100
@@ -3638,7 +3667,7 @@ Name nightcinch sash rare~
 ShD  Nightcinch, a sash~
 Desc Nightcinch, a sash lies here.~
 ExtF 64
-Wear 13
+Wear -1
 Lev  53
 Cost 57325224
 Cond 100
@@ -3677,7 +3706,7 @@ Name nightcoil abyss ring epic~
 ShD  Nightcoil of the Abyss~
 Desc Nightcoil of the Abyss lies here.~
 ExtF 192
-Wear 1
+Wear -1
 Lev  53
 Cost 85987836
 Cond 100
@@ -3852,7 +3881,7 @@ Nest 0
 Name cracked longsword junk~
 ShD  a Cracked longsword~
 Desc A Cracked longsword lies here.~
-Wear 16
+Wear -1
 Lev  53
 Cost 14331306
 Cond 100
@@ -4361,24 +4390,6 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name fine ring common~
-ShD  a Fine ring~
-Desc A Fine ring lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe fine ring common provenance~ a Fine ring, item level 53.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of The Grey Warrens (run 186), 2026-12-21; serial 1797876511000.
-~
 End
 
 #O
