@@ -52680,3 +52680,27 @@
 1797888018	cmd	DaBotTwo	29	40210	dungeon.are	standing	89	0	-	cast	'cause light'	Cast the spell on whom?	-	-
 1797888018	cmd	DaBotTwo	29	40210	dungeon.are	standing	89	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (22/23 cleared), 221 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
 1797888018	cmd	DaBotTwo	29	40220	dungeon.are	standing	89	0	-	down		Found for you: a Battleworn ring. // About the same as Gloomloop, a ring. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797888020	cmd	DaBotTwo	29	40220	dungeon.are	standing	89	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797888022	cmd	DaBotTwo	29	40221	dungeon.are	standing	89	0	-	east		A den strewn with gnawed bones //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.	-	+
+1797888023	cmd	DaBotTwo	29	40221	dungeon.are	standing	89	0	-	cast	'cause light' foe	Your spell hits A Goblin Alchemist.	-	-
+1797888026	cmd	DaBotTwo	29	40221	dungeon.are	fighting	89	0	fight	sweep		You sweep your weapon round at every foe! // A Goblin Alchemist parries your attack.	-	-
+1797888032	cmd	DaBotTwo	29	40221	dungeon.are	fighting	88	0	fight	kick		Your kick misses A Goblin Alchemist.	-	-
+1797888034	cmd	DaBotTwo	29	40221	dungeon.are	fighting	89	0	fight	kick		Your kick injures A Goblin Alchemist.	-	-
+1797888037	cmd	DaBotTwo	29	40221	dungeon.are	fighting	89	0	fight	kick		Your kick scratches A Goblin Alchemist.	-	-
+1797888040	cmd	DaBotTwo	29	40221	dungeon.are	fighting	86	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797888040	cmd	DaBotTwo	29	40221	dungeon.are	fighting	86	0	fight	kick		Your kick mauls A Goblin Alchemist.	-	-
+1797888044	cmd	DaBotTwo	29	40221	dungeon.are	fighting	87	0	fight	kick		Your kick scratches A Goblin Alchemist.	-	-
+1797888044	coin	DaBotTwo	29	40221	dungeon.are	+1	loot	autoloot	corpse of A Goblin Alchemist	9419835134
+1797888044	coin	DaBotTwo	29	40221	dungeon.are	+58	loot	(violence)	corpse of A Goblin Alchemist	9419835192
+1797888047	cmd	DaBotTwo	29	40221	dungeon.are	standing	88	0	-	dungeon		The Hollow Deeps, floor 3 of 4 at level 29 (1/17 cleared), 221 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797888047	cmd	DaBotTwo	29	40224	dungeon.are	standing	88	0	-	east		A miners' shrine //   Old bones lie in a heap, cracked open for the marrow.  The walls are // scored with claw marks, some of them fresh.  A cairn of pale stone left	-	+
+1797888047	cmd	DaBotTwo	29	40224	dungeon.are	standing	88	0	-	east		Alas, you cannot go that way.	-	-
+1797888048	cmd	DaBotTwo	29	40224	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797888050	cmd	DaBotTwo	29	40221	dungeon.are	standing	88	0	-	west		A den strewn with gnawed bones //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.	-	+
+1797888051	cmd	DaBotTwo	29	40220	dungeon.are	standing	88	0	-	west		The foot of the scree //   The rock sweats, and the air tastes of iron and earth.  Stalactites hang // from the ceiling like teeth, dripping slowly.  The way you came in is a	-	+
+1797888052	cmd	DaBotTwo	29	40222	dungeon.are	standing	88	0	-	north		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  A cold wind // breathes out of a crack too narrow to follow.  A faint draught stirs	-	+
+1797888053	cmd	DaBotTwo	29	40222	dungeon.are	standing	88	0	-	kill	foe	The cyclops parries your attack. // Your slash decimates the cyclops! // Your slash DISEMBOWELS the cyclops!	-	+
+1797888056	cmd	DaBotTwo	29	40222	dungeon.are	fighting	88	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797888058	cmd	DaBotTwo	29	40222	dungeon.are	fighting	88	0	fight	kick		Your kick scratches the cyclops.	-	-
+1797888062	cmd	DaBotTwo	29	40222	dungeon.are	fighting	88	0	fight	kick		Your kick misses the cyclops.	-	-
+1797888065	cmd	DaBotTwo	29	40222	dungeon.are	fighting	89	0	fight	kick		Your kick grazes the cyclops.	-	-
