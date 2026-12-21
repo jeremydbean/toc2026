@@ -51439,3 +51439,32 @@
 1797884517	cmd	DaBotTwo	24	40000	dungeon.are	standing	78	0	-	wear	'stout torc valhalla'	You do not have that item.	-	-
 1797884520	cmd	DaBotTwo	24	40000	dungeon.are	standing	78	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797884522	cmd	DaBotTwo	24	40002	dungeon.are	standing	78	0	-	east		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Somewhere a dog barks, and somebody curses it into silence.  Tripwires	-	+
+1797884523	cmd	DaBotTwo	24	40002	dungeon.are	standing	77	0	-	kill	foe	A hunter dodges your attack. // Your slash hits a hunter. // Your slash injures a hunter.	-	-
+1797884526	cmd	DaBotTwo	24	40002	dungeon.are	fighting	78	0	fight	kick		Your kick wounds a hunter.	-	-
+1797884527	coin	DaBotTwo	24	40002	dungeon.are	+1	loot	autoloot	corpse of a hunter	9414175587
+1797884527	coin	DaBotTwo	24	40002	dungeon.are	+44	loot	(violence)	corpse of a hunter	9414175631
+1797884529	cmd	DaBotTwo	24	40002	dungeon.are	standing	79	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 24 (1/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797884529	cmd	DaBotTwo	24	40005	dungeon.are	standing	79	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A narrow smugglers' passage	-	+
+1797884529	cmd	DaBotTwo	24	40005	dungeon.are	standing	69	0	-	kill	foe	Your slash misses the warrior. // The warrior parries your attack. // The warrior dodges your attack.	-	-
+1797884532	cmd	DaBotTwo	24	40005	dungeon.are	fighting	70	0	fight	kick		Your kick grazes the warrior.	-	-
+1797884535	cmd	DaBotTwo	24	40005	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the warrior.	-	-
+1797884536	got	DaBotTwo	24	40005	dungeon.are	39827	Sturdy gloves	armor	24	244992	autoloot	corpse of the warrior
+1797884536	got	DaBotTwo	24	40005	dungeon.are	39837	a mana draught	potion	24	122496	autoloot	corpse of the warrior
+1797884536	coin	DaBotTwo	24	40005	dungeon.are	+1	loot	autoloot	corpse of the warrior	9414175632
+1797884536	coin	DaBotTwo	24	40005	dungeon.are	+40	loot	(violence)	corpse of the warrior	9414175672
+1797884538	cmd	DaBotTwo	24	40005	dungeon.are	standing	71	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 24 (2/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1797884538	cmd	DaBotTwo	24	40002	dungeon.are	standing	71	0	-	west		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Somewhere a dog barks, and somebody curses it into silence.  Tripwires	-	+
+1797884538	cmd	DaBotTwo	24	40000	dungeon.are	standing	71	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // The foot of the hidden stair	-	+
+1797884539	cmd	DaBotTwo	24	40001	dungeon.are	standing	70	0	-	north		A rigged corridor //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797884541	cmd	DaBotTwo	24	40001	dungeon.are	standing	70	0	-	kill	foe	Your slash hits a scout. // Your slash mauls a scout. // Your slash grazes a scout.	-	+
+1797884544	cmd	DaBotTwo	24	40001	dungeon.are	fighting	70	0	fight	kick		Your kick scratches a scout.	-	-
+1797884546	cmd	DaBotTwo	24	40001	dungeon.are	fighting	71	0	fight	kick		Your kick misses a scout.	-	-
+1797884549	cmd	DaBotTwo	24	40001	dungeon.are	fighting	69	0	fight	kick		Your kick wounds a scout.	-	-
+1797884551	skill	DaBotTwo	24	40001	dungeon.are	axe	89	90	success	(violence)
+1797884552	cmd	DaBotTwo	24	40001	dungeon.are	fighting	70	0	fight	kick		Your kick misses a scout.	-	-
+1797884554	coin	DaBotTwo	24	40001	dungeon.are	+1	loot	autoloot	corpse of a scout	9414175673
+1797884554	coin	DaBotTwo	24	40001	dungeon.are	+46	loot	(violence)	corpse of a scout	9414175719
+1797884555	cmd	DaBotTwo	24	40001	dungeon.are	standing	70	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 24 (3/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 304 experience, 0 quest points.	-	+
+1797884556	cmd	DaBotTwo	24	40004	dungeon.are	standing	70	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A rough-cut stair landing	-	+
+1797884556	cmd	DaBotTwo	24	40004	dungeon.are	standing	70	0	-	east		A vandal lunges into your path before you can get away! // You parry a vandal's attack.	-	-
+1797884556	cmd	DaBotTwo	24	40004	dungeon.are	fighting	70	0	fight	kick		Your kick scratches a vandal.	-	-
