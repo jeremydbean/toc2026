@@ -57456,3 +57456,26 @@
 1797817548	cmd	DaBotTwo	13	40190	dungeon.are	standing	67	0	-	down		Found for you: a Rusted torc. // Not an upgrade: -12% damage per round over a torc of Valhalla. // Found for you: a Sturdy cape.	-	+
 1797817549	cmd	DaBotTwo	13	40190	dungeon.are	standing	67	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797817550	cmd	Alaric	57	2208	draconia.are	standing	100	0	-	look	i cor	Corpse of a large hydra contains: //      a grey key //      (Glowing) a golden wand	-	+
+1797817551	cmd	DaBotTwo	13	40190	dungeon.are	standing	67	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797817553	cmd	DaBotTwo	13	40191	dungeon.are	standing	67	0	-	east		A cave of glowing caps //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797817554	got	Alaric	57	2208	draconia.are	2234	a grey key	key	18	8000000	get	corpse of a large hydra
+1797817554	cmd	Alaric	57	2208	draconia.are	standing	100	0	-	get	key cor	You get a grey key from corpse of a large hydra.	-	-
+1797817554	cmd	DaBotTwo	13	40191	dungeon.are	standing	69	0	-	cast	'cause serious' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797817554	cmd	DaBotTwo	13	40191	dungeon.are	standing	69	0	-	kill	foe	Your slash grazes the giant troll. // Your slash hits the giant troll. // Your slash grazes the giant troll.	-	-
+1797817555	cmd	Alaric	57	2206	draconia.are	standing	100	0	-	up		Storage Room //   This room is covered with dust, it looks as if no one has been here in ages. // [Exits: east down]	-	-
+1797817556	cmd	Alaric	57	2204	draconia.are	standing	100	0	-	east		Hallway //   You trudge down the hallway.  You notice doors to the east and west.  // [Exits: north east south west]	-	+
+1797817557	cmd	Alaric	57	2205	draconia.are	standing	100	0	-	east		Nursery //   It looks like a tornado has been through here.  Toys are scattered everywhere, // and a small group of dragon hatchlings are fighting over a bone. 	-	+
+1797817557	cmd	DaBotTwo	13	40191	dungeon.are	fighting	69	0	fight	cast	'cause light'	Your not skilled enough yet, best go practice some more.	-	-
+1797817557	cmd	Alaric	57	2223	draconia.are	standing	100	0	-	east		Entrance to the Great Hall //   You have entered a huge hall.  It has been carefully decorated with // beautiful tapestries depicting a great battle between dragons and men.  The	-	+
+1797817557	cmd	DaBotTwo	13	40191	dungeon.are	fighting	69	0	fight	kick		Your kick hits the giant troll.	-	-
+1797817558	cmd	Alaric	57	2224	draconia.are	standing	100	0	-	east		The Great Hall //   You are working your way down the Hall.  To the north, you notice a smaller // passageway, while the main hall continues to the east.	-	+
+1797817558	cmd	Alaric	57	2225	draconia.are	standing	100	0	-	north		A Narrow Passageway //   This Passageway branches off from the main hall and leads somewhere ... where? // [Exits: north south]	-	-
+1797817559	cmd	Alaric	57	2226	draconia.are	standing	100	0	-	north		Lair //   You have entered a large lair with bones strewn about the ground.  You // notice the source of these as you come face to face with a rather large red	-	+
+1797817560	cmd	Alaric	57	2227	draconia.are	standing	100	0	-	down		Underground Tunnel //   You have entered an underground tunnel.  It is dark and dirty, and you find // yourself wishing you were back in Midgaard.	-	+
+1797817560	coin	DaBotTwo	13	40191	dungeon.are	+1	loot	autoloot	corpse of the giant troll	8724822213
+1797817560	coin	DaBotTwo	13	40191	dungeon.are	+20	loot	(violence)	corpse of the giant troll	8724822233
+1797817560	cmd	DaBotTwo	13	40191	dungeon.are	standing	69	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 13 (1/19 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 887 experience, 52 quest points.	-	+
+1797817561	cmd	DaBotTwo	13	40192	dungeon.are	standing	69	0	-	east		A chamber of puffball heaps //   Old mining timbers have rotted to sponge, bearded with grey mould. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797817562	cmd	DaBotTwo	13	40192	dungeon.are	standing	69	0	-	kill	foe	Your slash scratches a green troll. // Your slash grazes a green troll. // A green troll parries your attack.	-	+
+1797817562	cmd	Alaric	57	2228	draconia.are	standing	100	0	-	north		Underground Tunnel //   This tunnel has come to a dead end.  You feel nervous about being trapped here. // [Exits: south]	-	-
+1797817564	cmd	Alaric	57	2227	draconia.are	standing	100	0	-	south		Underground Tunnel //   You have entered an underground tunnel.  It is dark and dirty, and you find // yourself wishing you were back in Midgaard.	-	+
