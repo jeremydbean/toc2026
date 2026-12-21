@@ -52668,3 +52668,15 @@
 1797887995	cmd	DaBotTwo	29	40210	dungeon.are	fighting	89	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
 1797888001	cmd	DaBotTwo	29	40210	dungeon.are	fighting	89	0	fight	kick		Your kick grazes Oriel the Deep Warden.	-	-
 1797888003	cmd	DaBotTwo	29	40210	dungeon.are	fighting	87	0	fight	kick		Your kick injures Oriel the Deep Warden.	-	-
+1797888006	cmd	DaBotTwo	29	40210	dungeon.are	fighting	86	0	fight	kick		Your kick misses Oriel the Deep Warden.	-	-
+1797888009	cmd	DaBotTwo	29	40210	dungeon.are	fighting	86	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797888015	cmd	DaBotTwo	29	40210	dungeon.are	fighting	89	0	fight	kick		Your kick scratches Oriel the Deep Warden.	-	-
+1797888017	got	DaBotTwo	29	40210	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Oriel the Deep Warden
+1797888017	got	DaBotTwo	29	40210	dungeon.are	39834	a Frayed amulet	armor	29	296032	autoloot	corpse of Oriel the Deep Warden
+1797888017	coin	DaBotTwo	29	40210	dungeon.are	+2	loot	autoloot	corpse of Oriel the Deep Warden	9419835077
+1797888017	coin	DaBotTwo	29	40210	dungeon.are	+56	loot	(violence)	corpse of Oriel the Deep Warden	9419835133
+1797888017	cmd	DaBotTwo	29	40210	dungeon.are	standing	89	0	-	kick		You aren't fighting anyone.	-	-
+1797888018	cmd	DaBotTwo	29	40210	dungeon.are	standing	89	0	-	cast	'cause light'	Cast the spell on whom?	-	-
+1797888018	cmd	DaBotTwo	29	40210	dungeon.are	standing	89	0	-	cast	'cause light'	Cast the spell on whom?	-	-
+1797888018	cmd	DaBotTwo	29	40210	dungeon.are	standing	89	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (22/23 cleared), 221 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // The stair down is right here: go DOWN.	-	+
+1797888018	cmd	DaBotTwo	29	40220	dungeon.are	standing	89	0	-	down		Found for you: a Battleworn ring. // About the same as Gloomloop, a ring. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
