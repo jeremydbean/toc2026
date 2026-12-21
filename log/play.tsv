@@ -57156,3 +57156,10 @@
 1797817260	cmd	DaBotTwo	12	39800	dungeon.are	standing	53	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1797817262	cmd	DaBotTwo	12	39800	dungeon.are	standing	53	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797817262	area	DaBotTwo	12	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
+1797817270	cmd	DaBotTwo	12	2490	dresden_xmas.are	standing	53	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // hamstring          2     sweeping strike    2     bulwark            2     	-	+
+1797817271	cmd	DaBotTwo	12	2490	dresden_xmas.are	standing	53	0	-	gain	hamstring	The dwarven blacksmith trains you in the art of hamstring.	-	-
+1797817273	cmd	DaBotTwo	12	2490	dresden_xmas.are	standing	53	0	-	practice		shield block        76%  parry                1%  kick                81%   // rescue              52%  disarm               1%   // You have 13 practice sessions left.	-	-
+1797817274	cmd	DaBotTwo	12	2490	dresden_xmas.are	standing	53	0	-	practice	disarm max	You are now learned at disarm.	-	-
+1797817275	cmd	DaBotTwo	12	2490	dresden_xmas.are	standing	53	0	-	practice	parry max	You are now learned at parry.	-	-
+1797817277	cmd	DaBotTwo	12	2490	dresden_xmas.are	standing	53	0	-	practice	rescue max	You are now learned at rescue.	-	-
+1797817278	cmd	DaBotTwo	12	2490	dresden_xmas.are	standing	53	0	-	walkto	grill	You set off for Grill the missionary of breas (Temple of Breas), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-

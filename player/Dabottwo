@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797817223
+LogO 1797817283
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 216003
+Plyd 216063
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 30 109 12
 MeleeRatio 1127 109
 Scro 22
-Room 39800
+Room 2415
 Dungeon 0 1797817260 20807 760 577
 DRenown 1404 1404 0 20808 61 20808 12 0 0 20808 2973 11 6 1 1 3 3 3 1 6 4 10 1 1 forge
 DMastery drowned 3
@@ -85,11 +85,11 @@ DMastery forge 5
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  286 532 769 879 472 472
-NewGold 31
-NewPlat 8723
-NewCopp 988
-NewSilv 11279
+HMV  293 532 774 879 442 472
+NewGold 82
+NewPlat 8724
+NewCopp 79
+NewSilv 20
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -176,7 +176,7 @@ Achv bounty-first 1797563050
 Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
-AchCount repairs 34
+AchCount repairs 38
 AchCount dungeon-runs 38
 AchCount dungeon-floors 106
 AchCount dungeon-bosses 38
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797817223
+LastOut  1797817283
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -230,18 +230,18 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 13
-Trai 3
+Prac 2
+Trai 1
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
 Save  -3
 Alig  -796
 Hit   5
-Dam   5
+Dam   6
 ACs 69 69 69 69
 Attr 13 13 13 13 13 8
-AMod 2 10 10 3 10 2
+AMod 4 10 10 3 10 2
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -291,16 +291,17 @@ Sk 76 'shield block'
 Sk 30 'spear'
 Sk 84 'sword'
 Sk 30 'whip'
-Sk 1 'disarm'
+Sk 75 'disarm'
 Sk 81 'kick'
-Sk 1 'parry'
-Sk 52 'rescue'
+Sk 75 'parry'
+Sk 75 'rescue'
 Sk 78 'second attack'
 Sk 75 'stealth'
 Sk 1 'scrolls'
 Sk 1 'staves'
 Sk 100 'recall'
 Sk 1 'provoke'
+Sk 1 'hamstring'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
@@ -310,11 +311,11 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  14  19  -1  24          0          0
-AffD 'bless'  15  19   1  18          0          0
-AffD 'luck'  12   4   2  26          0          0
-AffD 'sanctuary'  17  52   0   0        128          0
-AffD 'haste'  18  52   3   2    2097152          0
+AffD 'bless'  14  18  -1  24          0          0
+AffD 'bless'  15  18   1  18          0          0
+AffD 'luck'  12   3   2  26          0          0
+AffD 'sanctuary'  17  51   0   0        128          0
+AffD 'haste'  18  51   3   2    2097152          0
 End
 
 #O
@@ -342,8 +343,8 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 97
-Repd 1
+Cond 100
+Repd 2
 End
 
 #O
@@ -402,8 +403,8 @@ Vnum 3042
 Nest 0
 Wear -1
 Cost 10000
-Cond 27
-Repd 6
+Cond 100
+Repd 7
 Spell 1 'word of recall'
 End
 
@@ -725,8 +726,8 @@ Vnum 3702
 Nest 0
 Wear 16
 Cost 0
-Cond 99
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -776,24 +777,6 @@ Cond 100
 Repd 0
 Val  3 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine sabatons common~
-ShD  Fine sabatons~
-Desc Fine sabatons lie here.~
-Wear -1
-Lev  3
-Cost 3
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe fine sabatons common provenance~ Fine sabatons, item level 3.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813298000.
-~
 End
 
 #O
@@ -874,24 +857,6 @@ Cond 100
 Repd 0
 Val  4 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy circlet common~
-ShD  a Sturdy circlet~
-Desc A Sturdy circlet lies here.~
-Wear -1
-Lev  4
-Cost 4
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe sturdy circlet common provenance~ a Sturdy circlet, item level 4.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813454000.
-~
 End
 
 #O
@@ -1057,16 +1022,6 @@ Cond 100
 Repd 0
 Val  5 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
 End
 
 #O
@@ -1390,35 +1345,6 @@ Repd 0
 End
 
 #O
-Vnum 39829
-Nest 0
-Name keen tower shield magic~
-ShD  a Keen tower shield~
-Desc A Keen tower shield lies here.~
-ExtF 64
-Wear -1
-Lev  8
-Cost 1632
-Cond 100
-Repd 0
-Affect -1 8 -1 1 18 0 0
-ExDe keen tower shield magic provenance~ a Keen tower shield, item level 8.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 4 of Gardens of Rot (run 168), 2026-12-21; serial 1797815325000.
-~
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1431,26 +1357,6 @@ Cond 100
 Repd 0
 Val  9 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name signet magic~
-ShD  a signet~
-Desc A signet lies here.~
-ExtF 64
-Wear -1
-Lev  9
-Cost 1836
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe signet magic provenance~ a signet, item level 9.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816109000.
-~
 End
 
 #O
@@ -1496,42 +1402,6 @@ Cond 100
 Repd 0
 Val  9 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound kite shield common~
-ShD  a Sound kite shield~
-Desc A Sound kite shield lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sound kite shield common provenance~ a Sound kite shield, item level 9.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 1 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816298000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sturdy sabatons common~
-ShD  Sturdy sabatons~
-Desc Sturdy sabatons lie here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sturdy sabatons common provenance~ Sturdy sabatons, item level 9.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816314000.
-~
 End
 
 #O
@@ -1547,25 +1417,6 @@ Cond 100
 Repd 0
 Val  10 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name keen sabatons magic~
-ShD  Keen sabatons~
-Desc Keen sabatons lie here.~
-ExtF 64
-Wear -1
-Lev  10
-Cost 102080
-Cond 100
-Repd 0
-Affect -1 10 -1 1 18 0 0
-ExDe keen sabatons magic provenance~ Keen sabatons, item level 10.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816449000.
-~
 End
 
 #O
@@ -1589,54 +1440,18 @@ Nest 0
 Name mirewall kite shield rare~
 ShD  Mirewall, a kite shield~
 Desc Mirewall, a kite shield lies here.~
-ExtF 67108928
-Wear -1
+ExtF 64
+Wear 11
 Lev  10
 Cost 204160
-Cond 0
-Repd 0
-ArmorLost 1 1 1 1
+Cond 100
+Repd 1
+Val  1 1 1 1 0
 AffD 'socket' 301 -1 1 0 0 0
 Affect -1 10 -1 1 19 0 0
 ExDe mirewall kite shield rare provenance~ Mirewall, a kite shield, item level 10.
 Quality: rare; made for a warrior.
 Found by DaBotTwo on floor 2 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816554000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name cracked sleeves junk~
-ShD  Cracked sleeves~
-Desc Cracked sleeves lie here.~
-Wear -1
-Lev  10
-Cost 51040
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe cracked sleeves junk provenance~ Cracked sleeves, item level 10.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816587000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name frayed armband junk~
-ShD  a Frayed armband~
-Desc A Frayed armband lies here.~
-Wear -1
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe frayed armband junk provenance~ a Frayed armband, item level 11.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816632000.
 ~
 End
 
@@ -1666,23 +1481,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name sound torc common~
-ShD  a Sound torc~
-Desc A Sound torc lies here.~
-Wear -1
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-ExDe sound torc common provenance~ a Sound torc, item level 11.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816662000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1698,25 +1496,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name warding bracer magic~
-ShD  a Warding bracer~
-Desc A Warding bracer lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Affect -1 11 -1 -3 17 0 0
-ExDe warding bracer magic provenance~ a Warding bracer, item level 11.
-Quality: magic; made for a cleric.
-Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816728000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1729,24 +1508,6 @@ Cond 100
 Repd 0
 Val  11 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name battleworn sleeves junk~
-ShD  Battleworn sleeves~
-Desc Battleworn sleeves lie here.~
-Wear -1
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe battleworn sleeves junk provenance~ Battleworn sleeves, item level 11.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816782000.
-~
 End
 
 #O
@@ -1780,24 +1541,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name fine vambraces common~
-ShD  Fine vambraces~
-Desc Fine vambraces lie here.~
-Wear -1
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe fine vambraces common provenance~ Fine vambraces, item level 11.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816824000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1810,26 +1553,6 @@ Cond 100
 Repd 0
 Val  11 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name shield magic~
-ShD  a shield~
-Desc A shield lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe shield magic provenance~ a shield, item level 11.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816836000.
-~
 End
 
 #O
@@ -1844,7 +1567,7 @@ Cost 61248
 Cond 100
 Repd 0
 Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 10 -1 1 1 0 0
 ExDe sturdy boots common provenance~ Sturdy boots, item level 12.
 Quality: common; made for a warrior.
 Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797817013000.
@@ -1878,7 +1601,7 @@ Lev  12
 Cost 122496
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 11 -1 1 1 0 0
 Affect -1 12 -1 1 19 0 0
 Affect -1 12 -1 -1 24 0 0
 ExDe grim hood branani magic provenance~ a Grim hood of Branani, item level 12.
@@ -1894,27 +1617,17 @@ Name buckler magic~
 ShD  a buckler~
 Desc A buckler lies here.~
 ExtF 64
-Wear 11
+Wear -1
 Lev  12
 Cost 122496
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 11 -1 1 1 0 0
 ExDe buckler magic provenance~ a buckler, item level 12.
 Quality: magic; made for a thief.
 Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797817193000.
 ~
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
 End
 
 #STASH
