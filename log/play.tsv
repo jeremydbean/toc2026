@@ -47168,3 +47168,28 @@
 1797879189	cmd	DaBotTwo	6	30411	hyrule.are	sleeping	34	0	-	equipment		You are using: // <worn on head>      (Glowing) a jaunty felt elf hat // <wielded>           a sub issue sword	-	+
 1797879193	cmd	DaBotTwo	6	30411	hyrule.are	sleeping	34	0	-	inventory		You are carrying: //      (Glowing) (Humming) a small boomerang //      (Humming) a short bow	-	+
 1797879196	moved	-	0	0	-	1658	component	64	a manticore's spine	86427	0	17747	landoz.are	15044	campus.are
+1797879339	cmd	DaBotTwo	6	30411	hyrule.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1797879340	cmd	DaBotTwo	6	30411	hyrule.are	standing	95	0	-	unlock	north	It's not closed.	-	-
+1797879340	cmd	DaBotTwo	6	30411	hyrule.are	standing	95	0	-	open	north	It's already open.	-	-
+1797879341	cmd	DaBotTwo	6	30413	hyrule.are	standing	95	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1797879341	cmd	DaBotTwo	6	30413	hyrule.are	standing	95	0	-	kill	aquamentus	Your slash misses Aquamentus. // Your slash scratches Aquamentus. // Aquamentus parries your attack.	-	+
+1797879349	cmd	DaBotTwo	6	30413	hyrule.are	fighting	88	0	fight	bladestorm		You don't know how to use bladestorm.	-	-
+1797879350	cmd	DaBotTwo	6	30413	hyrule.are	fighting	88	0	fight	headsman		You don't know how to use headsman's blow.	-	-
+1797879350	cmd	DaBotTwo	6	30413	hyrule.are	fighting	88	0	fight	sweep		You don't know how to use sweeping strike.	-	-
+1797879352	cmd	DaBotTwo	6	30413	hyrule.are	fighting	85	0	fight	warcry		You don't know how to use war cry.	-	-
+1797879355	cmd	DaBotTwo	6	30413	hyrule.are	fighting	85	0	fight	berserk		You turn red in the face, but nothing happens.	-	-
+1797879358	cmd	DaBotTwo	6	30413	hyrule.are	fighting	82	0	fight	headsman		You don't know how to use headsman's blow.	-	-
+1797879361	cmd	DaBotTwo	6	30413	hyrule.are	fighting	78	0	fight	bash		Bashing? What's that?	-	-
+1797879364	got	DaBotTwo	6	30413	hyrule.are	30630	the Eagle's key	key	2	0	guardian-key	-
+1797879364	achieved	DaBotTwo	6	30413	hyrule.are	hyrule-eagle	15	1120	(violence)
+1797879364	achieved	DaBotTwo	6	30413	hyrule.are	hyrule-band-1	20	1140	(violence)
+1797879364	got	DaBotTwo	6	30413	hyrule.are	30703	a pair of horn-guard sleeves	armor	8	3200000	autoloot	corpse of Aquamentus
+1797879364	got	DaBotTwo	6	30413	hyrule.are	30654	a green scale buckler	armor	8	3200000	autoloot	corpse of Aquamentus
+1797879364	got	DaBotTwo	6	30413	hyrule.are	30701	a pair of green-scale leggings	armor	8	3200000	autoloot	corpse of Aquamentus
+1797879364	got	DaBotTwo	6	30413	hyrule.are	30339	the Heart Guard of the Eagle	armor	8	3200000	autoloot	corpse of Aquamentus
+1797879364	got	DaBotTwo	6	30413	hyrule.are	30582	an Aquamentus horn-spear	weapon	8	3840000	autoloot	corpse of Aquamentus
+1797879364	got	DaBotTwo	6	30413	hyrule.are	30591	the Eagle's Heart Container	armor	8	3200000	autoloot	corpse of Aquamentus
+1797879364	coin	DaBotTwo	6	30413	hyrule.are	+1300	loot	autoloot	corpse of Aquamentus	9405024344
+1797879364	coin	DaBotTwo	6	30413	hyrule.are	+66	loot	autoloot	corpse of Aquamentus	9405024410
+1797879364	coin	DaBotTwo	6	30413	hyrule.are	+50000	loot	autoloot	corpse of Aquamentus	9405074410
+1797879364	coin	DaBotTwo	6	30413	hyrule.are	+20	loot	(violence)	corpse of Aquamentus	9405074430
