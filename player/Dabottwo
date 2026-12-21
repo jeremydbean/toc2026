@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797879711
+LogO 1797879726
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 278489
+Plyd 278504
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 10 15 6
 MeleeRatio 1047 15
 Scro 22
-Room 30674
+Room 4649
 Dungeon 0 1797874270 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  160 160 33 320 180 180
+HMV  20 152 100 340 100 180
 NewGold 5000
 NewPlat 9355
 NewCopp 7330
@@ -201,7 +201,7 @@ AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 
 AchSet bestiary-slain 30222 31110 31120 31140 32010 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15012-15013 15015 15018 15021 15029 30222 31000 31002 31010 31051 31060 31110 31120 31140 32000 32010 32210 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797879711
+LastOut  1797879726
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -243,26 +243,25 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 20
-Trai 10
+Prac 22
+Trai 12
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -9
+Save  -6
 Alig  -996
-Hit   7
-Dam   1
-ACs 44 44 44 44
+Hit   6
+ACs 80 80 80 80
 Attr 19 16 16 16 18 8
-AMod 3 0 0 4 1 0
+AMod 0 0 0 4 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 144 320 180
-Cond 0 -1 -1
+HMVP 152 340 180
+Cond 0 48 -1
 Alias / who~
 Sk 75 'aid'
 Sk 75 'armor'
@@ -683,33 +682,23 @@ ExDe charm grey hours amulet legendary provenance~ The Charm of Grey Hours, item
 End
 
 #O
-Vnum 3042
-Nest 0
-Wear 17
-Cost 10000
-Cond 99
-Repd 0
-Spell 1 'word of recall'
-End
-
-#O
 Vnum 39820
 Nest 0
-Name stout cudgel bear magic~
-ShD  a Stout cudgel of the Bear~
-Desc A Stout cudgel of the Bear lies here.~
+Name grim war axe wastes magic~
+ShD  a Grim war axe of the Wastes~
+Desc A Grim war axe of the Wastes lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
-Val  4 1 21 7 0
-Affect -1 11 -1 9 13 0 0
-Affect -1 11 -1 1 1 0 0
-ExDe stout cudgel bear magic provenance~ a Stout cudgel of the Bear, item level 11.
+Val  5 1 21 3 1
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 11 -1 1 19 0 0
+ExDe grim war axe wastes magic provenance~ a Grim war axe of the Wastes, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879379000.
+Made in the warden's hall, 2026-12-21; serial 1797879719000.
 ~
 End
 
@@ -720,7 +709,7 @@ Name buckler magic~
 ShD  a buckler~
 Desc A buckler lies here.~
 ExtF 64
-Wear 11
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -729,230 +718,206 @@ Val  2 2 2 2 0
 AffD 'socket' 0 -1 0 0 0 0
 ExDe buckler magic provenance~ a buckler, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879379001.
+Made in the warden's hall, 2026-12-21; serial 1797879719001.
 ~
 End
 
 #O
 Vnum 39824
 Nest 0
-Name superior hood bear magic~
-ShD  a Superior hood of the Bear~
-Desc A Superior hood of the Bear lies here.~
+Name stout circlet magic~
+ShD  a Stout circlet~
+Desc A Stout circlet lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 11 -1 1 1 0 0
-ExDe superior hood bear magic provenance~ a Superior hood of the Bear, item level 11.
+Val  2 2 2 2 0
+Affect -1 11 -1 9 13 0 0
+ExDe stout circlet magic provenance~ a Stout circlet, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879379002.
+Made in the warden's hall, 2026-12-21; serial 1797879720000.
 ~
 End
 
 #O
 Vnum 39823
 Nest 0
-Name hauberk branani magic~
-ShD  a hauberk of Branani~
-Desc A hauberk of Branani lies here.~
+Name keen robe magic~
+ShD  a Keen robe~
+Desc A Keen robe lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
-Val  3 3 3 3 0
-Affect -1 11 -1 -1 24 0 0
-ExDe hauberk branani magic provenance~ a hauberk of Branani, item level 11.
+Val  1 1 1 1 0
+Affect -1 11 -1 1 18 0 0
+ExDe keen robe magic provenance~ a Keen robe, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879379003.
+Made in the warden's hall, 2026-12-21; serial 1797879720001.
 ~
 End
 
 #O
 Vnum 39825
 Nest 0
-Name leggings magic~
-ShD  leggings~
-Desc Leggings lie here.~
+Name champions legguards bear magic~
+ShD  Champion's legguards of the Bear~
+Desc Champion's legguards of the Bear lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
-Val  1 1 1 1 0
 AffD 'socket' 0 -1 0 0 0 0
-ExDe leggings magic provenance~ leggings, item level 11.
+Affect -1 11 -1 1 1 0 0
+ExDe champions legguards bear magic provenance~ Champion's legguards of the Bear, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879380000.
+Made in the warden's hall, 2026-12-21; serial 1797879720002.
 ~
 End
 
 #O
 Vnum 39826
 Nest 0
-Name sandals magic~
-ShD  sandals~
-Desc Sandals lie here.~
+Name keen boots branani magic~
+ShD  Keen boots of Branani~
+Desc Keen boots of Branani lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sandals magic provenance~ sandals, item level 11.
+Affect -1 11 -1 1 18 0 0
+Affect -1 11 -1 -1 24 0 0
+ExDe keen boots branani magic provenance~ Keen boots of Branani, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879380001.
+Made in the warden's hall, 2026-12-21; serial 1797879720003.
 ~
 End
 
 #O
 Vnum 39827
 Nest 0
-Name lucky gloves draga magic~
-ShD  Lucky gloves of Draga~
-Desc Lucky gloves of Draga lie here.~
+Name grim gauntlets bear magic~
+ShD  Grim gauntlets of the Bear~
+Desc Grim gauntlets of the Bear lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 11 -1 -1 24 0 0
+Affect -1 11 -1 1 1 0 0
 Affect -1 11 -1 1 19 0 0
-ExDe lucky gloves draga magic provenance~ Lucky gloves of Draga, item level 11.
+ExDe grim gauntlets bear magic provenance~ Grim gauntlets of the Bear, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879380002.
+Made in the warden's hall, 2026-12-21; serial 1797879721000.
 ~
 End
 
 #O
 Vnum 39828
 Nest 0
-Name vambraces magic~
-ShD  vambraces~
-Desc Vambraces lie here.~
+Name champions armguards magic~
+ShD  Champion's armguards~
+Desc Champion's armguards lie here.~
 ExtF 64
-Wear 10
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-ExDe vambraces magic provenance~ vambraces, item level 11.
+ExDe champions armguards magic provenance~ Champion's armguards, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879380003.
+Made in the warden's hall, 2026-12-21; serial 1797879721001.
 ~
 End
 
 #O
 Vnum 39830
 Nest 0
-Name cloak breas magic~
-ShD  a cloak of Breas~
-Desc A cloak of Breas lies here.~
+Name grim mantle bear magic~
+ShD  a Grim mantle of the Bear~
+Desc A Grim mantle of the Bear lies here.~
 ExtF 64
-Wear 12
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
-Val  2 2 2 2 0
-Affect -1 11 -1 -2 17 0 0
-Affect -1 11 -1 7 13 0 0
-ExDe cloak breas magic provenance~ a cloak of Breas, item level 11.
+Affect -1 11 -1 1 19 0 0
+Affect -1 11 -1 1 1 0 0
+ExDe grim mantle bear magic provenance~ a Grim mantle of the Bear, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879381000.
+Made in the warden's hall, 2026-12-21; serial 1797879721002.
 ~
 End
 
 #O
 Vnum 39831
 Nest 0
-Name girdle magic~
-ShD  a girdle~
-Desc A girdle lies here.~
+Name sash magic~
+ShD  a sash~
+Desc A sash lies here.~
 ExtF 64
-Wear 13
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-ExDe girdle magic provenance~ a girdle, item level 11.
+ExDe sash magic provenance~ a sash, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879381001.
+Made in the warden's hall, 2026-12-21; serial 1797879721003.
 ~
 End
 
 #O
 Vnum 39832
 Nest 0
-Name lucky bracer magic~
-ShD  a Lucky bracer~
-Desc A Lucky bracer lies here.~
+Name cuff magic~
+ShD  a cuff~
+Desc A cuff lies here.~
 ExtF 64
-Wear 15
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
-Val  3 3 3 3 0
-Affect -1 11 -1 -1 24 0 0
-ExDe lucky bracer magic provenance~ a Lucky bracer, item level 11.
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe cuff magic provenance~ a cuff, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879381002.
+Made in the warden's hall, 2026-12-21; serial 1797879722000.
 ~
 End
 
 #O
 Vnum 39832
 Nest 0
-Name keen cuff breas magic~
-ShD  a Keen cuff of Breas~
-Desc A Keen cuff of Breas lies here.~
+Name superior armband draga magic~
+ShD  a Superior armband of Draga~
+Desc A Superior armband of Draga lies here.~
 ExtF 64
-Wear 14
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Affect -1 11 -1 -1 17 0 0
-Affect -1 11 -1 1 18 0 0
-ExDe keen cuff breas magic provenance~ a Keen cuff of Breas, item level 11.
-Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879381003.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name signet boar magic~
-ShD  a signet of the Boar~
-Desc A signet of the Boar lies here.~
-ExtF 64
-Wear 2
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 11 -1 1 5 0 0
-Affect -1 11 -1 1 1 0 0
-ExDe signet boar magic provenance~ a signet of the Boar, item level 11.
+Affect -1 11 -1 1 19 0 0
+ExDe superior armband draga magic provenance~ a Superior armband of Draga, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879382000.
+Made in the warden's hall, 2026-12-21; serial 1797879722001.
 ~
 End
 
@@ -963,86 +928,72 @@ Name ring magic~
 ShD  a ring~
 Desc A ring lies here.~
 ExtF 64
-Wear 1
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
+Val  3 3 3 3 0
 ExDe ring magic provenance~ a ring, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879382001.
+Made in the warden's hall, 2026-12-21; serial 1797879722002.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name stout band bear magic~
+ShD  a Stout band of the Bear~
+Desc A Stout band of the Bear lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Affect -1 11 -1 7 13 0 0
+Affect -1 11 -1 1 1 0 0
+ExDe stout band bear magic provenance~ a Stout band of the Bear, item level 11.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797879722003.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name champions amulet magic~
-ShD  a Champion's amulet~
-Desc A Champion's amulet lies here.~
+Name superior amulet magic~
+ShD  a Superior amulet~
+Desc A Superior amulet lies here.~
 ExtF 64
-Wear 4
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
-ExDe champions amulet magic provenance~ a Champion's amulet, item level 11.
+ExDe superior amulet magic provenance~ a Superior amulet, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879382002.
+Made in the warden's hall, 2026-12-21; serial 1797879723000.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name champions amulet magic~
-ShD  a Champion's amulet~
-Desc A Champion's amulet lies here.~
+Name amulet magic~
+ShD  an amulet~
+Desc An amulet lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
 Repd 0
-ExDe champions amulet magic provenance~ a Champion's amulet, item level 11.
+ExDe amulet magic provenance~ an amulet, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797879382003.
+Made in the warden's hall, 2026-12-21; serial 1797879723001.
 ~
-End
-
-#O
-Vnum 30695
-Nest 0
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30695
-Nest 0
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30543
-Nest 0
-ExtF 0
-Wear -1
-Lev  8
-Cost 800000
-Cond 100
-Repd 0
 End
 
 #STASH
