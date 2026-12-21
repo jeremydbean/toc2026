@@ -42928,3 +42928,17 @@
 1797868462	moved	-	0	0	-	892	herb	49	a pomegranate	86410	0	17101	highland.are	4315	dresden_xmas.are
 1797868462	moved	-	0	0	-	891	herb	52	an asparagus shoot	86410	0	17199	highland.are	19118	rome.are
 1797868462	cmd	DaBotTwo	53	4648	dresden_xmas.are	standing	100	0	-	walkto	qualo	You set off for Qualo the healer (Temple of Breas), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797868469	cmd	DaBotTwo	53	4635	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // curative           6      // skill              cost  skill              cost  skill              cost 	-	+
+1797868471	cmd	DaBotTwo	53	4635	dresden_xmas.are	standing	100	0	-	practice		dodge               84%  resurrection        75%  stealth             75%   // You have 5 practice sessions left.	-	-
+1797868473	cmd	DaBotTwo	53	4635	dresden_xmas.are	standing	100	0	-	walkto	tempora	You set off for Tempora the high priestess (Temple of Breas), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797868476	cmd	DaBotTwo	53	4639	dresden_xmas.are	standing	100	0	-	gain	list	You are the wrong class to train with this guildmaster.	-	-
+1797868477	cmd	DaBotTwo	53	4639	dresden_xmas.are	standing	100	0	-	walkto	dominic	You set off for Dominic the master of ceremonies (Temple of Breas), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797868480	cmd	DaBotTwo	53	4640	dresden_xmas.are	standing	100	0	-	gain	list	You are the wrong class to train with this guildmaster.	-	-
+1797868482	cmd	DaBotTwo	53	4640	dresden_xmas.are	standing	100	0	-	walkto	lunk	You set off for Lunk the gardener (Temple of Breas), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797868489	cmd	DaBotTwo	53	4629	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // guild elemental    5     guild protective   5      // skill              cost  skill              cost  skill              cost 	-	+
+1797868491	cmd	DaBotTwo	53	4629	dresden_xmas.are	standing	100	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      84%   // cause light         83%  cause serious       81%  cure critical       75%  	-	+
+1797868492	cmd	DaBotTwo	53	4629	dresden_xmas.are	standing	100	0	-	practice	refresh max	But there is no one here to teach you!	-	-
+1797868494	cmd	DaBotTwo	53	4629	dresden_xmas.are	standing	100	0	-	walkto	silius	You set off for Silius the convert magician (Temple of Breas), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797868498	cmd	DaBotTwo	53	4630	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // detection          5     creation           5     weather            6      // skill              cost  skill              cost  skill              cost 	-	+
+1797868500	cmd	DaBotTwo	53	4630	dresden_xmas.are	standing	100	0	-	practice		detect evil         75%  identify            77%  detect good         75%   // wands               75%  staves              75%  stealth             75%   // You have 5 practice sessions left.	-	-
+1797868502	cmd	DaBotTwo	53	4630	dresden_xmas.are	standing	100	0	-	walkto	freddy	You set off for Freddy Krugar (City of Dresden), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
