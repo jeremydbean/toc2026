@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797885323
+LogO 1797885332
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 284101
+Plyd 284110
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -86,10 +86,10 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  372 479 1 1012 276 308
+HMV  377 479 7 1012 289 308
 NewGold 92
 NewPlat 9413
-NewCopp 1667
+NewCopp 1720
 NewSilv 7715
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4123
+AchKills 4124
 AchQuests 0
 AchDeaths 1
 AchExplore 7
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797885323
+LastOut  1797885332
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -381,11 +381,11 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  26  30  -3  24          0          0
-AffD 'bless'  25  30   3  18          0          0
-AffD 'stone skin'  26   5 -36  17          0          0
-AffD 'haste'   7  60   1   2    2097152          0
-AffD 'sanctuary'  21  60   0   0        128          0
+AffD 'bless'  26  29  -3  24          0          0
+AffD 'bless'  25  29   3  18          0          0
+AffD 'stone skin'  26   4 -36  17          0          0
+AffD 'haste'   7  59   1   2    2097152          0
+AffD 'sanctuary'  21  59   0   0        128          0
 End
 
 #O
@@ -2245,6 +2245,21 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  27
+Cost 137808
+Cond 100
+Repd 0
+Val  27 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
