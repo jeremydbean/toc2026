@@ -49598,3 +49598,22 @@
 1797881452	cmd	DaBotTwo	17	40000	dungeon.are	standing	100	11	-	dungeon	start	Found for you: a Stout band. // Upgrade: +3% toughness over Gloomloop, a ring. // Found for you: a Cracked signet.	-	+
 1797881453	cmd	DaBotTwo	17	40000	dungeon.are	standing	100	0	-	wear	'stout band'	You do not have that item.	-	-
 1797881455	cmd	DaBotTwo	17	40000	dungeon.are	standing	100	0	-	cast	'infravision'	You lost your concentration.	-	-
+1797881460	cmd	DaBotTwo	17	40000	dungeon.are	standing	100	0	-	look		The foot of the ice stair //   The floor is a sheet of black ice, treacherous underfoot.  Icicles as // long as spears hang from the ceiling.  The ice stair you came down has	-	+
+1797881460	cmd	DaBotTwo	17	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1797881460	cmd	DaBotTwo	17	40005	dungeon.are	standing	100	0	-	east		A frozen gallery //   Every sound is muffled, as if the cold swallows it.  Your breath smokes // in the air and freezes on your collar.	-	+
+1797881462	cmd	DaBotTwo	17	40005	dungeon.are	standing	100	0	-	cast	'cause serious' foe	Your spell grazes the vicious warg.	-	-
+1797881465	cmd	DaBotTwo	17	40005	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell injures the vicious warg.	-	-
+1797881467	got	DaBotTwo	17	40005	dungeon.are	39825	Cracked leggings	armor	17	86768	autoloot	corpse of the vicious warg
+1797881467	got	DaBotTwo	17	40005	dungeon.are	39837	a healing draught	potion	17	43384	autoloot	corpse of the vicious warg
+1797881467	coin	DaBotTwo	17	40005	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	9406437725
+1797881467	coin	DaBotTwo	17	40005	dungeon.are	+26	loot	(violence)	corpse of the vicious warg	9406437751
+1797881468	cmd	DaBotTwo	17	40005	dungeon.are	standing	100	0	-	dungeon		The Icebound Warrens, floor 1 of 4 at level 17 (1/22 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797881468	cmd	DaBotTwo	17	40011	dungeon.are	standing	100	0	-	east		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  A low wind // moans through the passages, bitterly cold.	-	+
+1797881470	cmd	DaBotTwo	17	40011	dungeon.are	standing	100	0	-	cast	'cause serious' foe	Your spell injures the brown bear.	-	-
+1797881472	cmd	DaBotTwo	17	40011	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell hits the brown bear.	-	-
+1797881473	coin	DaBotTwo	17	40011	dungeon.are	+1	loot	autoloot	corpse of the brown bear	9406437752
+1797881473	coin	DaBotTwo	17	40011	dungeon.are	+32	loot	(violence)	corpse of the brown bear	9406437784
+1797881475	cmd	DaBotTwo	17	40011	dungeon.are	standing	100	0	-	dungeon		The Icebound Warrens, floor 1 of 4 at level 17 (2/22 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1797881476	cmd	DaBotTwo	17	40024	dungeon.are	standing	100	0	-	east		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Every sound is muffled, // as if the cold swallows it.	-	+
+1797881476	cmd	DaBotTwo	17	40024	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797881477	cmd	DaBotTwo	17	40024	dungeon.are	standing	100	0	-	cast	'cause serious' foe	Your spell scratches the giant troll.	-	-
