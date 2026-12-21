@@ -40156,3 +40156,20 @@
 1797857824	coin	DaBotTwo	51	40042	dungeon.are	+1	loot	autoloot	corpse of The swashbuckler	8973105154
 1797857824	coin	DaBotTwo	51	40042	dungeon.are	+96	loot	kick	corpse of The swashbuckler	8973105250
 1797857824	cmd	DaBotTwo	51	40042	dungeon.are	fighting	79	1	fight	kick		Your kick hits The swashbuckler. // The swashbuckler is DEAD!! // You receive 100 experience points.	-	+
+1797857827	cmd	DaBotTwo	51	40042	dungeon.are	standing	79	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 51 (8/19 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3091 experience, 16 quest points.	-	+
+1797857828	cmd	DaBotTwo	51	40043	dungeon.are	standing	79	0	-	south		A torchlit tunnel //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797857828	cmd	DaBotTwo	51	40043	dungeon.are	standing	79	0	-	south		Alas, you cannot go that way.	-	-
+1797857829	cmd	DaBotTwo	51	40043	dungeon.are	standing	79	0	-	kill	foe	The angry pirate dodges your attack. // Your slash injures The angry pirate. // The angry pirate dodges your attack.	-	+
+1797857832	cmd	DaBotTwo	51	40043	dungeon.are	fighting	80	0	fight	headsman		The angry pirate is not weak enough yet for the headsman's blow.	-	-
+1797857834	cmd	DaBotTwo	51	40043	dungeon.are	fighting	80	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857837	cmd	DaBotTwo	51	40043	dungeon.are	fighting	80	0	fight	kick		Your kick scratches The angry pirate.	-	-
+1797857840	cmd	DaBotTwo	51	40043	dungeon.are	fighting	81	0	fight	kick		Your kick scratches The angry pirate.	-	-
+1797857843	cmd	DaBotTwo	51	40043	dungeon.are	fighting	81	0	fight	headsman		The angry pirate is not weak enough yet for the headsman's blow.	-	-
+1797857847	cmd	DaBotTwo	51	40043	dungeon.are	fighting	79	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857850	cmd	DaBotTwo	51	40043	dungeon.are	fighting	80	0	fight	cast	'cause light'	Your spell wounds The angry pirate.	-	-
+1797857852	got	DaBotTwo	51	40043	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of The angry pirate
+1797857852	coin	DaBotTwo	51	40043	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	8973105251
+1797857852	coin	DaBotTwo	51	40043	dungeon.are	+98	loot	(violence)	corpse of The angry pirate	8973105349
+1797857853	cmd	DaBotTwo	51	40043	dungeon.are	standing	80	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 51 (9/19 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3196 experience, 16 quest points.	-	+
+1797857853	item	DaBotTwo	51	40043	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797857853	cmd	DaBotTwo	51	40043	dungeon.are	standing	80	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
