@@ -58147,3 +58147,15 @@
 1797818394	cmd	DaBotTwo	15	40262	dungeon.are	fighting	79	0	fight	kick		Your kick scratches Szelgaroth the Mind in the Mould.	-	-
 1797818397	cmd	DaBotTwo	15	40262	dungeon.are	fighting	80	0	fight	kick		Your kick misses Szelgaroth the Mind in the Mould.	-	-
 1797818400	cmd	DaBotTwo	15	40262	dungeon.are	fighting	80	0	fight	kick		Your kick scratches Szelgaroth the Mind in the Mould.	-	-
+1797818403	cmd	DaBotTwo	15	40262	dungeon.are	fighting	80	0	fight	kick		Your kick scratches Szelgaroth the Mind in the Mould.	-	-
+1797818406	cmd	DaBotTwo	15	40262	dungeon.are	fighting	79	0	fight	kick		Your kick misses Szelgaroth the Mind in the Mould.	-	-
+1797818407	got	DaBotTwo	15	40262	dungeon.are	39832	a bracer	armor	15	153120	autoloot	corpse of Szelgaroth the Mind in the Mould
+1797818407	got	DaBotTwo	15	40262	dungeon.are	39900	a chipped ruby	treasure	1	1	autoloot	corpse of Szelgaroth the Mind in the Mould
+1797818407	coin	DaBotTwo	15	40262	dungeon.are	+2	loot	autoloot	corpse of Szelgaroth the Mind in the Mould	8725029710
+1797818407	coin	DaBotTwo	15	40262	dungeon.are	+28	loot	(violence)	corpse of Szelgaroth the Mind in the Mould	8725029738
+1797818409	cmd	DaBotTwo	15	40262	dungeon.are	standing	79	0	-	dungeon		The Gloamcap Hollows, floor 4 of 4 at level 14 (8/20 cleared), 224 min left. // This run: +3.0 levels (cap 0), 6074 experience, 400 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797818409	item	DaBotTwo	15	40262	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=41 cond=100 inside=0	dungeon
+1797818409	item	DaBotTwo	15	40262	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=42 cond=100 inside=0	dungeon
+1797818409	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797818409	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797818414	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	bracer	A) a bracer -- Magic, item level 15 // B) a Champion's cuff -- Magic, item level 3 (worn) //                        A            B	-	+
