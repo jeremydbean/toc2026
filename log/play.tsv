@@ -43182,3 +43182,21 @@
 1797868993	cmd	DaBotTwo	53	40010	dungeon.are	fighting	99	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797868996	cmd	DaBotTwo	53	40010	dungeon.are	fighting	100	0	fight	headsman		A giant spider is not weak enough yet for the headsman's blow.	-	-
 1797868999	cmd	DaBotTwo	53	40010	dungeon.are	fighting	98	0	fight	cast	'cause light'	Your spell wounds a giant spider.	-	-
+1797869002	cmd	DaBotTwo	53	40010	dungeon.are	fighting	98	0	fight	kick		Your kick injures a giant spider.	-	-
+1797869003	coin	DaBotTwo	53	40010	dungeon.are	+1	loot	autoloot	corpse of a giant spider	9180204102
+1797869003	coin	DaBotTwo	53	40010	dungeon.are	+98	loot	(violence)	corpse of a giant spider	9180204200
+1797869005	cmd	DaBotTwo	53	40010	dungeon.are	standing	98	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 53 (13/22 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1402 experience, 0 quest points.	-	+
+1797869005	cmd	DaBotTwo	53	40009	dungeon.are	standing	98	0	-	south		A courtyard swallowed by trees //   Thick vines hang from the ceiling, and some of them are moving.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797869012	cmd	DaBotTwo	53	40009	dungeon.are	fighting	88	0	fight	kill	foe	You do the best you can!	-	-
+1797869012	cmd	DaBotTwo	53	40009	dungeon.are	fighting	88	0	fight	headsman		The guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797869013	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=19 mobs_fought=14 secs=900
+1797869014	cmd	DaBotTwo	53	40009	dungeon.are	fighting	89	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses the guardian demon.	-	-
+1797869020	cmd	DaBotTwo	53	40009	dungeon.are	fighting	90	0	fight	warcry		You can use war cry again in 3m 27s.	-	-
+1797869020	cmd	DaBotTwo	53	40009	dungeon.are	fighting	90	0	fight	kick		Your kick injures the guardian demon.	-	-
+1797869023	cmd	DaBotTwo	53	40009	dungeon.are	fighting	90	0	fight	headsman		The guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797869026	cmd	DaBotTwo	53	40009	dungeon.are	fighting	90	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797869029	cmd	DaBotTwo	53	40009	dungeon.are	fighting	91	0	fight	kick		Your kick scratches the guardian demon.	-	-
+1797869032	cmd	DaBotTwo	53	40009	dungeon.are	fighting	91	0	fight	kick		Your kick scratches the guardian demon.	-	-
+1797869036	cmd	DaBotTwo	53	40009	dungeon.are	fighting	91	0	fight	headsman		The guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797869038	moved	-	0	0	-	924	herb	47	a sprig of saffron	86404	0	8736	kerofk.are	905	olympus.are
+1797869039	cmd	DaBotTwo	53	40009	dungeon.are	fighting	92	0	fight	sweep		You sweep your weapon round at every foe! // Your slash scratches the guardian demon.	-	-
