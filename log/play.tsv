@@ -36742,3 +36742,23 @@
 1797845218	cmd	DaBotTwo	45	40032	dungeon.are	standing	64	0	-	kill	foe	Your slash scratches the lost soul. // The lost soul parries your attack. // The lost soul parries your attack.	-	-
 1797845221	cmd	DaBotTwo	45	40032	dungeon.are	fighting	64	0	fight	headsman		The lost soul is not weak enough yet for the headsman's blow.	-	-
 1797845223	cmd	DaBotTwo	45	40032	dungeon.are	fighting	64	0	fight	sweep		You sweep your weapon round at every foe! // Your slash DISMEMBERS the lost soul!	-	-
+1797845229	cmd	DaBotTwo	45	40032	dungeon.are	fighting	66	0	fight	kick		Your kick devastates the lost soul!	-	-
+1797845231	cmd	DaBotTwo	45	40032	dungeon.are	fighting	66	0	fight	kick		Your kick scratches the lost soul.	-	-
+1797845234	got	DaBotTwo	45	40032	dungeon.are	39834	a Sturdy amulet	armor	45	688770	autoloot	corpse of the lost soul
+1797845234	coin	DaBotTwo	45	40032	dungeon.are	+673400	loot	autoloot	corpse of the lost soul	8814554243
+1797845234	coin	DaBotTwo	45	40032	dungeon.are	+1	loot	autoloot	corpse of the lost soul	8814554244
+1797845234	coin	DaBotTwo	45	40032	dungeon.are	+86	loot	headsman	corpse of the lost soul	8814554330
+1797845234	cmd	DaBotTwo	45	40032	dungeon.are	fighting	66	2	fight	headsman		You raise your weapon high over the lost soul... // Your headsman's blow <<< ERADICATES >>> the lost soul! // The lost soul is DEAD!!	-	+
+1797845237	cmd	DaBotTwo	45	40032	dungeon.are	standing	66	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 44 (8/19 cleared), 230 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797845237	cmd	DaBotTwo	45	40035	dungeon.are	standing	66	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A corridor that goes on too long	-	+
+1797845238	cmd	DaBotTwo	45	40035	dungeon.are	standing	66	0	-	south		Alas, you cannot go that way.	-	-
+1797845239	cmd	DaBotTwo	45	40035	dungeon.are	standing	66	0	-	kill	foe	Your slash maims a tortured soul! // Your slash MASSACRES a tortured soul! // Your slash injures a tortured soul.	-	-
+1797845241	cmd	DaBotTwo	45	40035	dungeon.are	fighting	64	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797845243	cmd	DaBotTwo	45	40035	dungeon.are	fighting	64	0	fight	kick		Your kick grazes a tortured soul.	-	-
+1797845246	cmd	DaBotTwo	45	40035	dungeon.are	fighting	65	0	fight	headsman		A tortured soul is not weak enough yet for the headsman's blow.	-	-
+1797845250	cmd	DaBotTwo	45	40035	dungeon.are	fighting	65	0	fight	kick		Your kick MUTILATES a tortured soul!	-	-
+1797845253	cmd	DaBotTwo	45	40035	dungeon.are	fighting	65	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797845256	cmd	DaBotTwo	45	40035	dungeon.are	fighting	65	0	fight	kick		Your kick wounds a tortured soul.	-	-
+1797845259	cmd	DaBotTwo	45	40035	dungeon.are	fighting	65	0	fight	headsman		A tortured soul is not weak enough yet for the headsman's blow.	-	-
+1797845262	cmd	DaBotTwo	45	40035	dungeon.are	fighting	64	0	fight	kick		Your kick grazes a tortured soul.	-	-
+1797845266	cmd	DaBotTwo	45	40035	dungeon.are	fighting	64	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
