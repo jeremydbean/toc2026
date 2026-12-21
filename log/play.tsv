@@ -55936,3 +55936,31 @@
 1797814923	coin	DaBotTwo	7	40046	dungeon.are	+1800	loot	get	an iron-bound chest	8723304260
 1797814923	cmd	DaBotTwo	7	40046	dungeon.are	standing	97	0	-	get	all chest	You get a Fine cape from an iron-bound chest. // About the same as a Plain cloak. // You get 18 silver coins from an iron-bound chest.	-	-
 1797814924	cmd	DaBotTwo	7	40045	dungeon.are	standing	97	0	-	west		A bend of rotting timbers //   Puffballs the size of barrels lean against each other, ready to burst. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797814926	cmd	DaBotTwo	7	40039	dungeon.are	standing	97	0	-	west		A forest of pale stalks //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797814927	cmd	DaBotTwo	7	40032	dungeon.are	standing	97	0	-	north		A narrow root-choked crawl //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797814928	cmd	DaBotTwo	7	40038	dungeon.are	standing	97	0	-	west		A tunnel furred with mould //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797814929	cmd	DaBotTwo	7	40044	dungeon.are	standing	97	0	-	west		A tunnel furred with mould //   Old mining timbers have rotted to sponge, bearded with grey mould.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1797814931	cmd	DaBotTwo	7	40044	dungeon.are	standing	97	0	-	kill	foe	Your slash misses A drow cleric. // Your slash scratches A drow cleric. // Your slash scratches A drow cleric.	-	-
+1797814932	coin	DaBotTwo	7	40044	dungeon.are	+1	loot	autoloot	corpse of A drow cleric	8723304261
+1797814932	coin	DaBotTwo	7	40044	dungeon.are	+4	loot	(violence)	corpse of A drow cleric	8723304265
+1797814934	cmd	DaBotTwo	7	40044	dungeon.are	standing	97	0	-	dungeon		Gardens of Rot, floor 2 of 4 at level 6 (13/19 cleared), 235 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797814934	cmd	DaBotTwo	7	40044	dungeon.are	standing	97	0	-	kill	foe	Your slash scratches the medium troll. // Your slash grazes the medium troll. // Your slash scratches the medium troll.	-	-
+1797814937	cmd	DaBotTwo	7	40044	dungeon.are	fighting	97	0	fight	kick		Your kick misses the medium troll.	-	-
+1797814939	cmd	DaBotTwo	7	40044	dungeon.are	fighting	97	0	fight	kick		Your kick misses the medium troll.	-	-
+1797814942	cmd	DaBotTwo	7	40044	dungeon.are	fighting	96	0	fight	kick		Your kick misses the medium troll.	-	-
+1797814944	coin	DaBotTwo	7	40044	dungeon.are	+1	loot	autoloot	corpse of the medium troll	8723304266
+1797814944	coin	DaBotTwo	7	40044	dungeon.are	+12	loot	(violence)	corpse of the medium troll	8723304278
+1797814945	cmd	DaBotTwo	7	40044	dungeon.are	standing	96	0	-	kick		You aren't fighting anyone.	-	-
+1797814945	cmd	DaBotTwo	7	40044	dungeon.are	standing	96	0	-	dungeon		Gardens of Rot, floor 2 of 4 at level 6 (14/19 cleared), 234 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797814945	cmd	DaBotTwo	7	40049	dungeon.are	standing	96	0	-	west		A sunken mushroom grove //   A slow drip feeds a pool skinned over with a scum of yellow slime.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797814946	cmd	DaBotTwo	7	40049	dungeon.are	standing	87	0	-	west		Alas, you cannot go that way.	-	-
+1797814947	cmd	DaBotTwo	7	40050	dungeon.are	standing	87	0	-	north		A narrow root-choked crawl //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797814948	cmd	DaBotTwo	7	40050	dungeon.are	standing	87	0	-	kill	foe	Your slash grazes the troll. // Your slash grazes the troll. // Your slash grazes the troll.	-	-
+1797814951	cmd	DaBotTwo	7	40050	dungeon.are	fighting	87	0	fight	kick		Your kick misses the troll.	-	-
+1797814953	got	DaBotTwo	7	40050	dungeon.are	39834	a torc of Valhalla	armor	7	1428	autoloot	corpse of the troll
+1797814953	coin	DaBotTwo	7	40050	dungeon.are	+1	loot	autoloot	corpse of the troll	8723304279
+1797814953	coin	DaBotTwo	7	40050	dungeon.are	+10	loot	(violence)	corpse of the troll	8723304289
+1797814953	cmd	DaBotTwo	7	40050	dungeon.are	standing	87	0	-	kick		You aren't fighting anyone.	-	-
+1797814954	cmd	DaBotTwo	7	40050	dungeon.are	standing	87	0	-	dungeon		Gardens of Rot, floor 2 of 4 at level 6 (15/19 cleared), 234 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797814954	cmd	DaBotTwo	7	40050	dungeon.are	standing	87	0	-	wear	'torc valhalla'	You wear a torc of Valhalla around your neck.	-	-
+1797814954	cmd	DaBotTwo	7	40050	dungeon.are	standing	87	0	-	kill	foe	Your slash scratches the dwarven miner. // Your slash scratches the dwarven miner. // Your slash grazes the dwarven miner.	-	-
