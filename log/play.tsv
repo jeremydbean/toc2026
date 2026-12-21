@@ -44587,3 +44587,23 @@
 1797873075	cmd	DaBotTwo	53	40160	dungeon.are	standing	44	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1797873076	cmd	DaBotTwo	53	40163	dungeon.are	standing	83	0	-	east		A cavern of broken columns //   The walls are scored with claw marks, some of them fresh.  The ceiling // drops so low here that you must stoop.	-	+
 1797873078	cmd	DaBotTwo	53	40166	dungeon.are	standing	83	0	-	east		A wide grotto //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797873079	cmd	DaBotTwo	53	40166	dungeon.are	standing	83	0	-	cast	'cause critical' foe	Your spell devastates a Giant!	-	-
+1797873082	cmd	DaBotTwo	53	40166	dungeon.are	fighting	81	0	fight	cast	'cause critical'	Your spell DISMEMBERS a Giant!	-	-
+1797873084	cmd	DaBotTwo	53	40166	dungeon.are	fighting	81	0	fight	cast	'cause critical'	Your spell decimates a Giant!	-	-
+1797873087	cmd	DaBotTwo	53	40166	dungeon.are	fighting	81	0	fight	cast	'cause critical'	Your spell MANGLES a Giant!	-	-
+1797873090	cmd	DaBotTwo	53	40166	dungeon.are	fighting	81	0	fight	cast	'cause critical'	Your spell MUTILATES a Giant!	-	-
+1797873093	cmd	DaBotTwo	53	40166	dungeon.are	fighting	82	0	fight	cast	'cause critical'	Your spell injures a Giant.	-	-
+1797873096	cmd	DaBotTwo	53	40166	dungeon.are	fighting	82	0	fight	cast	'cause critical'	Your spell scratches a Giant.	-	-
+1797873099	cmd	DaBotTwo	53	40166	dungeon.are	fighting	80	0	fight	cast	'cause critical'	Your spell DISEMBOWELS a Giant!	-	-
+1797873103	cmd	DaBotTwo	53	40166	dungeon.are	fighting	79	0	fight	cast	'cause critical'	You lost your concentration.	-	-
+1797873106	cmd	DaBotTwo	53	40166	dungeon.are	fighting	80	0	fight	cast	'cause critical'	You lost your concentration.	-	-
+1797873108	got	DaBotTwo	53	40166	dungeon.are	39829	a Sound kite shield	armor	53	14331306	autoloot	corpse of a Giant
+1797873108	coin	DaBotTwo	53	40166	dungeon.are	+1	loot	autoloot	corpse of a Giant	9355313824
+1797873108	coin	DaBotTwo	53	40166	dungeon.are	+102	loot	(violence)	corpse of a Giant	9355313926
+1797873109	cmd	DaBotTwo	53	40166	dungeon.are	standing	81	0	-	dungeon		The Grey Warrens, floor 1 of 4 at level 53 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 105 experience, 0 quest points.	-	+
+1797873110	cmd	DaBotTwo	53	40167	dungeon.are	standing	81	0	-	east		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1797873111	cmd	DaBotTwo	53	40167	dungeon.are	standing	81	0	-	cast	'flamestrike' foe	Your flamestrike scratches An iron golem.	-	-
+1797873114	cmd	DaBotTwo	53	40167	dungeon.are	fighting	79	0	fight	cast	'flamestrike'	Your flamestrike hits An iron golem.	-	-
+1797873117	cmd	DaBotTwo	53	40167	dungeon.are	fighting	80	0	fight	cast	'flamestrike'	Your flamestrike maims An iron golem!	-	-
+1797873119	cmd	DaBotTwo	53	40167	dungeon.are	fighting	79	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS An iron golem!	-	-
+1797873122	cmd	DaBotTwo	53	40167	dungeon.are	fighting	79	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ An iron golem!	-	-
