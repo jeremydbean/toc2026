@@ -37386,3 +37386,21 @@
 1797847437	cmd	DaBotTwo	46	40099	dungeon.are	fighting	74	0	fight	kick		Your kick scratches Vael the Eye Between Worlds.	-	-
 1797847440	cmd	DaBotTwo	46	40099	dungeon.are	fighting	67	0	fight	kick		Your kick scratches Vael the Eye Between Worlds.	-	-
 1797847443	cmd	DaBotTwo	46	40099	dungeon.are	fighting	68	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797847446	cmd	DaBotTwo	46	40099	dungeon.are	fighting	60	0	fight	kick		Your kick scratches Vael the Eye Between Worlds.	-	-
+1797847448	level	DaBotTwo	47	40099	dungeon.are	46	47	W	2	94303	794	(violence)
+1797847448	got	DaBotTwo	47	40099	dungeon.are	39833	Ring of the Second Dawn	armor	47	4316292	autoloot	corpse of Vael the Eye Between Worlds
+1797847448	got	DaBotTwo	47	40099	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Vael the Eye Between Worlds
+1797847448	coin	DaBotTwo	47	40099	dungeon.are	+2	loot	autoloot	corpse of Vael the Eye Between Worlds	8824050173
+1797847448	coin	DaBotTwo	47	40099	dungeon.are	+92	loot	(violence)	corpse of Vael the Eye Between Worlds	8824050265
+1797847449	cmd	DaBotTwo	47	40099	dungeon.are	standing	60	0	-	dungeon		The Unlit Expanse, floor 4 of 4 at level 46 (3/18 cleared), 194 min left. // This run: +2.9 levels (cap 0), 5763 experience, 378 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797847449	cmd	DaBotTwo	47	40099	dungeon.are	standing	60	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797847450	cmd	DaBotTwo	47	40099	dungeon.are	standing	60	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      79%   // cause light         79%  cause serious       79%  cure critical       75%  	-	+
+1797847450	cmd	DaBotTwo	47	40099	dungeon.are	standing	60	0	-	wear	'ring second dawn'	You wear Ring of the Second Dawn on your right finger.	-	-
+1797847450	cmd	DaBotTwo	47	40099	dungeon.are	standing	60	0	-	wear	'ring second dawn'	You do not have that item.	-	-
+1797847450	item	DaBotTwo	47	40099	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=56 cond=100 inside=0	dungeon
+1797847450	item	DaBotTwo	47	40099	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=40 cond=100 inside=0	dungeon
+1797847450	item	DaBotTwo	47	40099	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=3 cond=100 inside=0	dungeon
+1797847450	item	DaBotTwo	47	40099	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797847450	cmd	DaBotTwo	47	39800	dungeon.are	standing	60	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797847451	cmd	DaBotTwo	47	39800	dungeon.are	standing	60	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797847455	cmd	DaBotTwo	47	39800	dungeon.are	standing	60	0	-	sleep		You go to sleep.	-	-
