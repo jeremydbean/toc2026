@@ -52641,3 +52641,21 @@
 1797887937	cmd	DaBotTwo	29	40209	dungeon.are	fighting	88	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
 1797887943	cmd	DaBotTwo	29	40209	dungeon.are	fighting	86	0	fight	kick		Your kick grazes The giant rock snake.	-	-
 1797887945	skill	DaBotTwo	29	40209	dungeon.are	second attack	80	81	success	(violence)
+1797887945	cmd	DaBotTwo	29	40209	dungeon.are	fighting	86	0	fight	kick		Your kick wounds The giant rock snake.	-	-
+1797887948	cmd	DaBotTwo	29	40209	dungeon.are	fighting	86	0	fight	kick		Your kick grazes The giant rock snake.	-	-
+1797887951	got	DaBotTwo	29	40209	dungeon.are	39837	a healing draught	potion	29	148016	autoloot	corpse of The giant rock snake
+1797887951	got	DaBotTwo	29	40209	dungeon.are	39827	Fine gauntlets	armor	29	296032	autoloot	corpse of The giant rock snake
+1797887951	coin	DaBotTwo	29	40209	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	9419834966
+1797887951	coin	DaBotTwo	29	40209	dungeon.are	+56	loot	sweep	corpse of The giant rock snake	9419835022
+1797887951	cmd	DaBotTwo	29	40209	dungeon.are	fighting	86	2	fight	sweep		You sweep your weapon round at every foe! // Your slash mauls The giant rock snake. // The giant rock snake is DEAD!!	-	+
+1797887957	cmd	DaBotTwo	29	40209	dungeon.are	fighting	87	0	fight	kick		Your kick mauls the monstrous snake.	-	-
+1797887960	cmd	DaBotTwo	29	40209	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the monstrous snake.	-	-
+1797887960	coin	DaBotTwo	29	40209	dungeon.are	+1	loot	autoloot	corpse of the monstrous snake	9419835023
+1797887960	coin	DaBotTwo	29	40209	dungeon.are	+52	loot	(violence)	corpse of the monstrous snake	9419835075
+1797887962	cmd	DaBotTwo	29	40209	dungeon.are	standing	86	0	-	kick		You aren't fighting anyone.	-	-
+1797887963	cmd	DaBotTwo	29	40209	dungeon.are	standing	86	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (21/23 cleared), 222 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797887963	cmd	DaBotTwo	29	40210	dungeon.are	standing	86	0	-	east		A shaft going down //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.  A black shaft drops away	-	+
+1797887963	cmd	DaBotTwo	29	40210	dungeon.are	standing	86	1	-	east		Alas, you cannot go that way.	-	-
+1797887964	cmd	DaBotTwo	29	40210	dungeon.are	standing	86	0	-	kill	foe	Oriel the Deep Warden parries your attack. // Your slash MUTILATES Oriel the Deep Warden! // Oriel the Deep Warden dodges your attack.	-	-
+1797887967	cmd	DaBotTwo	29	40210	dungeon.are	fighting	87	0	fight	sweep		You sweep your weapon round at every foe! // Your slash DISEMBOWELS Oriel the Deep Warden!	-	-
+1797887973	cmd	DaBotTwo	29	40210	dungeon.are	fighting	90	0	fight	kick		Your kick grazes Oriel the Deep Warden.	-	-
