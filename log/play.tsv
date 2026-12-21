@@ -58826,3 +58826,26 @@
 1797819479	cmd	DaBotTwo	18	40082	dungeon.are	standing	56	0	-	kill	foe	The giant dodges your attack. // Your slash injures the giant. // Your slash scratches the giant.	-	+
 1797819482	cmd	DaBotTwo	18	40082	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the giant.	-	-
 1797819485	cmd	DaBotTwo	18	40082	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the giant.	-	-
+1797819488	cmd	DaBotTwo	18	40082	dungeon.are	fighting	55	0	fight	kick		Your kick scratches the giant.	-	-
+1797819490	cmd	DaBotTwo	18	40082	dungeon.are	fighting	55	0	fight	kick		Your kick grazes the giant.	-	-
+1797819491	coin	DaBotTwo	18	40082	dungeon.are	+1	loot	autoloot	corpse of the giant	8726726965
+1797819491	coin	DaBotTwo	18	40082	dungeon.are	+32	loot	(violence)	corpse of the giant	8726726997
+1797819493	cmd	DaBotTwo	18	40082	dungeon.are	standing	55	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 17 (9/20 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.7 levels (cap 0), 5339 experience, 290 quest points.	-	+
+1797819494	cmd	DaBotTwo	18	40082	dungeon.are	standing	55	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797819494	cmd	DaBotTwo	18	40085	dungeon.are	standing	55	0	-	north		A chamber of frozen pillars //   Frozen footprints, far too large, lead off into the dark.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797819496	cmd	DaBotTwo	18	40085	dungeon.are	standing	55	0	-	kill	foe	Your slash mauls an ice viper. // Your slash wounds an ice viper. // Your slash scratches an ice viper.	-	-
+1797819498	cmd	DaBotTwo	18	40085	dungeon.are	fighting	54	0	fight	kick		Your kick hits an ice viper.	-	-
+1797819501	cmd	DaBotTwo	18	40085	dungeon.are	fighting	54	0	fight	kick		Your kick grazes an ice viper.	-	-
+1797819504	got	DaBotTwo	18	40085	dungeon.are	39837	a mana draught	potion	18	45936	autoloot	corpse of an ice viper
+1797819504	coin	DaBotTwo	18	40085	dungeon.are	+1	loot	autoloot	corpse of an ice viper	8726726998
+1797819504	coin	DaBotTwo	18	40085	dungeon.are	+34	loot	kick	corpse of an ice viper	8726727032
+1797819504	cmd	DaBotTwo	18	40085	dungeon.are	fighting	54	1	fight	kick		Your kick hits an ice viper. // An ice viper is DEAD!! // You receive 100 experience points.	-	+
+1797819507	cmd	DaBotTwo	18	40085	dungeon.are	standing	54	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 17 (10/20 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.7 levels (cap 0), 5439 experience, 290 quest points.	-	+
+1797819507	cmd	DaBotTwo	18	40085	dungeon.are	standing	54	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797819507	cmd	DaBotTwo	18	40085	dungeon.are	standing	85	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797819508	cmd	DaBotTwo	18	40082	dungeon.are	standing	100	0	-	south		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797819509	cmd	DaBotTwo	18	40084	dungeon.are	standing	100	0	-	south		A wind-scoured passage //   The floor is a sheet of black ice, treacherous underfoot.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797819511	cmd	DaBotTwo	18	40084	dungeon.are	standing	100	0	-	kill	foe	Your slash scratches an undead giant. // An undead giant parries your attack. // Your slash injures an undead giant.	-	-
+1797819513	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=1 components_held=4 players=2	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=54 mobs_fought=53 secs=900
+1797819513	cmd	DaBotTwo	18	40084	dungeon.are	fighting	100	0	fight	kick		Your kick scratches an undead giant.	-	-
+1797819516	cmd	DaBotTwo	18	40084	dungeon.are	fighting	100	0	fight	kick		Your kick grazes an undead giant.	-	-
