@@ -33052,3 +33052,22 @@
 1797826798	cmd	DaBotTwo	34	40112	dungeon.are	fighting	66	0	fight	kick		Your kick grazes Dunmarrow the Unburied.	-	-
 1797826801	cmd	DaBotTwo	34	40112	dungeon.are	fighting	67	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797826804	cmd	DaBotTwo	34	40112	dungeon.are	fighting	67	0	fight	kick		Your kick scratches Dunmarrow the Unburied.	-	-
+1797826807	cmd	DaBotTwo	34	40112	dungeon.are	fighting	67	0	fight	kick		Your kick injures Dunmarrow the Unburied.	-	-
+1797826810	cmd	DaBotTwo	34	40112	dungeon.are	fighting	67	0	fight	kick		Your kick grazes Dunmarrow the Unburied.	-	-
+1797826814	cmd	DaBotTwo	34	40112	dungeon.are	fighting	68	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797826819	cmd	DaBotTwo	34	40112	dungeon.are	fighting	68	0	fight	kick		Your kick scratches Dunmarrow the Unburied.	-	-
+1797826822	cmd	DaBotTwo	34	40112	dungeon.are	fighting	65	1	fight	kick		Your kick scratches Dunmarrow the Unburied.	-	-
+1797826825	cmd	DaBotTwo	34	40112	dungeon.are	fighting	65	0	fight	kick		Your kick scratches Dunmarrow the Unburied.	-	-
+1797826828	cmd	DaBotTwo	34	40112	dungeon.are	fighting	65	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797826829	cmd	DaBotTwo	34	40112	dungeon.are	fighting	65	0	fight	kick		Your kick scratches Dunmarrow the Unburied.	-	-
+1797826832	level	DaBotTwo	35	40112	dungeon.are	34	35	W	2	70243	1347	kick
+1797826832	got	DaBotTwo	35	40112	dungeon.are	39826	Fine sabatons	armor	35	535710	autoloot	corpse of Dunmarrow the Unburied
+1797826832	got	DaBotTwo	35	40112	dungeon.are	39902	a cut ruby	treasure	12	183744	autoloot	corpse of Dunmarrow the Unburied
+1797826832	coin	DaBotTwo	35	40112	dungeon.are	+2	loot	autoloot	corpse of Dunmarrow the Unburied	8769562799
+1797826832	coin	DaBotTwo	35	40112	dungeon.are	+66	loot	kick	corpse of Dunmarrow the Unburied	8769562865
+1797826832	cmd	DaBotTwo	35	40112	dungeon.are	fighting	63	69	fight	kick		Your kick scratches Dunmarrow the Unburied. // Dunmarrow the Unburied is DEAD!! // You receive 561 experience points.	-	+
+1797826835	cmd	DaBotTwo	35	40112	dungeon.are	standing	62	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 33 (20/21 cleared), 206 min left. // This run: +3.7 levels (cap 0), 10479 experience, 443 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797826836	cmd	DaBotTwo	35	40112	dungeon.are	standing	62	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797826836	cmd	DaBotTwo	35	40112	dungeon.are	standing	62	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                 1%  cause critical      75%   // cause light         76%  cause serious       75%  cure critical       75%  	-	+
+1797826836	cmd	DaBotTwo	35	39800	dungeon.are	standing	62	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797826836	cmd	DaBotTwo	35	39800	dungeon.are	standing	62	0	-	dungeon	leave	You are not in a dungeon.	-	-
