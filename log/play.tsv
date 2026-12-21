@@ -49511,3 +49511,36 @@
 1797881313	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	'lucky boots bear'	A) Lucky boots of the Bear -- Magic, item level 11 // B) Ashtread sandals -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
 1797881315	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	legguards	A) legguards -- Magic, item level 11 // B) Bloodmarch leggings -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
 1797881316	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	'grim robe draga'	A) a Grim robe of Draga -- Magic, item level 11 // B) Ashmail, a breastplate -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797881318	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	'grim coif'	A) a Grim coif -- Magic, item level 11 // B) Doomcrown, a coif -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797881319	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	buckler	A) a buckler -- Magic, item level 11 // B) Ironward, a buckler -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797881321	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	'scourge bear'	A) a scourge of the Bear -- Magic, item level 11 // B) Stormfang, a mace -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797881322	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	'grim war axe wastes'	A) a Grim war axe of the Wastes -- Magic, item level 11 // B) Stormfang, a mace -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797881324	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	'charm grey hours'	A) The Charm of Grey Hours -- Legendary, item level 54 // B) Mirecharm, a pendant -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797881325	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	'bloodbrow wastes'	A) Bloodbrow of the Wastes -- Epic, item level 53 // B) Doomcrown, a coif -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797881327	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 // B) Thornmantle, a cape -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797881328	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 // B) Bloodmarch leggings -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797881330	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	'ironbinding draga'	A) Ironbinding of Draga -- Epic, item level 21 // B) Thornbinding, a belt -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797881331	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) Thornmantle, a cape -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797881333	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	wear	upgrade	You stop using Stormfang, a mace. // You wield a Grim war axe of the Wastes. // You are skilled with a Grim war axe of the Wastes.	-	+
+1797881333	item	DaBotTwo	17	39800	dungeon.are	39830	a Lucky cape of Breas	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797881333	item	DaBotTwo	17	39800	dungeon.are	39828	Lucky armguards	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797881333	item	DaBotTwo	17	39800	dungeon.are	39827	gauntlets of the Bear	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797881333	item	DaBotTwo	17	39800	dungeon.are	39826	Lucky boots of the Bear	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797881333	item	DaBotTwo	17	39800	dungeon.are	39825	legguards	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797881333	item	DaBotTwo	17	39800	dungeon.are	39823	a Grim robe of Draga	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797881333	item	DaBotTwo	17	39800	dungeon.are	39824	a Grim coif	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797881333	item	DaBotTwo	17	39800	dungeon.are	39829	a buckler	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797881333	item	DaBotTwo	17	39800	dungeon.are	39820	a scourge of the Bear	type=weapon level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797881333	coin	DaBotTwo	17	39800	dungeon.are	+1010592	other	salvage	-	9406437724
+1797881333	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 9 pieces: 1p 1g 5s 92c.	-	-
+1797881333	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	remove	'mirecharm pendant'	You stop using Mirecharm, a pendant.	-	-
+1797881333	item	DaBotTwo	17	39800	dungeon.are	39930	a chipped topaz	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797881333	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	socket	'chipped topaz' 'mirecharm pendant'	Mirabel sets a chipped topaz with a few quick turns of her pliers. // Mirecharm, a pendant has 1 socket: //   1) a chipped topaz	-	-
+1797881334	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	wear	'mirecharm pendant'	You wear Mirecharm, a pendant around your neck.	-	-
+1797881335	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	compare	'stormfang mace'	A) Stormfang, a mace -- Rare, item level 17 (+1 hidden) // B) a Grim war axe of the Wastes -- Magic, item level 11 (worn) //                        A            B	-	+
+1797881336	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	remove	'ironcharm amulet'	You stop using Ironcharm, an amulet.	-	-
+1797881336	item	DaBotTwo	17	39800	dungeon.are	39930	a chipped topaz	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797881336	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	socket	'chipped topaz' 'ironcharm amulet'	Mirabel sets a chipped topaz with a few quick turns of her pliers. // Ironcharm, an amulet has 1 socket: //   1) a chipped topaz	-	-
+1797881337	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	wear	'ironcharm amulet'	You wear Ironcharm, an amulet around your neck.	-	-
+1797881339	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797881339	area	DaBotTwo	17	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	32	walkto
