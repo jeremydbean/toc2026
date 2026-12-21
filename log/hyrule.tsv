@@ -488,3 +488,7 @@
 1797878201	cleared	DaBotTwo	6	2	W	30400	L1	foes=0
 1797878247	cleared	DaBotTwo	6	2	W	30402	L1	foes=0
 1797878373	leave	DaBotTwo	6	2	W	30401	L1	to=out how=goto secs=183 hp=100
+1797878384	got	DaBotTwo	6	2	W	4207	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1797878384	got	DaBotTwo	6	2	W	4207	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1797878384	got	DaBotTwo	6	2	W	4207	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1797878401	enter	DaBotTwo	6	2	W	30200	over	from=out how=enter hp=100
