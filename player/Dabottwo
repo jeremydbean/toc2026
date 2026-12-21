@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797877175
+LogO 1797877253
 Vers 4
 Prom ~
 Race human~
@@ -28,7 +28,7 @@ Cool 1797877361 'war cry'
 Cast none
 Levl 53
 Tru  70
-Plyd 275953
+Plyd 276031
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -71,8 +71,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 133 1000 53
-MeleeRatio 1373 1000
+SkillDamage 123 1000 53
+MeleeRatio 1431 1000
 Scro 22
 Room 39800
 Dungeon 186 1797874270 20808 491 577
@@ -87,10 +87,10 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  1279 1279 15 3046 53 800
+HMV  1279 1279 6 3046 47 800
 NewGold 7196
 NewPlat 9355
-NewCopp 6228
+NewCopp 6438
 NewSilv 38
 BankCP 0
 IntTime 1797820858
@@ -99,7 +99,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3926
+AchKills 3928
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -191,7 +191,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797877175
+LastOut  1797877253
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -203,7 +203,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5155
-Exp  143177
+Exp  143403
 Act  65788
 AfBy 2621568
 Comm 24576
@@ -304,7 +304,7 @@ Sk 30 'whip'
 Sk 75 'disarm'
 Sk 88 'dodge'
 Sk 100 'kick'
-Sk 96 'parry'
+Sk 97 'parry'
 Sk 75 'rescue'
 Sk 100 'second attack'
 Sk 75 'stealth'
@@ -330,10 +330,10 @@ Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'guild transportation'
 Gr 'night vision'
-AffD 'bless'  52  48  -6  24          0          0
-AffD 'bless'  51  48   6  18          0          0
-AffD 'haste'  48  58   4   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'bless'  52  47  -6  24          0          0
+AffD 'bless'  51  47   6  18          0          0
+AffD 'haste'  48  57   4   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
