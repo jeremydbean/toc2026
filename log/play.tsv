@@ -40522,3 +40522,16 @@
 1797860442	cmd	DaBotTwo	52	40074	dungeon.are	standing	94	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      84%   // cause light         79%  cause serious       81%  cure critical       75%  	-	+
 1797860442	cmd	DaBotTwo	52	40075	dungeon.are	standing	94	0	-	south		A barracks of filthy cots //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1797860443	cmd	DaBotTwo	52	40075	dungeon.are	standing	94	0	-	kill	foe	The warrior-woman dodges your attack. // The warrior-woman parries your attack. // The warrior-woman dodges your attack.	-	+
+1797860446	cmd	DaBotTwo	52	40075	dungeon.are	fighting	95	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797860449	cmd	DaBotTwo	52	40075	dungeon.are	fighting	95	0	fight	cast	'flamestrike'	Your flamestrike devastates the warrior-woman!	-	-
+1797860452	cmd	DaBotTwo	52	40075	dungeon.are	fighting	94	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS the warrior-woman!	-	-
+1797860455	cmd	DaBotTwo	52	40075	dungeon.are	fighting	94	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ the warrior-woman!	-	-
+1797860458	cmd	DaBotTwo	52	40075	dungeon.are	fighting	95	0	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === the warrior-woman!	-	-
+1797860459	got	DaBotTwo	52	40075	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of the warrior-woman
+1797860459	coin	DaBotTwo	52	40075	dungeon.are	+1	loot	autoloot	corpse of the warrior-woman	9014476644
+1797860459	coin	DaBotTwo	52	40075	dungeon.are	+100	loot	(violence)	corpse of the warrior-woman	9014476744
+1797860461	cmd	DaBotTwo	52	40075	dungeon.are	standing	95	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 51 (4/19 cleared), 182 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 5026 experience, 38 quest points.	-	+
+1797860461	cmd	DaBotTwo	52	40076	dungeon.are	standing	95	0	-	east		A narrow smugglers' passage //   Arrow slits look out onto nothing but rock and darkness.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1797860461	cmd	DaBotTwo	52	40076	dungeon.are	standing	95	0	-	east		Alas, you cannot go that way.	-	-
+1797860462	cmd	DaBotTwo	52	40076	dungeon.are	standing	95	0	-	cast	'flamestrike' foe	Your flamestrike MASSACRES The sleepy pirate!	-	-
+1797860465	cmd	DaBotTwo	52	40076	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike decimates The sleepy pirate!	-	-
