@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797893270
+LogO 1797893283
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 11
+Levl 17
 Tru  70
-Plyd 292047
+Plyd 292060
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 93 12 11
 MeleeRatio 1399 12
 Scro 22
-Room 30434
+Room 2
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,8 +86,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  122 179 340 340 172 180
-NewGold 5030
+HMV  20 227 100 600 100 228
+NewGold 5000
 NewPlat 9424
 NewCopp 3051
 NewSilv 62793
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222 31000-31002 31004 31010-31012 31024 31031-31032 31034 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32350 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797893270
+LastOut  1797893283
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -218,7 +218,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  22901
+Exp  34000
 Act  65788
 Comm 24576
 Mounted 0
@@ -247,130 +247,129 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 23
-Trai 12
+Prac 35
+Trai 17
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -2
+Save  -1
 Alig  -978
-Hit   2
-Dam   4
-ACs 61 61 61 61
+Hit   1
+ACs 80 80 80 80
 Attr 21 17 17 17 18 8
-AMod 4 0 0 0 2 0
+AMod 0 0 0 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 154 340 180
-Cond 0 -1 -1
+HMVP 227 600 228
+Cond 0 48 -1
 Alias / who~
-Sk 75 'aid'
-Sk 75 'armor'
-Sk 75 'bless'
-Sk 75 'blindness'
-Sk 75 'water burst'
-Sk 75 'call lightning'
-Sk 75 'calm'
-Sk 75 'cancellation'
-Sk 75 'cause critical'
-Sk 75 'cause light'
-Sk 75 'cause serious'
-Sk 75 'continual light'
-Sk 75 'control weather'
-Sk 75 'create food'
-Sk 75 'create spring'
-Sk 75 'create water'
-Sk 75 'cure blindness'
-Sk 75 'cure critical'
-Sk 75 'cure disease'
-Sk 75 'cure light'
-Sk 75 'cure nightmare'
-Sk 75 'cure poison'
-Sk 75 'cure serious'
-Sk 75 'curse'
-Sk 75 'demonfire'
-Sk 75 'detect evil'
-Sk 75 'detect good'
-Sk 75 'detect hidden'
-Sk 75 'detect invis'
-Sk 75 'detect magic'
-Sk 75 'detect poison'
-Sk 75 'dispel evil'
-Sk 75 'dispel good'
-Sk 75 'dispel magic'
-Sk 75 'dust devil'
-Sk 75 'energy drain'
-Sk 75 'faerie fire'
-Sk 75 'faerie fog'
-Sk 75 'flamestrike'
-Sk 75 'fly'
-Sk 75 'gate'
-Sk 75 'heal'
-Sk 75 'holy word'
-Sk 75 'icicle'
-Sk 75 'identify'
-Sk 75 'infravision'
-Sk 75 'know alignment'
-Sk 75 'lightning bolt'
-Sk 75 'locate object'
-Sk 75 'mana convert'
-Sk 75 'pass door'
-Sk 75 'poison'
-Sk 75 'protection evil'
-Sk 75 'resurrection'
-Sk 75 'refresh'
-Sk 75 'remove curse'
-Sk 75 'sanctuary'
-Sk 75 'shield'
-Sk 75 'spiritual hammer'
-Sk 75 'stone skin'
-Sk 75 'summon'
-Sk 75 'sunray'
-Sk 75 'teleport'
-Sk 75 'ventriloquate'
-Sk 75 'weaken'
-Sk 75 'axe'
-Sk 75 'dagger'
-Sk 75 'flail'
-Sk 75 'mace'
-Sk 75 'polearm'
-Sk 75 'shield block'
-Sk 75 'spear'
-Sk 75 'sword'
-Sk 75 'whip'
-Sk 75 'archery'
-Sk 75 'disarm'
-Sk 75 'dodge'
-Sk 76 'kick'
-Sk 75 'parry'
-Sk 75 'rescue'
-Sk 75 'second attack'
-Sk 75 'despair'
-Sk 75 'meditation'
-Sk 75 'ride'
-Sk 75 'shove'
-Sk 75 'scrolls'
-Sk 75 'staves'
-Sk 75 'wands'
-Sk 75 'recall'
-Sk 75 'provoke'
-Sk 75 'hamstring'
-Sk 75 'sweeping strike'
-Sk 75 'bulwark'
-Sk 75 'headsman's blow'
-Sk 75 'war cry'
-Sk 75 'throat jab'
-Sk 75 'intimidating roar'
-Sk 75 'last stand'
-Sk 75 'bladestorm'
-Sk 75 'heroism'
-Sk 75 'lure'
-Sk 75 'disguise'
-Sk 75 'smoke cloud'
+Sk 78 'aid'
+Sk 78 'armor'
+Sk 78 'bless'
+Sk 78 'blindness'
+Sk 78 'water burst'
+Sk 78 'call lightning'
+Sk 78 'calm'
+Sk 78 'cancellation'
+Sk 78 'cause critical'
+Sk 78 'cause light'
+Sk 78 'cause serious'
+Sk 78 'continual light'
+Sk 78 'control weather'
+Sk 78 'create food'
+Sk 78 'create spring'
+Sk 78 'create water'
+Sk 78 'cure blindness'
+Sk 78 'cure critical'
+Sk 78 'cure disease'
+Sk 78 'cure light'
+Sk 78 'cure nightmare'
+Sk 78 'cure poison'
+Sk 78 'cure serious'
+Sk 78 'curse'
+Sk 78 'demonfire'
+Sk 78 'detect evil'
+Sk 78 'detect good'
+Sk 78 'detect hidden'
+Sk 78 'detect invis'
+Sk 78 'detect magic'
+Sk 78 'detect poison'
+Sk 78 'dispel evil'
+Sk 78 'dispel good'
+Sk 78 'dispel magic'
+Sk 78 'dust devil'
+Sk 78 'energy drain'
+Sk 78 'faerie fire'
+Sk 78 'faerie fog'
+Sk 78 'flamestrike'
+Sk 78 'fly'
+Sk 78 'gate'
+Sk 78 'heal'
+Sk 78 'holy word'
+Sk 78 'icicle'
+Sk 78 'identify'
+Sk 78 'infravision'
+Sk 78 'know alignment'
+Sk 78 'lightning bolt'
+Sk 78 'locate object'
+Sk 78 'mana convert'
+Sk 78 'pass door'
+Sk 78 'poison'
+Sk 78 'protection evil'
+Sk 78 'resurrection'
+Sk 78 'refresh'
+Sk 78 'remove curse'
+Sk 78 'sanctuary'
+Sk 78 'shield'
+Sk 78 'spiritual hammer'
+Sk 78 'stone skin'
+Sk 78 'summon'
+Sk 78 'sunray'
+Sk 78 'teleport'
+Sk 78 'ventriloquate'
+Sk 78 'weaken'
+Sk 78 'axe'
+Sk 78 'dagger'
+Sk 78 'flail'
+Sk 78 'mace'
+Sk 78 'polearm'
+Sk 78 'shield block'
+Sk 78 'spear'
+Sk 78 'sword'
+Sk 78 'whip'
+Sk 78 'archery'
+Sk 78 'disarm'
+Sk 78 'dodge'
+Sk 78 'kick'
+Sk 78 'parry'
+Sk 78 'rescue'
+Sk 78 'second attack'
+Sk 78 'despair'
+Sk 78 'meditation'
+Sk 78 'ride'
+Sk 78 'shove'
+Sk 78 'scrolls'
+Sk 78 'staves'
+Sk 78 'wands'
+Sk 78 'recall'
+Sk 78 'provoke'
+Sk 78 'hamstring'
+Sk 78 'sweeping strike'
+Sk 78 'bulwark'
+Sk 78 'headsman's blow'
+Sk 78 'war cry'
+Sk 78 'throat jab'
+Sk 78 'intimidating roar'
+Sk 78 'last stand'
+Sk 78 'bladestorm'
+Sk 78 'heroism'
+Sk 78 'lure'
+Sk 78 'disguise'
+Sk 78 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
@@ -386,7 +385,7 @@ Name war axe valhalla magic~
 ShD  a war axe of Valhalla~
 Desc A war axe of Valhalla lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -407,7 +406,7 @@ Name keen tower shield magic~
 ShD  a Keen tower shield~
 Desc A Keen tower shield lies here.~
 ExtF 64
-Wear 11
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -427,7 +426,7 @@ Name circlet oak magic~
 ShD  a circlet of the Oak~
 Desc A circlet of the Oak lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -448,7 +447,7 @@ Name lucky breastplate boar magic~
 ShD  a Lucky breastplate of the Boar~
 Desc A Lucky breastplate of the Boar lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -471,7 +470,7 @@ Name legguards boar magic~
 ShD  legguards of the Boar~
 Desc Legguards of the Boar lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -491,7 +490,7 @@ Name sabatons bear magic~
 ShD  sabatons of the Bear~
 Desc Sabatons of the Bear lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -511,7 +510,7 @@ Name grim gloves breas magic~
 ShD  Grim gloves of Breas~
 Desc Grim gloves of Breas lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -533,7 +532,7 @@ Name sleeves magic~
 ShD  sleeves~
 Desc Sleeves lie here.~
 ExtF 64
-Wear 10
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -552,7 +551,7 @@ Name grim cape breas magic~
 ShD  a Grim cape of Breas~
 Desc A Grim cape of Breas lies here.~
 ExtF 64
-Wear 12
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -574,7 +573,7 @@ Name sash magic~
 ShD  a sash~
 Desc A sash lies here.~
 ExtF 64
-Wear 13
+Wear -1
 Lev  11
 Cost 112288
 Cond 100
@@ -587,269 +586,346 @@ ExDe sash magic provenance~ a sash, item level 11.
 End
 
 #O
-Vnum 39832
+Vnum 39820
 Nest 0
-Name superior cuff draga magic~
-ShD  a Superior cuff of Draga~
-Desc A Superior cuff of Draga lies here.~
+Name stormedge spear rare~
+ShD  Stormedge, a spear~
+Desc Stormedge, a spear lies here.~
 ExtF 64
-Wear 15
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-Affect -1 11 -1 1 19 0 0
-ExDe superior cuff draga magic provenance~ a Superior cuff of Draga, item level 11.
-Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797893079000.
+Val  3 2 12 11 0
+AffD 'socket' 319 -1 1 0 0 0
+Affect -1 17 -1 1 19 0 0
+ExDe stormedge spear rare provenance~ Stormedge, a spear, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893276000.
 ~
 End
 
 #O
-Vnum 39832
+Vnum 39829
 Nest 0
-Name cuff ox magic~
-ShD  a cuff of the Ox~
-Desc A cuff of the Ox lies here.~
+Name oakwall tower shield rare~
+ShD  Oakwall, a tower shield~
+Desc Oakwall, a tower shield lies here.~
 ExtF 64
-Wear 14
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 1 0 0 0
+Affect -1 17 -1 1 19 0 0
+ExDe oakwall tower shield rare provenance~ Oakwall, a tower shield, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893276001.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name ashcrown hood rare~
+ShD  Ashcrown, a hood~
+Desc Ashcrown, a hood lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 301 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 17 -1 1 1 0 0
+Affect -1 17 -1 2 19 0 0
+Affect -1 17 -1 -2 17 0 0
+ExDe ashcrown hood rare provenance~ Ashcrown, a hood, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893277000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name runeshroud hauberk rare~
+ShD  Runeshroud, a hauberk~
+Desc Runeshroud, a hauberk lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
 Val  2 2 2 2 0
+AffD 'socket' 313 -1 9 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 11 -1 1 5 0 0
-ExDe cuff ox magic provenance~ a cuff of the Ox, item level 11.
-Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797893079001.
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 17 -1 1 19 0 0
+Affect -1 17 -1 1 18 0 0
+Affect -1 17 -1 -4 17 0 0
+Affect -1 17 -1 12 13 0 0
+Affect -1 17 -1 16 13 0 0
+Affect -1 17 -1 2 19 0 0
+ExDe runeshroud hauberk rare provenance~ Runeshroud, a hauberk, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893277001.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name doomguard greaves rare~
+ShD  Doomguard greaves~
+Desc Doomguard greaves lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 17 -1 1 19 0 0
+ExDe doomguard greaves rare provenance~ Doomguard greaves, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893277002.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name doomstride sandals rare~
+ShD  Doomstride sandals~
+Desc Doomstride sandals lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 324 -1 -1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 17 -1 2 19 0 0
+Affect -1 17 -1 -3 17 0 0
+Affect -1 17 -1 2 18 0 0
+ExDe doomstride sandals rare provenance~ Doomstride sandals, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893277003.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name nightgrip gauntlets rare~
+ShD  Nightgrip gauntlets~
+Desc Nightgrip gauntlets lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 319 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 17 -1 2 18 0 0
+Affect -1 17 -1 16 13 0 0
+Affect -1 17 -1 1 5 0 0
+Affect -1 17 -1 1 1 0 0
+ExDe nightgrip gauntlets rare provenance~ Nightgrip gauntlets, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893278000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name oakbrace sleeves rare~
+ShD  Oakbrace sleeves~
+Desc Oakbrace sleeves lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 1 0 0 0
+Affect -1 17 -1 1 1 0 0
+Affect -1 17 -1 1 1 0 0
+ExDe oakbrace sleeves rare provenance~ Oakbrace sleeves, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893278001.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name ironmantle cape rare~
+ShD  Ironmantle, a cape~
+Desc Ironmantle, a cape lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 1 0 0 0
+Affect -1 17 -1 1 2 0 0
+Affect -1 17 -1 14 13 0 0
+Affect -1 17 -1 2 19 0 0
+ExDe ironmantle cape rare provenance~ Ironmantle, a cape, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893278002.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name bloodbinding girdle rare~
+ShD  Bloodbinding, a girdle~
+Desc Bloodbinding, a girdle lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 301 -1 1 0 0 0
+Affect -1 17 -1 1 19 0 0
+ExDe bloodbinding girdle rare provenance~ Bloodbinding, a girdle, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893278003.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name rimeband bracer rare~
+ShD  Rimeband, a bracer~
+Desc Rimeband, a bracer lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 317 -1 -3 0 0 0
+ExDe rimeband bracer rare provenance~ Rimeband, a bracer, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893279000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name ashcuff bracer rare~
+ShD  Ashcuff, a bracer~
+Desc Ashcuff, a bracer lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 1 0 0 0
+ExDe ashcuff bracer rare provenance~ Ashcuff, a bracer, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893279001.
 ~
 End
 
 #O
 Vnum 39833
 Nest 0
-Name stout signet magic~
-ShD  a Stout signet~
-Desc A Stout signet lies here.~
+Name grimcoil signet rare~
+ShD  Grimcoil, a signet~
+Desc Grimcoil, a signet lies here.~
 ExtF 64
-Wear 2
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 11 -1 8 13 0 0
-ExDe stout signet magic provenance~ a Stout signet, item level 11.
-Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797893079002.
+Val  2 2 2 2 0
+AffD 'socket' 324 -1 -1 0 0 0
+ExDe grimcoil signet rare provenance~ Grimcoil, a signet, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893279002.
 ~
 End
 
 #O
 Vnum 39833
 Nest 0
-Name warding signet bear magic~
-ShD  a Warding signet of the Bear~
-Desc A Warding signet of the Bear lies here.~
+Name wrathloop ring rare~
+ShD  Wrathloop, a ring~
+Desc Wrathloop, a ring lies here.~
 ExtF 64
-Wear 1
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Affect -1 11 -1 1 1 0 0
-Affect -1 11 -1 -1 17 0 0
-ExDe warding signet bear magic provenance~ a Warding signet of the Bear, item level 11.
-Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797893079003.
+Val  2 2 2 2 0
+AffD 'socket' 319 -1 1 0 0 0
+ExDe wrathloop ring rare provenance~ Wrathloop, a ring, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893279003.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name pendant magic~
-ShD  a pendant~
-Desc A pendant lies here.~
+Name embercharm pendant rare~
+ShD  Embercharm, a pendant~
+Desc Embercharm, a pendant lies here.~
 ExtF 64
-Wear 4
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-ExDe pendant magic provenance~ a pendant, item level 11.
-Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797893080000.
+Val  1 1 1 1 0
+AffD 'socket' 319 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe embercharm pendant rare provenance~ Embercharm, a pendant, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893280000.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name torc magic~
-ShD  a torc~
-Desc A torc lies here.~
+Name bonecharm amulet rare~
+ShD  Bonecharm, an amulet~
+Desc Bonecharm, an amulet lies here.~
 ExtF 64
-Wear 3
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-ExDe torc magic provenance~ a torc, item level 11.
-Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-21; serial 1797893080001.
+Val  3 3 3 3 0
+AffD 'socket' 305 -1 1 0 0 0
+ExDe bonecharm amulet rare provenance~ Bonecharm, an amulet, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-21; serial 1797893280001.
 ~
-End
-
-#O
-Vnum 30400
-Nest 0
-Wear -1
-Lev  2
-Cost 1000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30222
-Nest 0
-Wear -1
-Lev  6
-Cost 25000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30695
-Nest 0
-ShD  a bomb~
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-Val  1 0 0 0 0
-End
-
-#O
-Vnum 30543
-Nest 0
-ExtF 0
-Wear 17
-Lev  8
-Cost 800000
-Cond 99
-Repd 0
-End
-
-#O
-Vnum 30410
-Nest 0
-Wear -1
-Lev  12
-Cost 36450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30611
-Nest 0
-Wear -1
-Lev  8
-Cost 200000
-Cond 100
-Repd 0
-Spell 1 'cure serious'
-Spell 2 'cure serious'
-End
-
-#O
-Vnum 30658
-Nest 0
-Wear -1
-Lev  14
-Cost 9800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30712
-Nest 0
-Wear -1
-Lev  14
-Cost 9800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30657
-Nest 0
-Wear -1
-Lev  14
-Cost 9800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30349
-Nest 0
-Wear -1
-Lev  14
-Cost 9800000
-Cond 100
-Repd 0
-Affect -1 14 -1 -1 2 0 0
-End
-
-#O
-Vnum 30583
-Nest 0
-Wear -1
-Lev  14
-Cost 11760000
-Cond 100
-Repd 0
-Affect -1 14 -1 1 5 0 0
-Affect -1 14 -1 -10 13 0 0
-End
-
-#O
-Vnum 30592
-Nest 0
-Wear -1
-Lev  14
-Cost 9800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30401
-Nest 0
-Wear -1
-Lev  8
-Cost 2000000
-Cond 100
-Repd 0
 End
 
 #STASH
