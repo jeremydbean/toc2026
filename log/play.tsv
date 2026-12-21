@@ -39200,3 +39200,33 @@
 1797854520	cmd	DaBotTwo	51	2404	dresden_xmas.are	standing	65	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
 1797854522	cmd	DaBotTwo	51	2401	dresden_xmas.are	standing	65	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
 1797854523	cmd	DaBotTwo	51	4649	dresden_xmas.are	standing	65	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797854525	area	DaBotTwo	51	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1797854525	cmd	DaBotTwo	51	39800	dungeon.are	standing	65	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797854526	cmd	DaBotTwo	51	39800	dungeon.are	standing	65	0	-	cast	'identify' 'ironbinding belt'	Identifying it awakens a hidden power: +24 hp. // Ironbinding, a belt // Rare Armor                             Waist	-	+
+1797854535	cmd	DaBotTwo	51	40037	dungeon.are	standing	64	0	-	dungeon	return	You step back through your portal. // A treacherous passage //   The ceiling drops so low here that you must stoop.  Pale fungus glows	-	+
+1797854536	cmd	DaBotTwo	51	40037	dungeon.are	standing	64	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 51 (6/19 cleared), 210 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797854536	cmd	DaBotTwo	51	40037	dungeon.are	standing	64	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797854538	got	DaBotTwo	51	40037	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797854538	cmd	DaBotTwo	51	40037	dungeon.are	standing	64	0	-	get	key	You get a tarnished vault key.	-	-
+1797854539	got	DaBotTwo	51	40037	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1797854539	cmd	DaBotTwo	51	40037	dungeon.are	standing	64	0	-	get	all	You get a tattered dungeon map.	-	-
+1797854541	cmd	DaBotTwo	51	40038	dungeon.are	standing	64	0	-	north		You choke and gag on noxious fumes that fill the air. // A cave of dripping stone //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes	-	+
+1797854542	cmd	DaBotTwo	51	40038	dungeon.are	standing	64	0	-	kill	foe	An iron golem dodges your attack. // Your slash decimates An iron golem! // An iron golem dodges your attack.	-	-
+1797854545	cmd	DaBotTwo	51	40038	dungeon.are	fighting	62	0	fight	headsman		An iron golem is not weak enough yet for the headsman's blow.	-	-
+1797854547	cmd	DaBotTwo	51	40038	dungeon.are	fighting	62	0	fight	sweep		You sweep your weapon round at every foe! // An iron golem dodges your attack.	-	-
+1797854552	cmd	DaBotTwo	51	40038	dungeon.are	fighting	60	0	fight	kick		Your kick misses An iron golem.	-	-
+1797854555	cmd	DaBotTwo	51	40038	dungeon.are	fighting	57	0	fight	kick		Your kick wounds An iron golem.	-	-
+1797854558	cmd	DaBotTwo	51	40038	dungeon.are	fighting	57	0	fight	headsman		An iron golem is not weak enough yet for the headsman's blow.	-	-
+1797854559	cmd	DaBotTwo	51	40038	dungeon.are	fighting	57	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses An iron golem.	-	-
+1797854565	cmd	DaBotTwo	51	40038	dungeon.are	fighting	54	0	fight	kick		Your kick grazes An iron golem.	-	-
+1797854568	cmd	DaBotTwo	51	40038	dungeon.are	fighting	54	0	fight	kick		Your kick scratches An iron golem.	-	-
+1797854571	got	DaBotTwo	51	40038	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of An iron golem
+1797854571	coin	DaBotTwo	51	40038	dungeon.are	+1	loot	autoloot	corpse of An iron golem	8856199705
+1797854571	coin	DaBotTwo	51	40038	dungeon.are	+98	loot	headsman	corpse of An iron golem	8856199803
+1797854571	cmd	DaBotTwo	51	40038	dungeon.are	fighting	55	1	fight	headsman		You raise your weapon high over An iron golem... // Your headsman's blow === OBLITERATES === An iron golem! // An iron golem is DEAD!!	-	+
+1797854574	cmd	DaBotTwo	51	40038	dungeon.are	standing	55	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 51 (7/19 cleared), 209 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797854574	cmd	DaBotTwo	51	40039	dungeon.are	standing	55	0	-	north		A low winding tunnel //   Veins of pale quartz catch what little light there is.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797854574	cmd	DaBotTwo	51	40039	dungeon.are	standing	55	0	-	north		Alas, you cannot go that way.	-	-
+1797854575	cmd	DaBotTwo	51	40039	dungeon.are	standing	55	0	-	kill	foe	Your slash misses a giant spider. // Your slash misses a giant spider. // Your slash ^^^ DESTROYS ^^^ a giant spider!	-	+
+1797854578	cmd	DaBotTwo	51	40039	dungeon.are	fighting	53	0	fight	sweep		You sweep your weapon round at every foe! // A giant spider parries your attack.	-	-
+1797854584	cmd	DaBotTwo	51	40039	dungeon.are	fighting	55	0	fight	kick		Your kick scratches a giant spider.	-	-
