@@ -36998,3 +36998,44 @@
 1797846592	cmd	DaBotTwo	45	40062	dungeon.are	standing	74	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 45 (1/16 cleared), 208 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3195 experience, 203 quest points.	-	+
 1797846592	skill	DaBotTwo	45	40062	dungeon.are	identify	76	77	success	cast
 1797846592	cmd	DaBotTwo	45	40062	dungeon.are	standing	74	0	-	cast	'identify' 'irongrip gloves'	Identifying it awakens a hidden power: +2 hit roll. // Irongrip gloves // Rare Armor                             Hands	-	+
+1797846598	cmd	DaBotTwo	45	40062	dungeon.are	standing	74	0	-	compare	'irongrip gloves'	A) Irongrip gloves -- Rare, item level 45 // B) gloves of Draga -- Magic, item level 26 (worn) //                        A            B	-	+
+1797846598	cmd	DaBotTwo	45	40066	dungeon.are	standing	74	0	-	east		A narrow bridge over nothing //   A whisper repeats your last words back to you, slightly wrong.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797846600	cmd	DaBotTwo	45	40070	dungeon.are	standing	74	0	-	east		A gallery of frozen light //   Something vast moves in the black beyond the edge, and is gone.  The air // tastes of metal and of nothing, both at once.	-	+
+1797846601	cmd	DaBotTwo	45	40070	dungeon.are	standing	74	0	-	cast	'flamestrike' foe	You lost your concentration. // You parry The lich-queen's attack.	-	-
+1797846604	cmd	DaBotTwo	45	40070	dungeon.are	fighting	74	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** The lich-queen!	-	-
+1797846607	cmd	DaBotTwo	45	40070	dungeon.are	fighting	74	0	fight	cast	'flamestrike'	Your flamestrike maims The lich-queen!	-	-
+1797846609	cmd	DaBotTwo	45	40070	dungeon.are	fighting	74	0	fight	cast	'flamestrike'	Your flamestrike MANGLES The lich-queen!	-	-
+1797846612	cmd	DaBotTwo	45	40070	dungeon.are	fighting	75	0	fight	cast	'flamestrike'	Your flamestrike hits The lich-queen.	-	-
+1797846616	cmd	DaBotTwo	45	40070	dungeon.are	fighting	75	0	fight	cast	'flamestrike'	Your flamestrike mauls The lich-queen.	-	-
+1797846619	cmd	DaBotTwo	45	40070	dungeon.are	fighting	75	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES The lich-queen!	-	-
+1797846619	got	DaBotTwo	45	40070	dungeon.are	39837	a draught of deep healing	potion	45	344385	autoloot	corpse of The lich-queen
+1797846619	coin	DaBotTwo	45	40070	dungeon.are	+1	loot	autoloot	corpse of The lich-queen	8819928756
+1797846619	coin	DaBotTwo	45	40070	dungeon.are	+86	loot	(violence)	corpse of The lich-queen	8819928842
+1797846622	cmd	DaBotTwo	45	40070	dungeon.are	standing	73	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 45 (2/16 cleared), 207 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3295 experience, 203 quest points.	-	+
+1797846622	cmd	DaBotTwo	45	40076	dungeon.are	standing	73	0	-	north		A spiral of hanging stones //   Pale lines of frost trace patterns no hand made on every surface. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797846622	cmd	DaBotTwo	45	40076	dungeon.are	standing	73	0	-	north		The daemon lunges into your path before you can get away! // The daemon's wrath decimates you!	-	-
+1797846623	cmd	DaBotTwo	45	40076	dungeon.are	fighting	68	0	fight	cast	'flamestrike'	Your flamestrike hits the daemon.	-	-
+1797846627	cmd	DaBotTwo	45	40076	dungeon.are	fighting	66	0	fight	cast	'flamestrike'	Your flamestrike wounds the daemon.	-	-
+1797846630	cmd	DaBotTwo	45	40076	dungeon.are	fighting	63	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ the daemon!	-	-
+1797846633	cmd	DaBotTwo	45	40076	dungeon.are	fighting	64	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES the daemon!	-	-
+1797846636	cmd	DaBotTwo	45	40076	dungeon.are	fighting	64	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ the daemon!	-	-
+1797846638	coin	DaBotTwo	45	40076	dungeon.are	+1	loot	autoloot	corpse of the daemon	8819928843
+1797846638	coin	DaBotTwo	45	40076	dungeon.are	+88	loot	(violence)	corpse of the daemon	8819928931
+1797846639	cmd	DaBotTwo	45	40076	dungeon.are	standing	64	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 45 (3/16 cleared), 207 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3412 experience, 203 quest points.	-	+
+1797846639	cmd	DaBotTwo	45	40078	dungeon.are	standing	64	0	-	north		A chamber of silent bells //   Your shadow stretches the wrong way, toward nothing.  Shards of rock hang // in the air, turning slowly, never falling.	-	+
+1797846640	cmd	DaBotTwo	45	40078	dungeon.are	standing	64	0	-	cast	'flamestrike' foe	You lost your concentration. // You block the guardian's attack with your shield.	-	-
+1797846642	cmd	DaBotTwo	45	40078	dungeon.are	fighting	65	0	fight	cast	'flamestrike'	Your flamestrike wounds the guardian.	-	-
+1797846645	cmd	DaBotTwo	45	40078	dungeon.are	fighting	65	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ the guardian!	-	-
+1797846648	cmd	DaBotTwo	45	40078	dungeon.are	fighting	65	0	fight	cast	'flamestrike'	Your flamestrike decimates the guardian!	-	-
+1797846651	cmd	DaBotTwo	45	40078	dungeon.are	fighting	65	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ the guardian!	-	-
+1797846654	level	DaBotTwo	46	40078	dungeon.are	45	46	W	2	92026	1500	cast
+1797846654	got	DaBotTwo	46	40078	dungeon.are	39837	a draught of deep mana	potion	46	352038	autoloot	corpse of the guardian
+1797846654	coin	DaBotTwo	46	40078	dungeon.are	+1	loot	autoloot	corpse of the guardian	8819928932
+1797846654	coin	DaBotTwo	46	40078	dungeon.are	+84	loot	cast	corpse of the guardian	8819929016
+1797846654	cmd	DaBotTwo	46	40078	dungeon.are	fighting	66	62	fight	cast	'flamestrike'	Your flamestrike decimates the guardian! // The guardian is DEAD!! // You receive 100 experience points.	-	+
+1797846657	cmd	DaBotTwo	46	40078	dungeon.are	standing	65	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 45 (4/16 cleared), 207 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3512 experience, 203 quest points.	-	+
+1797846657	cmd	DaBotTwo	46	40078	dungeon.are	standing	65	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797846658	cmd	DaBotTwo	46	40078	dungeon.are	standing	65	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      79%   // cause light         79%  cause serious       79%  cure critical       75%  	-	+
+1797846658	cmd	DaBotTwo	46	40076	dungeon.are	standing	65	0	-	south		A spiral of hanging stones //   Pale lines of frost trace patterns no hand made on every surface. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1797846658	cmd	DaBotTwo	46	40070	dungeon.are	standing	65	0	-	south		A gallery of frozen light //   Something vast moves in the black beyond the edge, and is gone.  The air // tastes of metal and of nothing, both at once.	-	+
+1797846659	cmd	DaBotTwo	46	40066	dungeon.are	standing	65	0	-	west		A narrow bridge over nothing //   A whisper repeats your last words back to you, slightly wrong.  Light // bends around the corners of the room and pools on the ceiling.	-	+
