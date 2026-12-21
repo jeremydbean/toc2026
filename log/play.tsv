@@ -41992,3 +41992,16 @@
 1797864771	cmd	DaBotTwo	52	40272	dungeon.are	fighting	70	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797864776	cmd	DaBotTwo	52	40272	dungeon.are	fighting	70	0	fight	headsman		A Dwarven Guard is not weak enough yet for the headsman's blow.	-	-
 1797864784	cmd	DaBotTwo	52	40272	dungeon.are	fighting	72	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
+1797864786	coin	DaBotTwo	52	40272	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Guard	9027584843
+1797864786	coin	DaBotTwo	52	40272	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Guard	9027584943
+1797864787	cmd	DaBotTwo	52	40272	dungeon.are	standing	72	0	-	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ A Dwarven Miner!	-	-
+1797864792	cmd	DaBotTwo	52	40272	dungeon.are	fighting	73	0	fight	dungeon		The Anvil Deeps, floor 4 of 4 at level 52 (4/21 cleared), 206 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This run: +0.3 levels (cap 0), 4978 experience, 97 quest poin	-	+
+1797864792	coin	DaBotTwo	52	40272	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	9027584944
+1797864792	coin	DaBotTwo	52	40272	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	9027585044
+1797864793	cmd	DaBotTwo	52	40272	dungeon.are	standing	73	0	-	headsman		Headsman's blow on whom?	-	-
+1797864793	cmd	DaBotTwo	52	40272	dungeon.are	standing	73	0	-	dungeon		The Anvil Deeps, floor 4 of 4 at level 52 (4/21 cleared), 206 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This run: +0.3 levels (cap 0), 4978 experience, 97 quest poin	-	+
+1797864793	item	DaBotTwo	52	40272	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797864793	item	DaBotTwo	52	40272	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=37 cond=100 inside=0	dungeon
+1797864793	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797864793	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797864798	cmd	DaBotTwo	52	39800	dungeon.are	standing	73	0	-	sleep		You go to sleep.	-	-
