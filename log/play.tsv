@@ -53396,3 +53396,32 @@
 1797889970	cmd	DaBotTwo	31	40019	dungeon.are	fighting	85	0	fight	kick		Your kick hits the zombie.	-	-
 1797889974	cmd	DaBotTwo	31	40019	dungeon.are	fighting	84	0	fight	kick		Your kick misses the zombie.	-	-
 1797889977	cmd	DaBotTwo	31	40019	dungeon.are	fighting	84	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1797889980	cmd	DaBotTwo	31	40019	dungeon.are	fighting	85	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797889983	cmd	DaBotTwo	31	40019	dungeon.are	fighting	85	0	fight	kick		Your kick injures the zombie.	-	-
+1797889984	coin	DaBotTwo	31	40019	dungeon.are	+1	loot	autoloot	corpse of the zombie	9424940690
+1797889984	coin	DaBotTwo	31	40019	dungeon.are	+60	loot	(violence)	corpse of the zombie	9424940750
+1797889986	cmd	DaBotTwo	31	40019	dungeon.are	standing	85	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 30 (16/23 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1600 experience, 0 quest points.	-	+
+1797889986	cmd	DaBotTwo	31	40020	dungeon.are	standing	85	0	-	east		A cave of glowing caps //   The air is warm and wet, thick with a sweet, rotten smell.  Pale threads // of fungus web the walls and creak softly when touched.	-	+
+1797889987	cmd	DaBotTwo	31	40020	dungeon.are	standing	85	0	-	east		A duergar mercenary lunges into your path before you can get away! // You parry a duergar mercenary's attack.	-	-
+1797889988	cmd	DaBotTwo	31	40020	dungeon.are	fighting	86	0	fight	kick		Your kick grazes a duergar mercenary.	-	-
+1797889991	cmd	DaBotTwo	31	40020	dungeon.are	fighting	87	0	fight	kick		Your kick injures a duergar mercenary.	-	-
+1797889994	cmd	DaBotTwo	31	40020	dungeon.are	fighting	87	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797889998	cmd	DaBotTwo	31	40020	dungeon.are	fighting	87	0	fight	kick		Your kick mauls a duergar mercenary.	-	-
+1797889999	coin	DaBotTwo	31	40020	dungeon.are	+1	loot	autoloot	corpse of a duergar mercenary	9424940751
+1797889999	coin	DaBotTwo	31	40020	dungeon.are	+58	loot	(violence)	corpse of a duergar mercenary	9424940809
+1797890001	cmd	DaBotTwo	31	40020	dungeon.are	standing	87	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 30 (17/23 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1700 experience, 0 quest points.	-	+
+1797890001	cmd	DaBotTwo	31	40021	dungeon.are	standing	87	0	-	east		A chamber of puffball heaps //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797890001	cmd	DaBotTwo	31	40021	dungeon.are	standing	87	0	-	kill	foe	Your slash maims a giant snail! // A giant snail dodges your attack. // Your slash scratches a giant snail.	-	-
+1797890004	cmd	DaBotTwo	31	40021	dungeon.are	fighting	88	0	fight	kick		Your kick grazes a giant snail.	-	-
+1797890007	cmd	DaBotTwo	31	40021	dungeon.are	fighting	88	0	fight	kick		Your kick scratches a giant snail.	-	-
+1797890009	cmd	DaBotTwo	31	40021	dungeon.are	fighting	88	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797890012	cmd	DaBotTwo	31	40021	dungeon.are	fighting	88	0	fight	kick		Your kick decimates a giant snail!	-	-
+1797890015	cmd	DaBotTwo	31	40021	dungeon.are	fighting	88	0	fight	kick		Your kick scratches a giant snail.	-	-
+1797890019	cmd	DaBotTwo	31	40021	dungeon.are	fighting	88	0	fight	kick		Your kick hits a giant snail.	-	-
+1797890020	got	DaBotTwo	31	40021	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of a giant snail
+1797890020	coin	DaBotTwo	31	40021	dungeon.are	+1	loot	autoloot	corpse of a giant snail	9424940810
+1797890020	coin	DaBotTwo	31	40021	dungeon.are	+58	loot	(violence)	corpse of a giant snail	9424940868
+1797890022	cmd	DaBotTwo	31	40021	dungeon.are	standing	90	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 30 (18/24 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1800 experience, 0 quest points.	-	+
+1797890022	cmd	DaBotTwo	31	40022	dungeon.are	standing	90	0	-	east		A hall of shelf fungus //   Puffballs the size of barrels lean against each other, ready to burst. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797890022	cmd	DaBotTwo	31	40022	dungeon.are	standing	90	0	-	east		The giant zombie lunges into your path before you can get away! // The giant zombie's crush wounds you.	-	-
+1797890023	cmd	DaBotTwo	31	40022	dungeon.are	fighting	87	0	fight	cast	'icicle'	Your icicle MUTILATES the giant zombie!	-	-
