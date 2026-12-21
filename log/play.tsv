@@ -57246,3 +57246,16 @@
 1797817416	cmd	DaBotTwo	12	40163	dungeon.are	standing	56	0	-	kill	foe	The zombie dodges your attack. // Your slash grazes the zombie. // Your slash hits the zombie.	-	+
 1797817419	cmd	DaBotTwo	12	40163	dungeon.are	fighting	56	0	fight	kick		Your kick hits the zombie.	-	-
 1797817422	cmd	DaBotTwo	12	40163	dungeon.are	fighting	57	0	fight	kick		Your kick scratches the zombie.	-	-
+1797817425	cmd	DaBotTwo	12	40163	dungeon.are	fighting	57	0	fight	kick		Your kick grazes the zombie.	-	-
+1797817427	cmd	DaBotTwo	12	40163	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the zombie.	-	-
+1797817430	coin	DaBotTwo	12	40163	dungeon.are	+1	loot	autoloot	corpse of the zombie	8724822101
+1797817430	coin	DaBotTwo	12	40163	dungeon.are	+24	loot	kick	corpse of the zombie	8724822125
+1797817430	cmd	DaBotTwo	12	40163	dungeon.are	fighting	56	1	fight	kick		Your kick grazes the zombie. // The zombie is DEAD!! // You receive 121 experience points.	-	+
+1797817433	cmd	DaBotTwo	12	40163	dungeon.are	standing	56	0	-	dungeon		The Gloamcap Hollows, floor 1 of 4 at level 12 (2/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 221 experience, 0 quest points.	-	+
+1797817433	cmd	DaBotTwo	12	40163	dungeon.are	standing	56	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797817434	cmd	DaBotTwo	12	40164	dungeon.are	standing	56	0	-	east		A sunken mushroom grove //   Pale threads of fungus web the walls and creak softly when touched.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797817434	cmd	DaBotTwo	12	40165	dungeon.are	standing	56	0	-	east		A forest of pale stalks //   Shelf fungus juts from the rock in tiers like the steps of a stair.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797817435	cmd	DaBotTwo	12	40165	dungeon.are	standing	46	0	-	kill	foe	Your slash grazes the troll. // Your slash grazes the troll. // Your slash hits the troll.	-	-
+1797817438	cmd	DaBotTwo	12	40165	dungeon.are	fighting	46	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797817439	cmd	DaBotTwo	12	40165	dungeon.are	fighting	77	0	fight	kick		Your kick scratches the troll.	-	-
+1797817442	cmd	DaBotTwo	12	40165	dungeon.are	fighting	77	0	fight	kick		Your kick scratches the troll.	-	-
