@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797833243
+LogO 1797833284
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 39
 Tru  70
-Plyd 232023
+Plyd 232064
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,7 +85,7 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 6
 DMastery void 4
-HMV  686 964 1248 2306 232 688
+HMV  590 964 1032 2306 221 688
 NewGold 48
 NewPlat 8781
 NewCopp 2257
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797833243
+LastOut  1797833284
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 8424
-Exp  79943
+Exp  79947
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -269,7 +269,7 @@ Sk 75 'detect good'
 Sk 75 'dispel evil'
 Sk 75 'dispel good'
 Sk 1 'energy drain'
-Sk 82 'flamestrike'
+Sk 83 'flamestrike'
 Sk 75 'heal'
 Sk 1 'holy word'
 Sk 75 'identify'
@@ -321,12 +321,12 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'luck'  39   5   2  26          0          0
-AffD 'bless'  38  39  -4  24          0          0
-AffD 'bless'  35  39   4  18          0          0
-AffD 'haste'  33  38   2   2    2097152          0
-AffD 'sanctuary'   0  38   0   0        128          0
-AffD 'sanctuary'   0  38   0   0        128          0
+AffD 'luck'  39   4   2  26          0          0
+AffD 'bless'  38  38  -4  24          0          0
+AffD 'bless'  35  38   4  18          0          0
+AffD 'haste'  33  37   2   2    2097152          0
+AffD 'sanctuary'   0  37   0   0        128          0
+AffD 'sanctuary'   0  37   0   0        128          0
 End
 
 #O
@@ -1095,7 +1095,7 @@ ExtF 64
 Wear 3
 Lev  7
 Cost 1428
-Cond 97
+Cond 94
 Repd 1
 Val  2 2 2 2 0
 AffD 'socket' 12 -1 1 1 0 0
@@ -1506,7 +1506,7 @@ ExtF 64
 Wear 7
 Lev  13
 Cost 132704
-Cond 100
+Cond 99
 Repd 0
 Val  1 1 1 1 0
 Affect -1 13 -1 1 19 0 0
