@@ -37152,3 +37152,12 @@
 1797846835	cmd	DaBotTwo	46	40061	dungeon.are	standing	91	0	-	kill	foe	The guardian parries your attack. // Your slash MASSACRES the guardian! // The guardian parries your attack.	-	+
 1797846838	cmd	DaBotTwo	46	40061	dungeon.are	fighting	89	0	fight	headsman		The guardian is not weak enough yet for the headsman's blow.	-	-
 1797846840	cmd	DaBotTwo	46	40061	dungeon.are	fighting	89	0	fight	sweep		You sweep your weapon round at every foe! // The guardian dodges your attack.	-	-
+1797846846	cmd	DaBotTwo	46	40061	dungeon.are	fighting	87	0	fight	kick		Your kick hits the guardian.	-	-
+1797846848	cmd	DaBotTwo	46	40061	dungeon.are	fighting	87	0	fight	kick		Your kick mauls the guardian.	-	-
+1797846851	coin	DaBotTwo	46	40061	dungeon.are	+1	loot	autoloot	corpse of the guardian	8824049543
+1797846851	coin	DaBotTwo	46	40061	dungeon.are	+86	loot	headsman	corpse of the guardian	8824049629
+1797846851	cmd	DaBotTwo	46	40061	dungeon.are	fighting	88	1	fight	headsman		You raise your weapon high over the guardian... // Your headsman's blow ^^^ DESTROYS ^^^ the guardian! // The guardian is DEAD!!	-	+
+1797846854	cmd	DaBotTwo	46	40061	dungeon.are	standing	88	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 45 (11/16 cleared), 203 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4229 experience, 203 quest points.	-	+
+1797846854	cmd	DaBotTwo	46	40065	dungeon.are	standing	88	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // A chamber with no walls	-	+
+1797846855	cmd	DaBotTwo	46	40065	dungeon.are	standing	87	0	-	kill	foe	Your slash MUTILATES the guardian! // Your slash MASSACRES the guardian! // The guardian dodges your attack.	-	-
+1797846857	cmd	DaBotTwo	46	40065	dungeon.are	fighting	88	0	fight	cast	'cause serious'	Your spell decimates the guardian!	-	-
