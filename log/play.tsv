@@ -59757,3 +59757,28 @@
 1797820934	cmd	DaBotTwo	21	40223	dungeon.are	standing	61	0	-	wear	'sandals valhalla'	You do not have that item.	-	-
 1797820934	cmd	DaBotTwo	21	40223	dungeon.are	standing	61	0	-	kill	foe	Your slash mauls A mummy. // Your slash wounds A mummy. // Your slash mauls A mummy.	-	-
 1797820937	cmd	DaBotTwo	21	40223	dungeon.are	fighting	59	0	fight	kick		Your kick misses A mummy.	-	-
+1797820940	cmd	DaBotTwo	21	40223	dungeon.are	fighting	58	0	fight	kick		Your kick injures A mummy.	-	-
+1797820943	cmd	DaBotTwo	21	40223	dungeon.are	fighting	58	0	fight	kick		Your kick wounds A mummy.	-	-
+1797820945	cmd	DaBotTwo	21	40223	dungeon.are	fighting	58	0	fight	kick		Your kick injures A mummy.	-	-
+1797820948	cmd	DaBotTwo	21	40223	dungeon.are	fighting	56	0	fight	kick		Your kick scratches A mummy.	-	-
+1797820951	cmd	DaBotTwo	21	40223	dungeon.are	fighting	56	0	fight	kick		Your kick misses A mummy.	-	-
+1797820955	cmd	DaBotTwo	21	40223	dungeon.are	fighting	55	0	fight	kick		Your kick misses A mummy.	-	-
+1797820956	got	DaBotTwo	21	40223	dungeon.are	39832	a Battleworn cuff	armor	21	214368	autoloot	corpse of A mummy
+1797820956	coin	DaBotTwo	21	40223	dungeon.are	+1	loot	autoloot	corpse of A mummy	8730200668
+1797820956	coin	DaBotTwo	21	40223	dungeon.are	+42	loot	(violence)	corpse of A mummy	8730200710
+1797820958	cmd	DaBotTwo	21	40223	dungeon.are	standing	54	0	-	dungeon		The Sunken Sanctum of Itzal, floor 3 of 4 at level 21 (4/25 cleared), 225 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797820958	cmd	DaBotTwo	21	40223	dungeon.are	standing	54	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797820959	cmd	DaBotTwo	21	40223	dungeon.are	standing	86	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797820961	cmd	DaBotTwo	21	40224	dungeon.are	standing	86	0	-	east		A sunken offering pool //   The stones here are carved with a calendar that ends in a picture of // fangs.  Old offering bowls are stacked by the wall, stained dark at the	-	+
+1797820963	cmd	DaBotTwo	21	40224	dungeon.are	standing	86	0	-	kill	foe	Your slash wounds a roc. // Your slash mauls a roc. // Your slash grazes a roc.	-	+
+1797820965	cmd	DaBotTwo	21	40224	dungeon.are	fighting	86	0	fight	kick		Your kick hits a roc.	-	-
+1797820968	cmd	DaBotTwo	21	40224	dungeon.are	fighting	86	0	fight	kick		Your kick misses a roc.	-	-
+1797820971	cmd	DaBotTwo	21	40224	dungeon.are	fighting	86	0	fight	kick		Your kick grazes a roc.	-	-
+1797820971	coin	DaBotTwo	21	40224	dungeon.are	+1	loot	autoloot	corpse of a roc	8730200711
+1797820971	coin	DaBotTwo	21	40224	dungeon.are	+34	loot	(violence)	corpse of a roc	8730200745
+1797820974	cmd	DaBotTwo	21	40224	dungeon.are	standing	86	0	-	dungeon		The Sunken Sanctum of Itzal, floor 3 of 4 at level 21 (5/25 cleared), 224 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797820974	cmd	DaBotTwo	21	40225	dungeon.are	standing	86	0	-	east		A hall of painted pillars //   Water drips everywhere and runs down the steps in little green streams. // Roots as thick as a man have split the floor stones apart.	-	+
+1797820974	cmd	DaBotTwo	21	40226	dungeon.are	standing	86	0	-	east		A corridor of loose flagstones //   Thick vines hang from the ceiling, and some of them are moving.  A // snake's shed skin, longer than a rope, lies coiled in the corner.  Some	-	+
+1797820976	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1797820979	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	compare	'battleworn cuff'	A) a Battleworn cuff -- Junk, item level 21 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
+1797820980	cmd	DaBotTwo	21	39800	dungeon.are	standing	86	0	-	compare	'frayed sleeves'	A) Frayed sleeves -- Junk, item level 21 // B) sleeves of the Oak -- Magic, item level 20 (worn) //                        A            B	-	+
