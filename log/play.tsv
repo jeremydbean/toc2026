@@ -55076,3 +55076,18 @@
 1797813502	cmd	DaBotTwo	4	39800	dungeon.are	standing	79	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797813502	area	DaBotTwo	4	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	299	walkto
 1797813506	spotted	DaBotTwo	4	4207	dresden_xmas.are	1350	herb	51	a piece of kelp	25461	5	scatter	arrive
+1797813507	passed	DaBotTwo	4	4208	dresden_xmas.are	1350	herb	51	a piece of kelp	25462	1	5	scatter	4207	left
+1797813508	coin	DaBotTwo	4	4208	dresden_xmas.are	-750000	spent	heal	-	8724294134
+1797813508	cmd	DaBotTwo	4	4208	dresden_xmas.are	standing	79	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797813512	area	Alaric	57	2497	dresden_xmas.are	-	dresden_xmas.are	-1	login
+1797813512	cmd	DaBotTwo	4	4207	dresden_xmas.are	standing	79	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797813512	refused	Alaric	57	2497	dresden_xmas.are	standing	100	2	-	(unknown)		Huh?	refusal:unknown-command	-
+1797813513	refused	Alaric	57	2497	dresden_xmas.are	standing	100	1	-	(unknown)		Huh?	refusal:unknown-command	-
+1797813513	cmd	DaBotTwo	4	4202	dresden_xmas.are	standing	79	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797813514	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [ 4 Human   W/C   ] DaBotTwo is da' dungeon testing bot. [*AFK*] // Players found: 2	-	-
+1797813515	cmd	DaBotTwo	4	4201	dresden_xmas.are	standing	79	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797813516	cmd	DaBotTwo	4	2427	dresden_xmas.are	standing	79	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797813517	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=530/1083 align=975 exp=252749 coin=128334204 bank=34798613834 qp=4202 prac=29 train=76 stash=93/350 remorts=3
+1797813517	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   329 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797813517	cmd	DaBotTwo	4	2404	dresden_xmas.are	standing	79	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797813519	cmd	DaBotTwo	4	2401	dresden_xmas.are	standing	79	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
