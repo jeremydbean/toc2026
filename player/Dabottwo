@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797826564
+LogO 1797826628
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 34
 Tru  70
-Plyd 225344
+Plyd 225408
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,12 +69,12 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 56 451 34
-MeleeRatio 1573 451
+SkillDamage 55 452 34
+MeleeRatio 1607 452
 Scro 22
 Room 39800
 Dungeon 175 1797825987 20807 760 577
-DRenown 1520 1520 0 20808 147 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
+DRenown 1524 1524 0 20808 151 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
 DMastery bandit 4
 DMastery frost 4
@@ -85,10 +85,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 5
 DMastery void 4
-HMV  677 886 1877 2039 119 648
+HMV  574 886 1881 2039 45 648
 NewGold 56
 NewPlat 8769
-NewCopp 129
+NewCopp 197
 NewSilv 26
 BankCP 0
 IntTime 1797820858
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3367
+AchKills 3368
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -178,7 +178,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 43
 AchCount dungeon-runs 43
-AchCount dungeon-floors 115
+AchCount dungeon-floors 116
 AchCount dungeon-bosses 43
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 2
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797826564
+LastOut  1797826628
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -199,8 +199,8 @@ SesKill  250
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 7711
-Exp  69472
+QuestPnts 7850
+Exp  69682
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -317,11 +317,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'poison'  32   0   0   0          0          0
-AffD 'haste'  25  39   4   2    2097152          0
-AffD 'sanctuary'  22  39   0   0        128          0
-AffD 'haste'  18  39   2   2    2097152          0
-AffD 'sanctuary'   0  39   0   0        128          0
+AffD 'haste'  24  38   4   2    2097152          0
+AffD 'sanctuary'  22  38   0   0        128          0
+AffD 'haste'  18  38   2   2    2097152          0
+AffD 'sanctuary'   0  38   0   0        128          0
 End
 
 #O
@@ -2616,6 +2615,35 @@ ExDe halberd draga magic provenance~ a halberd of Draga, item level 34.
 Quality: magic; made for a warrior.
 Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797826528000.
 ~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sturdy girdle common~
+ShD  a Sturdy girdle~
+Desc A Sturdy girdle lies here.~
+Wear -1
+Lev  34
+Cost 520404
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy girdle common provenance~ a Sturdy girdle, item level 34.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797826615000.
+~
+End
+
+#O
+Vnum 39912
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
 End
 
 #STASH
