@@ -56023,3 +56023,10 @@
 1797893484	laid	-	0	0	-	1068	component	78	a vial of demons blood	5841	mid_ruin.are	scatter
 1797893623	laid	-	0	0	-	1069	component	87	a vial of grey ooze	7536	astral.are	scatter
 1797893628	cmd	DaBotTwo	17	30438	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797893629	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	kill	darknut	A red darknut parries your attack. // A red darknut dodges your attack. // A red darknut parries your attack.	-	-
+1797893632	cmd	DaBotTwo	17	30438	hyrule.are	fighting	100	0	fight	kick		Your kick misses a red darknut.	-	-
+1797893635	cmd	DaBotTwo	17	30438	hyrule.are	fighting	89	0	fight	kick		Your kick scratches a red darknut.	-	-
+1797893637	skill	DaBotTwo	17	30438	hyrule.are	kick	78	79	success	kick
+1797893637	cmd	DaBotTwo	17	30438	hyrule.are	fighting	89	0	fight	kick		Your kick scratches a red darknut. // You have become better at kick!	-	-
+1797893641	cmd	DaBotTwo	17	30438	hyrule.are	fighting	89	0	fight	kick		Your kick grazes a red darknut.	-	-
+1797893644	cmd	DaBotTwo	17	30438	hyrule.are	fighting	82	0	fight	kick		Your kick scratches a red darknut.	-	-
