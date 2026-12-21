@@ -51192,3 +51192,45 @@
 1797884062	cmd	DaBotTwo	24	39800	dungeon.are	standing	78	0	-	compare	'sturdy sabatons'	A) Sturdy sabatons -- Common, item level 22 // B) Ashtread sandals -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
 1797884063	cmd	DaBotTwo	24	39800	dungeon.are	standing	78	0	-	compare	'rimestride sabatons'	A) Rimestride sabatons -- Rare, item level 23 (+1 hidden) // B) Ashtread sandals -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
 1797884065	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	cast	'identify' 'runebrace mahn-tor'	Identifying it awakens a hidden power: +2 hit roll. // Runebrace of Mahn-Tor // Epic Armor                              Arms	-	+
+1797884074	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'fine amulet'	A) a Fine amulet -- Common, item level 23 // B) Mirecharm, a pendant -- Rare, item level 17 (worn) //                        A            B	-	+
+1797884074	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'battleworn gauntlets'	A) Battleworn gauntlets -- Junk, item level 23 // B) Thorngrip gauntlets -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797884075	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'fine legguards'	A) Fine legguards -- Common, item level 23 // B) Gloomguard legguards -- Rare, item level 22 (worn) (+1 hidden) //                        A            B	-	+
+1797884075	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'sound cuff'	A) a Sound cuff -- Common, item level 22 // B) Grimcuff, an armband -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797884075	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'sound ring'	A) a Sound ring -- Common, item level 22 // B) Gloomloop, a ring -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797884077	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'keen gauntlets boar'	A) Keen gauntlets of the Boar -- Magic, item level 22 // B) Thorngrip gauntlets -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797884079	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'sound girdle'	A) a Sound girdle -- Common, item level 22 // B) Ironbinding of Draga -- Epic, item level 21 (worn) //                        A            B	-	+
+1797884080	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'fine kite shield'	A) a Fine kite shield -- Common, item level 22 // B) a shield of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
+1797884082	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'rusted cuff'	A) a Rusted cuff -- Junk, item level 22 // B) Grimcuff, an armband -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797884084	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'sturdy armguards'	A) Sturdy armguards -- Common, item level 21 // B) Runebrace of Mahn-Tor -- Epic, item level 23 (worn) //                        A            B	-	+
+1797884086	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'bloodhide robe'	A) Bloodhide, a robe -- Rare, item level 21 (+1 hidden) // B) Ashmail, a breastplate -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797884087	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'hollowguard vambraces'	A) Hollowguard vambraces -- Rare, item level 17 (+1 hidden) // B) Runebrace of Mahn-Tor -- Epic, item level 23 (worn) //                        A            B	-	+
+1797884089	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	compare	'bloodmarch leggings'	A) Bloodmarch leggings -- Rare, item level 17 (+1 hidden) // B) Gloomguard legguards -- Rare, item level 22 (worn) (+1 hidden) //                        A            B	-	+
+1797884091	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	wear	upgrade	You stop using a shield of the Fox. // You wear Ironward, a buckler as a shield.	-	-
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39827	Moth-eaten gauntlets	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39824	a Plain circlet	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39827	gauntlets of the Hawk	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39827	Frayed gauntlets	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39834	a Fine amulet	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39827	Battleworn gauntlets	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39825	Fine legguards	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39832	a Sound cuff	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39833	a Sound ring	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39827	Keen gauntlets of the Boar	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39831	a Sound girdle	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39829	a Fine kite shield	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39832	a Rusted cuff	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39828	Sturdy armguards	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39829	a shield of the Fox	type=armor level=20 worn=0 nested=0 timer=0 cond=90 inside=0	salvage
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39820	a Grim war axe of the Wastes	type=weapon level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884091	coin	DaBotTwo	24	39800	dungeon.are	+4430272	other	salvage	-	9414680320
+1797884091	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 17 pieces: 4p 43g 2s 72c.	-	-
+1797884091	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	remove	'runebrace mahn-tor'	You stop using Runebrace of Mahn-Tor.	-	-
+1797884091	item	DaBotTwo	24	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797884091	cmd	DaBotTwo	24	39800	dungeon.are	standing	89	0	-	socket	'flawed emerald' 'runebrace mahn-tor'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // Runebrace of Mahn-Tor has 1 socket: //   1) a flawed emerald	-	-
+1797884092	cmd	DaBotTwo	24	39800	dungeon.are	standing	89	0	-	wear	'runebrace mahn-tor'	You wear Runebrace of Mahn-Tor on your arms.	-	-
+1797884094	cmd	DaBotTwo	24	39800	dungeon.are	standing	80	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797884094	area	DaBotTwo	24	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	996	walkto
+1797884100	coin	DaBotTwo	24	4208	dresden_xmas.are	-750000	spent	heal	-	9413930320
+1797884100	cmd	DaBotTwo	24	4208	dresden_xmas.are	standing	80	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797884104	cmd	DaBotTwo	24	4207	dresden_xmas.are	standing	80	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
