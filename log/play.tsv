@@ -32256,3 +32256,19 @@
 1797824802	cmd	DaBotTwo	29	40003	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
 1797824803	cmd	DaBotTwo	29	40004	dungeon.are	standing	100	0	-	north		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  Faded // paintings of mourners walk in procession along the plaster.	-	+
 1797824804	cmd	DaBotTwo	29	40004	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike hits the Skeleton Warrior.	-	-
+1797824807	cmd	DaBotTwo	29	40004	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike devastates the Skeleton Warrior!	-	-
+1797824809	cmd	DaBotTwo	29	40004	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike wounds the Skeleton Warrior.	-	-
+1797824810	coin	DaBotTwo	29	40004	dungeon.are	+1	loot	autoloot	corpse of the Skeleton Warrior	8758802459
+1797824810	coin	DaBotTwo	29	40004	dungeon.are	+58	loot	(violence)	corpse of the Skeleton Warrior	8758802517
+1797824812	cmd	DaBotTwo	29	40004	dungeon.are	standing	100	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (2/22 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 300 experience, 0 quest points.	-	+
+1797824813	cmd	DaBotTwo	29	40005	dungeon.are	standing	100	0	-	north		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797824813	cmd	DaBotTwo	29	40005	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797824814	cmd	DaBotTwo	29	40005	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike *** DEMOLISHES *** an evil wight!	-	-
+1797824817	cmd	DaBotTwo	29	40005	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike decimates an evil wight!	-	-
+1797824819	level	DaBotTwo	30	40005	dungeon.are	29	30	W	2	60138	505	(violence)
+1797824819	coin	DaBotTwo	30	40005	dungeon.are	+1	loot	autoloot	corpse of an evil wight	8758802518
+1797824819	coin	DaBotTwo	30	40005	dungeon.are	+52	loot	(violence)	corpse of an evil wight	8758802570
+1797824819	cmd	DaBotTwo	30	40005	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797824822	cmd	DaBotTwo	30	40005	dungeon.are	fighting	98	0	fight	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797824822	cmd	DaBotTwo	30	40005	dungeon.are	fighting	98	0	fight	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                 1%  cause critical      75%   // cause light         75%  cause serious       75%  cure critical       75%  	-	+
+1797824823	cmd	DaBotTwo	30	40005	dungeon.are	fighting	98	0	fight	sweep		You sweep your weapon round at every foe! // An ominous mummy parries your attack.	-	-
