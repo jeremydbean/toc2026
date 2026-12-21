@@ -31811,3 +31811,31 @@
 1797824094	cmd	DaBotTwo	28	40235	dungeon.are	standing	97	0	-	north		A forge-lit corridor //   The air is hot and dry and tastes of iron and old coal smoke.  A great // chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
 1797824094	cmd	DaBotTwo	28	40235	dungeon.are	standing	97	0	-	north		Alas, you cannot go that way.	-	-
 1797824096	cmd	DaBotTwo	28	40235	dungeon.are	standing	97	0	-	cast	'flamestrike' foe	You lost your concentration. // You parry the stone golem's attack.	-	-
+1797824098	cmd	DaBotTwo	28	40235	dungeon.are	fighting	98	0	fight	kick		Your kick hits the stone golem.	-	-
+1797824101	cmd	DaBotTwo	28	40235	dungeon.are	fighting	98	0	fight	kick		Your kick grazes the stone golem.	-	-
+1797824104	cmd	DaBotTwo	28	40235	dungeon.are	fighting	98	0	fight	kick		Your kick scratches the stone golem.	-	-
+1797824107	cmd	DaBotTwo	28	40235	dungeon.are	fighting	96	0	fight	kick		Your kick misses the stone golem.	-	-
+1797824110	cmd	DaBotTwo	28	40235	dungeon.are	fighting	97	0	fight	kick		Your kick scratches the stone golem.	-	-
+1797824113	coin	DaBotTwo	28	40235	dungeon.are	+275600	loot	autoloot	corpse of the stone golem	8749313075
+1797824113	coin	DaBotTwo	28	40235	dungeon.are	+1	loot	autoloot	corpse of the stone golem	8749313076
+1797824113	coin	DaBotTwo	28	40235	dungeon.are	+48	loot	kick	corpse of the stone golem	8749313124
+1797824113	cmd	DaBotTwo	28	40235	dungeon.are	fighting	97	1	fight	kick		Your kick wounds the stone golem. // The stone golem is DEAD!! // You receive 100 experience points.	-	+
+1797824116	cmd	DaBotTwo	28	40235	dungeon.are	standing	97	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 27 (12/16 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4146 experience, 189 quest points.	-	+
+1797824116	cmd	DaBotTwo	28	40236	dungeon.are	standing	97	0	-	west		A collapsed smelting room //   Rails for ore carts run along the floor and vanish into the dark.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797824117	cmd	DaBotTwo	28	40236	dungeon.are	standing	97	0	-	kill	foe	The dwarven guard dodges your attack. // The dwarven guard parries your attack. // Your slash devastates the dwarven guard!	-	-
+1797824119	cmd	DaBotTwo	28	40236	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the dwarven guard.	-	-
+1797824122	cmd	DaBotTwo	28	40236	dungeon.are	fighting	95	0	fight	kick		Your kick grazes the dwarven guard.	-	-
+1797824125	cmd	DaBotTwo	28	40236	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the dwarven guard.	-	-
+1797824128	cmd	DaBotTwo	28	40236	dungeon.are	fighting	96	0	fight	kick		Your kick scratches the dwarven guard.	-	-
+1797824128	got	DaBotTwo	28	40236	dungeon.are	39820	a Battleworn axe	weapon	28	285824	autoloot	corpse of the dwarven guard
+1797824128	got	DaBotTwo	28	40236	dungeon.are	39837	a healing draught	potion	28	142912	autoloot	corpse of the dwarven guard
+1797824128	coin	DaBotTwo	28	40236	dungeon.are	+275600	loot	autoloot	corpse of the dwarven guard	8749588724
+1797824128	coin	DaBotTwo	28	40236	dungeon.are	+1	loot	autoloot	corpse of the dwarven guard	8749588725
+1797824128	coin	DaBotTwo	28	40236	dungeon.are	+48	loot	(violence)	corpse of the dwarven guard	8749588773
+1797824131	cmd	DaBotTwo	28	40236	dungeon.are	standing	96	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 27 (13/16 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4246 experience, 189 quest points.	-	+
+1797824131	cmd	DaBotTwo	28	40237	dungeon.are	standing	96	0	-	north		A gallery of iron statues //   Heat breathes up through grates in the floor from fires far below. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797824131	cmd	DaBotTwo	28	40237	dungeon.are	standing	96	0	-	north		Alas, you cannot go that way.	-	-
+1797824132	cmd	DaBotTwo	28	40237	dungeon.are	standing	96	0	-	kill	foe	The stone golem dodges your attack. // Your slash MANGLES the stone golem! // Your slash hits the stone golem.	-	-
+1797824135	cmd	DaBotTwo	28	40237	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the stone golem.	-	-
+1797824138	cmd	DaBotTwo	28	40237	dungeon.are	fighting	94	0	fight	kick		Your kick grazes the stone golem.	-	-
+1797824141	cmd	DaBotTwo	28	40237	dungeon.are	fighting	92	0	fight	kick		Your kick injures the stone golem.	-	-
