@@ -51800,3 +51800,36 @@
 1797885063	cmd	DaBotTwo	26	40061	dungeon.are	standing	69	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 26 (1/18 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 2960 experience, 187 quest points.	-	+
 1797885064	cmd	DaBotTwo	26	40062	dungeon.are	standing	69	0	-	north		A Healing Room //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.  This is a	-	+
 1797885064	cmd	DaBotTwo	26	40062	dungeon.are	standing	69	0	-	cast	'identify' 'ironcharm amulet'	Identifying it awakens a hidden power: +1 damage roll. // Ironcharm, an amulet // Rare Armor                              Neck	-	+
+1797885071	cmd	DaBotTwo	26	40062	dungeon.are	standing	69	0	-	fill	skin spring	Your container is full.	-	-
+1797885071	cmd	DaBotTwo	26	40066	dungeon.are	standing	69	0	-	north		A hall of dice tables //   Somewhere a dog barks, and somebody curses it into silence.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1797885073	cmd	DaBotTwo	26	40066	dungeon.are	standing	69	0	-	kill	foe	A scout dodges your attack. // Your slash MASSACRES a scout! // Your slash misses a scout.	-	-
+1797885075	cmd	DaBotTwo	26	40066	dungeon.are	fighting	68	0	fight	kick		Your kick hits a scout.	-	-
+1797885078	cmd	DaBotTwo	26	40066	dungeon.are	fighting	68	0	fight	kick		Your kick scratches a scout.	-	-
+1797885081	cmd	DaBotTwo	26	40066	dungeon.are	fighting	69	0	fight	kick		Your kick scratches a scout.	-	-
+1797885083	got	DaBotTwo	26	40066	dungeon.are	39828	Fine vambraces	armor	26	265408	autoloot	corpse of a scout
+1797885083	got	DaBotTwo	26	40066	dungeon.are	39837	a mana draught	potion	26	132704	autoloot	corpse of a scout
+1797885083	coin	DaBotTwo	26	40066	dungeon.are	+1	loot	autoloot	corpse of a scout	9414692640
+1797885083	coin	DaBotTwo	26	40066	dungeon.are	+46	loot	(violence)	corpse of a scout	9414692686
+1797885084	cmd	DaBotTwo	26	40066	dungeon.are	standing	70	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 26 (2/18 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3060 experience, 187 quest points.	-	+
+1797885084	cmd	DaBotTwo	26	40067	dungeon.are	standing	70	0	-	north		A barracks of filthy cots //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797885084	cmd	DaBotTwo	26	40068	dungeon.are	standing	70	0	-	north		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Rusty manacles hang from a ring in the wall above a pile of	-	+
+1797885085	cmd	DaBotTwo	26	40068	dungeon.are	standing	70	0	-	kill	foe	The gangster dodges your attack. // The gangster parries your attack. // Your slash scratches the gangster.	-	-
+1797885088	cmd	DaBotTwo	26	40068	dungeon.are	fighting	70	0	fight	kick		Your kick misses the gangster.	-	-
+1797885089	skill	DaBotTwo	26	40068	dungeon.are	parry	80	81	success	(violence)
+1797885091	cmd	DaBotTwo	26	40068	dungeon.are	fighting	70	0	fight	kick		Your kick scratches the gangster.	-	-
+1797885094	cmd	DaBotTwo	26	40068	dungeon.are	fighting	70	0	fight	kick		Your kick scratches the gangster.	-	-
+1797885095	skill	DaBotTwo	26	40068	dungeon.are	second attack	78	79	success	(violence)
+1797885097	cmd	DaBotTwo	26	40068	dungeon.are	fighting	70	0	fight	kick		Your kick scratches the gangster.	-	-
+1797885100	cmd	DaBotTwo	26	40068	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the gangster.	-	-
+1797885103	cmd	DaBotTwo	26	40068	dungeon.are	fighting	71	0	fight	kick		Your kick grazes the gangster.	-	-
+1797885106	cmd	DaBotTwo	26	40068	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the gangster.	-	-
+1797885109	cmd	DaBotTwo	26	40068	dungeon.are	fighting	68	0	fight	kick		Your kick misses the gangster.	-	-
+1797885112	cmd	DaBotTwo	26	40068	dungeon.are	fighting	69	0	fight	kick		Your kick scratches the gangster.	-	-
+1797885115	cmd	DaBotTwo	26	40068	dungeon.are	fighting	69	0	fight	kick		Your kick scratches the gangster.	-	-
+1797885116	got	DaBotTwo	26	40068	dungeon.are	39837	a healing draught	potion	26	132704	autoloot	corpse of the gangster
+1797885116	coin	DaBotTwo	26	40068	dungeon.are	+1	loot	autoloot	corpse of the gangster	9414692687
+1797885116	coin	DaBotTwo	26	40068	dungeon.are	+52	loot	(violence)	corpse of the gangster	9414692739
+1797885118	cmd	DaBotTwo	26	40068	dungeon.are	standing	71	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 26 (3/18 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3181 experience, 187 quest points.	-	+
+1797885119	cmd	DaBotTwo	26	40069	dungeon.are	standing	71	0	-	east		A torchlit tunnel //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1797885119	cmd	DaBotTwo	26	40068	dungeon.are	standing	71	0	-	west		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Rusty manacles hang from a ring in the wall above a pile of	-	+
+1797885120	cmd	DaBotTwo	26	40068	dungeon.are	standing	71	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
