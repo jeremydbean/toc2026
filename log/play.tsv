@@ -44942,3 +44942,15 @@
 1797874470	cmd	DaBotTwo	53	40192	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797874471	cmd	DaBotTwo	53	40192	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797874473	cmd	DaBotTwo	53	40193	dungeon.are	standing	100	0	-	north		A den strewn with gnawed bones //   The ceiling drops so low here that you must stoop.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797874474	cmd	DaBotTwo	53	40193	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike grazes a goblin captain.	-	-
+1797874477	cmd	DaBotTwo	53	40193	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a goblin captain!	-	-
+1797874480	cmd	DaBotTwo	53	40193	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797874483	cmd	DaBotTwo	53	40193	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797874486	cmd	DaBotTwo	53	40193	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a goblin captain!	-	-
+1797874489	cmd	DaBotTwo	53	40193	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a goblin captain!	-	-
+1797874492	cmd	DaBotTwo	53	40193	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike wounds a goblin captain.	-	-
+1797874496	cmd	DaBotTwo	53	40193	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike wounds a goblin captain.	-	-
+1797874499	skill	DaBotTwo	53	40193	dungeon.are	flamestrike	95	96	success	cast
+1797874499	cmd	DaBotTwo	53	40193	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike maims a goblin captain! // You have become better at flamestrike!	-	-
+1797874502	cmd	DaBotTwo	53	40193	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a goblin captain!	-	-
+1797874505	cmd	DaBotTwo	53	40193	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a goblin captain!	-	-
