@@ -34640,3 +34640,19 @@
 1797832000	cmd	DaBotTwo	39	40035	dungeon.are	standing	75	0	-	fill	skin spring	Your container is full.	-	-
 1797832001	cmd	DaBotTwo	39	40035	dungeon.are	standing	75	0	-	sleep		You go to sleep.	-	-
 1797832113	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=25 mobs_fought=19 secs=900
+1797832896	cmd	DaBotTwo	39	40035	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797832897	cmd	DaBotTwo	39	40035	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797832899	cmd	DaBotTwo	39	40035	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1797832904	cmd	DaBotTwo	39	40032	dungeon.are	standing	100	0	-	north		A bend of rotting timbers //   Something has been dragged through here, leaving a trail of crushed caps. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797832905	cmd	DaBotTwo	39	40032	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	You lost your concentration. // You parry The nasty, old troll's attack.	-	-
+1797832908	cmd	DaBotTwo	39	40032	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** The nasty, old troll!	-	-
+1797832911	cmd	DaBotTwo	39	40032	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797832914	cmd	DaBotTwo	39	40032	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike maims The nasty, old troll!	-	-
+1797832917	cmd	DaBotTwo	39	40032	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797832920	coin	DaBotTwo	39	40032	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	8781489343
+1797832920	coin	DaBotTwo	39	40032	dungeon.are	+70	loot	cast	corpse of The nasty, old troll	8781489413
+1797832920	cmd	DaBotTwo	39	40032	dungeon.are	fighting	96	2	fight	cast	'flamestrike'	Your flamestrike decimates The nasty, old troll! // The nasty, old troll is DEAD!! // You receive 100 experience points.	-	+
+1797832923	cmd	DaBotTwo	39	40032	dungeon.are	standing	96	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 39 (3/19 cleared), 213 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2110 experience, 119 quest points.	-	+
+1797832923	cmd	DaBotTwo	39	40033	dungeon.are	standing	96	0	-	north		A chamber of puffball heaps //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797832923	cmd	DaBotTwo	39	40033	dungeon.are	standing	96	0	-	north		Alas, you cannot go that way.	-	-
+1797832925	cmd	DaBotTwo	39	40033	dungeon.are	standing	96	0	-	cast	'flamestrike' foe	Your flamestrike ^^^ DESTROYS ^^^ a Black Troll!	-	-
