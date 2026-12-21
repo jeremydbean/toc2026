@@ -30020,3 +30020,21 @@
 1797821338	cmd	DaBotTwo	22	40271	dungeon.are	fighting	81	0	fight	kick		Your kick hits The ravening beast.	-	-
 1797821341	cmd	DaBotTwo	22	40271	dungeon.are	fighting	81	0	fight	kick		Your kick scratches The ravening beast.	-	-
 1797821344	cmd	DaBotTwo	22	40271	dungeon.are	fighting	81	0	fight	kick		Your kick misses The ravening beast.	-	-
+1797821347	cmd	DaBotTwo	22	40271	dungeon.are	fighting	82	0	fight	kick		Your kick scratches The ravening beast.	-	-
+1797821350	coin	DaBotTwo	22	40271	dungeon.are	+1	loot	autoloot	corpse of The ravening beast	8732121960
+1797821350	coin	DaBotTwo	22	40271	dungeon.are	+42	loot	kick	corpse of The ravening beast	8732122002
+1797821350	cmd	DaBotTwo	22	40271	dungeon.are	fighting	82	1	fight	kick		Your kick grazes The ravening beast. // The ravening beast is DEAD!! // You receive 100 experience points.	-	+
+1797821353	cmd	DaBotTwo	22	40271	dungeon.are	standing	82	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (9/27 cleared), 218 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kaaxtun the Jaguar King: Summoner.	-	+
+1797821353	got	DaBotTwo	22	40271	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797821353	cmd	DaBotTwo	22	40271	dungeon.are	standing	82	0	-	get	key	You get a tarnished vault key.	-	-
+1797821353	cmd	DaBotTwo	22	40271	dungeon.are	standing	82	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797821354	cmd	DaBotTwo	22	40271	dungeon.are	standing	82	0	-	unlock	west	*Click*	-	-
+1797821354	cmd	DaBotTwo	22	40271	dungeon.are	standing	82	0	-	open	west	Ok.	-	-
+1797821354	cmd	DaBotTwo	22	40272	dungeon.are	standing	82	0	-	west		A sealed offering vault //   The stones here are carved with a calendar that ends in a picture of // fangs.  Roots as thick as a man have split the floor stones apart.  An	-	+
+1797821356	cmd	DaBotTwo	22	40272	dungeon.are	standing	82	0	-	unlock	chest	*Click*	-	-
+1797821356	cmd	DaBotTwo	22	40272	dungeon.are	standing	82	0	-	open	chest	Ok.	-	-
+1797821356	got	DaBotTwo	22	40272	dungeon.are	39826	Ashstride boots	armor	21	857472	get	an iron-bound chest
+1797821356	coin	DaBotTwo	22	40272	dungeon.are	+643100	loot	get	an iron-bound chest	8732765102
+1797821356	cmd	DaBotTwo	22	40272	dungeon.are	standing	82	0	-	get	all chest	You get Ashstride boots from an iron-bound chest. // About the same as sandals of Valhalla (+1 hidden). // You get 6431 silver coins from an iron-bound chest.	-	-
+1797821356	cmd	DaBotTwo	22	40272	dungeon.are	standing	82	0	-	wear	'ashstride boots'	You stop using sandals of Valhalla. // You wear Ashstride boots on your feet.	-	-
+1797821357	cmd	DaBotTwo	22	40272	dungeon.are	standing	82	0	-	cast	'identify' 'ashstride boots'	Your not skilled enough yet, best go practice some more.	-	-
