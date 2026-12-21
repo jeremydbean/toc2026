@@ -52072,3 +52072,43 @@
 1797886561	cmd	DaBotTwo	27	40096	dungeon.are	fighting	97	0	fight	kick		Your kick injures Yrsa Keeper of Keys.	-	-
 1797886564	cmd	DaBotTwo	27	40096	dungeon.are	fighting	98	0	fight	time		It is 4 o'clock am, Day of Deception, 30th the Month of the Spring. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 20:56:04 2026	-	+
 1797886564	cmd	DaBotTwo	27	40096	dungeon.are	fighting	98	0	fight	kick		Your kick wounds Yrsa Keeper of Keys.	-	-
+1797886566	got	DaBotTwo	27	40096	dungeon.are	39834	a Fine amulet	armor	27	275616	autoloot	corpse of Yrsa Keeper of Keys
+1797886566	coin	DaBotTwo	27	40096	dungeon.are	+2	loot	autoloot	corpse of Yrsa Keeper of Keys	9414693410
+1797886566	coin	DaBotTwo	27	40096	dungeon.are	+52	loot	(violence)	corpse of Yrsa Keeper of Keys	9414693462
+1797886567	cmd	DaBotTwo	27	40096	dungeon.are	standing	98	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 26 (6/16 cleared), 206 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Sly Tobiah King of the Low Road: Fire Enchante	-	+
+1797886568	cmd	DaBotTwo	27	40095	dungeon.are	standing	98	0	-	east		A guardroom //   Rusty manacles hang from a ring in the wall above a pile of straw.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797886569	cmd	DaBotTwo	27	40095	dungeon.are	standing	98	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797886571	cmd	DaBotTwo	27	40095	dungeon.are	standing	98	0	-	unlock	east	*Click*	-	-
+1797886571	cmd	DaBotTwo	27	40095	dungeon.are	standing	98	0	-	open	east	Ok.	-	-
+1797886572	cmd	DaBotTwo	27	40108	dungeon.are	standing	98	0	-	east		A locked strongroom //   Arrow slits look out onto nothing but rock and darkness.  A wanted poster // is nailed to the wall, a dozen knives stuck in its face.  An iron-bound	-	+
+1797886573	cmd	DaBotTwo	27	40108	dungeon.are	standing	98	0	-	unlock	chest	*Click*	-	-
+1797886573	cmd	DaBotTwo	27	40108	dungeon.are	standing	98	0	-	open	chest	Ok.	-	-
+1797886574	got	DaBotTwo	27	40108	dungeon.are	39829	a Keen buckler	armor	26	530816	get	an iron-bound chest
+1797886574	coin	DaBotTwo	27	40108	dungeon.are	+796200	loot	get	an iron-bound chest	9415489662
+1797886574	cmd	DaBotTwo	27	40108	dungeon.are	standing	98	0	-	get	all chest	You get a Keen buckler from an iron-bound chest. // About the same as Ironward, a buckler. // You get 7962 silver coins from an iron-bound chest.	-	-
+1797886575	cmd	DaBotTwo	27	40095	dungeon.are	standing	98	0	-	west		A guardroom //   Rusty manacles hang from a ring in the wall above a pile of straw.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797886576	cmd	DaBotTwo	27	40096	dungeon.are	standing	98	0	-	west		A fortified gate //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.  A	-	+
+1797886578	cmd	DaBotTwo	27	40096	dungeon.are	standing	98	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797886579	cmd	DaBotTwo	27	40096	dungeon.are	standing	98	0	-	kill	foe	Your slash mauls a sailor. // A sailor parries your attack. // A sailor dodges your attack.	-	-
+1797886580	skill	DaBotTwo	27	40096	dungeon.are	parry	81	82	success	(aggr)
+1797886582	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick grazes a sailor.	-	-
+1797886585	cmd	DaBotTwo	27	40096	dungeon.are	fighting	98	0	fight	kick		Your kick hits a sailor.	-	-
+1797886588	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick grazes a sailor.	-	-
+1797886590	got	DaBotTwo	27	40096	dungeon.are	39824	a Rusted helm	armor	27	275616	autoloot	corpse of a sailor
+1797886590	got	DaBotTwo	27	40096	dungeon.are	39837	a healing draught	potion	27	137808	autoloot	corpse of a sailor
+1797886590	coin	DaBotTwo	27	40096	dungeon.are	+1	loot	autoloot	corpse of a sailor	9415489663
+1797886590	coin	DaBotTwo	27	40096	dungeon.are	+50	loot	(violence)	corpse of a sailor	9415489713
+1797886591	cmd	DaBotTwo	27	40096	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 26 (7/16 cleared), 206 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Sly Tobiah King of the Low Road: Fire Enchante	-	+
+1797886592	cmd	DaBotTwo	27	40096	dungeon.are	standing	100	0	-	kill	foe	The captain dodges your attack. // Your slash decimates the captain! // The captain dodges your attack.	-	-
+1797886594	cmd	DaBotTwo	27	40096	dungeon.are	fighting	99	0	fight	kick		Your kick scratches the captain.	-	-
+1797886597	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick misses the captain.	-	-
+1797886600	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick misses the captain.	-	-
+1797886603	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick injures the captain.	-	-
+1797886606	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick scratches the captain.	-	-
+1797886608	coin	DaBotTwo	27	40096	dungeon.are	+1	loot	autoloot	corpse of the captain	9415489714
+1797886608	coin	DaBotTwo	27	40096	dungeon.are	+50	loot	(violence)	corpse of the captain	9415489764
+1797886609	cmd	DaBotTwo	27	40096	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 26 (8/16 cleared), 206 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Sly Tobiah King of the Low Road: Fire Enchante	-	+
+1797886610	cmd	DaBotTwo	27	40096	dungeon.are	standing	100	0	-	kill	foe	A rogue noble parries your attack. // Your slash maims a rogue noble! // Your slash DISEMBOWELS a rogue noble!	-	-
+1797886612	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick grazes a rogue noble.	-	-
+1797886615	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797886618	cmd	DaBotTwo	27	40096	dungeon.are	fighting	100	0	fight	cast	'lightning bolt'	Your lightning bolt MUTILATES a rogue noble!	-	-
