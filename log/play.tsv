@@ -44344,3 +44344,30 @@
 1797872656	cmd	DaBotTwo	53	40102	dungeon.are	standing	98	0	-	east		A gallery of jade masks //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Roots as thick as a man have split the floor stones apart.	-	+
 1797872658	cmd	DaBotTwo	53	40102	dungeon.are	standing	98	0	-	unlock	south	*Click*	-	-
 1797872658	cmd	DaBotTwo	53	40102	dungeon.are	standing	98	0	-	open	south	Ok.	-	-
+1797872658	cmd	DaBotTwo	53	40113	dungeon.are	standing	98	0	-	south		A sealed offering vault //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Old offering bowls are stacked by the wall, stained dark at the	-	+
+1797872659	cmd	DaBotTwo	53	40113	dungeon.are	standing	98	0	-	unlock	chest	*Click*	-	-
+1797872660	cmd	DaBotTwo	53	40113	dungeon.are	standing	98	0	-	open	chest	Ok.	-	-
+1797872660	got	DaBotTwo	53	40113	dungeon.are	39829	a Sturdy tower shield	armor	53	14331306	get	an iron-bound chest
+1797872660	coin	DaBotTwo	53	40113	dungeon.are	+42990000	loot	get	an iron-bound chest	9344038159
+1797872660	cmd	DaBotTwo	53	40113	dungeon.are	standing	98	0	-	get	all chest	You get a Sturdy tower shield from an iron-bound chest. // Not an upgrade: -4% damage per round over a Grim kite shield of Draga. // You get 4299 gold coins from an iron-bound chest.	-	-
+1797872661	cmd	DaBotTwo	53	40102	dungeon.are	standing	98	0	-	north		A gallery of jade masks //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Roots as thick as a man have split the floor stones apart.	-	+
+1797872662	cmd	DaBotTwo	53	40103	dungeon.are	standing	98	0	-	north		A gallery of jade masks //   Roots as thick as a man have split the floor stones apart.  The stones // here are carved with a calendar that ends in a picture of fangs.	-	+
+1797872663	cmd	DaBotTwo	53	40104	dungeon.are	standing	98	0	-	east		A sunken offering pool //   Bright birds scatter from the shadows, shrieking, and settle again. // Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797872665	cmd	DaBotTwo	53	40105	dungeon.are	standing	98	0	-	east		A hall of painted pillars //   Carved serpents coil along the walls, their eyes set with dull green // stone.  A snake's shed skin, longer than a rope, lies coiled in the	-	+
+1797872666	cmd	DaBotTwo	53	40106	dungeon.are	standing	98	0	-	east		A hall of carved serpents //   Roots as thick as a man have split the floor stones apart.  Flowers the // size of shields open slowly, breathing out a heavy perfume.	-	+
+1797872667	cmd	DaBotTwo	53	40107	dungeon.are	standing	98	0	-	north		A moss-slick tunnel //   The air is hot, wet and loud with the drone of insects.  Light falls in // green shafts through holes in the broken roof.	-	+
+1797872669	cmd	DaBotTwo	53	40110	dungeon.are	standing	98	0	-	north		A chamber of fallen idols //   Bright birds scatter from the shadows, shrieking, and settle again. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797872670	cmd	DaBotTwo	53	40111	dungeon.are	standing	98	0	-	north		A hall of serpent pillars //   Thick vines hang from the ceiling, and some of them are moving.  Bright // birds scatter from the shadows, shrieking, and settle again.  Between the	-	+
+1797872672	cmd	DaBotTwo	53	40111	dungeon.are	standing	98	0	-	cast	'flamestrike' foe	Your flamestrike DISEMBOWELS Fenwick the Cruel!	-	-
+1797872675	cmd	DaBotTwo	53	40111	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** Fenwick the Cruel!	-	-
+1797872677	cmd	DaBotTwo	53	40111	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ Fenwick the Cruel!	-	-
+1797872680	cmd	DaBotTwo	53	40111	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike wounds Fenwick the Cruel.	-	-
+1797872683	cmd	DaBotTwo	53	40111	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS Fenwick the Cruel!	-	-
+1797872686	cmd	DaBotTwo	53	40111	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ Fenwick the Cruel!	-	-
+1797872689	cmd	DaBotTwo	53	40111	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797872692	cmd	DaBotTwo	53	40111	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797872695	cmd	DaBotTwo	53	40111	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike devastates Fenwick the Cruel!	-	-
+1797872698	cmd	DaBotTwo	53	40111	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === Fenwick the Cruel!	-	-
+1797872701	cmd	DaBotTwo	53	40111	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike decimates Fenwick the Cruel!	-	-
+1797872705	cmd	DaBotTwo	53	40111	dungeon.are	fighting	98	0	fight	time		It is 4 o'clock pm, Day of the Sun, 20th the Month of the Spring. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 17:05:05 2026	-	+
+1797872705	cmd	DaBotTwo	53	40111	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES Fenwick the Cruel!	-	-
