@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797831380
+LogO 1797831436
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 230160
+Plyd 230216
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 99 510 38
-MeleeRatio 1521 510
+SkillDamage 98 512 38
+MeleeRatio 1479 512
 Scro 22
 Room 39800
 Dungeon 177 1797832486 20807 760 577
@@ -85,10 +85,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 6
 DMastery void 4
-HMV  819 949 16 2253 291 680
+HMV  681 949 13 2253 190 680
 NewGold 48
 NewPlat 8781
-NewCopp 196
+NewCopp 348
 NewSilv 79
 BankCP 0
 IntTime 1797820858
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3426
+AchKills 3428
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797831380
+LastOut  1797831436
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 8274
-Exp  76985
+Exp  77189
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -297,7 +297,7 @@ Sk 75 'disarm'
 Sk 97 'kick'
 Sk 84 'parry'
 Sk 75 'rescue'
-Sk 87 'second attack'
+Sk 88 'second attack'
 Sk 75 'stealth'
 Sk 3 'scrolls'
 Sk 75 'staves'
@@ -320,10 +320,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'haste'  37   8   2   2    2097152          0
-AffD 'infravision'  27  13   0   0        512          0
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  37   7   2   2    2097152          0
+AffD 'infravision'  27  12   0   0        512          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -1092,7 +1092,7 @@ ExtF 64
 Wear 3
 Lev  7
 Cost 1428
-Cond 100
+Cond 97
 Repd 1
 Val  2 2 2 2 0
 AffD 'socket' 12 -1 1 1 0 0
@@ -2671,6 +2671,24 @@ Val  4 4 4 4 0
 ExDe cracked mantle junk provenance~ a Cracked mantle, item level 38.
 Quality: junk; made for a warrior.
 Found by DaBotTwo on floor 1 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797831316000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name battleworn signet junk~
+ShD  a Battleworn signet~
+Desc A Battleworn signet lies here.~
+Wear -1
+Lev  38
+Cost 581628
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe battleworn signet junk provenance~ a Battleworn signet, item level 38.
+Quality: junk; made for a warrior.
+Found by DaBotTwo on floor 1 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797831414000.
 ~
 End
 
