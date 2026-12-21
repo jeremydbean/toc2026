@@ -36572,3 +36572,24 @@
 1797844859	cmd	DaBotTwo	44	40020	dungeon.are	standing	96	0	-	dungeon	shrine	There is no shrine here.	-	-
 1797844861	cmd	DaBotTwo	44	40020	dungeon.are	standing	96	0	-	kill	foe	An Orgeem Imp parries your attack. // An Orgeem Imp parries your attack. // Your slash *** DEVASTATES *** an Orgeem Imp!	-	+
 1797844864	cmd	DaBotTwo	44	40020	dungeon.are	fighting	97	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797844870	cmd	DaBotTwo	44	40020	dungeon.are	fighting	95	0	fight	kick		Your kick scratches an Orgeem Imp.	-	-
+1797844872	cmd	DaBotTwo	44	40020	dungeon.are	fighting	93	0	fight	kick		Your kick wounds an Orgeem Imp.	-	-
+1797844875	cmd	DaBotTwo	44	40020	dungeon.are	fighting	93	0	fight	kick		Your kick grazes an Orgeem Imp.	-	-
+1797844878	cmd	DaBotTwo	44	40020	dungeon.are	fighting	93	0	fight	sweep		You sweep your weapon round at every foe! // Your slash maims an Orgeem Imp!	-	-
+1797844884	cmd	DaBotTwo	44	40020	dungeon.are	fighting	91	0	fight	kick		Your kick grazes an Orgeem Imp.	-	-
+1797844884	got	DaBotTwo	44	40020	dungeon.are	39829	a Plain buckler	armor	44	673464	autoloot	corpse of an Orgeem Imp
+1797844884	coin	DaBotTwo	44	40020	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	8813206672
+1797844884	coin	DaBotTwo	44	40020	dungeon.are	+82	loot	(violence)	corpse of an Orgeem Imp	8813206754
+1797844887	cmd	DaBotTwo	44	40020	dungeon.are	standing	92	0	-	kick		You aren't fighting anyone.	-	-
+1797844887	cmd	DaBotTwo	44	40020	dungeon.are	standing	92	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 44 (8/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 808 experience, 0 quest points.	-	+
+1797844887	got	DaBotTwo	44	40020	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1797844887	cmd	DaBotTwo	44	40020	dungeon.are	standing	92	0	-	get	all	You get a tattered dungeon map.	-	-
+1797844887	cmd	DaBotTwo	44	40024	dungeon.are	standing	92	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison grazes you. // A stair of floating stones	-	+
+1797844888	cmd	DaBotTwo	44	40024	dungeon.are	standing	91	0	-	south		Alas, you cannot go that way.	-	-
+1797844889	cmd	DaBotTwo	44	40024	dungeon.are	standing	91	0	-	kill	foe	Nokk the Ironbound dodges your attack. // Your slash wounds Nokk the Ironbound. // Nokk the Ironbound dodges your attack.	-	+
+1797844891	cmd	DaBotTwo	44	40024	dungeon.are	fighting	89	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797844897	cmd	DaBotTwo	44	40024	dungeon.are	fighting	86	0	fight	kick		Your kick maims Nokk the Ironbound!	-	-
+1797844900	cmd	DaBotTwo	44	40024	dungeon.are	fighting	87	0	fight	kick		Your kick grazes Nokk the Ironbound.	-	-
+1797844903	cmd	DaBotTwo	44	40024	dungeon.are	fighting	87	0	fight	kick		Your kick hits Nokk the Ironbound.	-	-
+1797844905	cmd	DaBotTwo	44	40024	dungeon.are	fighting	87	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797844911	cmd	DaBotTwo	44	40024	dungeon.are	fighting	88	0	fight	kick		Your kick scratches Nokk the Ironbound.	-	-
