@@ -32272,3 +32272,35 @@
 1797824822	cmd	DaBotTwo	30	40005	dungeon.are	fighting	98	0	fight	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
 1797824822	cmd	DaBotTwo	30	40005	dungeon.are	fighting	98	0	fight	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                 1%  cause critical      75%   // cause light         75%  cause serious       75%  cure critical       75%  	-	+
 1797824823	cmd	DaBotTwo	30	40005	dungeon.are	fighting	98	0	fight	sweep		You sweep your weapon round at every foe! // An ominous mummy parries your attack.	-	-
+1797824828	cmd	DaBotTwo	30	40005	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797824831	got	DaBotTwo	30	40005	dungeon.are	39820	a Frayed shortsword	weapon	30	459180	autoloot	corpse of An ominous mummy
+1797824831	coin	DaBotTwo	30	40005	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	8758802571
+1797824831	coin	DaBotTwo	30	40005	dungeon.are	+58	loot	(violence)	corpse of An ominous mummy	8758802629
+1797824831	cmd	DaBotTwo	30	40005	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797824834	cmd	DaBotTwo	30	40005	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike scratches the ghost.	-	-
+1797824837	coin	DaBotTwo	30	40005	dungeon.are	+1	loot	autoloot	corpse of the ghost	8758802630
+1797824837	coin	DaBotTwo	30	40005	dungeon.are	+54	loot	cast	corpse of the ghost	8758802684
+1797824837	cmd	DaBotTwo	30	40005	dungeon.are	fighting	99	1	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the ghost! // The ghost is DEAD!! // You receive 100 experience points.	-	+
+1797824840	cmd	DaBotTwo	30	40005	dungeon.are	standing	99	0	-	cast	'flamestrike'	Cast the spell on whom?	-	-
+1797824840	cmd	DaBotTwo	30	40005	dungeon.are	standing	99	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (5/23 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 750 experience, 0 quest points.	-	+
+1797824840	cmd	DaBotTwo	30	40006	dungeon.are	standing	99	0	-	east		A cold embalming room //   Something has gnawed the edges of the burial shelves.  Rusted iron rings // are set into the walls at shoulder height.	-	+
+1797824840	cmd	DaBotTwo	30	40006	dungeon.are	standing	99	0	-	east		Alas, you cannot go that way.	-	-
+1797824841	cmd	DaBotTwo	30	40006	dungeon.are	standing	99	0	-	cast	'flamestrike' foe	Your flamestrike *** DEVASTATES *** a tortured soul!	-	-
+1797824844	cmd	DaBotTwo	30	40006	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS a tortured soul!	-	-
+1797824847	cmd	DaBotTwo	30	40006	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike hits a tortured soul.	-	-
+1797824849	coin	DaBotTwo	30	40006	dungeon.are	+1	loot	autoloot	corpse of a tortured soul	8758802685
+1797824849	coin	DaBotTwo	30	40006	dungeon.are	+58	loot	(violence)	corpse of a tortured soul	8758802743
+1797824850	cmd	DaBotTwo	30	40006	dungeon.are	standing	98	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (6/23 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 900 experience, 0 quest points.	-	+
+1797824850	cmd	DaBotTwo	30	40007	dungeon.are	standing	98	0	-	south		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797824850	cmd	DaBotTwo	30	40008	dungeon.are	standing	98	0	-	south		A choked tomb corridor //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797824851	cmd	DaBotTwo	30	40008	dungeon.are	standing	98	0	-	cast	'flamestrike' foe	Your flamestrike maims the wraith!	-	-
+1797824854	cmd	DaBotTwo	30	40008	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the wraith!	-	-
+1797824855	coin	DaBotTwo	30	40008	dungeon.are	+1	loot	autoloot	corpse of the wraith	8758802744
+1797824855	coin	DaBotTwo	30	40008	dungeon.are	+58	loot	(violence)	corpse of the wraith	8758802802
+1797824857	cmd	DaBotTwo	30	40008	dungeon.are	standing	99	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (7/23 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 1050 experience, 0 quest points.	-	+
+1797824857	cmd	DaBotTwo	30	40009	dungeon.are	standing	99	0	-	east		A collapsed ossuary //   Something has gnawed the edges of the burial shelves.  Names were carved // over the niches once; the damp has taken most of them.	-	+
+1797824858	cmd	DaBotTwo	30	40009	dungeon.are	standing	89	0	-	east		A Shadow Daemon lunges into your path before you can get away! // You parry a Shadow Daemon's attack.	-	-
+1797824859	cmd	DaBotTwo	30	40009	dungeon.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a Shadow Daemon!	-	-
+1797824862	skill	DaBotTwo	30	40009	dungeon.are	flamestrike	75	76	success	cast
+1797824862	cmd	DaBotTwo	30	40009	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** a Shadow Daemon! // You have become better at flamestrike!	-	-
+1797824865	cmd	DaBotTwo	30	40009	dungeon.are	fighting	88	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a Shadow Daemon!	-	-
