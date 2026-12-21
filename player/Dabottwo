@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797884551
+LogO 1797884563
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 24
+Levl 25
 Tru  70
-Plyd 283329
+Plyd 283341
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 49 128 24
-MeleeRatio 1568 128
+SkillDamage 55 130 24
+MeleeRatio 1547 130
 Scro 22
 Room 39800
 Dungeon 189 1797885716 20808 491 577
@@ -86,10 +86,10 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  306 433 11 856 159 284
+HMV  311 448 11 908 158 292
 NewGold 17
 NewPlat 9414
-NewCopp 172
+NewCopp 219
 NewSilv 55
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4087
+AchKills 4088
 AchQuests 0
 AchDeaths 1
 AchExplore 7
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797884551
+LastOut  1797884563
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -218,7 +218,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6061
-Exp  49820
+Exp  50024
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -248,7 +248,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 13
+Prac 17
+Trai 1
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
@@ -264,7 +265,7 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 380 852 284
+HMVP 395 904 292
 Cond 0 -1 -1
 Alias / who~
 Sk 78 'aid'
@@ -379,6 +380,7 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
+AffD 'poison'  24   2   0   0          0          0
 AffD 'haste'   9  59   1   2    2097152          0
 AffD 'sanctuary'  23  59   0   0        128          0
 End
