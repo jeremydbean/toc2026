@@ -282740,3 +282740,69 @@ Mon Dec 21 00:59:53 2026 :: Log DaBotTwo [39800]: compare 'bloodbrow wastes'
 Mon Dec 21 00:59:54 2026 :: Log DaBotTwo [39800]: compare 'gravemantle wastes'
 Mon Dec 21 00:59:56 2026 :: Log DaBotTwo [39800]: compare 'greaves sunken stair'
 Mon Dec 21 00:59:57 2026 :: Log DaBotTwo [39800]: compare 'ironbinding draga'
+Mon Dec 21 00:59:59 2026 :: Log DaBotTwo [39800]: compare 'blackrook cloak'
+Mon Dec 21 01:00:00 2026 :: Log DaBotTwo [39800]: wear upgrade
+Mon Dec 21 01:00:00 2026 :: Log DaBotTwo [39800]: salvage magic all
+Mon Dec 21 01:00:00 2026 :: Log DaBotTwo [39800]: copper +1734
+Mon Dec 21 01:00:01 2026 :: Log DaBotTwo [39800]: walkto altar
+Mon Dec 21 01:00:01 2026 :: Log DaBotTwo [4649]: arrived (Entrance to the Hall of Hero's.) from 39800
+Mon Dec 21 01:00:02 2026 :: Log DaBotTwo [2401]: arrived (Center of Christmas Tree Square.) from 4649
+Mon Dec 21 01:00:03 2026 :: Log DaBotTwo [2404]: arrived (Southern Christmas Tree Square.) from 2401
+Mon Dec 21 01:00:03 2026 :: Log DaBotTwo [2427]: arrived (Main Processional.) from 2404
+Mon Dec 21 01:00:04 2026 :: Log DaBotTwo [4201]: arrived (Entrance to the Temple of Devota.) from 2427
+Mon Dec 21 01:00:05 2026 :: Log DaBotTwo [4202]: arrived (Halls of Healing.) from 4201
+Mon Dec 21 01:00:06 2026 :: Log DaBotTwo [4207]: arrived (Before the Altar.) from 4202
+Mon Dec 21 01:00:06 2026 :: Log DaBotTwo [4208]: arrived (Altar of the Temple of Devota.) from 4207
+Mon Dec 21 01:00:07 2026 :: Log DaBotTwo [4208]: heal poison
+Mon Dec 21 01:00:07 2026 :: Log DaBotTwo [4208]: gold -75
+Mon Dec 21 01:00:11 2026 :: Log DaBotTwo [4208]: e
+Mon Dec 21 01:00:11 2026 :: Log DaBotTwo [4207]: arrived (Before the Altar.) from 4208
+Mon Dec 21 01:00:13 2026 :: Log DaBotTwo [4207]: e
+Mon Dec 21 01:00:13 2026 :: Log DaBotTwo [4202]: arrived (Halls of Healing.) from 4207
+Mon Dec 21 01:00:14 2026 :: Log DaBotTwo [4202]: e
+Mon Dec 21 01:00:14 2026 :: Log DaBotTwo [4201]: arrived (Entrance to the Temple of Devota.) from 4202
+Mon Dec 21 01:00:15 2026 :: Log DaBotTwo [4201]: e
+Mon Dec 21 01:00:15 2026 :: Log DaBotTwo [2427]: arrived (Main Processional.) from 4201
+Mon Dec 21 01:00:16 2026 :: Log DaBotTwo [2427]: n
+Mon Dec 21 01:00:16 2026 :: Log DaBotTwo [2404]: arrived (Southern Christmas Tree Square.) from 2427
+Mon Dec 21 01:00:18 2026 :: Log DaBotTwo [2404]: n
+Mon Dec 21 01:00:18 2026 :: Log DaBotTwo [2401]: arrived (Center of Christmas Tree Square.) from 2404
+Mon Dec 21 01:00:19 2026 :: Log DaBotTwo [2401]: d
+Mon Dec 21 01:00:19 2026 :: Log DaBotTwo [4649]: arrived (Entrance to the Hall of Hero's.) from 2401
+Mon Dec 21 01:00:20 2026 :: Log DaBotTwo [4649]: e
+Mon Dec 21 01:00:20 2026 :: Log DaBotTwo [39800]: arrived (The Dungeon Warden's Hall) from 4649
+Mon Dec 21 01:00:21 2026 :: Log DaBotTwo [39800]: dungeon return
+Mon Dec 21 01:00:21 2026 :: Log DaBotTwo [40051]: arrived (A cavern of ripe puffballs) from 39800
+Mon Dec 21 01:00:24 2026 :: Log DaBotTwo [40051]: dungeon shrine
+Mon Dec 21 01:00:26 2026 :: Log DaBotTwo [40051]: kill foe
+Mon Dec 21 01:00:27 2026 :: Sock.sinaddr:  98.88.23.90 (tls)
+Mon Dec 21 01:00:27 2026 :: EOF encountered on read.
+Mon Dec 21 01:00:27 2026 :: Connection guard: 98.88.23.90 closed before a password prompt (strike 1 of 6 in 6 hours).
+Mon Dec 21 01:00:29 2026 :: Log DaBotTwo [40051]: kick
+Mon Dec 21 01:00:31 2026 :: Log DaBotTwo [40051]: kick
+Mon Dec 21 01:00:34 2026 :: Log DaBotTwo [40051]: kick
+Mon Dec 21 01:00:36 2026 :: Log DaBotTwo [40051]: killed the vicious spider
+Mon Dec 21 01:00:36 2026 :: Log DaBotTwo [40051]: coin +1 copper
+Mon Dec 21 01:00:36 2026 :: Log DaBotTwo [40051]: coin +12 copper
+Mon Dec 21 01:00:37 2026 :: Log DaBotTwo [40051]: dungeon
+Mon Dec 21 01:00:37 2026 :: Log DaBotTwo [40051]: get key
+Mon Dec 21 01:00:38 2026 :: Log DaBotTwo [40051]: get all
+Mon Dec 21 01:00:39 2026 :: Log DaBotTwo [40051]: w
+Mon Dec 21 01:00:39 2026 :: Log DaBotTwo [40043]: arrived (A Healing Room) from 40051
+Mon Dec 21 01:00:41 2026 :: Log DaBotTwo [40043]: fill skin spring
+Mon Dec 21 01:00:42 2026 :: Log DaBotTwo [40043]: w
+Mon Dec 21 01:00:42 2026 :: Log DaBotTwo [40033]: arrived (A damp, spore-filled cavern) from 40043
+Mon Dec 21 01:00:43 2026 :: Log DaBotTwo [40033]: kill foe
+Mon Dec 21 01:00:45 2026 :: Log DaBotTwo [40033]: level 6 -> 7 (earned)
+Mon Dec 21 01:00:45 2026 :: DaBotTwo has achieved level 7!
+Mon Dec 21 01:00:45 2026 :: Snapshot of DaBotTwo taken before level: Dabottwo.20261221_010045.level (PRESTORE DaBotTwo to see it).
+Mon Dec 21 01:00:45 2026 :: Log DaBotTwo [40033]: killed the giant troll
+Mon Dec 21 01:00:45 2026 :: Log DaBotTwo [40033]: coin +1 copper
+Mon Dec 21 01:00:45 2026 :: Log DaBotTwo [40033]: coin +8 copper
+Mon Dec 21 01:00:46 2026 :: Log DaBotTwo [40033]: kick
+Mon Dec 21 01:00:46 2026 :: Log DaBotTwo [40033]: dungeon
+Mon Dec 21 01:00:46 2026 :: Log DaBotTwo [40033]: spells
+Mon Dec 21 01:00:47 2026 :: Log DaBotTwo [40033]: practice
+Mon Dec 21 01:00:47 2026 :: Log DaBotTwo [40033]: shove foe east
+Mon Dec 21 01:00:48 2026 :: Log DaBotTwo [40033]: cast 'cause light' foe
+Mon Dec 21 01:00:48 2026 :: Log DaBotTwo [40033]: kick
