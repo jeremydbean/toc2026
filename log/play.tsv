@@ -55044,3 +55044,35 @@
 1797813478	cmd	DaBotTwo	4	40081	dungeon.are	standing	78	1	-	kill	foe	Your slash scratches the dwarven peon. // Your slash scratches the dwarven peon. // Your slash grazes the dwarven peon.	-	+
 1797813482	cmd	DaBotTwo	4	40082	dungeon.are	standing	78	0	-	west		Poison gas! <cough> <cough> <choke> // Your poison misses you. // A gallery of iron statues	-	+
 1797813483	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1797813486	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	compare	'plain sandals'	A) Plain sandals -- Common, item level 4 // B) Fine sabatons -- Common, item level 3 (worn) //                        A            B	-	+
+1797813488	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	compare	'fine armband'	A) a Fine armband -- Common, item level 4 // B) a Champion's cuff -- Magic, item level 3 (worn) //                        A            B	-	+
+1797813489	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	compare	'fine morning star'	A) a Fine morning star -- Common, item level 4 // B) a sub issue sword, item level 0 (worn) //                        A            B	-	+
+1797813491	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	compare	'battleworn belt'	A) a Battleworn belt -- Junk, item level 3 // B) a Sound girdle -- Common, item level 3 (worn) //                        A            B	-	+
+1797813492	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	compare	'fine helm'	A) a Fine helm -- Common, item level 3 // B) a Sturdy circlet -- Common, item level 4 (worn) //                        A            B	-	+
+1797813494	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	compare	'battleworn knife'	A) a Battleworn knife -- Junk, item level 3 // B) a sub issue sword, item level 0 (worn) //                        A            B	-	+
+1797813495	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797813496	item	DaBotTwo	4	39800	dungeon.are	39826	Plain sandals	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813496	item	DaBotTwo	4	39800	dungeon.are	39832	a Fine armband	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813496	item	DaBotTwo	4	39800	dungeon.are	39820	a Fine morning star	type=weapon level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813496	item	DaBotTwo	4	39800	dungeon.are	39831	a Battleworn belt	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813496	item	DaBotTwo	4	39800	dungeon.are	39824	a Fine helm	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813496	item	DaBotTwo	4	39800	dungeon.are	39820	a Battleworn knife	type=weapon level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813496	coin	DaBotTwo	4	39800	dungeon.are	+21	other	salvage	-	8725045358
+1797813496	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 6 pieces: 21c.	-	-
+1797813496	coin	DaBotTwo	4	39800	dungeon.are	-1224	spent	combine	-	8725044134
+1797813496	item	DaBotTwo	4	39800	dungeon.are	39920	a chipped amethyst	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797813496	item	DaBotTwo	4	39800	dungeon.are	39920	a chipped amethyst	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797813496	item	DaBotTwo	4	39800	dungeon.are	39920	a chipped amethyst	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797813496	got	DaBotTwo	4	39800	dungeon.are	39921	a flawed amethyst	treasure	6	1224	combine	-
+1797813496	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	combine	all amethyst	You pay Mirabel 12s 24c, and she works down the tray: //   3 chipped amethysts into a flawed amethyst	-	-
+1797813497	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	remove	'superior ring'	You stop using a Superior ring.	-	-
+1797813497	item	DaBotTwo	4	39800	dungeon.are	39921	a flawed amethyst	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797813497	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	socket	'flawed amethyst' 'superior ring'	Mirabel sets a flawed amethyst with a few quick turns of her pliers. // A Superior ring has 1 socket: //   1) a flawed amethyst	-	-
+1797813497	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	wear	'superior ring'	You wear a Superior ring on your left finger.	-	-
+1797813499	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	remove	greaves	You stop using greaves.	-	-
+1797813499	item	DaBotTwo	4	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797813499	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	socket	'flawed ruby' greaves	Mirabel sets a flawed ruby with a few quick turns of her pliers. // Greaves has 1 socket: //   1) a flawed ruby	-	-
+1797813499	cmd	DaBotTwo	4	39800	dungeon.are	standing	78	0	-	wear	greaves	You wear greaves on your legs.	-	-
+1797813502	cmd	DaBotTwo	4	39800	dungeon.are	standing	79	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813502	area	DaBotTwo	4	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	299	walkto
+1797813506	spotted	DaBotTwo	4	4207	dresden_xmas.are	1350	herb	51	a piece of kelp	25461	5	scatter	arrive

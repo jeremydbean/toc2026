@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797813455
+LogO 1797813501
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 4
 Tru  70
-Plyd 212235
+Plyd 212281
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,11 +85,11 @@ DMastery forge 4
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  364 414 406 454 357 408
+HMV  329 414 410 454 359 408
 NewGold 4
 NewPlat 8725
-NewCopp 126
-NewSilv 52
+NewCopp 34
+NewSilv 41
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2883
+AchKills 2886
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -182,13 +182,13 @@ AchCount dungeon-floors 102
 AchCount dungeon-bosses 35
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 2
-AchCount gems-combined 26
+AchCount gems-combined 27
 AchCount dungeon-bounties 9
 AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797813455
+LastOut  1797813501
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3976
-Exp  9072
+Exp  9372
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -235,12 +235,13 @@ Trai 1
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
+Save  -1
 Alig  -796
-Hit   2
-Dam   3
-ACs 92 92 92 95
+Hit   4
+Dam   4
+ACs 84 84 84 87
 Attr 13 13 13 13 13 8
-AMod 1 10 10 3 10 0
+AMod 2 10 10 3 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -302,10 +303,13 @@ Gr 'cleric guild'
 Gr 'guild benedictions'
 Gr 'guild healing'
 Gr 'guild maladictions'
-AffD 'giant strength'   2   6   1  19          0          0
-AffD 'giant strength'   3   6   1   1          0          0
-AffD 'sanctuary'  29  58   0   0        128          0
-AffD 'haste'  30  58   3   2    2097152          0
+AffD 'poison'   3   1   0   0          0          0
+AffD 'bless'   3   9   1  19          0          0
+AffD 'bless'   4   9   2  18          0          0
+AffD 'giant strength'   2   5   1  19          0          0
+AffD 'giant strength'   2   5   1   1          0          0
+AffD 'sanctuary'  28  57   0   0        128          0
+AffD 'haste'  29  57   3   2    2097152          0
 End
 
 #O
@@ -651,27 +655,7 @@ Spell 1 'word of recall'
 End
 
 #O
-Vnum 39920
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39920
 Nest 0
 Wear -1
 Lev  1
@@ -873,24 +857,6 @@ ExDe fine sabatons common provenance~ Fine sabatons, item level 3.
 End
 
 #O
-Vnum 39820
-Nest 0
-Name battleworn knife junk~
-ShD  a Battleworn knife~
-Desc A Battleworn knife lies here.~
-Wear -1
-Lev  3
-Cost 3
-Cond 100
-Repd 0
-Val  2 1 5 2 0
-ExDe battleworn knife junk provenance~ a Battleworn knife, item level 3.
-Quality: junk; made for a necromancer.
-Found by DaBotTwo on floor 2 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813313000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -903,33 +869,6 @@ Cond 100
 Repd 0
 Val  3 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine helm common~
-ShD  a Fine helm~
-Desc A Fine helm lies here.~
-Wear 6
-Lev  3
-Cost 3
-Cond 100
-Repd 0
-ExDe fine helm common provenance~ a Fine helm, item level 3.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813335000.
-~
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
 End
 
 #O
@@ -950,33 +889,6 @@ ExDe sound girdle common provenance~ a Sound girdle, item level 3.
 End
 
 #O
-Vnum 39831
-Nest 0
-Name battleworn belt junk~
-ShD  a Battleworn belt~
-Desc A Battleworn belt lies here.~
-Wear -1
-Lev  3
-Cost 3
-Cond 100
-Repd 0
-ExDe battleworn belt junk provenance~ a Battleworn belt, item level 3.
-Quality: junk; made for a cleric.
-Found by DaBotTwo on floor 2 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813367000.
-~
-End
-
-#O
-Vnum 39920
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39825
 Nest 0
 Name greaves magic~
@@ -989,29 +901,10 @@ Cost 6
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 11 -1 1 1 0 0
 ExDe greaves magic provenance~ greaves, item level 3.
 Quality: magic; made for a warrior.
 Found by DaBotTwo on floor 3 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813368000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name fine morning star common~
-ShD  a Fine morning star~
-Desc A Fine morning star lies here.~
-Wear -1
-Lev  4
-Cost 4
-Cond 100
-Repd 0
-Val  4 1 5 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine morning star common provenance~ a Fine morning star, item level 4.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813395000.
 ~
 End
 
@@ -1028,24 +921,6 @@ Cond 100
 Repd 0
 Val  4 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine armband common~
-ShD  a Fine armband~
-Desc A Fine armband lies here.~
-Wear -1
-Lev  4
-Cost 4
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe fine armband common provenance~ a Fine armband, item level 4.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813412000.
-~
 End
 
 #O
@@ -1084,7 +959,7 @@ Nest 0
 Name sturdy circlet common~
 ShD  a Sturdy circlet~
 Desc A Sturdy circlet lies here.~
-Wear -1
+Wear 6
 Lev  4
 Cost 4
 Cond 100
@@ -1093,6 +968,27 @@ Val  2 2 2 2 0
 ExDe sturdy circlet common provenance~ a Sturdy circlet, item level 4.
 Quality: common; made for a warrior.
 Found by DaBotTwo on floor 3 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813454000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name superior ring magic~
+ShD  a Superior ring~
+Desc A Superior ring lies here.~
+ExtF 64
+Wear 1
+Lev  4
+Cost 8
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 131 -1 -1 24 0 0
+AffD 'socket' 31 -1 -2 17 0 0
+ExDe superior ring magic provenance~ a Superior ring, item level 4.
+Quality: magic; made for a warrior.
+Found by DaBotTwo on floor 3 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813475000.
 ~
 End
 
