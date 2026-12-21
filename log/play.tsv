@@ -54032,3 +54032,40 @@
 1797891518	level	DaBotTwo	4	39800	dungeon.are	3	4	W	2	2000	0	advance
 1797891518	level	DaBotTwo	5	39800	dungeon.are	4	5	W	2	2000	0	advance
 1797891518	level	DaBotTwo	6	39800	dungeon.are	5	6	W	2	2000	0	advance
+1797891518	cmd	DaBotTwo	6	39800	dungeon.are	standing	48	42	-	advance	DaBotTwo 6	DaBotTwo is now level 6. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 16/36 hp, 24/124 m, 8/108 end 2/2 prac.	-	+
+1797891518	cmd	DaBotTwo	6	39800	dungeon.are	standing	22	31	-	set	char DaBotTwo str 18	Your Strength is now 18.	-	-
+1797891518	cmd	DaBotTwo	6	39800	dungeon.are	standing	22	33	-	set	char DaBotTwo int 15	Your Inteligence is now 15.	-	-
+1797891518	cmd	DaBotTwo	6	39800	dungeon.are	standing	22	31	-	set	char DaBotTwo wis 15	Your Wisdom is now 15.	-	-
+1797891519	cmd	DaBotTwo	6	39800	dungeon.are	standing	22	37	-	set	char DaBotTwo dex 15	Your Dexterity is now 15.	-	-
+1797891519	cmd	DaBotTwo	6	39800	dungeon.are	standing	22	31	-	set	char DaBotTwo con 18	Your Constitution is now 18.	-	-
+1797891519	cmd	DaBotTwo	6	39800	dungeon.are	standing	22	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (107 cleared).	-	-
+1797891519	cmd	DaBotTwo	6	39800	dungeon.are	standing	22	0	-	set	skill DaBotTwo class 73	DaBotTwo class skills set to 73 (103 skills).	-	-
+1797891520	cmd	DaBotTwo	6	39800	dungeon.are	standing	22	31	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1797891520	cmd	DaBotTwo	6	39800	dungeon.are	standing	22	31	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1797891520	cmd	DaBotTwo	6	39800	dungeon.are	standing	22	30	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1797891520	cmd	DaBotTwo	6	39800	dungeon.are	standing	22	0	-	wear	all	You wear a Warding amulet of the Boar around your neck. // You wear a Warding torc of Breas around your neck. // You wear a band of the Hawk on your left finger.	-	+
+1797891521	got	DaBotTwo	6	39800	dungeon.are	30695	four bombs	treasure	1	200000	load	-
+1797891521	cmd	DaBotTwo	6	39800	dungeon.are	standing	18	0	-	load	obj 30695	You create four bombs.	-	-
+1797891521	got	DaBotTwo	6	39800	dungeon.are	30695	four bombs	treasure	1	200000	load	-
+1797891521	cmd	DaBotTwo	6	39800	dungeon.are	standing	18	0	-	load	obj 30695	You create four bombs.	-	-
+1797891521	got	DaBotTwo	6	39800	dungeon.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1797891521	cmd	DaBotTwo	6	39800	dungeon.are	standing	18	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1797891521	cmd	DaBotTwo	6	39800	dungeon.are	standing	18	0	-	wear	all	You must be level 8 to use a quiver of arrows. // Not gonna happen. Find a smaller weapon. // You must be level 18 to use a clear topaz.	-	+
+1797891522	cmd	DaBotTwo	6	39800	dungeon.are	standing	18	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797891522	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	spells		Level  3: cause light          20 mana  cure light           20 mana   // Level  5: detect magic         33 mana   // Level  6: continual light      50 mana  	-	+
+1797891522	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	practice		cause light         73%  continual light     73%  cure light          73%   // detect magic        73%  axe                 73%  dagger              73%   // flail               73%  mace                73%  polearm             73%  	-	+
+1797891522	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 2) a quiver of arrows // ( 4) four bombs	-	+
+1797891523	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	equipment		You are using: // <used as light>     (Glowing) a bright ball of light // <worn on finger>    a band of the Hawk	-	+
+1797891523	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	cast	'heal'	You don't know any spells of that name.	-	-
+1797891523	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	cast	'heal'	You don't know any spells of that name.	-	-
+1797891523	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	cast	'giant strength'	You don't know any spells of that name.	-	-
+1797891524	area	DaBotTwo	6	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	14	west
+1797891524	cmd	DaBotTwo	6	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797891525	rare-seen	DaBotTwo	6	2401	dresden_xmas.are	hermie	98	850	arrive
+1797891525	cmd	DaBotTwo	6	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797891526	rare-passed	DaBotTwo	6	2404	dresden_xmas.are	hermie	98	850	1	left
+1797891526	cmd	DaBotTwo	6	2404	dresden_xmas.are	standing	100	0	-	south		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797891527	cmd	DaBotTwo	6	2427	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797891528	cmd	DaBotTwo	6	4201	dresden_xmas.are	standing	100	0	-	west		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797891529	cmd	DaBotTwo	6	4202	dresden_xmas.are	standing	100	0	-	west		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797891530	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
