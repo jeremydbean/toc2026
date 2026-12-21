@@ -54937,3 +54937,33 @@
 1797813376	cmd	DaBotTwo	4	40071	dungeon.are	standing	86	0	-	east		A cart-track tunnel //   The air is hot and dry and tastes of iron and old coal smoke.  Statues of // bearded smiths stand guard in alcoves, hammers raised.  A faint draught	-	+
 1797813377	cmd	DaBotTwo	4	40071	dungeon.are	standing	86	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
 1797813377	cmd	DaBotTwo	4	40071	dungeon.are	standing	86	0	-	kill	foe	Your slash scratches the dwarven peon. // Your slash grazes the dwarven peon. // Your slash misses the dwarven peon.	-	-
+1797813380	cmd	DaBotTwo	4	40071	dungeon.are	fighting	86	0	fight	kick		Your kick misses the dwarven peon.	-	-
+1797813382	coin	DaBotTwo	4	40071	dungeon.are	+1	loot	autoloot	corpse of the dwarven peon	8725042779
+1797813382	coin	DaBotTwo	4	40071	dungeon.are	+6	loot	(violence)	corpse of the dwarven peon	8725042785
+1797813383	cmd	DaBotTwo	4	40071	dungeon.are	standing	86	0	-	kick		You aren't fighting anyone.	-	-
+1797813383	cmd	DaBotTwo	4	40071	dungeon.are	standing	86	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 3 (2/21 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2172 experience, 130 quest points.	-	+
+1797813383	cmd	DaBotTwo	4	40071	dungeon.are	standing	86	0	-	unlock	north	*Click*	-	-
+1797813384	cmd	DaBotTwo	4	40071	dungeon.are	standing	86	0	-	open	north	Ok.	-	-
+1797813384	cmd	DaBotTwo	4	40078	dungeon.are	standing	86	0	-	north		A sealed strongroom //   Rails for ore carts run along the floor and vanish into the dark.  Heat // breathes up through grates in the floor from fires far below.  An	-	+
+1797813385	cmd	DaBotTwo	4	40078	dungeon.are	standing	86	0	-	unlock	chest	*Click*	-	-
+1797813385	cmd	DaBotTwo	4	40078	dungeon.are	standing	86	0	-	open	chest	Ok.	-	-
+1797813386	got	DaBotTwo	4	40078	dungeon.are	39825	greaves	armor	3	6	get	an iron-bound chest
+1797813386	cmd	DaBotTwo	4	40078	dungeon.are	standing	86	0	-	get	all chest	You get greaves from an iron-bound chest. // Upgrade: +2% toughness over an empty slot.	-	-
+1797813386	cmd	DaBotTwo	4	40078	dungeon.are	standing	86	0	-	wear	greaves	You wear greaves on your legs.	-	-
+1797813387	cmd	DaBotTwo	4	40071	dungeon.are	standing	86	0	-	south		A cart-track tunnel //   The air is hot and dry and tastes of iron and old coal smoke.  Statues of // bearded smiths stand guard in alcoves, hammers raised.  A faint draught	-	+
+1797813388	cmd	DaBotTwo	4	40080	dungeon.are	standing	86	0	-	south		A cart-track tunnel //   Rails for ore carts run along the floor and vanish into the dark.  Slag // has run and set in black glassy puddles across the floor.	-	+
+1797813389	coin	DaBotTwo	4	40080	dungeon.are	+1	loot	autoloot	corpse of a medium elemental	8725042786
+1797813389	coin	DaBotTwo	4	40080	dungeon.are	+2	loot	kill	corpse of a medium elemental	8725042788
+1797813389	cmd	DaBotTwo	4	40080	dungeon.are	standing	86	1	-	kill	foe	Your slash grazes a medium elemental. // Your slash grazes a medium elemental. // A medium elemental is DEAD!!	-	+
+1797813393	cmd	DaBotTwo	4	40074	dungeon.are	standing	86	0	-	west		A hall of cold anvils //   Rails for ore carts run along the floor and vanish into the dark.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797813395	got	DaBotTwo	4	40074	dungeon.are	39820	a Fine morning star	weapon	4	4	autoloot	corpse of the dwarven miner
+1797813395	got	DaBotTwo	4	40074	dungeon.are	39837	a pale mana draught	potion	4	2	autoloot	corpse of the dwarven miner
+1797813395	coin	DaBotTwo	4	40074	dungeon.are	+1	loot	autoloot	corpse of the dwarven miner	8725042789
+1797813395	coin	DaBotTwo	4	40074	dungeon.are	+2	loot	kill	corpse of the dwarven miner	8725042791
+1797813395	cmd	DaBotTwo	4	40074	dungeon.are	standing	86	2	-	kill	foe	Your slash grazes the dwarven miner. // Your slash grazes the dwarven miner. // The dwarven miner is DEAD!!	-	+
+1797813399	cmd	DaBotTwo	4	40084	dungeon.are	standing	86	0	-	south		A storeroom of rusted ingots //   Runes of oath and warning are cut deep into the stone above the doors. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797813400	cmd	DaBotTwo	4	40084	dungeon.are	standing	86	0	-	kill	foe	Your slash misses the dwarven peon. // Your slash grazes the dwarven peon. // Your slash misses the dwarven peon.	-	-
+1797813403	cmd	DaBotTwo	4	40084	dungeon.are	fighting	86	0	fight	kick		Your kick misses the dwarven peon.	-	-
+1797813403	coin	DaBotTwo	4	40084	dungeon.are	+1	loot	autoloot	corpse of the dwarven peon	8725042792
+1797813403	coin	DaBotTwo	4	40084	dungeon.are	+4	loot	(violence)	corpse of the dwarven peon	8725042796
+1797813406	cmd	DaBotTwo	4	40084	dungeon.are	standing	86	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 3 (5/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2472 experience, 130 quest points.	-	+
