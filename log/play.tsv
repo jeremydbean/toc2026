@@ -58519,3 +58519,31 @@
 1797819080	cmd	DaBotTwo	16	40033	dungeon.are	standing	82	0	-	west		A tunnel of blue ice //   A low wind moans through the passages, bitterly cold.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
 1797819081	cmd	DaBotTwo	16	40034	dungeon.are	standing	82	0	-	west		A cave of packed snow //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.	-	+
 1797819082	cmd	DaBotTwo	16	40034	dungeon.are	standing	82	0	-	kill	foe	An ice viper dodges your attack. // An ice viper parries your attack. // Your slash hits an ice viper.	-	+
+1797819085	cmd	DaBotTwo	16	40034	dungeon.are	fighting	81	0	fight	kick		Your kick scratches an ice viper.	-	-
+1797819088	cmd	DaBotTwo	16	40034	dungeon.are	fighting	80	0	fight	kick		Your kick grazes an ice viper.	-	-
+1797819088	got	DaBotTwo	16	40034	dungeon.are	39837	a mana draught	potion	16	40832	autoloot	corpse of an ice viper
+1797819088	coin	DaBotTwo	16	40034	dungeon.are	+1	loot	autoloot	corpse of an ice viper	8726213238
+1797819088	coin	DaBotTwo	16	40034	dungeon.are	+30	loot	(violence)	corpse of an ice viper	8726213268
+1797819091	cmd	DaBotTwo	16	40034	dungeon.are	fighting	80	0	fight	dungeon		Halls of the Long Winter, floor 2 of 4 at level 16 (2/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2410 experience, 145 quest points.	-	+
+1797819091	cmd	DaBotTwo	16	40034	dungeon.are	fighting	80	0	fight	kick		Your kick hits a champion ice viper.	-	-
+1797819091	skill	DaBotTwo	16	40034	dungeon.are	sword	86	87	success	(violence)
+1797819094	cmd	DaBotTwo	16	40034	dungeon.are	fighting	80	0	fight	kick		Your kick scratches a champion ice viper.	-	-
+1797819097	cmd	DaBotTwo	16	40034	dungeon.are	fighting	79	0	fight	kick		Your kick hits a champion ice viper.	-	-
+1797819100	cmd	DaBotTwo	16	40034	dungeon.are	fighting	79	0	fight	kick		Your kick scratches a champion ice viper.	-	-
+1797819103	cmd	DaBotTwo	16	40034	dungeon.are	fighting	78	0	fight	kick		Your kick scratches a champion ice viper.	-	-
+1797819106	cmd	DaBotTwo	16	40034	dungeon.are	fighting	78	0	fight	kick		Your kick grazes a champion ice viper.	-	-
+1797819109	cmd	DaBotTwo	16	40034	dungeon.are	fighting	77	0	fight	kick		Your kick scratches a champion ice viper.	-	-
+1797819109	got	DaBotTwo	16	40034	dungeon.are	39831	a Battleworn belt	armor	16	81664	autoloot	corpse of a champion ice viper
+1797819109	got	DaBotTwo	16	40034	dungeon.are	39837	a healing draught	potion	16	40832	autoloot	corpse of a champion ice viper
+1797819109	coin	DaBotTwo	16	40034	dungeon.are	+1	loot	autoloot	corpse of a champion ice viper	8726213269
+1797819109	coin	DaBotTwo	16	40034	dungeon.are	+32	loot	(violence)	corpse of a champion ice viper	8726213301
+1797819112	cmd	DaBotTwo	16	40034	dungeon.are	fighting	77	0	fight	dungeon		Halls of the Long Winter, floor 2 of 4 at level 16 (3/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2513 experience, 145 quest points.	-	+
+1797819113	cmd	DaBotTwo	16	40034	dungeon.are	fighting	77	0	fight	kick		Your kick scratches the ferocious warg.	-	-
+1797819116	cmd	DaBotTwo	16	40034	dungeon.are	fighting	77	0	fight	kick		Your kick grazes the ferocious warg.	-	-
+1797819118	got	DaBotTwo	16	40034	dungeon.are	39833	a ring	armor	16	163328	autoloot	corpse of the ferocious warg
+1797819118	coin	DaBotTwo	16	40034	dungeon.are	+1	loot	autoloot	corpse of the ferocious warg	8726213302
+1797819118	coin	DaBotTwo	16	40034	dungeon.are	+24	loot	(violence)	corpse of the ferocious warg	8726213326
+1797819119	cmd	DaBotTwo	16	40034	dungeon.are	standing	76	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 16 (4/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2613 experience, 145 quest points.	-	+
+1797819120	cmd	DaBotTwo	16	40034	dungeon.are	standing	76	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797819122	cmd	DaBotTwo	16	40035	dungeon.are	standing	76	0	-	west		A cave of black ice //   Somewhere ice cracks with a sound like a breaking bone.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797819123	cmd	DaBotTwo	16	40035	dungeon.are	standing	76	0	-	kill	foe	Your slash injures the large, black wolf. // Your slash hits the large, black wolf. // Your slash scratches the large, black wolf.	-	-
