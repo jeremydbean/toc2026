@@ -46674,3 +46674,13 @@
 1797878557	cmd	DaBotTwo	6	30409	hyrule.are	standing	96	0	-	west		Level 1: Chamber of Pillars //   Square stone blocks march across this large chamber in a rigid grid, // leaving narrow lanes between them, and gelatinous smears gleam on the tiles	-	+
 1797878558	cmd	DaBotTwo	6	30412	hyrule.are	standing	96	0	-	north		Level 1: Ossuary Hall //   Old bones lie heaped in drifts against the walls of this dim chamber, and a // pair of stone blocks squats near its center beside a rusted sword stuck	-	+
 1797878559	cmd	DaBotTwo	6	30412	hyrule.are	standing	96	0	-	kill	stalfos	Your slash scratches a stalfos. // Your slash misses a stalfos. // Your slash scratches a stalfos.	-	+
+1797878561	cmd	DaBotTwo	6	30412	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797878564	skill	DaBotTwo	6	30412	hyrule.are	kick	74	75	success	kick
+1797878564	cmd	DaBotTwo	6	30412	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a stalfos. // You have become better at kick!	-	-
+1797878567	cmd	DaBotTwo	6	30412	hyrule.are	fighting	96	0	fight	kick		Your kick misses a stalfos.	-	-
+1797878570	cmd	DaBotTwo	6	30412	hyrule.are	fighting	96	0	fight	kick		Your kick misses a stalfos.	-	-
+1797878573	cmd	DaBotTwo	6	30412	hyrule.are	fighting	96	0	fight	kick		Your kick grazes a stalfos.	-	-
+1797878576	cmd	DaBotTwo	6	30412	hyrule.are	fighting	96	0	fight	kick		Your kick grazes a stalfos.	-	-
+1797878579	cmd	DaBotTwo	6	30412	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797878582	cmd	DaBotTwo	6	30412	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797878585	cmd	DaBotTwo	6	30412	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a stalfos.	-	-
