@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797887852
+LogO 1797887900
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 286630
+Plyd 286678
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 201 193 28
-MeleeRatio 1263 193
+SkillDamage 215 196 28
+MeleeRatio 1395 196
 Scro 22
 Room 39800
 Dungeon 190 1797888056 20808 491 577
@@ -86,10 +86,10 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  513 513 395 1067 220 316
+HMV  455 513 183 1067 227 316
 NewGold 83
 NewPlat 9419
-NewCopp 757
+NewCopp 910
 NewSilv 39
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4152
+AchKills 4155
 AchQuests 0
 AchDeaths 1
 AchExplore 7
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797887852
+LastOut  1797887900
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -218,7 +218,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6516
-Exp  57608
+Exp  57908
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -382,10 +382,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'shield'  27  34 -20  17          0          0
-AffD 'armor'  26  22 -20  17          0          0
-AffD 'haste'   0  46   1   2    2097152          0
-AffD 'sanctuary'  15  46   0   0        128          0
+AffD 'shield'  27  33 -20  17          0          0
+AffD 'armor'  26  21 -20  17          0          0
+AffD 'haste'   0  45   1   2    2097152          0
+AffD 'sanctuary'  15  45   0   0        128          0
 End
 
 #O
@@ -2441,6 +2441,42 @@ ExDe sturdy boots common provenance~ Sturdy boots, item level 28.
 Quality: common; made for a warrior.
 Found by DaBotTwo on floor 2 of The Hollow Deeps (run 190), 2026-12-21; serial 1797887840000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name stout torc oak magic~
+ShD  a Stout torc of the Oak~
+Desc A Stout torc of the Oak lies here.~
+ExtF 64
+Wear -1
+Lev  28
+Cost 571648
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 28 -1 18 13 0 0
+Affect -1 28 -1 18 13 0 0
+ExDe stout torc oak magic provenance~ a Stout torc of the Oak, item level 28.
+Quality: magic; made for a warrior.
+Found by DaBotTwo on floor 2 of The Hollow Deeps (run 190), 2026-12-21; serial 1797887855000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  28
+Cost 142912
+Cond 100
+Repd 0
+Val  28 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH

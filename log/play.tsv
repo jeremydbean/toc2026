@@ -52601,3 +52601,13 @@
 1797887879	cmd	DaBotTwo	28	40204	dungeon.are	fighting	99	1	fight	cast	'icicle'	Your icicle === OBLITERATES === the giant snake! // The giant snake is DEAD!! // You receive 100 experience points.	-	+
 1797887882	cmd	DaBotTwo	28	40204	dungeon.are	standing	99	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (16/23 cleared), 223 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797887882	cmd	DaBotTwo	28	40204	dungeon.are	standing	99	0	-	cast	'cure poison'	You feel less sick. // A warm feeling runs through your body.	-	-
+1797887886	cmd	DaBotTwo	28	40204	dungeon.are	standing	99	0	-	cast	'cure poison'	You aren't poisoned.	-	-
+1797887889	cmd	DaBotTwo	28	40205	dungeon.are	standing	99	0	-	south		A den strewn with gnawed bones //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.	-	+
+1797887890	cmd	DaBotTwo	28	40206	dungeon.are	standing	99	0	-	south		A cave of dripping stone //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.	-	+
+1797887892	cmd	DaBotTwo	28	40205	dungeon.are	standing	89	0	-	north		A den strewn with gnawed bones //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.	-	+
+1797887893	cmd	DaBotTwo	28	40205	dungeon.are	standing	89	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797887895	cmd	DaBotTwo	28	40206	dungeon.are	standing	89	0	-	south		A cave of dripping stone //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.	-	+
+1797887897	cmd	DaBotTwo	28	40206	dungeon.are	standing	89	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797887898	cmd	DaBotTwo	28	40206	dungeon.are	standing	89	0	-	cast	'icicle' foe	Your icicle DISMEMBERS the goblin chief!	-	-
+1797887901	cmd	DaBotTwo	28	40206	dungeon.are	fighting	88	0	fight	cast	'icicle'	Your icicle DISMEMBERS the goblin chief!	-	-
+1797887904	cmd	DaBotTwo	28	40206	dungeon.are	fighting	89	0	fight	cast	'icicle'	Your icicle wounds the goblin chief.	-	-
