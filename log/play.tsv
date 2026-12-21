@@ -58583,3 +58583,26 @@
 1797819157	got	DaBotTwo	17	40054	dungeon.are	39829	a shield of Branani	armor	16	163328	get	an iron-bound chest
 1797819157	coin	DaBotTwo	17	40054	dungeon.are	+244900	loot	get	an iron-bound chest	8726458315
 1797819157	cmd	DaBotTwo	17	40054	dungeon.are	standing	62	0	-	get	all chest	You get a flawed emerald from an iron-bound chest. // You get a shield of Branani from an iron-bound chest. // Not an upgrade: -7% damage per round over Mirewall, a kite shield.	-	+
+1797819158	cmd	DaBotTwo	17	40037	dungeon.are	standing	62	0	-	south		A drift-choked corridor //   The floor is a sheet of black ice, treacherous underfoot.  Icicles as // long as spears hang from the ceiling.	-	+
+1797819159	cmd	DaBotTwo	17	40038	dungeon.are	standing	62	0	-	west		A hall of icicles //   Your breath smokes in the air and freezes on your collar.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797819160	cmd	DaBotTwo	17	40038	dungeon.are	standing	62	0	-	kill	foe	Your slash wounds a wolf. // Your slash wounds a wolf. // Your slash wounds a wolf.	-	-
+1797819160	got	DaBotTwo	17	40038	dungeon.are	39824	a Battleworn coif	armor	17	86768	autoloot	corpse of a wolf
+1797819160	coin	DaBotTwo	17	40038	dungeon.are	+1	loot	autoloot	corpse of a wolf	8726458316
+1797819160	coin	DaBotTwo	17	40038	dungeon.are	+24	loot	(violence)	corpse of a wolf	8726458340
+1797819165	cmd	DaBotTwo	17	40039	dungeon.are	standing	62	0	-	west		A drift-choked corridor //   Somewhere ice cracks with a sound like a breaking bone.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797819166	cmd	DaBotTwo	17	40039	dungeon.are	standing	62	0	-	kill	foe	Your slash scratches the large, black wolf. // Your slash hits the large, black wolf. // Your slash decimates the large, black wolf!	-	+
+1797819169	cmd	DaBotTwo	17	40039	dungeon.are	fighting	61	0	fight	kick		Your kick grazes the large, black wolf.	-	-
+1797819169	coin	DaBotTwo	17	40039	dungeon.are	+1	loot	autoloot	corpse of the large, black wolf	8726458341
+1797819169	coin	DaBotTwo	17	40039	dungeon.are	+26	loot	(violence)	corpse of the large, black wolf	8726458367
+1797819172	cmd	DaBotTwo	17	40039	dungeon.are	standing	61	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 16 (9/21 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3113 experience, 145 quest points.	-	+
+1797819172	cmd	DaBotTwo	17	40040	dungeon.are	standing	61	0	-	south		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797819172	cmd	DaBotTwo	17	40040	dungeon.are	standing	61	0	-	south		The large, black wolf lunges into your path before you can get away! // You block the large, black wolf's attack with your shield.	-	-
+1797819173	cmd	DaBotTwo	17	40040	dungeon.are	fighting	61	0	fight	kick		Your kick scratches the large, black wolf.	-	-
+1797819176	cmd	DaBotTwo	17	40040	dungeon.are	fighting	61	0	fight	kick		Your kick grazes the large, black wolf.	-	-
+1797819178	got	DaBotTwo	17	40040	dungeon.are	39832	a Moth-eaten bracer	armor	17	86768	autoloot	corpse of the large, black wolf
+1797819178	coin	DaBotTwo	17	40040	dungeon.are	+1	loot	autoloot	corpse of the large, black wolf	8726458368
+1797819178	coin	DaBotTwo	17	40040	dungeon.are	+24	loot	(violence)	corpse of the large, black wolf	8726458392
+1797819179	cmd	DaBotTwo	17	40040	dungeon.are	standing	61	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 16 (10/21 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3213 experience, 145 quest points.	-	+
+1797819180	cmd	DaBotTwo	17	40041	dungeon.are	standing	61	0	-	south		A frozen gallery //   Frost feathers every surface in delicate white ferns.  A low wind moans // through the passages, bitterly cold.	-	+
+1797819181	cmd	DaBotTwo	17	40041	dungeon.are	standing	61	0	-	kill	foe	Your slash wounds a wolf. // Your slash scratches a wolf. // A wolf dodges your attack.	-	-
+1797819184	cmd	DaBotTwo	17	40041	dungeon.are	fighting	61	0	fight	kick		Your kick scratches a wolf.	-	-
