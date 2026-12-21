@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797829783
+LogO 1797829848
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 228563
+Plyd 228628
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 68 504 37
-MeleeRatio 1495 504
+SkillDamage 70 505 37
+MeleeRatio 1527 505
 Scro 22
 Room 39800
 Dungeon 176 1797829021 20807 760 577
@@ -85,10 +85,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 6
 DMastery void 4
-HMV  578 931 12 2200 22 672
+HMV  735 931 16 2200 38 672
 NewGold 232
 NewPlat 8771
-NewCopp 3520
+NewCopp 3589
 NewSilv 70
 BankCP 0
 IntTime 1797820858
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3420
+AchKills 3421
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797829783
+LastOut  1797829848
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 8182
-Exp  75751
+Exp  75857
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -296,7 +296,7 @@ Sk 100 'sword'
 Sk 30 'whip'
 Sk 75 'disarm'
 Sk 97 'kick'
-Sk 81 'parry'
+Sk 82 'parry'
 Sk 75 'rescue'
 Sk 86 'second attack'
 Sk 75 'stealth'
@@ -321,12 +321,12 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'haste'  32  57   2   2    2097152          0
-AffD 'bless'  28  10  -4  24          0          0
-AffD 'bless'  30  10   4  18          0          0
-AffD 'infravision'  28  39   0   0        512          0
-AffD 'sanctuary'   7  57   0   0        128          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  32  56   2   2    2097152          0
+AffD 'bless'  27   9  -4  24          0          0
+AffD 'bless'  30   9   4  18          0          0
+AffD 'infravision'  28  38   0   0        512          0
+AffD 'sanctuary'   6  56   0   0        128          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -2690,21 +2690,6 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  36
-Cost 275508
-Cond 100
-Repd 0
-Val  36 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39823
 Nest 0
 Name sturdy jerkin common~
@@ -2994,6 +2979,24 @@ Val  4 4 4 4 0
 ExDe cracked legguards junk provenance~ Cracked legguards, item level 37.
 Quality: junk; made for a warrior.
 Found by DaBotTwo on floor 4 of Blackrook Hold (run 176), 2026-12-21; serial 1797829732000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name frayed coif junk~
+ShD  a Frayed coif~
+Desc A Frayed coif lies here.~
+Wear -1
+Lev  37
+Cost 566322
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe frayed coif junk provenance~ a Frayed coif, item level 37.
+Quality: junk; made for a warrior.
+Found by DaBotTwo on floor 4 of Blackrook Hold (run 176), 2026-12-21; serial 1797829801000.
 ~
 End
 

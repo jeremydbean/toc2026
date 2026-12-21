@@ -34058,3 +34058,19 @@
 1797829802	cmd	DaBotTwo	37	40098	dungeon.are	standing	55	0	-	north		A narrow smugglers' passage //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
 1797829804	cmd	DaBotTwo	37	40097	dungeon.are	standing	55	0	-	west		A rigged corridor //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.  Tripwires are	-	+
 1797829805	cmd	DaBotTwo	37	40097	dungeon.are	standing	54	0	-	kill	foe	The bucaneer dodges your attack. // Your slash mauls The bucaneer. // The bucaneer parries your attack.	-	+
+1797829808	cmd	DaBotTwo	37	40097	dungeon.are	fighting	55	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797829810	cmd	DaBotTwo	37	40097	dungeon.are	fighting	55	0	fight	kick		Your kick mauls The bucaneer.	-	-
+1797829813	cmd	DaBotTwo	37	40097	dungeon.are	fighting	55	0	fight	kick		Your kick grazes The bucaneer.	-	-
+1797829813	skill	DaBotTwo	37	40097	dungeon.are	parry	81	82	success	(violence)
+1797829816	cmd	DaBotTwo	37	40097	dungeon.are	fighting	55	0	fight	kick		Your kick hits The bucaneer.	-	-
+1797829819	cmd	DaBotTwo	37	40097	dungeon.are	fighting	53	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797829822	cmd	DaBotTwo	37	40097	dungeon.are	fighting	53	0	fight	kick		Your kick grazes The bucaneer.	-	-
+1797829826	cmd	DaBotTwo	37	40097	dungeon.are	fighting	50	0	fight	kick		Your kick scratches The bucaneer.	-	-
+1797829829	cmd	DaBotTwo	37	40097	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797829832	cmd	DaBotTwo	37	40097	dungeon.are	fighting	81	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797829835	cmd	DaBotTwo	37	40097	dungeon.are	fighting	78	0	fight	kick		Your kick decimates The bucaneer!	-	-
+1797829838	cmd	DaBotTwo	37	40097	dungeon.are	fighting	78	0	fight	kick		Your kick scratches The bucaneer.	-	-
+1797829841	cmd	DaBotTwo	37	40097	dungeon.are	fighting	78	0	fight	kick		Your kick devastates The bucaneer!	-	-
+1797829844	cmd	DaBotTwo	37	40097	dungeon.are	fighting	79	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797829848	cmd	DaBotTwo	37	40097	dungeon.are	fighting	79	0	fight	kick		Your kick misses The bucaneer.	-	-
+1797829851	cmd	DaBotTwo	37	40097	dungeon.are	fighting	77	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
