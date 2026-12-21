@@ -59055,3 +59055,11 @@
 1797819855	item	DaBotTwo	19	40098	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=52 cond=100 inside=0	dungeon
 1797819855	cmd	DaBotTwo	19	39800	dungeon.are	standing	60	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797819855	cmd	DaBotTwo	19	39800	dungeon.are	standing	60	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797819860	cmd	DaBotTwo	19	39800	dungeon.are	standing	60	0	-	compare	'sound pendant'	A) a Sound pendant -- Common, item level 19 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797819861	cmd	DaBotTwo	19	39800	dungeon.are	standing	60	0	-	compare	'hollowbite hatchet'	A) Hollowbite, a hatchet -- Rare, item level 18 (+1 hidden) // B) a shortsword of Valhalla -- Magic, item level 15 (worn) //                        A            B	-	+
+1797819863	cmd	DaBotTwo	19	39800	dungeon.are	standing	60	0	-	compare	'champions kite shield'	A) a Champion's kite shield -- Magic, item level 19 // B) Mirewall, a kite shield -- Rare, item level 10 (worn) //                        A            B	-	+
+1797819864	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'grim coif bear'	A) a Grim coif of the Bear -- Magic, item level 18 // B) a Grim hood of Branani -- Magic, item level 12 (worn) //                        A            B	-	+
+1797819866	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'plain coif'	A) a Plain coif -- Common, item level 18 // B) a Grim hood of Branani -- Magic, item level 12 (worn) //                        A            B	-	+
+1797819867	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'superior bracer'	A) a Superior bracer -- Magic, item level 18 // B) a Champion's cuff -- Magic, item level 3 (worn) //                        A            B	-	+
+1797819869	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	pendant	A) a Sound pendant -- Common, item level 19 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797819870	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	compare	'cloak fox'	A) a cloak of the Fox -- Magic, item level 18 // B) a Grim cloak -- Magic, item level 14 (worn) //                        A            B	-	+
