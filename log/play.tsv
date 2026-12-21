@@ -37644,3 +37644,21 @@
 1797848699	cmd	DaBotTwo	47	40009	dungeon.are	standing	82	0	-	south		A furnace-hot vault //   Every so often the floor trembles, and dust sifts down.  The walls are // streaked with soot in the shape of reaching hands.  A faint draught stirs	-	+
 1797848701	cmd	DaBotTwo	47	40009	dungeon.are	standing	83	0	-	kill	foe	Your slash DISMEMBERS the hellhound! // The hellhound dodges your attack. // The hellhound parries your attack.	-	-
 1797848703	cmd	DaBotTwo	47	40009	dungeon.are	fighting	84	0	fight	cast	'cause light'	Your spell grazes the hellhound.	-	-
+1797848706	cmd	DaBotTwo	47	40009	dungeon.are	fighting	84	0	fight	sweep		You sweep your weapon round at every foe! // Your slash decimates the hellhound!	-	-
+1797848712	cmd	DaBotTwo	47	40009	dungeon.are	fighting	84	0	fight	headsman		The hellhound is not weak enough yet for the headsman's blow.	-	-
+1797848712	cmd	DaBotTwo	47	40009	dungeon.are	fighting	84	0	fight	kick		Your kick wounds the hellhound.	-	-
+1797848715	cmd	DaBotTwo	47	40009	dungeon.are	fighting	84	0	fight	kick		Your kick injures the hellhound.	-	-
+1797848718	cmd	DaBotTwo	47	40009	dungeon.are	fighting	81	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797848724	cmd	DaBotTwo	47	40009	dungeon.are	fighting	78	0	fight	headsman		The hellhound is not weak enough yet for the headsman's blow.	-	-
+1797848724	cmd	DaBotTwo	47	40009	dungeon.are	fighting	78	0	fight	kick		Your kick wounds the hellhound.	-	-
+1797848727	cmd	DaBotTwo	47	40009	dungeon.are	fighting	78	0	fight	kick		Your kick scratches the hellhound.	-	-
+1797848731	cmd	DaBotTwo	47	40009	dungeon.are	fighting	79	0	fight	sweep		You sweep your weapon round at every foe! // The hellhound dodges your attack.	-	-
+1797848731	got	DaBotTwo	47	40009	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the hellhound
+1797848731	coin	DaBotTwo	47	40009	dungeon.are	+1	loot	autoloot	corpse of the hellhound	8835315255
+1797848731	coin	DaBotTwo	47	40009	dungeon.are	+92	loot	(violence)	corpse of the hellhound	8835315347
+1797848737	cmd	DaBotTwo	47	40009	dungeon.are	standing	79	0	-	dungeon		The Cinder Halls, floor 1 of 4 at level 47 (9/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 909 experience, 0 quest points.	-	+
+1797848737	cmd	DaBotTwo	47	40010	dungeon.are	standing	79	0	-	south		A stair going down //   The stink of sulphur hangs heavy here.  A broken anvil lies half sunk in // hardened slag.  Steps of black glass lead down toward a deeper, redder	-	+
+1797848737	cmd	DaBotTwo	47	40010	dungeon.are	standing	79	0	-	south		Alas, you cannot go that way.	-	-
+1797848738	cmd	DaBotTwo	47	40010	dungeon.are	standing	79	0	-	kill	foe	Draxil the Pitiless dodges your attack. // Your slash mauls Draxil the Pitiless. // Draxil the Pitiless dodges your attack.	-	+
+1797848741	cmd	DaBotTwo	47	40010	dungeon.are	fighting	80	0	fight	headsman		Draxil the Pitiless is not weak enough yet for the headsman's blow.	-	-
+1797848743	cmd	DaBotTwo	47	40010	dungeon.are	fighting	80	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses Draxil the Pitiless.	-	-
