@@ -55489,3 +55489,36 @@
 1797813820	cmd	DaBotTwo	6	39800	dungeon.are	standing	73	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
 1797813822	cmd	DaBotTwo	6	39800	dungeon.are	standing	73	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 (+1 hidden) // B) greaves -- Magic, item level 3 (worn) //                        A            B	-	+
 1797813823	cmd	DaBotTwo	6	39800	dungeon.are	standing	73	0	-	compare	'ironbinding draga'	A) Ironbinding of Draga -- Epic, item level 21 // B) a belt of Draga -- Magic, item level 4 (worn) //                        A            B	-	+
+1797813825	cmd	DaBotTwo	6	39800	dungeon.are	standing	73	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) nothing -- the slot is empty //                        A            B	-	+
+1797813826	cmd	DaBotTwo	6	39800	dungeon.are	standing	73	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39833	a Fine signet	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39832	a Frayed cuff	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39824	a Fine hood	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39825	Rusted legguards	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39823	a Rusted jerkin	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39820	a Moth-eaten hatchet	type=weapon level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39826	Rusted sabatons	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39826	Battleworn boots	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39831	a Sound girdle	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797813827	coin	DaBotTwo	6	39800	dungeon.are	+3679	other	salvage	-	8724297939
+1797813827	cmd	DaBotTwo	6	39800	dungeon.are	standing	73	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 9 pieces: 36s 79c.	-	-
+1797813827	coin	DaBotTwo	6	39800	dungeon.are	-247440	spent	combine	-	8724050499
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797813827	item	DaBotTwo	6	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797813827	got	DaBotTwo	6	39800	dungeon.are	39902	a cut ruby	treasure	12	183744	combine	-
+1797813827	cmd	DaBotTwo	6	39800	dungeon.are	standing	73	0	-	combine	all ruby	You pay Mirabel 24g 74s 40c, and she works down the tray: //   6 chipped rubies into 2 flawed rubies //   3 flawed rubies into a cut ruby	-	-
+1797813828	state	DaBotTwo	6	39800	dungeon.are	lvl=6 hp=326/442 mana=422/559 mv=371/424 align=-796 exp=12287 coin=8724050499 bank=0 qp=4319 prac=18 train=3 stash=2/50 remorts=2
+1797813828	cmd	DaBotTwo	6	39800	dungeon.are	standing	73	0	-	score		| Name:     DaBotTwo | Level:          6 | Class:     Warrior | // | Played:   59 hours | Sex:         Male | Guild:      Cleric | // | Age:      19 years | Race:       Human | Castle:       None |	-	+
+1797813828	cmd	DaBotTwo	6	39800	dungeon.are	standing	73	0	-	practice		cause light          1%  cure light          75%  axe                 30%   // dagger              30%  flail               25%  mace                25%   // polearm             35%  shield block        75%  spear               30%  	-	+
+1797813830	cmd	DaBotTwo	6	39800	dungeon.are	standing	73	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813830	area	DaBotTwo	6	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	309	walkto
+1797813833	cmd	DaBotTwo	6	2405	dresden_xmas.are	standing	73	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1797813834	cmd	DaBotTwo	6	2405	dresden_xmas.are	standing	73	0	-	walkto	grill	You set off for Grill the missionary of breas (Temple of Breas), about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813841	cmd	DaBotTwo	6	4605	dresden_xmas.are	standing	73	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 18 practices (GAIN CONVERT: 10 practices for one s	-	+
+1797813843	cmd	DaBotTwo	6	4605	dresden_xmas.are	standing	73	0	-	practice		cure light          75%   // You have 18 practice sessions left.	-	-
+1797813845	cmd	DaBotTwo	6	4605	dresden_xmas.are	standing	73	0	-	walkto	fredar	You set off for Fredar the hero of breas (Temple of Breas), about 1 room away. // WALKTO STOP, or any other command, stops you.	-	-
