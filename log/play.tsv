@@ -58861,3 +58861,36 @@
 1797819533	cmd	DaBotTwo	18	40084	dungeon.are	standing	97	0	-	inventory		You are carrying: //      a cloak of the Fox // ( 6) a mana draught	-	+
 1797819533	cmd	DaBotTwo	18	40084	dungeon.are	standing	97	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 17 (11/20 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.8 levels (cap 0), 5539 experience, 290 quest points.	-	+
 1797819534	cmd	DaBotTwo	18	40084	dungeon.are	standing	97	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797819536	cmd	DaBotTwo	18	40086	dungeon.are	standing	97	0	-	south		A frozen stair going down //   Icicles as long as spears hang from the ceiling.  Frozen footprints, far // too large, lead off into the dark.  Steps cut into the ice spiral down	-	+
+1797819537	cmd	DaBotTwo	18	40086	dungeon.are	standing	97	0	-	kill	foe	Your slash grazes Faust the Bitter. // Your slash injures Faust the Bitter. // Your slash scratches Faust the Bitter.	-	+
+1797819540	cmd	DaBotTwo	18	40086	dungeon.are	fighting	97	0	fight	kick		Your kick grazes Faust the Bitter.	-	-
+1797819543	cmd	DaBotTwo	18	40086	dungeon.are	fighting	96	0	fight	kick		Your kick grazes Faust the Bitter.	-	-
+1797819546	cmd	DaBotTwo	18	40086	dungeon.are	fighting	96	0	fight	kick		Your kick misses Faust the Bitter.	-	-
+1797819548	cmd	DaBotTwo	18	40086	dungeon.are	fighting	95	0	fight	kick		Your kick injures Faust the Bitter.	-	-
+1797819551	cmd	DaBotTwo	18	40086	dungeon.are	fighting	95	0	fight	kick		Your kick hits Faust the Bitter.	-	-
+1797819554	cmd	DaBotTwo	18	40086	dungeon.are	fighting	95	0	fight	kick		Your kick misses Faust the Bitter.	-	-
+1797819557	cmd	DaBotTwo	18	40086	dungeon.are	fighting	94	0	fight	skills		Level  1: axe                 30%      dagger              30%       //           flail               25%      mace                25%       //           sword               88%      whip                30%      	-	+
+1797819557	cmd	DaBotTwo	18	40086	dungeon.are	fighting	94	0	fight	kick		Your kick grazes Faust the Bitter.	-	-
+1797819560	cmd	DaBotTwo	18	40086	dungeon.are	fighting	94	0	fight	kick		Your kick grazes Faust the Bitter.	-	-
+1797819563	cmd	DaBotTwo	18	40086	dungeon.are	fighting	94	0	fight	kick		Your kick scratches Faust the Bitter.	-	-
+1797819566	cmd	DaBotTwo	18	40086	dungeon.are	fighting	92	0	fight	kick		Your kick scratches Faust the Bitter.	-	-
+1797819569	cmd	DaBotTwo	18	40086	dungeon.are	fighting	91	0	fight	time		It is 1 o'clock am, Day of the Great Gods, 19th the Month of the Grand Struggle. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 02:19:29 2026	-	+
+1797819569	cmd	DaBotTwo	18	40086	dungeon.are	fighting	91	0	fight	kick		Your kick scratches Faust the Bitter.	-	-
+1797819572	cmd	DaBotTwo	18	40086	dungeon.are	fighting	91	0	fight	kick		Your kick hits Faust the Bitter.	-	-
+1797819575	cmd	DaBotTwo	18	40086	dungeon.are	fighting	91	0	fight	kick		Your kick grazes Faust the Bitter.	-	-
+1797819578	cmd	DaBotTwo	18	40086	dungeon.are	fighting	91	0	fight	kick		Your kick scratches Faust the Bitter.	-	-
+1797819581	cmd	DaBotTwo	18	40086	dungeon.are	fighting	90	0	fight	kick		Your kick misses Faust the Bitter.	-	-
+1797819584	cmd	DaBotTwo	18	40086	dungeon.are	fighting	88	0	fight	kick		Your kick scratches Faust the Bitter.	-	-
+1797819587	cmd	DaBotTwo	18	40086	dungeon.are	fighting	88	0	fight	kick		Your kick scratches Faust the Bitter.	-	-
+1797819590	cmd	DaBotTwo	18	40086	dungeon.are	fighting	87	0	fight	kick		Your kick hits Faust the Bitter.	-	-
+1797819593	got	DaBotTwo	18	40086	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Faust the Bitter
+1797819593	got	DaBotTwo	18	40086	dungeon.are	39834	a pendant	armor	18	183744	autoloot	corpse of Faust the Bitter
+1797819593	coin	DaBotTwo	18	40086	dungeon.are	+2	loot	autoloot	corpse of Faust the Bitter	8726727067
+1797819593	coin	DaBotTwo	18	40086	dungeon.are	+34	loot	(violence)	corpse of Faust the Bitter	8726727101
+1797819593	cmd	DaBotTwo	18	40086	dungeon.are	standing	87	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 17 (12/20 cleared), 227 min left. // The stair down is right here: go DOWN. // This run: +2.9 levels (cap 0), 5749 experience, 377 quest points.	-	+
+1797819594	cmd	DaBotTwo	18	40086	dungeon.are	standing	87	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797819596	cmd	DaBotTwo	18	40090	dungeon.are	standing	87	1	-	down		Found for you: Hollowbite, a hatchet. // Not an upgrade: -56% damage per round over a shortsword of Valhalla (+1 hidden). // Found for you: Oakhide, a jerkin.	-	+
+1797819596	cmd	DaBotTwo	18	40090	dungeon.are	standing	87	0	-	wear	'oakhide jerkin'	You do not have that item.	-	-
+1797819597	cmd	DaBotTwo	18	40090	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797819599	cmd	DaBotTwo	18	40091	dungeon.are	standing	88	0	-	south		A narrow ice crevasse //   Frozen footprints, far too large, lead off into the dark.  Icicles as // long as spears hang from the ceiling.	-	+
+1797819600	cmd	DaBotTwo	18	40091	dungeon.are	standing	88	0	-	kill	foe	The giant troll parries your attack. // Your slash injures the giant troll. // Your slash hits the giant troll.	-	+
