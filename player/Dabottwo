@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797878163
+LogO 1797878185
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 276941
+Plyd 276963
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 97 1000 53
 MeleeRatio 1297 1000
 Scro 22
-Room 4207
+Room 30224
 Dungeon 0 1797874270 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  20 85 100 190 100 140
+HMV  85 85 190 190 127 140
 NewGold 5000
 NewPlat 9355
 NewCopp 7068
@@ -119,6 +119,7 @@ Achv day-played 1797662380
 Achv first-kill 1797562221
 Achv hundred-kills 1797564828
 Achv thousand-kills 1797645557
+Achv hyrule-arrival 1797878183
 Achv visit-mud-school 1797561644
 Achv five-hundred-kills 1797602745
 Achv twentyfive-hundred-kills 1797766627
@@ -186,11 +187,11 @@ AchCount dungeon-epics 9
 AchCount dungeon-legendaries 3
 AchCount gems-combined 44
 AchCount dungeon-bounties 13
-AchSet areas 1098047782 1103516333 1674073230 ~
-AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
-AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
+AchSet areas 1098047782 1103516333 1368665472 1674073230 1838852532 ~
+AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3772 3795 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 15000-15004 15010-15013 15038 15068 30200 30223-30224 ~
+AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15018 15029 31000 31002 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797878163
+LastOut  1797878185
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -239,7 +240,8 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -6
 Alig  -1000
-Hit   6
+Hit   8
+Dam   2
 ACs 100 100 100 100
 Attr 18 15 15 15 18 8
 AMod 0 0 0 4 0 0
@@ -250,7 +252,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 85 190 140
-Cond 0 48 -1
+Cond 0 -1 -1
 Alias / who~
 Sk 73 'aid'
 Sk 73 'armor'
@@ -358,10 +360,10 @@ Sk 73 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  51  32  -6  24          0          0
-AffD 'bless'  44  32   6  18          0          0
-AffD 'haste'  45  42   4   2    2097152          0
-AffD 'sanctuary'   0  42   0   0        128          0
+AffD 'bless'  51  31  -6  24          0          0
+AffD 'bless'  43  31   6  18          0          0
+AffD 'haste'  45  41   4   2    2097152          0
+AffD 'sanctuary'   0  41   0   0        128          0
 End
 
 #O
@@ -672,7 +674,7 @@ End
 #O
 Vnum 3042
 Nest 0
-Wear -1
+Wear 17
 Cost 10000
 Cond 100
 Repd 0
@@ -760,7 +762,7 @@ End
 #O
 Vnum 3702
 Nest 0
-Wear -1
+Wear 16
 Cost 0
 Cond 100
 Repd 1
@@ -3742,7 +3744,7 @@ End
 #O
 Vnum 29929
 Nest 0
-Wear -1
+Wear 6
 Cost 1000000
 Cond 100
 Repd 0

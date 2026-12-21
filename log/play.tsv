@@ -46150,3 +46150,41 @@
 1797878167	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic neck warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
 1797878167	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	wear	all	You must be level 53 to use a draught of deep healing. // You must be level 53 to use Plain sleeves. // You must be level 53 to use a draught of deep mana.	-	+
 1797878168	refused	DaBotTwo	6	4207	dresden_xmas.are	standing	23	1	-	(unknown)		Huh? Did you mean LOAD?	refusal:unknown-command	-
+1797878168	refused	DaBotTwo	6	4207	dresden_xmas.are	standing	23	1	-	(unknown)		Huh? Did you mean LOAD?	refusal:unknown-command	-
+1797878168	refused	DaBotTwo	6	4207	dresden_xmas.are	standing	23	1	-	(unknown)		Huh? Did you mean LOAD?	refusal:unknown-command	-
+1797878168	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	wear	all	You must be level 53 to use a draught of deep healing. // You must be level 53 to use Plain sleeves. // You must be level 53 to use a draught of deep mana.	-	+
+1797878169	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797878169	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	100	0	-	spells		Level  3: cause light          20 mana  cure light           20 mana   // Level  5: detect magic         33 mana   // Level  6: continual light      50 mana  	-	+
+1797878169	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	100	0	-	practice		cause light         73%  continual light     73%  cure light          73%   // detect magic        73%  axe                 73%  dagger              73%   // flail               73%  mace                73%  polearm             73%  	-	+
+1797878169	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	100	0	-	inventory		You are carrying: // (21) a draught of deep healing //      Plain sleeves	-	+
+1797878170	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	100	0	-	equipment		You are using: // <worn on head>      (Glowing) a jaunty felt elf hat // <wielded>           a sub issue sword	-	+
+1797878170	area	DaBotTwo	6	3700	school.are	dresden_xmas.are	school.are	20	up
+1797878170	cmd	DaBotTwo	6	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797878170	cmd	DaBotTwo	6	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1797878170	cmd	DaBotTwo	6	3772	school.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797878171	cmd	DaBotTwo	6	3772	school.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797878171	cmd	DaBotTwo	6	3795	school.are	standing	100	0	-	up		Strange Blending of Time //   You stand in a room that seems to be some sort of spatial rift in time. You // see old tomes, scripts and ancient quills mixed in with encyclopedias, 2 ring	-	+
+1797878171	area	DaBotTwo	6	15000	campus.are	school.are	campus.are	1	enter
+1797878171	cmd	DaBotTwo	6	15000	campus.are	standing	100	0	-	enter	portal	You enter A Portal // Your stomach flip flops. Everything goes black for a moment. // The Eastern Campus Entrance	-	+
+1797878172	cmd	DaBotTwo	6	15001	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797878173	cmd	DaBotTwo	6	15002	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797878174	cmd	DaBotTwo	6	15003	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797878175	cmd	DaBotTwo	6	15004	campus.are	standing	100	0	-	east		The Crossroads //   Campus Crescent meets University Avenue at this very point... Right // here. (Thus the name Crossroads.)  University runs north-south whilst	-	+
+1797878176	cmd	DaBotTwo	6	15010	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  Buildings lie on either side of the street.	-	+
+1797878178	cmd	DaBotTwo	6	15011	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  Buildings lie on either side of the street.	-	+
+1797878179	cmd	DaBotTwo	6	15012	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  A road branches off to the east.	-	+
+1797878180	cmd	DaBotTwo	6	15013	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  To the north you can see several menacing figures.  There	-	+
+1797878181	cmd	DaBotTwo	6	15038	campus.are	standing	100	0	-	east		The Back Hall //   This is the back hall of the Student Centre.  You can see a Post Office // to the north, and a games room to the east.  The Central Annex is located	-	+
+1797878182	cmd	DaBotTwo	6	15068	campus.are	standing	100	0	-	east		The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797878183	area	DaBotTwo	6	30200	hyrule.are	campus.are	hyrule.are	12	enter
+1797878183	achieved	DaBotTwo	6	30200	hyrule.are	hyrule-arrival	10	1000	enter
+1797878183	cmd	DaBotTwo	6	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. //                     ACHIEVEMENT EARNED	-	+
+1797878184	cmd	DaBotTwo	6	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1797878185	cmd	DaBotTwo	6	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1797878185	moved	-	0	0	-	1576	component	87	a vial of grey ooze	86460	0	676	ofcol.are	29468	world.are
+1797878186	cmd	DaBotTwo	6	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1797878187	cmd	DaBotTwo	6	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1797878188	cmd	DaBotTwo	6	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1797878189	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	west		The Eagle's Gate //   On a spit of green land cut off by the river, a stone entrance stands in a // rocky outcrop, its lintel carved with the spread wings of an eagle and	-	+
+1797878190	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	equipment		You are using: // <worn on head>      (Glowing) a jaunty felt elf hat // <wielded>           a sub issue sword	-	+
+1797878190	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	1	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
