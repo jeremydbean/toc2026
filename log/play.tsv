@@ -51746,3 +51746,27 @@
 1797884957	item	DaBotTwo	26	40051	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797884957	cmd	DaBotTwo	26	40051	dungeon.are	fighting	69	0	fight	cast	'lightning bolt'	Your lightning bolt grazes the captain.	-	-
 1797884960	cmd	DaBotTwo	26	40051	dungeon.are	fighting	69	0	fight	kick		Your kick grazes the captain.	-	-
+1797884963	coin	DaBotTwo	26	40051	dungeon.are	+1	loot	autoloot	corpse of the captain	9414692441
+1797884963	coin	DaBotTwo	26	40051	dungeon.are	+46	loot	(violence)	corpse of the captain	9414692487
+1797884963	cmd	DaBotTwo	26	40051	dungeon.are	standing	69	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (16/21 cleared), 233 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still hold	-	+
+1797884964	cmd	DaBotTwo	26	40052	dungeon.are	standing	69	0	-	west		A hall of dice tables //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797884965	cmd	DaBotTwo	26	40052	dungeon.are	standing	69	0	-	kill	foe	Your slash scratches a hunter. // Your slash grazes a hunter. // Your slash MUTILATES a hunter!	-	+
+1797884968	cmd	DaBotTwo	26	40052	dungeon.are	fighting	70	0	fight	kick		Your kick scratches a hunter.	-	-
+1797884971	cmd	DaBotTwo	26	40052	dungeon.are	fighting	70	0	fight	kick		Your kick scratches a hunter.	-	-
+1797884974	cmd	DaBotTwo	26	40052	dungeon.are	fighting	67	0	fight	kick		Your kick wounds a hunter.	-	-
+1797884975	coin	DaBotTwo	26	40052	dungeon.are	+1	loot	autoloot	corpse of a hunter	9414692488
+1797884975	coin	DaBotTwo	26	40052	dungeon.are	+48	loot	(violence)	corpse of a hunter	9414692536
+1797884977	cmd	DaBotTwo	26	40052	dungeon.are	standing	67	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (17/21 cleared), 233 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still hold	-	+
+1797884977	cmd	DaBotTwo	26	40053	dungeon.are	standing	67	0	-	west		A smugglers' stair going down //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.  A	-	+
+1797884977	cmd	DaBotTwo	26	40053	dungeon.are	standing	67	0	-	west		Alas, you cannot go that way.	-	-
+1797884978	cmd	DaBotTwo	26	40053	dungeon.are	standing	67	0	-	kill	foe	Lothar Warden of the Dark parries your attack. // Lothar Warden of the Dark parries your attack. // Your slash wounds Lothar Warden of the Dark.	-	-
+1797884981	cmd	DaBotTwo	26	40053	dungeon.are	fighting	69	0	fight	kick		Your kick injures Lothar Warden of the Dark.	-	-
+1797884984	cmd	DaBotTwo	26	40053	dungeon.are	fighting	69	0	fight	kick		Your kick wounds Lothar Warden of the Dark.	-	-
+1797884986	cmd	DaBotTwo	26	40053	dungeon.are	fighting	65	0	fight	kick		Your kick grazes Lothar Warden of the Dark.	-	-
+1797884989	cmd	DaBotTwo	26	40053	dungeon.are	fighting	65	0	fight	kick		Your kick wounds Lothar Warden of the Dark.	-	-
+1797884990	skill	DaBotTwo	26	40053	dungeon.are	shield block	80	81	success	(violence)
+1797884992	cmd	DaBotTwo	26	40053	dungeon.are	fighting	66	0	fight	kick		Your kick wounds Lothar Warden of the Dark.	-	-
+1797884996	cmd	DaBotTwo	26	40053	dungeon.are	fighting	66	0	fight	kick		Your kick grazes Lothar Warden of the Dark.	-	-
+1797884999	cmd	DaBotTwo	26	40053	dungeon.are	fighting	68	0	fight	kick		Your kick scratches Lothar Warden of the Dark.	-	-
+1797885002	cmd	DaBotTwo	26	40053	dungeon.are	fighting	67	0	fight	kick		Your kick scratches Lothar Warden of the Dark.	-	-
+1797885005	cmd	DaBotTwo	26	40053	dungeon.are	fighting	67	0	fight	kick		Your kick injures Lothar Warden of the Dark.	-	-
