@@ -58204,3 +58204,28 @@
 1797818439	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	practice		armor                1%  bless               71%  blindness            1%   // cause light          1%  cause serious        1%  cure critical        1%   // cure light          75%  cure serious         1%  detect evil          1%  	-	+
 1797818441	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797818441	area	DaBotTwo	15	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1050	walkto
+1797818449	cmd	DaBotTwo	15	2490	dresden_xmas.are	standing	80	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // sweeping strike    2     bulwark            2     headsman's blow    2     	-	+
+1797818450	cmd	DaBotTwo	15	2490	dresden_xmas.are	standing	80	0	-	gain	sweeping strike	The dwarven blacksmith trains you in the art of sweeping strike.	-	-
+1797818452	cmd	DaBotTwo	15	2490	dresden_xmas.are	standing	80	0	-	practice		shield block        77%  parry               75%  kick                86%   // rescue              75%  disarm              75%   // You have 12 practice sessions left.	-	-
+1797818454	cmd	DaBotTwo	15	2490	dresden_xmas.are	standing	80	0	-	walkto	grill	You set off for Grill the missionary of breas (Temple of Breas), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797818466	cmd	DaBotTwo	15	4605	dresden_xmas.are	standing	80	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 12 practices (GAIN CONVERT: 10 practices for one se	-	+
+1797818468	cmd	DaBotTwo	15	4605	dresden_xmas.are	standing	80	0	-	practice		cure light          75%  cure serious         1%  cure critical        1%   // bless               71%  blindness            1%   // You have 12 practice sessions left.	-	-
+1797818469	cmd	DaBotTwo	15	4605	dresden_xmas.are	standing	80	0	-	practice	cure critical max	You are now learned at cure critical.	-	-
+1797818471	cmd	DaBotTwo	15	4605	dresden_xmas.are	standing	80	0	-	practice	cure serious max	You are now learned at cure serious.	-	-
+1797818472	cmd	DaBotTwo	15	4605	dresden_xmas.are	standing	80	0	-	practice	blindness max	You are now learned at blindness.	-	-
+1797818473	cmd	DaBotTwo	15	4605	dresden_xmas.are	standing	80	0	-	practice	bless max	You are now learned at bless.	-	-
+1797818475	cmd	DaBotTwo	15	4605	dresden_xmas.are	standing	80	0	-	walkto	fredar	You set off for Fredar the hero of breas (Temple of Breas), about 1 room away. // WALKTO STOP, or any other command, stops you.	-	-
+1797818477	cmd	DaBotTwo	15	4642	dresden_xmas.are	standing	80	0	-	gain	list	group              cost  group              cost  group              cost  // guild transportation 6     guild attack       5      // skill              cost  skill              cost  skill              cost 	-	+
+1797818478	cmd	DaBotTwo	15	4642	dresden_xmas.are	standing	80	0	-	practice		second attack       79%  shield block        77%   // You have 2 practice sessions left.	-	-
+1797818480	cmd	DaBotTwo	15	4642	dresden_xmas.are	standing	80	0	-	equipment		You are using: // <worn on finger>    a Superior ring // <worn around neck>  a torc of Valhalla	-	+
+1797818481	cmd	DaBotTwo	15	4642	dresden_xmas.are	standing	80	0	-	walkto	eriak	You set off for Eriak the crypt thing (Temple of Breas), about 6 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797818486	cmd	DaBotTwo	15	4648	dresden_xmas.are	standing	80	0	-	gain	list	You are the wrong class to train with this guildmaster.	-	-
+1797818487	cmd	DaBotTwo	15	4648	dresden_xmas.are	standing	80	0	-	walkto	qualo	You set off for Qualo the healer (Temple of Breas), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797818494	cmd	DaBotTwo	15	4635	dresden_xmas.are	standing	80	0	-	gain	list	group              cost  group              cost  group              cost  // curative           6      // skill              cost  skill              cost  skill              cost 	-	+
+1797818495	cmd	DaBotTwo	15	4635	dresden_xmas.are	standing	80	0	-	practice		You have 2 practice sessions left.	-	-
+1797818497	cmd	DaBotTwo	15	4635	dresden_xmas.are	standing	80	0	-	walkto	tempora	You set off for Tempora the high priestess (Temple of Breas), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797818500	cmd	DaBotTwo	15	4639	dresden_xmas.are	standing	80	0	-	gain	list	You are the wrong class to train with this guildmaster.	-	-
+1797818501	cmd	DaBotTwo	15	4639	dresden_xmas.are	standing	80	0	-	walkto	dominic	You set off for Dominic the master of ceremonies (Temple of Breas), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797818504	cmd	DaBotTwo	15	4640	dresden_xmas.are	standing	80	0	-	gain	list	You are the wrong class to train with this guildmaster.	-	-
+1797818505	cmd	DaBotTwo	15	4640	dresden_xmas.are	standing	80	0	-	walkto	lunk	You set off for Lunk the gardener (Temple of Breas), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797818514	cmd	DaBotTwo	15	4629	dresden_xmas.are	standing	81	0	-	gain	list	group              cost  group              cost  group              cost  // guild elemental    5     guild protective   5      // skill              cost  skill              cost  skill              cost 	-	+
