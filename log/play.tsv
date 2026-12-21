@@ -53155,3 +53155,45 @@
 1797889731	cmd	DaBotTwo	30	40007	dungeon.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash DISMEMBERS A drow guard!	-	-
 1797889734	skill	DaBotTwo	30	40007	dungeon.are	meditation	79	80	success	(char)
 1797889737	cmd	DaBotTwo	30	40007	dungeon.are	fighting	100	0	fight	kick		Your kick misses A drow guard.	-	-
+1797889740	cmd	DaBotTwo	30	40007	dungeon.are	fighting	98	10	fight	kick		Your kick hits A drow guard.	-	-
+1797889742	cmd	DaBotTwo	30	40007	dungeon.are	fighting	95	0	fight	kick		Your kick scratches A drow guard.	-	-
+1797889745	cmd	DaBotTwo	30	40007	dungeon.are	fighting	95	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797889747	got	DaBotTwo	30	40007	dungeon.are	39838	a scroll of plain sight	scroll	30	229590	autoloot	corpse of A drow guard
+1797889747	coin	DaBotTwo	30	40007	dungeon.are	+1	loot	autoloot	corpse of A drow guard	9424940120
+1797889747	coin	DaBotTwo	30	40007	dungeon.are	+60	loot	(violence)	corpse of A drow guard	9424940180
+1797889751	cmd	DaBotTwo	30	40007	dungeon.are	standing	95	0	-	kick		You aren't fighting anyone.	-	-
+1797889751	cmd	DaBotTwo	30	40007	dungeon.are	standing	95	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 30 (6/23 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 600 experience, 0 quest points.	-	+
+1797889751	cmd	DaBotTwo	30	40008	dungeon.are	standing	95	0	-	north		A forest of pale stalks //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Something has been dragged through here, leaving a trail of	-	+
+1797889752	cmd	DaBotTwo	30	40008	dungeon.are	standing	95	0	-	north		A drow taskmaster lunges into your path before you can get away! // You parry a drow taskmaster's attack.	-	-
+1797889753	cmd	DaBotTwo	30	40008	dungeon.are	fighting	95	0	fight	kick		Your kick scratches a drow taskmaster.	-	-
+1797889756	cmd	DaBotTwo	30	40008	dungeon.are	fighting	93	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797889759	cmd	DaBotTwo	30	40008	dungeon.are	fighting	94	0	fight	kick		Your kick scratches a drow taskmaster.	-	-
+1797889762	cmd	DaBotTwo	30	40008	dungeon.are	fighting	94	0	fight	kick		Your kick grazes a drow taskmaster.	-	-
+1797889765	cmd	DaBotTwo	30	40008	dungeon.are	fighting	94	0	fight	kick		Your kick hits a drow taskmaster.	-	-
+1797889768	cmd	DaBotTwo	30	40008	dungeon.are	fighting	94	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797889771	got	DaBotTwo	30	40008	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a drow taskmaster
+1797889771	coin	DaBotTwo	30	40008	dungeon.are	+1	loot	autoloot	corpse of a drow taskmaster	9424940181
+1797889771	coin	DaBotTwo	30	40008	dungeon.are	+56	loot	(violence)	corpse of a drow taskmaster	9424940237
+1797889771	cmd	DaBotTwo	30	40008	dungeon.are	standing	94	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 30 (7/23 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 700 experience, 0 quest points.	-	+
+1797889772	cmd	DaBotTwo	30	40009	dungeon.are	standing	94	0	-	north		A dripping fungal gallery //   The floor is soft and gives underfoot, like walking on a wet sponge. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797889774	cmd	DaBotTwo	30	40010	dungeon.are	standing	94	0	-	north		A narrow root-choked crawl //   Clusters of tiny luminous mushrooms make a field of faint green stars. // The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797889775	cmd	DaBotTwo	30	40010	dungeon.are	standing	94	0	-	kill	foe	A giant spider parries your attack. // Your slash mauls a giant spider. // A giant spider dodges your attack.	-	-
+1797889778	cmd	DaBotTwo	30	40010	dungeon.are	fighting	95	0	fight	kick		Your kick grazes a giant spider.	-	-
+1797889780	area	Alaric	57	2497	dresden_xmas.are	-	dresden_xmas.are	-1	login
+1797889780	cmd	DaBotTwo	30	40010	dungeon.are	fighting	92	0	fight	kick		Your kick scratches a giant spider.	-	-
+1797889782	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [30 Human   W/C   ] DaBotTwo is da' dungeon testing bot. [*AFK*] // Players found: 2	-	-
+1797889783	cmd	DaBotTwo	30	40010	dungeon.are	fighting	92	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797889784	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=585/1083 align=980 exp=252749 coin=358651392 bank=34885610368 qp=4364 prac=29 train=76 stash=93/350 remorts=3
+1797889784	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   333 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797889785	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797889785	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	inventory		You are carrying: //      a vial of thessalhydra venom //      an inert gelatinous cube	-	+
+1797889786	cmd	DaBotTwo	30	40010	dungeon.are	fighting	92	0	fight	kick		Your kick misses a giant spider.	-	-
+1797889787	quest	Alaric	57	2497	dresden_xmas.are	ordinary	recover	25042	The Heart of Tifarah	59	limbo_xmas.are	20
+1797889787	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	24	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Your timing is perfect, Alaric. I have just the task for you.' // Questor Thews tells you 'Bandits have made off with The Heart of Tifarah!'	-	+
+1797889789	cmd	DaBotTwo	30	40010	dungeon.are	fighting	93	0	fight	kick		Your kick hits a giant spider.	-	-
+1797889792	rare-seen	Alaric	57	2401	dresden_xmas.are	hermie	98	6829	arrive
+1797889792	cmd	Alaric	57	2401	dresden_xmas.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1797889792	rare-passed	Alaric	57	2404	dresden_xmas.are	hermie	98	6829	0	left
+1797889792	cmd	Alaric	57	2404	dresden_xmas.are	standing	100	0	-	south		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797889792	cmd	DaBotTwo	30	40010	dungeon.are	fighting	93	0	fight	kick		Your kick hits a giant spider.	-	-
+1797889792	cmd	Alaric	57	2427	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
