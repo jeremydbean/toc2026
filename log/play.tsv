@@ -37970,3 +37970,15 @@
 1797850235	cmd	DaBotTwo	48	40051	dungeon.are	fighting	90	0	fight	headsman		The Great Red Dragon is not weak enough yet for the headsman's blow.	-	-
 1797850238	cmd	DaBotTwo	48	40051	dungeon.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ the Great Red Dragon!	-	-
 1797850243	cmd	DaBotTwo	48	40051	dungeon.are	fighting	93	0	fight	kick		Your kick grazes the Great Red Dragon.	-	-
+1797850246	cmd	DaBotTwo	48	40051	dungeon.are	fighting	90	0	fight	kick		Your kick devastates the Great Red Dragon!	-	-
+1797850249	cmd	DaBotTwo	48	40051	dungeon.are	fighting	91	0	fight	headsman		The Great Red Dragon is not weak enough yet for the headsman's blow.	-	-
+1797850251	cmd	DaBotTwo	48	40051	dungeon.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // The Great Red Dragon parries your attack.	-	-
+1797850253	got	DaBotTwo	48	40051	dungeon.are	39837	a draught of deep healing	potion	48	367344	autoloot	corpse of the Great Red Dragon
+1797850253	coin	DaBotTwo	48	40051	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	8836746995
+1797850253	coin	DaBotTwo	48	40051	dungeon.are	+92	loot	(violence)	corpse of the Great Red Dragon	8836747087
+1797850257	cmd	DaBotTwo	48	40051	dungeon.are	standing	92	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 47 (18/26 cleared), 211 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797850257	cmd	DaBotTwo	48	40049	dungeon.are	standing	92	0	-	south		A ruined forge //   The stone underfoot is warm, and in places hot to the touch.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1797850257	cmd	DaBotTwo	48	40044	dungeon.are	standing	92	0	-	south		A sulphur-choked passage //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797850258	cmd	DaBotTwo	48	40044	dungeon.are	standing	92	0	-	kill	foe	Your slash *** DEVASTATES *** A Death Knight! // A Death Knight parries your attack. // Your slash ^^^ DESTROYS ^^^ A Death Knight!	-	-
+1797850261	cmd	DaBotTwo	48	40044	dungeon.are	fighting	93	0	fight	headsman		A Death Knight is not weak enough yet for the headsman's blow.	-	-
+1797850263	cmd	DaBotTwo	48	40044	dungeon.are	fighting	93	0	fight	sweep		You sweep your weapon round at every foe! // A Death Knight parries your attack.	-	-
