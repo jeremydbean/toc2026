@@ -39052,3 +39052,23 @@
 1797854275	cmd	DaBotTwo	51	40021	dungeon.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // Tybalt the Old Sentinel parries your attack.	-	-
 1797854281	cmd	DaBotTwo	51	40021	dungeon.are	fighting	89	0	fight	kick		Your kick injures Tybalt the Old Sentinel.	-	-
 1797854284	cmd	DaBotTwo	51	40021	dungeon.are	fighting	89	0	fight	headsman		You raise your weapon high over Tybalt the Old Sentinel... // Your headsman's blow *** DEVASTATES *** Tybalt the Old Sentinel!	-	-
+1797854290	cmd	DaBotTwo	51	40021	dungeon.are	fighting	89	0	fight	kick		Your kick scratches Tybalt the Old Sentinel.	-	-
+1797854292	cmd	DaBotTwo	51	40021	dungeon.are	fighting	90	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** Tybalt the Old Sentinel!	-	-
+1797854293	got	DaBotTwo	51	40021	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Tybalt the Old Sentinel
+1797854293	got	DaBotTwo	51	40021	dungeon.are	39831	Ironbinding, a belt	armor	51	55162008	autoloot	corpse of Tybalt the Old Sentinel
+1797854293	coin	DaBotTwo	51	40021	dungeon.are	+2	loot	autoloot	corpse of Tybalt the Old Sentinel	8848556974
+1797854293	coin	DaBotTwo	51	40021	dungeon.are	+102	loot	(violence)	corpse of Tybalt the Old Sentinel	8848557076
+1797854298	cmd	DaBotTwo	51	40021	dungeon.are	standing	88	0	-	kick		You aren't fighting anyone.	-	-
+1797854298	cmd	DaBotTwo	51	40021	dungeon.are	standing	88	0	-	headsman		Headsman's blow on whom?	-	-
+1797854299	cmd	DaBotTwo	51	40021	dungeon.are	standing	88	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 51 (19/20 cleared), 214 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 2372 experience, 16 quest points.	-	+
+1797854299	cmd	DaBotTwo	51	40021	dungeon.are	standing	88	0	-	wear	'ironbinding belt'	You stop using a Grim belt. // You wear Ironbinding, a belt about your waist.	-	-
+1797854299	cmd	DaBotTwo	51	40021	dungeon.are	standing	88	0	-	wear	'ironbinding belt'	You do not have that item.	-	-
+1797854299	cmd	DaBotTwo	51	40030	dungeon.are	standing	88	0	-	down		Found for you: Keen sabatons. // Not an upgrade: -1% damage per round over Ashstride boots. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797854301	cmd	DaBotTwo	51	40030	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797854302	cmd	DaBotTwo	51	40031	dungeon.are	standing	88	0	-	east		A Healing Room //   The floor is slick with mud and the droppings of bats.  Veins of pale // quartz catch what little light there is.  This is a healing room.  Nothing	-	+
+1797854304	cmd	DaBotTwo	51	40031	dungeon.are	standing	88	0	-	fill	skin spring	Your container is full.	-	-
+1797854305	cmd	DaBotTwo	51	40032	dungeon.are	standing	88	0	-	south		A cave of dripping stone //   Loose stones shift underfoot, and the sound echoes away.  Veins of pale // quartz catch what little light there is.	-	+
+1797854306	cmd	DaBotTwo	51	40032	dungeon.are	standing	88	0	-	kill	foe	Your slash grazes An iron golem. // An iron golem parries your attack. // Your slash *** DEMOLISHES *** An iron golem!	-	-
+1797854309	cmd	DaBotTwo	51	40032	dungeon.are	fighting	89	0	fight	headsman		An iron golem is not weak enough yet for the headsman's blow.	-	-
+1797854311	cmd	DaBotTwo	51	40032	dungeon.are	fighting	89	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797854317	cmd	DaBotTwo	51	40032	dungeon.are	fighting	88	0	fight	kick		Your kick decimates An iron golem!	-	-
