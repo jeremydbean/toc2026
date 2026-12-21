@@ -30478,3 +30478,30 @@
 1797822014	cmd	DaBotTwo	23	40000	dungeon.are	standing	69	29	-	dungeon	start	Found for you: Sound boots. // Not an upgrade: -3% damage per round over Ashstride boots. // Hollis Vane unlocks the grille.  "Where the Stars Went Out," he says.	-	+
 1797822017	cmd	DaBotTwo	23	40000	dungeon.are	standing	69	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // The ward will hold for an hour.  Go carefully.	-	-
 1797822019	cmd	DaBotTwo	23	40000	dungeon.are	standing	69	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797822021	cmd	DaBotTwo	23	40001	dungeon.are	standing	69	0	-	east		A Healing Room //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.  This is a healing	-	+
+1797822022	cmd	DaBotTwo	23	40001	dungeon.are	standing	69	0	-	fill	skin spring	Your container is full.	-	-
+1797822023	cmd	DaBotTwo	23	40004	dungeon.are	standing	69	0	-	east		A narrow bridge over nothing //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1797822025	cmd	DaBotTwo	23	40004	dungeon.are	standing	69	0	-	cast	'cause critical' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797822025	cmd	DaBotTwo	23	40004	dungeon.are	standing	69	0	-	kill	foe	An invisible stalker dodges your attack. // Your slash scratches An invisible stalker. // Your slash wounds An invisible stalker.	-	-
+1797822026	skill	DaBotTwo	23	40004	dungeon.are	shield block	78	79	success	(violence)
+1797822028	cmd	DaBotTwo	23	40004	dungeon.are	fighting	69	0	fight	cast	'cause serious'	Your not skilled enough yet, best go practice some more.	-	-
+1797822028	cmd	DaBotTwo	23	40004	dungeon.are	fighting	69	0	fight	kick		Your kick misses An invisible stalker.	-	-
+1797822031	cmd	DaBotTwo	23	40004	dungeon.are	fighting	69	0	fight	kick		Your kick grazes An invisible stalker.	-	-
+1797822035	cmd	DaBotTwo	23	40004	dungeon.are	fighting	69	0	fight	kick		Your kick scratches An invisible stalker.	-	-
+1797822038	coin	DaBotTwo	23	40004	dungeon.are	+1	loot	autoloot	corpse of An invisible stalker	8736978959
+1797822038	coin	DaBotTwo	23	40004	dungeon.are	+40	loot	(violence)	corpse of An invisible stalker	8736978999
+1797822038	cmd	DaBotTwo	23	40004	dungeon.are	standing	69	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 23 (1/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797822039	cmd	DaBotTwo	23	40008	dungeon.are	standing	69	0	-	north		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1797822040	cmd	DaBotTwo	23	40008	dungeon.are	standing	69	0	-	kill	foe	Your slash wounds An evil gish. // Your slash mauls An evil gish. // Your slash hits An evil gish.	-	+
+1797822043	cmd	DaBotTwo	23	40008	dungeon.are	fighting	69	0	fight	kick		Your kick grazes An evil gish.	-	-
+1797822046	cmd	DaBotTwo	23	40008	dungeon.are	fighting	69	0	fight	kick		Your kick injures An evil gish.	-	-
+1797822049	cmd	DaBotTwo	23	40008	dungeon.are	fighting	67	0	fight	kick		Your kick grazes An evil gish.	-	-
+1797822052	cmd	DaBotTwo	23	40008	dungeon.are	fighting	67	0	fight	kick		Your kick scratches An evil gish.	-	-
+1797822055	cmd	DaBotTwo	23	40008	dungeon.are	fighting	67	0	fight	kick		Your kick scratches An evil gish.	-	-
+1797822056	coin	DaBotTwo	23	40008	dungeon.are	+1	loot	autoloot	corpse of An evil gish	8736979000
+1797822056	coin	DaBotTwo	23	40008	dungeon.are	+42	loot	(violence)	corpse of An evil gish	8736979042
+1797822058	cmd	DaBotTwo	23	40008	dungeon.are	standing	66	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 23 (2/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1797822058	cmd	DaBotTwo	23	40008	dungeon.are	standing	66	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797822059	cmd	DaBotTwo	23	40011	dungeon.are	standing	66	0	-	east		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797822061	cmd	DaBotTwo	23	40011	dungeon.are	standing	66	0	-	kill	foe	A wraith parries your attack. // Your slash grazes a wraith. // Your slash hits a wraith.	-	-
+1797822063	cmd	DaBotTwo	23	40011	dungeon.are	fighting	66	0	fight	kick		Your kick hits a wraith.	-	-
