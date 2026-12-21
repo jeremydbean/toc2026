@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797895390
+LogO 1797895461
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 294167
+Plyd 294238
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 41 11 18
-MeleeRatio 1242 11
+SkillDamage 39 12 18
+MeleeRatio 1219 12
 Scro 22
 Room 30449
 Dungeon 0 0 20808 491 577
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  145 296 208 631 236 236
-NewGold 5166
-NewPlat 9424
-NewCopp 3593
-NewSilv 62978
+HMV  95 296 40 631 236 236
+NewGold 5206
+NewPlat 9425
+NewCopp 3643
+NewSilv 63065
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4246
+AchKills 4247
 AchQuests 0
 AchDeaths 3
 AchExplore 7
@@ -132,6 +132,7 @@ Achv four-denominations 1797565676
 Achv first-triforce-shard 1797879372
 Achv hyrule-eagle 1797879364
 Achv hyrule-moon 1797880249
+Achv hyrule-manji 1797895435
 Achv level-35 1797602276
 Achv level-45 1797620773
 Achv two-remorts 1797796606
@@ -146,6 +147,7 @@ Achv hyrule-chest-1 1797879371
 Achv hyrule-chest-2 1797880256
 Achv hyrule-band-1 1797879364
 Achv hyrule-band-2 1797880249
+Achv hyrule-band-3 1797895435
 Achv repairs-1 1797644565
 Achv repairs-25 1797741277
 Achv wings-of-mercy 1797659167
@@ -203,10 +205,10 @@ AchCount gems-combined 44
 AchCount dungeon-bounties 13
 AchSet areas 1098047782 1103516333 1368665472 1674073230 1838852532 ~
 AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3772 3795 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 15000-15004 15008-15013 15038 15068 30200 30204-30205 30208-30209 30219-30224 30240-30245 30256 30260-30261 30271-30272 30276-30277 30293 30309 30400-30403 30405-30406 30409-30418 30421-30422 30424 30426-30428 30430 30432 30434-30449 30454 30674 30722 ~
-AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
+AchSet bestiary-slain 30218 30222 30305 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222 30305 31000-31002 31004 31010-31012 31024 31031-31032 31034 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32350 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797895390
+LastOut  1797895461
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -218,7 +220,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  36118
+Exp  36467
 Act  65788
 Comm 24576
 Mounted 0
@@ -246,7 +248,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 37
 Trai 18
 Tutorial 1 1075834879
@@ -374,9 +376,9 @@ Sk 78 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  17  22  -2  24          0          0
-AffD 'bless'  17  22   2  18          0          0
-AffD 'armor'  18  22 -20  17          0          0
+AffD 'bless'  17  21  -2  24          0          0
+AffD 'bless'  17  21   2  18          0          0
+AffD 'armor'  18  21 -20  17          0          0
 End
 
 #O
@@ -1022,6 +1024,68 @@ Lev  16
 Cost 61250000
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 30661
+Nest 0
+Wear -1
+Lev  20
+Cost 20000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30714
+Nest 0
+Wear -1
+Lev  20
+Cost 20000000
+Cond 100
+Repd 0
+Affect -1 20 -1 1 4 0 0
+End
+
+#O
+Vnum 30716
+Nest 0
+Wear -1
+Lev  20
+Cost 20000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30359
+Nest 0
+Wear -1
+Lev  20
+Cost 20000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30584
+Nest 0
+Wear -1
+Lev  20
+Cost 24000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30593
+Nest 0
+Wear -1
+Lev  20
+Cost 20000000
+Cond 100
+Repd 0
+Affect -1 20 -1 -4 3 0 0
 End
 
 #STASH
