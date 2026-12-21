@@ -34164,3 +34164,9 @@
 1797830273	cmd	DaBotTwo	38	40112	dungeon.are	standing	74	0	-	dungeon		Blackrook Hold, floor 4 of 4 at level 37 (7/22 cleared), 200 min left. // This run: +3.2 levels (cap 0), 6474 experience, 424 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
 1797830273	cmd	DaBotTwo	38	40112	dungeon.are	standing	74	0	-	wear	'ashband armband'	You stop using a Champion's bracer of the Hawk. // You wear Ashband, an armband around your left wrist.	-	-
 1797830273	cmd	DaBotTwo	38	40112	dungeon.are	standing	74	0	-	wear	'ashband armband'	You do not have that item.	-	-
+1797830274	item	DaBotTwo	38	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=69 cond=100 inside=0	dungeon
+1797830274	item	DaBotTwo	38	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=39 cond=100 inside=0	dungeon
+1797830274	item	DaBotTwo	38	40112	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797830274	cmd	DaBotTwo	38	39800	dungeon.are	standing	74	13	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797830274	cmd	DaBotTwo	38	39800	dungeon.are	standing	74	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797830279	cmd	DaBotTwo	38	39800	dungeon.are	standing	74	0	-	sleep		You go to sleep.	-	-
