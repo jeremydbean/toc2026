@@ -30635,3 +30635,22 @@
 1797822269	cmd	DaBotTwo	24	40002	dungeon.are	standing	81	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
 1797822269	cmd	DaBotTwo	24	40002	dungeon.are	standing	81	0	-	practice		aid                 36%  armor                1%  bless               75%   // blindness           75%  cause critical       1%  cause light          1%   // cause serious        1%  cure critical       75%  cure light          75%  	-	+
 1797822269	cmd	DaBotTwo	24	40005	dungeon.are	standing	81	0	-	south		A room that folds in on itself //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797822275	refused	DaBotTwo	24	40005	dungeon.are	fighting	72	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797822276	cmd	DaBotTwo	24	40005	dungeon.are	fighting	72	0	fight	cast	'cause critical' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797822276	cmd	DaBotTwo	24	40005	dungeon.are	fighting	72	0	fight	cast	'cause critical'	Your not skilled enough yet, best go practice some more.	-	-
+1797822276	cmd	DaBotTwo	24	40005	dungeon.are	fighting	72	0	fight	cast	'cause serious'	Your not skilled enough yet, best go practice some more.	-	-
+1797822276	cmd	DaBotTwo	24	40005	dungeon.are	fighting	72	0	fight	cast	'cause light'	Your not skilled enough yet, best go practice some more.	-	-
+1797822277	cmd	DaBotTwo	24	40005	dungeon.are	fighting	72	0	fight	kick		Your kick grazes A glabrezu.	-	-
+1797822280	cmd	DaBotTwo	24	40005	dungeon.are	fighting	70	0	fight	kick		Your kick hits A glabrezu.	-	-
+1797822283	cmd	DaBotTwo	24	40005	dungeon.are	fighting	70	0	fight	kick		Your kick grazes A glabrezu.	-	-
+1797822287	cmd	DaBotTwo	24	40005	dungeon.are	fighting	70	0	fight	kick		Your kick injures A glabrezu.	-	-
+1797822290	cmd	DaBotTwo	24	40005	dungeon.are	fighting	70	0	fight	kick		Your kick scratches A glabrezu.	-	-
+1797822290	got	DaBotTwo	24	40005	dungeon.are	39830	a Keen cloak of Draga	armor	24	489984	autoloot	corpse of A glabrezu
+1797822290	coin	DaBotTwo	24	40005	dungeon.are	+1	loot	autoloot	corpse of A glabrezu	8736979469
+1797822290	coin	DaBotTwo	24	40005	dungeon.are	+42	loot	(violence)	corpse of A glabrezu	8736979511
+1797822293	cmd	DaBotTwo	24	40005	dungeon.are	standing	70	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 23 (13/18 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1342 experience, 0 quest points.	-	+
+1797822293	cmd	DaBotTwo	24	40005	dungeon.are	standing	70	0	-	wear	'keen cloak draga'	You stop using a Grim cloak. // You wear a Keen cloak of Draga about your body.	-	-
+1797822293	cmd	DaBotTwo	24	40005	dungeon.are	standing	70	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797822294	cmd	DaBotTwo	24	40009	dungeon.are	standing	70	0	-	west		A crumbling causeway //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.  The	-	+
+1797822295	cmd	DaBotTwo	24	40009	dungeon.are	standing	70	0	-	kill	foe	A Shadow Daemon parries your attack. // Your slash scratches a Shadow Daemon. // Your slash decimates a Shadow Daemon!	-	-
+1797822298	cmd	DaBotTwo	24	40009	dungeon.are	fighting	70	0	fight	kick		Your kick hits a Shadow Daemon.	-	-
