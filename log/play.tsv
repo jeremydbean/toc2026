@@ -43046,3 +43046,20 @@
 1797868710	cmd	DaBotTwo	53	40020	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the Treant.	-	-
 1797868713	cmd	DaBotTwo	53	40020	dungeon.are	fighting	83	0	fight	headsman		The Treant is not weak enough yet for the headsman's blow.	-	-
 1797868715	cmd	DaBotTwo	53	40020	dungeon.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ the Treant!	-	-
+1797868720	cmd	DaBotTwo	53	40020	dungeon.are	fighting	83	0	fight	kick		Your kick wounds the Treant.	-	-
+1797868723	cmd	DaBotTwo	53	40020	dungeon.are	fighting	84	0	fight	kick		Your kick injures the Treant.	-	-
+1797868726	coin	DaBotTwo	53	40020	dungeon.are	+1	loot	autoloot	corpse of the Treant	9180203266
+1797868726	coin	DaBotTwo	53	40020	dungeon.are	+106	loot	headsman	corpse of the Treant	9180203372
+1797868726	cmd	DaBotTwo	53	40020	dungeon.are	fighting	83	1	fight	headsman		You raise your weapon high over the Treant... // Your headsman's blow >>> ANNIHILATES <<< the Treant! // The Treant is DEAD!!	-	+
+1797868729	cmd	DaBotTwo	53	40020	dungeon.are	standing	83	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 53 (5/22 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 552 experience, 0 quest points.	-	+
+1797868729	cmd	DaBotTwo	53	40019	dungeon.are	standing	83	0	-	east		A sunken offering pool //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Roots // as thick as a man have split the floor stones apart.	-	+
+1797868729	cmd	DaBotTwo	53	40018	dungeon.are	standing	83	0	-	east		A sunken offering pool //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Old offering bowls are stacked by the wall, stained dark at the	-	+
+1797868731	cmd	DaBotTwo	53	40018	dungeon.are	standing	83	0	-	kill	foe	Your slash devastates the guardian demon! // The guardian demon parries your attack. // Your slash misses the guardian demon.	-	+
+1797868733	cmd	DaBotTwo	53	40018	dungeon.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // The guardian demon dodges your attack.	-	-
+1797868739	cmd	DaBotTwo	53	40018	dungeon.are	fighting	85	0	fight	kick		Your kick hits the guardian demon.	-	-
+1797868742	got	DaBotTwo	53	40018	dungeon.are	39838	a scroll of plain sight	scroll	53	7165653	autoloot	corpse of the guardian demon
+1797868742	coin	DaBotTwo	53	40018	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	9180203373
+1797868742	coin	DaBotTwo	53	40018	dungeon.are	+100	loot	headsman	corpse of the guardian demon	9180203473
+1797868742	cmd	DaBotTwo	53	40018	dungeon.are	fighting	86	2	fight	headsman		You raise your weapon high over the guardian demon... // Your headsman's blow <<< ERADICATES >>> the guardian demon! // The guardian demon is DEAD!!	-	+
+1797868745	cmd	DaBotTwo	53	40018	dungeon.are	standing	86	0	-	kick		You aren't fighting anyone.	-	-
+1797868745	cmd	DaBotTwo	53	40018	dungeon.are	standing	86	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 53 (6/22 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 652 experience, 0 quest points.	-	+
