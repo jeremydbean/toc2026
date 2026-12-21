@@ -41051,3 +41051,21 @@
 1797862493	cmd	DaBotTwo	52	40105	dungeon.are	fighting	81	0	fight	headsman		You raise your weapon high over Corvin Blackrook the Bandit Lord... // Your headsman's blow ^^^ DESTROYS ^^^ Corvin Blackrook the Bandit Lord!	-	-
 1797862498	cmd	DaBotTwo	52	40105	dungeon.are	fighting	74	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** Corvin Blackrook the Bandit Lord!	-	-
 1797862504	cmd	DaBotTwo	52	40105	dungeon.are	fighting	68	0	fight	kick		Your kick grazes Corvin Blackrook the Bandit Lord.	-	-
+1797862507	cmd	DaBotTwo	52	40105	dungeon.are	fighting	68	0	fight	kick		Your kick scratches Corvin Blackrook the Bandit Lord.	-	-
+1797862510	cmd	DaBotTwo	52	40105	dungeon.are	fighting	69	0	fight	headsman		You raise your weapon high over Corvin Blackrook the Bandit Lord... // Your headsman's blow >>> ANNIHILATES <<< Corvin Blackrook the Bandit Lord!	-	-
+1797862515	cmd	DaBotTwo	52	40105	dungeon.are	fighting	66	0	fight	sweep		You sweep your weapon round at every foe! // Your slash DISMEMBERS Corvin Blackrook the Bandit Lord!	-	-
+1797862519	got	DaBotTwo	52	40105	dungeon.are	39823	a Plain robe	armor	52	14060904	autoloot	corpse of Corvin Blackrook the Bandit Lord
+1797862519	got	DaBotTwo	52	40105	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Corvin Blackrook the Bandit Lord
+1797862519	coin	DaBotTwo	52	40105	dungeon.are	+2	loot	autoloot	corpse of Corvin Blackrook the Bandit Lord	9014478679
+1797862519	coin	DaBotTwo	52	40105	dungeon.are	+104	loot	(violence)	corpse of Corvin Blackrook the Bandit Lord	9014478783
+1797862521	cmd	DaBotTwo	52	40105	dungeon.are	standing	67	0	-	kick		You aren't fighting anyone.	-	-
+1797862521	cmd	DaBotTwo	52	40105	dungeon.are	standing	67	0	-	kick		You aren't fighting anyone.	-	-
+1797862522	cmd	DaBotTwo	52	40105	dungeon.are	standing	67	0	-	headsman		Headsman's blow on whom?	-	-
+1797862522	cmd	DaBotTwo	52	40105	dungeon.are	standing	67	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 52 (15/19 cleared), 147 min left. // This run: +0.7 levels (cap 0), 8533 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797862522	item	DaBotTwo	52	40105	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797862522	item	DaBotTwo	52	40105	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797862522	item	DaBotTwo	52	40105	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797862522	item	DaBotTwo	52	40105	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797862522	item	DaBotTwo	52	40105	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797862522	cmd	DaBotTwo	52	39800	dungeon.are	standing	67	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1797862522	cmd	DaBotTwo	52	39800	dungeon.are	standing	67	0	-	dungeon	leave	You are not in a dungeon.	-	-
