@@ -40496,3 +40496,29 @@
 1797860402	cmd	DaBotTwo	51	40072	dungeon.are	standing	99	0	-	fill	skin spring	Your container is full.	-	-
 1797860403	cmd	DaBotTwo	51	40073	dungeon.are	standing	99	0	-	east		A rigged corridor //   Arrow slits look out onto nothing but rock and darkness.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  Tripwires	-	+
 1797860404	cmd	DaBotTwo	51	40073	dungeon.are	standing	98	0	-	cast	'flamestrike' foe	Your flamestrike mauls the warrior-woman.	-	-
+1797860407	cmd	DaBotTwo	51	40073	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike wounds the warrior-woman.	-	-
+1797860410	cmd	DaBotTwo	51	40073	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike injures the warrior-woman.	-	-
+1797860412	cmd	DaBotTwo	51	40073	dungeon.are	fighting	95	0	fight	cast	'flamestrike'	Your flamestrike hits the warrior-woman.	-	-
+1797860415	cmd	DaBotTwo	51	40073	dungeon.are	fighting	95	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the warrior-woman!	-	-
+1797860418	cmd	DaBotTwo	51	40073	dungeon.are	fighting	95	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797860421	cmd	DaBotTwo	51	40073	dungeon.are	fighting	95	0	fight	cast	'flamestrike'	Your flamestrike maims the warrior-woman!	-	-
+1797860424	coin	DaBotTwo	51	40073	dungeon.are	+1	loot	autoloot	corpse of the warrior-woman	9014476444
+1797860424	coin	DaBotTwo	51	40073	dungeon.are	+100	loot	cast	corpse of the warrior-woman	9014476544
+1797860424	cmd	DaBotTwo	51	40073	dungeon.are	fighting	96	1	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** the warrior-woman! // The warrior-woman is DEAD!! // You receive 126 experience points.	-	+
+1797860427	cmd	DaBotTwo	51	40073	dungeon.are	standing	96	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 51 (2/19 cleared), 182 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 4816 experience, 38 quest points.	-	+
+1797860428	got	DaBotTwo	51	40073	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797860428	cmd	DaBotTwo	51	40073	dungeon.are	standing	96	0	-	get	key	You get a tarnished vault key.	-	-
+1797860428	cmd	DaBotTwo	51	40074	dungeon.are	standing	96	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. // A storeroom of plunder	-	+
+1797860428	cmd	DaBotTwo	51	40074	dungeon.are	standing	95	0	-	south		A stealthy thief lunges into your path before you can get away! // You dodge a stealthy thief's attack.	-	-
+1797860429	cmd	DaBotTwo	51	40074	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a stealthy thief!	-	-
+1797860432	cmd	DaBotTwo	51	40074	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES a stealthy thief!	-	-
+1797860435	cmd	DaBotTwo	51	40074	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a stealthy thief!	-	-
+1797860438	cmd	DaBotTwo	51	40074	dungeon.are	fighting	95	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797860441	level	DaBotTwo	52	40074	dungeon.are	51	52	W	2	112031	7904	(violence)
+1797860441	coin	DaBotTwo	52	40074	dungeon.are	+1	loot	autoloot	corpse of a stealthy thief	9014476545
+1797860441	coin	DaBotTwo	52	40074	dungeon.are	+98	loot	(violence)	corpse of a stealthy thief	9014476643
+1797860441	cmd	DaBotTwo	52	40074	dungeon.are	standing	94	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 51 (3/19 cleared), 182 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 4921 experience, 38 quest points.	-	+
+1797860441	cmd	DaBotTwo	52	40074	dungeon.are	standing	94	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797860442	cmd	DaBotTwo	52	40074	dungeon.are	standing	94	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      84%   // cause light         79%  cause serious       81%  cure critical       75%  	-	+
+1797860442	cmd	DaBotTwo	52	40075	dungeon.are	standing	94	0	-	south		A barracks of filthy cots //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797860443	cmd	DaBotTwo	52	40075	dungeon.are	standing	94	0	-	kill	foe	The warrior-woman dodges your attack. // The warrior-woman parries your attack. // The warrior-woman dodges your attack.	-	+
