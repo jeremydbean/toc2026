@@ -35254,3 +35254,9 @@
 1797835144	cmd	DaBotTwo	41	40082	dungeon.are	standing	63	0	-	cast	'identify' 'oakhide jerkin'	You lost your concentration.	-	-
 1797835150	cmd	DaBotTwo	41	40082	dungeon.are	standing	63	0	-	cast	'identify' 'hollowbite hatchet'	You lost your concentration.	-	-
 1797835156	cmd	DaBotTwo	41	40082	dungeon.are	standing	64	0	-	cast	'identify' 'gravemantle wastes'	Identifying it awakens a hidden power: +3 damage roll. // Gravemantle of the Wastes // Epic Armor                        About body	-	+
+1797835162	cmd	DaBotTwo	41	40082	dungeon.are	standing	64	0	-	compare	'thornmantle cape'	A) Thornmantle, a cape -- Rare, item level 40 // B) the Blackrook cloak -- Epic, item level 37 (worn) //                        A            B	-	+
+1797835162	cmd	DaBotTwo	41	40082	dungeon.are	standing	64	0	-	compare	'oakhide jerkin'	A) Oakhide, a jerkin -- Rare, item level 18 (+1 hidden) // B) a Grim robe of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797835162	cmd	DaBotTwo	41	40082	dungeon.are	standing	64	0	-	compare	'oakcuff bracer'	A) Oakcuff, a bracer -- Rare, item level 20 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
+1797835163	cmd	DaBotTwo	41	40082	dungeon.are	standing	64	0	-	wear	'oakcuff bracer'	You stop using a cuff of the Hawk. // You wear Oakcuff, a bracer around your left wrist.	-	-
+1797835163	cmd	DaBotTwo	41	40082	dungeon.are	standing	64	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 // B) the Blackrook cloak -- Epic, item level 37 (worn) //                        A            B	-	+
+1797835163	cmd	DaBotTwo	41	40082	dungeon.are	standing	64	0	-	compare	'hollowbite hatchet'	A) Hollowbite, a hatchet -- Rare, item level 18 (+1 hidden) // B) a Plain broadsword -- Common, item level 25 (worn) //                        A            B	-	+
