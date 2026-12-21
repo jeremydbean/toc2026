@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797864387
+LogO 1797864466
 Vers 4
 Prom ~
 Race human~
@@ -28,7 +28,7 @@ Cool 1797864588 'war cry'
 Cast none
 Levl 52
 Tru  70
-Plyd 263165
+Plyd 263244
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -71,8 +71,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 104 845 52
-MeleeRatio 1539 845
+SkillDamage 101 846 52
+MeleeRatio 1546 846
 Scro 22
 Room 39800
 Dungeon 183 1797863933 20808 200 577
@@ -87,10 +87,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 7
 DMastery void 5
-HMV  772 1247 7 2993 131 792
+HMV  1032 1247 12 2993 66 792
 NewGold 58
 NewPlat 9027
-NewCopp 2830
+NewCopp 2936
 NewSilv 18
 BankCP 0
 IntTime 1797820858
@@ -99,7 +99,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3761
+AchKills 3762
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -190,7 +190,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797864387
+LastOut  1797864466
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -202,7 +202,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4864
-Exp  119522
+Exp  119845
 Act  65788
 AfBy 2621568
 Comm 24576
@@ -238,9 +238,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -9
 Alig  -1000
-Hit   17
-Dam   44
-ACs 14 14 14 14
+Hit   18
+Dam   46
+ACs 15 15 15 15
 Attr 21 13 13 15 18 8
 AMod 9 10 10 4 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -303,7 +303,7 @@ Sk 30 'whip'
 Sk 75 'disarm'
 Sk 82 'dodge'
 Sk 100 'kick'
-Sk 94 'parry'
+Sk 95 'parry'
 Sk 75 'rescue'
 Sk 99 'second attack'
 Sk 75 'stealth'
@@ -329,10 +329,10 @@ Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'guild transportation'
 Gr 'night vision'
-AffD 'bless'  42  16  -6  24          0          0
-AffD 'bless'  44  16   6  18          0          0
-AffD 'haste'   6  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'bless'  42  15  -6  24          0          0
+AffD 'bless'  44  15   6  18          0          0
+AffD 'haste'   6  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -1738,7 +1738,7 @@ Name ashstride boots rare~
 ShD  Ashstride boots~
 Desc Ashstride boots lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  21
 Cost 857472
 Cond 100
@@ -3603,18 +3603,34 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39837
+Vnum 39826
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
+Name keen boots draga magic~
+ShD  Keen boots of Draga~
+Desc Keen boots of Draga lie here.~
+ExtF 64
+Wear 8
 Lev  52
-Cost 7030452
+Cost 28121808
 Cond 100
 Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
+Val  1 1 1 1 0
+Affect -1 52 -1 3 19 0 0
+Affect -1 52 -1 2 18 0 0
+ExDe keen boots draga magic provenance~ Keen boots of Draga, item level 52.
+Quality: magic; made for a warrior.
+Found by DaBotTwo on floor 4 of The Anvil Deeps (run 183), 2026-12-21; serial 1797864448000.
+~
+End
+
+#O
+Vnum 39914
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #STASH
