@@ -44108,3 +44108,19 @@
 1797872111	cmd	DaBotTwo	53	40099	dungeon.are	standing	74	0	-	south		A sunken offering pool //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Faded paintings show priests feeding something in a pit.	-	+
 1797872112	cmd	DaBotTwo	53	40099	dungeon.are	standing	74	0	-	kill	foe	Your slash wounds the guardian demon. // The guardian demon parries your attack. // Your slash scratches the guardian demon.	-	+
 1797872115	cmd	DaBotTwo	53	40099	dungeon.are	fighting	74	0	fight	sweep		You sweep your weapon round at every foe! // The guardian demon parries your attack.	-	-
+1797872121	cmd	DaBotTwo	53	40099	dungeon.are	fighting	74	0	fight	headsman		The guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797872121	cmd	DaBotTwo	53	40099	dungeon.are	fighting	74	0	fight	kick		Your kick wounds the guardian demon.	-	-
+1797872124	cmd	DaBotTwo	53	40099	dungeon.are	fighting	75	0	fight	kick		Your kick scratches the guardian demon.	-	-
+1797872127	cmd	DaBotTwo	53	40099	dungeon.are	fighting	75	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797872130	cmd	DaBotTwo	53	40099	dungeon.are	fighting	75	0	fight	headsman		The guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797872133	cmd	DaBotTwo	53	40099	dungeon.are	fighting	75	0	fight	kick		Your kick injures the guardian demon.	-	-
+1797872136	cmd	DaBotTwo	53	40099	dungeon.are	fighting	74	0	fight	kick		Your kick grazes the guardian demon.	-	-
+1797872139	cmd	DaBotTwo	53	40099	dungeon.are	fighting	74	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797872142	cmd	DaBotTwo	53	40099	dungeon.are	fighting	75	0	fight	headsman		The guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797872145	cmd	DaBotTwo	53	40099	dungeon.are	fighting	75	0	fight	kick		Your kick scratches the guardian demon.	-	-
+1797872148	cmd	DaBotTwo	53	40099	dungeon.are	fighting	76	0	fight	kick		Your kick mauls the guardian demon.	-	-
+1797872151	cmd	DaBotTwo	53	40099	dungeon.are	fighting	76	0	fight	cast	'cause light'	Your spell scratches the guardian demon.	-	-
+1797872154	got	DaBotTwo	53	40099	dungeon.are	39831	a Cracked girdle	armor	53	14331306	autoloot	corpse of the guardian demon
+1797872154	coin	DaBotTwo	53	40099	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	9258056908
+1797872154	coin	DaBotTwo	53	40099	dungeon.are	+104	loot	headsman	corpse of the guardian demon	9258057012
+1797872154	cmd	DaBotTwo	53	40099	dungeon.are	fighting	77	2	fight	headsman		You raise your weapon high over the guardian demon... // Your headsman's blow >>> ANNIHILATES <<< the guardian demon! // The guardian demon is DEAD!!	-	+
