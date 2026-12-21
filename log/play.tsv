@@ -39624,3 +39624,21 @@
 1797855955	cmd	DaBotTwo	51	40078	dungeon.are	fighting	87	0	fight	headsman		A Giant is not weak enough yet for the headsman's blow.	-	-
 1797855957	cmd	DaBotTwo	51	40078	dungeon.are	fighting	87	0	fight	sweep		You sweep your weapon round at every foe! // A Giant parries your attack.	-	-
 1797855963	cmd	DaBotTwo	51	40078	dungeon.are	fighting	88	0	fight	kick		Your kick injures a Giant.	-	-
+1797855966	cmd	DaBotTwo	51	40078	dungeon.are	fighting	88	0	fight	kick		Your kick grazes a Giant.	-	-
+1797855969	coin	DaBotTwo	51	40078	dungeon.are	+1	loot	autoloot	corpse of a Giant	8925151096
+1797855969	coin	DaBotTwo	51	40078	dungeon.are	+100	loot	headsman	corpse of a Giant	8925151196
+1797855969	cmd	DaBotTwo	51	40078	dungeon.are	fighting	88	1	fight	headsman		You raise your weapon high over a Giant... // Your headsman's blow === OBLITERATES === a Giant! // A Giant is DEAD!!	-	+
+1797855972	cmd	DaBotTwo	51	40078	dungeon.are	standing	88	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 51 (2/25 cleared), 186 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797855972	cmd	DaBotTwo	51	40077	dungeon.are	standing	88	0	-	east		A muddy stream bank //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797855972	cmd	DaBotTwo	51	40077	dungeon.are	standing	88	0	-	east		Alas, you cannot go that way.	-	-
+1797855973	cmd	DaBotTwo	51	40077	dungeon.are	standing	88	0	-	kill	foe	An iron golem parries your attack. // Your slash grazes An iron golem. // An iron golem parries your attack.	-	+
+1797855976	cmd	DaBotTwo	51	40077	dungeon.are	fighting	88	0	fight	sweep		You sweep your weapon round at every foe! // Your slash DISEMBOWELS An iron golem!	-	-
+1797855982	cmd	DaBotTwo	51	40077	dungeon.are	fighting	89	0	fight	kick		Your kick injures An iron golem.	-	-
+1797855984	cmd	DaBotTwo	51	40077	dungeon.are	fighting	89	0	fight	headsman		An iron golem is not weak enough yet for the headsman's blow.	-	-
+1797855985	cmd	DaBotTwo	51	40077	dungeon.are	fighting	89	0	fight	kick		Your kick maims An iron golem!	-	-
+1797855987	cmd	DaBotTwo	51	40077	dungeon.are	fighting	89	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797855991	cmd	DaBotTwo	51	40077	dungeon.are	fighting	89	0	fight	kick		Your kick mauls An iron golem.	-	-
+1797855994	cmd	DaBotTwo	51	40077	dungeon.are	fighting	89	0	fight	headsman		An iron golem is not weak enough yet for the headsman's blow.	-	-
+1797855997	cmd	DaBotTwo	51	40077	dungeon.are	fighting	87	0	fight	kick		Your kick decimates An iron golem!	-	-
+1797856000	cmd	DaBotTwo	51	40077	dungeon.are	fighting	87	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797856003	cmd	DaBotTwo	51	40077	dungeon.are	fighting	88	0	fight	cast	'cause light'	Your spell hits An iron golem.	-	-
