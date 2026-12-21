@@ -39720,3 +39720,19 @@
 1797856192	cmd	DaBotTwo	51	39800	dungeon.are	sleeping	90	0	-	wake		You wake and stand up.	-	-
 1797856193	cmd	DaBotTwo	51	39800	dungeon.are	standing	90	0	-	sleep		You go to sleep.	-	-
 1797856413	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=27 mobs_fought=9 secs=900
+1797856913	cmd	DaBotTwo	51	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797856914	cmd	DaBotTwo	51	39800	dungeon.are	standing	100	0	-	compare	'amulet elestair'	A) an amulet of Elestair -- Magic, item level 51 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797856915	cmd	DaBotTwo	51	39800	dungeon.are	standing	100	0	-	compare	'champions hood hawk'	A) a Champion's hood of the Hawk -- Magic, item level 51 // B) Emberbrow, a hood -- Rare, item level 44 (worn) //                        A            B	-	+
+1797856917	cmd	DaBotTwo	51	39800	dungeon.are	standing	100	0	-	compare	'keen sabatons'	A) Keen sabatons -- Magic, item level 51 // B) Ashstride boots -- Rare, item level 21 (worn) //                        A            B	-	+
+1797856918	cmd	DaBotTwo	51	39800	dungeon.are	standing	100	4	-	wear	upgrade	You stop using an armband of the Bear. // You wear Gloomcuff, an armband around your left wrist. // You stop using Gloomcuff, an armband.	-	+
+1797856919	item	DaBotTwo	51	39800	dungeon.are	39834	an amulet of Elestair	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797856919	item	DaBotTwo	51	39800	dungeon.are	39832	a Plain cuff	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797856919	item	DaBotTwo	51	39800	dungeon.are	39824	a Champion's hood of the Hawk	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797856919	item	DaBotTwo	51	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797856919	item	DaBotTwo	51	39800	dungeon.are	39826	Keen sabatons	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797856919	item	DaBotTwo	51	39800	dungeon.are	39832	a cuff of the Hawk	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797856919	coin	DaBotTwo	51	39800	dungeon.are	+6581580	other	salvage	-	8931732879
+1797856919	cmd	DaBotTwo	51	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 6 pieces: 6p 58g 15s 80c.	-	-
+1797856919	cmd	DaBotTwo	51	39800	dungeon.are	standing	100	0	-	dungeon	return	You are not in a dungeon.	-	-
+1797856921	cmd	DaBotTwo	51	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1610 (237 of the 300 a day allows earned today).  Bou	-	+
+1797856923	cmd	DaBotTwo	51	40000	dungeon.are	standing	100	13	-	dungeon	start	Found for you: a Rusted war axe. // Not an upgrade: -62% damage per round over a Plain broadsword. // Found for you: Fine sandals.	-	+
