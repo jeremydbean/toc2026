@@ -42421,3 +42421,16 @@
 1797866577	cmd	DaBotTwo	52	40070	dungeon.are	fighting	100	0	fight	kick		Your kick MUTILATES the warrior-woman!	-	-
 1797866580	cmd	DaBotTwo	52	40070	dungeon.are	fighting	100	0	fight	headsman		The warrior-woman is not weak enough yet for the headsman's blow.	-	-
 1797866583	cmd	DaBotTwo	52	40070	dungeon.are	fighting	100	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797866587	cmd	DaBotTwo	52	40070	dungeon.are	fighting	100	0	fight	kick		Your kick injures the warrior-woman.	-	-
+1797866590	cmd	DaBotTwo	52	40070	dungeon.are	fighting	100	0	fight	kick		Your kick DISMEMBERS the warrior-woman!	-	-
+1797866593	got	DaBotTwo	52	40070	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of the warrior-woman
+1797866593	coin	DaBotTwo	52	40070	dungeon.are	+1	loot	autoloot	corpse of the warrior-woman	9065939714
+1797866593	coin	DaBotTwo	52	40070	dungeon.are	+104	loot	headsman	corpse of the warrior-woman	9065939818
+1797866593	cmd	DaBotTwo	52	40070	dungeon.are	fighting	100	1	fight	headsman		You raise your weapon high over the warrior-woman... // Your headsman's blow ^^^ DESTROYS ^^^ the warrior-woman! // The warrior-woman is DEAD!!	-	+
+1797866596	cmd	DaBotTwo	52	40070	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 52 (8/16 cleared), 226 min left. // Floor 3 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797866596	cmd	DaBotTwo	52	40071	dungeon.are	standing	100	0	-	east		A drinking den //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1797866596	cmd	DaBotTwo	52	40072	dungeon.are	standing	100	0	-	east		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797866597	cmd	DaBotTwo	52	40072	dungeon.are	standing	99	0	-	kill	foe	An insane lieutenant dodges your attack. // An insane lieutenant parries your attack. // Your slash ^^^ DESTROYS ^^^ an insane lieutenant!	-	-
+1797866600	cmd	DaBotTwo	52	40072	dungeon.are	fighting	100	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797866602	cmd	DaBotTwo	52	40072	dungeon.are	fighting	100	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
+1797866606	cmd	DaBotTwo	52	40072	dungeon.are	fighting	100	0	fight	headsman		An insane lieutenant is not weak enough yet for the headsman's blow.	-	-
