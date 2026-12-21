@@ -33615,3 +33615,28 @@
 1797828831	cmd	DaBotTwo	36	40051	dungeon.are	standing	70	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 35 (16/20 cleared), 224 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3145 experience, 101 quest points.	-	+
 1797828832	cmd	DaBotTwo	36	40052	dungeon.are	standing	70	0	-	east		A guardroom //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
 1797828834	cmd	DaBotTwo	36	40052	dungeon.are	standing	70	0	-	kill	foe	The gangster dodges your attack. // The gangster parries your attack. // The gangster dodges your attack.	-	+
+1797828844	cmd	DaBotTwo	36	40052	dungeon.are	fighting	70	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797828847	cmd	DaBotTwo	36	40052	dungeon.are	fighting	70	0	fight	kick		Your kick scratches the gangster.	-	-
+1797828850	cmd	DaBotTwo	36	40052	dungeon.are	fighting	68	0	fight	kick		Your kick misses the gangster.	-	-
+1797828852	coin	DaBotTwo	36	40052	dungeon.are	+1	loot	autoloot	corpse of the gangster	8771639056
+1797828852	coin	DaBotTwo	36	40052	dungeon.are	+62	loot	(violence)	corpse of the gangster	8771639118
+1797828853	cmd	DaBotTwo	36	40052	dungeon.are	standing	67	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 35 (17/20 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3245 experience, 101 quest points.	-	+
+1797828853	cmd	DaBotTwo	36	40053	dungeon.are	standing	67	0	-	north		A smugglers' stair going down //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797828855	cmd	DaBotTwo	36	40053	dungeon.are	standing	67	0	-	kill	foe	Your slash grazes Draxil the Pitiless. // Draxil the Pitiless parries your attack. // Your slash DISEMBOWELS Draxil the Pitiless!	-	-
+1797828855	skill	DaBotTwo	36	40053	dungeon.are	sword	99	100	success	(violence)
+1797828858	cmd	DaBotTwo	36	40053	dungeon.are	fighting	67	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797828859	cmd	DaBotTwo	36	40053	dungeon.are	fighting	67	0	fight	kick		Your kick hits Draxil the Pitiless.	-	-
+1797828863	cmd	DaBotTwo	36	40053	dungeon.are	fighting	65	0	fight	kick		Your kick scratches Draxil the Pitiless.	-	-
+1797828866	cmd	DaBotTwo	36	40053	dungeon.are	fighting	65	0	fight	kick		Your kick grazes Draxil the Pitiless.	-	-
+1797828869	cmd	DaBotTwo	36	40053	dungeon.are	fighting	63	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797828872	cmd	DaBotTwo	36	40053	dungeon.are	fighting	63	0	fight	kick		Your kick hits Draxil the Pitiless.	-	-
+1797828876	cmd	DaBotTwo	36	40053	dungeon.are	fighting	63	0	fight	kick		Your kick injures Draxil the Pitiless.	-	-
+1797828879	cmd	DaBotTwo	36	40053	dungeon.are	fighting	60	0	fight	kick		Your kick grazes Draxil the Pitiless.	-	-
+1797828882	cmd	DaBotTwo	36	40053	dungeon.are	fighting	61	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797828885	cmd	DaBotTwo	36	40053	dungeon.are	fighting	61	0	fight	kick		Your kick scratches Draxil the Pitiless.	-	-
+1797828888	cmd	DaBotTwo	36	40053	dungeon.are	fighting	61	0	fight	kick		Your kick scratches Draxil the Pitiless.	-	-
+1797828891	cmd	DaBotTwo	36	40053	dungeon.are	fighting	61	0	fight	kick		Your kick scratches Draxil the Pitiless.	-	-
+1797828895	cmd	DaBotTwo	36	40053	dungeon.are	fighting	59	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797828898	cmd	DaBotTwo	36	40053	dungeon.are	fighting	59	0	fight	kick		Your kick grazes Draxil the Pitiless.	-	-
+1797828901	cmd	DaBotTwo	36	40053	dungeon.are	fighting	59	0	fight	kick		Your kick scratches Draxil the Pitiless.	-	-
+1797828904	cmd	DaBotTwo	36	40053	dungeon.are	fighting	57	0	fight	kick		Your kick grazes Draxil the Pitiless.	-	-
