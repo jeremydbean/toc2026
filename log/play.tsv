@@ -48282,3 +48282,131 @@
 1797879959	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Moon. It opens // only for one who carries the first Triforce piece, from Level 1: The // Eagle.  Hyrule's dungeons are done in order.	-	-
 1797879961	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Moon. It opens // only for one who carries the first Triforce piece, from Level 1: The // Eagle.  Hyrule's dungeons are done in order.	-	-
 1797879963	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Moon. It opens // only for one who carries the first Triforce piece, from Level 1: The // Eagle.  Hyrule's dungeons are done in order.	-	-
+1797879965	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Moon. It opens // only for one who carries the first Triforce piece, from Level 1: The // Eagle.  Hyrule's dungeons are done in order.	-	-
+1797879968	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Moon. It opens // only for one who carries the first Triforce piece, from Level 1: The // Eagle.  Hyrule's dungeons are done in order.	-	-
+1797879970	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Moon. It opens // only for one who carries the first Triforce piece, from Level 1: The // Eagle.  Hyrule's dungeons are done in order.	-	-
+1797879972	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Moon. It opens // only for one who carries the first Triforce piece, from Level 1: The // Eagle.  Hyrule's dungeons are done in order.	-	-
+1797879974	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	cast	'shield'	You don't know any spells of that name.	-	-
+1797879975	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	cast	'stone skin'	You don't know any spells of that name.	-	-
+1797879976	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	2	-	vnum	triforce	No mobiles by that name. // [30286] The Triforce // [30400] the first Triforce shard	-	+
+1797879977	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	cast	'giant strength'	You don't know any spells of that name.	-	-
+1797879978	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Moon. It opens // only for one who carries the first Triforce piece, from Level 1: The // Eagle.  Hyrule's dungeons are done in order.	-	-
+1797879980	got	DaBotTwo	11	30276	hyrule.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1797879980	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1797879980	cmd	DaBotTwo	11	30418	hyrule.are	standing	100	0	-	down		Level 2: Crescent Gate //   Pale blue stone surrounds this entrance hall, its walls carved with // crescent moons worn soft by time and a pair of stone dragons crouched	-	+
+1797879982	cmd	DaBotTwo	11	30421	hyrule.are	standing	100	0	-	north		Level 2: Blue Antechamber //   Stone blocks stand in two short rows across this chamber, and the blue // walls sweat a faint chill. Shed scales gleam between the floor tiles like	-	+
+1797879983	cmd	DaBotTwo	11	30422	hyrule.are	standing	100	0	-	east		Level 2: Moonstone Crossroads //   Wide and echoing, this chamber sits where several halls meet, its tiles // worn into shallow paths by the passage of countless scaled bellies. A	-	+
+1797879984	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	north		Level 2: Gouged Hall //   Curving gouges mark the walls of this chamber, and the floor is littered // with chips of blue stone knocked loose by boomerangs hurled hard and often	-	+
+1797879985	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'acid blast' goriya	You don't know any spells of that name.	-	-
+1797879987	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'vortex' goriya	You don't know any spells of that name.	-	-
+1797879989	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'geyser' goriya	You don't know any spells of that name.	-	-
+1797879992	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797879992	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	spells		Level  3: cause light          13 mana  cure light           10 mana   // Level  5: detect magic         12 mana   // Level  6: continual light      14 mana  	-	+
+1797879992	state	DaBotTwo	11	30424	hyrule.are	lvl=11 hp=168/168 mana=340/340 mv=159/180 align=-996 exp=22000 coin=9405014430 bank=0 qp=5155 prac=22 train=12 stash=2/50 remorts=2
+1797879992	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:         11 | Class:     Warrior | // | Played:   77 hours | Sex:         Male | Guild:      Cleric | // | Age:      20 years | Race:       Human | Castle:       None |	-	+
+1797879992	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	practice		armor               75%  bless               75%  cause light         75%   // cause serious       75%  continual light     75%  create food         75%   // cure blindness      75%  cure light          75%  cure serious        75%  	-	+
+1797879993	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1673 (300 of the 300 a day allows earned today).  Bou	-	+
+1797879994	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1797880000	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797880000	state	DaBotTwo	11	30424	hyrule.are	lvl=11 hp=168/168 mana=340/340 mv=159/180 align=-996 exp=22000 coin=9405014430 bank=0 qp=5155 prac=22 train=12 stash=2/50 remorts=2
+1797880000	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:         11 | Class:     Warrior | // | Played:   77 hours | Sex:         Male | Guild:      Cleric | // | Age:      20 years | Race:       Human | Castle:       None |	-	+
+1797880001	area	DaBotTwo	11	4649	dresden_xmas.are	hyrule.are	dresden_xmas.are	248	goto
+1797880001	cmd	DaBotTwo	11	4649	dresden_xmas.are	standing	100	0	-	goto	4649	Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797880003	level	DaBotTwo	12	4649	dresden_xmas.are	11	12	W	2	22000	279	advance
+1797880003	level	DaBotTwo	13	4649	dresden_xmas.are	12	13	W	2	22000	0	advance
+1797880003	level	DaBotTwo	14	4649	dresden_xmas.are	13	14	W	2	22000	0	advance
+1797880003	level	DaBotTwo	15	4649	dresden_xmas.are	14	15	W	2	22000	0	advance
+1797880003	level	DaBotTwo	16	4649	dresden_xmas.are	15	16	W	2	22000	0	advance
+1797880003	level	DaBotTwo	17	4649	dresden_xmas.are	16	17	W	2	22000	0	advance
+1797880003	level	DaBotTwo	18	4649	dresden_xmas.are	17	18	W	2	22000	0	advance
+1797880003	level	DaBotTwo	19	4649	dresden_xmas.are	18	19	W	2	22000	0	advance
+1797880003	level	DaBotTwo	20	4649	dresden_xmas.are	19	20	W	2	22000	0	advance
+1797880003	level	DaBotTwo	21	4649	dresden_xmas.are	20	21	W	2	22000	0	advance
+1797880003	level	DaBotTwo	22	4649	dresden_xmas.are	21	22	W	2	22000	0	advance
+1797880003	level	DaBotTwo	23	4649	dresden_xmas.are	22	23	W	2	22000	0	advance
+1797880003	level	DaBotTwo	24	4649	dresden_xmas.are	23	24	W	2	22000	0	advance
+1797880003	level	DaBotTwo	25	4649	dresden_xmas.are	24	25	W	2	22000	0	advance
+1797880003	level	DaBotTwo	26	4649	dresden_xmas.are	25	26	W	2	22000	0	advance
+1797880003	level	DaBotTwo	27	4649	dresden_xmas.are	26	27	W	2	22000	0	advance
+1797880003	level	DaBotTwo	28	4649	dresden_xmas.are	27	28	W	2	22000	0	advance
+1797880003	level	DaBotTwo	29	4649	dresden_xmas.are	28	29	W	2	22000	0	advance
+1797880003	level	DaBotTwo	30	4649	dresden_xmas.are	29	30	W	2	22000	0	advance
+1797880003	level	DaBotTwo	31	4649	dresden_xmas.are	30	31	W	2	22000	0	advance
+1797880003	level	DaBotTwo	32	4649	dresden_xmas.are	31	32	W	2	22000	0	advance
+1797880003	level	DaBotTwo	33	4649	dresden_xmas.are	32	33	W	2	22000	0	advance
+1797880003	level	DaBotTwo	34	4649	dresden_xmas.are	33	34	W	2	22000	0	advance
+1797880003	level	DaBotTwo	35	4649	dresden_xmas.are	34	35	W	2	22000	0	advance
+1797880003	level	DaBotTwo	36	4649	dresden_xmas.are	35	36	W	2	22000	0	advance
+1797880003	level	DaBotTwo	37	4649	dresden_xmas.are	36	37	W	2	22000	0	advance
+1797880003	level	DaBotTwo	38	4649	dresden_xmas.are	37	38	W	2	22000	0	advance
+1797880003	level	DaBotTwo	39	4649	dresden_xmas.are	38	39	W	2	22000	0	advance
+1797880003	level	DaBotTwo	40	4649	dresden_xmas.are	39	40	W	2	22000	0	advance
+1797880003	level	DaBotTwo	41	4649	dresden_xmas.are	40	41	W	2	22000	0	advance
+1797880003	level	DaBotTwo	42	4649	dresden_xmas.are	41	42	W	2	22000	0	advance
+1797880003	level	DaBotTwo	43	4649	dresden_xmas.are	42	43	W	2	22000	0	advance
+1797880003	level	DaBotTwo	44	4649	dresden_xmas.are	43	44	W	2	22000	0	advance
+1797880003	level	DaBotTwo	45	4649	dresden_xmas.are	44	45	W	2	22000	0	advance
+1797880003	level	DaBotTwo	46	4649	dresden_xmas.are	45	46	W	2	22000	0	advance
+1797880003	level	DaBotTwo	47	4649	dresden_xmas.are	46	47	W	2	22000	0	advance
+1797880003	level	DaBotTwo	48	4649	dresden_xmas.are	47	48	W	2	22000	0	advance
+1797880003	level	DaBotTwo	49	4649	dresden_xmas.are	48	49	W	2	22000	0	advance
+1797880003	level	DaBotTwo	50	4649	dresden_xmas.are	49	50	W	2	22000	0	advance
+1797880003	level	DaBotTwo	51	4649	dresden_xmas.are	50	51	W	2	22000	0	advance
+1797880003	level	DaBotTwo	52	4649	dresden_xmas.are	51	52	W	2	22000	0	advance
+1797880003	level	DaBotTwo	53	4649	dresden_xmas.are	52	53	W	2	22000	0	advance
+1797880003	level	DaBotTwo	54	4649	dresden_xmas.are	53	54	W	2	22000	0	advance
+1797880003	level	DaBotTwo	55	4649	dresden_xmas.are	54	55	W	2	22000	0	advance
+1797880003	level	DaBotTwo	56	4649	dresden_xmas.are	55	56	W	2	22000	0	advance
+1797880003	level	DaBotTwo	57	4649	dresden_xmas.are	56	57	W	2	22000	0	advance
+1797880003	level	DaBotTwo	58	4649	dresden_xmas.are	57	58	W	2	22000	0	advance
+1797880003	level	DaBotTwo	59	4649	dresden_xmas.are	58	59	W	2	22000	0	advance
+1797880003	level	DaBotTwo	60	4649	dresden_xmas.are	59	60	W	2	22000	0	advance
+1797880003	level	DaBotTwo	61	4649	dresden_xmas.are	60	61	W	2	22000	0	advance
+1797880003	level	DaBotTwo	62	4649	dresden_xmas.are	61	62	W	2	22000	0	advance
+1797880003	level	DaBotTwo	63	4649	dresden_xmas.are	62	63	W	2	22000	0	advance
+1797880003	level	DaBotTwo	64	4649	dresden_xmas.are	63	64	W	2	22000	0	advance
+1797880003	level	DaBotTwo	65	4649	dresden_xmas.are	64	65	W	2	22000	0	advance
+1797880003	level	DaBotTwo	66	4649	dresden_xmas.are	65	66	W	2	22000	0	advance
+1797880003	level	DaBotTwo	67	4649	dresden_xmas.are	66	67	W	2	22000	0	advance
+1797880003	level	DaBotTwo	68	4649	dresden_xmas.are	67	68	W	2	22000	0	advance
+1797880003	level	DaBotTwo	69	4649	dresden_xmas.are	68	69	W	2	22000	0	advance
+1797880003	level	DaBotTwo	70	4649	dresden_xmas.are	69	70	W	2	22000	0	advance
+1797880003	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	100	59	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 14/182 hp, 24/364 m, 8/188 end 2/24 prac.	-	+
+1797880003	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	17	0	-	remove	all	You stop using an amulet. // You stop using a Superior amulet. // You stop using a Stout band of the Bear.	-	+
+1797880003	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	drop	all	You drop the first Triforce shard. // You drop a Power Bracelet. // You drop a quiver of arrows.	-	+
+1797880003	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	purge		Room purged.	-	-
+1797880004	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	28	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797880004	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	28	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797880004	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	28	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797880004	got	DaBotTwo	70	4649	dresden_xmas.are	39820	a scourge of the Bear	weapon	11	112288	dungeon	-
+1797880004	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic weapon warrior	You make a scourge of the Bear (magic, level 11, for a warrior, 0 sockets).	-	-
+1797880005	got	DaBotTwo	70	4649	dresden_xmas.are	39829	a buckler	armor	11	112288	dungeon	-
+1797880005	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic shield warrior	You make a buckler (magic, level 11, for a warrior, 1 socket).	-	-
+1797880005	got	DaBotTwo	70	4649	dresden_xmas.are	39824	a Grim coif	armor	11	112288	dungeon	-
+1797880005	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic head warrior	You make a Grim coif (magic, level 11, for a warrior, 0 sockets).	-	-
+1797880005	got	DaBotTwo	70	4649	dresden_xmas.are	39823	a Grim robe of Draga	armor	11	112288	dungeon	-
+1797880005	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic body warrior	You make a Grim robe of Draga (magic, level 11, for a warrior, 1 socket).	-	-
+1797880005	got	DaBotTwo	70	4649	dresden_xmas.are	39825	legguards	armor	11	112288	dungeon	-
+1797880005	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic legs warrior	You make legguards (magic, level 11, for a warrior, 1 socket).	-	-
+1797880006	got	DaBotTwo	70	4649	dresden_xmas.are	39826	Lucky boots of the Bear	armor	11	112288	dungeon	-
+1797880006	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic feet warrior	You make Lucky boots of the Bear (magic, level 11, for a warrior, 0 sockets).	-	-
+1797880006	got	DaBotTwo	70	4649	dresden_xmas.are	39827	gauntlets of the Bear	armor	11	112288	dungeon	-
+1797880006	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic hands warrior	You make gauntlets of the Bear (magic, level 11, for a warrior, 1 socket).	-	-
+1797880006	got	DaBotTwo	70	4649	dresden_xmas.are	39828	Lucky armguards	armor	11	112288	dungeon	-
+1797880006	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic arms warrior	You make Lucky armguards (magic, level 11, for a warrior, 0 sockets).	-	-
+1797880006	got	DaBotTwo	70	4649	dresden_xmas.are	39830	a Lucky cape of Breas	armor	11	112288	dungeon	-
+1797880006	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic about warrior	You make a Lucky cape of Breas (magic, level 11, for a warrior, 1 socket).	-	-
+1797880007	got	DaBotTwo	70	4649	dresden_xmas.are	39831	a girdle	armor	11	112288	dungeon	-
+1797880007	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic waist warrior	You make a girdle (magic, level 11, for a warrior, 0 sockets).	-	-
+1797880007	got	DaBotTwo	70	4649	dresden_xmas.are	39832	a cuff	armor	11	112288	dungeon	-
+1797880007	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic wrist warrior	You make a cuff (magic, level 11, for a warrior, 1 socket).	-	-
+1797880007	got	DaBotTwo	70	4649	dresden_xmas.are	39832	a Keen armband	armor	11	112288	dungeon	-
+1797880007	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic wrist warrior	You make a Keen armband (magic, level 11, for a warrior, 0 sockets).	-	-
+1797880007	got	DaBotTwo	70	4649	dresden_xmas.are	39833	a Champion's signet	armor	11	112288	dungeon	-
+1797880007	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic finger warrior	You make a Champion's signet (magic, level 11, for a warrior, 1 socket).	-	-
+1797880008	got	DaBotTwo	70	4649	dresden_xmas.are	39833	a Superior signet	armor	11	112288	dungeon	-
+1797880008	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic finger warrior	You make a Superior signet (magic, level 11, for a warrior, 1 socket).	-	-
+1797880008	got	DaBotTwo	70	4649	dresden_xmas.are	39834	a pendant	armor	11	112288	dungeon	-
+1797880008	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic neck warrior	You make a pendant (magic, level 11, for a warrior, 0 sockets).	-	-
+1797880008	got	DaBotTwo	70	4649	dresden_xmas.are	39834	a pendant	armor	11	112288	dungeon	-
+1797880008	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	18	0	-	dungeon	loot 11 magic neck warrior	You make a pendant (magic, level 11, for a warrior, 0 sockets).	-	-
