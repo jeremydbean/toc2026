@@ -57815,3 +57815,19 @@
 1797817851	level	DaBotTwo	14	40227	dungeon.are	13	14	W	2	28074	306	(violence)
 1797817851	coin	DaBotTwo	14	40227	dungeon.are	+1	loot	autoloot	corpse of the kobold	8725021632
 1797817851	coin	DaBotTwo	14	40227	dungeon.are	+18	loot	(violence)	corpse of the kobold	8725021650
+1797817852	cmd	DaBotTwo	14	40227	dungeon.are	standing	55	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 13 (5/20 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2848 experience, 155 quest points.	-	+
+1797817852	cmd	DaBotTwo	14	40227	dungeon.are	standing	55	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                11 mana  refresh              11 mana   // Level 10: cause serious        16 mana  cure serious         16 mana  	-	+
+1797817852	cmd	DaBotTwo	14	40227	dungeon.are	standing	55	0	-	practice		armor                1%  bless               71%  blindness            1%   // cause light          1%  cause serious        1%  cure light          75%   // cure serious         1%  detect evil          1%  detect good          1%  	-	+
+1797817853	cmd	DaBotTwo	14	40228	dungeon.are	standing	55	0	-	east		A sunken mushroom grove //   Something has been dragged through here, leaving a trail of crushed caps. // The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1797817854	cmd	DaBotTwo	14	40228	dungeon.are	standing	45	0	-	cast	'cause serious' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797817854	cmd	DaBotTwo	14	40228	dungeon.are	standing	45	0	-	kill	foe	Your slash grazes the dwarven miner. // Your slash scratches the dwarven miner. // Your slash injures the dwarven miner.	-	+
+1797817854	got	DaBotTwo	14	40228	dungeon.are	39830	a Rusted cloak	armor	14	71456	autoloot	corpse of the dwarven miner
+1797817854	coin	DaBotTwo	14	40228	dungeon.are	+1	loot	autoloot	corpse of the dwarven miner	8725021651
+1797817854	coin	DaBotTwo	14	40228	dungeon.are	+18	loot	(violence)	corpse of the dwarven miner	8725021669
+1797817858	cmd	DaBotTwo	14	40228	dungeon.are	standing	45	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797817859	cmd	DaBotTwo	14	40228	dungeon.are	standing	77	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797817859	cmd	DaBotTwo	14	40228	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797817859	cmd	DaBotTwo	14	40229	dungeon.are	standing	100	0	-	east		A forest of pale stalks //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797817860	cmd	DaBotTwo	14	40229	dungeon.are	standing	100	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797817861	cmd	DaBotTwo	14	40229	dungeon.are	standing	100	0	-	kill	foe	Your slash injures the troll. // Your slash injures the troll. // Your slash grazes the troll.	-	-
+1797817863	cmd	DaBotTwo	14	40229	dungeon.are	fighting	100	0	fight	kick		Your kick grazes the troll.	-	-
