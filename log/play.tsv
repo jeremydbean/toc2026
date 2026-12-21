@@ -52585,3 +52585,19 @@
 1797887856	cmd	DaBotTwo	28	40203	dungeon.are	standing	100	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (14/23 cleared), 224 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797887856	cmd	DaBotTwo	28	40202	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Loose stones	-	+
 1797887857	cmd	DaBotTwo	28	40203	dungeon.are	standing	100	0	-	south		A treacherous passage //   Loose stones shift underfoot, and the sound echoes away.  A cold wind // breathes out of a crack too narrow to follow.  The ledge here is undercut	-	+
+1797887859	cmd	DaBotTwo	28	40204	dungeon.are	standing	100	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A sloping shaft of loose scree	-	+
+1797887860	cmd	DaBotTwo	28	40204	dungeon.are	standing	99	0	-	cast	'cure poison'	Spell failed.	-	-
+1797887865	cmd	DaBotTwo	28	40204	dungeon.are	fighting	99	0	fight	cast	'cure poison'	You can't concentrate enough.	-	-
+1797887865	cmd	DaBotTwo	28	40204	dungeon.are	fighting	99	0	fight	cast	'cure poison'	You can't concentrate enough.	-	-
+1797887867	cmd	DaBotTwo	28	40204	dungeon.are	fighting	99	0	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> the giant snake!	-	-
+1797887870	cmd	DaBotTwo	28	40204	dungeon.are	fighting	99	0	fight	cast	'icicle'	Your icicle injures the giant snake.	-	-
+1797887873	coin	DaBotTwo	28	40204	dungeon.are	+1	loot	autoloot	corpse of the giant snake	9419834711
+1797887873	coin	DaBotTwo	28	40204	dungeon.are	+48	loot	cast	corpse of the giant snake	9419834759
+1797887873	cmd	DaBotTwo	28	40204	dungeon.are	fighting	100	1	fight	cast	'icicle'	Your icicle === OBLITERATES === the giant snake! // The giant snake is DEAD!! // You receive 100 experience points.	-	+
+1797887876	cmd	DaBotTwo	28	40204	dungeon.are	fighting	98	0	fight	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (15/23 cleared), 223 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797887876	cmd	DaBotTwo	28	40204	dungeon.are	fighting	98	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797887879	coin	DaBotTwo	28	40204	dungeon.are	+1	loot	autoloot	corpse of the giant snake	9419834760
+1797887879	coin	DaBotTwo	28	40204	dungeon.are	+50	loot	cast	corpse of the giant snake	9419834810
+1797887879	cmd	DaBotTwo	28	40204	dungeon.are	fighting	99	1	fight	cast	'icicle'	Your icicle === OBLITERATES === the giant snake! // The giant snake is DEAD!! // You receive 100 experience points.	-	+
+1797887882	cmd	DaBotTwo	28	40204	dungeon.are	standing	99	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (16/23 cleared), 223 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797887882	cmd	DaBotTwo	28	40204	dungeon.are	standing	99	0	-	cast	'cure poison'	You feel less sick. // A warm feeling runs through your body.	-	-
