@@ -33436,3 +33436,34 @@
 1797828356	cmd	DaBotTwo	35	40030	dungeon.are	standing	100	1	-	down		Found for you: a Sturdy belt. // Not an upgrade: -4% damage per round over a Grim belt. // Found for you: Nightcuff, a cuff.	-	+
 1797828358	cmd	DaBotTwo	35	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797828359	cmd	DaBotTwo	35	40031	dungeon.are	standing	100	0	-	east		A forgotten shrine //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.  A shrine	-	+
+1797828361	cmd	DaBotTwo	35	40031	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797828362	cmd	DaBotTwo	35	40031	dungeon.are	standing	100	0	-	cast	'cause critical' foe	You lost your concentration. // You block The drunk pirate's attack with your shield.	-	-
+1797828365	cmd	DaBotTwo	35	40031	dungeon.are	fighting	100	0	fight	cast	'cause critical'	Your spell mauls The drunk pirate.	-	-
+1797828368	cmd	DaBotTwo	35	40031	dungeon.are	fighting	98	0	fight	cast	'cause critical'	Your spell wounds The drunk pirate.	-	-
+1797828370	cmd	DaBotTwo	35	40031	dungeon.are	fighting	98	0	fight	cast	'cause critical'	You lost your concentration.	-	-
+1797828374	cmd	DaBotTwo	35	40031	dungeon.are	fighting	96	0	fight	cast	'cause critical'	Your spell devastates The drunk pirate!	-	-
+1797828377	cmd	DaBotTwo	35	40031	dungeon.are	fighting	94	0	fight	cast	'cause critical'	Your spell devastates The drunk pirate!	-	-
+1797828380	coin	DaBotTwo	35	40031	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	8771637972
+1797828380	coin	DaBotTwo	35	40031	dungeon.are	+68	loot	cast	corpse of The drunk pirate	8771638040
+1797828380	cmd	DaBotTwo	35	40031	dungeon.are	fighting	94	1	fight	cast	'cause critical'	Your spell hits The drunk pirate. // The drunk pirate is DEAD!! // You receive 100 experience points.	-	+
+1797828383	cmd	DaBotTwo	35	40031	dungeon.are	standing	94	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 35 (1/20 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1645 experience, 101 quest points.	-	+
+1797828383	cmd	DaBotTwo	35	40032	dungeon.are	standing	94	0	-	north		A Healing Room //   Bedrolls and dirty blankets lie in heaps along the walls.  Arrow slits // look out onto nothing but rock and darkness.  This is a healing room.	-	+
+1797828383	cmd	DaBotTwo	35	40033	dungeon.are	standing	94	0	-	north		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1797828384	cmd	DaBotTwo	35	40034	dungeon.are	standing	94	0	-	north		A kennel of iron cages //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797828386	cmd	DaBotTwo	35	40034	dungeon.are	standing	94	0	-	cast	'cause critical' foe	Your spell decimates the captain!	-	-
+1797828388	cmd	DaBotTwo	35	40034	dungeon.are	fighting	94	0	fight	cast	'cause critical'	Your spell MUTILATES the captain!	-	-
+1797828391	cmd	DaBotTwo	35	40034	dungeon.are	fighting	94	0	fight	cast	'cause critical'	Your spell grazes the captain.	-	-
+1797828394	cmd	DaBotTwo	35	40034	dungeon.are	fighting	94	0	fight	cast	'cause critical'	Your spell hits the captain.	-	-
+1797828397	cmd	DaBotTwo	35	40034	dungeon.are	fighting	94	0	fight	cast	'cause critical'	Your spell wounds the captain.	-	-
+1797828400	cmd	DaBotTwo	35	40034	dungeon.are	fighting	95	0	fight	cast	'cause critical'	Your spell injures the captain.	-	-
+1797828403	cmd	DaBotTwo	35	40034	dungeon.are	fighting	93	0	fight	cast	'cause critical'	Your spell mauls the captain.	-	-
+1797828407	cmd	DaBotTwo	35	40034	dungeon.are	fighting	93	0	fight	cast	'cause critical'	You lost your concentration.	-	-
+1797828408	level	DaBotTwo	36	40034	dungeon.are	35	36	W	2	72004	1576	(violence)
+1797828408	coin	DaBotTwo	36	40034	dungeon.are	+1	loot	autoloot	corpse of the captain	8771638041
+1797828408	coin	DaBotTwo	36	40034	dungeon.are	+64	loot	(violence)	corpse of the captain	8771638105
+1797828410	cmd	DaBotTwo	36	40034	dungeon.are	standing	90	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 35 (2/20 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1745 experience, 101 quest points.	-	+
+1797828410	cmd	DaBotTwo	36	40034	dungeon.are	standing	91	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797828410	cmd	DaBotTwo	36	40034	dungeon.are	standing	91	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      78%   // cause light         79%  cause serious       75%  cure critical       75%  	-	+
+1797828410	cmd	DaBotTwo	36	40035	dungeon.are	standing	91	0	-	north		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Stolen crates are stacked to the ceiling, their markings scraped	-	+
+1797828411	cmd	DaBotTwo	36	40036	dungeon.are	standing	91	0	-	north		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797828412	cmd	DaBotTwo	36	40036	dungeon.are	standing	91	0	-	kill	foe	Your slash scratches The drunk pirate. // Your slash MANGLES The drunk pirate! // Your slash devastates The drunk pirate!	-	-
