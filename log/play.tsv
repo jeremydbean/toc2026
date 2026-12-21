@@ -58717,3 +58717,18 @@
 1797819339	cmd	DaBotTwo	17	40053	dungeon.are	standing	73	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797819341	cmd	DaBotTwo	17	40060	dungeon.are	standing	73	0	-	down		Found for you: Sound sleeves. // About the same as vambraces. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
 1797819342	cmd	DaBotTwo	17	40060	dungeon.are	standing	73	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797819344	cmd	DaBotTwo	17	40064	dungeon.are	standing	73	0	-	east		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.  This is a healing room.	-	+
+1797819345	cmd	DaBotTwo	17	40064	dungeon.are	standing	73	0	-	fill	skin spring	Your container is full.	-	-
+1797819346	cmd	DaBotTwo	17	40068	dungeon.are	standing	73	0	-	east		A chamber of frozen pillars //   Frost feathers every surface in delicate white ferns.  Snow has drifted // in through cracks above and lies knee deep.	-	+
+1797819347	cmd	DaBotTwo	17	40068	dungeon.are	standing	73	0	-	kill	foe	Your slash wounds the vicious warg. // Your slash misses the vicious warg. // Your slash decimates the vicious warg!	-	-
+1797819350	cmd	DaBotTwo	17	40068	dungeon.are	fighting	73	0	fight	kick		Your kick misses the vicious warg.	-	-
+1797819353	cmd	DaBotTwo	17	40068	dungeon.are	fighting	73	0	fight	kick		Your kick scratches the vicious warg.	-	-
+1797819353	got	DaBotTwo	17	40068	dungeon.are	39825	Cracked greaves	armor	17	86768	autoloot	corpse of the vicious warg
+1797819353	coin	DaBotTwo	17	40068	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	8726466411
+1797819353	coin	DaBotTwo	17	40068	dungeon.are	+30	loot	(violence)	corpse of the vicious warg	8726466441
+1797819356	cmd	DaBotTwo	17	40068	dungeon.are	standing	73	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 17 (1/20 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4523 experience, 290 quest points.	-	+
+1797819356	cmd	DaBotTwo	17	40074	dungeon.are	standing	73	0	-	north		A wind-scoured passage //   Somewhere ice cracks with a sound like a breaking bone.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797819356	cmd	DaBotTwo	17	40074	dungeon.are	standing	73	0	-	north		The door is closed.	-	-
+1797819357	cmd	DaBotTwo	17	40074	dungeon.are	standing	73	0	-	kill	foe	Your slash wounds an undead giant. // Your slash injures an undead giant. // An undead giant dodges your attack.	-	-
+1797819360	cmd	DaBotTwo	17	40074	dungeon.are	fighting	73	0	fight	kick		Your kick scratches an undead giant.	-	-
+1797819363	cmd	DaBotTwo	17	40074	dungeon.are	fighting	73	0	fight	kick		Your kick misses an undead giant.	-	-
