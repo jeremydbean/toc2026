@@ -53798,3 +53798,31 @@
 1797891178	cmd	DaBotTwo	32	40062	dungeon.are	standing	99	0	-	fill	skin spring	Your container is full.	-	-
 1797891179	cmd	DaBotTwo	32	40063	dungeon.are	standing	99	0	-	east		A dripping fungal gallery //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
 1797891181	cmd	DaBotTwo	32	40062	dungeon.are	standing	99	0	-	west		A Healing Room //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797891182	cmd	DaBotTwo	32	40062	dungeon.are	standing	99	0	-	cast	'lure' east	Nothing to the east would come at a noise.	-	-
+1797891184	cmd	DaBotTwo	32	40063	dungeon.are	standing	99	0	-	east		A dripping fungal gallery //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797891186	cmd	DaBotTwo	32	40063	dungeon.are	standing	99	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797891187	cmd	DaBotTwo	32	40063	dungeon.are	standing	99	0	-	cast	'cause light' foe	Your spell grazes a champion drow master.	-	-
+1797891190	cmd	DaBotTwo	32	40063	dungeon.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A champion drow master parries your attack.	-	-
+1797891196	cmd	DaBotTwo	32	40063	dungeon.are	fighting	97	0	fight	kick		Your kick grazes a champion drow master.	-	-
+1797891198	cmd	DaBotTwo	32	40063	dungeon.are	fighting	98	0	fight	kick		Your kick mauls a champion drow master.	-	-
+1797891201	cmd	DaBotTwo	32	40063	dungeon.are	fighting	95	0	fight	kick		Your kick wounds a champion drow master.	-	-
+1797891204	cmd	DaBotTwo	32	40063	dungeon.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // A champion drow master parries your attack.	-	-
+1797891210	cmd	DaBotTwo	32	40063	dungeon.are	fighting	96	0	fight	kick		Your kick hits a champion drow master.	-	-
+1797891212	cmd	DaBotTwo	32	40063	dungeon.are	fighting	96	0	fight	kick		Your kick wounds a champion drow master.	-	-
+1797891215	cmd	DaBotTwo	32	40063	dungeon.are	fighting	96	0	fight	kick		Your kick injures a champion drow master.	-	-
+1797891218	cmd	DaBotTwo	32	40063	dungeon.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // A champion drow master parries your attack.	-	-
+1797891224	cmd	DaBotTwo	32	40063	dungeon.are	fighting	94	0	fight	kick		Your kick grazes a champion drow master.	-	-
+1797891226	cmd	DaBotTwo	32	40063	dungeon.are	fighting	94	0	fight	kick		Your kick mauls a champion drow master.	-	-
+1797891229	cmd	DaBotTwo	32	40063	dungeon.are	fighting	94	0	fight	kick		Your kick injures a champion drow master.	-	-
+1797891232	cmd	DaBotTwo	32	40063	dungeon.are	fighting	94	0	fight	sweep		You sweep your weapon round at every foe! // A champion drow master parries your attack.	-	-
+1797891236	coin	DaBotTwo	32	40063	dungeon.are	+489700	loot	autoloot	corpse of a champion drow master	9430172619
+1797891236	got	DaBotTwo	32	40063	dungeon.are	39830	a Battleworn mantle	armor	32	489792	autoloot	corpse of a champion drow master
+1797891236	coin	DaBotTwo	32	40063	dungeon.are	+1	loot	autoloot	corpse of a champion drow master	9430172620
+1797891236	coin	DaBotTwo	32	40063	dungeon.are	+62	loot	(violence)	corpse of a champion drow master	9430172682
+1797891238	cmd	DaBotTwo	32	40063	dungeon.are	standing	94	0	-	kick		You aren't fighting anyone.	-	-
+1797891238	cmd	DaBotTwo	32	40063	dungeon.are	standing	94	0	-	kick		You aren't fighting anyone.	-	-
+1797891238	cmd	DaBotTwo	32	40063	dungeon.are	standing	94	0	-	kick		You aren't fighting anyone.	-	-
+1797891238	cmd	DaBotTwo	32	40063	dungeon.are	standing	94	0	-	dungeon		Gardens of Rot, floor 3 of 4 at level 32 (1/20 cleared), 214 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4253 experience, 273 quest points.	-	+
+1797891239	cmd	DaBotTwo	32	40063	dungeon.are	standing	94	0	-	kill	foe	Your slash MASSACRES a drow taskmaster! // A drow taskmaster dodges your attack. // Your slash decimates a drow taskmaster!	-	-
+1797891241	cmd	DaBotTwo	32	40063	dungeon.are	fighting	96	0	fight	sweep		You sweep your weapon round at every foe! // A drow taskmaster dodges your attack.	-	-
+1797891242	skill	DaBotTwo	32	40063	dungeon.are	second attack	83	84	success	(violence)
